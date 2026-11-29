@@ -1493,3 +1493,12 @@ Podhome、Oracut、Dibatto の公式説明原文・出典・日本語要約・�
 Podhomeは番組管理と分析、Oracutは動画の短編化と字幕、Dibattoは番組の構成と非公開下書きを説明。Oracutは直接投稿しないと説明し、素材と完成動画の保存期間を記録。
 
 次回はクリエイティブの podcast 検索結果から RipClip、Viral Maker by Joinfluence、Instrumentals by Abracadabrax、Jellypod を候補として既存記録と提供元・掲載IDを確認して再開する。表示順は変わる可能性がある。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-11-29、ポッドキャスト関連4件）
+
+RipClip、Viral Maker by Joinfluence、Instrumentals by Abracadabrax、Jellypod の公式説明原文・出典・日本語要約・用途・確認状況を記録。前回910件から4件増え、詳細ファイルは累計914件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信・生成・投稿は行っていない。
+
+RipClipは下書きだけを保存し公開や予約はRipClip上で確認すると説明。Instrumentalsは生成にクレジットを使い、既存音源の編集や歌声追加には非対応。JellypodはRSS配信について他サービスの接続を条件として説明。ライセンスの具体的条件は未検証。
+
+次回は別のクリエイティブ分野の検索結果または一覧から、既存記録と提供元・掲載IDを照合して未記録候補を探す。表示順は変わる可能性がある。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
