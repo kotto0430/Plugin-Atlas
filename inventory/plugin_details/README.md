@@ -1084,6 +1084,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [AI3D Studio](ai3d-studio_2026-11-29.json) — 文章やオンライン画像から3Dモデルを作り、形式を変換する。
 - [Alter Product](alter-product_2026-11-29.json) — 衣服や製品に文字・図柄を加え、型紙やサイズを調整して3Dで確認する。
 
+- [Follore](follore_2026-11-29.json) — 記事の下書き・編集や、Follore上の記事と購読内容の確認を行う。
+- [Inkrify](inkrify_2026-11-29.json) — 本の構成案と原稿を作り、章の確認や書き出しを行う。
+- [Musael](musael_2026-11-29.json) — 小説の章や場面、登場人物などの構成をMusaelに整理する。
+- [Tilnote Blog](tilnote-blog_2026-11-29.json) — Tilnoteのブログ記事を下書き・推敲し、公開や共有の準備をする。
+- [Omnflow](omnflow_2026-11-29.json) — 記事や文字起こしから各SNS向けの投稿下書きを作る。
+- [Karmo](karmo_2026-11-29.json) — 公開動画の構成や文字起こしを分析し、短い動画の台本を作る。
+- [ShortDrama Studio](shortdrama-studio_2026-11-29.json) — 縦型ショートドラマの構成や各場面の台本を作り、内容を点検する。
+- [Dawnwood](dawnwood_2026-11-29.json) — 縦型ドラマの企画・脚本からエピソード制作や短い動画への切り出しまで支援する。
+- [Comma](comma_2026-11-29.json) — 短い動画の構成を探し、台本やアイデアを保存する。
+- [COPY MAGNÉTICA AI](copy-magnetica-ai_2026-11-29.json) — ブラジルポルトガル語で短い動画の構成や台本、撮影案を作る。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
