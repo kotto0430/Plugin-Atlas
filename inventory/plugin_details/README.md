@@ -1020,6 +1020,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [SpeakerSplit](speakersplit_2026-11-29.json) — 会話の話者分離・文字起こし・字幕作成など音声と動画の編集を行う。
 - [Lots of Sounds](lots-of-sounds_2026-11-29.json) — CC0の無料サンプル音を閲覧し、音素材の検索や取得を行う。
 
+- [Flowctory](flowctory_2026-11-29.json) — 画像・動画・音声・文章の制作フローを作成し、実行や予約を行う。
+- [Runware](runware_2026-11-29.json) — モデルを選びながら商品画像・動画・ナレーションなどを制作する。
+- [LetzAI](letzai_2026-11-29.json) — 画像・動画・音声を生成・編集し、制作物を整理する。
+- [Loudness Lab](loudness-lab_2026-11-29.json) — 音声のラウドネスを測定・正規化し、音声と測定結果を出力する。
+- [Auralith Forge](auralith-forge_2026-11-29.json) — 音源のマスタリングを依頼し、進捗確認と完成音源の取得を行う。
+- [Teammate Media](teammate-media_2026-11-29.json) — 画像・動画・音声の制作工程をつないだワークフローを作る。
+- [KAIROGEN](kairogen_2026-11-29.json) — 画像・動画・音声を生成し、制作物をギャラリーから確認する。
+- [RegiAI](regiai_2026-11-29.json) — 写真の修復・形式変換、動画の生成・編集、音声処理を行う。
+- [VidGuy Studio](vidguy-studio_2026-11-29.json) — 画像・動画・音声を生成し、保存済みの素材や制作フローを扱う。
+- [Lip Sync](lip-sync-megascenes_2026-11-29.json) — 保存済みの動画の口の動きを別の音声に合わせる。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
