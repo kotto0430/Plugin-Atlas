@@ -1118,6 +1118,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Cinematic Storyboard](cinematic-storyboard_2026-11-29.json) — 9種類のカットから3×3の絵コンテ画像を作る。
 - [Atlabs AI](atlabs-ai_2026-11-29.json) — 登場人物や背景をそろえたアニメ・動画を作り編集する。
 
+- [Eid Card Maker](eid-card-maker_2026-11-29.json) — 文面や署名を指定してイードの祝いカード画像を作る。
+- [Vocal Remover](vocal-remover_2026-11-29.json) — 楽曲をボーカルと伴奏、または6パートに分離する。
+- [BR Microdrama AI Assistants](br-microdrama-ai-assistants_2026-11-29.json) — 対象講座の学生向けに短編ドラマの構成やカスタムスキルを作る。
+- [Eid Coloring Pages](eid-coloring-pages_2026-11-29.json) — イードの印刷用の白黒塗り絵を作る。
+- [Eid Greeting Images](eid-greeting-images_2026-11-29.json) — イードの挨拶文と図柄を指定して画像を作る。
+- [Eid Invitations](eid-invitations_2026-11-29.json) — イードの集まり向けの招待状画像を作る。
+- [Eid Photoshoot](eid-photoshoot_2026-11-29.json) — 保存済み人物写真からイード向け写真を作る。
+- [Eid al-Adha Card Maker](eid-al-adha-card-maker_2026-11-29.json) — イード・アル＝アドハー向けの祝いカードを作る。
+- [Eid al-Adha Greeting Images](eid-al-adha-greeting-images_2026-11-29.json) — イード・アル＝アドハーの挨拶入り画像を作る。
+- [Mehndi Designs](mehndi-designs_2026-11-29.json) — メヘンディの図案をイラストや紙の型紙として作る。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
