@@ -1053,6 +1053,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [WaveLocus](wavelocus_2026-11-29.json) — 短い録音の音量やピークをブラウザー内で測定・比較する。
 - [Typecast](typecast_2026-11-29.json) — 多数のAI音声から選び、表現を調整したナレーションを作る。
 
+- [CreatorsCompanion](creatorscompanion_2026-11-29.json) — 自分の文体に合わせたSNS投稿や動画台本の下書きを作る。
+- [Video Upscale Lab](video-upscale-lab_2026-11-29.json) — 短い動画を2倍または4倍に拡大し、元動画と比較する。
+- [Video Prompt Generator](video-prompt-generator_2026-11-29.json) — 動画生成用の指示文を作成・点検し、複数カットの構成を考える。
+- [SVGator](svgator_2026-11-29.json) — SVGアニメーションを作成・編集し、各種形式で書き出す。
+- [Igly Canvas](igly-canvas_2026-11-29.json) — テンプレートや図、動画、スライドを作成・編集する。
+- [Sprite Fusion](sprite-fusion_2026-11-29.json) — ゲーム用のドット絵スプライトを生成・編集し、8方向や動きを作る。
+- [Brik](brik_2026-11-29.json) — 動きのある画像や操作できるビジュアルを編集可能な形で作る。
+- [Vibrant Design](vibrant-design_2026-11-29.json) — Webページのデザイン参考を探し、選んだ方向性を実装に活用する。
+- [Knightvision Studio](knightvision-studio_2026-11-29.json) — 動画・画像の制作や、参考衣装を用いた動画内の服装変更を行う。
+- [Craze](craze_2026-11-29.json) — 動画を作成・編集し、画像や音声を生成して共有用リンク付きで出力する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
