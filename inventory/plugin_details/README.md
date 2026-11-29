@@ -1070,6 +1070,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Remotion](remotion_2026-11-29.json) — RemotionとReactを使ったプログラムによる動画制作を支援する。
 - [Animate a Drawing](animate-a-drawing_2026-11-29.json) — 保存済みのオリジナルの絵を、指示した動きの数秒の動画にする。
 
+- [Viggle AI](viggle-ai_2026-11-29.json) — キャラクター画像に動画やテンプレートの動きを付ける。
+- [Diagram Design](diagram-design_2026-11-29.json) — 説明文や既存の図から、HTML・SVG・PNGの図を作る。
+- [Explainer Video](explainer-video-manymotions_2026-11-29.json) — 文章から4場面・約30秒のナレーション付き解説動画を作る。
+- [KolaVid](kolavid_2026-11-29.json) — 文章やWebページからナレーション付きの板書風解説動画を作る。
+- [Veurone Studio](veurone-studio_2026-11-29.json) — 研修や入社時教育向けの動画・教材を作って編集する。
+- [Velo](velo_2026-11-29.json) — 資料や会話をもとに製品紹介や研修用の動画を作る。
+- [AutoContent](autocontent_2026-11-29.json) — PDFや資料から音声・動画・スライド・クイズなどを作る。
+- [Forge](forge-ui8_2026-11-29.json) — 操作できるWeb画面やUIの試作品を作り、チームで検討する。
+- [TextForge](textforge-pressforge_2026-11-29.json) — 文字やクリップアートを使ったTシャツ用デザインを作る。
+- [AI Video Generator Flow](ai-video-generator-flow_2026-11-29.json) — 文章や画像から画像・動画を生成し、進行状況を確認する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
