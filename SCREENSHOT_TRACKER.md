@@ -1408,3 +1408,12 @@ Flowctory、Runware、LetzAI、Loudness Lab、Auralith Forge、Teammate Media、
 Flowctoryは制作ワークフローの実行・予約を説明。RunwareはRunComfyと別の提供元。Loudness Labは3〜120秒・20MB以内の音源を扱い、出力は公開されると説明。Auralith Forgeは対応形式や料金の記載が本文にない。Lip SyncはMegaScenesライブラリ内の動画と音声が対象で、チャット添付は渡らないと説明。
 
 次回はaudio検索結果に表示されたDayfaroまたはLumadeos付近から既存記録と提供元・URLを照合して再開する。表示順は変わる可能性がある。Raywakeの説明の不一致は引き続き保留。
+
+
+### 詳細調査（2026-11-29、クリエイティブ10件）
+
+Lumadeos、Unicorn AI Studio、RealGenMotion、Picsart、Fotor、Voice Changer（MegaScenes）、Voice Rescue、Voices AI、Voiceover Script Writer、ProsodyAI の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回851件から10件増え、詳細ファイルは累計861件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信・生成は行っていない。
+
+Dayfaroは既存詳細記録があったため追加せず。HeyGen Video, Voice & Avatar（4.9.0）は、既存のHeyGen（4.7.0）と提供元・掲載IDが一致し、名称とバージョンが変わった同じ掲載として重複追加しなかった。Lumadeosは既存動画の編集が対象でAIモデルによる画像・動画・音楽・音声生成はしないと説明。Voice Rescueは雑音除去時の劣化や失われた言葉の復元限界を説明。Voiceover Script Writerはリンクにアフィリエイトコードを含む場合がある。ProsodyAIは動画編集・字幕を自サービスで生成した動画に限定すると説明。
+
+次回はvoice検索結果に表示されたLahjty付近から既存記録と提供元・URLを照合して再開する。表示順は変わる可能性がある。Raywakeの説明の不一致は引き続き保留。
