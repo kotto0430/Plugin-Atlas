@@ -1455,3 +1455,12 @@ Glimmerglassは透明アニメーションをWeb向けに変換するもので�
 Make a Game（AI Research Plus、1.2.7、https://chatgpt.com/plugins/plugin_asdk_app_6ae7b72eb0b88191839c97e05d397db0?category=creativity）は、見出しと本文はゲーム制作を説明する一方、内包アプリ欄が「Company Website」という別名で企業サイト制作を説明していた。掲載内容の関係を確認できないため、詳細追加を保留して停止。本文は「続きを読む」展開前の確認にとどまる。RaywakeとWyspioも引き続き保留。
 
 次回はMake a Gameを保留のまま、animation検索結果の未記録候補（Viggle AI、Diagram Designなど）から、既存記録と提供元・URLを照合して再開する。表示順は変わる可能性がある。
+
+
+### 詳細調査（2026-11-29、クリエイティブ10件）
+
+Viggle AI、Diagram Design、Explainer Video（ManyMotions）、KolaVid、Veurone Studio、Velo、AutoContent、Forge（UI8）、TextForge、AI Video Generator Flow の公式説明原文・出典・日本語要約・用途・確認状況を記録。前回885件から10件増え、詳細ファイルは累計895件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信・生成は行っていない。
+
+Viggle AIは画像と動画またはテンプレートの動きを組み合わせる。Explainer Videoは4場面・約30秒固定、KolaVidは1〜5分と説明。Veurone StudioのMP4出力はStudio側で行う。TextForgeは保存済みデザインの変更を上書きすると説明。Website Builder（AI Research Plus）は既存記録と提供元・掲載IDが一致し、バージョンが2.3.9から2.3.20になっているため重複追加しなかった。
+
+次回はForge検索結果またはクリエイティブ一覧の未記録項目から、既存記録と提供元・URLを照合して再開する。表示順は変わる可能性がある。Make a Game、Raywake、Wyspioは引き続き保留。
