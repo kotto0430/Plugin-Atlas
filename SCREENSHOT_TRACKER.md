@@ -1399,3 +1399,12 @@ Raywake（OGUZHAN KAYAN、0.3.0、https://chatgpt.com/plugins/plugin_asdk_app_6a
 > Create images and videos from text. Choose from six supported models, review generation settings, approve a request and retrieve your results using your existing Raywake account.
 
 次回はRaywakeを保留のまま、audio検索結果に表示されたFlowctory付近から既存記録と提供元・URLを照合して再開する。表示順は変わる可能性がある。
+
+
+### 詳細調査（2026-11-29、クリエイティブ10件）
+
+Flowctory、Runware、LetzAI、Loudness Lab、Auralith Forge、Teammate Media、KAIROGEN、RegiAI、VidGuy Studio、Lip Sync（MegaScenes）の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回841件から10件増え、詳細ファイルは累計851件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信・生成は行っていない。
+
+Flowctoryは制作ワークフローの実行・予約を説明。RunwareはRunComfyと別の提供元。Loudness Labは3〜120秒・20MB以内の音源を扱い、出力は公開されると説明。Auralith Forgeは対応形式や料金の記載が本文にない。Lip SyncはMegaScenesライブラリ内の動画と音声が対象で、チャット添付は渡らないと説明。
+
+次回はaudio検索結果に表示されたDayfaroまたはLumadeos付近から既存記録と提供元・URLを照合して再開する。表示順は変わる可能性がある。Raywakeの説明の不一致は引き続き保留。
