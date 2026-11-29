@@ -1511,3 +1511,12 @@ AI Presentation Maker、AI Graphic Design、PitchBoost、Flows by plugin.space�
 AI Presentation Makerはチャット内でスライド文章を書き、スライド形式のファイルを作らないと説明。PitchBoostは再デザイン時に資料の画像を受け取らないと説明。Brilliant Designはチャット内のデザインと切り抜きの保存期限を明記。Flowsのホスト型接続はフロー編集やテスト実行を行わない。AI Graphic DesignはSuperdesign提供の別掲載で、既存の01 Superdesignとの詳細な関係は未確認として記録。
 
 次回はクリエイティブの presentation 検索結果の続きを確認するか、別の分野から未記録候補を探す。候補の提供元・掲載IDと既存記録を照合し、表示順が変わる可能性に注意。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-11-29、クリエイティブ5件）
+
+Gamma、ARA、NAR AI、Cinematic Storyboard、Atlabs AIの公式説明原文・出典・日本語要約・用途・確認状況を記録。前回921件から5件増え、詳細ファイルは累計926件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信・生成は行っていない。
+
+Gammaの既存PowerPoint取り込みは対応アカウントに限る。ARAはアカウントが必要で生成結果を履歴に保存する。NAR AIは制作前に見積もりを確認できると説明。Cinematic Storyboardは絵コンテ画像を生成するが動画は作らない。Atlabs AIは最長20分の動画と場面ごとの編集を説明。
+
+次回はクリエイティブのARA検索結果にあったEid Card Maker、Vocal Remover、BR Microdrama AI Assistants、Atlabs AI以外の未記録候補を、既存記録・提供元・掲載IDと照合して確認する。表示順は変わる可能性がある。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
