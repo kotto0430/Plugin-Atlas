@@ -1013,6 +1013,13 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [One More Shot](one-more-shot_2026-11-29.json) — 既存の楽曲と人物画像から歌詞動画や物語形式のミュージックビデオを作る。
 - [Cartelera](cartelera_2026-11-29.json) — 文章や写真から動画を制作し、ナレーション作成や音楽分析を行う。
 
+- [PulseJet AI](pulsejet-ai_2026-11-29.json) — 楽曲の分析から構成・映像生成・編集を経てミュージックビデオを作る。
+- [Whim](whim_2026-11-29.json) — アイデアや歌詞から歌唱入りの楽曲とカバー画像を作る。
+- [Audio Translator](audio-translator-megascenes_2026-11-29.json) — 保存済みの録音を声を保ったまま別言語の音声に翻訳する。
+- [NiceVois](nicevois_2026-11-29.json) — 楽曲のボーカル分離や音声のノイズ・残響除去を行う。
+- [SpeakerSplit](speakersplit_2026-11-29.json) — 会話の話者分離・文字起こし・字幕作成など音声と動画の編集を行う。
+- [Lots of Sounds](lots-of-sounds_2026-11-29.json) — CC0の無料サンプル音を閲覧し、音素材の検索や取得を行う。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
