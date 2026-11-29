@@ -1435,3 +1435,12 @@ CreatorsCompanion、Video Upscale Lab、Video Prompt Generator、SVGator、Igly 
 Video Upscale Labは最大10秒・50MBの動画を対象とし、結果リンクは公開されると説明。Video Prompt Generatorは動画を生成せず指示文を作る。Sprite FusionはPython 3とAPIキーを必要とする。Igly Canvasは本文にアニメーション1,100以上、内包アプリ欄に870以上と記載しているが、対象範囲や時点の関係は未確認。Raywakeの説明の不一致は引き続き保留。
 
 次回はanimation検索結果に表示されたBarkley Video MakerまたはWyspio付近から、既存記録と提供元・URLを照合して再開する。表示順は変わる可能性がある。
+
+
+### 詳細調査（2026-11-29、クリエイティブ1件・データ共有に関する説明を保留）
+
+Barkley Video Maker（Larry Barkley、1.0.3）の公式説明原文・出典・日本語要約・用途・確認状況を記録。前回881件から1件増え、詳細ファイルは累計882件。最大60秒の動画を扱い、ChatGPTのファイル添付には未対応と説明。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信・生成は行っていない。
+
+Wyspio（提供元Wyspio、1.0.5、https://chatgpt.com/plugins/plugin_asdk_app_6acc79c29290819197e58651713d9746?category=creativity）は、提供元本文に「Wyspio only receives the wysps you ask ChatGPT to post. It never sees your ChatGPT conversations.」とある一方、同じ画面のChatGPT側の共通案内には「Wyspioに接続すると、ChatGPT はリクエストの文脈を補うため、関連するチャットやメモリをこのアプリと共有する場合があります。」とある。両者の適用関係は未確認のため、データ共有の範囲を断定せず詳細追加を保留して停止。Raywakeも引き続き保留。
+
+次回はWyspioを保留のまま、クリエイティブのanimation検索結果から未記録の候補を探し、既存記録と提供元・URLを照合して再開する。表示順は変わる可能性がある。
