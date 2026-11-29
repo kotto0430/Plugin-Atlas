@@ -1382,3 +1382,20 @@ Pixoary、PopNow、ClippingAlpha、ElevenCreative、Mira AI、Hoosha、OneStatio
 再開候補Muziek maken met AIは既存の詳細記録を確認し、重複追加せず周辺の候補を調査。ClippingAlphaの報酬は視聴数やブランドの承認に左右されると説明。Hooshaはクレジットが必要でプラグインから購入・生成取消・削除はできない。Soundtrack Studioは5〜47秒の曲を生成すると説明し権利や独占性を保証しない。One More Shotはクレジットと過去の購入または提供元によるレビュー権限が必要。Carteleraはシーンの動画化にアカウントが必要と説明。
 
 次回はmusic検索結果に表示されたPulseJet AIまたはWhim付近から、既存記録と提供元・URLを照合して再開する。表示順は変わる可能性がある。過去に保留した類似掲載や表示不一致は引き続き保留。
+
+
+### 詳細調査（2026-11-29、クリエイティブ6件・説明の不一致）
+
+PulseJet AI、Whim、Audio Translator（MegaScenes）、NiceVois、SpeakerSplit、Lots of Sounds の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回835件から6件増え、詳細ファイルは累計841件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・音声送信・生成は行っていない。
+
+Whimは内包アプリ欄に1人1曲と説明。Audio TranslatorはMegaScenesのライブラリにある最大8分の録音が対象。NiceVoisはアカウント不要と説明。SpeakerSplitは話者分離と文字起こしで最大4時間、ファイル最大2GBと説明。Lots of Soundsは無料CC0サンプルの閲覧と、アカウントが必要な全カタログ検索を区別。
+
+Raywake（OGUZHAN KAYAN、0.3.0、https://chatgpt.com/plugins/plugin_asdk_app_6abd0c6f359c8191b1a7d94865d36fa9?category=creativity）は、詳細本文が画像・動画・音声について「500+ models」、内包アプリ欄は画像・動画について「six supported models」と説明しており、範囲や時点の関係を確認できないため詳細追加を保留して6件で停止。本文原文: 
+
+> Create images, videos and audio with 500+ models. Search the live Raywake catalogue, check a model's settings, get a USD price quote, approve it and retrieve your results using your existing Raywake account. Files you attach in the chat can be used as model inputs.
+
+内包アプリ欄原文:
+
+> Create images and videos from text. Choose from six supported models, review generation settings, approve a request and retrieve your results using your existing Raywake account.
+
+次回はRaywakeを保留のまま、audio検索結果に表示されたFlowctory付近から既存記録と提供元・URLを照合して再開する。表示順は変わる可能性がある。
