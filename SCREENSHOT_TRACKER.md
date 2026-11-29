@@ -1475,3 +1475,12 @@ AI3D Studioは文章やオンライン画像のURLから3Dモデルを作り、�
 Create a Game（AI Research Plus、2.3.12、https://chatgpt.com/plugins/plugin_asdk_app_6b005c8e2ba08191a7617ac7cd4d934a?category=creativity）は、既存のGame Maker AI（HIẾU QUANG LE、https://chatgpt.com/plugins/plugin_asdk_app_6adeb1a661ec8191b40ef172794c09ac?category=creativity）と企画書・難易度曲線・ビルダー向けブリーフなどの説明がよく似ているが、提供元と掲載IDは異なる。また保留中のMake a Gameも同じAI Research Plusで近い用途を説明する。各掲載の関係は未確認で、同一性を推測せずCreate a Gameの追加を保留して停止。
 
 次回はCreate a Gameと既存の保留事項を残したまま、3D検索やクリエイティブ一覧から未記録候補を探し、提供元・掲載IDを照合して再開する。表示順は変わる可能性がある。
+
+
+### 詳細調査（2026-11-29、クリエイティブ10件）
+
+Follore、Inkrify、Musael、Tilnote Blog、Omnflow、Karmo、ShortDrama Studio、Dawnwood、Comma、COPY MAGNÉTICA AI の公式説明原文・出典・日本語要約・用途・確認状況を記録。前回897件から10件増え、詳細ファイルは累計907件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信・生成・投稿は行っていない。
+
+Musaelは構成を整理するが物語本文を原稿に書き込まないと説明。ShortDrama Studioのプラグインは脚本を読み書きし画像・動画・音声は作らない一方、Dawnwoodはエピソードのレンダリングも説明。Tilnote Blogは英語・韓国語を明記しSNSに直接投稿しない。COPY MAGNÉTICA AIはブラジルポルトガル語の説明を原文のまま記録。Folloreの公開機能や各アカウントの操作は実行していない。
+
+次回はwriting検索結果の続き、または別のクリエイティブ分野から、既存記録と提供元・掲載IDを照合して未記録項目を探す。表示順は変わる可能性がある。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
