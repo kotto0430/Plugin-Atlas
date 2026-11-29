@@ -1066,6 +1066,10 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 
 - [Barkley Video Maker](barkley-video-maker_2026-11-29.json) — アイデアから短い動画の絵コンテを作り、制作・修正・完成動画の確認を行う。
 
+- [Glimmerglass](glimmerglass_2026-11-29.json) — 既存の透明アニメーションをWeb表示用に変換し、埋め込みコードを用意する。
+- [Remotion](remotion_2026-11-29.json) — RemotionとReactを使ったプログラムによる動画制作を支援する。
+- [Animate a Drawing](animate-a-drawing_2026-11-29.json) — 保存済みのオリジナルの絵を、指示した動きの数秒の動画にする。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
