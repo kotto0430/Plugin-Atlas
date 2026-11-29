@@ -1417,3 +1417,12 @@ Lumadeos、Unicorn AI Studio、RealGenMotion、Picsart、Fotor、Voice Changer�
 Dayfaroは既存詳細記録があったため追加せず。HeyGen Video, Voice & Avatar（4.9.0）は、既存のHeyGen（4.7.0）と提供元・掲載IDが一致し、名称とバージョンが変わった同じ掲載として重複追加しなかった。Lumadeosは既存動画の編集が対象でAIモデルによる画像・動画・音楽・音声生成はしないと説明。Voice Rescueは雑音除去時の劣化や失われた言葉の復元限界を説明。Voiceover Script Writerはリンクにアフィリエイトコードを含む場合がある。ProsodyAIは動画編集・字幕を自サービスで生成した動画に限定すると説明。
 
 次回はvoice検索結果に表示されたLahjty付近から既存記録と提供元・URLを照合して再開する。表示順は変わる可能性がある。Raywakeの説明の不一致は引き続き保留。
+
+
+### 詳細調査（2026-11-29、クリエイティブ10件）
+
+Lahjty、JSON2Video、Chalkreel、Maxfusion、Akool、Zyka AI、HumanTouch、Affogato、WaveLocus、Typecast の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回861件から10件増え、詳細ファイルは累計871件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信・生成は行っていない。
+
+Lahjtyはアラビア語と英語の商品広告の下書きを作り、SNSへの投稿はしないと説明。Chalkreelの板書はラテン・ギリシャ・キリル・ベトナム語文字を明記し、日本語は明記されていない。HumanTouchは文体の分析で、録音の文字起こしではない。WaveLocusは録音の音量などを端末内で測定し、選択した測定結果のみ別途承認後に共有すると説明。
+
+次回はvoice検索結果に表示されたCreatorsCompanion付近から既存記録と提供元・URLを照合して再開する。表示順は変わる可能性がある。Raywakeの説明の不一致は引き続き保留。
