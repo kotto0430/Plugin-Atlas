@@ -1081,6 +1081,9 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [TextForge](textforge-pressforge_2026-11-29.json) — 文字やクリップアートを使ったTシャツ用デザインを作る。
 - [AI Video Generator Flow](ai-video-generator-flow_2026-11-29.json) — 文章や画像から画像・動画を生成し、進行状況を確認する。
 
+- [AI3D Studio](ai3d-studio_2026-11-29.json) — 文章やオンライン画像から3Dモデルを作り、形式を変換する。
+- [Alter Product](alter-product_2026-11-29.json) — 衣服や製品に文字・図柄を加え、型紙やサイズを調整して3Dで確認する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
