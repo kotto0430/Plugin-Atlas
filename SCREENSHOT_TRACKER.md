@@ -1502,3 +1502,12 @@ RipClip、Viral Maker by Joinfluence、Instrumentals by Abracadabrax、Jellypod 
 RipClipは下書きだけを保存し公開や予約はRipClip上で確認すると説明。Instrumentalsは生成にクレジットを使い、既存音源の編集や歌声追加には非対応。JellypodはRSS配信について他サービスの接続を条件として説明。ライセンスの具体的条件は未検証。
 
 次回は別のクリエイティブ分野の検索結果または一覧から、既存記録と提供元・掲載IDを照合して未記録候補を探す。表示順は変わる可能性がある。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-11-29、プレゼン・デザイン関連7件）
+
+AI Presentation Maker、AI Graphic Design、PitchBoost、Flows by plugin.space、Brilliant Design、MiriCanvas、TapNowの公式説明原文・出典・日本語要約・用途・確認状況を記録。前回914件から7件増え、詳細ファイルは累計921件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・資料送信・生成は行っていない。
+
+AI Presentation Makerはチャット内でスライド文章を書き、スライド形式のファイルを作らないと説明。PitchBoostは再デザイン時に資料の画像を受け取らないと説明。Brilliant Designはチャット内のデザインと切り抜きの保存期限を明記。Flowsのホスト型接続はフロー編集やテスト実行を行わない。AI Graphic DesignはSuperdesign提供の別掲載で、既存の01 Superdesignとの詳細な関係は未確認として記録。
+
+次回はクリエイティブの presentation 検索結果の続きを確認するか、別の分野から未記録候補を探す。候補の提供元・掲載IDと既存記録を照合し、表示順が変わる可能性に注意。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
