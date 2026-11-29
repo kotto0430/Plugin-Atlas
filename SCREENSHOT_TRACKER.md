@@ -1484,3 +1484,12 @@ Follore、Inkrify、Musael、Tilnote Blog、Omnflow、Karmo、ShortDrama Studio�
 Musaelは構成を整理するが物語本文を原稿に書き込まないと説明。ShortDrama Studioのプラグインは脚本を読み書きし画像・動画・音声は作らない一方、Dawnwoodはエピソードのレンダリングも説明。Tilnote Blogは英語・韓国語を明記しSNSに直接投稿しない。COPY MAGNÉTICA AIはブラジルポルトガル語の説明を原文のまま記録。Folloreの公開機能や各アカウントの操作は実行していない。
 
 次回はwriting検索結果の続き、または別のクリエイティブ分野から、既存記録と提供元・掲載IDを照合して未記録項目を探す。表示順は変わる可能性がある。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-11-29、ポッドキャスト関連3件）
+
+Podhome、Oracut、Dibatto の公式説明原文・出典・日本語要約・用途・確認状況を記録。前回907件から3件増え、詳細ファイルは累計910件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・動画送信・生成・公開は行っていない。
+
+Podhomeは番組管理と分析、Oracutは動画の短編化と字幕、Dibattoは番組の構成と非公開下書きを説明。Oracutは直接投稿しないと説明し、素材と完成動画の保存期間を記録。
+
+次回はクリエイティブの podcast 検索結果から RipClip、Viral Maker by Joinfluence、Instrumentals by Abracadabrax、Jellypod を候補として既存記録と提供元・掲載IDを確認して再開する。表示順は変わる可能性がある。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
