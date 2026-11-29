@@ -1099,6 +1099,11 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Oracut](oracut_2026-11-29.json) — 配信や長尺動画から字幕付き短編動画を作り、編集・ダウンロードする。
 - [Dibatto](dibatto_2026-11-29.json) — 保存済みの番組構成から概要や非公開下書きを準備し、制作状況を確認する。
 
+- [RipClip](ripclip_2026-11-29.json) — 長尺動画から縦型クリップを作り、投稿下書きや視聴状況を管理する。
+- [Viral Maker by Joinfluence](viral-maker-by-joinfluence_2026-11-29.json) — 動画やポッドキャスト向けのタイトル、台本、紹介文などを作る。
+- [Instrumentals by Abracadabrax](instrumentals-by-abracadabrax_2026-11-29.json) — 文章から動画やゲーム向けのインストゥルメンタル曲を作る。
+- [Jellypod](jellypod_2026-11-29.json) — アイデアや脚本からナレーション付き動画やAIポッドキャストを制作する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
