@@ -1520,3 +1520,12 @@ Gamma、ARA、NAR AI、Cinematic Storyboard、Atlabs AIの公式説明原文・�
 Gammaの既存PowerPoint取り込みは対応アカウントに限る。ARAはアカウントが必要で生成結果を履歴に保存する。NAR AIは制作前に見積もりを確認できると説明。Cinematic Storyboardは絵コンテ画像を生成するが動画は作らない。Atlabs AIは最長20分の動画と場面ごとの編集を説明。
 
 次回はクリエイティブのARA検索結果にあったEid Card Maker、Vocal Remover、BR Microdrama AI Assistants、Atlabs AI以外の未記録候補を、既存記録・提供元・掲載IDと照合して確認する。表示順は変わる可能性がある。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-11-29、クリエイティブ10件）
+
+Eid Card Maker、Vocal Remover、BR Microdrama AI Assistants、Eid Coloring Pages、Eid Greeting Images、Eid Invitations、Eid Photoshoot、Eid al-Adha Card Maker、Eid al-Adha Greeting Images、Mehndi Designsの公式説明原文・出典・日本語要約・用途・確認状況を記録。前回926件から10件増え、詳細ファイルは累計936件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・写真や音源の送信・生成・送信は行っていない。
+
+MegaScenesのカード・挨拶画像の2組は提供元が同じで用途が重なるが掲載IDが別。アル＝アドハー専用の掲載についてはその範囲を明記し、両者の関係は推測していない。各画像の文字はラテン文字と説明。塗り絵は写真の変換不可、写真加工と音声分離は対象素材が事前にライブラリに必要。BR Microdrama AI Assistantsは対象講座の学生向け。
+
+次回はクリエイティブのEid検索結果の残り、Ramadan Coloring Pagesなど未記録候補を既存記録・提供元・掲載IDと照合して確認する。表示順は変わる可能性がある。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
