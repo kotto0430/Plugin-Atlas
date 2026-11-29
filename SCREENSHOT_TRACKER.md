@@ -1444,3 +1444,14 @@ Barkley Video Maker（Larry Barkley、1.0.3）の公式説明原文・出典・�
 Wyspio（提供元Wyspio、1.0.5、https://chatgpt.com/plugins/plugin_asdk_app_6acc79c29290819197e58651713d9746?category=creativity）は、提供元本文に「Wyspio only receives the wysps you ask ChatGPT to post. It never sees your ChatGPT conversations.」とある一方、同じ画面のChatGPT側の共通案内には「Wyspioに接続すると、ChatGPT はリクエストの文脈を補うため、関連するチャットやメモリをこのアプリと共有する場合があります。」とある。両者の適用関係は未確認のため、データ共有の範囲を断定せず詳細追加を保留して停止。Raywakeも引き続き保留。
 
 次回はWyspioを保留のまま、クリエイティブのanimation検索結果から未記録の候補を探し、既存記録と提供元・URLを照合して再開する。表示順は変わる可能性がある。
+
+
+### 詳細調査（2026-11-29、クリエイティブ3件・掲載内容の不一致）
+
+Glimmerglass、Remotion、Animate a Drawing（MegaScenes）の公式説明原文・出典・日本語要約・用途・確認状況を記録。前回882件から3件増え、詳細ファイルは累計885件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信・生成は行っていない。
+
+Glimmerglassは透明アニメーションをWeb向けに変換するもので、自分のファイルの変換にはライセンスが必要。Animate a DrawingはMegaScenesライブラリ内の絵を使い、ChatGPTの添付は渡らないと説明。RemotionはRemotionとReactを使った動画制作を説明。
+
+Make a Game（AI Research Plus、1.2.7、https://chatgpt.com/plugins/plugin_asdk_app_6ae7b72eb0b88191839c97e05d397db0?category=creativity）は、見出しと本文はゲーム制作を説明する一方、内包アプリ欄が「Company Website」という別名で企業サイト制作を説明していた。掲載内容の関係を確認できないため、詳細追加を保留して停止。本文は「続きを読む」展開前の確認にとどまる。RaywakeとWyspioも引き続き保留。
+
+次回はMake a Gameを保留のまま、animation検索結果の未記録候補（Viggle AI、Diagram Designなど）から、既存記録と提供元・URLを照合して再開する。表示順は変わる可能性がある。
