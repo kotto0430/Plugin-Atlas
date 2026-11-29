@@ -1031,6 +1031,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [VidGuy Studio](vidguy-studio_2026-11-29.json) — 画像・動画・音声を生成し、保存済みの素材や制作フローを扱う。
 - [Lip Sync](lip-sync-megascenes_2026-11-29.json) — 保存済みの動画の口の動きを別の音声に合わせる。
 
+- [Lumadeos](lumadeos_2026-11-29.json) — 録画の無音除去・字幕作成・個人情報のぼかしや短尺動画への編集を行う。
+- [Unicorn AI Studio](unicorn-ai-studio_2026-11-29.json) — 承認済み台本からナレーションや2〜4人のポッドキャスト音声を作る。
+- [RealGenMotion](realgenmotion_2026-11-29.json) — 動画の作成・編集・延長や画像と音声の制作を行う。
+- [Picsart](picsart_2026-11-29.json) — 画像・動画・音声の生成と編集、短い動画の制作を行う。
+- [Fotor](fotor_2026-11-29.json) — 画像の生成・編集や背景除去、動画・音楽・音声の制作を行う。
+- [Voice Changer](voice-changer-megascenes_2026-11-29.json) — 保存済みの録音の声を用意された別の声に変換する。
+- [Voice Rescue](voice-rescue_2026-11-29.json) — 録音から背景雑音や音楽を除き、話し声を取り出す。
+- [Voices AI](voices-ai_2026-11-29.json) — 音声読み上げ・声の変換・楽曲制作・文字起こし・雑音除去を行う。
+- [Voiceover Script Writer](voiceover-script-writer_2026-11-29.json) — 短い動画や広告のナレーション原稿を作り、英語の読み上げ時間を見積もる。
+- [ProsodyAI](prosodyai_2026-11-29.json) — 文章から音声や短い動画を作り、生成動画への字幕や効果音を加える。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
