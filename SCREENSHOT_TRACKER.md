@@ -1464,3 +1464,14 @@ Viggle AI、Diagram Design、Explainer Video（ManyMotions）、KolaVid、Veuron
 Viggle AIは画像と動画またはテンプレートの動きを組み合わせる。Explainer Videoは4場面・約30秒固定、KolaVidは1〜5分と説明。Veurone StudioのMP4出力はStudio側で行う。TextForgeは保存済みデザインの変更を上書きすると説明。Website Builder（AI Research Plus）は既存記録と提供元・掲載IDが一致し、バージョンが2.3.9から2.3.20になっているため重複追加しなかった。
 
 次回はForge検索結果またはクリエイティブ一覧の未記録項目から、既存記録と提供元・URLを照合して再開する。表示順は変わる可能性がある。Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-11-29、クリエイティブ2件・類似掲載の保留）
+
+AI3D Studio、Alter Product の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回895件から2件増え、詳細ファイルは累計897件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信・生成は行っていない。
+
+AI3D Studioは文章やオンライン画像のURLから3Dモデルを作り、保存済みモデルをSTL等へ変換すると説明。Alter Productは衣服の型紙やマネキン寸法を調整して3D表示し、明示的に保存するまで編集はローカル下書きに残ると説明。comic検索結果にあったComic Strips、Inkroost、PersonalizedComics、Image Translator、Dathent Studio、Anifusion、TicToonは既存詳細一覧に名前があるため重複追加しなかった。
+
+Create a Game（AI Research Plus、2.3.12、https://chatgpt.com/plugins/plugin_asdk_app_6b005c8e2ba08191a7617ac7cd4d934a?category=creativity）は、既存のGame Maker AI（HIẾU QUANG LE、https://chatgpt.com/plugins/plugin_asdk_app_6adeb1a661ec8191b40ef172794c09ac?category=creativity）と企画書・難易度曲線・ビルダー向けブリーフなどの説明がよく似ているが、提供元と掲載IDは異なる。また保留中のMake a Gameも同じAI Research Plusで近い用途を説明する。各掲載の関係は未確認で、同一性を推測せずCreate a Gameの追加を保留して停止。
+
+次回はCreate a Gameと既存の保留事項を残したまま、3D検索やクリエイティブ一覧から未記録候補を探し、提供元・掲載IDを照合して再開する。表示順は変わる可能性がある。
