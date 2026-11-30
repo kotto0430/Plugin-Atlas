@@ -1529,3 +1529,12 @@ Eid Card Maker、Vocal Remover、BR Microdrama AI Assistants、Eid Coloring Page
 MegaScenesのカード・挨拶画像の2組は提供元が同じで用途が重なるが掲載IDが別。アル＝アドハー専用の掲載についてはその範囲を明記し、両者の関係は推測していない。各画像の文字はラテン文字と説明。塗り絵は写真の変換不可、写真加工と音声分離は対象素材が事前にライブラリに必要。BR Microdrama AI Assistantsは対象講座の学生向け。
 
 次回はクリエイティブのEid検索結果の残り、Ramadan Coloring Pagesなど未記録候補を既存記録・提供元・掲載IDと照合して確認する。表示順は変わる可能性がある。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-11-30、クリエイティブ7件）
+
+Ramadan Coloring Pages、KaleidoscopeArt、Editmamei Design Studio、Ad Creative Lab、Birthday Cake Designer、Halloween Costume Photos、Ramadan Card Maker の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回936件から7件増え、詳細ファイルは累計943件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信・生成は行っていない。
+
+Ramadan Coloring Pagesは写真からの塗り絵変換には対応せず、Ramadan Card Makerの文字はラテン文字に限る。Editmameiは新しい画像を生成せず既存写真を編集。Ad Creative Labは広告文のみを扱い配信はしない。KaleidoscopeArtの結果リンクは24時間で期限切れと説明。
+
+Chromeの画面移動が反応しなくなったため7件で区切った。次回はクリエイティブのRamadan検索結果の Ramadan Greeting Images、Iftar Invitations 付近から既存記録・提供元・掲載IDを照合して再開する。表示順は変わる可能性がある。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
