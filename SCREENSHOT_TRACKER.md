@@ -1556,3 +1556,12 @@ Lohri Invitations、Baptism Invitations、Ganesh Chaturthi Invitations、Navratr
 Diwali Invitationsは既存記録と提供元・掲載IDが一致するため重複追加しなかった。Wedding Video Makerは数秒の動画を作り、写真使用には双方の同意とMegaScenesライブラリへの事前保存が必要と説明。
 
 一覧の表示範囲外のConfirmation Card Makerを開こうとしたところ座標が画面外となり失敗したため、5件で区切った。InviteBatch、Invitazoは詳細を開いたが読み込み中にとどまり、説明は未確認。次回は invitation 検索結果を下にスクロールし、Confirmation Card Maker、InviteBatch、Invitazo付近を既存記録・提供元・掲載IDと照合して再開する。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-11-30、共有に関する説明を保留）
+
+前回候補の InviteBatch（Mohamed Aneghmer、1.0.3、https://chatgpt.com/plugins/plugin_asdk_app_6af899d4ce208191a0f8846f40f9d8d1?category=creativity）を確認。招待状画像を英国で印刷して配送するサービスで、ChatGPT内では注文・課金せず、外部サイトでプレビューと支払いをすると説明。「続きを読む」を展開して確認した。
+
+提供元本文は、印刷対象の画像と印刷条件のみを受け取り、名前・メール・チャット履歴は受け取らないと説明する。一方、同じ画面のChatGPT側の共通案内は、接続時に関連するチャットやメモリを共有する場合があると説明する。両者の適用関係は未確認のため共有範囲を断定せず、この候補の詳細追加を保留し停止。接続・注文・支払い・画像送信は行っていない。新規詳細ファイルは0件、累計958件。
+
+次回はInviteBatchを保留のまま、invitation検索結果を下にスクロールし、Confirmation Card Maker、Invitazo付近から既存記録・提供元・掲載IDを照合して再開する。Create a Game、Make a Game、Raywake、Wyspioも引き続き保留。
