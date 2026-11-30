@@ -1632,3 +1632,12 @@ Ram Navami Greeting Images、St. Patrick's Greeting Images、Vaisakhi Greeting I
 3件はMegaScenes提供で掲載IDが異なる。1回1枚で投稿・送信を行わずログインが必要と説明。Ram Navamiはデーバナーガリー文字、Vaisakhiはグルムキー文字に非対応。Vaisakhiは聖なる人物を描かないと説明。St. Patrick'sとVaisakhiのバージョンは未確認。
 
 画面切り替えの読み込みに時間がかかったため3件で区切った。次回は Greeting Images 検索結果の Chhath Puja Greeting Images 付近から、既存記録・提供元・掲載IDを照合して再開する。Diwali Greeting Images は既存記録あり。Ad Craftiness、Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-11-30、挨拶画像10件）
+
+Chhath Puja Greeting Images、Durga Puja Greeting Images、Dussehra Greeting Images、Gurpurab Greeting Images、Janmashtami Greeting Images、Karwa Chauth Greeting Images、Navratri Greeting Images、Onam Greeting Images、Pentecost Greeting Images、Raksha Bandhan Greeting Images の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回1010件から10件増え、詳細ファイルは累計1020件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・画像生成・送信は行っていない。
+
+各掲載はMegaScenes提供で掲載IDが異なる。1回1枚で投稿・送信は行わず、ログインが必要と説明。挨拶文はラテン文字で、対応しない文字を個別に記録。Gurpurabは聖なる人物を描かないと説明。Diwali Greeting Imagesは既存記録があるため追加しなかった。
+
+次回は Greeting Images 検索結果の Rosh Hashanah Greeting Images、Sukkot Greeting Images 付近から、既存記録・提供元・掲載IDを照合して再開する。表示順は変わる可能性がある。Ad Craftiness、Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
