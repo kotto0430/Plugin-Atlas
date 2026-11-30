@@ -1129,6 +1129,14 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Eid al-Adha Greeting Images](eid-al-adha-greeting-images_2026-11-29.json) — イード・アル＝アドハーの挨拶入り画像を作る。
 - [Mehndi Designs](mehndi-designs_2026-11-29.json) — メヘンディの図案をイラストや紙の型紙として作る。
 
+- [Ramadan Coloring Pages](ramadan_coloring_pages_2026-11-30.json) — ラマダンの印刷用塗り絵を文章から作る。
+- [KaleidoscopeArt](kaleidoscopeart_2026-11-30.json) — 文章から万華鏡風の画像を作る。
+- [Editmamei Design Studio](editmamei_design_studio_2026-11-30.json) — 手持ちの写真を編集し、SNS画像やポスターを制作する。
+- [Ad Creative Lab](ad_creative_lab_2026-11-30.json) — 企画書から広告文案を作成・確認し、書き出す。
+- [Birthday Cake Designer](birthday_cake_designer_2026-11-30.json) — 誕生日ケーキのアイデアを写真風の参考画像にする。
+- [Halloween Costume Photos](halloween_costume_photos_2026-11-30.json) — 自分の写真からハロウィンの仮装イメージを作る。
+- [Ramadan Card Maker](ramadan_card_maker_2026-11-30.json) — 文章を指定してラマダンのカード画像を作る。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
