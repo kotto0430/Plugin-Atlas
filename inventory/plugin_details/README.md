@@ -1187,6 +1187,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Recraft](recraft_2026-11-30.json) — ラスター・ベクター画像の生成や背景処理、ベクター化を行う。
 - [Photo2Skin](photo2skin_2026-11-30.json) — Minecraftのスキン・建築物・テクスチャや地図などの制作を支援する。
 
+- [Needlepoint Canvas](needlepoint-canvas_2026-11-30.json) — 記号入り刺繍図案を作り、布の裁断寸法や糸量を計算する。
+- [ifact](ifact_2026-11-30.json) — 共同キャンバスで画面・資料などの案を作成し、比較やコメントを行う。
+- [Rainfrog](rainfrog_2026-11-30.json) — キャラクターや商品を作り、画像・動画の制作フローを管理する。
+- [OnSolo](onsolo_2026-11-30.json) — 画像・動画を生成し、素材やキャンバスを整理する。
+- [MyImage2Life](myimage2life_2026-11-30.json) — 画像やアイデアから印刷グッズを準備し、見本や価格を確認する。
+- [Lohri Greeting Images](lohri-greeting-images_2026-11-30.json) — ロフリーの挨拶文を入れた画像を作る。
+- [Thanksgiving Greeting Images](thanksgiving-greeting-images_2026-11-30.json) — 感謝祭の挨拶文を入れた画像を作る。
+- [Birthday Greeting Images](birthday-greeting-images_2026-11-30.json) — 誕生日の挨拶文を入れた画像を作る。
+- [Hanukkah Greeting Images](hanukkah-greeting-images_2026-11-30.json) — ハヌカーの挨拶文を入れた画像を作る。
+- [Anniversary Greeting Images](anniversary-greeting-images_2026-11-30.json) — 記念日のメッセージを入れた画像を作る。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
