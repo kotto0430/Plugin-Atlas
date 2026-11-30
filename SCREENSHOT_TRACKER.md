@@ -1538,3 +1538,12 @@ Ramadan Coloring Pages、KaleidoscopeArt、Editmamei Design Studio、Ad Creative
 Ramadan Coloring Pagesは写真からの塗り絵変換には対応せず、Ramadan Card Makerの文字はラテン文字に限る。Editmameiは新しい画像を生成せず既存写真を編集。Ad Creative Labは広告文のみを扱い配信はしない。KaleidoscopeArtの結果リンクは24時間で期限切れと説明。
 
 Chromeの画面移動が反応しなくなったため7件で区切った。次回はクリエイティブのRamadan検索結果の Ramadan Greeting Images、Iftar Invitations 付近から既存記録・提供元・掲載IDを照合して再開する。表示順は変わる可能性がある。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-11-30、招待状など10件）
+
+Ramadan Greeting Images、Iftar Invitations、Wedding Invitations、Birthday Invitations、Baby Shower Invitations、Graduation Invitations、Anniversary Party Invitations、Bar Mitzvah Invitations、Confirmation Invitations、First Communion Invitations の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回943件から10件増え、詳細ファイルは累計953件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信・生成・送信は行っていない。
+
+各掲載はMegaScenes提供で、それぞれ掲載IDが異なる。招待状の送信や名簿・出欠管理は行わないと説明。Bar Mitzvah Invitationsはヘブライ文字ではなくラテン文字、Ramadan関連はアラビア文字ではなくラテン文字と説明。卒業用には校章やロゴを描かない。文字の生成結果は確認が必要。
+
+次回はクリエイティブの invitation 検索結果の Lohri Invitations、Baptism Invitations、Diwali Invitations 付近から既存記録・提供元・掲載IDを照合して再開する。表示順は変わる可能性がある。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
