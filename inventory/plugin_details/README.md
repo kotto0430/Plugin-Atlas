@@ -1178,6 +1178,15 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Director's Lookbook](director-s-lookbook_2026-11-30.json) — 場面の雰囲気に合わせた撮影・照明・配色などを選び生成用の指示文を作る。
 - [Pattern Page Tiler](pattern-page-tiler_2026-11-30.json) — 計測済みの型紙の輪郭を複数枚の用紙に実寸で分割する。
 
+- [Bayer Pattern Desk](bayer-pattern-desk_2026-11-30.json) — ベイヤー配列の数値を色チャンネルに振り分け、近傍値からRGBを推定する。
+- [Craftuary](craftuary_2026-11-30.json) — 無料の手芸図案や編み方を探し、目数や糸量の計算を支援する。
+- [Lulú Ferris](lulu-ferris_2026-11-30.json) — 英語・スペイン語の公開ソーイング作品を種類や難易度で探す。
+- [Kolam Designs](kolam-designs_2026-11-30.json) — 点や線・色などを指定してコーラムの図案画像を作る。
+- [Rangoli Designs](rangoli-designs_2026-11-30.json) — モチーフや色を指定してランゴーリの図案画像を作る。
+- [CrochetCraft](crochetcraft_2026-11-30.json) — 文章からかぎ針編み風のアート画像を作る。
+- [Recraft](recraft_2026-11-30.json) — ラスター・ベクター画像の生成や背景処理、ベクター化を行う。
+- [Photo2Skin](photo2skin_2026-11-30.json) — Minecraftのスキン・建築物・テクスチャや地図などの制作を支援する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
