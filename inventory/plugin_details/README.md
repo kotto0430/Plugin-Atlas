@@ -1213,6 +1213,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [St. Patrick's Greeting Images](st-patrick-s-greeting-images_2026-11-30.json) — 聖パトリックの日の挨拶文入り画像を作る。
 - [Vaisakhi Greeting Images](vaisakhi-greeting-images_2026-11-30.json) — ヴァイサーキーの挨拶文入り画像を作る。
 
+- [Chhath Puja Greeting Images](chhath-puja-greeting-images_2026-11-30.json) — チャット・プージャーの挨拶文入り画像を作る。
+- [Durga Puja Greeting Images](durga-puja-greeting-images_2026-11-30.json) — ドゥルガー・プージャーの挨拶文入り画像を作る。
+- [Dussehra Greeting Images](dussehra-greeting-images_2026-11-30.json) — ダシェラの挨拶文入り画像を作る。
+- [Gurpurab Greeting Images](gurpurab-greeting-images_2026-11-30.json) — グルプラブの挨拶文入り画像を作る。
+- [Janmashtami Greeting Images](janmashtami-greeting-images_2026-11-30.json) — ジャンマシュタミーの挨拶文入り画像を作る。
+- [Karwa Chauth Greeting Images](karwa-chauth-greeting-images_2026-11-30.json) — カルワー・チャウトの挨拶文入り画像を作る。
+- [Navratri Greeting Images](navratri-greeting-images_2026-11-30.json) — ナヴラートリの挨拶文入り画像を作る。
+- [Onam Greeting Images](onam-greeting-images_2026-11-30.json) — オーナムの挨拶文入り画像を作る。
+- [Pentecost Greeting Images](pentecost-greeting-images_2026-11-30.json) — ペンテコステの挨拶文入り画像を作る。
+- [Raksha Bandhan Greeting Images](raksha-bandhan-greeting-images_2026-11-30.json) — ラクシャー・バンダンの挨拶文入り画像を作る。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
