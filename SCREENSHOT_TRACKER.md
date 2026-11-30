@@ -1605,3 +1605,12 @@ Bayer Pattern Deskは教育用の数値格子を扱い、入力はNebulaCafeへ�
 Ad Craftiness - صنعة الإعلان（Mamdouh Aboammar、1.0.0、https://chatgpt.com/plugins/plugins_6ad32757f9248191be856d445f959c78?category=creativity）のアラビア語の説明では講義の題名に「20」の方法が登場し、別の文では「23」の方法を解説すると記載している。数の関係は説明だけでは確認できないため、この項目の詳細追加を保留して8件で区切った。
 
 次回は保留項目をそのままに、craft・pattern検索結果または別分野の未記録候補を既存記録・提供元・掲載IDと照合して再開する。Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioも引き続き保留。
+
+
+### 詳細調査（2026-11-30、クリエイティブ10件）
+
+Needlepoint Canvas、ifact、Rainfrog、OnSolo、MyImage2Life、Lohri Greeting Images、Thanksgiving Greeting Images、Birthday Greeting Images、Hanukkah Greeting Images、Anniversary Greeting Images の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回987件から10件増え、詳細ファイルは累計997件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信・生成・注文・決済は行っていない。
+
+Needlepoint Canvasは写真の自動変換を行わない。OnSoloは画像・動画生成にクレジットを使い、チーム機能には企業アカウントが必要。MyImage2Lifeの注文と支払いは実行していない。挨拶画像の各掲載は掲載IDが異なり、画像の投稿・送信は行わないと説明。
+
+次回はクリエイティブの Greeting Images 検索結果の New Year Greeting Images、Mother's Day Greeting Images、Father's Day Greeting Images 付近から既存記録・提供元・掲載IDを照合して再開する。Ad Craftiness、Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
