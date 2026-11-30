@@ -1547,3 +1547,12 @@ Ramadan Greeting Images、Iftar Invitations、Wedding Invitations、Birthday Inv
 各掲載はMegaScenes提供で、それぞれ掲載IDが異なる。招待状の送信や名簿・出欠管理は行わないと説明。Bar Mitzvah Invitationsはヘブライ文字ではなくラテン文字、Ramadan関連はアラビア文字ではなくラテン文字と説明。卒業用には校章やロゴを描かない。文字の生成結果は確認が必要。
 
 次回はクリエイティブの invitation 検索結果の Lohri Invitations、Baptism Invitations、Diwali Invitations 付近から既存記録・提供元・掲載IDを照合して再開する。表示順は変わる可能性がある。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-11-30、招待状・動画5件）
+
+Lohri Invitations、Baptism Invitations、Ganesh Chaturthi Invitations、Navratri Invitations、Wedding Video Maker の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回953件から5件増え、詳細ファイルは累計958件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信・生成・送信は行っていない。
+
+Diwali Invitationsは既存記録と提供元・掲載IDが一致するため重複追加しなかった。Wedding Video Makerは数秒の動画を作り、写真使用には双方の同意とMegaScenesライブラリへの事前保存が必要と説明。
+
+一覧の表示範囲外のConfirmation Card Makerを開こうとしたところ座標が画面外となり失敗したため、5件で区切った。InviteBatch、Invitazoは詳細を開いたが読み込み中にとどまり、説明は未確認。次回は invitation 検索結果を下にスクロールし、Confirmation Card Maker、InviteBatch、Invitazo付近を既存記録・提供元・掲載IDと照合して再開する。Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
