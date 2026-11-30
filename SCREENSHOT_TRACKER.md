@@ -1585,3 +1585,12 @@ Christmas Wallpaper Maker、Christmas Video from Santa の公式説明原文・�
 Christmas Family Portrait（MegaScenes、1.0.0、https://chatgpt.com/plugins/plugin_asdk_app_6af35c70f5e08191afdd5f7b0f7c179f?category=creativity）は家族写真または同意を得た人物の写真から、それぞれの顔を残す写真を作ると説明する一方、制限に「Not for ... real people's likeness」とも書かれている。Christmas Photoshootと同様に両者の適用関係は未確認のため、詳細追加を保留して区切った。
 
 Christmas Card Makerは詳細ページを開いたが読み込み中のため本文は未確認。次回は両写真候補を保留のまま、Christmas Card Makerの説明を確認し、christmas検索結果や別の分野から既存記録・提供元・掲載IDを照合して再開する。InviteBatch、Create a Game、Make a Game、Raywake、Wyspioも引き続き保留。
+
+
+### 詳細調査（2026-11-30、クリエイティブ10件）
+
+Christmas Card Maker、Sunset Score、Booklet Signature Planner、Kiln Shelf Planner、Press Loft for Media、BookCovers.pro、Paint Mix Notebook、ThinkMatch Books、Director's Lookbook、Pattern Page Tiler の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回969件から10件増え、詳細ファイルは累計979件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信・生成・公開は行っていない。
+
+Book Covers（MegaScenes）は既存記録と提供元・掲載IDが一致したため重複追加しなかった。Sunset Scoreの数値は見栄えの推定で確率や保証ではない。Kiln Shelf Plannerは焼成・熱・安全性を評価しない。Pattern Page Tilerは任意PDFやラスター画像を読み込まない。ThinkMatch Booksは最大20章・2万語、絵本制作とKindle自動配信は非対応。
+
+次回はクリエイティブの pattern 検索結果の Bayer Pattern Desk や未記録候補から既存記録・提供元・掲載IDを照合して再開する。Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
