@@ -1614,3 +1614,12 @@ Needlepoint Canvas、ifact、Rainfrog、OnSolo、MyImage2Life、Lohri Greeting I
 Needlepoint Canvasは写真の自動変換を行わない。OnSoloは画像・動画生成にクレジットを使い、チーム機能には企業アカウントが必要。MyImage2Lifeの注文と支払いは実行していない。挨拶画像の各掲載は掲載IDが異なり、画像の投稿・送信は行わないと説明。
 
 次回はクリエイティブの Greeting Images 検索結果の New Year Greeting Images、Mother's Day Greeting Images、Father's Day Greeting Images 付近から既存記録・提供元・掲載IDを照合して再開する。Ad Craftiness、Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-11-30、挨拶画像10件）
+
+New Year Greeting Images、Mother's Day Greeting Images、Father's Day Greeting Images、Easter Greeting Images、Maha Shivratri Greeting Images、Nowruz Greeting Images、Palm Sunday Greeting Images、Passover Greeting Images、Pongal Greeting Images、Purim Greeting Images の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回997件から10件増え、詳細ファイルは累計1007件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・画像生成・送信は行っていない。
+
+各掲載はMegaScenes提供で掲載IDが異なる。1回1枚で投稿・送信は行わず、MegaScenesへのログインが必要と説明。Maha Shivratri、Nowruz、Passover、Pongal、Purimは各文字の制限を個別に記録した。Easterのバージョンは未確認としている。
+
+次回はクリエイティブの Greeting Images 検索結果の Ram Navami Greeting Images 付近から、既存記録・提供元・掲載IDを照合して再開する。表示順は変わる可能性がある。Ad Craftiness、Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
