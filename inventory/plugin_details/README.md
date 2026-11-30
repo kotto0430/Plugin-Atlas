@@ -1167,6 +1167,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Christmas Wallpaper Maker](christmas-wallpaper-maker_2026-11-30.json) — クリスマスの風景や柄をスマートフォン・パソコン用の壁紙画像にする。
 - [Christmas Video from Santa](christmas-video-from-santa_2026-11-30.json) — 指定したメッセージをサンタが話す短い動画を作る。
 
+- [Christmas Card Maker](christmas-card-maker_2026-11-30.json) — 指定した文面のクリスマスカード画像を作る。
+- [Sunset Score](sunset-score_2026-11-30.json) — 日の出・日の入りの見栄えの予測を比較し撮影を計画する。
+- [Booklet Signature Planner](booklet-signature-planner_2026-11-30.json) — 小冊子の面付け、綴じ穴、紙束の厚さを計画する。
+- [Kiln Shelf Planner](kiln-shelf-planner_2026-11-30.json) — 計測した陶器の占有面積を窯棚へ配置し、配置面積を確認する。
+- [Press Loft for Media](press-loft-for-media_2026-11-30.json) — 記者・登録メディア向けに商品画像やプレスリリースを検索する。
+- [BookCovers.pro](bookcovers-pro_2026-11-30.json) — 印刷会社ごとの書籍表紙・背幅の寸法を計算する。
+- [Paint Mix Notebook](paint-mix-notebook_2026-11-30.json) — 絵の具の配合比率を拡大縮小し、測定済みの色を比較する。
+- [ThinkMatch Books](thinkmatch-books_2026-11-30.json) — 原稿を下書き・整理し、EPUB化や共有を支援する。
+- [Director's Lookbook](director-s-lookbook_2026-11-30.json) — 場面の雰囲気に合わせた撮影・照明・配色などを選び生成用の指示文を作る。
+- [Pattern Page Tiler](pattern-page-tiler_2026-11-30.json) — 計測済みの型紙の輪郭を複数枚の用紙に実寸で分割する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
