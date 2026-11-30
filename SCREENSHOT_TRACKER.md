@@ -1565,3 +1565,14 @@ Diwali Invitationsは既存記録と提供元・掲載IDが一致するため重
 提供元本文は、印刷対象の画像と印刷条件のみを受け取り、名前・メール・チャット履歴は受け取らないと説明する。一方、同じ画面のChatGPT側の共通案内は、接続時に関連するチャットやメモリを共有する場合があると説明する。両者の適用関係は未確認のため共有範囲を断定せず、この候補の詳細追加を保留し停止。接続・注文・支払い・画像送信は行っていない。新規詳細ファイルは0件、累計958件。
 
 次回はInviteBatchを保留のまま、invitation検索結果を下にスクロールし、Confirmation Card Maker、Invitazo付近から既存記録・提供元・掲載IDを照合して再開する。Create a Game、Make a Game、Raywake、Wyspioも引き続き保留。
+
+
+### 詳細調査（2026-11-30、クリエイティブ9件・写真利用の説明を保留）
+
+Confirmation Card Maker、Invitazo、Greeting Cards、Christmas Clipart、Christmas Song、Christmas Coloring Pages、Christmas Letter from Santa、Christmas Pet Portraits、Christmas Greeting Images の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回958件から9件増え、詳細ファイルは累計967件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・画像送信・生成・公開は行っていない。
+
+Invitazoは招待状の下書き・公開と出欠確認を説明し、メールなどの直接送信は行わない。Greeting Cardsは生成にクレジットを使い、自分の写真は追加できないと説明。Christmas Pet Portraitsは写真が事前にMegaScenesライブラリに必要。
+
+Christmas Photoshoot（MegaScenes、1.0.0、https://chatgpt.com/plugins/plugin_asdk_app_6af35c4f97c08191849b69db657ad107?category=creativity）の本文には自分または同意を得た人物の写真を使うという記述と「Not for ... real people's likeness」という制限が併記されている。両者の適用関係は未確認のため、推測せず詳細追加を保留して9件で区切った。
+
+次回はChristmas Photoshootを保留のまま、クリエイティブの christmas 検索結果の Christmas Wallpaper Maker、Christmas Card Maker、Christmas Video from Santa 付近から既存記録・提供元・掲載IDを照合して再開する。InviteBatch、Create a Game、Make a Game、Raywake、Wyspioも引き続き保留。
