@@ -1576,3 +1576,12 @@ Invitazoは招待状の下書き・公開と出欠確認を説明し、メール
 Christmas Photoshoot（MegaScenes、1.0.0、https://chatgpt.com/plugins/plugin_asdk_app_6af35c4f97c08191849b69db657ad107?category=creativity）の本文には自分または同意を得た人物の写真を使うという記述と「Not for ... real people's likeness」という制限が併記されている。両者の適用関係は未確認のため、推測せず詳細追加を保留して9件で区切った。
 
 次回はChristmas Photoshootを保留のまま、クリエイティブの christmas 検索結果の Christmas Wallpaper Maker、Christmas Card Maker、Christmas Video from Santa 付近から既存記録・提供元・掲載IDを照合して再開する。InviteBatch、Create a Game、Make a Game、Raywake、Wyspioも引き続き保留。
+
+
+### 詳細調査（2026-11-30、クリスマス関連2件・写真利用の説明を保留）
+
+Christmas Wallpaper Maker、Christmas Video from Santa の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回967件から2件増え、詳細ファイルは累計969件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・写真送信・生成は行っていない。
+
+Christmas Family Portrait（MegaScenes、1.0.0、https://chatgpt.com/plugins/plugin_asdk_app_6af35c70f5e08191afdd5f7b0f7c179f?category=creativity）は家族写真または同意を得た人物の写真から、それぞれの顔を残す写真を作ると説明する一方、制限に「Not for ... real people's likeness」とも書かれている。Christmas Photoshootと同様に両者の適用関係は未確認のため、詳細追加を保留して区切った。
+
+Christmas Card Makerは詳細ページを開いたが読み込み中のため本文は未確認。次回は両写真候補を保留のまま、Christmas Card Makerの説明を確認し、christmas検索結果や別の分野から既存記録・提供元・掲載IDを照合して再開する。InviteBatch、Create a Game、Make a Game、Raywake、Wyspioも引き続き保留。
