@@ -1154,6 +1154,16 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Navratri Invitations](navratri-invitations_2026-11-30.json) — ガルバやダンディヤの集まり向け招待状画像を作る。
 - [Wedding Video Maker](wedding-video-maker_2026-11-30.json) — 文章や二人の写真から結婚式向けの短い動画を作る。
 
+- [Confirmation Card Maker](confirmation-card-maker_2026-11-30.json) — 堅信式向けにメッセージ入りのカード画像を作る。
+- [Invitazo](invitazo_2026-11-30.json) — デジタル招待状の下書き・公開や出欠確認を支援する。
+- [Greeting Cards](greeting-cards_2026-11-30.json) — 用途と文章を指定してカードや招待状の画像を作る。
+- [Christmas Clipart](christmas-clipart_2026-11-30.json) — クリスマス用の素材画像やステッカーを作る。
+- [Christmas Song](christmas-song_2026-11-30.json) — 名前や思い出を指定して歌入りクリスマス曲を作る。
+- [Christmas Coloring Pages](christmas-coloring-pages_2026-11-30.json) — クリスマス題材の印刷用塗り絵を作る。
+- [Christmas Letter from Santa](christmas-letter-from-santa_2026-11-30.json) — 名前や出来事を入れたサンタからの手紙画像を作る。
+- [Christmas Pet Portraits](christmas-pet-portraits_2026-11-30.json) — ペットの写真からクリスマス風の肖像画像を作る。
+- [Christmas Greeting Images](christmas-greeting-images_2026-11-30.json) — クリスマスの挨拶文を入れた画像を作る。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
