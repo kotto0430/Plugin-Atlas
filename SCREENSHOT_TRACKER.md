@@ -1594,3 +1594,14 @@ Christmas Card Maker、Sunset Score、Booklet Signature Planner、Kiln Shelf Pla
 Book Covers（MegaScenes）は既存記録と提供元・掲載IDが一致したため重複追加しなかった。Sunset Scoreの数値は見栄えの推定で確率や保証ではない。Kiln Shelf Plannerは焼成・熱・安全性を評価しない。Pattern Page Tilerは任意PDFやラスター画像を読み込まない。ThinkMatch Booksは最大20章・2万語、絵本制作とKindle自動配信は非対応。
 
 次回はクリエイティブの pattern 検索結果の Bayer Pattern Desk や未記録候補から既存記録・提供元・掲載IDを照合して再開する。Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-11-30、クリエイティブ8件・記載数の関係を保留）
+
+Bayer Pattern Desk、Craftuary、Lulú Ferris、Kolam Designs、Rangoli Designs、CrochetCraft、Recraft、Photo2Skin の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回979件から8件増え、詳細ファイルは累計987件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・画像送信・生成は行っていない。
+
+Bayer Pattern Deskは教育用の数値格子を扱い、入力はNebulaCafeへ一時計算のため送ると説明。Craftuaryは米国式のかぎ針編みパターンの目数確認などを説明。CrochetCraftの出力は画像で、編み図や3Dモデルとは説明していない。
+
+Ad Craftiness - صنعة الإعلان（Mamdouh Aboammar、1.0.0、https://chatgpt.com/plugins/plugins_6ad32757f9248191be856d445f959c78?category=creativity）のアラビア語の説明では講義の題名に「20」の方法が登場し、別の文では「23」の方法を解説すると記載している。数の関係は説明だけでは確認できないため、この項目の詳細追加を保留して8件で区切った。
+
+次回は保留項目をそのままに、craft・pattern検索結果または別分野の未記録候補を既存記録・提供元・掲載IDと照合して再開する。Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioも引き続き保留。
