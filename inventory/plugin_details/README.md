@@ -1137,6 +1137,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Halloween Costume Photos](halloween_costume_photos_2026-11-30.json) — 自分の写真からハロウィンの仮装イメージを作る。
 - [Ramadan Card Maker](ramadan_card_maker_2026-11-30.json) — 文章を指定してラマダンのカード画像を作る。
 
+- [Ramadan Greeting Images](ramadan-greeting-images_2026-11-30.json) — ラマダンの挨拶文を入れた画像を作る。
+- [Iftar Invitations](iftar-invitations_2026-11-30.json) — イフタールの集まり向け招待状画像を作る。
+- [Wedding Invitations](wedding-invitations_2026-11-30.json) — 結婚式の招待状や返信・お礼カードの画像を作る。
+- [Birthday Invitations](birthday-invitations_2026-11-30.json) — 誕生日パーティーのテーマに合う招待状画像を作る。
+- [Baby Shower Invitations](baby-shower-invitations_2026-11-30.json) — ベビーシャワーの招待状画像を作る。
+- [Graduation Invitations](graduation-invitations_2026-11-30.json) — 卒業パーティーの招待状画像を作る。
+- [Anniversary Party Invitations](anniversary-party-invitations_2026-11-30.json) — 夫婦の記念日パーティーの招待状画像を作る。
+- [Bar Mitzvah Invitations](bar-mitzvah-invitations_2026-11-30.json) — バル・ミツワーまたはバト・ミツワーの招待状画像を作る。
+- [Confirmation Invitations](confirmation-invitations_2026-11-30.json) — 堅信式向けの招待状画像を作る。
+- [First Communion Invitations](first-communion-invitations_2026-11-30.json) — 初聖体向けの招待状画像を作る。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
