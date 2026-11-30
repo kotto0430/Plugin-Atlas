@@ -1209,6 +1209,10 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Pongal Greeting Images](pongal-greeting-images_2026-11-30.json) — ポンガルの挨拶画像を作る。
 - [Purim Greeting Images](purim-greeting-images_2026-11-30.json) — プリムの挨拶画像を作る。
 
+- [Ram Navami Greeting Images](ram-navami-greeting-images_2026-11-30.json) — ラーマ・ナヴァミの挨拶文入り画像を作る。
+- [St. Patrick's Greeting Images](st-patrick-s-greeting-images_2026-11-30.json) — 聖パトリックの日の挨拶文入り画像を作る。
+- [Vaisakhi Greeting Images](vaisakhi-greeting-images_2026-11-30.json) — ヴァイサーキーの挨拶文入り画像を作る。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
