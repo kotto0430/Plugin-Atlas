@@ -1246,6 +1246,9 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Diwali Coloring Pages](diwali-coloring-pages_2026-12-01.json) — ディワリを題材に印刷用の塗り絵を作る。
 - [Hanukkah Coloring Pages](hanukkah-coloring-pages_2026-12-01.json) — ハヌカーを題材に印刷用の塗り絵を作る。
 
+- [AI Music Generator](ai-music-generator_2026-12-01.json) — ジャンルや楽器、長さなどを指定してRunComfy上で楽曲を生成する。
+- [Add Music to Video by Penova](add-music-to-video-by-penova_2026-12-01.json) — 短い動画に音楽を重ね、元音声と音楽の音量を調整してMP4を出力する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
