@@ -1668,3 +1668,8 @@ AI Music Generator（Xiaoxi Wang）、Add Music to Video by Penova の公式説�
 AI Music GeneratorはRunComfyの残高を使い、5〜240秒の音楽を1回1曲生成し、事前に料金を確認すると説明。Add Music to Video by Penovaは最大60秒の動画に音楽を重ね、メディア処理はブラウザー内で行うと説明。
 
 作業中にChromeの画面が別の検索画面に切り替わったため、操作を中断し2件で区切った。次回は music 検索結果または別のクリエイティブ分野から、既存記録・提供元・掲載IDを照合して再開する。Ad Craftiness、Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-12-01、ブラウザー操作中断）
+
+前回の記録と再開位置を確認。調査用タブを開く操作中、ブラウザーの現在のURLを十分な確度で確認できず、コンピューター操作が停止した。新規詳細ファイルは0件、累計1042件。次回は music 検索結果または別のクリエイティブ分野から、既存記録・提供元・掲載IDを照合して再開する。
