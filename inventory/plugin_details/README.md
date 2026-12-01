@@ -1235,6 +1235,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Purim Coloring Pages](purim-coloring-pages_2026-12-01.json) — プリムを題材にした印刷用の塗り絵を作る。
 - [Vesak Card Maker](vesak-card-maker_2026-12-01.json) — 宛名やメッセージ入りのウェーサーカ祭のカード画像を作る。
 
+- [Lunar New Year Greetings](lunar-new-year-greetings_2026-12-01.json) — 旧正月の挨拶文入り画像を作る。
+- [Birthday Coloring Pages](birthday-coloring-pages_2026-12-01.json) — 誕生日を題材に印刷用の塗り絵を作る。
+- [Valentine Coloring Pages](valentine-coloring-pages_2026-12-01.json) — バレンタインを題材に印刷用の塗り絵を作る。
+- [Easter Coloring Pages](easter-coloring-pages_2026-12-01.json) — イースターを題材に印刷用の塗り絵を作る。
+- [Halloween Coloring Pages](halloween-coloring-pages_2026-12-01.json) — ハロウィンを題材に印刷用の塗り絵を作る。
+- [Passover Coloring Pages](passover-coloring-pages_2026-12-01.json) — 過越祭を題材に印刷用の塗り絵を作る。
+- [St. Patrick's Coloring Pages](st-patrick-s-coloring-pages_2026-12-01.json) — 聖パトリックの日を題材に印刷用の塗り絵を作る。
+- [Day of the Dead Coloring Pages](day-of-the-dead-coloring-pages_2026-12-01.json) — 死者の日を題材に印刷用の塗り絵を作る。
+- [Diwali Coloring Pages](diwali-coloring-pages_2026-12-01.json) — ディワリを題材に印刷用の塗り絵を作る。
+- [Hanukkah Coloring Pages](hanukkah-coloring-pages_2026-12-01.json) — ハヌカーを題材に印刷用の塗り絵を作る。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
