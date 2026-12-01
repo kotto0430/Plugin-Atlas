@@ -1650,3 +1650,12 @@ Rosh Hashanah Greeting Images、Sukkot Greeting Images、Vesak Greeting Images�
 各掲載はMegaScenes提供で掲載IDが異なる。画像の文字の制限を個別に記録。Purim Coloring Pagesは文字を入れず、写真からの塗り絵変換は行わない。Vesak Card Makerはカード画像を作るが郵送はしない。各バージョンは未確認として記録。
 
 次回は Greeting Images 検索結果の Lunar New Year Greetings 付近から、既存記録・提供元・掲載IDを照合して再開する。表示順は変わる可能性がある。Ad Craftiness、Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-12-01、挨拶画像・塗り絵10件）
+
+Lunar New Year Greetings、Birthday Coloring Pages、Valentine Coloring Pages、Easter Coloring Pages、Halloween Coloring Pages、Passover Coloring Pages、St. Patrick's Coloring Pages、Day of the Dead Coloring Pages、Diwali Coloring Pages、Hanukkah Coloring Pages の公式説明原文・出典・日本語要約・用途と確認状況を記録。前回1030件から10件増え、詳細ファイルは累計1040件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・画像生成・送信は行っていない。
+
+各掲載はMegaScenes提供で掲載IDが異なる。塗り絵は写真からの変換には非対応。Birthday Coloring Pagesは名前を輪郭文字で入れられる一方、残りの塗り絵は文字を入れないと説明。Hanukkahではドレイドルの側面を無地にすると説明。Lunar New Year Greetingsは画像の投稿・送信は行わない。バージョンは未確認として記録。
+
+次回は coloring 検索結果の残りを既存記録・提供元・掲載IDで照合し、未記録が見つからなければ別のクリエイティブ分野から再開する。表示順は変わる可能性がある。Ad Craftiness、Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
