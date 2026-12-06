@@ -1673,3 +1673,12 @@ AI Music GeneratorはRunComfyの残高を使い、5〜240秒の音楽を1回1曲
 ### 詳細調査（2026-12-01、ブラウザー操作中断）
 
 前回の記録と再開位置を確認。調査用タブを開く操作中、ブラウザーの現在のURLを十分な確度で確認できず、コンピューター操作が停止した。新規詳細ファイルは0件、累計1042件。次回は music 検索結果または別のクリエイティブ分野から、既存記録・提供元・掲載IDを照合して再開する。
+
+
+### 詳細調査（2026-12-01、音声編集など10件）
+
+Audio Cleaner、Audio Normalizer、Audio Joiner、Audio Trimmer、Video Audio Silence Report、Video Audio Range Export、Remove Audio from Video、M4A to MP3 for Recordings、MP3 to WAV、Chord Transposer の公式説明原文・出典・日本語要約・用途・確認状況を記録。前回1042件から10件増え、詳細ファイルは累計1052件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・音源送信・生成は行っていない。
+
+Audio Joinerは最大8ファイル・結合後5分、Audio Trimmerは最大5分・48 MiB、Remove Audio from Videoは動画トラック1本・最大120 MiBと説明。Chord Transposerはコードのみの譜面を移調してTXTを保存する。先に保存した8件に続き、2026-12-07に残る2件と一覧を反映。
+
+次回はクリエイティブの Penova 検索結果の Favicon Generator 付近から、既存記録・提供元・掲載IDを照合して再開する。表示順は変わる可能性がある。Ad Craftiness、Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
