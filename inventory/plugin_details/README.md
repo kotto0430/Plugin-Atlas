@@ -1249,6 +1249,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [AI Music Generator](ai-music-generator_2026-12-01.json) — ジャンルや楽器、長さなどを指定してRunComfy上で楽曲を生成する。
 - [Add Music to Video by Penova](add-music-to-video-by-penova_2026-12-01.json) — 短い動画に音楽を重ね、元音声と音楽の音量を調整してMP4を出力する。
 
+- [Audio Cleaner](audio-cleaner_2026-12-01.json) — 短い録音の一定のハム音や低い雑音を軽減し、元音声と比較してWAVを出力する。
+- [Audio Normalizer](audio-normalizer_2026-12-01.json) — 録音のラウドネスと推定トゥルーピークを調整し、前後を比較してWAVを出力する。
+- [Audio Joiner](audio-joiner_2026-12-01.json) — 複数の録音を並べて無音を挟み、1つのWAVに結合する。
+- [Audio Trimmer](audio-trimmer_2026-12-01.json) — 録音の開始・終了時刻を指定して切り出し、WAVを出力する。
+- [Video Audio Silence Report](video-audio-silence-report_2026-12-01.json) — 動画内の静かな音声区間を調べ、開始・終了時刻などをCSVに出力する。
+- [Video Audio Range Export](video-audio-range-export_2026-12-01.json) — 動画の指定音声トラックと時間範囲をWAVで切り出す。
+- [Remove Audio from Video](remove-audio-from-video_2026-12-01.json) — MP4の全音声トラックを取り除き、無音のコピーを保存する。
+- [M4A to MP3 for Recordings](m4a-to-mp3-for-recordings_2026-12-01.json) — AAC形式のM4A録音を範囲やビットレートを指定してMP3に変換する。
+- [MP3 to WAV](mp3-to-wav_2026-12-01.json) — MP3をサンプルレートやチャンネルを指定して16ビットPCM WAVに変換する。
+- [Chord Transposer](chord-transposer_2026-12-01.json) — コードのみの譜面を半音単位で移調し、TXTで保存する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
