@@ -1763,3 +1763,12 @@ JamFrame（Alphacloud Technologies Pte Ltd、0.3.8、https://chatgpt.com/plugins
 - 基準版の詳細JSON 1,119件はすべて構文解析可能。主出典URLから `asdk_app_` / `connector_` のIDを抽出する一次監査で、同一IDを含む既存記録が6組、抽出できない記録が135件。135件はID未登録と断定せず、別形式URLや他の出典欄を要確認。同一IDの重複記録は版や説明更新の履歴の可能性があるため、削除や自動統合はしない。
 
 次回は両ブランチの先頭を取得し、PDF検索のPDF Form Collector、PDFops、PDF Page Builder、PDFHost、PDFBetterなどを未調査候補として掲載IDで確認。表示順は固定しない。既存の保留を引き続き無理に確定しない。
+
+
+### Dot詳細調査（2026-12-07、PDF関連10件・第2バッチ）
+
+元ブランチ `4048a0e342d67f3fb705db2f4a6aab4017550dc0` とDot作業元 `c09559e944e7e2296746bec70be669549c5874e6` を照合。追加: PDF Form Collector、PDFops、PDF Page Builder、PDFHost、PDFBetter、PDFFormly、PDFBolt、PDFCheetah、PDF Table to Excel、PDF Reader and Editor Pagewise。提供元・掲載ID・説明を公式公開ページで確認し、個別詳細はDot側1,139件（監査用JSONを除く）。名簿3,941件、サイト本体は変更なし。実動作・料金・地域・一覧反映は未確認。アプリの接続・素材送信は行っていない。
+
+PDF Table to Excel（ASTUDIO）と前回のPDF to Excel（Penova Labs LLC）は別掲載。PDFCheetahはプラグイン自体がPDFを編集せず、外部ツールを案内する。Pagewiseは提供元サーバー処理の説明を記録。PDFFormlyでは識別番号の入力先を区別して記録し、送信・署名は実施していない。
+
+次回はPDF検索からPDF、PDF Editor PRO by Playgram、PDF Editor by PDF net、PDF Reader Pro、PDF4meなどを掲載IDと提供元で照合。名簿側で追うべき未調査行は、完全一致ID・名称候補・未照合を分け、詳細記録数をそのまま名簿カバー件数とは扱わない。

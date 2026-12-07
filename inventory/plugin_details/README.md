@@ -1356,6 +1356,19 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Comnview](comnview_2026-12-07.json) — Webページや画面・PDF上のデザイン指摘を整理し、返信案や修正箇所のピンを作る。
 - [JamFrame](jamframe_2026-12-07.json) — 連携したJamFrameのテンプレートを編集し、画像・PDF・MP4へ書き出す。
 
+### Dot詳細調査（2026-12-07・第2バッチ）
+
+- [PDF Form Collector](pdf-form-collector_2026-12-07.json) — 複数の入力済みPDFフォームから同じ名前の項目を集め、CSVにまとめる。
+- [PDFops](pdfops_2026-12-07.json) — デジタル作成されたPDFの空欄を確認して入力欄を作り、既存フォームの検査や文書結合も行う。
+- [PDF Page Builder](pdf-page-builder_2026-12-07.json) — PDFの内容を整理し、WordPressのFlatsome向けに貼り付けるページ用のショートコードを作る。
+- [PDFHost](pdfhost_2026-12-07.json) — 連携アカウントに置いたPDFを検索し、共有情報、埋め込みコードや閲覧傾向を確認する。
+- [PDFBetter](pdfbetter_2026-12-07.json) — PDFの要約や質問、結合・分割・変換、スキャンの文字認識などを行う。
+- [PDFFormly](pdfformly_2026-12-07.json) — 対応する米国の様式を選び、回答を確認して記入済みPDFを作る。
+- [PDFBolt](pdfbolt_2026-12-07.json) — HTML、Webページや公開済みテンプレートからPDFを作り、テンプレート下書きを管理する。
+- [PDFCheetah](pdfcheetah_2026-12-07.json) — PDFの結合・変換・圧縮など、目的に合う外部ツールのページを案内する。
+- [PDF Table to Excel](pdf-table-to-excel_2026-12-07.json) — PDF内の選択可能な表を抽出し、表ごとにシートを分けたExcelファイルにする。
+- [PDF Reader and Editor Pagewise](pdf-reader-and-editor-pagewise_2026-12-07.json) — チャット内のPDFをページ単位で読んで、結合・分割・フォーム入力などを行う。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
