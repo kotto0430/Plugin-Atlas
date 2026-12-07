@@ -1819,3 +1819,10 @@ Hexの元権限と機密接続のデフォルト、Higgsfieldの接続時クレ�
 ChatGPT Ads Manager、Firecrawl、Hostinger Mail、iCloud Calendar、iCloud Mail、Lovable、Meticulateを掲載IDで照合し7件保存。個別詳細はDot側1,185件（監査用除外）。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `9b15feb61e822d2f4b3b7fc88eeacbb401b3bef2`。名簿・公開画面・Terra側を変更せず、アプリの接続、素材送信、広告配信や課金、メール送信やサイト公開を行っていない。
 
 iCloud MailのアドレスとCalendarの主Apple Accountを公式ヘルプに基づき区別。広告費用の説明とプラグイン利用料は別。Lovableの掲載本文と提供元ガイドの作業範囲を分けた。次はMetricool、Mixpanel、monday.com、MongoDB Atlas、MotherDuck、Neon、Notionの現行掲載を照合する。
+
+
+### Dot詳細調査（2026-12-07、既存名簿の公式ID照合・第8バッチ7件）
+
+Metricool、Mixpanel、monday.com、MongoDB Atlas、MotherDuck、Neon、Notionの掲載IDを既存名簿と照合して7件追加。Dot側の個別詳細は1,192件（監査JSON除外）。今回の定期実行では2バッチ計14件が新規保存・掲載ID照合。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `202691ced774eb9f68783b1d90d2629a7c88592b`。名簿・サイト本体、元ブランチは変更せず。接続、データ閲覧、投稿や変更、購入は行っていない。
+
+MongoDBは管理型AtlasとLocalの対象を区別し、掲載との説明範囲の差を記録。Notionの編集権限を伴う提案と一般的な機能掲載、Metricoolの認可画面と実際の機能範囲も分けた。次回候補はOmni、OpenAI Developers、OpenSEO、Otter.ai、Outlook Calendar、Outlook Emailなど。最初に現在の記録との重複を確認する。
