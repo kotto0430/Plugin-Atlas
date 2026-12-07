@@ -2389,3 +2389,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [21表示枠の照合記録](inventory/roster_audits/entertainment_14_2026-12-08.json)。公式カード20件、旧画像の再確認1件。詳細累計2,503件。Boopreelの画像処理・保持条件、Pandy Ticketsの会話と外部手続きの境界、GoodWatchの共有リストの公開範囲を記録。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
 
 基準Dot `a8d6f881d7a2276b0da5097f5b883a9609a6dab5`。次はB011 p04L37（Starcrossed）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B011 4ページ目左列末尾・右列冒頭）
+
+[20表示枠の照合記録](inventory/roster_audits/entertainment_15_2026-12-08.json)。公式カード20件（うち現行見出しと旧PDFの表記差2件、旧ID確定なし）。詳細累計2,523件。Live Football APIの利用枠の共有、GriezelGidsの番地表示、Horror StoriesとFreecordsの生成・添付の境界を記録。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
+
+基準Dot `83b6d2e76e8c5d09c1c59360f073d863a0da61fa`。次はB011 p04R11（Freegama Daily Practice）以降。
