@@ -2353,3 +2353,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [22表示枠の照合記録](inventory/roster_audits/entertainment_8_2026-12-08.json)。公式カード19件、提供元のChatGPT用規約1件、保留1件、旧画像の再確認1件。詳細累計2,383件。VerseDBの所蔵・リストの公開可能性、Show & Tellの写真・位置情報・対戦コードの共有範囲、Slide15のChatGPT版利用統計と転送先を記録。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
 
 基準Dot `2b710e528212e704a5ff064801a64577ad158c19`。次はB011 p03L03（FindTunes）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B011 3ページ目左列）
+
+[21表示枠の照合記録](inventory/roster_audits/entertainment_9_2026-12-08.json)。公式カード19件、提供元のChatGPT向け資料1件、保留1件。詳細累計2,403件。PartyCamのメール・写真の処理、Dasha.fmの一時計算と保存連携、KiedyKoncertの検索条件と利用統計の区別を記録。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
+
+基準Dot `0c64317a3e8aba96ba3a5193228ceae27a52d724`。次はB011 p03L24（MyDramaDB）以降。
