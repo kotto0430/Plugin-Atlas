@@ -2389,6 +2389,25 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Forktime](forktime_2026-12-08.json) — 豪州、米国、カナダのForktime提携飲食店を地域・料理で検索。日時・人数の空席を調べ、チャットで予約確定できると記載。
 - [Airside Labs Aviation Tools](airside-labs-aviation-tools_2026-12-08.json) — 航空業界の調査向けに、空港・航空会社・機種・便識別の出典と過去時点を比較し、統計・過去の運航事例や業務別AI用途を調べる。
 
+## Dot詳細調査（2026-12-08、日本時間：旅行枠4ページ目左列中盤）
+
+- [RegioJet](regiojet_2026-12-08.json) — RegioJetの移動を目的地の指定から検索し、合う経路と切符を案内する。
+- [AHORN Hotels & Resorts](ahorn-hotels-resorts_2026-12-08.json) — AHORN Hotels & Resortsの宿、特典や滞在中のサービスを探す。家族旅行やアクティブな休暇などを想定。
+- [Adam Vacations](adam-vacations_2026-12-08.json) — 行先に合わせて片道・往復の航空券と運賃候補を探す。
+- [WAS Travel Insurance](was-travel-insurance_2026-12-08.json) — オーストラリアの旅行保険を単発旅行・年間複数旅行別、任意補償や料金から比較。
+- [CatamaranSite](catamaransite_2026-12-08.json) — 市場に出ている帆走・動力カタマランをメーカー、モデル、価格、全長、建造年、客室、海域等で検索。写真・仕様を見て2～4艇を比較する。
+- [SeeyaTrip](seeyatrip_2026-12-08.json) — 旅行日に合わせてSeeyaTrip掲載のホテルを検索し、外部予約リンクを案内する。
+- [Futrumi](futrumi_2026-12-08.json) — チェコの料理人、批評家、ソムリエ等の公開推薦から、主にプラハ・ブルノの店とおすすめの料理や飲み物を案内。住所、営業時間、発言者名とチェコ語原文を表示し、翻訳は任意。
+- [BirdWatch](birdwatch_2026-12-08.json) — 野鳥観察旅行を行先、観察対象、スタイル、期間・日付・予算で探し、日程と内容を読む。
+- [VroomVroomVroom - Car Hire](vroomvroomvroom-car-hire_2026-12-08.json) — 行先と日程からレンタカーの料金を比較する。
+- [AuroraReach](aurorareach_2026-12-08.json) — 現在のオーロラ状況、予報、過去の活動と最近の利用者報告から場所と時間を比較。GetYourGuideやViatorのツアーを取得できる場合は案内する。
+- [Vacanța România](vacanta-romania_2026-12-08.json) — ルーマニアの自然、城郭、寺院、博物館、散策地を地域・近隣半径・テーマで探し、ルーマニア語か英語の説明、座標と公式リンクを表示。
+- [Trips, Made Yours.](trips-made-yours_2026-12-08.json) — 旅程、移動、宿候補、アクティビティ、予算、チェックリストをまとめて共有できるプランとして保存し、後から開いて変更する。
+- [Houfy](houfy_2026-12-08.json) — 貸別荘を行先、日程、人数、価格、種類、設備で検索し、写真・口コミ・空きと公開詳細を比較。
+- [Zuzli](zuzli_2026-12-08.json) — 旅行の日程、訪問地、食事と経路をインタラクティブな地図にまとめ、旅行中の予定変更を反映する。
+- [The Grand Hotel Collection](the-grand-hotel-collection_2026-12-08.json) — 米オレゴンのTigardとSalemのブティックホテル2施設の客室写真、設備、日付別の価格を比較する。
+- [Seaclub Alcudia](seaclub-alcudia_2026-12-08.json) — マヨルカのSeaClub Alcudiaの客室・アパートを写真・間取り・定員で比較し、設備や周辺地図、チェックイン・アウト・連絡方法を確認する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
