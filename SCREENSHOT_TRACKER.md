@@ -1682,3 +1682,12 @@ Audio Cleaner、Audio Normalizer、Audio Joiner、Audio Trimmer、Video Audio Si
 Audio Joinerは最大8ファイル・結合後5分、Audio Trimmerは最大5分・48 MiB、Remove Audio from Videoは動画トラック1本・最大120 MiBと説明。Chord Transposerはコードのみの譜面を移調してTXTを保存する。先に保存した8件に続き、2026-12-07に残る2件と一覧を反映。
 
 次回はクリエイティブの Penova 検索結果の Favicon Generator 付近から、既存記録・提供元・掲載IDを照合して再開する。表示順は変わる可能性がある。Ad Craftiness、Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-12-07、画像・動画関連10件）
+
+Favicon Generator、Color Palette Generator、Sprite Sheet Slicer、Print Bleed & Crop Marks、Video Contact Sheet、Video Black Bar Inspector、Image Ratio Batch Audit、Video Loop Seam Checker、JPEG Chroma Sampling Audit、Image Background Remover の公式説明原文・出典・日本語要約・用途・確認状況を記録。前回1052件から10件増え、詳細ファイルは累計1062件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信は行っていない。
+
+各掲載はPenova Labs LLC提供、バージョン1.0.0。Image Background Removerは初回に公開静的ファイルからモデルを読み込むと説明。ブラウザー内処理などの説明は提供元の記述であり実動作は未検証。
+
+次回はクリエイティブのPenova検索結果から、今回の10件の続きや別の未記録候補を既存記録・提供元・掲載IDと照合して再開する。表示順は変わる可能性がある。Ad Craftiness、Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
