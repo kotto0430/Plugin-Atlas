@@ -1833,3 +1833,10 @@ MongoDBは管理型AtlasとLocalの対象を区別し、掲載との説明範囲
 Omni、OpenAI Developers、OpenSEO、Otter.ai、Outlook Calendar、Outlook Email、Outreach、Plaud、Plugin Creator、PostHogの10件を名簿と掲載IDで照合し追加。Dot側詳細は1,202件（監査用除外）。基準はTerra `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `8adeab29d0441e46aabedbc734f3cf5cd6085e08`。サイト・名簿・元ブランチは変更していない。
 
 OutlookのEntra同意・共有と委任、OutreachのAmplify契約条件、Plaud Teamファイルの制限を公開公式資料に基づいて付記。アプリ接続、APIキー発行、メール送信、プラグインの作成や公開は行っていない。次回候補はRailway、Render、Replit、Rox、Runway、Sciteなど。
+
+
+### Dot詳細調査（2026-12-07、既存名簿の公式ID照合・第10バッチ8件）
+
+Railway、Render、Replit、Rox、Runway、Scite、SharePoint、Shopの公式掲載IDと名簿行を照合し8件追加。Dot側個別詳細は1,210件（監査用除外）。今回の定期実行2バッチ計18件。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、作業前Dot `6ad3b37a91c7164a2cb5351674bb89f80f6f3135`。サイトや名簿本体を変更せず、接続、公開、共有、購入などの実操作は行っていない。
+
+Runwayはモデル別条件、クレジット、入力素材と結果保存の説明を分けた。SharePointのライブ接続・同期・書き込み条件と、Shopでの店舗別支払い経路・承認を別記。次はShopify、Similarweb、Slack、Spreadsheets、Statsig、Stripe、Structuredなどの掲載IDを再照合し、言い換えや別名だけでは同一扱いしない。
