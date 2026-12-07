@@ -2413,3 +2413,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [31表示枠の照合記録](inventory/roster_audits/entertainment_18_2026-12-08.json)。公式カード20件、未確認の候補1件、旧画像再確認9件、旧名簿の反復候補1件。詳細累計2,583件。Bangerz Armyの未収録リクエストのメール連携と400日保持、Words into Musicの1曲クレジット消費と保存音源、Pyryxの権限と外部決済を記録。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
 
 基準Dot `23de2cf9c4ea1540dffaadc9467defe1d108d071`。次はB011 p05R04（Primo Tee Times）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B011 5ページ目右列）
+
+[25表示枠の照合記録](inventory/roster_audits/entertainment_19_2026-12-08.json)。公式カード19件、提供元資料1件、保留2件、旧画像再確認3件。詳細累計2,603件。Primoの仮押さえと確定、TCulturaの下書きと外部承認、ODDBOUTの公開・外部ホストと保存、Tonadaの重複候補を区別。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
+
+基準Dot `8a03380cdcb76f696a824d723eb013245581cff4`。次はB011 p05R29（Vizirune）以降。
