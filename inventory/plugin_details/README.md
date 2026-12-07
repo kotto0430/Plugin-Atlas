@@ -1332,6 +1332,12 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [HEIC to WebP](heic-to-webp_2026-12-07.json) — HEIC・HEIFの静止写真をWebP画像に変換する。
 - [Gradient Maker](gradient-maker_2026-12-07.json) — 2色と角度を指定して線形グラデーションを作り、PNGやCSSで保存する。
 
+
+- [Pixel Art Maker（Penova Labs LLC）](pixel-art-maker-penova_2026-12-07.json) — ブラウザー上のピクセルエディターでドット絵を描き、PNGに保存する。
+- [Thumbnail Maker（Penova Labs LLC）](thumbnail-maker-penova_2026-12-07.json) — 写真とタイトルから1280×720の動画サムネイルを作る。
+- [Text to Speech（Penova Labs LLC）](text-to-speech-penova_2026-12-07.json) — 英語の文章を2種類の合成音声で読み上げ、WAVに保存する。
+- [GIF Maker（Penova Labs LLC）](gif-maker-penova_2026-12-07.json) — 2〜16枚の画像を並べ、ループするアニメGIFを作る。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
