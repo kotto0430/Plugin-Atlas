@@ -1861,3 +1861,10 @@ Supermetrics Marketing Agent、Teams、ThoughtSpot SpotterCode、TickTick、Tiny
 Vercel、vidIQ、Webflow、Windsor.ai、WisdomAI、Wix、WordPressを公式掲載IDと名簿で照合して追加。Dot側個別詳細は1,234件（監査用除外）。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `361ad71a4282aad256ca1c2dcb5b22d2203dcaca`。公開・課金・操作・アプリ接続・名簿変更は行わなかった。
 
 Windsor.aiのソース数の記述の相違、vidIQの共有クレジット、WisdomAIのオンプレミス説明の適用範囲を区別。次候補はZoho CRM、Zoom、ZoomInfo、Remote Desktop Commander、Exa、WPVibe、Consensus等。仮IDでMagnificを対応づける場合は既存の `magnific_2026-11-15.json` の掲載IDを出発点にして、重複新規登録しない。
+
+
+### Dot詳細調査（2026-12-07、既存名簿の公式ID照合・第14バッチ8件）
+
+Zoho CRM、Zoom、ZoomInfo、Exa、WPVibe、Consensus、Base44、Booking.comを掲載IDで既存の名簿と照合して追加。Dot側の個別詳細は1,242件（監査用除外）。今回2バッチ計15件の新規詳細をID照合した。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `702ea2f7836a54cfea8ee18fd3310303bf272813`。名簿・公開画面・元ブランチは変更せず、接続、情報送信、公開、予約などのサービス操作を行っていない。
+
+引き続き公式形式IDで残る行（例: Remote Desktop Commander、Interactive Brokers、Fitness AI Connector）は既に記録のある同名やIDを照合し、作業対象にできる公開記述だけを扱う。並行して仮IDのAdobe、ClickUp、Magnificの一次資料と元カードを照合し、Magnificは既存Terra記録を保全してリンク根拠のみ追補する。残件は記録件数の単純な引き算で数えない。
