@@ -1707,3 +1707,12 @@ Watermark Photos、WebM to MP4、CueBurn SRT to Video、Color Picker、GIF to MP
 CueBurn SRT to VideoとGIF Compressorのバージョンは1.0.1。他8件は1.0.0。Video Chapter MakerはChatGPT内で直接検証する場合、下書きと動画長が検証サービスで処理されると説明。Video Splitterは最大3分・100 MiBの動画を最大16クリップに分割すると説明。
 
 次回はPenova検索結果のVideo Merger、Duplicate Photo Finder、Image Cropper付近から既存記録・提供元・掲載IDを照合して再開する。Pixel Art Maker、Thumbnail Maker、Text to Speechは同名の別提供元の記録があるため掲載IDと提供元の区別が必要。Ad Craftiness、Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-12-07、画像・動画・音声10件）
+
+Video Merger、Duplicate Photo Finder、Image Cropper、Video Trimmer、Audio Channel Mapper、Audiogram Maker、Pronunciation Dictionary、Video to Text、WhiteBackground Product Photos、Color Blindness Simulator の公式説明原文・出典・日本語要約・用途・確認状況を記録。前回1082件から10件増え、詳細ファイルは累計1092件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信は行っていない。
+
+Duplicate Photo Finderの視覚的な一致は候補であり、元ファイルは残ると説明。Color Blindness Simulatorは近似的な設計補助。Video to Textは最大10分・150 MBと説明。
+
+次回はPenova検索結果のImage DPI Converter、Video Rotator付近から、既存記録・提供元・掲載IDを照合して再開する。既存の保留項目は引き続き保留。
