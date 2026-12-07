@@ -1854,3 +1854,10 @@ Slack・Statsigの権限、Spreadsheetsのローカル出力とライブ操作�
 Supermetrics Marketing Agent、Teams、ThoughtSpot SpotterCode、TickTick、TinyFish、Todoist、Trello、Tripsyを追加。今回2バッチ計17件が名簿と公式掲載IDで一致。Dot側個別詳細は1,227件（監査用除外）。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `1ed06495bb9241e3b8a0e032ab200a2b17ba41a5`。アプリ接続、外部投稿、アカウント操作、送信・公開は未実施。名簿・公開画面は変更なし。
 
 次はVercel、vidIQ、Webflow、Windsor.ai、WisdomAI、Wix、WordPress等の公式IDと最新記録を照合。公式ID形式の候補が尽きたら、ローカル仮IDのAdobe、ClickUp、Magnific等のカードを、名簿の名称・表示された短い説明・元のスクリーンショット・現行公式カードと突き合わせる。B003では `apps.csv` と `rows.csv` から根拠画像と行を確認できる。名称や要約が似ているだけで確定せず、ローカルIDを保持し、確認できた正式掲載ID・根拠URL・日付を別記する。
+
+
+### Dot詳細調査（2026-12-07、既存名簿の公式ID照合・第13バッチ7件）
+
+Vercel、vidIQ、Webflow、Windsor.ai、WisdomAI、Wix、WordPressを公式掲載IDと名簿で照合して追加。Dot側個別詳細は1,234件（監査用除外）。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `361ad71a4282aad256ca1c2dcb5b22d2203dcaca`。公開・課金・操作・アプリ接続・名簿変更は行わなかった。
+
+Windsor.aiのソース数の記述の相違、vidIQの共有クレジット、WisdomAIのオンプレミス説明の適用範囲を区別。次候補はZoho CRM、Zoom、ZoomInfo、Remote Desktop Commander、Exa、WPVibe、Consensus等。仮IDでMagnificを対応づける場合は既存の `magnific_2026-11-15.json` の掲載IDを出発点にして、重複新規登録しない。
