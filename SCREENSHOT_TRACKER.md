@@ -2175,3 +2175,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [21名称の照合記録](inventory/roster_audits/travel_6_2026-12-08.json)。公開公式カード20件、保留1件、旧掲載ID確定0件。詳細累計1,834件。Hotels Bookingは現行の仏語版（プランにより外部決済）と旧英語索引を区別。Pick your matchとTripuckのデータ説明はカード共通の共有告知と分けて記録。接続、個人情報入力、投稿、予約、購入なし。名簿・既存詳細・公開画面は変更なし。
 
 基準Dot `dfd807072b77dafeb56cbf9e391a9c55760568f1`。次はB010 p02R04（Road Trip Planner）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：旅行枠2ページ目右列前半）
+
+[22名称の照合記録](inventory/roster_audits/travel_7_2026-12-08.json)。公開公式カード19件、提供元資料1件、既存ID一致1件、保留1件、新規の旧掲載ID確定0件。詳細累計1,854件。eSIM Finderの読取専用とeSIM Copilotの注文・残高追加を区別。Hotelzifyは明示確認後の予約リクエストとチャット内支払いなしを記録。接続、個人情報入力、投稿、予約、購入なし。名簿・既存詳細・公開画面は変更なし。
+
+基準Dot `b547bcd5020a5a466566aa1b8f51d5e7affc75af`。次はB010 p02R26（Shangri-La Circle）以降。
