@@ -1272,6 +1272,18 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [JPEG Chroma Sampling Audit](jpeg-chroma-sampling-audit_2026-12-07.json) — 複数のJPEGの色差サンプリングを確認してCSVに出力する。
 - [Image Background Remover](image-background-remover_2026-12-07.json) — 画像の背景を除去し、透過PNGや白背景JPEGを出力する。
 
+
+- [Video Watermark Remover](video-watermark-remover_2026-12-07.json) — 動画内の固定ロゴを周囲の画素で補修し、音声付きMP4に出力する。
+- [Storyboard Maker](storyboard-maker_2026-12-07.json) — 脚本や概要から撮影用の編集可能な絵コンテを作り、PDFに書き出す。
+- [Meme Generator](meme-generator_2026-12-07.json) — 写真にキャプションを付け、比較形式などのミーム画像を作る。
+- [MP4 to GIF](mp4-to-gif_2026-12-07.json) — MP4の一部から無音のループGIFを作る。
+- [Video Frame Extractor](video-frame-extractor_2026-12-07.json) — 動画の指定時刻からフレームを画像として取り出す。
+- [Bulk Image Resizer](bulk-image-resizer_2026-12-07.json) — 複数画像を指定ピクセル寸法にリサイズしてまとめて保存する。
+- [Video Compressor](video-compressor_2026-12-07.json) — サイズ上限を指定して動画を圧縮し、MP4に保存する。
+- [PNG to SVG](png-to-svg_2026-12-07.json) — PNGのロゴやイラストを編集可能なSVGパスに変換する。
+- [Photo Collage Maker](photo-collage-maker_2026-12-07.json) — 2〜9枚の写真を並べたコラージュ画像を作る。
+- [Image Splitter](image-splitter_2026-12-07.json) — 画像1枚を行列数または指定寸法で分割し、個別またはZIPで保存する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
