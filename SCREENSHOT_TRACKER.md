@@ -2131,3 +2131,11 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [32枠（31名称）の照合記録](inventory/roster_audits/finance_15_2026-12-08.json)。公開公式カード16件、提供元資料2件、保留13件、判読保留1枠、旧掲載ID確定0件。詳細累計1,716件。Kryptosの『読み取り専用』と帳簿への書き込み説明の差、WealthStoryLineの入力・会話共有に関する記述差を保存。接続、送信、取引、契約、購入なし。名簿・既存詳細・公開画面は変更なし。
 
 基準Dot `09d1ef26833df65e8364854e3d96505d7f5d3fad`。次はB009全枠の初回照合結果を検証し、残課題と区別してからB010 Travelへ進む。
+
+### Dot監査（2026-12-08、日本時間：金融初回照合の集計・旅行の基準照合）
+
+[B009金融の集計](inventory/roster_audits/finance_coverage_2026-12-08.json)・[505表示枠の行別記録](inventory/roster_audits/finance_coverage_rows_2026-12-08.csv)。読み取れた503名称。既存の名簿と詳細の公式ID一致2件、既存の名称候補のみ25件、新規の現行公式カード179件・提供元資料31件、保留266件、判読保留2枠（p05R13、p06R03）。新規詳細210件は現行資料で、旧掲載IDや実動作を確認した件数ではない。InvestmentIQの保留は後続記録で置き換え、重複計上しない。
+
+[B010旅行の基準](inventory/roster_audits/travel_baseline_2026-12-08.json)・[604表示枠の行別記録](inventory/roster_audits/travel_baseline_rows_2026-12-08.csv)。603名称。Booking.comとTripsyは名簿・既存詳細の明示IDが一致。残りは名称照合のみ（602枠、601名称）。Worldscheduleは2枠を1名称として扱う。別のChrome抽出候補は分母に加えない。p01L02のTrip.comから改めて公開公式資料を調べる。
+
+基準Dot `5ff2899d3bde7147dfe8e404b5afce409872e19f`。新規個別詳細なし。詳細累計1,716件、名簿3,941件、既存詳細・公開画面・画像を変更せず。

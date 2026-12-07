@@ -1,0 +1,45 @@
+{
+  "checked_on": "2026-12-08",
+  "observation_timezone": "Asia/Tokyo",
+  "baseline_commit": "5ff2899d3bde7147dfe8e404b5afce409872e19f",
+  "scope": "B010旅行PDFの画像照合CSVを基準とした初回照合。別途のChrome抽出は重複・判読があるため分母未統合。",
+  "display_slots": 604,
+  "unique_readable_names": 603,
+  "distribution": {
+    "exact_explicit_id_detail_candidate": 2,
+    "roster_name_no_detail": 602
+  },
+  "roster_size": 3941,
+  "detail_snapshot_size": 1716,
+  "normalization": "NFC・両端空白除去・大文字小文字を無視。記号や文字種を自動で同一視しない。",
+  "limitations": [
+    "公式形式IDを持つ名簿行と詳細の明示IDの一致のみを exact とする。画像の提供元やIDを確定した意味ではない。",
+    "同名・別カテゴリー・表記差を同一視しない。疑義を保留し、購入・予約・個人情報入力は行わない。",
+    "既存詳細を重複登録しない。まずp01L01以降を照合し未調査行から公式カードを読む。"
+  ],
+  "sources": [
+    "inventory/B010_travel/page01_verified.csv",
+    "inventory/B010_travel/page02_review.csv",
+    "inventory/B010_travel/page03_review.csv",
+    "inventory/B010_travel/page04_review.csv",
+    "inventory/B010_travel/page05_review.csv",
+    "inventory/B010_travel/page06_review.csv",
+    "inventory/B010_travel/page07_review.csv"
+  ],
+  "rows_csv": "inventory/roster_audits/travel_baseline_rows_2026-12-08.csv",
+  "duplicate_display_name_rows": [
+    {
+      "display_name": "Worldschedule",
+      "rows": [
+        "p02L39",
+        "p04L17"
+      ],
+      "note": "同じ仮IDを持つ名簿の1名称として扱い、別カードは根拠が出るまで追加しない。"
+    }
+  ],
+  "baseline_existing_exact_id_names": [
+    "Booking.com",
+    "Tripsy"
+  ],
+  "next": "p01L02（Trip.com）以降。p01L01のBooking.comは詳細済み。"
+}
