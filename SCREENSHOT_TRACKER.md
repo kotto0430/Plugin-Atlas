@@ -1716,3 +1716,12 @@ Video Merger、Duplicate Photo Finder、Image Cropper、Video Trimmer、Audio Ch
 Duplicate Photo Finderの視覚的な一致は候補であり、元ファイルは残ると説明。Color Blindness Simulatorは近似的な設計補助。Video to Textは最大10分・150 MBと説明。
 
 次回はPenova検索結果のImage DPI Converter、Video Rotator付近から、既存記録・提供元・掲載IDを照合して再開する。既存の保留項目は引き続き保留。
+
+
+### 詳細調査（2026-12-07、画像・動画・歌詞10件）
+
+Image DPI Converter、Video Rotator、AVIF to JPG、Circle Crop for Avatars、Video Resizer、Reverse Video、MP4 to WebM、Video Collage、Replace Color in Image、Lyrics Timer の公式説明原文・出典・日本語要約・用途・確認状況を記録。前回1092件から10件増え、詳細ファイルは累計1102件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信は行っていない。
+
+Image DPI Converterは画素を再標本化せず密度メタデータを変更すると説明。Reverse Videoは最大45秒・80 MiB・1080p、MP4 to WebMは最大90秒・100 MiB。Lyrics Timerのバージョンは1.0.1、他9件は1.0.0。
+
+次回はPenova検索結果のFlip Video、Add Watermark to Video、Image Depth Map、Video Shot Detector付近から既存記録・提供元・掲載IDを照合して再開する。Pixel Art Maker、Thumbnail Maker、Text to Speechは同名の別提供元の記録があるため区別が必要。Ad Craftiness、Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
