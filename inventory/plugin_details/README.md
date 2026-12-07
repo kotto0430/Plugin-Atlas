@@ -2781,6 +2781,29 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Backstage](backstage_2026-12-08.json) — 映画、テレビ、舞台、広告の出演案件を場所・報酬・役の種類で絞り、オーディションや応募状況を追う。
 - [Astera Oracle & Numerology](astera-oracle-numerology_2026-12-08.json) — 36枚のヴィクトリア式オラクルとピタゴラス式数秘術で、日別カード、Yes/No、相性・周期、姓名や生年月日からの数など、娯楽としての解釈を表示する。
 
+### Dot詳細調査（2026-12-08、日本時間：B011 1ページ目右列末尾・2ページ目冒頭）
+
+- [Yoroll](yoroll_2026-12-08.json) — 脚本・動画・画像・アイデアから、分岐・選択・QTE等を備える遊べるAI動画ゲームを作り、プレビュー・編集して共有Webゲームに公開する。
+- [Imagina RPG](imagina-rpg_2026-12-08.json) — RPGの世界の下書き・版履歴・分析を参照し、設定・既存画像・音楽情報を編集。自分の試遊の記録を診断する。設定によってターン進行、分岐、巻戻しやダイスも使える。
+- [Color Card - Party Card Game](color-card-party-card-game_2026-12-08.json) — 色や数字が一致するカードを交互に出し、特殊カードを使いながら手札を先になくす対戦ゲーム。
+- [ABC Crossword](abc-crossword_2026-12-08.json) — 難しさ、大きさ、題材を指定し、対話型のクロスワードを生成して解く。
+- [Baseball-Teams/Schedules/Stats](baseball-teams-schedules-stats_2026-12-08.json) — MLBの今日・今後の試合、ライブスコア、既終了の結果、地区別順位、チームの勝敗やシーズン進行を会話で確認。
+- [Accelerator Checkers(Draughts)](accelerator-checkers-draughts_2026-12-08.json) — ChatGPTとチェッカーを対局。会話で駒を動かし、盤を更新しながら、ヒントや序盤・終盤の練習、独自局面からの再開ができる。
+- [Radio FM](radio-fm_2026-12-08.json) — 世界のネットラジオ局やポッドキャストを国・番組名・分類・言語から探す。
+- [Enzo Reader for RSS Feeds](enzo-reader-for-rss-feeds_2026-12-08.json) — RSSの記事を新着・未読・お気に入り・フィード・タグ・日付で絞り、記事の内容から検索。全文を開き、既読・未読・保存状態を管理。
+- [diggercamp](diggercamp_2026-12-08.json) — Bandcamp・YouTube・SoundCloudのリンクから、リズム、音色、キー、勢いが近い曲を探す。テンポやキーでDJセットを組み、プレイリストや1曲を起点としたセットを生成・保存。
+- [Lots of Lotteries](lots-of-lotteries_2026-12-08.json) — 米国のPowerballやMega Millions、欧州のEuroMillionsやEuroJackpotなど11種類の宝くじの抽選結果を調べる。
+- [Seatpin](seatpin_2026-12-08.json) — サッカー、コンサートや催しを探し、独立した売り手のチケットを座席、料金、空きで比較する。
+- [Pitch 1024](pitch-1024_2026-12-08.json) — 6人の実際の歌い手の声から、基準音、和音、音の出だし、和音進行を聴く。和声のステレオやヘッドホン向け立体音響、音程や和音の耳の練習に対応。
+- [Cinemô](cinemo_2026-12-08.json) — 映画・テレビ作品をどこで視聴できるか検索する。
+- [ABEMA](abema_2026-12-08.json) — アニメ、スポーツ、ドラマ、バラエティ等のABEMAの配信番組、今後の放送予定、新作・人気作品を会話で探す。
+- [Xiangqi](xiangqi_2026-12-08.json) — 9×10盤の中国象棋をAIと対局し、先後・3難易度を選ぶ。合法手、王手、駒取り、取消・投了、伝統中国式とWXF表記を扱う。
+- [OTTASIA](ottasia_2026-12-08.json) — 日本を含む34市場・60以上のサービスから、地域ごとに映画・番組の正規視聴先や新着を探す。原語・ローマ字・英語の題名も検索できる。
+- [mysaas.lol](mysaas-lol_2026-12-08.json) — ローンチ・障害告知・更新情報・ニュースレターなどの文面に合う既存ミームを選ぶ。候補の題名・ジョークの解説、合う理由、元のページと共有形式を返す。
+- [Watchr](watchr_2026-12-08.json) — 映画やテレビ番組を探し、個人の視聴リスト、話数の進捗、評価、今後の話数と公開の議論を扱う。
+- [Scout by gamedai](scout-by-gamedai_2026-12-08.json) — NFLの試合状況、Wireのニュース見出し、一般公開の選手スコア、起用比較やポジション別順位を検索する。
+- [Go Game by BlueMoon](go-game-by-bluemoon_2026-12-08.json) — ChatGPTでAIと囲碁を打つ。19・13・9路、先後・3難易度・2〜9子の置き碁、パス・投了と手の取消。着手・取り石・コウ等を判定し、中国式地と石による得点内訳を表示。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

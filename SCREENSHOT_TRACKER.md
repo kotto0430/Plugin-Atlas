@@ -2323,3 +2323,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [22表示枠の照合記録](inventory/roster_audits/entertainment_3_2026-12-08.json)。公式カード20件、既存候補1件、保留1件。別資料のChromeリンクと現行カードのID一致10件。PDF側の旧ID確定は0件。詳細累計2,283件。Evelyn Tarotの読みの外部保存、Background Musicの生成と透かしを記録。接続、データ入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
 
 基準Dot `4e7cbf3604a64f3d770fbaac898ccef4a8870266`。次はB011 p01R23（Yoroll）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B011 1ページ目右列末尾・2ページ目冒頭）
+
+[23表示枠の照合記録](inventory/roster_audits/entertainment_4_2026-12-08.json)。公式カード18件、提供元資料2件、保留3件。詳細累計2,303件。Imaginaの試遊時のみのクレジット消費・初期無効と、ABEMAのリンク先の視聴、XiangqiとiPlugin Xiangqiの別掲載を記録。接続、個人情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
+
+基準Dot `57c113df134cb1f855dd00b338097b850966faf8`。次はB011 p02L03（Questforge）以降。
