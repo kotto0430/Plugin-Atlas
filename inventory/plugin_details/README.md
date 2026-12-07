@@ -1320,6 +1320,18 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Replace Color in Image](replace-color-in-image_2026-12-07.json) — 静止画像の指定色や近い色を別の色に置き換える。
 - [Lyrics Timer](lyrics-timer_2026-12-07.json) — 歌詞の各行に時刻を付け、LRCファイルに出力する。
 
+
+- [Flip Video](flip-video_2026-12-07.json) — 動画を左右または上下に反転し、MP4で保存する。
+- [Add Watermark to Video](add-watermark-to-video_2026-12-07.json) — 動画の隅にPNGロゴを重ね、音声付きMP4を作る。
+- [Image Depth Map](image-depth-map_2026-12-07.json) — 写真の相対的な奥行きを推定し、グレースケール画像として出力する。
+- [Video Shot Detector](video-shot-detector_2026-12-07.json) — 動画のハードカットを検出し、時刻をCSVやEDLで出力する。
+- [Video Timecode Burn-In](video-timecode-burn-in_2026-12-07.json) — 動画にフレーム単位のタイムコードを焼き込み、MP4を出力する。
+- [HDR to SDR Video](hdr-to-sdr-video_2026-12-07.json) — 10ビットPQ・HLGのHDR動画をSDR Rec.709に変換する。
+- [Broadcast Captions Extractor](broadcast-captions-extractor_2026-12-07.json) — 動画に埋め込まれた放送字幕を抽出し、SRTやWebVTTで保存する。
+- [Alternate Audio Tracks](alternate-audio-tracks_2026-12-07.json) — 動画に切り替え可能な音声トラックを追加し、HLS形式で出力する。
+- [HEIC to WebP](heic-to-webp_2026-12-07.json) — HEIC・HEIFの静止写真をWebP画像に変換する。
+- [Gradient Maker](gradient-maker_2026-12-07.json) — 2色と角度を指定して線形グラデーションを作り、PNGやCSSで保存する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
