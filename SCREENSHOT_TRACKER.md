@@ -1772,3 +1772,10 @@ JamFrame（Alphacloud Technologies Pte Ltd、0.3.8、https://chatgpt.com/plugins
 PDF Table to Excel（ASTUDIO）と前回のPDF to Excel（Penova Labs LLC）は別掲載。PDFCheetahはプラグイン自体がPDFを編集せず、外部ツールを案内する。Pagewiseは提供元サーバー処理の説明を記録。PDFFormlyでは識別番号の入力先を区別して記録し、送信・署名は実施していない。
 
 次回はPDF検索からPDF、PDF Editor PRO by Playgram、PDF Editor by PDF net、PDF Reader Pro、PDF4meなどを掲載IDと提供元で照合。名簿側で追うべき未調査行は、完全一致ID・名称候補・未照合を分け、詳細記録数をそのまま名簿カバー件数とは扱わない。
+
+
+### Dot詳細調査（2026-12-07、既存名簿の公式ID照合6件）
+
+Actively、Ahrefs、Airtable、Alation、Amplitude、Asanaを既存名簿と公開掲載IDで照合し、詳細6件を追加。Dot側の個別詳細は1,145件（監査用JSONを除く）。この6行を確認できたことと、名簿全体の確定済み累計は別。Terra先頭 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、Dot作業前 `351e6442f9cc93f64212a0807184a3851b683b28`。サイト・名簿の変更、アプリ接続、試用なし。
+
+短い公式本文抜粋、言語と確認日、機能・条件・料金・データ取扱いの項目別要約を記録。Ahrefsの連携枠、Airtableの対象プラン・編集権限、Amplitudeの地域別掲載、Asanaの対象プランは各社の公開資料に基づく。掲載説明と提供元資料の範囲、一般的なChatGPTの共有注意は区別。次回は公式形式IDの未照合行からApollo.io、Attio、AWS Data Analytics、Box、Calendlyなどを候補に、先に既存JSONと最新先頭を照合する。

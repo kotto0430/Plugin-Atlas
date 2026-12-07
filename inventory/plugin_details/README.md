@@ -1369,6 +1369,15 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [PDF Table to Excel](pdf-table-to-excel_2026-12-07.json) — PDF内の選択可能な表を抽出し、表ごとにシートを分けたExcelファイルにする。
 - [PDF Reader and Editor Pagewise](pdf-reader-and-editor-pagewise_2026-12-07.json) — チャット内のPDFをページ単位で読んで、結合・分割・フォーム入力などを行う。
 
+### Dot詳細調査（2026-12-07・名簿ID照合）
+
+- [Actively](actively_2026-12-07.json) — CRMや商談の文脈を使い、営業先ごとの優先度と次に取る行動を整理する。（名簿の掲載IDと一致）
+- [Ahrefs](ahrefs_2026-12-07.json) — 検索順位、流入、被リンク、競合やAI検索上のブランド露出を調べる。（名簿の掲載IDと一致）
+- [Airtable](airtable_2026-12-07.json) — Airtableのベースをもとに質問・分析し、レコードを追加・更新する。（名簿の掲載IDと一致）
+- [Alation](alation_2026-12-07.json) — 社内データの定義や由来、利用ルールをAlationのカタログから調べる。（名簿の掲載IDと一致）
+- [Amplitude](amplitude_2026-12-07.json) — Amplitudeで利用行動や実験結果を調べ、チャート・ダッシュボード・通知を作成・更新する。（名簿の掲載IDと一致）
+- [Asana](asana_2026-12-07.json) — Asanaのタスク、コメント、締切を整理し、新しいタスクやプロジェクトを作る。（名簿の掲載IDと一致）
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
