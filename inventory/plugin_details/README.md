@@ -1284,6 +1284,18 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Photo Collage Maker](photo-collage-maker_2026-12-07.json) — 2〜9枚の写真を並べたコラージュ画像を作る。
 - [Image Splitter](image-splitter_2026-12-07.json) — 画像1枚を行列数または指定寸法で分割し、個別またはZIPで保存する。
 
+
+- [Watermark Photos](watermark-photos_2026-12-07.json) — 最大12枚の写真に文字やロゴを一括配置して保存する。
+- [WebM to MP4](webm-to-mp4_2026-12-07.json) — WebMの画面録画を音声付きまたは無音のH.264 MP4に変換する。
+- [CueBurn SRT to Video](cueburn-srt-to-video_2026-12-07.json) — 既存SRT字幕を動画に焼き込み、MP4に保存する。
+- [Color Picker](color-picker_2026-12-07.json) — 画像や対応ブラウザーの画面から色を採取し、配色を保存する。
+- [GIF to MP4](gif-to-mp4_2026-12-07.json) — アニメGIFを無音のH.264 MP4に変換する。
+- [GIF Compressor](gif-compressor_2026-12-07.json) — GIFの色数などを減らして、指定した容量上限への圧縮を試みる。
+- [Video Stabilizer](video-stabilizer_2026-12-07.json) — 短い手持ち動画の横・縦方向の揺れを軽減する。
+- [Photo Slideshow Maker](photo-slideshow-maker_2026-12-07.json) — 2〜12枚の写真から無音のスライドショー動画を作る。
+- [Video Splitter](video-splitter_2026-12-07.json) — 動画1本を指定の長さで分割し、MP4またはZIPで保存する。
+- [Video Chapter Maker](video-chapter-maker_2026-12-07.json) — YouTubeのチャプター時刻と題名を確認し、一覧をコピーまたはTXTで保存する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
