@@ -1903,3 +1903,9 @@ Coda、Wrike、Gusto、HoneyBook、Mercury、PayPalを、短い説明つきの�
 `Plugin_` 6件、`plugins_` 4件、`plugins~Plugin_` 1件を、名簿の完全なIDを含む公式詳細と照合。Azure Cosmos DB、Firebase、Redis、VillageSQL Skills、Databricks Genie、Metabase、Microsoft Power BI、Snowflake、Data、Product Design、Superpowersの個別詳細を追加。累計1,269件（監査用除外）。開始時Dot `e51f24fe91cc3a02f3559ff8a244eba633d5db57`。名簿と公開画面、Terraの記録は変更せず、接続・書き込み・共有・公開なし。
 
 Dataは同じIDの直接掲載を採用し、旧Data Analyticsテンプレートの仕様とは分けた。Databricks Genieは旧別リンクと現行の版・機能説明の差を分けた。VillageSQLのMySQL／VillageSQL記載、Power BIのデスクトップ限定とAPI非搭載、Superpowersの名前空間付きIDも記録。次回は残る `legacy-*`、`atlas-popular-*`、`mercari-jp` の計14行を対象に既存詳細と実際の公式カード・識別子を照合。確証がないものは保留し、短文なしの仮IDには名称だけで紐付けない。
+
+### Dot詳細調査（2026-12-07、旧形式・人気枠の名簿ID 14行）
+
+[照合監査](inventory/roster_audits/legacy_and_popular_ids_2026-12-07.json)。11の現行公式詳細と、メルカリの提供元公式ガイドに基づく1件を新規記録。現行資料の詳細累計は1,281件（監査用除外）。元の正式IDを特定した件数は0件で、詳細記録の数を名簿の確認済み件数へ加算しない。開始時Dot `6be94436d8781fad0d3b4aa88c5650a3716e7185`。既存記録・名簿・公開サイトは変更せず、アプリ接続や実行なし。
+
+Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の /plugins/tarot はSiderのDaily Tarotで、旧索引のVidline Tarotに紐付けず保留。Writing Styleも公式の文体設定説明を特定の掲載と同一視せず保留。メルカリは提供元公式の機能説明のみ確認し、公開掲載の版とIDまでは未確認。次回は候補40行のうち由来の強いものを優先し、古い名称しか残らない場合は現行詳細だけを記録するか保留。元IDとの一致は、旧カード固有の説明・提供元・リンクを確認できるまで確定しない。

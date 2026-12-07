@@ -1555,6 +1555,24 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Product Design](product-design-openai_2026-12-07.json) — アイデアの方向性を比べ、チームでレビューできる試作を作る。
 - [Superpowers](superpowers-jesse-vincent_2026-12-07.json) — 設計から検証・レビューまで、開発エージェントの作業手順を支援する。
 
+
+### Dot詳細調査（2026-12-07・現行掲載と旧ID候補）
+
+現行の公式資料の記録。旧掲載との一致は保留。[14行の照合監査](../roster_audits/legacy_and_popular_ids_2026-12-07.json)を参照。
+
+- [Chessy](chessy-altmatter_2026-12-07.json) — ChatGPTとチェスを対局する。
+- [Malwarebytes](malwarebytes-link-check_2026-12-07.json) — 怪しい連絡先・URLの評判やリスクの手がかりを調べる。
+- [Shazam](shazam-apple_2026-12-07.json) — 周囲で流れている曲を特定し、試聴やShazamへの保存をする。
+- [メルカリ](mercari-jp-provider_2026-12-07.json) — 条件から商品を探し、出品情報の下書きを作る。
+- [Health](health-openai_2026-12-07.json) — 対応する健康データを読み取り、経時変化の把握を助ける。
+- [Sales](sales-openai_2026-12-07.json) — 営業担当の商談準備や案件の見通しを支援する。
+- [Parallel](parallel-web-systems_2026-12-07.json) — Web検索・資料の読み取りと、根拠付き調査を支援する。
+- [Browser](browser-openai_2026-12-07.json) — Chatではタブを読み、Workでは接続したブラウザを操作する。
+- [Flaim Fantasy](flaim-fantasy-llc_2026-12-07.json) — 実際のファンタジースポーツリーグを読み取り、チームの判断材料を整理する。
+- [Daily Tarot](daily-tarot-sider_2026-12-07.json) — 3枚のタロットを引いて、娯楽や振り返りに使う。
+- [Public Equity Investing](public-equity-investing-openai_2026-12-07.json) — 上場株式・ETF・指数などの調査を構造化する。
+- [Binance](binance-market-data_2026-12-07.json) — Binanceの公開市場データを調べる。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
