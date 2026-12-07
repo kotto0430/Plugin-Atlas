@@ -3129,6 +3129,20 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Grid Pulse](grid-pulse_2026-12-08.json) — 縦横に1〜6を一度ずつ入れる6×6パズル。全員共通のデイリーで成績比較、フリープレイで別の盤を遊ぶ。
 - [Baceline](baceline_2026-12-08.json) — 公開テニスイベントの日・会場・ポスターを探す。Baceline連携で自分の試合の相手、ペア、スコア、日・ラウンド、時間情報があれば試合時間を確認。
 
+- [Zotero](zotero_2026-12-08.json) — CodexからZoteroデスクトップの蔵書を検索し、BibTeXの出力、原稿への引用キー、求めた場合に索引済み添付本文の閲覧ができる。新しい文献レコードも承認後に取り込める。
+- [Sider Scholar](sider-scholar_2026-12-08.json) — 公称3億5千万本超の研究論文の検索と、多数の手持ちPDFについて質問・照合。結果をWisebaseに保存し再利用する。
+- [Wolfram](wolfram_2026-12-08.json) — Wolfram LanguageとWolfram|Alphaを用いて数式・統計・データ照会の質問を計算式にし、評価結果をチャットの回答へ反映する。
+- [Legal Data Hunter](legal-data-hunter_2026-12-08.json) — 法令・判決等の公開資料を言葉と意味で検索し、ECLIやCELEX、事件・条文番号で引用照合して本文を取得。法域別の収録を先に調べられる。
+- [Kahoot!](kahoot_2026-12-08.json) — トピック、資料、リンクやノートから多肢選択クイズや学習活動を作成。学習到達度の確認、研修、アイスブレーカー、個人学習に使う。
+- [AhaMotion](ahamotion_2026-12-08.json) — 理科・数学などの複雑な題材や工程を短いアニメーションで説明。学年、長さ、図で強調する点を指定できる。
+- [Academic Writing Toolkit](academic-writing-toolkit_2026-12-08.json) — 貼り付けた学術原稿・読書メモの引用整合性、英国英語の綴り、段落の論理、BibTeX形式を点検し、Markdownの読書ノート雛形を作る。
+- [Wiley Scholar Gateway](wiley-scholar-gateway_2026-12-08.json) — Wileyの雑誌文献を検索し、査読済み研究の出典やDOI、書誌情報に基づく調査回答を組み立てる。
+- [Transkriptor](transkriptor_2026-12-08.json) — 既存の文字起こし・録音をファイル名や日付・長さで検索し、話者名とタイムスタンプ付き全文、AI要約、PDF出力、アカウントの残時間・プラン・言語を確認。
+- [Strive PDF Generator](strive-pdf-generator_2026-12-08.json) — 自然文やLaTeXでグラフ・数式を含む教材や資料のPDFを作り、内蔵エディターで編集・再コンパイルして出力する。
+- [Scholar Sidekick](scholar-sidekick_2026-12-08.json) — 参考文献を最大25件ずつ照合し、識別子が示す題名・著者との一致や撤回、訂正、懸念表明を調べる。DOI、PMID、ISBN、arXiv等からAPA、Vancouver等の形式に整える。
+- [quran.ai](quran-ai_2026-12-08.json) — コーランの閲覧画面で選んだ一節の文脈をチャットへ渡し、114章のテーマ、言葉の意味、古典・現代のタフスィール（注釈）を対照。
+- [Wayground](wayground_2026-12-08.json) — 授業資料を貼るか参照させ、内容に沿ったクイズと暗記カードを作る。教師の小テスト準備や学習者の練習に使う。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
