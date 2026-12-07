@@ -1798,3 +1798,10 @@ Datadogの名簿IDは非推奨の旧US1掲載を指す。推奨新掲載・資�
 ### Dot詳細調査（2026-12-07、既存名簿のID照合・第4バッチ4件）
 
 Deepnote、Descript、Docusign、Dropboxを既存名簿の掲載IDと直接照合し、4件追加。Dot側の詳細累計1,161件（監査用除外）。今回の定期実行での新規保存・直接照合は計10件。公開ページ・補足資料だけを使用、実動作・料金個別条件・データ保持を未確認と明記。Deepnoteの計算環境と書き込み、Descriptの公開リンク、Docusignの署名依頼、Dropboxの公開リンクを実行していない。本体・名簿・Terra側変更なし。Terra先頭 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、Dot作業前 `df9bac8d161fb8fff0c60cb64a7e560e1ed4a83f`。次回はDatadog Experiments、fal、まだ照合していない公開形式IDと、名称候補の証拠のある行を確認する。
+
+
+### Dot詳細調査（2026-12-07、既存名簿の公式ID照合・第5バッチ10件）
+
+Datadog Experiments、Documents、Figma、Fireflies、GitHub、Gmail、Google Calendar、Google Contacts、Google Drive、Granolaの10件を名簿行と掲載IDで直接照合。Dotの個別詳細は1,171件（監査用除外）。Terra先頭 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、Dot作業前 `f9646b4590917d7cfd6ffaddbb1838abce944023`。公式公開説明と提供元補足だけを用い、サイト・名簿本体・接続設定は変更なし。
+
+Datadog Experimentsは旧Datadogと別掲載。GitHubの通常チャット向け公式ヘルプと、掲載のWrite表示・Codexを区別。Googleの4掲載は掲載一般の共有注意と同期データの扱い、学習への例外を保存。FigmaのOpenAI利用量とFigma AIクレジットは別。次回候補はG2 MCP、Hex、HG Insights - RGI、Higgsfield、HubSpot、Klaviyo、Linearなど。保存済みのfalは、必要なら名簿との公式ID照合を先に調べ、重複新規登録しない。

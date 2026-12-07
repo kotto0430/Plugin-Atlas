@@ -1403,6 +1403,19 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Docusign](docusign_2026-12-07.json) — 契約の作成や署名依頼を準備し、署名状況・更新日・主な義務を確認する。（名簿の掲載IDと一致）
 - [Dropbox](dropbox_2026-12-07.json) — Dropboxのファイルを探して会話で使い、作った内容を保存したり共有リンクを用意したりする。（名簿の掲載IDと一致）
 
+### Dot詳細調査（2026-12-07・名簿ID照合第5バッチ）
+
+- [Datadog Experiments](datadog-experiments_2026-12-07.json) — 行動分析や実験結果を確認し、機能の段階的な公開設定を扱う。（名簿の掲載IDと一致）
+- [Documents](documents-openai_2026-12-07.json) — Word形式の文書を作成・修正し、表示を確認して書き出す。（名簿の掲載IDと一致）
+- [Figma](figma_2026-12-07.json) — 共有のFigmaキャンバスで共同作業し、選んだデザイン要素を会話に渡す。（名簿の掲載IDと一致）
+- [Fireflies](fireflies_2026-12-07.json) — 過去の会議を探し、要点、担当事項や顧客の意見を整理する。（名簿の掲載IDと一致）
+- [GitHub](github-openai_2026-12-07.json) — リポジトリのコード、Issue、PRを検索し、変更内容や確認点を整理する。（名簿の掲載IDと一致）
+- [Gmail](gmail-openai_2026-12-07.json) — 受信箱やメールの流れを整理し、返信の下書きを作る。（名簿の掲載IDと一致）
+- [Google Calendar](google-calendar-openai_2026-12-07.json) — 予定を確認し、空き時間のチェックやイベントの追加・更新に使う。（名簿の掲載IDと一致）
+- [Google Contacts](google-contacts-openai_2026-12-07.json) — Google連絡先や組織ディレクトリから、人や会社の連絡先を探す。（名簿の掲載IDと一致）
+- [Google Drive](google-drive-openai_2026-12-07.json) — Google Driveの資料を検索し、文書やスライドを使った下書き・要約を行う。（名簿の掲載IDと一致）
+- [Granola](granola_2026-12-07.json) — 以前の会議を検索して、企画書や提案、報告書の根拠を集める。（名簿の掲載IDと一致）
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
