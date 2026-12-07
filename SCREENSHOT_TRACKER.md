@@ -1875,3 +1875,10 @@ Zoho CRM、Zoom、ZoomInfo、Exa、WPVibe、Consensus、Base44、Booking.comを�
 Remote Desktop Commander、Interactive Brokers、Fitness AI Connectorは公式IDの完全一致。AdobeとClickUpは既存仮IDを維持して現行公式カード・資料を紐付け、新規詳細2件。Magnificは既存Terra詳細を再利用し、照合根拠を別ファイルに保存。今回は新規詳細5件、名簿の公式ID直接3行、仮IDの根拠付き照合3行。Dot個別詳細は1,247件（監査用除外）。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `979bf2ee6302aafc894242385b31d41f4ff77767`。サイト・名簿本体・Terra側は変更なし。各アプリの接続、実行、取引や健康データ取得は行わなかった。
 
 次回は公式ID形式で詳細と未対応の行を差分集計し、同名・別IDを要確認として分ける。ローカルIDではB003（名称と画像の由来を追えるもの）等の同じやり方を用い、名簿側の短文と公開カード、別の裏付けの見つかる行から小さく処理する。
+
+
+### Dot詳細調査（2026-12-07、仮IDと現行の公式カード照合5件）
+
+ElevenLabs、Sonos、Stack Overflow for Agents、Hevy、tldrawの公開検索カードを実際に開き、固定された既存名簿の表示名と短文、公式結果リンクの現行掲載IDの3点を確認。元の仮IDを残し、照合表と個別詳細に現行ID・出典を追記。詳細は今回の定期実行2バッチ計10件増え、Dot側累計1,252件（監査用除外）。名簿の直接ID照合3行に加え、仮IDの対応付けは計8行（Magnificは既存詳細再利用）。今回の開始前に名簿の `plugin_asdk_app_` / `plugin_connector_` 形式109行のうち106行に詳細のID情報を確認し、残り3行を前バッチで追加した。他の形式のIDや名称照合のみの記録は含めていない。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `6809dd60ea1b1c66fcab47f79a539127ac1335a4`。サイト・名簿は変更なし。接続、公開・情報投稿、実機や健康データへのアクセスは行っていない。
+
+短い説明を保持した仮ID行は固定名簿で14件。次は残り6件（Coda、Wrike、Gusto、HoneyBook、Mercury、PayPal）を公式カードで照合する。短文なしの行は名称だけで確定せず、原スクリーンショット、公式提供元の資料、別名の来歴を優先して紐付ける。仮IDは置換しない。

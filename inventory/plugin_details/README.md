@@ -1524,6 +1524,14 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 
 - [Adobe・ClickUp・Magnificの仮ID照合証拠](../roster_audits/local_id_identity_2026-12-07.json) — Magnificは既存のTerra詳細を再利用し、新規の個別詳細を作らない。
 
+### Dot詳細調査（2026-12-07・仮IDカード照合第1バッチ）
+
+- [ElevenLabs](elevenlabs_2026-12-07.json) — 音声エージェントの設定や会話の確認、音声などの制作を行う。（仮IDを維持し公式現行IDを併記）
+- [Sonos](sonos_2026-12-07.json) — Sonosで何が鳴っているか確かめ、部屋ごとの再生や音量を管理する。（仮IDを維持し公式現行IDを併記）
+- [Stack Overflow for Agents](stack-overflow-for-agents_2026-12-07.json) — 技術知識や再利用できる手順を検索し、結果の評価や投稿の下書きに使う。（仮IDを維持し公式現行IDを併記）
+- [Hevy](hevy_2026-12-07.json) — 筋トレの記録を分析し、運動ルーティンを作ってHevyに保存する。（仮IDを維持し公式現行IDを併記）
+- [tldraw](tldraw_2026-12-07.json) — 共同キャンバスに図、スケッチ、注釈や試作画面を描く。（仮IDを維持し公式現行IDを併記）
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
