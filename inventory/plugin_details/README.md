@@ -1541,6 +1541,20 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Mercury](mercury_2026-12-07.json) — 事業・個人の収支を調べ、取引の分類や支払いの準備を支援する。（仮IDを維持し公式現行IDを併記）
 - [PayPal](paypal_2026-12-07.json) — 事業用の請求や支払い関連の情報を確認し、決済連携の開発を支援する。（仮IDを維持し公式現行IDを併記）
 
+### Dot詳細調査（2026-12-07・別形式の公式掲載ID）
+
+- [Azure Cosmos DB](azure-cosmos-db_2026-12-07.json) — Cosmos DBのデータ設計やコード作成を支援する。
+- [Firebase](firebase_2026-12-07.json) — CodexでFirebaseのアプリ開発・運用を支援する。
+- [Redis](redis_2026-12-07.json) — Redisを使うアプリの設計・実装・レビューを支援する。
+- [VillageSQL Skills](villagesql-skills_2026-12-07.json) — VillageSQL向けの拡張機能作成や移植を支援する。
+- [Databricks Genie](databricks-genie_2026-12-07.json) — Databricksのデータを調べ、AI/BIダッシュボードを扱う。
+- [Metabase](metabase_2026-12-07.json) — Metabaseの表や指標を調べ、分析を支援する。
+- [Microsoft Power BI](microsoft-power-bi_2026-12-07.json) — ブラウザでPower BIレポートを確認・作成する。
+- [Snowflake](snowflake_2026-12-07.json) — Snowflakeのデータやサービスを調べ、SQL結果を分析する。
+- [Data](data-openai_2026-12-07.json) — 手元のデータから事業の問いを調べ、根拠と結果を共有できる形にまとめる。
+- [Product Design](product-design-openai_2026-12-07.json) — アイデアの方向性を比べ、チームでレビューできる試作を作る。
+- [Superpowers](superpowers-jesse-vincent_2026-12-07.json) — 設計から検証・レビューまで、開発エージェントの作業手順を支援する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

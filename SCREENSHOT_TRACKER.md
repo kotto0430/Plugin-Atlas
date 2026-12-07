@@ -1896,3 +1896,10 @@ Coda、Wrike、Gusto、HoneyBook、Mercury、PayPalを、短い説明つきの�
 [候補監査の記録](inventory/roster_audits/local_candidates_2026-12-07.json)。短文を持たない仮ID3,793行を、固定名簿と既存詳細の正規化した名称で照合。名称の一意な一致633行（うち既存詳細に公式形式のURLがある528行、さらにレビュー表と根拠画像が存在する527行）、同名や詳細複数などの重複候補21行、名称での対応なし3,139行。数字は重複する条件を含み、対応確認済み・未調査と断定しない。既存記録の基準は `4df213e08d51f56f29d3772dc13e86f9d9b08934`。
 
 調査の入口として、候補の先頭40行を名簿ID・既存詳細・当時のレビュー行・画像の場所とともに保存。最初はB006のOpenArt、Gamma、Krea、Mobbinなどの画像を開き、名称以外に提供元・ロゴ・説明・公式リンクを裏付けられるか調べる。曖昧な汎用名や競合掲載は保留。名簿も既存詳細もこの監査では上書きしていない。
+
+
+### Dot詳細調査（2026-12-07、別形式の公式掲載ID照合11件）
+
+`Plugin_` 6件、`plugins_` 4件、`plugins~Plugin_` 1件を、名簿の完全なIDを含む公式詳細と照合。Azure Cosmos DB、Firebase、Redis、VillageSQL Skills、Databricks Genie、Metabase、Microsoft Power BI、Snowflake、Data、Product Design、Superpowersの個別詳細を追加。累計1,269件（監査用除外）。開始時Dot `e51f24fe91cc3a02f3559ff8a244eba633d5db57`。名簿と公開画面、Terraの記録は変更せず、接続・書き込み・共有・公開なし。
+
+Dataは同じIDの直接掲載を採用し、旧Data Analyticsテンプレートの仕様とは分けた。Databricks Genieは旧別リンクと現行の版・機能説明の差を分けた。VillageSQLのMySQL／VillageSQL記載、Power BIのデスクトップ限定とAPI非搭載、Superpowersの名前空間付きIDも記録。次回は残る `legacy-*`、`atlas-popular-*`、`mercari-jp` の計14行を対象に既存詳細と実際の公式カード・識別子を照合。確証がないものは保留し、短文なしの仮IDには名称だけで紐付けない。
