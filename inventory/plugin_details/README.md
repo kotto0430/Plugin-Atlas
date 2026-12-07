@@ -1338,6 +1338,11 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Text to Speech（Penova Labs LLC）](text-to-speech-penova_2026-12-07.json) — 英語の文章を2種類の合成音声で読み上げ、WAVに保存する。
 - [GIF Maker（Penova Labs LLC）](gif-maker-penova_2026-12-07.json) — 2〜16枚の画像を並べ、ループするアニメGIFを作る。
 
+
+- [Zovo Floor Plan](zovo-floor-plan_2026-12-07.json) — 部屋の寸法と配置から縮尺付きの間取り図と面積表を作る。
+- [Abyssale](abyssale_2026-12-07.json) — 連携したAbyssaleのデザインを管理し、画像や動画、印刷PDFなどを生成する。
+- [Print Preflight](print-preflight_2026-12-07.json) — 印刷寸法に対する画像解像度を確認し、塗り足しを指定したRGBのPDFを作る。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
