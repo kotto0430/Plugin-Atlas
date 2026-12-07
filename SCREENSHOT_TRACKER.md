@@ -1779,3 +1779,10 @@ PDF Table to Excel（ASTUDIO）と前回のPDF to Excel（Penova Labs LLC）は�
 Actively、Ahrefs、Airtable、Alation、Amplitude、Asanaを既存名簿と公開掲載IDで照合し、詳細6件を追加。Dot側の個別詳細は1,145件（監査用JSONを除く）。この6行を確認できたことと、名簿全体の確定済み累計は別。Terra先頭 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、Dot作業前 `351e6442f9cc93f64212a0807184a3851b683b28`。サイト・名簿の変更、アプリ接続、試用なし。
 
 短い公式本文抜粋、言語と確認日、機能・条件・料金・データ取扱いの項目別要約を記録。Ahrefsの連携枠、Airtableの対象プラン・編集権限、Amplitudeの地域別掲載、Asanaの対象プランは各社の公開資料に基づく。掲載説明と提供元資料の範囲、一般的なChatGPTの共有注意は区別。次回は公式形式IDの未照合行からApollo.io、Attio、AWS Data Analytics、Box、Calendlyなどを候補に、先に既存JSONと最新先頭を照合する。
+
+
+### Dot詳細調査（2026-12-07、既存名簿の公式ID照合・第2バッチ6件）
+
+Apollo.io、Atlassian、Attio、AWS Data Analytics、Box、Calendlyの既存名簿行と掲載IDを照合し、翻訳用の詳細6件を追加。Dot側の個別詳細は1,151件（監査用を除く）。今回の定期実行で名簿IDと直接照合した新規記録は2バッチ計12件。名簿の行数やサイトは変更なし。Terra先頭 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、Dot作業前 `427b2e650f9f3ed78af9dce8ee50a2a89b42be30`。接続、送信、予約、データ閲覧の権限付与は行わず、公式公開情報のみ確認。
+
+各社資料と公開掲載の説明範囲、権限や価格の確認範囲を分けた。Boxは提供元の開始時のプラン案内を現在の全利用者への保証としない。AWS資料はRedshiftに重点があり、一覧に並ぶ他のデータソースに同じ条件を推定で適用しない。次回は作業版名簿の公式形式IDから今回12件と既存記録を除いて、Canva、ClickUp、Dataなどを候補に、正確な掲載IDと名称・提供元を再確認する。
