@@ -2259,3 +2259,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/travel_20_2026-12-08.json)。公開公式カード20件、保留0件、旧掲載ID確定0件。詳細累計2,099件。HomeToGoの別カードの識別と匿名分析の任意性、Anywhereの位置・同期カレンダー読取、Tourer Travelの予約取消の独立権限を記録。接続、個人情報入力、送信、予約、購入なし。名簿・既存詳細・公開画面は変更なし。
 
 基準Dot `bee7ec313c36ef396d4d8f27f58120d0cac2e22e`。次はB010 p06L14（MR. WINDS）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：旅行枠6ページ目左列中盤）
+
+[22表示枠の照合記録](inventory/roster_audits/travel_21_2026-12-08.json)。公開公式カード19件、提供元資料1件、保留2件、旧掲載ID確定0件。詳細累計2,119件。Stipplの日程置換と日次上限、Journey Readyのメール連携の別権限、Compiの添付の初期非公開、Dubai TableのWhatsAppでの確認を記録。MobiMatterの公開予定のプレビューは現行機能扱いせず。接続、個人情報入力、送信、予約、購入なし。名簿・既存詳細・公開画面は変更なし。
+
+基準Dot `eadca7c511ec600fd5ef3ab995d4d65410631e79`。次はB010 p06L36（Dove Living）以降。
