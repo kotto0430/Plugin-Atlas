@@ -1993,3 +1993,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [24名称の照合記録](inventory/roster_audits/health_1_2026-12-07.json)。現行公式カード15件、保留9件、旧掲載ID確定0件。詳細累計1,417件（監査除外）。CalioはChatGPT向け匿名読み取り専用と本体側の個人情報を区別。Kensoは外部AI連携のPro要件と個別機能、Insight Timerは情報の検索のみ、SnapCalはログイン前の試用と保存を分けた。FitAI ProはFitness AI Connectorとは別。医療判断・接続・入力・投稿・購入なし。元の名簿、既存詳細、公開画面は未変更。
 
 基準Dot `2132dfe1dc7d6af91aded4bed2b9fae96d7150b2`。次回は健康B008のp01L26以降（Zumba、GLHF、Rhizome AI、rit.runなど）から確認。表示名だけの候補では旧掲載を確定しない。
+
+### Dot詳細調査（2026-12-07、健康枠1ページ目の続き）
+
+[32名称の照合記録](inventory/roster_audits/health_2_2026-12-07.json)。現行公式カード10件、提供元資料ベース2件、保留20件。詳細累計1,429件。rit.runの同名2表示枠は一つの現行資料として記録し、過去の同一性は未確定。INCREMNTの提供元リンクは個別本文なし、Eixo Runはポルトガル語方針から連携範囲を記録。Calorie TrackerとCalorie Tracker Guideを分けた。医療判断・アプリ接続・個人情報送信・購入なし。
+
+基準Dot `cc8b492eaf20253b418d60716a913b66cccaf40b`。名簿・元画像・既存詳細・公開画面は未変更。次は同ページ右列p01R17以降。R42のrit.runは再追加せず、保留と未着手を区別する。
