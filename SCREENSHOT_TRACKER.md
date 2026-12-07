@@ -2395,3 +2395,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/entertainment_15_2026-12-08.json)。公式カード20件（うち現行見出しと旧PDFの表記差2件、旧ID確定なし）。詳細累計2,523件。Live Football APIの利用枠の共有、GriezelGidsの番地表示、Horror StoriesとFreecordsの生成・添付の境界を記録。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
 
 基準Dot `83b6d2e76e8c5d09c1c59360f073d863a0da61fa`。次はB011 p04R11（Freegama Daily Practice）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B011 4ページ目右列中盤）
+
+[20表示枠の照合記録](inventory/roster_audits/entertainment_16_2026-12-08.json)。公式カード20件。詳細累計2,543件。VinylAIの写真と抽出文字の保存条件、00Quizのスケジューラー・対応アプリの条件、Birthday Videosの本人写真・声を使わない制限を確認。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
+
+基準Dot `cad518ae115e1d4811c0f04ff88fad677a33e412`。次はB011 p04R31（CharGen）以降。

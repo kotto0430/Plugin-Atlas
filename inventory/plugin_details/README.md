@@ -3041,6 +3041,27 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Chunkplay Stats](chunkplay-stats_2026-12-08.json) — NFLの1999年以降の選手・チーム・対戦・順位・試合統計をnflverseから調べ、ダウン・距離・時間帯等でプレー単位の数値を集計。
 - [Freecords — Music Distribution](freecords-music-distribution_2026-12-08.json) — 独立系アーティストの音楽配信用に、会話に添付した楽曲ファイルとジャケットをFreecordsにアップロードする機能を案内。
 
+- [Freegama Daily Practice](freegama-daily-practice_2026-12-08.json) — ティーン以上向け、日替わりの短い頭の体操をFreegamaサイトのブラウザ画面で遊ぶ。プラグインが開始・再開画面や結果へ案内。
+- [Birthday Videos](birthday-videos_2026-12-08.json) — 誕生日・記念日等の思い出、相手との関係、締めの言葉、言語、長さを入力して、ManyMotionsのオリジナルお祝い動画の下書き・場面数・クレジット消費を確認。
+- [Greedy Worm](greedy-worm_2026-12-08.json) — リンゴを集めて長くなり、尾を避けるアーケードゲーム。画面の対になる出口、速度上限、設定で色・格子・音、PCキー・タッチ操作。
+- [Astrofaith](astrofaith_2026-12-08.json) — 出生図・トランジット・進行・ソーラーアーク・回帰の占星術図、天体時期の検索、四柱推命・河洛理数および逆算を扱う。
+- [Describe the Word Game](describe-the-word-game_2026-12-08.json) — 秘密の単語と5つの禁止語を使わず、10語以内のヒントでChatGPTに日替わりの答えを当てさせるUnsaid。英語・トルコ語、練習問題、連続成績、ネタバレなしの共有テキスト。
+- [O'Hara Where to Watch](ohara-where-to-watch_2026-12-08.json) — 映画とテレビ番組の視聴先を米国・英国・カナダで調べ、配信、無料、レンタル、購入の提供先と、可能な場合は直接リンクを返す。
+- [ontown](ontown_2026-12-08.json) — 地域の集まり、コンサート、講演、教室、市場などを都市と日付で探し、詳細と申込リンクを見る。
+- [Mystery Games: Daily Whodunit](mystery-games-daily-whodunit_2026-12-08.json) — 同じ日替わりの非暴力フィクションを4人の容疑者と時系列で推理。最大10問で1人の嘘を見抜き、結果、理論最小質問数、連続成績を見る。
+- [Zonori](zonori_2026-12-08.json) — 今後1週間の一般公開の地域イベントを探し、日時、会場、主催者、表示できる参加予定数、詳細リンクを見る。
+- [Synthesis Astrology](synthesis-astrology_2026-12-08.json) — トロピカル、へびつかい座を含むTrue Sidereal、ドラコニックの3方式をまとめ、出生天体の配分と重みで星座の割合を出す。
+- [StageReview](stagereview_2026-12-08.json) — ルーマニアの演劇の開催日、都市・劇場、出演者・演出、作品、観客の星1〜5評価、口コミとチケット先を表示する。
+- [5.5e SRD Oracle](55e-srd-oracle_2026-12-08.json) — 再配布可能なD&D 5.5e SRD資料を参照し、キャラクターを作って継続し、ゲーム内の対戦をシミュレーションする。
+- [pickaru](pickaru_2026-12-08.json) — 映画、番組、料理の種類、ボードゲームの候補を、気分・長さ・人数などからカードにして各自で投票。ChatGPTでは進行・参加・一致候補を見たり映像の視聴候補を保存したりする。
+- [00Quiz: Your AI Quizmaster](00quiz-your-ai-quizmaster_2026-12-08.json) — 興味や選択肢の回答、成績、感想をもとに日ごと5問の選択式クイズと紹介を準備。準備は最大7日先まで。専用iPhoneアプリで4択を一度回答して正解と解説を見る。
+- [Hushword Imposter](hushword-imposter_2026-12-08.json) — 3〜8人が同室でスマホを開き、4文字コードと動物名で参加して言葉のヒントを声で述べ、偽者を当てる。通常とAIが偽者になる対戦。
+- [Vinyl Record Scanner - VinylAI](vinyl-record-scanner-vinylai_2026-12-08.json) — レコード約860万版のカタログから、ラベル番号・刻印等の写真で盤の候補を比較し、欠ける根拠を明示。DiscogsとVinylAIへのリンクを表示。
+- [AstrologyApp.net](astrologyapp-net_2026-12-08.json) — 提供元アカウントにあるチャートで太陽回帰、天体の位置と時期、月暦、出生配置を調べる。トロピカル・Placidus方式で、AIが返却計算を解釈。
+- [Smart Cricket Scores & Matches](smart-cricket-scores-matches_2026-12-08.json) — 国際・国内大会のクリケットの日程、ライブ・過去スコア、スコアカード、順位、イニング、打者・投手、連携得点、ウィケット、選手比較を調べる。
+- [Agenda du coin](agenda-du-coin_2026-12-08.json) — フランスの街のコンサート、展示、市場、家族向け外出をOpenAgenda、DATAtourisme、パリ市の公開データからフランス語カードで探す。
+- [Electric State](electric-state_2026-12-08.json) — 電子音楽フェスを場所・日・アーティストで探し、公式公開タイムテーブルを現地時刻で確認、あればステージと出典画像を表示。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
