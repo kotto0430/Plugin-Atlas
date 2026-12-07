@@ -1725,3 +1725,12 @@ Image DPI Converter、Video Rotator、AVIF to JPG、Circle Crop for Avatars、Vi
 Image DPI Converterは画素を再標本化せず密度メタデータを変更すると説明。Reverse Videoは最大45秒・80 MiB・1080p、MP4 to WebMは最大90秒・100 MiB。Lyrics Timerのバージョンは1.0.1、他9件は1.0.0。
 
 次回はPenova検索結果のFlip Video、Add Watermark to Video、Image Depth Map、Video Shot Detector付近から既存記録・提供元・掲載IDを照合して再開する。Pixel Art Maker、Thumbnail Maker、Text to Speechは同名の別提供元の記録があるため区別が必要。Ad Craftiness、Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-12-07、画像・映像10件）
+
+Flip Video、Add Watermark to Video、Image Depth Map、Video Shot Detector、Video Timecode Burn-In、HDR to SDR Video、Broadcast Captions Extractor、Alternate Audio Tracks、HEIC to WebP、Gradient Maker の公式説明原文・出典・日本語要約・用途・確認状況を記録。前回1102件から10件増え、詳細ファイルは累計1112件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信は行っていない。
+
+Gradient Maker - Linear Colorは名前が近い既存記録で、同一性は未確認。Image Depth Mapは相対深度の推定。Video Shot Detectorはハードカットを対象と説明。
+
+次はPenova検索結果でPixel Art Maker、Thumbnail Maker、Text to Speech等の同名候補を、既存記録の提供元と掲載IDを確認して再開する。既存の保留項目は引き続き保留。
