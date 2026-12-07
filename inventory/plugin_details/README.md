@@ -1913,6 +1913,22 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Expensify](expensify_2026-12-07.json) — 経費、精算・未申請の報告書、領収書、期間・分類別の集計などを既存アカウントから照会する。
 - [CloFin](clofin_2026-12-07.json) — 会話で支出記録、予算の追跡、残高照会、費目整理を行うと案内。
 
+### Dot詳細調査（2026-12-07、金融枠2ページ目左列前半）
+
+- [Alpaca Live](alpaca-live_2026-12-07.json) — 本人の実口座の残高、買付余力、保有と注文状態・約定履歴を閲覧する連携。
+- [Learn to invest with AJ Bell](learn-to-invest-with-aj-bell_2026-12-07.json) — AJ Bellの学習資料やShares Magazine記事を検索し、投資の基本、用語や制度の概要を説明する。
+- [Kick](kick_2026-12-07.json) — 企業・顧客の帳簿・財務を参照し、取引の分類、仕訳の下書き・記帳や月次作業を支援する。
+- [Double](double_2026-12-07.json) — 月次締めのタスク、担当、進捗を管理し、議事録からのタスク化、担当変更、状況案内の下書きを作る。
+- [Freeway Insurance](freeway-insurance_2026-12-07.json) — 自動車保険の概算を本人、運転者、車両についての回答から表示し、詳しい見積もりはFreewayへ案内する。
+- [RealEstateIQ](realestateiq_2026-12-07.json) — 賃貸・投資用物件について入力した金額から投資指標と最長20年の収支見通しを試算する。
+- [Tuio](tuio_2026-12-07.json) — スペインの住宅保険の価格概算・補償内容の確認と、FAQ・保険約款の検索を扱う。
+- [Paribu](paribu_2026-12-07.json) — Paribu上の暗号資産の価格・24時間高安、変動、出来高や騰落・出来高の順位を確認する。
+- [ExpenseBot](expensebot_2026-12-07.json) — 領収書画像・PDFの整理、Gmailからの領収書検出、支出・収入の分析、経費報告や請求書の準備を扱う。
+- [Western Union](western-union_2026-12-07.json) — Western Unionの既存送金を追跡し、為替レートやFAQ、送金に必要な情報、受取関連の案内を確認する。
+- [Pane](pane_2026-12-07.json) — 連携済みの銀行・カード・投資の残高、カテゴリ別支出、定期課金等をまとめて参照する。
+- [TrueProfit](trueprofit_2026-12-07.json) — ECの売上、費用、利益、注文、商品、広告の指標、UTM、顧客や店舗状況を確認する。
+- [Boleron AI Insurance Broker](boleron-ai-insurance-broker_2026-12-07.json) — ブルガリアで複数保険会社の自動車賠償責任保険と旅行保険を比較し、価格、補償限度、免責、条件を提示。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
