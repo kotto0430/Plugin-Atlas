@@ -1898,6 +1898,21 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Xero](xero_2026-12-07.json) — Xeroの損益、貸借対照表、請求・支払情報に基づく会計の整理や、月次締めレビュー、会議準備を行う。
 - [TipRanks](tipranks_2026-12-07.json) — 株価、アナリストの見解や目標値、財務、決算摘要、ニュース、ETFや経済日程、許可済みのポートフォリオ保有情報を参照。
 
+### Dot詳細調査（2026-12-07、金融枠1ページ目右列後半）
+
+- [InvestmentIQ](investmentiq_2026-12-07.json) — 貯蓄目標に対する月次積立、期間、必要利回りと元本・積立・利息を仮定に沿って最大50年で試算する。
+- [Itau Beneficios](itau-beneficios_2026-12-07.json) — Itaúのカード特典や旅・飲食・娯楽の割引、体験を調べる。
+- [PitchBook](pitchbook_2026-12-07.json) — 未公開市場の企業・投資家・資金調達・保有・案件・ファンド成績やLP情報、関係者の情報を出典付きで参照する。
+- [PicPay](picpay_2026-12-07.json) — PicPayの金融サービスをAIと連携するとの案内。
+- [ForInvest](forinvest_2026-12-07.json) — イスタンブール市場等の相場や開示、財務、指標、ポートフォリオ分析を扱う。
+- [FactSet AI-Ready Data](factset-ai-ready-data_2026-12-07.json) — 組織向けの企業資料、財務・分析モデル・文字起こし等を参照し、出典を伴う調査に使う連携として紹介。
+- [PocketSmith Complete Access](pocketsmith-complete-access_2026-12-07.json) — 口座や取引、カテゴリ、予算、予測を参照・整理する連携。通常のComplete Accessと、個別に設定する閲覧専用を区別。
+- [LSEG](lseg_2026-12-07.json) — 幅広い金融商品の市場データ、分析、評価や計算を会話で利用する組織向け連携。
+- [Xero Connector by Meridian](xero-connector-by-meridian_2026-12-07.json) — 複数のXero組織について、財務資料、請求書の取り込み、仕訳や取引記録を扱う。Xero本体公式カードとは別。
+- [Morningstar](morningstar_2026-12-07.json) — 投資信託・株式等の複数資産のデータとアナリスト資料を調べるMCP連携として紹介。
+- [Expensify](expensify_2026-12-07.json) — 経費、精算・未申請の報告書、領収書、期間・分類別の集計などを既存アカウントから照会する。
+- [CloFin](clofin_2026-12-07.json) — 会話で支出記録、予算の追跡、残高照会、費目整理を行うと案内。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
