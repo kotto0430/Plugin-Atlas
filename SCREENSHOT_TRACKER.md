@@ -2139,3 +2139,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [B010旅行の基準](inventory/roster_audits/travel_baseline_2026-12-08.json)・[604表示枠の行別記録](inventory/roster_audits/travel_baseline_rows_2026-12-08.csv)。603名称。Booking.comとTripsyは名簿・既存詳細の明示IDが一致。残りは名称照合のみ（602枠、601名称）。Worldscheduleは2枠を1名称として扱う。別のChrome抽出候補は分母に加えない。p01L02のTrip.comから改めて公開公式資料を調べる。
 
 基準Dot `5ff2899d3bde7147dfe8e404b5afce409872e19f`。新規個別詳細なし。詳細累計1,716件、名簿3,941件、既存詳細・公開画面・画像を変更せず。
+
+### Dot詳細調査（2026-12-08、日本時間：旅行枠1ページ目左列前半）
+
+[26名称の照合記録](inventory/roster_audits/travel_1_2026-12-08.json)。公開公式カード18件、提供元資料1件、保留7件。旧掲載ID確定0件。詳細累計1,735件。Eurostarは会話内の予約表現と外部カートへの手順を区別。eDreamsは予約・決済非対応。Turkish Airlinesは価格照会・予約情報と、外部購入を区別。接続、個人情報入力、予約・予約変更、購入なし。名簿・既存詳細・公開画面は変更なし。
+
+基準Dot `7bb1cef096c7047097d85416986cf6db543eba71`。次はB010 p01L28（DiscoverCars.com）以降。
