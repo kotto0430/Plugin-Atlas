@@ -1308,6 +1308,18 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [WhiteBackground Product Photos](whitebackground-product-photos_2026-12-07.json) — 商品写真1枚の背景を除去し、白背景や透過画像に整える。
 - [Color Blindness Simulator](color-blindness-simulator_2026-12-07.json) — 画像を3種類の色覚シミュレーションで比較し、PNGを保存する。
 
+
+- [Image DPI Converter](image-dpi-converter_2026-12-07.json) — JPGやPNGの印刷DPIを設定し、想定印刷寸法を確認する。
+- [Video Rotator](video-rotator_2026-12-07.json) — 短い動画を90度または180度回転してMP4に保存する。
+- [AVIF to JPG](avif-to-jpg_2026-12-07.json) — AVIF画像をJPGに一括変換し、個別またはZIPで保存する。
+- [Circle Crop for Avatars](circle-crop-for-avatars_2026-12-07.json) — 写真を円形に切り抜き、四隅が透明なプロフィール画像を作る。
+- [Video Resizer](video-resizer_2026-12-07.json) — 動画を指定ピクセル寸法に整え、MP4に保存する。
+- [Reverse Video](reverse-video_2026-12-07.json) — 短い動画を逆再生にしてMP4に保存する。
+- [MP4 to WebM](mp4-to-webm_2026-12-07.json) — MP4をVP9形式のWebMに変換する。
+- [Video Collage](video-collage_2026-12-07.json) — 短い動画2本を横または縦に並べ、1本のMP4にする。
+- [Replace Color in Image](replace-color-in-image_2026-12-07.json) — 静止画像の指定色や近い色を別の色に置き換える。
+- [Lyrics Timer](lyrics-timer_2026-12-07.json) — 歌詞の各行に時刻を付け、LRCファイルに出力する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
