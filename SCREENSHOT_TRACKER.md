@@ -2419,3 +2419,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [25表示枠の照合記録](inventory/roster_audits/entertainment_19_2026-12-08.json)。公式カード19件、提供元資料1件、保留2件、旧画像再確認3件。詳細累計2,603件。Primoの仮押さえと確定、TCulturaの下書きと外部承認、ODDBOUTの公開・外部ホストと保存、Tonadaの重複候補を区別。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
 
 基準Dot `8a03380cdcb76f696a824d723eb013245581cff4`。次はB011 p05R29（Vizirune）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B011エンターテインメント初回照合完了）
+
+[最終4枠の照合](inventory/roster_audits/entertainment_20_2026-12-08.json)で現行公式カード3件を追加し、旧画像再確認1件。詳細累計2,606件。[娯楽全429枠の集計](inventory/roster_audits/entertainment_coverage_2026-12-08.json)と[行別の照合表](inventory/roster_audits/entertainment_coverage_rows_2026-12-08.csv)を作成。娯楽の新規詳細379件は公式カード367件（表記差3件を含む）、提供元資料12件。既存候補6枠、保留26枠、旧画像再確認のみ17枠、反復1枠。基準の再確認18枠のうちCCUCheckは現行カードがあっても旧画像未確定。別Chrome資料との現行ID一致18件をPDFの旧IDと区別した。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
+
+基準Dot `42fa12ef5f85e22d9b68aeb46af0d776efb66fcc`。次はB012教育（旧PDFの8ページ・657表示枠）の基準集計、p01L01（Consensus）以降。
