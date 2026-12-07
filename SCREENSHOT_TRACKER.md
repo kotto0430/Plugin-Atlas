@@ -1752,3 +1752,14 @@ Zovo Floor Planは計画用スケッチであり、PDFに日本語など対応�
 JamFrame（Alphacloud Technologies Pte Ltd、0.3.8、https://chatgpt.com/plugins/plugin_asdk_app_6afad6458b888191b04f61c42cc58854?category=creativity&search=PDF）は詳細ページ本文が動画レンダリングでAI音声ナレーションを追加できるとする一方、同画面のアプリ欄はデザインツールが画像・動画・音声を生成しないと記す。対象機能が異なる可能性もあるが関係は未確認のため、詳細追加を保留して区切った。
 
 次回はJamFrameの説明の対象範囲と相違を確認し、PDF検索結果のSlidesAI: AI PPT Maker、Comnviewなど未記録候補を既存記録・提供元・掲載IDと照合して再開する。既存の保留項目も引き続き保留。
+
+
+### Dot詳細調査（2026-12-07、PDF・デザイン関連10件）
+
+元ブランチの基準: `4048a0e342d67f3fb705db2f4a6aab4017550dc0`。公式の公開詳細ページで8件のPDFツール、Comnview、JamFrameの掲載ID・提供元・版と説明を照合し、10件をDot専用ブランチに追加。基準1,119件からDot側1,129件。元ブランチ、main、サイト本体は変更なし。掲載説明のみで、実動作、料金、地域、一覧反映は未確認。
+
+- Comnviewは通常ChatGPTとCodexのファイル操作範囲を区別して記録。JamFrameは公開説明上の設計とレンダリングの区別を記録し、前任が見たアプリ欄の文言を再現できていない点は保留。
+- SlidesAI: AI PPT Makerは公開検索の掲載IDが既存のSlidesAI詳細記録と同一のため、新規登録なし。別の検索結果は同一扱いしない。
+- 基準版の詳細JSON 1,119件はすべて構文解析可能。主出典URLから `asdk_app_` / `connector_` のIDを抽出する一次監査で、同一IDを含む既存記録が6組、抽出できない記録が135件。135件はID未登録と断定せず、別形式URLや他の出典欄を要確認。同一IDの重複記録は版や説明更新の履歴の可能性があるため、削除や自動統合はしない。
+
+次回は両ブランチの先頭を取得し、PDF検索のPDF Form Collector、PDFops、PDF Page Builder、PDFHost、PDFBetterなどを未調査候補として掲載IDで確認。表示順は固定しない。既存の保留を引き続き無理に確定しない。

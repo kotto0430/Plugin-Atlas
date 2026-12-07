@@ -1343,6 +1343,19 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Abyssale](abyssale_2026-12-07.json) — 連携したAbyssaleのデザインを管理し、画像や動画、印刷PDFなどを生成する。
 - [Print Preflight](print-preflight_2026-12-07.json) — 印刷寸法に対する画像解像度を確認し、塗り足しを指定したRGBのPDFを作る。
 
+### Dot詳細調査（2026-12-07）
+
+- [PDF to PDF/A](pdf-to-pdfa_2026-12-07.json) — ページ画像を使う保存用PDF/Aを作成し、変換レポートをダウンロードする。
+- [PDF Attachment Extractor](pdf-attachment-extractor_2026-12-07.json) — PDF内の埋め込み添付を一覧にし、選んだファイルと照合用のチェックサム一覧を取り出す。
+- [PDF Bookmark Editor](pdf-bookmark-editor_2026-12-07.json) — 元のしおりを残しながら、見出しと行き先ページから階層付きのしおりを追加する。
+- [PDF Image Extractor](pdf-image-extractor_2026-12-07.json) — PDFに埋め込まれた画像を選び、PNGまたはZIPで取り出す。
+- [PDF Splitter](pdf-splitter_2026-12-07.json) — ページ範囲を指定してPDFを分割し、個別ファイルまたはZIPで保存する。
+- [PDF to Excel](pdf-to-excel_2026-12-07.json) — PDFから指定した表を抜き出し、列やセルを調整してExcel形式にする。
+- [PDF to Word](pdf-to-word_2026-12-07.json) — 文字を選択できるPDFを、編集できるWord文書に変換する。
+- [PDF Form Proof](pdf-form-proof_2026-12-07.json) — 入力欄の名前を指定してPDFフォームに入力し、各値がページに見えるかを確認する報告を出す。
+- [Comnview](comnview_2026-12-07.json) — Webページや画面・PDF上のデザイン指摘を整理し、返信案や修正箇所のピンを作る。
+- [JamFrame](jamframe_2026-12-07.json) — 連携したJamFrameのテンプレートを編集し、画像・PDF・MP4へ書き出す。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
