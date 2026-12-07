@@ -1,0 +1,147 @@
+{
+  "checked_on": "2026-12-07",
+  "baseline": "585b827ef0de0d7448718f9d59180785e85405ba",
+  "roster_count": 3941,
+  "detail_files_total": 1402,
+  "detail_files_added": 0,
+  "historical_id_matches_added": 0,
+  "tables": {
+    "B008_health": {
+      "input": "inventory/B008_health/rows.csv",
+      "audited_occurrences": 225,
+      "reviewed_name_occurrences": 223,
+      "unique_reviewed_names": 219,
+      "unresolved_transcription_rows": [
+        "p03L09",
+        "p03L13"
+      ],
+      "occurrence_counts": {
+        "single_detail_name_candidate_with_directory_url": 3,
+        "no_detail_candidate_by_name": 219,
+        "official_id_detail_present": 1,
+        "unresolved_transcription": 2
+      },
+      "unique_name_counts_excluding_unreadable": {
+        "single_detail_name_candidate_with_directory_url": 3,
+        "no_detail_candidate_by_name": 215,
+        "official_id_detail_present": 1
+      },
+      "duplicates": {
+        "rit.run": 2,
+        "SuperLift": 2,
+        "Superlift": 2,
+        "Food Diary": 2,
+        "VeriMom": 2,
+        "Food diary": 2
+      }
+    },
+    "B009_finance": {
+      "input": "inventory/B009_finance/rows.csv",
+      "audited_occurrences": 505,
+      "reviewed_name_occurrences": 503,
+      "unique_reviewed_names": 503,
+      "unresolved_transcription_rows": [
+        "p05R13",
+        "p06R03"
+      ],
+      "occurrence_counts": {
+        "official_id_detail_present": 2,
+        "single_detail_name_candidate_with_directory_url": 25,
+        "no_detail_candidate_by_name": 476,
+        "unresolved_transcription": 2
+      },
+      "unique_name_counts_excluding_unreadable": {
+        "official_id_detail_present": 2,
+        "single_detail_name_candidate_with_directory_url": 25,
+        "no_detail_candidate_by_name": 476
+      },
+      "duplicates": {}
+    }
+  },
+  "method": [
+    "既存の行表・名簿・個別JSONの読み取り専用監査。画像・説明本文を再検証していない。記録されている画像照合済み・画像とChrome照合済みを入力に用い、空欄か未確定の転写は照合対象外。",
+    "Unicode NFKC・連続空白・大文字小文字のみ正規化。句読点や接尾辞は除かない。OCR原文から未確認文字を補わない。",
+    "official_id_detail_present は名簿の公式IDが個別詳細の公式形式の出典URLまたは詳細内の明示的な同一IDに一致したもの。観測画像の歴史的IDを新たに証明したものではない。",
+    "single_detail_name_candidate_with_directory_url は正規化名称が一致する既存詳細が1件でChatGPT側のURL記載があるもの。URLの疎通・掲載主体の一致をこの監査は保証しない。",
+    "no_detail_candidate_by_name は調べたJSONの既知名称欄に候補がない状態。別表記やディレクトリの不在を断定しない。",
+    "表示数と固有名称数を両方保持。CSVの同名候補とID一致を個別に参照できる。CSV先頭の表計算式に見える文字列はリテラルとして出力。"
+  ],
+  "next": {
+    "category": "B008_health",
+    "scope": "現行の一般向け公式説明のみ。医療判断やデータの送受信をしない。現行の同名カードは旧掲載の同一性を確定しない。",
+    "first_page": [
+      {
+        "name": "COROS",
+        "row_id": "p01L02",
+        "url": "https://chatgpt.com/plugins/coros",
+        "public_description_seen": true
+      },
+      {
+        "name": "Tredict",
+        "row_id": "p01L03",
+        "url": "https://chatgpt.com/plugins/tredict",
+        "public_description_seen": true
+      },
+      {
+        "name": "freddy health",
+        "row_id": "p01L04",
+        "url": "https://chatgpt.com/plugins/freddy-health",
+        "public_description_seen": false
+      },
+      {
+        "name": "Calories Club",
+        "row_id": "p01L05",
+        "url": "https://chatgpt.com/plugins/calories-club",
+        "public_description_seen": false
+      },
+      {
+        "name": "MyFitnessPal",
+        "row_id": "p01L06",
+        "url": "https://chatgpt.com/plugins/myfitnesspal",
+        "public_description_seen": true
+      },
+      {
+        "name": "SnapCal",
+        "row_id": "p01L07",
+        "url": "https://chatgpt.com/plugins/snapcal",
+        "public_description_seen": false
+      },
+      {
+        "name": "FitAI Pro",
+        "row_id": "p01L08",
+        "url": "https://chatgpt.com/plugins/fitai-pro",
+        "public_description_seen": true
+      },
+      {
+        "name": "Habitify",
+        "row_id": "p01L09",
+        "url": "https://chatgpt.com/plugins/habitify",
+        "public_description_seen": false
+      },
+      {
+        "name": "Insight Timer",
+        "row_id": "p01L10",
+        "url": "https://chatgpt.com/plugins/insight-timer",
+        "public_description_seen": true
+      },
+      {
+        "name": "Trainerrr",
+        "row_id": "p01L11",
+        "url": "https://chatgpt.com/plugins/trainerrr",
+        "public_description_seen": false
+      },
+      {
+        "name": "WeightWise",
+        "row_id": "p01L12",
+        "url": "https://chatgpt.com/plugins/weightwise",
+        "public_description_seen": true
+      },
+      {
+        "name": "Calio",
+        "row_id": "p01L13",
+        "url": "https://chatgpt.com/plugins/calio",
+        "public_description_seen": false
+      }
+    ]
+  }
+}
