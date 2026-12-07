@@ -1939,3 +1939,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [15行の照合記録](inventory/roster_audits/communication_4_2026-12-07.json)。現行公式カード10件と、Publerの提供元公式ChatGPT連携資料1件を追加。4行は保留。詳細累計1,338件（監査用除外）。旧掲載のID確定0件。SendFoxの無料／有料機能、Panda Greetingsの外部注文と米国内印刷・郵送、VoiceLakeの31日・500行上限と個別通話記録を返さない制約、HeyBondsの保存説明とChatGPT一般注意の区別を記録。
 
 開始時Dot `af50b7fe799f8d68b740bd1da62694a19aebf3da`。既存詳細・名簿・公開画面は変更なし。接続・送信・録音・決済・注文は行っていない。次はB005ページ2の左14行目以降と右3行目以降。Fax.Plus、Penround Group Cards、ThinkMatch Introductionsなど、提供元と掲載の根拠が揃うものから進める。
+
+### Dot詳細調査（2026-12-07、通信枠B005・2ページ目続き）
+
+[15行の照合記録](inventory/roster_audits/communication_5_2026-12-07.json)。現行の公式詳細11件を追加、4行を保留。詳細累計1,349件（監査用除外）。旧掲載IDの確定は0件。Workshopの米国向けとEU向けを別に記録。Fax.Plusの対応契約・高度セキュリティ利用時の制限、ThinkMatchの下書きと公開の違い、ExTweetsのDM・検索の上限、SwarmMemoの公開投稿の永続性を記録。
+
+開始時Dot `7b5dd15d98b7daefef0d3bd44f066be32edaf70f`。元ブランチ・既存詳細・名簿・公開画面は変更なし。接続、送信、投稿、決済、イベント公開は行っていない。次はB005ページ2の未処理行を引き続き確認し、添付・記録・送信機能の区別を優先する。
