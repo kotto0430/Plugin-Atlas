@@ -2716,6 +2716,25 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [TourMind Hotel Booking](tourmind-hotel-booking_2026-12-08.json) — 宿泊地・日付・人数・予算で複数予約チャネルを比較し、客室写真、食事、滞在総額、開示済みの税と手数料、取消条件を表示する。
 - [HotelUse - Hotel Metasearch](hoteluse-hotel-metasearch_2026-12-08.json) — 渡航先のホテルを探し、複数サイトの料金と空き、詳細・客室の料金を比較する。
 
+### Dot詳細調査（2026-12-08、日本時間：B011基準と1ページ目左列）
+
+- [Spotify](spotify_2026-12-08.json) — 音楽、アーティスト、ジャンル、プレイリスト、ポッドキャスト、オーディオブックを探し、Spotifyへ移って再生する。履歴に沿った提案も掲げる。
+- [Steer Astro](steer-astro_2026-12-08.json) — インド占星術の出生図、惑星周期、経過や日暦を表示し、占いとしての解釈を提供。計算にSwiss Ephemerisを使うと説明。
+- [AstroBella Astrology](astrobella-astrology_2026-12-08.json) — 出生日時と場所から対話型の出生図、他の出生図との相性、時期別のトランジット等を案内。月相などの簡単な天体照会は出生情報なしで行える。
+- [Chess by Max Health](chess-by-max-health_2026-12-08.json) — Stockfishまたは会話モデルとの対局、人同士の公開ロビー、色・時間・難しさの設定。対局、局面、手ごとの精度・見落とし・転機・思考時間を対話型の盤で見直す。
+- [SAJU](saju_2026-12-08.json) — 生年月日・時刻・性別・出生都市から、韓国・東アジアの四柱推命の図に十神・五行・周期等を表示。日本語・韓国語を含む多言語の占いを提供。
+- [Eventbrite](eventbrite_2026-12-08.json) — 場所からイベントを探し、日時・会場・価格・案内リンクを表示する。
+- [Piano 1024](piano-1024_2026-12-08.json) — チャット内の合成音ピアノ。フレーズごとの運指と片手練習、和音進行・旋律、拍子指定のメトロノーム、音程・和音・音階の耳の練習に使う。
+- [Astera Tarot & Astrology](astera-tarot-astrology_2026-12-08.json) — 西洋占星術の出生図、相性、年回帰図や月や個人の占い、タロットの展開と一部の対話型図を表示。
+- [Chess Position Analyzer](chess-position-analyzer_2026-12-08.json) — FEN形式のチェスの局面を読み込み、または初期状態から盤上の駒を動かして、練習問題・仮の手順・考え方を検討する。
+- [Archivist AI](archivist-ai_2026-12-08.json) — テーブルトークRPGのキャンペーン履歴や設定を探し、セッション、キャラクター、世界観、クエスト、日誌、関係や画像を管理する。
+- [Sportily](sportily_2026-12-08.json) — 競馬、男女のプロテニス、サッカー、NBAの日程、結果や選手プロフィール、競技別の分析記録を検索・整理する。
+- [Battleships Classic Naval Game](battleships-classic-naval-game_2026-12-08.json) — チャット内のボードゲームで、互いに隠した艦隊のマスを推測するAI対戦版Battleships。
+- [Vivin](vivin_2026-12-08.json) — ChatGPTの会話に応じた表情のキャラクターを表示し、ピクチャーインピクチャーで作業中に表示できる。
+- [Rock Paper Scissors (RoShamBo)](rock-paper-scissors-roshambo_2026-12-08.json) — ChatGPTを相手にグー・パー・チョキを選び、各ラウンドの結果をすぐ表示するじゃんけん。
+- [Snake Retro: Neon Arcade](snake-retro-neon-arcade_2026-12-08.json) — スネークゲーム。盤の大きさや難しさを変え、連続得点、レベル、順位表、スキン、食料や得点などの16種類のバッジで遊ぶ。
+- [Truth or Dare - Party game+fun](truth-or-dare-party-game-fun_2026-12-08.json) — 友人・カップル・グループ向けに、発言やお題への挑戦をランダムに出すパーティーゲーム。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

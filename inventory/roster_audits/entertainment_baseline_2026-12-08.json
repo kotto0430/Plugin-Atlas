@@ -1,0 +1,36 @@
+{
+  "checked_on": "2026-12-08",
+  "observation_timezone": "Asia/Tokyo",
+  "baseline_commit": "9f5870161781a9883eff0cac9d3804d14b0235a1",
+  "scope": "B011エンターテインメントPDFの既存画像目視JSON。Chromeの別抽出は分母外。",
+  "display_slots": 429,
+  "unique_readable_names": 410,
+  "distribution": {
+    "existing_name_candidate_only": 6,
+    "roster_name_no_detail": 405,
+    "unresolved_transcription": 18
+  },
+  "roster_size": 3941,
+  "detail_snapshot_size": 2227,
+  "normalization": "NFC・両端空白除去・大文字小文字を無視、記号や文字種を自動で同一視しない。",
+  "notes": [
+    "公式形式の名簿IDと詳細に明示されたIDが一致する場合のみ、基準時点の既存ID候補とする。PDFでIDを判読したという意味ではない。",
+    "同名候補を確定扱いせず、既存資料を優先して二重登録を避ける。",
+    "元JSONの真偽フラグmatchは当時の索引検索であり、現時点の既存詳細やID一致として扱わない。"
+  ],
+  "sources": [
+    "inventory/B011_entertainment/page01.json",
+    "inventory/B011_entertainment/page02.json",
+    "inventory/B011_entertainment/page03.json",
+    "inventory/B011_entertainment/page04.json",
+    "inventory/B011_entertainment/page05.json"
+  ],
+  "rows_csv": "inventory/roster_audits/entertainment_baseline_rows_2026-12-08.csv",
+  "duplicate_readable_display_names": {
+    "comedy skits": [
+      "p05L16",
+      "p05L28"
+    ]
+  },
+  "next": "B011 p01L01以降。既存候補と公式カードを区別して初回照合する。"
+}
