@@ -2407,3 +2407,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [21表示枠の照合記録](inventory/roster_audits/entertainment_17_2026-12-08.json)。公式カード20件、保留1件。詳細累計2,563件。CharGenの初期公開とプロンプトの扱い、航空管制シミュレーションの内部学習記録の無期限保持、Kinarcanaの印刷時の委託と画像保持を記録。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
 
 基準Dot `0dfc3c3bd73e91364576dd89668d8fb3f6bae2f5`。次はB011 p05L06（Bangerz Army）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B011 5ページ目左列末尾・右列冒頭）
+
+[31表示枠の照合記録](inventory/roster_audits/entertainment_18_2026-12-08.json)。公式カード20件、未確認の候補1件、旧画像再確認9件、旧名簿の反復候補1件。詳細累計2,583件。Bangerz Armyの未収録リクエストのメール連携と400日保持、Words into Musicの1曲クレジット消費と保存音源、Pyryxの権限と外部決済を記録。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
+
+基準Dot `23de2cf9c4ea1540dffaadc9467defe1d108d071`。次はB011 p05R04（Primo Tee Times）以降。
