@@ -1260,6 +1260,18 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [MP3 to WAV](mp3-to-wav_2026-12-01.json) — MP3をサンプルレートやチャンネルを指定して16ビットPCM WAVに変換する。
 - [Chord Transposer](chord-transposer_2026-12-01.json) — コードのみの譜面を半音単位で移調し、TXTで保存する。
 
+
+- [Favicon Generator](favicon-generator_2026-12-07.json) — ロゴ画像からファビコンを作り、ICOやPNGなどを書き出す。
+- [Color Palette Generator](color-palette-generator_2026-12-07.json) — ブランド色からUI用配色を作り、コントラストを確認して書き出す。
+- [Sprite Sheet Slicer](sprite-sheet-slicer_2026-12-07.json) — 規則的なスプライトシートをフレームごとのPNGに分割する。
+- [Print Bleed & Crop Marks](print-bleed-crop-marks_2026-12-07.json) — 画像1枚から塗り足しとトンボを設定した印刷確認用PDFを作る。
+- [Video Contact Sheet](video-contact-sheet_2026-12-07.json) — 動画の複数フレームを並べた一覧画像を作る。
+- [Video Black Bar Inspector](video-black-bar-inspector_2026-12-07.json) — 動画の複数フレームから黒い余白を確認し、切り抜き寸法の推定を記録する。
+- [Image Ratio Batch Audit](image-ratio-batch-audit_2026-12-07.json) — 複数画像の縦横比を指定値と照合し、結果をCSVに出力する。
+- [Video Loop Seam Checker](video-loop-seam-checker_2026-12-07.json) — 動画の終端と先頭のつながりを比較し、ループ時の切れ目を確認する。
+- [JPEG Chroma Sampling Audit](jpeg-chroma-sampling-audit_2026-12-07.json) — 複数のJPEGの色差サンプリングを確認してCSVに出力する。
+- [Image Background Remover](image-background-remover_2026-12-07.json) — 画像の背景を除去し、透過PNGや白背景JPEGを出力する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
