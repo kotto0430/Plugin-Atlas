@@ -1869,6 +1869,21 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Yigri](yigri_2026-12-07.json) — 本人の保存済みランニング、分析、体力傾向、週次実績をChatGPTやCodexで参照する。
 - [Doktor Hermes Beziehungstests](doktor-hermes-beziehungstests_2026-12-07.json) — 負担に感じる人間関係を振り返るための10問と15項目のセルフチェックを提供し、回答の整理と次の安全上の選択肢を説明する。
 
+### Dot詳細調査（2026-12-07、金融枠1ページ目の優先17名称）
+
+- [Financial Datasets](financial-datasets_2026-12-07.json) — 米国上場・上場廃止銘柄について、株価の現在値・過去値、SEC資料、決算・財務指標、事業指標、ニュース、保有情報、金利とスクリーニングを調べる。
+- [IOL invertironline](iol-invertironline_2026-12-07.json) — 口座保有、残高、注文・活動、相場情報、シミュレーションのほか、提供元の文書は権限によって実際の注文等を扱う場合を説明する。
+- [FMP](fmp_2026-12-07.json) — 企業財務、株価や履歴、指標等をFMPから取得する。提供元はChatGPTの公式コネクターと汎用の手動MCPを別に案内している。
+- [MyInvestor](myinvestor_2026-12-07.json) — 公開カタログの投資信託、ETF、株式、モデルポートフォリオを検索・比較し、過去市場データで組合せを試算する。
+- [Quartr](quartr_2026-12-07.json) — 上場企業の概要、イベント、決算、書類、文字起こし、財務を調べ、ウォッチリスト、キーワード通知、クリップ、ワークスペース、検索条件の保存を扱う。
+- [Alpaca Paper Trading](alpaca-paper-trading_2026-12-07.json) — Alpacaのシミュレーション口座の残高、ポジションや模擬注文状態を扱う。別製品Alpaca Liveは実口座の照会を説明。
+- [Investment Banking](investment-banking_2026-12-07.json) — M&A、資本市場、再編、企業価値評価、調査、資料作成を支援するスキル群。Slack・Google Drive、FactSet、LSEG、S&P Global、PitchBook、Moody’s、Third Bridge、Daloopa、Quartr、Datasiteを構成アプリとして掲載。
+- [Fugle-Stock](fugle-stock_2026-12-07.json) — Fugleの株式ウォッチリスト、投資メモ、株価通知を管理し、市場分析や調査レポートを参照する。
+- [TickerLayer](tickerlayer_2026-12-07.json) — 株式、為替、暗号資産、ETF、指数、商品、債券等の履歴・概況を扱う市場データ接続。
+- [Zacks Financial Data](zacks-financial-data_2026-12-07.json) — 北米上場株・米国上場ETF等の財務、専門調査、予想・格付け、ニュース、スクリーニング、ETF構成、銘柄最大5件比較、ポートフォリオの調査報告を扱う。
+- [Fiscal.ai](fiscal-ai_2026-12-07.json) — 株式の財務、比率、部門・KPI、決算資料、予想・業績見通し、相場、提出書類、保有情報、投資信託やETFを参照する。
+- [The Fly Market Intelligence](the-fly-market-intelligence_2026-12-07.json) — 企業、決算や材料、時事ニュース、相場の要約、銘柄検索・スクリーニングを扱う。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
