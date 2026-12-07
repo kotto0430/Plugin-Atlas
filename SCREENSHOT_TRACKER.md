@@ -1734,3 +1734,10 @@ Flip Video、Add Watermark to Video、Image Depth Map、Video Shot Detector、Vi
 Gradient Maker - Linear Colorは名前が近い既存記録で、同一性は未確認。Image Depth Mapは相対深度の推定。Video Shot Detectorはハードカットを対象と説明。
 
 次はPenova検索結果でPixel Art Maker、Thumbnail Maker、Text to Speech等の同名候補を、既存記録の提供元と掲載IDを確認して再開する。既存の保留項目は引き続き保留。
+
+
+### 詳細調査（2026-12-07、同名別掲載4件）
+
+Pixel Art Maker、Thumbnail Maker、Text to Speech、GIF Maker（いずれもPenova Labs LLC）の公式説明原文・出典・日本語要約・用途・確認状況を記録。前回1112件から4件増え、詳細ファイルは累計1116件。各項目には同名で別提供元・別掲載IDの既存記録があり、区別して保存。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信は行っていない。
+
+次はクリエイティブの未記録候補を検索し、既存記録・提供元・掲載IDを照合して再開する。既存の保留項目は引き続き保留。
