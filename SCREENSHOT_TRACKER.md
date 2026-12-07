@@ -1741,3 +1741,14 @@ Gradient Maker - Linear Colorは名前が近い既存記録で、同一性は未
 Pixel Art Maker、Thumbnail Maker、Text to Speech、GIF Maker（いずれもPenova Labs LLC）の公式説明原文・出典・日本語要約・用途・確認状況を記録。前回1112件から4件増え、詳細ファイルは累計1116件。各項目には同名で別提供元・別掲載IDの既存記録があり、区別して保存。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信は行っていない。
 
 次はクリエイティブの未記録候補を検索し、既存記録・提供元・掲載IDを照合して再開する。既存の保留項目は引き続き保留。
+
+
+### 詳細調査（2026-12-07、PDF関連3件・1件保留）
+
+Zovo Floor Plan、Abyssale、Print Preflightの公式説明原文・出典・日本語要約・用途・確認状況を記録。前回1116件から3件増え、詳細ファイルは累計1119件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信は行っていない。
+
+Zovo Floor Planは計画用スケッチであり、PDFに日本語など対応外文字が?と表示されると説明。Print PreflightはRGB PDFを作り、PDFとプレビューのリンクは公開されると説明。
+
+JamFrame（Alphacloud Technologies Pte Ltd、0.3.8、https://chatgpt.com/plugins/plugin_asdk_app_6afad6458b888191b04f61c42cc58854?category=creativity&search=PDF）は詳細ページ本文が動画レンダリングでAI音声ナレーションを追加できるとする一方、同画面のアプリ欄はデザインツールが画像・動画・音声を生成しないと記す。対象機能が異なる可能性もあるが関係は未確認のため、詳細追加を保留して区切った。
+
+次回はJamFrameの説明の対象範囲と相違を確認し、PDF検索結果のSlidesAI: AI PPT Maker、Comnviewなど未記録候補を既存記録・提供元・掲載IDと照合して再開する。既存の保留項目も引き続き保留。
