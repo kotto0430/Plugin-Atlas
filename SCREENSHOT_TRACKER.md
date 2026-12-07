@@ -1812,3 +1812,10 @@ Datadog Experimentsは旧Datadogと別掲載。GitHubの通常チャット向け
 G2 MCP、Hex、HG Insights - RGI、Higgsfield、HubSpot、Klaviyo、Linearを既存名簿の公式IDと照合し、7件追加。Dot側の個別詳細は1,178件（監査用除外）。今回の定期実行は2バッチ計17件追加・掲載ID照合。Terra先頭 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、Dot作業前 `9a55be0d68249ed8e28258ebbd3b331d26b8a357`。名簿や公開画面は変更せず、アプリ接続や操作なし。
 
 Hexの元権限と機密接続のデフォルト、Higgsfieldの接続時クレジットと提供元サイト上の条件差、LinearのCodexとDeep Researchの記載範囲を区別。次回はChatGPT Ads Manager、iCloud Calendar、iCloud Mail、Lovableなどを候補として、現行公式IDと詳細記録を先に照合。部分一致／別名だけの場合は保留する。
+
+
+### Dot詳細調査（2026-12-07、既存名簿の公式ID照合・第7バッチ7件）
+
+ChatGPT Ads Manager、Firecrawl、Hostinger Mail、iCloud Calendar、iCloud Mail、Lovable、Meticulateを掲載IDで照合し7件保存。個別詳細はDot側1,185件（監査用除外）。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `9b15feb61e822d2f4b3b7fc88eeacbb401b3bef2`。名簿・公開画面・Terra側を変更せず、アプリの接続、素材送信、広告配信や課金、メール送信やサイト公開を行っていない。
+
+iCloud MailのアドレスとCalendarの主Apple Accountを公式ヘルプに基づき区別。広告費用の説明とプラグイン利用料は別。Lovableの掲載本文と提供元ガイドの作業範囲を分けた。次はMetricool、Mixpanel、monday.com、MongoDB Atlas、MotherDuck、Neon、Notionの現行掲載を照合する。

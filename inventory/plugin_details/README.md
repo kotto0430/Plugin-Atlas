@@ -1426,6 +1426,16 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Klaviyo](klaviyo_2026-12-07.json) — メールやSMSの配信結果を分析し、キャンペーンや配信フローを準備する。（名簿の掲載IDと一致）
 - [Linear](linear_2026-12-07.json) — Linearの課題やプロジェクトを確認し、優先付けや更新を補助する。（名簿の掲載IDと一致）
 
+### Dot詳細調査（2026-12-07・名簿ID照合第7バッチ）
+
+- [ChatGPT Ads Manager](chatgpt-ads-manager_2026-12-07.json) — 広告アカウントや配信の設定と指標を確認し、広告の作成・管理に使う。（名簿の掲載IDと一致）
+- [Firecrawl](firecrawl_2026-12-07.json) — Webのページや文書を検索し、情報を抽出・整理して調査に使う。（名簿の掲載IDと一致）
+- [Hostinger Mail](hostinger-mail_2026-12-07.json) — Hostingerのメールを検索・閲覧し、メールやフォルダを管理する。（名簿の掲載IDと一致）
+- [iCloud Calendar](icloud-calendar-openai_2026-12-07.json) — AppleのiCloudカレンダーと予定を読み取り、管理する。（名簿の掲載IDと一致）
+- [iCloud Mail](icloud-mail-openai_2026-12-07.json) — iCloud Mailのメールを読み取り、管理する。（名簿の掲載IDと一致）
+- [Lovable](lovable_2026-12-07.json) — 会話からWebアプリを作り、プレビューやコードを確認して改良する。（名簿の掲載IDと一致）
+- [Meticulate](meticulate_2026-12-07.json) — B2B営業先を調べ、送信用の下書きや営業の進み具合を確認する。（名簿の掲載IDと一致）
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
