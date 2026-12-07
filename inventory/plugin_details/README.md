@@ -1686,6 +1686,15 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Ando - Team messaging](ando-team-messaging_2026-12-07.json) — チームの共有チャンネルとスレッドを読み、根拠リンク付きの決定やフォローアップを整理。
 - [VideoCallTranslator](videocalltranslator_2026-12-07.json) — ブラウザでの2人の通話に字幕と41言語の音声翻訳を提供する。
 
+### Dot詳細調査（2026-12-07・通信枠の優先候補6件）
+
+- [Zoom Canvas](zoom-canvas_2026-12-07.json) — Canvas文書の検索・作成・編集・共有、表の操作、コメント閲覧と返信を支援する。
+- [Emailit](emailit_2026-12-07.json) — 取引メール・ニュースレターの送信や配信状態、バウンスを確認。
+- [Telerivet](telerivet_2026-12-07.json) — SMS・音声等の複数経路でメッセージの下書き、送信、予約、配信結果、連絡先・グループ管理と集計を支援。
+- [ポストメッシュ](post-mesh_2026-12-07.json) — X、Instagram、Threads、Facebook、YouTube、TikTokに対応する投稿・予約の連携。
+- [Easy Email Verification](easy-email-verification_2026-12-07.json) — メールアドレスの検証結果と失敗理由、不明と無効の区別、使い捨て・一括受信ドメインなどの兆候を返す。
+- [AgentPhone](agentphone_2026-12-07.json) — AI用の電話番号・通話・テキストを管理し、会話や履歴、連絡先を確認する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

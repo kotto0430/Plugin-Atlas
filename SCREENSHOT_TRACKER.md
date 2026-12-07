@@ -1957,3 +1957,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [166名称の照合表](inventory/roster_audits/communication_coverage_2026-12-07.json)。167表示枠、166名称（Realtor Reply Email Draftsは2枠）。名簿に明示された公式IDと詳細出典のIDが一致したもの7、現行の公式資料はあるが旧掲載の同定が未確定63、調査して保留24、対象資料内で対応記録を確認できなかったもの72。既存の表記違いまで全て排除した件数ではない。詳細ファイルの累計は1,359件で、この監査での追加は0件。元のPDF画像・調査資料・名簿・公開画面は未変更。
 
 次回はZoom Canvas、Emailit、Telerivet、ポストメッシュ、Easy Email Verification、AgentPhoneの公式導線を優先。Zoom Canvasなど既存の同一提供元・類似名と別掲かを先に確認し、裏付けの足りないものは確定に加えない。基準Dot `1abc3038641fa86c660822a8c6ac40c901786ac8`。
+
+### Dot詳細調査（2026-12-07、通信枠の監査から優先候補6件）
+
+[確認記録](inventory/roster_audits/communication_7_2026-12-07.json)。Zoom Canvas、Emailit、Telerivet、Easy Email Verification、AgentPhoneの現行公式詳細5件と、ポストメッシュの日本語公式案内1件を追加。詳細は累計1,365件（監査除外）。旧掲載IDは今回も確定していない。Easy Email Verificationの公開カードの上限50／10,000件と、提供元の手順ページの20／100,000件を併記して適用値は保留。Zoom Canvasと会議情報用Zoom、agentphone.aiと同名の別ドメインの機能・費用を混ぜない。開始時Dot `5a2cf46ab19f85087b4ee268cb24b984953ce8ce`。名簿・既存資料・公開画面は未変更。接続・発信・投稿・購入なし。
+
+次は通信枠の残りの固有名を公式根拠のあるものから確認。今回の6件は19:50時点で「対応記録が見つからなかった」72件のスナップショットから進めたため、以前の照合表の数字を現在の確定値として使わない。
