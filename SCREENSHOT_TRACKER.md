@@ -2317,3 +2317,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [22表示枠の照合記録](inventory/roster_audits/entertainment_2_2026-12-08.json)。公式カード19件、提供元資料1件、保留2件。詳細累計2,263件。GomokuとiPlugin Gomokuを区別し、SessionKeeperの卓の文字起こし閲覧条件、Magic Tipsの混雑予報と実況の違いを記録。接続・送信・購入なし。名簿・公開画面・既存詳細は変更なし。
 
 基準Dot `f8cf712184c6147b2160fab4386e1858975f7946`。次はB011 p01R01（Daily Tarot）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B011 1ページ目右列前半）
+
+[22表示枠の照合記録](inventory/roster_audits/entertainment_3_2026-12-08.json)。公式カード20件、既存候補1件、保留1件。別資料のChromeリンクと現行カードのID一致10件。PDF側の旧ID確定は0件。詳細累計2,283件。Evelyn Tarotの読みの外部保存、Background Musicの生成と透かしを記録。接続、データ入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
+
+基準Dot `4e7cbf3604a64f3d770fbaac898ccef4a8870266`。次はB011 p01R23（Yoroll）以降。

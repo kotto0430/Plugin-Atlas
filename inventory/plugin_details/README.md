@@ -2758,6 +2758,29 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Hockey- Scores+Standings+Stats](hockey-scores-standings-stats_2026-12-08.json) — NHLの試合結果・日程・順位やチームと選手の情報、レギュラーシーズン・プレーオフを英語の自然文で照会。ライブスコアも掲げる。
 - [Laminor](laminor_2026-12-08.json) — タロット・オラクル、公開の日次占い・数秘術を利用。アカウント連携で出生図、保存した読み、日記の振り返りと追記、易や相性の象徴的解釈も扱う。
 
+### Dot詳細調査（2026-12-08、日本時間：B011 1ページ目右列前半）
+
+- [Apple Music](apple-music_2026-12-08.json) — 曲を発見し、最新ヒットや落ち着いた音楽、季節の気分などに合うプレイリストを作る。
+- [FantasyBot Sports](fantasybot-sports_2026-12-08.json) — NFL、NBA、MLB、NHLのファンタジーリーグを対象に、選手成績・けがや予測情報、対戦、編成、交換候補や順位の比較を表示。
+- [Destiny AI Astrology](destiny-ai-astrology_2026-12-08.json) — 出生図・ホロスコープをもとに、恋愛や仕事など占いとしての解釈を出す。
+- [Smart Chess:Train+Learn to win](smart-chess-train-learn-to-win_2026-12-08.json) — チェス対局と盤面のヒント、駒の動かし方やルールの学習、ミニゲーム、任意配置の盤とパズルを提供。手の理由を会話で検討できる。
+- [Background Music](background-music_2026-12-08.json) — 短い雰囲気の指示から歌声なしの楽曲をGoogleの音楽AIでその場で生成し、埋め込みプレーヤーで約1時間の連続音楽を流す。
+- [Evelyn Tarot](evelyn-tarot_2026-12-08.json) — 生年月日から誕生カード、選んでめくるタロットの読みを案内。14種類の読み、カード解説、週ごとの星座、月相、相性、数秘を日本語を含む10言語で提供。
+- [Football- Games+results+scores](football-games-results-scores_2026-12-08.json) — サッカーの試合予定、ライブスコア、結果、リーグ表、クラブ詳細を表示。リーグやクラブを選んで、次戦や直近の結果・勝敗数・得失点差等を照会。
+- [PC Toplama Aracı](pc-toplama-araci_2026-12-08.json) — トルコのUcuzaCebindeのパーツ価格を調べ、予算・用途に合う自作PCの構成と共有リンクを作る。
+- [Caveman Mode](caveman-mode_2026-12-08.json) — 原始人、海賊、魔法使い、探偵、シェイクスピア風などの人物や話し方へ切り替え、創作・ロールプレイ・学習に使う。
+- [Flixor](flixor_2026-12-08.json) — 気分・見たい雰囲気・視聴状況から映画やテレビ作品を推薦する。
+- [PocketMind: Texas Hold'em](pocketmind-texas-holdem_2026-12-08.json) — AI相手にテキサスホールデムを模擬対局し、終了後にAIによるプレイの振り返りを受ける。
+- [Podcast App](podcast-app_2026-12-08.json) — 質問・番組名・トピックからポッドキャストを探し、関連エピソードを提示、番組内をテーマで探索する。
+- [789 Sudoku](789-sudoku_2026-12-08.json) — チャット内で数独を遊ぶ。簡単な問題を選ぶ依頼が質問例として載る。
+- [Movie Pick](movie-pick_2026-12-08.json) — 好みに合う映画の推薦、視聴済み映画の評価と見たい映画の管理、SNS動画リンクに写る映画の識別。
+- [2048](2048_2026-12-08.json) — 数字タイルを上下左右に移動・合体して2048を目指すパズル。矢印キー・スワイプと得点・最高点表示に対応。
+- [Word Search- Daily Puzzle Game](word-search-daily-puzzle-game_2026-12-08.json) — 語を縦・横・斜めや逆方向に探す単語パズル。動物・食べ物・旅行・科学などの題材、ヒント、毎日の問題を提供する。
+- [Cheat-Database](cheat-database_2026-12-08.json) — 家庭用ゲームの攻略、隠し要素、チートコード、手順をゲーム名から探す。30以上の機種と多数の作品を収録すると説明。
+- [Poker: play, practice, improve](poker-play-practice-improve_2026-12-08.json) — AI相手のテキサスホールデムで、ハンド終了後に状況や選択を会話で振り返る学習用ゲーム。
+- [Backstage](backstage_2026-12-08.json) — 映画、テレビ、舞台、広告の出演案件を場所・報酬・役の種類で絞り、オーディションや応募状況を追う。
+- [Astera Oracle & Numerology](astera-oracle-numerology_2026-12-08.json) — 36枚のヴィクトリア式オラクルとピタゴラス式数秘術で、日別カード、Yes/No、相性・周期、姓名や生年月日からの数など、娯楽としての解釈を表示する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
