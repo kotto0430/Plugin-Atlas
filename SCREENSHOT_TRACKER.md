@@ -1786,3 +1786,10 @@ Actively、Ahrefs、Airtable、Alation、Amplitude、Asanaを既存名簿と公�
 Apollo.io、Atlassian、Attio、AWS Data Analytics、Box、Calendlyの既存名簿行と掲載IDを照合し、翻訳用の詳細6件を追加。Dot側の個別詳細は1,151件（監査用を除く）。今回の定期実行で名簿IDと直接照合した新規記録は2バッチ計12件。名簿の行数やサイトは変更なし。Terra先頭 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、Dot作業前 `427b2e650f9f3ed78af9dce8ee50a2a89b42be30`。接続、送信、予約、データ閲覧の権限付与は行わず、公式公開情報のみ確認。
 
 各社資料と公開掲載の説明範囲、権限や価格の確認範囲を分けた。Boxは提供元の開始時のプラン案内を現在の全利用者への保証としない。AWS資料はRedshiftに重点があり、一覧に並ぶ他のデータソースに同じ条件を推定で適用しない。次回は作業版名簿の公式形式IDから今回12件と既存記録を除いて、Canva、ClickUp、Dataなどを候補に、正確な掲載IDと名称・提供元を再確認する。
+
+
+### Dot詳細調査（2026-12-07、既存名簿の公式ID照合・第3バッチ6件）
+
+Canva、Clay for reps、ClickHouse、Close、Context7、Datadog (Legacy, US1) の公式掲載IDを名簿行と照合し、6件追加。Dot側の詳細累計は1,157件（監査用除外）。サイト・名簿本体、Terraの作業ブランチは変更せず、アプリも接続していない。基準はTerra `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、Dot `d8a21aa645e31143c8b579e8949b1690ae338c62`。
+
+Datadogの名簿IDは非推奨の旧US1掲載を指す。推奨新掲載・資料の提供範囲を同一扱いしない。CanvaはCodexを明記する掲載本文とChatGPT用ヘルプの適用範囲を区別。Clay for repsは短い掲載本文に加えて提供元の専用案内を参照。次回のID照合候補はDatadog Experiments、Deepnote、Descript、Docusign、Dropboxなど。ClickUpはローカル仮ID、Dataは別形式のため、公式形式IDの直接照合の対象とは分ける。
