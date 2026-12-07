@@ -2311,3 +2311,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [最初の21表示枠の照合記録](inventory/roster_audits/entertainment_1_2026-12-08.json)。公開公式カード16件の詳細を追加、既存候補4件、保留1件。別資料の同名Chromeリンクと現行カードのID一致は8件で、PDF側がID一致した意味ではない。詳細累計2,243件。接続・送信・購入なし。名簿・公開画面・既存詳細は変更なし。
 
 基準Dot `9f5870161781a9883eff0cac9d3804d14b0235a1`。次はB011 p01L22（Fandango）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B011 1ページ目左列末尾）
+
+[22表示枠の照合記録](inventory/roster_audits/entertainment_2_2026-12-08.json)。公式カード19件、提供元資料1件、保留2件。詳細累計2,263件。GomokuとiPlugin Gomokuを区別し、SessionKeeperの卓の文字起こし閲覧条件、Magic Tipsの混雑予報と実況の違いを記録。接続・送信・購入なし。名簿・公開画面・既存詳細は変更なし。
+
+基準Dot `f8cf712184c6147b2160fab4386e1858975f7946`。次はB011 p01R01（Daily Tarot）以降。
