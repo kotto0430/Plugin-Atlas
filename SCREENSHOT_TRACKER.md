@@ -1933,3 +1933,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [15行の照合記録](inventory/roster_audits/communication_3_2026-12-07.json)。現行公式カード6件と提供元のChatGPT連携資料5件を追加し、4行は保留。累計1,327件（監査用除外）。完全な旧掲載IDの確定は0。Brevoはキャンペーン送信とテンプレート試験送信の違い、Fyxerは公式掲載経由と汎用MCP、TimelinesAIはWhatsApp用アプリとBusiness Platform専用接続、Frontは掲載の下書き案内と接続権限を分けた。Keplerは同名の公式連携が複数あるため保留。
 
 開始時Dot `73abafe3a5a572f5c2c0c5aa3947ba0a02802567`。接続、送信、投稿、通話、課金は行わず、既存資料・名簿・公開画面は未変更。次はB005のページ2で公式資料・固有名・根拠が揃うものを優先し、別名とIDで重複を確認する。
+
+### Dot詳細調査（2026-12-07、通信枠B005・2ページ目）
+
+[15行の照合記録](inventory/roster_audits/communication_4_2026-12-07.json)。現行公式カード10件と、Publerの提供元公式ChatGPT連携資料1件を追加。4行は保留。詳細累計1,338件（監査用除外）。旧掲載のID確定0件。SendFoxの無料／有料機能、Panda Greetingsの外部注文と米国内印刷・郵送、VoiceLakeの31日・500行上限と個別通話記録を返さない制約、HeyBondsの保存説明とChatGPT一般注意の区別を記録。
+
+開始時Dot `af50b7fe799f8d68b740bd1da62694a19aebf3da`。既存詳細・名簿・公開画面は変更なし。接続・送信・録音・決済・注文は行っていない。次はB005ページ2の左14行目以降と右3行目以降。Fax.Plus、Penround Group Cards、ThinkMatch Introductionsなど、提供元と掲載の根拠が揃うものから進める。
