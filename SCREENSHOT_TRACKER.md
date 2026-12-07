@@ -2095,3 +2095,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [36名称の照合記録](inventory/roster_audits/finance_9_2026-12-07.json)。公開公式カード11件、提供元資料2件、保留23件、旧掲載ID確定0件。詳細累計1,623件。D&B Finance AnalyticsとRisk Analytics、Dakota PlatformとMarketplace、Chargebee EUと他リージョンを別扱い。Lemoineの概算・折り返しと契約を区別。GREIの大文字Iの既存照合を維持。接続・送信・取引・契約・購入なし。名簿・既存詳細・公開画面は変更なし。
 
 基準Dot `3bfee43d0ba636cb4dc10767e7386f2baa20d169`。次は金融枠4ページ目左列p04L01以降。
+
+### Dot詳細調査（2026-12-07、金融枠4ページ目左列）
+
+[36名称の照合記録](inventory/roster_audits/finance_10_2026-12-07.json)。公開公式カード10件、提供元資料2件、保留24件、旧掲載ID確定0件。詳細累計1,635件。RoboSystemsの公式ディレクトリ版は米SEC公開資料のみとして自社帳簿の接続と区別。OptionsAhoyの数値非保持とカード上の会話・メモリ共有可能性は別の記述として保存。接続・送信・金融取引・購入なし。名簿・既存詳細・公開画面は変更なし。
+
+基準Dot `273cb44babe6fb225d52ecd678c8e93b77cc4a67`。次は金融枠4ページ目のp04L37以降。
