@@ -1840,3 +1840,10 @@ OutlookのEntra同意・共有と委任、OutreachのAmplify契約条件、Plaud
 Railway、Render、Replit、Rox、Runway、Scite、SharePoint、Shopの公式掲載IDと名簿行を照合し8件追加。Dot側個別詳細は1,210件（監査用除外）。今回の定期実行2バッチ計18件。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、作業前Dot `6ad3b37a91c7164a2cb5351674bb89f80f6f3135`。サイトや名簿本体を変更せず、接続、公開、共有、購入などの実操作は行っていない。
 
 Runwayはモデル別条件、クレジット、入力素材と結果保存の説明を分けた。SharePointのライブ接続・同期・書き込み条件と、Shopでの店舗別支払い経路・承認を別記。次はShopify、Similarweb、Slack、Spreadsheets、Statsig、Stripe、Structuredなどの掲載IDを再照合し、言い換えや別名だけでは同一扱いしない。
+
+
+### Dot詳細調査（2026-12-07、既存名簿の公式ID照合・第11バッチ9件）
+
+Shopify、Similarweb、Slack、Spreadsheets、Statsig、Stripe、Structured、Supabase、Superhuman Mailを公開掲載IDで既存名簿と照合し9件追加。Dot側詳細は1,219件（監査用除外）。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `3d39b17af32c896cb7195f79090b9001a4cafbfa`。名簿・サイト本体と元ブランチは変更なし。アプリへの接続、書込、送信、決済、購入なし。
+
+Slack・Statsigの権限、Spreadsheetsのローカル出力とライブ操作の区別、Superhuman Mailの提供元MCP条件を出典付きで整理。次はSupermetrics Marketing Agent、Teams、ThoughtSpot SpotterCode、TickTick、TinyFish、Todoist、Trello、Tripsyなどの既存名簿行を調べる。

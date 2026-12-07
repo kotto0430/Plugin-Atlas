@@ -1470,6 +1470,18 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [SharePoint](sharepoint-openai_2026-12-07.json) — SharePointの文書やOneDriveのファイルを探して要約し、関連情報を整理する。（名簿の掲載IDと一致）
 - [Shop](shop_2026-12-07.json) — 商品を比較して買い物候補を探し、対応経路で注文や配送確認を行う。（名簿の掲載IDと一致）
 
+### Dot詳細調査（2026-12-07・名簿ID照合第11バッチ）
+
+- [Shopify](shopify_2026-12-07.json) — オンラインストアの立ち上げや在庫・注文・販売実績の管理を支援する。（名簿の掲載IDと一致）
+- [Similarweb](similarweb_2026-12-07.json) — Webサイトやアプリの流入、検索語、利用者層を競合と比較する。（名簿の掲載IDと一致）
+- [Slack](slack-chatgpt_2026-12-07.json) — Slackの会話を追い、決定事項をまとめて返信案や会議準備を行う。（名簿の掲載IDと一致）
+- [Spreadsheets](spreadsheets-openai_2026-12-07.json) — 表計算ファイルを作成・点検し、ExcelやCSV等に書き出す。（名簿の掲載IDと一致）
+- [Statsig](statsig_2026-12-07.json) — 実験の結果を確認し、機能ゲートや設定を管理する。（名簿の掲載IDと一致）
+- [Stripe](stripe_2026-12-07.json) — Stripeの決済・収益化やデータ確認に関する開発を支援する。（名簿の掲載IDと一致）
+- [Structured](structured_2026-12-07.json) — タスクを時系列でまとめ、予定を確認・編集する。（名簿の掲載IDと一致）
+- [Supabase](supabase_2026-12-07.json) — CodexでSupabaseプロジェクトを管理し、認証やPostgres活用の資料を参照する。（名簿の掲載IDと一致）
+- [Superhuman Mail](superhuman-mail_2026-12-07.json) — メール・カレンダーの検索、返信の下書きや予定の整理を支援する。（名簿の掲載IDと一致）
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
