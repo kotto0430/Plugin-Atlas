@@ -2408,6 +2408,29 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [The Grand Hotel Collection](the-grand-hotel-collection_2026-12-08.json) — 米オレゴンのTigardとSalemのブティックホテル2施設の客室写真、設備、日付別の価格を比較する。
 - [Seaclub Alcudia](seaclub-alcudia_2026-12-08.json) — マヨルカのSeaClub Alcudiaの客室・アパートを写真・間取り・定員で比較し、設備や周辺地図、チェックイン・アウト・連絡方法を確認する。
 
+## Dot詳細調査（2026-12-08、日本時間：旅行枠4ページ目左列末尾・右列前半）
+
+- [Flight Queue](flight-queue_2026-12-08.json) — 空港の待ち時間情報を旅行の出発計画に使う。提供元には一般的な時間別待ち時間と、リアルタイム・予報・履歴等がある。（提供元説明のみ）
+- [Slashtel](slashtel_2026-12-08.json) — 100超の国の携帯チャージや190超の行先向けeSIMを探す。運航照会、運賃が安い月、価格通知も案内する。英・西・仏・アラビア・ヒンディー語の例あり。
+- [Sonar Connections](sonar-connections_2026-12-08.json) — イベント会場の出展・日程、結婚式等の公開情報、会場施設の時間や商品・受取メニューを案内する。
+- [Andeor](andeor_2026-12-08.json) — モーリシャスの体験を提供元の掲載情報、参加条件、出発地、時間、価格の単位、公開出発日から比較。（提供元説明のみ）
+- [StayThere](staythere_2026-12-08.json) — 宿を目的地、日時、人数、寝室数、価格と設備で探し、写真や口コミ、規則、現在の空きや料金を照会。（提供元説明のみ）
+- [Movably](movably_2026-12-08.json) — ロンドンの到着予測、エレベーターの停止、段差なし経路、トイレや乗降用スロープの公式情報を確認する。
+- [Baraglo Travel Insurance](baraglo-travel-insurance_2026-12-08.json) — 行先・日程・年齢・居住国を条件に海外旅行保険の見積・補償を比較する。
+- [Despegar](despegar_2026-12-08.json) — フライト・ホテル・アクティビティ・保険を探して比較し、対応する画面ではカルーセルで候補を見る。
+- [Wolfonso by Booking Wolf](booking-wolf_2026-12-08.json) — Wolfonsoは連携メールの旅行予約を基に宿やツアーの値下がりを監視し、同じ内容に安く取り直せる場合を知らせる。
+- [Smart Travel Planner](smart-travel-planner_2026-12-08.json) — 世界の旅程、季節の見どころ、航空・宿・ツアー・体験を、低予算と高価格帯の候補で比較する。
+- [ride.auto](ride-auto_2026-12-08.json) — 日常車からトラック・SUVまでのレンタカーを、場所・日程・車種で探し価格の内訳を表示する。
+- [Le Bon Road Trip Planner](le-bon-road-trip-planner_2026-12-08.json) — 保存旅程を参照し、経由地、日程、メモ・写真、予算などを作成・更新する。
+- [Rio Las Vegas](rio-las-vegas_2026-12-08.json) — Rio Las Vegasの客室・スイート、写真、料金、施設を案内し、予約・取消リンクとサービス依頼確認を扱う。
+- [Bellhopt Concierge](bellhopt-concierge_2026-12-08.json) — 貸別荘利用者が食材、出張料理、移動、スパや設営等を選び、滞在内容や施設住所を入れて提供元の審査を依頼する。
+- [Teemeup](teemeup_2026-12-08.json) — ゴルフ場を名称・住所・地域から探し、営業時間、口コミ、天気、ニュース、開始枠の空きと料金を表示。
+- [Fridey](fridey_2026-12-08.json) — 旅程の作成・表示、航空・宿・食事・移動の追加、通貨別支出集計、目的地検索。
+- [ReturnOS Hospitality Commerce](returnos-hospitality-commerce_2026-12-08.json) — 宿の直接予約用の空き、現在の価格を照会し、宿側の直接予約経路を提示。
+- [trip1](trip1_2026-12-08.json) — 世界の宿の空き・客室料金・取消条件を探し、予約と暗号資産による支払いを扱うと掲載。
+- [eSIMradar](esimradar_2026-12-08.json) — 60超の事業者、210超の行先のプリペイドeSIMを、容量、有効期間、USD総額とGB単価、5G等で比較する。本人確認、速度制限、回線や開通方式も案内。
+- [SplashScout](splashscout_2026-12-08.json) — 水遊びができる家族向けホテルとキャンプ場を、プールやスライダー、遊び場、口コミから幼児・子ども・ティーン別に比較。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
