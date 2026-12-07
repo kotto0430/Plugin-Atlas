@@ -2214,6 +2214,29 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Ferryhopper](ferryhopper_2026-12-08.json) — 欧州と地中海の出発港、直行先、片道・往復・最大5区間のフェリーを検索。車両・ペット・客室・設備、概算料金と空き、欠航・気象等の注意情報を照会する。
 - [RouteStack.ai](routestack-ai_2026-12-08.json) — ホテル、航空券、レンタカーの空きや価格を比較し、客室や運賃条件、目的地を調べて購入手順へ進む。
 
+### Dot詳細調査（2026-12-08、日本時間：旅行枠2ページ目左列中盤）
+
+- [Pricewin Hotels & Flights](pricewin-hotels-flights_2026-12-08.json) — ホテルと航空券の複数経路をUSDで比較する。ホテルはBooking.com、Agoda、TravelokaとOpenTravel提携施設、航空券はAgoda・Trip.comの片道・往復を案内。部屋や取消条件を表示する。
+- [Recorrido](recorrido_2026-12-08.json) — チリの都市間バスを会社ごとの時刻・運賃・空席で比較する。
+- [Rail Monsters - Train Tickets](rail-monsters-train-tickets_2026-12-08.json) — 国内外の鉄道路線の切符や料金の検索・予約を案内し、即時配信や常時の有人サポートを掲げる。
+- [Cleartrip](cleartrip_2026-12-08.json) — 複数航空会社の料金・直行便、取消手数料や手荷物条件を出発地・目的地と日程から比較する。
+- [Atlys](atlys_2026-12-08.json) — 国籍・渡航先に応じてビザの要否や必要書類を調べ、政府・大使館の資料を参照する案内。
+- [Yango](yango_2026-12-08.json) — 配車の料金見込み、到着見込み、候補経路・乗車場所を交通情報に基づき比較する。
+- [FareHarbor](fareharbor_2026-12-08.json) — 現地事業者の観光、屋外活動や文化体験等の案内と空き状況の確認。カードは体験を発見し予約する用途を説明する。
+- [Motel One](motel-one_2026-12-08.json) — Motel OneとThe Cloud Oneを街、周辺、日時、予算等で検索し、空き・価格、地図と設備・評価を比較する。
+- [Travelenie](travelenie_2026-12-08.json) — 旅程作成から旅行中や記録までを支援する個人向け旅行アシスタント。カード本文はなにが実行可能かを詳細には列挙していない。
+- [Book Direct](book-direct_2026-12-08.json) — ホテル・B&B・貸別荘を場所や施設名で探し、写真・評判、公式サイトや事業者の連絡先を案内する。人数・日時・場所に合わせ問い合わせ文を作る。
+- [Wanderz](wanderz_2026-12-08.json) — 旅行ブロガーや観光の専門家の体験を参考に、現地の旅行、価格・助言・現地支援を案内する。
+- [JourneyBay](journeybay_2026-12-08.json) — 今後の旅行、日別日程や場所の情報を照会し、旅行・保存場所の作成と編集、会話から旅程の取り込み、ビザ情報の参照を行う。
+- [Milepoint](milepoint_2026-12-08.json) — 航空旅行のマイル、会員資格、アップグレードや特典、カードなどについて質問を受け付ける。
+- [Paradise Beach Cozumel](paradise-beach-cozumel_2026-12-08.json) — Paradise Beach Cozumelのデイパス、料金、設備・追加サービスを調べ、予約の管理や変更にも対応すると説明。
+- [Abandoned World App](abandoned-world-app_2026-12-08.json) — 廃施設などに関する公開の地図情報や写真、詳細ページを参照するアプリ。
+- [WeatherPromise](weatherpromise_2026-12-08.json) — 旅行先・日程・旅行費用から、雨量の基準に応じた返金付き商品を案内。購入後はダッシュボードから天候を確認し、NASA・NOAA等のデータで測ると説明。
+- [OutReserve](outreserve_2026-12-08.json) — 場所、サイト形態・日付からキャンプ場やRVパークを探し、季節、料金、写真・口コミ、地図、設備や空きを見る。
+- [Headout](headout_2026-12-08.json) — 各都市のツアー、観光施設、アクティビティを、目的地・関心・旅行者のタイプ・観光名所などで検索する。
+- [Direct Host](direct-host_2026-12-08.json) — ホテルや貸別荘などの施設について、宿の所有者・運営者へ直接予約する公式サイトへの導線を検索する。
+- [A-Z London Transport](a-z-london-transport_2026-12-08.json) — ロンドンの交通網の地図と運行状況を会話で表示する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
