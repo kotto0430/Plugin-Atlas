@@ -1826,3 +1826,10 @@ iCloud MailのアドレスとCalendarの主Apple Accountを公式ヘルプに基
 Metricool、Mixpanel、monday.com、MongoDB Atlas、MotherDuck、Neon、Notionの掲載IDを既存名簿と照合して7件追加。Dot側の個別詳細は1,192件（監査JSON除外）。今回の定期実行では2バッチ計14件が新規保存・掲載ID照合。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `202691ced774eb9f68783b1d90d2629a7c88592b`。名簿・サイト本体、元ブランチは変更せず。接続、データ閲覧、投稿や変更、購入は行っていない。
 
 MongoDBは管理型AtlasとLocalの対象を区別し、掲載との説明範囲の差を記録。Notionの編集権限を伴う提案と一般的な機能掲載、Metricoolの認可画面と実際の機能範囲も分けた。次回候補はOmni、OpenAI Developers、OpenSEO、Otter.ai、Outlook Calendar、Outlook Emailなど。最初に現在の記録との重複を確認する。
+
+
+### Dot詳細調査（2026-12-07、既存名簿の公式ID照合・第9バッチ10件）
+
+Omni、OpenAI Developers、OpenSEO、Otter.ai、Outlook Calendar、Outlook Email、Outreach、Plaud、Plugin Creator、PostHogの10件を名簿と掲載IDで照合し追加。Dot側詳細は1,202件（監査用除外）。基準はTerra `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `8adeab29d0441e46aabedbc734f3cf5cd6085e08`。サイト・名簿・元ブランチは変更していない。
+
+OutlookのEntra同意・共有と委任、OutreachのAmplify契約条件、Plaud Teamファイルの制限を公開公式資料に基づいて付記。アプリ接続、APIキー発行、メール送信、プラグインの作成や公開は行っていない。次回候補はRailway、Render、Replit、Rox、Runway、Sciteなど。
