@@ -2341,3 +2341,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [23表示枠の照合記録](inventory/roster_audits/entertainment_6_2026-12-08.json)。公式カード18件（表記差1件）、提供元資料2件、既存候補1件、保留2件。詳細累計2,343件。Hunchの写真と確認済み情報の提供元送信、WhatsTheIDの曲の特定根拠、TNT Sweeperの公開ニックネームと順位表を記録。Whimは既存記録を二重登録せず。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
 
 基準Dot `aa4c4faac5fdd305b9b33883690a25edbb6ac884`。次はB011 p02R05（Wordspace）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B011 2ページ目右列前半・中盤）
+
+[23表示枠の照合記録](inventory/roster_audits/entertainment_7_2026-12-08.json)。公式カード20件、保留3件。詳細累計2,363件。Rovynの聴取履歴の返却範囲、Interestnautの反応の保存、SceneFの上映時間の出典と確認時刻を記録。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
+
+基準Dot `59a946f401d9219be275e6d11ae95c5431dfccda`。次はB011 p02R28（Ziweave）以降。
