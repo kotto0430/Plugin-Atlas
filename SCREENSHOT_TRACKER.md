@@ -1805,3 +1805,10 @@ Deepnote、Descript、Docusign、Dropboxを既存名簿の掲載IDと直接照�
 Datadog Experiments、Documents、Figma、Fireflies、GitHub、Gmail、Google Calendar、Google Contacts、Google Drive、Granolaの10件を名簿行と掲載IDで直接照合。Dotの個別詳細は1,171件（監査用除外）。Terra先頭 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、Dot作業前 `f9646b4590917d7cfd6ffaddbb1838abce944023`。公式公開説明と提供元補足だけを用い、サイト・名簿本体・接続設定は変更なし。
 
 Datadog Experimentsは旧Datadogと別掲載。GitHubの通常チャット向け公式ヘルプと、掲載のWrite表示・Codexを区別。Googleの4掲載は掲載一般の共有注意と同期データの扱い、学習への例外を保存。FigmaのOpenAI利用量とFigma AIクレジットは別。次回候補はG2 MCP、Hex、HG Insights - RGI、Higgsfield、HubSpot、Klaviyo、Linearなど。保存済みのfalは、必要なら名簿との公式ID照合を先に調べ、重複新規登録しない。
+
+
+### Dot詳細調査（2026-12-07、既存名簿の公式ID照合・第6バッチ7件）
+
+G2 MCP、Hex、HG Insights - RGI、Higgsfield、HubSpot、Klaviyo、Linearを既存名簿の公式IDと照合し、7件追加。Dot側の個別詳細は1,178件（監査用除外）。今回の定期実行は2バッチ計17件追加・掲載ID照合。Terra先頭 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、Dot作業前 `9a55be0d68249ed8e28258ebbd3b331d26b8a357`。名簿や公開画面は変更せず、アプリ接続や操作なし。
+
+Hexの元権限と機密接続のデフォルト、Higgsfieldの接続時クレジットと提供元サイト上の条件差、LinearのCodexとDeep Researchの記載範囲を区別。次回はChatGPT Ads Manager、iCloud Calendar、iCloud Mail、Lovableなどを候補として、現行公式IDと詳細記録を先に照合。部分一致／別名だけの場合は保留する。
