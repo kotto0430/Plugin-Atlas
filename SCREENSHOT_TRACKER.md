@@ -2359,3 +2359,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [21表示枠の照合記録](inventory/roster_audits/entertainment_9_2026-12-08.json)。公式カード19件、提供元のChatGPT向け資料1件、保留1件。詳細累計2,403件。PartyCamのメール・写真の処理、Dasha.fmの一時計算と保存連携、KiedyKoncertの検索条件と利用統計の区別を記録。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
 
 基準Dot `0c64317a3e8aba96ba3a5193228ceae27a52d724`。次はB011 p03L24（MyDramaDB）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B011 3ページ目左列後半）
+
+[20表示枠の照合記録](inventory/roster_audits/entertainment_10_2026-12-08.json)。現行同名公式カード20件。詳細累計2,423件。Fincanyaの写真と保存期間、Pairloopのダウンロードリンクに含まれる名簿等、Concertjeの閲覧・変更権限分離、withPICAの問い合わせ送信と契約の違いを記録。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
+
+基準Dot `33f05038afd0444610ab8c00cf99b71c58aa497f`。次はB011 p03L44（Needl）以降。
