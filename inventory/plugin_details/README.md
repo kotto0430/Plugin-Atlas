@@ -1514,6 +1514,16 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Base44](base44_2026-12-07.json) — 自然文からWebアプリやサイトのたたき台を作って試す。（名簿の掲載IDと一致）
 - [Booking.com](booking-com_2026-12-07.json) — 旅行先の宿泊施設・移動手段・体験を比較し、予約ページに進む。（名簿の掲載IDと一致）
 
+### Dot詳細調査（2026-12-07・名簿ID照合第15バッチ）
+
+- [Remote Desktop Commander](remote-desktop-commander_2026-12-07.json) — 自分のPCやサーバー上のファイルを整理し、開発・運用を支援する。
+- [Interactive Brokers (IBKR)](interactive-brokers_2026-12-07.json) — IBKRの口座状況・保有銘柄・市場情報を確認し、利用者が確認するための注文案を作る。
+- [Fitness AI Connector](fitness-ai-connector_2026-12-07.json) — Garminの運動・睡眠などの記録を整理し、トレーニング傾向を比較する。
+- [Adobe](adobe_2026-12-07.json) — 写真・動画編集、テンプレートデザイン、PDF作成などにAdobeの機能を使う。
+- [ClickUp](clickup_2026-12-07.json) — タスクや文書を検索・管理し、チームのコメント・チャットで作業を進める。
+
+- [Adobe・ClickUp・Magnificの仮ID照合証拠](../roster_audits/local_id_identity_2026-12-07.json) — Magnificは既存のTerra詳細を再利用し、新規の個別詳細を作らない。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

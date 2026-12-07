@@ -1868,3 +1868,10 @@ Windsor.aiのソース数の記述の相違、vidIQの共有クレジット、Wi
 Zoho CRM、Zoom、ZoomInfo、Exa、WPVibe、Consensus、Base44、Booking.comを掲載IDで既存の名簿と照合して追加。Dot側の個別詳細は1,242件（監査用除外）。今回2バッチ計15件の新規詳細をID照合した。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `702ea2f7836a54cfea8ee18fd3310303bf272813`。名簿・公開画面・元ブランチは変更せず、接続、情報送信、公開、予約などのサービス操作を行っていない。
 
 引き続き公式形式IDで残る行（例: Remote Desktop Commander、Interactive Brokers、Fitness AI Connector）は既に記録のある同名やIDを照合し、作業対象にできる公開記述だけを扱う。並行して仮IDのAdobe、ClickUp、Magnificの一次資料と元カードを照合し、Magnificは既存Terra記録を保全してリンク根拠のみ追補する。残件は記録件数の単純な引き算で数えない。
+
+
+### Dot詳細調査（2026-12-07、公式ID3件と仮ID3行）
+
+Remote Desktop Commander、Interactive Brokers、Fitness AI Connectorは公式IDの完全一致。AdobeとClickUpは既存仮IDを維持して現行公式カード・資料を紐付け、新規詳細2件。Magnificは既存Terra詳細を再利用し、照合根拠を別ファイルに保存。今回は新規詳細5件、名簿の公式ID直接3行、仮IDの根拠付き照合3行。Dot個別詳細は1,247件（監査用除外）。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `979bf2ee6302aafc894242385b31d41f4ff77767`。サイト・名簿本体・Terra側は変更なし。各アプリの接続、実行、取引や健康データ取得は行わなかった。
+
+次回は公式ID形式で詳細と未対応の行を差分集計し、同名・別IDを要確認として分ける。ローカルIDではB003（名称と画像の由来を追えるもの）等の同じやり方を用い、名簿側の短文と公開カード、別の裏付けの見つかる行から小さく処理する。
