@@ -1573,6 +1573,21 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Public Equity Investing](public-equity-investing-openai_2026-12-07.json) — 上場株式・ETF・指数などの調査を構造化する。
 - [Binance](binance-market-data_2026-12-07.json) — Binanceの公開市場データを調べる。
 
+### Dot詳細調査（2026-12-07・短文なしのB006候補）
+
+現行の公式資料を記録。旧掲載とのID照合は[別表](../roster_audits/creative_examples_2026-12-07.json)を参照。
+
+- [Adobe Express](adobe-express_2026-12-07.json) — テンプレートを選び、文字・色・画像を変えてデザインする。
+- [Topview](topview_2026-12-07.json) — チャットで画像・動画を作り、必要なら制作ボードやCanvasで整理する。
+- [Kling AI](kling-ai-for-terminal_2026-12-07.json) — 文章や参考画像などから画像・動画を作る。
+- [draw.io](draw-io_2026-12-07.json) — AIからフローチャート、構成図、ER図などをdraw.io形式で作る。
+- [About Me – AI Life Box](about-me-ai-life-box_2026-12-07.json) — 仕事や趣味、性格、大事なものを表す小物を金属製の箱に入れたイメージを作る。
+- [HamzaBHM](hamzabhm_2026-12-07.json) — オンデマンド印刷やPNG販売用の商品文・デザイン指示を作り、文字数、タグ、重複を確認し、必要ならCSV化する。
+- [Song Maker](song-maker-megascenes_2026-12-07.json) — テーマや歌詞、ジャンル、雰囲気を指定して歌入りの音源を作り、会話中で再生する。
+- [Flashloop](flashloop_2026-12-07.json) — 参考画像や文章で動画や画像を作成し、素材再利用、ナレーション、音声変更・翻訳、字幕付き動画編集を行う。
+- [FeedHive](feedhive_2026-12-07.json) — ソーシャル投稿、下書き、予約枠、ラベル、メディア、接続アカウントと分析を確認・管理する。
+- [Engage Media Suite](engage-media-suite_2026-12-07.json) — 既存のブランドプロフィールと素材を使ってInstagramのリール・カルーセルを制作する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
