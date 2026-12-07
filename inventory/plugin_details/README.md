@@ -1296,6 +1296,18 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Video Splitter](video-splitter_2026-12-07.json) — 動画1本を指定の長さで分割し、MP4またはZIPで保存する。
 - [Video Chapter Maker](video-chapter-maker_2026-12-07.json) — YouTubeのチャプター時刻と題名を確認し、一覧をコピーまたはTXTで保存する。
 
+
+- [Video Merger](video-merger_2026-12-07.json) — 2〜6本の動画を並べ替え、1本のMP4に結合する。
+- [Duplicate Photo Finder](duplicate-photo-finder_2026-12-07.json) — 写真の重複や見た目が似た候補を確認し、選択した画像を保存する。
+- [Image Cropper](image-cropper_2026-12-07.json) — 画像を枠やピクセル座標で切り抜き、PNGまたはJPGに出力する。
+- [Video Trimmer](video-trimmer_2026-12-07.json) — 動画の開始・終了位置を指定し、必要な範囲をMP4で保存する。
+- [Audio Channel Mapper](audio-channel-mapper_2026-12-07.json) — WAVの音声チャンネルを割り当て・入れ替え・ミックスする。
+- [Audiogram Maker](audiogram-maker_2026-12-07.json) — 短い音声の波形を表示する動画を作る。
+- [Pronunciation Dictionary](pronunciation-dictionary_2026-12-07.json) — ブランド名や用語の英語の読み方を管理し、発音辞書をPLSで出力する。
+- [Video to Text](video-to-text_2026-12-07.json) — 動画の音声を文字起こしし、編集した文章をTXTやSRTで保存する。
+- [WhiteBackground Product Photos](whitebackground-product-photos_2026-12-07.json) — 商品写真1枚の背景を除去し、白背景や透過画像に整える。
+- [Color Blindness Simulator](color-blindness-simulator_2026-12-07.json) — 画像を3種類の色覚シミュレーションで比較し、PNGを保存する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
