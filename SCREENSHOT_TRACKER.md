@@ -1691,3 +1691,10 @@ Favicon Generator、Color Palette Generator、Sprite Sheet Slicer、Print Bleed 
 各掲載はPenova Labs LLC提供、バージョン1.0.0。Image Background Removerは初回に公開静的ファイルからモデルを読み込むと説明。ブラウザー内処理などの説明は提供元の記述であり実動作は未検証。
 
 次回はクリエイティブのPenova検索結果から、今回の10件の続きや別の未記録候補を既存記録・提供元・掲載IDと照合して再開する。表示順は変わる可能性がある。Ad Craftiness、Christmas Family Portrait、Christmas Photoshoot、InviteBatch、Create a Game、Make a Game、Raywake、Wyspioは引き続き保留。
+
+
+### 詳細調査（2026-12-07、画像・動画関連10件・前半）
+
+Video Watermark Remover、Storyboard Maker、Meme Generator、MP4 to GIF、Video Frame Extractor、Bulk Image Resizer、Video Compressor、PNG to SVG、Photo Collage Maker、Image Splitter の公式説明原文・出典・日本語要約・用途・確認状況を記録。前回1062件から10件増え、詳細ファイルは累計1072件。実動作・料金・一覧本体との照合は未検証。接続・インストール・設定変更・素材送信は行っていない。
+
+次はPenova検索結果のWatermark Photos、WebM to MP4付近から、既存記録・提供元・掲載IDを照合して再開する。同名のPixel Art Maker、Thumbnail Maker、Text to Speechは既存記録が別提供元にあるため、別掲載として確認が必要。既存の保留項目は引き続き保留。
