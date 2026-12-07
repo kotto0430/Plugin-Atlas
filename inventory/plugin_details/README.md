@@ -1774,6 +1774,19 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Calorie Tracker Guide](calorie-tracker-guide_2026-12-07.json) — 希望や利用経験に合わせて食事記録アプリを比較し、候補を提示する。食事を記録するDukkan LLCの同系名製品とは別。
 - [Breethe Meditations Made 4 You](breethe-meditations-made-4-you_2026-12-07.json) — リラックス、就寝前、集中などをテーマとした個別のガイド瞑想をその場で生成する。
 
+### Dot詳細調査（2026-12-07、健康枠1ページ目右列後半）
+
+- [Pearl Pet Care](pearl-pet-care_2026-12-07.json) — ペットの健康・食事・行動に関するAI回答に、資格を持つ獣医師が正誤の表示を付けると説明する。
+- [StrengthCode](strengthcode_2026-12-07.json) — 練習プログラムの検索・比較、使用重量や摂取エネルギーの推定、練習が停滞した際の一般的な整理を支援する。
+- [Joules](joules_2026-12-07.json) — 自転車トレーニングの履歴確認、週次計画、生活予定に応じた練習調整、完了記録とレース情報の整理を行う。
+- [Sina Connect](sina-connect_2026-12-07.json) — チュニジアの医師を専門・名前・場所で検索し、営業中の薬局を場所や近さで探す。フランス語・アラビア語・チュニジア方言での利用を告知。
+- [Endorphins Running](endorphins-running_2026-12-07.json) — 提供元は運動履歴を使うChatGPT連携を説明。ランニング、練習、レースについて登録済みの情報を参照する。
+- [PlateLens](platelens_2026-12-07.json) — 登録済みの食事、栄養、活動・水分・体重・エネルギー収支を確認する。別権限を付与した場合に血糖記録と計測日時・出典を表示する。
+- [Performance Signal](performance-signal_2026-12-07.json) — 既存のランニング記録をもとに距離・ペース・心拍・ピッチ・標高やレースを比較する。Stravaのエクスポート取り込みを案内し、詳細は記録内容に依存する。
+- [instingo - Schritte Challenge](instingo-schritte-challenge_2026-12-07.json) — 企業の歩数チャレンジの検索、仮想ルートやチーム対抗戦の比較、進め方・対応ウェアラブル・データ保護・健康保険による助成情報の照会を行う。
+- [Fitness Ledger](fitness-ledger_2026-12-07.json) — ChatGPT Libraryに食事、水分、体重の記録を残し、訂正履歴付きの日別集計と運動記録の照合を行う。欠測はゼロ扱いせず、食い違う資料は混ぜない。
+- [Running Workout](running-workout_2026-12-07.json) — Garmin利用のランナー・自転車・水泳向けに活動、プロフィール、レース目標、計画を参照し、構造化した練習をGarmin Connectに予定登録して時計へ同期する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
