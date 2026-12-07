@@ -1482,6 +1482,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Supabase](supabase_2026-12-07.json) — CodexでSupabaseプロジェクトを管理し、認証やPostgres活用の資料を参照する。（名簿の掲載IDと一致）
 - [Superhuman Mail](superhuman-mail_2026-12-07.json) — メール・カレンダーの検索、返信の下書きや予定の整理を支援する。（名簿の掲載IDと一致）
 
+### Dot詳細調査（2026-12-07・名簿ID照合第12バッチ）
+
+- [Supermetrics Marketing Agent](supermetrics-marketing-agent_2026-12-07.json) — 広告・SNS・ECなどの指標を集め、キャンペーンの見直しやレポート作成を支援する。（名簿の掲載IDと一致）
+- [Teams](teams-openai_2026-12-07.json) — Teamsの会話を探して要約し、許可された範囲で返信やPlanner作業を扱う。（名簿の掲載IDと一致）
+- [ThoughtSpot SpotterCode](thoughtspot-spottercode_2026-12-07.json) — ThoughtSpotの埋め込み分析やLiveboardの開発・管理を支援する。（名簿の掲載IDと一致）
+- [TickTick:To-Do List & Calendar](ticktick_2026-12-07.json) — タスクやリマインダーを整理し、カレンダーやタイムラインで予定を見渡す。（名簿の掲載IDと一致）
+- [TinyFish](tinyfish_2026-12-07.json) — Web調査やページ内容の整理、利用者が許可したサイトでの操作を支援する。（名簿の掲載IDと一致）
+- [Todoist](todoist_2026-12-07.json) — タスクやプロジェクトを整理し、期限やリマインダー、進捗を確認する。（名簿の掲載IDと一致）
+- [Trello](trello_2026-12-07.json) — Trelloのボードやカードを探し、予定に合わせてタスクを整理する。（名簿の掲載IDと一致）
+- [Tripsy](tripsy_2026-12-07.json) — 予約や宿泊先を含む旅行の予定を探し、日別の計画を整理する。（名簿の掲載IDと一致）
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

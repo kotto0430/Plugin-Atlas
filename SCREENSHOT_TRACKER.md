@@ -1847,3 +1847,10 @@ Runwayはモデル別条件、クレジット、入力素材と結果保存の�
 Shopify、Similarweb、Slack、Spreadsheets、Statsig、Stripe、Structured、Supabase、Superhuman Mailを公開掲載IDで既存名簿と照合し9件追加。Dot側詳細は1,219件（監査用除外）。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `3d39b17af32c896cb7195f79090b9001a4cafbfa`。名簿・サイト本体と元ブランチは変更なし。アプリへの接続、書込、送信、決済、購入なし。
 
 Slack・Statsigの権限、Spreadsheetsのローカル出力とライブ操作の区別、Superhuman Mailの提供元MCP条件を出典付きで整理。次はSupermetrics Marketing Agent、Teams、ThoughtSpot SpotterCode、TickTick、TinyFish、Todoist、Trello、Tripsyなどの既存名簿行を調べる。
+
+
+### Dot詳細調査（2026-12-07、既存名簿の公式ID照合・第12バッチ8件）
+
+Supermetrics Marketing Agent、Teams、ThoughtSpot SpotterCode、TickTick、TinyFish、Todoist、Trello、Tripsyを追加。今回2バッチ計17件が名簿と公式掲載IDで一致。Dot側個別詳細は1,227件（監査用除外）。Terra基準 `4048a0e342d67f3fb705db2f4a6aab4017550dc0`、開始時Dot `1ed06495bb9241e3b8a0e032ab200a2b17ba41a5`。アプリ接続、外部投稿、アカウント操作、送信・公開は未実施。名簿・公開画面は変更なし。
+
+次はVercel、vidIQ、Webflow、Windsor.ai、WisdomAI、Wix、WordPress等の公式IDと最新記録を照合。公式ID形式の候補が尽きたら、ローカル仮IDのAdobe、ClickUp、Magnific等のカードを、名簿の名称・表示された短い説明・元のスクリーンショット・現行公式カードと突き合わせる。B003では `apps.csv` と `rows.csv` から根拠画像と行を確認できる。名称や要約が似ているだけで確定せず、ローカルIDを保持し、確認できた正式掲載ID・根拠URL・日付を別記する。
