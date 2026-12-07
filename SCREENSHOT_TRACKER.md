@@ -1987,3 +1987,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [監査集計](inventory/roster_audits/health_finance_coverage_2026-12-07.json)、[健康の行別照合](inventory/roster_audits/health_finance_B008_health_2026-12-07.csv)、[金融の行別照合](inventory/roster_audits/health_finance_B009_finance_2026-12-07.csv)。健康は225枠・確認済み219固有名、金融は505枠・確認済み503固有名。詳細の公式IDと名簿IDの既存一致は健康1／金融2。同名候補は健康3／金融25（同一性は未確認）。健康215／金融476名称には調査した詳細の名称欄から候補がなかった。健康2枠と金融2枠は転写未確認のまま。既存詳細累計1,402件、追加と新規の旧掲載同定は0件。
 
 基準Dot `585b827ef0de0d7448718f9d59180785e85405ba`。次回は健康の1ページ目、COROS、Tredict、MyFitnessPal、FitAI Pro、Insight Timer、WeightWiseから。現行の同名カードの公開本文を予備確認したが、旧掲載との同定や詳細JSON化は未実施。元画像・名簿・既存詳細・公開画面は未変更。
+
+### Dot詳細調査（2026-12-07、健康枠・1ページ目左列の前半）
+
+[24名称の照合記録](inventory/roster_audits/health_1_2026-12-07.json)。現行公式カード15件、保留9件、旧掲載ID確定0件。詳細累計1,417件（監査除外）。CalioはChatGPT向け匿名読み取り専用と本体側の個人情報を区別。Kensoは外部AI連携のPro要件と個別機能、Insight Timerは情報の検索のみ、SnapCalはログイン前の試用と保存を分けた。FitAI ProはFitness AI Connectorとは別。医療判断・接続・入力・投稿・購入なし。元の名簿、既存詳細、公開画面は未変更。
+
+基準Dot `2132dfe1dc7d6af91aded4bed2b9fae96d7150b2`。次回は健康B008のp01L26以降（Zumba、GLHF、Rhizome AI、rit.runなど）から確認。表示名だけの候補では旧掲載を確定しない。
