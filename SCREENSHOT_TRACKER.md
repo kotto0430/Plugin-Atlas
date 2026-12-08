@@ -2431,3 +2431,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [教育PDFの基準集計](inventory/roster_audits/education_baseline_2026-12-08.json)で657表示枠・656名称、名簿の公式形式IDも既存詳細にある候補2枠（Consensus、Scite）。別のChrome記録は分母外。[初回14枠の照合](inventory/roster_audits/education_1_2026-12-08.json)で公式カード13件を追加。Consensusは再登録せず。詳細累計2,619件。ZoteroのCodex／デスクトップ条件、Scholar Sidekickの25件上限、教材クイズと生徒データの境界を記録。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
 
 基準Dot `ff67c4854263f41e1465421adf69ce3d7c5a7cb1`。次はB012 p01L15（Life Sciences NGS Analysisは用途の安全性・公開情報の確認範囲を先に判断）、p01L16以降へ。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 1ページ目左列中盤）
+
+[22表示枠の照合記録](inventory/roster_audits/education_2_2026-12-08.json)。公式カード20件、個別説明未取得1件、今回の対象外1件。詳細累計2,639件。PaperDockのバイナリ置換と復旧不可、Studocuの通常投稿と認証済み学習プロジェクトの違い、Fiveableの認証前後を記録。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
+
+基準Dot `8f000f60c3f3bea229fb3bc98070c03af4d81431`。次はB012 p01L37（Quiz My Notes by Trivana）以降。
