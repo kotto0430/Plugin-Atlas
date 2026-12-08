@@ -4498,6 +4498,29 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [WHAT Shipping](what-shipping_2026-12-08.json)
 
 
+### B013 Business Chrome別採取・第4次（2026-12-08）
+
+- [Wilfie](wilfie_2026-12-08.json)
+- [Settle](settle_2026-12-08.json)
+- [Telon Erasure Triage](telon-erasure-triage_2026-12-08.json)
+- [Boardy](boardy_2026-12-08.json)
+- [NuSpark Client Workbench](nuspark-client-workbench_2026-12-08.json)
+- [Basedash](basedash_2026-12-08.json)
+- [FindAffiliates](findaffiliates_2026-12-08.json)
+- [CreativeSign](creativesign_2026-12-08.json)
+- [Goalie](goalie_2026-12-08.json)
+- [GoNoGo](gonogo_2026-12-08.json)
+- [SAMOS e-commerce](samos-e-commerce_2026-12-08.json)
+- [Seller AutoBusiness: Fcommerce](seller-autobusiness-fcommerce_2026-12-08.json)
+- [UK Sponsor — RegEvidenceHub](uk-sponsor-regevidencehub_2026-12-08.json)
+- [CleanWhale Booking](cleanwhale-booking_2026-12-08.json)
+- [PickFu](pickfu_2026-12-08.json)
+- [LogMeIn Resolve](logmein-resolve_2026-12-08.json)
+- [CreatorCloser IA](creatorcloser-ia_2026-12-08.json)
+- [Drive Commerce Customizer](drive-commerce-customizer_2026-12-08.json)
+- [The Prompting Company](the-prompting-company_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

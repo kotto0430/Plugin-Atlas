@@ -2854,3 +2854,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - chrome-0041–chrome-0060。候補20件、詳細19件追加（公式カード13、提供元資料6）、既存参照0、保留1。累計3,827件。PDFの637枠とは別。名簿3,941件は変更なし。
 - Razorpay ACE Marketplaceは既存の加盟店向けRazorpayと区別（提供元資料のみ）。SuperBooksは請求送信と送金不可を区別。Amazon Product Researchは提供元・掲載IDを特定できず保留。
 - [照合記録](inventory/roster_audits/business_chrome_3_2026-12-08.json)。次は `chrome-0061 Wilfie`。旧掲載ID・実動作は未確認。
+
+### B013 Business Chrome別採取 第4次（2026-12-08 JST）
+
+- chrome-0061–chrome-0080。候補20件、詳細19件追加（公式カード19、提供元資料0）、既存参照0、保留1。累計3,846件。PDFの637枠とは別。名簿3,941件は変更なし。
+- Settleは米国公共調達向けの同名現行カードを記録し、請求・支払い製品や投票サービスとは区別。Goalieは商標検索。Radar Scoutは掲載特定を保留。
+- [照合記録](inventory/roster_audits/business_chrome_4_2026-12-08.json)。次は `chrome-0081 Market AutoPilot`。旧掲載ID・実動作は未確認。
