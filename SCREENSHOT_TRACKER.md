@@ -3100,3 +3100,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [旅行8行の再照合](inventory/roster_audits/travel_publisher_recheck_1_2026-12-09.json)。Awayfolkは提供元の公開ページから現行公式IDと本文を確認。既存詳細に補足し、同行者への旅程共有と、予約確認の保存は新規予約ではない点を記録。
 - 6行は公式ディレクトリの検索索引に同名・表記違いがあるが個別本文未取得。FlightSeatMapは提供元資料のみ。旧掲載ID確定なし。詳細4,070件・名簿3,941行のまま。
 - 次はCarJet、GoVola、TomTom Mapsなど、提供元の導線から個別カードを追える旅行候補。接続・予約は行わない。
+
+### 提供元資料のみだった旅行10候補・公式カードの再確認 第2次（2026-12-09 JST）
+
+- [旅行10行の再照合](inventory/roster_audits/travel_publisher_recheck_2_2026-12-09.json)。VoyageHacksの明示ID付き公式カードを確認。現在本文は10言語、以前の索引は11言語。原因は未確認。公開カードは読み取り専用で、料金・空きのリアルタイム確認や予約・支払いは対象外。
+- 6件は公式ディレクトリの索引のみ、3件は提供元資料のみ。個別カード本文とディレクトリ、独自MCPの説明を分けた。旧掲載IDは新たに確定せず、詳細4,070件・名簿3,941行のまま。
+- 次はDFW International Airport、chucho — Book Direct、Nantes IA par Infotan、Piazza in Festaなどの未再照合候補。接続・注文なし。
