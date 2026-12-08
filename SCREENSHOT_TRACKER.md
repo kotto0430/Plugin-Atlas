@@ -3238,3 +3238,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/finance_recheck_10_2026-12-09.json)。公式カード明示ID付き10件を追加。累計4,231件、名簿3,941行。旧掲載IDと同一とは確定していない。
 - Tallyのジャーナルと発注の区別、FinPilotの手入力データと銀行非接続、Addyの書類依頼に必要な送信操作、SecureLendの紹介と融資審査の違いを記録。
 - 金融B009の未照合行から、MSCI Connector、Pretto、Refermate、Pine Labs Payment Assistant、Midpointとは別の価格照会候補などの候補を再確認。決済・発注・個人データの入力はしない。
+
+### 金融の保留10行・公開カード再照合 第11次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/finance_recheck_11_2026-12-09.json)。公式カード明示ID付き10件を追加。累計4,241件、名簿3,941行。旧掲載IDと同一とは確定していない。
+- Bankrateは前回の候補IDと同じ公式カードの本文を確認。InsurConnectの検索と第三者への紹介、PGicoverの概算と外部申込、Pine Labsの決済照会と実行を区別。
+- 金融B009の未照合行から、MSCI Connector、Pretto、Refermate、In Practise、Melhor等の残る候補の候補を再確認。決済・発注・個人データの入力はしない。
