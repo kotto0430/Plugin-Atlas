@@ -2866,3 +2866,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - chrome-0081–chrome-0100。候補20件、詳細20件追加（公式カード19、提供元資料1）、既存参照0、保留0。累計3,866件。PDFの637枠とは別。名簿3,941件は変更なし。
 - GEO Prompts & Content Analysisは別製品MY EPKへの誤リンクを除外し正しいカードを確認。Folderly AIの公開未掲載の旧記述は現行カードと区別。CJdropshippingは提供元資料のみ。
 - [照合記録](inventory/roster_audits/business_chrome_5_2026-12-08.json)。次は `chrome-0101 Chasync`。旧掲載ID・実動作は未確認。
+
+### B013 Business Chrome別採取 第6次（2026-12-08 JST）
+
+- chrome-0101–chrome-0120。候補20件、詳細19件追加（公式カード18、提供元資料1）、既存参照0、保留1。累計3,885件。PDFの637枠とは別。名簿3,941件は変更なし。
+- YouTube Shorts by 1SocialのカードIDと接続先コネクタID、EasyJobsの同名別サービス、Velaris BasicとIntelligenceを区別。Phasioは公開中の価格式更新が即時反映。
+- [照合記録](inventory/roster_audits/business_chrome_6_2026-12-08.json)。次は `chrome-0121 Navo24 Container Tracking`。旧掲載ID・実動作は未確認。

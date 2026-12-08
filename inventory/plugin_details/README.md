@@ -4545,6 +4545,29 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Social Growth Engineers](social-growth-engineers_2026-12-08.json)
 
 
+### B013 Business Chrome別採取・第6次（2026-12-08）
+
+- [Chasync](chasync_2026-12-08.json)
+- [YouTube Shorts by 1Social](youtube-shorts-by-1social_2026-12-08.json)
+- [More Good Reviews](more-good-reviews_2026-12-08.json)
+- [Backlinksbeheer](backlinksbeheer_2026-12-08.json)
+- [FRANSE](franse_2026-12-08.json)
+- [QUESTIONSTAR](questionstar_2026-12-08.json)
+- [Social Magnum](social-magnum_2026-12-08.json)
+- [Alpenmarketing SEO-Audit](alpenmarketing-seo-audit_2026-12-08.json)
+- [Hermes IA](hermes-ia_2026-12-08.json)
+- [LexGO Jobs](lexgo-jobs_2026-12-08.json)
+- [CRM do Jordão](crm-do-jord-o_2026-12-08.json)
+- [IRIS AI](iris-ai_2026-12-08.json)
+- [EasyJobs](easyjobs_2026-12-08.json)
+- [Malgai](malgai_2026-12-08.json)
+- [Phasio](phasio_2026-12-08.json)
+- [allmanager](allmanager_2026-12-08.json)
+- [G2X](g2x_2026-12-08.json)
+- [Signal Six](signal-six_2026-12-08.json)
+- [Velaris Intelligence](velaris-intelligence_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
