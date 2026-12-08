@@ -3154,3 +3154,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/travel_hold_recheck_6_2026-12-09.json)。Meeters、Porcel hotels、ChillMaps、Verne、How is my trip?、Fly Travel Albania、LINEAR Magazine、Jettlyの8件を明示ID付きで追加。累計4,109件、名簿3,941行。
 - Verneの編集・削除と読み取りを区別。Porcel hotelsは予約コード等の入力が必要な操作を案内するが実入力なし。LINEAR MagazineとJettlyは外部の予約確定経路を保存。McDreams HotelsとIvonは本文未取得。
 - 次はVize Rehberim、Mercury Jets、James Villas、Musafir.com、pickthehotelなど未再照合の保留。接続・決済・旧掲載IDの確定なし。
+
+### 旅行の保留10行・公開カード再照合 第7次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/travel_hold_recheck_7_2026-12-09.json)。Vize Rehberim、Mercury Jets、James Villas、Musafir.com: Visa & Travel、pickthehotel、Nieves Alaska Relocation、Mimo、Pilot、Plan Your Tripの9件を明示ID付きで追加。累計4,118件、名簿3,941行。
+- 査証検索は対象旅券・地域と情報提供の範囲を記録し、公式の査証要件・申請・許可と区別。Mimoは拠点検索と実機の貸し出しを、Plan Your Tripは表示名の空白違いを記録。Zippyは対象カード未確認。
+- 次はOver The Planet、COooL、Goldsainte Hotels、Tixxlyなど未再照合の固有名。接続・申請・決済・旧掲載IDの確定なし。
