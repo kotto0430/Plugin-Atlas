@@ -4128,6 +4128,30 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [CloudX](cloudx_2026-12-08.json)
 
 
+### Business・第20次（2026-12-08）
+
+- [UMT-CAR Assistent](umt-car-assistent_2026-12-08.json)
+- [Quotient](quotient_2026-12-08.json)
+- [AppReviewBot](appreviewbot_2026-12-08.json)
+- [EZFlow Pro](ezflow-pro_2026-12-08.json)
+- [ExpenseOS](expenseos_2026-12-08.json)
+- [YouEx.ai](youex-ai_2026-12-08.json)
+- [SalesEQ](saleseq_2026-12-08.json)
+- [AthenaHQ](athenahq_2026-12-08.json)
+- [Strella](strella_2026-12-08.json)
+- [Kactus](kactus_2026-12-08.json)
+- [Spacebring](spacebring_2026-12-08.json)
+- [Canny](canny_2026-12-08.json)
+- [Clerky](clerky_2026-12-08.json)
+- [Tropic](tropic_2026-12-08.json)
+- [Voluum](voluum_2026-12-08.json)
+- [Clera](clera_2026-12-08.json)
+- [Muninx](muninx_2026-12-08.json)
+- [Influencer Hero](influencer-hero_2026-12-08.json)
+- [Nashville Real Estate AI](nashville-real-estate-ai_2026-12-08.json)
+- [nowo Immobilien](nowo-immobilien_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
