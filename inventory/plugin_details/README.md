@@ -3281,6 +3281,27 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [MentorCruise](mentorcruise_2026-12-08.json) — メンターを候補検索し、提供元のChatGPT向け資料ではアカウント接続後に応募・連絡・支払い・面談予約を扱うと説明。
 - [Boluda](boluda_2026-12-08.json) — Boluda.comの公開カタログからコース、レッスン、ポッドキャストを比較し、編集可能な学習計画を作る。
 
+- [TTMNG Public](ttmng-public_2026-12-08.json) — TTMNGの用語と公開知識記録をタイ語・スペイン語・イタリア語で参照する。
+- [Bodhaka Virtual Labs](bodhaka-virtual-labs_2026-12-08.json) — チャット内の描画面で、回路、力学・光学の図、元素と結合などの基礎を視覚的に学ぶ。
+- [Flashcards by Flash](flashcards-by-flash_2026-12-08.json) — メモ・PDF・スライド、題材や会話から暗記カードを作り、FSRSによる間隔反復で画面または音声を使って復習する。
+- [Digital Compass](digital-compass_2026-12-08.json) — 詐欺やアカウント紛失などに対して、初動・避けること・公的な連絡先と予防策を国別の9言語ガイドで確認する。
+- [NoBrainner](nobrainner_2026-12-08.json) — 学習進捗、統計、カード内容を読み、弱点を確認。デッキ・カードの作成・取込・整理・削除と設定変更を行う。
+- [MolChart](molchart_2026-12-08.json) — 分子構造と反応の図を描画・編集し、別形式に出力する化学作図アプリ。
+- [Powers Index](powers-index_2026-12-08.json) — 大学管理者が、ガバナンス、財務、運用、入学、外部環境など12の観点から機関の課題や注意点を整理する。
+- [SRS (Spaced Repitation System)](srs-spaced-repitation-system_2026-12-08.json) — 科目・トピックに教材、ノート、コード例や参照リンクを分けて記録し、学習済みの項目を間隔反復で復習する。
+- [Vitark](vitark_2026-12-08.json) — インドの最高裁・高裁、利用可能な審判所や規制機関の判断、法令を検索し、出典IDや制約を確認する。
+- [Dewey Data](dewey-data_2026-12-08.json) — Deweyの学術向けデータセットを検索し、収録範囲、構造、詳細情報とダウンロード用サンプルを確認する。
+- [Math Solver](math-solver_2026-12-08.json) — 学校数学と関連科目の問題を段階的に解き、計算を見直し、考え方を説明し、関連練習を3問提示する。
+- [Research](research_2026-12-08.json) — 技術・製品に関する調査を出典優先のリサーチに回し、実装を始めず根拠付きの結果を返すという説明。
+- [HiTCF](hitcf_2026-12-08.json) — TCF Canadaのフランス語話す試験を想定したTâche 1〜3を練習し、発音、語彙、文法、課題達成度とCEFR/NCLCの目安を確認する。
+- [TeX64](tex64_2026-12-08.json) — 講義資料から日本語ノート、試験要約、演習、簡易レポートを作り、図表・値と出典を維持した編集可能な下書きとプレビュー付きPDFを出す。
+- [QuizStage](quizstage_2026-12-08.json) — 本人のクイズ番組を一覧・参照し、新規作成、構成やカテゴリを管理し、通常問題カードを編集する。
+- [Học Y](hoc-y_2026-12-08.json) — 医学部1〜6年向けに、自習資料の理解、基礎概念、症状の整理、MCQ/SBA、仮想症例と復習を支援する。
+- [Admit Coach University Finder](admit-coach-university-finder_2026-12-08.json) — 米国の大学3,500校超から立地、専攻、認定、締切、費用などで探し、入試・学費・援助・卒業率・収入を比較する。
+- [Skillsail](skillsail_2026-12-08.json) — スライド、クイズ、活動、画像・動画・音声付き研修を作り、インラインで確認、翻訳、リンクやテンプレート共有をする。
+- [WordByWord – Learn Languages](wordbyword-learn-languages_2026-12-08.json) — 50超の言語の単語・表現を、訳と例文付きのコレクションに登録し、進捗を見ながら学習中の語彙で個別練習を作る。
+- [IELTS Speaking Simulator](ielts-speaking-simulator_2026-12-08.json) — IELTSのスピーキング試験を模擬し、題材と会話のフィードバックを受ける。音声モードを案内する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
