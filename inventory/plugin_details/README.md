@@ -4247,6 +4247,30 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [New York LLC Publication](new-york-llc-publication_2026-12-08.json)
 
 
+### Business・第25次（2026-12-08）
+
+- [Chat Estelar](chat-estelar_2026-12-08.json)
+- [enercity](enercity_2026-12-08.json)
+- [SynPulse](synpulse_2026-12-08.json)
+- [ecoExperten Energieausweis](ecoexperten-energieausweis_2026-12-08.json)
+- [Appbot](appbot_2026-12-08.json)
+- [Knottle](knottle_2026-12-08.json)
+- [Qualyteam](qualyteam_2026-12-08.json)
+- [marketingjobs.fyi](marketingjobs-fyi_2026-12-08.json)
+- [Connhex](connhex_2026-12-08.json)
+- [Simmie](simmie_2026-12-08.json)
+- [WASK](wask_2026-12-08.json)
+- [Velaris Basic](velaris-basic_2026-12-08.json)
+- [Lumini](lumini_2026-12-08.json)
+- [HomePins](homepins_2026-12-08.json)
+- [Noah](noah_2026-12-08.json)
+- [LegisGraph](legisgraph_2026-12-08.json)
+- [Bionic Business Energy](bionic-business-energy_2026-12-08.json)
+- [Pattern Intelligence](pattern-intelligence_2026-12-08.json)
+- [Zeck](zeck_2026-12-08.json)
+- [Ausschreibungsagenten.de](ausschreibungsagenten-de_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

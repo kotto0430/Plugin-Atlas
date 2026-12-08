@@ -2781,3 +2781,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - `p06L07–p06L26`：20枠の公式カードを確認し詳細19件追加・既存記録参照1件。累計3,620件、旧掲載IDは新規確定なし。
 - Meticulateは現行IDが既存記録と一致し再登録なし。Solibo Homeの事前確認前の一時保存、Dynamoiの有料施策・送金・配信不可を区別。
 - [第24次の照合記録](inventory/roster_audits/business_24_2026-12-08.json)。次は `p06L27 Chat Estelar`。名簿・原資料・公開版・Terra作業ブランチは変更なし。
+
+### B013 Business 第25次調査（2026-12-08 JST）
+
+- `p06L27–p06L46`：20枠を照合（公式カード19、提供元の説明1件）し詳細20件追加。累計3,640件、旧掲載IDは新規確定なし。
+- Knottleは提供元によるChatGPTの照会中心の説明を記録、公式カードIDは未確認。ecoExpertenは入力確認が無料で、明示同意後もメールリンクを押すまで注文未確定。
+- [第25次の照合記録](inventory/roster_audits/business_25_2026-12-08.json)。次は `p06R01 Lightbringer`。名簿・原資料・公開版・Terra作業ブランチは変更なし。
