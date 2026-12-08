@@ -4865,6 +4865,18 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [DoYouSpain](doyouspain_2026-12-09.json)
 - [Mitsis Hotels](mitsis-hotels_2026-12-09.json)
 
+### 旅行・保留の再確認 第5次（2026-12-09）
+
+- [Michi - Travel App](michi-travel-app_2026-12-09.json)
+- [Carhopp](carhopp_2026-12-09.json)
+- [eSIMFOX](esimfox_2026-12-09.json)
+- [One Step Travel](one-step-travel_2026-12-09.json)
+- [Secret World — Hidden Gems](secret-world-hidden-gems_2026-12-09.json)
+- [TripPocket](trippocket_2026-12-09.json)
+- [MTX Connect: eSIM + Travel SIM](mtx-connect-esim-travel-sim_2026-12-09.json)
+- [KoalasTrip Excursions & Trips](koalastrip-excursions-trips_2026-12-09.json)
+- [SoloWay — Bus Tickets](soloway-bus-tickets_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

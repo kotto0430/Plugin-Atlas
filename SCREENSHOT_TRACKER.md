@@ -3142,3 +3142,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/travel_hold_recheck_4_2026-12-09.json)。Holiday Autos、The Peninsula、HopeGoo、StayVisible、Instafan、Bangkok Got Me、Flightcat、DoYouSpain、Mitsis Hotelsの9件を明示ID付きで追加。うちMitsis Hotelsは前回保留から再照合。累計4,092件、名簿3,941行。
 - Bangkok Got Meの公開旅程への保存条件と外部サイトの共有を区別。The Peninsulaはホテルのブランドと表示提供元Aven Hospitalityを区別。WonderKitは旅行用の索引のみで、同名の無関係製品とは結び付けない。
 - 次は残りの保留の固有名から、外部索引はURLへの導線に限り、公式本文・掲載IDを再確認する。予約・接続、旧掲載IDの確定なし。
+
+### 旅行の保留10行・公開カード再照合 第5次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/travel_hold_recheck_5_2026-12-09.json)。Michi、Carhopp、eSIMFOX、One Step Travel、Secret World、TripPocket、MTX Connect、KoalasTrip、SoloWayの9件を追加。明示ID付き8件と固有URLの本文1件。累計4,101件、名簿3,941行。
+- Michiは確認後に実際の旅程に反映するとの説明。KoalasTripはカード名とアプリ欄表記を別に保存。Secret Worldの個人情報を扱わない説明とOpenAIの接続時の一般注意を区別。
+- WIZZ Link flight searchは外部索引のみで本文を取得できず保留。次はMeeters、Porcel hotels、McDreams Hotelsなど未再照合の固有名。接続・購入・旧掲載IDの確定なし。
