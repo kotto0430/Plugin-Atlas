@@ -3118,3 +3118,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [旧カバレッジと最新の照合結果](inventory/roster_audits/travel_provider_consolidated_2026-12-09.json)。提供元資料のみ30行のうち、Awayfolk、VoyageHacks、Kosher Compassの3行で現行カード本文を確認。17行は索引あり本文なし、9行は提供元資料のみ、ReelzyはID候補あり本文未取得。
 - 最新区分は公式名簿ID一致2、現行カード候補484（表記違い2を含む）、提供元資料まで27、保留90、再掲1。旧掲載IDの進展・ファイル新規追加なし。累計は名簿3,941行・詳細4,070件。
 - 次は90保留のうち提供元を識別できる固有名から、公開カードを確認する。接続・予約は行わない。
+
+### 旅行の保留10行・公開カード再照合 第1次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/travel_hold_recheck_1_2026-12-09.json)。BreckenWander Travel、trivago、TABLEALLの現行カード詳細を3件追加。うち明示IDは1件、2件は固有URLで本文を確認。旧掲載IDは未確定。累計4,073件、名簿3,941行。
+- BreckenWanderは連携専用の方針に見積記録約30分・通常ログ短期保管と記載。OpenAIの一般注意と、提供元の「会話は取得しない」を併記。TABLEALLは依頼と確定、カード内と外部支払いを区別。
+- IHGは提供元の案内まで、Swarmは索引まで。その他5件は保留。次はCheapOair、Meow Map、Sunny Cars、Momegoなどの固有名を優先する。
