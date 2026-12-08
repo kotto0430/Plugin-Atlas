@@ -1,0 +1,2570 @@
+{
+  "rechecked_on": "2026-12-08",
+  "timezone": "Asia/Tokyo",
+  "baseline_dot_commit": "FETCH_HEAD",
+  "scope": "B005画像台帳の全167位置・166名称の既存根拠を再集計。今回の再集計では外部カードを再取得していない。",
+  "source_rows": "inventory/B005_communication/rows.csv",
+  "summary": {
+    "image_positions": 167,
+    "distinct_names": 166,
+    "coverage_by_status": {
+      "roster_official_id_match": 7,
+      "current_card_same_name": 137,
+      "current_card_variant": 3,
+      "provider_only": 14,
+      "hold": 5
+    },
+    "detail_paths_referenced": 161,
+    "current_candidate_card_url_ids": 65,
+    "cumulative_detail_files": 4018,
+    "new_historical_pdf_listing_ids": 0
+  },
+  "method": [
+    "画像位置と名称で行別監査を接続。Unicode NFKC・空白・大文字小文字のみ正規化。再掲は名称単位に集計。",
+    "名簿の公式ID一致は既存の公式URL照合結果を採用。旧画像からのID復元とは区別。",
+    "現行カード・提供元のみ・保留を分け、名前だけの詳細候補は確定扱いしない。現行カードURLにIDが含まれないものは数え上げない。",
+    "記録の存在と旧掲載の同一性、動作、翻訳及び本番反映は別。"
+  ],
+  "rows": [
+    {
+      "name": "Gmail",
+      "roster_id": "plugin_connector_1p_95d39881713c8191931482a62d6edff9",
+      "source_row_ids": [
+        "p01L01"
+      ],
+      "status": "roster_official_id_match",
+      "detail_path": "inventory/plugin_details/gmail-openai_2026-12-07.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_95d39881713c8191931482a62d6edff9",
+      "audit_refs": [
+        "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+      ]
+    },
+    {
+      "name": "Slack",
+      "roster_id": "plugin_asdk_app_69a1d78e929881919bba0dbda1f6436d",
+      "source_row_ids": [
+        "p01L02"
+      ],
+      "status": "roster_official_id_match",
+      "detail_path": "inventory/plugin_details/slack-chatgpt_2026-12-07.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69a1d78e929881919bba0dbda1f6436d",
+      "audit_refs": [
+        "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+      ]
+    },
+    {
+      "name": "Teams",
+      "roster_id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "source_row_ids": [
+        "p01L03"
+      ],
+      "status": "roster_official_id_match",
+      "detail_path": "inventory/plugin_details/teams-openai_2026-12-07.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "audit_refs": [
+        "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+      ]
+    },
+    {
+      "name": "Rhythm AI Personality Tuner",
+      "roster_id": "atlas-pdf-rhythm-ai-personality-tuner",
+      "source_row_ids": [
+        "p01L04"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/rhythm-ai-personality-tuner-2026-12-07.json",
+      "detail_title": "Rhythm AI Personality Tuner",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5a888639c88191bdce50fdcf90c1b5",
+      "audit_refs": [
+        "inventory/roster_audits/productivity_communication_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a5a888639c88191bdce50fdcf90c1b5"
+    },
+    {
+      "name": "Superhuman Mail",
+      "roster_id": "plugin_asdk_app_69a21e4058dc8191a6220fa911310d7b",
+      "source_row_ids": [
+        "p01L05"
+      ],
+      "status": "roster_official_id_match",
+      "detail_path": "inventory/plugin_details/superhuman-mail_2026-12-07.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69a21e4058dc8191a6220fa911310d7b",
+      "audit_refs": [
+        "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+      ]
+    },
+    {
+      "name": "Werify",
+      "roster_id": "atlas-pdf-werify",
+      "source_row_ids": [
+        "p01L06"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/werify-2026-12-07.json",
+      "detail_title": "Werify",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a70acb6aae4819199d90bb175f2c227",
+      "audit_refs": [
+        "inventory/roster_audits/productivity_communication_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a70acb6aae4819199d90bb175f2c227"
+    },
+    {
+      "name": "CALL-E",
+      "roster_id": "atlas-pdf-call-e",
+      "source_row_ids": [
+        "p01L07"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/call-e_2026-12-07.json",
+      "detail_title": "CALL-E",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6985b1b1d23081919592a355865b08c2",
+      "audit_refs": [
+        "inventory/roster_audits/communication_2_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6985b1b1d23081919592a355865b08c2"
+    },
+    {
+      "name": "AI Roleplay Chat Simulator",
+      "roster_id": "atlas-pdf-ai-roleplay-chat-simulator",
+      "source_row_ids": [
+        "p01L08"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/ai-roleplay-chat-simulator_2026-12-08.json",
+      "detail_title": "AI Roleplay Chat Simulator",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69b184a609e881919dea5be720cd7933?locale=id-ID",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_69b184a609e881919dea5be720cd7933"
+    },
+    {
+      "name": "Publora",
+      "roster_id": "atlas-pdf-publora",
+      "source_row_ids": [
+        "p01L09"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/publora_2026-12-08.json",
+      "detail_title": "Publora",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7074e91c008191942479b885fb0d9b",
+      "audit_refs": [
+        "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a7074e91c008191942479b885fb0d9b"
+    },
+    {
+      "name": "AT&T",
+      "roster_id": "atlas-pdf-at-t",
+      "source_row_ids": [
+        "p01L10"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/at-t-2026-12-07.json",
+      "detail_title": "AT&T",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69cd81e0f90c8191812ac45be244d9ab",
+      "audit_refs": [
+        "inventory/roster_audits/productivity_communication_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_69cd81e0f90c8191812ac45be244d9ab"
+    },
+    {
+      "name": "Postiz",
+      "roster_id": "atlas-pdf-postiz",
+      "source_row_ids": [
+        "p01L11"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/postiz-2026-12-07.json",
+      "detail_title": "Postiz",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aaaf1a529808191a2a15fde824bb013",
+      "audit_refs": [
+        "inventory/roster_audits/productivity_communication_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6aaaf1a529808191a2a15fde824bb013"
+    },
+    {
+      "name": "Speko",
+      "roster_id": "atlas-pdf-speko",
+      "source_row_ids": [
+        "p01L12"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/speko_2026-12-07.json",
+      "detail_title": "Speko",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a88aa7070e88191b5825453492c5cf5",
+      "audit_refs": [
+        "inventory/roster_audits/communication_2_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a88aa7070e88191b5825453492c5cf5"
+    },
+    {
+      "name": "NoPressure",
+      "roster_id": "atlas-pdf-nopressure",
+      "source_row_ids": [
+        "p01L13"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/nopressure_2026-12-08.json",
+      "detail_title": "NoPressure",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a844c160294819182f94c6f137ff780?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a844c160294819182f94c6f137ff780"
+    },
+    {
+      "name": "TIM Brasil",
+      "roster_id": "atlas-pdf-tim-brasil",
+      "source_row_ids": [
+        "p01L14"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/tim-brasil-2026-12-07.json",
+      "detail_title": "TIM Brasil",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a209ccc3df881919c7046091d790d8e",
+      "audit_refs": [
+        "inventory/roster_audits/productivity_communication_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a209ccc3df881919c7046091d790d8e"
+    },
+    {
+      "name": "Send Postcard",
+      "roster_id": "atlas-pdf-send-postcard",
+      "source_row_ids": [
+        "p01L15"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/send-postcard_2026-12-07.json",
+      "detail_title": "Send Postcard",
+      "source_url": "https://chatgpt.com/plugins/send-postcard",
+      "audit_refs": [
+        "inventory/roster_audits/communication_2_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Tella",
+      "roster_id": "atlas-pdf-tella",
+      "source_row_ids": [
+        "p01L16"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/tella-2026-12-07.json",
+      "detail_title": "Tella",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7026f78434819186579d93d20ab38b?open_in_app=",
+      "audit_refs": [
+        "inventory/roster_audits/productivity_communication_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a7026f78434819186579d93d20ab38b"
+    },
+    {
+      "name": "Breakreach",
+      "roster_id": "atlas-pdf-breakreach",
+      "source_row_ids": [
+        "p01L17"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/breakreach-2026-12-07.json",
+      "detail_title": "Breakreach",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8aaf3384cc819180960e9c69f0b483",
+      "audit_refs": [
+        "inventory/roster_audits/productivity_communication_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a8aaf3384cc819180960e9c69f0b483"
+    },
+    {
+      "name": "TG Finder",
+      "roster_id": "atlas-pdf-tg-finder",
+      "source_row_ids": [
+        "p01L18"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/tg-finder_2026-12-08.json",
+      "detail_title": "TG Finder",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8cd16b004c8191b881c13a934d8c61",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a8cd16b004c8191b881c13a934d8c61"
+    },
+    {
+      "name": "Telepath — Telegram Connector",
+      "roster_id": "atlas-pdf-telepath-telegram-connector",
+      "source_row_ids": [
+        "p01L19"
+      ],
+      "status": "current_card_variant",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/telepath-telegram-connector_2026-12-08.json",
+      "detail_title": "Telegram by Telepath",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abf52c5b19c8191b1f93a8767c23dae",
+      "audit_refs": [
+        "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6abf52c5b19c8191b1f93a8767c23dae"
+    },
+    {
+      "name": "House of Prayer by Melorna",
+      "roster_id": "atlas-pdf-house-of-prayer-by-melorna",
+      "source_row_ids": [
+        "p01L20"
+      ],
+      "status": "provider_only",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/house-of-prayer-by-melorna_2026-12-07.json",
+      "detail_title": "House of Prayer by Melorna",
+      "source_url": "https://melorna.com/connect",
+      "audit_refs": [
+        "inventory/roster_audits/communication_10_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "LMGram",
+      "roster_id": "atlas-pdf-lmgram",
+      "source_row_ids": [
+        "p01L21"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/lmgram_2026-12-07.json",
+      "detail_title": "LMGram",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a34146ad96c81918708bb6d4e4e6bba",
+      "audit_refs": [
+        "inventory/roster_audits/communication_2_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a34146ad96c81918708bb6d4e4e6bba"
+    },
+    {
+      "name": "Relationship Reply Coach",
+      "roster_id": "atlas-pdf-relationship-reply-coach",
+      "source_row_ids": [
+        "p01L22"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/relationship-reply-coach_2026-12-07.json",
+      "detail_title": "Relationship Reply Coach",
+      "source_url": "https://chatgpt.com/plugins/relationship-reply-coach",
+      "audit_refs": [
+        "inventory/roster_audits/communication_10_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Never Boring AI",
+      "roster_id": "atlas-pdf-never-boring-ai",
+      "source_row_ids": [
+        "p01L23"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/never-boring-ai_2026-12-08.json",
+      "detail_title": "Never Boring AI",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa1605d5f5c81919c227940a0206a7f?open_in_app=",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6aa1605d5f5c81919c227940a0206a7f"
+    },
+    {
+      "name": "UNIFIELD",
+      "roster_id": "atlas-pdf-unifield",
+      "source_row_ids": [
+        "p01L24"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/unifield_2026-12-08.json",
+      "detail_title": "UNIFIELD",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a42a564c2988191b1f7bcbc14a1fdf9?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a42a564c2988191b1f7bcbc14a1fdf9"
+    },
+    {
+      "name": "PlaybookUX",
+      "roster_id": "atlas-pdf-playbookux",
+      "source_row_ids": [
+        "p01L25"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/playbookux_2026-12-08.json",
+      "detail_title": "PlaybookUX",
+      "source_url": "https://chatgpt.com/plugins/playbookux",
+      "audit_refs": [
+        "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+      ]
+    },
+    {
+      "name": "GoProfiles",
+      "roster_id": "atlas-pdf-goprofiles",
+      "source_row_ids": [
+        "p01L26"
+      ],
+      "status": "provider_only",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/goprofiles_2026-12-07.json",
+      "detail_title": "GoProfiles",
+      "source_url": "https://www.goprofiles.io/blog/whats-new-in-goprofiles-q3-2026/",
+      "audit_refs": [
+        "inventory/roster_audits/communication_2_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Balsio",
+      "roster_id": "atlas-pdf-balsio",
+      "source_row_ids": [
+        "p01L27"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/balsio_2026-12-08.json",
+      "detail_title": "Balsio",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a69de26852081918a58fceabac1bd8d",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a69de26852081918a58fceabac1bd8d"
+    },
+    {
+      "name": "camelBots",
+      "roster_id": "atlas-pdf-camelbots",
+      "source_row_ids": [
+        "p01L28"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/camelbots_2026-12-08.json",
+      "detail_title": "camelBots",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac95514f24081918d463397018c20bf?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ac95514f24081918d463397018c20bf"
+    },
+    {
+      "name": "FiraPhone",
+      "roster_id": "atlas-pdf-firaphone",
+      "source_row_ids": [
+        "p01L29"
+      ],
+      "status": "provider_only",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/firaphone_2026-12-07.json",
+      "detail_title": "FiraPhone",
+      "source_url": "https://www.firaphone.com/support",
+      "audit_refs": [
+        "inventory/roster_audits/communication_2_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Salesmsg",
+      "roster_id": "atlas-pdf-salesmsg",
+      "source_row_ids": [
+        "p01L30"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/salesmsg-2026-12-07.json",
+      "detail_title": "Salesmsg",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a709a8c0d9481919e718d3016a3d57f",
+      "audit_refs": [
+        "inventory/roster_audits/productivity_communication_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a709a8c0d9481919e718d3016a3d57f"
+    },
+    {
+      "name": "mailmcp",
+      "roster_id": "atlas-pdf-mailmcp",
+      "source_row_ids": [
+        "p01L31"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/mailmcp_2026-12-08.json",
+      "detail_title": "mailmcp",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac5586e930c8191bb9422874431dd3e?open_in_app=",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ac5586e930c8191bb9422874431dd3e"
+    },
+    {
+      "name": "Drag",
+      "roster_id": "atlas-pdf-drag",
+      "source_row_ids": [
+        "p01L32"
+      ],
+      "status": "provider_only",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/drag_2026-12-07.json",
+      "detail_title": "Drag",
+      "source_url": "https://www.dragapp.com/blog/connect-shared-inbox-to-chatgpt-mcp/",
+      "audit_refs": [
+        "inventory/roster_audits/communication_2_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Realtime Avatar",
+      "roster_id": "atlas-pdf-realtime-avatar",
+      "source_row_ids": [
+        "p01L33"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/realtime-avatar_2026-12-07.json",
+      "detail_title": "Realtime Avatar",
+      "source_url": "https://chatgpt.com/plugins/realtime-avatar",
+      "audit_refs": [
+        "inventory/roster_audits/communication_8_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Sendblue",
+      "roster_id": "atlas-pdf-sendblue",
+      "source_row_ids": [
+        "p01L34"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/sendblue-2026-12-07.json",
+      "detail_title": "Sendblue",
+      "source_url": "https://chatgpt.com/plugins/sendblue",
+      "audit_refs": [
+        "inventory/roster_audits/productivity_communication_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Kreatoai",
+      "roster_id": "atlas-pdf-kreatoai",
+      "source_row_ids": [
+        "p01L35"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/kreatoai_2026-12-08.json",
+      "detail_title": "Kreatoai",
+      "source_url": "https://chatgpt.com/plugins/kreatoai",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ]
+    },
+    {
+      "name": "Cadencz",
+      "roster_id": "atlas-pdf-cadencz",
+      "source_row_ids": [
+        "p01L36"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/cadencz_2026-12-07.json",
+      "detail_title": "Cadencz",
+      "source_url": "https://chatgpt.com/plugins/cadencz",
+      "audit_refs": [
+        "inventory/roster_audits/communication_8_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "ChatifyIT",
+      "roster_id": "atlas-pdf-chatifyit",
+      "source_row_ids": [
+        "p01L37"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/chatifyit_2026-12-07.json",
+      "detail_title": "ChatifyIT",
+      "source_url": "https://chatgpt.com/plugins/chatifyit",
+      "audit_refs": [
+        "inventory/roster_audits/communication_8_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Suparelay",
+      "roster_id": "atlas-pdf-suparelay",
+      "source_row_ids": [
+        "p01L38"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/suparelay_2026-12-07.json",
+      "detail_title": "Suparelay",
+      "source_url": "https://chatgpt.com/plugins/suparelay",
+      "audit_refs": [
+        "inventory/roster_audits/communication_8_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Negotiation Coach",
+      "roster_id": "atlas-pdf-negotiation-coach",
+      "source_row_ids": [
+        "p01L39"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/negotiation-coach_2026-12-07.json",
+      "detail_title": "Negotiation Coach",
+      "source_url": "https://chatgpt.com/plugins/negotiation-coach",
+      "audit_refs": [
+        "inventory/roster_audits/communication_8_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "MailReach",
+      "roster_id": "atlas-pdf-mailreach",
+      "source_row_ids": [
+        "p01L40"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/mailreach_2026-12-07.json",
+      "detail_title": "MailReach",
+      "source_url": "https://chatgpt.com/plugins/mailreach",
+      "audit_refs": [
+        "inventory/roster_audits/communication_8_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "PieterPost",
+      "roster_id": "atlas-pdf-pieterpost",
+      "source_row_ids": [
+        "p01L41"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/pieterpost_2026-12-07.json",
+      "detail_title": "PieterPost",
+      "source_url": "https://chatgpt.com/plugins/pieterpost",
+      "audit_refs": [
+        "inventory/roster_audits/communication_8_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Enlazá para WhatsApp Business",
+      "roster_id": "atlas-pdf-enlaz-para-whatsapp-business",
+      "source_row_ids": [
+        "p01L42"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/enlaza-para-whatsapp-business_2026-12-08.json",
+      "detail_title": "Enlazá para WhatsApp Business",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac93affe3508191abdb402eeffeb6d9",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ac93affe3508191abdb402eeffeb6d9"
+    },
+    {
+      "name": "SuperLinkin for LinkedIn",
+      "roster_id": "atlas-pdf-superlinkin-for-linkedin",
+      "source_row_ids": [
+        "p01L43"
+      ],
+      "status": "current_card_variant",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/superlinkin-for-linkedin_2026-12-08.json",
+      "detail_title": "LinkedIn by SuperLinkin",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac8aa15763881918c2052016e78932f?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ac8aa15763881918c2052016e78932f"
+    },
+    {
+      "name": "Outlook Email",
+      "roster_id": "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "source_row_ids": [
+        "p01R01"
+      ],
+      "status": "roster_official_id_match",
+      "detail_path": "inventory/plugin_details/outlook-email-openai_2026-12-07.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "audit_refs": [
+        "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+      ]
+    },
+    {
+      "name": "Hostinger Mail",
+      "roster_id": "plugin_asdk_app_6a323a8a890c819190480c9044395170",
+      "source_row_ids": [
+        "p01R02"
+      ],
+      "status": "roster_official_id_match",
+      "detail_path": "inventory/plugin_details/hostinger-mail_2026-12-07.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a323a8a890c819190480c9044395170",
+      "audit_refs": [
+        "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+      ]
+    },
+    {
+      "name": "Zoom",
+      "roster_id": "plugin_asdk_app_69373a13116c819189d046aea1278836",
+      "source_row_ids": [
+        "p01R03"
+      ],
+      "status": "roster_official_id_match",
+      "detail_path": "inventory/plugin_details/zoom_2026-12-07.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69373a13116c819189d046aea1278836",
+      "audit_refs": [
+        "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+      ]
+    },
+    {
+      "name": "Mailopoly Inbox",
+      "roster_id": "atlas-pdf-mailopoly-inbox",
+      "source_row_ids": [
+        "p01R04"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/mailopoly-inbox_2026-12-07.json",
+      "detail_title": "Mailopoly Inbox",
+      "source_url": "https://chatgpt.com/plugins/mailopoly",
+      "audit_refs": [
+        "inventory/roster_audits/communication_3_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Brevo",
+      "roster_id": "atlas-pdf-brevo",
+      "source_row_ids": [
+        "p01R05"
+      ],
+      "status": "provider_only",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/brevo_2026-12-07.json",
+      "detail_title": "Brevo",
+      "source_url": "https://www.brevo.com/integrations/chatgpt-openai/",
+      "audit_refs": [
+        "inventory/roster_audits/communication_3_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Inkbox",
+      "roster_id": "atlas-pdf-inkbox",
+      "source_row_ids": [
+        "p01R06"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/inkbox_2026-12-07.json",
+      "detail_title": "Inkbox",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6bc49c188481918455b61154ce3963",
+      "audit_refs": [
+        "inventory/roster_audits/communication_3_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a6bc49c188481918455b61154ce3963"
+    },
+    {
+      "name": "Prezi",
+      "roster_id": "atlas-pdf-prezi",
+      "source_row_ids": [
+        "p01R07"
+      ],
+      "status": "provider_only",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/prezi_2026-12-07.json",
+      "detail_title": "Prezi",
+      "source_url": "https://prezi.com/blog/prezi-chatgpt-plugin-educators/",
+      "audit_refs": [
+        "inventory/roster_audits/communication_2_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Textmagic",
+      "roster_id": "atlas-pdf-textmagic",
+      "source_row_ids": [
+        "p01R08"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/textmagic_2026-12-07.json",
+      "detail_title": "Textmagic",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6890cadc048191ba10ea8321a90e3d",
+      "audit_refs": [
+        "inventory/roster_audits/communication_3_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a6890cadc048191ba10ea8321a90e3d"
+    },
+    {
+      "name": "Fyxer",
+      "roster_id": "atlas-pdf-fyxer",
+      "source_row_ids": [
+        "p01R09"
+      ],
+      "status": "provider_only",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/fyxer_2026-12-07.json",
+      "detail_title": "Fyxer",
+      "source_url": "https://support.fyxer.com/article/fyxer-mcp",
+      "audit_refs": [
+        "inventory/roster_audits/communication_3_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "RingCentral Chat",
+      "roster_id": "atlas-pdf-ringcentral-chat",
+      "source_row_ids": [
+        "p01R10"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/ringcentral-chat_2026-12-07.json",
+      "detail_title": "RingCentral Chat",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a86209c4a088191bf0b16e16fd7db94",
+      "audit_refs": [
+        "inventory/roster_audits/communication_2_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a86209c4a088191bf0b16e16fd7db94"
+    },
+    {
+      "name": "Turnfeed",
+      "roster_id": "atlas-pdf-turnfeed",
+      "source_row_ids": [
+        "p01R11"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/turnfeed_2026-12-07.json",
+      "detail_title": "Turnfeed",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f121f489748191a86a5a4f1dbe27b2",
+      "audit_refs": [
+        "inventory/roster_audits/communication_3_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_69f121f489748191a86a5a4f1dbe27b2"
+    },
+    {
+      "name": "Front",
+      "roster_id": "atlas-pdf-front",
+      "source_row_ids": [
+        "p01R12"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/front_2026-12-07.json",
+      "detail_title": "Front",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aaab462482c819183764e2f6a72e8e9",
+      "audit_refs": [
+        "inventory/roster_audits/communication_3_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6aaab462482c819183764e2f6a72e8e9"
+    },
+    {
+      "name": "Klaxoon",
+      "roster_id": "atlas-pdf-klaxoon",
+      "source_row_ids": [
+        "p01R13"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/klaxoon_2026-12-07.json",
+      "detail_title": "Klaxoon",
+      "source_url": "https://chatgpt.com/plugins/klaxoon",
+      "audit_refs": [
+        "inventory/roster_audits/communication_2_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "flow - AI Collaboration tool",
+      "roster_id": "atlas-pdf-flow-ai-collaboration-tool",
+      "source_row_ids": [
+        "p01R14"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/flow-ai-collaboration-tool_2026-12-08.json",
+      "detail_title": "flow - AI Collaboration tool",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a17e2e56b3c819185564b85173300f6?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a17e2e56b3c819185564b85173300f6"
+    },
+    {
+      "name": "Kepler",
+      "roster_id": "atlas-pdf-kepler",
+      "source_row_ids": [
+        "p01R15"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/kepler_2026-12-08.json",
+      "detail_title": "Kepler",
+      "source_url": "https://chatgpt.com/plugins/kepler",
+      "audit_refs": [
+        "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+      ]
+    },
+    {
+      "name": "Mailbox MCP",
+      "roster_id": "atlas-pdf-mailbox-mcp",
+      "source_row_ids": [
+        "p01R16"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/mailbox-mcp_2026-12-08.json",
+      "detail_title": "Mailbox MCP",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a96d5e9880c8191aa2a97ec908b4f39",
+      "audit_refs": [
+        "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a96d5e9880c8191aa2a97ec908b4f39"
+    },
+    {
+      "name": "Webex",
+      "roster_id": "atlas-pdf-webex",
+      "source_row_ids": [
+        "p01R17"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/webex_2026-12-08.json",
+      "detail_title": "Webex",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a82cea9fcf48191878002603b9bfb96?open_in_app=",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a82cea9fcf48191878002603b9bfb96"
+    },
+    {
+      "name": "Inline",
+      "roster_id": "atlas-pdf-inline",
+      "source_row_ids": [
+        "p01R18"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/inline_2026-12-08.json",
+      "detail_title": "Inline",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a660963e7b481918e10c08dd1e0430f?locale=id-ID",
+      "audit_refs": [
+        "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a660963e7b481918e10c08dd1e0430f"
+    },
+    {
+      "name": "TimelinesAI for WhatsApp",
+      "roster_id": "atlas-pdf-timelinesai-for-whatsapp",
+      "source_row_ids": [
+        "p01R19"
+      ],
+      "status": "provider_only",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/timelinesai-for-whatsapp_2026-12-07.json",
+      "detail_title": "TimelinesAI for WhatsApp",
+      "source_url": "https://timelines.ai/whatsapp-mcp/chatgpt",
+      "audit_refs": [
+        "inventory/roster_audits/communication_3_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Geekbot",
+      "roster_id": "atlas-pdf-geekbot",
+      "source_row_ids": [
+        "p01R20"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/geekbot_2026-12-07.json",
+      "detail_title": "Geekbot",
+      "source_url": "https://chatgpt.com/plugins/geekbot",
+      "audit_refs": [
+        "inventory/roster_audits/communication_2_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "EasyReply",
+      "roster_id": "atlas-pdf-easyreply",
+      "source_row_ids": [
+        "p01R21"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/easyreply_2026-12-07.json",
+      "detail_title": "EasyReply",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5df0fa4a808191ab4fce77f8c348dc",
+      "audit_refs": [
+        "inventory/roster_audits/communication_3_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a5df0fa4a808191ab4fce77f8c348dc"
+    },
+    {
+      "name": "SuperMe Network",
+      "roster_id": "atlas-pdf-superme-network",
+      "source_row_ids": [
+        "p01R22"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/superme-network_2026-12-08.json",
+      "detail_title": "SuperMe Network",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7e52504e0c8191b8bcba6b30cf8f92?locale=id-ID",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6a7e52504e0c8191b8bcba6b30cf8f92"
+    },
+    {
+      "name": "GigaMail",
+      "roster_id": "atlas-pdf-gigamail",
+      "source_row_ids": [
+        "p01R23"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/gigamail_2026-12-07.json",
+      "detail_title": "GigaMail",
+      "source_url": "https://chatgpt.com/plugins/gigamail",
+      "audit_refs": [
+        "inventory/roster_audits/communication_8_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Cooper Email",
+      "roster_id": "atlas-pdf-cooper-email",
+      "source_row_ids": [
+        "p01R24"
+      ],
+      "status": "provider_only",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/cooper-email_2026-12-07.json",
+      "detail_title": "Cooper Email",
+      "source_url": "https://cooperemail.com/docs/mcp",
+      "audit_refs": [
+        "inventory/roster_audits/communication_10_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Postlyra",
+      "roster_id": "atlas-pdf-postlyra",
+      "source_row_ids": [
+        "p01R25"
+      ],
+      "status": "provider_only",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/postlyra_2026-12-07.json",
+      "detail_title": "Postlyra",
+      "source_url": "https://www.postlyra.com/platform/",
+      "audit_refs": [
+        "inventory/roster_audits/communication_10_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "MatchMyCrew.com",
+      "roster_id": "atlas-pdf-matchmycrew-com",
+      "source_row_ids": [
+        "p01R26"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/matchmycrew-com_2026-12-08.json",
+      "detail_title": "MatchMyCrew.com",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aabfbe0a06081919190bf7ac1ab6a1a?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6aabfbe0a06081919190bf7ac1ab6a1a"
+    },
+    {
+      "name": "CommSync",
+      "roster_id": "atlas-pdf-commsync",
+      "source_row_ids": [
+        "p01R27"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/commsync_2026-12-07.json",
+      "detail_title": "CommSync",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab41ca8ad9c8191aff1e36e5b9c73d4",
+      "audit_refs": [
+        "inventory/roster_audits/communication_10_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ab41ca8ad9c8191aff1e36e5b9c73d4"
+    },
+    {
+      "name": "Artil",
+      "roster_id": "atlas-pdf-artil",
+      "source_row_ids": [
+        "p01R28"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/artil_2026-12-07.json",
+      "detail_title": "Artil",
+      "source_url": "https://chatgpt.com/plugins/artil",
+      "audit_refs": [
+        "inventory/roster_audits/communication_10_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Avoma",
+      "roster_id": "atlas-pdf-avoma",
+      "source_row_ids": [
+        "p01R29"
+      ],
+      "status": "provider_only",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/avoma_2026-12-07.json",
+      "detail_title": "Avoma",
+      "source_url": "https://help.avoma.com/members-configure-avoma-mcp-connector-in-chatgpt",
+      "audit_refs": [
+        "inventory/roster_audits/communication_3_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Marketing Email",
+      "roster_id": "atlas-pdf-marketing-email",
+      "source_row_ids": [
+        "p01R30"
+      ],
+      "status": "hold",
+      "historical_listing_id_confirmed": false,
+      "audit_refs": [
+        "inventory/roster_audits/communication_10_2026-12-07.json",
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "latest_note": "一般名のため複数の無関係な宣伝メール製品がヒット。対応する公式本文・提供元は未確定。"
+    },
+    {
+      "name": "Missive",
+      "roster_id": "atlas-pdf-missive",
+      "source_row_ids": [
+        "p01R31"
+      ],
+      "status": "provider_only",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/missive_2026-12-07.json",
+      "detail_title": "Missive",
+      "source_url": "https://missiveapp.com/docs/ai/mcp/server",
+      "audit_refs": [
+        "inventory/roster_audits/communication_3_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "ChatRook",
+      "roster_id": "atlas-pdf-chatrook",
+      "source_row_ids": [
+        "p01R32"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/chatrook_2026-12-08.json",
+      "detail_title": "ChatRook",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa057b83aec8191b57d3113abb5ffa5?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6aa057b83aec8191b57d3113abb5ffa5"
+    },
+    {
+      "name": "SealGate Beeper",
+      "roster_id": "atlas-pdf-sealgate-beeper",
+      "source_row_ids": [
+        "p01R33"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/sealgate-beeper_2026-12-08.json",
+      "detail_title": "SealGate Beeper",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab248940e948191b276691e0e68a44a?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ab248940e948191b276691e0e68a44a"
+    },
+    {
+      "name": "Kadenzo",
+      "roster_id": "atlas-pdf-kadenzo",
+      "source_row_ids": [
+        "p01R34"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/kadenzo_2026-12-08.json",
+      "detail_title": "Kadenzo",
+      "source_url": "https://chatgpt.com/plugins/kadenzo",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ]
+    },
+    {
+      "name": "Rep",
+      "roster_id": "atlas-pdf-rep",
+      "source_row_ids": [
+        "p01R35"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/rep_2026-12-07.json",
+      "detail_title": "Rep",
+      "source_url": "https://chatgpt.com/plugins/rep",
+      "audit_refs": [
+        "inventory/roster_audits/communication_10_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Emailit",
+      "roster_id": "atlas-pdf-emailit",
+      "source_row_ids": [
+        "p01R36"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/emailit_2026-12-07.json",
+      "detail_title": "Emailit",
+      "source_url": "https://chatgpt.com/plugins/emailit",
+      "audit_refs": [
+        "inventory/roster_audits/communication_7_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Easy Email Verification",
+      "roster_id": "atlas-pdf-easy-email-verification",
+      "source_row_ids": [
+        "p01R37"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/easy-email-verification_2026-12-07.json",
+      "detail_title": "Easy Email Verification",
+      "source_url": "https://chatgpt.com/plugins/easy-email-verification",
+      "audit_refs": [
+        "inventory/roster_audits/communication_7_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Echo",
+      "roster_id": "atlas-pdf-echo",
+      "source_row_ids": [
+        "p01R38"
+      ],
+      "status": "hold",
+      "historical_listing_id_confirmed": false,
+      "audit_refs": [
+        "inventory/roster_audits/communication_10_2026-12-07.json",
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "latest_note": "同名・類似名の記録が複数あり、対応する公式カードと同一性を確認できない。Echo UIや同名GPTを代入しない。"
+    },
+    {
+      "name": "Telerivet",
+      "roster_id": "atlas-pdf-telerivet",
+      "source_row_ids": [
+        "p01R39"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/telerivet_2026-12-07.json",
+      "detail_title": "Telerivet",
+      "source_url": "https://chatgpt.com/plugins/telerivet",
+      "audit_refs": [
+        "inventory/roster_audits/communication_7_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "teem",
+      "roster_id": "atlas-pdf-teem",
+      "source_row_ids": [
+        "p01R40"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/teem_2026-12-07.json",
+      "detail_title": "teem",
+      "source_url": "https://chatgpt.com/plugins/teem",
+      "audit_refs": [
+        "inventory/roster_audits/communication_8_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Lovekept Obituaries",
+      "roster_id": "atlas-pdf-lovekept-obituaries",
+      "source_row_ids": [
+        "p01R41"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/lovekept-obituaries_2026-12-08.json",
+      "detail_title": "Lovekept Obituaries",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac6f029221881918b9430ce1517fbda?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ac6f029221881918b9430ce1517fbda"
+    },
+    {
+      "name": "Bolter Connect",
+      "roster_id": "atlas-pdf-bolter-connect",
+      "source_row_ids": [
+        "p01R42"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/bolter-connect_2026-12-07.json",
+      "detail_title": "Bolter Connect",
+      "source_url": "https://chatgpt.com/plugins/bolter-connect",
+      "audit_refs": [
+        "inventory/roster_audits/communication_8_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Reachlee",
+      "roster_id": "atlas-pdf-reachlee",
+      "source_row_ids": [
+        "p01R43"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/reachlee_2026-12-07.json",
+      "detail_title": "Reachlee",
+      "source_url": "https://chatgpt.com/plugins/reachlee",
+      "audit_refs": [
+        "inventory/roster_audits/communication_8_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Meeting Follow-Up Assistant",
+      "roster_id": "atlas-pdf-meeting-follow-up-assistant",
+      "source_row_ids": [
+        "p02L01"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/meeting-follow-up-assistant_2026-12-08.json",
+      "detail_title": "Meeting Follow-Up Assistant",
+      "source_url": "https://chatgpt.com/plugins/plugins_6ac0752f8bc48191a3f85641cbf46175?open_in_app=",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugins_6ac0752f8bc48191a3f85641cbf46175"
+    },
+    {
+      "name": "Stanza",
+      "roster_id": "atlas-pdf-stanza",
+      "source_row_ids": [
+        "p02L02"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/stanza_2026-12-07.json",
+      "detail_title": "Stanza",
+      "source_url": "https://chatgpt.com/plugins/stanza",
+      "audit_refs": [
+        "inventory/roster_audits/communication_4_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "SendFox",
+      "roster_id": "atlas-pdf-sendfox",
+      "source_row_ids": [
+        "p02L03"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/sendfox_2026-12-07.json",
+      "detail_title": "SendFox",
+      "source_url": "https://chatgpt.com/plugins/sendfox",
+      "audit_refs": [
+        "inventory/roster_audits/communication_4_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Soprano Connect",
+      "roster_id": "atlas-pdf-soprano-connect",
+      "source_row_ids": [
+        "p02L04"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/soprano-connect_2026-12-07.json",
+      "detail_title": "Soprano Connect",
+      "source_url": "https://chatgpt.com/plugins/soprano-connect",
+      "audit_refs": [
+        "inventory/roster_audits/communication_4_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "PilotControl",
+      "roster_id": "atlas-pdf-pilotcontrol",
+      "source_row_ids": [
+        "p02L05"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/pilotcontrol_2026-12-07.json",
+      "detail_title": "PilotControl",
+      "source_url": "https://chatgpt.com/plugins/pilotcontrol",
+      "audit_refs": [
+        "inventory/roster_audits/communication_4_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "DIGG.IA: Revisão de Textos",
+      "roster_id": "atlas-pdf-digg-ia-revis-o-de-textos",
+      "source_row_ids": [
+        "p02L06"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/digg-ia-revisao-de-textos_2026-12-08.json",
+      "detail_title": "DIGG.IA: Revisão de Textos",
+      "source_url": "https://chatgpt.com/plugins/plugins_6ae37c5cc92c819192240285879a8c86?from=gptstore.ai",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugins_6ae37c5cc92c819192240285879a8c86"
+    },
+    {
+      "name": "MisarMail",
+      "roster_id": "atlas-pdf-misarmail",
+      "source_row_ids": [
+        "p02L07"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/misarmail_2026-12-07.json",
+      "detail_title": "MisarMail",
+      "source_url": "https://chatgpt.com/plugins/misarmail",
+      "audit_refs": [
+        "inventory/roster_audits/communication_4_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "DialAgent",
+      "roster_id": "atlas-pdf-dialagent",
+      "source_row_ids": [
+        "p02L08"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/dialagent_2026-12-08.json",
+      "detail_title": "DialAgent",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac01444f1848191b063d6d66747ef22?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ac01444f1848191b063d6d66747ef22"
+    },
+    {
+      "name": "Panda Greetings",
+      "roster_id": "atlas-pdf-panda-greetings",
+      "source_row_ids": [
+        "p02L09"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/panda-greetings_2026-12-07.json",
+      "detail_title": "Panda Greetings",
+      "source_url": "https://chatgpt.com/plugins/panda-greetings",
+      "audit_refs": [
+        "inventory/roster_audits/communication_4_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "HeyBonds Practice Room",
+      "roster_id": "atlas-pdf-heybonds-practice-room",
+      "source_row_ids": [
+        "p02L10"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/heybonds-practice-room_2026-12-07.json",
+      "detail_title": "HeyBonds Practice Room",
+      "source_url": "https://chatgpt.com/plugins/heybonds-practice-room",
+      "audit_refs": [
+        "inventory/roster_audits/communication_4_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Ellora",
+      "roster_id": "atlas-pdf-ellora",
+      "source_row_ids": [
+        "p02L11"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/ellora_2026-12-07.json",
+      "detail_title": "Ellora",
+      "source_url": "https://chatgpt.com/plugins/ellora",
+      "audit_refs": [
+        "inventory/roster_audits/communication_4_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "VoiceLake",
+      "roster_id": "atlas-pdf-voicelake",
+      "source_row_ids": [
+        "p02L12"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/voicelake_2026-12-07.json",
+      "detail_title": "VoiceLake",
+      "source_url": "https://chatgpt.com/plugins/voicelake",
+      "audit_refs": [
+        "inventory/roster_audits/communication_4_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Huddo",
+      "roster_id": "atlas-pdf-huddo",
+      "source_row_ids": [
+        "p02L13"
+      ],
+      "status": "hold",
+      "historical_listing_id_confirmed": false,
+      "audit_refs": [
+        "inventory/roster_audits/communication_4_2026-12-07.json",
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "latest_note": "公式URL候補から本文を取得できず、提供元のHuddo本体とBoardsクラウドの個別仕様を同一扱いしない。"
+    },
+    {
+      "name": "Realtor Reply Email Drafts",
+      "roster_id": "atlas-pdf-realtor-reply-email-drafts",
+      "source_row_ids": [
+        "p02L14",
+        "p02R13"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/realtor-reply-email-drafts_2026-12-07.json",
+      "detail_title": "Realtor Reply Email Drafts",
+      "source_url": "https://chatgpt.com/plugins/realtor-reply-email-drafts",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "iZap",
+      "roster_id": "atlas-pdf-izap",
+      "source_row_ids": [
+        "p02L15"
+      ],
+      "status": "hold",
+      "historical_listing_id_confirmed": false,
+      "audit_refs": [
+        "inventory/roster_audits/communication_5_2026-12-07.json"
+      ],
+      "latest_note": "公式公開カードの本文が取得できず、同名掲載候補を特定できない。"
+    },
+    {
+      "name": "SwarmMemo",
+      "roster_id": "atlas-pdf-swarmmemo",
+      "source_row_ids": [
+        "p02L16"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/swarmmemo_2026-12-07.json",
+      "detail_title": "SwarmMemo",
+      "source_url": "https://chatgpt.com/plugins/swarmmemo",
+      "audit_refs": [
+        "inventory/roster_audits/communication_5_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "AffiliSend",
+      "roster_id": "atlas-pdf-affilisend",
+      "source_row_ids": [
+        "p02L17"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/affilisend_2026-12-07.json",
+      "detail_title": "AffiliSend",
+      "source_url": "https://chatgpt.com/plugins/affilisend",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "SocialLab",
+      "roster_id": "atlas-pdf-sociallab",
+      "source_row_ids": [
+        "p02L18"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/sociallab_2026-12-07.json",
+      "detail_title": "SocialLab",
+      "source_url": "https://chatgpt.com/plugins/sociallab",
+      "audit_refs": [
+        "inventory/roster_audits/communication_5_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Fax.Plus",
+      "roster_id": "atlas-pdf-fax-plus",
+      "source_row_ids": [
+        "p02L19"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/fax-plus_2026-12-07.json",
+      "detail_title": "Fax.Plus",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6adf2fa3d4488191a8fdce841ab4821d",
+      "audit_refs": [
+        "inventory/roster_audits/communication_5_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6adf2fa3d4488191a8fdce841ab4821d"
+    },
+    {
+      "name": "Olatti",
+      "roster_id": "atlas-pdf-olatti",
+      "source_row_ids": [
+        "p02L20"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/olatti_2026-12-07.json",
+      "detail_title": "Olatti",
+      "source_url": "https://chatgpt.com/plugins/olatti",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Mailtea",
+      "roster_id": "atlas-pdf-mailtea",
+      "source_row_ids": [
+        "p02L21"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/mailtea_2026-12-07.json",
+      "detail_title": "Mailtea",
+      "source_url": "https://chatgpt.com/plugins/mailtea",
+      "audit_refs": [
+        "inventory/roster_audits/communication_5_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "iHatePosting",
+      "roster_id": "atlas-pdf-ihateposting",
+      "source_row_ids": [
+        "p02L22"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/ihateposting_2026-12-07.json",
+      "detail_title": "iHatePosting",
+      "source_url": "https://chatgpt.com/plugins/ihateposting",
+      "audit_refs": [
+        "inventory/roster_audits/communication_6_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "PressDrop",
+      "roster_id": "atlas-pdf-pressdrop",
+      "source_row_ids": [
+        "p02L23"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/pressdrop_2026-12-07.json",
+      "detail_title": "PressDrop",
+      "source_url": "https://chatgpt.com/plugins/pressdrop",
+      "audit_refs": [
+        "inventory/roster_audits/communication_6_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "OsmO",
+      "roster_id": "atlas-pdf-osmo",
+      "source_row_ids": [
+        "p02L24"
+      ],
+      "status": "current_card_variant",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/osmo_2026-12-08.json",
+      "detail_title": "OsmO AI Phone Calls",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad0ed3277688191b90bd9dafe5d6cd9",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ad0ed3277688191b90bd9dafe5d6cd9"
+    },
+    {
+      "name": "Penround Group Cards",
+      "roster_id": "atlas-pdf-penround-group-cards",
+      "source_row_ids": [
+        "p02L25"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/penround-group-cards_2026-12-08.json",
+      "detail_title": "Penround Group Cards",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad66d99e7f48191aca597f2a441777a?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ad66d99e7f48191aca597f2a441777a"
+    },
+    {
+      "name": "Hive Analytics",
+      "roster_id": "atlas-pdf-hive-analytics",
+      "source_row_ids": [
+        "p02L26"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/hive-analytics_2026-12-07.json",
+      "detail_title": "Hive Analytics",
+      "source_url": "https://chatgpt.com/plugins/hive-analytics",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Rizamo",
+      "roster_id": "atlas-pdf-rizamo",
+      "source_row_ids": [
+        "p02L27"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/rizamo_2026-12-07.json",
+      "detail_title": "Rizamo",
+      "source_url": "https://chatgpt.com/plugins/rizamo",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Workshop",
+      "roster_id": "atlas-pdf-workshop",
+      "source_row_ids": [
+        "p02L28"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/workshop_2026-12-07.json",
+      "detail_title": "Workshop",
+      "source_url": "https://chatgpt.com/plugins/workshop",
+      "audit_refs": [
+        "inventory/roster_audits/communication_5_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Pidgeon",
+      "roster_id": "atlas-pdf-pidgeon",
+      "source_row_ids": [
+        "p02L29"
+      ],
+      "status": "hold",
+      "historical_listing_id_confirmed": false,
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json",
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "latest_note": "提供元のChatGPTカスタム接続資料はあるが公式カード本文が取得できず、掲載版の権限・機能に推定転記しない。"
+    },
+    {
+      "name": "Mailows",
+      "roster_id": "atlas-pdf-mailows",
+      "source_row_ids": [
+        "p02L30"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/mailows_2026-12-08.json",
+      "detail_title": "Mailows",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac80a3a55e48191bd4e35433f405134?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ac80a3a55e48191bd4e35433f405134"
+    },
+    {
+      "name": "Attached Translator",
+      "roster_id": "atlas-pdf-attached-translator",
+      "source_row_ids": [
+        "p02L31"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/attached-translator_2026-12-07.json",
+      "detail_title": "Attached Translator",
+      "source_url": "https://chatgpt.com/plugins/attached-translator",
+      "audit_refs": [
+        "inventory/roster_audits/communication_6_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Workshop EU",
+      "roster_id": "atlas-pdf-workshop-eu",
+      "source_row_ids": [
+        "p02L32"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/workshop-eu_2026-12-07.json",
+      "detail_title": "Workshop EU",
+      "source_url": "https://chatgpt.com/plugins/workshop-eu",
+      "audit_refs": [
+        "inventory/roster_audits/communication_5_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Flowforth",
+      "roster_id": "atlas-pdf-flowforth",
+      "source_row_ids": [
+        "p02L33"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/flowforth_2026-12-07.json",
+      "detail_title": "Flowforth",
+      "source_url": "https://chatgpt.com/plugins/flowforth",
+      "audit_refs": [
+        "inventory/roster_audits/communication_6_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Openline",
+      "roster_id": "atlas-pdf-openline",
+      "source_row_ids": [
+        "p02L34"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/openline_2026-12-08.json",
+      "detail_title": "Openline",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad8aa2e503c8191979de976fe7d78b7?from=gptstore.ai",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ad8aa2e503c8191979de976fe7d78b7"
+    },
+    {
+      "name": "Floada Answer",
+      "roster_id": "atlas-pdf-floada-answer",
+      "source_row_ids": [
+        "p02L35"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/floada-answer_2026-12-08.json",
+      "detail_title": "Floada Answer",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6adc08a3a360819189ba3d18b774ab58?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6adc08a3a360819189ba3d18b774ab58"
+    },
+    {
+      "name": "Cerber",
+      "roster_id": "atlas-pdf-cerber",
+      "source_row_ids": [
+        "p02L36"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/cerber_2026-12-08.json",
+      "detail_title": "Cerber",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad71626fa808191b7bf822ee80f491a?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ad71626fa808191b7bf822ee80f491a"
+    },
+    {
+      "name": "Filament",
+      "roster_id": "atlas-pdf-filament",
+      "source_row_ids": [
+        "p02L37"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/filament_2026-12-08.json",
+      "detail_title": "Filament",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad00c452e3c81918750512ef36c2d8b?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ad00c452e3c81918750512ef36c2d8b"
+    },
+    {
+      "name": "Hogmatix",
+      "roster_id": "atlas-pdf-hogmatix",
+      "source_row_ids": [
+        "p02L38"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/hogmatix_2026-12-07.json",
+      "detail_title": "Hogmatix",
+      "source_url": "https://chatgpt.com/plugins/hogmatix",
+      "audit_refs": [
+        "inventory/roster_audits/communication_6_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "JuzPost",
+      "roster_id": "atlas-pdf-juzpost",
+      "source_row_ids": [
+        "p02L39"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/juzpost_2026-12-07.json",
+      "detail_title": "JuzPost",
+      "source_url": "https://chatgpt.com/plugins/juzpost",
+      "audit_refs": [
+        "inventory/roster_audits/communication_6_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Send & Retain Emails",
+      "roster_id": "atlas-pdf-send-retain-emails",
+      "source_row_ids": [
+        "p02L40"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/send-retain-emails_2026-12-08.json",
+      "detail_title": "Send & Retain Emails",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac2279f7a9c8191abc34801f091a7eb?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ac2279f7a9c8191abc34801f091a7eb"
+    },
+    {
+      "name": "BeyondSky Post",
+      "roster_id": "atlas-pdf-beyondsky-post",
+      "source_row_ids": [
+        "p02L41"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/beyondsky-post_2026-12-08.json",
+      "detail_title": "BeyondSky Post",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad2416b54608191b5546461a4381883?from=gptstore.ai",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ad2416b54608191b5546461a4381883"
+    },
+    {
+      "name": "Infobip",
+      "roster_id": "atlas-pdf-infobip",
+      "source_row_ids": [
+        "p02R01"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/infobip_2026-12-07.json",
+      "detail_title": "Infobip",
+      "source_url": "https://chatgpt.com/plugins/infobip",
+      "audit_refs": [
+        "inventory/roster_audits/communication_4_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Publer",
+      "roster_id": "atlas-pdf-publer",
+      "source_row_ids": [
+        "p02R02"
+      ],
+      "status": "provider_only",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/publer_2026-12-07.json",
+      "detail_title": "Publer",
+      "source_url": "https://publer.com/help/en/article/how-to-connect-chatgpt-with-publers-mcp-2pw2bc/",
+      "audit_refs": [
+        "inventory/roster_audits/communication_4_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "PostAxis",
+      "roster_id": "atlas-pdf-postaxis",
+      "source_row_ids": [
+        "p02R03"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/postaxis_2026-12-07.json",
+      "detail_title": "PostAxis",
+      "source_url": "https://chatgpt.com/plugins/postaxis",
+      "audit_refs": [
+        "inventory/roster_audits/communication_5_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "ExTweets",
+      "roster_id": "atlas-pdf-extweets",
+      "source_row_ids": [
+        "p02R04"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/extweets_2026-12-07.json",
+      "detail_title": "ExTweets",
+      "source_url": "https://chatgpt.com/plugins/extweets",
+      "audit_refs": [
+        "inventory/roster_audits/communication_5_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "OpenMail",
+      "roster_id": "atlas-pdf-openmail",
+      "source_row_ids": [
+        "p02R05"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/openmail_2026-12-07.json",
+      "detail_title": "OpenMail",
+      "source_url": "https://chatgpt.com/plugins/openmail",
+      "audit_refs": [
+        "inventory/roster_audits/communication_5_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Slashy",
+      "roster_id": "atlas-pdf-slashy",
+      "source_row_ids": [
+        "p02R06"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/slashy_2026-12-08.json",
+      "detail_title": "Slashy",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad1824e3a94819196c9ffc46c93c5b3?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ad1824e3a94819196c9ffc46c93c5b3"
+    },
+    {
+      "name": "Pluggzy",
+      "roster_id": "atlas-pdf-pluggzy",
+      "source_row_ids": [
+        "p02R07"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/pluggzy_2026-12-08.json",
+      "detail_title": "Pluggzy",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abf0c2ff08c8191aff6cccf56a7f3df",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6abf0c2ff08c8191aff6cccf56a7f3df"
+    },
+    {
+      "name": "Banger",
+      "roster_id": "atlas-pdf-banger",
+      "source_row_ids": [
+        "p02R08"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/banger_2026-12-08.json",
+      "detail_title": "Banger",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac9703c04f48191a04abf109267dbf2?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ac9703c04f48191a04abf109267dbf2"
+    },
+    {
+      "name": "ThinkMatch Introductions",
+      "roster_id": "atlas-pdf-thinkmatch-introductions",
+      "source_row_ids": [
+        "p02R09"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/thinkmatch-introductions_2026-12-07.json",
+      "detail_title": "ThinkMatch Introductions",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad68278be0c8191b2f5a96ceb9ec440",
+      "audit_refs": [
+        "inventory/roster_audits/communication_5_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ad68278be0c8191b2f5a96ceb9ec440"
+    },
+    {
+      "name": "Index Network",
+      "roster_id": "atlas-pdf-index-network",
+      "source_row_ids": [
+        "p02R10"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/index-network_2026-12-07.json",
+      "detail_title": "Index Network",
+      "source_url": "https://chatgpt.com/plugins/index-network",
+      "audit_refs": [
+        "inventory/roster_audits/communication_5_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Fax Anything",
+      "roster_id": "atlas-pdf-fax-anything",
+      "source_row_ids": [
+        "p02R11"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/fax-anything_2026-12-08.json",
+      "detail_title": "Fax Anything",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad64914f79081919d0051a8e6b0b49f?search=a",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ad64914f79081919d0051a8e6b0b49f"
+    },
+    {
+      "name": "SecureSMTP",
+      "roster_id": "atlas-pdf-securesmtp",
+      "source_row_ids": [
+        "p02R12"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/securesmtp_2026-12-08.json",
+      "detail_title": "SecureSMTP",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6acf83f6275c8191985d91c8fe479e03?open_in_app=",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6acf83f6275c8191985d91c8fe479e03"
+    },
+    {
+      "name": "Skysay",
+      "roster_id": "atlas-pdf-skysay",
+      "source_row_ids": [
+        "p02R14"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/skysay_2026-12-07.json",
+      "detail_title": "Skysay",
+      "source_url": "https://chatgpt.com/plugins/skysay",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Go Agent - Telegram",
+      "roster_id": "atlas-pdf-go-agent-telegram",
+      "source_row_ids": [
+        "p02R15"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/go-agent-telegram_2026-12-07.json",
+      "detail_title": "Go Agent - Telegram",
+      "source_url": "https://chatgpt.com/plugins/go-agent-telegram",
+      "audit_refs": [
+        "inventory/roster_audits/communication_6_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Atomic Mail Agentic",
+      "roster_id": "atlas-pdf-atomic-mail-agentic",
+      "source_row_ids": [
+        "p02R16"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/atomic-mail-agentic_2026-12-07.json",
+      "detail_title": "Atomic Mail Agentic",
+      "source_url": "https://chatgpt.com/plugins/atomic-mail-agentic",
+      "audit_refs": [
+        "inventory/roster_audits/communication_6_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Ando - Team messaging",
+      "roster_id": "atlas-pdf-ando-team-messaging",
+      "source_row_ids": [
+        "p02R17"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/ando-team-messaging_2026-12-07.json",
+      "detail_title": "Ando - Team messaging",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6acb9d0a0498819182237d377bf71884",
+      "audit_refs": [
+        "inventory/roster_audits/communication_6_2026-12-07.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6acb9d0a0498819182237d377bf71884"
+    },
+    {
+      "name": "V30",
+      "roster_id": "atlas-pdf-v30",
+      "source_row_ids": [
+        "p02R18"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/v30_2026-12-07.json",
+      "detail_title": "V30",
+      "source_url": "https://chatgpt.com/plugins/v30",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Real News | Redação e SEO",
+      "roster_id": "atlas-pdf-real-news-reda-o-e-seo",
+      "source_row_ids": [
+        "p02R19"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/real-news-redacao-e-seo_2026-12-08.json",
+      "detail_title": "Real News | Redação e SEO",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae035b8ef30819197036b2635940fe0?from=gptstore.ai",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ae035b8ef30819197036b2635940fe0"
+    },
+    {
+      "name": "VideoCallTranslator",
+      "roster_id": "atlas-pdf-videocalltranslator",
+      "source_row_ids": [
+        "p02R20"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/videocalltranslator_2026-12-07.json",
+      "detail_title": "VideoCallTranslator",
+      "source_url": "https://chatgpt.com/plugins/videocalltranslator",
+      "audit_refs": [
+        "inventory/roster_audits/communication_6_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "iBlueText",
+      "roster_id": "atlas-pdf-ibluetext",
+      "source_row_ids": [
+        "p02R21"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/ibluetext_2026-12-07.json",
+      "detail_title": "iBlueText",
+      "source_url": "https://chatgpt.com/plugins/ibluetext",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "3Chat Customer Growth",
+      "roster_id": "atlas-pdf-3chat-customer-growth",
+      "source_row_ids": [
+        "p02R22"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/3chat-customer-growth_2026-12-07.json",
+      "detail_title": "3Chat Customer Growth",
+      "source_url": "https://chatgpt.com/plugins/3chat-customer-growth",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "ClimbX",
+      "roster_id": "atlas-pdf-climbx",
+      "source_row_ids": [
+        "p02R23"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/climbx_2026-12-08.json",
+      "detail_title": "ClimbX",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6acc0d5e98688191aa2fee94ba8a8b83?from=gptstore.ai",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_3_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6acc0d5e98688191aa2fee94ba8a8b83"
+    },
+    {
+      "name": "EPAV Desk",
+      "roster_id": "atlas-pdf-epav-desk",
+      "source_row_ids": [
+        "p02R24"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/epav-desk_2026-12-07.json",
+      "detail_title": "EPAV Desk",
+      "source_url": "https://chatgpt.com/plugins/epav-desk",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "TalkTool",
+      "roster_id": "atlas-pdf-talktool",
+      "source_row_ids": [
+        "p02R25"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/talktool_2026-12-08.json",
+      "detail_title": "TalkTool",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae27f46e2108191bc5f36ff7d5528ac?locale=id-ID",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_3_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ae27f46e2108191bc5f36ff7d5528ac"
+    },
+    {
+      "name": "ポストメッシュ",
+      "roster_id": "atlas-pdf-japanese-1ed1a3d64b",
+      "source_row_ids": [
+        "p02R26"
+      ],
+      "status": "provider_only",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/post-mesh_2026-12-07.json",
+      "detail_title": "ポストメッシュ",
+      "source_url": "https://post-mesh.com/agents",
+      "audit_refs": [
+        "inventory/roster_audits/communication_7_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "InboxFamily",
+      "roster_id": "atlas-pdf-inboxfamily",
+      "source_row_ids": [
+        "p02R27"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/inboxfamily_2026-12-07.json",
+      "detail_title": "InboxFamily",
+      "source_url": "https://chatgpt.com/plugins/inboxfamily",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "FounderBrain",
+      "roster_id": "atlas-pdf-founderbrain",
+      "source_row_ids": [
+        "p02R28"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/founderbrain_2026-12-07.json",
+      "detail_title": "FounderBrain",
+      "source_url": "https://chatgpt.com/plugins/founderbrain",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Masheev",
+      "roster_id": "atlas-pdf-masheev",
+      "source_row_ids": [
+        "p02R29"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/masheev_2026-12-08.json",
+      "detail_title": "Masheev",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ada4c3596f0819188e1a137d1ed64f1?from=gptstore.ai",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_3_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ada4c3596f0819188e1a137d1ed64f1"
+    },
+    {
+      "name": "MillionSend",
+      "roster_id": "atlas-pdf-millionsend",
+      "source_row_ids": [
+        "p02R30"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/millionsend_2026-12-07.json",
+      "detail_title": "MillionSend",
+      "source_url": "https://chatgpt.com/plugins/millionsend",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Chatinbox",
+      "roster_id": "atlas-pdf-chatinbox",
+      "source_row_ids": [
+        "p02R31"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/chatinbox_2026-12-07.json",
+      "detail_title": "Chatinbox",
+      "source_url": "https://chatgpt.com/plugins/chatinbox",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Church Videos",
+      "roster_id": "atlas-pdf-church-videos",
+      "source_row_ids": [
+        "p02R32"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/church-videos_2026-12-08.json",
+      "detail_title": "Church Videos",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac12aa676c08191a51653fc602238a4?open_in_app=",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_3_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ac12aa676c08191a51653fc602238a4"
+    },
+    {
+      "name": "CommScore",
+      "roster_id": "atlas-pdf-commscore",
+      "source_row_ids": [
+        "p02R33"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/commscore_2026-12-07.json",
+      "detail_title": "CommScore",
+      "source_url": "https://chatgpt.com/plugins/commscore",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Railagent",
+      "roster_id": "atlas-pdf-railagent",
+      "source_row_ids": [
+        "p02R34"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/railagent_2026-12-07.json",
+      "detail_title": "Railagent",
+      "source_url": "https://chatgpt.com/plugins/railagent",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Asking",
+      "roster_id": "atlas-pdf-asking",
+      "source_row_ids": [
+        "p02R35"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/asking_2026-12-07.json",
+      "detail_title": "Asking",
+      "source_url": "https://chatgpt.com/plugins/asking",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Zoom Canvas",
+      "roster_id": "atlas-pdf-zoom-canvas",
+      "source_row_ids": [
+        "p02R36"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/zoom-canvas_2026-12-07.json",
+      "detail_title": "Zoom Canvas",
+      "source_url": "https://chatgpt.com/plugins/zoom-canvas",
+      "audit_refs": [
+        "inventory/roster_audits/communication_7_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "AgentPhone",
+      "roster_id": "atlas-pdf-agentphone",
+      "source_row_ids": [
+        "p02R37"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/agentphone_2026-12-07.json",
+      "detail_title": "AgentPhone",
+      "source_url": "https://chatgpt.com/plugins/agentphone",
+      "audit_refs": [
+        "inventory/roster_audits/communication_7_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "Shager",
+      "roster_id": "atlas-pdf-shager",
+      "source_row_ids": [
+        "p02R38"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/shager_2026-12-07.json",
+      "detail_title": "Shager",
+      "source_url": "https://chatgpt.com/plugins/shager",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    },
+    {
+      "name": "HueChat",
+      "roster_id": "atlas-pdf-huechat",
+      "source_row_ids": [
+        "p02R39"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/huechat_2026-12-08.json",
+      "detail_title": "HueChat",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad3cd7b75ac8191b9adbb396c513058?from=gptstore.ai",
+      "audit_refs": [
+        "inventory/roster_audits/communication_recheck_3_2026-12-08.json"
+      ],
+      "current_card_url_id": "plugin_asdk_app_6ad3cd7b75ac8191b9adbb396c513058"
+    },
+    {
+      "name": "MBX Reach",
+      "roster_id": "atlas-pdf-mbx-reach",
+      "source_row_ids": [
+        "p02R40"
+      ],
+      "status": "current_card_same_name",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/mbx-reach_2026-12-07.json",
+      "detail_title": "MBX Reach",
+      "source_url": "https://chatgpt.com/plugins/mbx-reach",
+      "audit_refs": [
+        "inventory/roster_audits/communication_9_2026-12-07.json"
+      ]
+    }
+  ],
+  "next": {
+    "audit": "B006 Design",
+    "focus": "既存の画像未判読と保留を、再確認材料のあるものから仕分ける。"
+  }
+}
