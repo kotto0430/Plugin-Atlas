@@ -4342,6 +4342,30 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Sellergoo](sellergoo_2026-12-08.json)
 
 
+### Business・第29次（2026-12-08）
+
+- [Nowlun Tracking](nowlun-tracking_2026-12-08.json)
+- [Postify](postify_2026-12-08.json)
+- [Rhythm Systems](rhythm-systems_2026-12-08.json)
+- [Kong](kong_2026-12-08.json)
+- [Litera](litera_2026-12-08.json)
+- [Aivie](aivie_2026-12-08.json)
+- [AutoRFP.ai (AU-Hosted)](autorfp-ai-au-hosted_2026-12-08.json)
+- [Magnus](magnus_2026-12-08.json)
+- [SORACOM Query](soracom-query_2026-12-08.json)
+- [Semji](semji_2026-12-08.json)
+- [SAMWAD](samwad_2026-12-08.json)
+- [SourceFlag](sourceflag_2026-12-08.json)
+- [AutoQuote3D](autoquote3d_2026-12-08.json)
+- [Alaz](alaz_2026-12-08.json)
+- [PrePilot Lite](prepilot-lite_2026-12-08.json)
+- [LegisRatio](legisratio_2026-12-08.json)
+- [AuntBird Practice Management](auntbird-practice-management_2026-12-08.json)
+- [Prox](prox_2026-12-08.json)
+- [Atlas](atlas-contract-agent_2026-12-08.json)
+- [Peter Peters Immobilien](peter-peters-immobilien_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

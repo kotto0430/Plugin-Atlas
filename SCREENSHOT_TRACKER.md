@@ -2805,3 +2805,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - `p06R41–p07L14`：20枠の公式カードを確認し詳細20件追加。累計3,699件、旧掲載IDは新規確定なし。
 - SellergooとPazarusは読み取り専用で、Pazarusは顧客情報をマスク。Jobs by Workableは応募提出不可・既存応募の取り下げ可。Stabileは特典照会・交換と決済を区別。
 - [第28次の照合記録](inventory/roster_audits/business_28_2026-12-08.json)。次は `p07L15 Nowlun Tracking`。名簿・原資料・公開版・Terra作業ブランチは変更なし。
+
+### B013 Business 第29次調査（2026-12-08 JST）
+
+- `p07L15–p07L34`：20枠を照合（公式カード19、提供元の説明1件）し詳細20件追加。累計3,719件、旧掲載IDは新規確定なし。
+- 契約向けAtlasを同名の人体図鑑と区別。SORACOM Queryは提供元資料で読取条件と照会枠を確認し、公式カード本文は未照合。Pazarusの既存Dot記録にアカウント要件・解除・回答リンクを追記（件数不変）。
+- [第29次の照合記録](inventory/roster_audits/business_29_2026-12-08.json)。次は `p07L35 Trainual`。名簿・原資料・公開版・Terra作業ブランチは変更なし。
