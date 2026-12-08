@@ -2799,3 +2799,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - `p06R21–p06R40`：20枠を照合（公式カード18、提供元の説明1、保留1）し詳細19件追加。累計3,679件、旧掲載IDは新規確定なし。
 - iLands.ioの候補URLはEventHexを表示するため保留。Famulorは公式カードでは読み取り専用で、提供元の一般MCPにある通話操作の記載を転用しない。POCKET CFOは現預金残高や支払いを対象外とする。
 - [第27次の照合記録](inventory/roster_audits/business_27_2026-12-08.json)。次は `p06R41 Asanify`。名簿・原資料・公開版・Terra作業ブランチは変更なし。
+
+### B013 Business 第28次調査（2026-12-08 JST）
+
+- `p06R41–p07L14`：20枠の公式カードを確認し詳細20件追加。累計3,699件、旧掲載IDは新規確定なし。
+- SellergooとPazarusは読み取り専用で、Pazarusは顧客情報をマスク。Jobs by Workableは応募提出不可・既存応募の取り下げ可。Stabileは特典照会・交換と決済を区別。
+- [第28次の照合記録](inventory/roster_audits/business_28_2026-12-08.json)。次は `p07L15 Nowlun Tracking`。名簿・原資料・公開版・Terra作業ブランチは変更なし。
