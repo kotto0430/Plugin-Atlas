@@ -3814,6 +3814,28 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Gojiberry](gojiberry_2026-12-08.json) — 法人・担当者のマスク付きプレビュー、連絡先の表示・補完、リスト、営業施策・ログ・AIエージェント、統合受信箱の閲覧と返信。
 - [adplane](adplane_2026-12-08.json) — Google Ads・Meta Adsの消化額・期間比較・検索語句・通貨換算値を参照。
 
+### Dot詳細調査（2026-12-08、日本時間：B013 2ページ目左列中盤）
+
+- [Sellerise](sellerise_2026-12-08.json) — Amazon出品事業の売上、利益、広告、在庫、検索順位、検索パフォーマンス、レビュー、払戻しや入金、定期購入を分析。
+- [Firmable](firmable_2026-12-08.json) — 企業動向、採用・資金調達、技術導入、担当者情報から法人営業を支援。
+- [Givebutter](givebutter_2026-12-08.json) — 寄付金の取引・入金、支援者の履歴、募金キャンペーンやイベントの実績を集計し、理事会資料や月末確認を支援。
+- [Heepsy Influencer Search](heepsy-influencer-search_2026-12-08.json) — Instagram、YouTube、TikTokのクリエイターをジャンル、地域、フォロワー数、反応率などで検索し、広報向け候補を比較。
+- [AlterVision](altervision_2026-12-08.json) — 実店舗の来店、売上、成約率、店舗・担当者目標、日別実績、販売競争の順位、購入に至らない理由を分析。
+- [AgentGrid.io - Shared Drive](agentgrid-io-shared-drive_2026-12-08.json) — 人と複数のAIが、共通の文脈、文書、レポート、スライド、デザインなどを共有するドライブ。
+- [ABRAMS Trade Intelligence](abrams-trade-intelligence_2026-12-08.json) — 品目のHS分類、国際的な仕入れ先・買い手候補や貿易シグナル、関連の企業・国・出典を調査。
+- [Customer.io](customer-io_2026-12-08.json) — Customer.ioのJourneys、データパイプライン、メール等のメッセージデザイン、SDK導入をChatGPT・Codexから支援。
+- [Adobe Marketing Agent](adobe-marketing-agent_2026-12-08.json) — Adobe Experience PlatformのAI機能をChatGPTから使い、Real-Time CDP、Journey Optimizer、Customer Journey Analyticsの指標や文脈を調査し作業に反映。
+- [Clutch.co](clutch-co_2026-12-08.json) — マーケティング、開発、デザインやITの受託事業者を、顧客レビュー、強み、料金の手がかりと業務経験から比較。
+- [AmbitionBox](ambitionbox_2026-12-08.json) — 現職・元社員の匿名レビュー、職場文化、ワークライフバランス、待遇・昇進、勤続・経験年数別の給与範囲を調べて職場選びを支援。
+- [Strety](strety_2026-12-08.json) — 経営チームが会社方針、優先事項、スコアカード、課題、タスク、共有の運用文書を確認・更新する。
+- [realLaw AI](reallaw-ai_2026-12-08.json) — UAEの公布済み法令を分野、管轄、当局、文書種別で絞り、本文、メタデータ、出典、更新情報を検索する。
+- [VectorGov](vectorgov_2026-12-08.json) — ブラジル連邦公共調達の法令、連邦調達目録、連邦会計検査院TCUの当該判断を出典付きで検索。
+- [iubenda: Privacy compliance](iubenda-privacy-compliance_2026-12-08.json) — ウェブサイトやアプリのプライバシーポリシー、Cookieポリシー、利用規約を生成し、実サイトの第三者サービスとCookieを調査して同意バナーや文書を設定・更新。
+- [Pylon](pylon_2026-12-08.json) — 顧客サポートの案件・会話を検索・要約し、担当キューやエスカレーションを把握、状態・内部メモを更新。
+- [Nutshell](nutshell_2026-12-08.json) — Nutshell CRMのリード、企業、人物、案件履歴、活動、メモ、タスクを検索・集計し、レコード作成・編集、案件を受注・失注・中止として閉じる。
+- [Common Room](common-room_2026-12-08.json) — 顧客企業・担当者・活動履歴や購買シグナル、サイト訪問を調査。
+- [Namify](namify_2026-12-08.json) — 事業や製品の名前を提案し、複数のTLDのドメイン空き、商標やソーシャル名候補を確認。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

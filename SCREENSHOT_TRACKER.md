@@ -2667,3 +2667,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [21表示枠の照合記録](inventory/roster_audits/business_5_2026-12-08.json)。公式カード13件、提供元案内7件、既存の作業名簿ID一致候補1件（OpenSEO）。詳細累計3,251件。adplaneの削除条件・対象媒体の差、およびVasaraの提供元ログとAI側チャットの扱いを記録。外部連絡、個人データ取得、課金、運用テストなし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `18f52f6d773a327904a35ef33c77624bbcd3ad97`。次はB013 p02L16（Sellerise）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B013 2ページ目左列中盤）
+
+[20表示枠の照合記録](inventory/roster_audits/business_6_2026-12-08.json)。公式カード17件、提供元案内2件、範囲保留1件。詳細累計3,270件。AlterVisionの対象外店舗の除外、Givebutterの送金不可、Customer.ioの削除時プレビューなし、realLaw AIの月間本文枠と処理地域を記録。接続・個人データ取得・外部連絡・購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `7d8a6ec8928c6df3f67b46b6d311112498cce3ba`。次はB013 p02L36（Process Documentation AI）以降。
