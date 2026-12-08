@@ -5091,6 +5091,19 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Retirement Lab](retirement-lab_2026-12-09.json)
 - [Pocket Runway](pocket-runway_2026-12-09.json)
 
+### 金融の保留再確認 第14次（2026-12-09）
+
+- [BankPilot](bankpilot_2026-12-09.json)
+- [Canary Data](canary-data_2026-12-09.json)
+- [Finara Personal Finance](finara-personal-finance_2026-12-09.json)
+- [PublicAML](publicaml_2026-12-09.json)
+- [Gemral Edge](gemral-edge_2026-12-09.json)
+- [FindBroadband](findbroadband_2026-12-09.json)
+- [Fin3000](fin3000_2026-12-09.json)
+- [TableWealth](tablewealth_2026-12-09.json)
+- [Morningstar Credit Analytics](morningstar-credit-analytics_2026-12-09.json)
+- [Mizan](mizan_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
