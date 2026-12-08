@@ -2541,3 +2541,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_19_2026-12-08.json)。公式カード17件、本文未取得3件。詳細累計2,957件。Equation.ioは共有URLに式が含まれる、Nerdyは資料本体・会話全体を取得しない、Our World in Dataは再公開時に元データのライセンスが適用と記録。Accent OracleはBoldVoice Pronunciationと別の掲載ID・機能で、共有ポリシーの対象を区別。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `79c0d85bad3f89338b2b20dab004c2308b3dd552`。次はB012 p05L11（Plans de leçon）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 5ページ目左列中盤）
+
+[20表示枠の照合記録](inventory/roster_audits/education_20_2026-12-08.json)。公式カード9件、本文未取得11件。詳細累計2,966件。MasterKiのカード・会話本文・既存デッキの扱い、Paperguideの全文可否・利用枠・レビューの限界、AGAPESの提供元照会の非保持とChatGPT履歴の区別を記録。名称URLだけで旧掲載と同一扱いにしない。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `aa171f0be203a43b9dbd7a24033d903a951efb6c`。次はB012 p05L31（Usercall: User Interviews）以降。
