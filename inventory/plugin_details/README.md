@@ -3480,6 +3480,24 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Nanan Legal Research](nanan-legal-research_2026-12-08.json) — コートジボワールと周辺地域の法令資料を調べ、条文、根拠、引用・出典と収録の範囲を確認する。
 - [FluoTest](fluotest_2026-12-08.json) — 認証ユーザーが採点型クイズを下書き・編集し、設問や設定、集計成績を確認し、公開や削除を扱う。
 
+- [Confetto Mock Interviews](confetto-mock-interviews_2026-12-08.json) — 医療系大学・研修・各コースの面接を音声で練習し、追加質問と評価基準別の振り返りを受ける。
+- [Sudoku by Puzzle Fuel](sudoku-by-puzzle-fuel_2026-12-08.json) — 六つの難度で日替わり・新規の数独を盤面で解き、ヒントで具体的な解法とその見つけ方を学ぶ。
+- [LiveSky](livesky_2026-12-08.json) — 太陽・月・惑星等の位置、日没と薄明、観測窓、方角と星座を地点・時刻に応じて調べる。
+- [Nibomo Flashcards](nibomo-flashcards_2026-12-08.json) — ノートから暗記カードを作り、復習対象を一問ずつ練習し、保存済みカードやデッキを改善する。
+- [Equation.io](equation-io_2026-12-08.json) — 2D/3Dの曲線・面・不等式の表示、式編集、パラメーターの操作、時間つきアニメーションを扱う。
+- [Nerdy](nerdy_2026-12-08.json) — 学習計画を立て、合意した説明を保存し、別の会話で復習。思い出した記録、次回日程、訂正、まとめのシートを扱う。
+- [Inventaire des tâches](inventaire-des-taches_2026-12-08.json) — 技能や活動を教える際に、主要タスク、下位タスク、前提、手順を洗い出して整理する。
+- [Accent Oracle by BoldVoice](accent-oracle-by-boldvoice_2026-12-08.json) — 短い英文の録音から、どの英語アクセントに聞こえるかを地域・確率とともに推定する。曖昧な場合は別の一段落を使う。
+- [SBH News](sbh-news_2026-12-08.json) — SBH Newsの公開記事と速報を検索し、詳しい内容と関連する話題を原文リンク付きで読む。
+- [Retri](retri_2026-12-08.json) — AIとのやりとりで得た内容を、暗記カードとデッキに保存し、間隔反復、期限到来カード、ライブラリ編集と進捗確認に使う。
+- [Mataró](mataro_2026-12-08.json) — スペインのマタロー地域のニュース、行事、鉄道・道路、告知、天気・大気質の情報を調べる。
+- [Analytics Power Hour Librarian](analytics-power-hour-librarian_2026-12-08.json) — Analytics Power Hourポッドキャストの文字起こしを検索し、話題に関わる発言をエピソード番号・題名・時刻・リンクで照合する。
+- [TCOMK Study Atlas](tcomk-study-atlas_2026-12-08.json) — TCOMK初年度の数学、デジタル設計、プログラミングを、学生による資料、自習問題、対話型の図、参照付きの日程で学ぶ。
+- [Sigma Prep Worksheets](sigma-prep-worksheets_2026-12-08.json) — 中学〜高校以降の数学約490題材で、難度を選び、印刷できる問題PDFと別の解答PDFを作る。
+- [Our World in Data](our-world-in-data_2026-12-08.json) — Our World in Dataの公開図表の実数、国・年、定義、原組織、図表リンクを参照し、図表の埋め込み・画像出力を調べる。
+- [AstralRead](astralread_2026-12-08.json) — 出生時刻・日付・場所を基に、西洋・インド占星術の出生図や日付別の配置を出し、用語資料を参照する。
+- [Talkio Practice](talkio-practice_2026-12-08.json) — 旅行・面接・会議・日常会話のロールプレイに、ヒントと返答への助言を使う。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
