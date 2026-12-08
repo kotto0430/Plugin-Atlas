@@ -2565,3 +2565,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_23_2026-12-08.json)。公式カード14件、保留5件、既存候補への同名再参照1枠。詳細累計3,007件。Typeciaoの誤文と会話本文の保存を区別し、Pre-Med Coachの成績・活動記録と入学判定非対応、3GPP Scoutの提案と確定決定の違いを記録。Clarityの同名再出現では詳細を増やさない。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `35c0ba55120b08e85ad2dcccdc401c5ffed4431b`。次はB012 p05R45（Research Assistant）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 5ページ目右末尾・6ページ目左冒頭）
+
+[20表示枠の照合記録](inventory/roster_audits/education_24_2026-12-08.json)。公式カード17件、保留2件、範囲未レビュー1件。詳細累計3,024件。QuizOfficeの下書きと教員による公開、Educaplayの連携からの依頼時公開、MockMaster AIの明示許可後の連絡先送信を区別。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `0269de656b430211303b7fd763ef842dc50cf1b6`。次はB012 p06L19（Zakros AI Corpus Engine）以降。

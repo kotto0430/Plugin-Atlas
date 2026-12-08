@@ -3552,6 +3552,24 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [GraphChinese](graphchinese_2026-12-08.json)
 - [University AI Policy Tracker](university-ai-policy-tracker_2026-12-08.json)
 
+- [Research Assistant](research-assistant_2026-12-08.json)
+- [QuizOffice](quizoffice_2026-12-08.json)
+- [Bible Study Companion](bible-study-companion_2026-12-08.json)
+- [Sommelier's Window](sommeliers-window_2026-12-08.json)
+- [English Speaking Coach](english-speaking-coach_2026-12-08.json)
+- [Educaplay](educaplay_2026-12-08.json)
+- [AI Rechtshulp](ai-rechtshulp_2026-12-08.json)
+- [Text-First Scriptural Exegesis](text-first-scriptural-exegesis_2026-12-08.json)
+- [Khattet](khattet_2026-12-08.json)
+- [Universal Primer](universal-primer_2026-12-08.json)
+- [Aisystant Open](aisystant-open_2026-12-08.json)
+- [LSAT Unplugged](lsat-unplugged_2026-12-08.json)
+- [MockMaster AI](mockmaster-ai_2026-12-08.json)
+- [ProSchool360](proschool360_2026-12-08.json)
+- [Medical Paper Converter](medical-paper-converter_2026-12-08.json)
+- [StuMana](stumana_2026-12-08.json)
+- [NaCl Prep](nacl-prep_2026-12-08.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
