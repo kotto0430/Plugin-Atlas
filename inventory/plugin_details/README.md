@@ -3570,6 +3570,20 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [StuMana](stumana_2026-12-08.json)
 - [NaCl Prep](nacl-prep_2026-12-08.json)
 
+- [cytado](cytado_2026-12-08.json)
+- [Nutri Creative](nutri-creative_2026-12-08.json)
+- [EBM SEARCH](ebm-search_2026-12-08.json)
+- [Simulado ENEM](simulado-enem_2026-12-08.json)
+- [CitedEvidence](citedevidence_2026-12-08.json)
+- [FindChildcare.ca](findchildcare-ca_2026-12-08.json)
+- [Endocrine Learning Coach](endocrine-learning-coach_2026-12-08.json)
+- [Luyện thi](luyen-thi_2026-12-08.json)
+- [CĐHA Assistant](cdha-assistant_2026-12-08.json)
+- [Paragrafiq](paragrafiq_2026-12-08.json)
+- [Clew](clew_2026-12-08.json)
+- [Interactive Video Designer](interactive-video-designer_2026-12-08.json)
+- [Thực Hành Nội - Nhi - Tim mạch](thuc-hanh-noi-nhi-tim-mach_2026-12-08.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

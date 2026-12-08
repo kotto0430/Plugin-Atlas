@@ -2571,3 +2571,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_24_2026-12-08.json)。公式カード17件、保留2件、範囲未レビュー1件。詳細累計3,024件。QuizOfficeの下書きと教員による公開、Educaplayの連携からの依頼時公開、MockMaster AIの明示許可後の連絡先送信を区別。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `0269de656b430211303b7fd763ef842dc50cf1b6`。次はB012 p06L19（Zakros AI Corpus Engine）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 6ページ目左列中盤）
+
+[20表示枠の照合記録](inventory/roster_audits/education_25_2026-12-08.json)。公式カード13件、保留5件、範囲外2件。詳細累計3,037件。Simulado ENEMの作文本文の非保存と許可時の匿名回答保持、FindChildcare.caの検索と外部の待機登録、EBM SEARCHの検索リンクと検証済み結果の違いを記録。英語・ポルトガル語・ベトナム語の原文を短く保存。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `54f4a013383cfa288768b0b6248d07991ad3f251`。次はB012 p06L39（Analyste Spam et Hameçonnage）以降。
