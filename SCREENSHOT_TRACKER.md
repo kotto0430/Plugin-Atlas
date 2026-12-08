@@ -3280,3 +3280,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/finance_recheck_17_2026-12-09.json)。公式カード明示ID付き12件を追加。累計4,311件、名簿3,941行。旧掲載IDと同一とは確定していない。
 - Suitolyの全台帳許可と追加権限、Finanseの家族台帳と送金非対応、MonitorBankRatesの個別質問の無料条件、Theiaの方針リンク転送を記録。[B009再集計](inventory/roster_audits/finance_consolidated_through_recheck16_2026-12-09.json)。
 - 金融B009の未照合行から、TraderSpy、StockLens、Investra、Pretto、Refermateなどの候補を再確認。決済・発注・個人データの入力はしない。
+
+### 金融の保留12行・公開カード再照合 第18次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/finance_recheck_18_2026-12-09.json)。公式カード明示ID付き12件を追加。累計4,323件、名簿3,941行。旧掲載IDと同一とは確定していない。
+- Publicの閲覧専用掲載、Revelataの照会クレジット消費、MosoFinの都度読取とZeniFlow・Dineoの台帳上の記録を区別。[B009再集計](inventory/roster_audits/finance_consolidated_through_recheck16_2026-12-09.json)。
+- 金融B009の未照合行から、TraderSpy、StockLens、Investra、Pretto、Refermateなどの候補を再確認。決済・発注・個人データの入力はしない。
