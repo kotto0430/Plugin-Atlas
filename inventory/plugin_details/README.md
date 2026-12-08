@@ -4568,6 +4568,29 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Velaris Intelligence](velaris-intelligence_2026-12-08.json)
 
 
+### B013 Business Chrome別採取・第7次（2026-12-08）
+
+- [Navo24 Container Tracking](navo24-container-tracking_2026-12-08.json)
+- [AiLexLux Legal](ailexlux-legal_2026-12-08.json)
+- [KORRHAUS Custom Grip Socks](korrhaus-custom-grip-socks_2026-12-08.json)
+- [Brandefense](brandefense_2026-12-08.json)
+- [Translead CRM](translead-crm_2026-12-08.json)
+- [Fluix](fluix_2026-12-08.json)
+- [Marketing Strategist - AI EHub](marketing-strategist-ai-ehub_2026-12-08.json)
+- [RegEvidenceHub Waste](regevidencehub-waste_2026-12-08.json)
+- [Firmenliste](firmenliste_2026-12-08.json)
+- [Helen](helen_2026-12-08.json)
+- [Wezoo](wezoo_2026-12-08.json)
+- [Tickender](tickender_2026-12-08.json)
+- [Daylily Catalog](daylily-catalog_2026-12-08.json)
+- [AIOScan: AI Visibility Check](aioscan-ai-visibility-check_2026-12-08.json)
+- [Price Calculator - AI EHub](price-calculator-ai-ehub_2026-12-08.json)
+- [ZebLab Flow](zeblab-flow_2026-12-08.json)
+- [Evercraft](evercraft_2026-12-08.json)
+- [MyChatBot](mychatbot_2026-12-08.json)
+- [Industry Insight - AI EHub](industry-insight-ai-ehub_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

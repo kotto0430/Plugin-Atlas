@@ -2872,3 +2872,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - chrome-0101–chrome-0120。候補20件、詳細19件追加（公式カード18、提供元資料1）、既存参照0、保留1。累計3,885件。PDFの637枠とは別。名簿3,941件は変更なし。
 - YouTube Shorts by 1SocialのカードIDと接続先コネクタID、EasyJobsの同名別サービス、Velaris BasicとIntelligenceを区別。Phasioは公開中の価格式更新が即時反映。
 - [照合記録](inventory/roster_audits/business_chrome_6_2026-12-08.json)。次は `chrome-0121 Navo24 Container Tracking`。旧掲載ID・実動作は未確認。
+
+### B013 Business Chrome別採取 第7次（2026-12-08 JST）
+
+- chrome-0121–chrome-0140。候補20件、詳細19件追加（公式カード17、提供元資料2）、既存参照0、保留1。累計3,904件。PDFの637枠とは別。名簿3,941件は変更なし。
+- Navo24は未追跡番号の照会でも契約枠を消費し得る。Translead CRMは項目削除による値消失を記録。Helenの同名製品を区別し、VeriKYCは公式カード本文未取得で保留。
+- [照合記録](inventory/roster_audits/business_chrome_7_2026-12-08.json)。次は `chrome-0141 Minz`。旧掲載ID・実動作は未確認。
