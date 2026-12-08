@@ -2884,3 +2884,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - chrome-0141–chrome-0160。候補20件、詳細20件追加（公式カード20、提供元資料0）、既存参照0、保留0。累計3,924件。PDFの637枠とは別。名簿3,941件は変更なし。
 - ZORTは同名の別サービスではなく通販在庫管理の公式カード。CrossHeroはクラス取消通知と予約不可、Rocketshipは製品本体とChatGPTカードの外部送信範囲を区別。
 - [照合記録](inventory/roster_audits/business_chrome_8_2026-12-08.json)。次は `chrome-0161 Vibe Prospecting Sourcing`。旧掲載ID・実動作は未確認。
+
+### B013 Business Chrome別採取 第9次（2026-12-08 JST）
+
+- chrome-0161–chrome-0180。候補20件、詳細20件追加（公式カード19、提供元資料1）、既存参照0、保留0。累計3,944件。PDFの637枠とは別。名簿3,941件は変更なし。
+- 詳細記録は名簿件数を超えたが、別採取候補を含み掲載IDによる一対一対応ではない。Billwiseは日本語PDF印字不可、Plain FreightはChatGPT内での予約・課金なし。Vibe Prospecting Sourcingは既存のVibe Prospectingと表記、用途、掲載根拠を区別。
+- [照合記録](inventory/roster_audits/business_chrome_9_2026-12-08.json)。次は `chrome-0181 DeliveryKit`。旧掲載ID・実動作は未確認。

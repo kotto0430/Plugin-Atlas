@@ -4615,6 +4615,30 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [TOP Tender Operating Platform](top-tender-operating-platform_2026-12-08.json)
 
 
+### B013 Business Chrome別採取・第9次（2026-12-08）
+
+- [Vibe Prospecting Sourcing](vibe-prospecting-sourcing_2026-12-08.json)
+- [Plain Freight](plain-freight_2026-12-08.json)
+- [Website Analyzer: SEO & AEO](website-analyzer-seo-aeo_2026-12-08.json)
+- [No BS PPC by Fiera](no-bs-ppc-by-fiera_2026-12-08.json)
+- [Asyntai](asyntai_2026-12-08.json)
+- [Bullwhip](bullwhip_2026-12-08.json)
+- [Screen Pulse](screen-pulse_2026-12-08.json)
+- [GrantCompass Canada](grantcompass-canada_2026-12-08.json)
+- [Plan@Job](plan-job_2026-12-08.json)
+- [CoworkingView](coworkingview_2026-12-08.json)
+- [Cambridge China Bridge](cambridge-china-bridge_2026-12-08.json)
+- [Facebook by 1Social](facebook-by-1social_2026-12-08.json)
+- [Business Mentor - AI EHub](business-mentor-ai-ehub_2026-12-08.json)
+- [Billwise Invoice Maker](billwise-invoice-maker_2026-12-08.json)
+- [Add to CRM](add-to-crm_2026-12-08.json)
+- [Pishe Website Check](pishe-website-check_2026-12-08.json)
+- [Beevi](beevi_2026-12-08.json)
+- [Financial Strategy - AI EHub](financial-strategy-ai-ehub_2026-12-08.json)
+- [Startup Ideas - AI EHub](startup-ideas-ai-ehub_2026-12-08.json)
+- [AI Agent & CRM by Ciarem](ciarem-ai_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
