@@ -3220,3 +3220,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/education_hold_recheck_7_2026-12-09.json)。明示ID付き公式カード3件を追加。累計4,194件、名簿3,941行。TRXとWasteは公式掲載未確認、Nek5000とCFDAgentは詳細追補見送り。
 - 教育の通常保留69行を一巡。公式カード候補59行を追加し、旧IDとの一致・実動作とは区別。[行別統合](inventory/roster_audits/education_consolidated_through_hold_recheck7_2026-12-09.json)。
 - 実動作・旧掲載ID・送信未確認。B012の再照合を統合集計。未確定10位置と基準からの範囲保留20位置を残し、次は金融・健康などの名簿照合を進める。
+
+### 金融の保留13行・公開カード再照合 第8次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/finance_recheck_8_2026-12-09.json)。公式カード明示ID付き13件を追加。累計4,207件、名簿3,941行。旧掲載IDと同一とは確定していない。
+- Bill Splitterの入力非保存、Whisper Moneyの記帳と送金の違い、DATEVの給与・文書の書き込み権限、Eleczの地域とログ・成果報酬リンクを区別。RateZip・RateAPIはそれぞれの公開金利の範囲で、融資・投資判断は行っていない。
+- 金融B009の未照合行から、Halkbank、Cashfree、Finhay、MSCI Connector、Pretto等の候補を再確認。決済・発注・個人データの入力はしない。

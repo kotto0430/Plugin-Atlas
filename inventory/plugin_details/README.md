@@ -5003,6 +5003,22 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [INSPIRe AI Sales Coach](inspire-ai-sales-coach_2026-12-09.json)
 - [Research Extractor](research-extractor_2026-12-09.json)
 
+### 金融の保留再確認 第8次（2026-12-09）
+
+- [Bill Splitter](bill-splitter_2026-12-09.json)
+- [RateZip Deposit/Mortgage Rates](ratezip-deposit-mortgage-rates_2026-12-09.json)
+- [Billabex](billabex_2026-12-09.json)
+- [Klardaten DATEV-Connector](klardaten-datev-connector_2026-12-09.json)
+- [Mamble Calculators](mamble-calculators_2026-12-09.json)
+- [XE Currency Converter](xe-currency-converter_2026-12-09.json)
+- [Portfolio Dividend Tracker](portfolio-dividend-tracker_2026-12-09.json)
+- [Elecz - Electricity Prices](elecz-electricity-prices_2026-12-09.json)
+- [Cactus: Real Estate Analysis](cactus-real-estate-analysis_2026-12-09.json)
+- [RateAPI](rateapi_2026-12-09.json)
+- [Mashvisor](mashvisor_2026-12-09.json)
+- [Whisper Money](whisper-money_2026-12-09.json)
+- [Irish Tax Hub](irish-tax-hub_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
