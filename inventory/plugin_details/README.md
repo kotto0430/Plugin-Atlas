@@ -3584,6 +3584,22 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Interactive Video Designer](interactive-video-designer_2026-12-08.json)
 - [Thực Hành Nội - Nhi - Tim mạch](thuc-hanh-noi-nhi-tim-mach_2026-12-08.json)
 
+- [vaultcraft](vaultcraft_2026-12-08.json)
+- [Medical Visual Assistant](medical-visual-assistant_2026-12-08.json)
+- [ĐỌC Y VĂN](doc-y-van_2026-12-08.json)
+- [FocusPlay Worksheets](focusplay-worksheets_2026-12-08.json)
+- [2hongo](2hongo_2026-12-08.json)
+- [HỌC NHI](hoc-nhi_2026-12-08.json)
+- [HL Business Advisor](hl-business-advisor_2026-12-08.json)
+- [The Archivist](the-archivist_2026-12-08.json)
+- [Translator Pro](translator-pro_2026-12-08.json)
+- [uNotes](unotes_2026-12-08.json)
+- [Creative Educator](creative-educator_2026-12-08.json)
+- [Smarty PANCE](smarty-pance_2026-12-08.json)
+- [AnyLawyer](anylawyer_2026-12-08.json)
+- [HanyuGuide](hanyuguide_2026-12-08.json)
+- [Trợ lý tiếng Việt](tro-ly-tieng-viet_2026-12-08.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
