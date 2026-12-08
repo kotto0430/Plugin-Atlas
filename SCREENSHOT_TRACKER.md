@@ -3148,3 +3148,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/travel_hold_recheck_5_2026-12-09.json)。Michi、Carhopp、eSIMFOX、One Step Travel、Secret World、TripPocket、MTX Connect、KoalasTrip、SoloWayの9件を追加。明示ID付き8件と固有URLの本文1件。累計4,101件、名簿3,941行。
 - Michiは確認後に実際の旅程に反映するとの説明。KoalasTripはカード名とアプリ欄表記を別に保存。Secret Worldの個人情報を扱わない説明とOpenAIの接続時の一般注意を区別。
 - WIZZ Link flight searchは外部索引のみで本文を取得できず保留。次はMeeters、Porcel hotels、McDreams Hotelsなど未再照合の固有名。接続・購入・旧掲載IDの確定なし。
+
+### 旅行の保留10行・公開カード再照合 第6次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/travel_hold_recheck_6_2026-12-09.json)。Meeters、Porcel hotels、ChillMaps、Verne、How is my trip?、Fly Travel Albania、LINEAR Magazine、Jettlyの8件を明示ID付きで追加。累計4,109件、名簿3,941行。
+- Verneの編集・削除と読み取りを区別。Porcel hotelsは予約コード等の入力が必要な操作を案内するが実入力なし。LINEAR MagazineとJettlyは外部の予約確定経路を保存。McDreams HotelsとIvonは本文未取得。
+- 次はVize Rehberim、Mercury Jets、James Villas、Musafir.com、pickthehotelなど未再照合の保留。接続・決済・旧掲載IDの確定なし。
