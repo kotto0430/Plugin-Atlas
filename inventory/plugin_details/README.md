@@ -4935,6 +4935,18 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Five-Minute Math](five-minute-math_2026-12-09.json)
 - [Penline Handwriting Sheets](penline-handwriting-sheets_2026-12-09.json)
 
+### 学習・調査の保留再確認 第2次（2026-12-09）
+
+- [Language Trainer by Mintverb](language-trainer-mintverb_2026-12-09.json)
+- [Talmud Scroller](talmud-scroller_2026-12-09.json)
+- [QLASE](qlase_2026-12-09.json)
+- [HLP Thesis Review](hlp-thesis-review_2026-12-09.json)
+- [Mynawoo: Mystery Language Game](mynawoo-mystery-language-game_2026-12-09.json)
+- [Easy English in Action](easy-english-in-action_2026-12-09.json)
+- [Mentora E-Math Resources](mentora-e-math-resources_2026-12-09.json)
+- [DSTI School of Engineering](dsti-school-of-engineering_2026-12-09.json)
+- [OxbridgeAI TMUA and ESAT](oxbridgeai-tmua-esat_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

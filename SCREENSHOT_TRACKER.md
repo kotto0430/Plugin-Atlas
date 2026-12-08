@@ -3184,3 +3184,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/education_hold_recheck_1_2026-12-09.json)。明示ID付き現行カード9件を追加。累計4,144件、名簿3,941行。Unclass Lesson BuilderはID候補があるが本文未取得。
 - Fiveableは下書き、成績確定、公開・送信を区別。生徒資料やアカウントは未接続。GridSmithの盤面とPDFの対応文字、Penlineの入力文字数と非対応文字をそれぞれ記録。
 - 次は教育PDFの固有名を優先して調べる。既存の範囲保留20件には手を加えていない。旧掲載IDの確定・実動作はなし。
+
+### 学習・調査の保留10行・公開カード再照合 第2次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/education_hold_recheck_2_2026-12-09.json)。明示ID付き公式カード9件を追加。累計4,153件、名簿3,941行。Classic Audioguideは候補IDを追ったがカード本文未取得。
+- Language Trainer ENの旧表記と現行のLanguage Trainer by Mintverbは区別し、ロシア語原文を明記。HLP Thesis Reviewはベトナム語本文を記録。Mynawooの語学ゲームは別の語学チューターと統合しない。
+- QLASEの提出確認、DSTIの外部申請ポータル、Mentoraの読み取り専用を区別。生徒情報や書類の入力、実動作・送信・旧ID確定なし。次はPlyMove、Plans de leçon、blablabla等を調べる。範囲保留は維持する。
