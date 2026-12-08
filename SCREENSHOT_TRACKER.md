@@ -3160,3 +3160,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/travel_hold_recheck_7_2026-12-09.json)。Vize Rehberim、Mercury Jets、James Villas、Musafir.com: Visa & Travel、pickthehotel、Nieves Alaska Relocation、Mimo、Pilot、Plan Your Tripの9件を明示ID付きで追加。累計4,118件、名簿3,941行。
 - 査証検索は対象旅券・地域と情報提供の範囲を記録し、公式の査証要件・申請・許可と区別。Mimoは拠点検索と実機の貸し出しを、Plan Your Tripは表示名の空白違いを記録。Zippyは対象カード未確認。
 - 次はOver The Planet、COooL、Goldsainte Hotels、Tixxlyなど未再照合の固有名。接続・申請・決済・旧掲載IDの確定なし。
+
+### 旅行の保留10行・公開カード再照合 第8次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/travel_hold_recheck_8_2026-12-09.json)。Over The Planet、COooL、Goldsainte Hotels、Tixxly、Atlas Planner、Aisle、FlightCompensations.com、Sail、Vegas Guideの9件を明示ID付きで追加。累計4,127件、名簿3,941行。
+- Aisleはゲストの年齢・権限による操作制限と非共有項目を記録。FlightCompensations.comは予備判定と請求送信、無料確認と提供元の成立時のみの手数料を区別。実操作・送信・課金は行っていない。
+- Holiday Planner Assistantは公式索引のみ。旧掲載IDの新規確定なし。次はGOL、OPEN、HOTELS Trip & Travel Staysなど未再照合の旅行行を調べる。
