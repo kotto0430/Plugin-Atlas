@@ -1,0 +1,54 @@
+{
+  "official_app_name": "Tallyproof Statement Converter",
+  "provider": "Zovo",
+  "version": "1.0.2",
+  "category": "Finance",
+  "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac106e5863c8191a07d5eac1feb555f?search=a",
+  "observed_at": "2026-12-09",
+  "observation_timezone": "Asia/Tokyo",
+  "original_description": "Files are read once and downloads expire after about an hour.",
+  "original_description_language": "英語",
+  "original_description_source": "https://chatgpt.com/plugins/plugin_asdk_app_6ac106e5863c8191a07d5eac1feb555f?search=a",
+  "description_scope": "公式カードの短い原文抜粋。全文転載なし。",
+  "summary_ja": "銀行・カード明細のテキストPDF、CSV、Excelから日付・摘要・金額・記載残高を抽出。期首と入出金、期末が一致するか照合し、差や重複・符号反転候補を示す。月別・費目別集計付きExcel、CSV、QuickBooks向けCSVを出力。費目は語句に基づく候補で、会計・税務助言ではない。",
+  "detail_ja": {
+    "conditions_and_price": "テキストPDFのみで画像明細は事前の文字認識が必要。上限は1ファイル60ページ・2万取引。カードに現行名を確認したが、以前の候補名Bank Statementsとの改名時期は未確定。料金・地域は未確認。",
+    "data_handling": "カードでは口座番号を末尾4桁だけに伏せると説明。提供元方針では添付を一度メモリで処理し元データは保存しない。生成ファイルだけCloudflare Workers KVに置き、1時間で失効・削除。リンクを持つ人は開ける。利用数は最長3か月、会話はAI提供元の方針が適用。",
+    "platform_notice": "接続時に関連チャットやメモリが共有され得るとOpenAIが案内。",
+    "verification": "公開資料のみ確認。接続、送信、動作未検証。"
+  },
+  "sources": [
+    {
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac106e5863c8191a07d5eac1feb555f?search=a",
+      "language": "英語",
+      "checked_on": "2026-12-09",
+      "scope": "ChatGPT公式カード"
+    },
+    {
+      "url": "https://statement-converter.zovo.one/privacy",
+      "language": "英語",
+      "checked_on": "2026-12-09",
+      "scope": "提供元の公開方針"
+    }
+  ],
+  "current_official_plugin_id": "plugin_asdk_app_6ac106e5863c8191a07d5eac1feb555f",
+  "catalog_candidate": {
+    "roster_id": "atlas-pdf-tallyproof-statement-converter",
+    "display_name": "Tallyproof Statement Converter",
+    "historical_evidence": {
+      "file": "inventory/B009_finance/rows.csv",
+      "row_id": "p05L36",
+      "image_path": "inventory/B009_finance/evidence/page-05.png",
+      "pdf_title": "Tallyproof Statement Converter"
+    },
+    "current_official_plugin_id": "plugin_asdk_app_6ac106e5863c8191a07d5eac1feb555f",
+    "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac106e5863c8191a07d5eac1feb555f?search=a",
+    "detail_path": "inventory/plugin_details/tallyproof-statement-converter_2026-12-09.json",
+    "status": "current_official_card",
+    "historical_listing_id_confirmed": false
+  },
+  "verification_status": [
+    "公式説明確認済み",
+    "実動作未検証"
+  ]
+}
