@@ -3214,3 +3214,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/education_hold_recheck_6_2026-12-09.json)。明示ID付き公式カード5件を追加。累計4,191件、名簿3,941行。Rotate PilotとUsercallは提供元資料まで。公式カードとの照合は保留。
 - Lietuvos teisės aktaiの照会日とログ条件、WordAIの検索履歴保存に必要な許可、RegAIの外部アカウント接続、Nisaaのスマホ版と公式カードのデータ範囲を区別。DIGG.IAはTCUへの直接接続なし。
 - 実動作・旧掲載ID・送信未確認。未処理の教育保留固有名を整理（INSPIRe、TRX Search Comm Compass、Research Extractor、Waste Project Evaluatorなど）。照合不能・提供元資料のみ・範囲保留は公式カードと分けて集計する。
+
+### 学習・調査の保留7行・公開カード再照合 第7次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/education_hold_recheck_7_2026-12-09.json)。明示ID付き公式カード3件を追加。累計4,194件、名簿3,941行。TRXとWasteは公式掲載未確認、Nek5000とCFDAgentは詳細追補見送り。
+- 教育の通常保留69行を一巡。公式カード候補59行を追加し、旧IDとの一致・実動作とは区別。[行別統合](inventory/roster_audits/education_consolidated_through_hold_recheck7_2026-12-09.json)。
+- 実動作・旧掲載ID・送信未確認。B012の再照合を統合集計。未確定10位置と基準からの範囲保留20位置を残し、次は金融・健康などの名簿照合を進める。
