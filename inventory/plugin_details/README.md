@@ -4014,6 +4014,28 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Agree Zone](agree-zone_2026-12-08.json) — 住宅不動産の価格差から成約の目安を計算し、交渉の見方を整理。
 - [NewHomeSource](newhomesource_2026-12-08.json) — 新築住宅・住宅地を地域や価格、寝室数、建築会社、間取りで探し、価格・写真や図面を比較。
 
+### Dot詳細調査（2026-12-08、日本時間：B013 4ページ目左列前半・中盤）
+
+- [Global Database](global-database_2026-12-08.json) — 事業者調査・法人確認のため、登記・提出書類、財務や組織・所有構造を調べる。
+- [Links Connect](links-connect_2026-12-08.json) — 運用と会計などの既存システムの業務データを集め、分析、レポート、作業フローを支援。
+- [eSignatures.com](esignatures-com_2026-12-08.json) — 契約の下書きとテンプレートを作成し、署名相手・進捗を管理。
+- [GC AI](gc-ai_2026-12-08.json) — GC AIの法務作業環境を接続し、自社文書に基づく調査、契約・メモ等の草案、比較と修正案、社内手順書でのレビューを行う。
+- [Policy Doctor](policy-doctor_2026-12-08.json) — EUの法令・判例、公開ロビー活動やEU透明性登録、フィンランドの法案・関連資料を調べ、文書の草案を作る。
+- [base.com](base-com_2026-12-08.json) — EC業務のBaseで注文、売上、商品等のデータや操作ガイドをAIに参照させる提供元MCP。
+- [Review Buddy- draft AI replies](review-buddy-draft-ai-replies_2026-12-08.json) — 顧客レビューの本文を使い、店舗や担当者向けに文体を合わせた返信の草案を作る。
+- [Smartling](smartling_2026-12-08.json) — Smartlingの用語集・翻訳メモリ・スタイルを使い、翻訳、文言検索、翻訳ジョブと品質課題、担当者やレポートを管理。
+- [FeedClaw](feedclaw_2026-12-08.json) — SNS投稿やニュースレターを下書き・レビューし、XやLinkedIn、メールで公開・送付する。
+- [seoClarity ArcAI](seoclarity-arcai_2026-12-08.json) — 生成AI検索や検索補助の9サービスで、ブランド名の表示・引用・評判や競合、ボットの巡回を時系列で比較する。
+- [Abency: Social Media, SEO, Ads](abency-social-media-seo-ads_2026-12-08.json) — Canva等の素材を使うSNS投稿、SEO、広告、検索・口コミの指標まとめ、BrevoニュースレターやWordPress改善案を支援。
+- [100Hires ATS](100hires-ats_2026-12-08.json) — 既存採用システムの求人・応募者・面接・評価を参照し、選考の段階変更、面接予約、通知、候補者登録を支援。
+- [Rhythms](rhythms_2026-12-08.json) — 組織の目標、決定、知識、進捗を参照し、目標や文書、業務レビューを作る。
+- [Terac](terac_2026-12-08.json) — インタビュー、利用者調査、評価などを人の専門家に依頼し、成果を構造化して受け取る人材手配。
+- [RAMMP](rammp_2026-12-08.json) — 自社のGoogle Analyticsの数値と売上目標を基にブランド信頼と販売ファネルの弱い段階を採点し、改善の候補を提示。
+- [SearchFit](searchfit_2026-12-08.json) — 生成AIでのブランド露出と競合、キーワードやサイトのSEO、Search ConsoleとGA4の指標を追跡し、記事案と公開を支援。
+- [doola](doola_2026-12-08.json) — 米国のLLC設立を検討する人向けに、情報を整理し、提供元の申込・決済画面へのリンクを案内する。
+- [Guest-Ready Score](guest-ready-score_2026-12-08.json) — 短期賃貸向けに、到着・寝具・浴室・台所、照明、清掃、Wi-Fi、安全・案内等を質問で自己評価する。
+- [Deel](deel_2026-12-08.json) — 複数国での採用形態、総雇用費、従業員の手取り、制度や給与の前提を比較する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
