@@ -2619,3 +2619,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_32_2026-12-08.json)。公式カード17件、保留3件。詳細累計3,152件。Insight7の録音時のみのペース計測と30日保持、AIASの提供元非送信とホスト側処理、Sheet Music Analysisの69%一致と専門家間70%という比較基準を明記。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `4e3e06d6fce9f8eb8e18308aca5ec7581400439d`。次はB012 p07R41（Lietuvos teisės aktai）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 7ページ目右末尾・8ページ目冒頭）
+
+[20表示枠の照合記録](inventory/roster_audits/education_33_2026-12-08.json)。公式カード15件、保留4件、範囲確認保留1件。詳細累計3,167件。旧名Lietuvos teisės aktaiと現行候補Vasaraは同一未確認。FluentSideの誤文の保存と全会話の非保存、WeStudyの下書きと公開・実際の設定変更を区別。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `8ceaa7a42224e3c41eeee446d943b0ac23c61bca`。次はB012 p08R06（Bibelbegleiter）以降。
