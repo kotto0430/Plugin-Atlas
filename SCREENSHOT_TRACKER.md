@@ -2655,3 +2655,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/business_3_2026-12-08.json)。公式カード9件、提供元資料1件、既存候補10枠。Niftyのプロジェクト管理と既存の販売管理カードを区別し、旧PDFの対応は保留。Upworkの求人公開・提案提出と確認要件、Windsor Instagramの通常投稿と広告の違いを記録。詳細累計3,212件。接続、個人データ取得、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `598c9ed785cb9cc906efd4a09e21ed52b138bc19`。次はB013 p01R18（JobTread）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B013 1ページ目右列中盤）
+
+[20表示枠の照合記録](inventory/roster_audits/business_4_2026-12-08.json)。公式カード15件、提供元案内4件、保留1件。詳細累計3,231件。WindsorのSearch Consoleは読み取り専用、Business Profileは確認後の店舗情報変更あり。Flodeskのキャンペーン送信非対応と所有者宛てCSV送信、ZeroBounceの提供元案内と現行プラグイン未確認を区別。接続、個人データ取得、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `4a06415ecd1324884caf507f65b6c365b49d19cf`。次はB013 p01R38（DirectCase Legal Research）以降。

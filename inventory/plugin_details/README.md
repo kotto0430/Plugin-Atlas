@@ -3771,6 +3771,26 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Systeme.io](systeme-io_2026-12-08.json)
 - [Nifty（プロジェクト管理）](nifty-project-management_2026-12-08.json)
 
+- [JobTread](jobtread_2026-12-08.json)
+- [Google Search Console by W.](w-google-search-console_2026-12-08.json)
+- [Omnisend](omnisend_2026-12-08.json)
+- [Planning Center](planning-center_2026-12-08.json)
+- [Upload-Post](upload-post_2026-12-08.json)
+- [SE Ranking](se-ranking_2026-12-08.json)
+- [Sanity](sanity_2026-12-08.json)
+- [ServiceM8](servicem8_2026-12-08.json)
+- [Google Ads & Meta by Markifact](markifact-google-meta-ads_2026-12-08.json)
+- [Google Business Profile by W.](w-google-business-profile_2026-12-08.json)
+- [iZap](izap_2026-12-08.json)
+- [Streak](streak_2026-12-08.json)
+- [PDF Editor by PDF net](pdf-editor-by-pdf-net_2026-12-08.json)
+- [Zendrop](zendrop_2026-12-08.json)
+- [AWeber](aweber_2026-12-08.json)
+- [lemlist](lemlist_2026-12-08.json)
+- [Planable](planable_2026-12-08.json)
+- [Flodesk](flodesk_2026-12-08.json)
+- [ZeroBounce](zerobounce_2026-12-08.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
