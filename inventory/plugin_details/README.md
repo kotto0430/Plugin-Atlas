@@ -3382,6 +3382,25 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Katav](katav_2026-12-08.json) — 本人の学習科目、最近の授業を見て、復習を計画したり授業に沿って質問したりする。
 - [Eastern Orthodox Theology](eastern-orthodox-theology_2026-12-08.json) — 正教会の立場から、神学・聖書の読み方・典拠を調べ、証拠の範囲と教理上の位置付けを整理する。
 
+- [Maakrop](maakrop_2026-12-08.json) — 授業計画、生徒・クラス、出欠、得点、未提出を確認し、成績の記録や名簿・時間表の取込などの校務を支援する。
+- [Agent Consent Patterns](agent-consent-patterns_2026-12-08.json) — エージェントの同意画面、必要最小限の権限、アクセシビリティ、人による監督の設計を確認する。
+- [Povtori](povtori_2026-12-08.json) — 覚えたい表現を保存し、言語の組み合わせを決め、短い翻訳レッスンで練習する。未完了のレッスンを再開し進捗を把握する。
+- [Teach](teach_2026-12-08.json) — 同じワークスペースで複数回にわたり技能や技術の概念を説明し、学習を続けるスキル。
+- [Dr Kevin AI](dr-kevin-ai_2026-12-08.json) — 医学生や研修医向けに基礎概念、論文やガイドライン、練習問題と架空のケースを用い、根拠や不確実性を添えて学習を支援する。
+- [Musical](musical_2026-12-08.json) — 和音、音程、音階・旋法、調号、リズム、記譜を練習する。難度を調整し学習者の言語に合わせる。
+- [World Flag Map](world-flag-map_2026-12-08.json) — 国旗を国、大陸、主な色、人口などから探し、日付のある国のデータを比較して図鑑を開くか国旗クイズをする。
+- [EduRolia](edurolia_2026-12-08.json) — 入学管理CRMで募集の状況、対応の必要な世帯、権限内の生徒・保護者・連絡先を検索・確認する。
+- [BaniDB](banidb_2026-12-08.json) — シク教のGurbaniを話題や語句で探し、Shabad・Bani、Ang、日々のHukamnama、用語の原文・翻訳・参照を読む。
+- [SuperQDA](superqda_2026-12-08.json) — 質的研究のプロジェクト、PDF・Word・記録を閲覧・検索し、分類コードを付け、分析メモや構造化した分析を保存する。
+- [GPT Chat Russian](gpt-chat-russian_2026-12-08.json) — ロシア語を中心に日常表現・文法・翻訳、場面や文化、旅行・学習・作文を扱う。
+- [Life in the UK Practice Tests](life-in-the-uk-practice-tests_2026-12-08.json) — 英国の市民権・定住の知識試験対策。24問の試行、18問基準での得点と誤答一覧、時間制の練習を提供する。
+- [curso.ai](curso-ai_2026-12-08.json) — ChatGPTまたはCodexで、使っている環境に合う2問の実践演習を行い、会話内の進捗表示・非公式フィードバックで学ぶ。
+- [Socratic Tutor](socratic-tutor_2026-12-08.json) — 答えをすぐ示さず、狙いを絞った問いを通じて理解を組み立てる学習支援。
+- [MedAcad Writer Support](medacad-writer-support_2026-12-08.json) — 医学分野の学術文書、論文や学位文書の構成・文体、レビュー、メタ分析、報告ガイドラインの適用を支援。
+- [SentLines](sentlines_2026-12-08.json) — 目標言語、A1〜C2の段階、既知言語を選び、段落や文を練習して行ごとに添削・対訳を見る。
+- [TÕPS](tops_2026-12-08.json) — エストニア語で授業案、班活動、遊びを使った練習、授業冒頭などの教材を組み立てる。
+- [TA Poltekkes by Quartlympus](ta-poltekkes-by-quartlympus_2026-12-08.json) — Poltekkes Kemenkes Yogyakartaの2024年卒論指針に沿って、応用学士の提案書、発表用原稿、修訂・監査・体裁を整理する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

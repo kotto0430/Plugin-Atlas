@@ -2503,3 +2503,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_13_2026-12-08.json)。公式カード18件、保留1件、今回の対象外1件。詳細累計2,847件。Doers LinguaとTranslate GPTの現行掲載IDを区別、LiveCaseの編集と公開の境界、MediPrepの添付と概念語の扱い、UX Jobsの集計範囲を記録。MedStatsはドイツ語原文を抜粋。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `c4675e74dff5459ae35d49758f2001fc83596d15`。次はB012 p03R29（Maakrop）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 3ページ目右末尾・4ページ目左冒頭）
+
+[20表示枠の照合記録](inventory/roster_audits/education_14_2026-12-08.json)。公式カード18件、今回の対象外2件。詳細累計2,865件。Maakropの校務書込み、EduRoliaの学校別権限、SuperQDAの認証情報と研究資料の共有を区別。SentLinesは公式本文を取得した現行IDのみを詳述し、別候補と旧PDFの同一性は未確定。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `af5551c8d2081adc6e0a90b58af287d0f924423f`。次はB012 p04L03（Coursekin）以降。
