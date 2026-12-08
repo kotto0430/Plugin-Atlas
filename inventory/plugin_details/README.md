@@ -4789,6 +4789,13 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Fakturoid](fakturoid_2026-12-09.json)
 - [GoCardless](gocardless_2026-12-09.json)
 
+### 金融・名簿保留の再確認 第2次（2026-12-09）
+
+- [QBO Connector by Meridian](qbo-connector-by-meridian_2026-12-09.json)
+- [MetricDuck](metricduck_2026-12-09.json)
+- [Crunchbase](crunchbase_2026-12-09.json)
+- [Simply Family Budget](simply-family-budget_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
