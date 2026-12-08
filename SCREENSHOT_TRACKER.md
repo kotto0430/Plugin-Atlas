@@ -2691,3 +2691,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/business_9_2026-12-08.json)。公式カード17件（名称差1件）、提供元案内1件、既存作業名簿ID一致候補1件（G2 MCP）、範囲保留1件。詳細累計3,326件。Jiminnyの読み取り専用とフォローアップの下書き、Simplifiedの公開承認と画像・動画のクレジット消費を記録。接続・個人データ取得・外部連絡・購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `dcd1ac651e4c76bebb98ca50284a5831cfa0ca60`。次はB013 p03L02（Insurance GPT）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B013 3ページ目左列前半）
+
+[20表示枠の照合記録](inventory/roster_audits/business_10_2026-12-08.json)。公式カード18件、提供元案内1件（Pet Project Co-Founder AI）、既存作業名簿ID一致候補1件（Outreach）。詳細累計3,345件。Consultant.devの履歴書差し替えと代理応募なし、Cookiedealの見積もり承認後の組織クレジット、HYPDの読み取り専用を記録。接続・個人データ取得・外部連絡・購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `d9e05fb8e6aa6b1c58cfcadfca6ade31feb9e409`。次はB013 p03L22（Conductor）以降。

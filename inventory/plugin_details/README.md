@@ -3901,6 +3901,28 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Leadfeeder](leadfeeder_2026-12-08.json) — 自社サイトを訪れた法人を属性、連絡先候補、訪問やCRM情報と照合し、営業向けリストやタグ、施策実績の確認を支援。
 - [staff.am](staff-am_2026-12-08.json) — アルメニアの求人と採用企業を検索し、経験・スキル・地域・リモート可否と照合する。
 
+### Dot詳細調査（2026-12-08、日本時間：B013 3ページ目左列前半）
+
+- [Insurance GPT](insurance-gpt_2026-12-08.json) — 保険業務の提案、契約情報、請求、補償・リスクデータを扱う。
+- [AI Business Plan by PrometAI](ai-business-plan-by-prometai_2026-12-08.json) — 企業名、事業概要、国、メールアドレスから事業計画のPDFを作り、提供元で編集を続けられるようにする。
+- [Salesflare](salesflare_2026-12-08.json) — 取引先・連絡先・案件・パイプライン、タグ、タスクやユーザーを確認し、認可したSalesflare内で一部を作成・更新。
+- [Inistate](inistate_2026-12-08.json) — 業務フローを作成し、フォームを使って検索、更新、承認の起動、ファイル登録、状態の変更を行う。
+- [Cookiedeal](cookiedeal_2026-12-08.json) — 韓国企業を条件で検索し、財務、所有関係、公開情報、DART報告書、閲覧のみの登記PDF、表への情報追加を扱う。
+- [Redo](redo_2026-12-08.json) — EC事業者が返品、注文、顧客、配送・在庫、販促と分析を自分のRedo内で管理。
+- [Venturu](venturu_2026-12-08.json) — 米国の事業売却案件と仲介業者を検索し、地域、価格、業種、収益等で比較。
+- [Sumsub](sumsub_2026-12-08.json) — 法人コンプライアンス担当者向けに、認可した本人確認・法人確認、申請、審査案件、取引情報と規制向け報告の下書きを扱う。
+- [Jusratio](jusratio_2026-12-08.json) — ブラジルの統合法令・判例を原資料へのリンク付きで調査し、反対判例・裁判所の違いを比較、意見書などの下書きに使う。
+- [Brandi AI](brandi-ai_2026-12-08.json) — ビジョン・顧客層・市場への回答を基に、競合、位置づけ、伝え方、次の打ち手を記したブランド戦略案を作成。
+- [LZ Virtual Mail](lz-virtual-mail_2026-12-08.json) — LegalZoom Virtual Mailに届いた郵便の検索・要約、スキャン済み文書の閲覧、整理、対象郵便の開封・破棄・配送依頼の状況確認。
+- [SEOcrawl AI](seocrawl-ai_2026-12-08.json) — 接続サイトのSearch Console、GA4、Discover、インデックス、検索流入、AIでの引用を測り、SEOcrawlの作業ボードを更新。
+- [Pet Project Co-Founder AI](pet-project-co-founder-ai_2026-12-08.json) — 事業アイデアに最初の顧客を獲得できそうか、Google検索・検索広告の観点で検討する提供元ページ。
+- [OneUp Today](oneup-today_2026-12-08.json) — Redditの見込み顧客の探索、連絡・公開返信の下書きや承認、受信箱、ウェブ接客、記事・SNS案や効果測定を管理。
+- [SimplePost for Social Media](simplepost-for-social-media_2026-12-08.json) — 複数SNSの投稿案、画像・動画・スレッド、予定表、プレビュー、分析と対応コメントの返信を管理。
+- [Consultant.dev](consultant-dev_2026-12-08.json) — 地域や職務、スキルで世界の委託・コンサル案件を検索。
+- [OriginalVoices](originalvoices_2026-12-08.json) — 実在者の情報・経験をもとに本人が管理するというデジタル分身に、商品、広告や価格案の反応を聞く。
+- [Mixmax](mixmax_2026-12-08.json) — 既存Mixmaxの営業連絡活動や面談・シーケンス、見込客や反応のデータを参照・分析。
+- [Google Search Console by HYPD](google-search-console-by-hypd_2026-12-08.json) — 認可したGoogle Search Consoleプロパティのインデックス状況、サイトマップ処理、検索流入やCTR、期間・ページ別の変化を調べる。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
