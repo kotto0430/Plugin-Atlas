@@ -2848,3 +2848,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - chrome-0021–chrome-0040。候補20件、詳細17件追加（公式カード12、提供元資料5）、既存参照1、保留2。累計3,808件。PDFの637枠とは別。名簿3,941件は変更なし。
 - DataForB2B - Sourcingは既存の現行DataForB2B記録を参照し、旧掲載の同一性は保留。Crisphiveは実データと練習用の接続を区別。Lovieは掲載照合を保留。
 - [照合記録](inventory/roster_audits/business_chrome_2_2026-12-08.json)。次は `chrome-0041 Remindlo`。旧掲載ID・実動作は未確認。
+
+### B013 Business Chrome別採取 第3次（2026-12-08 JST）
+
+- chrome-0041–chrome-0060。候補20件、詳細19件追加（公式カード13、提供元資料6）、既存参照0、保留1。累計3,827件。PDFの637枠とは別。名簿3,941件は変更なし。
+- Razorpay ACE Marketplaceは既存の加盟店向けRazorpayと区別（提供元資料のみ）。SuperBooksは請求送信と送金不可を区別。Amazon Product Researchは提供元・掲載IDを特定できず保留。
+- [照合記録](inventory/roster_audits/business_chrome_3_2026-12-08.json)。次は `chrome-0061 Wilfie`。旧掲載ID・実動作は未確認。

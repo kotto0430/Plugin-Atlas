@@ -4475,6 +4475,29 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Clootrack](clootrack_2026-12-08.json)
 
 
+### B013 Business Chrome別採取・第3次（2026-12-08）
+
+- [Remindlo](remindlo_2026-12-08.json)
+- [Btoo](btoo_2026-12-08.json)
+- [Beeline Workspace](beeline-workspace_2026-12-08.json)
+- [Selfstorming](selfstorming_2026-12-08.json)
+- [anVendor](anvendor_2026-12-08.json)
+- [iwantmyname Domain Search](iwantmyname-domain-search_2026-12-08.json)
+- [InsertChat - AI Receptionist](insertchat-ai-receptionist_2026-12-08.json)
+- [iPify](ipify_2026-12-08.json)
+- [Schedulala for Social Media](schedulala-for-social-media_2026-12-08.json)
+- [Velio](velio_2026-12-08.json)
+- [Razorpay ACE Marketplace](razorpay-ace-marketplace_2026-12-08.json)
+- [Dorqa](dorqa_2026-12-08.json)
+- [Squarespace](squarespace_2026-12-08.json)
+- [SuperBooks](superbooks_2026-12-08.json)
+- [HighLevel](highlevel_2026-12-08.json)
+- [DocStudio](docstudio_2026-12-08.json)
+- [NotFair Ads & SEO](notfair-ads-seo_2026-12-08.json)
+- [Wingflow](wingflow_2026-12-08.json)
+- [WHAT Shipping](what-shipping_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
