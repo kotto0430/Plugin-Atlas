@@ -1,0 +1,2260 @@
+{
+  "checked_on": "2026-12-09",
+  "timezone": "Asia/Tokyo",
+  "baseline_dot_commit": "6b691e38d74337d999517a5793011144659303f7",
+  "scope": "B008の既存画像転記および第6–10次の記録を再集計。画像・掲載本文を今回再取得した件数ではない。全Health区分や機能の完了数でもない。",
+  "summary": {
+    "image_positions": 225,
+    "distinct_normalized_names_with_two_resolved": 221,
+    "positions_by_status": {
+      "prior_name_only_candidate": 3,
+      "current_card_with_history_unverified": 178,
+      "previously_checked_pending": 34,
+      "provider_source_only": 6,
+      "roster_official_id_url_match": 1,
+      "scope_hold": 1,
+      "image_name_with_current_card_off_roster": 2
+    },
+    "names_by_strongest_status": {
+      "prior_name_only_candidate": 3,
+      "current_card_with_history_unverified": 174,
+      "previously_checked_pending": 34,
+      "provider_source_only": 6,
+      "roster_official_id_url_match": 1,
+      "scope_hold": 1,
+      "image_name_with_current_card_off_roster": 2
+    },
+    "distinct_detail_paths_referenced": 186,
+    "roster_count": 3941,
+    "repo_detail_files": 4390,
+    "detail_files_added_in_rechecks_6_to_10": 56,
+    "new_detail_files_this_commit": 0,
+    "new_historical_pdf_ids": 0
+  },
+  "method": [
+    "位置単位とUnicode NFKC・大小文字・空白の正規化後の名称単位を別に集計。再掲は名称単位に加算しない。",
+    "旧名簿IDと詳細公式URLの一致、現在のカード候補、提供元資料、名前候補、保留を分離。現行のIDと画像取得時点のIDは区別。",
+    "以前未着手の1件は範囲保留。判読保留2件は名簿外の画像行として別枠で記録。",
+    "同名の別の候補を統合せず、本人のデータ・医療助言・動作の検証は扱わない。",
+    "第6–10次の掲載候補は行IDとローカル名簿IDが両方一致する既存通常保留のみ反映した。判読・名前だけ・提供元だけ・対象範囲保留は変更しない。",
+    "現行名またはダッシュ等に差がある行も掲載候補とし、旧掲載IDを確認済みとは扱わない。"
+  ],
+  "input_files": [
+    "inventory/roster_audits/health_consolidated_through_recheck5_2026-12-09.json",
+    "inventory/roster_audits/health_recheck_6_2026-12-09.json",
+    "inventory/roster_audits/health_recheck_7_2026-12-09.json",
+    "inventory/roster_audits/health_recheck_8_2026-12-09.json",
+    "inventory/roster_audits/health_recheck_9_2026-12-09.json",
+    "inventory/roster_audits/health_recheck_10_2026-12-09.json"
+  ],
+  "row_columns": [
+    "image_position",
+    "display_name",
+    "roster_id",
+    "status",
+    "detail_path",
+    "audit_ref"
+  ],
+  "rows": [
+    [
+      "p01L01",
+      "Health",
+      "atlas-popular-health",
+      "prior_name_only_candidate",
+      "inventory/plugin_details/health-openai_2026-12-07.json",
+      "inventory/roster_audits/health_coverage_rows_2026-12-07.csv"
+    ],
+    [
+      "p01L02",
+      "COROS",
+      "atlas-pdf-coros",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/coros_2026-12-07.json",
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L03",
+      "Tredict",
+      "atlas-pdf-tredict",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/tredict_2026-12-07.json",
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L04",
+      "freddy health",
+      "atlas-pdf-freddy-health",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/freddy-health_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_1_2026-12-09.json"
+    ],
+    [
+      "p01L05",
+      "Calories Club",
+      "atlas-pdf-calories-club",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/calories-club_2026-12-07.json",
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L06",
+      "MyFitnessPal",
+      "atlas-pdf-myfitnesspal",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/myfitnesspal_2026-12-07.json",
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L07",
+      "SnapCal",
+      "atlas-pdf-snapcal",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/snapcal_2026-12-07.json",
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L08",
+      "FitAI Pro",
+      "atlas-pdf-fitai-pro",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/fitai-pro_2026-12-07.json",
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L09",
+      "Habitify",
+      "atlas-pdf-habitify",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/habitify_2026-12-07.json",
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L10",
+      "Insight Timer",
+      "atlas-pdf-insight-timer",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/insight-timer_2026-12-07.json",
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L11",
+      "Trainerrr",
+      "atlas-pdf-trainerrr",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/trainerrr_2026-12-07.json",
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L12",
+      "WeightWise",
+      "atlas-pdf-weightwise",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/weightwise_2026-12-07.json",
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L13",
+      "Calio",
+      "atlas-pdf-calio",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/calio_2026-12-07.json",
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L14",
+      "Flow State",
+      "atlas-pdf-flow-state",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/flow-state_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_7_2026-12-09.json"
+    ],
+    [
+      "p01L15",
+      "Pacing: Run Coach & Tracker",
+      "atlas-pdf-pacing-run-coach-tracker",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/pacing-run-coach-tracker_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_1_2026-12-09.json"
+    ],
+    [
+      "p01L16",
+      "OathMCP",
+      "atlas-pdf-oathmcp",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L17",
+      "Kenso",
+      "atlas-pdf-kenso",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/kenso_2026-12-07.json",
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L18",
+      "All My Affirmations",
+      "atlas-pdf-all-my-affirmations",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/all-my-affirmations_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_4_2026-12-09.json"
+    ],
+    [
+      "p01L19",
+      "Trash Panda - Food Scanner",
+      "atlas-pdf-trash-panda-food-scanner",
+      "provider_source_only",
+      "inventory/plugin_details/trash-panda-food-scanner_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_4_2026-12-09.json"
+    ],
+    [
+      "p01L20",
+      "Miracle Of Mind",
+      "atlas-pdf-miracle-of-mind",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/miracle-of-mind_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_4_2026-12-09.json"
+    ],
+    [
+      "p01L21",
+      "Selah - Bible stories",
+      "atlas-pdf-selah-bible-stories",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/selah-bible-stories_2026-12-07.json",
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L22",
+      "Cal Plus",
+      "atlas-pdf-cal-plus",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/cal-plus_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_7_2026-12-09.json"
+    ],
+    [
+      "p01L23",
+      "Dr Nutrition",
+      "atlas-pdf-dr-nutrition",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L24",
+      "Purely Snacks",
+      "atlas-pdf-purely-snacks",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/purely-snacks_2026-12-07.json",
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L25",
+      "InnoSupps",
+      "atlas-pdf-innosupps",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/innosupps_2026-12-07.json",
+      "inventory/roster_audits/health_1_2026-12-07.json"
+    ],
+    [
+      "p01L26",
+      "Zumba",
+      "atlas-pdf-zumba",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/zumba_2026-12-07.json",
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01L27",
+      "GLHF: GymLog, Health & Fitness",
+      "atlas-pdf-glhf-gymlog-health-fitness",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/glhf-gymlog-health-fitness_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_3_2026-12-09.json"
+    ],
+    [
+      "p01L28",
+      "Rhizome AI",
+      "atlas-pdf-rhizome-ai",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01L29",
+      "rit.run",
+      "atlas-pdf-rit-run",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/rit-run_2026-12-07.json",
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01L30",
+      "Nexus: Calories & Workouts",
+      "atlas-pdf-nexus-calories-workouts",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/nexus-calories-workouts_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_7_2026-12-09.json"
+    ],
+    [
+      "p01L31",
+      "Sweat & Tonic",
+      "atlas-pdf-sweat-tonic",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/sweat-tonic_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_2_2026-12-09.json"
+    ],
+    [
+      "p01L32",
+      "Alma: Nutrition Coach",
+      "atlas-pdf-alma-nutrition-coach",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01L33",
+      "Turkey Dental Treatment Prices",
+      "atlas-pdf-turkey-dental-treatment-prices",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/turkey-dental-treatment-prices_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_10_2026-12-09.json"
+    ],
+    [
+      "p01L34",
+      "NutriSave",
+      "atlas-pdf-nutrisave",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/nutrisave_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_10_2026-12-09.json"
+    ],
+    [
+      "p01L35",
+      "Anxiety Reset",
+      "atlas-pdf-anxiety-reset",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01L36",
+      "PaceKeeper AI",
+      "atlas-pdf-pacekeeper-ai",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/pacekeeper-ai_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_3_2026-12-09.json"
+    ],
+    [
+      "p01L37",
+      "INCREMNT Training",
+      "atlas-pdf-incremnt-training",
+      "provider_source_only",
+      "inventory/plugin_details/incremnt-training_2026-12-07.json",
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01L38",
+      "Eixo Run",
+      "atlas-pdf-eixo-run",
+      "provider_source_only",
+      "inventory/plugin_details/eixo-run_2026-12-07.json",
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01L39",
+      "Volm",
+      "atlas-pdf-volm",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/volm_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_5_2026-12-09.json"
+    ],
+    [
+      "p01L40",
+      "STREEQ",
+      "atlas-pdf-streeq",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/streeq_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_5_2026-12-09.json"
+    ],
+    [
+      "p01L41",
+      "DrugBank",
+      "atlas-pdf-drugbank",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/drugbank_2026-12-07.json",
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01L42",
+      "Joti",
+      "atlas-pdf-joti",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/joti_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_5_2026-12-09.json"
+    ],
+    [
+      "p01L43",
+      "Jinkō",
+      "atlas-pdf-jink",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01R01",
+      "Fitness AI Connector",
+      "plugin_asdk_app_69beacb8780c81919104bb111b56346b",
+      "roster_official_id_url_match",
+      "inventory/plugin_details/fitness-ai-connector_2026-12-07.json",
+      "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+    ],
+    [
+      "p01R02",
+      "Hevy",
+      "atlas-pdf-hevy",
+      "prior_name_only_candidate",
+      "inventory/plugin_details/hevy_2026-12-07.json",
+      "inventory/roster_audits/health_coverage_rows_2026-12-07.csv"
+    ],
+    [
+      "p01R03",
+      "Calorie Tracker",
+      "atlas-pdf-calorie-tracker",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/calorie-tracker_2026-12-07.json",
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01R04",
+      "Caliber",
+      "atlas-pdf-caliber",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/caliber_2026-12-07.json",
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01R05",
+      "LiftTrack",
+      "atlas-pdf-lifttrack",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/lifttrack_2026-12-07.json",
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01R06",
+      "Fitbod",
+      "atlas-pdf-fitbod",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/fitbod_2026-12-07.json",
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01R07",
+      "Motra",
+      "atlas-pdf-motra",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/motra_2026-12-07.json",
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01R08",
+      "Healthier",
+      "atlas-pdf-healthier",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01R09",
+      "MoveMate: Gym Workout Tracker",
+      "atlas-pdf-movemate-gym-workout-tracker",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/movemate-gym-workout-tracker_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_1_2026-12-09.json"
+    ],
+    [
+      "p01R10",
+      "Mental Health Tools",
+      "atlas-pdf-mental-health-tools",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01R11",
+      "Pregnancy Progress",
+      "atlas-pdf-pregnancy-progress",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01R12",
+      "Calorie Tracker Guide",
+      "atlas-pdf-calorie-tracker-guide",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/calorie-tracker-guide_2026-12-07.json",
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01R13",
+      "Face Yoga",
+      "atlas-pdf-face-yoga",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/face-yoga_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_7_2026-12-09.json"
+    ],
+    [
+      "p01R14",
+      "NyquistAI",
+      "atlas-pdf-nyquistai",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01R15",
+      "Breethe Meditations Made 4 You",
+      "atlas-pdf-breethe-meditations-made-4-you",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/breethe-meditations-made-4-you_2026-12-07.json",
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01R16",
+      "Sleep Cycle",
+      "atlas-pdf-sleep-cycle",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/sleep-cycle_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_1_2026-12-09.json"
+    ],
+    [
+      "p01R17",
+      "BurnFat — Calorie Tracker",
+      "atlas-pdf-burnfat-calorie-tracker",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/burnfat-calorie-tracker_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_8_2026-12-09.json"
+    ],
+    [
+      "p01R18",
+      "Achieve Harmony",
+      "atlas-pdf-achieve-harmony",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/achieve-harmony_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_10_2026-12-09.json"
+    ],
+    [
+      "p01R19",
+      "Pearl Pet Care",
+      "atlas-pdf-pearl-pet-care",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/pearl-pet-care_2026-12-07.json",
+      "inventory/roster_audits/health_3_2026-12-07.json"
+    ],
+    [
+      "p01R20",
+      "DREAMHALL",
+      "atlas-pdf-dreamhall",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/dreamhall_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_10_2026-12-09.json"
+    ],
+    [
+      "p01R21",
+      "UltraFit360",
+      "atlas-pdf-ultrafit360",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/ultrafit360_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_6_2026-12-09.json"
+    ],
+    [
+      "p01R22",
+      "StrengthCode",
+      "atlas-pdf-strengthcode",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/strengthcode_2026-12-07.json",
+      "inventory/roster_audits/health_3_2026-12-07.json"
+    ],
+    [
+      "p01R23",
+      "Joules",
+      "atlas-pdf-joules",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/joules_2026-12-07.json",
+      "inventory/roster_audits/health_3_2026-12-07.json"
+    ],
+    [
+      "p01R24",
+      "Bella Noor Skin Concierge",
+      "atlas-pdf-bella-noor-skin-concierge",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/bella-noor-skin-concierge_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_10_2026-12-09.json"
+    ],
+    [
+      "p01R25",
+      "SmartSpectra",
+      "atlas-pdf-smartspectra",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_3_2026-12-07.json"
+    ],
+    [
+      "p01R26",
+      "Sina Connect",
+      "atlas-pdf-sina-connect",
+      "provider_source_only",
+      "inventory/plugin_details/sina-connect_2026-12-07.json",
+      "inventory/roster_audits/health_3_2026-12-07.json"
+    ],
+    [
+      "p01R27",
+      "Simple Muscle: Workout Planner",
+      "atlas-pdf-simple-muscle-workout-planner",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/simple-muscle-workout-planner_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_3_2026-12-09.json"
+    ],
+    [
+      "p01R28",
+      "Endorphins Running",
+      "atlas-pdf-endorphins-running",
+      "provider_source_only",
+      "inventory/plugin_details/endorphins-running_2026-12-07.json",
+      "inventory/roster_audits/health_3_2026-12-07.json"
+    ],
+    [
+      "p01R29",
+      "PlateLens",
+      "atlas-pdf-platelens",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/platelens_2026-12-07.json",
+      "inventory/roster_audits/health_3_2026-12-07.json"
+    ],
+    [
+      "p01R30",
+      "Performance Signal",
+      "atlas-pdf-performance-signal",
+      "provider_source_only",
+      "inventory/plugin_details/performance-signal_2026-12-07.json",
+      "inventory/roster_audits/health_3_2026-12-07.json"
+    ],
+    [
+      "p01R31",
+      "Pregnancy Wheel",
+      "atlas-pdf-pregnancy-wheel",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_3_2026-12-07.json"
+    ],
+    [
+      "p01R32",
+      "BurnWeek",
+      "atlas-pdf-burnweek",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/burnweek_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_7_2026-12-09.json"
+    ],
+    [
+      "p01R33",
+      "84asana",
+      "atlas-pdf-84asana",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/84asana_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_4_2026-12-09.json"
+    ],
+    [
+      "p01R34",
+      "Sphere Calorie Tracker",
+      "atlas-pdf-sphere-calorie-tracker",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/sphere-calorie-tracker_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_7_2026-12-09.json"
+    ],
+    [
+      "p01R35",
+      "Do Workout",
+      "atlas-pdf-do-workout",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/do-workout_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_5_2026-12-09.json"
+    ],
+    [
+      "p01R36",
+      "instingo - Schritte Challenge",
+      "atlas-pdf-instingo-schritte-challenge",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/instingo-schritte-challenge_2026-12-07.json",
+      "inventory/roster_audits/health_3_2026-12-07.json"
+    ],
+    [
+      "p01R37",
+      "Vertical",
+      "atlas-pdf-vertical",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/vertical_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_2_2026-12-09.json"
+    ],
+    [
+      "p01R38",
+      "Praetor Health",
+      "atlas-pdf-praetor-health",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_3_2026-12-07.json"
+    ],
+    [
+      "p01R39",
+      "Lightweight",
+      "atlas-pdf-lightweight",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/lightweight_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_8_2026-12-09.json"
+    ],
+    [
+      "p01R40",
+      "Fitness Ledger",
+      "atlas-pdf-fitness-ledger",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/fitness-ledger_2026-12-07.json",
+      "inventory/roster_audits/health_3_2026-12-07.json"
+    ],
+    [
+      "p01R41",
+      "Running Workout",
+      "atlas-pdf-running-workout",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/running-workout_2026-12-07.json",
+      "inventory/roster_audits/health_3_2026-12-07.json"
+    ],
+    [
+      "p01R42",
+      "rit.run",
+      "atlas-pdf-rit-run",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/rit-run_2026-12-07.json",
+      "inventory/roster_audits/health_2_2026-12-07.json"
+    ],
+    [
+      "p01R43",
+      "TRAINEDBY",
+      "atlas-pdf-trainedby",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/trainedby_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_2_2026-12-09.json"
+    ],
+    [
+      "p02L01",
+      "Exxentric",
+      "atlas-pdf-exxentric",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/exxentric_2026-12-07.json",
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L02",
+      "Healthy Food Guide",
+      "atlas-pdf-healthy-food-guide",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L03",
+      "SisuLift",
+      "atlas-pdf-sisulift",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/sisulift_2026-12-07.json",
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L04",
+      "NAFA",
+      "atlas-pdf-nafa",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/nafa_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_9_2026-12-09.json"
+    ],
+    [
+      "p02L05",
+      "WODone",
+      "atlas-pdf-wodone",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/wodone_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_3_2026-12-09.json"
+    ],
+    [
+      "p02L06",
+      "StrengthLog",
+      "atlas-pdf-strengthlog",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/strengthlog_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_2_2026-12-09.json"
+    ],
+    [
+      "p02L07",
+      "Conicia for OCD",
+      "atlas-pdf-conicia-for-ocd",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L08",
+      "Food Tracker",
+      "atlas-pdf-food-tracker",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/food-tracker_2026-12-07.json",
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L09",
+      "Oasis Health",
+      "atlas-pdf-oasis-health",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L10",
+      "AI Calorie Counter by BodyPal",
+      "atlas-pdf-ai-calorie-counter-by-bodypal",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/ai-calorie-counter-by-bodypal_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_8_2026-12-09.json"
+    ],
+    [
+      "p02L11",
+      "Arclight Feasibility Planner",
+      "atlas-pdf-arclight-feasibility-planner",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/arclight-feasibility-planner_2026-12-07.json",
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L12",
+      "ARVO",
+      "atlas-pdf-arvo",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/arvo_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_9_2026-12-09.json"
+    ],
+    [
+      "p02L13",
+      "Clynevia Booking",
+      "atlas-pdf-clynevia-booking",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/clynevia-booking_2026-12-07.json",
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L14",
+      "Infinite State",
+      "atlas-pdf-infinite-state",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/infinite-state_2026-12-07.json",
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L15",
+      "ATHLO",
+      "atlas-pdf-athlo",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/athlo_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_8_2026-12-09.json"
+    ],
+    [
+      "p02L16",
+      "Eating Buddy",
+      "atlas-pdf-eating-buddy",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/eating-buddy_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_8_2026-12-09.json"
+    ],
+    [
+      "p02L17",
+      "KiloJ",
+      "atlas-pdf-kiloj",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/kiloj_2026-12-07.json",
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L18",
+      "Alkemy",
+      "atlas-pdf-alkemy",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/alkemy_2026-12-07.json",
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L19",
+      "Arclight Readiness Navigator",
+      "atlas-pdf-arclight-readiness-navigator",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L20",
+      "ClinMatch",
+      "atlas-pdf-clinmatch",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/clinmatch_2026-12-07.json",
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L21",
+      "HealthX",
+      "atlas-pdf-healthx",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/healthx_2026-12-07.json",
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L22",
+      "Zelta Steps to Calories",
+      "atlas-pdf-zelta-steps-to-calories",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/zelta-steps-to-calories_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_8_2026-12-09.json"
+    ],
+    [
+      "p02L23",
+      "Joy2Move Home Exercise Library",
+      "atlas-pdf-joy2move-home-exercise-library",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/joy2move-home-exercise-library_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_6_2026-12-09.json"
+    ],
+    [
+      "p02L24",
+      "Katori",
+      "atlas-pdf-katori",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/katori_2026-12-07.json",
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L25",
+      "Zelta Daily Calorie Target",
+      "atlas-pdf-zelta-daily-calorie-target",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/zelta-daily-calorie-target_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_8_2026-12-09.json"
+    ],
+    [
+      "p02L26",
+      "Acta Fit",
+      "atlas-pdf-acta-fit",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/acta-fit_2026-12-07.json",
+      "inventory/roster_audits/health_4_2026-12-07.json"
+    ],
+    [
+      "p02L27",
+      "Zelta Protein Per Day",
+      "atlas-pdf-zelta-protein-per-day",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/zelta-protein-per-day_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_8_2026-12-09.json"
+    ],
+    [
+      "p02L28",
+      "DailyFuel",
+      "atlas-pdf-dailyfuel",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/dailyfuel_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_8_2026-12-09.json"
+    ],
+    [
+      "p02L29",
+      "Lupora",
+      "atlas-pdf-lupora",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/lupora_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02L30",
+      "Let's Workout",
+      "atlas-pdf-let-s-workout",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/lets-workout_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_9_2026-12-09.json"
+    ],
+    [
+      "p02L31",
+      "Olympic Weightlifting Builder",
+      "atlas-pdf-olympic-weightlifting-builder",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/olympic-weightlifting-builder_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_9_2026-12-09.json"
+    ],
+    [
+      "p02L32",
+      "Pump",
+      "atlas-pdf-pump",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02L33",
+      "UVLens",
+      "atlas-pdf-uvlens",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/uvlens_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02L34",
+      "Prizm",
+      "atlas-pdf-prizm",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/prizm_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02L35",
+      "MyFitnessCoach",
+      "atlas-pdf-myfitnesscoach",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/myfitnesscoach_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_7_2026-12-09.json"
+    ],
+    [
+      "p02L36",
+      "intervl",
+      "atlas-pdf-intervl",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/intervl_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02L37",
+      "SuperLift",
+      "atlas-pdf-superlift",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/superlift_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02L38",
+      "FiTin",
+      "atlas-pdf-fitin",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/fitin_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02L39",
+      "Triathlon Pace",
+      "atlas-pdf-triathlon-pace",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/triathlon-pace_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02L40",
+      "JustGains",
+      "atlas-pdf-justgains",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/justgains_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02L41",
+      "Performance Pathway",
+      "atlas-pdf-performance-pathway",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/performance-pathway_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_10_2026-12-09.json"
+    ],
+    [
+      "p02L42",
+      "Vita Health Coach",
+      "atlas-pdf-vita-health-coach",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/vita-health-coach_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02L43",
+      "Wall Pilates Workouts at Home",
+      "atlas-pdf-wall-pilates-workouts-at-home",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/wall-pilates-workouts-at-home_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_6_2026-12-09.json"
+    ],
+    [
+      "p02L44",
+      "YoPeak",
+      "atlas-pdf-yopeak",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/yopeak_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02L45",
+      "Transition",
+      "atlas-pdf-transition",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/transition_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_9_2026-12-09.json"
+    ],
+    [
+      "p02L46",
+      "Reppy",
+      "atlas-pdf-reppy",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/reppy_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02L47",
+      "Diet Mate - Nutritional Memory",
+      "atlas-pdf-diet-mate-nutritional-memory",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/diet-mate-nutritional-memory_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_8_2026-12-09.json"
+    ],
+    [
+      "p02R01",
+      "Coach to Wrist",
+      "atlas-pdf-coach-to-wrist",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/coach-to-wrist_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02R02",
+      "Athlete Space",
+      "atlas-pdf-athlete-space",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/athlete-space_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02R03",
+      "Lila Meals",
+      "atlas-pdf-lila-meals",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/lila-meals_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02R04",
+      "Match with Care",
+      "atlas-pdf-match-with-care",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02R05",
+      "Kalori: Chat Nutrition Tracker",
+      "atlas-pdf-kalori-chat-nutrition-tracker",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/kalori-chat-nutrition-tracker_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_9_2026-12-09.json"
+    ],
+    [
+      "p02R06",
+      "FindMyKOL",
+      "atlas-pdf-findmykol",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/findmykol_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02R07",
+      "What’s My Attachment Style?",
+      "atlas-pdf-what-s-my-attachment-style",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02R08",
+      "Apteka.md",
+      "atlas-pdf-apteka-md",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02R09",
+      "Liftory",
+      "atlas-pdf-liftory",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/liftory_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02R10",
+      "Supplement Intelligence",
+      "atlas-pdf-supplement-intelligence",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/supplement-intelligence_2026-12-07.json",
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R11",
+      "Zone2AI",
+      "atlas-pdf-zone2ai",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/zone2ai_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_6_2026-12-09.json"
+    ],
+    [
+      "p02R12",
+      "Telo",
+      "atlas-pdf-telo",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/telo_2026-12-07.json",
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R13",
+      "FormBlends Companion",
+      "atlas-pdf-formblends-companion",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/formblends-companion_2026-12-07.json",
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R14",
+      "Foodzilla",
+      "atlas-pdf-foodzilla",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/foodzilla_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_6_2026-12-09.json"
+    ],
+    [
+      "p02R15",
+      "Ovari",
+      "atlas-pdf-ovari",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/ovari_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_10_2026-12-09.json"
+    ],
+    [
+      "p02R16",
+      "Lion Lift",
+      "atlas-pdf-lion-lift",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/lion-lift_2026-12-07.json",
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R17",
+      "gFit Home Workouts",
+      "atlas-pdf-gfit-home-workouts",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/gfit-home-workouts_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_6_2026-12-09.json"
+    ],
+    [
+      "p02R18",
+      "Capital Health",
+      "atlas-pdf-capital-health",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R19",
+      "Calisthenics-Coach",
+      "atlas-pdf-calisthenics-coach",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/calisthenics-coach_2026-12-07.json",
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R20",
+      "How We Feel",
+      "atlas-pdf-how-we-feel",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/how-we-feel_2026-12-07.json",
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R21",
+      "Zelta BMI for Indians",
+      "atlas-pdf-zelta-bmi-for-indians",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/zelta-bmi-for-indians_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_8_2026-12-09.json"
+    ],
+    [
+      "p02R22",
+      "iBody",
+      "atlas-pdf-ibody",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R23",
+      "Almanac",
+      "atlas-pdf-almanac",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/almanac_2026-12-07.json",
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R24",
+      "YouCaps PT",
+      "atlas-pdf-youcaps-pt",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/youcaps-pt_2026-12-07.json",
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R25",
+      "PB-Runner Running Coach",
+      "atlas-pdf-pb-runner-running-coach",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/pb-runner-running-coach_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_6_2026-12-09.json"
+    ],
+    [
+      "p02R26",
+      "Lezonder",
+      "atlas-pdf-lezonder",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/lezonder_2026-12-07.json",
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R27",
+      "Welltory",
+      "atlas-pdf-welltory",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R28",
+      "Shape Calendar",
+      "atlas-pdf-shape-calendar",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/shape-calendar_2026-12-07.json",
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R29",
+      "Mutant Genomics",
+      "atlas-pdf-mutant-genomics",
+      "scope_hold",
+      null,
+      "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+    ],
+    [
+      "p02R30",
+      "One More Day",
+      "atlas-pdf-one-more-day",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/one-more-day_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_10_2026-12-09.json"
+    ],
+    [
+      "p02R31",
+      "SafeForm",
+      "atlas-pdf-safeform",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/safeform_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_7_2026-12-09.json"
+    ],
+    [
+      "p02R32",
+      "Ehsebha",
+      "atlas-pdf-ehsebha",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/ehsebha_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_9_2026-12-09.json"
+    ],
+    [
+      "p02R33",
+      "Ziva",
+      "atlas-pdf-ziva",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/ziva_2026-12-07.json",
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R34",
+      "Nolio",
+      "atlas-pdf-nolio",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/nolio_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_6_2026-12-09.json"
+    ],
+    [
+      "p02R35",
+      "SnapRooster",
+      "atlas-pdf-snaprooster",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/snaprooster_2026-12-07.json",
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R36",
+      "Superlift",
+      "atlas-pdf-superlift",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/superlift_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json"
+    ],
+    [
+      "p02R37",
+      "MamaSkin: Pregnancy Skincare",
+      "atlas-pdf-mamaskin-pregnancy-skincare",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R38",
+      "IZeat",
+      "atlas-pdf-izeat",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/izeat_2026-12-07.json",
+      "inventory/roster_audits/health_6_2026-12-07.json"
+    ],
+    [
+      "p02R39",
+      "Not So Dumbbell",
+      "atlas-pdf-not-so-dumbbell",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/not-so-dumbbell_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p02R40",
+      "Kibora",
+      "atlas-pdf-kibora",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/kibora_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p02R41",
+      "IntervalCoach",
+      "atlas-pdf-intervalcoach",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/intervalcoach_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_6_2026-12-09.json"
+    ],
+    [
+      "p02R42",
+      "Vitalstat",
+      "atlas-pdf-vitalstat",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/vitalstat_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p02R43",
+      "Food Diary",
+      "atlas-pdf-food-diary",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/food-diary_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p02R44",
+      "Soulnests",
+      "atlas-pdf-soulnests",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/soulnests_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p02R45",
+      "Primed",
+      "atlas-pdf-primed",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/primed_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p02R46",
+      "SetRep",
+      "atlas-pdf-setrep",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/setrep_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p02R47",
+      "Allergen Detector",
+      "atlas-pdf-allergen-detector",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/allergen-detector_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03L01",
+      "Dial",
+      "atlas-pdf-dial",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/dial_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03L02",
+      "RaceThere",
+      "atlas-pdf-racethere",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03L03",
+      "Gymwork",
+      "atlas-pdf-gymwork",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/gymwork_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03L04",
+      "IdkRx",
+      "atlas-pdf-idkrx",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03L05",
+      "TrueCal",
+      "atlas-pdf-truecal",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/truecal-calorie-tracker_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_7_2026-12-09.json"
+    ],
+    [
+      "p03L06",
+      "Foodnoms",
+      "atlas-pdf-foodnoms",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/foodnoms_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03L07",
+      "What Did I Eat",
+      "atlas-pdf-what-did-i-eat",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/what-did-i-eat_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_7_2026-12-09.json"
+    ],
+    [
+      "p03L08",
+      "Sahni",
+      "atlas-pdf-sahni",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/sahni_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03L09",
+      "今天训练",
+      null,
+      "image_name_with_current_card_off_roster",
+      "inventory/plugin_details/jintian-xunlian_2026-12-09.json",
+      "inventory/roster_audits/health_glyph_recheck_2026-12-09.json"
+    ],
+    [
+      "p03L10",
+      "Ferry",
+      "atlas-pdf-ferry",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03L11",
+      "Boulie",
+      "atlas-pdf-boulie",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/boulie_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_7_2026-12-09.json"
+    ],
+    [
+      "p03L12",
+      "00Food",
+      "atlas-pdf-00food",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/00food_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_7_2026-12-09.json"
+    ],
+    [
+      "p03L13",
+      "さぽマル",
+      null,
+      "image_name_with_current_card_off_roster",
+      "inventory/plugin_details/sapomaru_2026-12-09.json",
+      "inventory/roster_audits/health_glyph_recheck_2026-12-09.json"
+    ],
+    [
+      "p03L14",
+      "VeriMom",
+      "atlas-pdf-verimom",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/verimom_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03L15",
+      "Fitcore Race Training",
+      "atlas-pdf-fitcore-race-training",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/fitcore-race-training_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_6_2026-12-09.json"
+    ],
+    [
+      "p03L16",
+      "px.",
+      "atlas-pdf-px",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/px_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03L17",
+      "Fitzap",
+      "atlas-pdf-fitzap",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/fitzap_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03L18",
+      "Fuel",
+      "atlas-pdf-fuel",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/fuel_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_9_2026-12-09.json"
+    ],
+    [
+      "p03L19",
+      "Function Health",
+      "atlas-pdf-function-health",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03L20",
+      "Broche Ballet",
+      "atlas-pdf-broche-ballet",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/broche-ballet_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03L21",
+      "PAWFECT | PUPPY YOGA",
+      "atlas-pdf-pawfect-puppy-yoga",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/pawfect-puppy-yoga_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_8_2026-12-09.json"
+    ],
+    [
+      "p03L22",
+      "Kovo",
+      "atlas-pdf-kovo",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03L23",
+      "Health Memory",
+      "atlas-pdf-health-memory",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/health-memory_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_10_2026-12-09.json"
+    ],
+    [
+      "p03R01",
+      "Nutrimeniu",
+      "atlas-pdf-nutrimeniu",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/nutrimeniu_2026-12-07.json",
+      "inventory/roster_audits/health_8_2026-12-07.json"
+    ],
+    [
+      "p03R02",
+      "Cronometer",
+      "atlas-pdf-cronometer",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/cronometer_2026-12-07.json",
+      "inventory/roster_audits/health_8_2026-12-07.json"
+    ],
+    [
+      "p03R03",
+      "CalorieGoals",
+      "atlas-pdf-caloriegoals",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/caloriegoals_2026-12-07.json",
+      "inventory/roster_audits/health_8_2026-12-07.json"
+    ],
+    [
+      "p03R04",
+      "Food diary",
+      "atlas-pdf-food-diary",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/food-diary_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03R05",
+      "Axis",
+      "atlas-pdf-axis",
+      "prior_name_only_candidate",
+      "inventory/plugin_details/axis-2026-12-07.json",
+      "inventory/roster_audits/health_coverage_rows_2026-12-07.csv"
+    ],
+    [
+      "p03R06",
+      "NDIS Provider Review Directory",
+      "atlas-pdf-ndis-provider-review-directory",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/ndis-provider-review-directory_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_10_2026-12-09.json"
+    ],
+    [
+      "p03R07",
+      "VeriMom",
+      "atlas-pdf-verimom",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/verimom_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json"
+    ],
+    [
+      "p03R08",
+      "Know My Meals",
+      "atlas-pdf-know-my-meals",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/know-my-meals_2026-12-07.json",
+      "inventory/roster_audits/health_8_2026-12-07.json"
+    ],
+    [
+      "p03R09",
+      "GRO",
+      "atlas-pdf-gro",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_8_2026-12-07.json"
+    ],
+    [
+      "p03R10",
+      "Healthcare Public Data",
+      "atlas-pdf-healthcare-public-data",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_8_2026-12-07.json"
+    ],
+    [
+      "p03R11",
+      "Torevo",
+      "atlas-pdf-torevo",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/torevo_2026-12-07.json",
+      "inventory/roster_audits/health_8_2026-12-07.json"
+    ],
+    [
+      "p03R12",
+      "metri: Calorie & Macro Tracker",
+      "atlas-pdf-metri-calorie-macro-tracker",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/metri-calorie-macro-tracker_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_8_2026-12-09.json"
+    ],
+    [
+      "p03R13",
+      "FitXO",
+      "atlas-pdf-fitxo",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/fitxo_2026-12-07.json",
+      "inventory/roster_audits/health_8_2026-12-07.json"
+    ],
+    [
+      "p03R14",
+      "P.R.O.",
+      "atlas-pdf-p-r-o",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/p-r-o_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_9_2026-12-09.json"
+    ],
+    [
+      "p03R15",
+      "ESSOS",
+      "atlas-pdf-essos",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_8_2026-12-07.json"
+    ],
+    [
+      "p03R16",
+      "trainedby.ai",
+      "atlas-pdf-trainedby-ai",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/trainedby-ai_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_6_2026-12-09.json"
+    ],
+    [
+      "p03R17",
+      "Aptiva",
+      "atlas-pdf-aptiva",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/aptiva_2026-12-07.json",
+      "inventory/roster_audits/health_8_2026-12-07.json"
+    ],
+    [
+      "p03R18",
+      "amp",
+      "atlas-pdf-amp",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/amp_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_9_2026-12-09.json"
+    ],
+    [
+      "p03R19",
+      "Reframe: Drink Less Alcohol",
+      "atlas-pdf-reframe-drink-less-alcohol",
+      "previously_checked_pending",
+      null,
+      "inventory/roster_audits/health_8_2026-12-07.json"
+    ],
+    [
+      "p03R20",
+      "Zolt Health",
+      "atlas-pdf-zolt-health",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/zolt-health_2026-12-07.json",
+      "inventory/roster_audits/health_8_2026-12-07.json"
+    ],
+    [
+      "p03R21",
+      "Yigri",
+      "atlas-pdf-yigri",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/yigri_2026-12-07.json",
+      "inventory/roster_audits/health_8_2026-12-07.json"
+    ],
+    [
+      "p03R22",
+      "Doktor Hermes Beziehungstests",
+      "atlas-pdf-doktor-hermes-beziehungstests",
+      "current_card_with_history_unverified",
+      "inventory/plugin_details/doktor-hermes-beziehungstests_2026-12-07.json",
+      "inventory/roster_audits/health_8_2026-12-07.json"
+    ]
+  ],
+  "recheck_official_ids": [
+    {
+      "image_position": "p02R41",
+      "roster_id": "atlas-pdf-intervalcoach",
+      "official_display_name": "IntervalCoach",
+      "current_official_plugin_id": "plugin_asdk_app_6a840aef28e0819183576d59093a1883",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a840aef28e0819183576d59093a1883?search=a"
+    },
+    {
+      "image_position": "p02R34",
+      "roster_id": "atlas-pdf-nolio",
+      "official_display_name": "Nolio",
+      "current_official_plugin_id": "plugin_asdk_app_6ad31c9ed14c8191a3c60273c9e1f174",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad31c9ed14c8191a3c60273c9e1f174?search=a"
+    },
+    {
+      "image_position": "p03R16",
+      "roster_id": "atlas-pdf-trainedby-ai",
+      "official_display_name": "trainedby.ai",
+      "current_official_plugin_id": "plugin_asdk_app_69528c304ff08191865579052e70b158",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69528c304ff08191865579052e70b158?search=a"
+    },
+    {
+      "image_position": "p02R17",
+      "roster_id": "atlas-pdf-gfit-home-workouts",
+      "official_display_name": "gFit Home Workouts",
+      "current_official_plugin_id": "plugin_asdk_app_6aabc7935dd08191b374dfe5cffa8f19",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aabc7935dd08191b374dfe5cffa8f19?search=a"
+    },
+    {
+      "image_position": "p02R14",
+      "roster_id": "atlas-pdf-foodzilla",
+      "official_display_name": "Foodzilla",
+      "current_official_plugin_id": "plugin_asdk_app_6ab49f62cc448191b99ae68b04ed02c1",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab49f62cc448191b99ae68b04ed02c1?search=a"
+    },
+    {
+      "image_position": "p03L15",
+      "roster_id": "atlas-pdf-fitcore-race-training",
+      "official_display_name": "Fitcore Race Training",
+      "current_official_plugin_id": "plugin_asdk_app_6ac154d5d0348191a0a488cecc9ac41e",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac154d5d0348191a0a488cecc9ac41e?search=a"
+    },
+    {
+      "image_position": "p02R11",
+      "roster_id": "atlas-pdf-zone2ai",
+      "official_display_name": "Zone2AI",
+      "current_official_plugin_id": "plugin_asdk_app_6ac03294d61c8191a16764ef941cf798",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac03294d61c8191a16764ef941cf798?search=a"
+    },
+    {
+      "image_position": "p01R21",
+      "roster_id": "atlas-pdf-ultrafit360",
+      "official_display_name": "UltraFit360",
+      "current_official_plugin_id": "plugin_asdk_app_6a4441e73e1081919290c5c6c9d6ca3a",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a4441e73e1081919290c5c6c9d6ca3a?search=a"
+    },
+    {
+      "image_position": "p02L43",
+      "roster_id": "atlas-pdf-wall-pilates-workouts-at-home",
+      "official_display_name": "Wall Pilates Workouts at Home",
+      "current_official_plugin_id": "plugin_asdk_app_6ad088c16e488191b63cc61a38dac1d5",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad088c16e488191b63cc61a38dac1d5?search=a"
+    },
+    {
+      "image_position": "p02L23",
+      "roster_id": "atlas-pdf-joy2move-home-exercise-library",
+      "official_display_name": "Joy2Move Home Exercise Library",
+      "current_official_plugin_id": "plugin_asdk_app_6acd0ffd58fc8191b921e6153d235992",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6acd0ffd58fc8191b921e6153d235992?search=a"
+    },
+    {
+      "image_position": "p02R25",
+      "roster_id": "atlas-pdf-pb-runner-running-coach",
+      "official_display_name": "PB-Runner Running Coach",
+      "current_official_plugin_id": "plugin_asdk_app_6ad22db7800c8191a3e01977eadeebca",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad22db7800c8191a3e01977eadeebca"
+    },
+    {
+      "image_position": "p01L14",
+      "roster_id": "atlas-pdf-flow-state",
+      "official_display_name": "Flow State",
+      "current_official_plugin_id": "plugin_asdk_app_69fba9b0478081919b350556a92f0f77",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69fba9b0478081919b350556a92f0f77?search=a"
+    },
+    {
+      "image_position": "p01L22",
+      "roster_id": "atlas-pdf-cal-plus",
+      "official_display_name": "Cal Plus",
+      "current_official_plugin_id": "plugin_asdk_app_6a821a02f1848191acb4db6f1e61166f",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a821a02f1848191acb4db6f1e61166f?search=a"
+    },
+    {
+      "image_position": "p01R13",
+      "roster_id": "atlas-pdf-face-yoga",
+      "official_display_name": "Face Yoga",
+      "current_official_plugin_id": "plugin_asdk_app_694486450ee48191947982ba68fbe34f",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_694486450ee48191947982ba68fbe34f?search=a"
+    },
+    {
+      "image_position": "p03L05",
+      "roster_id": "atlas-pdf-truecal",
+      "official_display_name": "TrueCal Calorie Tracker",
+      "current_official_plugin_id": "plugin_asdk_app_6abdf3cf3dec81919dbe15de4c62c5b3",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abdf3cf3dec81919dbe15de4c62c5b3?search=a"
+    },
+    {
+      "image_position": "p02L35",
+      "roster_id": "atlas-pdf-myfitnesscoach",
+      "official_display_name": "MyFitnessCoach",
+      "current_official_plugin_id": "plugin_asdk_app_6aa2b1b1cd2881918d39e8db15ba9d5a",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa2b1b1cd2881918d39e8db15ba9d5a?search=a"
+    },
+    {
+      "image_position": "p03L12",
+      "roster_id": "atlas-pdf-00food",
+      "official_display_name": "00Food",
+      "current_official_plugin_id": "plugin_asdk_app_6aca59ae4a548191a8f0d965ed5f56ba",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aca59ae4a548191a8f0d965ed5f56ba?search=a"
+    },
+    {
+      "image_position": "p03L11",
+      "roster_id": "atlas-pdf-boulie",
+      "official_display_name": "Boulie",
+      "current_official_plugin_id": "plugin_asdk_app_6aa3bfab4e7c81919bbc89e8a58b66e6",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa3bfab4e7c81919bbc89e8a58b66e6?search=a"
+    },
+    {
+      "image_position": "p02R31",
+      "roster_id": "atlas-pdf-safeform",
+      "official_display_name": "SafeForm",
+      "current_official_plugin_id": "plugin_asdk_app_6ab15170d69c81919713b58324a9f5b8",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab15170d69c81919713b58324a9f5b8?search=a"
+    },
+    {
+      "image_position": "p01R32",
+      "roster_id": "atlas-pdf-burnweek",
+      "official_display_name": "BurnWeek",
+      "current_official_plugin_id": "plugin_asdk_app_6a57f362b92481919c078e433776903d",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a57f362b92481919c078e433776903d"
+    },
+    {
+      "image_position": "p01R34",
+      "roster_id": "atlas-pdf-sphere-calorie-tracker",
+      "official_display_name": "Sphere Calorie Tracker",
+      "current_official_plugin_id": "plugin_asdk_app_6a931ff2fcec8191998b63987d3baa27",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a931ff2fcec8191998b63987d3baa27?search=a"
+    },
+    {
+      "image_position": "p01L30",
+      "roster_id": "atlas-pdf-nexus-calories-workouts",
+      "official_display_name": "Nexus: Calories & Workouts",
+      "current_official_plugin_id": "plugin_asdk_app_6a493b5778c48191a691705785c6feba",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a493b5778c48191a691705785c6feba?search=a"
+    },
+    {
+      "image_position": "p03L07",
+      "roster_id": "atlas-pdf-what-did-i-eat",
+      "official_display_name": "What Did I Eat",
+      "current_official_plugin_id": "plugin_asdk_app_6ad5615e40b08191bcbee1043ae0fdc9",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad5615e40b08191bcbee1043ae0fdc9?search=a"
+    },
+    {
+      "image_position": "p02L22",
+      "roster_id": "atlas-pdf-zelta-steps-to-calories",
+      "official_display_name": "Zelta Steps to Calories",
+      "current_official_plugin_id": "plugin_asdk_app_6ac1b165f6008191a4035c2635695f28",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac1b165f6008191a4035c2635695f28?search=a"
+    },
+    {
+      "image_position": "p02L27",
+      "roster_id": "atlas-pdf-zelta-protein-per-day",
+      "official_display_name": "Zelta Protein Per Day",
+      "current_official_plugin_id": "plugin_asdk_app_6ac1a776f7188191a57f4904679f6aa3",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac1a776f7188191a57f4904679f6aa3?search=a"
+    },
+    {
+      "image_position": "p02L25",
+      "roster_id": "atlas-pdf-zelta-daily-calorie-target",
+      "official_display_name": "Zelta Daily Calorie Target",
+      "current_official_plugin_id": "plugin_asdk_app_6ac194381dfc819198319b570754a1aa",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac194381dfc819198319b570754a1aa?search=a"
+    },
+    {
+      "image_position": "p02R21",
+      "roster_id": "atlas-pdf-zelta-bmi-for-indians",
+      "official_display_name": "Zelta BMI for Indians",
+      "current_official_plugin_id": "plugin_asdk_app_6ac13bff3f98819195e4224659f8b616",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac13bff3f98819195e4224659f8b616?search=a"
+    },
+    {
+      "image_position": "p02L28",
+      "roster_id": "atlas-pdf-dailyfuel",
+      "official_display_name": "DailyFuel",
+      "current_official_plugin_id": "plugin_asdk_app_6ab957ec996481919ed6e51194f03454",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab957ec996481919ed6e51194f03454?search=a"
+    },
+    {
+      "image_position": "p01R39",
+      "roster_id": "atlas-pdf-lightweight",
+      "official_display_name": "Lightweight",
+      "current_official_plugin_id": "plugin_asdk_app_6a70f280e1a08191bf1995c56f59ce75",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a70f280e1a08191bf1995c56f59ce75?search=a"
+    },
+    {
+      "image_position": "p02L47",
+      "roster_id": "atlas-pdf-diet-mate-nutritional-memory",
+      "official_display_name": "Diet Mate - Nutritional Memory",
+      "current_official_plugin_id": "plugin_asdk_app_6ad709d523b081919f687339a4b58bd7",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad709d523b081919f687339a4b58bd7?search=a"
+    },
+    {
+      "image_position": "p02L16",
+      "roster_id": "atlas-pdf-eating-buddy",
+      "official_display_name": "Eating Buddy",
+      "current_official_plugin_id": "plugin_asdk_app_6ac33d3e34c881919963a4172bbf1565",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac33d3e34c881919963a4172bbf1565?search=a"
+    },
+    {
+      "image_position": "p02L10",
+      "roster_id": "atlas-pdf-ai-calorie-counter-by-bodypal",
+      "official_display_name": "AI Calorie Counter by BodyPal",
+      "current_official_plugin_id": "plugin_asdk_app_6aba026862608191b268ef2016e94493",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aba026862608191b268ef2016e94493?search=a"
+    },
+    {
+      "image_position": "p03R12",
+      "roster_id": "atlas-pdf-metri-calorie-macro-tracker",
+      "official_display_name": "metri: Calorie & Macro Tracker",
+      "current_official_plugin_id": "plugin_asdk_app_6ae24c42c1608191b46a29ddbcfcae2c",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae24c42c1608191b46a29ddbcfcae2c?search=a"
+    },
+    {
+      "image_position": "p01R17",
+      "roster_id": "atlas-pdf-burnfat-calorie-tracker",
+      "official_display_name": "BurnFat – Calorie Tracker",
+      "current_official_plugin_id": "plugin_asdk_app_6a5f8aa139f88191afa476c7ac305b82",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5f8aa139f88191afa476c7ac305b82?search=a"
+    },
+    {
+      "image_position": "p02L15",
+      "roster_id": "atlas-pdf-athlo",
+      "official_display_name": "ATHLO",
+      "current_official_plugin_id": "plugin_asdk_app_6abd7ddbc5dc81919536a6fc28d347d8",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abd7ddbc5dc81919536a6fc28d347d8?search=a"
+    },
+    {
+      "image_position": "p03L21",
+      "roster_id": "atlas-pdf-pawfect-puppy-yoga",
+      "official_display_name": "PAWFECT | PUPPY YOGA",
+      "current_official_plugin_id": "plugin_asdk_app_69a411a8b32c81919a745365382dcbb2",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69a411a8b32c81919a745365382dcbb2?search=a"
+    },
+    {
+      "image_position": "p03R18",
+      "roster_id": "atlas-pdf-amp",
+      "official_display_name": "amp",
+      "current_official_plugin_id": "plugin_asdk_app_6947b501f61881918a5efc39d66e73fa",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6947b501f61881918a5efc39d66e73fa?search=a"
+    },
+    {
+      "image_position": "p02R05",
+      "roster_id": "atlas-pdf-kalori-chat-nutrition-tracker",
+      "official_display_name": "Kalori: Chat Nutrition Tracker",
+      "current_official_plugin_id": "plugin_asdk_app_6abd1cefcb8c8191be9e37d1a9dfdea3",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abd1cefcb8c8191be9e37d1a9dfdea3?search=a"
+    },
+    {
+      "image_position": "p02L04",
+      "roster_id": "atlas-pdf-nafa",
+      "official_display_name": "NAFA",
+      "current_official_plugin_id": "plugin_asdk_app_6a9aa47d0d1c8191892f3c652f91ffac",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9aa47d0d1c8191892f3c652f91ffac?locale=id-ID"
+    },
+    {
+      "image_position": "p02R32",
+      "roster_id": "atlas-pdf-ehsebha",
+      "official_display_name": "Ehsebha",
+      "current_official_plugin_id": "plugin_asdk_app_6ab510ca0f688191aa9d0b4a1d61608f",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab510ca0f688191aa9d0b4a1d61608f?search=a"
+    },
+    {
+      "image_position": "p03L18",
+      "roster_id": "atlas-pdf-fuel",
+      "official_display_name": "Fuel",
+      "current_official_plugin_id": "plugin_asdk_app_6adf73baae988191839ac871d1ce0cf2",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6adf73baae988191839ac871d1ce0cf2?search=a"
+    },
+    {
+      "image_position": "p02L45",
+      "roster_id": "atlas-pdf-transition",
+      "official_display_name": "Transition",
+      "current_official_plugin_id": "plugin_asdk_app_6abd6df1f6908191a61f22e0f0296e89",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abd6df1f6908191a61f22e0f0296e89?search=a"
+    },
+    {
+      "image_position": "p02L12",
+      "roster_id": "atlas-pdf-arvo",
+      "official_display_name": "ARVO",
+      "current_official_plugin_id": "plugin_asdk_app_694963868a688191bfbab654b48bce14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_694963868a688191bfbab654b48bce14?search=a"
+    },
+    {
+      "image_position": "p03R14",
+      "roster_id": "atlas-pdf-p-r-o",
+      "official_display_name": "P.R.O.",
+      "current_official_plugin_id": "plugin_asdk_app_6ad22f791530819196ed668dfdbf6909",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad22f791530819196ed668dfdbf6909?search=a"
+    },
+    {
+      "image_position": "p02L30",
+      "roster_id": "atlas-pdf-let-s-workout",
+      "official_display_name": "Let's Workout",
+      "current_official_plugin_id": "plugin_asdk_app_6adbae43c6d48191bee43e288bdd3d4c",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6adbae43c6d48191bee43e288bdd3d4c?search=a"
+    },
+    {
+      "image_position": "p02L31",
+      "roster_id": "atlas-pdf-olympic-weightlifting-builder",
+      "official_display_name": "Olympic Weightlifting Builder",
+      "current_official_plugin_id": "plugins_6ac28c4e2f248191bb9b82d400f7b14f",
+      "source_url": "https://chatgpt.com/plugins/plugins_6ac28c4e2f248191bb9b82d400f7b14f?category=healthcare&openaicom_referred=true"
+    },
+    {
+      "image_position": "p02L41",
+      "roster_id": "atlas-pdf-performance-pathway",
+      "official_display_name": "Performance Pathway",
+      "current_official_plugin_id": "plugin_asdk_app_6ad1c9cc1a84819184bf66648e9a7e2c",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad1c9cc1a84819184bf66648e9a7e2c?search=a"
+    },
+    {
+      "image_position": "p01R24",
+      "roster_id": "atlas-pdf-bella-noor-skin-concierge",
+      "official_display_name": "Bella Noor Skin Concierge",
+      "current_official_plugin_id": "plugin_asdk_app_69f7a6cbc8948191bb18606d6f627d69",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f7a6cbc8948191bb18606d6f627d69?search=a"
+    },
+    {
+      "image_position": "p01R20",
+      "roster_id": "atlas-pdf-dreamhall",
+      "official_display_name": "DREAMHALL",
+      "current_official_plugin_id": "plugin_asdk_app_6a65fc65294c8191b306618292a86166",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a65fc65294c8191b306618292a86166?search=a"
+    },
+    {
+      "image_position": "p02R15",
+      "roster_id": "atlas-pdf-ovari",
+      "official_display_name": "Ovari",
+      "current_official_plugin_id": "plugin_asdk_app_6ab7656cc794819182df857a29078be3",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab7656cc794819182df857a29078be3?search=a"
+    },
+    {
+      "image_position": "p02R30",
+      "roster_id": "atlas-pdf-one-more-day",
+      "official_display_name": "One More Day",
+      "current_official_plugin_id": "plugin_asdk_app_6abecf7e32948191acbbf4e262fe8f05",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abecf7e32948191acbbf4e262fe8f05?search=a"
+    },
+    {
+      "image_position": "p03R06",
+      "roster_id": "atlas-pdf-ndis-provider-review-directory",
+      "official_display_name": "NDIS Provider Review Directory",
+      "current_official_plugin_id": "plugin_asdk_app_6ac4698f676c81919c417d57915882cd",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac4698f676c81919c417d57915882cd?search=a"
+    },
+    {
+      "image_position": "p01R18",
+      "roster_id": "atlas-pdf-achieve-harmony",
+      "official_display_name": "Achieve Harmony",
+      "current_official_plugin_id": "plugin_asdk_app_6960fb1045f48191926992518dc560a8",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6960fb1045f48191926992518dc560a8?search=a"
+    },
+    {
+      "image_position": "p03L23",
+      "roster_id": "atlas-pdf-health-memory",
+      "official_display_name": "Health Memory",
+      "current_official_plugin_id": "plugin_asdk_app_69d3f4bb7ef88191acb066d848c527af",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69d3f4bb7ef88191acb066d848c527af?search=a"
+    },
+    {
+      "image_position": "p01L34",
+      "roster_id": "atlas-pdf-nutrisave",
+      "official_display_name": "NutriSave",
+      "current_official_plugin_id": "plugin_asdk_app_6a759567dbbc8191b64358deb145619a",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a759567dbbc8191b64358deb145619a?search=a"
+    },
+    {
+      "image_position": "p01L33",
+      "roster_id": "atlas-pdf-turkey-dental-treatment-prices",
+      "official_display_name": "Turkey Dental Treatment Prices",
+      "current_official_plugin_id": "plugin_asdk_app_6a7d1ad4de2481919d1fffb74bec9ff6",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7d1ad4de2481919d1fffb74bec9ff6"
+    }
+  ],
+  "pending_readme": "通常保留34位置は未完了。RaceThereとHealthy Food Guideは現行IDの手掛かりはあるが本文未取得のまま。既存の範囲保留1位置は通常保留と別。",
+  "next": {
+    "scope": "B006 クリエイティブ",
+    "task": "用途検索に役立つ名簿内の候補を優先し、既存の名称・URLだけの記録と最新公式カードを照合する。別ID・同名候補は明示し、詳細ファイルの重複を作らない。"
+  },
+  "supersedes_for_counts": "inventory/roster_audits/health_consolidated_through_recheck5_2026-12-09.json"
+}
