@@ -2625,3 +2625,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_33_2026-12-08.json)。公式カード15件、保留4件、範囲確認保留1件。詳細累計3,167件。旧名Lietuvos teisės aktaiと現行候補Vasaraは同一未確認。FluentSideの誤文の保存と全会話の非保存、WeStudyの下書きと公開・実際の設定変更を区別。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `8ceaa7a42224e3c41eeee446d943b0ac23c61bca`。次はB012 p08R06（Bibelbegleiter）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012教育・研究の初回調査完了）
+
+[最終4枠の照合記録](inventory/roster_audits/education_34_2026-12-08.json)と[657表示枠の集計・保留一覧](inventory/roster_audits/education_coverage_2026-12-08.json)。PDF表示657枠・656名称を一巡。新規詳細565件、既存記録参照2枠、同名再参照1枠、本文等保留69枠、範囲保留20枠。現行IDの記録は289件、旧PDFの掲載ID新規確認は0。詳細累計3,171件。Their First Wordsは教材印刷リンク24時間、登録・個人プロフィールなしと記録。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `dbb84a136dc8a14025a2c63ef3594acc4d19176b`。次はB013 Business＆オペレーションのPDF637枠を別に基準照合し、p01L01（Shopify）から。Chromeの追加候補はPDFと混ぜない。
