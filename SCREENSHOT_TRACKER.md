@@ -2860,3 +2860,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - chrome-0061–chrome-0080。候補20件、詳細19件追加（公式カード19、提供元資料0）、既存参照0、保留1。累計3,846件。PDFの637枠とは別。名簿3,941件は変更なし。
 - Settleは米国公共調達向けの同名現行カードを記録し、請求・支払い製品や投票サービスとは区別。Goalieは商標検索。Radar Scoutは掲載特定を保留。
 - [照合記録](inventory/roster_audits/business_chrome_4_2026-12-08.json)。次は `chrome-0081 Market AutoPilot`。旧掲載ID・実動作は未確認。
+
+### B013 Business Chrome別採取 第5次（2026-12-08 JST）
+
+- chrome-0081–chrome-0100。候補20件、詳細20件追加（公式カード19、提供元資料1）、既存参照0、保留0。累計3,866件。PDFの637枠とは別。名簿3,941件は変更なし。
+- GEO Prompts & Content Analysisは別製品MY EPKへの誤リンクを除外し正しいカードを確認。Folderly AIの公開未掲載の旧記述は現行カードと区別。CJdropshippingは提供元資料のみ。
+- [照合記録](inventory/roster_audits/business_chrome_5_2026-12-08.json)。次は `chrome-0101 Chasync`。旧掲載ID・実動作は未確認。
