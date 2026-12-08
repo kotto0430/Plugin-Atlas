@@ -3343,6 +3343,26 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Learn Language](learn-language_2026-12-08.json) — 興味のある話題で目標言語を話し、語彙を練習する。音声機能を利用できると掲載する。
 - [Code Tutor](code-tutor_2026-12-08.json) — 利用者が渡すコードを読み、説明・図示・修正・練習・振り返りを順に行ってプログラミングを教える。
 
+- [ChildEdu Studio 2.0](childedu-studio-2-0_2026-12-08.json) — 教師・親・療育関係者が、言語・活動・内容を選び、教育プリントを生成・プレビュー・ダウンロードする。
+- [Research Writing Guardrails](research-writing-guardrails_2026-12-08.json) — 論文の問題設定、メカニズム、根拠のつながりを見直し、証拠の範囲に主張を絞って表現・用語を整える。
+- [Lux AI](lux-ai_2026-12-08.json) — 新興技術、企業、市場、学術の情報を、Lux Researchの独自刊行物・アナリスト資料から調べる。
+- [Bench Coach](bench-coach_2026-12-08.json) — 育成年代などの野球指導で、練習計画、試合後分析、守備、打順、配球、図解、選手育成、保護者向け文面を扱う。
+- [Clasora Tutor Finder](clasora-tutor-finder_2026-12-08.json) — 教科、言語、都市、価格からClasoraの講師を探し、料金、レビュー、空き時間を確認する。
+- [Complete Military Benefits](complete-military-benefits_2026-12-08.json) — 米国VAの申請、格付け、決定の再審査、評価書式、効力日・家族の給付について、申請期間に対応する公式規則と資料を調べる。
+- [FootballGPT](footballgpt_2026-12-08.json) — サッカー指導者が、保存済みの年代・形式・布陣等を元に練習を探し、構成を考え、アニメーション付きの練習を保存する。
+- [Chat Español](chat-espanol_2026-12-08.json) — スペイン語の翻訳、作文、語学学習と、場面に応じた文化的な説明を支援する。
+- [Critical Thinking Coach](critical-thinking-coach_2026-12-08.json) — PHIL 205の推論を練習する。課題別・統合の事例、応用質問、ヒント優先の指導、進み方に応じた助言を行う。
+- [Paper Close Reading](paper-close-reading_2026-12-08.json) — 学術論文の手法、実験、図表、付録を元の場所に照らして精読し、再利用できる研究ノートに整理する。
+- [Web Research Assistant](web-research-assistant_2026-12-08.json) — 広い題材を問いに整理し、資料の質と新しさを比べ、主張の矛盾・証拠の穴・不確かな点を引用リンク付きで報告する。
+- [AI Museum](ai-museum_2026-12-08.json) — AI史の5つの時代にわたる15の展示を見て、二言語の短いクイズで学習する。
+- [Qulture](qulture_2026-12-08.json) — 分野指定またはランダムに一般知識クイズを解き、正誤と関連する豆知識、最終点数を見る。
+- [AI Study Tutor](ai-study-tutor_2026-12-08.json) — 全科目向けに学習レベルに合わせて、段階的説明、練習問題、復習計画を作る。
+- [CiteCheck](citecheck_2026-12-08.json) — 米国連邦・カリフォルニア州・ニューヨーク州の資料を探し、一次資料の抜粋と、引用が対象資料内にあるかを確認。法廷異議の練習も扱う。
+- [Lucebra](lucebra_2026-12-08.json) — Lucebraのオンライン講座を題材、技能、学習目標で検索し、候補や動画プレビューを見る。
+- [Vocaneo](vocaneo_2026-12-08.json) — フランスの職業プロフィール、技能・賃金、労働需給・AIへの曝露指標、学位・認定、研修提供元を公的参照データから比較する。
+- [CubbyEd Classical Curriculum](cubbyed-classical-curriculum_2026-12-08.json) — K–12の古典教育カリキュラムで、文法・論理・修辞、ラテン語、古典名著、数学、自然哲学の範囲・学年順を参照して授業案を作る。
+- [PuzzleMaker Pro](puzzlemaker-pro_2026-12-08.json) — 会話の語彙やヒントから、ワードサーチ、クロスワード、ビンゴ、照合プリント、迷路を作り、同じレイアウトをプレビュー・編集する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
