@@ -1,0 +1,974 @@
+{
+  "baseline_dot_commit": "8696c6046112f0e5d2bd96b9a8a905047afe006f",
+  "checked_on": "2026-12-09",
+  "timezone": "Asia/Tokyo",
+  "scope": "個別詳細JSONの公開掲載メタデータのみ。現行公式本文・機能・提供元規約・掲載の有効性はこの回に再取得していない。",
+  "method": [
+    "ChatGPT公式ドメインの /apps または /plugins の主要URL欄で確認できる固定書式のIDを使用。末尾の表示言語・カテゴリ・検索条件はグループに影響させない。",
+    "主要URL内でIDが複数、または明示ID欄と不一致の記録は自動分類しない。補助出典だけのIDは関連記事・別カードを含み得るためグルーピングに使わない。提供元資料のみの明示マーカーを別扱い。",
+    "名称・提供元・版の比較は NFKC、大小文字、空白のみ正規化。差異がないとは元の説明・機能・条件が同じという意味ではない。欠損は差異と別集計。",
+    "掲載IDのユニーク数は調査済み件数・実在する現行掲載数・名簿の対象行数ではない。記録の上書き・削除・統合は行わない。"
+  ],
+  "summary": {
+    "file_count_excluding_catalog_audit": 4070,
+    "file_classification": {
+      "one_primary_url_id": 2615,
+      "card_slug_only": 1292,
+      "no_primary_id_or_card_slug": 137,
+      "explicit_provider_only_marker": 21,
+      "id_only_in_secondary_source_or_metadata": 5
+    },
+    "distinct_primary_url_ids_in_grouped_files": 2599,
+    "single_record_id_groups": 2583,
+    "repeated_id_groups": 16,
+    "records_in_repeated_id_groups": 32,
+    "records_above_one_per_repeated_id": 16,
+    "repeated_group_metadata_flags": {},
+    "normalized_names_linked_to_multiple_distinct_ids": 10,
+    "grouped_files_with_additional_ids_in_secondary_sources": 0,
+    "repeated_groups_previously_found_in_22_roster_name_collisions": 16,
+    "unique_primary_card_slug_paths_from_slug_only_records": 1292,
+    "slug_only_files_with_one_slug_and_same_title_as_explicit_id_group": 2,
+    "slug_paths_with_multiple_slug_only_records": 0,
+    "new_detail_records": 0
+  },
+  "method_test": "Python標準ライブラリのみ。固定スナップショットの再生成とID、スラッグ、補助URL、提供元資料の判定例を確認。",
+  "repeated_id_metadata_priority": [
+    {
+      "id": "plugin_asdk_app_694ae02d15d4819184a0dd83b23fffb7",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "Instant Website"
+        ],
+        "provider": [
+          "Pyxl"
+        ],
+        "version": [
+          "2.0.0"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/instant-website_2026-11-27.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Instant Website",
+          "provider": "Pyxl",
+          "version": "2.0.0",
+          "recorded_on": "2026-11-27",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_694ae02d15d4819184a0dd83b23fffb7?category=creativity"
+          },
+          "primary_ids": [
+            "plugin_asdk_app_694ae02d15d4819184a0dd83b23fffb7"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/instant_website_pyxl_2026-11-15.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Instant Website",
+          "provider": "Pyxl",
+          "version": "2.0.0",
+          "recorded_on": "2026-11-15",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_694ae02d15d4819184a0dd83b23fffb7?category=creativity"
+          },
+          "primary_ids": [
+            "plugin_asdk_app_694ae02d15d4819184a0dd83b23fffb7"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    },
+    {
+      "id": "plugin_asdk_app_6a28acadcc2c81919bc0fd34b245d094",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "Faces"
+        ],
+        "provider": [
+          "Perhaps Inc."
+        ],
+        "version": [
+          "1.0.0"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/faces_2026-11-28.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Faces",
+          "provider": "Perhaps Inc.",
+          "version": "1.0.0",
+          "recorded_on": "2026-11-28",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a28acadcc2c81919bc0fd34b245d094?category=creativity"
+          },
+          "primary_ids": [
+            "plugin_asdk_app_6a28acadcc2c81919bc0fd34b245d094"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/faces_perhaps_2026-11-15.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Faces",
+          "provider": "Perhaps Inc.",
+          "version": "1.0.0",
+          "recorded_on": "2026-11-15",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a28acadcc2c81919bc0fd34b245d094?category=creativity"
+          },
+          "primary_ids": [
+            "plugin_asdk_app_6a28acadcc2c81919bc0fd34b245d094"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    },
+    {
+      "id": "plugin_asdk_app_6a2fcd20e8008191b0c688ca1bc7abb5",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "kernelCAD"
+        ],
+        "provider": [
+          "kernelCAD"
+        ],
+        "version": [
+          "0.17.4"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/kernelcad_2026-11-14.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "kernelCAD",
+          "provider": "kernelCAD",
+          "version": "0.17.4",
+          "recorded_on": "2026-11-14",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a2fcd20e8008191b0c688ca1bc7abb5?category=creativity"
+          },
+          "primary_ids": [
+            "plugin_asdk_app_6a2fcd20e8008191b0c688ca1bc7abb5"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/kernelcad_2026-11-15.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "kernelCAD",
+          "provider": "kernelCAD",
+          "version": "0.17.4",
+          "recorded_on": "2026-11-15",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a2fcd20e8008191b0c688ca1bc7abb5?category=creativity"
+          },
+          "primary_ids": [
+            "plugin_asdk_app_6a2fcd20e8008191b0c688ca1bc7abb5"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    },
+    {
+      "id": "plugin_asdk_app_6a83664aaba881919b22679bcc2f862a",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "AI Fashion Designer"
+        ],
+        "provider": [
+          "F Word"
+        ],
+        "version": [
+          "1.0.0"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/ai-fashion-designer_2026-11-28.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "AI Fashion Designer",
+          "provider": "F Word",
+          "version": "1.0.0",
+          "recorded_on": "2026-11-28",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a83664aaba881919b22679bcc2f862a?category=creativity"
+          },
+          "primary_ids": [
+            "plugin_asdk_app_6a83664aaba881919b22679bcc2f862a"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/ai_fashion_designer_f_word_2026-11-15.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "AI Fashion Designer",
+          "provider": "F Word",
+          "version": "1.0.0",
+          "recorded_on": "2026-11-15",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a83664aaba881919b22679bcc2f862a?category=creativity"
+          },
+          "primary_ids": [
+            "plugin_asdk_app_6a83664aaba881919b22679bcc2f862a"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    },
+    {
+      "id": "plugin_asdk_app_6aa199e8775c819193fc3a315f8a4ef2",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "Taste"
+        ],
+        "provider": [
+          "ALEXANDER ETHAN KEHR"
+        ],
+        "version": [
+          "0.2.0"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/taste-alexander-kehr_2026-11-28.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Taste",
+          "provider": "ALEXANDER ETHAN KEHR",
+          "version": "0.2.0",
+          "recorded_on": "2026-11-28",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa199e8775c819193fc3a315f8a4ef2?category=creativity"
+          },
+          "primary_ids": [
+            "plugin_asdk_app_6aa199e8775c819193fc3a315f8a4ef2"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/taste_alexander_kehr_2026-11-16.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Taste",
+          "provider": "ALEXANDER ETHAN KEHR",
+          "version": "0.2.0",
+          "recorded_on": "2026-11-16",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa199e8775c819193fc3a315f8a4ef2?category=creativity"
+          },
+          "primary_ids": [
+            "plugin_asdk_app_6aa199e8775c819193fc3a315f8a4ef2"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    },
+    {
+      "id": "plugin_asdk_app_6ae31756aec481919e4117ecbefa586a",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "Logo Maker"
+        ],
+        "provider": [
+          "MegaScenes"
+        ],
+        "version": [
+          "1.0.1"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/logo-maker-megascenes_2026-11-24.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Logo Maker",
+          "provider": "MegaScenes",
+          "version": "1.0.1",
+          "recorded_on": "2026-11-24",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae31756aec481919e4117ecbefa586a?category=creativity"
+          },
+          "primary_ids": [
+            "plugin_asdk_app_6ae31756aec481919e4117ecbefa586a"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/logo-maker-megascenes_2026-11-27.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Logo Maker",
+          "provider": "MegaScenes",
+          "version": "1.0.1",
+          "recorded_on": "2026-11-27",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae31756aec481919e4117ecbefa586a?category=creativity"
+          },
+          "primary_ids": [
+            "plugin_asdk_app_6ae31756aec481919e4117ecbefa586a"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    },
+    {
+      "id": "plugins_6a731cc658448191997c13d5867bf751",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "AI Graphic Design"
+        ],
+        "provider": [
+          "Superdesign"
+        ],
+        "version": [
+          "0.1.3"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/ai-graphic-design-superdesign_2026-11-29.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "AI Graphic Design",
+          "provider": "Superdesign",
+          "version": "0.1.3",
+          "recorded_on": "2026-11-29",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6a731cc658448191997c13d5867bf751?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6a731cc658448191997c13d5867bf751"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/ai_graphic_design_superdesign_2026-11-15.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "AI Graphic Design",
+          "provider": "Superdesign",
+          "version": "0.1.3",
+          "recorded_on": "2026-11-15",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6a731cc658448191997c13d5867bf751?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6a731cc658448191997c13d5867bf751"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    },
+    {
+      "id": "plugins_6a80500711748191bee28e0649499efa",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "Designly"
+        ],
+        "provider": [
+          "Mamdouh Abo Ammar"
+        ],
+        "version": [
+          "4.4.0"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/designly_2026-11-27.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Designly",
+          "provider": "Mamdouh Abo Ammar",
+          "version": "4.4.0",
+          "recorded_on": "2026-11-27",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6a80500711748191bee28e0649499efa?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6a80500711748191bee28e0649499efa"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/designly_mamdouh_2026-11-15.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Designly",
+          "provider": "Mamdouh Abo Ammar",
+          "version": "4.4.0",
+          "recorded_on": "2026-11-15",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6a80500711748191bee28e0649499efa?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6a80500711748191bee28e0649499efa"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    },
+    {
+      "id": "plugins_6a83056fe3608191a0ec6dc109bfa9a6",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "Logo Generator"
+        ],
+        "provider": [
+          "B12"
+        ],
+        "version": [
+          "1.0.1"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/logo-generator-b12_2026-11-27.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Logo Generator",
+          "provider": "B12",
+          "version": "1.0.1",
+          "recorded_on": "2026-11-27",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6a83056fe3608191a0ec6dc109bfa9a6?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6a83056fe3608191a0ec6dc109bfa9a6"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/logo_generator_b12_2026-11-15.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Logo Generator",
+          "provider": "B12",
+          "version": "1.0.1",
+          "recorded_on": "2026-11-15",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6a83056fe3608191a0ec6dc109bfa9a6?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6a83056fe3608191a0ec6dc109bfa9a6"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    },
+    {
+      "id": "plugins_6aa2fccc2d448191aee5e7e54b7bdaac",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "Taste"
+        ],
+        "provider": [
+          "Saul Martí"
+        ],
+        "version": [
+          "2.0.0"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/taste-saul-marti_2026-11-28.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Taste",
+          "provider": "Saul Martí",
+          "version": "2.0.0",
+          "recorded_on": "2026-11-28",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6aa2fccc2d448191aee5e7e54b7bdaac?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6aa2fccc2d448191aee5e7e54b7bdaac"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/taste_saul_marti_2026-11-15.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Taste",
+          "provider": "Saul Martí",
+          "version": "2.0.0",
+          "recorded_on": "2026-11-15",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6aa2fccc2d448191aee5e7e54b7bdaac?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6aa2fccc2d448191aee5e7e54b7bdaac"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    },
+    {
+      "id": "plugins_6aafcc0c8ebc8191a056ba33d5d4389e",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "Logo Designer"
+        ],
+        "provider": [
+          "Syed Fasih Haider Raza Rizvi"
+        ],
+        "version": [
+          "1.2.0"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/logo-designer_2026-11-28.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Logo Designer",
+          "provider": "Syed Fasih Haider Raza Rizvi",
+          "version": "1.2.0",
+          "recorded_on": "2026-11-28",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6aafcc0c8ebc8191a056ba33d5d4389e?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6aafcc0c8ebc8191a056ba33d5d4389e"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/logo_designer_fasih_2026-11-15.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Logo Designer",
+          "provider": "Syed Fasih Haider Raza Rizvi",
+          "version": "1.2.0",
+          "recorded_on": "2026-11-15",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6aafcc0c8ebc8191a056ba33d5d4389e?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6aafcc0c8ebc8191a056ba33d5d4389e"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    },
+    {
+      "id": "plugins_6ab007bd941c819199a11b6f66438140",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "Graphic Design Studio"
+        ],
+        "provider": [
+          "Syed Fasih Haider Raza Rizvi"
+        ],
+        "version": [
+          "1.0.0"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/graphic-design-studio_2026-11-28.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Graphic Design Studio",
+          "provider": "Syed Fasih Haider Raza Rizvi",
+          "version": "1.0.0",
+          "recorded_on": "2026-11-28",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6ab007bd941c819199a11b6f66438140?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6ab007bd941c819199a11b6f66438140"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/graphic_design_studio_fasih_2026-11-15.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Graphic Design Studio",
+          "provider": "Syed Fasih Haider Raza Rizvi",
+          "version": "1.0.0",
+          "recorded_on": "2026-11-15",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6ab007bd941c819199a11b6f66438140?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6ab007bd941c819199a11b6f66438140"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    },
+    {
+      "id": "plugins_6ab1460c6efc81919916e2b71639a173",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "UI UX Designer"
+        ],
+        "provider": [
+          "Syed Fasih Haider Raza Rizvi"
+        ],
+        "version": [
+          "1.1.0"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/ui-ux-designer_2026-11-27.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "UI UX Designer",
+          "provider": "Syed Fasih Haider Raza Rizvi",
+          "version": "1.1.0",
+          "recorded_on": "2026-11-27",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6ab1460c6efc81919916e2b71639a173?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6ab1460c6efc81919916e2b71639a173"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/ui_ux_designer_fasih_2026-11-15.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "UI UX Designer",
+          "provider": "Syed Fasih Haider Raza Rizvi",
+          "version": "1.1.0",
+          "recorded_on": "2026-11-15",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6ab1460c6efc81919916e2b71639a173?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6ab1460c6efc81919916e2b71639a173"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    },
+    {
+      "id": "plugins_6ab153a9802881919bb9fcb1d79af4f1",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "Faceless Video Maker"
+        ],
+        "provider": [
+          "Syed Fasih Haider Raza Rizvi"
+        ],
+        "version": [
+          "1.0.0"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/faceless-video-maker_2026-11-27.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Faceless Video Maker",
+          "provider": "Syed Fasih Haider Raza Rizvi",
+          "version": "1.0.0",
+          "recorded_on": "2026-11-27",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6ab153a9802881919bb9fcb1d79af4f1?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6ab153a9802881919bb9fcb1d79af4f1"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/faceless_video_maker_fasih_2026-11-15.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Faceless Video Maker",
+          "provider": "Syed Fasih Haider Raza Rizvi",
+          "version": "1.0.0",
+          "recorded_on": "2026-11-15",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6ab153a9802881919bb9fcb1d79af4f1?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6ab153a9802881919bb9fcb1d79af4f1"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    },
+    {
+      "id": "plugins_6ab245b6491c81919cc93d4c2e3286b4",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "Novel Writer"
+        ],
+        "provider": [
+          "Syed Fasih Haider Raza Rizvi"
+        ],
+        "version": [
+          "1.0.2"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/novel-writer_2026-11-28.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Novel Writer",
+          "provider": "Syed Fasih Haider Raza Rizvi",
+          "version": "1.0.2",
+          "recorded_on": "2026-11-28",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6ab245b6491c81919cc93d4c2e3286b4?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6ab245b6491c81919cc93d4c2e3286b4"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/novel_writer_fasih_2026-11-15.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "Novel Writer",
+          "provider": "Syed Fasih Haider Raza Rizvi",
+          "version": "1.0.2",
+          "recorded_on": "2026-11-15",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6ab245b6491c81919cc93d4c2e3286b4?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6ab245b6491c81919cc93d4c2e3286b4"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    },
+    {
+      "id": "plugins_6ab3981f1a1c8191b972e4cfb1154cac",
+      "record_count": 2,
+      "distinct_stored_values": {
+        "stored_name": [
+          "GIF Maker"
+        ],
+        "provider": [
+          "Syed Fasih Haider Raza Rizvi"
+        ],
+        "version": [
+          "1.0.0"
+        ]
+      },
+      "normalized_value_varies": {
+        "stored_name": false,
+        "provider": false,
+        "version": false
+      },
+      "missing_fields": [],
+      "records": [
+        {
+          "path": "inventory/plugin_details/gif-maker_2026-11-28.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "GIF Maker",
+          "provider": "Syed Fasih Haider Raza Rizvi",
+          "version": "1.0.0",
+          "recorded_on": "2026-11-28",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6ab3981f1a1c8191b972e4cfb1154cac?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6ab3981f1a1c8191b972e4cfb1154cac"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        },
+        {
+          "path": "inventory/plugin_details/gif_maker_syed_2026-11-15.json",
+          "classification": "one_primary_url_id",
+          "stored_name": "GIF Maker",
+          "provider": "Syed Fasih Haider Raza Rizvi",
+          "version": "1.0.0",
+          "recorded_on": "2026-11-15",
+          "primary_url_id_fields": {
+            "source_url": "https://chatgpt.com/plugins/plugins_6ab3981f1a1c8191b972e4cfb1154cac?category=creativity"
+          },
+          "primary_ids": [
+            "plugins_6ab3981f1a1c8191b972e4cfb1154cac"
+          ],
+          "declared_id_fields": {},
+          "secondary_source_ids": [],
+          "primary_card_slugs": []
+        }
+      ]
+    }
+  ],
+  "proof_sensitive_field_conflicts": [],
+  "other_ids_in_secondary_urls_sample": [],
+  "slug_with_same_title_id_candidates": [
+    {
+      "slug": "/plugins/about-me-ai-life-box",
+      "slug_record": "inventory/plugin_details/about-me-ai-life-box_2026-12-07.json",
+      "name": "About Me – AI Life Box",
+      "same_title_primary_id_candidates": [
+        "plugins_6ab3bc2ff0748191beabb995f8946315"
+      ],
+      "identity_confirmed": false
+    },
+    {
+      "slug": "/plugins/alta",
+      "slug_record": "inventory/plugin_details/alta-2026-12-07.json",
+      "name": "Alta",
+      "same_title_primary_id_candidates": [
+        "plugin_asdk_app_6ae1cdf3b114819192f90b2bb8f62b9f"
+      ],
+      "identity_confirmed": false
+    }
+  ],
+  "repeated_slug_paths": [],
+  "next": "スラッグ記録と同名の明示ID候補を、公開カードの提供元・アプリ欄・公式のリダイレクトや明示IDなどで確認する。名称だけの関連付けは保留。実在する掲載か不明なものを新規詳細として数えない。"
+}
