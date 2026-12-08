@@ -2589,3 +2589,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_27_2026-12-08.json)。公式カード14件（表示名差1件）、保留6件。詳細累計3,066件。Citation CheckerのDOI照合と全文非取得、ScormStackの実講座への書込み、browser n lawのカード見出しとRecherche Externeのアプリ欄の差を記録。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `5408a9f9715e5d8583bdefcda59ee9bc8cd4c9e5`。次はB012 p06R33（Game Theory Learning Designer）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 6ページ目右末尾・7ページ目左冒頭）
+
+[20表示枠の照合記録](inventory/roster_audits/education_28_2026-12-08.json)。公式カード17件、保留2件、範囲外1件。詳細累計3,083件。FactoGraphの公開ストアと承認を要する非公開ストア、Grammaropolisの検索範囲と生徒データ非要求、Red Paperの文書送信と既存クレジット消費を記録。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `20bef494fc7617974997555fc7dec18fc59d367d`。次はB012 p07L07（Learning Reflection）以降。

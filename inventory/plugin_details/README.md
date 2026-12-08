@@ -3615,6 +3615,24 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Let's Church](lets-church_2026-12-08.json)
 - [Parkinson's Pathways](parkinsons-pathways_2026-12-08.json)
 
+- [Game Theory Learning Designer](game-theory-learning-designer_2026-12-08.json)
+- [HỌC EBM](hoc-ebm_2026-12-08.json)
+- [EBM Systematic Review Guide](ebm-systematic-review-guide_2026-12-08.json)
+- [UK Home Education Reports](uk-home-education-reports_2026-12-08.json)
+- [Chat Korean](chat-korean_2026-12-08.json)
+- [Vocabulary-Rich Task Creator](vocabulary-rich-task-creator_2026-12-08.json)
+- [Medical Lab Support](medical-lab-support_2026-12-08.json)
+- [Grammaropolis for Teachers](grammaropolis-for-teachers_2026-12-08.json)
+- [Classroom Behavior Helper](classroom-behavior-helper_2026-12-08.json)
+- [Healthcare Mgmt Assistant](healthcare-mgmt-assistant_2026-12-08.json)
+- [GMAS Practice Builder](gmas-practice-builder_2026-12-08.json)
+- [Learn EBM](learn-ebm_2026-12-08.json)
+- [Học Dược](hoc-duoc_2026-12-08.json)
+- [FactoGraph](factograph_2026-12-08.json)
+- [Instructional Questions](instructional-questions_2026-12-08.json)
+- [Lapka: Cat Training & Care](lapka-cat-training-care_2026-12-08.json)
+- [RED PAPER Plagiarism Checker](red-paper-plagiarism-checker_2026-12-08.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
