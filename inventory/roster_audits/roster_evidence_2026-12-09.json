@@ -1,0 +1,931 @@
+{
+  "checked_on": "2026-12-09",
+  "timezone": "Asia/Tokyo",
+  "baseline_dot_commit": "acca3472479d2dd1903cb2ec9f5755ee591c1892",
+  "roster_count": 3941,
+  "detail_count_excluding_catalog_audit": 4070,
+  "historical_roster_id_matches": 120,
+  "summary": {
+    "official_roster_id": 120,
+    "separate_archived_chrome_id": 23,
+    "current_card": 2441,
+    "prior_hold_without_linked_detail": 522,
+    "provider_only": 137,
+    "same_title_detail_card_url_only": 618,
+    "identity_collision": 22,
+    "position_linked_name_candidate": 33,
+    "same_title_detail_other": 1,
+    "scope_hold": 24
+  },
+  "by_roster_category": {
+    "Sales": {
+      "official_roster_id": 13,
+      "current_card": 1
+    },
+    "Marketing": {
+      "official_roster_id": 9
+    },
+    "Productivity": {
+      "official_roster_id": 15,
+      "current_card": 4
+    },
+    "Analytics": {
+      "official_roster_id": 18
+    },
+    "Development": {
+      "official_roster_id": 22,
+      "current_card": 1
+    },
+    "Documents": {
+      "official_roster_id": 7,
+      "prior_hold_without_linked_detail": 1,
+      "current_card": 1
+    },
+    "Design": {
+      "official_roster_id": 12,
+      "current_card": 9,
+      "same_title_detail_card_url_only": 618,
+      "identity_collision": 21,
+      "position_linked_name_candidate": 5,
+      "same_title_detail_other": 1
+    },
+    "Entertainment": {
+      "separate_archived_chrome_id": 23,
+      "prior_hold_without_linked_detail": 26,
+      "current_card": 349,
+      "provider_only": 12,
+      "position_linked_name_candidate": 1
+    },
+    "Research": {
+      "official_roster_id": 4,
+      "current_card": 555,
+      "scope_hold": 20,
+      "prior_hold_without_linked_detail": 69,
+      "position_linked_name_candidate": 3,
+      "provider_only": 8
+    },
+    "Communication": {
+      "official_roster_id": 12,
+      "current_card": 142,
+      "provider_only": 14,
+      "prior_hold_without_linked_detail": 4
+    },
+    "Security": {
+      "current_card": 1
+    },
+    "Commerce": {
+      "official_roster_id": 3,
+      "provider_only": 1,
+      "current_card": 1
+    },
+    "Automation": {
+      "official_roster_id": 1
+    },
+    "Travel": {
+      "official_roster_id": 2,
+      "current_card": 481,
+      "provider_only": 30,
+      "prior_hold_without_linked_detail": 90
+    },
+    "Health": {
+      "current_card": 120,
+      "official_roster_id": 1,
+      "prior_hold_without_linked_detail": 90,
+      "provider_only": 6,
+      "scope_hold": 1,
+      "position_linked_name_candidate": 1
+    },
+    "Finance": {
+      "official_roster_id": 1,
+      "current_card": 210,
+      "position_linked_name_candidate": 21,
+      "provider_only": 32,
+      "prior_hold_without_linked_detail": 238
+    },
+    "Business": {
+      "current_card": 566,
+      "provider_only": 34,
+      "identity_collision": 1,
+      "prior_hold_without_linked_detail": 4,
+      "scope_hold": 3,
+      "position_linked_name_candidate": 2
+    }
+  },
+  "nonexclusive_checks": {
+    "at_least_one_same_title_detail": 3350,
+    "at_least_one_same_title_row_with_image": 2193,
+    "archived_chrome_match_including_any_collision": 23,
+    "no_same_title_but_position_linked_detail": 45,
+    "at_least_one_recorded_hold": 616,
+    "no_detail_link_and_same_title_image_row": 424,
+    "any_identity_collision": 22,
+    "at_least_one_scope_hold": 24
+  },
+  "comparable_3793_title_only_counts": {
+    "no_exact_name_detail": 587,
+    "ambiguous_name": 24,
+    "one_detail_with_official_card_url": 3045,
+    "one_detail_without_official_card_url": 137
+  },
+  "method": [
+    "名簿 index.html の固定順とIDを使用。Unicode NFKC・大文字小文字・空白のみ正規化。既存詳細JSONは名前・出典URL・提供元限定の状態フラグのみ参照。登録と実運用は未変更。",
+    "120行は名簿の公式掲載IDが既存の同一ID照合表と詳細の公式URLに現れる行。今回は公開画面の再取得ではない。",
+    "ローカルIDは旧掲載IDではない。現行カード候補は行資料の位置＋表記または個別照合表＋現存する詳細＋URLで識別。Chrome同IDは別資料でありPDF時点のIDとはしない。",
+    "提供元のみと公式カードは別。現行カード候補では複数の照合済みID、または同名名簿行を優先保留。旧行別保留は後日の根拠を消さず別集計。",
+    "同名で詳細が1件かつ公式URLがあっても、行とサービスの一致根拠はない。名称・出典が曖昧なものは集計から無理に補わない。除外件数は入力レコード単位、件数比較の同名URL軸は提供元判定とは異なる。"
+  ],
+  "input_sources": {
+    "title_tables": [
+      "inventory/B003_verified/rows.csv",
+      "inventory/B005_communication/rows.csv",
+      "inventory/B006_creative/rows.csv",
+      "inventory/B008_health/rows.csv",
+      "inventory/B009_finance/rows.csv",
+      "inventory/B010_travel/page01_verified.csv",
+      "inventory/B010_travel/page02_review.csv",
+      "inventory/B010_travel/page03_review.csv",
+      "inventory/B010_travel/page04_review.csv",
+      "inventory/B010_travel/page05_review.csv",
+      "inventory/B010_travel/page06_review.csv",
+      "inventory/B010_travel/page07_review.csv",
+      "inventory/B011_entertainment/page01.json",
+      "inventory/B011_entertainment/page02.json",
+      "inventory/B011_entertainment/page03.json",
+      "inventory/B011_entertainment/page04.json",
+      "inventory/B011_entertainment/page05.json",
+      "inventory/B012_education/page01.json",
+      "inventory/B012_education/page02.json",
+      "inventory/B012_education/page03.json",
+      "inventory/B012_education/page04.json",
+      "inventory/B012_education/page05.json",
+      "inventory/B012_education/page06.json",
+      "inventory/B012_education/page07.json",
+      "inventory/B012_education/page08.json",
+      "inventory/B013_business/page01.json",
+      "inventory/B013_business/page02.json",
+      "inventory/B013_business/page03.json",
+      "inventory/B013_business/page04.json",
+      "inventory/B013_business/page05.json",
+      "inventory/B013_business/page06.json",
+      "inventory/B013_business/page07.json"
+    ],
+    "accepted_audit_files": [
+      "inventory/roster_audits/business_10_2026-12-08.json",
+      "inventory/roster_audits/business_11_2026-12-08.json",
+      "inventory/roster_audits/business_12_2026-12-08.json",
+      "inventory/roster_audits/business_13_2026-12-08.json",
+      "inventory/roster_audits/business_14_2026-12-08.json",
+      "inventory/roster_audits/business_15_2026-12-08.json",
+      "inventory/roster_audits/business_16_2026-12-08.json",
+      "inventory/roster_audits/business_17_2026-12-08.json",
+      "inventory/roster_audits/business_18_2026-12-08.json",
+      "inventory/roster_audits/business_19_2026-12-08.json",
+      "inventory/roster_audits/business_1_2026-12-08.json",
+      "inventory/roster_audits/business_20_2026-12-08.json",
+      "inventory/roster_audits/business_21_2026-12-08.json",
+      "inventory/roster_audits/business_22_2026-12-08.json",
+      "inventory/roster_audits/business_23_2026-12-08.json",
+      "inventory/roster_audits/business_24_2026-12-08.json",
+      "inventory/roster_audits/business_25_2026-12-08.json",
+      "inventory/roster_audits/business_26_2026-12-08.json",
+      "inventory/roster_audits/business_27_2026-12-08.json",
+      "inventory/roster_audits/business_28_2026-12-08.json",
+      "inventory/roster_audits/business_29_2026-12-08.json",
+      "inventory/roster_audits/business_2_2026-12-08.json",
+      "inventory/roster_audits/business_30_2026-12-08.json",
+      "inventory/roster_audits/business_31_2026-12-08.json",
+      "inventory/roster_audits/business_32_2026-12-08.json",
+      "inventory/roster_audits/business_3_2026-12-08.json",
+      "inventory/roster_audits/business_4_2026-12-08.json",
+      "inventory/roster_audits/business_5_2026-12-08.json",
+      "inventory/roster_audits/business_6_2026-12-08.json",
+      "inventory/roster_audits/business_7_2026-12-08.json",
+      "inventory/roster_audits/business_8_2026-12-08.json",
+      "inventory/roster_audits/business_9_2026-12-08.json",
+      "inventory/roster_audits/communication_10_2026-12-07.json",
+      "inventory/roster_audits/communication_2_2026-12-07.json",
+      "inventory/roster_audits/communication_3_2026-12-07.json",
+      "inventory/roster_audits/communication_4_2026-12-07.json",
+      "inventory/roster_audits/communication_5_2026-12-07.json",
+      "inventory/roster_audits/communication_6_2026-12-07.json",
+      "inventory/roster_audits/communication_7_2026-12-07.json",
+      "inventory/roster_audits/communication_8_2026-12-07.json",
+      "inventory/roster_audits/communication_9_2026-12-07.json",
+      "inventory/roster_audits/communication_consolidated_2026-12-08.json",
+      "inventory/roster_audits/communication_recheck_1_2026-12-08.json",
+      "inventory/roster_audits/communication_recheck_2_2026-12-08.json",
+      "inventory/roster_audits/communication_recheck_3_2026-12-08.json",
+      "inventory/roster_audits/creative_consolidated_2026-12-09.json",
+      "inventory/roster_audits/education_10_2026-12-08.json",
+      "inventory/roster_audits/education_11_2026-12-08.json",
+      "inventory/roster_audits/education_12_2026-12-08.json",
+      "inventory/roster_audits/education_13_2026-12-08.json",
+      "inventory/roster_audits/education_14_2026-12-08.json",
+      "inventory/roster_audits/education_15_2026-12-08.json",
+      "inventory/roster_audits/education_16_2026-12-08.json",
+      "inventory/roster_audits/education_17_2026-12-08.json",
+      "inventory/roster_audits/education_18_2026-12-08.json",
+      "inventory/roster_audits/education_19_2026-12-08.json",
+      "inventory/roster_audits/education_1_2026-12-08.json",
+      "inventory/roster_audits/education_20_2026-12-08.json",
+      "inventory/roster_audits/education_21_2026-12-08.json",
+      "inventory/roster_audits/education_22_2026-12-08.json",
+      "inventory/roster_audits/education_23_2026-12-08.json",
+      "inventory/roster_audits/education_24_2026-12-08.json",
+      "inventory/roster_audits/education_25_2026-12-08.json",
+      "inventory/roster_audits/education_26_2026-12-08.json",
+      "inventory/roster_audits/education_27_2026-12-08.json",
+      "inventory/roster_audits/education_28_2026-12-08.json",
+      "inventory/roster_audits/education_29_2026-12-08.json",
+      "inventory/roster_audits/education_2_2026-12-08.json",
+      "inventory/roster_audits/education_30_2026-12-08.json",
+      "inventory/roster_audits/education_31_2026-12-08.json",
+      "inventory/roster_audits/education_32_2026-12-08.json",
+      "inventory/roster_audits/education_33_2026-12-08.json",
+      "inventory/roster_audits/education_34_2026-12-08.json",
+      "inventory/roster_audits/education_3_2026-12-08.json",
+      "inventory/roster_audits/education_4_2026-12-08.json",
+      "inventory/roster_audits/education_5_2026-12-08.json",
+      "inventory/roster_audits/education_6_2026-12-08.json",
+      "inventory/roster_audits/education_7_2026-12-08.json",
+      "inventory/roster_audits/education_8_2026-12-08.json",
+      "inventory/roster_audits/education_9_2026-12-08.json",
+      "inventory/roster_audits/entertainment_10_2026-12-08.json",
+      "inventory/roster_audits/entertainment_11_2026-12-08.json",
+      "inventory/roster_audits/entertainment_12_2026-12-08.json",
+      "inventory/roster_audits/entertainment_13_2026-12-08.json",
+      "inventory/roster_audits/entertainment_14_2026-12-08.json",
+      "inventory/roster_audits/entertainment_15_2026-12-08.json",
+      "inventory/roster_audits/entertainment_16_2026-12-08.json",
+      "inventory/roster_audits/entertainment_17_2026-12-08.json",
+      "inventory/roster_audits/entertainment_18_2026-12-08.json",
+      "inventory/roster_audits/entertainment_19_2026-12-08.json",
+      "inventory/roster_audits/entertainment_1_2026-12-08.json",
+      "inventory/roster_audits/entertainment_20_2026-12-08.json",
+      "inventory/roster_audits/entertainment_2_2026-12-08.json",
+      "inventory/roster_audits/entertainment_3_2026-12-08.json",
+      "inventory/roster_audits/entertainment_4_2026-12-08.json",
+      "inventory/roster_audits/entertainment_5_2026-12-08.json",
+      "inventory/roster_audits/entertainment_6_2026-12-08.json",
+      "inventory/roster_audits/entertainment_7_2026-12-08.json",
+      "inventory/roster_audits/entertainment_8_2026-12-08.json",
+      "inventory/roster_audits/entertainment_9_2026-12-08.json",
+      "inventory/roster_audits/entertainment_chrome_id_recheck_1_2026-12-08.json",
+      "inventory/roster_audits/entertainment_chrome_id_recheck_2_2026-12-08.json",
+      "inventory/roster_audits/finance_10_2026-12-07.json",
+      "inventory/roster_audits/finance_11_2026-12-08.json",
+      "inventory/roster_audits/finance_12_2026-12-08.json",
+      "inventory/roster_audits/finance_13_2026-12-08.json",
+      "inventory/roster_audits/finance_14_2026-12-08.json",
+      "inventory/roster_audits/finance_15_2026-12-08.json",
+      "inventory/roster_audits/finance_1_2026-12-07.json",
+      "inventory/roster_audits/finance_2_2026-12-07.json",
+      "inventory/roster_audits/finance_3_2026-12-07.json",
+      "inventory/roster_audits/finance_4_2026-12-07.json",
+      "inventory/roster_audits/finance_5_2026-12-07.json",
+      "inventory/roster_audits/finance_6_2026-12-07.json",
+      "inventory/roster_audits/finance_7_2026-12-07.json",
+      "inventory/roster_audits/finance_8_2026-12-07.json",
+      "inventory/roster_audits/finance_9_2026-12-07.json",
+      "inventory/roster_audits/finance_consolidated_through_recheck7_2026-12-09.json",
+      "inventory/roster_audits/finance_recheck_1_2026-12-09.json",
+      "inventory/roster_audits/finance_recheck_2_2026-12-09.json",
+      "inventory/roster_audits/finance_recheck_3_2026-12-09.json",
+      "inventory/roster_audits/finance_recheck_4_2026-12-09.json",
+      "inventory/roster_audits/finance_recheck_5_2026-12-09.json",
+      "inventory/roster_audits/finance_recheck_6_2026-12-09.json",
+      "inventory/roster_audits/finance_recheck_7_2026-12-09.json",
+      "inventory/roster_audits/health_1_2026-12-07.json",
+      "inventory/roster_audits/health_2_2026-12-07.json",
+      "inventory/roster_audits/health_3_2026-12-07.json",
+      "inventory/roster_audits/health_4_2026-12-07.json",
+      "inventory/roster_audits/health_5_2026-12-07.json",
+      "inventory/roster_audits/health_6_2026-12-07.json",
+      "inventory/roster_audits/health_7_2026-12-07.json",
+      "inventory/roster_audits/health_8_2026-12-07.json",
+      "inventory/roster_audits/health_consolidated_through_recheck5_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_1_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_2_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_3_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_4_2026-12-09.json",
+      "inventory/roster_audits/health_recheck_5_2026-12-09.json",
+      "inventory/roster_audits/local_roster_crosswalk_2026-12-08.json",
+      "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json",
+      "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json",
+      "inventory/roster_audits/productivity_b003_baseline_2026-12-09.json",
+      "inventory/roster_audits/travel_10_2026-12-08.json",
+      "inventory/roster_audits/travel_11_2026-12-08.json",
+      "inventory/roster_audits/travel_12_2026-12-08.json",
+      "inventory/roster_audits/travel_13_2026-12-08.json",
+      "inventory/roster_audits/travel_14_2026-12-08.json",
+      "inventory/roster_audits/travel_15_2026-12-08.json",
+      "inventory/roster_audits/travel_16_2026-12-08.json",
+      "inventory/roster_audits/travel_17_2026-12-08.json",
+      "inventory/roster_audits/travel_18_2026-12-08.json",
+      "inventory/roster_audits/travel_19_2026-12-08.json",
+      "inventory/roster_audits/travel_1_2026-12-08.json",
+      "inventory/roster_audits/travel_20_2026-12-08.json",
+      "inventory/roster_audits/travel_21_2026-12-08.json",
+      "inventory/roster_audits/travel_22_2026-12-08.json",
+      "inventory/roster_audits/travel_23_2026-12-08.json",
+      "inventory/roster_audits/travel_24_2026-12-08.json",
+      "inventory/roster_audits/travel_25_2026-12-08.json",
+      "inventory/roster_audits/travel_26_2026-12-08.json",
+      "inventory/roster_audits/travel_27_2026-12-08.json",
+      "inventory/roster_audits/travel_2_2026-12-08.json",
+      "inventory/roster_audits/travel_3_2026-12-08.json",
+      "inventory/roster_audits/travel_4_2026-12-08.json",
+      "inventory/roster_audits/travel_5_2026-12-08.json",
+      "inventory/roster_audits/travel_6_2026-12-08.json",
+      "inventory/roster_audits/travel_7_2026-12-08.json",
+      "inventory/roster_audits/travel_8_2026-12-08.json",
+      "inventory/roster_audits/travel_9_2026-12-08.json"
+    ],
+    "excluded_link_attempts": {
+      "current_card_url_not_repeated_in_detail": 36,
+      "consolidated_current_id_missing_or_ambiguous": 2
+    }
+  },
+  "next_candidate_sets": {
+    "previous_hold_with_image": {
+      "total": 423,
+      "sample": [
+        {
+          "pos": 120,
+          "roster_id": "atlas-popular-writing-style",
+          "name": "Writing Style",
+          "category": "Documents",
+          "status": "prior_hold_without_linked_detail",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [],
+          "image_rows": [
+            {
+              "table": "inventory/B003_verified/rows.csv",
+              "row_id": "p01R01",
+              "image": "inventory/B003_verified/evidence/page-01.png"
+            }
+          ],
+          "audit_refs": [
+            "inventory/roster_audits/local_roster_crosswalk_2026-12-08.json",
+            "inventory/roster_audits/productivity_b003_baseline_2026-12-09.json"
+          ],
+          "current_card_ids": []
+        },
+        {
+          "pos": 214,
+          "roster_id": "atlas-pdf-marketing-email",
+          "name": "Marketing Email",
+          "category": "Communication",
+          "status": "prior_hold_without_linked_detail",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [],
+          "image_rows": [
+            {
+              "table": "inventory/B005_communication/rows.csv",
+              "row_id": "p01R30",
+              "image": "inventory/B005_communication/evidence/page-01.png"
+            }
+          ],
+          "audit_refs": [
+            "inventory/roster_audits/communication_10_2026-12-07.json",
+            "inventory/roster_audits/communication_consolidated_2026-12-08.json",
+            "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+          ],
+          "current_card_ids": []
+        },
+        {
+          "pos": 222,
+          "roster_id": "atlas-pdf-echo",
+          "name": "Echo",
+          "category": "Communication",
+          "status": "prior_hold_without_linked_detail",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [],
+          "image_rows": [
+            {
+              "table": "inventory/B005_communication/rows.csv",
+              "row_id": "p01R38",
+              "image": "inventory/B005_communication/evidence/page-01.png"
+            }
+          ],
+          "audit_refs": [
+            "inventory/roster_audits/communication_10_2026-12-07.json",
+            "inventory/roster_audits/communication_consolidated_2026-12-08.json",
+            "inventory/roster_audits/communication_recheck_1_2026-12-08.json"
+          ],
+          "current_card_ids": []
+        },
+        {
+          "pos": 240,
+          "roster_id": "atlas-pdf-huddo",
+          "name": "Huddo",
+          "category": "Communication",
+          "status": "prior_hold_without_linked_detail",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [],
+          "image_rows": [
+            {
+              "table": "inventory/B005_communication/rows.csv",
+              "row_id": "p02L13",
+              "image": "inventory/B005_communication/evidence/page-02.png"
+            }
+          ],
+          "audit_refs": [
+            "inventory/roster_audits/communication_4_2026-12-07.json",
+            "inventory/roster_audits/communication_consolidated_2026-12-08.json",
+            "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+          ],
+          "current_card_ids": []
+        },
+        {
+          "pos": 256,
+          "roster_id": "atlas-pdf-pidgeon",
+          "name": "Pidgeon",
+          "category": "Communication",
+          "status": "prior_hold_without_linked_detail",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [],
+          "image_rows": [
+            {
+              "table": "inventory/B005_communication/rows.csv",
+              "row_id": "p02L29",
+              "image": "inventory/B005_communication/evidence/page-02.png"
+            }
+          ],
+          "audit_refs": [
+            "inventory/roster_audits/communication_9_2026-12-07.json",
+            "inventory/roster_audits/communication_consolidated_2026-12-08.json",
+            "inventory/roster_audits/communication_recheck_2_2026-12-08.json"
+          ],
+          "current_card_ids": []
+        },
+        {
+          "pos": 971,
+          "roster_id": "atlas-pdf-flow-state",
+          "name": "Flow State",
+          "category": "Health",
+          "status": "prior_hold_without_linked_detail",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [],
+          "image_rows": [
+            {
+              "table": "inventory/B008_health/rows.csv",
+              "row_id": "p01L14",
+              "image": "inventory/B008_health/evidence/page-01.png"
+            }
+          ],
+          "audit_refs": [
+            "inventory/roster_audits/health_1_2026-12-07.json",
+            "inventory/roster_audits/health_consolidated_through_recheck5_2026-12-09.json"
+          ],
+          "current_card_ids": []
+        },
+        {
+          "pos": 973,
+          "roster_id": "atlas-pdf-oathmcp",
+          "name": "OathMCP",
+          "category": "Health",
+          "status": "prior_hold_without_linked_detail",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [],
+          "image_rows": [
+            {
+              "table": "inventory/B008_health/rows.csv",
+              "row_id": "p01L16",
+              "image": "inventory/B008_health/evidence/page-01.png"
+            }
+          ],
+          "audit_refs": [
+            "inventory/roster_audits/health_1_2026-12-07.json",
+            "inventory/roster_audits/health_consolidated_through_recheck5_2026-12-09.json"
+          ],
+          "current_card_ids": []
+        },
+        {
+          "pos": 979,
+          "roster_id": "atlas-pdf-cal-plus",
+          "name": "Cal Plus",
+          "category": "Health",
+          "status": "prior_hold_without_linked_detail",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [],
+          "image_rows": [
+            {
+              "table": "inventory/B008_health/rows.csv",
+              "row_id": "p01L22",
+              "image": "inventory/B008_health/evidence/page-01.png"
+            }
+          ],
+          "audit_refs": [
+            "inventory/roster_audits/health_1_2026-12-07.json",
+            "inventory/roster_audits/health_consolidated_through_recheck5_2026-12-09.json"
+          ],
+          "current_card_ids": []
+        },
+        {
+          "pos": 980,
+          "roster_id": "atlas-pdf-dr-nutrition",
+          "name": "Dr Nutrition",
+          "category": "Health",
+          "status": "prior_hold_without_linked_detail",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [],
+          "image_rows": [
+            {
+              "table": "inventory/B008_health/rows.csv",
+              "row_id": "p01L23",
+              "image": "inventory/B008_health/evidence/page-01.png"
+            }
+          ],
+          "audit_refs": [
+            "inventory/roster_audits/health_1_2026-12-07.json",
+            "inventory/roster_audits/health_consolidated_through_recheck5_2026-12-09.json"
+          ],
+          "current_card_ids": []
+        },
+        {
+          "pos": 985,
+          "roster_id": "atlas-pdf-rhizome-ai",
+          "name": "Rhizome AI",
+          "category": "Health",
+          "status": "prior_hold_without_linked_detail",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [],
+          "image_rows": [
+            {
+              "table": "inventory/B008_health/rows.csv",
+              "row_id": "p01L28",
+              "image": "inventory/B008_health/evidence/page-01.png"
+            }
+          ],
+          "audit_refs": [
+            "inventory/roster_audits/health_2_2026-12-07.json",
+            "inventory/roster_audits/health_consolidated_through_recheck5_2026-12-09.json"
+          ],
+          "current_card_ids": []
+        },
+        {
+          "pos": 987,
+          "roster_id": "atlas-pdf-nexus-calories-workouts",
+          "name": "Nexus: Calories & Workouts",
+          "category": "Health",
+          "status": "prior_hold_without_linked_detail",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [],
+          "image_rows": [
+            {
+              "table": "inventory/B008_health/rows.csv",
+              "row_id": "p01L30",
+              "image": "inventory/B008_health/evidence/page-01.png"
+            }
+          ],
+          "audit_refs": [
+            "inventory/roster_audits/health_2_2026-12-07.json",
+            "inventory/roster_audits/health_consolidated_through_recheck5_2026-12-09.json"
+          ],
+          "current_card_ids": []
+        },
+        {
+          "pos": 989,
+          "roster_id": "atlas-pdf-alma-nutrition-coach",
+          "name": "Alma: Nutrition Coach",
+          "category": "Health",
+          "status": "prior_hold_without_linked_detail",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [],
+          "image_rows": [
+            {
+              "table": "inventory/B008_health/rows.csv",
+              "row_id": "p01L32",
+              "image": "inventory/B008_health/evidence/page-01.png"
+            }
+          ],
+          "audit_refs": [
+            "inventory/roster_audits/health_2_2026-12-07.json",
+            "inventory/roster_audits/health_consolidated_through_recheck5_2026-12-09.json"
+          ],
+          "current_card_ids": []
+        }
+      ]
+    },
+    "same_title_collisions": {
+      "total": 22,
+      "sample": [
+        {
+          "pos": 335,
+          "roster_id": "atlas-pdf-instant-website",
+          "name": "Instant Website",
+          "category": "Design",
+          "status": "identity_collision",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [
+            "inventory/plugin_details/instant-website_2026-11-27.json",
+            "inventory/plugin_details/instant_website_pyxl_2026-11-15.json"
+          ],
+          "image_rows": [
+            {
+              "table": "inventory/B003_verified/rows.csv",
+              "row_id": "p03L27",
+              "image": "inventory/B003_verified/evidence/page-03.png"
+            },
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p01L33",
+              "image": "inventory/B006_creative/evidence/page-01.png"
+            }
+          ],
+          "audit_refs": [],
+          "current_card_ids": []
+        },
+        {
+          "pos": 362,
+          "roster_id": "atlas-pdf-ai-graphic-design",
+          "name": "AI Graphic Design",
+          "category": "Design",
+          "status": "identity_collision",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [
+            "inventory/plugin_details/ai-graphic-design-superdesign_2026-11-29.json",
+            "inventory/plugin_details/ai_graphic_design_superdesign_2026-11-15.json"
+          ],
+          "image_rows": [
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p01R23",
+              "image": "inventory/B006_creative/evidence/page-01.png"
+            }
+          ],
+          "audit_refs": [],
+          "current_card_ids": []
+        },
+        {
+          "pos": 380,
+          "roster_id": "atlas-pdf-image-to-video",
+          "name": "Image to Video",
+          "category": "Design",
+          "status": "identity_collision",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [
+            "inventory/plugin_details/image-to-video-megascenes_2026-11-23.json",
+            "inventory/plugin_details/image_to_video_fasih_2026-11-15.json"
+          ],
+          "image_rows": [
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p01R42",
+              "image": "inventory/B006_creative/evidence/page-01.png"
+            },
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p06R23",
+              "image": "inventory/B006_creative/evidence/page-06.png"
+            }
+          ],
+          "audit_refs": [],
+          "current_card_ids": []
+        },
+        {
+          "pos": 394,
+          "roster_id": "atlas-pdf-logo-generator",
+          "name": "Logo Generator",
+          "category": "Design",
+          "status": "identity_collision",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [
+            "inventory/plugin_details/logo-generator-b12_2026-11-27.json",
+            "inventory/plugin_details/logo-generator-manymotions_2026-11-27.json",
+            "inventory/plugin_details/logo_generator_b12_2026-11-15.json"
+          ],
+          "image_rows": [
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p02L13",
+              "image": "inventory/B006_creative/evidence/page-02.png"
+            }
+          ],
+          "audit_refs": [],
+          "current_card_ids": []
+        },
+        {
+          "pos": 397,
+          "roster_id": "atlas-pdf-faces",
+          "name": "Faces",
+          "category": "Design",
+          "status": "identity_collision",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [
+            "inventory/plugin_details/faces_2026-11-28.json",
+            "inventory/plugin_details/faces_perhaps_2026-11-15.json"
+          ],
+          "image_rows": [
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p02L16",
+              "image": "inventory/B006_creative/evidence/page-02.png"
+            }
+          ],
+          "audit_refs": [],
+          "current_card_ids": []
+        },
+        {
+          "pos": 404,
+          "roster_id": "atlas-pdf-poster-maker",
+          "name": "Poster Maker",
+          "category": "Design",
+          "status": "identity_collision",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [
+            "inventory/plugin_details/poster-maker-megascenes_2026-11-28.json",
+            "inventory/plugin_details/poster-maker-poster-app_2026-11-28.json",
+            "inventory/plugin_details/poster_maker_poster_app_2026-11-15.json"
+          ],
+          "image_rows": [
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p02L23",
+              "image": "inventory/B006_creative/evidence/page-02.png"
+            },
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p08L01",
+              "image": "inventory/B006_creative/evidence/page-08.png"
+            }
+          ],
+          "audit_refs": [],
+          "current_card_ids": []
+        },
+        {
+          "pos": 409,
+          "roster_id": "atlas-pdf-image-generator",
+          "name": "Image Generator",
+          "category": "Design",
+          "status": "identity_collision",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [
+            "inventory/plugin_details/image-generator-megascenes_2026-11-24.json",
+            "inventory/plugin_details/image_generator_b12_2026-11-15.json",
+            "inventory/plugin_details/image_generator_the_doers_firm_2026-11-15.json"
+          ],
+          "image_rows": [
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p02L28",
+              "image": "inventory/B006_creative/evidence/page-02.png"
+            },
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p02R28",
+              "image": "inventory/B006_creative/evidence/page-02.png"
+            },
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p06R40",
+              "image": "inventory/B006_creative/evidence/page-06.png"
+            }
+          ],
+          "audit_refs": [],
+          "current_card_ids": []
+        },
+        {
+          "pos": 421,
+          "roster_id": "atlas-pdf-logo-designer",
+          "name": "Logo Designer",
+          "category": "Design",
+          "status": "identity_collision",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [
+            "inventory/plugin_details/logo-designer_2026-11-28.json",
+            "inventory/plugin_details/logo_designer_fasih_2026-11-15.json"
+          ],
+          "image_rows": [
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p02L40",
+              "image": "inventory/B006_creative/evidence/page-02.png"
+            }
+          ],
+          "audit_refs": [],
+          "current_card_ids": []
+        },
+        {
+          "pos": 427,
+          "roster_id": "atlas-pdf-taste",
+          "name": "Taste",
+          "category": "Design",
+          "status": "identity_collision",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [
+            "inventory/plugin_details/taste-alexander-kehr_2026-11-28.json",
+            "inventory/plugin_details/taste-saul-marti_2026-11-28.json",
+            "inventory/plugin_details/taste_alexander_kehr_2026-11-16.json",
+            "inventory/plugin_details/taste_saul_marti_2026-11-15.json"
+          ],
+          "image_rows": [
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p02L46",
+              "image": "inventory/B006_creative/evidence/page-02.png"
+            },
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p03R13",
+              "image": "inventory/B006_creative/evidence/page-03.png"
+            }
+          ],
+          "audit_refs": [],
+          "current_card_ids": []
+        },
+        {
+          "pos": 434,
+          "roster_id": "atlas-pdf-kernelcad",
+          "name": "kernelCAD",
+          "category": "Design",
+          "status": "identity_collision",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [
+            "inventory/plugin_details/kernelcad_2026-11-14.json",
+            "inventory/plugin_details/kernelcad_2026-11-15.json"
+          ],
+          "image_rows": [
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p02R06",
+              "image": "inventory/B006_creative/evidence/page-02.png"
+            }
+          ],
+          "audit_refs": [],
+          "current_card_ids": []
+        },
+        {
+          "pos": 437,
+          "roster_id": "atlas-pdf-faceless-video-maker",
+          "name": "Faceless Video Maker",
+          "category": "Design",
+          "status": "identity_collision",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [
+            "inventory/plugin_details/faceless-video-maker_2026-11-27.json",
+            "inventory/plugin_details/faceless_video_maker_fasih_2026-11-15.json"
+          ],
+          "image_rows": [
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p02R09",
+              "image": "inventory/B006_creative/evidence/page-02.png"
+            }
+          ],
+          "audit_refs": [],
+          "current_card_ids": []
+        },
+        {
+          "pos": 439,
+          "roster_id": "atlas-pdf-designly",
+          "name": "Designly",
+          "category": "Design",
+          "status": "identity_collision",
+          "historical_id_confirmed": false,
+          "detail_ref": [],
+          "same_title_files": [
+            "inventory/plugin_details/designly_2026-11-27.json",
+            "inventory/plugin_details/designly_mamdouh_2026-11-15.json"
+          ],
+          "image_rows": [
+            {
+              "table": "inventory/B006_creative/rows.csv",
+              "row_id": "p02R11",
+              "image": "inventory/B006_creative/evidence/page-02.png"
+            }
+          ],
+          "audit_refs": [],
+          "current_card_ids": []
+        }
+      ]
+    }
+  },
+  "next": "創作の同名候補から、同一掲載IDの重複記録と別提供元・別IDを分類する。次に旧調査と詳細でURLが整合しない行を再確認。掲載IDが得られない旧画像は未確定のまま扱う。",
+  "reproduce": "python3 tools/pdf_inventory/audit_roster_evidence.py acca3472479d2dd1903cb2ec9f5755ee591c1892 OUTPUT_DIR",
+  "comparison_with_separate_archive": "B011の過去集計24リンクのうち23名簿行を位置・名称・保存済みIDまで再接続。Daily Tarotは24リンクの一つだが、この表では位置資料と名簿表記を直接接続できなかったため現行候補に残す。旧PDFのIDは別。"
+}
