@@ -4706,6 +4706,28 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Lovekept Obituaries](lovekept-obituaries_2026-12-08.json)
 
 
+### 通信・名簿保留候補の再確認 第2次（2026-12-08）
+
+- [Meeting Follow-Up Assistant](meeting-follow-up-assistant_2026-12-08.json)
+- [DIGG.IA: Revisão de Textos](digg-ia-revisao-de-textos_2026-12-08.json)
+- [DialAgent](dialagent_2026-12-08.json)
+- [OsmO AI Phone Calls](osmo_2026-12-08.json)
+- [Penround Group Cards](penround-group-cards_2026-12-08.json)
+- [Mailows](mailows_2026-12-08.json)
+- [Openline](openline_2026-12-08.json)
+- [Floada Answer](floada-answer_2026-12-08.json)
+- [Cerber](cerber_2026-12-08.json)
+- [Filament](filament_2026-12-08.json)
+- [Send & Retain Emails](send-retain-emails_2026-12-08.json)
+- [BeyondSky Post](beyondsky-post_2026-12-08.json)
+- [Slashy](slashy_2026-12-08.json)
+- [Pluggzy](pluggzy_2026-12-08.json)
+- [Banger](banger_2026-12-08.json)
+- [Fax Anything](fax-anything_2026-12-08.json)
+- [SecureSMTP](securesmtp_2026-12-08.json)
+- [Real News | Redação e SEO](real-news-redacao-e-seo_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

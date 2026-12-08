@@ -2938,3 +2938,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - p01L08〜p01R41の20候補。詳細18件追加・2件保留。累計3,995件、名簿3,941行。当時の公式掲載IDの新規確定なし。
 - mailmcpをMailbox MCPと区別。Webexは公開カードを取得。SuperMeは実務家本人ではなくAIが回答し、質問と文脈を提供元へ共有すると記載。
 - [行別照合記録](inventory/roster_audits/communication_recheck_1_2026-12-08.json)。次は p02L01 Meeting Follow-Up Assistant。
+
+### 通信・名簿保留候補の再確認 第2次（2026-12-08 JST）
+
+- p02L01〜p02R19の20候補。詳細18件追加・2件保留。累計4,013件、名簿3,941行。当時の公式掲載IDの新規確定なし。
+- Fax Anythingは米加宛の文章のみで最終状態から24時間以内削除と説明。Penroundはデジタル版と印刷版の日本語対応を区別。HuddoとPidgeonは公式本文待ち。
+- [行別照合記録](inventory/roster_audits/communication_recheck_2_2026-12-08.json)。次は p02R23 ClimbX。
