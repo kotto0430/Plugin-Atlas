@@ -3124,3 +3124,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/travel_hold_recheck_1_2026-12-09.json)。BreckenWander Travel、trivago、TABLEALLの現行カード詳細を3件追加。うち明示IDは1件、2件は固有URLで本文を確認。旧掲載IDは未確定。累計4,073件、名簿3,941行。
 - BreckenWanderは連携専用の方針に見積記録約30分・通常ログ短期保管と記載。OpenAIの一般注意と、提供元の「会話は取得しない」を併記。TABLEALLは依頼と確定、カード内と外部支払いを区別。
 - IHGは提供元の案内まで、Swarmは索引まで。その他5件は保留。次はCheapOair、Meow Map、Sunny Cars、Momegoなどの固有名を優先する。
+
+### 旅行の保留10行・公開カード再照合 第2次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/travel_hold_recheck_2_2026-12-09.json)。Paytm Travel、Meow Map、Jumpseat、Reagent Travel、Sunny Carsの5件を追加。2件は明示ID、3件は固有URLの本文。累計4,078件、名簿3,941行。
+- Sunny Carsは提供元発表のDACH地域向け条件を、旅行先の範囲と区別。Jumpseatはプロフィールの書き換えと航空券予約の変更を区別。Meow Mapはレビューに基づく情報で現地の目撃を保証しない。
+- 索引のみ2件、本文未取得3件。旧掲載IDは新たに確定せず、予約・購入・接続なし。次はEVT Hotels & Resorts、Avi-Go Aviation Intelligence、Trains on Map等を照合する。
