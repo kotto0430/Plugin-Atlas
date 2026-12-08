@@ -2842,3 +2842,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - chrome-0001–chrome-0020。候補20件、詳細17件追加（公式カード12、提供元資料5）、保留3。累計3,791件。PDFの637枠とは別。名簿3,941件は変更なし。
 - 旧Chrome名のHandoffは同名の別用途があり保留。VerticalResponseの配信確認、AdAgntの模擬環境と実接続、Candidate Time Extractorの読み取り専用を区別。
 - [照合記録](inventory/roster_audits/business_chrome_1_2026-12-08.json)。次は `chrome-0021 DataForB2B - Sourcing`。旧掲載ID・実動作は未確認。
+
+### B013 Business Chrome別採取 第2次（2026-12-08 JST）
+
+- chrome-0021–chrome-0040。候補20件、詳細17件追加（公式カード12、提供元資料5）、既存参照1、保留2。累計3,808件。PDFの637枠とは別。名簿3,941件は変更なし。
+- DataForB2B - Sourcingは既存の現行DataForB2B記録を参照し、旧掲載の同一性は保留。Crisphiveは実データと練習用の接続を区別。Lovieは掲載照合を保留。
+- [照合記録](inventory/roster_audits/business_chrome_2_2026-12-08.json)。次は `chrome-0041 Remindlo`。旧掲載ID・実動作は未確認。

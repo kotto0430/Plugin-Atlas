@@ -4454,6 +4454,27 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [EnskAI](enskai_2026-12-08.json)
 
 
+### B013 Business Chrome別採取・第2次（2026-12-08）
+
+- [Faida Load Check](faida-load-check_2026-12-08.json)
+- [Asva AI](asva-ai_2026-12-08.json)
+- [InsightSignal](insightsignal_2026-12-08.json)
+- [Domain India](domain-india_2026-12-08.json)
+- [OpenRegister](openregister_2026-12-08.json)
+- [Cobot Coworking Software](cobot-coworking-software_2026-12-08.json)
+- [SigParser](sigparser_2026-12-08.json)
+- [AI Workflow Architect](ai-workflow-architect_2026-12-08.json)
+- [Nuboo](nuboo_2026-12-08.json)
+- [Dcipher Analytics](dcipher-analytics_2026-12-08.json)
+- [Crayon](crayon_2026-12-08.json)
+- [Zoie](zoie_2026-12-08.json)
+- [Bag Finder](bag-finder_2026-12-08.json)
+- [Comuro](comuro_2026-12-08.json)
+- [Easy Trades](easy-trades_2026-12-08.json)
+- [Crisphive](crisphive_2026-12-08.json)
+- [Clootrack](clootrack_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
