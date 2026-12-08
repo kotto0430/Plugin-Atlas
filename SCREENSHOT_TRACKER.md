@@ -3286,3 +3286,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/finance_recheck_18_2026-12-09.json)。公式カード明示ID付き12件を追加。累計4,323件、名簿3,941行。旧掲載IDと同一とは確定していない。
 - Publicの閲覧専用掲載、Revelataの照会クレジット消費、MosoFinの都度読取とZeniFlow・Dineoの台帳上の記録を区別。[B009再集計](inventory/roster_audits/finance_consolidated_through_recheck16_2026-12-09.json)。
 - 金融B009の未照合行から、TraderSpy、StockLens、Investra、Pretto、Refermateなどの候補を再確認。決済・発注・個人データの入力はしない。
+
+### 金融の保留11行・公開カード再照合 第19次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/finance_recheck_19_2026-12-09.json)。公式カード明示ID付き11件を追加。累計4,334件、名簿3,941行。旧掲載IDと同一とは確定していない。
+- OneProの閲覧専用・使用ログ、FX Hedgeの有効契約、Bullflowの通知と証券取引の違いを記録。[B009再集計](inventory/roster_audits/finance_consolidated_through_recheck16_2026-12-09.json)。
+- 金融B009の未照合行から、TraderSpy、StockLens、Investra、Pretto、Refermateなどの候補を再確認。決済・発注・個人データの入力はしない。
