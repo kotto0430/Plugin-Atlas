@@ -4912,6 +4912,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Sail](sail-transport_2026-12-09.json)
 - [Vegas Guide](vegas-guide_2026-12-09.json)
 
+### 旅行・保留の再確認 第9次（2026-12-09）
+
+- [Travel Vibes: Trip Itineraries](travel-vibes-trip-itineraries_2026-12-09.json)
+- [TRIP PLANNER Travel Itinerary](trip-planner-travel-itinerary_2026-12-09.json)
+- [FLIGHTS Trip & Travel Routes](flights-trip-travel-routes_2026-12-09.json)
+- [AI Trip Planner](ai-trip-planner-map-maker_2026-12-09.json)
+- [TRAIL Hike Planner & Camping](trail-hike-planner-camping_2026-12-09.json)
+- [OPEN - what is open right now](open-what-is-open-right-now_2026-12-09.json)
+- [HOTELS Trip & Travel Stays](hotels-trip-travel-stays_2026-12-09.json)
+- [Trip Planner](trip-planner-fasih_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

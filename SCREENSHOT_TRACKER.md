@@ -3166,3 +3166,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/travel_hold_recheck_8_2026-12-09.json)。Over The Planet、COooL、Goldsainte Hotels、Tixxly、Atlas Planner、Aisle、FlightCompensations.com、Sail、Vegas Guideの9件を明示ID付きで追加。累計4,127件、名簿3,941行。
 - Aisleはゲストの年齢・権限による操作制限と非共有項目を記録。FlightCompensations.comは予備判定と請求送信、無料確認と提供元の成立時のみの手数料を区別。実操作・送信・課金は行っていない。
 - Holiday Planner Assistantは公式索引のみ。旧掲載IDの新規確定なし。次はGOL、OPEN、HOTELS Trip & Travel Staysなど未再照合の旅行行を調べる。
+
+### 旅行の保留9行・公開カード再照合 第9次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/travel_hold_recheck_9_2026-12-09.json)。現行カード8件を追加。5件は明示ID付き、3件は固有URLで本文を確認。累計4,135件、名簿3,941行。
+- Travel Vibesの旅行計画2カードは説明と版が重なるが、タイトルと連携先の経路が異なるので保存時に統合しない。別提供元のTrip Plannerとも区別。OPENはエルサレム試験提供と、未更新表示は「不明」で「閉店」とは異なる点を記録。
+- GOLはID候補のみ。次は保留90行から再調査済みの固有行を重複なく集計する。旧掲載IDの新規確定、予約、接続はなし。
