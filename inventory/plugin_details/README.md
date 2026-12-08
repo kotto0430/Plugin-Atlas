@@ -3460,6 +3460,26 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Havan Festival Planner](havan-festival-planner_2026-12-08.json) — 家庭・グループ・会場の祭事について場所・伝統を確認し、期限、準備の時系列とチェック項目を整理する。
 - [CapelanIA – Orientador](capelania-orientador_2026-12-08.json) — チャプレン、ボランティア、指導者が、学校や市街地のチャプレン活動・宣教の企画を考える。
 
+- [RPS OBE Creator Dwijendra](rps-obe-creator-dwijendra_2026-12-08.json) — Dwijendra大学建築学科の2026年カリキュラムからシラバス、到達目標とSDGsの対応表、16週の計画、課題案・採点基準を作り整合を確認する。
+- [Anatomy](anatomy_2026-12-08.json) — 対話型3D人体で筋・骨・神経・関節・臓器の位置や重なりを表示し、層・断面・運動などを参考に学ぶ。
+- [PMP® Application Helper](pmp-application-helper_2026-12-08.json) — PMP申請に使うプロジェクト説明文の下書きを作る。
+- [Trợ lý Phân tích Content Viral](tro-ly-phan-tich-content-viral_2026-12-08.json) — 提供された記事・画像・台本・動画内容を、観察、分析、一般化の順で読み、形式と内容を分け、仮説や確認方法を考える。
+- [Revisão Docente iMSEP 2026](revisao-docente-imsep-2026_2026-12-08.json) — SENAIの教員資料をiMSEP 2026の12基準で分類し、基準別と全体の達成率を算出する。
+- [Paperpal](paperpal_2026-12-08.json) — 投稿前の原稿について文法、類似度、参考文献、投稿要件との適合を確認して外部の詳細レポートを表示する。
+- [Soreno Mock Interviews](soreno-mock-interviews_2026-12-08.json) — 職種やケースを選んで音声で模擬面接し、画面の資料と質問に答え、採点基準ごとの改善点を確認する。
+- [BoldVoice Pronunciation](boldvoice-pronunciation_2026-12-08.json) — 英語の発音を60語かつ400文字以内の文で練習し、単語別の得点、指導音声・発音練習、録音同士の比較をする。
+- [Assistant Jump 1 SFH](assistant-jump-1-sfh_2026-12-08.json) — Sandoz Foundation HotelsでJUMP 1を修了した管理職向けに、研修後の質問・期間間プロジェクトを用意された資料から支援する。
+- [TeachMe.To](teachme-to_2026-12-08.json) — スポーツ・音楽の講師を年齢・経験、郵便番号、予算・日時、技能などで探し、公開情報、口コミ、実施枠を比べる。
+- [Coach lettura silente](coach-lettura-silente_2026-12-08.json) — 黙読の改善を目指して読書関連データを分析し、学習活動を提案する。
+- [Policy Scope](policy-scope_2026-12-08.json) — 日本の政策資料本文と出典、省庁、審議会・会合、関連資料を探す。
+- [Hill Monitor](hill-monitor_2026-12-08.json) — カナダの下院・上院・委員会の記録、議会日程、法案、官報、発表、議員情報などを調べる。
+- [SongDecoder](songdecoder_2026-12-08.json) — 歌詞の語り手、葛藤、背景や読み方を、本文と解釈を分けて検討する。
+- [Time Machine](time-machine_2026-12-08.json) — 法人の研修環境で、講座・教材・設問、利用者、部門、役割等を管理し、受講成績、証明書・担当者情報を参照する。
+- [CollegeFill](collegefill_2026-12-08.json) — 大学申請用の学歴、試験、履修・成績、活動、受賞の5項目をChrome拡張向けJSONに整理し、対象ページの入力条件を確認する。
+- [SD & SEM Learning Tutor](sd-sem-learning-tutor_2026-12-08.json) — 標準偏差と平均の標準誤差を、臨床・教育の例で一問ずつ練習し、違いや読み方、SEMからSDへの変換を学ぶ。
+- [Nanan Legal Research](nanan-legal-research_2026-12-08.json) — コートジボワールと周辺地域の法令資料を調べ、条文、根拠、引用・出典と収録の範囲を確認する。
+- [FluoTest](fluotest_2026-12-08.json) — 認証ユーザーが採点型クイズを下書き・編集し、設問や設定、集計成績を確認し、公開や削除を扱う。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

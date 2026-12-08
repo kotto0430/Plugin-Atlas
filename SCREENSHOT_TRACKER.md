@@ -2529,3 +2529,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_17_2026-12-08.json)。公式カード19件、今回の対象外1件。詳細累計2,921件。Class Keyの教員プロンプトと生徒回答のデータ範囲、ClassWiseの10人未満非表示と児童個票の非提供、Oboeruの保存と既存履歴の非読出しを記録。日本語・フランス語・ドイツ語・ポルトガル語の掲載原文を抜粋保存。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `ea4c0371c87b41ee1a554cd4cde38041657b9576`。次はB012 p04R17（RPS OBE Creator Dwijendra）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 4ページ目右列中盤）
+
+[20表示枠の照合記録](inventory/roster_audits/education_18_2026-12-08.json)。公式カード19件、今回の対象外1件。詳細累計2,940件。BoldVoiceの録音送信と結果リンク閲覧期限・保存期限の違い、Paperpalの処理別プラン制限、CollegeFillの手動取込と申請非操作を記録。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `c370cea40e687401eaf289eb2da4f7860046a994`。次はB012 p04R37（Confetto Mock Interviews）以降。
