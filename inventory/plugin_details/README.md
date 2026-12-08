@@ -5193,6 +5193,21 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Joy2Move Home Exercise Library](joy2move-home-exercise-library_2026-12-09.json)
 - [PB-Runner Running Coach](pb-runner-running-coach_2026-12-09.json)
 
+### 健康・運動の保留再確認 第7次（2026-12-09）
+
+- [Flow State](flow-state_2026-12-09.json)
+- [Cal Plus](cal-plus_2026-12-09.json)
+- [Face Yoga](face-yoga_2026-12-09.json)
+- [TrueCal](truecal-calorie-tracker_2026-12-09.json)
+- [MyFitnessCoach](myfitnesscoach_2026-12-09.json)
+- [00Food](00food_2026-12-09.json)
+- [Boulie](boulie_2026-12-09.json)
+- [SafeForm](safeform_2026-12-09.json)
+- [BurnWeek](burnweek_2026-12-09.json)
+- [Sphere Calorie Tracker](sphere-calorie-tracker_2026-12-09.json)
+- [Nexus: Calories & Workouts](nexus-calories-workouts_2026-12-09.json)
+- [What Did I Eat](what-did-i-eat_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
