@@ -3244,3 +3244,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/finance_recheck_11_2026-12-09.json)。公式カード明示ID付き10件を追加。累計4,241件、名簿3,941行。旧掲載IDと同一とは確定していない。
 - Bankrateは前回の候補IDと同じ公式カードの本文を確認。InsurConnectの検索と第三者への紹介、PGicoverの概算と外部申込、Pine Labsの決済照会と実行を区別。
 - 金融B009の未照合行から、MSCI Connector、Pretto、Refermate、In Practise、Melhor等の残る候補の候補を再確認。決済・発注・個人データの入力はしない。
+
+### 金融の保留11行・公開カード再照合 第12次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/finance_recheck_12_2026-12-09.json)。公式カード明示ID付き11件を追加。累計4,252件、名簿3,941行。旧掲載IDと同一とは確定していない。
+- PortfolioFitの原本・分析スナップショット・独立資料の保持、FactIQの入出力ログと任意送信、WealthCheckの計測と計算入力の違いを整理。
+- 金融B009の未照合行から、TraderSpy、StockLens、Investra、Pretto、Refermateなどの候補を再確認。決済・発注・個人データの入力はしない。

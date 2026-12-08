@@ -5062,6 +5062,20 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [OakbrookOne](oakbrookone_2026-12-09.json)
 - [SkyWatch.ai](skywatch-ai_2026-12-09.json)
 
+### 金融の保留再確認 第12次（2026-12-09）
+
+- [PortfolioFit](portfoliofit_2026-12-09.json)
+- [Ambak Loan Offers](ambak-loan-offers_2026-12-09.json)
+- [Antevo Executive Brief](antevo-executive-brief_2026-12-09.json)
+- [Obolus](obolus_2026-12-09.json)
+- [Noweir Market Data](noweir-market-data_2026-12-09.json)
+- [FactIQ](factiq_2026-12-09.json)
+- [StackerScan](stackerscan_2026-12-09.json)
+- [Lexfi](lexfi_2026-12-09.json)
+- [Nella Finance AI](nella-finance-ai_2026-12-09.json)
+- [WealthCheck Financial Planner](wealthcheck-financial-planner_2026-12-09.json)
+- [AlphaStocks](alphastocks_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
