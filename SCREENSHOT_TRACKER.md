@@ -2661,3 +2661,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/business_4_2026-12-08.json)。公式カード15件、提供元案内4件、保留1件。詳細累計3,231件。WindsorのSearch Consoleは読み取り専用、Business Profileは確認後の店舗情報変更あり。Flodeskのキャンペーン送信非対応と所有者宛てCSV送信、ZeroBounceの提供元案内と現行プラグイン未確認を区別。接続、個人データ取得、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `4a06415ecd1324884caf507f65b6c365b49d19cf`。次はB013 p01R38（DirectCase Legal Research）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B013 1ページ目右列末尾・2ページ目左列前半）
+
+[21表示枠の照合記録](inventory/roster_audits/business_5_2026-12-08.json)。公式カード13件、提供元案内7件、既存の作業名簿ID一致候補1件（OpenSEO）。詳細累計3,251件。adplaneの削除条件・対象媒体の差、およびVasaraの提供元ログとAI側チャットの扱いを記録。外部連絡、個人データ取得、課金、運用テストなし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `18f52f6d773a327904a35ef33c77624bbcd3ad97`。次はB013 p02L16（Sellerise）以降。
