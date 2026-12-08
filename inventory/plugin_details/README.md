@@ -3945,6 +3945,29 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [GoodBarber](goodbarber_2026-12-08.json) — GoodBarberの認可済みアプリの店舗、商品の在庫と配送、記事等のCMS、会員情報を管理する。
 - [Expertise AI Chatbot](expertise-ai-chatbot_2026-12-08.json) — ウェブサイトの主要ページを参照し、その内容で顧客の質問に答えるチャットボットの試用版を作る。
 
+### Dot詳細調査（2026-12-08、日本時間：B013 3ページ目左列末尾・右列前半）
+
+- [LegalScout](legalscout_2026-12-08.json) — 参加した法律事務所・分野を探し、AI窓口で初回の相談情報を整理する。
+- [Loops](loops_2026-12-08.json) — SaaSの顧客向け案内やニュースレター、イベントに連動する配信、取引メール、連絡先と効果指標を管理。
+- [Searchable](searchable_2026-12-08.json) — ChatGPT等のAI回答に現れるブランド表示、競合比、反応、引用元、自社ページの扱いを測定し、GA4やSearch Consoleと比較。
+- [Sprouts Data Intelligence](sprouts-data-intelligence_2026-12-08.json) — 企業と業務連絡先を検索・照合し、候補を整理して社内CRMへ移す。
+- [Lattice](lattice_2026-12-08.json) — 人事評価、1対1面談、目標、フィードバック、進捗を参照し、評価文案や最終提出を支援。
+- [Tough Tongue AI](tough-tongue-ai_2026-12-08.json) — 会話練習用シナリオと業務通話用音声AIを作り、通話、会議ボット、セッション評価を扱う。
+- [Ignition](ignition_2026-12-08.json) — Ignitionの顧客、提案書、フォーム、請求書・支払記録、サービスやテンプレートを参照・管理する。
+- [DashThis](dashthis_2026-12-08.json) — 複数のマーケティング媒体をまたいで顧客向け分析を集計し、ウィジェット、ダッシュボードの作成・編集、PDFレポートを書き出す。
+- [VSI AI Automation](vsi-ai-automation_2026-12-08.json) — VSIの業務自動化サービス、導入事例と進め方を調べ、相談の案内を受ける。
+- [Motion](motion_2026-12-08.json) — 動画の生成・修正、進み具合と再生結果の確認、動画自動化の条件・予定・履歴の管理を支援。
+- [KODE.link](kode-link_2026-12-08.json) — プロフィール用リンク集の追加・整理、タイトルや紹介文の変更と見せ方の提案を会話から行う。
+- [Postbeam](postbeam_2026-12-08.json) — LinkedIn投稿を文体や方針に合わせて下書きし、添付や承認、予約、集計を管理。
+- [ClearBounce](clearbounce_2026-12-08.json) — メールの妥当性、状態・品質スコア、業務用アドレス候補と残クレジットを扱う。
+- [Trademark Dashboard](trademark-dashboard_2026-12-08.json) — 英国・米国の商標を名前や表記の違い、登録状態、Nice分類で検索し、名義や指定商品・役務を確認。
+- [TrustMRR](trustmrr_2026-12-08.json) — 売上の確認シグナルがあるテック系新興事業を探し、新着や成長度合い、詳細を参照。
+- [Socialstats](socialstats_2026-12-08.json) — クリエイター・ブランドのSNS成績やオーディエンス地域、公開投稿、人気投稿、出典ごとの傾向を確認。
+- [Vanta](vanta_2026-12-08.json) — 企業の監査やコンプライアンス状況、証拠・方針・リスク・委託先、プライバシー申請や信頼センター向けの資料を管理。
+- [Recruiterflow](recruiterflow_2026-12-08.json) — 候補者、求人、選考段階と履歴、チームや企業、追加項目を検索・集計。
+- [Every](every_2026-12-08.json) — 顧客業務の関係・商談管理、提案・請求書の文案、承諾済み提案の請求書化や入金・支出記録。
+- [Certifier](certifier_2026-12-08.json) — 修了証やデジタルバッジの作成、管理、検証を支援。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
