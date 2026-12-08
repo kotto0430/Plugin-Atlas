@@ -2437,3 +2437,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [22表示枠の照合記録](inventory/roster_audits/education_2_2026-12-08.json)。公式カード20件、個別説明未取得1件、今回の対象外1件。詳細累計2,639件。PaperDockのバイナリ置換と復旧不可、Studocuの通常投稿と認証済み学習プロジェクトの違い、Fiveableの認証前後を記録。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
 
 基準Dot `8f000f60c3f3bea229fb3bc98070c03af4d81431`。次はB012 p01L37（Quiz My Notes by Trivana）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 1ページ目左末尾・右冒頭）
+
+[21表示枠の照合記録](inventory/roster_audits/education_3_2026-12-08.json)。公式カード20件、既存の名簿ID候補1件（Scite、再登録なし）。詳細累計2,659件。Trivanaのノート限定、Audioscrapeの音声と外部処理、Padletの共有・採点・削除権限を記録。接続、情報入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
+
+基準Dot `61258bb289be6e5deb7e948bfeb63d23c7273c1b`。次はB012 p01R15（IAJUS）以降。
