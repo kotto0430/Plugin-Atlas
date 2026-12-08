@@ -2679,3 +2679,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/business_7_2026-12-08.json)。公式カード18件（名称差1件）、既存同名候補1件（Gusto）、範囲保留1件。詳細累計3,288件。Book Reportの取消可能な書籍整理と出版元への書込不可、Crossbeamの組織共有クレジット、LinkedIn Adsの読み取り専用を区別。接続・個人データ取得・外部連絡・購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `1f2efccfcf6124aff8dfdf11bc4a81b1b1bebf3f`。次はB013 p02R09（Business Strategy Builder）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B013 2ページ目右列中盤）
+
+[20表示枠の照合記録](inventory/roster_audits/business_8_2026-12-08.json)。公式カード19件（名称差1件）、提供元案内1件（Juicebox）。詳細累計3,308件。フランス求人のHelloworkを日本のハローワークと区別し、Page Pulseの通知設定と一般MCPの読み取り専用表記を記録。接続・個人データ取得・外部連絡・購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `39917a258343eae159eb11ab4d9d7cea45e1f2b0`。次はB013 p02R29（Field Control）以降。

@@ -3857,6 +3857,29 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Whatjobs](whatjobs_2026-12-08.json) — 58の国・地域のWhatJobsの公開求人を検索し、地域・職種・時期・スキルと、掲載に給与がある場合は中央値や範囲で比較。
 - [LinkedIn Ads](linkedin-ads_2026-12-08.json) — LinkedIn広告の参照権限内の広告や広告セットを検索し、期間やセットごとに成果指標を分析。
 
+### Dot詳細調査（2026-12-08、日本時間：B013 2ページ目右列中盤）
+
+- [Business Strategy Builder](business-strategy-builder_2026-12-08.json) — 事業アイデアや既存事業の顧客、提供価値、優先順位を整理し、1枚の戦略キャンバスにまとめる。
+- [Hellowork](hellowork_2026-12-08.json) — フランス全国の求人を職種・希望地域、契約形式、給与、在宅可否で絞り、チャットで詳細を確認。
+- [Dropshipping Product Scout](dropshipping-product-scout_2026-12-08.json) — CJdropshippingの限定された一般向け商品データで、配送先・数量をそろえて商品バリエーション、報告在庫、単価、送料見積もりを比較。
+- [Canonical Company Search](canonical-company-search_2026-12-08.json) — 企業を文章や所在地、規模、資金調達段階、投資家等から探し、対象企業のウェブドメインや会社概要、類似企業を照合。
+- [Ashby](ashby_2026-12-08.json) — 採用案件・候補者プロフィール・求人・面接と文字起こしを調べ、採用傾向の分析、メモや段階変更、メール送信を支援。
+- [ClickFunnels](clickfunnels_2026-12-08.json) — ClickFunnelsの作業環境、顧客、販売導線、サイト、講座、メール施策、コミュニティ、注文、フォーム、メディア、通知連携を管理。
+- [Best Lawyers](best-lawyers_2026-12-08.json) — Best Lawyersの評価名簿から専門分野、国・州・都市で弁護士を探し、年次表彰の受賞条件で絞り込む。
+- [Articulate](articulate_2026-12-08.json) — 研修の対象・目標・深さからコースや研修パッケージの構成を作成し、既存コースを検索。
+- [Juicebox](juicebox_2026-12-08.json) — 採用候補の探索、候補リスト・案件・レポートの閲覧、採用支援エージェントや承認前の候補取りまとめを扱うJuiceboxのMCP。
+- [Beam by Beacons](beam-by-beacons_2026-12-08.json) — クリエイターやマネージャー向けに反響・コンテンツ成績を見て、店舗・公開ページやブランド案件を管理。
+- [Runrun.it](runrun-it_2026-12-08.json) — Runrun.itの既存タスク検索・作成と、担当の作業盤、段階、種別、プロジェクト、タグの参照・振り分け。
+- [Arcade](arcade_2026-12-08.json) — 指示、商品概要、スクリーンショットや会議のメモから、映像・アニメーション・ナレーション付きの商品説明動画や営業デモを制作。
+- [Metaview](metaview_2026-12-08.json) — 接続先の面接文字起こし、要約とメモを検索して、候補者への評価や採用過程の記録を比較し整理。
+- [Workable MCP Server](workable-mcp-server_2026-12-08.json) — 求人、応募者選考、人事名簿、休暇・勤怠、求人申請・採用条件、部署や評価テンプレートをWorkable上で扱う。
+- [Brand24](brand24_2026-12-08.json) — ニュースやSNS・ブログ・掲示板でのブランド言及、感情の傾向、発信元、時系列の変化を調べるソーシャルリスニング。
+- [SeekOut](seekout_2026-12-08.json) — 候補者や企業の検索、採用市場の比較、候補者プロフィールの参照、採用の作業管理。
+- [Quickchat AI](quickchat-ai_2026-12-08.json) — 顧客対応用AIの知識・業務手順、担当者引き継ぎ、評価・会話と実績を管理し、対応チャネルへ連携。
+- [Stratws](stratws_2026-12-08.json) — 組織の業績指標値を会話からStratwsへ取り込む。
+- [Datasite](datasite_2026-12-08.json) — M&A用の仮想データルームで、文書検索、案件フォルダの準備、買い手との質問、公開前監査と利用者の権限を扱う。
+- [Page Pulse](page-pulse_2026-12-08.json) — 自サイトのGoogle Search ConsoleとGA4、内容・タイトル・リンクなどの変更履歴から、流入や検索指標の比較と通知設定を支援。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
