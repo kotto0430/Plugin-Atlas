@@ -3262,3 +3262,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/finance_recheck_14_2026-12-09.json)。公式カード明示ID付き10件を追加。累計4,274件、名簿3,941行。旧掲載IDと同一とは確定していない。
 - Fin3000の記帳・同意の例外と原本非送信、BankPilotとTableWealthの閲覧範囲、Finaraの記帳と実送金の未確定部分を整理。
 - 金融B009の未照合行から、TraderSpy、StockLens、Investra、Pretto、Refermateなどの候補を再確認。決済・発注・個人データの入力はしない。
+
+### 金融の保留12行・公開カード再照合 第15次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/finance_recheck_15_2026-12-09.json)。公式カード明示ID付き12件を追加。累計4,286件、名簿3,941行。旧掲載IDと同一とは確定していない。
+- Alvoreの個人用と事業用の権限、TrackMyStackの既送データ、Tapusorの資料作成・送信、IndicadoresChilenosの指標入力と技術ログを区別。
+- 金融B009の未照合行から、TraderSpy、StockLens、Investra、Pretto、Refermateなどの候補を再確認。決済・発注・個人データの入力はしない。
