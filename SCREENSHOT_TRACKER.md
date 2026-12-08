@@ -2733,3 +2733,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/business_16_2026-12-08.json)。公式カード19件、既存同名候補1件（Skylar）。詳細累計3,462件。Translations Universeは見積のみで発注・支払い不可。Wialon PlatformとWialonの別カード、Bloomの費用設定変更の確認要件を記録。接続・個人データ取得・外部連絡・購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `f3545b35d8dbd43aa88f6e0c238ceb465c65a757`。次はB013 p04R04（Scholar Research）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B013 4ページ目右列前半・中盤）
+
+[20表示枠の照合記録](inventory/roster_audits/business_17_2026-12-08.json)。公式カード19件、提供元案内1件。詳細累計3,482件。Dathentは既存のDathent Studioと別掲載。BubblaVは1ボットのみ・訪問者の連絡先は非共有、Dreamboothは既存ブース編集・返金・送金・削除不可と区別。接続・個人データ取得・外部連絡・購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `e8ca8d3f4ebce24c5fde66939038a7afdd21adef`。次はB013 p04R24（Website Auditor）以降。
