@@ -2613,3 +2613,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_31_2026-12-08.json)。公式カード18件、保留1件、範囲確認保留1件。詳細累計3,135件。Lexpadの削除別権限、Liu Cardsの非公開と明示公開、Synthetic Usersの架空データと調査実行時の枠消費を記録。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `e7700a8cb063c77235345fb0c03f605a32328681`。次はB012 p07R21（DOK Analyzer）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 7ページ目右列中盤）
+
+[20表示枠の照合記録](inventory/roster_audits/education_32_2026-12-08.json)。公式カード17件、保留3件。詳細累計3,152件。Insight7の録音時のみのペース計測と30日保持、AIASの提供元非送信とホスト側処理、Sheet Music Analysisの69%一致と専門家間70%という比較基準を明記。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `4e3e06d6fce9f8eb8e18308aca5ec7581400439d`。次はB012 p07R41（Lietuvos teisės aktai）以降。

@@ -3688,6 +3688,24 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Project-Based Learning Engine](project-based-learning-engine_2026-12-08.json)
 - [Jigsaw Method](jigsaw-method_2026-12-08.json)
 
+- [DOK Analyzer](dok-analyzer_2026-12-08.json)
+- [Milestones ALD Aligner](milestones-ald-aligner_2026-12-08.json)
+- [VERZIO](verzio_2026-12-08.json)
+- [Rafmennt](rafmennt_2026-12-08.json)
+- [Nihongo321](nihongo321_2026-12-08.json)
+- [English Coaching](english-coaching_2026-12-08.json)
+- [SPIJ IDx](spij-idx_2026-12-08.json)
+- [Zovo Name Wheel](zovo-name-wheel_2026-12-08.json)
+- [LawLens Search](lawlens-search_2026-12-08.json)
+- [Sữa mẹ Assistant](sua-me-assistant_2026-12-08.json)
+- [Insight7 Speaking Coach](insight7-speaking-coach_2026-12-08.json)
+- [Học Tâm lý](hoc-tam-ly_2026-12-08.json)
+- [SUN](sun_2026-12-08.json)
+- [AIAS Advisor](aias-advisor_2026-12-08.json)
+- [Sheet Music Analysis](sheet-music-analysis_2026-12-08.json)
+- [BookGuard](bookguard_2026-12-08.json)
+- [Study Hiragana](study-hiragana_2026-12-08.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
