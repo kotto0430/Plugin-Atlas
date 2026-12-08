@@ -5135,6 +5135,21 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [QuarterWise 1099 Tax Planner](quarterwise-1099-tax-planner_2026-12-09.json)
 - [SimsaSplit](simsasplit_2026-12-09.json)
 
+### 金融の保留再確認 第17次（2026-12-09）
+
+- [MonitorBankRates](monitorbankrates_2026-12-09.json)
+- [The Kingdom Bank](the-kingdom-bank_2026-12-09.json)
+- [Suitoly](suitoly_2026-12-09.json)
+- [Finanse.app](finanse-app_2026-12-09.json)
+- [Kova](kova_2026-12-09.json)
+- [Theia Insights](theia-insights_2026-12-09.json)
+- [Menz Finance](menz-finance_2026-12-09.json)
+- [Thrifle](thrifle_2026-12-09.json)
+- [HourProof](hourproof_2026-12-09.json)
+- [Lendflow](lendflow_2026-12-09.json)
+- [Wefunder](wefunder_2026-12-09.json)
+- [ABG Market Data](abg-market-data_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
