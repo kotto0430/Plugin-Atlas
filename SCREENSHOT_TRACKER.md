@@ -2932,3 +2932,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - 画像ファイル有の19候補。公開説明を読めたものから詳細12件追加。インスタ系の併記カードとDora等5件は既存参照。AI Game Maker等2件保留。詳細累計3,977、名簿3,941。直接照合120・旧IDの新規確定0。
 - Keplerは知識保存製品とCRMを区別、Mailbox MCPは接続時の権限段階を記録。Zovo Family TreeとYouArtの旧保留理由は、公開説明を再取得できたため現行候補として更新（当時の同一性は保留）。
 - [行別記録](inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json)。次は既に名簿側で保留になっている通信の候補を優先。別採取はChainels。
+
+### 通信・名簿保留候補の再確認 第1次（2026-12-08 JST）
+
+- p01L08〜p01R41の20候補。詳細18件追加・2件保留。累計3,995件、名簿3,941行。当時の公式掲載IDの新規確定なし。
+- mailmcpをMailbox MCPと区別。Webexは公開カードを取得。SuperMeは実務家本人ではなくAIが回答し、質問と文脈を提供元へ共有すると記載。
+- [行別照合記録](inventory/roster_audits/communication_recheck_1_2026-12-08.json)。次は p02L01 Meeting Follow-Up Assistant。

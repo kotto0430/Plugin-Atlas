@@ -4684,6 +4684,28 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Sound Effects](sound-effects_2026-12-08.json)
 
 
+### 通信・名簿保留候補の再確認 第1次（2026-12-08）
+
+- [AI Roleplay Chat Simulator](ai-roleplay-chat-simulator_2026-12-08.json)
+- [NoPressure](nopressure_2026-12-08.json)
+- [TG Finder](tg-finder_2026-12-08.json)
+- [Never Boring AI](never-boring-ai_2026-12-08.json)
+- [UNIFIELD](unifield_2026-12-08.json)
+- [Balsio](balsio_2026-12-08.json)
+- [camelBots](camelbots_2026-12-08.json)
+- [mailmcp](mailmcp_2026-12-08.json)
+- [Kreatoai](kreatoai_2026-12-08.json)
+- [Enlazá para WhatsApp Business](enlaza-para-whatsapp-business_2026-12-08.json)
+- [LinkedIn by SuperLinkin](superlinkin-for-linkedin_2026-12-08.json)
+- [Webex](webex_2026-12-08.json)
+- [SuperMe Network](superme-network_2026-12-08.json)
+- [MatchMyCrew.com](matchmycrew-com_2026-12-08.json)
+- [ChatRook](chatrook_2026-12-08.json)
+- [SealGate Beeper](sealgate-beeper_2026-12-08.json)
+- [Kadenzo](kadenzo_2026-12-08.json)
+- [Lovekept Obituaries](lovekept-obituaries_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
