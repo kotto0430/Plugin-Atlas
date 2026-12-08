@@ -2769,3 +2769,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - `p05R12–p05R31`：20枠の公式カードを確認し詳細20件追加。累計3,581件、旧掲載IDは新規確定なし。
 - Perkは一般MCPとChatGPTで予約操作の範囲が異なる。Data247は従量課金・前払い残高と個人情報の取り扱いを記録。Knakのメール制作は配信とは区別。
 - [第22次の照合記録](inventory/roster_audits/business_22_2026-12-08.json)。次は `p05R32 YesIQ`。名簿・原資料・公開版・Terra作業ブランチは変更なし。
+
+### B013 Business 第23次調査（2026-12-08 JST）
+
+- `p05R32–p06L06`：20枠の公式カードを確認し詳細20件追加。累計3,601件、旧掲載IDは新規確定なし。
+- magicplanは全ワークスペースの参照権限で書き込みなし。Scribbleは前払いクレジット、発送に確認、定期ルールは初期無効。PaceはCrossbeamの営業向けで同名広告ツールと区別。
+- [第23次の照合記録](inventory/roster_audits/business_23_2026-12-08.json)。次は `p06L07 Meteomatics Weather`。名簿・原資料・公開版・Terra作業ブランチは変更なし。

@@ -4200,6 +4200,30 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Wingz by Wingify](wingz-by-wingify_2026-12-08.json)
 
 
+### Business・第23次（2026-12-08）
+
+- [YesIQ](yesiq_2026-12-08.json)
+- [Forj](forj_2026-12-08.json)
+- [Testlify](testlify_2026-12-08.json)
+- [Salesloft](salesloft_2026-12-08.json)
+- [magicplan](magicplan_2026-12-08.json)
+- [Scribble](scribble_2026-12-08.json)
+- [SmartFlow](smartflow_2026-12-08.json)
+- [Ray Arceneaux AI Consulting](ray-arceneaux-ai-consulting_2026-12-08.json)
+- [Demodesk](demodesk_2026-12-08.json)
+- [Kangaroo Rewards](kangaroo-rewards_2026-12-08.json)
+- [Spot2](spot2_2026-12-08.json)
+- [WorkStory](workstory_2026-12-08.json)
+- [Mentionlytics](mentionlytics_2026-12-08.json)
+- [Gleap](gleap_2026-12-08.json)
+- [Lusca](lusca_2026-12-08.json)
+- [4Degrees](4degrees_2026-12-08.json)
+- [Pace](pace_2026-12-08.json)
+- [Sunwise](sunwise_2026-12-08.json)
+- [Justworks](justworks_2026-12-08.json)
+- [Counter](counter_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
