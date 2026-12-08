@@ -3520,6 +3520,23 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [GenizahSearch](genizahsearch_2026-12-08.json)
 - [LexIA Asistente Legal](lexia-asistente-legal_2026-12-08.json)
 
+- [Laya UPSC](laya-upsc_2026-12-08.json)
+- [Kanonix](kanonix_2026-12-08.json)
+- [DAFi](dafi_2026-12-08.json)
+- [PastPaperPrep](pastpaperprep_2026-12-08.json)
+- [Tự học](tu-hoc_2026-12-08.json)
+- [Tomo](tomo_2026-12-08.json)
+- [MockPrep](mockprep_2026-12-08.json)
+- [Spitsbergen Library](spitsbergen-library_2026-12-08.json)
+- [PPL Free Ground School](ppl-free-ground-school_2026-12-08.json)
+- [Praktikal](praktikal_2026-12-08.json)
+- [Body Insights](body-insights_2026-12-08.json)
+- [TCFCAN](tcfcan_2026-12-08.json)
+- [Pandectis](pandectis_2026-12-08.json)
+- [Julius: AI Homework Helper](julius-ai-homework-helper_2026-12-08.json)
+- [MyBoatGuru](myboatguru_2026-12-08.json)
+- [MszaAI](mszaai_2026-12-08.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
