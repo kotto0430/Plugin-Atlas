@@ -2727,3 +2727,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/business_15_2026-12-08.json)。公式カード18件、提供元案内1件、既存作業名簿ID一致候補1件（Actively）。詳細累計3,443件。Smartlingの翻訳資産・アカウント所有者権限と、Abencyの手動ニュースレター送信・WordPress側承認を記録。接続・個人データ取得・外部連絡・購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `42d9aedb05280bb871c3bb91bb0d331f34b5eb55`。次はB013 p04L30（AdPage）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B013 4ページ目左列末尾・右列冒頭）
+
+[20表示枠の照合記録](inventory/roster_audits/business_16_2026-12-08.json)。公式カード19件、既存同名候補1件（Skylar）。詳細累計3,462件。Translations Universeは見積のみで発注・支払い不可。Wialon PlatformとWialonの別カード、Bloomの費用設定変更の確認要件を記録。接続・個人データ取得・外部連絡・購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `f3545b35d8dbd43aa88f6e0c238ceb465c65a757`。次はB013 p04R04（Scholar Research）以降。
