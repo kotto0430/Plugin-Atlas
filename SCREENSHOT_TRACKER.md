@@ -3136,3 +3136,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/travel_hold_recheck_3_2026-12-09.json)。EVT Hotels & Resorts、Avi-Go Aviation Intelligence、Easybook、TravelSwitch、Powlyの現行カード5件を明示ID付きで追加。累計4,083件、名簿3,941行。
 - 索引のみ3件。Trains on Mapは明示IDの手掛かりがあるが公開本文が取れず保留。VIPCars.comも本文未確認。予約・決済・アプリ接続・旧掲載IDの確定なし。
 - 次はHoliday Autos、The Peninsula、WonderKitなど、まだ再照合していない保留の固有名を優先する。
+
+### 旅行の保留10行・公開カード再照合 第4次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/travel_hold_recheck_4_2026-12-09.json)。Holiday Autos、The Peninsula、HopeGoo、StayVisible、Instafan、Bangkok Got Me、Flightcat、DoYouSpain、Mitsis Hotelsの9件を明示ID付きで追加。うちMitsis Hotelsは前回保留から再照合。累計4,092件、名簿3,941行。
+- Bangkok Got Meの公開旅程への保存条件と外部サイトの共有を区別。The Peninsulaはホテルのブランドと表示提供元Aven Hospitalityを区別。WonderKitは旅行用の索引のみで、同名の無関係製品とは結び付けない。
+- 次は残りの保留の固有名から、外部索引はURLへの導線に限り、公式本文・掲載IDを再確認する。予約・接続、旧掲載IDの確定なし。
