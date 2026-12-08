@@ -4845,6 +4845,14 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Reagent Travel](reagent-travel_2026-12-09.json)
 - [Sunny Cars](sunny-cars_2026-12-09.json)
 
+### 旅行・保留の再確認 第3次（2026-12-09）
+
+- [EVT Hotels & Resorts](evt-hotels-resorts_2026-12-09.json)
+- [Avi-Go Aviation Intelligence](avi-go-aviation-intelligence_2026-12-09.json)
+- [Easybook](easybook_2026-12-09.json)
+- [TravelSwitch](travelswitch_2026-12-09.json)
+- [Powly](powly_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

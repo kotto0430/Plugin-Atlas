@@ -3130,3 +3130,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/travel_hold_recheck_2_2026-12-09.json)。Paytm Travel、Meow Map、Jumpseat、Reagent Travel、Sunny Carsの5件を追加。2件は明示ID、3件は固有URLの本文。累計4,078件、名簿3,941行。
 - Sunny Carsは提供元発表のDACH地域向け条件を、旅行先の範囲と区別。Jumpseatはプロフィールの書き換えと航空券予約の変更を区別。Meow Mapはレビューに基づく情報で現地の目撃を保証しない。
 - 索引のみ2件、本文未取得3件。旧掲載IDは新たに確定せず、予約・購入・接続なし。次はEVT Hotels & Resorts、Avi-Go Aviation Intelligence、Trains on Map等を照合する。
+
+### 旅行の保留10行・公開カード再照合 第3次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/travel_hold_recheck_3_2026-12-09.json)。EVT Hotels & Resorts、Avi-Go Aviation Intelligence、Easybook、TravelSwitch、Powlyの現行カード5件を明示ID付きで追加。累計4,083件、名簿3,941行。
+- 索引のみ3件。Trains on Mapは明示IDの手掛かりがあるが公開本文が取れず保留。VIPCars.comも本文未確認。予約・決済・アプリ接続・旧掲載IDの確定なし。
+- 次はHoliday Autos、The Peninsula、WonderKitなど、まだ再照合していない保留の固有名を優先する。
