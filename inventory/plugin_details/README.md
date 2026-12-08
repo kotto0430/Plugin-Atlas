@@ -5237,6 +5237,19 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Let's Workout](lets-workout_2026-12-09.json)
 - [Olympic Weightlifting Builder](olympic-weightlifting-builder_2026-12-09.json)
 
+### 健康・運動の保留再確認 第10次（2026-12-09）
+
+- [Performance Pathway](performance-pathway_2026-12-09.json)
+- [Bella Noor Skin Concierge](bella-noor-skin-concierge_2026-12-09.json)
+- [DREAMHALL](dreamhall_2026-12-09.json)
+- [Ovari](ovari_2026-12-09.json)
+- [One More Day](one-more-day_2026-12-09.json)
+- [NDIS Provider Review Directory](ndis-provider-review-directory_2026-12-09.json)
+- [Achieve Harmony](achieve-harmony_2026-12-09.json)
+- [Health Memory](health-memory_2026-12-09.json)
+- [NutriSave](nutrisave_2026-12-09.json)
+- [Turkey Dental Treatment Prices](turkey-dental-treatment-prices_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
