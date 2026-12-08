@@ -4295,6 +4295,29 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Mindola](mindola_2026-12-08.json)
 
 
+### Business・第27次（2026-12-08）
+
+- [SignalSumo](signalsumo_2026-12-08.json)
+- [AIsa GTM](aisa-gtm_2026-12-08.json)
+- [IQRush](iqrush_2026-12-08.json)
+- [Clearskies](clearskies_2026-12-08.json)
+- [AgentBuild](agentbuild_2026-12-08.json)
+- [NexoRush](nexorush_2026-12-08.json)
+- [Kinevo](kinevo_2026-12-08.json)
+- [Teamspective](teamspective_2026-12-08.json)
+- [WhatsApp Agent by WhatSync](whatsync-for-whatsapp_2026-12-08.json)
+- [Didit](didit_2026-12-08.json)
+- [Flexport](flexport_2026-12-08.json)
+- [Famulor](famulor_2026-12-08.json)
+- [Furgonetka](furgonetka_2026-12-08.json)
+- [Trend Seeker](trend-seeker_2026-12-08.json)
+- [DealMachine](dealmachine_2026-12-08.json)
+- [POCKET CFO](pocket-cfo_2026-12-08.json)
+- [Motive](motive_2026-12-08.json)
+- [Beat Breeze](beat-breeze_2026-12-08.json)
+- [Sextaris](sextaris_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
