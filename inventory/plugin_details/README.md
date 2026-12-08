@@ -4390,6 +4390,29 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Automatika Connect](automatika-connect_2026-12-08.json)
 
 
+### Business・第31次（2026-12-08）
+
+- [Quilia](quilia_2026-12-08.json)
+- [Threpoly](threpoly_2026-12-08.json)
+- [Aira](aira_2026-12-08.json)
+- [RD Station CRM](rd-station-crm_2026-12-08.json)
+- [growthroles](growthroles_2026-12-08.json)
+- [Brava](brava_2026-12-08.json)
+- [Cryotos](cryotos_2026-12-08.json)
+- [Conterminal Shipments](conterminal-shipments_2026-12-08.json)
+- [MimikFlow](mimikflow_2026-12-08.json)
+- [GadgetOS](gadgetos_2026-12-08.json)
+- [Geo Content Engineering](geo-content-engineering_2026-12-08.json)
+- [Faraday](faraday_2026-12-08.json)
+- [LeadProof: Local Leads](leadproof-local-leads_2026-12-08.json)
+- [Talentin AI](talentin-ai_2026-12-08.json)
+- [Gemba](gemba_2026-12-08.json)
+- [Events Match](events-match_2026-12-08.json)
+- [Socializioz](socializioz_2026-12-08.json)
+- [Lusha Talent Sourcing](lusha-talent-sourcing_2026-12-08.json)
+- [Delivra](delivra_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
