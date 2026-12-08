@@ -3302,6 +3302,27 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [WordByWord – Learn Languages](wordbyword-learn-languages_2026-12-08.json) — 50超の言語の単語・表現を、訳と例文付きのコレクションに登録し、進捗を見ながら学習中の語彙で個別練習を作る。
 - [IELTS Speaking Simulator](ielts-speaking-simulator_2026-12-08.json) — IELTSのスピーキング試験を模擬し、題材と会話のフィードバックを受ける。音声モードを案内する。
 
+- [AI Voor Leerlingen](ai-voor-leerlingen_2026-12-08.json) — オランダの中等教育区分HAVO/VWOに合わせ、地理などの難しい題材を説明し、対象科目・学習段階に応じた練習をする。
+- [ZZAIM](zzaim_2026-12-08.json) — 韓国K〜12の到達基準を探し、基準に沿った授業案を作成・保存・出力する。
+- [PE Prep Pro Engineering](pe-prep-pro-engineering_2026-12-08.json) — 技術者のPE試験対策で、査閲された練習セット、採点、根拠付き解説、概念概要、問題不備の報告を扱う。
+- [Mathbox](mathbox_2026-12-08.json) — 複数経路で研究課題を進め、主張の改訂と証拠の依存関係、原稿・証明・出典を監査し、再現できる範囲を定めた実験を記録する。
+- [Eclat Institute](eclat-institute_2026-12-08.json) — Eclat Instituteの試験ノート、実践案内、授業料情報を探す。
+- [UrbanPro Tutor Finder](urbanpro-tutor-finder_2026-12-08.json) — 教科・受験・語学・音楽などの講師を、予算、指導形態、評価、経験で探す。オンライン、家庭教師、対面指導を比較できる。
+- [Taxiger Doc](taxiger-doc_2026-12-08.json) — ベルギーのフランデレン、ブリュッセル、ワロン地域のタクシー・ハイヤー事業者向けに、許認可、検査、必要書類、Chiron公式ガイドなどを調べる。
+- [CanQuiz](canquiz_2026-12-08.json) — ノートや題材、Anki/Quizlet等から練習クイズを作成し、フォルダーや試験日、復習予定、誤答・正答率を管理する。
+- [Research Evidence Finder](research-evidence-finder_2026-12-08.json) — 査読資料と出典の確認、主張と研究の比較、統計説明、抽出、文献レビュー、計画・引用文体を支援する。
+- [Coffeetable](coffeetable_2026-12-08.json) — 書籍の公開試し読みから質問に合うページを探し、実際の文章を読んで本を選ぶ。自分のEPUB追加、全画面表示、しおり、読んでいるページの参照も掲載。
+- [Special Education Law](special-education-law_2026-12-08.json) — 特別支援教育の判断・裁決、事件記録、引用関係、争点、審理手続や規則を複数州で検索する。
+- [AliXAi](alixai_2026-12-08.json) — 占星術、Human Design、Gene Keys、数秘術等の自己理解コンテンツと関連コース・ウェビナーを参照する。
+- [nav4ai](nav4ai_2026-12-08.json) — 個人教師が生徒・グループ・提出済み宿題を確認し、授業や宿題の対話型教材を作成・編集・試写する。
+- [Interview Trix](interview-trix_2026-12-08.json) — 履歴書の下書き・更新・求人向け再調整、ATS適合の採点と修正点、15分・30分の模擬面接や報告を扱う。
+- [AbS](abs_2026-12-08.json) — AbS My Learningで選んだ資料に質問し、解説、復習計画、クイズ案、進捗に合わせた学習支援を受ける。
+- [MAK Immigration Source Guide](mak-immigration-source-guide_2026-12-08.json) — カナダの移民制度について、提供元の参照リンクと論点別資料、日付つきの変更ログを探す。
+- [Wortschatz](wortschatz_2026-12-08.json) — 単語・翻訳の暗記カードを自分用に作り、語学を自分のペースで練習する。
+- [Scientific Visuals & Tables](scientific-visuals-tables_2026-12-08.json) — 数値・統計・ベンチマークの図表を作り、元データとの一致、表示形式、文字・図表の密度、実寸での読みやすさを確認する。
+- [Translate GPT](translate-gpt_2026-12-08.json) — 意味・語調・固有名・数字・構造・用語を保つ翻訳と、地域差、慣用表現、曖昧さの説明、校正・ローカライズを支援。
+- [Life Analytics IAS](life-analytics-ias_2026-12-08.json) — 認可された利用者が、自分のIASワークスペースの研究記録・分析概要・報告の文脈を読み取り専用で確認する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
