@@ -3026,3 +3026,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 
 - [画像505位置の根拠別集計](inventory/roster_audits/finance_consolidated_2026-12-09.json)。名簿の公式IDと詳細URLの一致2、現行公式カード候補192、提供元資料のみ30、名称による候補25、保留254、名簿外の画像行2。
 - 今回の詳細追加なし。累計4,054件・名簿3,941行。旧画像の掲載ID・機能の実動作は別。次は固有名の保留（facturillo、LedgerLens、Pace for ChatGPT、KiasuMiles）を確認する。
+
+### 金融区分B009・名簿保留の再確認 第4次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/finance_recheck_4_2026-12-09.json)。現行公式カード3件と提供元資料のみ1件の詳細を追加。累計4,058件、名簿3,941行。旧掲載IDの新規確定なし。
+- LedgerLensのChatGPT側の読み取り範囲とWeb側の明細処理を分けた。Pace for ChatGPTは提供元資料だけで現行掲載IDを未確定とした。
+- 次は 企業情報・家計の固有名で現行公式の手がかりがある保留を追加で確認する。候補が取れない場合は手がかりを保留へ添える。
