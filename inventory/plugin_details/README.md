@@ -3420,6 +3420,26 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Baseball Stat Ace](baseball-stat-ace_2026-12-08.json) — MLB野手を、従来指標、Bill James指標、セイバーメトリクス、走塁・守備、WAR、ピークと通算価値で比較する。
 - [Open Medicine](open-medicine_2026-12-08.json) — 公表された医療アルゴリズムを検索し、選んだ項目の流れ図・根拠資料・関連解説を読む。
 
+- [Ohana](ohana_2026-12-08.json) — 幼児教育の観察メモや写真・画面画像を、学習・発達に関する短い記録や家庭向けの文面に整理する。
+- [Scouting NCAP Advisor](scouting-ncap-advisor_2026-12-08.json) — 米Scouting Americaのキャンプ運営者向けに基準、活動時の安全、職員資格、監督・配置と公式参照資料を探す。
+- [Investor Panel](investor-panel_2026-12-08.json) — 学生の事業案に模擬投資家3役が、ラウンドで1問ずつ指摘を投げ、ピッチを練習する。
+- [ICD-10 Assistant](icd-10-assistant_2026-12-08.json) — ICD-10-WHOとICD-10-CMの構造、用語、規則を、架空例と出典照合で学ぶ。
+- [Esp Por Ita Fre Deu](esp-por-ita-fre-deu_2026-12-08.json) — スペイン語、ポルトガル語、イタリア語、フランス語、ドイツ語への翻訳を案内する。
+- [Atelier Pottery Mentor](atelier-pottery-mentor_2026-12-08.json) — 陶芸技法の助言、作品写真の講評、イメージ案、粘土や釉薬の問題調査、窯・焼成・工房安全の学習を支援する。
+- [Estimation des coûts](estimation-des-couts_2026-12-08.json) — 研修プロジェクトの時間、人員、教材・機材、代表的な費用を洗い出して見積もる。
+- [The Living Bread](the-living-bread_2026-12-08.json) — 聖書本文や教会・集会の情報を参照し、認証後は本人と関わる祈り、音声、グループ、今後の集まりを見る。
+- [Parrot](parrot_2026-12-08.json) — Parrotのレベル・語彙・連続学習を使い、スペイン語の練習や解説を調整。依頼があれば語彙を追加し練習を連続記録に反映する。
+- [Whiteboard Video Maker](whiteboard-video-maker_2026-12-08.json) — 題材からホワイトボード動画の台本・手描き風場面・ナレーションを作り、比率や言語・声を選べる。MP4、サムネイル、履歴と残高の参照を扱う。
+- [Bible Expert](bible-expert_2026-12-08.json) — 出典付きの聖書本文、用語、既存の読書計画を17のアプリ言語（簡体字・繁体字含む）から探し、提供元アプリで章や進捗を確認する。
+- [Guide enseignant](guide-enseignant_2026-12-08.json) — ADDIE型の教育設計に沿って、教師向けガイドの構成、執筆、見直しを段階的に支援する。
+- [SimpleFeed News Free MCP](simplefeed-news-free-mcp_2026-12-08.json) — 出版社・媒体・題材・日付などで、ライセンス付き記事の要約を検索する。HTMLやMarkdown等での利用を案内する。
+- [PTD Today Cosmos](ptd-today-cosmos_2026-12-08.json) — テーマを起点に、技術、市場、組織、場所や時間と根拠との関係をたどり、シナリオの波及を検討する。
+- [Growby](growby_2026-12-08.json) — 妊娠・乳幼児の一般ガイドと、公衆衛生機関の資料に基づく依頼別の情報を30以上の言語で提供。経過週や乳幼児の発達目安、記録補助、準備リストを扱うと説明。
+- [QueryCraft SQL Coach](querycraft-sql-coach_2026-12-08.json) — 専用の練習データ構造を使い、SQLの穴埋め・選択肢・対応付け・並べ替え・短答を解く。
+- [Review Chess](review-chess_2026-12-08.json) — 公開対局リンクや棋譜を読み、対話型の盤でブラウザ版Stockfishと合わせて振り返る。変化手順・候補手比較、定跡レッスンも案内する。
+- [Manusights](manusights_2026-12-08.json) — 参考文献をCrossrefなどの文献索引・撤回データと照合し、雑誌のAI規定と公式リンク、原稿の提出前レビューも扱う。
+- [Chessigma](chessigma_2026-12-08.json) — チェスの定跡ガイド・分類を調べ、FENの合法手・状態やPGNの対局情報を確認し、外部盤面レビューへ進む。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

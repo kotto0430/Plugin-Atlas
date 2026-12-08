@@ -2517,3 +2517,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_15_2026-12-08.json)。公式カード18件、本文未取得1件、今回の対象外1件。詳細累計2,883件。Learn Itのリンクを知る人が閲覧可能な保存方式、Read FrogのUltra契約と削除の影響、Study DailyのAPKG出力と非同期を記録。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `8ae5ad2274a6897257c8934a67ac14447e9fcf93`。次はB012 p04L23（Ohana）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 4ページ目左列中盤）
+
+[20表示枠の照合記録](inventory/roster_audits/education_16_2026-12-08.json)。公式カード19件、今回の対象外1件。詳細累計2,902件。Manusightsの参考文献だけの照合と原稿全体送信のプレビュー、SimpleFeed無料版と全文付き有料版、Whiteboard Video Makerの作成前確認・クレジットを区別。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `5d8e2fa8cd24109e0d31f0219ad82c3595191514`。次はB012 p04L43（MasterPiano）以降。
