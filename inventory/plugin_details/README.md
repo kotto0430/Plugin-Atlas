@@ -4176,6 +4176,30 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [SyncERP for Softone](syncerp-for-softone_2026-12-08.json)
 
 
+### Business・第22次（2026-12-08）
+
+- [Europacific Shipment Tracking](europacific-shipment-tracking_2026-12-08.json)
+- [Gem](gem_2026-12-08.json)
+- [Feedspace](feedspace_2026-12-08.json)
+- [APiM Galaxy](apim-galaxy_2026-12-08.json)
+- [Perk](perk_2026-12-08.json)
+- [TopCounsel](topcounsel_2026-12-08.json)
+- [WareMatch](warematch_2026-12-08.json)
+- [Data247](data247_2026-12-08.json)
+- [Pepper Cloud](pepper-cloud_2026-12-08.json)
+- [Anagram](anagram_2026-12-08.json)
+- [Advanced Web Ranking](advanced-web-ranking_2026-12-08.json)
+- [Remote Jobs](remote-jobs_2026-12-08.json)
+- [groas](groas_2026-12-08.json)
+- [Specter](specter_2026-12-08.json)
+- [Knak](knak_2026-12-08.json)
+- [Adthena](adthena_2026-12-08.json)
+- [SAIRYO](sairyo_2026-12-08.json)
+- [Ironclad Contracts](ironclad-contracts_2026-12-08.json)
+- [Civic Marketplace](civic-marketplace_2026-12-08.json)
+- [Wingz by Wingify](wingz-by-wingify_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
