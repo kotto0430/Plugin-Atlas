@@ -3923,6 +3923,28 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Mixmax](mixmax_2026-12-08.json) — 既存Mixmaxの営業連絡活動や面談・シーケンス、見込客や反応のデータを参照・分析。
 - [Google Search Console by HYPD](google-search-console-by-hypd_2026-12-08.json) — 認可したGoogle Search Consoleプロパティのインデックス状況、サイトマップ処理、検索流入やCTR、期間・ページ別の変化を調べる。
 
+### Dot詳細調査（2026-12-08、日本時間：B013 3ページ目左列中盤）
+
+- [CLEATUS](cleatus_2026-12-08.json) — 公共調達の案件と公募資料、要件、実績情報を調べ、商談候補・タスク・文書や提案書の下書きを管理する。
+- [Ventor](ventor_2026-12-08.json) — 社内Ventorワークスペースの会話、顧客情報、商品、表、AI補助、指標を参照・分析し、表への取り込みや限定出力を行う。
+- [Kpler](kpler_2026-12-08.json) — 海運・商品市場の貿易量、需給、精製・LNG施設の稼働、運賃・混雑、調査レポートをKplerデータで参照・分析。
+- [Levanta](levanta_2026-12-08.json) — Amazon、Shopify、Walmart等のアフィリエイトとクリエイター企画について、ブランド、商品、コミッション、売上・クリックや広告費対効果を集計。
+- [TikTok Ads by Windsor.ai](tiktok-ads-by-windsor-ai_2026-12-08.json) — TikTok広告の費用・表示・クリック・成果を参照。
+- [GetMeDesign](getmedesign_2026-12-08.json) — フリーランスや正社員候補の技能、経験、作品を調べ、仕事を探す人が実績を提示できる人材探索サービス。
+- [Partnership Leaders Research](partnership-leaders-research_2026-12-08.json) — 提携先の業界調査を、レポートや根拠に基づく質疑、企業・分類調査、イベント要約と回答品質の評価で支援。
+- [Aris - Digital Consultant](aris-digital-consultant_2026-12-08.json) — 自社サイト、社内システム、AIエージェントの検討に対し、要件を聞いてデジタル導入の方向性を助言。
+- [SubscriptionFlow](subscriptionflow_2026-12-08.json) — 定期契約や利用量連動の請求システムSubscriptionFlowがChatGPTとClaude向けのMCP接続を案内。
+- [Articulate EU](articulate-eu_2026-12-08.json) — 研修の目的、対象者、必要な深さからコース構成を作成し、Articulate側で教材の確認・生成、既存コースの検索を支援。
+- [StoreInspect](storeinspect_2026-12-08.json) — Shopifyストアを国・カテゴリ・導入アプリ等で比較し、技術利用、流入帯、業務連絡先候補を参照。
+- [Startup Name Generator](startup-name-generator_2026-12-08.json) — スタートアップの名称案を考え、対応する .com ドメインの空き状況を調べる。
+- [Compoundio Technology Cloud](compoundio-technology-cloud_2026-12-08.json) — 目的をもとにCompoundioの公開ポートフォリオから事業の候補を探し、比較や追加の検討質問を提示する。
+- [Ad Copywriter](ad-copywriter_2026-12-08.json) — 各媒体向け広告、見出し、行動喚起、販促メール・SMS、動画原稿、比較案の撰文とレビュー・現地化を支援。
+- [Tracxn](tracxn_2026-12-08.json) — 企業、投資家、資金調達、合併買収、財務・資本構成の調査にTracxnデータを使う。
+- [QuoteCraft AI](quotecraft-ai_2026-12-08.json) — 舗装、芝生整備と高圧洗浄について、低・標準・高の概算、料金計算の前提、追加提案と顧客向け見積文面を作成。
+- [Interview Feedback Extractor](interview-feedback-extractor_2026-12-08.json) — 面接官や採用担当者が入力したコメントから強み、懸念点、次の行動を構造化する。
+- [GoodBarber](goodbarber_2026-12-08.json) — GoodBarberの認可済みアプリの店舗、商品の在庫と配送、記事等のCMS、会員情報を管理する。
+- [Expertise AI Chatbot](expertise-ai-chatbot_2026-12-08.json) — ウェブサイトの主要ページを参照し、その内容で顧客の質問に答えるチャットボットの試用版を作る。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
