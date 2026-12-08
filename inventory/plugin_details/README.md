@@ -3669,6 +3669,25 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Zovo Typing Test](zovo-typing-test_2026-12-08.json)
 - [Basketball Assistant](basketball-assistant_2026-12-08.json)
 
+- [GPT Learning](gpt-learning_2026-12-08.json)
+- [Formative Assessment](formative-assessment_2026-12-08.json)
+- [Hô hấp Info](ho-hap-info_2026-12-08.json)
+- [Lexpad](lexpad_2026-12-08.json)
+- [Liu Cards](liu-cards_2026-12-08.json)
+- [Interactify Beta](interactify-beta_2026-12-08.json)
+- [Synthetic Users](synthetic-users_2026-12-08.json)
+- [klaracase](klaracase_2026-12-08.json)
+- [PMP® Practice Exam](pmp-practice-exam_2026-12-08.json)
+- [HỌC TIÊU HÓA NHI](hoc-tieu-hoa-nhi_2026-12-08.json)
+- [Collaboration Idea Generator](collaboration-idea-generator_2026-12-08.json)
+- [Học Điều dưỡng](hoc-dieu-duong_2026-12-08.json)
+- [NeoEBM Info](neoebm-info_2026-12-08.json)
+- [Prior Knowledge Builder](prior-knowledge-builder_2026-12-08.json)
+- [ThesisAI](thesisai_2026-12-08.json)
+- [Langua](langua_2026-12-08.json)
+- [Project-Based Learning Engine](project-based-learning-engine_2026-12-08.json)
+- [Jigsaw Method](jigsaw-method_2026-12-08.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
