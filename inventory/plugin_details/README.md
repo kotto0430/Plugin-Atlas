@@ -4668,6 +4668,22 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [SoundBreak](soundbreak_2026-12-08.json)
 
 
+### 名簿側の画像候補・再確認（2026-12-08）
+
+- [Publora](publora_2026-12-08.json)
+- [Telegram by Telepath](telepath-telegram-connector_2026-12-08.json)
+- [PlaybookUX](playbookux_2026-12-08.json)
+- [flow - AI Collaboration tool](flow-ai-collaboration-tool_2026-12-08.json)
+- [Kepler](kepler_2026-12-08.json)
+- [Mailbox MCP](mailbox-mcp_2026-12-08.json)
+- [Inline](inline_2026-12-08.json)
+- [Meshy](meshy_2026-12-08.json)
+- [YouArt](youart_2026-12-08.json)
+- [Designer](designer_2026-12-08.json)
+- [Zovo Family Tree](zovo-family-tree_2026-12-08.json)
+- [Sound Effects](sound-effects_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

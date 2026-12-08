@@ -2926,3 +2926,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [残り6件の照合記録](inventory/roster_audits/entertainment_chrome_id_recheck_2_2026-12-08.json)。別採取のURL付き24件すべてで現行公開カードと同じID・表示名を確認。SoundBreakは公開本文取得で保留を解き[詳細1件](inventory/plugin_details/soundbreak_2026-12-08.json)追加、累計3,965件。Flaim Fantasyの提供元・版の表示差を保存。
 - Daily Tarotの別採取IDは現行のSiderカードと一致。現在同じ表示になる短いURLを根拠に旧Tarot行は統合しない。PDFの旧ID新規確定0、名簿3,941、直接ID照合120行は別。
 - 別枠の「その他」Chrome URL付き440行も確認し、現行名簿・詳細とIDが揃うのは既存Shop 1行のみ。名簿外の439行より、次は名簿側の画像根拠あり候補からPublora等を再照合。
+
+### 名簿側の画像候補再確認 第1次（2026-12-08 JST）
+
+- 画像ファイル有の19候補。公開説明を読めたものから詳細12件追加。インスタ系の併記カードとDora等5件は既存参照。AI Game Maker等2件保留。詳細累計3,977、名簿3,941。直接照合120・旧IDの新規確定0。
+- Keplerは知識保存製品とCRMを区別、Mailbox MCPは接続時の権限段階を記録。Zovo Family TreeとYouArtの旧保留理由は、公開説明を再取得できたため現行候補として更新（当時の同一性は保留）。
+- [行別記録](inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json)。次は既に名簿側で保留になっている通信の候補を優先。別採取はChainels。
