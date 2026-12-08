@@ -3304,3 +3304,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/health_recheck_7_2026-12-09.json)。現行公式IDが明示された現行候補12件を追加。詳細4,357件、名簿3,941行。旧掲載IDの新規一致は0件。
 - MyFitnessCoachのClaude/ChatGPT表記、Flow StateのGoogle予定の取り扱い、BurnWeekの本体・連携・外部DBへの共有範囲を区別。TrueCalの旧資料と現行掲載の差を記録。
 - 健康・運動B008の残る67保留行から、安全な運動案内や記録用途を優先。RaceThereはカードID候補の本文が取得できず据え置き。旧掲載IDがない行は現行同名候補として管理。
+
+### 健康・運動の保留13行・公開カード再照合 第8次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/health_recheck_8_2026-12-09.json)。現行公式IDが明示された現行候補13件を追加。詳細4,370件、名簿3,941行。旧掲載IDの新規一致は0件。
+- Zeltaは計算入力の非保存と運用ログを、DailyFuelとBodyPalは元写真と抽出結果を、ATHLOは検索と本体予約を区別。BurnFatのダッシュ表記差は名称異体として記録。
+- 健康・運動B008の残る54保留行から、安全な運動案内や記録用途を優先。RaceThere・Kalori・Healthy Food GuideはカードID候補の本文が取得できず据え置き。旧掲載IDがない行は現行同名候補として管理。

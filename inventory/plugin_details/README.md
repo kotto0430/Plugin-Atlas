@@ -5208,6 +5208,22 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Nexus: Calories & Workouts](nexus-calories-workouts_2026-12-09.json)
 - [What Did I Eat](what-did-i-eat_2026-12-09.json)
 
+### 健康・運動の保留再確認 第8次（2026-12-09）
+
+- [Zelta Steps to Calories](zelta-steps-to-calories_2026-12-09.json)
+- [Zelta Protein Per Day](zelta-protein-per-day_2026-12-09.json)
+- [Zelta Daily Calorie Target](zelta-daily-calorie-target_2026-12-09.json)
+- [Zelta BMI for Indians](zelta-bmi-for-indians_2026-12-09.json)
+- [DailyFuel](dailyfuel_2026-12-09.json)
+- [Lightweight](lightweight_2026-12-09.json)
+- [Diet Mate - Nutritional Memory](diet-mate-nutritional-memory_2026-12-09.json)
+- [Eating Buddy](eating-buddy_2026-12-09.json)
+- [AI Calorie Counter by BodyPal](ai-calorie-counter-by-bodypal_2026-12-09.json)
+- [metri: Calorie & Macro Tracker](metri-calorie-macro-tracker_2026-12-09.json)
+- [BurnFat — Calorie Tracker](burnfat-calorie-tracker_2026-12-09.json)
+- [ATHLO](athlo_2026-12-09.json)
+- [PAWFECT | PUPPY YOGA](pawfect-puppy-yoga_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
