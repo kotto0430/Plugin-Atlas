@@ -1,0 +1,56 @@
+{
+  "checked_on": "2026-12-08",
+  "timezone": "Asia/Tokyo",
+  "audit_input_commit": "bd4a39c9f016cf5c04977fc0f5cdcab2ddb9a0e0",
+  "scope": "Business別採取の16 Chrome転記を、PDF・作業名簿・現行の詳細ファイルに名前だけで照合。公式カード・画像は再確認していない。",
+  "sources": [
+    "inventory/B013_business/chrome_partial_names_2026-11-13.json",
+    "inventory/B013_business/chrome_lazy_loaded_partial_2026-11-13.json",
+    "inventory/B013_business/chrome_scroll_continuation_01.json",
+    "inventory/B013_business/chrome_scroll_continuation_02.json",
+    "inventory/B013_business/chrome_scroll_continuation_03.json",
+    "inventory/B013_business/chrome_scroll_continuation_04.json",
+    "inventory/B013_business/chrome_scroll_continuation_05.json",
+    "inventory/B013_business/chrome_scroll_continuation_06.json",
+    "inventory/B013_business/chrome_scroll_continuation_07.json",
+    "inventory/B013_business/chrome_scroll_continuation_08.json",
+    "inventory/B013_business/chrome_scroll_continuation_09.json",
+    "inventory/B013_business/chrome_scroll_continuation_10.json",
+    "inventory/B013_business/chrome_scroll_continuation_11.json",
+    "inventory/B013_business/chrome_scroll_continuation_12.json",
+    "inventory/B013_business/chrome_scroll_continuation_13.json",
+    "inventory/B013_business/chrome_scroll_continuation_14.json"
+  ],
+  "source_counts": {
+    "readable_rows": 1582,
+    "distinct_names": 1580,
+    "names_overlapping_pdf": 296,
+    "names_overlapping_working_roster": 298,
+    "names_outside_pdf": 1284,
+    "names_in_neither_pdf_nor_working_roster": 1282,
+    "normalization": "NFC・前後空白・大小文字のみ。Chromeの同名・非重複とも旧掲載ID・新規アプリ数の証拠ではない。"
+  },
+  "classification_order": [
+    "PDFと名前が一致",
+    "PDF外かつ作業名簿と名前が一致",
+    "両方に不一致だが既存詳細に同名あり",
+    "3種類のいずれにも同名なし"
+  ],
+  "by_classification": {
+    "pdf_name_exists": 296,
+    "no_exact_name_in_pdf_roster_or_existing_details": 1282,
+    "working_roster_name_exists": 2
+  },
+  "next": {
+    "display_name": "4Degrees - KSA",
+    "first_source": "inventory/B013_business/chrome_lazy_loaded_partial_2026-11-13.json",
+    "first_source_position": 4
+  },
+  "rows_csv": "inventory/roster_audits/business_chrome_baseline_rows_2026-12-08.csv",
+  "historical_id_matches_new": 0,
+  "notes": [
+    "正規化はNFC・前後空白・大小文字。名称だけで同一、新規、未掲載、または削除を確定しない。",
+    "公開カードの提供元とIDを個別に確認し、調査は専用ブランチのみ。新たな名簿追加や公開は行わない。",
+    "優先列は転記ファイル順、行順。明示IDや詳細側別表記との重複は、追加前に個別確認。"
+  ]
+}

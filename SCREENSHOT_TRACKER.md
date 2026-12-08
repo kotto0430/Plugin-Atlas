@@ -2829,3 +2829,10 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - `p07R30–p07R45`：16枠を照合（公式カード13、提供元の説明3件）し詳細16件追加。累計3,774件、旧掲載IDは新規確定なし。
 - B013のPDF 637枠は第32次で一巡。次は全バッチを集計して保留と重複を照合する。JuicyLucy Adsは公式カードを読めるが制作はmacOSのCodex用。Abacor・Immopix・Troothは提供元資料で機能を確認し掲載ID未確定。
 - [第32次の照合記録](inventory/roster_audits/business_32_2026-12-08.json)。次は `after-B013 Business 一巡の集計・保留の照合`。名簿・原資料・公開版・Terra作業ブランチは変更なし。
+
+### B013 Business 全PDF枠の照合完了と別採取の基準（2026-12-08 JST）
+
+- [一巡の集計](inventory/roster_audits/business_coverage_2026-12-08.json)・[637枠の照合CSV](inventory/roster_audits/business_coverage_rows_2026-12-08.csv)。詳細603件追加（公式カード569、提供元資料34）、既存の正式形式ID候補21、既存同名候補6、保留7。449件の異なる現行IDを記録し、旧掲載IDの新規確定は0。累計3,774件。
+- 公式ID、索引リンク、出典などを同じコミットで機械照合し、記録した現行IDに重複なし。実動作・9言語訳・公開反映は未実施。
+- [B006 Creativeの照合基準](inventory/roster_audits/creative_baseline_2026-12-08.json)：674枠、判読671枠（662名称）。新規詳細なしの6枠は既出保留で、判読保留3枠と既存同名候補を混ぜない。
+- 次は[BusinessのChrome別採取](inventory/roster_audits/business_chrome_baseline_2026-12-08.json)の「PDF・名簿・既存詳細に同名なし」の先頭「4Degrees - KSA」。別採取の候補をPDF件数や名簿3,941件に加算しない。

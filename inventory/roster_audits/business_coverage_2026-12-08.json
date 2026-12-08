@@ -1,0 +1,118 @@
+{
+  "checked_on": "2026-12-08",
+  "timezone": "Asia/Tokyo",
+  "audit_input_commit": "bd4a39c9f016cf5c04977fc0f5cdcab2ddb9a0e0",
+  "scope": "B013 Business PDF採取範囲の32バッチと同一コミットの基準、JSON、索引を照合。外部機能を実行・確認する試験ではない。",
+  "display_slots": 637,
+  "distinct_pdf_names": 637,
+  "unreviewed_pdf_slots": 0,
+  "by_verification_status": {
+    "existing_catalog_id_candidate": 21,
+    "existing_same_name_candidate": 3,
+    "hold": 4,
+    "official_card": 548,
+    "official_card_name_variant": 20,
+    "official_card_same_name_candidate": 1,
+    "provider_documentation": 34,
+    "same_name_detail_candidate": 3,
+    "scope_hold": 3
+  },
+  "new_detail_records": 603,
+  "new_official_card_records": 569,
+  "new_provider_documentation_records": 34,
+  "confirmed_new_historical_pdf_ids": 0,
+  "new_distinct_current_ids": 449,
+  "new_details_with_explicit_current_id": 449,
+  "new_details_without_explicit_current_id": 154,
+  "original_excerpt_languages": {
+    "英語": 585,
+    "ポルトガル語": 6,
+    "スペイン語": 3,
+    "フランス語": 1,
+    "インドネシア語": 1,
+    "ドイツ語": 2,
+    "日本語": 2,
+    "イタリア語": 1,
+    "ポーランド語": 1,
+    "トルコ語": 1
+  },
+  "known_held_rows": [
+    {
+      "row_id": "p01R21",
+      "pdf_title": "Maersk",
+      "status": "hold",
+      "batch": "inventory/roster_audits/business_4_2026-12-08.json",
+      "reason": "公式カードの公開詳細本文を確認できず。機能や提供元との同一性を推測しない。",
+      "candidate_url": null
+    },
+    {
+      "row_id": "p02L21",
+      "pdf_title": "STACK",
+      "status": "scope_hold",
+      "batch": "inventory/roster_audits/business_6_2026-12-08.json",
+      "reason": "同名候補の公開資料を確認したが、運用権限を伴う機能範囲のため詳細記録は保留。旧掲載との同一性は未確定。",
+      "candidate_url": null
+    },
+    {
+      "row_id": "p02R03",
+      "pdf_title": "Domotz – Network Monitoring",
+      "status": "scope_hold",
+      "batch": "inventory/roster_audits/business_7_2026-12-08.json",
+      "reason": "同名候補の公式公開画面を確認したが、ネットワーク運用の機能範囲が広いため詳細記録は保留。実行や接続はしていない。",
+      "candidate_url": null
+    },
+    {
+      "row_id": "p02R46",
+      "pdf_title": "SciLeads",
+      "status": "scope_hold",
+      "batch": "inventory/roster_audits/business_9_2026-12-08.json",
+      "reason": "提供元資料は確認したが、調査対象の範囲が広いため詳細登録は保留。個別データ取得・照会なし。",
+      "candidate_url": null
+    },
+    {
+      "row_id": "p04R26",
+      "pdf_title": "cowork24",
+      "status": "hold",
+      "batch": "inventory/roster_audits/business_18_2026-12-08.json",
+      "reason": "公式カテゴリ一覧で名称とワークスペース検索の表示は確認できたが、カード本文・提供元・版・予約や支払い範囲を照合できず保留。Coworkiesは別サービス。",
+      "candidate_url": "https://chatgpt.com/plugins?c=lifestyle&category=business-and-operations"
+    },
+    {
+      "row_id": "p06R30",
+      "pdf_title": "iLands.io",
+      "status": "hold",
+      "batch": "inventory/roster_audits/business_27_2026-12-08.json",
+      "reason": "iLands.io名の候補先を複数の表示言語で確認したが、いずれもイベント管理のEventHex（EventHex Solutions Private Limited）を表示。iLands.ioの提供元、公式カード本文、版と掲載IDは確認できず、EventHexとは結び付けない。",
+      "candidate_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a40990507688191998eb06419bfbad7?locale=id-ID"
+    },
+    {
+      "row_id": "p07R28",
+      "pdf_title": "Mextic IoT",
+      "status": "hold",
+      "batch": "inventory/roster_audits/business_31_2026-12-08.json",
+      "reason": "提供元の車両管理基盤と公式カテゴリ一覧の短い表示（Mextic）は見つかったが、Mextic IoTに一致する公式カード本文・提供元・版と掲載IDは確認できず保留。一般の車両管理機能をプラグインの権限として転用しない。",
+      "candidate_url": "https://www.mextic.com/blog/index.php/es/"
+    }
+  ],
+  "duplicate_current_ids_across_new_rows": {},
+  "checks": {
+    "missing_index_link": [],
+    "missing_provenance_field": [],
+    "excerpt_over_25_whitespace_tokens": [],
+    "id_mismatch": [],
+    "duplicate_current_id_in_repository": []
+  },
+  "working_roster": 3941,
+  "all_individual_detail_records": 3774,
+  "rows_csv": "inventory/roster_audits/business_coverage_rows_2026-12-08.csv",
+  "chrome_snapshot_separate": {
+    "readable_rows": 1582,
+    "distinct_names": 1580,
+    "names_overlapping_pdf": 296,
+    "names_overlapping_working_roster": 298,
+    "names_outside_pdf": 1284,
+    "names_in_neither_pdf_nor_working_roster": 1282,
+    "normalization": "NFC・前後空白・大小文字のみ。Chromeの同名・非重複とも旧掲載ID・新規アプリ数の証拠ではない。"
+  },
+  "next": "B013のChrome別採取の未照合候補を、現在の公式カードと提供元・IDで照合。B006は同名候補と既存保留が中心なので別基準として保存。"
+}
