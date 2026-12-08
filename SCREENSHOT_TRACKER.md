@@ -2583,3 +2583,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_26_2026-12-08.json)。公式カード15件、保留3件、範囲確認保留2件。詳細累計3,052件。uNotesの個別公式カードの読取専用と、提供元の一般MCPガイドにある編集・公開・課金権限を区別。2hongoの練習文非保存と許可後の結果・利用情報記録、HanyuGuideの個人リスト書込み別権限も記録。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `3494db5bb99d998b76cbaee62bbbbae6b7845991`。次はB012 p06R13（Citation Checker）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 6ページ目右列中盤）
+
+[20表示枠の照合記録](inventory/roster_audits/education_27_2026-12-08.json)。公式カード14件（表示名差1件）、保留6件。詳細累計3,066件。Citation CheckerのDOI照合と全文非取得、ScormStackの実講座への書込み、browser n lawのカード見出しとRecherche Externeのアプリ欄の差を記録。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `5408a9f9715e5d8583bdefcda59ee9bc8cd4c9e5`。次はB012 p06R33（Game Theory Learning Designer）以降。
