@@ -3292,3 +3292,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/finance_recheck_19_2026-12-09.json)。公式カード明示ID付き11件を追加。累計4,334件、名簿3,941行。旧掲載IDと同一とは確定していない。
 - OneProの閲覧専用・使用ログ、FX Hedgeの有効契約、Bullflowの通知と証券取引の違いを記録。[B009再集計](inventory/roster_audits/finance_consolidated_through_recheck16_2026-12-09.json)。
 - 金融B009の未照合行から、TraderSpy、StockLens、Investra、Pretto、Refermateなどの候補を再確認。決済・発注・個人データの入力はしない。
+
+### 健康・運動の保留11行・公開カード再照合 第6次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/health_recheck_6_2026-12-09.json)。現行公式IDが明示された同名候補11件を追加。詳細4,345件、名簿3,941行。旧掲載IDの新規一致は0件。
+- アカウント不要と保存なし、接続機能とネイティブ版を区別。gFitは完了状態と集計、PB-Runnerは走行ルートの保有とChatGPTへの提供、Foodzillaはコーチと顧客の権限差を記録。
+- 健康・運動B008の残る79保留行から、安全な運動案内や記録用途を優先。RaceThereはカードID候補の本文が取得できず据え置き。旧掲載IDがない行は現行同名候補として管理。
