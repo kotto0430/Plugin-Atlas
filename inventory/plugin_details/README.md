@@ -4962,6 +4962,20 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Gradics](gradics_2026-12-09.json)
 - [Learn...Wow! AI Library](learn-wow-ai-library_2026-12-09.json)
 
+### 学習・調査の保留再確認 第4次（2026-12-09）
+
+- [CL for Desmos & Amplify](cl-for-desmos-amplify_2026-12-09.json)
+- [Wonder AI Filmmaking](wonder-ai-filmmaking_2026-12-09.json)
+- [WhitelistVideo](whitelistvideo_2026-12-09.json)
+- [Voidly Atlas](voidly-atlas_2026-12-09.json)
+- [Thoven](thoven_2026-12-09.json)
+- [Sanctum Reflections](sanctum-reflections_2026-12-09.json)
+- [Sander Saar Videos](sander-saar-videos_2026-12-09.json)
+- [EN Training](en-training_2026-12-09.json)
+- [Informática 2000 | Novedades](informatica-2000-novedades_2026-12-09.json)
+- [JusticeNow Library](justicenow-library_2026-12-09.json)
+- [Delulus Director](delulus-director_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

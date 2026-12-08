@@ -3196,3 +3196,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/education_hold_recheck_3_2026-12-09.json)。明示ID付き公式カード12件を追加。累計4,165件、名簿3,941行。旧掲載IDや実動作は確定していない。
 - blablablaは初回承認の記述と未接続送信を扱う提供元方針を併記。EYAは外部画像のテキストフィルターと連携データ保持、Study Plan Builderは入力の一時処理と日次集計を区別。Gradicsの提供元方針は取得不可。
 - 教育PDFの引き続き未確認の固有名（Shamela Link、CL for Desmos & Amplify、Wonder AI Filmmaking、WhitelistVideo、EN Training、Voidly Atlasなど）を再確認。範囲保留20件には手を加えない。
+
+### 学習・調査の保留12行・公開カード再照合 第4次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/education_hold_recheck_4_2026-12-09.json)。明示ID付き公式カード11件を追加。累計4,176件、名簿3,941行。旧掲載IDや実動作は確定していない。
+- Sander Saar Videosは現行区分がEntertainment。Delulus Directorの受講要件、JusticeNowの検索クレジット、CLの外部アカウント非アクセスとGoogle Drive照会を区別。Shamela Linkは提供元のカスタム連携ガイドだけ確認し、掲載カード照合は保留。
+- 残る固有名（İsveç Ehliyet、Derive、INSPIRe AI Sales Coach、Zakros AI Corpus Engine、Rotate Pilotなど）を、既存記録・公式カード・条件資料で照合。範囲保留20件は維持。
