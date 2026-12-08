@@ -2497,3 +2497,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_12_2026-12-08.json)。公式カード19件、今回の対象外1件。詳細累計2,829件。PuzzleMaker Proの無料出力上限と児童アカウント不要、FootballGPTの選手情報の扱い、CiteCheckの判例有効性を判定しない範囲を記録。既存Dot記録の補足としてBlossomの現行IDと、Blossom・Talents Kidsの提供元ポリシーを追加。旧IDと連携時の実データ処理は確認しておらず、補足は件数に算入しない。接続、入力、送信、購入なし。名簿、公開画面、Terra Highの既存詳細は変更なし。
 
 基準Dot `8267fbaaf27470938f2027c4b4a8ecf8fd8cbc67`。次はB012 p03R09（UX Jobs）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 3ページ目右列前半）
+
+[20表示枠の照合記録](inventory/roster_audits/education_13_2026-12-08.json)。公式カード18件、保留1件、今回の対象外1件。詳細累計2,847件。Doers LinguaとTranslate GPTの現行掲載IDを区別、LiveCaseの編集と公開の境界、MediPrepの添付と概念語の扱い、UX Jobsの集計範囲を記録。MedStatsはドイツ語原文を抜粋。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `c4675e74dff5459ae35d49758f2001fc83596d15`。次はB012 p03R29（Maakrop）以降。

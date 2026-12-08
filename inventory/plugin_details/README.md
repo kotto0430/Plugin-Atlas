@@ -3363,6 +3363,25 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [CubbyEd Classical Curriculum](cubbyed-classical-curriculum_2026-12-08.json) — K–12の古典教育カリキュラムで、文法・論理・修辞、ラテン語、古典名著、数学、自然哲学の範囲・学年順を参照して授業案を作る。
 - [PuzzleMaker Pro](puzzlemaker-pro_2026-12-08.json) — 会話の語彙やヒントから、ワードサーチ、クロスワード、ビンゴ、照合プリント、迷路を作り、同じレイアウトをプレビュー・編集する。
 
+- [UX Jobs](ux-jobs_2026-12-08.json) — UX・プロダクトデザイン・UXリサーチ等の求人を検索し、勤務地、リモート可否、掲載給与、職務概要、応募元リンクや市場統計を確認する。
+- [IELTS Writing Coach - English](ielts-writing-coach-english_2026-12-08.json) — IELTSのエッセイ・手紙・学術文章を題材と答案から見直し、文法の指摘や作文助言を受ける。
+- [Contact Center AI Association](contact-center-ai-association_2026-12-08.json) — Contact Center AI Associationの会員向けに資料、会員情報、支部、規程・手順を探し、イベント参加登録や問い合わせチケットを作る。
+- [Doers Lingua](doers-lingua_2026-12-08.json) — 意味、語調、書式と細部を維持する翻訳、地域差、慣用表現、ローカライズと語学学習、多言語文書の作業を支援。
+- [Glow Research Docs](glow-research-docs_2026-12-08.json) — 公開資料と試験報告の出典、対応するロット表示、資料で確認できる範囲を読み、未確認の証拠を区別する。
+- [MedStats](medstats_2026-12-08.json) — MedATの練習成績を保存・取得し、領域別の傾向、進捗、日ごとの助言、計画済み項目の完了や週ごとの振り返りを管理。
+- [JurisAI-ICIDA](jurisai-icida_2026-12-08.json) — キプロスの判例、最高裁判断、法令を検索して引用を確認する。
+- [Funlearny](funlearny_2026-12-08.json) — 題材や授業ノートから1〜20問の選択問題を作り、各問2〜4択・正答1つで確認、簡素化や翻訳する。
+- [French Coach](french-coach_2026-12-08.json) — 日常の自然なフランス語にするため、短い添削、翻訳、解説、会話と個別練習、意味・文体の見直しを提供する。
+- [VoteMapper](votemapper_2026-12-08.json) — 米国選挙の過去の選挙人票地図と議席の仮想シナリオを比較し、日付つきの事前評価や公開された判定と予測の検証を参照する。
+- [Crazy Tongits – Learn & Review](crazy-tongits-learn-review_2026-12-08.json) — フィリピンのカードゲームTongitsのルールを学び、練習用ボットとの卓や終了後の見えている手札の確認を行う。
+- [Any Topic Academy](any-topic-academy_2026-12-08.json) — 一問ずつ目的を確認して学習コースを作り、クイズと評価で進め、進捗を記録して別チャット・端末で再開する。
+- [RooQuiz](rooquiz_2026-12-08.json) — 知識クイズ、採点評価、結果別クイズを作り、問題、レポート、翻訳、共有を設定。匿名化・マスク表示の回答者等のデータを確認する。
+- [LiveCase](livecase_2026-12-08.json) — 対話型事例を作成・閲覧・編集し、登場人物、章、会話、設問、採点、バッジ、振り返りや資料・画像を整える。
+- [Gordito](gordito_2026-12-08.json) — 会話で出会った単語・表現を保存し、FSRSで復習日を管理、期限が来た語のクイズと学習言語での添削を受ける。
+- [MediPrep Study Navigator](mediprep-study-navigator_2026-12-08.json) — 医学の講義と題材を、公開文献・動画メタデータ・公開可能な練習問題の参照と組み合わせた学習ルートにする。
+- [Katav](katav_2026-12-08.json) — 本人の学習科目、最近の授業を見て、復習を計画したり授業に沿って質問したりする。
+- [Eastern Orthodox Theology](eastern-orthodox-theology_2026-12-08.json) — 正教会の立場から、神学・聖書の読み方・典拠を調べ、証拠の範囲と教理上の位置付けを整理する。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
