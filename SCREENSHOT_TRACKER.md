@@ -3094,3 +3094,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [出典別の監査結果](inventory/roster_audits/detail_source_provenance_2026-12-09.json)。主要URLで識別できない137件のうち、外部資料のみ131、OpenAIのビジネス案内4、OpenAIヘルプ1、別欄の未確認カード導線1。残り5件は補助資料またはメタデータに識別子があった。
 - 補助資料にURLがあった House of Prayer by Melorna と INCREMNT Training は公式カード本文を新たに確認。Blossomは従来のID照合を再確認。Niftyの補助IDは別製品、ReelzyとCareerbotは本文未取得。
 - 詳細を二重登録せず補足に記録。名簿3,941行、詳細4,070件のまま。旧画像IDと実動作は未確定。次は提供元資料のみの対象から、固有名と供給元が特定しやすい少数を公式カードに照合する。
+
+### 提供元資料のみだった旅行8候補・公式カードの再確認（2026-12-09 JST）
+
+- [旅行8行の再照合](inventory/roster_audits/travel_publisher_recheck_1_2026-12-09.json)。Awayfolkは提供元の公開ページから現行公式IDと本文を確認。既存詳細に補足し、同行者への旅程共有と、予約確認の保存は新規予約ではない点を記録。
+- 6行は公式ディレクトリの検索索引に同名・表記違いがあるが個別本文未取得。FlightSeatMapは提供元資料のみ。旧掲載ID確定なし。詳細4,070件・名簿3,941行のまま。
+- 次はCarJet、GoVola、TomTom Mapsなど、提供元の導線から個別カードを追える旅行候補。接続・予約は行わない。
