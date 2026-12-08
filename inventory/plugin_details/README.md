@@ -3633,6 +3633,24 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Lapka: Cat Training & Care](lapka-cat-training-care_2026-12-08.json)
 - [RED PAPER Plagiarism Checker](red-paper-plagiarism-checker_2026-12-08.json)
 
+- [Learning Reflection](learning-reflection_2026-12-08.json)
+- [Kho tri thức Nghề Content](kho-tri-thuc-nghe-content_2026-12-08.json)
+- [Health Educator Assistant](health-educator-assistant_2026-12-08.json)
+- [PEDGI WRITER](pedgi-writer_2026-12-08.json)
+- [ATNB Assistant 2](atnb-assistant-2_2026-12-08.json)
+- [Lernoa](lernoa_2026-12-08.json)
+- [Baely Hair Ingredient Checker](baely-hair-ingredient-checker_2026-12-08.json)
+- [CWS Architecture](cws-architecture_2026-12-08.json)
+- [Lanier](lanier_2026-12-08.json)
+- [nDot Physics Research](ndot-physics-research_2026-12-08.json)
+- [Would You Rather? Designer](would-you-rather-designer_2026-12-08.json)
+- [K-5 GSE Writing Generator](k-5-gse-writing-generator_2026-12-08.json)
+- [Peer Feedback Criteria](peer-feedback-criteria_2026-12-08.json)
+- [3 Context Tasks](3-context-tasks_2026-12-08.json)
+- [Feedback Helper](feedback-helper_2026-12-08.json)
+- [Zovo GPA Calc](zovo-gpa-calc_2026-12-08.json)
+- [Học Giao tiếp an toàn](hoc-giao-tiep-an-toan_2026-12-08.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

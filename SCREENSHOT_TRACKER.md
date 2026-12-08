@@ -2595,3 +2595,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_28_2026-12-08.json)。公式カード17件、保留2件、範囲外1件。詳細累計3,083件。FactoGraphの公開ストアと承認を要する非公開ストア、Grammaropolisの検索範囲と生徒データ非要求、Red Paperの文書送信と既存クレジット消費を記録。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `20bef494fc7617974997555fc7dec18fc59d367d`。次はB012 p07L07（Learning Reflection）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 7ページ目左列中盤）
+
+[20表示枠の照合記録](inventory/roster_audits/education_29_2026-12-08.json)。公式カード17件、保留2件、範囲外1件。詳細累計3,100件。Lernoaの教材編集と実際の試験提出の不可、PEDGI WRITERの全文・抄録・書誌の区別、nDot Physics Researchの検証表示と専門家査読の違いを記録。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `0812dda920c526369759732967baa5f3e7c3af78`。次はB012 p07L27（Best Of Motivation）以降。
