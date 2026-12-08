@@ -2914,3 +2914,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - 名簿と詳細の正規化した名称を比較。公式カードURL付きの同名詳細1件は2,949行、URLなし135行、名前衝突／詳細複数24行、同名なし685行。同名なしのうち29行は既存バッチの参照先あり。これらは旧掲載IDで確認済みの件数ではない。
 - 元画像ファイルが保管されている同名行の候補2,128行、転記だけ1,665行。今回の再判読なし。別採取Chromeの同ID候補18行は次に公式カードと突合。未処理と断定せず、画像があり明細や個別バッチへの一致がなかった候補19行も別に保留。
 - [集計・再開位置・CSVの案内](inventory/roster_audits/pdf_roster_candidate_map_2026-12-08.json)。名簿3,941、詳細3,964、直接ID照合120行は変更なし。旧IDの新規確定0、新規詳細0。
+
+### エンタメ：別採取Chromeの掲載ID再照合 第1次（2026-12-08 JST）
+
+- 2026-11-14の別採取でURL付き24件のうち、[18件の公開カードと既存詳細を再照合](inventory/roster_audits/entertainment_chrome_id_recheck_1_2026-12-08.json)。18件すべてが表示名とChromeの掲載IDを保持。Smart Chessは同一IDでWidget・4.0.0とSpheric Admin Ltd・3.0.0の表示があり両方を記録。Apple Musicの法人提供元・プラン条件はカードから断定しない。
+- 別採取Chromeでは確認できたがPDFの旧IDは未確定。詳細追加0件、名簿3,941、詳細3,964、名簿直接ID照合120行は変更なし。
+- 次はURL付きの残り6件（Flaim Fantasy、Daily Tarot、SoundBreak、Chessy、Sonos、Shazam）。Daily Tarotは名称・旧URL衝突の扱いを再点検。
