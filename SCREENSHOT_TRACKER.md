@@ -3202,3 +3202,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/education_hold_recheck_4_2026-12-09.json)。明示ID付き公式カード11件を追加。累計4,176件、名簿3,941行。旧掲載IDや実動作は確定していない。
 - Sander Saar Videosは現行区分がEntertainment。Delulus Directorの受講要件、JusticeNowの検索クレジット、CLの外部アカウント非アクセスとGoogle Drive照会を区別。Shamela Linkは提供元のカスタム連携ガイドだけ確認し、掲載カード照合は保留。
 - 残る固有名（İsveç Ehliyet、Derive、INSPIRe AI Sales Coach、Zakros AI Corpus Engine、Rotate Pilotなど）を、既存記録・公式カード・条件資料で照合。範囲保留20件は維持。
+
+### 学習・調査の保留11行・公開カード再照合 第5次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/education_hold_recheck_5_2026-12-09.json)。明示ID付き公式カード10件を追加。累計4,186件、名簿3,941行。Premomは候補IDまでで公式本文未取得。
+- İsveç Ehliyetと英語版は別ID、Recordの現行カードはCAST Record・アプリ欄はRecord。USAFactsは提供元資料で対象州と無料条件を裏取り。CAST Recordは質問加工、別の保存期限、パートナー開示の条件を記録。
+- 実動作・旧掲載ID・送信未確認。残る通常保留（Usercall、INSPIRe、RegAI、Rotate Pilot、Lietuvos teisės aktai、DIGG.IAほか）を、新旧掲載を分けて確認する。範囲保留20件は維持。
