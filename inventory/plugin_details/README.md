@@ -4433,6 +4433,27 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Abacor](abacor_2026-12-08.json)
 
 
+### B013 Business Chrome別採取・第1次（2026-12-08）
+
+- [4Degrees - KSA](4degrees-ksa_2026-12-08.json)
+- [ADECI](adeci_2026-12-08.json)
+- [Candidate Time Extractor](candidate-time-extractor_2026-12-08.json)
+- [VerticalResponse](verticalresponse_2026-12-08.json)
+- [DiSCPROFiL](discprofil_2026-12-08.json)
+- [Syntheia](syntheia_2026-12-08.json)
+- [ChatFeatured](chatfeatured_2026-12-08.json)
+- [VComply](vcomply_2026-12-08.json)
+- [AdAgnt](adagnt_2026-12-08.json)
+- [Local Falcon](local-falcon_2026-12-08.json)
+- [Signal Pulse](signal-pulse_2026-12-08.json)
+- [BetterMenu](bettermenu_2026-12-08.json)
+- [FileAssist](fileassist_2026-12-08.json)
+- [sedoriMAX](sedorimax_2026-12-08.json)
+- [AIclicks](aiclicks_2026-12-08.json)
+- [Recooty](recooty_2026-12-08.json)
+- [EnskAI](enskai_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

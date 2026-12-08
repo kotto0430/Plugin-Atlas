@@ -2836,3 +2836,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - 公式ID、索引リンク、出典などを同じコミットで機械照合し、記録した現行IDに重複なし。実動作・9言語訳・公開反映は未実施。
 - [B006 Creativeの照合基準](inventory/roster_audits/creative_baseline_2026-12-08.json)：674枠、判読671枠（662名称）。新規詳細なしの6枠は既出保留で、判読保留3枠と既存同名候補を混ぜない。
 - 次は[BusinessのChrome別採取](inventory/roster_audits/business_chrome_baseline_2026-12-08.json)の「PDF・名簿・既存詳細に同名なし」の先頭「4Degrees - KSA」。別採取の候補をPDF件数や名簿3,941件に加算しない。
+
+### B013 Business Chrome別採取 第1次（2026-12-08 JST）
+
+- chrome-0001–chrome-0020。候補20件、詳細17件追加（公式カード12、提供元資料5）、保留3。累計3,791件。PDFの637枠とは別。名簿3,941件は変更なし。
+- 旧Chrome名のHandoffは同名の別用途があり保留。VerticalResponseの配信確認、AdAgntの模擬環境と実接続、Candidate Time Extractorの読み取り専用を区別。
+- [照合記録](inventory/roster_audits/business_chrome_1_2026-12-08.json)。次は `chrome-0021 DataForB2B - Sourcing`。旧掲載ID・実動作は未確認。
