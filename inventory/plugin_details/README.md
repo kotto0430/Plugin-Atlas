@@ -4224,6 +4224,29 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Counter](counter_2026-12-08.json)
 
 
+### Business・第24次（2026-12-08）
+
+- [Meteomatics Weather](meteomatics-weather_2026-12-08.json)
+- [Govly](govly_2026-12-08.json)
+- [Dynamoi](dynamoi_2026-12-08.json)
+- [Calendesk](calendesk_2026-12-08.json)
+- [Qualisend](qualisend_2026-12-08.json)
+- [Krewss BI](krewss-bi_2026-12-08.json)
+- [Ribbon](ribbon_2026-12-08.json)
+- [Omneky](omneky_2026-12-08.json)
+- [Bynn](bynn_2026-12-08.json)
+- [Tariff Code Compliance](tariff-code-compliance_2026-12-08.json)
+- [Solibo Home](solibo-home_2026-12-08.json)
+- [Enterpret](enterpret_2026-12-08.json)
+- [Midlyr](midlyr_2026-12-08.json)
+- [Alvamitra](alvamitra_2026-12-08.json)
+- [Gateway Tariff Calculator](gateway-tariff-calculator_2026-12-08.json)
+- [Meu Rastreio](meu-rastreio_2026-12-08.json)
+- [Popl](popl_2026-12-08.json)
+- [GLG](glg_2026-12-08.json)
+- [New York LLC Publication](new-york-llc-publication_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

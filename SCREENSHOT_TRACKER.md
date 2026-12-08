@@ -2775,3 +2775,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - `p05R32–p06L06`：20枠の公式カードを確認し詳細20件追加。累計3,601件、旧掲載IDは新規確定なし。
 - magicplanは全ワークスペースの参照権限で書き込みなし。Scribbleは前払いクレジット、発送に確認、定期ルールは初期無効。PaceはCrossbeamの営業向けで同名広告ツールと区別。
 - [第23次の照合記録](inventory/roster_audits/business_23_2026-12-08.json)。次は `p06L07 Meteomatics Weather`。名簿・原資料・公開版・Terra作業ブランチは変更なし。
+
+### B013 Business 第24次調査（2026-12-08 JST）
+
+- `p06L07–p06L26`：20枠の公式カードを確認し詳細19件追加・既存記録参照1件。累計3,620件、旧掲載IDは新規確定なし。
+- Meticulateは現行IDが既存記録と一致し再登録なし。Solibo Homeの事前確認前の一時保存、Dynamoiの有料施策・送金・配信不可を区別。
+- [第24次の照合記録](inventory/roster_audits/business_24_2026-12-08.json)。次は `p06L27 Chat Estelar`。名簿・原資料・公開版・Terra作業ブランチは変更なし。
