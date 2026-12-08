@@ -4413,6 +4413,26 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Delivra](delivra_2026-12-08.json)
 
 
+### Business・第32次（2026-12-08）
+
+- [Skilcrew](skilcrew_2026-12-08.json)
+- [Icebreaker](icebreaker_2026-12-08.json)
+- [Plubox](plubox_2026-12-08.json)
+- [Kostner Immobilien](kostner-immobilien_2026-12-08.json)
+- [Arrayco Crew Hub](arrayco-crew-hub_2026-12-08.json)
+- [Scoutee](scoutee_2026-12-08.json)
+- [Convious](convious_2026-12-08.json)
+- [Bidaya](bidaya_2026-12-08.json)
+- [Supply FlowQC](supply-flowqc_2026-12-08.json)
+- [Supovia helpdesk chat](supovia-helpdesk-chat_2026-12-08.json)
+- [Apostra](apostra_2026-12-08.json)
+- [Immopix](immopix_2026-12-08.json)
+- [JuicyLucy Ads](juicylucy-ads_2026-12-08.json)
+- [V7 Go (US)](v7-go-us_2026-12-08.json)
+- [Trooth Network](trooth-network_2026-12-08.json)
+- [Abacor](abacor_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

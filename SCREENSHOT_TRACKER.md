@@ -2823,3 +2823,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - `p07R10–p07R29`：20枠を照合（公式カード19、保留1）し詳細19件追加。累計3,758件、旧掲載IDは新規確定なし。
 - Mextic IoTは公式カード本文を確認できず保留。LeadProofではメール到達性を本人の所有・同意としない。RD Station CRMは削除不可、Conterminalは送信前に最終文と宛先・添付の承認が必要。
 - [第31次の照合記録](inventory/roster_audits/business_31_2026-12-08.json)。次は `p07R30 Skilcrew`。名簿・原資料・公開版・Terra作業ブランチは変更なし。
+
+### B013 Business 第32次調査（2026-12-08 JST）
+
+- `p07R30–p07R45`：16枠を照合（公式カード13、提供元の説明3件）し詳細16件追加。累計3,774件、旧掲載IDは新規確定なし。
+- B013のPDF 637枠は第32次で一巡。次は全バッチを集計して保留と重複を照合する。JuicyLucy Adsは公式カードを読めるが制作はmacOSのCodex用。Abacor・Immopix・Troothは提供元資料で機能を確認し掲載ID未確定。
+- [第32次の照合記録](inventory/roster_audits/business_32_2026-12-08.json)。次は `after-B013 Business 一巡の集計・保留の照合`。名簿・原資料・公開版・Terra作業ブランチは変更なし。
