@@ -2878,3 +2878,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - chrome-0121–chrome-0140。候補20件、詳細19件追加（公式カード17、提供元資料2）、既存参照0、保留1。累計3,904件。PDFの637枠とは別。名簿3,941件は変更なし。
 - Navo24は未追跡番号の照会でも契約枠を消費し得る。Translead CRMは項目削除による値消失を記録。Helenの同名製品を区別し、VeriKYCは公式カード本文未取得で保留。
 - [照合記録](inventory/roster_audits/business_chrome_7_2026-12-08.json)。次は `chrome-0141 Minz`。旧掲載ID・実動作は未確認。
+
+### B013 Business Chrome別採取 第8次（2026-12-08 JST）
+
+- chrome-0141–chrome-0160。候補20件、詳細20件追加（公式カード20、提供元資料0）、既存参照0、保留0。累計3,924件。PDFの637枠とは別。名簿3,941件は変更なし。
+- ZORTは同名の別サービスではなく通販在庫管理の公式カード。CrossHeroはクラス取消通知と予約不可、Rocketshipは製品本体とChatGPTカードの外部送信範囲を区別。
+- [照合記録](inventory/roster_audits/business_chrome_8_2026-12-08.json)。次は `chrome-0161 Vibe Prospecting Sourcing`。旧掲載ID・実動作は未確認。

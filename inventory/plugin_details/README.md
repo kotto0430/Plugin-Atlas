@@ -4591,6 +4591,30 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Industry Insight - AI EHub](industry-insight-ai-ehub_2026-12-08.json)
 
 
+### B013 Business Chrome別採取・第8次（2026-12-08）
+
+- [Minz](minz_2026-12-08.json)
+- [Instao - Marchés publics](instao-march-s-publics_2026-12-08.json)
+- [CrossHero](crosshero_2026-12-08.json)
+- [UK Taxi PHV — RegEvidenceHub](uk-taxi-phv-regevidencehub_2026-12-08.json)
+- [Agent Ready Checker](agent-ready-checker_2026-12-08.json)
+- [RightChoice Analysis Bot](rightchoice-analysis-bot_2026-12-08.json)
+- [QualifyBase](qualifybase_2026-12-08.json)
+- [Voyado Customer Engagement](voyado-customer-engagement_2026-12-08.json)
+- [Hyperus](hyperus_2026-12-08.json)
+- [Icelook](icelook_2026-12-08.json)
+- [Rocketship: Get Customers](rocketship-get-customers_2026-12-08.json)
+- [Mediainbox](mediainbox_2026-12-08.json)
+- [SupChains](supchains_2026-12-08.json)
+- [Hirevire](hirevire_2026-12-08.json)
+- [Northvalley Intelligence](northvalley-intelligence_2026-12-08.json)
+- [Resume & Credentials](resume-credentials_2026-12-08.json)
+- [Vamos](vamos_2026-12-08.json)
+- [Crono](crono_2026-12-08.json)
+- [ZORT](zort_2026-12-08.json)
+- [TOP Tender Operating Platform](top-tender-operating-platform_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
