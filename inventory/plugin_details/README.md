@@ -4152,6 +4152,30 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [nowo Immobilien](nowo-immobilien_2026-12-08.json)
 
 
+### Business・第21次（2026-12-08）
+
+- [Jeep](jeep_2026-12-08.json)
+- [beglaubigt.de](beglaubigt-de_2026-12-08.json)
+- [Coevera](coevera_2026-12-08.json)
+- [magnews](magnews_2026-12-08.json)
+- [Lily Apple Ads](lily-apple-ads_2026-12-08.json)
+- [Profit.co](profit-co_2026-12-08.json)
+- [Marketing Council](marketing-council_2026-12-08.json)
+- [Sales Compass by Luzmo](sales-compass-by-luzmo_2026-12-08.json)
+- [20Tabs](20tabs_2026-12-08.json)
+- [Yohn Wallet Card](yohn-wallet-card_2026-12-08.json)
+- [VeraDial](veradial_2026-12-08.json)
+- [Jockey by TwelveLabs](jockey-by-twelvelabs_2026-12-08.json)
+- [DataGlass](dataglass_2026-12-08.json)
+- [Instagram & TikTok by 1Social](instagram-tiktok-by-1social_2026-12-08.json)
+- [Userback](userback_2026-12-08.json)
+- [Nexvio AI](nexvio-ai_2026-12-08.json)
+- [Vettara](vettara_2026-12-08.json)
+- [Ad Superpowers](ad-superpowers_2026-12-08.json)
+- [European Union Tender Search](european-union-tender-search_2026-12-08.json)
+- [SyncERP for Softone](syncerp-for-softone_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
