@@ -3727,6 +3727,18 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [LEXI](lexi_2026-12-08.json)
 - [Their First Words](their-first-words_2026-12-08.json)
 
+- [Indeed Job Search](indeed-job-search_2026-12-08.json)
+- [Facebook Ads by Windsor.ai](windsor-ai-facebook-ads_2026-12-08.json)
+- [Google Ads & Meta by HYPD AI](ads-by-hypd-ai-google-meta_2026-12-08.json)
+- [MCP Server For WordPress](mcp-server-for-wordpress_2026-12-08.json)
+- [Lusha](lusha_2026-12-08.json)
+- [Quo](quo_2026-12-08.json)
+- [Google Ads by Windsor.ai](windsor-ai-google-ads_2026-12-08.json)
+- [RocketReach](rocketreach_2026-12-08.json)
+- [Vibe Prospecting](vibe-prospecting_2026-12-08.json)
+- [Hunter](hunter_2026-12-08.json)
+- [Peach for WhatsApp Business](peach-for-whatsapp-business_2026-12-08.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
