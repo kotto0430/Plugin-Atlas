@@ -2485,3 +2485,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_10_2026-12-08.json)。公式カード20件。詳細累計2,791件。CanQuizの年齢・保存上限・リンク公開、nav4aiの非公開メモと既存教材の更新、Interview Trixの外部面接とクレジットを記録。Translate GPTとDoers Linguaの掲載本文は混同せず、AI Voor Leerlingenのオランダ語、AliXAiのフランス語の短い原文を保存。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `e4631d1cbe1268fd7bfdf11931f88bb74d021946`。次はB012 p03L15（EduOpus）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 3ページ目左列中盤）
+
+[20表示枠の照合記録](inventory/roster_audits/education_11_2026-12-08.json)。公式カード19件（名称差1件）、今回の対象外1件。詳細累計2,810件。EduOpusの学校アカウント権限、Mini Course Generatorの受講者公開・解答、Agent Kunjaniの到達目標承認と公開、Dentovioの掲載名・対象の区別を記録。Nyambotのフランス語、TTXVN Nghị quyết 57のベトナム語原文を抜粋保存。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `3ae2272ad596f7ca4ddf2c2fd2effca2d5946eb4`。次はB012 p03L35（ChildEdu Studio 2.0）以降。

@@ -3323,6 +3323,26 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Translate GPT](translate-gpt_2026-12-08.json) — 意味・語調・固有名・数字・構造・用語を保つ翻訳と、地域差、慣用表現、曖昧さの説明、校正・ローカライズを支援。
 - [Life Analytics IAS](life-analytics-ias_2026-12-08.json) — 認可された利用者が、自分のIASワークスペースの研究記録・分析概要・報告の文脈を読み取り専用で確認する。
 
+- [EduOpus](eduopus_2026-12-08.json) — 権限のある学校職員が生徒記録、出欠、宿題、学費・支払い、職員情報を参照し、対応する校務を行う。
+- [Nyambot](nyambot_2026-12-08.json) — フランスの公的データから、不動産取引、法令、企業登録、社会手当、健康や行政手続の資料を探し、日付・参照・金額を出典として示す。
+- [Talents Kids](talents-kids_2026-12-08.json) — 子どもの絵、作文、学校制作物などから特徴の見立てを示し、個別のワークシートやぬり絵、進捗・レポートを作る。
+- [Signal Advisor](signal-advisor_2026-12-08.json) — AIでの事業の見つけられやすさについて、改善の優先順位、構造化データ、各プラットフォームの発見方法やSignal Scoreの読み方を説明する。
+- [RubricMark Practice](rubricmark-practice_2026-12-08.json) — 入試・語学試験などの練習、学校プロフィール・得点目安、文章の採点、暗記カードを扱う。
+- [Mini Course Generator](mini-course-generator_2026-12-08.json) — コースのモジュールやレッスンを下書きし、教材整理、受講者への公開、メディア取り込み、アクセス管理、進捗・解答の閲覧を行う。
+- [Atlarium Habitat Database](atlarium-habitat-database_2026-12-08.json) — 水槽や関連環境に関する公開資料から、生物・水草、飼育用品、ガイド、相性を調べ、飼育環境や設備の参考見積もりを提示する。
+- [Parliament Connect](parliament-connect_2026-12-08.json) — 英国議会の発言映像を語句や話題から探し、話者、所属政党、審議日、文字起こし抜粋、共有リンクを得る。
+- [Blossom](blossom_2026-12-08.json) — 50超の言語の日記を書き、AI添削や自然な訳、日記から作る語彙、シャドーイングと会話練習、学習履歴を使う。
+- [TTXVN Nghị quyết 57](ttxvn-nghi-quyet-57_2026-12-08.json) — ベトナム通信社の資料から決議57の実施に関し、指導・報道、課題・対策、各省庁と地方での進捗を調べる。
+- [Dentovio Exam Prep](dentovio-exam-prep_2026-12-08.json) — 元資料付きの歯科試験向け独自練習問題、解答確認・解説、公表済み学習ガイドの検索を提供する。
+- [AI PDF Assistant](ai-pdf-assistant_2026-12-08.json) — 渡されたPDFの構造を把握し、質問、節の要約、表・主要項目の抽出を行い、文書の根拠と推測を区別する。
+- [Vitamarinaweb](vitamarinaweb_2026-12-08.json) — VitaMarinaWebの公開海洋図鑑から学名または一般名で種を探し、公開種データや最近の記事を読む。
+- [Medical Blueprint Builder](medical-blueprint-builder_2026-12-08.json) — 医療のテーマや講義・教材・ガイドライン等を、推論と患者安全、意思決定・再評価に焦点を置く教育・評価計画に組み立てる。
+- [Analytics Brain](analytics-brain_2026-12-08.json) — マーケティング分析、計測、データエンジニアリングに関するWitbee資料庫の講演記事、レター、手順・ガイドを検索し、基の文書を示す。
+- [Agent Kunjani](agent-kunjani_2026-12-08.json) — 研修の依頼内容をWhatsApp上の学習デッキにし、到達目標、6種の課題、正答・採点メモ、既存の活動やデッキの更新を扱う。
+- [Sauna Monthly](sauna-monthly_2026-12-08.json) — サウナ、ヒーター、冷水浴など83製品の米国価格と仕様・販売先、レビューを検索し、2〜4製品比較や運転費用の目安を出す。
+- [Learn Language](learn-language_2026-12-08.json) — 興味のある話題で目標言語を話し、語彙を練習する。音声機能を利用できると掲載する。
+- [Code Tutor](code-tutor_2026-12-08.json) — 利用者が渡すコードを読み、説明・図示・修正・練習・振り返りを順に行ってプログラミングを教える。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
