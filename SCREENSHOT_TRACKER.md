@@ -2461,3 +2461,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_6_2026-12-08.json)。公式カード19件、提供元のChatGPT公開発表1件（Careerbot、カード本文未取得）。詳細累計2,715件。TapWaterMapはEPA記録の案内で安全判定なし、Article Galaxyは権利照会と注文を区別、CoreStepPrepは成績の追加・置換を区別。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `6de435b8e047a29abae590d0089f0a844d4163c7`。次はB012 p02L28（TestMaker）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 2ページ目左列末尾）
+
+[20表示枠の照合記録](inventory/roster_audits/education_7_2026-12-08.json)。公式カード15件、提供元のChatGPT連携資料2件、保留2件、今回の対象外1件。詳細累計2,732件。Noteflixでは別確認後に非公開ノート1件のみ作成、TeacherGPTではリンクを知る人が閲覧できIDで完全削除可能、PhysioKeysでは検索の継続にも枠を使用するという説明を記録。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `0ea0d26cbff912f38fd4a2081bfadec5df432318`。次はB012 p02R01（A-Z Daily Word）以降。

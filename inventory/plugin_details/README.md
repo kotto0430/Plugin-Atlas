@@ -3243,6 +3243,24 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [CoreStepPrep](corestepprep_2026-12-08.json) — 学習履歴、利用可能な設問・画像、演習、対応試験成績とスコア予測を確認し、クイズのリンクを準備する。
 - [OpenRegs: Regulatory Research](openregs-regulatory-research_2026-12-08.json) — 米国の法令・規則を連邦、50州、DC、プエルトリコの53管轄で比較し、法律本文・調査ログ・公開引用リンクを返す。
 
+- [TestMaker](testmaker_2026-12-08.json) — 学習用の問題集・設問を閲覧・作成し、問題の追加、編集、削除を行う。学校・受験・資格・語学の教材を整理できる。
+- [SimpleFeed News & Video MCP](simplefeed-news-video-mcp_2026-12-08.json) — ライセンス提供された記事・動画を媒体、トピック、日付などで検索。権利や対象カタログに応じ要約・本文・画像や動画を取得する。
+- [PhysioKeys](physiokeys_2026-12-08.json) — 理学療法・リハビリの文献を対象とし、要旨・引用、許諾が確認できるCC0/CC BYの本文を取得し、PMIDを私用ライブラリへ保存する。
+- [Suplla](suplla_2026-12-08.json) — 学習の進み具合を確認し、英文法・語彙、個別練習、学習データの問題報告を扱う。
+- [Vocabden](vocabden_2026-12-08.json) — 英語・ドイツ語の語彙を検索・保存し、習得語の比率から文章難度を見積もり、復習と採点を間隔反復に反映する。
+- [EbooksDepository](ebooksdepository_2026-12-08.json) — 電子書籍とオーディオブックの公開目録を題名・著者・出版社・言語などで検索。ISBNや形式がある場合に表示し、公開目録ページへ案内する。
+- [AL WAKEELO](al-wakeelo_2026-12-08.json) — パキスタンの裁判例・法令を検索し、法的調査や申立書・商用契約の草案を支援する。
+- [LaTeX Document Maker](latex-document-maker_2026-12-08.json) — 論文・報告書・履歴書からBeamer、表・数式・図・参考文献までLaTeX文書の作成、変換、組版、コンパイルエラーの調査を支援。
+- [Noteflix](noteflix_2026-12-08.json) — 現チャットにテキストで渡した資料から学習ガイド、暗記カード、一問ずつの復習、期限に合わせた計画を作る。資料の矛盾を明示。
+- [EM2 Statistics Learning Agent](em2-statistics-learning-agent_2026-12-08.json) — EM2の統計課題を題材に、主張の選択、仮説検定、データ収集、Excel分析と解釈、途中確認と動画発表の準備を支援。
+- [fastwrite](fastwrite_2026-12-08.json) — fastwriteにあるプロジェクト別のPDF資料をChatGPTから意味で検索し、引用・ページ情報と該当箇所へのリンクを得る。
+- [TeacherGPT](teachergpt_2026-12-08.json) — 字幕付きYouTube動画から、時刻つきの選択・短答・自由回答の設問、ノートと用語を作り、回答へのフィードバックと進捗を扱う。
+- [Replio](replio_2026-12-08.json) — 企業の会話研修プロジェクト、教材、訓練ペルソナ、クイズ、受講者招待や成績確認を管理する。
+- [GenealogyDirect](genealogydirect_2026-12-08.json) — 家族史調査の質問をまとめ、歴史文書の写しを依頼したり、興味や場所の条件に合う依頼を見て手伝いを申し出たりする。
+- [Joe Speaking](joe-speaking_2026-12-08.json) — IELTSスピーキングの練習履歴・採点・文字起こし・保存教材を、許可したJoe Speakingアカウントの情報から振り返る。
+- [Trendkia News](trendkia-news_2026-12-08.json) — 金融、政治、技術、娯楽、インド国内・国際のニュースをヒンディー語と英語で読む。
+- [Legal Research by Lawstronaut](legal-research-by-lawstronaut_2026-12-08.json) — 公開の法令・規則・判例・行政案内などを管轄と文書種別で探し、本文と参照元を用いてリサーチする。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
