@@ -2631,3 +2631,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [最終4枠の照合記録](inventory/roster_audits/education_34_2026-12-08.json)と[657表示枠の集計・保留一覧](inventory/roster_audits/education_coverage_2026-12-08.json)。PDF表示657枠・656名称を一巡。新規詳細565件、既存記録参照2枠、同名再参照1枠、本文等保留69枠、範囲保留20枠。現行IDの記録は289件、旧PDFの掲載ID新規確認は0。詳細累計3,171件。Their First Wordsは教材印刷リンク24時間、登録・個人プロフィールなしと記録。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `dbb84a136dc8a14025a2c63ef3594acc4d19176b`。次はB013 Business＆オペレーションのPDF637枠を別に基準照合し、p01L01（Shopify）から。Chromeの追加候補はPDFと混ぜない。
+
+### Dot基準照合（2026-12-08、日本時間：B013 Business＆オペレーション）
+
+[基準集計](inventory/roster_audits/business_baseline_2026-12-08.json)と[PDF637枠の照合表](inventory/roster_audits/business_baseline_rows_2026-12-08.csv)。PDFの637名称は作業名簿3,941件に名称一致。既存詳細と名簿の公式形式ID一致候補21枠、同名候補9枠、今回の方式で詳細候補のない枠607。旧PDF掲載IDの新規確認・詳細追加は0件。Chromeの別調査は判読可能1,582行・1,580名称、PDFと296名称が重なる。名簿とPDFのどちらにも同名がない1,282名称は未照合の候補であり新規数ではない。末尾が切れたPDFの網羅性は未確認。公開版、既存詳細と名簿は変更なし。
+
+基準Dot `bf4878ababc1def52fa65c8c1768aee8073ec89d`。次はB013 p01L01（Shopify）から既存参照を確認し、未調査枠の公式説明を調べる。
