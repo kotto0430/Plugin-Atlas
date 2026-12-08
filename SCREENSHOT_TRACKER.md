@@ -2559,3 +2559,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_22_2026-12-08.json)。公式カード14件、提供元案内2件、保留4件。詳細累計2,993件。DAFiのアカウント取得と会話内生成の違い、Juliusの非公開保存と依頼時の公開、PPL Free Ground Schoolの採点時の非保存と7日間の解答入りリンクを記録。現行の掲載ID4件を確認したが旧PDFとの一致は未確認。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `d9c2eac8e75f3284b87d1132ba91026ced5e1a01`。次はB012 p05R25（Okay News）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 5ページ目右列後半）
+
+[20表示枠の照合記録](inventory/roster_audits/education_23_2026-12-08.json)。公式カード14件、保留5件、既存候補への同名再参照1枠。詳細累計3,007件。Typeciaoの誤文と会話本文の保存を区別し、Pre-Med Coachの成績・活動記録と入学判定非対応、3GPP Scoutの提案と確定決定の違いを記録。Clarityの同名再出現では詳細を増やさない。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `35c0ba55120b08e85ad2dcccdc401c5ffed4431b`。次はB012 p05R45（Research Assistant）以降。
