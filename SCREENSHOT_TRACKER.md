@@ -3250,3 +3250,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/finance_recheck_12_2026-12-09.json)。公式カード明示ID付き11件を追加。累計4,252件、名簿3,941行。旧掲載IDと同一とは確定していない。
 - PortfolioFitの原本・分析スナップショット・独立資料の保持、FactIQの入出力ログと任意送信、WealthCheckの計測と計算入力の違いを整理。
 - 金融B009の未照合行から、TraderSpy、StockLens、Investra、Pretto、Refermateなどの候補を再確認。決済・発注・個人データの入力はしない。
+
+### 金融の保留12行・公開カード再照合 第13次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/finance_recheck_13_2026-12-09.json)。公式カード12件（明示ID11件、固有URLのみ1件）を追加。累計4,264件、名簿3,941行。旧掲載IDと同一とは確定していない。
+- MSCI Connectorの権限付きデータと明示ID未確認、住宅ローン規制資料の添付非送信、esureへの見積情報の送付、SplitEasyの精算と送金を区別。
+- 金融B009の未照合行から、TraderSpy、StockLens、IndicadoresChilenos、TrackMyStack、Refermateなどの候補を再確認。決済・発注・個人データの入力はしない。
