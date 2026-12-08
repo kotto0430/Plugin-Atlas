@@ -4947,6 +4947,21 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [DSTI School of Engineering](dsti-school-of-engineering_2026-12-09.json)
 - [OxbridgeAI TMUA and ESAT](oxbridgeai-tmua-esat_2026-12-09.json)
 
+### 学習・調査の保留再確認 第3次（2026-12-09）
+
+- [PlyMove](plymove_2026-12-09.json)
+- [Analyse des apprenants](analyse-des-apprenants_2026-12-09.json)
+- [Plans de leçon](plans-de-lecon_2026-12-09.json)
+- [blablabla: Learn Lines & Tape](blablabla-learn-lines-tape_2026-12-09.json)
+- [EYA — Enhance Your Ability](eya-enhance-your-ability_2026-12-09.json)
+- [Tardis World History](tardis-world-history_2026-12-09.json)
+- [Study Plan Builder](study-plan-builder_2026-12-09.json)
+- [Card.ai](card-ai_2026-12-09.json)
+- [AristAI Thinker](aristai-thinker_2026-12-09.json)
+- [Endless U](endless-u_2026-12-09.json)
+- [Gradics](gradics_2026-12-09.json)
+- [Learn...Wow! AI Library](learn-wow-ai-library_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

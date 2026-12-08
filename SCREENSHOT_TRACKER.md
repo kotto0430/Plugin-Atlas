@@ -3190,3 +3190,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/education_hold_recheck_2_2026-12-09.json)。明示ID付き公式カード9件を追加。累計4,153件、名簿3,941行。Classic Audioguideは候補IDを追ったがカード本文未取得。
 - Language Trainer ENの旧表記と現行のLanguage Trainer by Mintverbは区別し、ロシア語原文を明記。HLP Thesis Reviewはベトナム語本文を記録。Mynawooの語学ゲームは別の語学チューターと統合しない。
 - QLASEの提出確認、DSTIの外部申請ポータル、Mentoraの読み取り専用を区別。生徒情報や書類の入力、実動作・送信・旧ID確定なし。次はPlyMove、Plans de leçon、blablabla等を調べる。範囲保留は維持する。
+
+### 学習・調査の保留12行・公開カード再照合 第3次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/education_hold_recheck_3_2026-12-09.json)。明示ID付き公式カード12件を追加。累計4,165件、名簿3,941行。旧掲載IDや実動作は確定していない。
+- blablablaは初回承認の記述と未接続送信を扱う提供元方針を併記。EYAは外部画像のテキストフィルターと連携データ保持、Study Plan Builderは入力の一時処理と日次集計を区別。Gradicsの提供元方針は取得不可。
+- 教育PDFの引き続き未確認の固有名（Shamela Link、CL for Desmos & Amplify、Wonder AI Filmmaking、WhitelistVideo、EN Training、Voidly Atlasなど）を再確認。範囲保留20件には手を加えない。
