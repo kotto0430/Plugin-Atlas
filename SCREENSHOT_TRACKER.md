@@ -2547,3 +2547,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_20_2026-12-08.json)。公式カード9件、本文未取得11件。詳細累計2,966件。MasterKiのカード・会話本文・既存デッキの扱い、Paperguideの全文可否・利用枠・レビューの限界、AGAPESの提供元照会の非保持とChatGPT履歴の区別を記録。名称URLだけで旧掲載と同一扱いにしない。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `aa171f0be203a43b9dbd7a24033d903a951efb6c`。次はB012 p05L31（Usercall: User Interviews）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 5ページ目左末尾・右冒頭）
+
+[20表示枠の照合記録](inventory/roster_audits/education_21_2026-12-08.json)。公式カード10件、提供元資料1件、保留9件。詳細累計2,977件。Scoring64はローカル操作でも答案がAIサービスに渡り得る。Manulyxは権限内の変更履歴と共同著者表示、Patent Bearは提供元の利用枠・データ送信とChatGPT個別カード未確認を区別。Clarityの同名旧PDF枠を二重登録しない。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `d9d6e3a3a51d0d859f20c19d6ee1ed596d83b292`。次はB012 p05R05（Laya UPSC）以降。

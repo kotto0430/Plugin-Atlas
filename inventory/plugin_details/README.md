@@ -3508,6 +3508,18 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [HonestDog](honestdog_2026-12-08.json)
 - [Opterio](opterio_2026-12-08.json)
 
+- [Clarity](clarity_2026-12-08.json)
+- [Patent Bear](patent-bear_2026-12-08.json)
+- [Scoring64](scoring64_2026-12-08.json)
+- [Esbiko Science Lab](esbiko-science-lab_2026-12-08.json)
+- [Maximos](maximos_2026-12-08.json)
+- [Dike](dike_2026-12-08.json)
+- [Manulyx](manulyx_2026-12-08.json)
+- [PokerInk Study](pokerink-study_2026-12-08.json)
+- [STILL Artwork Credits](still-artwork-credits_2026-12-08.json)
+- [GenizahSearch](genizahsearch_2026-12-08.json)
+- [LexIA Asistente Legal](lexia-asistente-legal_2026-12-08.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
