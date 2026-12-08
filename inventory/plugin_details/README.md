@@ -3440,6 +3440,26 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Manusights](manusights_2026-12-08.json) — 参考文献をCrossrefなどの文献索引・撤回データと照合し、雑誌のAI規定と公式リンク、原稿の提出前レビューも扱う。
 - [Chessigma](chessigma_2026-12-08.json) — チェスの定跡ガイド・分類を調べ、FENの合法手・状態やPGNの対局情報を確認し、外部盤面レビューへ進む。
 
+- [MasterPiano](masterpiano_2026-12-08.json) — 曲名、作曲家、時代、難度やABRSM目安でクラシックのピアノ譜を探し、冒頭の譜面・再生・運指や初見練習を確認する。
+- [Hedraios Scripture Context](hedraios-scripture-context_2026-12-08.json) — 聖書の参照と前後関係をWorld English Bibleの収録本文で確認し、出来事の順序や本文、推測、適用の区別を支援する。
+- [Conception de l’évaluation](conception-de-levaluation_2026-12-08.json) — 授業目標と、期待する学習の証拠・成功基準をそろえて評価方針を考える。
+- [Class Key](class-key_2026-12-08.json) — 教師が作った授業用プロンプトをコードで配り、生徒のChatGPTから取得する。生徒の回答をClass Key側に保存しないと説明。
+- [English Exercises](english-exercises_2026-12-08.json) — CEFRレベルやテーマで英文法・語彙の問題を選び、穴埋め、書換、誤り修正を解いて採点・ヒント・解説を得る。
+- [Rexa](rexa_2026-12-08.json) — 本人のKing of the CurveアカウントのMCAT学習状況、領域別の集計、試験進捗と公開教材を見て復習優先順位を考える。
+- [Circular Frame Simulator](circular-frame-simulator_2026-12-08.json) — 教育用のX線画像や一般的な解剖を使い、整形外科の円形フレームを2D/3Dで学ぶシミュレーター。
+- [Oboeru](oboeru_2026-12-08.json) — チャットで練習した英語表現を日英の暗記カードにして本人のOboeruへ保存し、Webアプリで復習する。
+- [Black Tech Mafia](black-tech-mafia_2026-12-08.json) — 音楽・動画・物語で技術を教えるBlack Tech Mafiaの活動、無料の高校生向けAI講座、商品情報を閲覧する。
+- [TRX Search Resume Refiner™](trx-search-resume-refiner_2026-12-08.json) — 履歴書の伝わり方、見落とした職歴の根拠、位置付け、採用担当者やATSから見た明瞭さを確認する。
+- [ClassWise School & District](classwise-school-district_2026-12-08.json) — 学校・学区の職員権限で、管轄組織、学期、コース、時間割・クラス情報を参照する。
+- [Eastern Orthodox Source Study](eastern-orthodox-source-study_2026-12-08.json) — 東方正教会の資料を探して、一次資料の場所、引用の照合、教会での位置付けを記録する。
+- [TRX Search Interview Coach™](trx-search-interview-coach_2026-12-08.json) — 履歴書と求人票から採用で問われそうな点や本人の実例を整理し、面接の受け答えと候補者からの質問を一問ずつ練習する。
+- [Der erste Notenpunkt](der-erste-notenpunkt_2026-12-08.json) — 書籍『Der erste Notenpunkt』バイエルン2027年・初版の数学を、頁と付属例題・確認解に沿って説明し、解法を確認する。
+- [RecallRoute](recallroute_2026-12-08.json) — 期限・時間・重要度・進捗・アクセシビリティの要望から、想起練習、復習、評価できる次の手順を含む学習計画を組む。
+- [Vocabloot Deck Kit](vocabloot-deck-kit_2026-12-08.json) — 母語・学習言語・題材を指定し、発音・文法・用例・語の意味・画像案を含むカードを作り、Vocabloot互換の形式でまとめる。
+- [MolViewer](molviewer_2026-12-08.json) — 公開されている分子構造をチャットの対話型3D画面で見て、資料や表示を切り替える。
+- [Havan Festival Planner](havan-festival-planner_2026-12-08.json) — 家庭・グループ・会場の祭事について場所・伝統を確認し、期限、準備の時系列とチェック項目を整理する。
+- [CapelanIA – Orientador](capelania-orientador_2026-12-08.json) — チャプレン、ボランティア、指導者が、学校や市街地のチャプレン活動・宣教の企画を考える。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
