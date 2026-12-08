@@ -2970,3 +2970,8 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 
 - [4候補の照合](inventory/roster_audits/health_recheck_1_2026-12-09.json)。freddy health、Pacing、MoveMate、Sleep Cycleの現行公式カードを確認。詳細4件追加・累計4,024件、名簿3,941行。旧掲載IDの新規確定なし。
 - Sleep Cycleの掲載版は就寝前のサウンド。一般製品の睡眠計測と同一の機能範囲にしない。Pacingのコードは知っている人が読めると提供元が説明。次は健康区分の残る保留のうち新資料があるもの。
+
+### 健康区分B008・名簿保留の再確認 第2次（2026-12-09 JST）
+
+- [4候補の照合](inventory/roster_audits/health_recheck_2_2026-12-09.json)。現行公式カード4件を追加。累計4,028件、名簿3,941行。過去の掲載IDは追加確定なし。
+- Sweat & Tonicの予約案内は読み取り専用。TRAINEDBYの計画はコーチが本体で適用。StrengthLogの書込範囲と予定の全置換を明記。次は健康区分の追加照合と根拠別集計。
