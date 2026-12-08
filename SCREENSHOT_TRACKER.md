@@ -2745,3 +2745,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - `p04R24`–`p04R43`：20枠、公式カード18（含む別表記1）、提供元資料1、保留1（cowork24）。詳細19件追加、累計3,501件。旧掲載IDの新規確定なし。
 - Presuoは提供元が示す現行カードを記録（別の旧候補は本文未確認）。Pixelesqは下書きになる変更と公開サイトに即時反映される変更を区別。AfterShipは一般MCPの書き込みを承認前のプレビューと分け、ChatGPT掲載IDは未確認。
 - [第18次の照合記録](inventory/roster_audits/business_18_2026-12-08.json)。次は `p04R44 ListingForgeAI`。3,941件の名簿、原資料、公開版、Terraのブランチは変更なし。
+
+### B013 Business 第19次調査（2026-12-08 JST）
+
+- `p04R44`–`p05L17`：20枠の公式カードを確認し詳細20件追加。累計3,521件。旧掲載IDの新規確定なし。
+- DigiTrust Evidence Assistantは非機密で送信許可済みの抜粋を整理するもので、真正性や準拠を証明しない。Flowlityでは注文・予測値の変更は不可だが、販促情報変更など別の書き込みがある。Flyweelは媒体データ閲覧と承認付きのカード管理を区別。
+- [第19次の照合記録](inventory/roster_audits/business_19_2026-12-08.json)。次は `p05L18 UMT-CAR Assistent`。名簿・原資料・公開版・Terra作業ブランチは変更なし。

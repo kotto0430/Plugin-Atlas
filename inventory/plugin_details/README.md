@@ -4104,6 +4104,30 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Rapid Wombat](rapid-wombat_2026-12-08.json)
 
 
+### Business・第19次（2026-12-08）
+
+- [ListingForgeAI](listingforgeai_2026-12-08.json)
+- [Intellistrata](intellistrata_2026-12-08.json)
+- [The Org](the-org_2026-12-08.json)
+- [Beamtrace](beamtrace_2026-12-08.json)
+- [Wheelbase](wheelbase_2026-12-08.json)
+- [El Tasador - Soluna](el-tasador-soluna_2026-12-08.json)
+- [Fritto Time Tracker](fritto-time-tracker_2026-12-08.json)
+- [QR Tracker](qr-tracker_2026-12-08.json)
+- [Controlle](controlle_2026-12-08.json)
+- [Pipeline Claims](pipeline-claims_2026-12-08.json)
+- [Nexoya](nexoya_2026-12-08.json)
+- [Flyweel](flyweel_2026-12-08.json)
+- [Arez](arez_2026-12-08.json)
+- [Magnetly](magnetly_2026-12-08.json)
+- [Seismic](seismic_2026-12-08.json)
+- [Hadaly](hadaly_2026-12-08.json)
+- [Buildfire](buildfire_2026-12-08.json)
+- [DigiTrust Evidence Assistant](digitrust-evidence-assistant_2026-12-08.json)
+- [Flowlity Co-planner](flowlity-co-planner_2026-12-08.json)
+- [CloudX](cloudx_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
