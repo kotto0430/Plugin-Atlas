@@ -3222,6 +3222,27 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Assessment Generator](assessment-generator_2026-12-08.json) — 貼り付けた本文・添付・会話を基に、複数正答型・単一正答型・真偽式の評価問題を難度指定で生成する。
 - [Dhamma Data](dhamma-data_2026-12-08.json) — パーリ語仏典と後世の文献層を探し、安定した区分で選定訳を読み、注釈、並行箇所、資料差、概念を層ごとに照合し、出典ページを参照する。
 
+- [Course Studio](course-studio_2026-12-08.json) — 研修の目標・対象者・時間から、オンボーディングや社内教育向けのコース構成を作り、各レッスンを展開・編集しPDF化する。
+- [Glossarize](glossarize_2026-12-08.json) — チャットの説明や文章を読みながら、関連する語句を用語集として確認する。
+- [TapWaterMap](tapwatermap_2026-12-08.json) — 米EPAのSDWIS記録から米国の都市別水道事業者、汚染物質・違反記録、日付、健康関連の分類を調べて比較する。
+- [Bee Spelling](bee-spelling_2026-12-08.json) — ChatGPTが提示する語を、スペルテスト用の画面で練習する。
+- [Chegg Study](chegg-study_2026-12-08.json) — 学習問題の一覧を表示し、問題を選んで解説を読む。
+- [Flashcards Space](flashcards-space_2026-12-08.json) — 言語・単語・表現の暗記カードを作成してデッキに保存し、復習予定のカードを順番に練習する。
+- [BestColleges.com](bestcolleges-com_2026-12-08.json) — 提携大学のカタログから、目的に合う認定オンライン課程を探す。
+- [Article Galaxy](article-galaxy_2026-12-08.json) — 学術記事の入手可否と閲覧・再利用の権利を確認し、Article Galaxy経由の文献注文や配送を扱う。
+- [Academic Assistant](academic-assistant_2026-12-08.json) — 学習・宿題・試験・学術文章の解説、引用・校正・ルーブリック助言、暗記カード、クイズ、計画、発表や文面の下書きを作る。
+- [College Vidya](college-vidya_2026-12-08.json) — College Vidyaのデータを使い、オンライン学位の大学、授業料、科目構成を比較する。
+- [SPIEGEL’s Nazi Database](spiegels-nazi-database_2026-12-08.json) — DER SPIEGELのナチ党員資料を検索し、家族史・歴史資料をたどるための手掛かりを探す。
+- [SAMRUM](samrum_2026-12-08.json) — 家族の性格検査プロフィールや二者間の傾向・報告を比較し、週ごとの取り組みや振り返りを確認する。
+- [Careerbot](careerbot_2026-12-08.json) — 新卒就活生向けに自己分析、ガクチカ・自己PR・ES、業界・企業研究、志望動機、面接対策を支援する。
+- [Stock & ETF Research Panel](stock-etf-research-panel_2026-12-08.json) — 株式・ETF・業種・仮想ポートフォリオを6つの模擬視点と別のリスク評価で比較する。利益のある個別株は弱気・基準・強気の感度を表示するとの説明。
+- [MSDS Chain](msds-chain_2026-12-08.json) — 供給元のSDSを引いて危険有害性・保護具・保管・廃棄・ばく露・輸送分類などの安全管理情報を確認する。PDFから安全項目を整理し監査記録を作る機能を掲載。
+- [Beast Academy - All Ten](beast-academy-all-ten_2026-12-08.json) — 毎日の算数パズルで提示の4桁と基本演算を使い、1から10をそれぞれ作る。行き詰まったときにヒントや考え方を会話で整理する。
+- [edifyedu.in](edifyedu-in_2026-12-08.json) — インドのオンライン高等教育の学費、NAAC評価、NIRF順位、科目や専攻を比較し、UGC-DEB承認状況を確認する。
+- [Skarim!](skarim_2026-12-08.json) — 公表されたイスラエルの世論調査を閲覧し、政党の数値や時系列の動きを比較する。
+- [CoreStepPrep](corestepprep_2026-12-08.json) — 学習履歴、利用可能な設問・画像、演習、対応試験成績とスコア予測を確認し、クイズのリンクを準備する。
+- [OpenRegs: Regulatory Research](openregs-regulatory-research_2026-12-08.json) — 米国の法令・規則を連邦、50州、DC、プエルトリコの53管轄で比較し、法律本文・調査ログ・公開引用リンクを返す。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

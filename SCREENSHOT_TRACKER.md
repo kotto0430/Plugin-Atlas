@@ -2455,3 +2455,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [16表示枠の照合記録](inventory/roster_audits/education_5_2026-12-08.json)。公式カード16件（語順差1件、旧掲載IDは未確定）、詳細累計2,695件。AçıkSilivriの記者報告と公式逐語録の違い、ScholarshipOwlの検索と応募送信の違い、ParticlのCodex向け説明を記録。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `fc163a98ffc1ca614c3c38a01c7966a0b2c0936b`。次はB012 p02L08（Course Studio）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 2ページ目左列前半）
+
+[20表示枠の照合記録](inventory/roster_audits/education_6_2026-12-08.json)。公式カード19件、提供元のChatGPT公開発表1件（Careerbot、カード本文未取得）。詳細累計2,715件。TapWaterMapはEPA記録の案内で安全判定なし、Article Galaxyは権利照会と注文を区別、CoreStepPrepは成績の追加・置換を区別。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `6de435b8e047a29abae590d0089f0a844d4163c7`。次はB012 p02L28（TestMaker）以降。
