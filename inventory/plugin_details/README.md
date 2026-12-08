@@ -3401,6 +3401,25 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [TÕPS](tops_2026-12-08.json) — エストニア語で授業案、班活動、遊びを使った練習、授業冒頭などの教材を組み立てる。
 - [TA Poltekkes by Quartlympus](ta-poltekkes-by-quartlympus_2026-12-08.json) — Poltekkes Kemenkes Yogyakartaの2024年卒論指針に沿って、応用学士の提案書、発表用原稿、修訂・監査・体裁を整理する。
 
+- [Coursekin](coursekin_2026-12-08.json) — 授業名、教科書、シラバスを元に説明、練習問題、考え方の助言、授業の規程を出典付きで確認する。
+- [Agentic Course Redesign](agentic-course-redesign_2026-12-08.json) — 授業・コースの再設計を一問ずつ進め、専門別の観点で目標・評価・教材の案を比べ、資料・学習画面の下書きを確認する。
+- [Julien's Accounting Tutor](juliens-accounting-tutor_2026-12-08.json) — 管理会計を一問ずつ練習し、解説、学習ガイド、試験対策とフィードバックを受ける。
+- [Pesquisa MirandasTech](pesquisa-mirandastech_2026-12-08.json) — 研究者・方法論・AI利用・Zoteroの役割で、文献レビュー、データ分析、書誌、LaTeX、研究発表や投稿準備を段階ごとに支援する。
+- [Arrowgram](arrowgram_2026-12-08.json) — CodexでArrowgramのファイル型作業環境を作成・編集し、検証、プレビュー、状態保存、ビルドを支援。
+- [CLSTR News Tracker](clstr-news-tracker_2026-12-08.json) — 複数媒体の同じ出来事を束ね、継続する話題ごとの要約、日付つき時系列、媒体数と元記事リンクをたどるニュース検索。
+- [KaTeX Error Fixer](katex-error-fixer_2026-12-08.json) — 数式表示のKaTeX・LaTeXエラーを調べ、通貨等の文字列との区別、括り記号・式の修正、出力ページの確認を行う。
+- [SimuGen](simugen_2026-12-08.json) — 架空の患者対応を段階的に練習し、シナリオを作成・レビューし、事後の振り返りで判断を学ぶ。
+- [PEARL](pearl_2026-12-08.json) — 体育教師向けに基準に沿った授業案、評価、指導の分析・振り返り、助言を支援する。
+- [Polyglot Cards](polyglot-cards_2026-12-08.json) — 保存語彙と指導設定、任意の直近の要約を元に、想起・文作成・会話を練習。合意した単語・文法カードを重複確認して保存する。
+- [Egleze](egleze_2026-12-08.json) — 音声番組の出典を確認した箇所、話題別の最近の情報、公開要約・要点、対象番組を検索する。
+- [Learn It](learn-it_2026-12-08.json) — 写真・ノート・資料からクイズを作り、iPhone/iPad版で選択・記述・カードの練習や間隔反復を行う。アプリがなければウェブでクイズ表示。
+- [atlas](atlas_2026-12-08.json) — 一般向け3D人体図鑑で構造名・IDを検索し、臓器などを選んで回転、拡大、層別表示や断面で学ぶ。
+- [Study Daily — Flashcards](study-daily-flashcards_2026-12-08.json) — ノート・資料・会話から基本テキスト暗記カードを作り、Anki互換APKGをダウンロードしてStudy DailyやAnkiで復習する。
+- [SistaniGPT](sistanigpt_2026-12-08.json) — アーヤトッラー・シースターニーの見解に基づく提供済み英語書籍5冊を参照し、関連箇所と説明を示す。
+- [Read Frog](read-frog_2026-12-08.json) — 学習領域の語彙・読解ノートを探し、テンプレート・暗記カード・復習履歴や統計を管理する。
+- [Baseball Stat Ace](baseball-stat-ace_2026-12-08.json) — MLB野手を、従来指標、Bill James指標、セイバーメトリクス、走塁・守備、WAR、ピークと通算価値で比較する。
+- [Open Medicine](open-medicine_2026-12-08.json) — 公表された医療アルゴリズムを検索し、選んだ項目の流れ図・根拠資料・関連解説を読む。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

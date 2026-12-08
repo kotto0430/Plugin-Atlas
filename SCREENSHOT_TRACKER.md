@@ -2509,3 +2509,11 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_14_2026-12-08.json)。公式カード18件、今回の対象外2件。詳細累計2,865件。Maakropの校務書込み、EduRoliaの学校別権限、SuperQDAの認証情報と研究資料の共有を区別。SentLinesは公式本文を取得した現行IDのみを詳述し、別候補と旧PDFの同一性は未確定。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `af5551c8d2081adc6e0a90b58af287d0f924423f`。次はB012 p04L03（Coursekin）以降。
+
+### Dot品質監査と詳細調査（2026-12-08、日本時間：B012 4ページ目左列前半）
+
+一時保存していた[273表示枠の監査](inventory/roster_audits/education_quality_through_batch14_2026-12-08.json)と[現行掲載IDの未記録120件](inventory/roster_audits/education_current_id_queue_through_batch14_2026-12-08.json)を反映。既存記録、旧ID、動作の検証や件数を変更するものではない。
+
+[20表示枠の照合記録](inventory/roster_audits/education_15_2026-12-08.json)。公式カード18件、本文未取得1件、今回の対象外1件。詳細累計2,883件。Learn Itのリンクを知る人が閲覧可能な保存方式、Read FrogのUltra契約と削除の影響、Study DailyのAPKG出力と非同期を記録。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `8ae5ad2274a6897257c8934a67ac14447e9fcf93`。次はB012 p04L23（Ohana）以降。
