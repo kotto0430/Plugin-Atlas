@@ -3232,3 +3232,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/finance_recheck_9_2026-12-09.json)。公式カード明示ID付き14件を追加。累計4,221件、名簿3,941行。旧掲載IDと同一とは確定していない。
 - Halkbankの質問文・45日ログ、見積時に個人情報が共有され得るPlymouth Rock、Finhayの公式版の読み取り専用と別の取引接続を区別。Bankrateは候補IDのみ。
 - 金融B009の次の固有名（Pretto、MSCI Connector、Refermate、Octusとは別の資料提供アプリ、中小企業会計・保険など）を確認。接続・発注・個人データの入力はなし。
+
+### 金融の保留10行・公開カード再照合 第10次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/finance_recheck_10_2026-12-09.json)。公式カード明示ID付き10件を追加。累計4,231件、名簿3,941行。旧掲載IDと同一とは確定していない。
+- Tallyのジャーナルと発注の区別、FinPilotの手入力データと銀行非接続、Addyの書類依頼に必要な送信操作、SecureLendの紹介と融資審査の違いを記録。
+- 金融B009の未照合行から、MSCI Connector、Pretto、Refermate、Pine Labs Payment Assistant、Midpointとは別の価格照会候補などの候補を再確認。決済・発注・個人データの入力はしない。
