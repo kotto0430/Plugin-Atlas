@@ -3208,3 +3208,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/education_hold_recheck_5_2026-12-09.json)。明示ID付き公式カード10件を追加。累計4,186件、名簿3,941行。Premomは候補IDまでで公式本文未取得。
 - İsveç Ehliyetと英語版は別ID、Recordの現行カードはCAST Record・アプリ欄はRecord。USAFactsは提供元資料で対象州と無料条件を裏取り。CAST Recordは質問加工、別の保存期限、パートナー開示の条件を記録。
 - 実動作・旧掲載ID・送信未確認。残る通常保留（Usercall、INSPIRe、RegAI、Rotate Pilot、Lietuvos teisės aktai、DIGG.IAほか）を、新旧掲載を分けて確認する。範囲保留20件は維持。
+
+### 学習・調査の保留7行・公開カード再照合 第6次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/education_hold_recheck_6_2026-12-09.json)。明示ID付き公式カード5件を追加。累計4,191件、名簿3,941行。Rotate PilotとUsercallは提供元資料まで。公式カードとの照合は保留。
+- Lietuvos teisės aktaiの照会日とログ条件、WordAIの検索履歴保存に必要な許可、RegAIの外部アカウント接続、Nisaaのスマホ版と公式カードのデータ範囲を区別。DIGG.IAはTCUへの直接接続なし。
+- 実動作・旧掲載ID・送信未確認。未処理の教育保留固有名を整理（INSPIRe、TRX Search Comm Compass、Research Extractor、Waste Project Evaluatorなど）。照合不能・提供元資料のみ・範囲保留は公式カードと分けて集計する。
