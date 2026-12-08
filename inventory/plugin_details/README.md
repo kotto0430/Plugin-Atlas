@@ -5019,6 +5019,23 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Whisper Money](whisper-money_2026-12-09.json)
 - [Irish Tax Hub](irish-tax-hub_2026-12-09.json)
 
+### 金融の保留再確認 第9次（2026-12-09）
+
+- [Halkbank](halkbank_2026-12-09.json)
+- [Finhay](finhay_2026-12-09.json)
+- [Cashfree](cashfree_2026-12-09.json)
+- [Mansa African Markets](mansa-african-markets_2026-12-09.json)
+- [LunarCrush](lunarcrush_2026-12-09.json)
+- [Equibles](equibles_2026-12-09.json)
+- [Plymouth Rock Home Assurance](plymouth-rock-home-assurance_2026-12-09.json)
+- [Midpoint Card Prices](midpoint-card-prices_2026-12-09.json)
+- [BizCover AU](bizcover-au_2026-12-09.json)
+- [Dr. Klein](dr-klein_2026-12-09.json)
+- [RemitCheap](remitcheap_2026-12-09.json)
+- [HelpDol](helpdol_2026-12-09.json)
+- [Octus](octus_2026-12-09.json)
+- [Multiples.vc](multiples-vc_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

@@ -3226,3 +3226,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/finance_recheck_8_2026-12-09.json)。公式カード明示ID付き13件を追加。累計4,207件、名簿3,941行。旧掲載IDと同一とは確定していない。
 - Bill Splitterの入力非保存、Whisper Moneyの記帳と送金の違い、DATEVの給与・文書の書き込み権限、Eleczの地域とログ・成果報酬リンクを区別。RateZip・RateAPIはそれぞれの公開金利の範囲で、融資・投資判断は行っていない。
 - 金融B009の未照合行から、Halkbank、Cashfree、Finhay、MSCI Connector、Pretto等の候補を再確認。決済・発注・個人データの入力はしない。
+
+### 金融の保留15行・公開カード再照合 第9次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/finance_recheck_9_2026-12-09.json)。公式カード明示ID付き14件を追加。累計4,221件、名簿3,941行。旧掲載IDと同一とは確定していない。
+- Halkbankの質問文・45日ログ、見積時に個人情報が共有され得るPlymouth Rock、Finhayの公式版の読み取り専用と別の取引接続を区別。Bankrateは候補IDのみ。
+- 金融B009の次の固有名（Pretto、MSCI Connector、Refermate、Octusとは別の資料提供アプリ、中小企業会計・保険など）を確認。接続・発注・個人データの入力はなし。
