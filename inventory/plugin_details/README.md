@@ -4081,6 +4081,29 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Optmyzr](optmyzr_2026-12-08.json) — 接続済み広告アカウントの成績・アラート、広告の分析や監視設定、キーワード変更案を管理。
 - [Corporate Weather](corporate-weather_2026-12-08.json) — ドイツ語圏の採用動向、企業公表、報道、口コミの公開指標から、職場・雇用の変化を評価し、反対材料と不足情報を示す。
 
+### Business・第18次（2026-12-08）
+
+- [Website Auditor](website-auditor_2026-12-08.json)
+- [Presuo](presuo_2026-12-08.json)
+- [Ballpark](ballpark_2026-12-08.json)
+- [Ninjo](ninjo_2026-12-08.json)
+- [Menu Integrado](menu-integrado_2026-12-08.json)
+- [LetsBot](letsbot_2026-12-08.json)
+- [Pixelesq](pixelesq_2026-12-08.json)
+- [YouTube by Windsor.ai](youtube-by-windsor-ai_2026-12-08.json)
+- [Powerly](powerly_2026-12-08.json)
+- [Pi by Placer.ai](pi-by-placer-ai_2026-12-08.json)
+- [Comscore](comscore_2026-12-08.json)
+- [Denon & Doyle Event Planner](denon-doyle-event-planner_2026-12-08.json)
+- [Badger Maps (Advanced)](badger-maps-advanced_2026-12-08.json)
+- [Adobe Workfront](adobe-workfront_2026-12-08.json)
+- [Evertrace](evertrace_2026-12-08.json)
+- [AfterShip Post-Purchase](aftership-post-purchase_2026-12-08.json)
+- [LinkupAPI](linkupapi_2026-12-08.json)
+- [Nesha](nesha_2026-12-08.json)
+- [Rapid Wombat](rapid-wombat_2026-12-08.json)
+
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。

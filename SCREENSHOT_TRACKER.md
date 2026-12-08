@@ -2739,3 +2739,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/business_17_2026-12-08.json)。公式カード19件、提供元案内1件。詳細累計3,482件。Dathentは既存のDathent Studioと別掲載。BubblaVは1ボットのみ・訪問者の連絡先は非共有、Dreamboothは既存ブース編集・返金・送金・削除不可と区別。接続・個人データ取得・外部連絡・購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `e8ca8d3f4ebce24c5fde66939038a7afdd21adef`。次はB013 p04R24（Website Auditor）以降。
+
+### B013 Business 第18次調査（2026-12-08 JST）
+
+- `p04R24`–`p04R43`：20枠、公式カード18（含む別表記1）、提供元資料1、保留1（cowork24）。詳細19件追加、累計3,501件。旧掲載IDの新規確定なし。
+- Presuoは提供元が示す現行カードを記録（別の旧候補は本文未確認）。Pixelesqは下書きになる変更と公開サイトに即時反映される変更を区別。AfterShipは一般MCPの書き込みを承認前のプレビューと分け、ChatGPT掲載IDは未確認。
+- [第18次の照合記録](inventory/roster_audits/business_18_2026-12-08.json)。次は `p04R44 ListingForgeAI`。3,941件の名簿、原資料、公開版、Terraのブランチは変更なし。
