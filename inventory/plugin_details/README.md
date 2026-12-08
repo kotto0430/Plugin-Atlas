@@ -3760,6 +3760,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Apartments.com](apartments-com_2026-12-08.json)
 - [tool4seller](tool4seller_2026-12-08.json)
 
+- [beehiiv](beehiiv_2026-12-08.json)
+- [Triple Whale](triple-whale_2026-12-08.json)
+- [Business Helper](business-helper_2026-12-08.json)
+- [Upwork](upwork_2026-12-08.json)
+- [Ubersuggest](ubersuggest_2026-12-08.json)
+- [Adspirer](adspirer_2026-12-08.json)
+- [Jobber](jobber_2026-12-08.json)
+- [Instagram by Windsor.ai](windsor-ai-instagram_2026-12-08.json)
+- [Systeme.io](systeme-io_2026-12-08.json)
+- [Nifty（プロジェクト管理）](nifty-project-management_2026-12-08.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
