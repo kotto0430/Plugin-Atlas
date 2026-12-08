@@ -2449,3 +2449,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/education_4_2026-12-08.json)。公式カード19件、OpenAI公式ヘルプ1件。詳細累計2,679件。ブラジル向けIAJUSとポルトガル向け資料を区別。OpenAI Certifiedの招待制とCourseraへの共有範囲、StudyMe.aiのリンク公開と学習者解答の端末内処理、Briskの下書きと共有条件を記録。接続、入力、送信、購入なし。名簿・公開画面・既存詳細は変更なし。
 
 基準Dot `cdb024b08a65b3ab34a6fffbb75d6b4336bdccbd`。次はB012 p01R35（Edvoy）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B012 1ページ目右末尾・2ページ目左冒頭）
+
+[16表示枠の照合記録](inventory/roster_audits/education_5_2026-12-08.json)。公式カード16件（語順差1件、旧掲載IDは未確定）、詳細累計2,695件。AçıkSilivriの記者報告と公式逐語録の違い、ScholarshipOwlの検索と応募送信の違い、ParticlのCodex向け説明を記録。接続、入力、送信、購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `fc163a98ffc1ca614c3c38a01c7966a0b2c0936b`。次はB012 p02L08（Course Studio）以降。
