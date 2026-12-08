@@ -2673,3 +2673,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 [20表示枠の照合記録](inventory/roster_audits/business_6_2026-12-08.json)。公式カード17件、提供元案内2件、範囲保留1件。詳細累計3,270件。AlterVisionの対象外店舗の除外、Givebutterの送金不可、Customer.ioの削除時プレビューなし、realLaw AIの月間本文枠と処理地域を記録。接続・個人データ取得・外部連絡・購入なし。名簿、公開画面、既存詳細は変更なし。
 
 基準Dot `7d8a6ec8928c6df3f67b46b6d311112498cce3ba`。次はB013 p02L36（Process Documentation AI）以降。
+
+### Dot詳細調査（2026-12-08、日本時間：B013 2ページ目左列末尾・右列冒頭）
+
+[20表示枠の照合記録](inventory/roster_audits/business_7_2026-12-08.json)。公式カード18件（名称差1件）、既存同名候補1件（Gusto）、範囲保留1件。詳細累計3,288件。Book Reportの取消可能な書籍整理と出版元への書込不可、Crossbeamの組織共有クレジット、LinkedIn Adsの読み取り専用を区別。接続・個人データ取得・外部連絡・購入なし。名簿、公開画面、既存詳細は変更なし。
+
+基準Dot `1f2efccfcf6124aff8dfdf11bc4a81b1b1bebf3f`。次はB013 p02R09（Business Strategy Builder）以降。

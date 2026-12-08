@@ -3836,6 +3836,27 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Common Room](common-room_2026-12-08.json) — 顧客企業・担当者・活動履歴や購買シグナル、サイト訪問を調査。
 - [Namify](namify_2026-12-08.json) — 事業や製品の名前を提案し、複数のTLDのドメイン空き、商標やソーシャル名候補を確認。
 
+### Dot詳細調査（2026-12-08、日本時間：B013 2ページ目左列末尾・右列冒頭）
+
+- [Process Documentation AI](process-documentation-ai_2026-12-08.json) — 英語で業務を説明すると、手順・担当・期限・タスクの種別と自動化の案をWord文書にまとめる。
+- [AccuRanker Search Intelligence](accuranker-search-intelligence_2026-12-08.json) — 検索順位、キーワード、ドメイン、ランディングページとSEO指標の推移を比較。
+- [Chiho AI](chiho-ai_2026-12-08.json) — 認可したTelegramの会話を検索・整理し、CRM情報やフォローアップを管理、返信の下書き・確認を支援。
+- [Company Dossier](company-dossier_2026-12-08.json) — 公開資料をもとに企業の基本情報、組織、採用、資金・拠点、ニュースと関係企業などを出典付きの調査票にする。
+- [Meltwater](meltwater_2026-12-08.json) — ニュースとSNSの公開情報を検索し、指標、傾向、話題の反応を調査。
+- [Nas.com](nas-com_2026-12-08.json) — クリエイターや個人事業者向けにオンライン店舗、商品掲載、販促、注文やコミュニティ実績を管理。
+- [Book Report](book-report_2026-12-08.json) — KDPやDraft2Digital等からBook Reportに入った出版売上を、期間・書籍・シリーズ・流通先別に集計。
+- [Recruiter Roles](recruiter-roles_2026-12-08.json) — 米国・英国・カナダの採用担当職に特化した求人検索。
+- [Meta Ads & Google Ads | LoomaS](meta-ads-google-ads-loomas_2026-12-08.json) — 主要広告サービスの成績、費用、配信状況や計測を分析。
+- [Nitrosend - AI Email Marketing](nitrosend-ai-email-marketing_2026-12-08.json) — ブランド設定、販促・取引用テンプレート、ニュースレター、登録フォーム、配信フロー、購読者と受信箱を管理。
+- [Crossbeam](crossbeam_2026-12-08.json) — Crossbeamの連携先と顧客企業の重複、案件と活動、協業機会を確認し、営業の優先付けを支援。
+- [Adobe Experience Manager](adobe-experience-manager_2026-12-08.json) — Adobe Experience Managerのページやコンテンツフラグメントの検索、作成、編集、公開と公開予定の管理を支援。
+- [Manatal](manatal_2026-12-08.json) — 採用管理システムの応募者や求人を検索・追加し、職務との適合、面接準備、候補一覧、進捗を整理。
+- [Retell AI](retell-ai_2026-12-08.json) — 営業時間、予定調整、顧客対応などの通話用AIの作成と運用。
+- [DNS Doctor - Email & DMARC](dns-doctor-email-dmarc_2026-12-08.json) — 所有ドメインのメール認証、DNS反映、サイト稼働、証明書期限や不審な送信元兆候を運用者が確認するための防御的支援。
+- [Affinity](affinity_2026-12-08.json) — 投資・営業向けのAffinity CRMにある連絡先・企業・案件・会議・メモ・履歴を調べ、準備や案件の更新を支援。
+- [Whatjobs](whatjobs_2026-12-08.json) — 58の国・地域のWhatJobsの公開求人を検索し、地域・職種・時期・スキルと、掲載に給与がある場合は中央値や範囲で比較。
+- [LinkedIn Ads](linkedin-ads_2026-12-08.json) — LinkedIn広告の参照権限内の広告や広告セットを検索し、期間やセットごとに成果指標を分析。
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
