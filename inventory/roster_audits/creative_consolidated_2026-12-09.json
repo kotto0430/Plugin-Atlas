@@ -1,0 +1,758 @@
+{
+  "checked_on": "2026-12-09",
+  "timezone": "Asia/Tokyo",
+  "baseline_dot_commit": "cabffbb3120703458384abecae686589388ec3c0",
+  "scope": "B006画像674位置を最新の既存記録と再集計。B006画像台帳の照合であり、サイトのDesign全行や過去掲載・動作の完了数ではない。",
+  "summary": {
+    "image_positions": 674,
+    "distinct_image_names_including_three_supported_spellings": 665,
+    "by_position": {
+      "roster_official_id_url_match": 9,
+      "same_name_only_candidate": 615,
+      "prior_row_detail_reference": 8,
+      "same_name_multiple_records": 28,
+      "current_card_directly_rechecked": 10,
+      "image_spelling_supported_off_roster": 3,
+      "current_card_app_label_candidate": 1
+    },
+    "distinct_detail_paths_referenced": 693,
+    "new_details": 0,
+    "all_detail_files": 4018,
+    "working_roster_count": 3941,
+    "new_historical_pdf_ids": 0,
+    "roster_rows_referenced_by_name_or_id_positions": 671
+  },
+  "sources": [
+    "inventory/B006_creative/rows.csv",
+    "inventory/roster_audits/creative_baseline_rows_2026-12-08.csv",
+    "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json",
+    "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json",
+    "inventory/roster_audits/creative_glyph_recheck_2026-12-08.json",
+    "inventory/roster_audits/creative_examples_2026-12-07.json"
+  ],
+  "method": [
+    "画像の位置を集計単位とする。反復表示を名簿の登録数に加えない。",
+    "名簿ID一致は公式URLの全形式クロスウォークに基づく。画像に当時のIDが写っているという意味ではない。",
+    "再確認した現行カード、過去の位置別詳細参照、名称候補のみを別扱いにする。名称が似ていても別サービスの可能性を残す。",
+    "現在の全詳細をUnicode NFKC、大小文字、空白のみで正規化して照合。単一名称候補でも同一性・現行掲載・動作は未検証。"
+  ],
+  "reviewed_overrides": [
+    {
+      "row_id": "p01L01",
+      "source_image": "inventory/B006_creative/evidence/page-01.png",
+      "image_title": "Canva",
+      "roster_ids": [
+        "plugin_connector_68df33b1a2d081918778431a9cfca8ba"
+      ],
+      "status": "roster_official_id_url_match",
+      "details": [
+        "inventory/plugin_details/canva_2026-12-07.json"
+      ],
+      "audit": "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+    },
+    {
+      "row_id": "p01L02",
+      "source_image": "inventory/B006_creative/evidence/page-01.png",
+      "image_title": "Figma",
+      "roster_ids": [
+        "plugin_connector_68df038e0ba48191908c8434991bbac2"
+      ],
+      "status": "roster_official_id_url_match",
+      "details": [
+        "inventory/plugin_details/figma_2026-12-07.json"
+      ],
+      "audit": "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+    },
+    {
+      "row_id": "p01L03",
+      "source_image": "inventory/B006_creative/evidence/page-01.png",
+      "image_title": "Product Design",
+      "roster_ids": [
+        "Plugin_fa77aec24fc08191bc6e57f377126d76"
+      ],
+      "status": "roster_official_id_url_match",
+      "details": [
+        "inventory/plugin_details/product-design-openai_2026-12-07.json"
+      ],
+      "audit": "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+    },
+    {
+      "row_id": "p01L04",
+      "source_image": "inventory/B006_creative/evidence/page-01.png",
+      "image_title": "Descript",
+      "roster_ids": [
+        "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778"
+      ],
+      "status": "roster_official_id_url_match",
+      "details": [
+        "inventory/plugin_details/descript_2026-12-07.json"
+      ],
+      "audit": "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+    },
+    {
+      "row_id": "p01L37",
+      "source_image": "inventory/B006_creative/evidence/page-01.png",
+      "image_title": "Insta Website Builder",
+      "roster_ids": [
+        "atlas-pdf-insta-website-builder"
+      ],
+      "status": "current_card_directly_rechecked",
+      "details": [
+        "inventory/plugin_details/instant_website_pyxl_2026-11-15.json"
+      ],
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69fe1a6d07648191b4763a0c4a813594?locale=id-ID",
+      "audit": "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+    },
+    {
+      "row_id": "p01R01",
+      "source_image": "inventory/B006_creative/evidence/page-01.png",
+      "image_title": "Higgsfield",
+      "roster_ids": [
+        "plugin_asdk_app_6a3293e129088191abf0875820e839da"
+      ],
+      "status": "roster_official_id_url_match",
+      "details": [
+        "inventory/plugin_details/higgsfield_2026-12-07.json"
+      ],
+      "audit": "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+    },
+    {
+      "row_id": "p01R02",
+      "source_image": "inventory/B006_creative/evidence/page-01.png",
+      "image_title": "Runway",
+      "roster_ids": [
+        "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3"
+      ],
+      "status": "roster_official_id_url_match",
+      "details": [
+        "inventory/plugin_details/runway_2026-12-07.json"
+      ],
+      "audit": "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+    },
+    {
+      "row_id": "p01R03",
+      "source_image": "inventory/B006_creative/evidence/page-01.png",
+      "image_title": "HeyGen",
+      "roster_ids": [
+        "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4"
+      ],
+      "status": "roster_official_id_url_match",
+      "details": [
+        "inventory/plugin_details/heygen_2026-11-15.json"
+      ],
+      "audit": "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+    },
+    {
+      "row_id": "p01R07",
+      "source_image": "inventory/B006_creative/evidence/page-01.png",
+      "image_title": "fal",
+      "roster_ids": [
+        "plugin_asdk_app_6a19d5012d308191a00a48780f7dcdcc"
+      ],
+      "status": "roster_official_id_url_match",
+      "details": [
+        "inventory/plugin_details/fal_2026-11-15.json"
+      ],
+      "audit": "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+    },
+    {
+      "row_id": "p01R16",
+      "source_image": "inventory/B006_creative/evidence/page-01.png",
+      "image_title": "MagicPath",
+      "roster_ids": [
+        "plugin_asdk_app_6a883213fb288191aa91f89a5db31f60"
+      ],
+      "status": "roster_official_id_url_match",
+      "details": [
+        "inventory/plugin_details/magicpath_2026-11-14.json"
+      ],
+      "audit": "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+    },
+    {
+      "row_id": "p01R21",
+      "source_image": "inventory/B006_creative/evidence/page-01.png",
+      "image_title": "Kling AI for Terminal",
+      "roster_ids": [
+        "atlas-pdf-kling-ai-for-terminal"
+      ],
+      "status": "current_card_directly_rechecked",
+      "details": [
+        "inventory/plugin_details/kling-ai-for-terminal_2026-12-07.json"
+      ],
+      "source_url": "https://chatgpt.com/plugins/plugins_6a86c3ff68a08191be42add5a9567875?locale=ja-JP",
+      "audit": "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+    },
+    {
+      "row_id": "p01R37",
+      "source_image": "inventory/B006_creative/evidence/page-01.png",
+      "image_title": "Meshy",
+      "roster_ids": [
+        "atlas-pdf-meshy"
+      ],
+      "status": "current_card_directly_rechecked",
+      "details": [
+        "inventory/plugin_details/meshy_2026-12-08.json"
+      ],
+      "source_url": "https://chatgpt.com/plugins/plugins_6a744fc2d0c08191ba89ff29dbd2f8c9?locale=id-ID",
+      "audit": "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+    },
+    {
+      "row_id": "p04R19",
+      "source_image": "inventory/B006_creative/evidence/page-04.png",
+      "image_title": "About Me - AI Life Box",
+      "roster_ids": [
+        "atlas-pdf-about-me-ai-life-box"
+      ],
+      "status": "current_card_directly_rechecked",
+      "details": [
+        "inventory/plugin_details/about_me_ai_life_box_2026-11-22.json"
+      ],
+      "source_url": "https://chatgpt.com/plugins/plugins_6ab3bc2ff0748191beabb995f8946315?locale=id-ID",
+      "audit": "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+    },
+    {
+      "row_id": "p05L25",
+      "source_image": "inventory/B006_creative/evidence/page-05.png",
+      "image_title": "YouArt",
+      "roster_ids": [
+        "atlas-pdf-youart"
+      ],
+      "status": "current_card_directly_rechecked",
+      "details": [
+        "inventory/plugin_details/youart_2026-12-08.json"
+      ],
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac26e6326108191b3dc95ed9119fa50?locale=id-ID",
+      "audit": "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+    },
+    {
+      "row_id": "p05R06",
+      "source_image": "inventory/B006_creative/evidence/page-05.png",
+      "image_title": null,
+      "roster_ids": [],
+      "status": "image_spelling_supported_off_roster",
+      "current_card_candidate": "WFI — WhatFontIs",
+      "details": [
+        "inventory/plugin_details/wfi-whatfontis_2026-11-23.json"
+      ],
+      "audit": "inventory/roster_audits/creative_glyph_recheck_2026-12-08.json"
+    },
+    {
+      "row_id": "p05R20",
+      "source_image": "inventory/B006_creative/evidence/page-05.png",
+      "image_title": "Dora AI Video",
+      "roster_ids": [
+        "atlas-pdf-dora-ai-video"
+      ],
+      "status": "current_card_directly_rechecked",
+      "details": [
+        "inventory/plugin_details/ai-video-maker-dora_2026-11-23.json"
+      ],
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac7e595853c8191baefac6a3a2b9c24?locale=id-ID",
+      "audit": "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+    },
+    {
+      "row_id": "p05R33",
+      "source_image": "inventory/B006_creative/evidence/page-05.png",
+      "image_title": "Designer",
+      "roster_ids": [
+        "atlas-pdf-designer"
+      ],
+      "status": "current_card_directly_rechecked",
+      "details": [
+        "inventory/plugin_details/designer_2026-12-08.json"
+      ],
+      "source_url": "https://chatgpt.com/plugins/plugins_6a9186d7100c819180e691a85a0b8252?locale=id-ID",
+      "audit": "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+    },
+    {
+      "row_id": "p06L21",
+      "source_image": "inventory/B006_creative/evidence/page-06.png",
+      "image_title": null,
+      "roster_ids": [],
+      "status": "image_spelling_supported_off_roster",
+      "current_card_candidate": "Plnty",
+      "details": [
+        "inventory/plugin_details/plnty_2026-11-24.json"
+      ],
+      "audit": "inventory/roster_audits/creative_glyph_recheck_2026-12-08.json"
+    },
+    {
+      "row_id": "p06R41",
+      "source_image": "inventory/B006_creative/evidence/page-06.png",
+      "image_title": "Zovo Family Tree",
+      "roster_ids": [
+        "atlas-pdf-zovo-family-tree"
+      ],
+      "status": "current_card_directly_rechecked",
+      "details": [
+        "inventory/plugin_details/zovo-family-tree_2026-12-08.json"
+      ],
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac0d65fab188191a908e9f3a15680a3?locale=id-ID",
+      "audit": "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+    },
+    {
+      "row_id": "p07L01",
+      "source_image": "inventory/B006_creative/evidence/page-07.png",
+      "image_title": "Sound Effects",
+      "roster_ids": [
+        "atlas-pdf-sound-effects"
+      ],
+      "status": "current_card_directly_rechecked",
+      "details": [
+        "inventory/plugin_details/sound-effects_2026-12-08.json"
+      ],
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae317bd88f48191b90d0aaa64dd6e9d?search=a",
+      "audit": "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+    },
+    {
+      "row_id": "p07L06",
+      "source_image": "inventory/B006_creative/evidence/page-07.png",
+      "image_title": "Wondershare Media.io",
+      "roster_ids": [
+        "atlas-pdf-wondershare-media-io"
+      ],
+      "status": "current_card_directly_rechecked",
+      "details": [
+        "inventory/plugin_details/media-io_2026-11-24.json"
+      ],
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad24de049bc81919b2f80a429817997",
+      "audit": "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json"
+    },
+    {
+      "row_id": "p07R32",
+      "source_image": "inventory/B006_creative/evidence/page-07.png",
+      "image_title": null,
+      "roster_ids": [],
+      "status": "image_spelling_supported_off_roster",
+      "current_card_candidate": "layZ AI",
+      "details": [
+        "inventory/plugin_details/layz-ai_2026-11-24.json"
+      ],
+      "audit": "inventory/roster_audits/creative_glyph_recheck_2026-12-08.json"
+    },
+    {
+      "row_id": "p08L10",
+      "source_image": "inventory/B006_creative/evidence/page-08.png",
+      "image_title": "AI Game Maker",
+      "roster_ids": [
+        "atlas-pdf-ai-game-maker"
+      ],
+      "status": "current_card_app_label_candidate",
+      "current_card_candidate": "Game Maker AI",
+      "details": [
+        "inventory/plugin_details/game_maker_ai_2026-11-14.json"
+      ],
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6adeb1a661ec8191b40ef172794c09ac?locale=id-ID",
+      "audit": "game_maker_name_crosswalk"
+    }
+  ],
+  "open_holds": [],
+  "ambiguous_names": [
+    {
+      "row_id": "p01L33",
+      "source_image": "inventory/B006_creative/evidence/page-01.png",
+      "image_title": "Instant Website",
+      "roster_ids": [
+        "atlas-pdf-instant-website"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/instant-website_2026-11-27.json",
+        "inventory/plugin_details/instant_website_pyxl_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p01R23",
+      "source_image": "inventory/B006_creative/evidence/page-01.png",
+      "image_title": "AI Graphic Design",
+      "roster_ids": [
+        "atlas-pdf-ai-graphic-design"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/ai-graphic-design-superdesign_2026-11-29.json",
+        "inventory/plugin_details/ai_graphic_design_superdesign_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p01R42",
+      "source_image": "inventory/B006_creative/evidence/page-01.png",
+      "image_title": "Image to Video",
+      "roster_ids": [
+        "atlas-pdf-image-to-video"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/image-to-video-megascenes_2026-11-23.json",
+        "inventory/plugin_details/image_to_video_fasih_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p02L13",
+      "source_image": "inventory/B006_creative/evidence/page-02.png",
+      "image_title": "Logo Generator",
+      "roster_ids": [
+        "atlas-pdf-logo-generator"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/logo-generator-b12_2026-11-27.json",
+        "inventory/plugin_details/logo-generator-manymotions_2026-11-27.json",
+        "inventory/plugin_details/logo_generator_b12_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p02L16",
+      "source_image": "inventory/B006_creative/evidence/page-02.png",
+      "image_title": "Faces",
+      "roster_ids": [
+        "atlas-pdf-faces"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/faces_2026-11-28.json",
+        "inventory/plugin_details/faces_perhaps_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p02L23",
+      "source_image": "inventory/B006_creative/evidence/page-02.png",
+      "image_title": "Poster Maker",
+      "roster_ids": [
+        "atlas-pdf-poster-maker"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/poster-maker-megascenes_2026-11-28.json",
+        "inventory/plugin_details/poster-maker-poster-app_2026-11-28.json",
+        "inventory/plugin_details/poster_maker_poster_app_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p02L28",
+      "source_image": "inventory/B006_creative/evidence/page-02.png",
+      "image_title": "Image Generator",
+      "roster_ids": [
+        "atlas-pdf-image-generator"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/image-generator-megascenes_2026-11-24.json",
+        "inventory/plugin_details/image_generator_b12_2026-11-15.json",
+        "inventory/plugin_details/image_generator_the_doers_firm_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p02L40",
+      "source_image": "inventory/B006_creative/evidence/page-02.png",
+      "image_title": "Logo Designer",
+      "roster_ids": [
+        "atlas-pdf-logo-designer"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/logo-designer_2026-11-28.json",
+        "inventory/plugin_details/logo_designer_fasih_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p02L46",
+      "source_image": "inventory/B006_creative/evidence/page-02.png",
+      "image_title": "Taste",
+      "roster_ids": [
+        "atlas-pdf-taste"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/taste-alexander-kehr_2026-11-28.json",
+        "inventory/plugin_details/taste-saul-marti_2026-11-28.json",
+        "inventory/plugin_details/taste_alexander_kehr_2026-11-16.json",
+        "inventory/plugin_details/taste_saul_marti_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p02R06",
+      "source_image": "inventory/B006_creative/evidence/page-02.png",
+      "image_title": "kernelCAD",
+      "roster_ids": [
+        "atlas-pdf-kernelcad"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/kernelcad_2026-11-14.json",
+        "inventory/plugin_details/kernelcad_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p02R09",
+      "source_image": "inventory/B006_creative/evidence/page-02.png",
+      "image_title": "Faceless Video Maker",
+      "roster_ids": [
+        "atlas-pdf-faceless-video-maker"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/faceless-video-maker_2026-11-27.json",
+        "inventory/plugin_details/faceless_video_maker_fasih_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p02R11",
+      "source_image": "inventory/B006_creative/evidence/page-02.png",
+      "image_title": "Designly",
+      "roster_ids": [
+        "atlas-pdf-designly"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/designly_2026-11-27.json",
+        "inventory/plugin_details/designly_mamdouh_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p02R19",
+      "source_image": "inventory/B006_creative/evidence/page-02.png",
+      "image_title": "UI UX Designer",
+      "roster_ids": [
+        "atlas-pdf-ui-ux-designer"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/ui-ux-designer_2026-11-27.json",
+        "inventory/plugin_details/ui_ux_designer_fasih_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p02R28",
+      "source_image": "inventory/B006_creative/evidence/page-02.png",
+      "image_title": "Image Generator",
+      "roster_ids": [
+        "atlas-pdf-image-generator"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/image-generator-megascenes_2026-11-24.json",
+        "inventory/plugin_details/image_generator_b12_2026-11-15.json",
+        "inventory/plugin_details/image_generator_the_doers_firm_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p02R31",
+      "source_image": "inventory/B006_creative/evidence/page-02.png",
+      "image_title": "AI Fashion Designer",
+      "roster_ids": [
+        "atlas-pdf-ai-fashion-designer"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/ai-fashion-designer_2026-11-28.json",
+        "inventory/plugin_details/ai_fashion_designer_f_word_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p02R40",
+      "source_image": "inventory/B006_creative/evidence/page-02.png",
+      "image_title": "Novel Writer",
+      "roster_ids": [
+        "atlas-pdf-novel-writer"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/novel-writer_2026-11-28.json",
+        "inventory/plugin_details/novel_writer_fasih_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p02R43",
+      "source_image": "inventory/B006_creative/evidence/page-02.png",
+      "image_title": "Graphic Design Studio",
+      "roster_ids": [
+        "atlas-pdf-graphic-design-studio"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/graphic-design-studio_2026-11-28.json",
+        "inventory/plugin_details/graphic_design_studio_fasih_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p03R02",
+      "source_image": "inventory/B006_creative/evidence/page-03.png",
+      "image_title": "GIF Maker",
+      "roster_ids": [
+        "atlas-pdf-gif-maker"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/gif-maker-penova_2026-12-07.json",
+        "inventory/plugin_details/gif-maker_2026-11-28.json",
+        "inventory/plugin_details/gif_maker_syed_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p03R06",
+      "source_image": "inventory/B006_creative/evidence/page-03.png",
+      "image_title": "Thumbnail Maker",
+      "roster_ids": [
+        "atlas-pdf-thumbnail-maker"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/thumbnail-maker-megascenes_2026-11-24.json",
+        "inventory/plugin_details/thumbnail-maker-penova_2026-12-07.json",
+        "inventory/plugin_details/thumbnail_maker_fasih_2026-11-16.json"
+      ]
+    },
+    {
+      "row_id": "p03R13",
+      "source_image": "inventory/B006_creative/evidence/page-03.png",
+      "image_title": "Taste",
+      "roster_ids": [
+        "atlas-pdf-taste"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/taste-alexander-kehr_2026-11-28.json",
+        "inventory/plugin_details/taste-saul-marti_2026-11-28.json",
+        "inventory/plugin_details/taste_alexander_kehr_2026-11-16.json",
+        "inventory/plugin_details/taste_saul_marti_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p03R18",
+      "source_image": "inventory/B006_creative/evidence/page-03.png",
+      "image_title": "Text to Speech",
+      "roster_ids": [
+        "atlas-pdf-text-to-speech"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/text-to-speech-megascenes_2026-11-23.json",
+        "inventory/plugin_details/text-to-speech-penova_2026-12-07.json",
+        "inventory/plugin_details/text_to_speech_fasih_2026-11-16.json"
+      ]
+    },
+    {
+      "row_id": "p06R23",
+      "source_image": "inventory/B006_creative/evidence/page-06.png",
+      "image_title": "Image to Video",
+      "roster_ids": [
+        "atlas-pdf-image-to-video"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/image-to-video-megascenes_2026-11-23.json",
+        "inventory/plugin_details/image_to_video_fasih_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p06R31",
+      "source_image": "inventory/B006_creative/evidence/page-06.png",
+      "image_title": "Text to Speech",
+      "roster_ids": [
+        "atlas-pdf-text-to-speech"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/text-to-speech-megascenes_2026-11-23.json",
+        "inventory/plugin_details/text-to-speech-penova_2026-12-07.json",
+        "inventory/plugin_details/text_to_speech_fasih_2026-11-16.json"
+      ]
+    },
+    {
+      "row_id": "p06R40",
+      "source_image": "inventory/B006_creative/evidence/page-06.png",
+      "image_title": "Image Generator",
+      "roster_ids": [
+        "atlas-pdf-image-generator"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/image-generator-megascenes_2026-11-24.json",
+        "inventory/plugin_details/image_generator_b12_2026-11-15.json",
+        "inventory/plugin_details/image_generator_the_doers_firm_2026-11-15.json"
+      ]
+    },
+    {
+      "row_id": "p07L04",
+      "source_image": "inventory/B006_creative/evidence/page-07.png",
+      "image_title": "Logo Maker",
+      "roster_ids": [
+        "atlas-pdf-logo-maker"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/logo-maker-megascenes_2026-11-24.json",
+        "inventory/plugin_details/logo-maker-megascenes_2026-11-27.json"
+      ]
+    },
+    {
+      "row_id": "p07L18",
+      "source_image": "inventory/B006_creative/evidence/page-07.png",
+      "image_title": "Pixel Art Maker",
+      "roster_ids": [
+        "atlas-pdf-pixel-art-maker"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/pixel-art-maker-megascenes_2026-11-24.json",
+        "inventory/plugin_details/pixel-art-maker-penova_2026-12-07.json"
+      ]
+    },
+    {
+      "row_id": "p07R33",
+      "source_image": "inventory/B006_creative/evidence/page-07.png",
+      "image_title": "Thumbnail Maker",
+      "roster_ids": [
+        "atlas-pdf-thumbnail-maker"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/thumbnail-maker-megascenes_2026-11-24.json",
+        "inventory/plugin_details/thumbnail-maker-penova_2026-12-07.json",
+        "inventory/plugin_details/thumbnail_maker_fasih_2026-11-16.json"
+      ]
+    },
+    {
+      "row_id": "p08L01",
+      "source_image": "inventory/B006_creative/evidence/page-08.png",
+      "image_title": "Poster Maker",
+      "roster_ids": [
+        "atlas-pdf-poster-maker"
+      ],
+      "status": "same_name_multiple_records",
+      "details": [
+        "inventory/plugin_details/poster-maker-megascenes_2026-11-28.json",
+        "inventory/plugin_details/poster-maker-poster-app_2026-11-28.json",
+        "inventory/plugin_details/poster_maker_poster_app_2026-11-15.json"
+      ]
+    }
+  ],
+  "next": {
+    "scope": "B008 Health",
+    "focus": "画像の判読保留と掲載ID確定の再集計から。健康情報や生物分野の危険な手順には触れない。"
+  },
+  "game_maker_name_crosswalk": {
+    "row_id": "p08L10",
+    "roster_id": "atlas-pdf-ai-game-maker",
+    "image_display_name": "AI Game Maker",
+    "current_plugin_display_name": "Game Maker AI",
+    "current_app_section_name": "AI Game Maker",
+    "provider": "HIẾU QUANG LE",
+    "current_version": "1.1.5",
+    "earlier_detail_version": "1.1.3",
+    "existing_detail_path": "inventory/plugin_details/game_maker_ai_2026-11-14.json",
+    "current_calculated_match": "既存詳細と現行公式カードは同じ公式URLの掲載ID。旧画像と現行のアプリ欄は同じ綴りだが、画像の取得時点のID・提供元は不明。",
+    "historical_listing_id_confirmed": false,
+    "original_description": {
+      "text": "This plugin prepares briefs and links; it does not create, run or publish games.",
+      "language": "英語",
+      "scope": "抜粋",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6adeb1a661ec8191b40ef172794c09ac?locale=id-ID",
+      "checked_on": "2026-12-09"
+    },
+    "summary_ja": "操作方法・ルール・勝敗・画面・画風・受け入れ条件を含むゲーム企画書をまとめ、各ウェーブの難易度曲線を数式・前提・矛盾の注意とともに示す。外部ツール用の任意の事前入力リンクは作者のアフィリエイトコードを含み、企画書の利用にリンクを開く必要はない。プラグイン自体はゲームの作成・実行・公開をしない。",
+    "conditions_and_data_ja": "外部ビルダーの提供元とは独立。接続時に関連チャットやメモリが共有され得るというOpenAIの一般注意あり。外部リンクには移動せず、価格・外部連携・保存条件・実動作は未検証。"
+  },
+  "pending_design_identity": "名称だけの643位置（単一候補615・複数候補28）は未確定。再調査は、提供元や掲載URLなどの識別材料が追加で取得できる行を優先。3件の綴り確認分は名簿外とし、今回の名簿更新はなし。"
+}
