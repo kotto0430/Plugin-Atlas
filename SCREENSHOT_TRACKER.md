@@ -3361,3 +3361,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 
 - [旅行9位置の追補](inventory/roster_audits/travel_slug_explicit_id_recheck_2026-12-09.json)。既存のスラッグURLを表示名・提供元・版が一致する現行公式カード9件と照合。旧画像掲載時点のIDは未確認。
 - Travel VibesとTRIP PLANNERは同じ提供元・版でも掲載IDが異なるため別記。Jumpseatの記録管理と予約、TABLEALLの予約と支払いを区別。既存詳細は変更せず、全4,391詳細／3,941名簿行。
+
+### 金融の保留7行・公開カード再照合 第20次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/finance_recheck_20_2026-12-09.json)。現行の公式明示ID付き7件を追加。累計4,398件、名簿3,941行。旧掲載IDの新規一致は0件。
+- Money by Checkrのカードは取引分類の変更を示す一方、提供元の汎用AI Toolkitは読み取り専用と記載。Ogmentiveの公開オファー照会とサイト上の報酬受取、Laukiの入力非保存と運用ログを区別した。
+- 金融B009の通常保留から公式掲載導線を再確認し、連携以外の提供元資料と区別する。既存のPrettoとInvestraは重複追加しない。

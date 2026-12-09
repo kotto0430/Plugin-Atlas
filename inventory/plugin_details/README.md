@@ -5267,6 +5267,16 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Echo（Darren Kew）](echo-darren-kew_2026-12-09.json)
 - [8件の照合表](../roster_audits/communication_and_handoff_recheck_2026-12-09.json)
 
+### 金融の保留再確認 第20次（2026-12-09）
+
+- [Bilköpskollen](bilkopskollen_2026-12-09.json)
+- [Refermate](refermate_2026-12-09.json)
+- [Money by Checkr](money-by-checkr_2026-12-09.json)
+- [QRate Mortgage Rates](qrate-mortgage-rates_2026-12-09.json)
+- [Ogmentive Cashback](ogmentive-cashback_2026-12-09.json)
+- [Lauki SIP Calculator](lauki-sip-calculator_2026-12-09.json)
+- [Floyd by The F Suite](floyd-by-the-f-suite_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
