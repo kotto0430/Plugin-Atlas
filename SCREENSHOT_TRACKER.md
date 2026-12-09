@@ -3367,3 +3367,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/finance_recheck_20_2026-12-09.json)。現行の公式明示ID付き7件を追加。累計4,398件、名簿3,941行。旧掲載IDの新規一致は0件。
 - Money by Checkrのカードは取引分類の変更を示す一方、提供元の汎用AI Toolkitは読み取り専用と記載。Ogmentiveの公開オファー照会とサイト上の報酬受取、Laukiの入力非保存と運用ログを区別した。
 - 金融B009の通常保留から公式掲載導線を再確認し、連携以外の提供元資料と区別する。既存のPrettoとInvestraは重複追加しない。
+
+### 金融の保留8行・公開カード再照合 第21次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/finance_recheck_21_2026-12-09.json)。現行の公式明示ID付き8件を追加。累計4,406件、名簿3,941行。旧掲載IDの新規一致は0件。
+- PuntoSeguroは比較時に連絡先不要だが、続きの案内に最大60日の仮名プロフィールがある。Avalaraは提供元APIでなくローカルブラウザ操作、Cancel My Subは解約の手順案内で代行ではない。
+- 金融B009の通常保留からKalkınma Yatırım Bankası、Rootlineほかの公式カードを再確認。送信や操作を伴わない本文調査のみ。
