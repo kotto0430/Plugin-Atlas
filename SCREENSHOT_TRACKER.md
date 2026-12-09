@@ -3344,3 +3344,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 
 - [同名候補の比較](inventory/roster_audits/creative_distinct_id_recheck_3_2026-12-09.json)。9名称・16画像位置、保存済み22 IDを比較。現行公式本文は21 IDで確認。Poster Makerの旧記録の末尾 a6cb7c は本文が読めず、a6db7c へ修正・統合しない。
 - サムネイル・ピクセル絵・読み上げ等で、ブラウザ内編集、アカウント内生成、制作支援の違いを明示。従前資料は保全。追加詳細0件、全体4,390詳細／3,941名簿行。
+
+### 通信の保留と引継ぎ3候補の再確認（2026-12-09 JST）
+
+- [照合表](inventory/roster_audits/communication_and_handoff_recheck_2026-12-09.json)。8件を再確認、5件で現行本文を確認。Echoの詳細1件を追加、iZapと引継ぎ3候補は既存詳細の追補のみ。全体4,391詳細／3,941名簿行。
+- JamFrameの設計・レンダー・投稿、ComnviewのChatGPTとCodexの権限差、SlidesAIの版変更、iZapの一斉配信プレビューを区別。旧ID新規一致なし。
+- B005保存済み通常保留のうちMarketing Email・Huddo・Pidgeonの3件は保留。
