@@ -5309,6 +5309,16 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Laabam.One](laabam-one_2026-12-09.json)
 - [MT Newswires](mt-newswires_2026-12-09.json)
 
+### 金融の保留再確認 第24次（2026-12-09）
+
+- [PrefMark](prefmark_2026-12-09.json)
+- [AuctionScout](auctionscout_2026-12-09.json)
+- [FinOpps](finopps_2026-12-09.json)
+- [Revestor](revestor_2026-12-09.json)
+- [ualet](ualet_2026-12-09.json)
+- [Dubai Wealth Index Real Estate](dubai-wealth-index-real-estate_2026-12-09.json)
+- [AlgoVault](algovault_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
