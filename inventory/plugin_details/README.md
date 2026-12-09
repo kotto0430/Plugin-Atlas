@@ -5340,6 +5340,17 @@ ChatGPTのプラグイン詳細画面で、一覧の名前・短い説明だけ�
 - [Savvly](savvly_2026-12-09.json)
 - [Vings](vings_2026-12-09.json)
 
+### 金融の保留再確認 第27次（2026-12-09）
+
+- [Next Stock - Market Insights](next-stock-market-insights_2026-12-09.json)
+- [Era Context](era-context_2026-12-09.json)
+- [Superfunds](superfunds_2026-12-09.json)
+- [CXProWealth](cxprowealth_2026-12-09.json)
+- [De Belegger](de-belegger_2026-12-09.json)
+- [Instant DSCR Term Sheet](instant-dscr-term-sheet_2026-12-09.json)
+- [PhillipCapital Türkiye](phillipcapital-turkiye_2026-12-09.json)
+- [Financial AI®](financial-ai-registered_2026-12-09.json)
+
 ## 一覧本体との照合
 
 [名称照合の記録](catalog_name_audit_2026-11-14.json) — 詳細35件と作業ブランチの一覧3,941件を比較。34件は名前が一致、Palimpsestは一致なし。名前の一致は同一性の確定ではない。個々のJSONにある旧「照合未確認」の記載は調査時点の記録で、最新の照合結果はこの記録を参照。
