@@ -3373,3 +3373,9 @@ Parallelの同名財務アプリとWebリサーチ用掲載を分離。現行の
 - [行別記録](inventory/roster_audits/finance_recheck_21_2026-12-09.json)。現行の公式明示ID付き8件を追加。累計4,406件、名簿3,941行。旧掲載IDの新規一致は0件。
 - PuntoSeguroは比較時に連絡先不要だが、続きの案内に最大60日の仮名プロフィールがある。Avalaraは提供元APIでなくローカルブラウザ操作、Cancel My Subは解約の手順案内で代行ではない。
 - 金融B009の通常保留からKalkınma Yatırım Bankası、Rootlineほかの公式カードを再確認。送信や操作を伴わない本文調査のみ。
+
+### 金融の保留8行・公開カード再照合 第22次（2026-12-09 JST）
+
+- [行別記録](inventory/roster_audits/finance_recheck_22_2026-12-09.json)。現行の公式明示ID付き7件を追加。累計4,413件、名簿3,941行。旧掲載IDの新規一致は0件。
+- Rootlineは資金移動なしと端末割当変更を区別。ClarityTrackは既定閲覧と確認付き更新、Vaatunは営業連絡と予約確約を区別。Parityは本文が取得できず保留。
+- 金融B009の未確認候補から次の公開本文を照合し、送信や取引は行わない。
