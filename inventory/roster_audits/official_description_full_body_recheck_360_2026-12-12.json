@@ -1,0 +1,93 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 360,
+  "observed_on": "2026-12-12",
+  "basis_commit": "254f53bb6422468cd1874b78297a3f2650b3daab",
+  "entries": [
+    {
+      "name": "GIF Compressor",
+      "provider": "Penova Labs LLC",
+      "current_official_plugin_id": "plugin_asdk_app_6b0a1b8ad49081918756362328004637",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b0a1b8ad49081918756362328004637?category=creativity&search=Penova",
+      "category": "Creativity",
+      "roster_id": null,
+      "identity_status": "exact_official_id_and_provider_match_to_terra_record; no_exact_roster_id_match",
+      "previous_version": "1.0.1",
+      "current_version": "1.0.1",
+      "original_language": "en",
+      "ui_language": "en",
+      "observed_on": "2026-12-12",
+      "origin": "Terra High",
+      "existing_detail_path": "inventory/plugin_details/gif-compressor_2026-12-07.json",
+      "official_body_observation": "full_public_description_visible; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no permission identified for full republication",
+      "privacy_url": "https://gif-compressor.plugin2.workers.dev/info",
+      "original_excerpt_en": "with every animation frame",
+      "detailed_summary_ja": {
+        "features": "アニメGIFを1つ指定し、目標容量（1 KB=1000バイト）へ向けて色数を減らす。許可した場合は寸法も縮小。全フレームを残してプレビューし出力。すでに収まる場合は原本を提示し、達成不可の場合はその旨を案内。",
+        "use_conditions": "入力24 MiB、長辺1200px、2〜240フレーム。透過はGIFの二値。現行のデスクトップChrome・Edgeを推奨。目標容量は保証しない。",
+        "pricing_and_limits": "連携固有の価格・地域は未確認。",
+        "provider_data_handling": "素材と出力はブラウザ内。連携は目標容量、元寸法維持、公開見本の選択を送りリンクを生成。プリセットDBはなくCloudflareの通常の接続処理は別。",
+        "platform_connection_disclosure": "OpenAIの一般注意では接続時に関連チャット・メモリを共有する場合がある。個別の送信実態は未検証。",
+        "purpose_search_example": "アニメーションのコマを残したままGIFの容量を減らしたい"
+      },
+      "runtime_tested": false
+    },
+    {
+      "name": "GIF to MP4",
+      "provider": "Penova Labs LLC",
+      "current_official_plugin_id": "plugin_asdk_app_6b0a16fada6c8191a85c14b911f4a988",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b0a16fada6c8191a85c14b911f4a988?category=creativity&search=Penova",
+      "category": "Creativity",
+      "roster_id": null,
+      "identity_status": "exact_official_id_and_provider_match_to_terra_record; no_exact_roster_id_match",
+      "previous_version": "1.0.0",
+      "current_version": "1.0.0",
+      "original_language": "en",
+      "ui_language": "en",
+      "observed_on": "2026-12-12",
+      "origin": "Terra High",
+      "existing_detail_path": "inventory/plugin_details/gif-to-mp4_2026-12-07.json",
+      "official_body_observation": "full_public_description_visible; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no permission identified for full republication",
+      "privacy_url": "https://gif-to-mp4.plugin2.workers.dev/info",
+      "original_excerpt_en": "silent H.264 MP4",
+      "detailed_summary_ja": {
+        "features": "アニメGIFを、無音のH.264 MP4に変換する。透明部分を単色で埋め、1〜5回の繰り返しを設定し、ブラウザでプレビュー・出力する。",
+        "use_conditions": "入力は32 MiB・長辺1920pxまで。出力は60秒・480フレームまで。GIFデコードとH.264エンコード対応の現行デスクトップChrome・Edgeを案内。",
+        "pricing_and_limits": "連携固有の価格・地域は未確認。",
+        "provider_data_handling": "素材と結果は端末内。連携は背景色・ループ数・公開見本指定をCloudflare Workerへ渡してリンク化し、アプリのプリセットDBには保存しない。接続情報の処理は別。",
+        "platform_connection_disclosure": "OpenAIの一般注意では接続時に関連チャット・メモリを共有する場合がある。個別の送信実態は未検証。",
+        "purpose_search_example": "透過GIFに背景を付けて無音のMP4に変換したい"
+      },
+      "runtime_tested": false
+    }
+  ],
+  "holds": [],
+  "related_identity_observations": [
+    {
+      "name": "GIF Maker",
+      "current_official_plugin_id": "plugin_asdk_app_6b05e8ec3c40819187a059ee79acd3f8",
+      "current_version": "1.0.0",
+      "status": "previously_audited_same_id_and_version; excluded_from_reread_count; pdf_identity_collision_unresolved",
+      "existing_audit_path": "inventory/roster_audits/creative_distinct_id_recheck_3_2026-12-09.json",
+      "notes_ja": "Penova版は静止画像2〜16枚からGIFを作る。同名の別IDがあり、名簿仮IDを確定しない。"
+    }
+  ],
+  "counts": {
+    "reread": 2,
+    "direct_roster_id_match": 0,
+    "unavailable": 0,
+    "observed_slug_only": 0,
+    "version_changes": 0,
+    "fully_republished": 0,
+    "new_details": 0,
+    "installed": 0,
+    "connected": 0,
+    "operated": 0
+  },
+  "notes_ja": [
+    "GIFの圧縮・静止画からの生成・無音MP4変換を区別。GIF Makerの別監査は重複計上しない。",
+    "次はGood Friday Images、Gradient Maker、Halloween Coloring Pages以降。"
+  ]
+}
