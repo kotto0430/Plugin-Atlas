@@ -1,0 +1,113 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 353,
+  "observed_on": "2026-12-12",
+  "basis_commit": "d2d97b574d24103ce67463a6657acebf39149f62",
+  "entries": [
+    {
+      "name": "Audio Joiner",
+      "provider": "Penova Labs LLC",
+      "current_official_plugin_id": "plugin_asdk_app_6b091d386b348191932ea2f3491779e8",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b091d386b348191932ea2f3491779e8?category=creativity",
+      "category": "Creativity",
+      "roster_id": null,
+      "identity_status": "exact_official_id_and_provider_match_to_terra_record; no_exact_roster_id_match",
+      "previous_version": "1.0.0",
+      "current_version": "1.0.0",
+      "original_language": "en",
+      "ui_language": "en",
+      "observed_on": "2026-12-12",
+      "origin": "Terra High",
+      "existing_detail_path": "inventory/plugin_details/audio-joiner_2026-12-01.json",
+      "official_body_observation": "full_public_description_visible; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no permission identified for full republication",
+      "privacy_url": "https://audio-joiner.penova-plugins.workers.dev/info",
+      "original_excerpt_en": "The maximum joined length is five minutes.",
+      "detailed_summary_ja": {
+        "features": "ポッドキャストやナレーションの音声を並べ、無音の間隔、モノラル・ステレオを選んで48 kHz WAVに結合。素材と結合後の音を試聴できる。",
+        "use_conditions": "ブラウザで読み込めるMP3、WAV、M4Aを最大8本、結合後は最大5分。アカウント不要と提供元ヘルプに記載。",
+        "pricing_and_limits": "連携固有の料金・提供地域は未確認。",
+        "provider_data_handling": "音声の処理はブラウザ内。提供元は音声保管やアプリDBを持たず、ChatGPTの設定・リンクとCloudflareの接続情報は別。",
+        "platform_connection_disclosure": "OpenAIの一般注意では接続時に関連チャットやメモリを共有する場合がある。動作や送信の実測はしていない。",
+        "purpose_search_example": "複数のナレーションを順番に並べて一本にしたい"
+      },
+      "runtime_tested": false
+    },
+    {
+      "name": "Audio Normalizer",
+      "provider": "Penova Labs LLC",
+      "current_official_plugin_id": "plugin_asdk_app_6b08be67b304819182a55e68e7a115ba",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b08be67b304819182a55e68e7a115ba?category=creativity",
+      "category": "Creativity",
+      "roster_id": null,
+      "identity_status": "exact_official_id_and_provider_match_to_terra_record; no_exact_roster_id_match",
+      "previous_version": "1.0.1",
+      "current_version": "1.0.1",
+      "original_language": "en",
+      "ui_language": "en",
+      "observed_on": "2026-12-12",
+      "origin": "Terra High",
+      "existing_detail_path": "inventory/plugin_details/audio-normalizer_2026-12-01.json",
+      "official_body_observation": "full_public_description_visible; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no permission identified for full republication",
+      "privacy_url": "https://audio-normalizer.penova-plugins.workers.dev/info",
+      "original_excerpt_en": "estimated true peak ceiling",
+      "detailed_summary_ja": {
+        "features": "ナレーションやポッドキャストのモノラル・ステレオ音源を、目標の統合ラウドネス（LUFS）と推定トゥルーピーク上限（dBTP）に合わせる。前後を比較しWAVを保存。",
+        "use_conditions": "推定値であり各配信の規格適合は未検証。対応ファイルの上限・地域や価格も未確認。",
+        "pricing_and_limits": "連携固有の料金・提供地域は未確認。",
+        "provider_data_handling": "録音と出力をページのメモリで処理し更新・閉じると解放。連携側には目標、上限、サンプル選択、提供した計測値を渡し得る。設定を含むリンクは閲覧者から見える。アプリDBには保存しないがChatGPTとCloudflareは別。",
+        "platform_connection_disclosure": "OpenAIの一般注意では接続時に関連チャットやメモリを共有する場合がある。動作や送信の実測はしていない。",
+        "purpose_search_example": "ナレーションの音量を統一してピークを抑えたい"
+      },
+      "runtime_tested": false
+    },
+    {
+      "name": "Audio Trimmer",
+      "provider": "Penova Labs LLC",
+      "current_official_plugin_id": "plugin_asdk_app_6b0a1267df408191a214b7f166bd8e39",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b0a1267df408191a214b7f166bd8e39?category=creativity",
+      "category": "Creativity",
+      "roster_id": null,
+      "identity_status": "exact_official_id_and_provider_match_to_terra_record; no_exact_roster_id_match",
+      "previous_version": "1.0.0",
+      "current_version": "1.0.0",
+      "original_language": "en",
+      "ui_language": "en",
+      "observed_on": "2026-12-12",
+      "origin": "Terra High",
+      "existing_detail_path": "inventory/plugin_details/audio-trimmer_2026-12-01.json",
+      "official_body_observation": "full_public_description_visible; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no permission identified for full republication",
+      "privacy_url": "https://audio-trimmer.plugin2.workers.dev/info",
+      "original_excerpt_en": "Leave the end blank to keep through the end of the recording.",
+      "detailed_summary_ja": {
+        "features": "開始・終了時刻を指定し、選んだ部分を試聴して48 kHz PCM WAVに書き出す。終了欄を空けると原音末尾まで残す。",
+        "use_conditions": "ローカルMP3、WAV、M4Aのモノラル・ステレオで、5分かつ48 MiBまで。デコード対応はブラウザに依存。",
+        "pricing_and_limits": "連携固有の料金・提供地域は未確認。",
+        "provider_data_handling": "元音声は端末内。連携のプリセットは開始・終了時刻とサンプルの選択をCloudflare Workerへ送り、リンクを生成し、専用DBには保存しない。URL・IP等の配信情報とチャットの扱いは別。",
+        "platform_connection_disclosure": "OpenAIの一般注意では接続時に関連チャットやメモリを共有する場合がある。動作や送信の実測はしていない。",
+        "purpose_search_example": "録音の必要な部分だけを残してWAVにしたい"
+      },
+      "runtime_tested": false
+    }
+  ],
+  "holds": [],
+  "related_identity_observations": [],
+  "counts": {
+    "reread": 3,
+    "direct_roster_id_match": 0,
+    "unavailable": 0,
+    "observed_slug_only": 0,
+    "version_changes": 0,
+    "fully_republished": 0,
+    "new_details": 0,
+    "installed": 0,
+    "connected": 0,
+    "operated": 0
+  },
+  "notes_ja": [
+    "結合・ラウドネス調整・区間切り出しを別用途として記録。端末内の音声とサーバーへ伝える設定を区別。",
+    "次はAudiogram Maker、AVIF to JPG、Birthday Coloring Pages以降。"
+  ]
+}
