@@ -1,0 +1,86 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 364,
+  "observed_on": "2026-12-12",
+  "basis_commit": "9b45d024c8d49d8a06522737a1468e7418f1c3f8",
+  "entries": [
+    {
+      "name": "Image DPI Converter",
+      "provider": "Penova Labs LLC",
+      "current_official_plugin_id": "plugin_asdk_app_6b09607c97bc8191b470336275d3e968",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b09607c97bc8191b470336275d3e968?category=creativity&search=Penova",
+      "category": "Creativity",
+      "roster_id": null,
+      "identity_status": "exact_official_id_and_provider_match_to_terra_record; no_exact_roster_id_match",
+      "previous_version": "1.0.0",
+      "current_version": "1.0.0",
+      "original_language": "en",
+      "ui_language": "en",
+      "observed_on": "2026-12-12",
+      "origin": "Terra High",
+      "existing_detail_path": "inventory/plugin_details/image-dpi-converter_2026-12-07.json",
+      "official_body_observation": "full_public_description_visible; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no permission identified for full republication",
+      "terms_url": "https://image-dpi-converter.penova-plugins.workers.dev/info",
+      "privacy_url": "https://image-dpi-converter.penova-plugins.workers.dev/info",
+      "original_excerpt_en": "without resampling or recompressing the image",
+      "detailed_summary_ja": {
+        "features": "JPGまたはPNGの印刷密度を10〜2400 DPIの範囲で指定し、予想印刷寸法を確認。元形式・元の画素寸法で保存し、再サンプリングや再圧縮をしない。",
+        "use_conditions": "JPEGのJFIF密度や既存EXIF解像度、PNGの画素密度などを調整。画質向上や実際の印刷寸法の強制ではない。透明度や無関係なメタデータは残す。",
+        "pricing_and_limits": "連携固有の価格・提供地域と実際の処理上限は未確認。",
+        "provider_data_handling": "画像・名前・メタデータ・出力はブラウザ内。連携では目標DPIと見本選択だけを送りURLを作る。出力に位置などの元のEXIFが残り得るので、メタデータ削除とは別。Cloudflareの接続処理も別。",
+        "platform_connection_disclosure": "OpenAIによる接続時の関連チャット・メモリ共有の一般注意あり。個々の送信は実測していない。",
+        "purpose_search_example": "画素数を変えず印刷用のDPI情報だけを変更したい"
+      },
+      "runtime_tested": false
+    },
+    {
+      "name": "Image Ratio Batch Audit",
+      "provider": "Penova Labs LLC",
+      "current_official_plugin_id": "plugin_asdk_app_6b04252b6d5c8191a48c9dd622b30c1f",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b04252b6d5c8191a48c9dd622b30c1f?category=creativity",
+      "category": "Creativity",
+      "roster_id": null,
+      "identity_status": "exact_official_id_and_provider_match_to_terra_record; no_exact_roster_id_match",
+      "previous_version": "1.0.0",
+      "current_version": "1.0.0",
+      "original_language": "en",
+      "ui_language": "en",
+      "observed_on": "2026-12-12",
+      "origin": "Terra High",
+      "existing_detail_path": "inventory/plugin_details/image-ratio-batch-audit_2026-12-07.json",
+      "official_body_observation": "full_public_description_visible; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no permission identified for full republication",
+      "terms_url": "https://image-ratio-batch-audit.chajian.workers.dev/info",
+      "privacy_url": "https://image-ratio-batch-audit.chajian.workers.dev/info",
+      "original_excerpt_en": "optionally allow rotated matches",
+      "detailed_summary_ja": {
+        "features": "端末の複数画像に対し目標の縦横比と許容差を設定し、表示寸法・容量・差・判定をCSVに出す。回転相当の比較を許す設定があり、その比較をしたかCSVに出す。",
+        "use_conditions": "EXIFによる向きを反映した表示寸法で測る。アニメーションはデコードされたキャンバス寸法。回転比較は実ファイルの回転・投稿ではない。",
+        "pricing_and_limits": "連携固有の価格・提供地域と実際の処理上限は未確認。",
+        "provider_data_handling": "素材をブラウザで調べる。連携は比率・許容差・回転比較・見本指定を渡し、設定付きURLを返して処理終了時に設定を破棄する。Cloudflareの接続情報とChatGPTの会話は別に扱われる。",
+        "platform_connection_disclosure": "OpenAIによる接続時の関連チャット・メモリ共有の一般注意あり。個々の送信は実測していない。",
+        "purpose_search_example": "投稿前に画像一式が指定の縦横比に合うか一覧で確認したい"
+      },
+      "runtime_tested": false
+    }
+  ],
+  "holds": [],
+  "related_identity_observations": [],
+  "counts": {
+    "reread": 2,
+    "direct_roster_id_match": 0,
+    "unavailable": 0,
+    "observed_slug_only": 0,
+    "version_changes": 0,
+    "fully_republished": 0,
+    "new_details": 0,
+    "installed": 0,
+    "connected": 0,
+    "operated": 0
+  },
+  "notes_ja": [
+    "印刷密度の付け替え、実画素数、公開前の表示比率チェックを区別。",
+    "次はImage Splitter。以降は12月分のTerra主記録と既存の再確認監査を照合して選ぶ。"
+  ]
+}
