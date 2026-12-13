@@ -1,0 +1,165 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 578,
+  "observed_on": "2026-12-13",
+  "basis_commit": "151c1d091c1c7ae905eea71cecd98082cd4da594",
+  "entries": [
+    {
+      "name": "FinOpps",
+      "provider": "FinOpps",
+      "category": "Finance",
+      "current_official_plugin_id": "plugin_asdk_app_6a220e28603c81919d78c8d7e8cb8b6a",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a220e28603c81919d78c8d7e8cb8b6a?search=a&locale=id-ID",
+      "roster_id": null,
+      "historical_candidate_evidence": {
+        "file": "inventory/B009_finance/rows.csv",
+        "row_id": "p04R40",
+        "candidate_roster_id": "atlas-pdf-finopps",
+        "status": "旧掲載ID・提供元未確認"
+      },
+      "identity_status": "exact_current_official_id_and_provider_match_to_dot_record; historical_roster_id_not_confirmed",
+      "previous_version": "2.1.0",
+      "current_version": "2.1.0",
+      "version_comparison": "unchanged",
+      "original_language": "en",
+      "ui_language": "id",
+      "observed_on": "2026-12-13",
+      "origin": "Dot",
+      "existing_detail_path": "inventory/plugin_details/finopps_2026-12-09.json",
+      "official_body_observation": "full_public_description_visible_in_indexed_official_page; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no full-republication permission identified",
+      "terms_url": "https://www.finopps.com/legal",
+      "privacy_url": "https://www.finopps.com/privacy",
+      "provider_source_urls": [
+        "https://www.finopps.com/blog/using-the-finopps-chatgpt-connector",
+        "https://www.finopps.com/pricing"
+      ],
+      "detailed_summary_ja": {
+        "features": "事業者の予定、請求書、未収金、入金、経費、顧客、事業プロフィールを照会。収支の記帳、顧客・仕入先・品目の追加、請求書の作成・更新、入金の記録を案内。税率と今後30日の予定も例示。",
+        "use_conditions": "FinOpps組織アカウントが前提。現行カード2.1.0は変更をプレビューして確認後に保存するが、提供元の以前の案内は接続を読み取り専用と説明。移行時期や実権限は未確認。入金の記録は実決済や請求書送付とは別。",
+        "pricing_and_limits": "提供元一般の料金表に複数サービスはあるが、ChatGPT連携の利用料・上限・契約別の参照／変更権は未確認。",
+        "provider_data_handling": "カードは自組織内のデータに限定。提供元一般方針は会計関連情報を少なくとも7年保持すると記載するが、MCP呼出しや会話・変更プレビューの保持期間と共有範囲は特定できない。",
+        "purpose_search_example": "イベント事業の未収金と予定を確認し、経費を確認付きで記録したい",
+        "platform_connection_disclosure": "OpenAIは接続時に関連チャットやメモリを共有し得ると表示。具体的な受け渡しは未検証。"
+      },
+      "runtime_tested": false,
+      "original_excerpt_en": "only saved after you confirm it"
+    },
+    {
+      "name": "FinPilot",
+      "provider": "VINICIUS MENDES PEREIRA NEVES",
+      "category": "Finance",
+      "current_official_plugin_id": "plugin_asdk_app_6a9da59270e481918ef6de583b10b8ed",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9da59270e481918ef6de583b10b8ed?search=f&locale=id-ID",
+      "roster_id": null,
+      "historical_candidate_evidence": {
+        "file": "inventory/B009_finance/rows.csv",
+        "row_id": "p03L32",
+        "candidate_roster_id": "atlas-pdf-finpilot",
+        "status": "旧掲載ID・提供元未確認"
+      },
+      "identity_status": "exact_current_official_id_and_provider_match_to_dot_record; historical_roster_id_not_confirmed",
+      "previous_version": "1.0.1",
+      "current_version": "1.0.1",
+      "version_comparison": "unchanged",
+      "original_language": "pt",
+      "ui_language": "id",
+      "observed_on": "2026-12-13",
+      "origin": "Dot",
+      "existing_detail_path": "inventory/plugin_details/finpilot_2026-12-09.json",
+      "official_body_observation": "full_public_description_visible_in_indexed_official_page; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no full-republication permission identified",
+      "terms_url": "https://finpilot.ia.br/termos",
+      "privacy_url": "https://finpilot.ia.br/privacidade",
+      "provider_source_urls": [
+        "https://finpilot.ia.br/chatgpt",
+        "https://finpilot.ia.br/faq"
+      ],
+      "detailed_summary_ja": {
+        "features": "個人の年間家計表の口座、カード、記帳、残高を参照。OAuthの許可に応じ、記帳の検証・作成・更新・複製・マーク・削除・取り消しが可能という説明。",
+        "use_conditions": "任意のAI接続は既定オフ。実銀行やOpen Financeには接続せず、利用者入力分のみ扱い、実送金・支払い・注文はしない。AI変更は記録され、提供元規約では7日間取り消せる。個別の実動作は未検証。",
+        "pricing_and_limits": "提供元規約§2では新規1か月無料、カード不要、その後月69.90ブラジルレアル。都度PIX払いで自動更新なし。失効中は本体とAI連携が停止するがデータは保持すると記載。ChatGPT側の契約、呼出上限・対応地域は別。",
+        "provider_data_handling": "認可範囲で口座名や取引説明・金額をアシスタントに返し、AIの変更履歴を保管。接続を解除可能で、選択したアシスタント側の処理は別。提供元は恒久的アカウント削除を申請から最長30日とし、法的・税務上必要な最小限の保持を記載。",
+        "purpose_search_example": "銀行をつながず、手入力した家計簿の記帳を直したい",
+        "platform_connection_disclosure": "OpenAIは接続時に関連チャットやメモリを共有し得ると表示。具体的な受け渡しは未検証。"
+      },
+      "runtime_tested": false,
+      "original_excerpt_pt": "não acessa bancos, não usa Open Finance e não movimenta dinheiro"
+    },
+    {
+      "name": "FINTRX",
+      "provider": "FINTRX Inc",
+      "category": "Finance",
+      "current_official_plugin_id": "plugin_asdk_app_6ad22d719d4c81919f0cc46f71eedbcb",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad22d719d4c81919f0cc46f71eedbcb?locale=id-ID",
+      "roster_id": null,
+      "historical_candidate_evidence": {
+        "file": "inventory/B009_finance/rows.csv",
+        "row_id": "p06R07",
+        "candidate_roster_id": "atlas-pdf-fintrx",
+        "status": "旧掲載ID・提供元未確認"
+      },
+      "identity_status": "exact_current_official_id_and_provider_match_to_dot_record; historical_roster_id_not_confirmed",
+      "previous_version": "2.2.2",
+      "current_version": "2.2.2",
+      "version_comparison": "unchanged",
+      "original_language": "en",
+      "ui_language": "id",
+      "observed_on": "2026-12-13",
+      "origin": "Dot",
+      "existing_detail_path": "inventory/plugin_details/fintrx_2026-12-08.json",
+      "official_body_observation": "full_public_description_visible_in_indexed_official_page; no description expansion control observed",
+      "original_storage": "no_verbatim; preserve source URL and paraphrase given contractual redistribution restrictions",
+      "terms_url": "https://www.fintrx.com/subscription-agreement",
+      "privacy_url": "https://www.fintrx.com/privacy-policy",
+      "provider_source_urls": [
+        "https://www.fintrx.com/ai-integration",
+        "https://www.fintrx.com/faq"
+      ],
+      "detailed_summary_ja": {
+        "features": "登録投資顧問、証券仲介業者、資産管理チーム、ファミリーオフィスの検索。意思決定者、ETF・保有資産、関係性の手掛かり、見込み先リストを調査。資金調達、運用商品流通、人材採用、M&A候補調査を想定。カードは企業・連絡先記録85万超、RIAと証券仲介業者4万5千超、ファミリーオフィス4,500超と記載。",
+        "use_conditions": "FINTRX接続と付与された閲覧権限が前提。連携案内は契約・席の権限を引き継ぐと説明。カード上のプール全体の数値を各アカウントの取得可能件数とみなさない。リスト作成は外部送信・CRM更新の実証ではない。",
+        "pricing_and_limits": "このカードに料金、呼出上限、地域別・契約別の利用範囲は明記なし。FINTRXの契約条件は一般資料と個別席の権限を区別。",
+        "provider_data_handling": "企業・担当者・保有資産の契約対象情報が連携先AIに返り得る。FINTRXの一般購読契約は独自データの複製等を制限し、自社の個別AI機能に関する学習説明を含むが、外部ChatGPT連携の質問、抽出結果、保存期間、処理先にその説明をそのまま当てはめない。",
+        "purpose_search_example": "資産運用会社の特徴や保有ETFを調べて候補を絞りたい",
+        "platform_connection_disclosure": "OpenAIは接続時に関連チャットやメモリを共有し得ると表示。具体的な受け渡しは未検証。"
+      },
+      "runtime_tested": false
+    }
+  ],
+  "holds": [
+    {
+      "name": "FinOpps",
+      "sources": [
+        "https://chatgpt.com/plugins/plugin_asdk_app_6a220e28603c81919d78c8d7e8cb8b6a?search=a&locale=id-ID",
+        "https://www.finopps.com/blog/using-the-finopps-chatgpt-connector"
+      ],
+      "note_ja": "カード2.1.0の確認付き書き込みと、旧記事の読み取り専用が食い違う。記事は以前の構成を指す可能性があるが、実際の権限を確定しない。"
+    },
+    {
+      "name": "FINTRX",
+      "sources": [
+        "https://chatgpt.com/plugins/plugin_asdk_app_6ad22d719d4c81919f0cc46f71eedbcb?locale=id-ID",
+        "https://www.fintrx.com/subscription-agreement",
+        "https://www.fintrx.com/privacy-policy"
+      ],
+      "note_ja": "独自名簿の集計と個別契約で取得できる範囲、社内AI機能と外部AI連携の保管・学習条件を混同しない。"
+    }
+  ],
+  "related_identity_observations": [],
+  "counts": {
+    "reread": 3,
+    "direct_roster_id_match": 0,
+    "unavailable": 0,
+    "observed_slug_only": 0,
+    "version_changes": 0,
+    "fully_republished": 0,
+    "new_details": 0,
+    "installed": 0,
+    "connected": 0,
+    "operated": 0
+  },
+  "notes_ja": [
+    "公式公開カード本文を3件再確認。旧名簿との同一性は未確定。"
+  ]
+}
