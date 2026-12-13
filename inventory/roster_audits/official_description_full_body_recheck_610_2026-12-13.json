@@ -1,0 +1,140 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 610,
+  "observed_on": "2026-12-13",
+  "basis_commit": "dc273a5e3fa512b1f532839550e99a8aa87c31fb",
+  "entries": [
+    {
+      "name": "GoCardless",
+      "provider": "GoCardless",
+      "category": "Finance",
+      "current_official_plugin_id": "plugin_asdk_app_6a7b4c3982d081918af606c106c7ce2e",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7b4c3982d081918af606c106c7ce2e?search=a&locale=id-ID",
+      "roster_id": null,
+      "historical_candidate_evidence": {
+        "file": "inventory/B009_finance/rows.csv",
+        "row_id": "p01R40",
+        "status": "画像の名前候補のみ。旧掲載ID未確定。"
+      },
+      "identity_status": "exact_current_official_id_and_provider_match_to_dot_record; historical_roster_id_not_confirmed",
+      "previous_version": "1.0.0",
+      "current_version": "1.0.0",
+      "version_comparison": "unchanged",
+      "original_language": "en",
+      "ui_language": "id",
+      "observed_on": "2026-12-13",
+      "origin": "Dot",
+      "existing_detail_path": "inventory/plugin_details/gocardless_2026-12-09.json",
+      "official_body_observation": "full_public_description_visible_in_indexed_official_page; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no full-republication permission identified for directory text",
+      "terms_url": "https://developer.gocardless.com/mcp-terms-and-conditions/",
+      "privacy_url": "https://gocardless.com/privacy/merchants",
+      "provider_source_urls": [
+        "https://support.gocardless.com/hc/en-us/articles/26830050176028-Use-AI-to-manage-your-account"
+      ],
+      "detailed_summary_ja": {
+        "features": "決済・顧客・口座引落の承認・入金・返金の照会、支払い作成・返金・口座引落の承認取り消し。提供元ガイドには失敗した引落の再試行、定期支払いと支払いリンクの作成、イベント履歴も記載。APIの実装例やSandboxでの試験をカードが案内。",
+        "use_conditions": "GoCardlessへのサインインと指定権限が必要。閲覧のみ・操作を絞った権限を選べ、ダッシュボード権限も適用。資金が動く操作はプレビューと明示確認。本番とSandboxを区別。",
+        "pricing_and_limits": "連携固有の料金、処理上限、ChatGPTや地域別の条件は未確認。MCP専用規約リンクは取得不可。",
+        "provider_data_handling": "カードとガイドでは顧客メール等をAIに渡す前に部分非表示とし、口座番号を渡さない。加盟店向け一般方針では決済・不正対策に本人確認、取引、口座、接続等の情報を処理する。サービス内の処理とAIへの送信は別で、MCP固有の保持期間は未確認。",
+        "purpose_search_example": "先週の引き落とし失敗を調べたい。返金はまだ実行しない",
+        "platform_connection_disclosure": "OpenAIは接続時に関連チャットやメモリを共有し得ると表示。実際の受け渡しは未検証。"
+      },
+      "runtime_tested": false,
+      "original_excerpt_en": "Money-moving actions show a preview and wait for your confirmation."
+    },
+    {
+      "name": "GoCycling AI",
+      "provider": "gocycling.ai",
+      "category": "Travel",
+      "current_official_plugin_id": "plugin_asdk_app_6ac2dda0ce6c81919c3c69c00da8be48",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac2dda0ce6c81919c3c69c00da8be48?search=a&locale=id-ID",
+      "roster_id": null,
+      "historical_candidate_evidence": {
+        "file": "inventory/B010_travel/page07_review.csv",
+        "row_id": "p07L05",
+        "status": "画像の名前候補のみ。旧掲載ID未確定。"
+      },
+      "identity_status": "exact_current_official_id_and_provider_match_to_dot_record; historical_roster_id_not_confirmed",
+      "previous_version": "0.18.0",
+      "current_version": "0.18.0",
+      "version_comparison": "unchanged",
+      "original_language": "en",
+      "ui_language": "id",
+      "observed_on": "2026-12-13",
+      "origin": "Dot",
+      "existing_detail_path": "inventory/plugin_details/gocycling-ai_2026-12-08.json",
+      "official_body_observation": "full_public_description_visible_in_indexed_official_page; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no full-republication permission identified for directory text",
+      "terms_url": "https://gocycling.ai/terms",
+      "privacy_url": "https://gocycling.ai/privacy",
+      "provider_source_urls": [],
+      "detailed_summary_ja": {
+        "features": "OpenStreetMapを使った自転車ルートの計画・分析・調整・出力。グラベルの周回・都市間ルート・GPX分析はカードの質問例。GPXの対応範囲は明記なし。",
+        "use_conditions": "提供元規約は16歳以上、有料プラン購入は18歳未満の場合保護者同意、認可はOAuth。通行止め・工事・天候・実際の通行可否をリアルタイムで保証しない。Garmin/Wahoo連携は別扱いでMCP/ APIからそのデータは取得できない。",
+        "pricing_and_limits": "規約では早期アクセス試用は無料、将来的にAI計画機能を有料化し得る。MCP/APIは利用枠と呼出頻度制限が適用されるがカードに件数や距離上限なし。",
+        "provider_data_handling": "方針のMCP欄では座標・希望条件・ルートなどをAIホストと交換し、認可で内部識別子、メール権限付与時にメールも渡り得る。提供元アカウント削除でAIホスト側の会話は消えない。提供元自身のチャット機能とMCPの経路を区別。",
+        "purpose_search_example": "出発地から砂利道中心の自転車周回を作って出力したい",
+        "platform_connection_disclosure": "OpenAIは接続時に関連チャットやメモリを共有し得ると表示。実際の受け渡しは未検証。"
+      },
+      "runtime_tested": false,
+      "original_excerpt_en": "refine and export cycling routes"
+    },
+    {
+      "name": "Gojiberry",
+      "provider": "SUPERFRUITS",
+      "category": "Business & Operations",
+      "current_official_plugin_id": "plugin_asdk_app_6a9c0425ee3881919abb338060ba86ec",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9c0425ee3881919abb338060ba86ec?search=a&locale=id-ID",
+      "roster_id": null,
+      "historical_candidate_evidence": {
+        "file": "inventory/B013_business/page02.json",
+        "row_id": "p02L14",
+        "status": "画像の名前候補のみ。旧掲載ID未確定。"
+      },
+      "identity_status": "exact_current_official_id_and_provider_match_to_dot_record; historical_roster_id_not_confirmed",
+      "previous_version": "2.0.0",
+      "current_version": "2.0.0",
+      "version_comparison": "unchanged",
+      "original_language": "en",
+      "ui_language": "id",
+      "observed_on": "2026-12-13",
+      "origin": "Dot",
+      "existing_detail_path": "inventory/plugin_details/gojiberry_2026-12-08.json",
+      "official_body_observation": "full_public_description_visible_in_indexed_official_page; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no full-republication permission identified for directory text",
+      "terms_url": "https://gojiberry.ai/general-terms",
+      "privacy_url": "https://gojiberry.ai/privacy-policy",
+      "provider_source_urls": [],
+      "detailed_summary_ja": {
+        "features": "法人・担当者の検索、マスクしたプレビュー、全件情報の開示、検証済みメールや携帯番号の補完。リスト、営業キャンペーン、実行ログ、見込み客探索エージェント、統合受信トレイの参照と返信。",
+        "use_conditions": "提供元のアカウントおよびAPIキーが必要。提供元方針は事業者・専門職向け。名簿照合やアプリ調査で個人情報を検索・取得したわけではない。",
+        "pricing_and_limits": "無料とされるのはマスク付きプレビュー。開示、補完、キャンペーン等の連携固有の料金・クレジット消費・件数・地域条件はカード未記載。",
+        "provider_data_handling": "一般方針は連絡先の特定・補完・順位付け、利用者が選んだCRM等との共有、委託先の利用を記載。見込み客の保持は目的・正確性・法的要件等によって変動し、再接触防止のため最小限の拒否記録を残す場合がある。カード経由で送られる項目と保持日数は未検証。",
+        "purpose_search_example": "見込み企業を条件別に比較し、営業キャンペーンの返信状況を見たい",
+        "platform_connection_disclosure": "OpenAIは接続時に関連チャットやメモリを共有し得ると表示。実際の受け渡しは未検証。"
+      },
+      "runtime_tested": false,
+      "original_excerpt_en": "Requires a Gojiberry account and API key"
+    }
+  ],
+  "holds": [
+    {
+      "name": "GoCardless",
+      "status": "公開カード・ガイドを確認。MCP専用規約の本文は取得不可。"
+    }
+  ],
+  "counts": {
+    "reread": 3,
+    "direct_roster_id_match": 0,
+    "unavailable": 0,
+    "observed_slug_only": 0,
+    "version_changes": 0,
+    "fully_republished": 0,
+    "new_details": 0,
+    "installed": 0,
+    "connected": 0,
+    "operated": 0
+  },
+  "notes_ja": "既存詳細の追補。旧掲載の確認・辞書反映・実動作なし。gold-price-today、goldsainte-hotels、golfcore以降は既存監査と再照合してから確認。"
+}
