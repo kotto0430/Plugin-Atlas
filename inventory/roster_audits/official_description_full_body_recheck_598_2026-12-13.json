@@ -1,0 +1,178 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 598,
+  "observed_on": "2026-12-13",
+  "basis_commit": "d0ed1f21a46b97571ff9f9b020474775409276b1",
+  "entries": [
+    {
+      "name": "Gateway Tariff Calculator",
+      "provider": "Gateway Lines",
+      "category": "Business & Operations",
+      "current_official_plugin_id": "plugin_asdk_app_6a754e3ed8b48191aa0e6761af6cd872",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a754e3ed8b48191aa0e6761af6cd872?search=a&locale=id-ID",
+      "roster_id": null,
+      "historical_candidate_evidence": {
+        "file": "inventory/B013_business/page06.json",
+        "row_id": "p06L22",
+        "status": "旧掲載ID・提供元未確認"
+      },
+      "identity_status": "exact_current_official_id_and_provider_match_to_dot_record; historical_roster_id_not_confirmed",
+      "previous_version": "1.0.0",
+      "current_version": "1.0.0",
+      "version_comparison": "unchanged",
+      "original_language": "en",
+      "ui_language": "id",
+      "observed_on": "2026-12-13",
+      "origin": "Dot",
+      "existing_detail_path": "inventory/plugin_details/gateway-tariff-calculator_2026-12-08.json",
+      "official_body_observation": "full_public_description_visible_in_indexed_official_page; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no full-republication permission identified for directory text",
+      "terms_url": "https://gatewaylines.com/terms",
+      "privacy_url": "https://gatewaylines.com/privacy",
+      "provider_source_urls": [
+        "https://tariff.gatewaylines.com/faq",
+        "https://tariff.gatewaylines.com/mcp"
+      ],
+      "detailed_summary_ja": {
+        "features": "品目分類HTSコードと原産国等から米国の基本関税、301条・232条・338条・セーフガード等の追加措置、AD/CVD、政府手数料や輸入総額の概算。品物からHTS候補を引き、通商政策の変更と適用予定を出典付きで照会。",
+        "use_conditions": "現行HTSと公表措置を使うと説明するが、税関の正式決定ではない。提供元FAQではAD/CVDは命令の対象範囲と生産者・輸出者等に依存し、HTS一致は要確認の警告であって最終判定ではない。提供元方針では読み取り専用、輸送や請求書へのアクセスなし。",
+        "pricing_and_limits": "提供元はMCPを無料と案内するがゲスト照会上限あり。一般Web計算機の上限を同一とせず、カード固有の件数・地域は未記載。",
+        "provider_data_handling": "提供元方針§18は認証メール、参照HTS・原産国・申告額、時刻・IPを記録し、照会記録を24か月保持すると説明。ゲストの確認済みメールは顧客管理に登録され、貨物サービス案内に使用され得る。会話全体ではなく呼出の引数を受け、別途メール認証にResend、記録にSupabaseを使う。",
+        "purpose_search_example": "アメリカへの輸入を考えていて、関税がどの措置から加算されるか概算したい",
+        "platform_connection_disclosure": "OpenAIは接続時に関連チャットやメモリを共有し得ると表示。実際の受け渡しは未検証。"
+      },
+      "runtime_tested": false,
+      "original_excerpt_en": "They are planning estimates, not customs rulings."
+    },
+    {
+      "name": "GC AI",
+      "provider": "GC AI",
+      "category": "Business & Operations",
+      "current_official_plugin_id": "plugin_asdk_app_6a57ec753e988191bcba94f5507329a2",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a57ec753e988191bcba94f5507329a2?search=a&locale=id-ID",
+      "roster_id": null,
+      "historical_candidate_evidence": {
+        "file": "inventory/B013_business/page04.json",
+        "row_id": "p04L13",
+        "status": "旧掲載ID・提供元未確認"
+      },
+      "identity_status": "exact_current_official_id_and_provider_match_to_dot_record; historical_roster_id_not_confirmed",
+      "previous_version": "2.0.0",
+      "current_version": "2.0.0",
+      "version_comparison": "unchanged",
+      "original_language": "en",
+      "ui_language": "id",
+      "observed_on": "2026-12-13",
+      "origin": "Dot",
+      "existing_detail_path": "inventory/plugin_details/gc-ai_2026-12-08.json",
+      "official_body_observation": "full_public_description_visible_in_indexed_official_page; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no full-republication permission identified for directory text",
+      "terms_url": "https://gc.ai/terms",
+      "privacy_url": "https://gc.ai/privacy",
+      "provider_source_urls": [
+        "https://gc.ai/mcp",
+        "https://gc.ai/security",
+        "https://gc.ai/blog/att-openai-legal-partnership"
+      ],
+      "detailed_summary_ja": {
+        "features": "企業内法務向け。接続したGC AIワークスペースの文書を根拠に質問へ答え、契約書・メモ・メールの下書き、社内基準に沿った赤入れ、プレイブック・自動化、ファイルや案件を扱う。既存の秘密保持契約ガイドとの照合や義務・期限の要約を例示。",
+        "use_conditions": "既存ワークスペースへの接続が前提。提供元の一般MCPガイドではGC AIへのログインと必要なツールの有効化、対応するChatGPTプランが前提。提供元はAstra for Lawと別の連携と説明。外部送信、自動化を実行できる権限範囲、地域・法域別品質は未検証。",
+        "pricing_and_limits": "カード固有の料金・利用枠・保存量の明記なし。一般ワークスペース契約とChatGPT側の利用条件を区別。",
+        "provider_data_handling": "一般方針では顧客文書・プロンプト等は処理契約と顧客指示に基づいて処理され、一部は契約で用途を制限された第三者のモデル事業者へ。接続アプリの内容を学習や微調整に使わないと説明。ChatGPTへ戻されるデータの全範囲、保持期間・機密保持上の扱いは個別未確認。",
+        "purpose_search_example": "NDA案を社内のプレイブックと照合し、規定と違う条項を見つけたい",
+        "platform_connection_disclosure": "OpenAIは接続時に関連チャットやメモリを共有し得ると表示。実際の受け渡しは未検証。"
+      },
+      "runtime_tested": false,
+      "original_excerpt_en": "Review and redline agreements"
+    },
+    {
+      "name": "GdeNaMore smeštaj",
+      "provider": "MARKO RATIC",
+      "category": "Travel",
+      "current_official_plugin_id": "plugin_asdk_app_6ad2844b861c8191b2a5fcf40437c32d",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad2844b861c8191b2a5fcf40437c32d?search=a&locale=id-ID",
+      "roster_id": null,
+      "historical_candidate_evidence": {
+        "file": "inventory/B010_travel/page07_review.csv",
+        "row_id": "p07L17",
+        "status": "旧掲載ID・提供元未確認"
+      },
+      "identity_status": "exact_current_official_id_and_provider_match_to_dot_record; historical_roster_id_not_confirmed",
+      "previous_version": "1.0.0",
+      "current_version": "1.0.0",
+      "version_comparison": "unchanged",
+      "original_language": "en",
+      "ui_language": "id",
+      "observed_on": "2026-12-13",
+      "origin": "Dot",
+      "existing_detail_path": "inventory/plugin_details/gdenamore-smestaj_2026-12-08.json",
+      "official_body_observation": "full_public_description_visible_in_indexed_official_page; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no full-republication permission identified for directory text",
+      "terms_url": "https://www.gdenamore.com/sr/terms_of_use",
+      "privacy_url": "https://www.gdenamore.com/sr/privacy",
+      "provider_source_urls": [
+        "https://www.gdenamore.com/en/privacy"
+      ],
+      "detailed_summary_ja": {
+        "features": "目的地・宿の種類・設備・日付・参考価格から有効な宿泊掲載を探し、施設と部屋を比較。写真や動画を表示し、掲載詳細や電話連絡先を開く。チャットで問い合わせを準備して確認画面を出す。",
+        "use_conditions": "カードは明示確認後に問い合わせを送れると説明。価格・空きは宿の運営者に要確認で、問い合わせは予約確定そのものではない。カード例はモンテネグロの宿。掲載地域全体・送信の実動作は未検証。",
+        "pricing_and_limits": "カードには宿ごとの参考価格のみ。連携料金、上限、税・取消条件は未記載。",
+        "provider_data_handling": "提供元方針では検索引数を処理するが連携DBに検索条件を保存しない。送信時は氏名、メール、電話番号、文面を既存の問い合わせ系統で処理し連絡先を宿の運営者へ。ホストのアクセスログ最長53週、限定診断ログ最長52週。成功した呼出の種類・時刻等は統計に利用。動画を開くとYouTubeが配信に必要な情報を受け得る。",
+        "purpose_search_example": "海の近くで駐車場付きの宿を見比べ、空きを聞く文面を先に確認したい",
+        "platform_connection_disclosure": "OpenAIは接続時に関連チャットやメモリを共有し得ると表示。実際の受け渡しは未検証。"
+      },
+      "runtime_tested": false,
+      "original_excerpt_en": "Prices and availability must be confirmed with the owner."
+    }
+  ],
+  "holds": [
+    {
+      "name": "Gateway Tariff Calculator",
+      "sources": [
+        "https://chatgpt.com/plugins/plugin_asdk_app_6a754e3ed8b48191aa0e6761af6cd872?search=a&locale=id-ID",
+        "https://gatewaylines.com/terms",
+        "https://gatewaylines.com/privacy",
+        "https://tariff.gatewaylines.com/faq",
+        "https://tariff.gatewaylines.com/mcp"
+      ],
+      "note_ja": "カードのAD/CVD適用説明と提供元FAQのスクリーニング限定を区別。ゲスト照会の24か月保持とメールの営業利用可能性を記録。"
+    },
+    {
+      "name": "GC AI",
+      "sources": [
+        "https://chatgpt.com/plugins/plugin_asdk_app_6a57ec753e988191bcba94f5507329a2?search=a&locale=id-ID",
+        "https://gc.ai/terms",
+        "https://gc.ai/privacy",
+        "https://gc.ai/mcp",
+        "https://gc.ai/security",
+        "https://gc.ai/blog/att-openai-legal-partnership"
+      ],
+      "note_ja": "既存GC AIワークスペースとの連携とAstra for Lawを区別。権限や守秘の範囲を推定で埋めない。"
+    },
+    {
+      "name": "GdeNaMore smeštaj",
+      "sources": [
+        "https://chatgpt.com/plugins/plugin_asdk_app_6ad2844b861c8191b2a5fcf40437c32d?search=a&locale=id-ID",
+        "https://www.gdenamore.com/sr/terms_of_use",
+        "https://www.gdenamore.com/sr/privacy",
+        "https://www.gdenamore.com/en/privacy"
+      ],
+      "note_ja": "検索条件のDB非保存、診断・アクセスログ、確認後の宿への連絡先開示は別。"
+    }
+  ],
+  "counts": {
+    "reread": 3,
+    "direct_roster_id_match": 0,
+    "unavailable": 0,
+    "observed_slug_only": 0,
+    "version_changes": 0,
+    "fully_republished": 0,
+    "new_details": 0,
+    "installed": 0,
+    "connected": 0,
+    "operated": 0
+  },
+  "notes_ja": [
+    "公式公開カード本文3件を再確認。旧名簿との同一性は未確定。"
+  ]
+}
