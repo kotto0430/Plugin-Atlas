@@ -1,0 +1,153 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 632,
+  "observed_on": "2026-12-13",
+  "basis_commit": "c4b3673521671463a4e673755167ed42be7ee644",
+  "entries": [
+    {
+      "name": "HelpDol",
+      "provider": "DANIEL DE OLIVEIRA LOPES",
+      "category": "Finance",
+      "current_official_plugin_id": "plugin_asdk_app_6a2b0a7c83208191ac471f0abf642f0e",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a2b0a7c83208191ac471f0abf642f0e?locale=id-ID",
+      "roster_id": null,
+      "historical_candidate_evidence": {
+        "file": "inventory/B009_finance/rows.csv",
+        "row_id": "p03R20",
+        "image_path": "inventory/B009_finance/evidence/page-03.png",
+        "pdf_title": "HelpDol",
+        "evidence_type": "保存済み画像の転記行と既存監査。画像再判読ではない。",
+        "status": "現行候補。旧画像の掲載ID・提供元は未確定。"
+      },
+      "identity_status": "exact_current_official_id_and_provider_match_to_dot_record; historical_roster_id_not_confirmed",
+      "previous_version": "2.0.1",
+      "current_version": "2.0.1",
+      "version_comparison": "unchanged",
+      "original_language": "en",
+      "ui_language": "id",
+      "observed_on": "2026-12-13",
+      "origin": "Dot",
+      "existing_detail_path": "inventory/plugin_details/helpdol_2026-12-09.json",
+      "official_body_observation": "full_public_description_visible_in_indexed_official_page; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no full-republication permission identified for directory text",
+      "terms_url": "https://helpdol.com/terminos/",
+      "privacy_url": "https://helpdol.com/privacy/",
+      "provider_source_urls": [
+        "https://helpdol.com/"
+      ],
+      "detailed_summary_ja": {
+        "features": "個人事業主・小規模事業者向け。提供元アプリで銀行連携し、収支を重複なく自動取込するという説明。利益・残高・資金繰り・売掛買掛・協力者ごとの支払額や要確認の振込を照会し、支払予定通知、収支の記録、協力者や顧客への領収書、会計士向け年次レポートを扱う。カード・請求リンクでの回収にも言及。",
+        "use_conditions": "銀行は本人が許可した対応機関のみ。Stripe Financial Connectionsなどを利用し、銀行パスワードの直接入力を求めないとしている。提供元のTap to Pay例は端末でStripe決済を完了する流れ。カード記載の請求リンク・カード請求の実行経路、支払予定の登録と送金の境界は未検証。",
+        "pricing_and_limits": "規約では無料・有料プランがあり有料は解約まで自動更新。ChatGPT連携の対象プラン・金額・上限、対応国・銀行・決済条件は未確認。",
+        "provider_data_handling": "連携は依頼文・処理に必要な財務データを処理し得る。明細・残高や報告書、領収書、協力者情報などは機能に応じて処理。Stripe等がカード決済を処理し、HelpDolは直接処理されるカードの番号全体を保存せず金額・状態等を受け取るとしている。OpenAI、Stripe、Supabase、通知・OCR等の委託先を列挙。原則アカウント稼働中・必要期間で法令や税務上の例外あり。個別の会話連携ログ期限は明記なし。",
+        "purpose_search_example": "個人事業の未入金と支払予定を月次キャッシュフローで確認したい",
+        "platform_connection_disclosure": "OpenAIの接続時一般案内では関連チャットやメモリを共有し得る。提供元が実際に受け取る範囲は未検証。"
+      },
+      "runtime_tested": false,
+      "original_excerpt_en": "schedule upcoming payments with reminders"
+    },
+    {
+      "name": "HemmaBo",
+      "provider": "HemmaBo",
+      "category": "Travel",
+      "current_official_plugin_id": null,
+      "current_official_url": "https://chatgpt.com/plugins/hemmabo?locale=id-ID",
+      "roster_id": null,
+      "historical_candidate_evidence": {
+        "file": "inventory/B010_travel/page03_review.csv",
+        "row_id": "p03R27",
+        "image_path": "inventory/B010_travel/evidence/page-03.png",
+        "status": "旧掲載ID未確定"
+      },
+      "identity_status": "exact_current_official_slug_and_provider_match_to_dot_record; historical_roster_id_not_confirmed",
+      "previous_version": "2.0.1",
+      "current_version": "2.0.1",
+      "version_comparison": "unchanged",
+      "original_language": "en",
+      "ui_language": "id",
+      "observed_on": "2026-12-13",
+      "origin": "Dot",
+      "existing_detail_path": "inventory/plugin_details/hemmabo_2026-12-08.json",
+      "official_body_observation": "full_public_description_visible_in_indexed_official_page; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no full-republication permission identified for directory text",
+      "terms_url": "https://www.hemmabo.com/terms",
+      "privacy_url": "https://www.hemmabo.com/privacy",
+      "provider_source_urls": [
+        "https://www.hemmabo.com/pricing"
+      ],
+      "detailed_summary_ja": {
+        "features": "地域・日程から宿主自身の貸別荘サイトを探し、公開仕様VRPの署名を確認して、宿の料金・空室・条件をまとめ公式予約リンクに案内する。署名の確認は宿の品質・返金・保険や本人確認の保証とは別。マーケットプレイスではない。",
+        "use_conditions": "ChatGPTカードは予約・決済はホスト側、ChatGPT外と明記。提供元規約§18もホストの予約ページと記載。一方、提供元プライバシー§11では宿主が有効にした場合に一般のMCP経由でAIから予約・決済できると記載。別経路・提供範囲の可能性を残し、現行のChatGPT版に取引機能があるとは判定しない。",
+        "pricing_and_limits": "予約コミッションなしと明記。ホスト向けサイト料金は1物件月39米ドル、少なくとも1カ月無料、最初の100ホストは6カ月無料と掲載。独自ドメイン、Stripe処理手数料、宿泊代は別。ゲスト検索枠・実際の対応地域は未確認。",
+        "provider_data_handling": "方針§11では探索・署名検証は読み取り専用で個人データを通さない。条件付きの一般MCP予約では氏名・メール・任意の電話番号・言語・日付・人数・Stripeの一回用トークンを送ると記載。宿主が管理者、HemmaBoは処理者。予約時の連絡先等は原則チェックアウト180日後、支払前取消は30日、匿名化した会計記録は7年。ホストサイトのチャットや技術ログは検索用コネクタとは別。",
+        "purpose_search_example": "貸別荘を仲介サイトではなく宿主の公式サイトから探し、署名付きの料金を確認したい",
+        "platform_connection_disclosure": "OpenAIの接続時一般案内では関連チャットやメモリを共有し得る。提供元が実際に受け取る範囲は未検証。"
+      },
+      "runtime_tested": false,
+      "original_excerpt_en": "it takes no booking commission"
+    },
+    {
+      "name": "Hermes IA",
+      "provider": "Valter da Silva Junior",
+      "category": "Business & Operations",
+      "current_official_plugin_id": "plugin_asdk_app_6abc05730d2c8191b37efeccfb524c2a",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abc05730d2c8191b37efeccfb524c2a?search=a",
+      "roster_id": null,
+      "historical_candidate_evidence": {
+        "file": "inventory/B013_business/chrome_scroll_continuation_01.json",
+        "position": 69,
+        "snapshot_name": "Hermes IA",
+        "status": "別採取Chrome候補。作業名簿に未追加、当時の掲載ID・提供元は未確定。"
+      },
+      "identity_status": "exact_current_official_id_and_provider_match_to_dot_record; historical_roster_id_not_confirmed",
+      "previous_version": "2.0.1",
+      "current_version": "2.0.1",
+      "version_comparison": "unchanged",
+      "original_language": "pt",
+      "ui_language": "en",
+      "observed_on": "2026-12-13",
+      "origin": "Dot",
+      "existing_detail_path": "inventory/plugin_details/hermes-ia_2026-12-08.json",
+      "official_body_observation": "full_public_description_visible_in_indexed_official_page; no description expansion control observed",
+      "original_storage": "short_excerpt_only; no full-republication permission identified for directory text",
+      "terms_url": "https://hermes-ia.valtersjbh.workers.dev/termos",
+      "privacy_url": "https://hermes-ia.valtersjbh.workers.dev/privacidade",
+      "provider_source_urls": [],
+      "detailed_summary_ja": {
+        "features": "メンズ衣料店のWhatsApp接客向け。スクリーンショットまたは音声で聞いた内容をChatGPTで伝え、次の対応、コピー用返信案と短い理由を得る。João Tavaresの複数の販売手法について、教材の授業・ページ引用付きの説明や練習にも対応すると記載。",
+        "use_conditions": "販売店側が支払・配送・交換・お直し等の条件を先に伝え、未確認の値段・在庫・期限は保留文にする。販売員が内容・条件を確認して送信を決める。売上は保証せず、WhatsAppへの自動送信は確認されていない。提供元規約では教材の抽出・再配布は禁止。",
+        "pricing_and_limits": "提供元規約では無料。回数・地域・ChatGPT利用条件とは別。",
+        "provider_data_handling": "提供元方針によればサーバーが受け取るのは手法テーマ・教材検索語だけで、ChatGPTへの会話や画像・音声、顧客名や電話番号を受け取らない。問い合わせ本文の保存やプロファイル化なしとの説明。CloudflareはIP・時刻等を一時記録し得るが日数不明。スクリーンショットはまずChatGPTに入力する経路であり、提供元も顧客の連絡先・書類を隠すよう案内。",
+        "purpose_search_example": "服が高いと言われたとき、価格や在庫を勝手に約束しないWhatsAppの返信案を作りたい",
+        "platform_connection_disclosure": "OpenAIの接続時一般案内では関連チャットやメモリを共有し得る。提供元が実際に受け取る範囲は未検証。"
+      },
+      "runtime_tested": false,
+      "original_excerpt_pt": "o que a loja não confirmou vira uma mensagem de espera"
+    }
+  ],
+  "holds": [
+    {
+      "name": "HemmaBo",
+      "status": "transaction_scope_unverified_for_chatgpt_listing",
+      "official_card_and_provider_terms": [
+        "https://chatgpt.com/plugins/hemmabo?locale=id-ID",
+        "https://www.hemmabo.com/terms"
+      ],
+      "provider_general_mcp_policy": "https://www.hemmabo.com/privacy",
+      "notes_ja": "現在のChatGPTカードの取引範囲と、一般MCPで宿主が任意に有効化する予約・決済を区別。別環境の説明で現行カードを上書きしない。"
+    }
+  ],
+  "counts": {
+    "reread": 3,
+    "direct_roster_id_match": 0,
+    "unavailable": 0,
+    "observed_slug_only": 1,
+    "version_changes": 0,
+    "fully_republished": 0,
+    "new_details": 0,
+    "installed": 0,
+    "connected": 0,
+    "operated": 0
+  },
+  "notes_ja": "旧掲載IDの確定、辞書登録、接続・取引なし。次はHeybonds Practice Room、Heymondo、Heynakamaを重複照合。"
+}
