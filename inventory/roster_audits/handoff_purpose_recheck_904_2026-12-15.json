@@ -1,0 +1,84 @@
+{
+  "audit": "handoff_purpose_recheck",
+  "round": 904,
+  "observed_on": "2026-12-15",
+  "basis_commit": "44066129f6dd214f9a288f527c3ea11ab50c60a4",
+  "scope": "引き継ぎで挙がった3件の現行公式本文と公開方針を読む。先行ラウンドと同一版のため累計加算なし。",
+  "cards": [
+    {
+      "name": "JamFrame",
+      "id": "plugin_asdk_app_6afad6458b888191b04f61c42cc58854",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6afad6458b888191b04f61c42cc58854?locale=id-ID&search=a",
+      "version": "0.3.8",
+      "source_privacy": "https://jamframe.com/privacy/",
+      "historical_candidate": null,
+      "content_ja": "接続時に対象ワークスペースと権限を確認。テンプレートへ見出し・写真・音声等を入れてPNG/JPEG/WebP（複数ページはページ単位）、PDF、MP4をレンダー。既存のブランド素材を利用し、表やAirtable等の行ごとに処理できると案内。新規テンプレートの設計は文章・図形・自前画像の配置であり、新規イラスト生成とは別。エディターで設定したAI画像・文章レイヤーや動画音声は別工程でAIクレジットを消費。SNS公開は連携したアカウントが必要で、下書き・予約・即時投稿を区別。",
+      "caveat_ja": "旧記録のカード本文とApp欄の食い違いは過去の証拠として残す。本日の本文、能力欄、アプリ名表示は旧時点の矛盾を遡って解消しない。提供元方針はコンテンツ・出力・連携先データを学習に使わないと明記するが、ワークフロー入力・履歴や素材の保存とは別。",
+      "original_language": "en",
+      "body_available": true,
+      "runtime_tested": false
+    },
+    {
+      "name": "SlidesAI: AI PPT Maker",
+      "id": "plugin_asdk_app_6abf8a5cad4c8191b11f94979ee7d36f",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6abf8a5cad4c8191b11f94979ee7d36f?locale=id-ID&search=a",
+      "version": "1.0.3",
+      "source_privacy": "https://www.slidesai.io/privacy-policy",
+      "historical_candidate": {
+        "id": "atlas-pdf-slidesai",
+        "display_name": "SlidesAI",
+        "exact_match": false
+      },
+      "content_ja": "資料、メモ、自作原稿を元に編集可能なスライド。チャット内のエディターで本文、表、グラフ、発表者ノート等を変更。取り込んだPPTXテンプレートの利用を案内。PPTX、Google Slides、PDFに出力可能との記載。アカウントが必要で、プレゼン本体の削除やプラン変更をチャットで行えない。",
+      "caveat_ja": "提供元の接続専用方針では資料をアカウント側に保存、削除後のバックアップも30日以内に削除。PowerPointアドインの情報共有説明は別経路であり、ChatGPTからアップロードできる原稿の処理に適用しない。",
+      "original_language": "en",
+      "body_available": true,
+      "runtime_tested": false
+    },
+    {
+      "name": "Comnview",
+      "id": "plugin_asdk_app_6af05303177081918173be9785d471d6",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6af05303177081918173be9785d471d6?locale=id-ID&search=a",
+      "version": "1.0.2",
+      "source_privacy": "https://comnview.com/privacy",
+      "historical_candidate": null,
+      "content_ja": "公開Web、画面、PDFへの箇所指定コメントの整理、出典箇所の確認、返信下書き、デザイン監査。提供元アカウントにAIエージェント利用権が必要で、接続時に読み取りのみ・返信可・全権から選ぶ。返信や解決、送信等は確認後と案内し、レビュー依頼メールは最大5人。削除したページ・プロジェクト・自分のコメントは通常30日間ゴミ箱。",
+      "caveat_ja": "カードはCodexで旧版の取得・修正版のアップロードを案内する一方、ChatGPTではどちらも不可と明記。PDFの閲覧、注釈追加、元ファイルの直接編集を分ける。外部通知や権限の実動作は未確認。",
+      "original_language": "en",
+      "body_available": true,
+      "runtime_tested": false
+    }
+  ],
+  "purpose_controls_ja": [
+    {
+      "query": "自分の原稿から表も編集できるPPTXがほしい",
+      "candidate": "plugin_asdk_app_6abf8a5cad4c8191b11f94979ee7d36f"
+    },
+    {
+      "query": "同じデザインで表の行ごとに見出しを差し替えて画像を書き出したい",
+      "candidate": "plugin_asdk_app_6afad6458b888191b04f61c42cc58854"
+    },
+    {
+      "query": "PDF上のコメントを集めて返事案を用意したい",
+      "candidate": "plugin_asdk_app_6af05303177081918173be9785d471d6"
+    },
+    {
+      "query": "PDFのコメントに沿って、このChatGPTプラグインで元ファイルを書き換えたい",
+      "candidate": null
+    }
+  ],
+  "counts": {
+    "card_comparisons": 3,
+    "reread": 0,
+    "new_details": 0,
+    "first_directory_confirmations": 0,
+    "fully_republished": 0,
+    "connected": 0,
+    "installed": 0,
+    "operated": 0
+  },
+  "notes_ja": [
+    "公式IDは現行カードの識別子であり、SlidesAIの旧名簿との結び付けを確定しない。JamFrame/Comnviewは今回の完全一致検索では現行名簿中に該当表示名なし。",
+    "次回はクリエイティブの基準CSVから未照合の名前候補を抽出し、今回の3製品は繰り返さない。辞書・公開変更なし。"
+  ]
+}
