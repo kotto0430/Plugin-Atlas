@@ -1,0 +1,132 @@
+{
+  "audit": "creative_same_name_outputs",
+  "round": 901,
+  "observed_on": "2026-12-15",
+  "basis_commit": "5a4d113ac3572a2e6e81a623babd6c11804dddd3",
+  "source_audit": "inventory/roster_audits/roster_name_collisions_2026-12-09.json",
+  "cases": [
+    {
+      "display_name": "Thumbnail Maker",
+      "historical_candidate": {
+        "id": "atlas-pdf-thumbnail-maker",
+        "position": 526,
+        "exact_match": false
+      },
+      "cards": [
+        {
+          "id": "plugin_asdk_app_6ae318be82448191b29ba39b45151e71",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae318be82448191b29ba39b45151e71?locale=id-ID&search=a",
+          "provider": "MegaScenes",
+          "version": "1.0.1",
+          "summary_ja": "動画の題名・場面・短い文字から16:9の新規画像。添付スクリーンショットの加工やYouTube投稿は不可。提供元アカウント要・意図確認後に生成し、ライブラリへ保存。料金と保持の具体値はカードで未確認。",
+          "privacy": "https://megascenes.com/legal/privacy",
+          "original_language": "en",
+          "body_available": true,
+          "runtime_tested": false
+        },
+        {
+          "id": "plugin_asdk_app_6b05f14e49b08191b1d558d8cf5c83dc",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6b05f14e49b08191b1d558d8cf5c83dc?locale=id-ID&search=a",
+          "provider": "Penova Labs LLC",
+          "version": "1.0.0",
+          "summary_ja": "手持ち写真を中央で切り抜き、最大80文字のタイトルを重ねて1280×720のJPG/PNGに出力。提供元の方針では写真・写真名・文言・出力はブラウザ内。タイトル位置・形式・サンプル選択はプリセットURLや履歴に残り得る。Cloudflareは技術メタデータを処理。",
+          "privacy": "https://thumbnail-maker.chajian2.workers.dev/info",
+          "original_language": "en",
+          "body_available": true,
+          "runtime_tested": false
+        },
+        {
+          "id": "plugins_6ab02545e8108191b22e6f3631922a51",
+          "url": "https://chatgpt.com/plugins/plugins_6ab02545e8108191b22e6f3631922a51?locale=id-ID&search=a",
+          "provider": "Syed Fasih Haider Raza Rizvi",
+          "version": "1.1.0",
+          "summary_ja": "構図案、文字・配色、既存案の講評、CTR改善案、各媒体の寸法、比較案を支援。アフィリエイトリンクの可能性あり。画像出力、YouTube実績の読み取り、アップロードを本文だけで確定しない。",
+          "privacy": null,
+          "original_language": "en",
+          "body_available": true,
+          "runtime_tested": false
+        }
+      ],
+      "purpose_tests_ja": [
+        {
+          "query": "手持ちの写真にタイトルだけ入れてサムネを出したい",
+          "candidate": "plugin_asdk_app_6b05f14e49b08191b1d558d8cf5c83dc"
+        },
+        {
+          "query": "動画のあらすじから新しい16:9サムネを作りたい",
+          "candidate": "plugin_asdk_app_6ae318be82448191b29ba39b45151e71"
+        },
+        {
+          "query": "今のサムネを見直す観点を知りたい",
+          "candidate": "plugins_6ab02545e8108191b22e6f3631922a51"
+        },
+        {
+          "query": "ChatGPTからYouTubeにサムネを反映してほしい",
+          "candidate": null
+        }
+      ]
+    },
+    {
+      "display_name": "Logo Generator",
+      "historical_candidate": {
+        "id": "atlas-pdf-logo-generator",
+        "position": 394,
+        "exact_match": false
+      },
+      "cards": [
+        {
+          "id": "plugin_asdk_app_6ae33855cbcc819181a36729075da163",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae33855cbcc819181a36729075da163?locale=id-ID&search=a",
+          "provider": "ManyMotions",
+          "version": "1.0.1",
+          "summary_ja": "名称・業界・好みから最大4案。連携先既存クレジットを消費し、結果はMedia Forgeで確認・再生成・保存。ラスターPNGで、編集用ベクターや商標確認なし。一般方針はアカウント・プロジェクトの記録を必要な間保持とするが、この操作の具体保存期間は未確認。",
+          "privacy": "https://manymotions.com/privacy",
+          "original_language": "en",
+          "body_available": true,
+          "runtime_tested": false
+        },
+        {
+          "id": "plugins_6a83056fe3608191a0ec6dc109bfa9a6",
+          "url": "https://chatgpt.com/plugins/plugins_6a83056fe3608191a0ec6dc109bfa9a6?locale=id-ID&search=a",
+          "provider": "B12",
+          "version": "1.0.1",
+          "summary_ja": "用途と任意の名称をもとにロゴをプレビューし、SVG/PNGをZIPで渡す案内。名称ありなら横組みと正方形アイコン、なしなら文字のないマーク。配色をそろえたB12サイト作成は別機能で、自動公開や無償運用は未確認。SVG形式を商標クリアランスや商用権と同一視しない。",
+          "privacy": null,
+          "original_language": "en",
+          "body_available": true,
+          "runtime_tested": false
+        }
+      ],
+      "purpose_tests_ja": [
+        {
+          "query": "ロゴ候補を何案かPNGで作りたい",
+          "candidate": "plugin_asdk_app_6ae33855cbcc819181a36729075da163",
+          "condition": "既存提供元クレジット消費。価格未確認。"
+        },
+        {
+          "query": "文字なしのロゴマークをSVGでほしい",
+          "candidate": "plugins_6a83056fe3608191a0ec6dc109bfa9a6",
+          "condition": "カードにはSVGを案内。実ファイルまたは内部のベクター構造は未検証。"
+        },
+        {
+          "query": "そのまま商標登録できるロゴを作りたい",
+          "candidate": null
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "card_comparisons": 5,
+    "reread": 0,
+    "first_directory_confirmations": 0,
+    "new_details": 0,
+    "fully_republished": 0,
+    "installed": 0,
+    "connected": 0,
+    "operated": 0
+  },
+  "notes_ja": [
+    "全5掲載で既存の詳細および当該IDの旧監査を照合。用途比較は本文確認累計の増分に加えない。2名称の旧行は対応未確定。",
+    "次回はPoster Maker / Image Generatorの同名行から番号の混同と用途を確認する。辞書、翻訳、配信なし。"
+  ]
+}
