@@ -1,0 +1,120 @@
+{
+  "audit": "favorites_collision_recheck",
+  "round": 899,
+  "observed_on": "2026-12-15",
+  "basis_commit": "9d75511aa35ee872fe5d61910e21c979ac1e23c8",
+  "source_audit": "inventory/roster_audits/roster_name_collisions_2026-12-09.json",
+  "scope": "既存カード4件とお気に入り取り込みのID解決式だけを読み取り検証。変更なし。実アプリ・実ブラウザ・利用者データは未使用。",
+  "verification": {
+    "source": "index.html lines 64 and 191 on basis_commit",
+    "branches_with_same_lookup_rule": [
+      "main",
+      "feature/popular-17-v3-12-20261113",
+      "dot/plugin-atlas-research"
+    ],
+    "method": "実装の byName 作成式と import の ID 解決式を抽出し、ローカルのNodeで架空のお気に入りと最小カタログを投入。現行Dot・Terraの対象名はいずれも1行。2行化は将来の仮定でNifty管理側のIDもテスト用。",
+    "tested_cases": [
+      "現行1行: Penova/Nifty販売の公式IDを入力しても既知IDに含まれないため、各名称の仮名簿行に変換される。これは確定した掲載ID対応ではない。",
+      "仮の2行: 旧仮IDを入力し、候補2件を入れ替えると最後の候補へ変換される。両名称で観察。",
+      "仮の2行: 既知の正確なPenova/Nifty販売のIDは順序を逆転しても保持される。",
+      "現状の公開mainに対象2名称の厳密一致の行は確認されなかった。公開環境での発生確認ではない。"
+    ]
+  },
+  "cases": [
+    {
+      "display_name": "Pixel Art Maker",
+      "roster_row": {
+        "id": "atlas-pdf-pixel-art-maker",
+        "position": 855,
+        "confirmed": false
+      },
+      "cards": [
+        {
+          "id": "plugin_asdk_app_6ae3183b03648191809ad7a22274e03c",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae3183b03648191809ad7a22274e03c?locale=id-ID&search=a",
+          "provider": "MegaScenes",
+          "version": "1.0.1",
+          "summary_ja": "文章指示から8/16ビット風の静止画像を生成する案内。生成には提供元アカウントと確認が必要で、画像がライブラリに保存される。ゲーム用スプライトシートやアニメ書き出しではない。"
+        },
+        {
+          "id": "plugin_asdk_app_6b06e624f2a481919107313c235a57fb",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6b06e624f2a481919107313c235a57fb?locale=id-ID&search=a",
+          "provider": "Penova Labs LLC",
+          "version": "1.0.0",
+          "summary_ja": "グリッドを手で塗り、消去・取り消し・透過PNG書き出しができるエディター。方針では絵はブラウザ内、サイズ・背景などの設定はサーバーへ、URL履歴に残り得る。Cloudflareはリクエスト情報を処理。",
+          "privacy": "https://pixel-art-maker.chajian2.workers.dev/info"
+        }
+      ],
+      "purpose_search_controls_ja": [
+        {
+          "query": "プロンプトからドット絵を生成したい",
+          "candidate": "MegaScenes"
+        },
+        {
+          "query": "手でドット絵を描いて透過PNGで保存したい",
+          "candidate": "Penova Labs LLC"
+        },
+        {
+          "query": "ゲーム用のスプライトシートを出力したい",
+          "candidate": null
+        }
+      ]
+    },
+    {
+      "display_name": "Nifty",
+      "roster_row": {
+        "id": "atlas-pdf-business-p01r17",
+        "position": 3363,
+        "confirmed": false
+      },
+      "cards": [
+        {
+          "id": null,
+          "url": "https://chatgpt.com/plugins/nifty?locale=id-ID&search=a",
+          "provider": "Nifty Technologies, Inc",
+          "version": "1.0.0",
+          "summary_ja": "仕事のタスク・担当・期限の作成や進捗照会、ワークスペースへの更新を案内。第三者に共有され得るチーム作業。公開カードの不透明IDは未確認。",
+          "privacy": "https://niftypm.com/privacy/"
+        },
+        {
+          "id": "plugin_asdk_app_6a73e4d5bcf0819198829ebfccd0b014",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a73e4d5bcf0819198829ebfccd0b014?locale=id-ID&search=a",
+          "provider": "Nifty",
+          "version": "5.0.0",
+          "summary_ja": "連携済み販売者の在庫、注文、経費と売上を確認し、商品の編集・出品情報の更新も案内。購入者向けに中古品を横断検索する機能は確認していない。",
+          "privacy": "https://nifty.ai/privacy-policy"
+        }
+      ],
+      "purpose_search_controls_ja": [
+        {
+          "query": "チームのプロジェクトの期限切れタスクを見たい",
+          "candidate": "Nifty Technologies, Inc"
+        },
+        {
+          "query": "自分のフリマ出品の在庫と利益を見たい",
+          "candidate": "Nifty（販売者向け）"
+        },
+        {
+          "query": "中古品を探して買いたい",
+          "candidate": null
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "card_comparisons": 4,
+    "reread": 0,
+    "first_directory_confirmations": 0,
+    "new_details": 0,
+    "fully_republished": 0,
+    "unavailable": 0,
+    "installed": 0,
+    "connected": 0,
+    "operated": 0
+  },
+  "notes_ja": [
+    "本文・提供元は比較したが、既存の本文確認記録と版が同じため再確認累計へ加算しない。",
+    "将来の検証条件：旧IDからの確定対応を別表で持ち、同名のみの入力を勝手に割り当てない。既知の正確なIDを保持し、旧名簿が未確定なら候補選択または保留。並び順反転、未照合ID、正確なIDの3条件を回帰テストにする。",
+    "次回候補：Text to Speechの3掲載とGIF Makerの2掲載。アプリは接続せず、原文転載・辞書・実装の変更なし。"
+  ]
+}
