@@ -1,0 +1,147 @@
+{
+  "audit": "creative_input_output_boundaries",
+  "round": 900,
+  "observed_on": "2026-12-15",
+  "basis_commit": "16ebd1b309f32d1767974418839b6513f6eea38a",
+  "source_audits": [
+    "inventory/roster_audits/roster_name_collisions_2026-12-09.json",
+    "inventory/roster_audits/favorites_collision_recheck_899_2026-12-15.json",
+    "inventory/roster_audits/official_description_full_body_recheck_896_2026-12-15.json"
+  ],
+  "cases": [
+    {
+      "display_name": "Text to Speech",
+      "historical_candidate": {
+        "id": "atlas-pdf-text-to-speech",
+        "position": 537,
+        "exact_match": false
+      },
+      "cards": [
+        {
+          "id": "plugin_asdk_app_6ae3178b45e48191a76e8f546c3285a9",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae3178b45e48191a76e8f546c3285a9?locale=id-ID&search=a",
+          "provider": "MegaScenes",
+          "version": "1.0.1",
+          "summary_ja": "原稿から多言語のナレーション音声を作る。提供元アカウント要、確認後に実行され音声は提供元ライブラリ保存。声の複製や添付音声の編集は不可。カードには日本語の音声一覧や上限・料金の明記なし。",
+          "privacy": "https://megascenes.com/legal/privacy",
+          "original_language": "en",
+          "body_available": true,
+          "runtime_tested": false
+        },
+        {
+          "id": "plugin_asdk_app_6b05d752b2e881918746df9b759cc3f1",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6b05d752b2e881918746df9b759cc3f1?locale=id-ID&search=a",
+          "provider": "Penova Labs LLC",
+          "version": "1.0.2",
+          "summary_ja": "英語1,200文字まで、合成音声2種と速度調整、24 kHz/16-bitモノラルWAV、初回約42MB。方針上、原稿・音声はブラウザ内で処理。ChatGPTプリセットは声・速度・サンプル指定をURLに含め、履歴やCloudflareのリクエスト処理に残り得る。",
+          "privacy": "https://text-to-speech-studio.pages.dev/info",
+          "original_language": "en",
+          "body_available": true,
+          "runtime_tested": false
+        },
+        {
+          "id": "plugins_6ab16339832c81919b8c903a3b4fc778",
+          "url": "https://chatgpt.com/plugins/plugins_6ab16339832c81919b8c903a3b4fc778?locale=id-ID&search=a",
+          "provider": "Syed Fasih Haider Raza Rizvi",
+          "version": "1.0.0",
+          "summary_ja": "読み上げ原稿、発音やSSMLの設定、分割・字幕・利用ツールの助言。アフィリエイトリンクを含む場合あり。この掲載内での音声生成やDLを確約する根拠にはしない。",
+          "privacy": null,
+          "original_language": "en",
+          "body_available": true,
+          "runtime_tested": false
+        }
+      ],
+      "purpose_tests_ja": [
+        {
+          "query": "短い英語の原稿をブラウザ内で読み上げ、WAVにしたい",
+          "candidate": "plugin_asdk_app_6b05d752b2e881918746df9b759cc3f1"
+        },
+        {
+          "query": "自分の日本語原稿から音声を作りたい",
+          "candidate": "plugin_asdk_app_6ae3178b45e48191a76e8f546c3285a9",
+          "condition": "多言語対応の候補。日本語の声・出力検証は未確認。Penovaは英語限定。助言のみのカードを実出力としない。"
+        }
+      ]
+    },
+    {
+      "display_name": "GIF Maker",
+      "historical_candidate": {
+        "id": "atlas-pdf-gif-maker",
+        "position": 522,
+        "exact_match": false
+      },
+      "cards": [
+        {
+          "id": "plugin_asdk_app_6b05e8ec3c40819187a059ee79acd3f8",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6b05e8ec3c40819187a059ee79acd3f8?locale=id-ID&search=a",
+          "provider": "Penova Labs LLC",
+          "version": "1.0.0",
+          "summary_ja": "手持ちのPNG/JPEG/WebP 2〜16枚を並べてフレーム時間・サイズを指定し、ループGIFを書き出す。最初の画像で縦横比を決め、余白・透過画素は白で描画。提供元の方針では画像・順序・出力はブラウザ内だが、設定URLと技術情報の扱いは別。動画や文章からの生成、透過維持の根拠なし。",
+          "privacy": "https://gif-maker.chajian2.workers.dev/info",
+          "original_language": "en",
+          "body_available": true,
+          "runtime_tested": false
+        },
+        {
+          "id": "plugins_6ab3981f1a1c8191b972e4cfb1154cac",
+          "url": "https://chatgpt.com/plugins/plugins_6ab3981f1a1c8191b972e4cfb1154cac?locale=id-ID&search=a",
+          "provider": "Syed Fasih Haider Raza Rizvi",
+          "version": "1.0.0",
+          "summary_ja": "テキスト・画像・動画からのGIFを用途に掲げ、構成、プロンプト、変換、圧縮などのSkillsを並べる。アフィリエイトリンクが出る場合あり。素材アップロードから完成ファイルまでをこの掲載内で直接処理することは未検証。",
+          "privacy": null,
+          "original_language": "en",
+          "body_available": true,
+          "runtime_tested": false
+        }
+      ],
+      "purpose_tests_ja": [
+        {
+          "query": "自分の4枚のWebPを並べてループGIFにしたい",
+          "candidate": "plugin_asdk_app_6b05e8ec3c40819187a059ee79acd3f8"
+        },
+        {
+          "query": "動画から透過を保ったGIFを書き出したい",
+          "candidate": null,
+          "condition": "Penovaは静止画入力・白背景。Fasihの汎用助言は実出力の裏付けにしない。"
+        }
+      ]
+    },
+    {
+      "display_name": "AI Manga Studio",
+      "current_official_plugin_id": "plugin_asdk_app_6ac2b6e0c4e4819189213b9811c7debe",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac2b6e0c4e4819189213b9811c7debe",
+      "provider": "株式会社プロスパーワン",
+      "version": "1.0.5",
+      "manual": "https://ai-manga-s.com/manual/",
+      "terms": "https://ai-manga-s.com/terms",
+      "historical_roster_id_confirmed": false,
+      "runtime_tested": false,
+      "purpose_tests_ja": [
+        {
+          "query": "選べる吹き出しのセリフ1行だけ直し、絵は描き直したくない",
+          "candidate": "連携済みStudioのアカウントに保存されている、吹き出しが別要素の作品。編集機能の記載はあるが書き出しの画素不変は未検証。"
+        },
+        {
+          "query": "既存WebPの絵に描かれたセリフを、元の絵を変えずテキスト編集したい",
+          "candidate": null,
+          "condition": "ページ画像の配置とテキスト要素の編集は別。マニュアルは絵に直接描き込んだ文字を選べないと明記。画像取り込みで旧文字のレイヤーが復元される根拠なし。"
+        }
+      ],
+      "commercial_use_ja": "提供元規約第5条8〜12項。2026-12-15以降にStudioで作成した作品等の商用利用は提供元有料プランが条件。Studioで外部AIを使う場合も対象。課金期間中に作った作品は解約後も商用可。無料時の作品も有料開始後に商用可。Studio外で制作した素材を取り込むだけの場合や、別途ChatGPT内のみで制作した作品に適用するとは判定しない。固有の出版・配信について法律判断なし。"
+    }
+  ],
+  "counts": {
+    "card_comparisons": 6,
+    "reread": 0,
+    "first_directory_confirmations": 0,
+    "new_details": 0,
+    "fully_republished": 0,
+    "installed": 0,
+    "connected": 0,
+    "operated": 0
+  },
+  "notes_ja": [
+    "本文は既存掲載の用途比較であり、専用調査件数の増分にしない。明示ID・提供元を軸に保持し、同名の旧行に確定統合しない。",
+    "次はThumbnail MakerまたはLogo Generatorの同名候補を分離。辞書、本番、検索実装は変更しない。"
+  ]
+}
