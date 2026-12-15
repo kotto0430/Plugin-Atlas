@@ -1,0 +1,140 @@
+{
+  "audit": "creative_same_name_outputs",
+  "round": 902,
+  "observed_on": "2026-12-15",
+  "basis_commit": "af1077a1c9359d4dd6143edb36eccc1d8f7deb53",
+  "source_audit": "inventory/roster_audits/roster_name_collisions_2026-12-09.json",
+  "cases": [
+    {
+      "display_name": "Poster Maker",
+      "historical_candidate": {
+        "id": "atlas-pdf-poster-maker",
+        "position": 404,
+        "exact_match": false
+      },
+      "cards": [
+        {
+          "id": "plugin_asdk_app_6a5f6cd1de288191a59184a231a6db7c",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5f6cd1de288191a59184a231a6db7c?locale=id-ID&search=a",
+          "provider": "POSTER APP LLP",
+          "version": "1.0.1",
+          "prior_round": 279,
+          "summary_ja": "指示からポスターを作成し、提供元アカウントに保存。提供元の外部エディターで配色・書体・画像・配置を変更可。希望者のみFacebookページに接続し、利用者確認後に投稿・予約投稿と案内。提供元方針では制作依頼とデザインをアカウントに保存。処理対象になり得る氏名・住所・電話番号などの入力は必要最小限。料金と実際の投稿動作は確認していない。",
+          "privacy": "https://mcp.posterapplab.com/privacy",
+          "original_language": "en",
+          "body_available": true,
+          "runtime_tested": false
+        },
+        {
+          "id": "plugin_asdk_app_6ae317ef6e1881919d455718c34f09c7",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae317ef6e1881919d455718c34f09c7?locale=id-ID&search=a",
+          "provider": "MegaScenes",
+          "version": "1.0.1",
+          "prior_round": 278,
+          "summary_ja": "見出し、詳細、テーマから新規の静止画像を作る。提供元アカウントで確認後に処理、出力は提供元ライブラリに保存。添付ポスターの編集、印刷は不可。版や表示が近くても提供元ごと区別。",
+          "privacy": "https://megascenes.com/legal/privacy",
+          "original_language": "en",
+          "body_available": true,
+          "runtime_tested": false
+        }
+      ],
+      "existing_hold": {
+        "id": "plugin_asdk_app_6a5f6cd1de288191a59184a231a6cb7c",
+        "prior_round": 19,
+        "provider_as_historically_recorded": "POSTER APP LLP",
+        "version_as_historically_recorded": "1.0.0",
+        "body_available": false,
+        "reason": "ID末尾a6cb7c。複数の公式URL条件で本文未取得。読めたa6db7cとは異なるIDであり、同一提供元でも代替・改版・廃止の根拠にならない。"
+      },
+      "purpose_tests_ja": [
+        {
+          "query": "作ったイベントポスターを同じサービスで開き、文字とレイアウトを直したい",
+          "candidate": "plugin_asdk_app_6a5f6cd1de288191a59184a231a6db7c"
+        },
+        {
+          "query": "手持ちの完成ポスター画像を添付して中の文字だけ直したい",
+          "candidate": null
+        },
+        {
+          "query": "ポスターを自動で確認なしにSNSに出したい",
+          "candidate": null
+        }
+      ]
+    },
+    {
+      "display_name": "Image Generator",
+      "historical_candidate": {
+        "id": "atlas-pdf-image-generator",
+        "position": 409,
+        "exact_match": false
+      },
+      "cards": [
+        {
+          "id": "plugin_asdk_app_6ae31717b7c881918840121746eb29b4",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae31717b7c881918840121746eb29b4?locale=id-ID&search=a",
+          "provider": "MegaScenes",
+          "version": "1.0.1",
+          "prior_round": 225,
+          "summary_ja": "テキスト指示から幅広い画風と縦横比の新規画像を作る。確認後に提供元アカウントで実行され、ライブラリに保存。添付写真の編集は不可。",
+          "privacy": "https://megascenes.com/legal/privacy",
+          "original_language": "en",
+          "body_available": true,
+          "runtime_tested": false
+        },
+        {
+          "id": "plugins_6a9820f831388191a56578b63e2c9ba4",
+          "url": "https://chatgpt.com/plugins/plugins_6a9820f831388191a56578b63e2c9ba4?locale=id-ID&search=a",
+          "provider": "B12",
+          "version": "1.0.0",
+          "prior_round": 11,
+          "summary_ja": "掲載用途に合う寸法、複数枚の色・照明の整合、説明用altテキストと内容に即したファイル名、文字を絵に描き込まないことを案内。B12サイト生成と、サイトへの画像アップロードは別工程。出力寸法の厳密一致やaltの自動掲載は未検証。",
+          "privacy": null,
+          "original_language": "en",
+          "body_available": true,
+          "runtime_tested": false
+        },
+        {
+          "id": "plugins_6aaf8d9264308191ab2adc694aceaf4c",
+          "url": "https://chatgpt.com/plugins/plugins_6aaf8d9264308191ab2adc694aceaf4c?locale=id-ID&search=a",
+          "provider": "The Doers Firm",
+          "version": "0.1.0",
+          "prior_round": 11,
+          "summary_ja": "媒体別のビジュアル制作や画像編集向けに、プロンプトまたは生成素材を返すと案内する。必要な条件を保つとの記載があるが、添付写真の局所編集や指示どおりの文字の維持は検証していない。",
+          "privacy": null,
+          "original_language": "en",
+          "body_available": true,
+          "runtime_tested": false
+        }
+      ],
+      "purpose_tests_ja": [
+        {
+          "query": "ウェブ用にトーンをそろえた画像3枚と代替テキストがほしい",
+          "candidate": "plugins_6a9820f831388191a56578b63e2c9ba4"
+        },
+        {
+          "query": "文章から挿絵を作りたいが元写真はない",
+          "candidate": "plugin_asdk_app_6ae31717b7c881918840121746eb29b4"
+        },
+        {
+          "query": "元写真の人物や文字を変えず背景だけ消したい",
+          "candidate": null
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "card_comparisons": 5,
+    "previous_holds_revisited": 1,
+    "reread": 0,
+    "first_directory_confirmations": 0,
+    "new_details": 0,
+    "fully_republished": 0,
+    "installed": 0,
+    "connected": 0,
+    "operated": 0
+  },
+  "notes_ja": [
+    "既存の本文確認と版、保留を再確認した比較監査。累計に重複加算しない。",
+    "次はTasteの2掲載を用途とデータ送信の観点で比較し、その後は名前だけ候補の横断照合へ戻る。"
+  ]
+}
