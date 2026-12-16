@@ -1,0 +1,66 @@
+{
+  "audit": "creative_editable_media_exports_comparison",
+  "round": 1071,
+  "observed_on": "2026-12-17",
+  "observation_timezone": "Asia/Tokyo",
+  "basis_commit": "5f1b473bbd68e3e8959b644769ec513ee90bf8df",
+  "purpose_ja": "作ったナレーションや字幕を、別のアプリで後から編集できる形で持ち出したい。",
+  "method_ja": "既確認の各公式カードと提供元のガイドを比較し、読み取りだけで確認。操作・追加認証・素材送付・出力・公開・動作検証なし。同一版の比較は本文件数に重複加算しない。",
+  "entries": [
+    {
+      "name": "Moknah",
+      "version": "1.0.2",
+      "card_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a58bb03727c8191a4607c78a18be2c6",
+      "prior_round": 1070,
+      "card_scope_ja": "原稿や文書から音声、章、登場人物別の声、間、感情、生成音声の確認とダウンロード。",
+      "provider_exports_ja": "本体Audio StudioはMP3/WAV、SRT/VTTの章別出力、全章のWAVをZIP、テキストをWord、Premiere Pro/DaVinci Resolve用のタイムラインを説明。ZIP・原稿・字幕・タイムラインは別の出力選択肢。作成前の見積もりとクレジットがあり、StudioとAPIは提供元ガイドでPro対象。",
+      "not_established_ja": "ChatGPTカード上で、すべての形式が一括で直接取得できるか、タイムラインに個別音声、字幕や声設定が埋め込まれるか、取り込み先で編集が完全に再現されるかは未確認。提供元クラウドや委託先の処理を含みうる。",
+      "sources": [
+        "https://moknah.io/en/docs/guide/audio-studio/",
+        "https://moknah.io/en/docs/guide/faq/",
+        "https://moknah.io/ja/docs/guide/introduction/",
+        "https://moknah.io/privacy/"
+      ]
+    },
+    {
+      "name": "Descript",
+      "version": "1.2.0",
+      "card_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+      "prior_round": 1057,
+      "card_scope_ja": "SRT書き出しとPremiere Pro・DaVinci Resolve・Final Cut Proに渡す編集用タイムライン。",
+      "provider_exports_ja": "公式MCP資料は文字起こし・SRTの直接出力と、EDL・AAF・SESX・Premiere XML・FCPXML・DaVinci Resolve XMLのタイムライン出力を列記。MP4を直接返す方法はないとし、公開して取得するリンクは別。提供元本体ではSRTまたはVTTの字幕ファイルと映像上に常時表示されるキャプションを区別する。",
+      "not_established_ja": "タイムラインに素材・ライセンス・字幕・音声エフェクトがすべて付属するとは限らず、取り込み先での復元は未検証。接続先のDescriptドライブにある編集可能なプロジェクトそのものと、可搬のタイムラインは同じではない。",
+      "sources": [
+        "https://www.descript.com/mcp",
+        "https://help.descript.com/hc/en-us/articles/10255811669773-Exporting-subtitles"
+      ]
+    },
+    {
+      "name": "Clypmint: AI Video Editor",
+      "version": "2.0.6",
+      "card_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aca4a8f3c848191b662e96a004679b4",
+      "prior_round": 1055,
+      "card_scope_ja": "現行カードは編集結果をChatGPT内で確認・修正し、同じプロジェクトを提供元Studioで開き編集またはダウンロード。",
+      "provider_exports_ja": "開発者資料は提供元MCPのプロジェクト交換としてPremiere、After Effects、可搬プロジェクトの出力を掲げる。提供元のChatGPT専用ガイドは同じプロジェクトをStudioで開く流れを説明。動画はアカウントに権限付きで取り込まれる。",
+      "not_established_ja": "開発者資料の交換機能が公開ChatGPTカードから直接使えるか、SRT・原稿・個々の元素材や使用効果まで取り出せるかは未確認。交換機能自体の無料表示と、動画処理・書き出しの契約要件は別。",
+      "sources": [
+        "https://clypmint.com/developers",
+        "https://clypmint.com/guides/edit-video-with-chatgpt",
+        "https://clypmint.com/legal/privacy"
+      ]
+    }
+  ],
+  "quality_rule_ja": "別アプリでの再編集をうたう場合は、タイムラインが開くこと、元の音声や素材が実際に参照できること、字幕の開始・中盤が編集後の音声と揃うこと、話者やルビの元原稿を保持できることを別々に検証する。書き出しリンクを作るために無断公開しない。",
+  "counts": {
+    "reread": 0,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "next_resume": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "『PDFや電子書籍を元の章立てのまま耳で読みたい』の用途へ。紙面の画像OCR、EPUBの本文、章のジャンプや再生速度、M4B/MP3/RSSの差を、名簿候補のSpeechify等と公式IDで照合する。"
+  }
+}
