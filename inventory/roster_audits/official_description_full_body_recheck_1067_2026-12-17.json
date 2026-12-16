@@ -1,0 +1,65 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 1067,
+  "observed_on": "2026-12-17",
+  "basis_commit": "4b809ebff6ab0e8f7a4b8d3f151648ef80bca56d",
+  "related_audit": "inventory/roster_audits/official_description_full_body_recheck_1066_2026-12-17.json",
+  "entries": [
+    {
+      "name": "CamScanner",
+      "provider": "INTSIG PTE. LTD.",
+      "category": "Productivity",
+      "current_official_plugin_id": "plugin_asdk_app_6aca088d47c48191a7e0659ecfd050ed",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aca088d47c48191a7e0659ecfd050ed",
+      "current_version": "1.0.1",
+      "previous_version": null,
+      "roster_id": null,
+      "original_language": "en",
+      "original_storage": "short_excerpt_only; full reproduction not authorized",
+      "original_excerpt_en": "saves a copy to your account by default",
+      "official_body_observation": "公開カードの説明本文を最後まで確認。説明の展開なし。転載許可が確認できないため短い抜粋のみ。",
+      "detailed_summary_ja": {
+        "features": "CamScannerアカウント内の文書を探す、ダウンロードする、既存のフォルダーに移動する。スキャンをクラウドでWordに変換する。手元のファイルを渡してスキャンを補正し、OCRによる文字抽出、PDFからExcelへの変換をする。画像改変や生成画像に関する自動評価もあるが、出力は判定の手がかりで真正性の証明ではない。",
+        "conditions": "CamScannerアカウント連携が必要。対象となる成果ファイルはダウンロードを提示し、既定ではアカウントにもコピーを保存、コピーなしを指定できると公式カードに記載。コピー不要の指定と、処理のために素材をサービスへ送らないことは別。提供元Web・モバイルのOCRは日本語を明記するが、このChatGPTプラグインの言語一覧、縦書きの順序、ルビと本文を別々に保持する機能、吹き出し・話者ラベル、具体的な上限・費用・地域は未確認。公式FAQの縦書きを見落とし得るとの注意はPDFの表変換向けであり、すべてのOCR処理に一般化しない。",
+        "data_handling": "カードがリンクする2025年8月25日発効の方針は、OCR・同期で選んだ画像や文書、変換にアップロードした文書を扱うと説明。クラウドアカウント内の既定保存とは別に、元素材・変換中間ファイル・解析結果の保持や削除と処理地域の当該連携固有条件は確認していない。提供元の別ページに2027年1月2日発効と明記された新方針があるが、確認日の現行カードに遡って適用しない。OpenAIの接続時の関連会話・メモリ共有可能性は別の説明。"
+      },
+      "privacy_url": "https://static-cdn-p.camscanner.com/policy/camscanner_ios/privacy_en-us.html",
+      "terms_url": "https://static-cdn-p.camscanner.com/policy/camscanner_ios/service_en-us.html",
+      "additional_official_source_urls": [
+        "https://www.camscanner.com/faq",
+        "https://www.camscanner.com/image-to-text",
+        "https://static-cdn-p.camscanner.com/policy/camscanner/privacy_en-us.html"
+      ],
+      "new_detail_path": "inventory/plugin_details/camscanner-intsig_2026-12-17.json",
+      "runtime_tested": false
+    }
+  ],
+  "unavailable_entries": [
+    {
+      "name": "CamScanner（同名の別掲載候補）",
+      "candidate_id": "plugin_asdk_app_69645b8c8f0c8191b5d2281e2d22dc1c",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_69645b8c8f0c8191b5d2281e2d22dc1c",
+      "status": "公式IDの直接URL・locale付きとも公開本文が読めず保留。検索断片や同名の現行1.0.1の記述では補わない。現在の版・同一提供元・公開終了を断定しない。"
+    }
+  ],
+  "comparison_context": [
+    {
+      "name": "Manga OCR（カタログ外の参考）",
+      "source_url": "https://github.com/kha-white/manga-ocr/blob/master/README.md",
+      "summary_ja": "公開README・モデルカードは日本語漫画向けで縦書き・横書き、ルビのある文字、背景との重なりなどが設計対象と説明。『ルビのある入力に耐える』ことと、ルビと親文字を個別のマークアップで抽出する機能は別。ページ全体のコマ順・吹き出しの話者特定や読みの正確さは資料で保証されない。ChatGPT掲載とは扱わず、インストールや画像の読み込みもしていない。"
+    }
+  ],
+  "quality_rule_ja": "短い縦書きの吹き出し1個と、2コマで右から読み進めるページを別々の評価にする。ルビは書かれている通りに親文字と分け、読めない箇所や発話者は未確定にし、人が原画像と突き合わせる。全文が出ることと、読み順や話者が正しいことを別の条件にする。",
+  "counts": {
+    "reread": 1,
+    "first_directory_confirmations": 1,
+    "new_detail_files": 1,
+    "new_historical_ids": 0,
+    "unavailable": 1,
+    "full_republications": 0
+  },
+  "next_resume": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "「コマごとの台詞を正しい読みで聞きたい」のため、合成音声の読みの指定、台詞ごとの話者、訂正と再出力、ローカル処理をYaps Text to Speech・AI Voiceover等の既存候補と公式資料で比較する。"
+  }
+}
