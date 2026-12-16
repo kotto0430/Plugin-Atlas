@@ -1,0 +1,89 @@
+{
+  "audit": "meeting_capture_and_distribution_comparison",
+  "round": 1064,
+  "observed_on": "2026-12-17",
+  "observation_timezone": "Asia/Tokyo",
+  "basis_commit": "5c2b57ed6a6f029d35f9f8ba222f298370bd81ef",
+  "purpose_ja": "会議の文字起こしは残したいが録音ファイルは残したくない。要約や元発言は許可した相手だけに見せたい。",
+  "method_ja": "第1060・1062・1063回に確認した公式カードと同一版を基礎に、提供元の公開サポートを比較。カード内の操作、本体設定、管理者設定を別欄で記録。利用者の環境での設定・有効化・録音・送信・閲覧は未検証。原文転載なし。",
+  "entries": [
+    {
+      "name": "Fathom AI Notetaker",
+      "version": "2.0.1",
+      "card_url": "https://chatgpt.com/plugins/plugin_asdk_app_69d88b99c5c481918e8da9225737e1e9",
+      "prior_round": 1063,
+      "card_scope_ja": "既存会議を閲覧して下書きを作る。会議の編集・削除・共有はカード上不可。",
+      "provider_capture_ja": "提供元のデスクトップには、ボットありの映像、ボットなしの映像、音声のみ、Transcript onlyがある。Transcript onlyはボットなしで文字起こし・要約を残すが音声/映像の録音ファイルは残さない。音声を取り込まずに生成する意味ではない。プラットフォーム、導入状況、管理者設定で選択肢が変わる。",
+      "notice_and_distribution_ja": "録音・文字起こしのチャット通知、ボット映像バナー、事前同意メールは適用条件が異なる。事前同意の仕組みでは外部参加者の拒否でその会議の自動取得が停止すると説明。会議終了時の自動共有設定と既存の閲覧権は別。管理者が内部参加者への自動共有を有効にすると、チーム内参加者への要約と利用可能な録音の共有は本人の設定より優先し、ボットなしにも適用。",
+      "sources": [
+        "https://help.fathom.video/en/articles/449088",
+        "https://help.fathom.video/en/articles/294272",
+        "https://help.fathom.video/en/articles/7574785",
+        "https://help.fathom.video/en/articles/15155713"
+      ]
+    },
+    {
+      "name": "Circleback",
+      "version": "2.0.1",
+      "card_url": "https://chatgpt.com/plugins/plugin_asdk_app_695308f21c648191a0dd48dc9965f4bb",
+      "prior_round": 1062,
+      "card_scope_ja": "カードは会議ノートや発言を検索する用途。一般MCPの書き込み権限と本体の録音・配布設定は別。",
+      "provider_capture_ja": "本体で音声・映像の保存をオフにしても、文字起こし・ノート・宿題・分析は生成される。処理しても終了後は音声と映像を保存しない設定で、再生・ダウンロードはできない。ボットが入る場合は保存を行わない旨をチャットに通知すると説明。保存をオフにする設定と、会議にボットを入れない設定は別。",
+      "notice_and_distribution_ja": "自動追加のフォルダーでは、条件に合う会議終了後、会議に招待されていないフォルダーメンバーにも閲覧が及ぶ。指定タグ等の既定除外もあるため実際のルールを確認する。特定の発言位置へのモーメントリンクは既に会議を見られる人に限られ、単体では権限を増やさない。",
+      "sources": [
+        "https://circleback.ai/docs/support/recording/configure-whether-meeting-recordings-are-saved",
+        "https://circleback.ai/docs/support/meetings/automatically-share-meetings",
+        "https://circleback.ai/docs/support/meetings/share-meeting-moments"
+      ]
+    },
+    {
+      "name": "Read AI",
+      "version": "3.0.1",
+      "card_url": "https://chatgpt.com/plugins/plugin_asdk_app_69af36d580288191a1bfe1e39c4e2ef0",
+      "prior_round": 1063,
+      "card_scope_ja": "既存会議の検索・読む操作と、ライブボット参加・レポート共有操作の両方が提供元およびカードに記載。",
+      "provider_capture_ja": "レポートに動画が出ないことは、処理に音声や映像を使わないという意味ではない。Readの説明では会議ボットが録音し、収録中の通知は、収録後の公開・配布と別。",
+      "notice_and_distribution_ja": "本体のReport sharingは誰がRead上で閲覧できるか、Report Distributionはメール・Slack・Teams等に何を送るかを管理。権限を限っただけでは配布やカレンダー更新が停止したとはいえない。定例会議の事前配布は前回の参加者でなく次回の招待者が対象。ライブダッシュボードを自動共有すると会議中はリンク保有者が閲覧可能との説明。管理者設定が影響する。",
+      "sources": [
+        "https://support.read.ai/hc/en-us/articles/23219401248019-How-do-I-control-meeting-report-sharing-and-distribution",
+        "https://support.read.ai/hc/en-us/articles/55230715960467-Why-is-Read-AI-recording-my-meeting",
+        "https://support.read.ai/hc/en-us/articles/15107171454739-Why-can-t-I-see-recordings-in-my-report-when-I-received-a-recording-notification-in-my-meeting"
+      ]
+    },
+    {
+      "name": "Yaps Meeting Transcription",
+      "version": "0.1.11",
+      "card_url": "https://chatgpt.com/plugins/plugins_6a685ba7e9f88191a67928b6701ed72b",
+      "prior_round": 1060,
+      "card_scope_ja": "利用権のある録音済みファイルからローカルで話者別の文字起こしを作る。会議への自動参加ではない。",
+      "provider_capture_ja": "アップロード済みの会議を自動録音する製品ではなく、既存ファイルを端末で処理する経路。元ファイルが残るため録音を保存しない方法とは別。",
+      "notice_and_distribution_ja": "ローカル文字起こしと、編集済み原稿を自分で共有する操作は別。独立したホスト型連携は素材や結果が中継を通る場合があるので、同じ非送信設定として案内しない。",
+      "sources": [
+        "https://www.yaps.ai/use-cases/meeting-transcription",
+        "https://www.yaps.ai/privacy"
+      ]
+    }
+  ],
+  "quality_rule_ja": "未収録、リアルタイムの取込み、録音の保存、BOTの参加と参加者への通知、文字起こしの保存、閲覧範囲、通知・事前配布を独立させる。「ボットなし」「録音ファイルなし」「リンクを送らない」のいずれも他の条件を保証しない。参加者同意や組織ルールへの適合をカードから保証しない。",
+  "counts": {
+    "reread": 0,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "prior_jst_day_closed_totals": {
+    "date": "2026-12-16",
+    "reread": 51,
+    "first_directory_confirmations": 9,
+    "new_detail_files": 8,
+    "unavailable": 2,
+    "cumulative_reread": 3800,
+    "detail_files_excluding_audit": 4459
+  },
+  "next_resume": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "「動画を見られない人に、台詞と映像の情報も伝えたい」の用途検索。字幕・会話原稿・映像の音声解説を分け、既存名簿から Audio Description/Descriptive Video 等を検索し、後付け解説の実際の出力と人によるレビューを確認。"
+  }
+}
