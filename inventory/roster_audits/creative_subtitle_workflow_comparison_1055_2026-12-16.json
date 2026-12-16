@@ -1,0 +1,65 @@
+{
+  "audit": "creative_subtitle_workflow_comparison",
+  "round": 1055,
+  "observed_on": "2026-12-16",
+  "basis_commit": "49e908c4e502797f90f973a5f975e04343bf8cf5",
+  "related_audit": "inventory/roster_audits/creative_bubble_edit_comparison_1054_2026-12-16.json",
+  "search_intent_ja": [
+    "動画の音声から新しく字幕を作りたい",
+    "既存の字幕の誤字や時間を直したい",
+    "動画にすでに入っている字幕をSRTにしたい",
+    "映像に焼き付いた字幕を消したい"
+  ],
+  "entries": [
+    {
+      "name": "Yaps Video Captions",
+      "version": "0.1.12",
+      "official_url": "https://chatgpt.com/plugins/plugins_6a62d3f761cc8191a80ec2c2ca87357a?locale=id-ID&search=a",
+      "existing_record": "inventory/plugin_details/yaps_video_captions_2026-11-16.json",
+      "class": "local_speech_to_burned_captioned_mp4",
+      "summary_ja": "音声をローカル処理して字幕を新規作成し、生成した字幕の誤字・区切りを直して新しいMP4に焼き込む。元の映像は変更しないとの説明。独立したSRTファイルの修復用途とは別。ローカル処理に対応するDesktop Work/Codex、Yaps本体・認証・ローカルモデル・FFmpegの準備が必要。ウェブやクラウド環境からローカルのYapsは使えないとのカード。"
+    },
+    {
+      "name": "Clypmint: AI Video Editor",
+      "version": "2.0.6",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aca4a8f3c848191b662e96a004679b4?locale=id-ID&search=a",
+      "existing_record": "inventory/roster_audits/official_description_full_body_recheck_1002_2026-12-16.json",
+      "class": "project_caption_creation_and_revision",
+      "summary_ja": "添付・直ファイルリンクの動画に字幕を追加し、時刻を指定してプロジェクト内の字幕を直せるという説明。編集可能なプロジェクトはStudioにも引き継げる。既成SRTの直接編集・書き出しや、映像に焼き付いた文字の消去を同じ機能とは扱わない。利用は既存アカウントの編集権に依存。"
+    },
+    {
+      "name": "Broadcast Captions Extractor",
+      "version": "1.0.0",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b125188cb1c8191aab78df852a79feb?locale=id-ID&search=a",
+      "existing_record": "inventory/plugin_details/broadcast-captions-extractor_2026-12-07.json",
+      "privacy_url": "https://broadcast-captions-extractor.dns-record-checker.workers.dev/privacy-policy",
+      "class": "embedded_closed_caption_to_sidecar",
+      "summary_ja": "手元のH.264/HEVC映像にデータとして入ったCEA-608/708の字幕を抽出し、SRTまたはWebVTTに出す。音声認識や画面の文字を読むOCRではない。提供元は原動画をアップロードしないと説明する一方、ChatGPT内ダウンロードでは選択した字幕テキストと時刻をChatGPTに渡す。"
+    },
+    {
+      "name": "AdsTurbo",
+      "version": "1.0.2",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aaa085f71148191b80c6220884e13f1?locale=id-ID&search=a",
+      "existing_record": "inventory/roster_audits/official_description_full_body_recheck_951_2026-12-16.json",
+      "class": "burned_text_removal_claim_media_edit",
+      "summary_ja": "完成映像に焼き付いた字幕の除去を現行カードが明示。元の画がどの程度保たれるか、作業後の字幕ファイル生成、対応言語、具体料金は未検証。送信素材は公開取得できるURLが必要と記載されるため、非公開素材のまま渡せる用途として案内しない。アカウント・クレジットが必要。旧版にあるPro条件を現行版で解除されたとは断定しない。"
+    }
+  ],
+  "unconfirmed": [
+    {
+      "class": "existing_sidecar_file_repair",
+      "summary_ja": "今回の4候補の資料は、持ち込みのSRT/VTTファイル単体を読み込み、既存のテキストや複数行の時刻を修正して同形式で返す機能を証明しない。字幕の生成後修正・抽出出力と区別して追調査。"
+    }
+  ],
+  "counts": {
+    "candidate_comparisons": 4,
+    "reread": 0,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0
+  },
+  "scope_ja": "既確認の同版を比較。ユーザーの動画・音声・字幕は未使用。接続、公開URL化、編集、課金、再掲載はなし。",
+  "next": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "既存SRT/VTT修復の現行公式カードを確認。提供元一般方針の記載だけではChatGPTカードの提供・権限を確定しない。"
+  }
+}
