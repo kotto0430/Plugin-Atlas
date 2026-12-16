@@ -1,0 +1,79 @@
+{
+  "audit": "creative_visual_audio_description_comparison",
+  "round": 1065,
+  "observed_on": "2026-12-17",
+  "observation_timezone": "Asia/Tokyo",
+  "basis_commit": "cb413df2bca9a61bc955180ef47370939851e747",
+  "purpose_ja": "映像が見えなくても、セリフ以外の動きや画面上の重要な文字まで音声で伝えたい",
+  "method_ja": "名簿と既存詳細記録を読み取り、字幕・読み上げ・別トラック・映像解説の候補を区別。公開Webでの今回の探索では、映像を解析して音声解説付き出力まで行うChatGPT公式掲載は確認できなかった。未発見は不存在を意味しない。起動、接続、素材送付、本体操作、適合性確認なし。",
+  "definition_sources": [
+    "https://www.w3.org/WAI/media/av/description/",
+    "https://www.w3.org/WAI/media/av/transcripts/",
+    "https://www.w3.org/WAI/WCAG22/Understanding/media-alternative-prerecorded.html"
+  ],
+  "definitions_ja": {
+    "caption": "セリフ・話者・重要な音を時刻付きの文字で伝える。映像でしか分からない動きや画面の文字を必ず含むとは限らない。",
+    "descriptive_transcript": "セリフ・音に加えて重要な映像情報を文字で補う。音声付き動画や再生時に有効化できる音声トラックとは別。",
+    "audio_description": "映像でしか分からない人物の行動や場面転換、画面の文字などを声で補足する。既存音声との重なりを避け、間に収まらなければ拡張版や代替の記述を検討する。"
+  },
+  "entries": [
+    {
+      "name": "Yaps Video Captions",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a62d3f761cc8191a80ec2c2ca87357a",
+      "detail_path": "inventory/plugin_details/yaps_video_captions_2026-11-16.json",
+      "prior_round": 1055,
+      "fit": "speech_to_visible_captions",
+      "summary_ja": "既存動画の発話に合わせた字幕を編集して新しいMP4に焼き込む。聞こえない音の情報を文字で補う用途とは近いが、画面の動きや文字を分析して音声解説を作成しない。ローカルのデスクトップエンジンが必要。"
+    },
+    {
+      "name": "AI Voiceover",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ace4975d98881919bca54db3f2bdb4d",
+      "detail_path": "inventory/plugin_details/ai-voiceover_2026-11-23.json",
+      "prior_round": 1057,
+      "fit": "narrate_already_written_script",
+      "summary_ja": "用意した原稿を合成音声で読みMP3を得る。原稿の目視検証、タイムコード調整や元動画への合成は別。アカウントとクレジット、出力リンクの取り扱いを確認。"
+    },
+    {
+      "name": "Alternate Audio Tracks",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b12657feb288191bd0a2b1133fdd2b9",
+      "detail_path": "inventory/plugin_details/alternate-audio-tracks_2026-12-07.json",
+      "prior_round": 1059,
+      "fit": "package_existing_synced_description_audio",
+      "summary_ja": "制作済みの同期音声を、ラベル・既定トラックつきのHLS ZIPにまとめる候補。AIで映像を分析する機能ではない。出力先のプレーヤーで音声トラックを選択できるかは未検証。"
+    },
+    {
+      "name": "Videomagic",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f3198aec808191876254ae5bd50cf1",
+      "detail_path": "inventory/plugin_details/videomagic_2026-11-15.json",
+      "prior_round": 909,
+      "fit": "not_an_audio_description_workflow",
+      "summary_ja": "現行3.0.3の公式カードはAIの回答を分かりやすい説明へ変換する動画制作を説明。検索に現れる旧表記のvideo descriptionを、既存動画に同期するアクセシビリティ音声解説とはみなさない。"
+    }
+  ],
+  "references_outside_chatgpt_directory": [
+    {
+      "name": "Microsoft AI Audio Descriptions",
+      "source_url": "https://github.com/microsoft/ai-audio-descriptions/blob/main/readme.md",
+      "summary_ja": "MP4を分析して読み上げを挿入できる間を探し、時刻付きWebVTTの原稿案を作る。人による修正後に合成音声を既存音声に混ぜたMP4を出力する。元データや下書きの保存がローカルでも、Azure Speech/Foundryを必要とするため完全オフライン・無料とは扱わない。ChatGPT掲載ではなく別プロジェクト。日本語と完成音声の品質・課金は未検証。"
+    },
+    {
+      "name": "3Play Media Audio Description",
+      "source_url": "https://docs.3playmedia.dev/reference/createdescriptions",
+      "additional_source_url": "https://support.3playmedia.com/hc/en-us/articles/115013814287-Audio-Description-Using-3Play-s-Recommendation",
+      "summary_ja": "別のサービスで動画を入稿し音声解説を注文でき、人のレビュー有無を指定する資料がある。一方、標準か拡張かを勧める同社の仕組みは音声の間だけを評価し映像内容は見ない。提供地域、価格と日本語は未確認。注文はしていない。"
+    }
+  ],
+  "quality_rule_ja": "例：無言で人物が札を置き、画面に『終了』と出る場面では、その行動と画面の文字が音声（または映像説明付き原稿）に入るか確認。意図・感情は補作しない。セリフ・効果音を覆わず、予告的なネタバレを避け、読み上げだけで筋が分かるか人が試聴する。字幕ありや別音声ありを音声解説対応や適合証明と同一視しない。",
+  "counts": {
+    "reread": 0,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "next_resume": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "「画像や漫画を見なくても、短い代替テキストで内容がわかる」を、静止画の代替テキスト、画像内文字の文字起こし、コマ順と話者の付いた原稿へ分け、既存名簿から公式IDと出力例を探す。"
+  }
+}
