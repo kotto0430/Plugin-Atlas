@@ -1,0 +1,98 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 1073,
+  "observed_on": "2026-12-17",
+  "basis_commit": "af55aea36d19b484070089b7a1b2a798cbe214c9",
+  "related_audit": "inventory/roster_audits/official_description_full_body_recheck_1072_2026-12-17.json",
+  "entries": [
+    {
+      "name": "CloudConvert",
+      "provider": "Lunaweb GmbH",
+      "category": "Productivity",
+      "current_official_plugin_id": "plugin_asdk_app_6a5767a72d2881919c2f45a7d6206298",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5767a72d2881919c2f45a7d6206298",
+      "current_version": "1.0.0",
+      "previous_version": null,
+      "roster_id": null,
+      "unresolved_roster_candidate": {
+        "row_id": "p02R09",
+        "source": "inventory/B003_verified/rows.csv",
+        "reason": "同名のみ、旧掲載IDなし"
+      },
+      "original_language": "en",
+      "original_storage": "short_excerpt_only; full reproduction not authorized",
+      "original_excerpt_en": "Add OCR text layers to scanned PDFs",
+      "official_body_observation": "公開カード本文を末尾まで確認。追加の説明展開なし。転載許可未確認のため短い抜粋のみ。",
+      "privacy_url": "https://cloudconvert.com/privacy",
+      "additional_official_source_urls": [
+        "https://cloudconvert.com/docs/integrations/mcp-server",
+        "https://cloudconvert.com/docs/operations/pdf-operations",
+        "https://cloudconvert.com/pdf-ocr"
+      ],
+      "detailed_summary_ja": {
+        "features": "文書・画像・音声・動画・電子書籍・アーカイブを変換し、PDF・PNG・JPGの圧縮、PDFの結合・回転・分割・指定ページ抽出、検索可能なOCRテキスト層の追加を行う。サムネイル、透かし、アーカイブ作成、Webページの画像/PDF化、メタデータの読み書き、PDFの保護・権限管理、PDF/AやPDF/Xへの変換も記載。複数段階の処理を組み合わせ、進捗・残クレジットをChatGPTから確認し、出力をリンクで取得する。加えてメディア変換用の詳細設定や対応コマンドの説明がある。",
+        "conditions": "提供元ガイドはCloudConvertアカウントのOAuth、ホスト型サーバーでのファイル処理と説明。クライアントによって添付や機能の利用可否が異なる。OCR出力は文字層つきPDFで、別テキストやページ番号付きの読み順を保証しない。APIには認識言語を指定する例があるが、ChatGPTで日本語・縦書き・ルビ指定ができるか、混在文書に正しいタグを付けるか、ファイル上限や地域は未確認。",
+        "pricing": "提供元ガイドは例外を除きファイル処理にCloudConvertクレジットを消費と説明。OCRの具体的な単価・無料枠は未確認。",
+        "data_handling": "素材はホスト型の処理サービスへ渡り、完了ファイルはHTTPSリンクで返る。公式MCPガイドはリンク有効24時間、現行方針はファイルの手動削除または最長24時間後の削除を説明。アカウント、閲覧・技術ログ、決済記録、ChatGPTや手元のコピーの保持とは異なる。リンクの実アクセスや処理の個別地域は未検証。"
+      },
+      "new_detail_path": "inventory/plugin_details/cloudconvert_2026-12-17.json",
+      "runtime_tested": false
+    },
+    {
+      "name": "Adobe Acrobat",
+      "provider": "App developer（公式カード表示。Adobeの公式ヘルプで製品との関係を確認）",
+      "category": "Productivity",
+      "current_official_plugin_id": "plugin_asdk_app_6938a7d323f48191aeabaf579802bf45",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6938a7d323f48191aeabaf579802bf45",
+      "current_version": "1.0.0",
+      "previous_version": null,
+      "roster_id": null,
+      "unresolved_roster_candidate": {
+        "row_id": "p01L20",
+        "source": "inventory/B003_verified/rows.csv",
+        "reason": "同名のみ、旧掲載IDなし"
+      },
+      "original_language": "en",
+      "original_storage": "short_excerpt_only; full reproduction not authorized",
+      "original_excerpt_en": "extract text from scans with OCR",
+      "official_body_observation": "公開カード本文を末尾まで確認。追加の説明展開なし。転載許可未確認のため短い抜粋のみ。",
+      "privacy_url": "https://www.adobe.com/privacy/policy.html",
+      "additional_official_source_urls": [
+        "https://helpx.adobe.com/acrobat/web/use-acrobat-extensions/acrobat-for-chatgpt/overview.html",
+        "https://helpx.adobe.com/jp/acrobat/web/use-acrobat-extensions/acrobat-for-chatgpt/pdf-tasks-in-chatgpt.html",
+        "https://helpx.adobe.com/jp/acrobat/desktop/create-documents/scan-documents-to-pdfs/recognize-text.html",
+        "https://helpx.adobe.com/acrobat/desktop/make-pdfs-accessible/learn-about-accessible-pdfs/accessibility-features-pdfs.html"
+      ],
+      "detailed_summary_ja": {
+        "features": "PDFのページ編集・並べ替え・回転・分割・結合、ファイル形式の変換、墨消し、OCRによるスキャン文字抽出、圧縮と資料の取りまとめをカードに記載。提供元のChatGPTガイドはチャットでの処理と、プレビューからダウンロード・Adobe側エディターで編集する流れを区別。",
+        "conditions": "Acrobatデスクトップの公式手順では対象ページ範囲・元文書の言語を選んで検索・選択できるテキスト層を作成。別のオンライン版は日本語対応を明記。ChatGPTカードにはOCRの言語設定、処理結果が検索できるPDFか別のテキストか、縦書き・ルビ保持・見出しタグ・読み順の修正、ページ番号付き原稿の直接出力、ファイル上限・地域を明記しない。デスクトップ版の仕様を転記して動作確認済みとはしない。",
+        "pricing": "カード内のOCRの料金・回数、Adobeアカウント要否や別エディターの有料機能の条件は未検証。デスクトップ版やオンライン版の料金表示とは区別。",
+        "data_handling": "カードと提供元ヘルプは添付と処理済みファイルの受け取りを案内。プラットフォームの注意は接続時の関連会話・メモリ共有の可能性を示す。提供元一般方針や別製品Acrobat AI Assistantの保持時間を、この連携のOCR処理やファイル保存に当てはめない。添付文書の保存期間・処理先、ダウンロード・エディター保存後の保持、リンクを開ける範囲は未検証。"
+      },
+      "new_detail_path": "inventory/plugin_details/adobe-acrobat_2026-12-17.json",
+      "runtime_tested": false
+    }
+  ],
+  "comparison_context": [
+    {
+      "name": "CamScanner",
+      "version": "1.0.1",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aca088d47c48191a7e0659ecfd050ed",
+      "prior_round": 1067,
+      "summary_ja": "文字抽出と変換に対応するが検索可能なPDFの文字層や読み順タグはカードに明記なし。生成ファイルのアカウントへの既定保存と、処理時の素材送信は別。"
+    }
+  ],
+  "quality_rule_ja": "検索可能なPDF、ページ番号付きの原文テキスト、スクリーンリーダーが正しい順で読める構造タグは別。先頭・中盤・末尾で見えている page label とPDFのページ順序を併記し、縦書きと横書きが混ざる箇所は検索・コピー・読み上げを個別確認する。",
+  "counts": {
+    "reread": 2,
+    "first_directory_confirmations": 2,
+    "new_detail_files": 2,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "next_resume": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "『PDFの表を、数字と列見出しがずれないように表計算に入れたい』。PDF4me等の旧名簿候補と公式IDを照合し、画像からのOCR、セル・見出しの復元、元ページ参照、ローカル処理を分けて確認。"
+  }
+}
