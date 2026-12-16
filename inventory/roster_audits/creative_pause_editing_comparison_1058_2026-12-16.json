@@ -1,0 +1,82 @@
+{
+  "audit": "creative_pause_editing_comparison",
+  "round": 1058,
+  "observed_on": "2026-12-16",
+  "basis_commit": "51ceddeb29b5f7184e489125ba19428b093dca0d",
+  "purpose_ja": "昔の録音や動画から長い無音を詰めたいが、話した内容や声は変えたくない",
+  "method_ja": "現行の公開カード本文（英語、末尾まで、説明展開なし）と既存の公式本文監査を比較。短い独立要約のみ。提供元の別製品・別接続方式を区別。実行・サインイン・素材の送信・公開はしていない。既確認ID・版の比較なので再確認件数に重複加算しない。",
+  "entries": [
+    {
+      "name": "Video Audio Silence Report",
+      "version": "1.0.0",
+      "provider": "Penova Labs LLC",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6b0429dac664819197428f058da325dc",
+      "prior_round": 375,
+      "operation": "detect_report_only",
+      "summary_ja": "ローカル動画の1音声トラックのRMSしきい値と最低継続時間から静かな区間を探す。再生位置を確認し、開始・終了・長さ・メタデータをCSVで保存。言葉の有無を判断する機能ではなく、小声・息継ぎ・弱い環境音も条件により拾われる。無音区間を切った動画は出力しない。動画・CSVは端末内、任意のプリセット作成と技術ログは別（第375回）。"
+    },
+    {
+      "name": "Audio Trimmer",
+      "version": "1.0.0",
+      "provider": "Penova Labs LLC",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6b0a1267df408191a214b7f166bd8e39",
+      "prior_round": 353,
+      "operation": "manual_contiguous_audio_range",
+      "summary_ja": "MP3/WAV/M4Aから開始・終了指定の1区間を試聴し48 kHz PCM WAVへ。5分かつ48 MiB以内、モノラルかステレオ。前後の余白には向くが、録音内部の複数の間を自動で詰めたり結合したりはしない。音声は端末内、プリセット送信とメタデータの扱いは別（第353回）。"
+    },
+    {
+      "name": "Video Trimmer",
+      "version": "1.0.0",
+      "provider": "Penova Labs LLC",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6b05ec9a72748191b78329e9d4152beb",
+      "prior_round": 380,
+      "operation": "manual_contiguous_video_range",
+      "summary_ja": "ブラウザー内のMP4/MOV/WebMから時刻・再生位置で選んだ1区間を試写しMP4へ。動画はブラウザー内と説明。無音の検出・複数区間の連結はカードにない。原音のサンプル同一性、再圧縮・出力トラックは未確認。"
+    },
+    {
+      "name": "Yaps Video Clipping",
+      "version": "0.1.6",
+      "provider": "Yaps AI",
+      "url": "https://chatgpt.com/plugins/plugins_6a7e5a36f9f08191806680ae85cbbdb9",
+      "prior_round": 114,
+      "operation": "reviewable_speech_based_video_autocut",
+      "summary_ja": "話す動画から発話を検出して、無音と長い間を詰めた別MP4を出す。元ファイルは変更しない。出力前に残す正確な範囲・見込みを確認、テンポ3段階、境界の余裕を調整。変更時の再検出と完成ファイルの確認。録音のみの直接入力、長さ・拡張子・料金・地域、話者の言葉が実際に欠けないことは未確認。Yaps 2.3.848以上、サインイン済みアカウント、Auto Cutの有効状態とFFmpegが必要。Web・クラウドのChatGPTからカードのローカルエンジンには到達できない。",
+      "privacy_ja": "提供元の独立したホスト型連携では処理が接続端末で行われても、選択した素材や結果、ジョブ情報は中継を通る。方針は稼働中の中継ファイルとジョブ内容が24時間で失効とするが、接続先の保持・長く残り得るメタデータは別。この仕組みをローカルのChatGPTカードの送信挙動として読み替えない。",
+      "sources": [
+        "https://connect.yaps.ai/docs/yaps-video-clipping",
+        "https://www.yaps.ai/privacy"
+      ]
+    },
+    {
+      "name": "Descript",
+      "version": "1.2.0",
+      "provider": "Descript",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+      "prior_round": 1057,
+      "operation": "word_gap_shorten_in_cloud_project",
+      "summary_ja": "ChatGPTカードはプロジェクト内の長い間の除去を挙げる。提供元のエディター手順では、対象になる単語間の長さと残す長さを別々に指定し、周辺を聴いて個別または一括短縮できる。現行プランではAIクレジット消費。ChatGPT上で同じ各調整が露出するかは未検証。処理はDescriptプロジェクト側であり、原音のみを端末内で扱う方法とは別。Regenerateは別の再生成機能（提供元の手順では英語のみ）で、原音をそのまま残したい用途に自動で含めない。",
+      "sources": [
+        "https://www.descript.com/mcp",
+        "https://help.descript.com/hc/en-us/articles/10164807277453-Adjusting-word-gaps-in-bulk",
+        "https://help.descript.com/hc/en-us/articles/17676714027533-Use-Regenerate-to-fix-or-smooth-out-any-jumpy-abrupt-or-awkward-audio"
+      ]
+    }
+  ],
+  "quality_checks_ja": [
+    "静かな場所がわかるだけなのか、内側の無音を詰めて新しいファイルが出るかを分ける。",
+    "小声、語尾、自然な息継ぎ、音楽を消したくない場合は個々の切り口を聴く。信号が静かと判定したことは、声や意味がないことの証明ではない。",
+    "元ファイルを変更しないことと、編集された出力がビット単位で無劣化であること、合成していないことを分ける。"
+  ],
+  "counts": {
+    "reread": 0,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "next_resume": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "「動画から音声だけ取り出したい」を音声抽出、音声トラックの切替・保存、BGMと話し声の分離へ分け、Video Audio Range Export等の公式本文と既存記録を照合。"
+  }
+}
