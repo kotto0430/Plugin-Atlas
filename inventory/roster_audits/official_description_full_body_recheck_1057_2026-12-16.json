@@ -1,0 +1,83 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 1057,
+  "observed_on": "2026-12-16",
+  "basis_commit": "f2e5e6320f55e181435e1af36eb7241ad2eff022",
+  "related_audit": "inventory/roster_audits/creative_baseline_crosswalk_reconciliation_1020_2026-12-16.json",
+  "entries": [
+    {
+      "name": "Descript",
+      "provider": "Descript",
+      "category": "Creativity",
+      "current_official_plugin_id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+      "current_version": "1.2.0",
+      "previous_version": "1.1.0",
+      "roster_id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+      "identity_status": "同一掲載IDと提供元。名簿側の公式IDは既存照合で確認済み。新規カバーには加えない。",
+      "existing_detail_path": "inventory/plugin_details/descript_2026-12-07.json",
+      "original_language": "en",
+      "ui_language": "en",
+      "official_body_observation": "説明本文を末尾の用例まで確認。追加の展開表示はスキル一覧で、説明の続きではない。",
+      "original_storage": "short_excerpt_only; no permission identified for full republication",
+      "original_excerpt_en": "reduce background noise with Studio Sound",
+      "privacy_url": "https://www.descript.com/privacy",
+      "terms_url": "https://www.descript.com/terms",
+      "additional_official_source_urls": [
+        "https://www.descript.com/mcp",
+        "https://www.descript.com/studio-sound",
+        "https://www.descript.com/pricing"
+      ],
+      "detailed_summary_ja": {
+        "features": "音声・動画のファイル、対応リンクまたは既存のDescriptドライブを起点に、Underlordが後から手修正できるプロジェクトを編集。文字起こしから区間・導入・撮り直しを削る編集、言いよどみ・長い間の除去、Studio Soundによる背景雑音低減、字幕・60超言語への字幕翻訳、縦型の見どころ切り出し・話者に合わせた切り抜き。タイトル・下部テロップ・動く文字・補助映像、背景ぼかし・差し替え、視線補正、効果音、発話時にBGMを下げる調整、ドライブ内検索と文字起こしの要約・番組メモ作成。共有リンク、SRT、編集用タイムラインを用途別に出力。",
+        "use_conditions": "提供元のMCPガイドはDescriptアカウントが必要で、接続対象は1ドライブ、素材は直接アップロードか直接ファイルURL、YouTubeのURLは非対応と説明。SRT等の文字起こしとPremiere・DaVinci Resolve・Final Cut Pro等へのタイムライン出力は、映像そのものと別。提供元はMCPからMP4を直接返す機能はなく、公開操作による共有・ダウンロードURLが別経路と説明。動画・音声の全拡張子、最大長・地域、日本語認識精度は不明。",
+        "pricing_and_limits": "MCPに別料金はないと提供元が説明するが、AI操作はプランのクレジットを消費。公式プランではFreeにAIクレジット100（初回のみ）、1メディア時間/月、透かし付き720p出力の表示がある。個別のノイズ除去クレジットや無料枠での実際の可否は未確認。",
+        "data_handling": "素材・文字起こし・編集結果は提供元のプロジェクトで取り扱い、端末内だけの処理ではない。プロジェクトの保存と共有リンクを出す公開操作は別。提供元の一般方針は米国での保存処理、業務委託先への提供、改善・学習目的の取扱い、削除後の一部情報保持の可能性を説明。個別音声の学習適用や保持期間は一律に断定しない。OpenAIの接続時表示は関連チャット・メモリを共有しうる旨で、具体的な実送信を検証したものではない。",
+        "purpose_boundary": "Studio Soundは元の音の雑音・反響を減らす目的。字幕出力は音そのものを改善しない。翻訳吹替・音声再生成は別の操作で、欠けた原発話の確定的な復元ではない。"
+      },
+      "runtime_tested": false
+    }
+  ],
+  "comparison_context": [
+    {
+      "name": "Voice Rescue",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abf5999aa848191b38af7915c812118",
+      "version": "1.0.1",
+      "prior_round": 322,
+      "summary_ja": "既存のMP3/WAV 20 MBまで。Firemoonアカウント連携、声を背景音から分離し試聴・取得。字幕・文字起こし・声の複製は提供せず、アーティファクトや欠けた発話の誤復元に注意。MP4直接入力や動画書き出し、音声の長さ・価格は未確認。12/16の提供元方針はMCPで渡された引数とトークン、ChatGPT接続時の識別情報等の処理、アカウントに保存された結果はリンクを知る人に見えると明示。一般の即時削除条項から音声リンクの失効を推定しない。",
+      "privacy_url": "https://firemoon.studio/privacy",
+      "terms_url": "https://firemoon.studio/terms"
+    },
+    {
+      "name": "Yaps Audio Cleaner",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a685b8f52388191a707f88b8f5fe079",
+      "version": "0.1.11",
+      "summary_ja": "声を残してヒス・静電ノイズ・環境音を端末で処理するとのカード表示。3つの品質・速度設定、比較、複数試行、非破壊WAV書き出し。ローカルエンジンが必要でウェブ・クラウドからは使えない。動画書き出しや対応OS・費用は未確認。"
+    },
+    {
+      "name": "Audio Cleaner",
+      "provider": "Penova Labs LLC",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b05edac0b1081918782159b154f6b6e",
+      "version": "1.0.0",
+      "summary_ja": "端末内のフィルタで短い録音の定常的な50/60 Hzのハムと低い振動音を抑え、比較・任意で音量を正規化しWAVを取得。一般的な音声分離や話者の選別とは違う。"
+    },
+    {
+      "name": "AI Voiceover",
+      "provider": "ManyMotions",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ace4975d98881919bca54db3f2bdb4d",
+      "summary_ja": "元音声は処理せず、3,000文字までの原稿を合成音声で読み上げMP3のリンクを返す。生成前にクレジット表示・確認、生成には提供元アカウント。元の発話保持や声の複製の用途には合わない。"
+    }
+  ],
+  "counts": {
+    "reread": 1,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "next_resume": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "「昔の録音の無音を詰めたいが声は変えたくない」に進む。Video Audio Silence Reportなど既存記録と公式カードで、無音位置の検出、手動切り出し、元の発話を保つ自動カット、合成・補完を区別する。"
+  }
+}
