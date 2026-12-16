@@ -1,0 +1,82 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 1068,
+  "observed_on": "2026-12-17",
+  "basis_commit": "8f8e49b1ba5b4c4400d5ea5b94682a32903785f5",
+  "related_audit": "inventory/roster_audits/official_description_full_body_recheck_1067_2026-12-17.json",
+  "entries": [
+    {
+      "name": "Yaps Text to Speech",
+      "provider": "Yaps AI",
+      "category": "Productivity",
+      "current_official_plugin_id": "plugins_6a62557b4b988191b2f3d913dd618964",
+      "current_official_url": "https://chatgpt.com/plugins/plugins_6a62557b4b988191b2f3d913dd618964",
+      "current_version": "0.1.12",
+      "previous_version": null,
+      "roster_id": null,
+      "unresolved_roster_candidate": {
+        "row_id": "p07L12",
+        "source": "inventory/B003_verified/rows.csv",
+        "reason": "同名のみ、旧掲載IDなし"
+      },
+      "original_language": "en",
+      "original_storage": "short_excerpt_only; full reproduction not authorized",
+      "original_excerpt_en": "save the generated WAV or PCM file",
+      "official_body_observation": "公式カード本文を最後まで確認。説明展開なし。転載許可未確認のため短い抜粋のみ。",
+      "detailed_summary_ja": {
+        "features": "テキストまたはテキストファイルから、Yaps desktopのローカル音声を使って読み上げ・ナレーションを生成する。原稿言語に合う音声エンジンを選ぶ。英語以外には多言語音声を案内。既存の出力を守り、別のWAVまたはPCMを保存する。Yaps単体でも利用できる。",
+        "conditions": "カードはローカルで動作可能なChatGPT Desktop WorkまたはCodexを要求し、ウェブ・クラウドから端末のエンジンには到達できない。提供元のデスクトップ機能ページは日本語を含む31言語、ガイドはMac/Windowsの多言語エンジンを案内。カードに個々の音声や動作OSと日本語の組合せ、漢字の語ごとの読み指定、ルビ自動解釈、辞書・SSML、複数の話者を1ファイルに指定する機能、再生成単位、対応拡張子・長さ・地域は明記されない。初期設定・モデルの用意は必要に応じて別。",
+        "pricing": "提供元の料金ページはデスクトップProを月15米ドルまたは年144米ドル、適格者向けの7日間試用と表示。無償のブラウザー版やモバイル版とは別。カード固有の料金や利用上限は未確認。",
+        "data_handling": "LocalなYaps desktopで音声を合成するとの公式カード。提供元方針はモデル取得やアカウント・請求に通信する場合と、選択情報を外部AIに渡す接続を区別。別商品のホスト型連携では原稿や生成結果が中継を通りうる。ChatGPTの会話へ入力した原稿まで端末外に出ないとは断定しない。"
+      },
+      "privacy_url": "https://www.yaps.ai/privacy",
+      "additional_official_source_urls": [
+        "https://www.yaps.ai/features/text-to-speech",
+        "https://www.yaps.ai/blog/supertonic-3-mac-windows-setup",
+        "https://connect.yaps.ai/docs/yaps-text-to-speech",
+        "https://www.yaps.ai/pricing"
+      ],
+      "new_detail_path": "inventory/plugin_details/yaps-text-to-speech_2026-12-17.json",
+      "runtime_tested": false
+    }
+  ],
+  "comparison_context": [
+    {
+      "name": "ElevenLabs",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8d784b60cc81919aeafbfaeda5fbcf",
+      "summary_ja": "公式カードは音声生成と読み上げスキルを掲載。別のElevenAPIやStudioの公式資料に単語の置換規則や音素辞書があるが、対応モデル・方法に制約があり、同じ指定や日本語のルビ処理をChatGPTカードから呼び出せるとまでは確認できない。",
+      "sources": [
+        "https://elevenlabs.io/docs/eleven-api/guides/how-to/text-to-speech/pronunciation-dictionaries",
+        "https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices"
+      ]
+    },
+    {
+      "name": "AI Voiceover",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ace4975d98881919bca54db3f2bdb4d",
+      "prior_round": 1057,
+      "summary_ja": "ManyMotionsは3,000文字までの原稿を一つの既製音声で読み、MP3のリンクを返す。原稿への間・強調の調整を明記し、逐語固定の読み、読み辞書、複数話者を保証しない。"
+    },
+    {
+      "name": "VOICEVOX（カタログ外の参考）",
+      "source_url": "https://voicevox.hiroshiba.jp/how_to_use/",
+      "summary_ja": "日本語の読み・アクセント辞書で読みを指定でき、読みの個別修正・行の音声選択を案内。オフライン可というFAQあり。音声公開時のクレジット表記と音声別利用条件は個別に確認。ChatGPT掲載やこの環境での動作は未確認。",
+      "sources": [
+        "https://voicevox.hiroshiba.jp/qa/"
+      ]
+    }
+  ],
+  "quality_rule_ja": "原文・ルビ・人が確かめた読み上げ用台本を別に確保する。例：『外れ値』を読み上げ用に『はずれち』と指定し、用例と複数キャラの台詞を一行ずつ試聴。誤りを直した部分の再出力ができるか、表示用原文を勝手に変えないかを確認する。ルビが画面に見えることは音声に反映される証拠ではない。",
+  "counts": {
+    "reread": 1,
+    "first_directory_confirmations": 1,
+    "new_detail_files": 1,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "next_resume": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "『自分の原稿を、話者ごとに別の音声で読みたい』向けに、テキストの話者ラベル・複数音声の同時指定・台詞ごとの再出力を区別。Text to Speech、ElevenCreative、AI podcast系の候補を旧名簿と公式IDで照合する。"
+  }
+}
