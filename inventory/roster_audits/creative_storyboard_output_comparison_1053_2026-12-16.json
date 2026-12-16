@@ -1,0 +1,61 @@
+{
+  "audit": "creative_storyboard_output_comparison",
+  "round": 1053,
+  "observed_on": "2026-12-16",
+  "basis_commit": "89e1cd9a28660b10afc01056bd326c2a2a91d09f",
+  "related_audit": "inventory/roster_audits/creative_purpose_input_comparison_1052_2026-12-16.json",
+  "search_intent_ja": [
+    "自分の脚本を撮影用の絵コンテにしたい",
+    "場面の構図をいくつか見比べたい",
+    "絵コンテを短い映像につなげたい"
+  ],
+  "entries": [
+    {
+      "name": "Cinematic Storyboard",
+      "version": "1.0.0",
+      "existing_record": "inventory/plugin_details/cinematic-storyboard_2026-11-29.json",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6af322bbc018819183e7a64ff6a4c75c?locale=id-ID&search=a",
+      "provider_policy_url": "https://saaart.xyz/gpt/privacy",
+      "original_language": "en",
+      "original_storage": "summary_only",
+      "output_ja": "一場面の発想→撮影カット9種を計画し、3×3の1枚画像。レンズ・照明などの見せ方を揃える用途で、作者の長い脚本の分割、漫画ページ・動画・吹き出しの編集は確認できない。画像出力はChatGPTの画像生成の利用可否に依存。",
+      "privacy_ja": "提供元の計画サーバーには場面説明や選んだ条件が渡るが、提供元はそれらを保存・ログ保持しないと説明。ChatGPT側の会話・画像の処理は別。",
+      "runtime_tested": false
+    },
+    {
+      "name": "Storyboard Maker",
+      "version": "1.0.0",
+      "existing_record": "inventory/plugin_details/storyboard-maker_2026-12-07.json",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b08afb9bf40819191d4c53ec52814ea?locale=id-ID&search=a",
+      "provider_policy_url": "https://storyboard-maker.penova-plugins.workers.dev/info",
+      "original_language": "en",
+      "original_storage": "summary_only",
+      "output_ja": "脚本や概要→画角、長さ、動き、備考を編集できる最大8カット。端末の参考画像を追加し、A4横の撮影絵コンテPDFを出力。PDFでは文字が画像に描かれる。編集可能なのは元のカットであり、出力PDFの文字や吹き出しの編集を意味しない。提供元はエディターを無料と案内。",
+      "privacy_ja": "提供元ヘルプでは、参考画像・ローカル編集・PDFはブラウザ内。ChatGPTから送るカットの内容・タイトルなどをプリセットにし、データベースに保存しない一方、完全なリンクがあれば誰でもその内容を読めるとの説明。URLの後半がブラウザから毎回送られないことと、リンク共有による開示は別。",
+      "runtime_tested": false
+    },
+    {
+      "name": "Firemoon Storyboard Studio",
+      "version": "1.0.1",
+      "existing_record": "inventory/plugin_details/firemoon_storyboard_studio_2026-11-14.json",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abf075bfaa88191a95ac794213e6df4?locale=id-ID&search=a",
+      "provider_policy_url": "https://firemoon.studio/privacy",
+      "original_language": "en",
+      "original_storage": "summary_only",
+      "output_ja": "ショットの説明と任意の参考素材→静止画の絵コンテ2〜6枚。各カットの動画化と、短い動画2〜4本をつなぐ機能をカードで案内。キャラクターの連続性は保証されず、マンガの台詞・吹き出しを編集、複数ページの完成漫画を書き出す根拠はない。Firemoonのアカウント連携なしで開始可能とのカード表示。",
+      "privacy_ja": "共通方針では、依頼に含める素材・指示や、ゲスト利用時にも一部接続情報を受領。返却リンクを知る人がアクセスできる場合がある。別ツールやClaude向けの特定期限をこのChatGPTカードに適用せず、同カードの保持期間・無料枠は未確定。",
+      "runtime_tested": false
+    }
+  ],
+  "counts": {
+    "candidate_comparisons": 3,
+    "reread": 0,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0
+  },
+  "scope_ja": "脚本を受け取っても成果が撮影メモ、カット一覧、短い動画なら完成漫画と区別する。生成・アカウント接続・画像送信・公開・課金はしない。同版の比較のため本文確認数に重複計上しない。",
+  "next": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "次は「自作の漫画・絵の吹き出しや文字を直したい」を、作品内の独立要素編集・完成画像の部分修正・一般画像加工を分け、AI Manga Studio、既存の画像編集候補と実際の制約を照合。"
+  }
+}
