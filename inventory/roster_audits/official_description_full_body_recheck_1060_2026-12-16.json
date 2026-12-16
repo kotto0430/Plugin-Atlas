@@ -1,0 +1,61 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 1060,
+  "observed_on": "2026-12-16",
+  "basis_commit": "21fa936f2fb509ee6f01a400a822487c38b3ce75",
+  "related_audit": "inventory/roster_audits/official_description_full_body_recheck_1059_2026-12-16.json",
+  "entries": [
+    {
+      "name": "Yaps Meeting Transcription",
+      "provider": "Yaps AI",
+      "category": "Productivity",
+      "current_official_plugin_id": "plugins_6a685ba7e9f88191a67928b6701ed72b",
+      "current_official_url": "https://chatgpt.com/plugins/plugins_6a685ba7e9f88191a67928b6701ed72b",
+      "current_version": "0.1.11",
+      "previous_version": null,
+      "roster_id": null,
+      "unresolved_roster_candidate": {
+        "row_id": "p09R40",
+        "source": "inventory/B003_verified/rows.csv",
+        "reason": "同名だが旧掲載のID/URLなし"
+      },
+      "original_language": "en",
+      "ui_language": "en",
+      "original_storage": "short_excerpt_only; full reproduction not authorized",
+      "original_excerpt_en": "a timed, editable transcript with speaker labels",
+      "official_body_observation": "公開カードの説明本文を末尾まで確認。説明の展開操作なし。転載許可未確認のため抜粋のみ。",
+      "privacy_url": "https://www.yaps.ai/privacy",
+      "additional_official_source_urls": [
+        "https://www.yaps.ai/use-cases/meeting-transcription",
+        "https://connect.yaps.ai/docs/yaps-meeting-transcription",
+        "https://github.com/richawo/yaps-codex-plugin",
+        "https://www.yaps.ai/pricing"
+      ],
+      "detailed_summary_ja": {
+        "features": "録音済みの会議・インタビュー等の音声または動画を、時刻と話者ラベルが付いた編集可能なプロジェクトへ変換する。文章の訂正、区間の話者割当て変更やラベルの改名、同じプロジェクトの確認と書き出しが可能。カードの機能欄はMarkdown出力を明記。Sherpaは任意で話者数を指定でき、Apple Siliconでは長めの会議向けにMOSSの選択肢もある。Yaps単体でも利用できる。",
+        "conditions": "ChatGPTカードはローカル操作のできるChatGPT Desktop WorkまたはCodexを前提とし、ウェブやクラウドからインストール済みエンジンに到達できない。別配布のCodex/Claude Code手順はYaps 2.3.848以降とMeetingモデルを案内。Sherpaの複数環境対応というカード表現は、公式料金表のWindows/macOSでの話者識別表示を超える動作保証ではない。話者の区別は実名認証ではなく、本人の名前は確認してラベルを付ける。自動で会議に参加したり録音を始める機能、運用環境ごとの日本語と混在言語精度、重なった発話や最大話者数・尺・コーデック、Markdown以外の出力、地域は確認していない。",
+        "pricing": "提供元の会議ページはデスクトップ試用期間または有料プランで利用可能と説明。料金表は執筆時点で7日試用、Proの月払い15米ドル・年払い144米ドル。無料のスマホ版と、話者ラベルを付けない別の無料ブラウザー文字起こしは、当プラグインの無料枠を示さない。税、地域、試用資格、プラグイン固有の制限は未確認。",
+        "data_handling": "公式カードと提供元デスクトップ資料は、録音の処理と編集プロジェクトが利用者の端末で完結する基本経路を説明。アカウント・更新・診断等の通信は別で、AIクライアントが受け取る文字起こし・抜粋は接続先の方針に従う。提供元の別のホスト型連携は端末で処理しつつ選択素材・プロンプト・結果等を中継し、稼働中の中継ファイルとジョブ内容は24時間失効との記載。そこで提供される要約・質問機能を同じChatGPTカードの機能と断定しない。録音や共有の許可と話者名付けは別途確認し、実処理は行っていない。"
+      },
+      "new_detail_path": "inventory/plugin_details/yaps-meeting-transcription_2026-12-16.json",
+      "runtime_tested": false
+    }
+  ],
+  "purpose_checks_ja": [
+    "話者A/Bの区別、本人の名前の割当て、内容の要約は別の結果。",
+    "Markdown会話録、SRT字幕、焼き込みMP4、実名別の議事録のどれを出せるかは個別確認。",
+    "端末内音声処理と、AIに渡した文字列やホスト型中継の扱いを分けて表示する。"
+  ],
+  "counts": {
+    "reread": 1,
+    "first_directory_confirmations": 1,
+    "new_detail_files": 1,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "next_resume": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "「日本語の話者別文字起こしを会議にボット参加させずに作る」。既存名簿の正確な掲載IDを先に探し、Yapsと、Transkriptor・AccurateScribe.ai等のカードと提供元の日本語/ファイル入力/話者ラベル/共有条件を比較する。"
+  }
+}
