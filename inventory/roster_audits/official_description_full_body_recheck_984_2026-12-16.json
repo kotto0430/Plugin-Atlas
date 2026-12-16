@@ -1,0 +1,183 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 984,
+  "observed_on": "2026-12-16",
+  "basis_commit": "830e449a81a048e9097122b58cb90e609baee90d",
+  "source_rows": "inventory/roster_audits/creative_baseline_rows_2026-12-08.csv",
+  "entries": [
+    {
+      "name": "Rawnd",
+      "provider": "Matthieu Audo",
+      "roster_id": null,
+      "candidate_roster_row": {
+        "id": "atlas-pdf-rawnd",
+        "row_id": "p05R31",
+        "historical_identity_confirmed": false
+      },
+      "existing_detail_path": "inventory/plugin_details/rawnd_2026-11-23.json",
+      "prior_round": 188,
+      "previous_version": "1.0.0",
+      "current_version": "1.1.0",
+      "current_official_plugin_id": "plugin_asdk_app_6ac4e939a13c8191997bc3bbb8beee3d",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac4e939a13c8191997bc3bbb8beee3d?locale=id-ID&search=a",
+      "observed_on": "2026-12-16",
+      "original_language": "en",
+      "runtime_tested": false,
+      "official_body_observation": "公式IDの本文からApp欄まで確認。新しい表示は1.1.0、別の取得結果は1.0.0だったため一斉更新とみなさない。",
+      "original_storage": "short_excerpt_and_detailed_paraphrase",
+      "original_excerpt": "Live look previews run on a half-size proxy decoded locally.",
+      "detailed_summary_ja": {
+        "features": "カメラRAWから内蔵JPEGと撮影情報（ボディ、レンズ、シャッター速度、絞り、ISO、焦点距離）を表示。1.1.0カードには内蔵JPEGがない形式の条件付き端末デコード、8種の写真調整プリセットのパネル内プレビューと前後比較、外部エディターへの移動が加わっている。会話ではプリセット選択と範囲内の微調整を案内。",
+        "conditions": "16形式のカメラRAWを1件ずつ。JPEG・PNG・HEICを開く機能ではない。内蔵JPEGなしの一部形式にはWebGL2とWebAssemblyが必要。プレビューは半サイズ。細かい調整、切り抜き、マスク、色調適用後のフル解像度書き出し、一括選別は提供元ブラウザーエディター。提供元の旧案内はパネル内で色調を適用しないので、実環境差は未検証。",
+        "pricing": "提供元のプラグイン案内は無料、外部エディターの個別作業も無料アカウントで利用可。一括作業は外部Proで、価格ページの表示は月6米ドルと先着枠の買い切り69米ドル。掲載条件の地域・端末差は未検証。",
+        "data": "カードと提供元§7はRAW本体・ファイル名・撮影情報を端末外に送らないと説明。利用者が明示的にアシスタントへ表示した場合はメタデータを除いた画像がOpenAI側へ送られると説明。内蔵JPEGなしでその操作をした際の送信形式は未確認。色調名・調整値は処理のため提供元に渡るが値はログに残さず、ツール名と呼出元AIだけを記録すると説明。§16では呼出記録は約3か月。OpenAIの一般接続時注意とは別であり通信動作は未検証。"
+      },
+      "sources": [
+        {
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac4e939a13c8191997bc3bbb8beee3d?locale=id-ID&search=a",
+          "scope": "ChatGPT公式カード",
+          "language": "en",
+          "observed_on": "2026-12-16"
+        },
+        {
+          "url": "https://rawnd.app/privacy",
+          "scope": "提供元§7・§16のデータ処理",
+          "language": "en",
+          "observed_on": "2026-12-16"
+        },
+        {
+          "url": "https://rawnd.app/chatgpt-claude-plugin",
+          "scope": "提供元のプラグイン案内（パネルと外部エディターの区別）",
+          "language": "en",
+          "observed_on": "2026-12-16"
+        },
+        {
+          "url": "https://rawnd.app/pricing",
+          "scope": "外部エディター料金",
+          "language": "en",
+          "observed_on": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "name": "Designer",
+      "provider": "B12",
+      "roster_id": null,
+      "candidate_roster_row": {
+        "id": "atlas-pdf-designer",
+        "row_id": "p05R33",
+        "historical_identity_confirmed": false
+      },
+      "existing_detail_path": "inventory/plugin_details/designer_2026-12-08.json",
+      "prior_round": null,
+      "previous_version": "1.0.1",
+      "current_version": "1.0.1",
+      "current_official_plugin_id": "plugins_6a9186d7100c819180e691a85a0b8252",
+      "official_url": "https://chatgpt.com/plugins/plugins_6a9186d7100c819180e691a85a0b8252?locale=id-ID&search=a",
+      "observed_on": "2026-12-16",
+      "original_language": "en",
+      "runtime_tested": false,
+      "official_body_observation": "現行カードの説明全体をSkills欄まで再確認。12/8の公式カード確認に続く追補で、初掲載確認や新規詳細には数えない。",
+      "original_storage": "short_excerpt_and_detailed_paraphrase",
+      "original_excerpt": "it also gives you two other versions of the page to compare",
+      "detailed_summary_ja": {
+        "features": "必要なページと事業を文章で伝え、開いて確認できる単一HTMLファイルを受け取る。配色の16進コード、組み合わせた書体、訪問者に促す行動を説明し、別案2つを提示する。案の選択後に同系色でB12ホスト上のサイトを生成する選択肢。",
+        "conditions": "公開カードではSkills欄にDesigner、能力はRead/Writeと表示。ローカルで開くHTML案とB12ホスト上のサイト生成・実公開を分ける。アカウント、公開承認、地域や利用上限はカード本文では特定できない。",
+        "pricing": "HTML案や外部ホストの料金はカードに記載なし。別掲載のWebsite GeneratorやDesignerGPTの条件を借用しない。",
+        "data": "外部ホストへの転送内容、保存期間、共有先、サイト公開時の範囲はこのカードでは特定できない。B12の同じ提供元名だけで他製品と同一視しない。名簿行の旧提供元とIDも未確定。"
+      },
+      "sources": [
+        {
+          "url": "https://chatgpt.com/plugins/plugins_6a9186d7100c819180e691a85a0b8252?locale=id-ID&search=a",
+          "scope": "ChatGPT公式カード",
+          "language": "en",
+          "observed_on": "2026-12-16"
+        }
+      ]
+    }
+  ],
+  "comparison_only": [
+    {
+      "row_id": "p05R30",
+      "roster_candidate": "atlas-pdf-roomlab-app",
+      "existing_detail_path": "inventory/plugin_details/roomlab-app_2026-11-23.json",
+      "name": "RoomLab.app",
+      "provider": "Sirapul Nova SL",
+      "version": "1.0.2",
+      "id": "plugin_asdk_app_6ac484c617f88191821284bd8dfb8a8d",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac484c617f88191821284bd8dfb8a8d?locale=id-ID&search=a",
+      "prior_round": 191,
+      "original_language": "en",
+      "body_available": true,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false,
+      "summary_ja": "写真の室内演出、模様替え、塗色比較、施工前後の視覚化等。既存アカウントと画像が必要で、設計図や測定値ではない。"
+    },
+    {
+      "row_id": "p05R32",
+      "roster_candidate": "atlas-pdf-art-overlay",
+      "existing_detail_path": "inventory/plugin_details/art-overlay_2026-11-23.json",
+      "name": "Art Overlay",
+      "provider": "Jorge Romero",
+      "version": "1.0.0",
+      "id": "plugins_6ac3dc1d2b2c8191b61ac84a94ebbe15",
+      "url": "https://chatgpt.com/plugins/plugins_6ac3dc1d2b2c8191b61ac84a94ebbe15?locale=id-ID&search=a",
+      "prior_round": 162,
+      "original_language": "en",
+      "body_available": true,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false,
+      "summary_ja": "紙・壁等に手で写す下絵を作る。カメラは別のウェブツールで手動アップロード後に利用。"
+    },
+    {
+      "row_id": "p05R34",
+      "roster_candidate": "atlas-pdf-scorestarling",
+      "existing_detail_path": "inventory/plugin_details/scorestarling_2026-11-23.json",
+      "name": "ScoreStarling",
+      "provider": "HAIYI MEI",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6ac3484e9e408191bcd88bf7ea90a67e",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac3484e9e408191bcd88bf7ea90a67e?locale=id-ID&search=a",
+      "prior_round": 192,
+      "original_language": "en",
+      "body_available": true,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false,
+      "summary_ja": "録音や楽譜から編集可能なスコア。単独の声・楽器・ピアノとバンドのクレジット条件を分け、認識誤りは人が確認。"
+    },
+    {
+      "row_id": "p05R35",
+      "roster_candidate": "atlas-pdf-raylight",
+      "existing_detail_path": "inventory/plugin_details/raylight_2026-11-23.json",
+      "name": "Raylight",
+      "provider": "Frames of Motion Inc.",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6ac933d5aeb48191ad41c01556e1cf70",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac933d5aeb48191ad41c01556e1cf70?locale=id-ID&search=a",
+      "prior_round": 188,
+      "original_language": "en",
+      "body_available": true,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false,
+      "summary_ja": "編集可能なレイヤーやタイミングを扱う。アカウントと開いているRaylight編集タブが必要、書き出し・共有はRaylight側。"
+    }
+  ],
+  "holds": [
+    {
+      "row_id": "p05R33",
+      "reason": "旧ベースラインは候補なしだったが12/8 Dot候補と現行IDで一致。旧掲載当時のIDは確認不可。"
+    }
+  ],
+  "counts": {
+    "reread": 2,
+    "version_changes": 1,
+    "card_comparisons": 4,
+    "baseline_rows_traced": 6,
+    "direct_roster_id_match": 0,
+    "first_directory_confirmations": 0,
+    "unavailable": 0,
+    "new_detail_files": 0,
+    "full_republications": 0
+  },
+  "next_resume": "p05R36"
+}
