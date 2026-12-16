@@ -1,0 +1,83 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 1061,
+  "observed_on": "2026-12-16",
+  "basis_commit": "bc36ede7cae636535d810507449cfb4408276388",
+  "related_audit": "inventory/roster_audits/official_description_full_body_recheck_1060_2026-12-16.json",
+  "entries": [
+    {
+      "name": "AccurateScribe.ai – Transcribe",
+      "provider": "YUE SUN",
+      "category": "Productivity",
+      "current_official_plugin_id": "plugin_asdk_app_6944c9ea44b081919da6f28d284380ce",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6944c9ea44b081919da6f28d284380ce",
+      "current_version": "2.0.0",
+      "previous_version": null,
+      "roster_id": null,
+      "unresolved_roster_candidate": {
+        "row_id": "p01R14",
+        "source": "inventory/B003_verified/rows.csv",
+        "reason": "旧掲載ID・URLなし"
+      },
+      "original_language": "en",
+      "original_storage": "short_excerpt_only; full reproduction not authorized",
+      "original_excerpt_en": "Automatic speaker identification and timestamps",
+      "official_body_observation": "公開カードの本文を末尾まで確認、説明の展開なし。全文再配布の許可未確認のため短い抜粋のみ。",
+      "privacy_url": "https://accuratescribe.ai/privacy",
+      "terms_url": "https://accuratescribe.ai/terms",
+      "additional_official_source_urls": [
+        "https://accuratescribe.ai/ja/whisper-ai-transcription-tool",
+        "https://accuratescribe.ai/ja/support",
+        "https://accuratescribe.ai/support"
+      ],
+      "detailed_summary_ja": {
+        "features": "既存の音声・動画（録画済み会議、講義、インタビュー等）をWhisper系の文字起こしで編集・検索・共有できるテキストにする。話者ラベルと時刻、会議の自動メモ、ポッドキャスト原稿の再利用、字幕生成と翻訳、大きなファイルと複数ファイルの処理をカードに記載。DOCX・PDF・TXT・SRT・VTT出力、文字起こし134超言語・翻訳ほぼ250言語との表示。明瞭音声の最大99.8%は提供元の表示で、日本語や話者振り分けの実測性能ではない。",
+        "conditions": "提供元のWebには通常・ノイズが多い録音向けの日本語選択肢がある一方、サポートは話者分離を言語・ファイル別の対応条件とする。日本語の各設定で話者分離できるか、実名を認証するか、ChatGPT内部での入力経路やファイルサイズ・地域は未検証。公式Webヘルプは無料を部分プレビュー、全文と完全な出力は有料と区別し、7日間の購読試用ではないと説明。Webの上限案内をカードに流用しない。カードは業務・チーム用途を挙げるが、リンク先プライバシーポリシーの使用制限欄は個人・非商用向けと明記しており、業務利用の可否は保留。",
+        "data_handling": "処理は端末内限定ではない。提供元方針は元のアップロード音声・動画を処理後に削除、文字起こし本文と結果に紐づく別音声はアカウントで削除・管理でき、処理由来のMP3のみ既定30日と区別。ChatGPTへの返送対象には必要な文字起こし・字幕、ファイル名・尺・言語、ジョブ状態、共有リンク、限定された利用資格フラグが含まれうる。請求情報等の返送は行わないとの説明。共有リンクの既定公開先・期限、会話側に残るコピー、実際のファイル送信経路は未検証。OpenAIの接続時の関連チャット・メモリ共有表示とは別。"
+      },
+      "new_detail_path": "inventory/plugin_details/accuratescribe-ai-transcribe_2026-12-16.json",
+      "runtime_tested": false
+    }
+  ],
+  "comparison_context": [
+    {
+      "name": "Transkriptor",
+      "provider": "tor.app",
+      "version": "1.0.0",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "prior_round": 862,
+      "detail_path": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "summary_ja": "前回の公式短縮URLで確認済みの同名・同提供元・同版を、現行の公式ID付きURLでも確認。旧PDFのp01L10に遡る確証はない。ChatGPT内で既存アカウントの録音・全文を検索し話者ラベル・時刻を取得、要約やPDF出力。作成は本体Web/iOS/Androidで行うと明記。提供元APIには音声から話者プロフィールを作る別機能があるが、コネクタの機能に足さない。",
+      "sources": [
+        "https://transkriptor.com/ja/",
+        "https://developer.transkriptor.com/docs/recognise-speakers-in-transcription"
+      ]
+    },
+    {
+      "name": "Yaps Meeting Transcription",
+      "version": "0.1.11",
+      "url": "https://chatgpt.com/plugins/plugins_6a685ba7e9f88191a67928b6701ed72b",
+      "prior_round": 1060,
+      "summary_ja": "録音済み素材を端末内でタイムコード・編集可能な話者別Markdownへ。ローカル操作可能なデスクトップが必要。日本語の各エンジン・環境での話者分離は未確認。"
+    },
+    {
+      "name": "Audioscrape",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a59f09745e481918959f434e0d6bee8",
+      "prior_round": 460,
+      "summary_ja": "カードは音声添付・直接リンク・対応クラウド共有リンクから話者付き文字起こしと質問を案内。追加録音はアカウントの個別ワークスペースと人物・組織・話題の検索用データに入る。「private」は端末内だけでの処理を指さない。日本語・ラベル訂正・書き出し条件はこのカードからは未確定。"
+    }
+  ],
+  "purpose_boundary_ja": "録音済みファイルを使えること・会議へのボット参加不要・端末内処理・日本語の話者分離・実名ラベル・業務利用権を別々に判定する。",
+  "counts": {
+    "reread": 1,
+    "first_directory_confirmations": 1,
+    "new_detail_files": 1,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "next_resume": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "「会議の決定事項だけを元発言に戻れる形で取り出したい」。Audioscrape、Yapsの独立連携、Transkriptorなどについて、人名・時刻つき引用とAI要約、リンクで閲覧できる範囲を比較。"
+  }
+}
