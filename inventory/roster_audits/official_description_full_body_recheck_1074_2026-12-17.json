@@ -1,0 +1,102 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 1074,
+  "observed_on": "2026-12-17",
+  "basis_commit": "65c03270e6567283eb3dafb3751ced957978c105",
+  "related_audit": "inventory/roster_audits/official_description_full_body_recheck_1073_2026-12-17.json",
+  "entries": [
+    {
+      "name": "PDF4me",
+      "provider": "Ynoox GmbH",
+      "category": "Productivity",
+      "current_official_plugin_id": "plugin_asdk_app_69bb9bf59d108191ae696e64feb3a965",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_69bb9bf59d108191ae696e64feb3a965",
+      "current_version": "2.0.0",
+      "previous_version": null,
+      "roster_id": null,
+      "unresolved_roster_candidate": {
+        "row_id": "p05L25",
+        "source": "inventory/B003_verified/rows.csv",
+        "reason": "旧掲載IDなし"
+      },
+      "original_language": "en",
+      "original_storage": "short_excerpt_only; full reproduction not authorized",
+      "original_excerpt_en": "make edits, and convert files to PDFs directly",
+      "official_body_observation": "公開カード本文を末尾まで確認。説明展開なし。転載許可未確認で短い抜粋のみ。",
+      "privacy_url": "https://pdf4me.com/privacy-policy",
+      "additional_official_source_urls": [
+        "https://docs.pdf4me.com/ja/extensions/install-pdf4me-chatgpt/",
+        "https://docs.pdf4me.com/pdf4me-api/convert/pdf-to-excel/",
+        "https://docs.pdf4me.com/general-guidelines/pdf4me-workflows/convert-pdf-to-excel/",
+        "https://pdf4me.com/pdf-to-excel/"
+      ],
+      "detailed_summary_ja": {
+        "features": "PDFのデータ参照・編集、ファイルからPDFへの変換を掲げる。カードの用例はScreen設定のPDF圧縮とExcelからPDF。提供元のChatGPT専用ガイドもチャット内のアップロード・処理済みファイルの取得、PDF圧縮、Word・Excel・PowerPoint・テキストからPDFを案内。",
+        "conditions": "PDF4meアカウントが必要。処理はPDF4meクラウド側で契約上限の対象。別のWeb・Workflows・REST APIではPDFの表→Excelとスキャン用OCR、シートをページごとに分ける設定があるが、ChatGPT専用ガイドに逆方向（PDF→Excel）の記載は見当たらない。公開カードの『PDF4me API』スキル表示だけで、同じチャットのウィジェットで当該操作が利用できると断定しない。表の見出し・単位・セル・ページ参照・日本語・上限・料金・地域は連携で未確認。",
+        "data_handling": "提供元のChatGPTマニュアルはクラウドへのファイル送信を明記。一般方針はサイトと関連APIの個人データを対象とし委託処理を説明。WebのPDF→Excelページの処理後削除を、連携ウィジェットでの原本・結果・ログの保持期間や取得リンクの公開範囲に流用しない。ChatGPTの関連チャット・メモリ共有一般表示と実送信も別。"
+      },
+      "new_detail_path": "inventory/plugin_details/pdf4me_2026-12-17.json",
+      "runtime_tested": false
+    },
+    {
+      "name": "Extend",
+      "provider": "CrowdView, Inc. dba Extend",
+      "category": "Developer Tools",
+      "current_official_plugin_id": "plugin_asdk_app_6a988ad23cc0819189b3c7be59957b5c",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a988ad23cc0819189b3c7be59957b5c",
+      "current_version": "2.0.0",
+      "previous_version": null,
+      "roster_id": null,
+      "original_language": "en",
+      "original_storage": "short_excerpt_only; full reproduction not authorized",
+      "original_excerpt_en": "pull fields, tables, and line items out of PDFs",
+      "official_body_observation": "公開カード本文を末尾まで確認。説明展開なし。転載許可未確認で短い抜粋のみ。",
+      "privacy_url": "https://www.extend.ai/privacy",
+      "additional_official_source_urls": [
+        "https://docs.extend.ai/mcp",
+        "https://docs.extend.ai/2026-02-09/parsing/rag",
+        "https://docs.extend.ai/2026-02-09/extraction/response-format",
+        "https://docs.extend.ai/security",
+        "https://docs.extend.ai/general/how-credits-work"
+      ],
+      "detailed_summary_ja": {
+        "features": "PDF、画像、Officeファイル、スプレッドシートを解析し、文書中の項目・表・明細行を抽出。文書種別の分類、束ねたファイルの分割、PDFフォーム入力。再利用可能な抽出・分類・処理フローを試してExtendワークスペースで反復できると説明。",
+        "conditions": "提供元のAPI資料は表のHTML/Markdown出力、HTMLでのセル結合、出典ページ・座標・原文、項目ごとの信頼度を案内。出典は設定が必要な出力で、ChatGPTカードが常に数値と元ページを返す保証ではない。直接XLSXを返す機能、複数ページの表を自動結合して元見出しを完全に保持する機能、縦書き・日本語の実精度・地域・容量を未検証。提供元の料金文書は処理内容・エンジン・ページ数によるクレジット課金を説明、ChatGPT経路の実費や枠は未確認。",
+        "data_handling": "クラウドのワークスペースで添付資料や成果を処理・保持する。提供元の保持資料は保管期間が契約と設定に依存し、申請によるワークスペース全体のゼロ保持（24時間以内、評価セット等の例外）や適格なParse APIでの別設定を区別。すべてのChatGPTリクエストが即時消去されるとは読めない。第三者の推論業者には契約上の非学習とゼロ保持を求めるとの説明。公開リンクの権限と実環境は未確認。"
+      },
+      "new_detail_path": "inventory/plugin_details/extend_2026-12-17.json",
+      "runtime_tested": false
+    }
+  ],
+  "comparison_context": [
+    {
+      "name": "PDF Editor by PDF net",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a1d92a960208191a307a35c35722eec",
+      "prior_round": 780,
+      "summary_ja": "カードにPDFからExcelへの変換がある。専用ガイドには製品エディターを開いて完了する操作があるためチャット内で完結する範囲を区別。別の銀行明細向けWebルートでOCR対応を説明するが、一般の表も同じOCRとページ根拠を返すとは未確認。",
+      "sources": [
+        "https://help.pdf.net/article/29-connect-pdf-net-to-your-chatgpt-or-claude-mcp",
+        "https://pdf.net/bank-statement-to-excel"
+      ]
+    },
+    {
+      "name": "CamScanner",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aca088d47c48191a7e0659ecfd050ed",
+      "prior_round": 1067,
+      "summary_ja": "カードにPDFからExcelとOCRの両機能がある。両者が常に同時に動き、画像表を見出しつきで正しく復元できるとは保証しない。"
+    }
+  ],
+  "quality_rule_ja": "一つの原本ページで、値・列見出し・単位・負号・空欄・先頭ゼロを照合し、元ページと元の文字列を別列に記録する。結合見出しや改ページで繰り返す見出しは本文のデータに混ぜず、読めない値はゼロに置き換えない。",
+  "counts": {
+    "reread": 2,
+    "first_directory_confirmations": 2,
+    "new_detail_files": 2,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "next_resume": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "『画像・PDFの数字を見ずに一セルずつ読み上げたい』。既存の表計算支援候補を優先し、抽出・音声化・次へ移動・結合セルや列見出しの確認は別機能として扱う。"
+  }
+}
