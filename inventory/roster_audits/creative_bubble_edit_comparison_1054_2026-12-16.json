@@ -1,0 +1,55 @@
+{
+  "audit": "creative_bubble_edit_comparison",
+  "round": 1054,
+  "observed_on": "2026-12-16",
+  "basis_commit": "9f4b09c6038a0136e778831ad77f9d0cf7ba19a3",
+  "related_audit": "inventory/roster_audits/creative_purpose_input_comparison_1052_2026-12-16.json",
+  "search_intent_ja": [
+    "自分の漫画の台詞だけ直したい",
+    "書き出したWebPの吹き出しの文字を差し替えたい",
+    "元の絵やコマ割りを変えずに直したい"
+  ],
+  "entries": [
+    {
+      "name": "AI Manga Studio",
+      "version": "1.0.5",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac2b6e0c4e4819189213b9811c7debe?locale=id-ID&search=a",
+      "provider_doc": "https://ai-manga-s.com/manual/",
+      "existing_record": "inventory/plugin_details/ai_manga_studio_2026-11-14.json",
+      "class": "editable_work_objects",
+      "summary_ja": "Studioに保存された作品の独立した台詞・吹き出し・文字ブロック・ルビの編集と、添付ページ画像の切り分け・コマへの配置の両方がカードに記載されている。後者は画像と既存の文字・吹き出しを独立要素に復元する根拠ではない。WebP添付の可否や、元の画像の一部分の正確な保持は未確認。"
+    },
+    {
+      "name": "Adobe",
+      "version": "11.0.0",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_69312da8e4dc81919370cb86fd172b6c",
+      "provider_doc": "https://helpx.adobe.com/creative-cloud/apps/integration-with-other-apps/adobe-connectors/adobe-for-chatgpt.html",
+      "existing_record": "inventory/plugin_details/adobe_2026-12-07.json",
+      "class": "general_image_editing_candidate",
+      "summary_ja": "カードとAdobeのChatGPT専用ガイドは画像から不要な要素の除去・置換、Expressテンプレートの文字変更を案内。画像の不要部分除去・テンプレート内のテキスト変更・完成漫画内の既存文字をレイヤーとして復元することは別。Photoshopデスクトップ版の編集機能はこの連携に自動適用しない。Adobe公式は旧PhotoshopコネクタをAdobeに置換と説明。同じ掲載IDで別候補として数えない。"
+    },
+    {
+      "name": "Photoroom",
+      "version": "1.0.0",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abe83b5359081918785bbdac17f7e66?locale=id-ID&search=a",
+      "existing_record": "inventory/plugin_details/photoroom_2026-11-22.json",
+      "class": "product_image_editing_not_evidence_for_bubble_editing",
+      "summary_ja": "商品写真の背景、配置、色、しわを調整する説明で、既存漫画の文字だけを修正する根拠ではない。アカウントのクレジットが使われる。カードで添付入力は最大30分と説明するが、結果はアカウントに保存されるので同じ保持期限としない。"
+    }
+  ],
+  "evaluation_ja": [
+    "元の作品に編集可能な吹き出しがある場合は、その要素を変更する機能の根拠を評価する。フラットな画像では文字の除去・背景復元と再組版を別機能として扱う。",
+    "既存の作品を使った実験は行わない。後で許可された試験の場合、文字と吹き出しだけの変更、枠・顔・色・ページ比率の非変更、話者と日本語の正確さを確認基準とする。"
+  ],
+  "counts": {
+    "candidate_comparisons": 3,
+    "reread": 0,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0
+  },
+  "scope_ja": "同版・既存掲載の比較。カードと製品固有の提供元ガイドを照合しただけで、フラット画像で動作試験なし。辞書・公開版は変更しない。",
+  "next": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "字幕用途を、動画の音声から新規字幕・既存SRTの修正・焼き込み字幕の除去に分け、公式説明と既存監査を照合する。"
+  }
+}
