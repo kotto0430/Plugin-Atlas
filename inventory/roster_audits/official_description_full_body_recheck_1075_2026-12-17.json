@@ -1,0 +1,67 @@
+{
+  "round": 1075,
+  "observed_on": "2026-12-17",
+  "basis_commit": "3d29f82339559a5b8237e2f50228ae5ce571159a",
+  "audit": "表・PDFで数字を見ずに、一セルずつ正確に読み上げる：入力・位置の保持・音声移動を切り分け",
+  "counts": {
+    "reread": 1,
+    "first_directory_confirmations": 1,
+    "new_detail_files": 1,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "related_audit": "inventory/roster_audits/official_description_full_body_recheck_1074_2026-12-17.json",
+  "entries": [
+    {
+      "name": "Sheet Geek",
+      "id": "plugins_6ac6a47356e48191929652de5c535726",
+      "version": "0.2.3",
+      "source_url": "https://chatgpt.com/plugins/plugins_6ac6a47356e48191929652de5c535726",
+      "result_ja": "データ辞書・列の意味・分析結果は確認。現在セルの逐次読み上げや音声ナビゲーションの根拠なし。既存Chrome記録は名前のみで旧IDは未確定。"
+    }
+  ],
+  "comparison_context": [
+    {
+      "kind": "製品内支援機能（名簿外比較）",
+      "name": "Excel セルの読み上げ",
+      "source_url": "https://support.microsoft.com/en-us/excel/converting-text-to-speech-in-excel",
+      "result_ja": "選択したセルまたは範囲は操作で読み上げられる。On Enterは入力したセルの復唱で、既存セルへ移動するだけで読ませる操作とは異なる。"
+    },
+    {
+      "kind": "OSの読み上げと入力（名簿外比較）",
+      "name": "Excelとスクリーンリーダー／Windows 音声アクセス",
+      "source_urls": [
+        "https://support.microsoft.com/en-us/accessibility/excel/use-a-screen-reader-to-explore-and-navigate-excel",
+        "https://support.microsoft.com/en-us/accessibility/excel/basic-tasks-using-a-screen-reader-with-excel",
+        "https://support.microsoft.com/ja-jp/accessibility/windows/voice-access/voice-access-command-list",
+        "https://support.microsoft.com/en-us/accessibility/windows/voice-access/use-the-keyboard-with-voice"
+      ],
+      "result_ja": "MicrosoftはExcelのグリッドで矢印移動し、現在位置と内容を読み上げる操作を案内。対応Windows 11の日本語音声アクセスはキー操作を案内。この二つを組み合わせるのは検証候補。日本語の具体的な呼びかけ、任意の『次』一語での移動、ロケール・音声ごとの数字の読み方は未検証。"
+    },
+    {
+      "kind": "別配布のアドイン（名簿外比較）",
+      "name": "ChatGPT for Excel and Google Sheets",
+      "source_url": "https://chatgpt.com/apps/spreadsheets/",
+      "result_ja": "セル参照つきの分析、編集の説明があるが、現在のセルをひとつずつ読み上げる支援機能とは別。"
+    },
+    {
+      "kind": "既存監査の上流機能",
+      "name": "Extend・PDF4me・Yaps Text to Speech",
+      "result_ja": "PDFから表を抽出する機能、PDFへ変換する機能、テキストを音声化する機能は別々。現在位置と単位を維持し、ひとつの音声指示で次のセルへ移る一連の機能は確認していない。"
+    }
+  ],
+  "fictional_acceptance_test": {
+    "status": "設計のみ、端末・アプリ・実ファイル未使用",
+    "cases": [
+      "グリッドで B2=0、B3=空白、B4=文字列 00120、B5=数値 -12.50、隣列に単位。次へ→戻る→同じセルを再読、を一操作ずつ。座標・見出し・値を記録し、空白と0、負号、先頭0、表示桁と保存値を取り違えないか判定。",
+      "結合見出しのある表と、同じ列名を単独で置いた表を別に比較。PDFや画像由来なら、読み上げの前に元ページと値・座標・行順を確認。"
+    ],
+    "source_urls": [
+      "https://support.microsoft.com/en-gb/excel/keeping-leading-zeros-and-large-numbers",
+      "https://support.microsoft.com/en-au/accessibility/excel/accessibility-best-practices-with-excel-spreadsheets"
+    ]
+  },
+  "quality_rule_ja": "『表を読む』が列の分析、PDFからの抽出、選択した範囲の読み上げ、現在セルを一つずつ読み上げ、のどれを指すか分ける。根拠のない音声ナビゲーションを付与しない。",
+  "next_resume": "次回は Data & Analytics のChrome控えで Sheet Geek の隣の未照合候補を確認。Adzviser CallTrackingMetrics 等、最新の掲載IDとカードの版を既存記録に照合し、本人のデータを接続せず公開説明のみ確認。"
+}
