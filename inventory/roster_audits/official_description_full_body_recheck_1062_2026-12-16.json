@@ -1,0 +1,92 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 1062,
+  "observed_on": "2026-12-16",
+  "basis_commit": "8aba1ee5626cea00d0ca8559567102095db8e39e",
+  "related_audit": "inventory/roster_audits/official_description_full_body_recheck_1061_2026-12-16.json",
+  "entries": [
+    {
+      "name": "Circleback",
+      "provider": "Circleback AI, Inc.",
+      "category": "Productivity",
+      "current_official_plugin_id": "plugin_asdk_app_695308f21c648191a0dd48dc9965f4bb",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_695308f21c648191a0dd48dc9965f4bb",
+      "current_version": "2.0.1",
+      "previous_version": null,
+      "roster_id": null,
+      "unresolved_roster_candidate": {
+        "row_id": "p01L39",
+        "source": "inventory/B003_verified/rows.csv",
+        "reason": "現行の同名カード、旧掲載IDとURLがない"
+      },
+      "original_language": "en",
+      "original_storage": "short_excerpt_only; full reproduction not authorized",
+      "original_excerpt_en": "search and retrieve context from meeting notes, transcripts, calendar events, action items",
+      "official_body_observation": "公開カード本文を末尾まで確認。説明の展開なし。全文転載の許可未確認のため短い抜粋のみ。",
+      "detailed_summary_ja": {
+        "features": "Circleback本体は会議を録音して文字起こし、ノートや担当付きアクション項目を作成し、CRM・課題管理・Slackとの自動化に対応するとの説明。ChatGPTカードが明示するのは、会議ノート・文字起こし・カレンダー予定・アクション項目・人や企業・支援記事・接続済みメールを検索し関連情報を取得すること。アプリ本体の収録や他サービスの更新を、このカードから無条件にできると扱わない。",
+        "conditions": "提供元のMCP一般文書は、キーワード検索時の時刻付き該当発言と、全文の話者ラベル・時刻を説明。文字起こしの該当部分を指定して作る本体のモーメントリンクは、その会議の閲覧権がある相手だけが開ける。録音を保存しない設定では同じ箇所のテキストがあっても再生できない。ChatGPTの回答がすべて発言位置への直接リンクを返すか、日本語の実動作・プラン別連携・地域は未確認。",
+        "pricing": "提供元の料金表はFreeの会議・録音履歴を30日と表示。フル履歴と録音保持はプラン、設定、管理者の保持ルールで条件が異なる。ChatGPT側の利用枠や会議件数は未確認。",
+        "data_handling": "会議ノート、音声・動画、文字起こし、参加者名、接続済みカレンダーやメール等には個人情報がありうる。一般MCP文書は、閲覧と、ノート・課題・共有先の変更などの書き込みを区別。カード説明が検索中心でも、一般MCPは認可時に読み書きの権限を求めると説明するため、カードを厳密に読取専用と断定しない。モーメントリンク自体は新しい閲覧権を付与しないが、本体で会議を共有すれば別。接続時に関連会話・メモリを共有しうるOpenAIの共通注意と実送信は区別。"
+      },
+      "privacy_url": "https://circleback.ai/privacy",
+      "terms_url": "https://circleback.ai/terms",
+      "additional_official_source_urls": [
+        "https://circleback.ai/integrations/chatgpt",
+        "https://circleback.ai/docs/support/platform/circleback-mcp",
+        "https://circleback.ai/docs/support/meetings/share-meeting-moments",
+        "https://circleback.ai/docs/support/recording/configure-whether-meeting-recordings-are-saved",
+        "https://circleback.ai/pricing",
+        "https://circleback.ai/docs/support/workspace-and-teams/data-retention-settings"
+      ],
+      "new_detail_path": "inventory/plugin_details/circleback_2026-12-16.json",
+      "runtime_tested": false
+    }
+  ],
+  "comparison_context": [
+    {
+      "name": "Audioscrape",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a59f09745e481918959f434e0d6bee8",
+      "prior_round": 460,
+      "summary_ja": "カードとChatGPT連携資料は検索の答えに発話者、正確な時刻、該当位置から再生するリンクを挙げる。既存の公開音声と自分の録音の範囲は区別。提供元の同じ連携資料のツール例は公開ポッドキャスト中心で、手元の録音の一部機能はカードと一般MCP資料で別記。私的録音のリンクの閲覧範囲や書き起こし精度は未検証。声を名前に結び付けると将来の録音で推定照合する機能があるとの提供元の説明で、本人確認に使える証拠ではない。",
+      "sources": [
+        "https://www.audioscrape.com/docs/integrations/chatgpt",
+        "https://www.audioscrape.com/docs/for-agents",
+        "https://www.audioscrape.com/legal/privacy"
+      ]
+    },
+    {
+      "name": "Yaps Meeting Transcription",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a685ba7e9f88191a67928b6701ed72b",
+      "prior_round": 1060,
+      "summary_ja": "時刻と話者付きの編集可能なローカル原稿。提供元の別のホスト型連携は選んだ会議の質問や根拠区間付き要約を案内するが、同じChatGPTカードが要約を返す保証ではない。要約は生成された解釈であって逐語引用ではない。",
+      "sources": [
+        "https://connect.yaps.ai/docs/yaps-meeting-transcription"
+      ]
+    },
+    {
+      "name": "Transkriptor",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "prior_round": 862,
+      "summary_ja": "既存の全文には時刻と話者があり、要約とPDF取得もある。要約の各文に発言時間と再生用URLが自動で付くとの記述は見当たらない。"
+    },
+    {
+      "name": "Meeting Summarizer by Chat Everywhere",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a74e64b42088191857cdd5ca6f30d77",
+      "summary_ja": "過去の検索断片のみ。現行の公式ページは直接URLとlocale付きで本文取得不可。従来の掲載・版・機能確認や取り下げとは判定せず、検索比較から除外。"
+    }
+  ],
+  "quality_rule_ja": "要約された決定と、誰が何時にどのような言葉で述べたかは別。聞き直し用のリンクは録音の有無・共有権限を確認し、結論の根拠を探すために会議全体の閲覧権を広げない。",
+  "counts": {
+    "reread": 1,
+    "first_directory_confirmations": 1,
+    "new_detail_files": 1,
+    "new_historical_ids": 0,
+    "unavailable": 1,
+    "full_republications": 0
+  },
+  "next_resume": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "「議事録から決まったこと・宿題・提案を分けて取り出したい」。Read AI・Fathom・Firefliesの現行カードを名簿と比べ、抽出と外部タスク作成、担当/期限の根拠を分ける。"
+  }
+}
