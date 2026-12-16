@@ -1,0 +1,133 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 1044,
+  "observed_on": "2026-12-16",
+  "basis_commit": "9bed69839f619325701037cda8ce65924cb7b9f1",
+  "protected_main_observed": "a940ba8d605b56224b839c8935dc64fa8f4fb092",
+  "source_rows": "inventory/roster_audits/health_coverage_rows_2026-12-07.csv",
+  "previous_consolidated": "inventory/roster_audits/health_consolidated_through_recheck10_2026-12-09.json",
+  "comparison_only": [
+    {
+      "row_id": "p02R44",
+      "name": "Soulnests",
+      "roster_candidate": "atlas-pdf-soulnests",
+      "provider": "Soulnests",
+      "version": "0.2.0",
+      "prior_full_body_round": 834,
+      "url": "https://chatgpt.com/plugins/soulnests?locale=id-ID&search=a",
+      "historical_identity_confirmed": false,
+      "runtime_tested": false,
+      "summary_ja": "依頼者が選んで共有した文脈に基づく短い瞑想、性格等の振り返り質問票、確認後に保存する日誌案。瞑想と画面・質問票の対応言語が異なる。臨床評価ではなく、全会話・メモリ・日誌アーカイブを取得しないとのカード記載。"
+    },
+    {
+      "row_id": "p02R45",
+      "name": "Primed",
+      "roster_candidate": "atlas-pdf-primed",
+      "provider": "Primed Technologies",
+      "version": "1.0.0",
+      "prior_full_body_round": 795,
+      "url": "https://chatgpt.com/plugins/primed?locale=id-ID&search=a",
+      "historical_identity_confirmed": false,
+      "runtime_tested": false,
+      "summary_ja": "既存の本人向け運動計画、調整済みメニュー、最近の実績・回復状況等の参照。公式説明に独自の判断を作らないとあり、プランの自動変更を確定しない。"
+    },
+    {
+      "row_id": "p02R46",
+      "name": "SetRep",
+      "roster_candidate": "atlas-pdf-setrep",
+      "provider": "SetRep, Inc.",
+      "version": "1.0.0",
+      "prior_full_body_round": 821,
+      "url": "https://chatgpt.com/plugins/setrep?locale=id-ID&search=a",
+      "historical_identity_confirmed": false,
+      "runtime_tested": false,
+      "summary_ja": "計画の読取り・変更案は基本アカウントでも可能。計画の保存・種目追加などはSetRep+で、AIが変更内容を選ぶ場合はプレビューで承認し、本人が完全に指定した変更は直接保存され得る。実施済み記録はこの連携から編集不可。"
+    },
+    {
+      "row_id": "p02R47",
+      "name": "Allergen Detector",
+      "roster_candidate": "atlas-pdf-allergen-detector",
+      "provider": "Lingyao Meng",
+      "version": "0.1.0",
+      "prior_full_body_round": null,
+      "url": "https://chatgpt.com/plugins/allergen-detector?locale=id-ID&search=a",
+      "historical_identity_confirmed": false,
+      "runtime_tested": false,
+      "summary_ja": "食品・化粧品の原材料表記と利用者が指定するアレルゲンの照合用。ものの安全性を確約する検査ではない。アカウント不要・提供元では保存しないとのカードの主張は、会話サービス側の処理とは別。"
+    },
+    {
+      "row_id": "p03L03",
+      "name": "Gymwork",
+      "roster_candidate": "atlas-pdf-gymwork",
+      "provider": "Helinlabs",
+      "version": "1.2.1",
+      "prior_full_body_round": 623,
+      "url": "https://chatgpt.com/plugins/gymwork?locale=id-ID&search=a",
+      "historical_identity_confirmed": false,
+      "runtime_tested": false,
+      "summary_ja": "今のメニュー、最近14日分の運動、種目検索。新規ルーティンや複数週計画を書き込める一方、アプリで作ったルーティンの変更、削除、完了済みトレーニングの記録はできない。保存は一日あたり制限あり。"
+    }
+  ],
+  "entries": [
+    {
+      "row_id": "p03L01",
+      "category": "Healthcare",
+      "name": "Dial",
+      "provider": "MacroMatic LLC",
+      "candidate_roster_row": "atlas-pdf-dial",
+      "roster_id": null,
+      "current_official_plugin_id": null,
+      "current_official_url": "https://chatgpt.com/plugins/dial?locale=id-ID&search=a",
+      "existing_detail_path": "inventory/plugin_details/dial_2026-12-07.json",
+      "previous_version": "1.0.1",
+      "current_version": "1.0.3",
+      "identity_status": "公式URLのスラッグと提供元は一致。旧名簿との同一性および内部IDは未確認。",
+      "version_comparison": "現行カードでは運動計画・運動実績・体重・目標のレビューや更新案も明示。旧調査との差は確認、機能の追加時点は未確認。",
+      "original_language": "en",
+      "ui_language": "id",
+      "observed_on": "2026-12-16",
+      "official_body_observation": "公開本文を末尾まで確認。説明の展開操作なし。",
+      "original_storage": "short excerpt only; full reproduction not authorized",
+      "original_excerpt": "Coaching features depend on your Dial account access.",
+      "terms_url": "https://dial.macromatic.space/terms",
+      "privacy_url": "https://dial.macromatic.space/privacy",
+      "runtime_tested": false,
+      "detailed_summary_ja": {
+        "features": "既存のDialに食事を保存・訂正し、食事量と栄養、記録体重、運動計画と実績を参照。トレーニングのセット記録や、週・日単位の見直し、栄養目標の変更案も扱う。目標や食事の提案が画面に出ることと反映は別。",
+        "use_conditions_pricing_and_limits": "本人のDialアカウントと許可が必要。提供元方針では栄養目標案はProおよび書込権限が対象で、適用は値の明示承認後。体重の記録・訂正は可能とするが、現行ツールには削除なし。履歴で前値が繰り越される場合があり、日付があるだけでは当日の計測を証明しない。公開カードで具体的な料金・回数なし。",
+        "provider_data_handling": "食品・体重・運動の必要な構造化データを受け取り、元画像や全会話は受け取らないと告知。許可はAI接続先ごとで、既存の同意が新版で自動拡大しない。食事下書きの期限は24時間。保存済みの値・承認の証拠などは解除しても一律には消えず、AI側の会話履歴にも別の制御が必要。"
+      }
+    }
+  ],
+  "holds": [
+    {
+      "row_id": "p03L02",
+      "name": "RaceThere",
+      "url": "https://chatgpt.com/plugins/racethere?locale=id-ID&search=a",
+      "prior_hold_round": 894,
+      "reason": "公開本文が出ない。掲載終了と断定しない。"
+    },
+    {
+      "row_id": "p03L04",
+      "name": "IdkRx",
+      "url": "https://chatgpt.com/plugins/idkrx?locale=id-ID&search=a",
+      "prior_hold_round": 894,
+      "reason": "公開本文が出ない。名称から機能を推測しない。"
+    }
+  ],
+  "counts": {
+    "baseline_rows_traced": 8,
+    "card_comparisons": 5,
+    "already_unavailable": 2,
+    "reread": 1,
+    "first_directory_confirmations": 0,
+    "unavailable": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "next_resume": {
+    "row_id": "p03L05",
+    "display_name": "TrueCal"
+  }
+}
