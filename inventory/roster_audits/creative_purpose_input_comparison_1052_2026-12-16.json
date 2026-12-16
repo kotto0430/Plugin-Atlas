@@ -1,0 +1,97 @@
+{
+  "audit": "creative_purpose_input_comparison",
+  "round": 1052,
+  "observed_on": "2026-12-16",
+  "basis_commit": "895eda8a5b0a84fc1ff15434d7905fb89d8275a1",
+  "search_intent_ja": [
+    "自分で書いた文章から漫画化したい",
+    "脚本から漫画にしたい",
+    "セリフを自分で指定したい",
+    "既存画像の吹き出しを編集したい"
+  ],
+  "entries": [
+    {
+      "name": "AI Manga Studio",
+      "version": "1.0.5",
+      "input_class": "studio_work_editing",
+      "summary_ja": "保存済み作品内の台詞・吹き出し・ルビ等を個別編集できる公式記載。画像をコマに置く機能と、画像に焼き付いた文字を別要素として編集できることは別。完成済みのWebPが編集レイヤーに戻る根拠なし。",
+      "existing_record": "inventory/plugin_details/ai_manga_studio_2026-11-14.json",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac2b6e0c4e4819189213b9811c7debe?locale=id-ID&search=a",
+      "original_language": "en",
+      "original_storage": "summary_only",
+      "runtime_tested": false,
+      "provider_doc": "https://ai-manga-s.com/manual/"
+    },
+    {
+      "name": "Comic Strips",
+      "version": "1.0.2",
+      "input_class": "panel_and_dialogue_input",
+      "summary_ja": "コマ別の場面・人物・セリフを入力。下書きの承認後、3・4・6コマの画像リンクを出す。原稿全体のコマ割りや、吹き出しを後から独立編集する機能は未確認。テキストからの新規生成用で、既存漫画の画像編集には使えない。",
+      "existing_record": "inventory/roster_audits/creative_baseline_current_candidates_1006_2026-12-16.json",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ace537230608191b204fc4961d0f6e5?locale=id-ID&search=a",
+      "original_language": "en",
+      "original_storage": "summary_only",
+      "runtime_tested": false
+    },
+    {
+      "name": "MangaBoom",
+      "version": "1.0.1",
+      "input_class": "full_script_or_pasted_dialogue",
+      "summary_ja": "旧1.0.0の会話から4コマという説明だけで分類しない。現行1.0.1は完成台本から直接生成、短い会話から4コマ、発想から下書きの三つを記載。出力は1ページの静止画像。9:16等は明示されるが4:5は未確認。原文維持や独立レイヤー、専用の料金・データ保持は未確認。",
+      "existing_record": "inventory/roster_audits/official_description_full_body_recheck_896_2026-12-15.json",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_694515f686a88191abd2f9c020d4bc06?locale=id-ID&search=a",
+      "original_language": "en",
+      "original_storage": "summary_only",
+      "runtime_tested": false
+    },
+    {
+      "name": "PersonalizedComics",
+      "version": "1.0.0",
+      "input_class": "photo_and_scenario",
+      "summary_ja": "人物写真と場面の希望をもとに台本・表紙・2ページ・裏表紙を作る。作者の完成台本を指定台詞どおりに使う根拠なし。印刷注文は別サイト。写真の本人同意が前提とカードに明記。",
+      "existing_record": "inventory/plugin_details/personalizedcomics_2026-11-14.json",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ada12174284819199ce0a99e0d5494b?locale=id-ID&search=a",
+      "original_language": "en",
+      "original_storage": "summary_only",
+      "runtime_tested": false
+    },
+    {
+      "name": "PocketMangaka",
+      "version": "1.1.0",
+      "input_class": "interview_to_script",
+      "summary_ja": "聞き取り→筋→脚本→ページ画像→PDFの順に日本語の漫画を作る。販促を基本とし、採用・研修などはアカウント権限別。日本語の作品生成を明記しているが、既存の完成台本を逐語で取り込む機能の証拠ではない。",
+      "existing_record": "inventory/plugin_details/pocketmangaka_2026-11-28.json",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6aec2496afd881919fa22da60ca320a0?locale=id-ID&search=a",
+      "original_language": "en",
+      "original_storage": "summary_only",
+      "runtime_tested": false
+    },
+    {
+      "name": "Comistitch",
+      "version": "1.0.0",
+      "input_class": "panel_and_dialogue_input",
+      "summary_ja": "提供元のChatGPTガイドに番号付きのコマとセリフを指定する例。1〜5ページ・承認前に費用提示。Studio側の台本貼付や編集・出力とは別。初回無料量は資料差があるため未確定。",
+      "existing_record": "inventory/plugin_details/comistitch_2026-12-16.json",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6b02e240a6b08191b8da2093d0feace2?locale=id-ID&search=a",
+      "original_language": "en",
+      "original_storage": "summary_only",
+      "runtime_tested": false,
+      "provider_doc": "https://comistitch.com/docs/chatgpt/"
+    }
+  ],
+  "rules_ja": [
+    "台本を入力できる、描画の前に台詞を編集できる、生成物に同じ台詞が出る、画像内の文字を後から編集できる、は別々の証拠が必要。",
+    "検索語「自分で書いた台本」は台本・コマ別セリフの仕様があるものを先に示す。写真や聞き取りからツールが台本を作るのは別用途。",
+    "目的別の比較資料のみ。アプリとの接続、入力送信、制作・課金、版や辞書の更新はなし。"
+  ],
+  "counts": {
+    "candidate_comparisons": 6,
+    "reread": 0,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0
+  },
+  "next": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "次は「脚本→絵コンテ（漫画完成とは別）」の候補を、Cinematic Storyboard、Storyboard Maker、FireMoon Storyboard Studioの既存詳細と現行カードから選別。"
+  }
+}
