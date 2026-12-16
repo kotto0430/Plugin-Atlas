@@ -1,0 +1,1353 @@
+{
+  "audit": "creative_baseline_crosswalk_reconciliation",
+  "round": 1020,
+  "observed_on": "2026-12-16",
+  "basis_commit": "f35dc5651d17770d8caec8254947d44151eb56ce",
+  "protected_main_observed": "a940ba8d605b56224b839c8935dc64fa8f4fb092",
+  "source_rows": "inventory/roster_audits/creative_baseline_rows_2026-12-08.csv",
+  "gap_source": "inventory/roster_audits/creative_baseline_current_candidates_1019_2026-12-16.json",
+  "sources": [
+    "inventory/roster_audits/creative_consolidated_2026-12-09.json",
+    "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json"
+  ],
+  "method": "前回の位置参照差分58行を、基準CSVと統合監査から参照される既存詳細のURLで照合。公式形式の名簿IDと詳細出典URLのパスIDの文字列完全一致だけを強い対応として引き継ぐ。同名、スラッグ、提供元表記、一覧画像から旧掲載IDは確定しない。単一候補は照合対象の記録における単一性で、現行ディレクトリ全体の一意性ではない。出典欄の版と提供元は既存記録の値で、現在値ではない。",
+  "validation_notes": [
+    "既存の完全一致6行は統合監査にも先行記録があり、新規確定ではない。",
+    "falの既存提供元欄は機能説明風の値で、ID一致とは独立した表示情報の確認対象。",
+    "MeshyとTasteは複数候補を残し、名寄せしない。",
+    "この監査は出典への参照を付け直したもので、公開本文の再取得や動作確認は行っていない。"
+  ],
+  "rows": [
+    {
+      "row_id": "p01L01",
+      "title": "Canva",
+      "roster_ids": [
+        "plugin_connector_68df33b1a2d081918778431a9cfca8ba"
+      ],
+      "status": "existing_exact_roster_id_url_crosswalk",
+      "existing_exact_ids": [
+        "plugin_connector_68df33b1a2d081918778431a9cfca8ba"
+      ],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/canva_2026-12-07.json",
+          "provider_in_record": "Canva Pty Ltd.",
+          "version_in_record": "17.0.4",
+          "url": "https://chatgpt.com/plugins/plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "official_id_in_detail_url": "plugin_connector_68df33b1a2d081918778431a9cfca8ba"
+        }
+      ],
+      "prior_consolidated_status": "roster_official_id_url_match",
+      "prior_audit": "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json",
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01L02",
+      "title": "Figma",
+      "roster_ids": [
+        "plugin_connector_68df038e0ba48191908c8434991bbac2"
+      ],
+      "status": "existing_exact_roster_id_url_crosswalk",
+      "existing_exact_ids": [
+        "plugin_connector_68df038e0ba48191908c8434991bbac2"
+      ],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/figma_2026-12-07.json",
+          "provider_in_record": "Figma, Inc.",
+          "version_in_record": "25.0.0",
+          "url": "https://chatgpt.com/plugins/plugin_connector_68df038e0ba48191908c8434991bbac2",
+          "official_id_in_detail_url": "plugin_connector_68df038e0ba48191908c8434991bbac2"
+        }
+      ],
+      "prior_consolidated_status": "roster_official_id_url_match",
+      "prior_audit": "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json",
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01L03",
+      "title": "Product Design",
+      "roster_ids": [
+        "Plugin_fa77aec24fc08191bc6e57f377126d76"
+      ],
+      "status": "existing_exact_roster_id_url_crosswalk",
+      "existing_exact_ids": [
+        "Plugin_fa77aec24fc08191bc6e57f377126d76"
+      ],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/product-design-openai_2026-12-07.json",
+          "provider_in_record": "OpenAI",
+          "version_in_record": "0.1.56",
+          "url": "https://chatgpt.com/plugins/Plugin_fa77aec24fc08191bc6e57f377126d76",
+          "official_id_in_detail_url": "Plugin_fa77aec24fc08191bc6e57f377126d76"
+        }
+      ],
+      "prior_consolidated_status": "roster_official_id_url_match",
+      "prior_audit": "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json",
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01L04",
+      "title": "Descript",
+      "roster_ids": [
+        "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778"
+      ],
+      "status": "existing_exact_roster_id_url_crosswalk",
+      "existing_exact_ids": [
+        "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778"
+      ],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/descript_2026-12-07.json",
+          "provider_in_record": "Descript",
+          "version_in_record": "1.1.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "official_id_in_detail_url": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778"
+        }
+      ],
+      "prior_consolidated_status": "roster_official_id_url_match",
+      "prior_audit": "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json",
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01L13",
+      "title": "Adobe Express",
+      "roster_ids": [
+        "atlas-pdf-adobe-express"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/adobe-express_2026-12-07.json",
+          "provider_in_record": "Adobe",
+          "version_in_record": "7.0.0",
+          "url": "https://chatgpt.com/plugins/adobe-express",
+          "official_id_in_detail_url": null
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01L25",
+      "title": "Frameo.AI",
+      "roster_ids": [
+        "atlas-pdf-frameo-ai"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/frameo_ai_2026-11-15.json",
+          "provider_in_record": "Dashverse",
+          "version_in_record": "1.2.5",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab639b28e2081919b704b4ada7e478f?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6ab639b28e2081919b704b4ada7e478f"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01L27",
+      "title": "Synthesia",
+      "roster_ids": [
+        "atlas-pdf-synthesia"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/synthesia_2026-11-15.json",
+          "provider_in_record": "Synthesia",
+          "version_in_record": "1.3.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6c6ebc8f74819197497c772358751b?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6a6c6ebc8f74819197497c772358751b"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01L28",
+      "title": "B12 Website Generator",
+      "roster_ids": [
+        "atlas-pdf-b12-website-generator"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/b12_website_generator_2026-11-15.json",
+          "provider_in_record": "B12",
+          "version_in_record": "2.0.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_694361dfee78819186aabf41a657510e?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_694361dfee78819186aabf41a657510e"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01R03",
+      "title": "HeyGen",
+      "roster_ids": [
+        "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4"
+      ],
+      "status": "existing_exact_roster_id_url_crosswalk",
+      "existing_exact_ids": [
+        "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4"
+      ],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/heygen_2026-11-15.json",
+          "provider_in_record": "HeyGen Technology Inc.",
+          "version_in_record": "4.7.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+          "official_id_in_detail_url": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4"
+        }
+      ],
+      "prior_consolidated_status": "roster_official_id_url_match",
+      "prior_audit": "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json",
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01R06",
+      "title": "invideo",
+      "roster_ids": [
+        "atlas-pdf-invideo"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/invideo_2026-11-15.json",
+          "provider_in_record": "Invideo Inc",
+          "version_in_record": "3.2.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6943c531f50c8191b40bcd2ca978c780?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6943c531f50c8191b40bcd2ca978c780"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01R07",
+      "title": "fal",
+      "roster_ids": [
+        "plugin_asdk_app_6a19d5012d308191a00a48780f7dcdcc"
+      ],
+      "status": "existing_exact_roster_id_url_crosswalk",
+      "existing_exact_ids": [
+        "plugin_asdk_app_6a19d5012d308191a00a48780f7dcdcc"
+      ],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/fal_2026-11-15.json",
+          "provider_in_record": "features and labels",
+          "version_in_record": "1.3.2",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a19d5012d308191a00a48780f7dcdcc?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6a19d5012d308191a00a48780f7dcdcc"
+        }
+      ],
+      "prior_consolidated_status": "roster_official_id_url_match",
+      "prior_audit": "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json",
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01R08",
+      "title": "Creative Claw",
+      "roster_ids": [
+        "atlas-pdf-creative-claw"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/creative_claw_2026-11-14.json",
+          "provider_in_record": "Creative Claw",
+          "version_in_record": "5.4.2",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a2528e2c49c8191a8015ba5475f177e?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6a2528e2c49c8191a8015ba5475f177e"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01R20",
+      "title": "BioRender",
+      "roster_ids": [
+        "atlas-pdf-biorender"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/biorender_2026-11-14.json",
+          "provider_in_record": "BioRender",
+          "version_in_record": "2.0.1",
+          "url": "https://chatgpt.com/plugins/plugin_connector_691e3de0d2708191a6476a7b36e38779?category=creativity",
+          "official_id_in_detail_url": "plugin_connector_691e3de0d2708191a6476a7b36e38779"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01R21",
+      "title": "Kling AI for Terminal",
+      "roster_ids": [
+        "atlas-pdf-kling-ai-for-terminal"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/kling-ai-for-terminal_2026-12-07.json",
+          "provider_in_record": "KLING AI",
+          "version_in_record": "1.2.0",
+          "url": "https://chatgpt.com/plugins/plugins_6a86c3ff68a08191be42add5a9567875",
+          "official_id_in_detail_url": "plugins_6a86c3ff68a08191be42add5a9567875"
+        }
+      ],
+      "prior_consolidated_status": "current_card_directly_rechecked",
+      "prior_audit": "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json",
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01R29",
+      "title": "PixVerse (Legacy; EOL soon)",
+      "roster_ids": [
+        "atlas-pdf-pixverse-legacy-eol-soon"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/pixverse_legacy_2026-11-15.json",
+          "provider_in_record": "PixVerse",
+          "version_in_record": "1.3.6",
+          "url": "https://chatgpt.com/plugins/plugins_6a50b49006148191a10a308fbfb6bf7c",
+          "official_id_in_detail_url": "plugins_6a50b49006148191a10a308fbfb6bf7c"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01R31",
+      "title": "AI Video Generator",
+      "roster_ids": [
+        "atlas-pdf-ai-video-generator"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/ai_video_generator_fasih_2026-11-15.json",
+          "provider_in_record": "Syed Fasih Haider Raza Rizvi",
+          "version_in_record": "1.0.0",
+          "url": "https://chatgpt.com/plugins/plugins_6ab2b2d619f88191824492a96bdc3288?category=creativity",
+          "official_id_in_detail_url": "plugins_6ab2b2d619f88191824492a96bdc3288"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01R35",
+      "title": "Midify",
+      "roster_ids": [
+        "atlas-pdf-midify"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/midify_2026-11-14.json",
+          "provider_in_record": "Ailmind",
+          "version_in_record": "1.0.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_69660db2b5148191915ac64053ab93ae?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_69660db2b5148191915ac64053ab93ae"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p01R37",
+      "title": "Meshy",
+      "roster_ids": [
+        "atlas-pdf-meshy"
+      ],
+      "status": "multiple_existing_candidate_urls",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/meshy_3d_2026-11-17.json",
+          "provider_in_record": "Meshy LLC",
+          "version_in_record": "1.1.1",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae4d5c0fba881918af7877ef49308f2?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6ae4d5c0fba881918af7877ef49308f2"
+        },
+        {
+          "path": "inventory/plugin_details/meshy_2026-12-08.json",
+          "provider_in_record": "Meshy LLC",
+          "version_in_record": "0.6.0",
+          "url": "https://chatgpt.com/plugins/plugins_6a744fc2d0c08191ba89ff29dbd2f8c9?locale=id-ID",
+          "official_id_in_detail_url": "plugins_6a744fc2d0c08191ba89ff29dbd2f8c9"
+        }
+      ],
+      "prior_consolidated_status": "current_card_directly_rechecked",
+      "prior_audit": "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json",
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p02L01",
+      "title": "Animation Maker",
+      "roster_ids": [
+        "atlas-pdf-animation-maker"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/animation_maker_2026-11-15.json",
+          "provider_in_record": "Syed Fasih Haider Raza Rizvi",
+          "version_in_record": "1.0.1",
+          "url": "https://chatgpt.com/plugins/plugins_6ab2752b7a20819198c636397393c143?category=creativity",
+          "official_id_in_detail_url": "plugins_6ab2752b7a20819198c636397393c143"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p02L17",
+      "title": "VIXNODE",
+      "roster_ids": [
+        "atlas-pdf-vixnode"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/vixnode_2026-11-15.json",
+          "provider_in_record": "STAR META INNOVATION TECHNOLOGY LTD.",
+          "version_in_record": "3.5.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_69b4222b08148191a1473ac4c9170ad9?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_69b4222b08148191a1473ac4c9170ad9"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p02L25",
+      "title": "Flipsnack",
+      "roster_ids": [
+        "atlas-pdf-flipsnack"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/flipsnack_2026-11-15.json",
+          "provider_in_record": "Flipsnack Inc.",
+          "version_in_record": "2.0.1",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_69e04224b8cec81919f0c397fd7664c57?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_69e04224b8cec81919f0c397fd7664c57"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p02L26",
+      "title": "Kittl",
+      "roster_ids": [
+        "atlas-pdf-kittl"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/kittl_2026-11-15.json",
+          "provider_in_record": "Kittl",
+          "version_in_record": "0.1.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_69ec3bce98a288191ad90717b517a2d27?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_69ec3bce98a288191ad90717b517a2d27"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p02L33",
+      "title": "Architecture Designer",
+      "roster_ids": [
+        "atlas-pdf-architecture-designer"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/architecture_designer_2026-11-14.json",
+          "provider_in_record": "Syed Fasih Haider Raza Rizvi",
+          "version_in_record": "1.0.1",
+          "url": "https://chatgpt.com/plugins/plugins_6ab1f3c5e5f08191982ebd8ec38e210e?category=creativity",
+          "official_id_in_detail_url": "plugins_6ab1f3c5e5f08191982ebd8ec38e210e"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p02L35",
+      "title": "12ui Design",
+      "roster_ids": [
+        "atlas-pdf-12ui-design"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/12ui_design_2026-11-15.json",
+          "provider_in_record": "12ui",
+          "version_in_record": "0.2.65",
+          "url": "https://chatgpt.com/plugins/plugins_6a8915941e8c8191ae58d10e41cc322f?category=creativity",
+          "official_id_in_detail_url": "plugins_6a8915941e8c8191ae58d10e41cc322f"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p02L44",
+      "title": "Malloy Studio",
+      "roster_ids": [
+        "atlas-pdf-malloy-studio"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/malloy_studio_2026-11-15.json",
+          "provider_in_record": "Malloy",
+          "version_in_record": "1.0.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a94ffd770b88191bfdfdae406598d2d?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6a94ffd770b88191bfdfdae406598d2d"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p02L45",
+      "title": "Tripo 3D",
+      "roster_ids": [
+        "atlas-pdf-tripo-3d"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/tripo_3d_2026-11-15.json",
+          "provider_in_record": "VAST",
+          "version_in_record": "0.2.7",
+          "url": "https://chatgpt.com/plugins/plugins_6a9055d25738819198aeedb74e8360f7?category=creativity",
+          "official_id_in_detail_url": "plugins_6a9055d25738819198aeedb74e8360f7"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p02L46",
+      "title": "Taste",
+      "roster_ids": [
+        "atlas-pdf-taste"
+      ],
+      "status": "multiple_existing_candidate_urls",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/taste-alexander-kehr_2026-11-28.json",
+          "provider_in_record": "ALEXANDER ETHAN KEHR",
+          "version_in_record": "0.2.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa199e8775c819193fc3a315f8a4ef2?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6aa199e8775c819193fc3a315f8a4ef2"
+        },
+        {
+          "path": "inventory/plugin_details/taste-saul-marti_2026-11-28.json",
+          "provider_in_record": "Saul Martí",
+          "version_in_record": "2.0.0",
+          "url": "https://chatgpt.com/plugins/plugins_6aa2fccc2d448191aee5e7e54b7bdaac?category=creativity",
+          "official_id_in_detail_url": "plugins_6aa2fccc2d448191aee5e7e54b7bdaac"
+        },
+        {
+          "path": "inventory/plugin_details/taste_alexander_kehr_2026-11-16.json",
+          "provider_in_record": "ALEXANDER ETHAN KEHR",
+          "version_in_record": "0.2.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa199e8775c819193fc3a315f8a4ef2?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6aa199e8775c819193fc3a315f8a4ef2"
+        },
+        {
+          "path": "inventory/plugin_details/taste_saul_marti_2026-11-15.json",
+          "provider_in_record": "Saul Martí",
+          "version_in_record": "2.0.0",
+          "url": "https://chatgpt.com/plugins/plugins_6aa2fccc2d448191aee5e7e54b7bdaac?category=creativity",
+          "official_id_in_detail_url": "plugins_6aa2fccc2d448191aee5e7e54b7bdaac"
+        }
+      ],
+      "prior_consolidated_status": "same_name_multiple_records",
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p02L47",
+      "title": "Heyzine Flipbooks",
+      "roster_ids": [
+        "atlas-pdf-heyzine-flipbooks"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/heyzine_flipbooks_2026-11-15.json",
+          "provider_in_record": "Heyzine",
+          "version_in_record": "1.0.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a994cc6cb54819188bb2204632c7f89?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6a994cc6cb54819188bb2204632c7f89"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p02R02",
+      "title": "VoiceLabs",
+      "roster_ids": [
+        "atlas-pdf-voicelabs"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/voicelabs_2026-11-15.json",
+          "provider_in_record": "14930398 Canada Inc.",
+          "version_in_record": "1.0.1",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7ae345f2dc8191bd52864d8358632a?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6a7ae345f2dc8191bd52864d8358632a"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p02R22",
+      "title": "B&A: Draw Sketches",
+      "roster_ids": [
+        "atlas-pdf-b-a-draw-sketches"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/ba_draw_sketches_2026-11-14.json",
+          "provider_in_record": "Kirill Dubovitskiy",
+          "version_in_record": "2.0.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_69b974da13c4819185aa6084db225d10?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_69b974da13c4819185aa6084db225d10"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p02R27",
+      "title": "Wixel",
+      "roster_ids": [
+        "atlas-pdf-wixel"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/wixel_2026-11-15.json",
+          "provider_in_record": "Wix.com",
+          "version_in_record": "1.0.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_69e12aae311d8819191625c2e688b153?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_69e12aae311d8819191625c2e688b153"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p02R44",
+      "title": "Tolstoy",
+      "roster_ids": [
+        "atlas-pdf-tolstoy"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/tolstoy_2026-11-15.json",
+          "provider_in_record": "Tolstoy",
+          "version_in_record": "1.2.1",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5f249573388191bc636a69226029c5?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6a5f249573388191bc636a69226029c5"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p03L20",
+      "title": "AppLaunchFlow",
+      "roster_ids": [
+        "atlas-pdf-applaunchflow"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/applaunchflow_2026-11-16.json",
+          "provider_in_record": "YANNICK WESTERMANN",
+          "version_in_record": "1.1.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7ba484063481919e57818427551c55?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6a7ba484063481919e57818427551c55"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p03R01",
+      "title": "Uxia",
+      "roster_ids": [
+        "atlas-pdf-uxia"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/uxia_2026-11-15.json",
+          "provider_in_record": "Uxia",
+          "version_in_record": "2.2.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a43db2d6e5881919880245922bbfa58?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6a43db2d6e5881919880245922bbfa58"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p03R07",
+      "title": "Widemile",
+      "roster_ids": [
+        "atlas-pdf-widemile"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/widemile_2026-11-16.json",
+          "provider_in_record": "widemile",
+          "version_in_record": "1.2.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8c52a06c3081919407e081a375c210?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6a8c52a06c3081919407e081a375c210"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p03R10",
+      "title": "Magic Hour AI",
+      "roster_ids": [
+        "atlas-pdf-magic-hour-ai"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/magic_hour_ai_2026-11-15.json",
+          "provider_in_record": "Magic Hour",
+          "version_in_record": "0.1.6",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6abd6b5b6494819188475d7f1ff8204c?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6abd6b5b6494819188475d7f1ff8204c"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p03R11",
+      "title": "Character Creator",
+      "roster_ids": [
+        "atlas-pdf-character-creator"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/character_creator_2026-11-14.json",
+          "provider_in_record": "Syed Fasih Haider Raza Rizvi",
+          "version_in_record": "2.0.1",
+          "url": "https://chatgpt.com/plugins/plugins_6ab0f8e43f988191a41142e72d4f7a59?category=creativity",
+          "official_id_in_detail_url": "plugins_6ab0f8e43f988191a41142e72d4f7a59"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p03R20",
+      "title": "Conversational Narrative",
+      "roster_ids": [
+        "atlas-pdf-conversational-narrative"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/conversational_narrative_2026-11-15.json",
+          "provider_in_record": "Mamdouh Aboammar",
+          "version_in_record": "0.1.0",
+          "url": "https://chatgpt.com/plugins/plugins_6a8d93a8e8388191a09e7b25ed86e3fb?category=creativity",
+          "official_id_in_detail_url": "plugins_6a8d93a8e8388191a09e7b25ed86e3fb"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p03R25",
+      "title": "Aholo Lux3D",
+      "roster_ids": [
+        "atlas-pdf-aholo-lux3d"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/aholo_lux3d_2026-11-16.json",
+          "provider_in_record": "Manycore Lux3D Team",
+          "version_in_record": "0.1.1",
+          "url": "https://chatgpt.com/plugins/plugins_6aa22df1f880819196b0a9ff6f820802?category=creativity",
+          "official_id_in_detail_url": "plugins_6aa22df1f880819196b0a9ff6f820802"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p04L04",
+      "title": "Flav.IA — Fotos de Imóveis",
+      "roster_ids": [
+        "atlas-pdf-flav-ia-fotos-de-im-veis"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/flav_ia_fotos_de_imoveis_2026-11-17.json",
+          "provider_in_record": "SIMAO CONSULTORIA",
+          "version_in_record": "0.3.1",
+          "url": "https://chatgpt.com/plugins/plugins_6a99c39284088191ad66e8cb5bda26bc?category=creativity",
+          "official_id_in_detail_url": "plugins_6a99c39284088191ad66e8cb5bda26bc"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p04L05",
+      "title": "Icon Design",
+      "roster_ids": [
+        "atlas-pdf-icon-design"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/icon_design_ailuntz_2026-11-17.json",
+          "provider_in_record": "ailuntz",
+          "version_in_record": "0.2.2",
+          "url": "https://chatgpt.com/plugins/plugins_6ab4afd6b1188191a10f9cd382d2f196?category=creativity",
+          "official_id_in_detail_url": "plugins_6ab4afd6b1188191a10f9cd382d2f196"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p04L12",
+      "title": "draw.io",
+      "roster_ids": [
+        "atlas-pdf-draw-io"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/draw-io_2026-12-07.json",
+          "provider_in_record": "draw.io",
+          "version_in_record": null,
+          "url": "https://www.drawio.com/mcp/",
+          "official_id_in_detail_url": null
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p04L16",
+      "title": "Kids Book Maker",
+      "roster_ids": [
+        "atlas-pdf-kids-book-maker"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/kids_book_maker_2026-11-14.json",
+          "provider_in_record": "Scrimba AS",
+          "version_in_record": "0.1.9",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6acfd1acbd1c81918dbbb1d265ea707a?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6acfd1acbd1c81918dbbb1d265ea707a"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p04L17",
+      "title": "text-to-cad",
+      "roster_ids": [
+        "atlas-pdf-text-to-cad"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/text_to_cad_6ac09476_2026-11-17.json",
+          "provider_in_record": "earthtojake",
+          "version_in_record": "0.11.10",
+          "url": "https://chatgpt.com/plugins/plugins_6ac09476ef008191a35887b22b0d048a?category=creativity",
+          "official_id_in_detail_url": "plugins_6ac09476ef008191a35887b22b0d048a"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p04L20",
+      "title": "PixVerse",
+      "roster_ids": [
+        "atlas-pdf-pixverse"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/pixverse_2026-11-15.json",
+          "provider_in_record": "PixVerse",
+          "version_in_record": "1.4.1",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6adab2e460408191a82e46388be67a30",
+          "official_id_in_detail_url": "plugin_asdk_app_6adab2e460408191a82e46388be67a30"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p04L45",
+      "title": "WebCAD",
+      "roster_ids": [
+        "atlas-pdf-webcad"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/webcad_2026-11-22.json",
+          "provider_in_record": "WebCAD",
+          "version_in_record": "1.0.1",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad41751ba14819188a784b74d509c90?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6ad41751ba14819188a784b74d509c90"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p04R04",
+      "title": "Meme Marketing Agent",
+      "roster_ids": [
+        "atlas-pdf-meme-marketing-agent"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/meme_marketing_agent_2026-11-17.json",
+          "provider_in_record": "Mamdouh Aboammar",
+          "version_in_record": "3.1.1",
+          "url": "https://chatgpt.com/plugins/plugins_6ab39eb5877881919383608de91fe50e?category=creativity",
+          "official_id_in_detail_url": "plugins_6ab39eb5877881919383608de91fe50e"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p05L01",
+      "title": "Imago",
+      "roster_ids": [
+        "atlas-pdf-imago"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/imago_2026-11-15.json",
+          "provider_in_record": "Tekris Labs",
+          "version_in_record": "0.2.0",
+          "url": "https://chatgpt.com/plugins/plugins_6ab42aaa4d808191be10baa770d399ad?category=creativity",
+          "official_id_in_detail_url": "plugins_6ab42aaa4d808191be10baa770d399ad"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p05R20",
+      "title": "Dora AI Video",
+      "roster_ids": [
+        "atlas-pdf-dora-ai-video"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/ai-video-maker-dora_2026-11-23.json",
+          "provider_in_record": "Saga Labs",
+          "version_in_record": "1.1.4",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac7e595853c8191baefac6a3a2b9c24?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6ac7e595853c8191baefac6a3a2b9c24"
+        }
+      ],
+      "prior_consolidated_status": "current_card_directly_rechecked",
+      "prior_audit": "inventory/roster_audits/pdf_image_candidate_recheck_1_2026-12-08.json",
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p05R31",
+      "title": "Rawnd",
+      "roster_ids": [
+        "atlas-pdf-rawnd"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/rawnd_2026-11-23.json",
+          "provider_in_record": "Matthieu Audo",
+          "version_in_record": "1.0.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac4e939a13c8191997bc3bbb8beee3d?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6ac4e939a13c8191997bc3bbb8beee3d"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p05R44",
+      "title": "Adly",
+      "roster_ids": [
+        "atlas-pdf-adly"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/adly_2026-11-23.json",
+          "provider_in_record": "Adly",
+          "version_in_record": "1.0.3",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac251e3a32c8191805d8b6ef25741d5?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6ac251e3a32c8191805d8b6ef25741d5"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p06L32",
+      "title": "Vidova",
+      "roster_ids": [
+        "atlas-pdf-vidova"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/vidova_2026-11-23.json",
+          "provider_in_record": "DeepShot, Inc.",
+          "version_in_record": "1.0.6",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad6811f854081919fb827ce3c29273f?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6ad6811f854081919fb827ce3c29273f"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p06L44",
+      "title": "Akool",
+      "roster_ids": [
+        "atlas-pdf-akool"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/akool_2026-11-29.json",
+          "provider_in_record": "Akool",
+          "version_in_record": "1.1.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae19adbd7548191a53c7cb25c03bba1?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6ae19adbd7548191a53c7cb25c03bba1"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p06R08",
+      "title": "Batch Banana",
+      "roster_ids": [
+        "atlas-pdf-batch-banana"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/batch-banana_2026-11-23.json",
+          "provider_in_record": "Lowside Labs, Inc.",
+          "version_in_record": "1.4.0",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6abde4da65ec8191b40564782e927890?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6abde4da65ec8191b40564782e927890"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p06R33",
+      "title": "Flashloop",
+      "roster_ids": [
+        "atlas-pdf-flashloop"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/flashloop_2026-12-07.json",
+          "provider_in_record": "La Viral Studio",
+          "version_in_record": "1.0.0",
+          "url": "https://chatgpt.com/plugins/flashloop",
+          "official_id_in_detail_url": null
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p06R45",
+      "title": "WizPrompt Studio",
+      "roster_ids": [
+        "atlas-pdf-wizprompt-studio"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/wizprompt-studio_2026-11-23.json",
+          "provider_in_record": "WizPrompt",
+          "version_in_record": "1.0.5",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad63b908fa48191803bd56621cf1344?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6ad63b908fa48191803bd56621cf1344"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p07L02",
+      "title": "Clypmint: AI Video Editor",
+      "roster_ids": [
+        "atlas-pdf-clypmint-ai-video-editor"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/clypmint-ai-video-editor_2026-11-23.json",
+          "provider_in_record": "Clypmint",
+          "version_in_record": "1.6.2",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6aca4a8f3c848191b662e96a004679b4?category=creativity",
+          "official_id_in_detail_url": "plugin_asdk_app_6aca4a8f3c848191b662e96a004679b4"
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    },
+    {
+      "row_id": "p07L11",
+      "title": "FeedHive",
+      "roster_ids": [
+        "atlas-pdf-feedhive"
+      ],
+      "status": "single_existing_candidate_url_unverified",
+      "existing_exact_ids": [],
+      "candidates": [
+        {
+          "path": "inventory/plugin_details/feedhive_2026-12-07.json",
+          "provider_in_record": "FeedHive",
+          "version_in_record": "0.1.7",
+          "url": "https://chatgpt.com/plugins/feedhive",
+          "official_id_in_detail_url": null
+        }
+      ],
+      "prior_consolidated_status": null,
+      "prior_audit": null,
+      "historical_identity_confirmed": false,
+      "runtime_tested": false
+    }
+  ],
+  "counts": {
+    "existing_exact_roster_id_url_crosswalk": 6,
+    "single_existing_candidate_url_unverified": 50,
+    "multiple_existing_candidate_urls": 2,
+    "baseline_positions": 674,
+    "prior_position_traces": 616,
+    "additional_positions_resolved_to_existing_records": 58,
+    "remaining_position_pointer_gaps_in_this_audit_scope": 0,
+    "reread": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "next_resume": "p01R37",
+  "next_scope": "B006の複数候補Meshy／Tasteを直近保留記録と突き合わせ、その後B008の保留行または公式ID付き未照合行へ。"
+}
