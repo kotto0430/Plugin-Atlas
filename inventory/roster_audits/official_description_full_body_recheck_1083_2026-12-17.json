@@ -1,0 +1,53 @@
+{
+  "round": 1083,
+  "observed_on": "2026-12-17",
+  "basis_commit": "2eeca87b50efb018fbb021264819d8512e65f862",
+  "audit": "価格履歴のデータ範囲とExcelの指定範囲の読取り・変更を照合",
+  "counts": {
+    "reread": 2,
+    "first_directory_confirmations": 2,
+    "new_detail_files": 2,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "entries": [
+    {
+      "name": "Logimu Shopping",
+      "id": "plugin_asdk_app_6a6b00f513248191bbad865fb8ae8271",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6b00f513248191bbad865fb8ae8271",
+      "result_ja": "現行公式IDの初確認。Chrome控えの同名記録に旧IDの証拠なし。Pricewatchaとは別ID・別提供元。"
+    },
+    {
+      "name": "TalkToData Files & Sheets",
+      "id": "plugin_asdk_app_6aea461bff108191952344ad8a26b516",
+      "version": "0.8.3",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aea461bff108191952344ad8a26b516",
+      "result_ja": "現行公式IDを初確認。TalkToDataの別の業務コネクタや旧記録と同一とは扱わない。"
+    }
+  ],
+  "related_audits": [
+    "official_description_full_body_recheck_1075_2026-12-17.json",
+    "official_description_full_body_recheck_1082_2026-12-17.json"
+  ],
+  "comparison_context": [
+    {
+      "source_urls": [
+        "https://chatgpt.com/plugins/plugin_asdk_app_6a6b00f513248191bbad865fb8ae8271",
+        "https://www.logimu.com/shopping-mcp/",
+        "https://pricewatcha.com/en/terms-of-use"
+      ],
+      "result_ja": "Pricewatchaの利用規約のサイト表示はLogimuをマーケットプレイスデータ元とするが、両者は別提供元・別IDで、同じ店舗網・機能・更新・規約だとは確認できない。LogimuのMCPのAmazon日本記載をChatGPTカードへ移さない。"
+    },
+    {
+      "source_urls": [
+        "https://chatgpt.com/plugins/plugin_asdk_app_6aea461bff108191952344ad8a26b516",
+        "https://talktodata.navines.com/plugins/files-and-sheets"
+      ],
+      "result_ja": "Excelの範囲取得はセルナビゲーションや音声読上げそのものではない。設定・削除を使わない閲覧と、書込み・削除の機能を区別する。"
+    }
+  ],
+  "quality_rule_ja": "提供元別製品やデータの供給関係を、公式カードの機能や利用可能地域の共通性に読み替えない。接続や実行は未実施。",
+  "next_resume": "Data & Analytics Chrome控えのAppSkyline ASO・Sweet Analytics等の未照合候補を正確なIDで調査。必要ならTalkToDataの他コネクタも用途と掲載ID別に整理。"
+}
