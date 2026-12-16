@@ -1,0 +1,77 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 1059,
+  "observed_on": "2026-12-16",
+  "basis_commit": "6c8e60a6f792688be3b5bb4640c34c173e35eeec",
+  "related_audit": "inventory/roster_audits/creative_pause_editing_comparison_1058_2026-12-16.json",
+  "entries": [
+    {
+      "name": "Yaps Video to Audio",
+      "provider": "Yaps AI",
+      "category": "Productivity",
+      "current_official_plugin_id": "plugins_6a6262f2a73481919c0c1b4cccd994cc",
+      "current_official_url": "https://chatgpt.com/plugins/plugins_6a6262f2a73481919c0c1b4cccd994cc",
+      "current_version": "0.1.11",
+      "previous_version": null,
+      "roster_id": null,
+      "unresolved_roster_candidate": {
+        "row_id": "p09R45",
+        "source": "inventory/B003_verified/rows.csv",
+        "reason": "同名だが当時の掲載IDなし"
+      },
+      "original_language": "en",
+      "original_storage": "short_excerpt_only; full reproduction not authorized",
+      "original_excerpt_en": "Yaps extracts the audio track locally and preserves existing files.",
+      "official_body_observation": "本文の末尾まで公開表示を確認。説明の展開なし。転載許可未確認のため短い抜粋のみ。",
+      "detailed_summary_ja": {
+        "features": "手元の動画から音声だけを取り出し、MP3・WAV・M4Aのいずれかで別ファイルに保存する。元動画と出力の形式や保存先を指定でき、既存ファイルは維持する。短い見出しにはMP3・WAVのみだが、公式本文と機能欄はM4Aも明記。",
+        "conditions_limits": "ローカル操作が可能なChatGPT Desktop WorkまたはCodexとYaps desktopが必要。ChatGPTウェブ・クラウドからこのローカルエンジンには到達できない。Yaps単体の機能利用も可能との表示。提供元の別配布資料はFFmpegを案内するが、カードは入力コンテナ・コーデック、長さ、複数トラック選択、区間指定、音声なし時の結果、可逆・無再圧縮、対応OS、料金・上限・地域の詳細を明示しない。文字起こし、ノイズ除去、楽器・声の分離は別機能。",
+        "privacy": "ChatGPTカードは音声抽出を端末内で行うと説明。提供元方針ではサインイン、利用資格の確認、更新・診断などで通信する。外部クライアントのローカル連携で返された情報はクライアント側の扱いに従う。別方式のホスト型Yaps連携では選択ファイル等が中継を通るため、同じ端末処理でも非送信とはいえない。ChatGPT版での送信内容は実測していない。"
+      },
+      "new_detail_path": "inventory/plugin_details/yaps-video-to-audio_2026-12-16.json",
+      "runtime_tested": false
+    }
+  ],
+  "comparison_context": [
+    {
+      "name": "Video Audio Range Export",
+      "version": "1.0.0",
+      "prior_round": 375,
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6b043aa3931c81918971606e18348c3b",
+      "summary_ja": "ローカル動画から既存の1音声トラックと開始・終了を指定し、元のサンプルレートで16ビットPCM WAV。試聴、ステレオ維持またはモノラル化。動画はブラウザー内。PCM変換は符号化された元トラックの無加工コピーとは別。"
+    },
+    {
+      "name": "Alternate Audio Tracks",
+      "version": "1.0.0",
+      "prior_round": 352,
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6b12657feb288191bd0a2b1133fdd2b9",
+      "summary_ja": "最大3つの同期音声にラベルを付け動画に追加し、再生時の切替をプレビュー、既定トラックを選択してHLS ZIPを保存。動画から既存音声だけを取り出すのとは逆方向。"
+    },
+    {
+      "name": "Audio Channel Mapper",
+      "version": "1.0.0",
+      "prior_round": 352,
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6b1254709d788191bfcb02ee052af981",
+      "summary_ja": "すでに分かれたWAVチャンネルを配線・入替・消音・ミックス。ゲイン・ピークを確認し元レートで16/24ビットPCM WAV。混ざった声とBGMを識別する機能ではない。"
+    },
+    {
+      "name": "Audio Stem Lab",
+      "version": "0.1.2",
+      "prior_round": 289,
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6aecd9d9fcec81918d85dbb1c31aeb89",
+      "summary_ja": "音楽のMP3/WAV 1本（120秒・20 MB以内）からボーカルや選択楽器の推定成分を別々にMP3/WAVで出す。漏れや欠落があり、動画からの既存音声トラック抽出とは違う。アカウント必須で、提供元と処理業者が音声を取り扱い、結果リンクの所持者は閲覧できる。"
+    }
+  ],
+  "counts": {
+    "reread": 1,
+    "first_directory_confirmations": 1,
+    "new_detail_files": 1,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "next_resume": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "「多人数の会話を、誰が何を言ったか文字にしたい」を、話者の区別・手動の名前付け・日本語対応・字幕/議事録/原稿出力に分け、Yaps Meeting Transcriptionなどを優先して名簿と掲載IDを再照合。"
+  }
+}
