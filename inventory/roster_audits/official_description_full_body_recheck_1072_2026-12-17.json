@@ -1,0 +1,77 @@
+{
+  "audit": "official_description_full_body_recheck",
+  "round": 1072,
+  "observed_on": "2026-12-17",
+  "basis_commit": "9d49322b940ad4830e02b577e55b7b72f86b2be5",
+  "related_audit": "inventory/roster_audits/creative_editable_media_exports_comparison_1071_2026-12-17.json",
+  "entries": [
+    {
+      "name": "Speechify",
+      "provider": "Speechify, Inc.",
+      "category": "Productivity",
+      "current_official_plugin_id": "plugin_asdk_app_694bc5ee1fb88191b40710e2bda75a27",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_694bc5ee1fb88191b40710e2bda75a27",
+      "current_version": "1.0.0",
+      "previous_version": null,
+      "roster_id": null,
+      "unresolved_roster_candidate": {
+        "row_id": "p01R36",
+        "source": "inventory/B003_verified/rows.csv",
+        "reason": "同名だが旧掲載IDなし"
+      },
+      "original_language": "en",
+      "original_storage": "short_excerpt_only; full reproduction not authorized",
+      "original_excerpt_en": "read aloud with word-by-word highlighting",
+      "official_body_observation": "公開カード説明を最後まで確認。本文の展開なし。転載許可未確認のため短い抜粋を保存。",
+      "detailed_summary_ja": {
+        "features": "PDF、貼り付けた記事、ChatGPTの応答を読み上げ、単語ごとに強調表示し、速度を調整する。カードには50種超の音声、著名人の音声例、ウェブ・iOS・Androidでの学習やアクセシビリティ用途を記載。第1章を要約して聞く例は、全文を章順・逐語で扱う約束ではない。",
+        "conditions": "カードはEPUB読み込み、DRM対応、章ジャンプ・しおり・再開位置、スキャン画像のOCR、日本語ルビ・読み順、MP3・M4Bの書き出し、話者音声別の言語や地域、無料枠を明記していない。提供元PDF Reader資料にはスキャンのOCR、同じPDFの再開とDRMなしEPUBを記すが、ChatGPTカードの動作保証ではない。提供元の記事にはMP3保存可能という説明と、個人向けReaderは音声書き出し向けではないという説明があり、製品・利用方法と制約が未確定。公式アプリの有料音声案内もChatGPT側の料金に流用しない。",
+        "data_handling": "提供元の一般方針では機能に応じSpeechifyのサーバーを通じて外部AI、OCR、合成音声サービスにデータを渡す旨を説明。外部AI機能の初回確認を案内する一方、特定の声を選択するとテキストを受け取る音声提供者はその確認の対象外と記す。この方針をChatGPT内で同じ確認画面が出る証拠としない。ChatGPT接続時の関連チャット・メモリ共有の一般注意と、個別の送信、保存・削除範囲は区別。"
+      },
+      "privacy_url": "https://speechify.com/privacy/",
+      "additional_official_source_urls": [
+        "https://speechify.com/blog/pdf-audio-reader/",
+        "https://speechify.com/blog/pdf-to-voice-reader/",
+        "https://speechify.com/blog/turn-image-to-speech-with-speechify/"
+      ],
+      "new_detail_path": "inventory/plugin_details/speechify_2026-12-17.json",
+      "runtime_tested": false
+    }
+  ],
+  "comparison_context": [
+    {
+      "name": "Yapsの電子書籍ツール（提供元Web、別経路）",
+      "sources": [
+        "https://www.yaps.ai/tools/ebook-text-to-speech",
+        "https://www.yaps.ai/tools/ebook-to-audio",
+        "https://www.yaps.ai/tools/ebook-to-mp3"
+      ],
+      "summary_ja": "DRMのないEPUBの元順序、テキストPDF・TXT・Markdownを端末で読む。テキスト表示の読み上げ、選択範囲のMP3、章ごとのWAVとZIPは別のツール。M4B、埋込チャプター、画像主体PDFのOCRなし。章単位の音声分割を、章メタデータの入った1ファイルとはみなさない。この機能をYaps Text to SpeechのChatGPTカードに加えない。"
+    },
+    {
+      "name": "Moknah",
+      "prior_round": 1070,
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a58bb03727c8191a4607c78a18be2c6",
+      "summary_ja": "PDF・Word・EPUBと章別の制作を公開カードに明記。提供元Studioでは章別音声・字幕を出力。原本の目次や見出し、ページ内ルビをそのまま解釈する機能、M4BまたはDRM保護作品への対応は未確認。"
+    },
+    {
+      "name": "Listen Later",
+      "prior_round": 1070,
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a4992e0e0908191a899677acc3c6860",
+      "summary_ja": "テキスト・PDFを記事等の個人用フィードへ配信するカード。原本の章、索引、文字の追従表示、直接ダウンロード可能なM4B出力とは別。"
+    }
+  ],
+  "quality_rule_ja": "文字選択可能なPDF、画像だけのPDF、DRMなしEPUBを別々に判定。章順とタイトル、途中再開、ページ内の図や注の扱い、引用される時刻、書き出し形式を混同しない。未確認OCRや読み上げが読めなかった文字・ルビを補完しない。",
+  "counts": {
+    "reread": 1,
+    "first_directory_confirmations": 1,
+    "new_detail_files": 1,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "next_resume": {
+    "phase": "creative_purpose_search_evidence",
+    "description_ja": "『画像だけのPDFから、ページ位置が追えるテキストにする』。CamScanner、Adobe Acrobat、CloudConvertなどでOCRテキスト層と別テキストの違い、ページ境界や縦書き、保持を確認。"
+  }
+}
