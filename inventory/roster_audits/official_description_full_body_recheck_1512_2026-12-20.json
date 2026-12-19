@@ -1,0 +1,84 @@
+{
+  "round": 1512,
+  "checked_at_jst": "2026-12-20T03:50:00+09:00",
+  "base_commit": "d53b974b19fb45a3623401bfdd704fe441195ce7",
+  "counts": {
+    "reread": 4,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Penny",
+      "version": "3.0.0",
+      "official_url": "https://chatgpt.com/plugins/penny",
+      "path": "inventory/plugin_details/penny-channel3_2026-12-19.json",
+      "original_description_language": "en",
+      "description_scope": "公開本文を再確認。短い原文抜粋と条件の補足。",
+      "original_description_excerpt": "Penny can start price tracking",
+      "finding_ja": "商品検索・写真からの類似品検索と、価格追跡を始める操作を区別。価格変化の告知はあるが、目標価格の指定、メール配信、送料込み価格、日本店、通知時刻を掲載本文から確定しない。"
+    },
+    {
+      "name": "Pricey- monitor+history+alerts",
+      "version": "2.0.0",
+      "official_url": "https://chatgpt.com/plugins/pricey-monitor-history-alerts",
+      "path": "inventory/plugin_details/pricey-monitor-history-alerts_2026-12-19.json",
+      "original_description_language": "en",
+      "description_scope": "公開本文を再確認。短い原文抜粋と条件の補足。",
+      "original_description_excerpt": "Set price alerts to be emailed when discounts hit.",
+      "finding_ja": "価格履歴の表示と希望価格に達したときのメール通知を掲載。メール先と希望価格の入力を例示するが、Widget一般方針のアカウント情報不要・入力非保存と、継続通知の連絡先処理の関係は解消できない。登録・保存期間・停止の挙動を未検証として、通知を設定せず記録。",
+      "source_urls": [
+        "https://www.widget.olutely.com/privacy"
+      ]
+    },
+    {
+      "name": "BuyWise",
+      "version": "1.0.0",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_69ef477faf648191be6872320e9ba0b9?locale=nb-NO",
+      "path": "inventory/plugin_details/buywise-deeplumen_2026-12-19.json",
+      "original_description_language": "en",
+      "description_scope": "公開本文を再確認。短い原文抜粋と条件の補足。",
+      "original_description_excerpt": "compare relevant products from supported merchants.",
+      "finding_ja": "提携/対応する小売の実物商品の候補・価格・在庫・レビューを比較。掲載はデジタル商品を扱わず、支払は販売店側。販売店範囲、日本配送と送料設定、価格更新の頻度、設置条件は不明。条件付きクーポンや価格比較は確定注文と別。"
+    },
+    {
+      "name": "Purely Snacks",
+      "version": "1.0.0",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a11013996a4819183acd7147f86f8a4?locale=ja-JP",
+      "path": "inventory/plugin_details/purely-snacks_2026-12-07.json",
+      "original_description_language": "en",
+      "description_scope": "公開本文を再確認。短い原文抜粋と条件の補足。",
+      "original_description_excerpt": "more protein",
+      "finding_ja": "間食の候補・表示された原材料や栄養値を条件で比較。原材料フィルターと厳格なアレルギー対応の保証は別。製品の最新版・地域ごとの成分・同一製造ラインの表示は現物・メーカーに照合する前提。日本語UIを日本国内での販売・対応の証明にしない。"
+    }
+  ],
+  "held": {
+    "name": "Instacart",
+    "candidate_id": "plugin_asdk_app_691eab1e001081919e57189f8b2f03bc",
+    "status": "current_card_body_unavailable",
+    "finding_ja": "正規の直接IDとスラッグで現行本文未取得。提供元の現行ヘルプの外部Checkout誘導と、旧発表のチャット内決済を分け、どちらが全アカウントで使えるか断定しない。",
+    "source_urls": [
+      "https://www.instacart.com/help/section/2893565984/349218736",
+      "https://openai.com/index/instacart-partnership/"
+    ]
+  },
+  "purpose_search_fixtures_ja": [
+    {
+      "query": "欲しい商品の値下がりを知りたい",
+      "candidates": [
+        "Penny",
+        "Pricey- monitor+history+alerts"
+      ],
+      "note": "追跡と配信手段は別。目標価格メールを明記するのはPriceyだが、保持・停止の条件は未確認。"
+    },
+    {
+      "query": "北海道までの送料込みで安い店を知りたい",
+      "confirmed_candidates": [],
+      "note": "掲載に価格比較とあっても、税込・送料込み・配送まで確認できるかは別。"
+    }
+  ],
+  "scope_ja": "公開情報のみ。画像・通知先・健康情報の入力、ウォッチ登録、注文、決済、辞書・公開版の変更なし。",
+  "next_resume": "現行本文を取得できる未登録の別分野を優先。送料・値下がり通知・商品表示と注文を分ける。"
+}
