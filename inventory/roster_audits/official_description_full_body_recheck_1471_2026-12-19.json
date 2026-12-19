@@ -1,0 +1,85 @@
+{
+  "round": 1471,
+  "observed_at": "2026-12-19T21:00:00+09:00",
+  "purpose_ja": "原稿からの漫画制作で、吹き出しの描画と編集、PDFと印刷注文、端末内処理と提供元未送信を分けて確認する。",
+  "description_scope": "英語の公開公式掲載本文を確認。原文は短い抜粋のみ、機能・条件・データ処理は独自要約。提供元資料は掲載本文と別扱い。",
+  "counts": {
+    "reread": 3,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "rows": [
+    {
+      "name": "Comic Strips",
+      "provider": "Abracadabrax",
+      "version": "1.0.2",
+      "input": "自作の各コマの展開、人物、セリフをテキストで指定できる。既存キャラクター・実在人物・アップロード済み漫画編集は対象外。",
+      "output": "3コマ横並び、4コマ格子、6コマ3段の吹き出し入り画像。確認後に提供元が生成し、ChatGPTには画像リンクが戻る。",
+      "conditions": "下書きでコマ、画風、画像モデルを準備。生成には提供元アカウントへのログインと確認が必要。未ログイン時は同じ下書きを提供元で開くリンク。提供元はクレジットを扱うが、このプラグインのモデル別消費量や無料枠は未確認。",
+      "data": "提供元全般の方針では入力文、パラメータ、出力URL等を記録し、生成経路でfal.aiとモデル提供元を利用。生成履歴はアカウント有効中と閉鎖後最大24か月が原則で、削除請求等の例外あり。未ログインの下書きの保存期間・画像リンクのアクセス制御は不明。",
+      "unknown": "完成後の文字レイヤー別編集、PDF、指定の日本語セリフが一字一句保たれるか、端末内だけでの生成は確認できない。",
+      "official_id": "plugin_asdk_app_6ace537230608191b204fc4961d0f6e5",
+      "official_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ace537230608191b204fc4961d0f6e5",
+      "existing_path": "inventory/plugin_details/comic_strips_2026-11-14.json",
+      "original_description_excerpt": "Tell ChatGPT the story panel by panel, the characters and the dialogue",
+      "original_description_language": "en",
+      "references": [
+        "https://abracadabrax.app/privacy",
+        "https://abracadabrax.app/terms"
+      ],
+      "verification_status": "公式本文・提供元資料確認済み／機能未検証"
+    },
+    {
+      "name": "PocketMangaka",
+      "provider": "KIZUNA合同会社",
+      "version": "1.1.0",
+      "input": "主用途は店・会社の聞き取りから日本語の販促、採用、説明・教育漫画を作ること。公式カードは添付の対話を素材に使う例と、できた脚本を画像にする例を示す。外部自作脚本の文字どおりの投入は未確認。",
+      "output": "筋、場面見出し・ト書き・セリフのある脚本、1ページ1画像、PDFの順。名前・数・サービス情報は聞き取りを根拠にし、回答されていない情報は補わず報告すると説明。販促・採用は4コマ／1・2・4〜8ページ、説明・教育は4〜8ページと提供元が記載。",
+      "conditions": "PocketMangakaアカウントと作りたい種類の契約が必要。使用時にサーバーが契約で利用可能な種類、筋やレイアウトの規則を渡す。提供元はWorkでの利用、Plusでの動作確認、月額Stripe決済を記載。今回プラン金額は取得できず。",
+      "data": "提供元によると質問画面の回答と画像はブラウザ内、筋・脚本・絵はChatGPT内で扱い提供元サーバーへ送らない。提供元にはアカウント・契約・接続情報等があり、アクセスログ7日。ChatGPTに送る内容はOpenAIの取り扱いとなり、全工程が端末内だけという意味ではない。",
+      "unknown": "PDF内の文字選択・読み上げ・別レイヤー編集、セリフの忠実性、契約外用途は未確認。",
+      "official_id": "plugin_asdk_app_6aec2496afd881919fa22da60ca320a0",
+      "official_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aec2496afd881919fa22da60ca320a0",
+      "existing_path": "inventory/plugin_details/pocketmangaka_2026-11-28.json",
+      "original_description_excerpt": "The sequence is fixed: storyline (the order of events), then script (scene headings, stage directions and dialogue), then one image per page, then a PDF.",
+      "original_description_language": "en",
+      "references": [
+        "https://pocketmangaka.com/support",
+        "https://pocketmangaka.com/privacy",
+        "https://pocketmangaka.com/tokushoho",
+        "https://pocketmangaka.com/plans"
+      ],
+      "verification_status": "公式本文・提供元資料確認済み／機能未検証"
+    },
+    {
+      "name": "PersonalizedComics",
+      "provider": "PersonalizedComics",
+      "version": "1.0.0",
+      "input": "同意を得た人物の写真（最大4人）と出来事・用途を渡し、サービスが短編を執筆する。自作のコマ別台本やセリフの保持は公式カードでは確認できない。",
+      "output": "人物の似顔絵を先に確認し必要なら描き直し、その後に表紙、本文2ページ、裏表紙を生成。短編は会話内のリーダーと提供元アカウントに残る。長い印刷版は人物データを引き継ぎ提供元サイトで別制作・注文。",
+      "conditions": "Googleまたはメールで提供元ログイン。カードは短編1日5件・所要約3分・完成ページの描き直し不可と説明。一方、提供元ウェブ有料版の規約は購入後の修正範囲を説明する。これはChatGPT内の短編に適用できない。ウェブ版の表示金額はデジタル19.99米ドル、印刷セット39.99米ドルだが、短編の実請求は未検証。",
+      "data": "方針§8・9では、写真の元データは21日で自動削除、復元用コピーはさらに7日、人物画と短編は個別またはアカウント削除まで保存。短編の文章はOpenAI API、画像はGemini、保存はFirebase/Google Cloud Storage。§8は品質確認にAnthropicも記載し、各プラグイン実行での使用条件は未確認。公開・広告については規約の写真提供条項とプラグイン方針を分け、公開許可画面や既定値は未検証。",
+      "unknown": "ChatGPT内短編のPDF、文字の独立編集、正確な日本語、ローカル処理は確認できない。",
+      "official_id": "plugin_asdk_app_6ada12174284819199ce0a99e0d5494b",
+      "official_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ada12174284819199ce0a99e0d5494b",
+      "existing_path": "inventory/plugin_details/personalizedcomics_2026-11-14.json",
+      "original_description_excerpt": "The pages of a finished comic are not redrawn; start a new comic to tell a different story.",
+      "original_description_language": "en",
+      "references": [
+        "https://personalizedcomics.com/privacy-policy",
+        "https://personalizedcomics.com/terms-of-service"
+      ],
+      "verification_status": "公式本文・提供元資料確認済み／機能未検証"
+    }
+  ],
+  "comparison_ja": [
+    "コマ単位でセリフを指定できるのはComic Stripsの根拠が明確。ただし完成物は画像リンクで、セリフ編集可能なレイヤーは未確認。",
+    "日本語の本文とPDF出力はPocketMangakaに根拠あり。既存の任意脚本の忠実な再現、選択できる文字、完全オフラインは別条件。",
+    "PersonalizedComicsは写真から短編を作る用途。印刷や写真付き贈り物と、原稿そのままの漫画化やPDF出力を混同しない。"
+  ],
+  "scope_guard": "既存の記録は編集せず、調査のみ。接続、画像送信、出力生成、課金、辞書や本番への反映なし。",
+  "next_ja": "漫画原稿検索の次の候補は、持ち込み原稿の文字列維持と編集可能なレイヤーを明記する提供元資料を優先し、なければ同名・未確定ID照合に戻る。"
+}
