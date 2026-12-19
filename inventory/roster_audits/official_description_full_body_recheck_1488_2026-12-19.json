@@ -1,0 +1,82 @@
+{
+  "round": 1488,
+  "checked_at_jst": "2026-12-19T23:50:00+09:00",
+  "base_commit": "b2d3b089d9464b8497f2ee4ecaeb25e6bd7e2e95",
+  "scope_ja": "同じブランドの4件を用途・保存・権限で比較する監査。既に確認した同版のカードは公式本文の件数に再計上しない。接続、元ファイル送信、生成、編集、公開、辞書変更なし。",
+  "counts": {
+    "reread": 0,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "purpose_comparisons": 4,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Adobe",
+      "version": "11.0.0",
+      "official_id": "plugin_asdk_app_69312da8e4dc81919370cb86fd172b6c",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_69312da8e4dc81919370cb86fd172b6c",
+      "secondary_url": "https://chatgpt.com/plugins/adobe-photoshop",
+      "existing_record": "inventory/plugin_details/adobe_2026-12-07.json",
+      "provider_guide": "https://helpx.adobe.com/creative-cloud/apps/integration-with-other-apps/adobe-connectors/adobe-for-chatgpt.html",
+      "original_language": "en",
+      "original_excerpt": "Previously available as Photoshop",
+      "notes_ja": "旧Photoshopと現Adobeは別の現行候補として数えない。提供元が置き換えと再接続を明記し、同じ現行IDへ直接リンク。ゲスト開始とAdobeログイン後の追加スキル・生成・Creative Cloud保存は区別。PDF作成の根拠はあるが、Acrobat専用版のOCR・墨消し・文書保存条件は流用しない。"
+    },
+    {
+      "name": "Adobe Acrobat",
+      "version": "1.0.0",
+      "official_id": "plugin_asdk_app_6938a7d323f48191aeabaf579802bf45",
+      "official_url": "https://chatgpt.com/plugins/adobe-acrobat",
+      "existing_record": "inventory/plugin_details/adobe-acrobat_2026-12-17.json",
+      "provider_guide": "https://helpx.adobe.com/acrobat/web/use-acrobat-extensions/acrobat-for-chatgpt/pdf-tasks-in-chatgpt.html",
+      "original_language": "en",
+      "original_excerpt": "extract text from scans with OCR",
+      "notes_ja": "PDF結合・分割・回転、OCRや墨消しの候補。提供元手順は独立したAcrobatへのサインインを案内。ChatGPTでの結果はAdobeアカウントに自動保存されず、必要ならAcrobatで開きクラウドへ保存。墨消しの実地検証、元ファイルやチャットの保持期間、選択可能テキストと視覚的な黒塗りの実装は未確認。"
+    },
+    {
+      "name": "Adobe Express",
+      "version": "7.0.0",
+      "official_url": "https://chatgpt.com/plugins/adobe-express",
+      "existing_record": "inventory/plugin_details/adobe-express_2026-12-07.json",
+      "provider_guide": "https://helpx.adobe.com/jp/express/mobile/bring-in-assets-from-other-apps/chatgpt-integration.html",
+      "original_language": "en",
+      "original_excerpt": "This plugin is currently in beta.",
+      "notes_ja": "テンプレートで文字・色・画像を変える独立の掲載。統合AdobeにもExpress機能はあるが、同じ掲載でも全機能が同じでもない。カードの無料表記は専用アプリの説明で、他のAdobe製品・素材ライセンス・外部エディターの料金には適用しない。"
+    },
+    {
+      "name": "Adobe Experience Manager",
+      "version": "1.0.0",
+      "official_url": "https://chatgpt.com/plugins/adobe-experience-manager",
+      "existing_record": "inventory/plugin_details/adobe-experience-manager_2026-12-08.json",
+      "provider_guide": "https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/using-mcp-with-aem-as-a-cloud-service",
+      "original_language": "en",
+      "original_excerpt": "All changes respect your AEM permissions.",
+      "notes_ja": "既存AEMのページやコンテンツ断片の検索、作成、編集、公開に関する管理用。Adobeは管理者が機能カテゴリと対応時の読み取り専用／書き込みを設定でき、AEMの利用者権限に従うと案内。カードの公開機能の記載は全利用者への権限付与ではない。プロジェクト管理のWorkfrontとも別。"
+    }
+  ],
+  "purpose_fixtures_ja": [
+    [
+      "写真の色を揃えたい",
+      "Adobe",
+      "旧Photoshop名は案内に使っても二重結果にしない"
+    ],
+    [
+      "紙でスキャンしたPDFを文字にしたい",
+      "Adobe Acrobat",
+      "OCRと一般的なPDF作成を混同しない"
+    ],
+    [
+      "招待状のテンプレートの文字を変えたい",
+      "Adobe Express／Adobe",
+      "テンプレート制作の根拠があるがGuest・無料の範囲は差を残す"
+    ],
+    [
+      "AEMの既存サイトを公開したい",
+      "Adobe Experience Manager",
+      "作成・保存と公開は別。権限を前提にする"
+    ]
+  ],
+  "next_resume": "日付切替後は今日の最終確定値を基準にし、別の未調査候補へ。用途ケースは監査のみに残し、辞書・検索UIに書き込まない。"
+}
