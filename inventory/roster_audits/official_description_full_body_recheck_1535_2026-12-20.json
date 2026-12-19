@@ -1,0 +1,66 @@
+{
+  "round": 1535,
+  "checked_at_jst": "2026-12-20T07:40:00+09:00",
+  "base_commit": "47637dd1f461df7457f9732f76cbd138998957ac",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Railway",
+      "provider": "Railway",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/railway",
+      "provider_url": "https://docs.railway.com/ai/chatgpt-plugin",
+      "original_language": "en",
+      "existing_path": "inventory/plugin_details/railway_2026-12-07.json",
+      "status": "existing_body_rechecked",
+      "note_ja": "ChatGPT WorkではRailwayアカウントをOAuth認可し、CLIなしで接続するとの案内。公式例のデプロイと機能フラグの作成は変更、配備状態とログの確認は参照。公開HTML例を、すべての新規サービスが公開される根拠にしない。Railway側のホスト容量・AI費用、権限別の操作範囲は未確認。"
+    },
+    {
+      "name": "Render",
+      "provider": "Render",
+      "version": "1.1.0",
+      "source_url": "https://chatgpt.com/plugins/render",
+      "provider_url": "https://render.com/docs/mcp-server",
+      "original_language": "en",
+      "existing_path": "inventory/plugin_details/render_2026-12-07.json",
+      "status": "existing_body_rechecked",
+      "note_ja": "Blueprintによる配備やHeroku移行の手順・構成案、ログやサービス健康状態の読み出し、サービスの作成と再デプロイを区別。提供元MCPは対象ワークスペースを選ぶ。データベース照会も提供元案内にあるが、当該環境のアクセス、ネットワーク可視性や料金は試していない。"
+    },
+    {
+      "name": "Replit",
+      "provider": "Replit",
+      "version": "4.0.0",
+      "source_url": "https://chatgpt.com/plugins/replit",
+      "provider_url": "https://docs.replit.com/pt/references/platforms/chatgpt",
+      "original_language": "en",
+      "existing_path": "inventory/plugin_details/replit_2026-12-07.json",
+      "status": "existing_body_rechecked",
+      "note_ja": "自然文でコードと必要なデータベース・認証を組み、動くアプリを見て修正するとの掲載。提供元資料も作成・更新・点検に言及。動作中の共有用プレビューと本番に配備する工程は別。アクセス範囲、商用ホスティングと契約・課金の細部は確定していない。"
+    },
+    {
+      "name": "Supabase",
+      "provider": "Supabase",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/supabase",
+      "provider_url": "https://supabase.com/docs/guides/ai-tools/mcp",
+      "original_language": "en",
+      "existing_path": "inventory/plugin_details/supabase_2026-12-07.json",
+      "status": "existing_body_rechecked",
+      "note_ja": "掲載はCodex用と明記。Supabase開発・Postgresの知識提供と、MCPでのプロジェクト変更を区別。提供元はプロジェクト単位の限定、読み取り専用・機能の限定を案内。課金を伴うプロジェクト・ブランチ作成の確認方式はクライアント依存で、この掲載から常に確認画面が出るとは断定しない。"
+    },
+    {
+      "name": "Heroku",
+      "source_url": "https://chatgpt.com/plugins/heroku",
+      "status": "hold_live_body_unreadable",
+      "note_ja": "公式候補ページに本文なし。Renderの移行手順はHeroku自体の掲載ではない。終了や不存在は断定しない。"
+    }
+  ],
+  "scope_ja": "公開資料のみ。既存詳細の編集、環境接続、実データ参照、配備、費用発生、公開なし。",
+  "next_resume": "Neon、PlanetScale、Firebase、Turso、Xataの既存記録と現行掲載を照合し、連携の対象クライアントとデータ変更の境界を記録。"
+}
