@@ -1,0 +1,65 @@
+{
+  "round": 1500,
+  "checked_at_jst": "2026-12-20T01:50:00+09:00",
+  "base_commit": "7801c0f7845ad5c8d63c2b36772540673fb74d32",
+  "counts": {
+    "reread": 4,
+    "first_directory_confirmations": 1,
+    "new_detail_files": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "FilesAnywhere",
+      "official_url": "https://chatgpt.com/plugins/filesanywhere",
+      "version": "1.0.0",
+      "path": "inventory/plugin_details/filesanywhere_2026-12-20.json"
+    },
+    {
+      "name": "ExpenseBot",
+      "version": "2.0.2",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_69fca56e8244819185cb4a9c2462def9",
+      "path": "inventory/plugin_details/expensebot_2026-12-07.json",
+      "original_description_language": "en",
+      "description_scope": "現行の公開本文と提供元資料を確認、短い抜粋と補足のみ。",
+      "original_description_excerpt": "send confirmed reports to supported accounting destinations through ChatGPT.",
+      "finding_ja": "既存のスラッグ記録と掲載IDの直接表示は現行で同じ名前・提供元・版・用途。旧名簿掲載IDの確認とは別。領収書取込、レポート作成、請求書準備、確認後の外部会計先への送信を分ける。提供元はGmailスキャンを任意連携、確定ファイル・永続記録を利用者のDrive側、運用メタデータと一時処理を別に説明。決済・送信先全種類・課金は未検証。",
+      "source_urls": [
+        "https://chatgpt.com/plugins/expensebot",
+        "https://www.expensebot.ai/privacy",
+        "https://www.expensebot.ai/terms"
+      ]
+    },
+    {
+      "name": "Re:port Flow",
+      "version": "1.0.5",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a3524a05ad08191ab01c81c5fd5593f",
+      "path": "inventory/plugin_details/re-port-flow_2026-12-08.json",
+      "original_description_language": "en",
+      "description_scope": "現行公開本文を確認、短い抜粋と補足のみ。",
+      "original_description_excerpt": "choose one to copy into your workspace",
+      "finding_ja": "ギャラリーを見る操作、ひな型を作業領域へコピーする操作、帳票PDFを生成する操作は別。請求書の生成は送付や請求確定ではない。提供元料金ページは無料枠を月30ページと案内するが、事実表には月30件の表記もあるため、複数ページ帳票の扱いは料金ページ・利用画面での確認事項。AWS東京のMCPデータ保管・処理説明と、Cloudflare等を介する通信、ChatGPT側の処理は別。",
+      "source_urls": [
+        "https://lp.re-port-flow.com/pricing/",
+        "https://lp.re-port-flow.com/service-facts/",
+        "https://doc.re-port-flow.com/docs/trust"
+      ]
+    },
+    {
+      "name": "CloudConvert",
+      "version": "1.0.0",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5767a72d2881919c2f45a7d6206298",
+      "path": "inventory/plugin_details/cloudconvert_2026-12-17.json",
+      "original_description_language": "en",
+      "description_scope": "現行公開本文を再確認、短い抜粋と補足のみ。",
+      "original_description_excerpt": "Add OCR text layers to scanned PDFs",
+      "finding_ja": "スキャンにOCR層を付ける操作は、表の値を確定・抽出することや正確な帳票化とは別。変換、圧縮、結合・ページ加工、アーカイブ生成などを掲載し、出力はダウンロードリンク。CloudConvertの一般方針ではアップロードしたファイルの自動削除は最長24時間。これをChatGPTの元添付、会話、利用者が保存したコピーの削除に広げない。",
+      "source_urls": [
+        "https://cloudconvert.com/privacy"
+      ]
+    }
+  ],
+  "scope_ja": "公開一次資料のみ。ログイン、ファイルの送信、会計先への送信、帳票生成、変換、辞書・公開版の変更なし。",
+  "next_resume": "未調査の現行公式本文を優先。ファイルの参照と外部書き込み・送信を区別し、同じ提供元の異なる製品面は分けて扱う。"
+}
