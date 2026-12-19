@@ -1,0 +1,98 @@
+{
+  "round": 1505,
+  "checked_at_jst": "2026-12-20T02:40:00+09:00",
+  "base_commit": "8cc7b2078267912f6163f763314c1be15ab92607",
+  "counts": {
+    "reread": 5,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Chess Analytics",
+      "version": "1.0.0",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac3b849b5508191973f1c286619c005",
+      "path": "inventory/plugin_details/chess-analytics_2026-12-18.json",
+      "original_description_language": "en",
+      "description_scope": "現行公開本文を確認。短い抜粋と要点のみ保存。機能未検証。",
+      "original_description_excerpt": "queue an engine analysis of a game from your linked chess.com or Lichess account, or of a pasted PGN",
+      "finding_ja": "対局一覧・経過、分析済み対局の評価グラフと指し手解説、複数局の傾向。自分の対局の確認と分析のみで、対人対局の実行ではない。提供元ChatGPT案内ではFreeで既存結果を読める一方、新たにエンジン分析やAIレビューを開始するのはPremium。提供元トップはPremium提供予定とも案内するため、実際に新規利用できる日・アカウント別可否は未確認。アカウント接続、ユーザー名・棋譜・分析結果の取り扱いを、公開棋譜だけで無登録利用できる意味にはしない。",
+      "source_urls": [
+        "https://chess-analytics.app/ai-assistants",
+        "https://chess-analytics.app/"
+      ]
+    },
+    {
+      "name": "Chess Position Analyzer",
+      "version": "1.0.0",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_69d81d9770808191805a9e4dcf4cc3c8",
+      "path": "inventory/plugin_details/chess-position-analyzer_2026-12-08.json",
+      "original_description_language": "en",
+      "description_scope": "現行公開本文を確認。短い抜粋と要点のみ保存。機能未検証。",
+      "original_description_excerpt": "Load any position from FEN or start fresh, then drag pieces on the board",
+      "finding_ja": "FENまたは手動配置の局面を問答で検討。直接IDの公式本文を取得し、掲載名と提供元 Avishay Matayev を確認。Stockfish利用、配色・コントラスト、キーボードで駒を操作できるか、人同士の対戦は本文から確認できない。特定の局面を読む用途と実戦の相手を探す用途は別。",
+      "source_urls": []
+    },
+    {
+      "name": "Chessvia Openings",
+      "version": "1.0.0",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_694f251e7cf081918d5c87bc784f943e",
+      "path": "inventory/plugin_details/chessvia-openings_2026-12-08.json",
+      "original_description_language": "en",
+      "description_scope": "現行公開本文を確認。短い抜粋と要点のみ保存。機能未検証。",
+      "original_description_excerpt": "See the exact move sequences for popular openings",
+      "finding_ja": "定跡と分岐の一覧を盤上で確認する。直接IDの公式本文と提供元Chessviaを確認。任意FENへの助言、自分の履歴の分析、人と対戦、網羅的な棋譜データベースという意味には広げない。",
+      "source_urls": []
+    },
+    {
+      "name": "Chessy",
+      "version": "1.0.0",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_69a0e374670c819190761772d2092135",
+      "path": "inventory/plugin_details/chessy-altmatter_2026-12-07.json",
+      "original_description_language": "en",
+      "description_scope": "現行公開本文を確認。短い抜粋と要点のみ保存。機能未検証。",
+      "original_description_excerpt": "You play white, the ChatGPT plays black",
+      "finding_ja": "Altmatter LLCの掲載。人が白、ChatGPTが黒と案内。人間同士や3人のオンライン対局への対応、盤のアクセシビリティ、対局保存、難易度調整は未確認。",
+      "source_urls": []
+    },
+    {
+      "name": "Smart Chess:Train+Learn to win",
+      "version": "4.0.0",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_69c28d6aedac81919502a88c2179e20c",
+      "path": "inventory/plugin_details/smart-chess-train-learn-to-win_2026-12-08.json",
+      "original_description_language": "en",
+      "description_scope": "現行公開本文を確認。短い抜粋と要点のみ保存。機能未検証。",
+      "original_description_excerpt": "You can make up a board with just a few pieces.",
+      "finding_ja": "駒の動きやキャスリングの学習、少数駒を配置するワークショップ、詰み等のパズルやAI対局。問題を出すこととAIが先に答えを漏らさないことは別で、実動作は未検証。ユーザー同士の招待や盤面の音声読みは未確認。",
+      "source_urls": []
+    }
+  ],
+  "purpose_search_fixtures_ja": [
+    {
+      "query": "駒が3つだけの盤で詰みを練習したい",
+      "confirmed_by_listing": [
+        "Smart Chess:Train+Learn to win"
+      ],
+      "conditional": [
+        "Chess Position Analyzer"
+      ],
+      "note": "駒を置けることと詰みパズルの採点、日本語音声操作は別。"
+    },
+    {
+      "query": "自分のLichessの棋譜を1手ずつ振り返りたい",
+      "confirmed_by_listing": [
+        "Chess Analytics"
+      ],
+      "note": "既存分析の閲覧と新規分析を別に。"
+    },
+    {
+      "query": "友達とオンラインでチェスを指したい",
+      "confirmed_by_listing": [],
+      "note": "今回のAI対戦・配置・定跡・既存対局分析アプリを対人対戦として返さない。"
+    }
+  ],
+  "scope_ja": "公開情報を再確認。接続、棋譜送信、ゲーム実行、課金なし。既存記録と辞書・公開版を変更しない。",
+  "next_resume": "対戦人数、AI対局、パズル、履歴分析を区別して未登録の現行掲載を探す。"
+}
