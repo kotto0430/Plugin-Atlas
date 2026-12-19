@@ -1,0 +1,245 @@
+{
+  "round": 1463,
+  "checked_at_jst": "2026-12-19T19:40:00+09:00",
+  "base_commit": "c55d788d6ad9b15d159305c47558229099ec7411",
+  "counts": {
+    "reread": 2,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "scope": "横断品質監査。独立したJSONスキーマを参照し、ルートの表示名が非空の行のみ個別記録に含めた。IDはトップレベルの明示フィールド又は主要出典URLの正規の /plugins/<ID>・/apps/<ID> のみ。スラッグ・別出典・旧照合候補・本文中のIDは紐付けず、ID不足数は『記録上確定不能』ではなくこの保守的な抽出の要再確認数。名前はNFKC・casefold・空白整形で比較しただけで同一とはしない。",
+  "method": {
+    "candidate_id_fields": [
+      "official_plugin_id",
+      "current_official_plugin_id",
+      "plugin_id",
+      "official_app_id",
+      "current_official_id"
+    ],
+    "source_url_fields": [
+      "source_url",
+      "official_url",
+      "official_source_url",
+      "official_detail_url",
+      "current_official_url",
+      "plugin_url"
+    ],
+    "compared_terra_commit": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+    "terra_integrity": "同パスのgit blobを比較したため、末尾改行・空白も含めた完全一致。比較はinventory/plugin_details内のJSONに限定。"
+  },
+  "quality_snapshot": {
+    "records": {
+      "dot_json": 5780,
+      "terra_json": 1120,
+      "app_records_with_top_level_official_app_name": 5779,
+      "files_without_top_level_official_app_name": 1,
+      "invalid_json": 0,
+      "with_one_unambiguous_explicit_id_or_primary_official_url": 4288,
+      "with_multiple_primary_id_candidates": 0,
+      "no_primary_id_detected_in_named_records": 1491,
+      "distinct_primary_ids": 4267,
+      "ids_represented_in_multiple_files": 21,
+      "multiple_file_ids_with_distinct_nonempty_version_strings": 5,
+      "multiple_file_ids_with_distinct_nonempty_provider_strings": 0,
+      "multiple_file_ids_with_distinct_normalized_display_names": 2,
+      "normalized_display_names_mapping_to_multiple_primary_ids": 16,
+      "named_without_recognized_primary_source_url_field": 0,
+      "named_without_recognized_original_excerpt_field": 1
+    },
+    "terra_vs_dot_paths": {
+      "unchanged": 1120,
+      "different_at_same_path": 0,
+      "missing_in_dot": 0,
+      "additive_paths": 4660
+    },
+    "top_level_fields": {
+      "observed_at": 5779,
+      "official_app_name": 5779,
+      "provider": 5779,
+      "version": 5779,
+      "source_url": 5779,
+      "verification_status": 5779,
+      "summary_ja": 5779,
+      "category": 5422,
+      "description_scope": 5373,
+      "original_description_language": 5146,
+      "original_description": 4453,
+      "official_name_basis": 3691,
+      "observation_timezone": 3586,
+      "detail_ja": 3314,
+      "sources": 3314,
+      "catalog_candidate": 3182,
+      "unverified": 2826,
+      "category_basis": 2732,
+      "usage_tags": 2576,
+      "catalog_status": 2248,
+      "current_official_plugin_id": 2165,
+      "limitations_ja": 2100,
+      "original_description_source": 1792,
+      "privacy_url": 1333,
+      "official_plugin_id": 1326,
+      "privacy_summary_ja": 1326,
+      "original_excerpt_en": 1263,
+      "review": 782,
+      "terms_url": 611,
+      "name": 399,
+      "limitations": 357,
+      "additional_official_source_urls": 280,
+      "evidence_keys": 130,
+      "catalog_match": 130,
+      "roster_evidence": 129,
+      "developer_url": 122,
+      "official_listing_type": 89,
+      "additional_source_urls": 36,
+      "app_description": 25,
+      "version_basis": 20,
+      "example_prompts": 17,
+      "app_section_name": 16,
+      "embedded_app_name": 16,
+      "pricing_summary_ja": 11,
+      "original_excerpt_es": 11
+    },
+    "examples": {
+      "primary_id_conflict": [],
+      "recurring_display_name": {
+        "image to video": {
+          "plugin_asdk_app_6ae3177231a88191a8b4ab33d8a21d68": {
+            "path": "inventory/plugin_details/image-to-video-megascenes_2026-11-23.json",
+            "name": "Image to Video",
+            "provider": "MegaScenes",
+            "version": "1.0.1"
+          },
+          "plugins_6ab40c7f943881919dcf2a5568a22849": {
+            "path": "inventory/plugin_details/image_to_video_fasih_2026-11-15.json",
+            "name": "Image to Video",
+            "provider": "Syed Fasih Haider Raza Rizvi",
+            "version": "1.0.0"
+          }
+        },
+        "poster maker": {
+          "plugin_asdk_app_6a5f6cd1de288191a59184a231a6cb7c": {
+            "path": "inventory/plugin_details/poster_maker_poster_app_2026-11-15.json",
+            "name": "Poster Maker",
+            "provider": "POSTER APP LLP",
+            "version": "1.0.0"
+          },
+          "plugin_asdk_app_6a5f6cd1de288191a59184a231a6db7c": {
+            "path": "inventory/plugin_details/poster-maker-poster-app_2026-11-28.json",
+            "name": "Poster Maker",
+            "provider": "POSTER APP LLP",
+            "version": "1.0.0"
+          },
+          "plugin_asdk_app_6ae317ef6e1881919d455718c34f09c7": {
+            "path": "inventory/plugin_details/poster-maker-megascenes_2026-11-28.json",
+            "name": "Poster Maker",
+            "provider": "MegaScenes",
+            "version": "1.0.1"
+          }
+        }
+      },
+      "multiple_versions": [
+        {
+          "plugin_asdk_app_6ac7e595853c8191baefac6a3a2b9c24": [
+            {
+              "path": "inventory/plugin_details/ai-video-generator-dora_2026-12-19.json",
+              "name": "AI Video Generator – Dora",
+              "provider": "Saga Labs",
+              "version": "1.1.11"
+            },
+            {
+              "path": "inventory/plugin_details/ai-video-maker-dora_2026-11-23.json",
+              "name": "AI Video Maker – Dora",
+              "provider": "Saga Labs",
+              "version": "1.1.4"
+            }
+          ]
+        },
+        {
+          "plugin_asdk_app_6adeb1a661ec8191b40ef172794c09ac": [
+            {
+              "path": "inventory/plugin_details/ai-video-maker-hieu_2026-12-19.json",
+              "name": "AI Video Maker",
+              "provider": "HIẾU QUANG LE",
+              "version": "1.1.7"
+            },
+            {
+              "path": "inventory/plugin_details/game_maker_ai_2026-11-14.json",
+              "name": "Game Maker AI",
+              "provider": "HIẾU QUANG LE",
+              "version": "1.1.3"
+            }
+          ]
+        },
+        {
+          "plugin_asdk_app_6ab77a6e971c81918b9e9185a6a19d58": [
+            {
+              "path": "inventory/plugin_details/nibomo-flashcards_2026-12-08.json",
+              "name": "Nibomo Flashcards",
+              "provider": "SAMO DANNI EOOD",
+              "version": "1.44.0"
+            },
+            {
+              "path": "inventory/plugin_details/nibomo-flashcards_2026-12-18.json",
+              "name": "Nibomo Flashcards",
+              "provider": "SAMO DANNI EOOD",
+              "version": "1.48.0"
+            }
+          ]
+        },
+        {
+          "plugin_asdk_app_6b04bdd8fac081918b9fd56655978bae": [
+            {
+              "path": "inventory/plugin_details/suno_2026-11-29.json",
+              "name": "Suno",
+              "provider": "Suno",
+              "version": "0.1.0"
+            },
+            {
+              "path": "inventory/plugin_details/suno_2026-12-19.json",
+              "name": "Suno",
+              "provider": "Suno",
+              "version": "0.1.1"
+            }
+          ]
+        }
+      ],
+      "nonmatching_terra_paths": [],
+      "unparsed_or_no_name_paths": [
+        "inventory/plugin_details/catalog_name_audit_2026-11-14.json"
+      ]
+    }
+  },
+  "checks": [
+    {
+      "name": "Poster Maker",
+      "provider": "POSTER APP LLP",
+      "id": "plugin_asdk_app_6a5f6cd1de288191a59184a231a6db7c",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5f6cd1de288191a59184a231a6db7c",
+      "version": "1.0.1",
+      "status": "same_id_version_update_pending_detail",
+      "notes_ja": "旧ファイル1.0.0。公式カードは制作物のアカウント保存、Facebookページへの投稿・予約投稿は確認後と記載。詳細追記は提供元の規約と条件差を点検後。"
+    },
+    {
+      "name": "Poster Maker",
+      "provider": "MegaScenes",
+      "id": "plugin_asdk_app_6ae317ef6e1881919d455718c34f09c7",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae317ef6e1881919d455718c34f09c7",
+      "version": "1.0.1",
+      "status": "same_version_recheck",
+      "notes_ja": "別提供元・別接続先。新規画像の生成・保存で、添付ポスター編集や印刷をしない。"
+    },
+    {
+      "name": "Poster Maker",
+      "provider": "POSTER APP LLP",
+      "id": "plugin_asdk_app_6a5f6cd1de288191a59184a231a6cb7c",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5f6cd1de288191a59184a231a6cb7c",
+      "status": "prior_official_body_hold_unchanged",
+      "notes_ja": "旧ファイルに記録の近似IDは本文を取得できなかった。文字違いが誤読・別掲載・旧掲載のどれかは断定せず、自動修正・統合しない。"
+    }
+  ],
+  "conclusion_ja": "4,267は抽出された一意IDであって旧名簿3,941件への対応や動作確認数ではない。21個の複数記録IDは履歴として保存し、16組の別ID同名は単独の名前を検索キーやお気に入り移行キーにしない。",
+  "next_resume": "POSTER APP LLPの公式更新1.0.1についてカードの他に提供元の個別規約・課金/投稿確認/保存の説明を照合し、同じIDの追加スナップショットとしてのみ必要なら記録。数分野から代表の名称衝突とスラッグURLを調べ、照合の優先順を改善。辞書や公開本体は変更しない。"
+}
