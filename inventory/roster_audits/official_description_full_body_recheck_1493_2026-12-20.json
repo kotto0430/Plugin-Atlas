@@ -1,0 +1,72 @@
+{
+  "round": 1493,
+  "checked_at_jst": "2026-12-20T00:40:00+09:00",
+  "base_commit": "c5c16d5f9511502ce10c18b29df9baf3b72377fa",
+  "counts": {
+    "reread": 3,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0,
+    "held": 1
+  },
+  "checks": [
+    {
+      "name": "Jepto",
+      "version": "1.0.0",
+      "path": "inventory/plugin_details/jepto_2026-12-18.json",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f2c16423b081919ad4d1358924bb2f",
+      "original_description_language": "en",
+      "description_scope": "現行公開本文を確認。短い原文抜粋と補足のみ保存。",
+      "original_description_excerpt": "pausing campaigns or updating budgets",
+      "source_urls": [
+        "https://www.jepto.com/data-sources",
+        "https://www.jepto.com/data-sources/google-ads",
+        "https://www.jepto.com/docs/mcp",
+        "https://www.jepto.com/pricing"
+      ],
+      "finding_ja": "公式カードの「予算更新」は対象の保存先を区別していない。提供元の現行Google Adsガイドでは、広告プラットフォーム側への書き込みは承認後のキャンペーン停止・再開だけで、支出目標・消化状況の予算やKPI設定はJepto側。その他の接続広告元は提供元説明では参照のみ。MCPは各Jeptoプランに含むと案内する一方、JeptoのAIクレジットやChatGPT側の利用条件は別。動作未検証。",
+      "search_boundary_ja": "「超過しそうな広告を見つけたい」「承認後にGoogle Adsを一時停止したい」は候補とし、「Google Adsの入札や配信予算を直接変更したい」の確定候補から外す。"
+    },
+    {
+      "name": "Kombo",
+      "version": "1.0.0",
+      "path": "inventory/plugin_details/kombo_2026-12-08.json",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5dd768024c8191ae301c9c3863dd9e",
+      "original_description_language": "en",
+      "description_scope": "現行公開本文を確認。短い原文抜粋と補足のみ保存。",
+      "original_description_excerpt": "continue to booking on kombo.co",
+      "source_urls": [
+        "https://www.kombo.co/en/policy"
+      ],
+      "finding_ja": "比較には経路・日付を使い、予約はkombo.coに進む。提供元Webポリシーでは、予約を確定したバス・鉄道で氏名・生年月日・連絡先・行程等の契約上必要な情報を扱い、実運行事業者へ渡す旨を説明。行程の事業者への共有について未確定注文は除く。この条件は外部予約についてで、ChatGPT検索自体が無共有・無保存という根拠ではない。割引・決済手段の適用、機能は未検証。"
+    },
+    {
+      "name": "Airtable",
+      "version": "7.0.0",
+      "path": "inventory/plugin_details/airtable_2026-12-07.json",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_693ca6ce2db08191bb52d66743c65184",
+      "original_description_language": "en",
+      "description_scope": "現行公開本文を確認。短い原文抜粋と補足のみ保存。",
+      "original_description_excerpt": "create and update records, and analyze your data",
+      "finding_ja": "正規の掲載ID URLは7.0.0、既存記録と同じ。古い索引6.0.1を根拠に版を戻さない。関連レコードの参照・分析に加え作成と更新を明記。CLI等のスキル見出しだけから現在のチャット環境の操作可能範囲は判断しない。機能未検証。"
+    },
+    {
+      "name": "Maersk",
+      "status": "hold_body_not_available",
+      "original_description_language": null,
+      "historical_roster_row": "atlas-pdf-business-p01r21",
+      "historical_identity_confirmed": false,
+      "candidate_id": "plugin_asdk_app_69b2b5a768d4819190d3a86c5f12e6d9",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_69b2b5a768d4819190d3a86c5f12e6d9",
+      "source_urls": [
+        "https://chatgpt.com/plugins/maersk",
+        "https://chatgpt.com/apps/maersk",
+        "https://www.maersk.com/~/media_sc9/maersk/local-information/files/europe/netherlands/overview/track-and-trace.pdf#page=1"
+      ],
+      "finding_ja": "索引に候補IDはあるが現行のID・スラッグ・アプリ経路および英語版に掲載本文なし。Maerskの公式案内PDFにはChatGPTでの貨物追跡案内があるが、同じ掲載ID、対応する輸送範囲、データの扱い、現在の提供状況を証明しない。機能・掲載打ち切りともに未確定のため保留を維持。"
+    }
+  ],
+  "scope_ja": "公開情報の再確認のみ。既存詳細、名簿、辞書、公開版は未変更。接続、予約、広告・予算更新、取引データの入力なし。",
+  "next_resume": "候補名から現行本文を取れるものを優先。Maerskは提供元からの直接リンク等の新証拠が出るまで再確認しない。"
+}
