@@ -1,0 +1,176 @@
+{
+  "round": 1472,
+  "observed_at": "2026-12-19T21:10:00+09:00",
+  "basis_commit": "088e87cd167c6cd3395c277db9ef7a281d7f5047",
+  "kind": "purpose_search_acceptance_fixtures_not_wired",
+  "counts": {
+    "reread": 0,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0,
+    "purpose_fixtures": 7,
+    "full_republications": 0
+  },
+  "count_note_ja": "撮影絵コンテ3件は既記録と同じ版を照合したため確認数に重複計上しない。検索試験候補のみで、インデックス・ラベル・実装未変更。",
+  "related_audits": [
+    "inventory/roster_audits/creative_storyboard_output_comparison_1053_2026-12-16.json",
+    "inventory/roster_audits/official_description_full_body_recheck_1470_2026-12-19.json",
+    "inventory/roster_audits/official_description_full_body_recheck_1471_2026-12-19.json"
+  ],
+  "references": [
+    "https://storyboard-maker.penova-plugins.workers.dev/info",
+    "https://saaart.xyz/gpt/privacy",
+    "https://firemoon.studio/privacy"
+  ],
+  "apps": {
+    "comic_strips": {
+      "listing_id": "plugin_asdk_app_6ace537230608191b204fc4961d0f6e5",
+      "name": "Comic Strips",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ace537230608191b204fc4961d0f6e5"
+    },
+    "pocket": {
+      "listing_id": "plugin_asdk_app_6aec2496afd881919fa22da60ca320a0",
+      "name": "PocketMangaka",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aec2496afd881919fa22da60ca320a0"
+    },
+    "personalized": {
+      "listing_id": "plugin_asdk_app_6ada12174284819199ce0a99e0d5494b",
+      "name": "PersonalizedComics",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ada12174284819199ce0a99e0d5494b"
+    },
+    "comistitch": {
+      "listing_id": "plugin_asdk_app_6b02e240a6b08191b8da2093d0feace2",
+      "name": "Comistitch",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b02e240a6b08191b8da2093d0feace2"
+    },
+    "studio": {
+      "listing_id": "plugin_asdk_app_6ac2b6e0c4e4819189213b9811c7debe",
+      "name": "AI Manga Studio",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac2b6e0c4e4819189213b9811c7debe"
+    },
+    "comic_sol": {
+      "listing_id": "plugins_6a7e8e80bf188191b745b31133a82db8",
+      "name": "Comic Sol",
+      "official_url": "https://chatgpt.com/plugins/plugins_6a7e8e80bf188191b745b31133a82db8"
+    },
+    "cinematic": {
+      "listing_id": "plugin_asdk_app_6af322bbc018819183e7a64ff6a4c75c",
+      "name": "Cinematic Storyboard",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6af322bbc018819183e7a64ff6a4c75c"
+    },
+    "storyboard": {
+      "listing_id": "plugin_asdk_app_6b08afb9bf40819191d4c53ec52814ea",
+      "name": "Storyboard Maker",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b08afb9bf40819191d4c53ec52814ea"
+    },
+    "firemoon": {
+      "listing_id": "plugin_asdk_app_6abf075bfaa88191a95ac794213e6df4",
+      "name": "Firemoon Storyboard Studio",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abf075bfaa88191a95ac794213e6df4"
+    }
+  },
+  "fixtures": [
+    {
+      "purpose_ja": "漫画を描きたい",
+      "variants_ja": [
+        "自分の脚本を漫画にしたい",
+        "自分のセリフで４コマ漫画を作りたい"
+      ],
+      "documented_candidates": [
+        "comic_strips",
+        "comistitch"
+      ],
+      "not_exact_matches": [
+        "cinematic",
+        "storyboard",
+        "firemoon"
+      ],
+      "boundary_ja": "コマ別入力が根拠。写真主体は追加条件がない限り同等扱いしない。台詞の原文維持は別の未確認項目。"
+    },
+    {
+      "purpose_ja": "漫画のセリフをあとから直したい",
+      "variants_ja": [
+        "保存した漫画の吹き出しだけ編集したい",
+        "絵はそのままでルビを付けたい"
+      ],
+      "documented_candidates": [
+        "studio"
+      ],
+      "not_exact_matches": [
+        "comic_strips",
+        "personalized"
+      ],
+      "boundary_ja": "保存済みのStudio作品の独立要素に限定。完成PNGに焼き付いた文字の編集は根拠なし。"
+    },
+    {
+      "purpose_ja": "日本語の漫画をPDFにしたい",
+      "variants_ja": [
+        "聞き取りの内容を日本語の販促漫画にしてPDFにしたい"
+      ],
+      "documented_candidates": [
+        "pocket"
+      ],
+      "not_exact_matches": [
+        "storyboard",
+        "personalized"
+      ],
+      "boundary_ja": "A4横の撮影資料、印刷注文は完成漫画PDFの根拠としない。Comic SolはCodex環境でのPDF候補。日本語品質は未試験。"
+    },
+    {
+      "purpose_ja": "映画の脚本から撮影用PDFを作りたい",
+      "variants_ja": [
+        "カットの秒数と動きを編集して絵コンテPDFを出したい"
+      ],
+      "documented_candidates": [
+        "storyboard"
+      ],
+      "not_exact_matches": [
+        "comic_strips",
+        "cinematic"
+      ],
+      "boundary_ja": "編集する元のショットとPDFの再編集を混同しない。参考画像と編集・PDFはブラウザ内だが、準備をChatGPTに頼むとカットの内容は提供元に渡る。完全リンクを共有すると受信者が予定内容を読める。"
+    },
+    {
+      "purpose_ja": "場面の構図を9案見比べたい",
+      "variants_ja": [
+        "1つの場面を9つの撮影アングルにしたい"
+      ],
+      "documented_candidates": [
+        "cinematic"
+      ],
+      "not_exact_matches": [
+        "firemoon"
+      ],
+      "boundary_ja": "9カットが一枚にまとまる参照用画像。提供元の非保存は未送信の意味ではない。"
+    },
+    {
+      "purpose_ja": "絵コンテを短い動画につなげたい",
+      "variants_ja": [
+        "ショットの案を数枚作り、動かしてつなぎたい"
+      ],
+      "documented_candidates": [
+        "firemoon"
+      ],
+      "not_exact_matches": [
+        "storyboard",
+        "cinematic"
+      ],
+      "boundary_ja": "2〜6枚、短いクリップ2〜4本。キャラクターの連続性保証なし。他機能のリンク期限を流用しない。"
+    },
+    {
+      "purpose_ja": "未公開原稿を外に送らず漫画にしたい",
+      "variants_ja": [
+        "ネットに出したくない小説を漫画にしたい",
+        "オフラインだけで作りたい"
+      ],
+      "documented_candidates": [],
+      "not_exact_matches": [
+        "cinematic",
+        "storyboard",
+        "firemoon"
+      ],
+      "boundary_ja": "端末内編集、提供元サーバーに原稿を残さない、完全オフラインは別。PocketMangaka・Comic Solも全工程オフラインの確認はないため条件付き候補に留める。"
+    }
+  ],
+  "not_tested_ja": "公式英語記載を根拠にした日本語の評価ケース。9言語への翻訳、検索回帰テストの実行、アプリ接続、原稿送信、画像生成、辞書反映なし。",
+  "next_ja": "創作系は評価ケースを保存した。次回は既存の未確定ID照合に戻り、公式詳細と提供元が一致する候補を優先。"
+}
