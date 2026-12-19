@@ -1,0 +1,59 @@
+{
+  "round": 1473,
+  "checked_at_jst": "2026-12-19T21:20:00+09:00",
+  "base_commit": "2e527888d00ba83c2ba5a88c0f7a40a2976709fa",
+  "scope": "旧記録にあるスラッグと現行のID指定ページを個別に読み、名称・提供元・版・本文・掲載のプライバシーリンクを照合。外部索引は発見経路のみ。旧日付時点のID、公式リダイレクト、動作は未証明。",
+  "counts": {
+    "reread": 2,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0,
+    "current_display_id_matches": 2,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "A-Z London Transport",
+      "provider": "Widget",
+      "version": "1.0.0",
+      "privacy": "https://www.widget.olutely.com/privacy/london-underground",
+      "scope_ja": "カードの機能は地図と運行状況。提供元のTube Map向け方針は、ロンドン地下鉄の運行状況をTfLに直接照会し、現在の呼び出しで利用者の駅名・現在地・自由記述を送らないと説明。旅程検索、全交通モードのリアルタイム対応、切符購入は根拠なし。",
+      "privacy_ja": "カード表示提供元はWidget、リンク先方針の処理主体はSpheric Admin Ltd。入力欄なしでも技術情報、セッション識別子、付与された場合のOpenAI識別子を扱う可能性があり、対象経路ではリクエスト記録やMixpanel EUテレメトリがある。運用ログは通常30日以内を目標とし例外あり、Mixpanelは別。TfLへの直接照会ではIP等の標準情報が見える可能性。",
+      "limits_ja": "プラグイン固有の料金、路線網全般の対応範囲、実際の通信・障害時の更新は未検証。",
+      "official_plugin_id": "plugin_asdk_app_69987069dd688191a5aad075549baac9",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_69987069dd688191a5aad075549baac9",
+      "slug_url": "https://chatgpt.com/plugins/a-z-london-transport?locale=id-ID",
+      "existing_path": "inventory/plugin_details/a-z-london-transport_2026-12-08.json",
+      "original_description_excerpt": "See a complete clear map of the London transport network when chatting.",
+      "original_description_language": "en",
+      "description_scope": "現行の公式英語本文を確認、保存は抜粋と独自要約",
+      "same_display_evidence": "掲載名、提供元、1.0.0、本文、掲載が指すプライバシーURLが一致",
+      "status": "現行表示の一致、歴史的ID・機能未検証"
+    },
+    {
+      "name": "AbhiBus",
+      "provider": "Le Travenues Technology Limited",
+      "version": "1.0.0",
+      "privacy": "https://abhibus-mcp-production.abhibus-com-s-account.workers.dev/privacy",
+      "scope_ja": "インドの都市間バスの空き、出発時間帯、冷房・寝台・座席、運行会社、予算などで候補を比較。ChatGPT版ポリシーは時刻・運賃等を返す読み取り専用とし、予約リンクは提供元サイトまたはアプリへ遷移。アプリ自体は予約・支払い・ユーザーアカウントを扱わない。",
+      "privacy_ja": "ChatGPT版の項では検索市名と乗車日を提供元APIに送るが利用者識別子を転送せず、検索履歴や結果を保存しないと説明。提供元サイト・モバイル版の個人情報・端末権限の条項は別。OpenAI側の会話処理は提供元の非保存の説明と別。",
+      "limits_ja": "提供元の案内では予約まで言及する一方、現行カードは検索・比較、連携専用方針は予約リンクのみ。予約の成立、手数料、実際の空き・運賃は未検証。",
+      "other": "https://nsearchives.nseindia.com/corporate/IXIGO_29042026113329_Announcement_Press_Release_ixigo_ChatGPT_29042026.pdf#page=3",
+      "official_plugin_id": "plugin_asdk_app_69abcd7987808191a8d6751b29edd747",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_69abcd7987808191a8d6751b29edd747",
+      "slug_url": "https://chatgpt.com/plugins/abhibus?locale=id-ID",
+      "existing_path": "inventory/plugin_details/abhibus_2026-12-08.json",
+      "original_description_excerpt": "It is designed for discovery and comparison.",
+      "original_description_language": "en",
+      "description_scope": "現行の公式英語本文を確認、保存は抜粋と独自要約",
+      "same_display_evidence": "掲載名、提供元、1.0.0、本文、掲載が指すプライバシーURLが一致",
+      "status": "現行表示の一致、歴史的ID・機能未検証"
+    }
+  ],
+  "already_logged": {
+    "name": "A-Z Daily Word",
+    "prior_round": 1276,
+    "action": "前回のスラッグ・ID照合を確認し、追加・再計上なし。同名系のA-Z Dictionaryは別。"
+  },
+  "next_resume": "A〜Bの照合続き。既にID照合済みの監査を先に除外し、現行表示一致と歴史的対応を区別。"
+}
