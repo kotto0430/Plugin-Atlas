@@ -1,0 +1,67 @@
+{
+  "round": 1534,
+  "checked_at_jst": "2026-12-20T07:30:00+09:00",
+  "base_commit": "d9bfcbbc4a416d993c2e2de8338dffb494469a99",
+  "counts": {
+    "reread": 5,
+    "new_detail_files": 2,
+    "first_directory_confirmations": 2,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Netlify",
+      "provider": "Netlify",
+      "version": "1.9.0",
+      "source_url": "https://chatgpt.com/plugins/netlify",
+      "original_language": "en",
+      "status": "new_detail",
+      "note_ja": "カードに読み取り・書き込みの両方を明記。資料の参照と、認証後のアカウント変更や外部公開は別。プロジェクトの役割・実際の操作権限、プレビュー／本番の可視範囲、フォームの保持期間、費用、地域、旧掲載IDは未確認。"
+    },
+    {
+      "name": "Cloudflare",
+      "provider": "Cloudflare, Inc.",
+      "version": "1.0.4",
+      "source_url": "https://chatgpt.com/plugins/cloudflare",
+      "original_language": "en",
+      "status": "new_detail",
+      "note_ja": "説明を読むことと認証後の変更・削除は別。提供元の同一MCPサーバー資料はOAuthで権限を選ぶと説明し、アカウントが一覧に見えるだけでは他の操作権限を確認できない。ChatGPT画面での許可の粒度、製品別料金・地域、旧名簿IDは未確認。"
+    },
+    {
+      "name": "Vercel",
+      "provider": "Vercel Labs",
+      "version": "0.54.1",
+      "source_url": "https://chatgpt.com/plugins/vercel",
+      "existing_path": "inventory/plugin_details/vercel_2026-12-07.json",
+      "original_language": "en",
+      "status": "existing_body_rechecked",
+      "note_ja": "同版。Next.js、AI SDK、Workflow等の設計ガイドと、認証済みMCPによるプロジェクトの調査・管理を区別。書き込みの表示あり。Protected Deploymentsはスキル名であり全プレビューの既定非公開を証明しない。"
+    },
+    {
+      "name": "Lovable",
+      "provider": "Lovable Labs",
+      "version": "3.0.0",
+      "source_url": "https://chatgpt.com/plugins/lovable",
+      "provider_url": "https://docs.lovable.dev/tips-tricks/chatgpt-app",
+      "existing_path": "inventory/plugin_details/lovable_2026-12-07.json",
+      "original_language": "en",
+      "status": "existing_body_rechecked",
+      "note_ja": "カードは対話で再編集、コード差分確認、PostgreSQL・接続追加、知識・スキル管理、公開URLを案内。一方、提供元のChatGPT向けFAQは初期提供では編集・公開にLovableを開くと説明。FAQの対象版は不明なので、現在の操作場所を断定しない。初回ビルド開始でクレジット消費とFAQにあり、構想を相談するだけの場合と分ける。"
+    },
+    {
+      "name": "Bolt",
+      "provider": "Bolt Technology OÜ",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/bolt",
+      "provider_url": "https://bolt.eu/en/blog/chat-gpt-integration/",
+      "contrast_url": "https://bolt.new/use-cases/ai-app-builder",
+      "existing_path": "inventory/plugin_details/bolt_2026-12-08.json",
+      "original_language": "en",
+      "status": "existing_body_rechecked_not_app_builder",
+      "note_ja": "この掲載は現在または予約配車の見積もりの比較と、Boltに遷移して予約を確定するもの。StackBlitzが提供するBolt.newの開発製品ではない。Bolt.newの公式ChatGPT掲載は今回特定できず未確認。"
+    }
+  ],
+  "scope_ja": "公式掲載と公開の提供元ガイドの照合のみ。接続・配備・秘密値取得・権限変更・課金・削除なし。",
+  "next_resume": "Heroku、Railway、Render、Replit、Supabaseの公式カードを探し、既存と照合。公開環境と下書き・読み取りと変更・ストレージとデータベースを区別。"
+}
