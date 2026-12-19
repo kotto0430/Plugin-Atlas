@@ -1,0 +1,40 @@
+{
+  "round": 1479,
+  "checked_at_jst": "2026-12-19T22:20:00+09:00",
+  "base_commit": "1411f5a9a4d9f69b1d65f15299dceca054433fb4",
+  "counts": {
+    "reread": 2,
+    "first_directory_confirmations": 1,
+    "new_detail_files": 1,
+    "current_display_id_matches": 0,
+    "new_historical_ids": 0,
+    "unavailable": 0,
+    "full_republications": 0
+  },
+  "scope_ja": "公開カードと提供元資料のみ。重複登録を避け、接続・設定・課金・視聴・既存ファイル編集はしない。",
+  "checks": [
+    {
+      "name": "ABEMA",
+      "current_official_url": "https://chatgpt.com/plugins/plugin_asdk_app_699695a4dacc8191bfd67ffb80b1b721",
+      "new_detail_file": "inventory/plugin_details/abema_v2_0_0_2026-12-19.json",
+      "old_detail_file": "inventory/plugin_details/abema_2026-12-08.json",
+      "notes_ja": "従来は提供元発表のみ。今回は現行公式のID・掲載名・版を確認。名簿の旧IDは未確定。スラッグ単独URLの本文が空でもID付きページは公開本文を取得できた。"
+    },
+    {
+      "name": "AbstractMetrics",
+      "official_id": "plugin_asdk_app_6acfe5cbd510819187a28621cfa1505b",
+      "version": "0.9.1",
+      "official_url": "https://chatgpt.com/plugins/plugin_asdk_app_6acfe5cbd510819187a28621cfa1505b",
+      "privacy_url": "https://abstractmetrics.com/privacy.html",
+      "original_description_language": "en",
+      "original_description_excerpt": "It does not publish edits.",
+      "notes_ja": "同版。提供元方針ではChatGPTはダッシュボードと別のGoogle承認が必要。選んだプロパティの要求レポートがAbstractMetricsを通ってChatGPTへ。結果を認可で区切ったメモリキャッシュに5分保持し、Firestoreにはレポート本体を保存しない。一方、保存済みアクションはサイトごと最大100件、最終更新から最大1年の別枠。明示的な既存GA4オーディエンスエクスポートの要求では仮名識別子が返り得る。通常レポートや認証用メールとは区別。レポートの保存なしを全データの非保持とはみなさない。実行・課金・保持は未検証。"
+    },
+    {
+      "name": "About Me – AI Life Box",
+      "known_id": "plugins_6ab3bc2ff0748191beabb995f8946315",
+      "result_ja": "2つの現行公式表示はTin Doan、0.1.2、ベトナム語本文で一致。既存の12/9のスラッグ照合で記録済みのため再計上しない。旧ページのIDの確定やファイル統合はしない。"
+    }
+  ],
+  "next_resume": "ABEMAは現行詳細が揃ったため、A〜Bの別候補へ進む。旧保留や同名の台帳は変更しない。"
+}
