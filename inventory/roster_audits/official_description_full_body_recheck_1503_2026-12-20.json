@@ -1,0 +1,86 @@
+{
+  "round": 1503,
+  "checked_at_jst": "2026-12-20T02:20:00+09:00",
+  "base_commit": "f2be3a04e55e70a422b333995b08fd88d7a25838",
+  "counts": {
+    "reread": 4,
+    "first_directory_confirmations": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "VideoZero",
+      "version": "2.0.0",
+      "path": "inventory/plugin_details/videozero_2026-11-14.json",
+      "official_url": "https://chatgpt.com/plugins/videozero",
+      "original_description_language": "en",
+      "description_scope": "現行公開本文。短い原文抜粋と独自要約・補足のみ保存。",
+      "original_description_excerpt": "a narrated animated video with clear diagrams, animations, and visual explanations",
+      "finding_ja": "数式・アルゴリズム・科学概念等を、ナレーション・図・アニメ付き動画にし、依頼に応じて改版。提供元はアカウント接続、画像・音声等のクレジットを別に案内。規約§3.5ではプロジェクトが非公開でも、素材ファイルはURLを知る人が認証なしで取得できると明記。元画像・個人情報等を非公開で預ける用途の確定候補にしない。動画生成中に素材由来の内容がモデル提供元へ送られる場合も別記。",
+      "source_urls": [
+        "https://videozero.ai/terms/",
+        "https://videozero.ai/privacy/",
+        "https://videozero.ai/mcp/",
+        "https://videozero.ai/for/education/"
+      ]
+    },
+    {
+      "name": "Amazing Drawing",
+      "version": "2.0.0",
+      "path": "inventory/plugin_details/amazing_drawing_2026-11-14.json",
+      "official_url": "https://chatgpt.com/plugins/amazing-drawing",
+      "original_description_language": "en",
+      "description_scope": "現行公開本文。短い原文抜粋と独自要約・補足のみ保存。",
+      "original_description_excerpt": "Draw whatever you want, then talk to ChatGPT about it!",
+      "finding_ja": "手描きの図・ロゴ案・画面構成を描き、ChatGPTに見せて分析や仕上げを頼む用途。アプリ自体が原稿から絵やマンガを完成させるという根拠ではない。提供元一般の一時的なウィジェット説明は、会話に渡した絵の保存・履歴がないことを保証しない。共有、エクスポート、筆圧等は未確認。",
+      "source_urls": [
+        "https://www.widget.olutely.com/privacy"
+      ]
+    },
+    {
+      "name": "Creative Production",
+      "version": "0.1.25",
+      "path": "inventory/plugin_details/creative_production_openai_2026-11-14.json",
+      "official_url": "https://chatgpt.com/plugins/creative-production",
+      "original_description_language": "en",
+      "description_scope": "現行公開本文。短い原文抜粋と独自要約・補足のみ保存。",
+      "original_description_excerpt": "visual options the team can review",
+      "finding_ja": "OpenAI提供。画像・素材・販促概要からムードボード、コンセプト、商品配置、掲載画像、広告やソーシャル用の候補を作って比較。出力を用途に合わせるという説明を、SNSへの自動投稿・公開とは区別。ローカルサーバー表記は、画像生成や保存を含め全工程が端末内で完結することの根拠ではない。料金・利用面ごとの仕様・保持は未確認。",
+      "source_urls": []
+    },
+    {
+      "name": "Higgsfield",
+      "version": "2.2.5",
+      "path": "inventory/plugin_details/higgsfield_2026-12-07.json",
+      "official_url": "https://chatgpt.com/plugins/higgsfield",
+      "original_description_language": "en",
+      "description_scope": "現行公開本文。短い原文抜粋と独自要約・補足のみ保存。",
+      "original_description_excerpt": "Generate voiceovers from your text and choose a narration voice.",
+      "finding_ja": "画像・動画・商品広告を生成し、参考映像の動きの移植、参照画像から既存クリップの対象差し替え、キャラクター参照、ナレーションを案内。商品広告の素材生成と広告を実際に出すことは別。アカウント接続が前提。本人写真・声の権利、プラン別モデルや保持の実挙動、同じキャラの再現性は未確認。サイト構築スキルの見出しを画像/動画本文にない公開機能の証明とはしない。",
+      "source_urls": []
+    }
+  ],
+  "purpose_search_fixtures_ja": [
+    {
+      "query": "自分で描いた構図を見せてアドバイスがほしい",
+      "candidate": "Amazing Drawing",
+      "reason": "描画ウィジェットと会話での分析。自動作画の確定候補にはしない。"
+    },
+    {
+      "query": "数学の仕組みを図解動画にしたい",
+      "candidate": "VideoZero",
+      "reason": "ナレーションと図解。生成内容の正確性と字幕の日本語は別検証。"
+    },
+    {
+      "query": "未公開のキャラ立ち絵を、認証が必要な保存先だけに置いて動画化したい",
+      "excluded_for_confirmed_match": [
+        "VideoZero"
+      ],
+      "reason": "規約ではアップロード素材がリンク認証なしで取得可能。非公開プロジェクトだけでは条件を満たさない。"
+    }
+  ],
+  "scope_ja": "公開情報のみ。生成、素材アップロード、接続、共有・公開、課金なし。新規記録として数えず、既存詳細・辞書・公開版はそのまま。",
+  "next_resume": "既存ビジュアル系候補の再確認は版差または明確な境界があるものに限り、新規掲載の別分野を優先する。"
+}
