@@ -1,0 +1,105 @@
+{
+  "round": 1619,
+  "checked_at_jst": "2026-12-20T21:40:00+09:00",
+  "base_commit": "c9666c36b7436ba436aa656305eadc7764759517",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Wrike",
+      "version": "3.0.7",
+      "id": "plugin_asdk_app_69df5cd50c68819189d47543ff2279e1",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69df5cd50c68819189d47543ff2279e1",
+      "body_language": "en",
+      "original_excerpt_en": "assign owners, set due dates",
+      "findings_ja": "会話からチームのプロジェクト、タスク、期限、担当割当へ書き込む。提供元は対象プランのゲストレビューでは指定ファイルだけに外部からコメントや承認できると説明。外部メール招待、承認、ダウンロード許可、既存プロジェクトへの参加は別で、ChatGPTアプリがゲスト招待経路を扱うかは未確認。",
+      "additional_sources": [
+        "https://help.wrike.com/hc/en-us/articles/360009639733-Inviting-Guest-Reviewers",
+        "https://help.wrike.com/hc/en-us/articles/360023006313-Approvals-in-Wrike"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Planable",
+      "version": "2.1.1",
+      "id": "plugin_asdk_app_6a1574e90fc081918d40eca0fac88821",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a1574e90fc081918d40eca0fac88821",
+      "body_language": "en",
+      "original_excerpt_en": "pull pending approvals across all your clients",
+      "findings_ja": "連携したワークスペースの投稿案を保存し、承認待ち・予定・実績を参照する。クライアントアカウントに下書きが保存されることと、クライアントへの通知、承認、SNS送信は別。提供元のワークフローでは承認なし・任意・必須・多段階で挙動が別。",
+      "additional_sources": [
+        "https://help.planable.io/hc/en-us/articles/21715462785180-Approvals-and-Approval-Workflows",
+        "https://help.planable.io/hc/en-us/articles/22581435847324-How-to-get-client-approval-for-content-in-Planable"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "HoneyBook",
+      "version": "1.2.1",
+      "id": "plugin_asdk_app_6a7c329c161c8191a8df623446a34000",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7c329c161c8191a8df623446a34000",
+      "body_language": "en",
+      "original_excerpt_en": "nothing reaches a client until you send it",
+      "findings_ja": "問い合わせから提案・契約・請求の管理。テンプレートに基づく提案の作成、リソースごとのアクセス承認と顧客への送信を区別。支払依頼の作成・送信と支払成立は同義でない。提供元の分離実行の記載を、連携時の関連会話・メモリ共有までないとの保証にしない。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Ignition",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6a28cc1510688191a9b19d0c29b23a4b",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a28cc1510688191a9b19d0c29b23a4b",
+      "body_language": "en",
+      "original_excerpt_en": "explicit client-send actions",
+      "findings_ja": "顧客情報、提案、フォーム、請求書、支払い状況やテンプレートの参照・下書き・私的ワークスペース更新。顧客送信を別の操作として明示。内部の承認・公開・支払いの成立を同一視しない。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Ziflow",
+      "id": null,
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://help.ziflow.com/hc/en-us/articles/30721793947540-Understand-proof-reviewer-permissions",
+      "findings_ja": "外部ゲストの閲覧やコメント、判断、原本取得が権限別。公開リンクとメール招待、本人確認を同じものと扱わない。"
+    },
+    {
+      "name": "PageProof",
+      "id": null,
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://help.pageproof.com/en/articles/402389-approving-a-proof",
+      "findings_ja": "最終承認者と通常レビュアーの役割が異なる。別の提供元案内はメールアドレス指定による本人確認を説明。ChatGPT掲載IDは未確認。",
+      "additional_sources": [
+        "https://help.pageproof.com/en/articles/489063-i-can-t-see-the-proof"
+      ]
+    },
+    {
+      "name": "Markup.io",
+      "id": null,
+      "status": "exact_directory_id_not_returned"
+    },
+    {
+      "name": "Moxo",
+      "id": null,
+      "status": "exact_directory_id_not_returned"
+    }
+  ],
+  "scope_ja": "既存4掲載の公式説明と提供元の公開ヘルプを確認。顧客・応募者・個人の実データを扱わず、招待、アカウント書き込み、承認、投稿、請求・支払なし。辞書・本番は変更しない。",
+  "purpose_search_fixtures": [
+    {
+      "query": "下書きは社内に置いたまま、外部の人に一つの動画だけ承認してもらいたい",
+      "require": "対象ファイル、受け手の役割、参加範囲、通知の有無",
+      "exclude": "チーム全体への招待・即時公開・単なるダウンロードリンク"
+    },
+    {
+      "query": "顧客に見せる前に提案の下書きを確認したい",
+      "require": "非送信の下書きを作れること",
+      "exclude": "依頼だけで顧客へ送る"
+    }
+  ],
+  "next_resume": "提案・見積り・納品を混同しないよう、Bonsai、Dubsado、Clientary、Proposify等を公式IDで確認。送信、署名、支払を別々に記録。"
+}
