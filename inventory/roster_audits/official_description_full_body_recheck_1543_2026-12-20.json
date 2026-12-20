@@ -1,0 +1,75 @@
+{
+  "round": 1543,
+  "checked_at_jst": "2026-12-20T09:00:00+09:00",
+  "base_commit": "b9a1063ea06f7d106c65858db60cb9b0a62e392f",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Egnyte",
+      "version": "5.0.1",
+      "source_url": "https://chatgpt.com/plugins/egnyte",
+      "status": "new_detail",
+      "note_ja": "EgnyteアカウントのOAuth認証が必要。提供元は管理者がユーザー・グループ別にツールを制限でき、既存フォルダの権限と組織のリンク共有設定が適用されると説明。元文書への参照と新しい共有リンクを作ることは別。"
+    },
+    {
+      "name": "Box",
+      "version": "8.1.1",
+      "existing_version": "8.0.1",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7?locale=id-ID",
+      "existing_path": "inventory/plugin_details/box_2026-12-07.json",
+      "status": "existing_body_rechecked_version_drift",
+      "note_ja": "旧IDで現行版。文書検索・比較・抽出と、フォルダ作成、ファイル複製・移動、メタデータ、コメント・共有リンクを区別。連携は既存権限に従う。共有リンクの可視範囲や版間の機能差は未確認。"
+    },
+    {
+      "name": "SharePoint",
+      "provider": "OpenAI",
+      "version": "0.1.8",
+      "source_url": "https://chatgpt.com/plugins/sharepoint",
+      "provider_url": "https://help.openai.com/en/articles/12143177-sharepoint-app-and-setup-in-chatgpt",
+      "existing_path": "inventory/plugin_details/sharepoint-openai_2026-12-07.json",
+      "status": "existing_body_rechecked",
+      "note_ja": "個人OneDriveは非対応。仕事・学校向けOneDriveとSharePointの既存アクセスに従う。共有リンク等の変更はMicrosoft側の認可とChatGPTワークスペース側のアクション許可が別々に必要。同期検索とライブ変更を混同しない。"
+    },
+    {
+      "name": "Dropbox",
+      "version": "6.1.0",
+      "source_url": "https://chatgpt.com/plugins/dropbox",
+      "provider_url": "https://help.dropbox.com/integrations/chatGPT-app",
+      "existing_path": "inventory/plugin_details/dropbox_2026-12-07.json",
+      "status": "existing_body_rechecked",
+      "note_ja": "既存権限とチームの方針に従う。提供元はファイル追加やリンク作成前に許可を求めると案内。リンク発行、リンクの公開範囲、第三者への案内送付は別。削除・再共有の実動作は未検証。"
+    },
+    {
+      "name": "DocuWare",
+      "source_url": "https://chatgpt.com/plugins/docuware",
+      "status": "hold_live_body_unreadable",
+      "note_ja": "個別候補の公式本文を取得できず、提供元サービスや別クライアント向けMCPと同一視しない。"
+    },
+    {
+      "name": "iManage",
+      "source_url": "https://chatgpt.com/plugins/imanage",
+      "status": "hold_live_body_unreadable",
+      "note_ja": "個別候補の公式本文を取得できず、提供元サービスや別クライアント向けMCPと同一視しない。"
+    },
+    {
+      "name": "M-Files",
+      "source_url": "https://chatgpt.com/plugins/m-files",
+      "status": "hold_live_body_unreadable",
+      "note_ja": "個別候補の公式本文を取得できず、提供元サービスや別クライアント向けMCPと同一視しない。"
+    },
+    {
+      "name": "ShareFile",
+      "source_url": "https://chatgpt.com/plugins/sharefile",
+      "status": "hold_live_body_unreadable",
+      "note_ja": "個別候補の公式本文を取得できず、提供元サービスや別クライアント向けMCPと同一視しない。"
+    }
+  ],
+  "scope_ja": "公開の公式説明を確認しただけ。クラウド文書への接続、参照、共有範囲変更、アップロード、課金なし。",
+  "next_resume": "組織内ナレッジ検索のGlean、Guru、Slite、Tettra、Document360、Confluenceを既存記録と照合し、横断検索と更新・公開を区別。"
+}
