@@ -1,0 +1,86 @@
+{
+  "round": 1621,
+  "checked_at_jst": "2026-12-20T22:00:00+09:00",
+  "base_commit": "1da7d17f2978eb86e351fa5ab6f38c9ccbbb6eb1",
+  "counts": {
+    "reread": 2,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "freee",
+      "id": "plugin_asdk_app_6aad0a887e4481919b2189efe7cb8559",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aad0a887e4481919b2189efe7cb8559",
+      "status": "provider_linked_directory_id_body_unavailable",
+      "findings_ja": "提供元の公式ヘルプがこの掲載IDに直接リンク。通常・日本語・インドネシア語で公式本文が取得できず、版・掲載版の対象機能は確定しない。リモート版全体の請求書登録等と、発表された確定申告向け連携の帳簿確認・取引登録を区別。取引登録・帳票作成と顧客送付・申告提出・支払いは別。",
+      "additional_sources": [
+        "https://support.freee.co.jp/hc/ja/articles/56390747520537-freee-mcp-%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E7%89%88-%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%97%E3%81%A6%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B",
+        "https://corp.freee.co.jp/news/20261218personal-business_accounting.html"
+      ]
+    },
+    {
+      "name": "Misoca",
+      "id": null,
+      "status": "provider_mcp_public_directory_id_unconfirmed",
+      "source_url": "https://support.yayoi-kk.co.jp/subcontents.html?page_id=31438",
+      "body_language": "ja",
+      "findings_ja": "提供元MCPの対応表では請求書の新規作成、一覧・状態確認、PDF取得、ごみ箱への移動と復元、取引先や送り先の登録を案内。FAQは請求書の更新・削除・メール送付や、見積書・納品書・領収書操作の非対応を明記。ごみ箱移動を不可逆削除とみなさない。チャットへのPDF直接返却はAIツール次第。MisocaのWeb本体の送付・PDF取得や見積の機能と分ける。"
+    },
+    {
+      "name": "マネーフォワード クラウド会計",
+      "id": null,
+      "status": "provider_mcp_public_directory_id_unconfirmed",
+      "source_url": "https://biz.moneyforward.com/support/account/guide/others/ot10.html",
+      "body_language": "ja",
+      "findings_ja": "提供元のMCPはクラウド会計・確定申告の参照や一部操作を対象にし、アプリポータルの権限を使う。通常のクラウド会計側の権限と同一とは限らないことを提供元が明記。請求書PlusのPDFダウンロードや請求書APIを、このMCP・ChatGPT掲載版の機能に流用しない。",
+      "additional_sources": [
+        "https://developers.biz.moneyforward.com/",
+        "https://biz.moneyforward.com/support/receivable/faq/iv_sendmail/f072.html"
+      ]
+    },
+    {
+      "name": "Zoho Invoice",
+      "id": null,
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://www.zoho.com/jp/invoice/help/invoice/managing-invoices.html",
+      "findings_ja": "提供元の請求書・見積PDF取得とPDFフォント選択を確認。別名のZoho CRMを同一の掲載や機能とみなさない。日本語ヘルプは、ChatGPTから日本語PDFを出力できる証拠ではない。",
+      "additional_sources": [
+        "https://www.zoho.com/en-sg/invoice/kb/templates/pdf-font.html"
+      ]
+    },
+    {
+      "name": "Moneytree",
+      "id": "plugin_asdk_app_69c3322462288191a4b198f3ff39db2c",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/apps/moneytree/asdk_app_69c3322462288191a4b198f3ff39db2c?locale=zh-HK",
+      "body_language": "en",
+      "original_excerpt_en": "explore your balances and transactions",
+      "findings_ja": "接続アカウントの残高・履歴・支出・継続支出を確認する掲載。日本語のカード利用例はあるが請求書作成・PDF出力・送付の記載なし。"
+    },
+    {
+      "name": "Xero",
+      "id": "plugin_asdk_app_6a7ee05cee1881918dbfaba26fb555e1",
+      "version": "1.0.3",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7ee05cee1881918dbfaba26fb555e1",
+      "body_language": "en",
+      "original_excerpt_en": "ChatGPT connects with read-only access.",
+      "findings_ja": "財務状況・未払い請求の集計や元サービスへのリンク。請求書を確認する機能は新規発行、支払、確定申告の提出ではない。別提供元のXeroコネクタは別ID。"
+    }
+  ],
+  "scope_ja": "公式カード本文2件と提供元資料。freeeのリンクにあるIDは追跡できたが公式本文・版は取得できず、件数には含めない。税務助言・申告、アカウントの連携、データ登録、送付・支払なし。",
+  "purpose_search_fixtures": [
+    {
+      "query": "日本語の請求書PDFを作って自分で確認したい",
+      "require": "日本語出力・作成・PDF取得（連携先の制限を含む）",
+      "exclude": "支出相談・閲覧専用・請求書データの入力だけ"
+    },
+    {
+      "query": "AIで帳簿を確認したいが、登録や提出はしない",
+      "require": "参照の範囲と権限、書き込み・申告提出との切り分け"
+    }
+  ],
+  "next_resume": "freee掲載本文を別公開ロケール・提供元の製品別資料で再照合し、連携版ごとの機能境界を明記。日本の家計・事業・決済参照の区分も候補照合。"
+}
