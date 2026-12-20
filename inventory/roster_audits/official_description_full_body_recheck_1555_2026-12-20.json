@@ -1,0 +1,62 @@
+{
+  "round": 1555,
+  "checked_at_jst": "2026-12-20T11:00:00+09:00",
+  "base_commit": "d536435f1a51877b119a5c65ff71c1ccfd1f5da5",
+  "counts": {
+    "reread": 6,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Diagram Design",
+      "source_url": "https://chatgpt.com/plugins/plugins_6abe85b0527c8191b64728b545f45add",
+      "version": "2.6.48",
+      "existing_detail": "inventory/plugin_details/diagram-design_2026-11-29.json",
+      "finding": "埋め込みSVGのHTMLを生成し、SVG/PNG書き出し、既存のdraw.io・Mermaid・Excalidraw入力からの描き直しを案内。ファイル互換と元アプリの公式連携は別。配色・フォントの取得は指定したサイトを読む例。"
+    },
+    {
+      "name": "Diagram Builder",
+      "source_url": "https://chatgpt.com/plugins/plugins_6aa929ef85008191bdfe75df8b6cfe99",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/diagram_builder_b12_2026-11-16.json",
+      "finding": "図をSVGで出す機能と、希望時にB12サイトへのリンクを得る機能を区別。アカウント不要・アップロード無しとの記載をオプションのサイト機能のデータポリシーへ拡張しない。"
+    },
+    {
+      "name": "Whiteboard by Athena AI",
+      "source_url": "https://chatgpt.com/plugins/whiteboard-by-athena-ai",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/whiteboard_athena_ai_2026-11-15.json",
+      "finding": "会話での図やワイヤーフレーム等の表示と、ボードに追加して会話をまたいで保存、チームと共同作業する操作を区別。ボードの初期共有範囲は未確認。"
+    },
+    {
+      "name": "getMindmap",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_699d94f12000819184b98ad62c60f52d",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/getmindmap_2026-12-08.json",
+      "finding": "チャットで図を見られることとは別に、提供元のアカウントに保存され、提供元サイトで編集できるとの掲載。"
+    },
+    {
+      "name": "MindMap AI",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a718a8815ec8191bdf4853e449f8853",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/mindmap-ai_2026-12-20.json",
+      "finding": "資料を図にして提供元アカウントへ保存。無料アカウント対応・手動編集無料との掲載だが、AI生成・書き出しが無制限とはしない。KeenethicsのMindMapとは別掲載。"
+    },
+    {
+      "name": "Eraser",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a2b2378d5d08191a60062007d30f178",
+      "version": "1.0.0",
+      "detail_path": "inventory/plugin_details/eraser_2026-12-20.json",
+      "provider_sources": [
+        "https://docs.eraser.io/mcp",
+        "https://www.eraser.io/mcp-catalog"
+      ],
+      "finding": "ChatGPTの個別掲載本文にClaudeとある一方、Eraser公式のMCP説明とクライアント一覧の双方が、この同じChatGPT掲載IDへリンクしChatGPT接続を案内する。本文のクライアント表記を誤記と断定せず、対応の説明と接続実測を分けた。"
+    }
+  ],
+  "scope_ja": "公開本文と提供元資料のみ。共有・保存の実測、接続、機能実行なし。辞書、公開版、Terraは未変更。",
+  "next_resume": "図の書き直しと元アプリ接続を切り分けつつ、Figma/FigJam、Penpot、Excalidraw、draw.io、Sketch、Uizardの公開掲載と既存記録を照合。プラグイン名・製品名・別会社製ツールを混同しない。"
+}
