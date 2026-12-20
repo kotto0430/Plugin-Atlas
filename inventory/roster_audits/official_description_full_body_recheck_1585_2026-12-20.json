@@ -1,0 +1,71 @@
+{
+  "round": 1585,
+  "checked_at_jst": "2026-12-20T16:00:00+09:00",
+  "base_commit": "41cc1bdaf7060d7e022ddd9821d76ebf86a164f6",
+  "counts": {
+    "reread": 3,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Amplitude",
+      "version": "5.0.0",
+      "url": "https://chatgpt.com/plugins/plugin_connector_690e2dabf430819196f8b3701ec838ec",
+      "existing_detail": "inventory/plugin_details/amplitude_2026-12-07.json",
+      "note": "実験結果・指標・イベントは参照。グラフ・ダッシュボード・アラートの作成更新は書込み。実験結果を読む機能だけから実験の開始・割合変更は推定できない。"
+    },
+    {
+      "name": "Amplitude EU",
+      "version": "3.0.0",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a32f6911e788191a7826866848ba5c0",
+      "existing_detail": "inventory/plugin_details/amplitude_eu_2026-12-17.json",
+      "note": "本文が通常Amplitudeと一致しても別ID・版。データの地域・他システムでの処理場所を名称から判断しない。専用Amplitude Experimentの別掲載IDは未確認。"
+    },
+    {
+      "name": "Adobe Experience Manager",
+      "version": "1.0.0",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a35d3c1258081919c084a1fd22cd02d",
+      "existing_detail": "inventory/plugin_details/adobe-experience-manager_2026-12-08.json",
+      "note": "コンテンツ・ページの検索・更新・公開のアプリであり、Adobe TargetのA/Bテスト機能と別。サインイン権限を守るという説明は、公開に毎回確認が入る保証ではない。"
+    },
+    {
+      "name": "Adobe Target",
+      "url": "https://experienceleague.adobe.com/en/docs/target/using/mcp/target-mcp-get-started",
+      "status": "提供元資料でChatGPT対応ベータ確認・公開掲載ID未確認",
+      "note": "提供元は既存顧客向けベータを案内。実験やオーディエンス等の照会・更新・作成を説明。Adobe Experience Managerと混同しない。"
+    },
+    {
+      "name": "Optimizely",
+      "url": "https://www.optimizely.com/field-notes/articles/experimentation-mcp-server",
+      "status": "提供元MCP説明確認・公開掲載ID未確認",
+      "note": "実験管理と分析用データの照会を分けて案内。統計的有意性の現在値を読むことと、自動的に勝者を配信することは別。"
+    },
+    {
+      "name": "VWO",
+      "url": "https://vwo.com/blog/safe-feature-releases-using-progressive-rollouts/",
+      "status": "提供元のMCP案内確認・公開掲載ID未確認",
+      "note": "AI搭載開発ツール向けの案内がある。公式公開ディレクトリの現行IDまでは確認せず。"
+    },
+    {
+      "name": "AB Tasty",
+      "url": "https://docs.abtasty.com/onboarding/web-experimentation-and-personalization-quick-start-guide/launch-your-first-experiment",
+      "status": "提供元の実験機能を確認・公式掲載ID保留",
+      "note": "製品自身の管理画面での実験開始手順はChatGPT連携の存在を示さない。"
+    }
+  ],
+  "search_review_cases": [
+    {
+      "query_ja": "A/Bテストの結果だけ見て次の案を考えたい",
+      "expect": "実験結果を参照できるアプリを返し、本番配信の書込み権限が必要と示さない。"
+    },
+    {
+      "query_ja": "勝った案を本番に出したい",
+      "expect": "結果参照・静的コピー編集・実験配分変更を分ける。実行前に対象環境・配信対象・権限の確認が必要。"
+    }
+  ],
+  "scope_ja": "公開公式説明確認のみ。アカウント接続、配信、計測タグ・実験・辞書・本番の変更なし。",
+  "next_resume": "行動分析と使いにくさの診断に移り、Hotjar、Microsoft Clarity、Fullstory、Contentsquare、LogRocketの掲載IDと既存記録を確認。集計・画面録画・個人データとアクセス範囲を分離。"
+}
