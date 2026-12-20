@@ -1,0 +1,76 @@
+{
+  "round": 1610,
+  "checked_at_jst": "2026-12-20T20:10:00+09:00",
+  "base_commit": "ef69ca0b7571aedac683f0609e2f39ee99c92c92",
+  "counts": {
+    "reread": 5,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Image Translator",
+      "version": "1.0.1",
+      "id": "plugin_asdk_app_6aecd325e68081918a1aa68b912db3cf",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aecd325e68081918a1aa68b912db3cf?category=creativity",
+      "body_language": "en",
+      "original_excerpt_en": "it returns an image, not a text translation",
+      "findings_ja": "MegaScenesライブラリの画像から別言語の画像を生成し、原本と並べて保存。チャット添付を直接は渡さない。ログイン・生成前確認。絵と配置を保つと説明するが、文字は生成描画で要確認。文字列の抽出・対訳テキスト・レイヤー・原文一字単位の保持とは別。成人向けと実在人物の肖像は対象外。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Adobe Acrobat",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6938a7d323f48191aeabaf579802bf45",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6938a7d323f48191aeabaf579802bf45",
+      "body_language": "en",
+      "original_excerpt_en": "extract text from scans with OCR",
+      "findings_ja": "スキャンからテキストを読み取る機能。ページの編集、墨消し、変換、結合と分割は別操作。縦書き日本語・ルビ・別レイヤー・同じ画像に翻訳を描き戻すことは未確認。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Picsart",
+      "version": "2.7.13",
+      "id": "plugin_asdk_app_6a18d4c190a0819186e6b129a09e931e",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a18d4c190a0819186e6b129a09e931e",
+      "body_language": "en",
+      "original_excerpt_en": "Generation requires a signed-in Picsart account and credits.",
+      "findings_ja": "画像・動画・音声の生成と編集、Picsart Driveの整理。動画は書き出し前に確認できると案内。アカウントとクレジットが必要。OCRや絵に焼き込まれた日本語の文字だけを変更する機能としては根拠不足。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "PDF Editor by PDF net",
+      "version": "3.0.1",
+      "id": "plugin_asdk_app_6a1d92a960208191a307a35c35722eec",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a1d92a960208191a307a35c35722eec",
+      "body_language": "en",
+      "original_excerpt_en": "Translate full documents while keeping the layout.",
+      "findings_ja": "PDFの直接編集、フォーム記入、最大20ファイルの結合、翻訳、形式変換。提供元Webのスキャン文書のOCRはChatGPT側で同じ経路・対応言語と確認できていない。本文の既存文字要素を直すことと、背景画像上の文字を識別・再配置することは別。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "BluTranslate",
+      "version": "2.0.0",
+      "id": "plugin_asdk_app_6970ff6fa5b08191b55facf19c351371",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6970ff6fa5b08191b55facf19c351371",
+      "detail_path": "inventory/plugin_details/blutranslate_2026-12-20.json",
+      "status": "added_exact_id"
+    }
+  ],
+  "scope_ja": "公開本文を5件照合。OCR、文書翻訳、画像の再描画、編集できる文字要素を分離。認証・アップロード・翻訳起動・料金・辞書反映なし。",
+  "purpose_search_fixtures": [
+    {
+      "query": "スキャンした日本語を一字ずつ確認してテキストで取り出したい",
+      "require": "OCRと確認用テキスト出力",
+      "exclude": "翻訳済み画像だけ"
+    },
+    {
+      "query": "漫画の絵はそのままでフキダシだけ翻訳したい",
+      "require": "入力の保管場所、画像再描画か独立した文字要素か、原本保持、縦書き・ルビは別確認",
+      "exclude": "スキャンの文字抽出だけ、PDF文章翻訳だけ"
+    }
+  ],
+  "next_resume": "スキャンと文書の構造保持の境界を追加確認。PDF OCR、翻訳文書、フォームの読み取りを分け、既存候補の固定IDと提供元サンプルを照合。"
+}
