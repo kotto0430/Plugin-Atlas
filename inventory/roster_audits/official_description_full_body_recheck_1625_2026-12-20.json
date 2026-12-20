@@ -1,0 +1,111 @@
+{
+  "round": 1625,
+  "checked_at_jst": "2026-12-20T22:40:00+09:00",
+  "base_commit": "04d8f022c99117dfeca21d9e67d4ab290e87d8aa",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Shippo",
+      "id": "plugin_asdk_app_6a3be8ce7d0c81918cb8bcc8f6d0008e",
+      "version": "2.1.4",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a3be8ce7d0c81918cb8bcc8f6d0008e",
+      "body_language": "en",
+      "original_excerpt_en": "Multi-carrier rates and labels",
+      "findings_ja": "公式変更履歴から正確なIDへ到達。運賃比較・追跡と、ラベル購入・集荷の手配を分離。一般APIのテスト機能は本番につながるMCPにはない。提供元の法務ページ本文はJavaScript要件のため取得できず。",
+      "additional_sources": [
+        "https://docs.goshippo.com/api-concepts/api-change-log",
+        "https://support.goshippo.com/hc/en-us/articles/51285219216283-Using-Shippo-MCP-Connect-Shippo-to-AI-assistants"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "AfterShip Post-Purchase",
+      "id": "plugin_asdk_app_6a968dac93908191862f361ea8206be8",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a968dac93908191862f361ea8206be8",
+      "body_language": "en",
+      "original_excerpt_en": "Manage shipments and returns",
+      "findings_ja": "旧提供元資料ベースの詳細は保持。追跡・返品・返金進捗の照会と、確認付きの配送記録訂正・再追跡・最終状態上書きを区別。返品は承認・受領・解決が別。提供元のツール解説では解決は設定済みの元決済/ストアクレジットへの返金結果のみで交換作成不可、内部コメントは購入者へ送信せず、実際の入金反映や自動通知の有無は未確認。荷物の状態補正は運送会社の追跡表示を上書きするが、物理配送を変えない。接続は自組織・権限に限定。関連チャット等の共有可能性あり。",
+      "additional_sources": [
+        "https://www.aftership.com/docs/post-purchase-mcp/reference/tools"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Redo",
+      "id": "plugin_asdk_app_69d3db37c62881918eb27710f8189593",
+      "version": "3.1.1",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69d3db37c62881918eb27710f8189593",
+      "body_language": "en",
+      "original_excerpt_en": "Manage e-commerce operations",
+      "findings_ja": "認証済み加盟店の非公開アカウントに対し注文・返品・顧客・マーケティング・物流・在庫・分析。掲載例の返品一覧と返品承認を分ける。提供元には元決済へ返金する返品の提出例があるが、確認後の提出例であって返金完了の証明ではない。プラン、通知の範囲、地域、返金実行の条件は未確認。関連チャット等が共有され得る。",
+      "additional_sources": [
+        "https://redo.com/ai/mcp"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Shipal",
+      "id": "plugin_asdk_app_69f52db368a881919443d6b1c0e1735d",
+      "version": "1.0.2",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f52db368a881919443d6b1c0e1735d",
+      "body_language": "en",
+      "original_excerpt_en": "Track packages worldwide",
+      "findings_ja": "運送会社の推定と荷物の状態、最後のイベント、市区町村相当、輸送日数と取得可能な到着予定、時系列。ラベル発行・住所変更・返金を行う根拠なし。提供元プライバシー本文では追跡番号のみ17Trackに渡し、住所は応答に含めず、照会を保存しないが分類済み匿名計測を90日保持。OpenAIからShipalへの関連チャット/メモリ共有の可能性と、Shipalから17Trackへの転送範囲は別。17Track側の保持は未確認。",
+      "additional_sources": [
+        "https://shipal-18736126069.europe-west1.run.app/privacy"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Easyship",
+      "id": null,
+      "version": null,
+      "source_url": null,
+      "findings_ja": "公式ヘルプはディレクトリからのOAuth接続と開発者用のAPIトークン経路を分ける。ヘルプはMCP用の別テスト環境なし、ラベル操作は実費と案内。今回のディレクトリ完全名検索とslugから本文・ID未確認。",
+      "additional_sources": [
+        "https://support.easyship.com/hc/en-us/articles/36078585048210-How-to-Connect-ChatGPT-and-the-OpenAI-API-to-the-Easyship-MCP-Server"
+      ],
+      "unconfirmed_directory_candidates": [
+        "https://chatgpt.com/plugins/easyship"
+      ],
+      "verification_status": "directory_body_not_confirmed"
+    },
+    {
+      "name": "ShipStation",
+      "id": null,
+      "version": null,
+      "source_url": null,
+      "findings_ja": "提供元ヘルプ冒頭はChatGPTを例示するが、同ページの対応一覧はClaudeのみ。配送ラベル・バッチ・追跡の説明を確認したが、ChatGPTカードを確認できず、機能をChatGPT向け確定扱いしない。",
+      "additional_sources": [
+        "https://help.shipstation.com/hc/en-us/articles/58572124421403-ShipStation-Plugin-for-AI-Assistants"
+      ],
+      "unconfirmed_directory_candidates": [
+        "https://chatgpt.com/plugins/shipstation"
+      ],
+      "verification_status": "directory_body_not_confirmed"
+    },
+    {
+      "name": "InPost",
+      "id": null,
+      "version": null,
+      "source_url": null,
+      "findings_ja": "過去検索スニペットはInPost荷物の照会と候補IDを掲載するが、旧パスと現行のslug・候補IDで本文を開けなかった。現行提供や機能は集計外。",
+      "additional_sources": [],
+      "unconfirmed_directory_candidates": [
+        "https://chatgpt.com/apps/inpost/asdk_app_69d77bd607bc8191a91460a47c2c3fd8?locale=sq-AL",
+        "https://chatgpt.com/plugins/plugin_asdk_app_69d77bd607bc8191a91460a47c2c3fd8?locale=en-US",
+        "https://chatgpt.com/plugins/inpost"
+      ],
+      "verification_status": "directory_body_not_confirmed"
+    }
+  ],
+  "scope_ja": "公開本文と提供元情報のみ。参照用の番号を含め実番号入力、認可、ラベル購入、配達先編集、通知送信、返金なし。詳細新規はShippoのみ。既存詳細があったAfterShipの現行ID照合はここで記録し、初確認の集計は追加実績を過大にしないためShippoのみ。",
+  "next_resume": "配送・返品から顧客サポート/注文問い合わせへ移る。Gorgias・Zendesk・Intercom等を既存IDと照合し、記事検索・内部メモ・返信の下書き・顧客への送信・返金を分ける。"
+}

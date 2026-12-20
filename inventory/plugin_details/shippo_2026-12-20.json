@@ -1,0 +1,37 @@
+{
+  "official_app_name": "Shippo",
+  "provider": "Shippo",
+  "category": "Productivity",
+  "version": "2.1.4",
+  "official_plugin_id": "plugin_asdk_app_6a3be8ce7d0c81918cb8bcc8f6d0008e",
+  "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a3be8ce7d0c81918cb8bcc8f6d0008e",
+  "observed_at": "2026-12-20",
+  "original_description_language": "en",
+  "original_excerpt_en": "Multi-carrier rates and labels",
+  "description_scope": "公開カード本文を末尾まで読み、展開済みSkills欄と一般データ注意を確認。原文は短い抜粋、残りは独自の日本語要約。",
+  "summary_ja": "USPS、UPS、FedEx、DHLなど複数配送会社の運賃を比較し、住所の検証・表記統一、配送追跡、国内外配送ラベルの購入・印刷や通関申告を支援。家庭で荷物を送る人と店舗の両方を想定。",
+  "usage_tags": [
+    "複数の配送会社の送料を比べたい",
+    "荷物を追跡したい",
+    "配送ラベルを購入したい",
+    "海外発送の通関書類を準備したい",
+    "返品ラベルを作りたい"
+  ],
+  "detail_ja": {
+    "use_conditions": "提供元の案内では有効なShippoアカウントに接続する。ChatGPTの標準ディレクトリ接続はShippoへのサインインで、APIキー不要。既存プランや接続済み配送会社に依存。",
+    "operation_boundaries": "送料の比較、住所確認、配送状況の照会はラベル購入と別。提供元のMCP案内は返品ラベル、発送まとめ処理、集荷の手配も掲載するが、返品申請の承認・返金処理・購入者への通知の送信は同一機能としない。ラベル購入・印刷は現物の集荷・配送完了の証明ではない。",
+    "pricing_and_limits": "MCPの接続自体は無料と提供元が案内するが、プランや送料・ラベル等の条件は別。本番アカウントに接続しMCP専用テストモードはない。一般APIのテスト機能を当該プラグインに適用しない。日本発の対応範囲と価格、確認画面、配送サービス別の条件は未確認。",
+    "data_handling": "住所、追跡番号、配送情報、通関情報を扱い得る。関連会話・メモリが接続先に共有される場合があり、メモリが有効なら取得情報が提案文脈になる場合がある。カード上の提供元規約・プライバシーはリンク先がJavaScript必須で内容を検証できず、保持や再共有は未確認。"
+  },
+  "privacy_url": "https://privacy.goshippo.com/policies?name=privacy-notice",
+  "terms_url": "https://privacy.goshippo.com/policies?name=terms-of-use",
+  "additional_official_source_urls": [
+    "https://docs.goshippo.com/api-concepts/api-change-log",
+    "https://support.goshippo.com/hc/en-us/articles/51285219216283-Using-Shippo-MCP-Connect-Shippo-to-AI-assistants"
+  ],
+  "catalog_status": "提供元公式変更履歴がリンクする現行掲載IDを確認。古いslugの2.0.0スナップショットは別掲載に数えない。旧名簿との対応は未確定。Shipalと別。",
+  "verification_status": [
+    "公式説明を確認済み",
+    "機能未検証"
+  ]
+}
