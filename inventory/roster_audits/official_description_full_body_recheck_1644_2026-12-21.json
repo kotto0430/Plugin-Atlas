@@ -1,0 +1,260 @@
+{
+  "round": 1644,
+  "checked_at_jst": "2026-12-21T01:50:00+09:00",
+  "base_commit": "0805fdc2f7adb784ee1c848d82a96bc5c41c0907",
+  "counts": {
+    "reread": 14,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "CamScanner",
+      "version": "1.0.1",
+      "id": "plugin_asdk_app_6aca088d47c48191a7e0659ecfd050ed",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aca088d47c48191a7e0659ecfd050ed",
+      "related_record": "inventory/plugin_details/camscanner-intsig_2026-12-17.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "extract text with OCR",
+      "findings_ja": "画像や手元ファイルのスキャン補正・OCR・PDFのExcel化、契約等のクラウド文書検索・整理。該当ファイル結果はダウンロードに加えアカウントに既定保存、保存不要を指定できるという表示。ただし処理時転送と保存先は別。改ざん・AI生成の兆候は自動指標で真偽保証ではない。縦書き、表の結合セルと座標保持は不明。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "ConvertAPI",
+      "version": "1.0.0",
+      "id": null,
+      "source_url": "https://chatgpt.com/plugins/convertapi?locale=vi-VN",
+      "related_record": "inventory/plugin_details/convertapi_2026-12-20.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Extract text, tables, images, form data, and email attachments",
+      "findings_ja": "公開カードのテキスト・表・添付等の抽出と、提供元APIにある検索可能PDF OCRを区別。個々のOCR言語や連携での行列保持は未確認。",
+      "additional_sources": [
+        "https://www.convertapi.com/pdf-to-ocr",
+        "https://help.convertapi.com/en/article/how-long-are-my-files-stored-a5ihko/"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "PDF Image Extractor",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6b0959a4dafc8191aec884692bf31077",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b0959a4dafc8191aec884692bf31077?q=PDF",
+      "related_record": "inventory/plugin_details/pdf-image-extractor_2026-12-07.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "extract the raster pictures inside it",
+      "findings_ja": "PDF内蔵ラスターをブラウザ処理でPNG/ZIPとして取り出す。ページ・最小ピクセル・重複の指定。文字を画像から読む、ページ全体を画像化する、表を取り出す機能と分ける。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "PDF Table to Excel",
+      "version": "1.1.0",
+      "id": "plugin_asdk_app_6acb56267b5081918d935e139d329d42",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6acb56267b5081918d935e139d329d42?q=PDF",
+      "related_record": "inventory/plugin_details/pdf-table-to-excel_2026-12-07.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "extracts every selectable table into its own worksheet",
+      "findings_ja": "20MBまでのテキストPDF。選択可能な表を各ワークシートへ、プレビューと一時リンク。画像のみのスキャンはOCR不可、リンク失効後保持なしという説明。提供元情報や検出できない結合セル等は個別に未確認。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "PDF to Excel",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6b0fd96df9ec8191adcf1b25865ca6d5",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b0fd96df9ec8191adcf1b25865ca6d5?q=PDF",
+      "related_record": "inventory/plugin_details/pdf-to-excel_2026-12-07.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Extract one selected table from a PDF with selectable text",
+      "findings_ja": "Penova。同名・類似名の一括抽出ツールと別ID。ブラウザ内で選択可能テキストを含むPDFの表を1つ選び、境界・セルを編集しXLSXへ。25MB/250ページ、500行/30列の案内。識別子を文字として維持する操作例。画像のみのOCRを前提にしない。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Photon Commerce",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_696685b735588191b9f25f976cfda7b2",
+      "source_url": "https://chatgpt.com/plugins/photon-commerce",
+      "related_record": "inventory/plugin_details/photon-commerce_2026-12-07.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "extract structured, hallucination-free JSON data",
+      "findings_ja": "請求書・領収書など財務書類を構造化JSONにし、履歴・アカウント詳細・API利用枠を参照。修正・詳細確認は提供元サイト。誤りがないという掲載の宣伝文を保証として扱わず、初見明細・縦書き・セル位置の精度は未検証。",
+      "additional_sources": [
+        "https://chatgpt.com/plugins/plugin_asdk_app_696685b735588191b9f25f976cfda7b2"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Smallpdf",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6949525febe08191a6ff3c728571eb57",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6949525febe08191a6ff3c728571eb57",
+      "related_record": "inventory/plugin_details/smallpdf_2026-12-21.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "use OCR to make the document editable",
+      "findings_ja": "PDF→Wordの編集向けOCR、圧縮、各形式→PDF。ChatGPT内の結合・署名、任意画像の構造化表→CSV、和文縦書き行順を確定しない。提供元のストレージ有無と消去期間はサービス経路で区別。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Tallyproof Statement Converter",
+      "version": "1.0.2",
+      "id": "plugin_asdk_app_6ac106e5863c8191a07d5eac1feb555f",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac106e5863c8191a07d5eac1feb555f?search=a",
+      "related_record": "inventory/plugin_details/tallyproof-statement-converter_2026-12-09.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "check that it balances to the cent",
+      "findings_ja": "テキストの銀行・カードPDF、CSV・Excelから取引を整形し、金額符号と明細の差を照合。差額を出すことはOCRや正しさの保証ではなく、全体一致でも重複/欠落が相殺する可能性がある。OpenAIの画像OCRと混同しない。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Zovo PDF to Spreadsheet",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6ad38befaa4081918e1f4ba877cf53b4",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad38befaa4081918e1f4ba877cf53b4",
+      "related_record": "inventory/plugin_details/zovo_pdf_to_spreadsheet_2026-12-18.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "one Excel sheet per table plus a ZIP of CSV files",
+      "findings_ja": "テキストPDFの表を一つずつXLSXシートとCSVのZIPに。3行×2列以上を手掛かりに検出、ページ間は列数と元見出しが合う場合に限り連結、精度範囲外の数字は警告付き文字列、日付は米形式。縦書きスキャンのOCRや日本語帳票の日付解釈は未確認。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Extend",
+      "version": "2.0.0",
+      "id": "plugin_asdk_app_6a988ad23cc0819189b3c7be59957b5c",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a988ad23cc0819189b3c7be59957b5c",
+      "related_record": "inventory/plugin_details/extend_2026-12-17.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "pull fields, tables, and line items out of PDFs",
+      "findings_ja": "PDF・画像・Office・表計算からフィールドや表、明細を取り出し、分類・分割・フォーム入力。単発抽出とワークスペースから再利用する処理は別。提供元の保持は契約・設定・機能で異なり、無保持という設定も所定の削除時間と評価素材の例外あり。特定のルビ・縦書き・表構造の保証はない。",
+      "additional_sources": [
+        "https://docs.extend.ai/security/data-handling",
+        "https://docs.extend.ai/extraction"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Bank Statement Conversion",
+      "version": "1.0.2",
+      "id": "plugin_asdk_app_6a6d41baef6c819196399e30f53823f4",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6d41baef6c819196399e30f53823f4?search=a",
+      "related_record": "inventory/plugin_details/bank-statement-conversion_2026-12-09.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "No bank login or payment transfer is performed.",
+      "findings_ja": "明細・請求書・領収書を確認後にアップロードし会計用ファイルに変換。銀行ログインや送金は行わない。提供元サイトは写真/スキャンも案内するが、公開カードの明示のフォーマット一覧から画像取込経路・全パターンを確定しない。方針にはChatGPT経由ファイルも同じ保持が適用されると明記。契約による期間と外部OCR/AI委託の可能性あり。",
+      "additional_sources": [
+        "https://bank-statement-conversion.com/en/privacy",
+        "https://bank-statement-conversion.com/pricing"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "V7 Go (US)",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6a68cd6462348191ace58fdd6639c13b",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a68cd6462348191ace58fdd6639c13b?locale=id-ID",
+      "related_record": "inventory/plugin_details/v7-go-us_2026-12-08.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Run workflows, query knowledge",
+      "findings_ja": "非構造化文書の項目抽出、検索、ワークフロー設定と実行、グラフに文書を加え照会。USカードとEUカードは混ぜない。提供元一般資料とOCR精度・クラウド処理の個別契約を区別。",
+      "additional_sources": [
+        "https://docs.go.v7labs.com/docs/go-data-security-faqs"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "V7 Go (EU)",
+      "version": "1.0.0",
+      "id": null,
+      "source_url": "https://chatgpt.com/plugins/v7-go-eu",
+      "related_record": null,
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "V7 Go turns documents and unstructured data into structured, queryable information",
+      "findings_ja": "EU表記の個別公開カード。非構造化資料から項目抽出、検索、グラフへの追加と照会。USとは別表示。EU表記をすべての処理/外部委託のEU内保証としない。公式固有ID未解決のため独立詳細への登録は保留。",
+      "additional_sources": [
+        "https://chatgpt.com/plugins/v7-go-eu?locale=id-ID",
+        "https://docs.go.v7labs.com/docs/go-data-security-faqs"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "PDF Editor by PDF net",
+      "version": "3.0.1",
+      "id": "plugin_asdk_app_6a1d92a960208191a307a35c35722eec",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a1d92a960208191a307a35c35722eec",
+      "related_record": "inventory/plugin_details/pdf-editor-by-pdf-net_2026-12-08.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "convert to Word, Excel, or PowerPoint",
+      "findings_ja": "pdf.netアカウントの文書庫を接続し、既存PDFへの直接編集、新規生成、変換、全文翻訳とレイアウト保持の説明。元のファイルへの変更があり得る。翻訳レイアウトと画像OCR・縦書き復元・表の列順は別。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    }
+  ],
+  "holds": [
+    {
+      "name": "Mathpix",
+      "status": "standalone_provider_product_public_card_unconfirmed",
+      "source_urls": [
+        "https://docs.mathpix.com/guides/image-ocr",
+        "https://website.mathpix.com/blog/supernet-202",
+        "https://mathpix.com/ocr"
+      ],
+      "findings_ja": "提供元は画像の構造化と、日本語縦書きの認識改善および表のMarkdown/HTML/TSV/XLSXを案内。機能ごとの対応と、濁点・ルビ・縦書き順の精度保証を分け、ChatGPT連携本文に数えない。"
+    },
+    {
+      "name": "Mistral OCR",
+      "status": "standalone_provider_api_public_card_unconfirmed",
+      "source_urls": [
+        "https://docs.mistral.ai/studio/document-processing",
+        "https://docs.mistral.ai/studio/document-processing/process-documents"
+      ],
+      "findings_ja": "提供元APIはページ単位のMarkdownをJSONで返し、表を別要素にする選択、領域情報・信頼度を扱う。ChatGPT専用掲載、縦書きのセル順保証はいずれも未確認。"
+    },
+    {
+      "name": "Nanonets OCR-3",
+      "status": "standalone_provider_api_public_card_unconfirmed",
+      "source_urls": [
+        "https://nanonets.com/research/nanonets-ocr-3"
+      ],
+      "findings_ja": "提供元の構造化Markdown、表、見出し、座標の説明。本体とChatGPT公式掲載を分け、提供元の宣伝だけで実精度は確定しない。"
+    }
+  ],
+  "search_fixture_ja": [
+    {
+      "query": "縦書きの日本語と小さいふりがなを別にテキスト化したい",
+      "positive": "縦書きの読み順とルビの関連付けの確認",
+      "reject": "画像切出しのみ、横書き対応のみ、アプリ外のOCR資料だけ"
+    },
+    {
+      "query": "写真の表から結合セルを崩さずExcelにしたい",
+      "positive": "画像入力、構造保持、XLSXのすべてを確認",
+      "reject": "選択テキスト専用、表を平坦化する文字抽出のみ"
+    },
+    {
+      "query": "明細の001234や日付を勝手に数値化しないで表にしたい",
+      "positive": "識別子を文字列に保持する設定、日付の明示と目視用確認",
+      "reject": "数値に自動変換するだけ、画像PDF非対応を隠す"
+    }
+  ],
+  "scope_ja": "公開説明と提供元ドキュメントのみ。ファイル送信・接続・課金・公開・辞書の操作なし。",
+  "next_resume": "#1645 国内・日本語の領収書や請求書OCRを調べる。freee・Money Forward・TOKIUMなどの公式アプリID確認と、項目抽出、税区分推定、証憑保存、帳簿への書き込み、実際の支払いを区別。既照合Photon・Extendの重複追加なし。"
+}
