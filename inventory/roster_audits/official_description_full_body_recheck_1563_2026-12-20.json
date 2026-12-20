@@ -1,0 +1,89 @@
+{
+  "round": 1563,
+  "checked_at_jst": "2026-12-20T12:20:00+09:00",
+  "base_commit": "4a4c1e6c904e9210184871f9207975ae9fa2d390",
+  "counts": {
+    "reread": 5,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Image DPI Converter",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b09607c97bc8191b470336275d3e968",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/image-dpi-converter_2026-12-07.json",
+      "finding": "JPEG/PNGの密度メタデータを10～2400 DPIに変更し印刷寸法を推定。画素数を変えず再圧縮もしないとの掲載。ラベルを300にしても、新しい細部を付け加える処理ではない。ブラウザー処理。"
+    },
+    {
+      "name": "JPEG Chroma Sampling Audit",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b0430525850819196474e53d6c4a3c3",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/jpeg-chroma-sampling-audit_2026-12-07.json",
+      "finding": "JPEGの色差サンプリングを一括監査。4:4:4・4:2:2、必要に応じグレースケールを許容し、CSVに符号化係数・ファイルサイズ・寸法を出す。画像変換・CMYK化・色校正をする機能ではない。ファイルはブラウザー内。"
+    },
+    {
+      "name": "Print Bleed & Crop Marks",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b0410a62d2881919217873382f2429e",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/print-bleed-crop-marks_2026-12-07.json",
+      "finding": "画像1枚を対象に仕上がり寸法と塗り足し、任意のトンボを設定し、校正用PDFにする。TrimBox・BleedBoxを出力すると案内。画像はブラウザー内。印刷所が指定する色・フォント・PDF規格の適合は未検証。"
+    },
+    {
+      "name": "Print Preflight",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae54c1272a88191ba8738e1f7cbbfbd",
+      "version": "0.1.2",
+      "existing_detail": "inventory/plugin_details/print-preflight_2026-12-07.json",
+      "finding": "指定ミリ寸法で実効PPIをチェックし、不足を指摘するが細部は補わない。RGBのPDF、塗り足し0～10mmとPDFボックス、任意のトンボ。CMYKやPDF/X適合証明ではない。アカウント接続が必要。元画像を再ホストしないことと、PDFおよびプレビューリンクが公開であることは別。"
+    },
+    {
+      "name": "Textile Designer AI",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aca069f0738819185446f14d268ab1b",
+      "version": "1.1.0",
+      "existing_detail": "inventory/plugin_details/textile-designer-ai_2026-11-23.json",
+      "finding": "布地の柄のシームレス化、色分解PSD、着衣画像から平面柄、選んだDPI向けの準備を掲示。テキスタイル用途で、紙のCMYK/PDF入稿とは別。組織のクレジットを使い、提供元ライブラリに保存。生成への送信なし。"
+    },
+    {
+      "attempted_url": "https://chatgpt.com/plugins/dpi-checker",
+      "status": "公開詳細本文未確認。推測slugのみで不存在とはしない。"
+    },
+    {
+      "attempted_url": "https://chatgpt.com/plugins/photo-dpi-checker",
+      "status": "公開詳細本文未確認。推測slugのみで不存在とはしない。"
+    },
+    {
+      "attempted_url": "https://chatgpt.com/plugins/image-dpi-checker",
+      "status": "公開詳細本文未確認。推測slugのみで不存在とはしない。"
+    },
+    {
+      "attempted_url": "https://chatgpt.com/plugins/cmyk-converter",
+      "status": "公開詳細本文未確認。推測slugのみで不存在とはしない。"
+    },
+    {
+      "attempted_url": "https://chatgpt.com/plugins/print-ready-pdf",
+      "status": "公開詳細本文未確認。推測slugのみで不存在とはしない。"
+    }
+  ],
+  "purpose_search_fixtures_ja": [
+    {
+      "query": "このイラストをはがきの大きさで印刷して粗くないか確認したい",
+      "match": "Print Preflight",
+      "not_equivalent": "Image DPI Converterでメタデータを300 DPIにするだけ",
+      "boundary": "用紙寸法と画像の実画素から実効PPIを計算する。Print Preflightの公開リンク条件に合わない原稿は渡さない。"
+    },
+    {
+      "query": "未公開の同人誌表紙を公開せず、塗り足しとトンボ付きの確認用PDFにしたい",
+      "candidate": "Print Bleed & Crop Marks",
+      "not_equivalent": "Print Preflightを非公開利用とみなす",
+      "boundary": "掲載上ブラウザー内。印刷所のCMYKやPDF/X要件まで満たすとはしない。"
+    }
+  ],
+  "provider_context_sources": [
+    "https://helpx.adobe.com/photoshop/desktop/print/position-and-scale-images-for-printing.html",
+    "https://helpx.adobe.com/indesign/desktop/print/print-production-and-file-creation/produce-print-ready-pdf-files.html"
+  ],
+  "scope_ja": "公開説明のみ。原稿の送信、PDF作成、発注、料金支払、実印刷は未実施。試験用の用途例を記録したが、現行の辞書・サイトは変更していない。",
+  "next_resume": "印刷・注文へ進む。Printify、Printful、Gelato、Stickers.com、Vistaprint、Kittlを公開掲載のIDで照合し、デザイン作成、見積もり、注文確定、権利条件を分ける。"
+}
