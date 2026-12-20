@@ -1,0 +1,65 @@
+{
+  "round": 1622,
+  "checked_at_jst": "2026-12-20T22:10:00+09:00",
+  "base_commit": "b90de15880f88da00dd80ca118418be3a40afc7d",
+  "counts": {
+    "reread": 2,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Monarch",
+      "id": "plugin_asdk_app_6ae109a858bc81918230abc135c9a0fe",
+      "version": "1.0.1",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae109a858bc81918230abc135c9a0fe",
+      "detail_path": "inventory/plugin_details/monarch_2026-12-20.json",
+      "status": "added_exact_id"
+    },
+    {
+      "name": "YNAB",
+      "id": null,
+      "version": "0.1.0",
+      "source_url": "https://chatgpt.com/plugins/ynab",
+      "status": "official_body_verified_existing_provider_record_opaque_id_unconfirmed",
+      "body_language": "en",
+      "original_excerpt_en": "you pick a default plan and select whether ChatGPT can make changes",
+      "findings_ja": "公式掲載本文を取得。本人所有のプランのみ。接続時に閲覧と更新を選択でき、取引・分類・配分・将来の定期取引の記録を扱う。予算項目間への配分や口座振替の記帳を、金融機関での送金実行とみなさない。既存の提供元記録を残し、別アプリとして二重追加しない。",
+      "additional_sources": [
+        "https://www.ynab.com/whats-new/connect-ynab-to-chatgpt-claude-gemini"
+      ]
+    },
+    {
+      "name": "freee",
+      "id": "plugin_asdk_app_6aad0a887e4481919b2189efe7cb8559",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aad0a887e4481919b2189efe7cb8559",
+      "status": "provider_linked_generic_card_body_still_unavailable_tax_listing_id_not_confirmed",
+      "findings_ja": "通常の掲載本文を公開経路で再取得できず。提供元の12/18発表で汎用MCPと確定申告向け連携は区別され、後者は取引・固定資産の登録や帳簿確認を順次提供。2026年分の申告書作成は1月中旬以降予定で有料プランが必要との発表。現在利用できる機能、申告書準備、申告書提出は別。汎用リンクのIDを確定申告版のIDとはしない。",
+      "additional_sources": [
+        "https://corp.freee.co.jp/news/20261218personal-business_accounting.html"
+      ]
+    },
+    {
+      "name": "Moneytree",
+      "id": "plugin_asdk_app_69c3322462288191a4b198f3ff39db2c",
+      "status": "provider_scope_supplement_no_new_body_read_this_round",
+      "source_url": "https://getmoneytree.com/jp/app/mcp",
+      "findings_ja": "提供元はChatGPT経路を案内。残高・明細の閲覧連携と、自動引落手続き、予算配分の更新、事業用帳簿の登録を区別。"
+    }
+  ],
+  "scope_ja": "公式本文2件。freeeは汎用と確定申告向けの提供元発表の区別を追記。金融アカウントに接続せず、記録・送金・申告・課金なし。辞書と本番は変更しない。",
+  "purpose_search_fixtures": [
+    {
+      "query": "家計簿の支出を見たいだけで書き込みは不要",
+      "require": "閲覧のみの認可と対象外の口座・同期範囲を確認",
+      "exclude": "接続時に更新権限まで必要なものを閲覧専用として紹介"
+    },
+    {
+      "query": "家計簿で費目を変えたい",
+      "require": "分類記録の変更と金融機関での実取引を区別"
+    }
+  ],
+  "next_resume": "家計・事業・決済の資料をさらに区別。請求状況の参照、支払案、実決済をQuickBooks、Stripe、PayPal、決済アシスタントの公開本文で照合。"
+}
