@@ -1,0 +1,89 @@
+{
+  "round": 1566,
+  "checked_at_jst": "2026-12-20T12:50:00+09:00",
+  "base_commit": "abf1b66c84c9f654de98a6bb12da75fc2f46bba5",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "APODICTIC Development Editor",
+      "source_url": "https://chatgpt.com/plugins/plugins_6abdca92a1908191b989544ed495ca16",
+      "version": "2.13.3",
+      "existing_detail": "inventory/plugin_details/apodictic_development_editor_2026-11-22.json",
+      "finding": "構成診断・編集所見・改稿計画が中心で、原稿の新規執筆や書き直しは行わない。注釈付き出力はホストがスクリプトを実行できる場合。作者運営の独自バックエンドがないことはChatGPT・ホストによる原稿処理の不存在ではない。EPUB組版と出版は未確認。"
+    },
+    {
+      "name": "EbooksDepository",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a96b4a1dfa881918fefec36f091c64c",
+      "version": "1.2.1",
+      "existing_detail": "inventory/plugin_details/ebooksdepository_2026-12-08.json",
+      "finding": "言語やオーディオ／電子書籍の形式で公開書誌を探すだけ。アカウント不要との掲載だが、本文取得、音声再生、ダウンロード、購入、書籍制作・出版は行わない。"
+    },
+    {
+      "name": "PictureBooks",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa6d22a487c819195f5f691e628aa01",
+      "version": "0.2.2",
+      "existing_detail": "inventory/plugin_details/picturebooks_2026-11-14.json",
+      "finding": "非公開の挿絵付き絵本を提供元アカウントに保存し読む。生成はアカウントのクレジットを使用。購入やカード決済、出版はしない。EPUBの書き出し、ルビ、縦書きは本文では確認できない。"
+    },
+    {
+      "name": "Storybook Maker",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6af37d10d5c081919b63aedd19ce5df6",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/storybook_maker_2026-11-14.json",
+      "finding": "1回ごとに挿絵1ページを作り、2ページ目から最初の画像を参照に使う。物語の文字は画像に載らずチャットに残る。絵本全体の組版、印刷・製本は別。MegaScenesアカウントへの成果物保存を案内。"
+    },
+    {
+      "name": "Kindle Create",
+      "attempted_url": "https://chatgpt.com/plugins/kindle-create",
+      "status": "Amazon公式のデスクトップ製品資料のみ、公開掲載未確認。",
+      "provider_sources": [
+        "https://kdp.amazon.com/en_US/help/topic/GUGQ4WDZ92F733GC",
+        "https://kdp.amazon.com/en_US/help/topic/G7R2L7V5X6SJH948",
+        "https://kdp.amazon.com/en_US/help/topic/GULSQMHU5MNH4EZM"
+      ],
+      "finding": "Amazonでは、Kindle CreateからのEPUB書き出しはリフロー型向けのみ、日本語はリフローとPrint Replicaをサポートしないと案内。一方、KDPに適合するEPUBの入稿や日本向けの巻単位漫画は別経路。日本語UIがあることを任意の日本語書籍のEPUB書き出しと混同しない。"
+    },
+    {
+      "name": "Reedsy Studio",
+      "attempted_url": "https://chatgpt.com/plugins/reedsy-studio",
+      "status": "提供元Web製品資料のみ・公開ディレクトリ未確認。",
+      "provider_source": "https://reedsy.com/studio/format-a-book/",
+      "finding": "機能としてEPUBと紙書籍向けPDFの書き出しを説明。出力と書店での出版、Web公開の操作は別。"
+    },
+    {
+      "attempted_url": "https://chatgpt.com/plugins/atticus",
+      "status": "個別公開本文は取得できず、名称だけで同定しない。"
+    },
+    {
+      "attempted_url": "https://chatgpt.com/plugins/vellum",
+      "status": "個別公開本文は取得できず、名称だけで同定しない。"
+    },
+    {
+      "attempted_url": "https://chatgpt.com/plugins/book-creator",
+      "status": "個別公開本文は取得できず、名称だけで同定しない。"
+    },
+    {
+      "attempted_url": "https://chatgpt.com/plugins/epub-converter",
+      "status": "個別公開本文は取得できず、名称だけで同定しない。"
+    },
+    {
+      "attempted_url": "https://chatgpt.com/plugins/calibre",
+      "status": "個別公開本文は取得できず、名称だけで同定しない。"
+    }
+  ],
+  "purpose_search_fixtures_ja": [
+    {
+      "query": "自分の日本語原稿をルビ付きで電子書籍にして、通信なしで読みたい",
+      "result": "今回の公開掲載から確定一致なし",
+      "boundary": "EPUBの保存、ルビ・レイアウト維持、日本語、端末でのオフライン閲覧をそれぞれ確認する。オンラインのページめくりリンク、タイトル検索、挿絵制作は代用しない。"
+    }
+  ],
+  "scope_ja": "公開説明のみ。未公開原稿を接続先へ送信せず、編集、生成、出版、購入をしない。旧記録、辞書・公開版を維持。",
+  "next_resume": "電子書籍からWebドキュメント出版へ。GitBook、ReadMe、Mintlify、Docusaurus、Document360などで公開と下書き、アクセス制御、文書形式の書き出しを区別する。既存記録と掲載IDを最優先で照合。"
+}
