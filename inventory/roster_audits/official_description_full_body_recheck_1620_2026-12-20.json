@@ -1,0 +1,95 @@
+{
+  "round": 1620,
+  "checked_at_jst": "2026-12-20T21:50:00+09:00",
+  "base_commit": "4d41702031e83fb7aee3d6201769f5a550defe23",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "PandaDoc",
+      "version": "1.0.3",
+      "id": "plugin_asdk_app_6a96ec86423c8191a13c7369bba45295",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a96ec86423c8191a13c7369bba45295",
+      "body_language": "en",
+      "original_excerpt_en": "send them for e-signature",
+      "findings_ja": "提案書・見積書・契約書・NDAの作成と、宛先の確認、署名依頼送信、署名状況の照会を区別。送信を署名の成立、署名状況を支払受領とみなさない。添付や連絡先の共有範囲は接続時に要確認。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Billwise Invoice Maker",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6ac0d7904ca08191ab8e15f2ca81a875",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac0d7904ca08191ab8e15f2ca81a875",
+      "body_language": "en",
+      "original_excerpt_en": "Japanese, Korean, Arabic, or Hebrew text and emoji cannot be printed",
+      "findings_ja": "見積・請求・領収書等のプレビュー、印刷用PDFと明細CSVを生成。円の小数桁対応は日本語PDFと別で、掲載本文は日本語をPDFに印刷不可・ラベル英語と明記。請求書メール、決済、決済追跡、書類保存は対象外。税率は利用者入力で、適格請求書の要件を満たすことは未確認。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "InvoiceIQ by Analytos Labs",
+      "version": "1.0.3",
+      "id": "plugin_asdk_app_6a9fc977245081919f6d259f6dfd555c",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9fc977245081919f6d259f6dfd555c",
+      "body_language": "en",
+      "original_excerpt_en": "do not create customer invoices or make payments",
+      "findings_ja": "仕入請求書のPDFを抽出し、発注・受領業務と突合、会計の仕入先請求として確認後に登録。カード副見出しはAPとARを掲げるが、本文で売掛側は提供元Web版と明示。顧客に請求・送信したり支払ったりはしない。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "ServiceM8",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6a02b5f3d34c819197c6049d0263ac89",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a02b5f3d34c819197c6049d0263ac89",
+      "body_language": "en",
+      "original_excerpt_en": "List quotes that are open and may require follow-up",
+      "findings_ja": "現場作業の予定・対応待ち・見積の参照例。ベンダー製品全般の業務・メール・SMS・位置情報・支払いの機能が挙げられるが、ChatGPTカードで実行可能な送信・追跡・支払の詳細は未確認。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Dubsado",
+      "id": null,
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://help.dubsado.com/en/articles/14426383-connect-a-contract-and-invoice-to-a-proposal",
+      "findings_ja": "提供元Webの提案から契約・請求をつなぐ流れを確認。提案送信、顧客が選択して提出、請求書の生成、支払いは別段階。専用ChatGPT掲載ID未確認。"
+    },
+    {
+      "name": "Bonsai",
+      "id": null,
+      "status": "exact_directory_id_not_returned"
+    },
+    {
+      "name": "Clientary",
+      "id": null,
+      "status": "exact_directory_id_not_returned"
+    },
+    {
+      "name": "Proposify",
+      "id": null,
+      "status": "exact_directory_id_not_returned"
+    },
+    {
+      "name": "Better Proposals",
+      "id": null,
+      "status": "exact_directory_id_not_returned"
+    }
+  ],
+  "scope_ja": "既存カード4件と提供元の公開資料を確認。実データのアップロード、契約送信、請求書発行・支払なし。",
+  "purpose_search_fixtures": [
+    {
+      "query": "日本語の請求書PDFを作って、自分で送信したい",
+      "require": "円の金額と日本語固有名詞の出力確認、非送信でのPDF取得",
+      "exclude": "円だけ対応、日本語を印刷できない、仕入請求の登録だけ"
+    },
+    {
+      "query": "見積は見てもらうだけで、署名や支払はまだ不要",
+      "require": "閲覧用の案・明確な送信工程",
+      "exclude": "送信と署名依頼を自動で兼ねる設定、入金済み扱い"
+    }
+  ],
+  "next_resume": "日本語の請求書・見積の要件と、入力表示言語・通貨・PDF文字を分離して公式カードを確認。日本の請求・会計サービス候補を掲載IDから照合する。"
+}
