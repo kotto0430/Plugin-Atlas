@@ -1,0 +1,91 @@
+{
+  "round": 1560,
+  "checked_at_jst": "2026-12-20T11:50:00+09:00",
+  "base_commit": "ec48eb4781913899f100cf9f6118899b5ac9f516",
+  "counts": {
+    "reread": 7,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "PNG to SVG",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b081464483081918bb006914e5ba858",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/png-to-svg_2026-12-07.json",
+      "finding": "PNGのロゴや平坦なイラストを編集可能なパスにトレースする。写真やグラデーションは形を簡略化。本文は画像を端末に留めると説明するが、掲載のChatGPT共通注意と分け、通信と入力経路は実測していない。"
+    },
+    {
+      "name": "SVG Lab",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad2bf1ec4988191a371f507e64ed23b",
+      "version": "1.2.0",
+      "existing_detail": "inventory/plugin_details/svg-lab_2026-11-28.json",
+      "finding": "既存IDで1.1.0から1.2.0へ。会話からベクターデザインを作り、SVG Labアカウントに保存し、提供元編集画面で続けられる。印刷用PDF、プレゼン、UIの見本を、写真生成や稼働サイト・印刷発注とは別にする。アカウントのクレジット依存。"
+    },
+    {
+      "name": "SVG.new",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abffa36479881918e5ef5ce8f7379d6",
+      "version": "0.3.0",
+      "existing_detail": "inventory/plugin_details/svg-new_2026-11-24.json",
+      "finding": "元画像（PNG/JPG/WebP）かSVGが必須。テキストだけでは新規生成しない。ベクター化・背景除去はアカウントのクレジットを使用。色変更・簡略化と元画像の保持範囲は実測せず。"
+    },
+    {
+      "name": "SVGator",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aedb5f635f88191acb3240b733d1658",
+      "version": "1.2.1",
+      "existing_detail": "inventory/plugin_details/svgator_2026-11-29.json",
+      "finding": "接続したアカウントのプロジェクトやテンプレートを扱う。提供元FAQでは無料は静止SVGのみ、StarterはアニメSVG・Lottie・React Native・Flutter、GIF・動画はPro/Team。編集可能なプロジェクトと書き出した成果物の保存扱いも別。",
+      "provider_source": "https://www.svgator.com/help/payments-and-invoices/whats-not-included-in-the-free-version"
+    },
+    {
+      "name": "SVGMaker",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6afab2467f9c8191ac8c9d3224cd1170",
+      "version": "1.1.0",
+      "existing_detail": "inventory/plugin_details/svgmaker_2026-11-28.json",
+      "finding": "既存IDで1.0.0から1.1.0へ。元画像のトレース、既存SVG編集、文章からの新規生成に対応。アカウントが必要で操作別にクレジット消費。無料アカウントの画像とプロンプトは提供元ギャラリー公開、ダウンロードは提供元サイト。静止画専用。元画像そのものが公開されるかや有料側の詳細範囲は未検証。"
+    },
+    {
+      "name": "Vectorize",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa5c87fee8c8191be7798ec35595249",
+      "version": "1.0.1",
+      "existing_detail": "inventory/plugin_details/vectorize_2026-11-14.json",
+      "finding": "ロゴ画像から編集可能なSVGの候補を作り、色・曲線・背景・枠を調整する。承認したSVGのダウンロードとブランドキット生成は別。プレビュー表示だけで外部保存・公開有無や利用許諾を判断しない。"
+    },
+    {
+      "name": "Wixel",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a12aae311d8819191625c2e688b153f",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/wixel_2026-11-15.json",
+      "finding": "ロゴ・画像・動画・スライド等の生成、画像編集、ダウンロードとWixelでの追加編集を案内。掲載だけではロゴの編集可能なベクターパス出力を確認できない。"
+    }
+  ],
+  "purpose_search_fixtures_ja": [
+    {
+      "query": "ぼやけたロゴを後から線や形まで編集できるようにしたい",
+      "match": [
+        "PNG to SVG",
+        "Vectorize"
+      ],
+      "not_exact": [
+        "SVGに元のビットマップをそのまま入れるだけ",
+        "ロゴの生成しか確認できない場合"
+      ],
+      "boundary": "編集可能なパスの記載を根拠にする。元書体や写真の精細部の復元は保証しない。"
+    },
+    {
+      "query": "ロゴを動かしてアプリに埋め込みたい",
+      "match": [
+        "SVGator"
+      ],
+      "not_exact": [
+        "SVGMaker",
+        "静止SVGだけの出力"
+      ],
+      "boundary": "Lottieなどの形式・プランと受け側アプリの対応は別。"
+    }
+  ],
+  "scope_ja": "公開本文を再確認のみ。掲載の宣伝文から製造適合、秘密保持、利用許諾を保証しない。検索評価は設計メモで現行サイトの結果ではない。",
+  "next_resume": "画像の背景削除・拡大・切り抜き・形式変換を比較。remove.bg、Clipdrop、Photoroom、Pixelcut、Let's Enhance、Topaz、既存PNG/PDF系をIDで照合。画像を外部に渡すかとギャラリー公開や保存期間を分ける。"
+}
