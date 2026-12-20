@@ -1,0 +1,84 @@
+{
+  "round": 1615,
+  "checked_at_jst": "2026-12-20T21:00:00+09:00",
+  "base_commit": "0c4c9c3da5566958bb47d5fbb5ed9327fef98aee",
+  "counts": {
+    "reread": 5,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Gamma",
+      "version": "8.0.0",
+      "id": "plugin_asdk_app_698a098735908191989f5788d7ee317e",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_698a098735908191989f5788d7ee317e?category=creativity",
+      "body_language": "en",
+      "original_excerpt_en": "export it to PDF or PowerPoint",
+      "findings_ja": "新規制作、既存資料から単一スライド編集、サポート対象アカウントでPPTX取り込み、出力は別段階。提供元のリンク権限、ワークスペース共有、サイト公開は別設定。",
+      "additional_sources": [
+        "https://help.gamma.app/en/articles/11047226-how-do-collaboration-and-sharing-settings-work-in-gamma"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Pitch",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6aad311433008191b8b47c37cad44937",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aad311433008191b8b47c37cad44937?category=creativity",
+      "body_language": "en",
+      "original_excerpt_en": "set up share links, and track engagement",
+      "findings_ja": "テンプレートを用いた作成、既存資料検索、リンク権限設定・閲覧指標を案内。提供元はリンク設定次第でメール収集やパスコードがあると説明。閲覧者のデータ収集、編集招待、URL設定、URLを実際に送る行為は別。",
+      "additional_sources": [
+        "https://help.pitch.com/en/articles/3748926-share-an-external-link-to-your-presentation"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Presentation Builder",
+      "version": "1.8.4",
+      "id": "plugin_asdk_app_6ac4a82caf208191be225f7788200fdf",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac4a82caf208191be225f7788200fdf",
+      "body_language": "en",
+      "original_excerpt_en": "Slides are delivered as text with design guidance",
+      "findings_ja": "共有した最大200点・10系列までの分析とグラフの提案、結論と発表メモが中心。外部データ連携や予測なし。ファイルは実行環境に作成機能がある場合のみ。スポンサーリンク先の機能や料金は別扱い。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "SlidesAI: AI PPT Maker",
+      "version": "1.0.3",
+      "id": "plugin_asdk_app_6abf8a5cad4c8191b11f94979ee7d36f",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abf8a5cad4c8191b11f94979ee7d36f?category=creativity",
+      "body_language": "en",
+      "original_excerpt_en": "Every slide stays editable.",
+      "findings_ja": "既存1.0.1の後の公式カード。編集画面で文字・グラフ・表・発表ノート・順序の調整に対応すると説明。Slide削除と資料全体の削除は別で、資料全体の削除や契約変更はチャットから不可。アカウント保存とPPTX、Google Slides、PDFへの出力。編集リンクがあることを一般公開扱いしない。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "SlideForge",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6a39286d7d5c8191b30bafc49a25e52a",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a39286d7d5c8191b30bafc49a25e52a",
+      "detail_path": "inventory/plugin_details/slideforge_2026-12-20.json",
+      "status": "added_exact_id"
+    }
+  ],
+  "scope_ja": "公開公式本文5件のみを取得。資料の入力・生成・編集・送信・公開・課金なし。辞書反映なし。",
+  "purpose_search_fixtures": [
+    {
+      "query": "PowerPointの文字をあとで編集できる形でほしい",
+      "require": "PPTXファイル出力、編集可能な個別要素",
+      "exclude": "テキストの構成案のみ、文字が焼き込まれた画像のみ"
+    },
+    {
+      "query": "社内用のスライドを作って自分だけで見たい",
+      "require": "保存先、リンクの初期可視性、PDF/PPTX取得とWeb公開の区別",
+      "exclude": "共有リンクを得ただけで本人限定とみなす"
+    }
+  ],
+  "next_resume": "PPTX出力の残り候補、Beautiful.ai、SlidesGPT、Genspark AI Slidesを固定IDで再照合。日本語、編集可否、添付資料の保持を別々に置く。"
+}
