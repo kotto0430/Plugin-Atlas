@@ -1,0 +1,84 @@
+{
+  "round": 1614,
+  "checked_at_jst": "2026-12-20T20:50:00+09:00",
+  "base_commit": "d5e1bab832bec47a79082e7f37a8a1497505de3d",
+  "counts": {
+    "reread": 3,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Charts by Szum",
+      "id": "plugin_asdk_app_6a53ba3c12d08191a9ea125caf59836a",
+      "version": "2.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a53ba3c12d08191a9ea125caf59836a",
+      "body_language": "en",
+      "original_excerpt_en": "permanent image and interactive embed links",
+      "findings_ja": "グラフ定義の検証、対話プレビュー、画像リンク、保存と公開、既存公開リンクの更新は別。提供元によると一時プレビューの画像URLと保存後の安定リンクは異なる。公開URLは知っている人が開け、チームの埋め込み許可ドメイン制限も画像・共有ページのアクセスを制限するものではない。保存・更新・削除は認証が必要。公開リンクへの更新が既存配置に反映され得る。",
+      "additional_sources": [
+        "https://szum.io/mcp-server",
+        "https://szum.io/terms-of-service",
+        "https://szum.io/docs/changelog"
+      ]
+    },
+    {
+      "name": "Flourish",
+      "id": "plugin_asdk_app_6a3265ca9104819181dd46e6ce0a15b6",
+      "version": "2.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a3265ca9104819181dd46e6ce0a15b6",
+      "body_language": "en",
+      "original_excerpt_en": "final polish and publishing in Flourish",
+      "findings_ja": "アカウントへ編集可能な図を作成し、編集リンクを取得。公開はFlourish側の別操作。公開リンクや複製可能性、企業内の閲覧、パスワード制限と承認フローはプラン・設定が別条件。公開用という例文を公開済みとみなさない。",
+      "additional_sources": [
+        "https://helpcenter.flourish.studio/hc/en-us/articles/8761536653839-Controlling-access-to-visualizations-and-stories-with-different-account-types",
+        "https://flourish.studio/security/"
+      ]
+    },
+    {
+      "name": "Mermaid Chart",
+      "id": "plugin_asdk_app_696609ce0304819185fafa6a660e0f1e",
+      "version": "2.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_696609ce0304819185fafa6a660e0f1e?locale=id-ID",
+      "body_language": "en",
+      "original_excerpt_en": "renders diagrams as high-quality SVG",
+      "findings_ja": "別ロケールの公式詳細で2.0.0を確認。既存記録の2.0.1との時点差があり、新版に機能差があるとは未確認。Mermaid記法の検証と対話SVG表示は、統計の実数値読み取りや公開ホスティングとは別。"
+    },
+    {
+      "name": "Datawrapper",
+      "id": null,
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://www.datawrapper.de/docs/sharing-and-embedding",
+      "findings_ja": "提供元はデータ投入・可視化と公開・埋め込みを区別。最新公開版に向く埋め込みリンクと、下書き編集を混同しない。ChatGPTの専用掲載は未確認。",
+      "additional_sources": [
+        "https://www.datawrapper.de/academy/publishing-and-unpublishing"
+      ]
+    },
+    {
+      "name": "Plotly",
+      "id": null,
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://plotly.com/chart-studio-updates/",
+      "findings_ja": "旧Chart Studioの設定を現行Plotly Studioの公開・権限に流用しない。Plotly Studioでの作成とPlotly Cloudへの公開を分ける。公式掲載IDは未確認。",
+      "additional_sources": [
+        "https://plotly.com/videos/how-to-publish-a-plotly-studio-app-to-the-web/"
+      ]
+    }
+  ],
+  "scope_ja": "公式カード本文3件、提供元のみ2件。既存データのアップロード、埋め込みリンク作成、更新・公開・削除なし。",
+  "purpose_search_fixtures": [
+    {
+      "query": "社内の数字をグラフにして自分だけで見たい",
+      "require": "下書きや一時プレビューの閲覧範囲、認証の要否を確認",
+      "exclude": "知っている人が開ける公開リンクを非公開とみなす"
+    },
+    {
+      "query": "同じ埋め込みURLで新しい数字に入れ替えたい",
+      "require": "既存の公開面への反映と公開権限を確認",
+      "exclude": "プレビューやダウンロードしかできないもの"
+    }
+  ],
+  "next_resume": "提供元のプレビュー・共有リンク・埋め込み条件の差を、プレゼンと文書の作成カード（Gamma、Pitch、Presentation Builder等）で確認。"
+}
