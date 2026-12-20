@@ -1,0 +1,79 @@
+{
+  "round": 1627,
+  "checked_at_jst": "2026-12-20T23:00:00+09:00",
+  "base_commit": "4f4700af296a3299a48a150939216621365c76f9",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 2,
+    "first_directory_confirmations": 2,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Lorikeet Help Center Audit",
+      "id": "plugin_asdk_app_6af68eda6e948191a34c2f4f8932c10b",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6af68eda6e948191a34c2f4f8932c10b?locale=en-US",
+      "body_language": "en",
+      "original_excerpt_en": "The articles it reads are not saved.",
+      "findings_ja": "公開最大300記事の健全性評価。記事非保存の記載をURL・結果ログ・会話/メモリまで広げない。閲覧・採点のみで公開権限や顧客応答テストを意味しない。",
+      "additional_sources": [
+        "https://www.lorikeetcx.ai/articles/help-center-ready-for-ai-agent-checklist-2026"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Lorikeet",
+      "id": "plugin_asdk_app_6af527fa09d88191a02b0caba979116c",
+      "version": "1.0.1",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6af527fa09d88191a02b0caba979116c?locale=en-US",
+      "body_language": "en",
+      "original_excerpt_en": "Customer support concierge",
+      "findings_ja": "認可された既存ワークスペースで記事/スキル/チケット調査と模擬確認。一般MCPの編集・デプロイと、公開カードに出る機能・付与権限の範囲を区別。返金スキル照会や注文取消の模擬は実行とは別。",
+      "additional_sources": [
+        "https://www.lorikeetcx.ai/release-notes"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Guru",
+      "id": "plugin_asdk_app_6aebb48ad41c8191a260dd178eca686a",
+      "version": "1.0.2",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aebb48ad41c8191a260dd178eca686a?locale=en-US",
+      "body_language": "en",
+      "original_excerpt_en": "Search your company knowledge",
+      "findings_ja": "既存slug詳細は保持。今回、公開カードとディレクトリ検索で掲載IDを照合。Guruアカウントと既存閲覧権限の範囲で検証済みカード・接続済み資料を出典付き検索。カードに下書き保存・記事編集・公開の記載なし。接続時の関連会話・メモリ共有の可能性は別。初確認数に重ねない。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Document360",
+      "id": null,
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/document360",
+      "body_language": "en",
+      "original_excerpt_en": "Manage knowledge base content",
+      "findings_ja": "認可されたナレッジに対する検索・構造閲覧、記事/カテゴリの作成・変更、ワークフロー割当、公開・取り下げ。提供元資料では認可済み下書きの本文取得と公開サイトURLからアクセスできることは別。公開サイト読者向けMCPと編集者のOAuth・権限付き書込を分離。アカウント/公開状態の変更は試していない。現行slug本文は確認したがopaque IDは未確定。",
+      "additional_sources": [
+        "https://docs.document360.com/docs/mcp",
+        "https://docs.document360.com/docs/connect-chatgpt-to-document360-mcp",
+        "https://changelog.document360.com/"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Helpjuice",
+      "id": null,
+      "version": null,
+      "source_url": null,
+      "findings_ja": "提供元の一般MCPはAPIキーによるナレッジアクセスを説明。権限やAPI v3仕様はChatGPT公式掲載とは別で、完全名検索では掲載本文・IDを確認できず保留。",
+      "additional_sources": [
+        "https://help.helpjuice.com/api-v3-webhooks/mcp-server-documentation"
+      ],
+      "verification_status": "provider_documents_only_directory_body_and_id_unconfirmed"
+    }
+  ],
+  "scope_ja": "公開カードと提供元資料のみ。公開サイトの監査ツール呼出、接続、非公開記事の閲覧、記事の作成や公開はなし。既存Guru・Document360の詳細は維持。",
+  "next_resume": "社内ナレッジから契約・法務資料の検索へ移り、原典引用・文書のレビューと契約の編集、電子署名、配布の違いを比較。既存Ironclad、Docusign、ContractPodAi等は版・公開ID・提供元を確認。"
+}
