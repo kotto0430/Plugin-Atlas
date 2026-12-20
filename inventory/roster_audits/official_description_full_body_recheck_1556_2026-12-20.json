@@ -1,0 +1,79 @@
+{
+  "round": 1556,
+  "checked_at_jst": "2026-12-20T11:10:00+09:00",
+  "base_commit": "04f2ff8ba37b27eb24cff37b88da0ae1df02dfc1",
+  "counts": {
+    "reread": 3,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "draw.io",
+      "status": "公式公開本文と現行掲載IDを初確認・機能未検証",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abea666ca5081919375ed8d1d38da95",
+      "official_listing_id": "plugin_asdk_app_6abea666ca5081919375ed8d1d38da95",
+      "provider": "draw.io",
+      "category": "Creativity",
+      "version": "1.0.1",
+      "language": "en",
+      "quote_scope": "公開掲載の短い抜粋。全文転載なし。",
+      "excerpt": "draw.io receives only what it needs to draw the diagram.",
+      "provider_source": "https://www.drawio.com/mcp/",
+      "existing_detail": "inventory/plugin_details/draw-io_2026-12-07.json",
+      "summary_ja": "会話内でフロー、シーケンス、クラス、ER、構成、組織図などの編集可能な図を生成。レイヤーの表示切替や拡大・移動・全画面表示を掲載。図の編集・保存・書き出しの継続はdraw.ioエディターで行う。技術図ではクラウドサービス、ネットワーク、UML、BPMN、電気などの図形ライブラリを参照するとの説明。",
+      "conditions_ja": "掲載本文はアカウント不要と案内。提供元手順にはこのChatGPT掲載とカスタムMCP、Codex CLIの別経路がある。CLI側の書き出し要件をChatGPT掲載へそのまま適用しない。料金・枠・地域は掲載固有条件未確認。",
+      "data_sharing_ja": "掲載固有の本文は作図に必要な内容だけ受け取り、会話やファイルへアクセスしないと説明する。同ページの共通注意は関連会話やメモリを共有する場合があると記載。直接アクセスの可否とChatGPTがツール入力に抜き出して渡す情報を混同せず、実際の送信・保持・再共有は未検証。",
+      "historical_match": "リポジトリに既に提供元資料を基にした同名の詳細記録あり。後日照合用に現行ID・版をこの監査へ追加し、旧記録を残した。旧名簿の atlas-pdf-draw-io は画像上の行識別子であり、現行掲載IDとの一致は証明していない。"
+    },
+    {
+      "name": "Figma",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_68df038e0ba48191908c8434991bbac2",
+      "version": "28.0.0",
+      "existing_detail": "inventory/plugin_details/figma_2026-12-07.json",
+      "status": "公式本文を再確認・機能未検証",
+      "provider_source": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-plugin-for-ChatGPT",
+      "finding": "既存記録25.0.0から版更新。FigJam、Figma Specs、SlidesとDesignの共同編集を掲載。提供元によると編集には編集権限が必要で、リンクをコピーしても公開範囲は元の設定に従う。通常のChatGPT利用枠とFigmaエージェント・AI操作のFigma側クレジットを区別。FigJamはこの掲載に含まれ、独立掲載は本文未確認。"
+    },
+    {
+      "name": "tldraw",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab242dbeb5c8191ba5277534ef0c570",
+      "version": "1.1.0",
+      "existing_detail": "inventory/plugin_details/tldraw_2026-12-07.json",
+      "status": "公式本文を再確認・機能未検証",
+      "provider_sources": [
+        "https://mcp.tldraw.com/",
+        "https://office.tldraw.com/docs"
+      ],
+      "finding": "掲載はtldraw.comのファイルを図解・注釈・反復編集する連携。手動の汎用MCPと、別製品tldraw officeのローカル・自己ホストの説明を同一視せず、掲載の保存先・通信範囲をローカルと断定しない。"
+    },
+    {
+      "name": "Penpot",
+      "attempted_url": "https://chatgpt.com/plugins/penpot",
+      "status": "提供元資料のみ・公開掲載ID未確認",
+      "source_url": "https://penpot.app/roadmap",
+      "finding": "ロードマップではMCPを利用可能とし、チャット内の対話型ビューは計画として別記。"
+    },
+    {
+      "name": "Excalidraw",
+      "attempted_url": "https://chatgpt.com/plugins/excalidraw",
+      "status": "提供元資料のみ・公開掲載ID未確認",
+      "source_url": "https://plus.excalidraw.com/roadmap",
+      "finding": "提供元ロードマップでは汎用のOAuth付きMCPを提供済み、ChatGPT専用プラグインを進行中として分けている。"
+    },
+    {
+      "name": "Sketch",
+      "attempted_url": "https://chatgpt.com/plugins/sketch",
+      "status": "公開詳細本文未確認。同名断片のあるB&A: Sketchを本家として扱わない。"
+    },
+    {
+      "name": "Uizard",
+      "attempted_url": "https://chatgpt.com/plugins/uizard",
+      "status": "公開詳細本文未確認。"
+    }
+  ],
+  "scope_ja": "3件のみ公式カードの本文確認に計上。draw.ioは既存の同名詳細と重複追加せず、別欄で掲載IDを記録。接続、図生成、ファイル書き込み、辞書・公開版変更なし。",
+  "next_resume": "画面設計からプロトタイプへの用途に進む。既存Product Design、Uizard候補の追加証拠、Pencil、UX Pilot、Framer、ProtoPieを公開掲載と提供元で照合。見た目だけのモック、操作試作、書き出し、公開を区別。"
+}
