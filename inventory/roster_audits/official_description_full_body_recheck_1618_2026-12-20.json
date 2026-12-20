@@ -1,0 +1,71 @@
+{
+  "round": 1618,
+  "checked_at_jst": "2026-12-20T21:30:00+09:00",
+  "base_commit": "031f1ca8cf1f860fdc784db89c1fb5203e73663f",
+  "counts": {
+    "reread": 2,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Dropbox Dash",
+      "id": "plugin_asdk_app_69ca45719b948191999f401a2108740b",
+      "version": "2.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69ca45719b948191999f401a2108740b",
+      "detail_path": "inventory/plugin_details/dropbox_dash_2026-12-20.json",
+      "status": "added_exact_id"
+    },
+    {
+      "name": "Egnyte",
+      "id": "plugin_connector_691f749cd9088191befeb1d543c37d98",
+      "version": "5.0.1",
+      "source_url": "https://chatgpt.com/plugins/egnyte",
+      "body_language": "en",
+      "original_excerpt_en": "upload, share, tag, and manage enterprise content",
+      "findings_ja": "Codex向けMCPとCLIを説明し、社内検索・下書きとアップロード・共有は別。提供元Webの閲覧のみ、ダウンロード可、期限、指定受取人、パスワードは管理者設定やリンク形式で異なる。受け取り用アップロードリンクは閲覧用リンクではない。掲載アプリのすべての設定に対応するかは不明。",
+      "additional_sources": [
+        "https://helpdesk.egnyte.com/hc/en-us/articles/201637104-Share-with-File-and-Folder-Links-in-the-WebUI",
+        "https://helpdesk.egnyte.com/hc/en-us/articles/201637714-Upload-Links",
+        "https://helpdesk.egnyte.com/hc/en-us/articles/115000279472-Shared-Links-FAQ"
+      ]
+    },
+    {
+      "name": "WeTransfer",
+      "id": null,
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://wetransfer.com/help-center/how-to/transfer-availability",
+      "findings_ja": "ダウンロード期限・契約・復元条件は別。URLの失効をサービス側即時削除や、受取人の既に保存した複製の消去とみなさない。"
+    },
+    {
+      "name": "Frame.io",
+      "id": null,
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://help.frame.io/en/articles/9105232-shares-in-frame-io",
+      "findings_ja": "外部レビューのリンクと、共同制作者として招待して権限を付けることは別。V4の共有設定の期限・パスフレーズ・閲覧やダウンロード権限・追跡と、旧版製品の手順も区別。"
+    },
+    {
+      "name": "Filestage",
+      "id": null,
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://help.filestage.io/en/articles/2787865-manage-reviewer-permissions-and-how-to-request-review-decisions",
+      "findings_ja": "レビューグループへの閲覧・コメント・承認・取得の権限設定を案内。リンクを知る人が見える設定か、対象者を限定する設定かを確認する必要がある。プロジェクト編集者への追加とは別。"
+    }
+  ],
+  "scope_ja": "公式カード本文2件。3サービスは提供元ヘルプのみで現行ChatGPT掲載ID未確認。資料送信、メディア取得、権限操作、課金なし。",
+  "purpose_search_fixtures": [
+    {
+      "query": "相手にPDFを送らず、期限付きで見てもらいたい",
+      "require": "閲覧者の範囲・期限・ダウンロード可否",
+      "exclude": "アップロード専用受取リンク・既存ファイルの検索のみ"
+    },
+    {
+      "query": "外部の人から資料を集めたいけど中身は見せたくない",
+      "require": "アップロード専用と既存フォルダ可視性の根拠",
+      "exclude": "通常の共有フォルダリンクのみ"
+    }
+  ],
+  "next_resume": "既存のポータル・レビュー収集と入力フォームを比較。コメント・承認の権限、外部レビューアーの通知やメール収集を公式カードで別々に確認。"
+}
