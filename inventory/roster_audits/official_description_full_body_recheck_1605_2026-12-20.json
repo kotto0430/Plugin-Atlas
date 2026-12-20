@@ -1,0 +1,64 @@
+{
+  "round": 1605,
+  "checked_at_jst": "2026-12-20T19:20:00+09:00",
+  "base_commit": "7f704e9be367e1940d49634fbeb01ee56522c214",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Critics Room: Movie Reviews",
+      "id": "plugin_asdk_app_69f3a34d9acc8191adadc0b885e547d9",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f3a34d9acc8191adadc0b885e547d9",
+      "status": "exact_id_first_verified_provider_only_record_preserved",
+      "detail_path": "inventory/plugin_details/critics_room_movie_reviews_v1_0_5_2026-12-20.json"
+    },
+    {
+      "name": "KinElo",
+      "id": "plugin_asdk_app_6a2c09408a0c8191a8d6d49ed6d8f9a4",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a2c09408a0c8191a8d6d49ed6d8f9a4?locale=id-ID",
+      "body_language": "en",
+      "original_excerpt_en": "review your ratings and bookmarks",
+      "findings_ja": "映画検索、本人の評価とブックマークの参照、全体順位、本人アカウントに基づく推薦。評価の新規投稿、公開レビュー、国内配信の根拠にはしない。接続時の関連会話・メモリ共有への注意あり。"
+    },
+    {
+      "name": "Flixor",
+      "id": "plugin_asdk_app_694515af58088191a8b0a0f5f0b6d767",
+      "version": "2.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_694515af58088191a8b0a0f5f0b6d767?locale=fr-FR",
+      "body_language": "en",
+      "original_excerpt_en": "a specific vibe, or your viewing context",
+      "findings_ja": "気分・雰囲気・視聴シーンに合う映画・テレビ作品を推薦。連携を案内し、関連会話やメモリの共有に注意。特定配信サービスの可否・レビュー保存・支払・対応地域は未確認。"
+    },
+    {
+      "name": "Reverie Movies",
+      "id": "plugin_asdk_app_6ad2293669b08191aa4771039f1f02b8",
+      "version": "0.1.24",
+      "previous_version": "0.1.8",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad2293669b08191aa4771039f1f02b8?category=creativity",
+      "body_language": "en",
+      "original_excerpt_en": "connected shots, visual continuity, character references",
+      "findings_ja": "作品の推薦ではなく、脚本や楽曲から企画・絵コンテ・人物参照・ショット生成・タイムライン編集で映像を作る。ボイスオーバー、効果音、リップシンクを案内。提供元アカウントが必要。提供元資料は企画・編集と、生成や完成動画書出しでのクレジット消費を区別。書出しは外部公開とは別。日本語音声や人物・衣装・背景の一貫性は未検証。関連会話・メモリ共有への注意あり。",
+      "additional_source": "https://reveriemovies.com/docs"
+    }
+  ],
+  "scope_ja": "公式本文4件、既存の提供元記録に対する固定ID追補が1ファイル。接続・レビュー保存・公開・レンダー・課金なし。",
+  "purpose_search_fixtures": [
+    {
+      "query": "自分の映画の感想を誰にも見せず記録したい",
+      "require": "下書きと保存を区別し、保存前に非公開設定を確認",
+      "exclude": "公開が既定のまま実行、上映や配信のみの推薦"
+    },
+    {
+      "query": "自分の脚本をもとに短編映画を作りたい",
+      "require": "脚本入力とショット・編集・書出しの有無",
+      "exclude": "既存映画の推薦や視聴記録"
+    }
+  ],
+  "next_resume": "台本・脚本を読んで分析するアプリと、動画生成や公開を行うアプリを区別。Quilty、Storyboard系、プロンプト動画系を現行IDで照合する。"
+}
