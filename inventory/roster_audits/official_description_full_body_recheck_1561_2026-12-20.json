@@ -1,0 +1,118 @@
+{
+  "round": 1561,
+  "checked_at_jst": "2026-12-20T12:00:00+09:00",
+  "base_commit": "b358300e70d2b011423baea6d1573e509b1abf29",
+  "counts": {
+    "reread": 8,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Background Remover",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aec7bbba8e4819183bd29919f4c7035",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/background-remover_2026-11-27.json",
+      "finding": "冒頭にアップロードを例示する一方、制限欄はMegaScenesライブラリ内の画像を起点としChatGPTの添付を渡さないと明記。提供元ライブラリへの保存と透明PNG生成、要確認、人物の肖像に関する制限を分ける。"
+    },
+    {
+      "name": "Circle Crop for Avatars",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b0a304506f081919eb14c5512b03350",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/circle-crop-for-avatars_2026-12-07.json",
+      "finding": "円形の切り取りで、書き出しは余白の四隅が透明な正方形PNG。被写体の輪郭に沿った背景削除とは異なる。画像は端末処理との掲載。"
+    },
+    {
+      "name": "Image Background Remover",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b044891dfa8819181380e98c62d7826",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/image-background-remover_2026-12-07.json",
+      "finding": "ブラウザーで切り抜き、透明PNGと白背景JPEGを選べる。初回に公開静的ファイルからモデルを取得するため、画像の端末処理と完全オフライン起動は別。通信実測なし。"
+    },
+    {
+      "name": "Image Cropper",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b081c1846648191a39ef571b0f531e6",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/image-cropper_2026-12-07.json",
+      "finding": "指定比率または画素数で矩形を切り取りPNG/JPG出力。ブラウザー内に画像が留まるとの説明。背景の分離や元画像の解像度向上ではない。"
+    },
+    {
+      "name": "Image Upscaler",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae317d52bfc819190ca58d3902dface",
+      "version": "1.0.1",
+      "existing_detail": "inventory/plugin_details/image-upscaler-megascenes_2026-11-23.json",
+      "finding": "冒頭のアップロード例と、詳細のMegaScenesライブラリ前提・チャット添付を渡さないとの制約を併記。生成結果は提供元ライブラリに保存される。拡大画像が真の細部を復元する保証はない。"
+    },
+    {
+      "name": "Photoroom",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abe83b5359081918785bbdac17f7e66",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/photoroom_2026-11-22.json",
+      "finding": "提供元アカウントに結果保存。期限付きリンクは更新可能で、ファイルの削除とは別。編集だけでなく公開商品ページの画像評価でもクレジットを消費。高画質設定は消費増。提供元はPro/Max/Ultraを挙げ、手動のカスタムMCP設定と公式掲載からの接続を区別する。",
+      "provider_sources": [
+        "https://www.photoroom.com/mcp/chatgpt",
+        "https://help.photoroom.com/en/articles/18851753-connect-the-photoroom-mcp-to-chatgpt"
+      ]
+    },
+    {
+      "name": "WhiteBackground Product Photos",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b04ace9bef48191ab070566a798e853",
+      "version": "1.0.2",
+      "existing_detail": "inventory/plugin_details/whitebackground-product-photos_2026-12-07.json",
+      "finding": "端末または利用可能な場合ChatGPT Libraryから選択し、端末で背景を処理。白背景JPGと透明PNGは別。元が小さいと指定寸法未満の可能性。出品画像を用意する機能で実際の出品は案内されていない。"
+    },
+    {
+      "name": "Yaps Background Remover",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a6461925ca88191b640efd502520d15",
+      "version": "0.1.12",
+      "existing_detail": "inventory/plugin_details/yaps_background_remover_2026-11-16.json",
+      "finding": "Yapsデスクトップ2.1.0以上、ローカルモデル、サインイン、および端末へアクセスできるDesktop Work／Codexが必要。Web/クラウド不可、元を保持して新しいPNGに書くと説明。動画はYapsの別画面。ローカル処理とサインインなしを混同しない。"
+    },
+    {
+      "name": "remove.bg",
+      "attempted_url": "https://chatgpt.com/plugins/remove-bg",
+      "status": "個別の公開本文・ID未確認のため保留"
+    },
+    {
+      "name": "Clipdrop",
+      "attempted_url": "https://chatgpt.com/plugins/clipdrop",
+      "status": "個別の公開本文・ID未確認のため保留"
+    },
+    {
+      "name": "Pixelcut",
+      "attempted_url": "https://chatgpt.com/plugins/pixelcut",
+      "status": "個別の公開本文・ID未確認のため保留"
+    },
+    {
+      "name": "Let’s Enhance",
+      "attempted_url": "https://chatgpt.com/plugins/lets-enhance",
+      "status": "個別の公開本文・ID未確認のため保留"
+    },
+    {
+      "name": "Topaz",
+      "attempted_url": "https://chatgpt.com/plugins/topaz-labs",
+      "status": "個別の公開本文・ID未確認のため保留"
+    }
+  ],
+  "purpose_search_fixtures_ja": [
+    {
+      "query": "商品だけ切り抜いて写真の背景を透明にしたい。元画像を外部サービスに送らない",
+      "candidates": [
+        "Image Background Remover",
+        "WhiteBackground Product Photos",
+        "Yaps Background Remover（対応するデスクトップの条件付き）"
+      ],
+      "not_exact": [
+        "Photoroom",
+        "MegaScenes Background Remover",
+        "Image Cropper",
+        "Circle Crop for Avatars"
+      ],
+      "boundary": "掲載の端末処理の説明に限る。初回モデル取得、元画像をチャットへ添付すること、保存先を別に確認。完全オフライン動作は未検証。"
+    }
+  ],
+  "scope_ja": "掲載と提供元説明の確認のみ。添付、生成、課金、出品なし。検索評価は今後の試験用のメモで検索機能を改変していない。",
+  "next_resume": "画像変換・圧縮・メタデータ周辺。画像リサイズ、WebP/AVIF/PNG/JPEG変換、EXIF Viewer/Remover、TinyPNG、Squoosh、ImageOptimなどを既存IDと照合。変換と透過維持、メタデータ表示と削除を区別。"
+}
