@@ -1,0 +1,67 @@
+{
+  "round": 1609,
+  "checked_at_jst": "2026-12-20T20:00:00+09:00",
+  "base_commit": "a50a672641f2d1f801f994fd6779f32761b45e36",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Canva",
+      "version": "17.0.5",
+      "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+      "body_language": "en",
+      "original_excerpt_en": "Create editable Instagram posts, Stories, and carousels.",
+      "findings_ja": "デザインの編集と画像生成は別経路。編集できるSNS投稿・カルーセルやサムネイル、ブランド素材適用、チャット添付のCanvaへの取り込みを説明。Canvaアカウント必須、デザイン・画像の生成はCanva AIクレジット消費。画像として取り込んだ漫画の文字抽出・ルビ・キャラ一貫性・自動投稿は確認できない。",
+      "verification_status": "official_description_confirmed_functionality_not_tested",
+      "data_context_note": "公式カードは接続時に関連する会話・メモリが共有され得ると説明。保存範囲やデータの実際の送信は未検証。"
+    },
+    {
+      "name": "Adobe Express",
+      "version": "7.0.0",
+      "id": null,
+      "source_url": "https://chatgpt.com/plugins/adobe-express",
+      "body_language": "en",
+      "original_excerpt_en": "customize text, adjust colors, and swap images",
+      "findings_ja": "テンプレートの文字要素・色・画像を変更し、デザインを作成。公式掲載はベータで無料作成を案内するが全機能無制限の根拠ではない。完成画像内の日本語だけ編集可能とは書かれていない。連携範囲や保存先・個別機能料金は実動作未検証。",
+      "verification_status": "official_description_confirmed_functionality_not_tested",
+      "data_context_note": "公式カードは接続時に関連する会話・メモリが共有され得ると説明。保存範囲やデータの実際の送信は未検証。"
+    },
+    {
+      "name": "Figma",
+      "version": "28.0.0",
+      "id": "plugin_connector_68df038e0ba48191908c8434991bbac2",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_68df038e0ba48191908c8434991bbac2",
+      "body_language": "en",
+      "original_excerpt_en": "Select an element to give ChatGPT context",
+      "findings_ja": "Figma Designで特定要素を選択して会話の対象にでき、共同キャンバスでデザイン、FigJam、Slides、仕様整理を扱える。共同チームに表示されることと一般公開は別。画像を開いても文字が自動的に編集可能になる根拠はない。",
+      "verification_status": "official_description_confirmed_functionality_not_tested",
+      "data_context_note": "公式カードは接続時に関連する会話・メモリが共有され得ると説明。保存範囲やデータの実際の送信は未検証。"
+    },
+    {
+      "name": "Adobe",
+      "version": "11.0.0",
+      "id": "plugin_asdk_app_69312da8e4dc81919370cb86fd172b6c",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69312da8e4dc81919370cb86fd172b6c",
+      "body_language": "en",
+      "original_excerpt_en": "Start from an Express template, update text and colors",
+      "findings_ja": "旧Photoshop名称の統合コネクタでAdobe Express単体とは別掲載。テンプレート編集、写真レタッチ、映像リサイズ、Creative Cloud素材検索、データ起点のPDF出力を案内。ゲスト開始可、サインインで機能と保存を拡張。PDF化と編集可能な元デザイン、共有用ファイル生成と公開を別扱い。",
+      "verification_status": "official_description_confirmed_functionality_not_tested",
+      "data_context_note": "公式カードは接続時に関連する会話・メモリが共有され得ると説明。保存範囲やデータの実際の送信は未検証。"
+    }
+  ],
+  "scope_ja": "既存4掲載の公式本文を再確認。素材アップロード・生成・チーム権限変更・課金・公開なし。辞書や検索実装は変更しない。",
+  "purpose_search_fixtures": [
+    {
+      "query": "画像をそのままに、日本語のセリフだけ後から直したい",
+      "require": "文字要素が別レイヤーまたは編集対象のオブジェクトとして存在し、読み順・フォント・ルビを保てることを確認",
+      "exclude": "文字入り静止画像生成のみ・完成画像取込のみ"
+    }
+  ],
+  "next_resume": "文字が編集可能な資料、完成画像の文字修正、OCR抽出を分ける。複数のOCR・画像文字編集ツールを公式IDで照合し、翻訳・文字起こし・同じ構図での置き換えを別条件として監査。"
+}
