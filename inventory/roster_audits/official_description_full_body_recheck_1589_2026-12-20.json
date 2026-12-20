@@ -1,0 +1,73 @@
+{
+  "round": 1589,
+  "checked_at_jst": "2026-12-20T16:40:00+09:00",
+  "base_commit": "9fec4589a22da2d78a781e282375e62bb498fbbc",
+  "counts": {
+    "reread": 3,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Airtable",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_693ca6ce2db08191bb52d66743c65184",
+      "version": "7.0.0",
+      "existing_detail": "inventory/plugin_details/airtable_2026-12-07.json",
+      "status": "公式本文再確認・機能未検証",
+      "note": "既存ベースのレコード閲覧・分析と新規登録・更新を扱う。フォーム送信の自動化やフォームを一般公開する機能まで、ベース接続から推定しない。"
+    },
+    {
+      "name": "forms.app: Form Builder",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a87e6053718819181f296f5b119838f",
+      "version": "1.1.0",
+      "existing_detail": "inventory/plugin_details/forms_app_form_builder_2026-12-17.json",
+      "status": "公式本文再確認・機能未検証",
+      "note": "フォーム作成、回答取得、統計・離脱の分析を案内。無制限の回答収集という本文表記を、全プラン・公開・エクスポート・API上限に一般化しない。"
+    },
+    {
+      "name": "Paperform",
+      "url": "https://chatgpt.com/plugins/paperform",
+      "version": "0.1.0",
+      "existing_detail": "inventory/plugin_details/paperform_2026-12-20.json",
+      "status": "公式本文再確認・機能未検証",
+      "note": "フォーム公開、決済欄、予約枠、Stepperの作業フロー、Papersignの署名依頼は別。カードは公開・送信・削除前に確認すると記載。署名依頼の送信は署名完了ではなく、決済サービスの設定は決済実行ではない。"
+    },
+    {
+      "name": "Fillout / Zite Forms",
+      "url": "https://www.zite.com/forms",
+      "note": "Fillout運営チームのZite FormsはMCP連携を案内するが、両製品を同じ公式掲載と見なさない。Filloutの公開ヘルプの『Open in ChatGPT』だけではディレクトリIDは確定しない。",
+      "status": "公開ディレクトリID保留"
+    },
+    {
+      "name": "Zoho Forms",
+      "url": "https://www.zoho.com/mcp/services/zoho-services.html",
+      "note": "Zoho MCPの対象にはFormsがある。Zoho Creator固有のフォーム構成編集やZoho Writerの入力支援とは別機能。",
+      "status": "公開ディレクトリID保留"
+    },
+    {
+      "name": "Formstack",
+      "url": "https://help.formstack.com/hc/en-us/articles/44593216895763-AI-Form-Creation-with-Formstack-Forms",
+      "note": "製品内でのAI生成とMicrosoft Power Automate連携は、ChatGPT公式掲載の証拠ではない。",
+      "status": "公開ディレクトリID保留"
+    },
+    {
+      "name": "Microsoft Forms",
+      "note": "今回、公式ディレクトリの固有ID未確認。Microsoft FabricのPower BIアプリ、FormstackのPower Automate連携とも別。",
+      "status": "公開ディレクトリID保留"
+    }
+  ],
+  "search_review_cases": [
+    {
+      "query_ja": "申し込みに必要な項目だけ考えたい",
+      "expect": "下書きだけならフォーム公開・課金・通知なし。"
+    },
+    {
+      "query_ja": "申し込んだ人に電子署名をお願いしたい",
+      "expect": "フォーム回答取得、署名依頼の送信、署名完了と各サービスの権限を分ける。"
+    }
+  ],
+  "scope_ja": "公開説明の確認。接続、提出、署名依頼、予約、決済、辞書や本番の変更なし。",
+  "next_resume": "電子署名と契約書レビューを分けて、DocuSign、Adobe Acrobat Sign、Dropbox Sign、PandaDoc、signNowの現行掲載を照合。"
+}
