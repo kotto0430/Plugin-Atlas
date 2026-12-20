@@ -1,0 +1,77 @@
+{
+  "round": 1611,
+  "checked_at_jst": "2026-12-20T20:20:00+09:00",
+  "base_commit": "a0f76a1cc2f0ac093c3443ccd36ce9e364496fa8",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "iLovePDF",
+      "version": "1.0.2",
+      "id": "plugin_asdk_app_6a845baf5fb88191a0ddd23a38550254",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a845baf5fb88191a0ddd23a38550254",
+      "body_language": "en",
+      "original_excerpt_en": "extract text from scanned documents using OCR",
+      "findings_ja": "チャットで選んだファイルの圧縮・分割・結合・変換、OCRを案内。帳票の欄名と値の構造化出力、日本語の縦書きや手書き精度は未確認。透かしは暗号化や権限制御ではない。"
+    },
+    {
+      "name": "PDF Reader and Editor Pagewise",
+      "version": "1.1.3",
+      "id": "plugin_asdk_app_6aebb1d4dea08191ba9d5d883b0f77a3",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aebb1d4dea08191ba9d5d883b0f77a3?q=PDF",
+      "body_language": "en",
+      "original_excerpt_en": "Scanned pages are not converted to text (no OCR).",
+      "findings_ja": "PDFの既存テキスト抽出と編集可能なフォーム欄の取得・入力はある。写真をPDFにまとめられても文字認識しない。追加文字は英語と一部西欧言語。新規PDFの非公開ダウンロードリンクは60分で自動削除するとのカード記載。原本は変更しない。画像署名は認証済みデジタル署名ではない。"
+    },
+    {
+      "name": "Strive Worksheets",
+      "version": "2.1.0",
+      "id": "plugin_asdk_app_6943659c75288191aaff11209f4e4fdd",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6943659c75288191aaff11209f4e4fdd",
+      "body_language": "en",
+      "original_excerpt_en": "anyone with a link can open the file",
+      "findings_ja": "教材を作成し貼付資料から編集可能な練習問題にする例。一般の帳票OCR・文書抽出ではない。PDFと解答のURLは知っている人がアクセス可。編集内容が自動保存・PDF更新される場合、リンク共有後も内容や個人情報に注意。"
+    },
+    {
+      "name": "Evernote",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6a8dbf5be200819197fd2380c07033d2",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8dbf5be200819197fd2380c07033d2",
+      "detail_path": "inventory/plugin_details/evernote_2026-12-20.json",
+      "status": "added_exact_id"
+    },
+    {
+      "name": "Smallpdf",
+      "id": null,
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://smallpdf.com/jp/pdf-ocr",
+      "findings_ja": "提供元サイトのOCRは検索・選択可能なテキストを作ると説明。ChatGPTの専用掲載IDは未確認。"
+    },
+    {
+      "name": "Nanonets",
+      "id": null,
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://nanonets.com/document-parsing-and-extraction",
+      "findings_ja": "提供元サービスは帳票の特定項目を指定スキーマで抽出すると説明。公開ChatGPT掲載IDは未確認、手書き精度や料金はこの掲載調査で未検証。"
+    }
+  ],
+  "scope_ja": "4掲載は公式本文、2候補は提供元資料のみ。個人のスキャン、請求書、学校データの添付なし。検索、文字層作成、帳票抽出、既存のフォーム欄への入力を区別。辞書・本番の変更なし。",
+  "purpose_search_fixtures": [
+    {
+      "query": "スキャン請求書から日付と金額を列で抜き出したい",
+      "require": "画像からの認識と指定項目の構造化",
+      "exclude": "文字検索のみ・既存フォーム入力のみ・写真をPDFにまとめるだけ"
+    },
+    {
+      "query": "写真で保存した領収書をあとからキーワード検索したい",
+      "require": "画像内文字の索引と検索",
+      "exclude": "画像への翻訳文字の描き戻しのみ"
+    }
+  ],
+  "next_resume": "出力データの表形式・項目出典を比較。書類から表を作るアプリと、既に入力済みのフォーム回答を取得するアプリを分けて公式本文を確認。"
+}
