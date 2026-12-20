@@ -1,0 +1,63 @@
+{
+  "round": 1582,
+  "checked_at_jst": "2026-12-20T15:30:00+09:00",
+  "base_commit": "0a30298d32a24dda28b075b16e6266791bbc6ecb",
+  "counts": {
+    "reread": 5,
+    "new_detail_files": 2,
+    "first_directory_confirmations": 2,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Grafana Cloud",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a58e3cdf86881919e813606edacec3c",
+      "id": "plugin_asdk_app_6a58e3cdf86881919e813606edacec3c",
+      "detail": "inventory/plugin_details/grafana-cloud_2026-12-20.json",
+      "status": "公式説明確認済み・機能未検証"
+    },
+    {
+      "name": "Honeycomb",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a51b29fa2d48191b215ff28f9a64fb4",
+      "id": "plugin_asdk_app_6a51b29fa2d48191b215ff28f9a64fb4",
+      "detail": "inventory/plugin_details/honeycomb_2026-12-20.json",
+      "status": "公式説明確認済み・機能未検証"
+    },
+    {
+      "name": "Datadog (Legacy, US1)",
+      "version": "13.0.0",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_69e8c7f174a08191a28b6da96c8062c4",
+      "note": "旧版と明記し全サイト版を案内。対象拠点の差を無視して別IDを統合しない。"
+    },
+    {
+      "name": "Datadog",
+      "version": "1.0.0",
+      "url": "https://chatgpt.com/plugins/datadog-plugin",
+      "note": "既存全サイト版。US1・US3・US5・EU・UK1・AP1・AP2の接続先を選択。全拠点のデータを一括で読む意味ではない。監視中の状況参照と通知ルール変更は別。"
+    },
+    {
+      "name": "Metabase",
+      "version": "0.1.5-6b3927081bed",
+      "url": "https://chatgpt.com/plugins/Plugin_b823126599908191973c3f6b7592b1c5",
+      "note": "表やメトリックの検索・クエリと、インスタンス作成・ダッシュボード埋め込みは別。埋め込み権限や費用は本文から未確認。"
+    },
+    {
+      "name": "Kibana / Elastic",
+      "url": "https://www.elastic.co/docs/explore-analyze/ai-features/agent-plugins/chatgpt-plugin",
+      "status": "提供元のElasticパッケージと既存記録を確認・Kibana単独IDは保留",
+      "note": "UI・データ基盤・接続サービスを同一製品名として登録しない。"
+    },
+    {
+      "name": "New Relic",
+      "url": "https://docs.newrelic.com/docs/agentic-ai/mcp/overview/",
+      "status": "提供元のMCP資料確認・公式掲載ID未確認"
+    },
+    {
+      "name": "Apache Superset",
+      "status": "既存記録保持・今回の候補検索では追加公式掲載を確認せず"
+    }
+  ],
+  "scope_ja": "公開の説明資料のみ確認。ログ・組織・外部通知にアクセスせず、接続・設定変更・課金・辞書や本番の変更なし。",
+  "next_resume": "例外監視と障害対応の Sentry、PagerDuty、incident.io、Rootly、Statuspage を現行IDで確認。障害の調査、担当への通知、公開ステータス更新を分ける。"
+}
