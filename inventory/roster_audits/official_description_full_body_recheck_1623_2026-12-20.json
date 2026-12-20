@@ -1,0 +1,72 @@
+{
+  "round": 1623,
+  "checked_at_jst": "2026-12-20T22:20:00+09:00",
+  "base_commit": "1acf33eadf6a96f12391b40fcd26547320fc48d0",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Stripe",
+      "version": "8.5.0",
+      "id": "plugin_connector_690ab09fa43c8191bca40280e4563238",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_690ab09fa43c8191bca40280e4563238",
+      "body_language": "en",
+      "original_excerpt_en": "Includes best practices and our MCP server.",
+      "findings_ja": "公開カードは売上や顧客の照会例・決済導入・設計支援を記載。決済リンクの準備と顧客の購入、テストと本番の操作、返金や承認を別に扱う。このカードだけからチャット内の全決済操作の権限は確定しない。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "PayPal",
+      "version": "3.1.0",
+      "id": "plugin_asdk_app_6a9b5923744081919700d462374ad1b6",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9b5923744081919700d462374ad1b6?q=PayPal",
+      "body_language": "en",
+      "original_excerpt_en": "Manage your business and develop your payments integration.",
+      "findings_ja": "公式カードの例は請求作成・決済リンク作成・取引と請求の状況照会。提供元の請求APIでは下書きと送信が別で、リンクを作っただけでは支払済みではない。汎用MCP/APIで可能な送信・返金・権限を当該環境に一律に適用しない。",
+      "additional_sources": [
+        "https://developer.paypal.com/api/invoicing",
+        "https://developer.paypal.com/payment-links-buttons/create-payment-link/"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Pine Labs Payment Assistant",
+      "version": "2.0.1",
+      "id": "plugin_asdk_app_6a203742ba7c81919b6e16d53e07fb46",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a203742ba7c81919b6e16d53e07fb46?locale=id-ID",
+      "body_language": "en",
+      "original_excerpt_en": "without creating, modifying, or executing payments",
+      "findings_ja": "許可された加盟店に、注文、支払、決済リンク、入金、取引、プラン・定期契約の照会。既存の決済リンクを見られることと、リンクの作成、決済や返金をする権限は別。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Intuit QuickBooks",
+      "id": "plugin_asdk_app_697aea3231288191b28a0061066e51bd",
+      "version": "6.0.8",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_697aea3231288191b28a0061066e51bd",
+      "detail_path": "inventory/plugin_details/intuit_quickbooks_2026-12-20.json",
+      "status": "added_exact_id"
+    }
+  ],
+  "scope_ja": "公式本文4件。金融アカウントへの接続・個別データ取得、請求作成・送付、決済・返金なし。辞書・公開版は変更なし。",
+  "purpose_search_fixtures": [
+    {
+      "query": "入金済みかを見るだけにしたい",
+      "require": "取引状況参照、読み取り専用または変更権限を外した範囲",
+      "exclude": "支払受付リンクを作るだけの機能"
+    },
+    {
+      "query": "請求書を作って社内で確認したい",
+      "require": "対象会社・下書き・送信条件の区別",
+      "exclude": "説明だけで顧客にリンクを送る"
+    }
+  ],
+  "next_resume": "売上と決済の管理から、出店・注文の閲覧と編集へ。Shopify、WooCommerce、Square等を現行IDで確認して公開ストア変更や注文処理とは区別。"
+}
