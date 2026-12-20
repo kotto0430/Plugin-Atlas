@@ -1,0 +1,94 @@
+{
+  "round": 1626,
+  "checked_at_jst": "2026-12-20T22:50:00+09:00",
+  "base_commit": "877678280e1f6a3e3cfb7c265d9af1b18472d15b",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 2,
+    "first_directory_confirmations": 2,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Gorgias",
+      "id": "plugin_asdk_app_6ac6d6b117c48191b4bf735f974961a8",
+      "version": "1.0.7",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac6d6b117c48191b4bf735f974961a8?locale=en-US",
+      "body_language": "en",
+      "original_excerpt_en": "Manage your support helpdesk",
+      "findings_ja": "OAuthで1アカウント内。社内メモと顧客への送信を分け、返金に関する問い合わせ検索を返金実行として扱わない。記事・AI知識の下書きと公開を区別。Gorgias内蔵AIのデータ保護条件を外部接続に適用しない。",
+      "additional_sources": [
+        "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-the-gorgias-mcp-6310546",
+        "https://docs.gorgias.com/en-US/explore-gorgias-mcp-tools-9131180",
+        "https://openai.com/business/plugins/gorgias/"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Zendesk Plugin",
+      "id": "plugin_asdk_app_6ad95dc6df608191ac5740aeb23b3d68",
+      "version": "1.0.5",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad95dc6df608191ac5740aeb23b3d68?locale=en-US",
+      "body_language": "en",
+      "original_excerpt_en": "Connect to Zendesk via OpenAI",
+      "findings_ja": "公開カードは返信下書きの例。提供元はOpen EAPと選択されたRead/Writeスコープ、変更前の人の確認を説明。公開返信の送信や返金は紹介から確定しない。",
+      "additional_sources": [
+        "https://support.zendesk.com/hc/en-us/articles/11485591370650-Announcing-Zendesk-Bridge",
+        "https://support.zendesk.com/hc/en-us/articles/11400026079130-Connecting-external-AI-agents-to-the-Zendesk-MCP-server-or-Zendesk-AI-agents-EAP",
+        "https://support.zendesk.com/hc/en-us/articles/4408828489370-Adding-comments-to-tickets"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Front",
+      "id": "plugin_asdk_app_6aaab462482c819183764e2f6a72e8e9",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aaab462482c819183764e2f6a72e8e9?locale=en-US",
+      "body_language": "en",
+      "original_excerpt_en": "Triage and reply to customers",
+      "findings_ja": "メール・SMS・WhatsApp等の顧客連絡、社内コメントも含む履歴を読み、分類・割当・タグ付け、元チャネルでの返信下書き。提供元の外部AI向けFront MCP案内では送信と社内コメントも別に可、ただし管理者のスコープとチーム員の権限次第。Front内からStripeへの返金やShopifyでの注文取消を行う外向き連携の例は別機能で、この掲載単体の権限として扱わない。一般共有注意あり。",
+      "additional_sources": [
+        "https://help.front.com/en/articles/4883136",
+        "https://help.front.com/en/articles/3070464"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Text",
+      "id": null,
+      "version": "2.0.0",
+      "source_url": "https://chatgpt.com/plugins/text",
+      "body_language": "en",
+      "original_excerpt_en": "Search support conversations",
+      "findings_ja": "提供元Text, Inc.の顧客チャット、HelpDeskチケット、LiveChat履歴、プロフィール・タグ・レポートの参照と、カードが案内するチケット変更・顧客返信・転送/終了。返信案だけと実送信を区別。アカウント権限に限定、関連チャット・メモリは渡り得る。slugで確認し、別製品のHelpDesk/LiveChatや不明な掲載IDと同一視しない。",
+      "additional_sources": [
+        "https://www.text.com/features/mcp/"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Intercom",
+      "id": "plugin_connector_1p_c906c3aa77588191840b20b3ab10dd74",
+      "version": "1.0.3",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_c906c3aa77588191840b20b3ab10dd74?c=productivity",
+      "findings_ja": "古いキャッシュで会話・連絡先検索と次の対応案の本文を確認したが、現行ディレクトリ完全名検索・slug・ID付きen-USでは本文なし。現在の提供は未確認で本文集計外。提供元の一般MCPは内部メモと公開返信を区別し、内部メモツールは顧客へ送れない。顧客返信を備える一般REST APIを現行ChatGPTカードの認可とみなさない。",
+      "additional_sources": [
+        "https://developers.intercom.com/docs/guides/mcp"
+      ],
+      "verification_status": "historical_card_only_current_body_unconfirmed"
+    },
+    {
+      "name": "Freshdesk",
+      "findings_ja": "完全名検索で同一提供元の公開掲載を確認できなかった。現行掲載有無は保留。",
+      "verification_status": "directory_body_not_confirmed"
+    },
+    {
+      "name": "Help Scout",
+      "findings_ja": "完全名検索で同一提供元の公開掲載を確認できなかった。現行掲載有無は保留。",
+      "verification_status": "directory_body_not_confirmed"
+    }
+  ],
+  "scope_ja": "公開本文と提供元の公開案内のみ。社内メモ・回答案・顧客送信・知識公開・返金を別々に扱った。連携・実チケット閲覧・送信・公開・返金なし。",
+  "next_resume": "サポート向けヘルプセンター・社内ナレッジの原典検索と、公開記事/社内記事の下書き・公開権限を比較。Guru、Document360、Helpjuice、Lorikeet Help Center Auditなどの現行公開IDを先に照合。"
+}
