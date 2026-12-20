@@ -1,0 +1,111 @@
+{
+  "round": 1600,
+  "checked_at_jst": "2026-12-20T18:30:00+09:00",
+  "base_commit": "a007459087831b8744ceba1a39a29256012686c7",
+  "counts": {
+    "reread": 0,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Audible",
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://www.audible.co.jp/help/article/learn-about-premium-plus?language=ja_JP",
+      "additional_sources": [],
+      "source_language": "ja",
+      "findings_ja": "対象作品の会員聴き放題と単品購入が別。公式説明は提供元の日本版向けで、ChatGPT内での試聴・購入・再生を裏付けない。"
+    },
+    {
+      "name": "Libby",
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://help.libbyapp.com/en-us/6289.htm",
+      "additional_sources": [],
+      "source_language": "en",
+      "findings_ja": "参加館のカードと所蔵・貸出状況が必要。貸出、予約、所蔵外タイトルの通知は別。Kindleへの送付は米国図書館の電子書籍向けで、オーディオブックはLibbyで開く。"
+    },
+    {
+      "name": "Kindle",
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://digprjsurvey.amazon.co.jp/csad/help/node/TzZzGnAX8N8zL1qWfT",
+      "additional_sources": [
+        "https://digprjsurvey.amazon.co.jp/csad/help/node/TABlJ4ot69emTO8jJG"
+      ],
+      "source_language": "ja",
+      "findings_ja": "電子書籍のスクリーンリーダー対応は本の表示情報で確認。テキストを読み上げる機能と朗読版の提供は別。"
+    },
+    {
+      "name": "Bookshare",
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://www.bookshare.org/help-and-learning-articles/what-format-are-bookshare-books-available-in",
+      "additional_sources": [
+        "https://www.bookshare.org/help-and-learning-articles/who-qualifies-for-bookshare",
+        "https://www.bookshare.org/global"
+      ],
+      "source_language": "en",
+      "findings_ja": "読字が困難な利用者向けのサービスで資格確認が必要。DAISYは形式で、音声合成と人による朗読を一律に同一視しない。日本での作品ごとの利用可否は未検証。"
+    },
+    {
+      "name": "Speechify",
+      "id": "plugin_asdk_app_694bc5ee1fb88191b40710e2bda75a27",
+      "status": "directory_search_metadata_existing_body_not_retrieved_this_round",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/en-US/apps/speechify/plugin_asdk_app_694bc5ee1fb88191b40710e2bda75a27",
+      "findings_ja": "入力済みの文書を読み上げる用途。市販オーディオブックのタイトル検索や貸出に分類しない。"
+    },
+    {
+      "name": "Readwise",
+      "id": "plugin_asdk_app_69a0d0b83b5881919dd5f0e53b525d31",
+      "status": "directory_search_metadata_existing_body_not_retrieved_this_round",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/en-US/apps/readwise/plugin_asdk_app_69a0d0b83b5881919dd5f0e53b525d31",
+      "findings_ja": "保存済みハイライト等を探す用途。一般図書館の蔵書検索と貸出を裏付けない。"
+    },
+    {
+      "name": "Spotify",
+      "id": "plugin_asdk_app_68de829bf7648191acd70a907364c67c",
+      "status": "directory_search_metadata_existing_body_not_retrieved_this_round",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/en-US/apps/spotify/plugin_asdk_app_68de829bf7648191acd70a907364c67c",
+      "findings_ja": "検索の推薦と、日本国内で実際に再生できるかは別。確認した提供地域一覧に日本の明記なし。配信地域・対象プラン・視聴枠・個別解放は別条件。",
+      "additional_sources": [
+        "https://support.spotify.com/bd-bn/authors/article/audiobooks-availability/",
+        "https://support.spotify.com/is-en/article/audiobooks-premium-plans/"
+      ]
+    },
+    {
+      "name": "AI Voice Generator",
+      "id": "plugin_asdk_app_698f531bfb808191933a0dedad26a8c7",
+      "status": "directory_search_metadata_existing_body_not_retrieved_this_round",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/en-US/apps/ai-voice-generator/plugin_asdk_app_698f531bfb808191933a0dedad26a8c7",
+      "findings_ja": "原稿から音声を作る用途。既刊朗読版を検索・入手できるという意味ではない。"
+    },
+    {
+      "name": "Audiobooks Search",
+      "status": "exact_match_not_returned",
+      "findings_ja": "一般ウェブ検索ツールや音声生成ツールは検索に出たが、専用の同名掲載IDは確認できず。未掲載と断定しない。"
+    }
+  ],
+  "scope_ja": "ディレクトリの検索結果と提供元の公開ヘルプを照合。通常・英語ページのカード本文を取得できなかった既存4件は全文確認に計上せず。接続・貸出・購入・再生・機能検証なし。辞書と本番は変更なし。",
+  "purpose_search_fixtures": [
+    {
+      "query": "日本語の小説を朗読版で聴きたい",
+      "required": "タイトル・音声言語・日本での配信と聴取条件",
+      "exclude": "自作の原稿から音声を作るだけのツール"
+    },
+    {
+      "query": "図書館でオーディオブックを借りたい",
+      "required": "参加館・利用資格・所蔵・貸出または予約",
+      "exclude": "電子書籍の読み上げやストアの購入だけ"
+    },
+    {
+      "query": "手元にある本の文章を読み上げたい",
+      "required": "入力形式と読み上げ対応",
+      "exclude": "タイトル推薦だけ"
+    }
+  ],
+  "next_resume": "市販朗読版・図書館貸出と別に、公開・合法の音声作品探索を照合。LibriVox、Project Gutenbergのオーディオブック、Internet Archiveの音声資料から始め、現行掲載IDなしは提供元のみと明記する。"
+}
