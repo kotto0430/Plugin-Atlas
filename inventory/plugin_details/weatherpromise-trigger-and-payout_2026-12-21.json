@@ -1,0 +1,58 @@
+{
+  "official_app_name": "WeatherPromise",
+  "official_plugin_id": null,
+  "provider": "WeatherPromise, Inc.",
+  "version": "1.0.0",
+  "source_url": "https://chatgpt.com/plugins/weatherpromise?locale=id-ID",
+  "original_description": "Just confirm your details",
+  "original_description_language": "en",
+  "description_scope": "公開説明を末尾まで閲覧。原文は短い引用。",
+  "observed_at": "2026-12-21T05:40:00+09:00",
+  "record_type": "supplement_only_not_new_app",
+  "related_record": "inventory/plugin_details/weatherpromise_2026-12-08.json",
+  "summary_ja": "雨の基準を超えた場合の支払い付き商品を日程・旅行費用から提示。カードは自動・全額とうたいつつ確認手順を記載。米国向け一般案内と英国保険の個別契約では支払額・対象期間・気象データ・必要資料条件が異なる。無条件の全額返金や嵐で旅行中止になった場合の一般補償としない。",
+  "detail_ja": {
+    "trigger": "降雨量の基準は購入した商品・対象日・場所・対象データセットごとに決まる。英国向け案内には、契約に記載の旅行先周辺の対象範囲と指定データの使用を明記。個人や他社の天気アプリ・写真は指定データに代わらない。英国の条件を他の国やプラグイン経由の全商品へ当てはめない。",
+    "payout": "カードの全額・自動という表現と、基準到達後の自動通知、情報確認、契約で示される支払額を分ける。英国向け文書ではケースにより支払済み旅行や費用の資料提示が必要。旅行そのものの予約の返金や旅行保険のすべてをカバーしない。",
+    "data": "商品見積に行先、日程、旅行費を使う。購入・連携後の実データ処理・請求書類・居住国や支払先、価格は未検証。"
+  },
+  "sources": [
+    {
+      "url": "https://chatgpt.com/plugins/weatherpromise?locale=id-ID",
+      "checked_on": "2026-12-21",
+      "language": "en",
+      "scope": "公開本文と本人確認の文言"
+    },
+    {
+      "url": "https://support.weatherpromise.com/en/articles/251748-how-does-weatherpromise-work",
+      "checked_on": "2026-12-21",
+      "language": "en",
+      "scope": "提供元一般ヘルプ、自動通知"
+    },
+    {
+      "url": "https://support.weatherpromise.com/en-gb/articles/251765-what-is-covered-and-what-has-to-happen-for-a-payment-to-be-made",
+      "checked_on": "2026-12-21",
+      "language": "en",
+      "scope": "英国の個別条件と所定データ"
+    },
+    {
+      "url": "https://support.weatherpromise.com/en-gb/articles/251762-how-and-when-do-i-get-paid",
+      "checked_on": "2026-12-21",
+      "language": "en",
+      "scope": "英国版の支払手続きと必要資料"
+    }
+  ],
+  "catalog_candidate": {
+    "id": "atlas-pdf-travel-p02l25",
+    "evidence": {
+      "file": "inventory/B010_travel/page02_review.csv",
+      "row_id": "p02L25",
+      "image_path": "inventory/B010_travel/evidence/page-02.png"
+    },
+    "verdict": "旧PDF側の公式ID・提供元と一致する証拠は未確認。"
+  },
+  "verification_status": [
+    "official_description_confirmed",
+    "functionality_not_tested"
+  ]
+}
