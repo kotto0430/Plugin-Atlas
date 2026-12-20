@@ -1,0 +1,94 @@
+{
+  "round": 1612,
+  "checked_at_jst": "2026-12-20T20:30:00+09:00",
+  "base_commit": "a15c62e6d179346004387fe83f25bc5eaa982671",
+  "counts": {
+    "reread": 5,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Tallyproof Statement Converter",
+      "version": "1.0.2",
+      "id": "plugin_asdk_app_6ac106e5863c8191a07d5eac1feb555f",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac106e5863c8191a07d5eac1feb555f?search=a",
+      "body_language": "en",
+      "original_excerpt_en": "scanned or photographed statements need OCR first",
+      "findings_ja": "テキスト層付き銀行・カード明細とCSV・Excelが対象。明細の行・金額の符号・残高を抽出して照合、ExcelやCSVへ書き出す。最大60ページ・2万行、口座番号は末尾4桁まで、ダウンロード約1時間で失効。カテゴリは推定で、税務判断や監査保証ではない。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Cognito Forms",
+      "version": "4.0.1",
+      "id": "plugin_asdk_app_69ef9cc43ab08191b57469d92a92fb27",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69ef9cc43ab08191b57469d92a92fb27",
+      "body_language": "en",
+      "original_excerpt_en": "query submissions, pull files and documents",
+      "findings_ja": "フォーム回答や添付の参照・取得と、フォーム作成や既存回答の変更を区別。組織管理者権限は接続設定に必要。添付取得は画像内文字の認識や項目構造化とは別。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Tally",
+      "version": "1.0.2",
+      "id": "plugin_asdk_app_69d66f1e2abc8191b041e1dd10105a3e",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69d66f1e2abc8191b041e1dd10105a3e",
+      "body_language": "en",
+      "original_excerpt_en": "Pull form submissions into ChatGPT",
+      "findings_ja": "作成・設定変更と既存回答の要約・集計は別操作。ファイル添付項目を設けられても、回答者の添付画像のOCRや表の出典追跡ができる証拠ではない。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Jotform",
+      "version": "7.1.0",
+      "id": "plugin_asdk_app_6940945609248191a4986e5d23cb2529",
+      "source_url": "https://chatgpt.com/plugins/jotform",
+      "body_language": "en",
+      "original_excerpt_en": "filter submissions by date, status, keywords, or field values",
+      "findings_ja": "既にフォームに入力された項目で絞り込み、自由記述などをまとめる。フォーム作成・共有・実際の回答送信を区別。注文や支払向けのフォームを作れることはチャットでの支払成立とは別。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "PDF Image Extractor",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6b0959a4dafc8191aec884692bf31077",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b0959a4dafc8191aec884692bf31077?q=PDF",
+      "body_language": "en",
+      "original_excerpt_en": "individual PNGs",
+      "findings_ja": "ページを指定し、PDFに埋め込まれたラスター画像をPNGやZIPにする。小さい画像除外・重複を飛ばす設定あり。表の文字を読み取りCSVにする処理ではない。公式カードはPDFの処理はブラウザー上と説明するが、接続一般のデータ共有と同じ意味ではない。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Docparser",
+      "source_url": "https://docparser.com/",
+      "status": "directory_id_unconfirmed",
+      "findings_ja": "公式ディレクトリ検索で正確な掲載IDを確認できなかったため、提供元製品の機能をChatGPTアプリ扱いにしない。"
+    },
+    {
+      "name": "Parseur",
+      "source_url": "https://parseur.com/",
+      "status": "directory_id_unconfirmed",
+      "findings_ja": "公式ディレクトリ検索で正確な掲載IDを確認できなかったため、提供元製品の機能をChatGPTアプリ扱いにしない。"
+    },
+    {
+      "name": "Docupipe",
+      "status": "directory_id_and_card_body_unconfirmed"
+    }
+  ],
+  "scope_ja": "5件の既存公式本文を再確認。銀行明細、応募情報、回答ファイルを使わず、接続・フォーム更新・課金なし。",
+  "purpose_search_fixtures": [
+    {
+      "query": "紙の書類の表を列と行のままCSVにしたい",
+      "require": "スキャン対応・構造化出力・項目とページの根拠",
+      "exclude": "埋め込み画像の出力のみ・既存回答の表示のみ・スキャンは前処理必須なのにOCR可と分類"
+    },
+    {
+      "query": "申込みフォームに入った回答から件数を集計したい",
+      "require": "既存回答の参照・絞り込み・集計の権限",
+      "exclude": "画像文字起こしのみ"
+    }
+  ],
+  "next_resume": "研究文献の表・グラフ・出典付き整理と、汎用文書のデータ抽出を比べる。SciSpace、Research Extractor、PDF Attachment Extractorを固定IDで確認。"
+}
