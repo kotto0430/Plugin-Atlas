@@ -1,0 +1,74 @@
+{
+  "round": 1624,
+  "checked_at_jst": "2026-12-20T22:30:00+09:00",
+  "base_commit": "a9ac113b91cb331c4a275b9fa96b6a1c336aaed1",
+  "counts": {
+    "reread": 3,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Shopify",
+      "id": "plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698",
+      "version": "4.1.5",
+      "source_url": "https://chatgpt.com/plugins/shopify",
+      "exact_id_snapshot": {
+        "url": "https://chatgpt.com/plugins/plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698?locale=en-US",
+        "version": "4.1.4",
+        "note_ja": "提供元の直リンクで4.1.5、ID付き公開スナップショットで4.1.4。ディレクトリでも同じShopify ID。配信時期や地域差の理由は未確認。1件として集計。"
+      },
+      "body_language": "en",
+      "original_excerpt_en": "Create and manage your store",
+      "findings_ja": "既存店は認可権限付きで商品・拠点別在庫・割引を編集し、注文・顧客・分析を参照。公式ガイドは商品状態を下書き/有効/アーカイブへ変更可能とし、未保存のパスワード保護店では追加品が有効・公開状態になるが顧客は購入できないと説明。接続した店のテーマは変更の確定と本番公開が別で公開に確認あり。出荷状態の閲覧は出荷手配とは別。書込認可があっても注文キャンセル、返金、売上確定、支払い済み指定、返品はShopify管理画面で行う。標準店舗料金あり、プラグイン自体の追加Shopify料金なし。接続時の関連会話・メモリ共有の可能性あり。ディレクトリの検索メタデータ末尾にはスキルスクリプトのテレメトリ記述があるが、公開カード本文にはなく、当該接続での実送信は未確認。",
+      "additional_sources": [
+        "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-plugin-for-chatgpt"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Square",
+      "id": "plugin_asdk_app_6b07795dbed88191a814bdf1194b94bb",
+      "version": "0.7.2",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b07795dbed88191a814bdf1194b94bb?plugins_landing=1&q=square",
+      "body_language": "en",
+      "original_excerpt_en": "Access depends on the permissions you grant and the Square features available to your account.",
+      "findings_ja": "加盟店の在庫・予約・未払い請求・注文・労務の照会と、確認付きの変更。現行のChatGPT連携は本番リソース。商品作成ツールの存在はオンライン出品公開の証拠ではなく、支払いリンクは徴収済みではない。",
+      "additional_sources": [
+        "https://developer.squareup.com/docs/mcp?preview=true#integrate-with-chatgpt"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Metorik",
+      "id": "plugin_asdk_app_69fd59949b1081918028f77728680acc",
+      "version": "6.0.2",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69fd59949b1081918028f77728680acc?_session=019f39df-dc0f-7078-9e97-1277499c4be4&category=business-and-operations",
+      "body_language": "en",
+      "original_excerpt_en": "Shopify & WooCommerce reports",
+      "findings_ja": "複数店の売上・商品・顧客・チャネルの横断分析。公開カードは分析を中心に説明。製品紹介は読み取り専用と案内するが、より新しいヘルプは既定で読み取り、任意の書き込みでMetorik内のセグメント等を編集可能と説明。既存調査記録と一致し、元店舗の注文・在庫・商品を変える機能とは別。紹介ページが無料枠に言及しヘルプは対応プランを列挙するため、利用資格を一律とは断定しない。関連会話・メモリ共有の可能性あり。",
+      "additional_sources": [
+        "https://help.metorik.com/chatgpt-or-claude-via-mcp-7j83g",
+        "https://metorik.com/mcp/"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "WooCommerce",
+      "id": null,
+      "version": null,
+      "source_url": null,
+      "findings_ja": "WooCommerceでディレクトリを検索するとMetorikは見つかったが、WooCommerce提供の公式カード本文・IDは確認できず保留。WooCommerce本体のMCP/Abilitiesは商品・注文のストア側機能。マーケットプレイスのw7s拡張やChatGPTへのカスタム連携手順は独立した経路であり、ネイティブ掲載を意味しない。",
+      "additional_sources": [
+        "https://woocommerce.com/posts/woocommerce-mcp/",
+        "https://woocommerce.com/document/w7s-mcp/",
+        "https://woocommerce.com/products/w7s-mcp/"
+      ],
+      "verification_status": "provider_documents_only_directory_body_and_id_unconfirmed"
+    }
+  ],
+  "scope_ja": "公開本文・機能欄と公開の提供元資料を照合。短い原文抜粋と詳細要約のみ。WooCommerceは掲載確認数に含めない。接続、アカウント操作、試験注文、決済、出荷、辞書・公開変更はいずれも未実施。",
+  "next_resume": "EC運営に関連する出荷追跡・物流と返品受付を比較し、閲覧と配送ラベル購入・通知送信・返金を分ける。既存ShipStation・AfterShip・EasyshipなどはIDと本文を照合し、同名の買い手向け追跡アプリと区別する。"
+}
