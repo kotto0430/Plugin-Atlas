@@ -1,0 +1,203 @@
+{
+  "round": 1646,
+  "checked_at_jst": "2026-12-21T02:10:00+09:00",
+  "base_commit": "c8eda5e135ea0d426e4c466979c96c5693b56c72",
+  "counts": {
+    "reread": 12,
+    "new_detail_files": 3,
+    "first_directory_confirmations": 2,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Billit",
+      "id": "plugin_asdk_app_6a73511dc4cc81a4896d3fda01b36dc8",
+      "version": "2.3.18",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a73511dc4cc81a4896d3fda01b36dc8?locale=ja-JP",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Manage e-invoices & Peppol",
+      "findings_ja": "最新の日本語・繁体字ロケールの説明は下書き作成、送る前に対象を確認する督促メールを記載。Peppol受領可否・種別は照会で、請求書の確定・配送・削除は非対応。提供元MCPヘルプは読取専用、検索インデックスにも旧本文が残る。書込権限の展開時期や個別アカウントでの利用可否は未確認。",
+      "additional_sources": [
+        "https://www.billit.eu/en-int/help-page/integrations/billit-mcp/what-is-the-billit-mcp/",
+        "https://chatgpt.com/plugins/plugin_asdk_app_6a73511dc4cc81a4896d3fda01b36dc8?locale=zh-TW"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Billabex",
+      "id": "plugin_asdk_app_69958093d50c81919718be4f7ebdf606",
+      "version": "2.0.3",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69958093d50c81919718be4f7ebdf606",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "monitor collection priorities",
+      "findings_ja": "売掛・連絡先・相殺・メール履歴の参照、顧客情報の更新と支払い督促の準備・送信、自動督促の一時停止と再開を分ける。未収金リストは銀行残高ではない。定期督促の設定変更は実際の対外通知に影響し得る。承認フローの動作・課金・個別保持は未検証。",
+      "additional_sources": [
+        "https://www.billabex.com/en/terms-and-conditions-of-use/"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Invoice Master",
+      "id": "plugin_asdk_app_6af3682b43808191a14c66688e8decc9",
+      "version": "1.1.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6af3682b43808191a14c66688e8decc9",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Review invoices and payments",
+      "findings_ja": "拡張された読取権限で1つのPremium組織を照会し、請求・既記録入金の比較と過期確認。通貨別で集計。提供元のオンライン決済リンク機能はChatGPT側の送付・決済能力を示さない。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "SHVL",
+      "id": "plugin_asdk_app_6a9331942a3881918c4f63f10b00883b",
+      "version": "2.1.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9331942a3881918c4f63f10b00883b",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Standard connections are read-only.",
+      "findings_ja": "既完了同期からXeroの売掛・請求書・連絡先を確認する標準読取。明示日付でXeroのP&L・貸借対照表・試算表をライブ照会するには所有者アクセス、組織接続、レポート権限が必要。QuickBooks・FreeAgentは同期済み売掛の確認で、Xeroライブ報告とは別。Xero下書きは別の承認済み書込接続と確認した操作への承認が必要。標準接続は作成、承認、支払い、外部送信ができない。",
+      "additional_sources": [
+        "https://shvl.app/privacy",
+        "https://shvl.app/data-handling",
+        "https://shvl.app/pricing"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "e-invoices.it",
+      "id": "plugin_asdk_app_6ad53628c9688191b92a38d0d7093969",
+      "version": "1.6.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad53628c9688191b92a38d0d7093969",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "it does not create, check in advance or send invoices",
+      "findings_ja": "イタリアFatturaPA XML・署名付きファイル・ZIPを読む。SdI拒否通知を添付してエラーや該当フィールドの説明と修正案を得るが、事前検証・請求書作成や再送はしない。ドイツXRechnung、埋込データを持つZUGFeRD/Factur-X、保存済みメール添付も対応。通常PDFに埋込データがなければ不可。複数請求の集計とレジ日次締めの集計を案内。件数枠があり一括は別サイト。カードでは提供元がメモリ処理し、ファイルを保存・ログ記録しないとするが、ChatGPTでの保持は別。",
+      "additional_sources": [
+        "https://e-invoices.it"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Xero",
+      "id": "plugin_asdk_app_6a7ee05cee1881918dbfaba26fb555e1",
+      "version": "1.0.3",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7ee05cee1881918dbfaba26fb555e1",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "ChatGPT connects with read-only access.",
+      "findings_ja": "未収請求や取引先、キャッシュ状況等の参照。本文のセッション間に取得データを保存しないという説明を、ChatGPT会話/添付や Xero側のデータ保管を含めて無保存と一般化しない。別提供元のXero Connector by Meridianの書込機能を付与しない。",
+      "additional_sources": [
+        "https://blog.xero.com/news-events/openai-integration-chatgpt-for-accounting/"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Xero Connector by Meridian",
+      "id": "plugin_asdk_app_6a7bac9063c081919f75e83d2a7d3d80",
+      "version": "1.0.10",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7bac9063c081919f75e83d2a7d3d80",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "choose read-only or read-write ledger access for each client",
+      "findings_ja": "Pilot.com提供の別掲載。許可済みXero顧客単位の読取/読書込設定で月次締め、レビュー、買掛等を進める。指示や進捗を次回へ引き継ぐためコンテキスト保持を案内。請求の本送信や決済は公開文面だけで確定しない。既存の提供元資料のみの同名記録に公開カードのIDとバージョンを追加する差分。",
+      "additional_sources": [
+        "https://xero-connector.meridian.pilot.com/",
+        "https://starter.meridian.pilot.com/privacy"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Intuit QuickBooks",
+      "id": "plugin_asdk_app_697aea3231288191b28a0061066e51bd",
+      "version": "6.0.8",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_697aea3231288191b28a0061066e51bd",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Manage invoices, estimates, payments, customers, products, and payroll",
+      "findings_ja": "複数の接続会社と、売掛年齢表・損益等の集計、請求や支払の管理を扱う。例はメールから対象を探してレビュー用請求書を作る手順で、対象確定、下書きと送信、支払記録・実決済を個別に評価する。第三者のQBO Connector by Meridianとは違う。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Chargebee (AU Region)",
+      "id": "plugin_asdk_app_6a79679963f4819194cf48da00997afa",
+      "version": "1.0.1",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a79679963f4819194cf48da00997afa?locale=id-ID",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "payment failure patterns",
+      "findings_ja": "豪州向け独立IDの接続済み請求・支払失敗・契約更新等の照会例。旧画像にUS表記のケースがあってもIDを流用しない。返金・再請求・督促の実行をこの公開カードから確認できない。",
+      "additional_sources": [
+        "https://www.chargebee.com/docs/billing/2.0/ai-in-chargebee/chargebee-mcp"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Chargebee (EU Region)",
+      "id": "plugin_asdk_app_6a66f31612ac81919762182cecd384c8",
+      "version": "1.0.1",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a66f31612ac81919762182cecd384c8",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "renewal risk",
+      "findings_ja": "EUの独立した固有ID。請求・貸方伝票・更新リスク等を質問できる説明。地域エンドポイント表とカードを分け、紐づく契約や集計を他地域へ混ぜない。送金・自動督促は掲載で未確認。",
+      "additional_sources": [
+        "https://www.chargebee.com/docs/billing/2.0/getting-started/data-centers"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Chargebee (US Region)",
+      "id": "plugin_asdk_app_6a6a2ba382208191b163e604659adaa2",
+      "version": "1.0.1",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6a2ba382208191b163e604659adaa2",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "live Chargebee subscription, invoice, customer, and payment data",
+      "findings_ja": "USの固有ID。請求書と支払いイベントの参照で実払いと区別、他地域と対応を混ぜない。提供元に用途別MCPの案内があっても、このChatGPTカードの書込を確定しない。",
+      "additional_sources": [
+        "https://www.chargebee.com/docs/billing/2.0/ai-in-chargebee/chargebee-mcp"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Stripe",
+      "id": "plugin_connector_690ab09fa43c8191bca40280e4563238",
+      "version": "8.5.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_690ab09fa43c8191bca40280e4563238",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Accept payments",
+      "findings_ja": "カードの決済一般説明に対し提供元MCP資料は請求書の読取権限と、作成・確定・支払い・無効化の書込権限を区別。確定、送付、決済、会計への記録を同一視しない。連携側の有効なスコープ、個々の処理実行・本番サンドボックス設定未確認。",
+      "additional_sources": [
+        "https://marketplace.stripe.com/apps/stripe-mcp",
+        "https://support.stripe.com/questions/invoice-states"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    }
+  ],
+  "reference": [
+    {
+      "url": "https://www.digital.go.jp/policies/electronic_invoice",
+      "ja": "デジタル庁は12/14にJP PINT標準請求、自社作成の仕入明細タイプ、非登録事業者向けを各1.2.0へ更新したと記載。一般のPeppolやUBL出力、公開受領検索だけで日本向けの種別の検証・配送・受領までは確認できない。"
+    }
+  ],
+  "search_fixture_ja": [
+    {
+      "query": "国内の電子請求書をJP PINTで作って、まだ送らない",
+      "positive": "対象JP PINTの生成・検証と送信分離の証拠",
+      "reject": "PDFテンプレート、Peppolの受領能力を引くだけ、別国仕様の読み取りのみ"
+    },
+    {
+      "query": "請求漏れだけ教えて、督促や支払いはまだしない",
+      "positive": "参照または下書きとして確認が止まる",
+      "reject": "リマインダー自動再開・送信、確定、決済"
+    }
+  ],
+  "scope_ja": "読み取り資料のみ。利用者データ、権限、取引・メール・決済・辞書・公開操作なし。旧ファイルは維持。",
+  "next_resume": "#1647 請求から入金の後処理へ。決済ステータス、返金の提案と実行、返品と商品交換、請求訂正・貸方伝票を分け、Square/Stripe/PayPal/Shopifyのほか、返品専用連携の説明を再確認。"
+}
