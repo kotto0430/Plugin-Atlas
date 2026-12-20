@@ -1,0 +1,77 @@
+{
+  "round": 1617,
+  "checked_at_jst": "2026-12-20T21:20:00+09:00",
+  "base_commit": "71912f223bf1518a5ea0c4587cbbb0de6df91ebb",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Google Drive",
+      "version": "0.1.32",
+      "id": "plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7",
+      "body_language": "en",
+      "original_excerpt_en": "Work with Google Docs, Sheets, and Slides",
+      "findings_ja": "既存0.1.28の同一ID。資料検索・要約・下書きと、Googleネイティブ文書や添付のバージョン表示を区別。提供元の文書履歴は編集権限が必要と案内。資料それ自体の共有と、履歴を消す操作は別。カードの同期データと一般モデル訓練についての特記は、全情報の非送信や元ファイルの削除を意味しない。",
+      "additional_sources": [
+        "https://support.google.com/docs/answer/190843?hl=en"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Dropbox",
+      "version": "6.1.0",
+      "id": "plugin_asdk_app_69b31dc2110c8191b8b47dc98fe5a052",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69b31dc2110c8191b8b47dc98fe5a052",
+      "body_language": "en",
+      "original_excerpt_en": "create sharing links without switching tools",
+      "findings_ja": "ファイル検索や下書き保存と、共有リンク作成を区別。アプリは既存権限内。提供元は直接アクセスと共有リンク設定が別で、直接アクセスのある利用者にはリンク設定を変更できる場合があると説明。版の保存期間はプランや既存履歴に依存し、チャットのリンク作成で版が消えるわけではない。",
+      "additional_sources": [
+        "https://help.dropbox.com/en-us/delete-restore/version-history-overview",
+        "https://help.dropbox.com/en-us/share/create-and-share-link"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Box",
+      "version": "8.1.1",
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "body_language": "en",
+      "original_excerpt_en": "comments and shared links",
+      "findings_ja": "既存8.0.1の同一IDを再確認。検索・比較と、コピー・移動・フォルダ作成・コメント・リンク作成は別操作。提供元は直接招待された共同編集者とリンク閲覧者を区別。版履歴の表示画面がある事実から、すべての受け手が旧版を見られる、または見られないとはみなさない。",
+      "additional_sources": [
+        "https://support.box.com/hc/en-us/articles/360043697054-Accessing-Version-History",
+        "https://support.box.com/hc/en-us/articles/360044196073-Collaboration-Frequently-Asked-Questions"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "SharePoint",
+      "version": "0.1.8",
+      "id": "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+      "body_language": "en",
+      "original_excerpt_en": "manage folders, share resources",
+      "findings_ja": "文書検索・要約に加え、フォルダ管理と共有をカードが記載。Microsoftの一般的な文書ライブラリ権限ではReadでも版を閲覧できる場合がある。Googleの編集必須ルールを適用しない。個別のテナント・ライブラリ・外部リンク・共有先に関する条件は未確認。",
+      "additional_sources": [
+        "https://support.microsoft.com/en-us/sharepoint/libraries/what-permissions-do-i-need-for-sharepoint-versioning"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    }
+  ],
+  "scope_ja": "公開説明だけを確認。個人アカウントにアクセスせず、検索・共有・リンク発行・閲覧履歴や旧版の変更・削除なし。辞書と本番は変更しない。",
+  "purpose_search_fixtures": [
+    {
+      "query": "古い版や内部メモは見せずに外部へ最新版だけ渡したい",
+      "require": "共有の対象、受け手の実効権限、旧版・コメント・添付も確認。必要なら内容を確認した別の固定コピーで分離する",
+      "exclude": "閲覧権限だけなら旧版不可とサービスをまたいで断定"
+    }
+  ],
+  "next_resume": "共同編集と、一時ファイル提供、クラウドの版管理を区別。同期編集、閲覧専用リンク、パスワード・期限とダウンロード制限を、付随する提供元カードも含めて確認。"
+}
