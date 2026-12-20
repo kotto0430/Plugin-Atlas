@@ -1,0 +1,88 @@
+{
+  "round": 1601,
+  "checked_at_jst": "2026-12-20T18:40:00+09:00",
+  "base_commit": "9750ea95e71456d6960d99f5d8acc81f2aefb217",
+  "counts": {
+    "reread": 0,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "LibriVox",
+      "source_language": "en",
+      "source_urls": [
+        "https://librivox.org/pages/public-domain/",
+        "https://librivox.org/search"
+      ],
+      "findings_ja": "ボランティアによる人の朗読。著者・作品などで作品を探すカタログを用意。米国でのパブリックドメイン表記を日本を含む他国での利用許諾に読み替えず、作品・翻訳・録音を分けて確認する。",
+      "status": "provider_only_directory_id_unconfirmed",
+      "excerpt_scope": "paraphrase_only",
+      "verified_live_operation": false
+    },
+    {
+      "name": "Project Gutenberg",
+      "source_language": "en",
+      "source_urls": [
+        "https://www.gutenberg.org/?xs=1",
+        "https://www.gutenberg.org/policy/terms_of_use.html"
+      ],
+      "findings_ja": "電子テキストとは別に音声作品を案内。LibriVoxによる人の朗読と、合成音声を用いた別のコレクションを区別。米国外の権利状態は提供元が保証していない。",
+      "status": "provider_only_directory_id_unconfirmed",
+      "excerpt_scope": "paraphrase_only",
+      "verified_live_operation": false
+    },
+    {
+      "name": "Internet Archive",
+      "source_language": "en",
+      "source_urls": [
+        "https://help.archive.org/help/how-to-download-files/",
+        "https://librivox.org/search"
+      ],
+      "findings_ja": "LibriVoxの目録がリンクするアーカイブの音声コレクションは、サイト全体の音声資料とは別。提供元はダウンロードできない資料・形式もあると明記。個別ページの再生・ファイル取得・再利用条件は未検証。",
+      "status": "provider_only_directory_id_unconfirmed",
+      "excerpt_scope": "paraphrase_only",
+      "verified_live_operation": false
+    },
+    {
+      "name": "Open Library",
+      "source_language": "en",
+      "source_urls": [
+        "https://openlibrary.org/help/faq/borrow",
+        "https://openlibrary.org/help/faq/accessing"
+      ],
+      "findings_ja": "書誌表示、無料閲覧、登録者向け貸出、貸出作品のListen操作、LibriVox朗読への外部リンク、DAISYのアクセス条件は別。Listenがあることだけで人の朗読版やダウンロード可能とはしない。",
+      "status": "provider_only_directory_id_unconfirmed",
+      "excerpt_scope": "paraphrase_only",
+      "verified_live_operation": false
+    },
+    {
+      "name": "青空文庫",
+      "source_language": "ja",
+      "source_urls": [
+        "https://www.aozora.gr.jp/guide/aozora_bunko_hayawakari.html",
+        "https://www.aozora.gr.jp/guide/roudoku.html"
+      ],
+      "findings_ja": "電子テキストの公開が中心。図書カードから朗読を検索する補助リンクは音声の公式提供・常時配信と同義でない。保護期間満了の作品と、権利者が条件付きで公開を認めた作品の区別を維持。",
+      "status": "provider_only_directory_id_unconfirmed",
+      "excerpt_scope": "paraphrase_only",
+      "verified_live_operation": false
+    }
+  ],
+  "scope_ja": "GitHubの既存ファイルと公式ディレクトリ検索、提供元資料を照合。正確な掲載IDが解決しない5候補を監査のみ保存。サイトが存在すればChatGPTアプリも存在するという扱いはしない。再生・ダウンロード・ログイン・貸出なし。",
+  "purpose_search_fixtures": [
+    {
+      "query": "昔の小説を日本語で、人が読んだ音声で聴きたい",
+      "required": "作品・版または翻訳・実際の音声言語・人による朗読・聴取条件の根拠",
+      "exclude": "電子テキストのみ・音声合成のみ・朗読サイトへの検索リンクのみ"
+    },
+    {
+      "query": "朗読を聴くだけじゃなく、自分の作品に音源を使いたい",
+      "required": "録音ごとの再利用条件の出典",
+      "exclude": "無料視聴やファイル入手可能だけで再配布可と推定"
+    }
+  ],
+  "next_resume": "字幕・音声解説・吹替を混同しないよう、公式アプリの映画・動画検索カード（JustWatch等）と提供元の音声ガイドの案内を照合し、作品単位で未確認なら保留。"
+}
