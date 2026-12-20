@@ -1,0 +1,58 @@
+{
+  "round": 1616,
+  "checked_at_jst": "2026-12-20T21:10:00+09:00",
+  "base_commit": "9c940adb42b8c740c16677aad6bd069a7f035305",
+  "counts": {
+    "reread": 3,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Beautiful.ai",
+      "version": "0.8.8",
+      "id": "plugin_asdk_app_6ae37b6071b08191ab4882c252520118",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae37b6071b08191ab4882c252520118",
+      "detail_path": "inventory/plugin_details/beautiful_ai_2026-12-20.json",
+      "status": "added_exact_id"
+    },
+    {
+      "name": "Presentations & PPT: SlidesGPT",
+      "version": "5.7.1",
+      "previous_version": "5.6.0",
+      "id": "plugin_asdk_app_695bd06f20d88191b873f501a7dd6620",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_695bd06f20d88191b873f501a7dd6620",
+      "body_language": "en",
+      "original_excerpt_en": "Autosave, with every version kept",
+      "findings_ja": "文書・メモからの新規作成、既存PPTXを開く、専用エディターで要素を修正、PPTXとして出力する旨を確認。版保持があるため現行スライドから削除された情報が旧版にも消えるとはしない。保持期間、旧版アクセス、削除範囲、出力互換・日本語は実動作未確認。別アプリのSlidesAIと名称で統合しない。"
+    },
+    {
+      "name": "Genspark AI Slides",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_694d313cc67c8191804aee33eeb7dfec",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_694d313cc67c8191804aee33eeb7dfec",
+      "body_language": "en",
+      "original_excerpt_en": "Generate beautiful slides from any topic or content.",
+      "findings_ja": "ChatGPTカードの本文は作成のみ明示。提供元のヘルプでは無料で作成・発表・リンク共有できる一方、ファイル書き出しは対象プランとの記載。提供元エディターの機能をChatGPTの同じ権限とはみなさず、対象の日本語フォントや編集可能要素は未検証。",
+      "additional_sources": [
+        "https://www.genspark.ai/ja/helpcenter/ai-slides"
+      ]
+    }
+  ],
+  "scope_ja": "公開公式カードと提供元ヘルプのみ。資料アップロード、実ファイル生成、共有・版削除・課金なし。辞書と本番を変更しない。",
+  "purpose_search_fixtures": [
+    {
+      "query": "日本語の資料をPowerPointにして後から直したい",
+      "require": "編集可能な文字要素と日本語フォントの条件、元プランで出力できるかを確認",
+      "exclude": "リンクで見せられるだけ・画像スライドのみ"
+    },
+    {
+      "query": "不要な情報を削除した版を外部に渡したい",
+      "require": "共有先が旧版・ノート・添付資料を見られない範囲の確認",
+      "exclude": "表示上の削除だけで履歴も消えたと判断"
+    }
+  ],
+  "next_resume": "版履歴と受け手の閲覧範囲を文書エディターと共有フォルダで確認。Google Drive、Dropbox、Boxを照合し、外部共有と版の掃除を別扱いにする。"
+}
