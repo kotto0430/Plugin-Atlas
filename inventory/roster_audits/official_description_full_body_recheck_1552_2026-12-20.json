@@ -1,0 +1,80 @@
+{
+  "round": 1552,
+  "checked_at_jst": "2026-12-20T10:30:00+09:00",
+  "base_commit": "8ee621166e5d4d417d23083ffd40551b709db1b3",
+  "counts": {
+    "reread": 8,
+    "new_detail_files": 3,
+    "first_directory_confirmations": 3,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Linear",
+      "source_url": "https://chatgpt.com/plugins/linear",
+      "version": "5.0.1",
+      "existing_detail": "inventory/plugin_details/linear_2026-12-07.json",
+      "finding": "Codex向け管理。課題の仕分け・更新を、相手への通知到達または別モードの調査と同一視しない。"
+    },
+    {
+      "name": "ClickUp",
+      "source_url": "https://chatgpt.com/plugins/clickup",
+      "version": "2.0.0",
+      "existing_detail": "inventory/plugin_details/clickup_2026-12-07.json",
+      "finding": "コメント、@メンション、ClickUp Chatの送信は読み取りとは異なる。同期と通知は別で、受信は設定による。",
+      "provider_source": "https://help.clickup.com/hc/en-us/articles/6325918957335-Notification-settings"
+    },
+    {
+      "name": "Asana",
+      "source_url": "https://chatgpt.com/plugins/asana",
+      "version": "7.0.0",
+      "existing_detail": "inventory/plugin_details/asana_2026-12-07.json",
+      "finding": "Write表示・作成例を再確認。提供元の通常製品案内では他者への担当割当で受信箱通知、メールは設定依存。この連携経由の発火・受信を実測していない。",
+      "provider_source": "https://help.asana.com/s/article/assign-tasks-to-teammates"
+    },
+    {
+      "name": "Wrike",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69df5cd50c68819189d47543ff2279e1",
+      "version": "3.0.7",
+      "existing_detail": "inventory/plugin_details/wrike_2026-12-07.json",
+      "finding": "既存記録3.0.6から更新された公開表示。会議の同期、リスク、作業作成のスキル名も表示。別掲載としない。通知条件は未確認。"
+    },
+    {
+      "name": "monday.com",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_690aabb71bf481918b8d5b614ed3fd4c",
+      "version": "2.1.0",
+      "existing_detail": "inventory/plugin_details/monday-com_2026-12-07.json",
+      "finding": "ボード検索と、更新投稿・自動化構築・他エージェントの構成は別の操作。通知先や自動化の発火は未検証。"
+    },
+    {
+      "name": "Shortcut",
+      "source_url": "https://chatgpt.com/plugins/shortcut",
+      "version": "1.0.1",
+      "existing_detail": null,
+      "finding": "公開本文・版・提供元を確認し、詳細記録を追加。接続や書き込みの実測なし。",
+      "detail_path": "inventory/plugin_details/shortcut_2026-12-20.json",
+      "identity_note": "現行slugで本文確認。掲載IDと歴史的名簿との対応は未照合。"
+    },
+    {
+      "name": "Basecamp",
+      "source_url": "https://chatgpt.com/plugins/basecamp",
+      "version": "0.1.0",
+      "existing_detail": null,
+      "finding": "公開本文・版・提供元を確認し、詳細記録を追加。接続や書き込みの実測なし。",
+      "detail_path": "inventory/plugin_details/basecamp_2026-12-20.json",
+      "identity_note": "現行slugで本文確認。掲載IDと歴史的名簿との対応は未照合。"
+    },
+    {
+      "name": "YouTrack",
+      "source_url": "https://chatgpt.com/plugins/plugin_templated_apps_6a79a15442ac8191893c3593a38dadff",
+      "version": "1.0.1-6b3927081bed",
+      "existing_detail": null,
+      "finding": "公開本文・版・提供元を確認し、詳細記録を追加。接続や書き込みの実測なし。",
+      "detail_path": "inventory/plugin_details/youtrack_2026-12-20.json",
+      "identity_note": "推測のslugでは本文なし。JetBrains公式文書のYouTrackプラグインリンクから掲載IDの本文を確認。歴史的名簿上の掲載ID一致は未照合。"
+    }
+  ],
+  "scope_ja": "公開本文等の確認のみ。GitHub既存詳細の保存先名・既存代表レコードを照合し、Terra・辞書・公開版は変更していない。実際の通知、課金、接続、書き込みは試していない。",
+  "next_resume": "OpenProject、Trello、MeisterTask、Taskade、Teamwork.com、Hiveの開発・共同作業向け掲載を候補に、既存の正確なIDと照合。既存なら新規扱いしない。公開本文の確認と通知の実測は分ける。"
+}
