@@ -1,0 +1,88 @@
+{
+  "round": 1613,
+  "checked_at_jst": "2026-12-20T20:40:00+09:00",
+  "base_commit": "5027773daa3c36ee564ad00f5dd7dafb3f03fe65",
+  "counts": {
+    "reread": 5,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "SciSpace",
+      "version": "2.0.0",
+      "id": "plugin_asdk_app_69439d715a7c8191aed9e2f6649e105f",
+      "source_url": "https://chatgpt.com/plugins/scispace?locale=id-ID",
+      "body_language": "en",
+      "original_excerpt_en": "a customizable table with metadata and links",
+      "findings_ja": "関連論文の検索と選別、要旨・方法・結果・結論などの比較列、文献レビューと追加検索。比較表の作成は、グラフ画像からの数値復元、全文取得、全セルの原文ページ参照を保証しない。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Research Extractor",
+      "version": "1.0.1",
+      "id": "plugins_6ac073bc139081919f3ef9e1689a9c6b",
+      "source_url": "https://chatgpt.com/plugins/plugins_6ac073bc139081919f3ef9e1689a9c6b?from=gptstore.ai",
+      "body_language": "en",
+      "original_excerpt_en": "missing, unclear, and not-applicable values stay distinct",
+      "findings_ja": "提供した資料から、研究の属性・方法・結果・表や図・引用等を整理。所在が分かる項目は原文位置と対にし、欠落・不明・非該当を区別。JSON/CSV向けと記載するが、数値を画像から高精度に測る機能や、常にCSVファイルに保存されることは未確認。専用外部サーバー・アカウント不要の記載は、会話が端末内ですべて処理されるという意味ではない。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "PDF Attachment Extractor",
+      "version": "1.0.0",
+      "id": "plugin_asdk_app_6b126e05377081919b14c30286a4e441",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b126e05377081919b14c30286a4e441?q=PDF",
+      "body_language": "en",
+      "original_excerpt_en": "Select the attachments to download",
+      "findings_ja": "PDFに別ファイルとして埋め込まれた添付を列挙し、サイズ・照合値を確認し選択ファイルを取り出す。PDFページ上に描かれた図からの数値化とは別。チェック情報があっても添付の安全性・内容の正確性は保証しない。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Sider Scholar",
+      "version": "2.0.6",
+      "id": null,
+      "source_url": "https://chatgpt.com/plugins/sider-scholar?locale=id-ID",
+      "body_language": "en",
+      "original_excerpt_en": "save findings, and organize research in Wisebase",
+      "findings_ja": "現在の公開説明は文献検索・閲覧・Wisebaseでの保存整理。保存と検索、公開と共有は別。既存2.0.0の検索規模や大量PDF処理の表現は現行の短い公開本文では再確認できない。固定IDはこの回では未確認。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Consensus",
+      "version": "5.0.1",
+      "id": "plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4",
+      "body_language": "en",
+      "original_excerpt_en": "with a link to each paper",
+      "findings_ja": "学術文献を検索し、研究方法や出版年の条件で絞り、DOIや要旨などを確認できる比較を案内。書誌リンクの取得は個々の図表の実測値・全文許諾・各セルの正しさを保証しない。",
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "WebPlotDigitizer",
+      "status": "provider_only_chatgpt_directory_id_unconfirmed",
+      "source_url": "https://www.automeris.io/docs/",
+      "additional_sources": [
+        "https://www.automeris.io/docs/data/",
+        "https://www.automeris.io/docs/ai_agent/"
+      ],
+      "findings_ja": "ブラウザー版は画像のグラフから数値を取得・書き出す別製品。提供元のエージェント用スキルは画像を使用先のAIへ送ると明記し、ブラウザー版の処理経路とは異なる。公開ChatGPT掲載IDは確認していない。"
+    }
+  ],
+  "scope_ja": "公式本文5件を照合。学術検索・図表の数値復元・埋め込み添付の取得・保存を区別。論文や画像をアップロードせず、個人データ接続なし。",
+  "purpose_search_fixtures": [
+    {
+      "query": "論文の図の点を数値にしてCSVにしたい",
+      "require": "グラフ画像の座標測定・校正・確認可能な数値出力",
+      "exclude": "論文の検索のみ、PDF本文に埋め込まれたファイルだけを得る操作"
+    },
+    {
+      "query": "複数の論文の結果を表にして、出典のページも残したい",
+      "require": "出力行に対応する原文位置と、未記載・不明を別扱い",
+      "exclude": "書誌リンクだけで表の数値の出典が確定したとする"
+    }
+  ],
+  "next_resume": "表を作る側のDatawrapper、Flourish、Charts関連と、元数値取得側を比較し、下書き閲覧・共有リンク・公開埋め込みを分ける。"
+}
