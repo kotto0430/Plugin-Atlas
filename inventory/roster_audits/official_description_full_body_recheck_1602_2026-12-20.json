@@ -1,0 +1,88 @@
+{
+  "round": 1602,
+  "checked_at_jst": "2026-12-20T18:50:00+09:00",
+  "base_commit": "7b0b6769a521b1be02bb5b9322c8d8a059beade3",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 3,
+    "first_directory_confirmations": 3,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Tubi",
+      "id": "plugin_asdk_app_6a066c39e5208191a07b4e6cd176f216",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a066c39e5208191a07b4e6cd176f216?locale=lt",
+      "detail_path": "inventory/plugin_details/tubi_2026-12-20.json",
+      "status": "added_exact_id"
+    },
+    {
+      "name": "Boxoffice",
+      "id": "plugin_asdk_app_699c7fc6aa708191aa707ceac669fe6f",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_699c7fc6aa708191aa707ceac669fe6f",
+      "detail_path": "inventory/plugin_details/boxoffice_showtimes_2026-12-20.json",
+      "status": "added_exact_id"
+    },
+    {
+      "name": "MovieFind",
+      "id": "plugin_asdk_app_69d4ffad0be481918b445ab502fd02c0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69d4ffad0be481918b445ab502fd02c0?locale=bs-BA",
+      "detail_path": "inventory/plugin_details/moviefind_maxim_dubovitsky_2026-12-20.json",
+      "status": "added_exact_id"
+    },
+    {
+      "name": "Fandango",
+      "id": "plugin_asdk_app_69d54dbcf6a88191acfd9433d1064c21",
+      "source_url": "https://chatgpt.com/plugins/fandango?locale=ja-JP",
+      "existing_path": "inventory/plugin_details/fandango_2026-12-08.json",
+      "status": "reread_existing_card_and_correlate_directory_id",
+      "findings_ja": "作品・劇場・場所から上映回を探し、評価やチケット手続きへの案内。ウェブのアクセシビリティ説明にある予告字幕・座席情報は、チャットアプリの本編の音声解説検索や国内配信を保証しない。",
+      "additional_source": "https://support.fandango.com/fandangosupport/s/article/Accessibility-Statement"
+    },
+    {
+      "name": "Streaming Radar",
+      "id": "plugin_asdk_app_6abd76503d888191b10447d0d24b6e29",
+      "status": "existing_record_only_not_reread",
+      "findings_ja": "既存記録上は配信業界のニュースと統計。作品がどこで視聴できるかの検索として扱わない。"
+    },
+    {
+      "name": "JustWatch",
+      "status": "provider_only_directory_id_unconfirmed",
+      "source_url": "https://www.justwatch.com/jp",
+      "findings_ja": "国内のストリーミング検索サイト。配信先・音声言語表示は音声ガイドの有無を保証しない。"
+    },
+    {
+      "name": "Netflix",
+      "status": "provider_help_not_directory_confirmation",
+      "source_url": "https://help.netflix.com/ja/node/25079",
+      "findings_ja": "音声ガイドは画面上の動きや表情などを説明する別のナレーション。作品やエピソードごとの対応確認が必要。"
+    },
+    {
+      "name": "Watchmode",
+      "status": "exact_directory_id_unconfirmed"
+    },
+    {
+      "name": "TMDB",
+      "status": "exact_directory_id_unconfirmed"
+    }
+  ],
+  "scope_ja": "公開公式説明のみ。現在の連携可否、利用地域、購入、配信、音声ガイドを実動作で検証していない。通常ページが取得不可の場合は取得できた公式公開索引・ロケールの表示を採用。新規3件は過去名簿の旧IDとの同一性を確定していない。",
+  "purpose_search_fixtures": [
+    {
+      "query": "日本語の音声ガイドつきで家で映画を見たい",
+      "require_all": [
+        "家庭向け配信の提供地域",
+        "作品・エピソード",
+        "日本語の音声ガイドを扱う根拠"
+      ],
+      "exclude": [
+        "日本語吹替のみ",
+        "字幕・字幕ガイドのみ",
+        "映画館の上映回のみ",
+        "映画のおすすめのみ"
+      ]
+    }
+  ],
+  "next_resume": "上映時刻系のRegal、SceneFと、視聴履歴・推薦系のAchriom、WunderCineMateを公式IDで照合。"
+}
