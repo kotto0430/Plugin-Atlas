@@ -1,0 +1,86 @@
+{
+  "round": 1579,
+  "checked_at_jst": "2026-12-20T15:00:00+09:00",
+  "base_commit": "a4ae68f35d4adb76fca723e8f7cb1ed7ae5af135",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "BigGeo AI",
+      "version": "2.0.0",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_69b2ece221cc8191b9e7c3e49ab0adf9",
+      "existing_detail": "inventory/plugin_details/biggeo_ai_2026-12-17.json",
+      "status": "公式本文再確認・機能未検証",
+      "note": "周辺施設や位置の関係について、地理データを使って回答する説明。施設の検索や半径内件数を公的な人口統計として扱わない。データ範囲、基準日の保証は本文にない。"
+    },
+    {
+      "name": "MAIA",
+      "version": "1.0.4",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6abf3cf2cc348191add64681d2d468ed?from=gptstore.ai",
+      "existing_detail": "inventory/plugin_details/maia_geospatial_2026-12-17.json",
+      "status": "公式本文再確認・機能未検証",
+      "note": "地図と表をプロジェクトとして保存し、レイヤー・メモ・再利用スキルを扱う。調査中の大きな手順に承認があるとの記載でも、全書込みが読み取り専用または要承認とは言えない。住所・所有者データの対外利用はここでは確認しない。"
+    },
+    {
+      "name": "Maps Census",
+      "version": "1.0.2",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6afc3f381f548191b97a11d473aa8734?from=gptstore.ai",
+      "existing_detail": "inventory/plugin_details/maps_census_2026-12-17.json",
+      "status": "公式本文再確認・機能未検証",
+      "note": "Google Maps上に掲載され、Scrap.ioが索引化した事業所の件数・割合。5件未満は<5、連絡先の値や事業者名は返さない。個別ログイン不要だが共通の日次枠あり。人口調査でも事業所の全数調査でもない。"
+    },
+    {
+      "name": "Spain Statistics & INE",
+      "version": "0.6.9",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae6f72403c08191aff9b4ac3ef41f01?from=gptstore.ai",
+      "existing_detail": "inventory/plugin_details/spain_statistics_ine_2026-12-17.json",
+      "status": "公式本文再確認・機能未検証",
+      "note": "検証済みのINE系列コードを入力し、利用可能な直近2観測値の差と定義可能な増減率を比較する。テーマから系列を発見しない。履歴系列の場合があり、2観測の増減は自動的に前年比・年率・予測にならない。"
+    },
+    {
+      "name": "Data Commons",
+      "url": "https://docs.datacommons.org/mcp/index.html",
+      "status": "提供元のMCP案内・公開掲載ID未確認",
+      "note": "統計変数・観測を知識グラフから取得する提供元文書。統合データの出典と地理範囲を保持する。"
+    },
+    {
+      "name": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/data/web-services",
+      "status": "統計提供元API確認・公開掲載ID未確認",
+      "note": "最新データセットが対象で、過去版の保管と同義ではない。EU集計の加盟国範囲に注意。"
+    },
+    {
+      "name": "e-Stat",
+      "url": "https://www.e-stat.go.jp/api/api-info",
+      "status": "統計提供元API確認・公開掲載ID未確認",
+      "note": "機械可読の公表統計データを供給。利用ガイドはAPI用のユーザー登録を案内。統計表と地域・時間軸を維持する。"
+    },
+    {
+      "names": [
+        "OECD",
+        "U.S. Census Bureau"
+      ],
+      "status": "この回のディレクトリ検索で公式掲載ID未確認",
+      "note": "Maps Censusの名称を米国統計機関の別名として採用しない。"
+    }
+  ],
+  "search_review_cases": [
+    {
+      "query_ja": "北見市の人口推移を公式統計で調べたい",
+      "expect": "国勢調査と住民基本台帳、観測年と自治体範囲が区別できる出典。Google Mapsの店舗件数を不適合とする。",
+      "status": "将来の要件・サイトは未テスト"
+    },
+    {
+      "query_ja": "スペインの公式統計を系列コードで比較したい",
+      "expect": "Spain Statistics & INEを候補とし、最新2観測値の比較と前年比・予測を分離。コードを知らない質問では先に公式系列の出典を見つける必要がある。",
+      "status": "将来の要件・サイトは未テスト"
+    }
+  ],
+  "scope_ja": "公開説明のみ確認。再確認のみで詳細重複登録なし。アプリ接続・辞書や本番の変更なし。",
+  "next_resume": "自治体の地図・公共データの検索へ。ArcGIS系、OpenStreetMap系、QGIS系、Felt、CARTOの掲載IDを照合。地図表示・地理データの分析・外部公開を分ける。"
+}
