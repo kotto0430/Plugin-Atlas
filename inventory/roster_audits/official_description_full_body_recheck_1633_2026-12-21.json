@@ -1,0 +1,113 @@
+{
+  "round": 1633,
+  "checked_at_jst": "2026-12-21T00:00:00+09:00",
+  "base_commit": "aa85377a433d33e330befda6389036c296043adb",
+  "counts": {
+    "reread": 5,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Mapbox",
+      "id": "plugin_asdk_app_6a2c0bf33cb48191884d842b15ad3c20",
+      "version": "1.0.2",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a2c0bf33cb48191884d842b15ad3c20",
+      "body_language": "en",
+      "original_excerpt_en": "Skills and an MCP server for building with Mapbox.",
+      "findings_ja": "提供元リンクから固有IDを確認。住所ジオコード、交通到達圏、ライブ地図・静止地図と、サイト公開や元地理データのエクスポートを区別。",
+      "additional_sources": [
+        "https://www.mapbox.com/blog/introducing-the-mapbox-plugin-for-chatgpt",
+        "https://docs.mapbox.com/location-ai/mcp-servers/mcp-server/",
+        "https://www.mapbox.com/pricing"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "GIS Cloud",
+      "id": "plugin_asdk_app_6a4674940e1881918a0c756045d25d63",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a4674940e1881918a0c756045d25d63",
+      "body_language": "en",
+      "original_excerpt_en": "Create maps and GIS analysis",
+      "findings_ja": "OAuthで接続して地図・レイヤ・属性・統計・現地収集フォームを管理。既存アカウントの書込前の提案と確認、既存地図の照会、フォームによる現地データ収集、共有を別扱い。段階色表示例は元データの単位や地域の妥当性を保証しない。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "MiniUp",
+      "id": "plugin_asdk_app_69f34601480881919e50c661b9f70084",
+      "version": "2.1.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f34601480881919e50c661b9f70084",
+      "body_language": "en",
+      "original_excerpt_en": "Turn chat into live web apps",
+      "findings_ja": "現行本文は安定URL、改訂履歴・復元、アクセス制御、ホストしたデータセット、Table APIとFunctionsに重点。以前の検索スナップショットのGeoJSON地図例やArcGIS互換URLと、現在の公開権限・匿名アクセス・APIからの原データ閲覧を同一視しない。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "BigGeo AI",
+      "id": "plugin_asdk_app_69b2ece221cc8191b9e7c3e49ab0adf9",
+      "version": "2.0.0",
+      "source_url": "https://chatgpt.com/plugins/biggeo-ai",
+      "body_language": "en",
+      "original_excerpt_en": "Spatial Intelligence for LLMs",
+      "findings_ja": "空間データの質問と近隣施設等の件数照会。操作可能な地図、使った境界の標準化、母集団の網羅、データファイル出力、公開URL作成の根拠は現行本文にない。固有IDはslugカードの接続先URLとも照合。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Build Web Data Visualization",
+      "id": "Plugin_40dab999fe9c8191bbc2f550371692fc",
+      "version": "0.1.21",
+      "source_url": "https://chatgpt.com/plugins/build-web-data-visualization",
+      "body_language": "en",
+      "original_excerpt_en": "Design, build, test, and export web data visualizations",
+      "findings_ja": "対応スキル群に地図作成・アクセシビリティ・統計と不確実性を含む。可視化コードの制作や状態をURLで共有できる設計は、公開ホスティング済み・行政地図調査済みを意味しない。元データ・境界・配信対象の確認を別に扱う。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "CARTO",
+      "source_url": null,
+      "findings_ja": "提供元のCARTO MCPはChatGPTで接続先のデータ分析・地図表示・共有を案内するが、カスタム設定経路の案内はあり、現行固有IDの公式公開カードは未確認。",
+      "additional_sources": [
+        "https://www.carto.com/carto-for-agents/chatgpt/",
+        "https://carto.com/blog/agentic-gis-in-chatgpt/"
+      ],
+      "verification_status": "official_external_resource_only_directory_body_unconfirmed"
+    },
+    {
+      "name": "ArcGIS",
+      "source_url": null,
+      "findings_ja": "EsriのMCP提供とArcGIS Onlineのグループ/組織/全体共有の説明は確認。特定のChatGPT公開カードは未確認。参照するマップとレイヤの共有は別。",
+      "additional_sources": [
+        "https://www.esri.com/about/newsroom/announcements/esri-brings-location-intelligence-to-ai-agents-with-mcp-support",
+        "https://doc.esri.com/en/arcgis-online/latest/share-maps/share-maps.html"
+      ],
+      "verification_status": "official_external_resource_only_directory_body_unconfirmed"
+    },
+    {
+      "name": "kepler.gl",
+      "source_url": null,
+      "findings_ja": "Webアプリの表示・データと設定のファイル出力・共有リンクの説明は確認。ChatGPT公開カードは未確認。同名Keplerと未照合。",
+      "additional_sources": [
+        "https://docs.kepler.gl/docs/user-guides/k-save-and-export"
+      ],
+      "verification_status": "official_external_resource_only_directory_body_unconfirmed"
+    },
+    {
+      "name": "Datawrapper",
+      "source_url": null,
+      "findings_ja": "塗り分け・記号・ロケーター地図は提供元製品の機能として確認。現行ChatGPTカード本文・IDは未確認。",
+      "additional_sources": [
+        "https://www.datawrapper.de/maps"
+      ],
+      "verification_status": "official_external_resource_only_directory_body_unconfirmed"
+    }
+  ],
+  "scope_ja": "日本時間の日付変更後、当日カウントのみリセット。公開カード/公開資料のみ確認し、地図・座標の実照会、アカウント接続、ファイル送信・公開・辞書更新なし。",
+  "next_resume": "地図から公共交通の時刻・経路・アクセシビリティへ。Transit・Citymapper・駅や路線の専用掲載を照合し、移動経路候補、運行情報、リアルタイムと時刻表、段差回避、乗車券購入の根拠を別々に記録。"
+}
