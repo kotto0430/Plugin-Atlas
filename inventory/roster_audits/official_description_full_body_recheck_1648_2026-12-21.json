@@ -1,0 +1,192 @@
+{
+  "round": 1648,
+  "checked_at_jst": "2026-12-21T02:30:00+09:00",
+  "base_commit": "8e24993e458b63892e4969b46e4f7086e3382497",
+  "counts": {
+    "reread": 9,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Shippo",
+      "id": "plugin_asdk_app_6a3be8ce7d0c81918cb8bcc8f6d0008e",
+      "version": "2.1.4",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a3be8ce7d0c81918cb8bcc8f6d0008e",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Multi-carrier rates and labels",
+      "findings_ja": "複数社の料金確認、送り状購入・印刷、住所確認、追跡。提供元本体は国内返品ラベルと到着時課金型の方式を案内するが、対応会社・ラベル作成経路・費用発生時点は別条件。通常の料金表取得に請求は伴わないが、ラベルの見本と購入済みラベル、購入と引渡し、返送費と商品返金を区別。国内日本便や連携個別の返送機能は未確認。",
+      "additional_sources": [
+        "https://support.goshippo.com/hc/en-us/articles/360035826412-How-to-Create-Return-Labels-in-Shippo",
+        "https://goshippo.com/shipping/return-shipping-labels"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "EasyPost",
+      "id": null,
+      "version": "2.0.0",
+      "source_url": "https://chatgpt.com/plugins/easypost",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Better rates, smarter shipping",
+      "findings_ja": "ChatGPT公開slug本文を確認。接続したEasyPostアカウントで見積比較、ラベル購入、保険追加、配送追跡・分析。公開カードは新規配送会社の追加、保険請求、アカウント詳細変更はEasyPost本体へ案内。一方、提供元のMCP一般ガイドは保険請求・集荷も含む。カード内の実行可否を一般ガイドから確定しない。一般MCPは本番のみ・ラベルは残高から課金。返送APIの可否は会社、サービス、国に依存し、非対応会社では往路ラベルになり得る。ChatGPTの返送・集荷・保険請求の個別権限、料金と保持期間は未確認。",
+      "additional_sources": [
+        "https://docs.easypost.com/guides/mcp-guide",
+        "https://docs.easypost.com/docs/shipments/returns"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "AfterShip Post-Purchase",
+      "id": "plugin_asdk_app_6a968dac93908191862f361ea8206be8",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a968dac93908191862f361ea8206be8",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Manage shipments and returns",
+      "findings_ja": "追跡と返品番号照会、承認後に配送記録・返品の進行を修正できる。配送の最終状態を手で設定するのは配送会社の確定イベントと別。検品等級付きの受領を記録しても再入庫は決めない。返品ラベル生成・メール送付は提供元管理画面の別機能で、このカードの購入/連絡権限では未確認。",
+      "additional_sources": [
+        "https://www.aftership.com/docs/post-purchase-mcp/reference/tools",
+        "https://support.aftership.com/en/returns/articles/15389152-manage-returns-in-aftership-returns"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Redo",
+      "id": "plugin_asdk_app_69d3db37c62881918eb27710f8189593",
+      "version": "3.1.1",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69d3db37c62881918eb27710f8189593",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Manage e-commerce operations",
+      "findings_ja": "返品一覧・承認と商品、配送管理の案内。提供元の別サービスは倉庫で受領、検品、状態評価を実施する説明。チャットで承認することは物理的な検品、再入庫、配送会社への引渡しの証拠ではない。",
+      "additional_sources": [
+        "https://redo.com/products/managed-returns"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Shipal",
+      "id": "plugin_asdk_app_69f52db368a881919443d6b1c0e1735d",
+      "version": "1.0.2",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f52db368a881919443d6b1c0e1735d",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Track packages worldwide",
+      "findings_ja": "番号から運送会社の候補を見つけ、ステータス、最新イベント、市区レベルの地点、推定到着がある場合に履歴を出す。配送者の個別の国内サービスや保存・連携は過去記録の提供元情報に留め、集荷や注文変更、返送の検品とは区別。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Europacific Shipment Tracking",
+      "id": "plugin_asdk_app_6a3ce3992c248191b6113ac1731ab060",
+      "version": "2.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a3ce3992c248191b6113ac1731ab060",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Read-only access to shipment tracking information.",
+      "findings_ja": "Europacific Logistikaの貨物専用。PF・コンテナ・船荷証券・予約等の参照番号で経路、船舶、最新マイルストーンとETAを照会、ログイン不要と記載。IDを提示するため公開連携でも実在する貨物番号の取扱いに注意。国際貨物の照会で、家庭の宅配返送ラベルや検品・入庫は対象外。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Conterminal Shipments",
+      "id": "plugin_asdk_app_6a611aed0b4c81919f6816967f5656f8",
+      "version": "1.3.3",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a611aed0b4c81919f6816967f5656f8",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Review orders, price quotes",
+      "findings_ja": "接続したコンテナ陸送ワークスペースに限定。選択配達注文の書類参照、欠落・矛盾を確認、権限のある注文確認と配達証明、運賃案・合意額の保存。過去の検索抜粋は読取専用だが現行は権限内の書込みを含む。対外メッセージは最終文・受信者・添付の事前承認と記載。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Fr8Labs Analytics",
+      "id": "plugin_asdk_app_6a316d9991cc8191be9e2fd3b45ee56a",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a316d9991cc8191be9e2fd3b45ee56a",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Ask your freight data",
+      "findings_ja": "貨物、売上や原価、未収/未払いの内部分析。ここでのwarehouseは分析データの保管場所で物理倉庫の在庫復帰機能ではない。会社内ドメイン向け定期メールは別の送信を伴う機能として記載。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Shopify",
+      "id": "plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698",
+      "version": "4.1.5",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "manage inventory across locations",
+      "findings_ja": "ChatGPTカードは在庫・注文参照等を案内。管理画面の公式ヘルプでは返送情報の送付、受領と検品、商品の再入庫地点、交換品の発送・返金をそれぞれ分ける。その手順をChatGPT連携で実行できる証拠としない。",
+      "additional_sources": [
+        "https://help.shopify.com/ja/manual/fulfillment/managing-orders/returns/processing-returns",
+        "https://help.shopify.com/ja/manual/fulfillment/managing-orders/returns"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    }
+  ],
+  "holds": [
+    {
+      "name": "Easyship",
+      "status": "provider_confirms_chatgpt_link_public_body_unavailable",
+      "sources": [
+        "https://support.easyship.com/hc/en-us/articles/36078585048210-How-to-Connect-ChatGPT-and-the-OpenAI-API-to-the-Easyship-MCP-Server",
+        "https://www.easyship.com/developers/returns-management-api",
+        "https://chatgpt.com/plugins/easyship"
+      ],
+      "findings_ja": "提供元のChatGPTプラグインOAuth・本番課金の案内は確認。別APIに国内返送費・追跡。固有IDと公開本文なし。"
+    },
+    {
+      "name": "ShipStation",
+      "status": "provider_docs_disagree_public_body_unconfirmed",
+      "sources": [
+        "https://help.shipstation.com/hc/en-us/articles/58572124421403-ShipStation-Plugin-for-AI-Assistants",
+        "https://www.shipstation.com/fulfillment/intelligence/",
+        "https://docs.shipstation.com/connect-mcp",
+        "https://docs.shipstation.com/return-labels"
+      ],
+      "findings_ja": "導入文にChatGPTを含むが、対応AIリストはClaudeのみ。資料専用MCPは実APIを操作しない。返送APIや倉庫機能を掲載に移さない。"
+    },
+    {
+      "name": "InPost",
+      "status": "old_cached_app_card_current_body_inaccessible",
+      "sources": [
+        "https://chatgpt.com/apps/inpost/asdk_app_69d77bd607bc8191a91460a47c2c3fd8?locale=sq-AL",
+        "https://chatgpt.com/plugins/plugin_asdk_app_69d77bd607bc8191a91460a47c2c3fd8"
+      ],
+      "findings_ja": "古い公式検索の抜粋は複数InPost荷物の追跡。今の旧経路とプラグイン経路で本文なし。現行確認に算入しない。"
+    },
+    {
+      "name": "ヤマト運輸・佐川急便・日本郵便",
+      "status": "carrier_official_web_only",
+      "sources": [
+        "https://www.kuronekoyamato.co.jp/ytc/toiawase/guide.html",
+        "https://www.sagawa-exp.co.jp/howto-search/",
+        "https://www.post.japanpost.jp/receive/tracking/"
+      ],
+      "findings_ja": "国内自社サイトの荷物追跡は確認。佐川の飛脚メール便などウェブ対象外もある。ChatGPTの公式掲載、ラベル・集荷・返送・返品受付は未確認。"
+    }
+  ],
+  "search_fixture_ja": [
+    {
+      "query": "返送用ラベルを作りたいが、まだ購入しない",
+      "positive": "返送として見積確認、支払い前の状態を明示",
+      "reject": "往路ラベル、即時ラベル購入、送料以外の商品返金"
+    },
+    {
+      "query": "荷物は倉庫に着いた。検品済みか、在庫数が戻ったかだけ確認したい",
+      "positive": "キャリア配達・倉庫検品・在庫復帰を別々に照会",
+      "reject": "配達済みの表示だけ、手動での配達上書き、返金の完了だけ"
+    }
+  ],
+  "scope_ja": "公開資料のみ。追跡番号・住所等の送信、ラベル購入、集荷・倉庫操作・通知、辞書・公開変更なし。",
+  "next_resume": "#1649 家庭の購入レビュー用途へ。新品・中古の在庫/価格表示、送料込み比較、実店舗在庫、返品可否を分け、BuyWise、メルカリ、楽天系・価格比較系の公式説明と権限を照合。買い物はしない。"
+}
