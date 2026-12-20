@@ -1,0 +1,117 @@
+{
+  "round": 1628,
+  "checked_at_jst": "2026-12-20T23:10:00+09:00",
+  "base_commit": "2cc2349f943839b4afd326f22a8738ef4d196c1d",
+  "counts": {
+    "reread": 7,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Harvey",
+      "id": "plugin_asdk_app_6aa4a9f42500819195c270ab28582cf5",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa4a9f42500819195c270ab28582cf5?locale=en-US",
+      "body_language": "en",
+      "original_excerpt_en": "All tools are read-only and operate strictly within the authenticated user's Harvey permissions.",
+      "findings_ja": "読み取り専用のVault・法令資料調査。有効ライセンスとMCP管理者設定が必要。提供元本体の日本資料連携をChatGPT利用者で一律利用可としない。",
+      "additional_sources": [
+        "https://www.harvey.ai/platform/knowledge",
+        "https://www.harvey.ai/blog/harvey-partners-with-legalscape-to-bring-japanese-legal-intelligence-to-cross-border-teams",
+        "https://help.harvey.ai/articles/harvey-faq"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Docusign",
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "version": "2.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204?locale=en-US",
+      "body_language": "en",
+      "original_excerpt_en": "Manage contracts from ChatGPT",
+      "findings_ja": "署名依頼の作成・送付、署名待ち/署名済みの照会、契約期限・義務の抽出を区別。提供元は通常の送付に加えウィジェット経由のローカル文書送付を案内。一部のワークフローと契約管理機能はIAM契約が条件。依頼者による送付は受取人の署名意思の代替ではない。関連会話・メモリ共有可能性あり。",
+      "additional_sources": [
+        "https://www.docusign.com/blog/developers/docusign-mcp-server-general-availability",
+        "https://support.docusign.com/s/document-item?_LANG=esxm&bundleId=ug3906200f-95c6-4a6b-90b1-f928c85961c6&language=en_US&topicId=ref42cd09eb-6ce7-4866-89b1-171e4a932feb.html"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Ironclad Contracts",
+      "id": "plugin_asdk_app_69f0f2e2c7708191b18a9940856fa450",
+      "version": "2.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f0f2e2c7708191b18a9940856fa450?locale=en-US",
+      "body_language": "en",
+      "original_excerpt_en": "Contract Search + obligations",
+      "findings_ja": "権限内の契約・作業の検索と義務状態の書き込み。義務管理の状態変更は元の署名済み条文を改訂することではない。Ironclad EditorのAI Assistや別の署名事業者連携にある機能をカードに移さない。関連会話・メモリ共有可能性あり。",
+      "additional_sources": [
+        "https://support.ironcladapp.com/hc/en-us/articles/42273670547095-Obligation-Permissions"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "SignNow",
+      "id": "plugin_asdk_app_69b144385fe481919993cbb4a104b393",
+      "version": "4.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69b144385fe481919993cbb4a104b393?locale=en-US",
+      "body_language": "en",
+      "original_excerpt_en": "Automate eSignature workflows",
+      "findings_ja": "テンプレートからの生成・事前入力、依頼送信、進捗照会、完了済み書類リンク取得は別。提供元は受取人がメール等から自分で署名すると案内。完了リンクの取得は第三者への共有可を意味せず、公開性・有効期間は未確認。関連会話・メモリ共有可能性あり。",
+      "additional_sources": [
+        "https://helpcenter.signnow.com/en/articles/14020270-how-to-connect-signnow-to-chatgpt-and-claude",
+        "https://helpcenter.signnow.com/en/articles/13413727-signing-a-document-you-receive-in-signnow"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "eSignatures.com",
+      "id": "plugin_asdk_app_6a6d64e293e081918e221d70f6494897",
+      "version": "1.0.3",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6d64e293e081918e221d70f6494897",
+      "body_language": "en",
+      "original_excerpt_en": "Draft, send & manage contracts",
+      "findings_ja": "下書き、相手へ署名依頼、送付後の署名前工程における編集、署名済みの履歴を区別。一般MCPの公開署名リンクやテンプレ共同編集招待は追加の外部共有経路であり、下書き作成とは同一でない。公開リンク削除は署名済み契約に影響しないとの提供元説明。任意の法域での効力や署名後文書の上書き可否は断定しない。",
+      "additional_sources": [
+        "https://esignatures.com/docs/mcp"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Legora",
+      "id": "plugin_asdk_app_6a8f4e884cd081a49d91eeabec7efa87",
+      "version": "1.0.1",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8f4e884cd081a49d91eeabec7efa87?locale=en-US",
+      "body_language": "en",
+      "original_excerpt_en": "Legal research with citations",
+      "findings_ja": "利用可能な法域での資料調査と、回答からLegora側へ戻って根拠を確認するリンク。リンクを受け取ることは閲覧権付与ではなく、元文書の編集・公開・署名依頼もカード本文にはない。関連会話・メモリ共有可能性あり。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Rohas Legal AI: Contracts",
+      "id": "plugins_6a759caa01f8819180e5deace8d1de33",
+      "version": "0.2.4",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a759caa01f8819180e5deace8d1de33?locale=id-ID",
+      "body_language": "en",
+      "original_excerpt_en": "Draft, review & negotiate",
+      "findings_ja": "原文は英語、UIはインドネシア語。スキル一覧を展開済み表示で確認。契約・MOUの作成、比較・要約、義務・解除・責任の分析、修正・交渉案を扱う。Read/Writeバッジと外部送付、共同編集、署名機能を同一視しない。データ送信・保持規約はこの表示では未確認。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "ContractPodAi / Leah",
+      "id": null,
+      "version": null,
+      "findings_ja": "提供元の名称移行と自社の契約管理機能は確認。ChatGPT公式の掲載IDと本文は確認できず、メーカーによるGPTモデル採用や別マーケットプレイスの掲載を証拠にしない。",
+      "additional_sources": [
+        "https://leahai.com/contractpodai-has-moved-to-leahai-com"
+      ],
+      "verification_status": "provider_documents_only_directory_body_and_id_unconfirmed"
+    }
+  ],
+  "scope_ja": "公式の公開カードと公開提供元資料のみ。契約原本の読み取り・添付・編集、署名要求・通知や署名はなし。既存の調査ファイルと辞書は変更しない。",
+  "next_resume": "契約検索の次は購買申請・取引先管理・発注書を比較。Coupa・Zip・Ramp Procurement・Procurify等の専用掲載と一般会計掲載を分け、申請下書き、承認、発行・送信、支払を独立に記録。"
+}
