@@ -1,0 +1,80 @@
+{
+  "round": 1553,
+  "checked_at_jst": "2026-12-20T10:40:00+09:00",
+  "base_commit": "ee67f658bd1e5265cc5a8b2c0b1bb2854ab16b89",
+  "counts": {
+    "reread": 2,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Trello",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a20b18a639081918c1b438f8381b27e",
+      "version": "1.0.0",
+      "language": "en",
+      "existing_detail": "inventory/plugin_details/trello_2026-12-07.json",
+      "status": "公式本文再確認・機能未検証",
+      "provider_sources": [
+        "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/"
+      ],
+      "finding": "提供元のMCP機能一覧でTrello Plannerの予定表示、集中時間の作成、カードと予定のリンクを確認。掲載の集中時間確保例は、任意の外部カレンダーや参加者付き会議の予約・招待を意味しない。権限、同期先、実際の書き込みは未検証。既存のTrello IDで照合し、別掲載のAtlassianとは統合しない。"
+    },
+    {
+      "name": "Hive",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a873f48a4b8819195d7c53209f0ddf3?locale=pt-BR",
+      "version": "1.1.1",
+      "language": "en",
+      "existing_detail": "inventory/plugin_details/hive_2026-12-20.json",
+      "status": "公式本文再確認・機能未検証",
+      "finding": "同一IDで英語本文を再確認。ポルトガル語UIと本文言語を区別。外部サービスは設定済みの場合の例であり、接続や請求の支払いが自動で行われるとは限らない。既存記録のみ維持。"
+    },
+    {
+      "name": "OpenProject",
+      "attempted_url": "https://chatgpt.com/plugins/openproject",
+      "status": "提供元MCP資料のみ・公開掲載ID未確認",
+      "provider_sources": [
+        "https://www.openproject.org/docs/release-notes/18-0-0/",
+        "https://www.openproject.org/docs/system-admin-guide/ai/mcp-server/"
+      ],
+      "finding": "OpenProject 18.0ではCommunity版もMCPを利用でき、認証ユーザー権限に応じて作業項目を作成・更新できるとの案内。ChatGPTの公開ディレクトリ掲載とは別の根拠。旧17.8のEnterpriseアドオン表記を18.0に適用しない。"
+    },
+    {
+      "name": "MeisterTask",
+      "attempted_urls": [
+        "https://chatgpt.com/plugins/meistertask",
+        "https://chatgpt.com/apps/meistertask"
+      ],
+      "status": "提供元がディレクトリ掲載を案内・公開本文とID未確認",
+      "provider_sources": [
+        "https://support.meistertask.com/hc/en-us/articles/38528216850962-Connect-MeisterTask-to-ChatGPT"
+      ],
+      "finding": "提供元は掲載からのインストールとMeisterアカウント認可を案内。案内そのものは掲載ID・版番号や実際に使える契約・地域の確認に代えない。"
+    },
+    {
+      "name": "Taskade",
+      "attempted_url": "https://chatgpt.com/plugins/taskade",
+      "status": "提供元のGPT案内のみ・現行プラグイン掲載未確認",
+      "provider_sources": [
+        "https://help.taskade.com/en/articles/8958541-taskade-gpt"
+      ],
+      "finding": "ヘルプでは『GPTを探す』導線から使うTaskade GPT。ページ内のPlugin表記だけで現行のプラグインディレクトリと同一扱いしない。"
+    },
+    {
+      "name": "Teamwork.com",
+      "attempted_urls": [
+        "https://chatgpt.com/plugins/teamwork",
+        "https://chatgpt.com/plugins/teamwork-com"
+      ],
+      "status": "提供元のカスタムMCP案内のみ・公開掲載ID未確認",
+      "provider_sources": [
+        "https://support.teamwork.com/projects/TeamworkAI/connect-chatgpt-teamwork-com-mcp-server"
+      ],
+      "finding": "提供元手順はMCP URLを使ってChatGPTに新しいアプリを作成し、Teamwork.com側のMCP設定とアカウント認可を行う方式。公式提供元の連携だが、公開ディレクトリ掲載の証拠とはしない。"
+    }
+  ],
+  "scope_ja": "公開本文の2件だけを公式本文確認に計上。未確認4候補は詳細ファイルへ追加せず、提供元資料の区別だけを記録。接続、投稿、予定作成、課金、辞書・公開版の変更なし。",
+  "next_resume": "MeisterTaskは提供元から直接掲載IDが得られたときだけ再照合。次は図解・ガント・フローチャート（Mermaid Diagrams、Lucidchart、Miro、Creately、Whimsical）へ。図の描画と実プロジェクト管理、文書共有範囲を区別。"
+}
