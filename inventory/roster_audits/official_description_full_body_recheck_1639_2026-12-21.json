@@ -1,0 +1,137 @@
+{
+  "round": 1639,
+  "checked_at_jst": "2026-12-21T01:00:00+09:00",
+  "base_commit": "1f687d37ac4ea9e61bcc2012e48da6887071de82",
+  "counts": {
+    "reread": 5,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "VideoCallTranslator",
+      "id": "plugin_asdk_app_6aca99dbd5ac8191952d0be9c3013662",
+      "version": "1.0.1",
+      "source_url": "https://chatgpt.com/plugins/videocalltranslator",
+      "body_language": "en",
+      "original_excerpt_en": "Set up translated video calls",
+      "findings_ja": "slugの公式接続先で固有IDを再確認。ChatGPTは2人用部屋を作り、招待用/主催用リンクと残り時間を照会するが、招待を送らず通話に参加しない。ブラウザ側で双方向翻訳音声と字幕、ゲストはアカウント不要、主催者の利用分数を使う。提供元の言語表は日本語・インドネシア語を掲載。提供元は通話自体を保存しないと説明する一方、通訳処理に外部事業者が関与し、予備経路には外部事業者の限定保持条件がある。字幕・発言録はブラウザに残るという説明を、無転送やエンドツーエンド暗号化の保証に広げない。",
+      "additional_sources": [
+        "https://videocalltranslator.com/privacy",
+        "https://videocalltranslator.com/languages",
+        "https://videocalltranslator.com/faq"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "DeepL",
+      "id": "plugin_asdk_app_6a4df46ad864819185a140122a0f835d",
+      "version": "1.0.2",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a4df46ad864819185a140122a0f835d",
+      "body_language": "en",
+      "original_excerpt_en": "Translate text and documents",
+      "findings_ja": "公開カードはテキスト・ファイル・字幕ファイルの翻訳とWrite、OAuth。提供元のDeepL Voiceはオンライン会議の翻訳字幕・翻訳音声を別機能として扱い、主催契約・参加者・旧プランの条件差がある。書類の翻訳対応言語数をライブ音声対応数として扱わない。",
+      "additional_sources": [
+        "https://support.deepl.com/hc/en-us/articles/30123628326812-Who-needs-a-DeepL-Voice-license",
+        "https://support.deepl.com/hc/en-us/articles/16810100955676-About-DeepL-Voice-for-Online-Meetings"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Audio Translator",
+      "id": "plugin_asdk_app_6aecd34012888191b3f1fd035eb1e8fe",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aecd34012888191b3f1fd035eb1e8fe?category=creativity",
+      "body_language": "en",
+      "original_excerpt_en": "Translate recordings by voice",
+      "findings_ja": "最大8分、MegaScenesライブラリに先に保存、チャット添付は渡らない。本人または同意済みの録音を確認後に生成、結果は原本と並んで保存。ライブ通話・発話中の訳・公開とは別。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "BluTranslate",
+      "id": "plugin_asdk_app_6970ff6fa5b08191b55facf19c351371",
+      "version": "2.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6970ff6fa5b08191b55facf19c351371",
+      "body_language": "en",
+      "original_excerpt_en": "Translate PDFs and documents",
+      "findings_ja": "ファイルのアップロード・設定・処理・ダウンロード。会話文の即時翻訳、録音処理、ライブ通訳と区別。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "HeyGen Computer",
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "version": "4.13.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "body_language": "en",
+      "original_excerpt_en": "Create videos, voice & avatars",
+      "findings_ja": "旧4.7.0の掲載IDと同じ。公開本文は素材からの動画/音声吹替、口の同期、字幕と生成クレジットを説明。聞き手に即時訳を流す双方向会議通訳とは別。投稿や予約投稿の記載はあるが、翻訳ファイルの作成から外部公開を推定しない。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Wordly",
+      "source_url": null,
+      "findings_ja": "提供元サービスは会議やイベントのライブ字幕・音声翻訳、事後記録を別に扱う。ChatGPT固有の公開本文・IDは今回確認できず。",
+      "additional_sources": [
+        "https://www.wordly.ai/"
+      ],
+      "verification_status": "official_external_resource_only_directory_body_unconfirmed"
+    },
+    {
+      "name": "KUDO",
+      "source_url": null,
+      "findings_ja": "提供元資料はAIで訳した音声と字幕を届けるプレゼンモードと、字幕のみの会話モード、人の通訳サービスを区別。ChatGPT固有の公開本文・IDは未確認。",
+      "additional_sources": [
+        "https://kudo.ai/solutions/kudo-ai-speech-translator/",
+        "https://kudo.ai/"
+      ],
+      "verification_status": "official_external_resource_only_directory_body_unconfirmed"
+    },
+    {
+      "name": "Interprefy",
+      "source_url": null,
+      "findings_ja": "提供元にAI音声翻訳、文字字幕、人の通訳の案内。会議の音声キャプチャと字幕配信の運用は閲覧型プラグインとは別。ChatGPTカード未確認。",
+      "additional_sources": [
+        "https://www.interprefy.com/solutions/ai-speech-translation",
+        "https://knowledge.interprefy.com/how-do-interprefy-captions-work"
+      ],
+      "verification_status": "official_external_resource_only_directory_body_unconfirmed"
+    },
+    {
+      "name": "DeepL Voice",
+      "source_url": null,
+      "findings_ja": "提供元のオンライン会議向けサービスを確認。ChatGPTで確認済みのDeepL文書翻訳カードとは別。専用ChatGPT掲載本文未確認。",
+      "additional_sources": [
+        "https://support.deepl.com/hc/en-us/articles/30123628326812-Who-needs-a-DeepL-Voice-license",
+        "https://support.deepl.com/hc/en-us/articles/16810100955676-About-DeepL-Voice-for-Online-Meetings"
+      ],
+      "verification_status": "official_external_resource_only_directory_body_unconfirmed"
+    },
+    {
+      "name": "ChatGPT Voice",
+      "findings_ja": "OpenAIの製品機能としてリアルタイム翻訳の例がある。外部の会議ボット、専用プラグインや人の通訳の証拠には使用しない。",
+      "additional_sources": [
+        "https://chatgpt.com/features/voice/"
+      ],
+      "verification_status": "first_party_host_feature_not_directory_plugin"
+    }
+  ],
+  "search_quality_fixtures": [
+    {
+      "query_ja": "インドネシア語の友人と話しながら、日本語の訳を音声で聞きたい",
+      "necessary_evidence": "日本語・インドネシア語の音声対応、双方向の会話中に訳を聴けること。主催者と参加者のアカウント、部屋の作成と招待・通話を分けて案内。",
+      "do_not_count_as_match": [
+        "字幕のみの会話モード",
+        "通話後の録音吹替",
+        "文章/ファイル翻訳",
+        "元の音声を聞けるだけ"
+      ]
+    }
+  ],
+  "scope_ja": "公開本文と公開提供元資料のみ。部屋作成、招待、通話、実音声提供、録音、送信、分数購入、辞書・公開版変更なし。",
+  "next_resume": "多言語会話から語学練習へ。ボイスの発音評価、発音の聞き分け、会話練習、完全な翻訳を別に扱い、ELSA・Speak・BoldVoice・Praktikalなどは公開カード、対応言語、録音と削除、練習支援の範囲を確認。"
+}
