@@ -1,0 +1,78 @@
+{
+  "round": 1571,
+  "checked_at_jst": "2026-12-20T13:40:00+09:00",
+  "base_commit": "ccb7a83a884933f662523a5442983f9ee73beccf",
+  "counts": {
+    "reread": 5,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Citation Checker",
+      "id": "plugin_asdk_app_6abef538e41c8191aec034b885f9742e",
+      "provider": "Sun Ryse Software LLC",
+      "version": "0.1.3",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6abef538e41c8191aec034b885f9742e?locale=id-ID",
+      "existing_detail": "inventory/plugin_details/citation-checker_2026-12-08.json",
+      "status": "公開公式本文再確認・機能未検証",
+      "note": "Crossrefの公開メタデータで論文のDOI・題名の取り違えや、記録のある撤回・訂正を探す。候補最大5件、監査はDOI/題名ペア最大4、各8秒・1MiB。本文未取得、入力は一時的、顧客アカウントと進捗保存なし。接続時に関連チャット・メモリを共有し得るという一般注意は別。撤回の記録なしは学術的な正しさの証明ではない。"
+    },
+    {
+      "name": "CiteCheck",
+      "id": "plugin_asdk_app_6a56967af9c48191aa929457b25c85a4",
+      "provider": "Examp LLC",
+      "version": "1.0.0",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a56967af9c48191aa929457b25c85a4?locale=id-ID",
+      "existing_detail": "inventory/plugin_details/citecheck_2026-12-08.json",
+      "status": "公開公式本文再確認・機能未検証",
+      "note": "米連邦・カリフォルニア・ニューヨークの対象法情報で一次資料の該当箇所や引用記載の有無を検索し、法廷異議の練習も扱う。判例の現在の有効性は判定せず、法律助言でもない。論文のDOI監査に統合しない。"
+    },
+    {
+      "name": "Research & Citations Bibliora",
+      "id": "plugin_asdk_app_6af0a6f64a448191beb9b8e680562102",
+      "provider": "AI Sciences Lab",
+      "version": "1.0.6",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6af0a6f64a448191beb9b8e680562102",
+      "existing_detail": "inventory/plugin_details/research-citations-bibliora_2026-12-18.json",
+      "status": "公開公式本文再確認・機能未検証",
+      "note": "公開学術データベースの検索・引用整形。検索語と識別子を外部の学術サービスへ送信する。提供元はサーバー保存なし、整形済みリストはページアドレスのフラグメントでブラウザーが読むと説明。本文は読まず、メタデータ欠落あり。URLのコピー・共有で内容が移動しないという意味ではない。"
+    },
+    {
+      "name": "Scholar Sidekick",
+      "id": "plugin_asdk_app_6a1cfe08d3a081919ed00f619418c457",
+      "provider": "Mark Lavercombe",
+      "version": "2.0.1",
+      "url": "https://chatgpt.com/plugins/scholar-sidekick?locale=id-ID",
+      "existing_detail": "inventory/plugin_details/scholar-sidekick_2026-12-08.json",
+      "status": "公開公式本文再確認・機能未検証",
+      "note": "文献表は１回最大25件で識別子の実記録（題名・著者など）を照合。撤回、訂正、懸念表明を調べ、個々の識別子を引用書式に整形。カードでは無料・アカウント/APIキー不要。研究結論の再現性や引用箇所の妥当性までは確認しない。"
+    },
+    {
+      "name": "Zotero",
+      "id": "Plugin_a572ec6bf27481919ce6fa6e5651eb7b",
+      "provider": "OpenAI",
+      "version": "0.1.2",
+      "url": "https://chatgpt.com/plugins/zotero?locale=id-ID",
+      "existing_detail": "inventory/plugin_details/zotero_2026-12-08.json",
+      "status": "公開公式本文再確認・機能未検証",
+      "note": "提供元表示OpenAIのCodex用スキル。端末上のZotero蔵書の検索、BibTeX出力、草稿への引用キー挿入、依頼時の索引済み添付テキストの読み取り、新規書誌登録を区別。新規登録には承認と明記。公開データベース横断で一括検証する機能とは別。"
+    },
+    {
+      "name": "Paperpile",
+      "url": "https://paperpile.com/h/agent-plugins-mcp-beta/",
+      "status": "提供元のベータ導入確認・公開ディレクトリID未確認",
+      "note": "スタッフによる登録が必要。ChatGPTデスクトップではCodexモードと記載。蔵書への追加・PDF取得・全文検索が可能とある。旧Plugin紹介・Ask AIでのPDF送信・現行ベータとを同一公開掲載として数えない。"
+    },
+    {
+      "name": "EndNote",
+      "url": "https://endnote.com/",
+      "status": "提供元製品ページ確認・公開ディレクトリID未確認",
+      "note": "EndNote Fusionやブラウザ拡張の存在はChatGPT接続の証拠ではない。"
+    }
+  ],
+  "scope_ja": "公開公式本文を確認。既存記録は保持。接続・個人蔵書や本文の閲覧・書き込み・機能検証はしていない。",
+  "next_resume": "論文検索の上位候補 Consensus、Scite、Undermind、Wiley Scholar Gateway、OpenAlex系を同一IDで照合。検索、引用の支持・反証分類、全文アクセス、学術的妥当性を区別。"
+}
