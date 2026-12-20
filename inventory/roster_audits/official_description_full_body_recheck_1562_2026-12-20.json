@@ -1,0 +1,73 @@
+{
+  "round": 1562,
+  "checked_at_jst": "2026-12-20T12:10:00+09:00",
+  "base_commit": "0b52446c711cadc7abfc131f5e7ba3bc7df9c6d7",
+  "counts": {
+    "reread": 5,
+    "new_detail_files": 2,
+    "first_directory_confirmations": 2,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "AVIF to JPG",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b0a2205d500819184efaa4c2824a7e9",
+      "existing_detail": "inventory/plugin_details/avif-to-jpg_2026-12-07.json",
+      "finding": "寸法は維持。透明部分を指定色で塗り、透過したままのJPEG出力ではない。個別/ZIP出力。"
+    },
+    {
+      "name": "Bulk Image Resizer",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b052905864481919ac2d9e0b5fcfa2c",
+      "existing_detail": "inventory/plugin_details/bulk-image-resizer_2026-12-07.json",
+      "finding": "複数原本を処理し、余白で全体を保つ方法と、中心を切り抜く方法を選べる。透過PNGと白余白JPEGを区別。"
+    },
+    {
+      "name": "HEIC to WebP",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b128df0c43c819193796103bf96c13d",
+      "existing_detail": "inventory/plugin_details/heic-to-webp_2026-12-07.json",
+      "finding": "静止HEIC/HEIFを端末内で変換。見た目の向きと透過を維持するとするが、Live Photo、EXIF温存、変換比の保証は未確認。"
+    },
+    {
+      "name": "Photo Metadata Remover",
+      "provider": "Penova Labs LLC",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/photo-metadata-remover",
+      "detail_path": "inventory/plugin_details/photo-metadata-remover-penova_2026-12-20.json",
+      "finding": "現行slugで公開本文と提供元説明を確認。内部ID・名簿上の対応は未確定。第三者の同名掲載情報を混ぜない。"
+    },
+    {
+      "name": "Image Resizer",
+      "provider": "LINGHAN XU",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/image-resizer",
+      "detail_path": "inventory/plugin_details/image-resizer-linghan-xu_2026-12-20.json",
+      "finding": "現行slugで公開本文と提供元説明を確認。内部ID・名簿上の対応は未確定。第三者の同名掲載情報を混ぜない。"
+    },
+    {
+      "name": "TinyPNG",
+      "attempted_url": "https://chatgpt.com/plugins/tinypng",
+      "status": "公開詳細本文を確認できず保留"
+    },
+    {
+      "name": "Squoosh",
+      "attempted_url": "https://chatgpt.com/plugins/squoosh",
+      "status": "公開詳細本文を確認できず保留"
+    },
+    {
+      "name": "ImageOptim",
+      "attempted_url": "https://chatgpt.com/plugins/imageoptim",
+      "status": "公開詳細本文を確認できず保留"
+    },
+    {
+      "name": "EXIF Viewer",
+      "attempted_url": "https://chatgpt.com/plugins/exif-viewer",
+      "status": "公開詳細本文を確認できず保留"
+    }
+  ],
+  "scope_ja": "公式資料のみ。画像に写る情報の隠し方と、ファイルに埋まった位置・撮影データの削除は別。署名付き画像は対象外。ユーザー画像の解析・送信・加工実行なし。辞書・公開版は変更しない。",
+  "next_resume": "印刷入稿・画像品質の確認へ。JPEG Chroma Sampling Audit、Print Bleed & Crop Marks、Print Preflight、DPI/画像解像度チェッカーなどを確認。解像度の数値変更・実画素、RGB/CMYK・印刷所固有の要件を分ける。"
+}
