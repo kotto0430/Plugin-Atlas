@@ -1,0 +1,71 @@
+{
+  "round": 1604,
+  "checked_at_jst": "2026-12-20T19:10:00+09:00",
+  "base_commit": "d00807ca82479b91dd2ca01cca25b813a3d891e5",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "映画館ガイド | Eigakan Guide",
+      "provider": "Martin Oyama",
+      "version": "1.0.0",
+      "id": null,
+      "status": "official_body_confirmed_numeric_or_opaque_id_unresolved",
+      "source_url": "https://chatgpt.com/plugins/eigakan-guide?locale=ja-JP",
+      "body_language": "en",
+      "original_excerpt_en": "collected schedules, not live seat availability",
+      "findings_ja": "日本の対応映画館の収集済み上映予定を日英で検索し、作品・地域・劇場・日・開始や終了・IMAX等で絞れる。時刻は日本時間。英語音声は原音の英語を確認した対象の字幕上映だけに表示する。英語字幕は別項目で、音声ガイドの根拠ではない。利用元アカウント不要。ライブ空席・座席確保・購入ではなく、変更確認は対象館公式へ。連携時の会話・メモリ共有注意あり。料金、保持、対象の個別劇場は未検証。",
+      "additional_source": "https://eigakanguide.jp/"
+    },
+    {
+      "name": "MyDramaDB",
+      "provider": "MyDramaDB",
+      "version": "0.1.0",
+      "id": null,
+      "status": "reread_existing_slug",
+      "source_url": "https://chatgpt.com/plugins/mydramadb?locale=id-ID",
+      "body_language": "en",
+      "original_excerpt_en": "Subtitle dialogue and transcripts are not provided.",
+      "findings_ja": "公開カタログと承認済みの再要約資料で、ドラマ・出演者・話数・公開情報変更を調べる。視聴進度に合わせるが詳細は各話の根拠次第。セリフや字幕台本は提供しない。プラットフォームへのリンクは自国で配信中という証拠ではない。接続時の会話・メモリ共有への注意あり。"
+    },
+    {
+      "name": "FilmEase",
+      "provider": "Filmease LLC",
+      "version": "2.0.1",
+      "id": "plugin_asdk_app_6a971c59f0148191ad4b99ee35e89fdc",
+      "status": "reread_existing",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a971c59f0148191ad4b99ee35e89fdc?locale=id-ID",
+      "body_language": "en",
+      "original_excerpt_en": "filtered by the streaming services you have",
+      "findings_ja": "好み・気分・使用中のサービスで、作品の推薦と地域別配信先の照会を行う。ポスター・予告編、保存リスト、評価、レビュー、視聴履歴の管理を案内するが、地域別検索は米国以外の具体的な対応国を保証しない。個別作品の日本での再生・日本語解説は未確認。公開検索と個人履歴の管理は別。接続時の関連会話・メモリ共有への注意。"
+    },
+    {
+      "name": "Interestnaut",
+      "provider": "CAT LEE",
+      "version": "1.2.1",
+      "id": "plugin_asdk_app_6a8246417f0c8191acf85a7f6cac08c2",
+      "status": "reread_existing_version_delta",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8246417f0c8191acf85a7f6cac08c2?locale=ja-JP",
+      "body_language": "en",
+      "original_excerpt_en": "With your permission it can also record reactions and ratings",
+      "findings_ja": "7種の作品・クリエイターをタイトルで調べ、反応・1〜10の評価・好みプロフィールから推薦。未視聴で見送った反応を低評価とはしない。同意後にリアクションや評価、保存操作を書き込み、Webやスマホの同アカウントに残る。カードはあらすじと成人向けタイトルを送信しないと説明するが、関連会話・メモリ共有の一般注意や関連データすべての非共有とは別。既存1.2.0、確認した日本語UIは1.2.1、古い英語本文の代替ページは1.1.0。版差だけで新機能は断定しない。料金と保持期間は未検証。"
+    }
+  ],
+  "scope_ja": "同一ID・既存slugが確認できた記録は上書きせず監査に補足。映画館ガイドは公式本文・提供元・公開slugを確認したが固定掲載ID未確定のため新規詳細の件数には含めない。接続・視聴・購入・個人記録更新なし。",
+  "purpose_search_fixtures": [
+    {
+      "query": "明日、日本で英語音声の映画の上映を探したい",
+      "require": "上映地域、映画館、日時、原音/吹替/字幕の区別。音声ガイドには転用しない"
+    },
+    {
+      "query": "視聴済みの話までのあらすじを知りたい",
+      "require": "作品と話数、ネタバレ境界、根拠の有無。完全な字幕や台本を返す機能とみなさない"
+    }
+  ],
+  "next_resume": "次は公開の作品紹介・レビューの情報源と視聴済み記録を分け、Critics Room、KinElo、Flixor、Reverie Moviesを照合。"
+}
