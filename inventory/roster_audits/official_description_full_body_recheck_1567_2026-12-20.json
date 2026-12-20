@@ -1,0 +1,56 @@
+{
+  "round": 1567,
+  "checked_at_jst": "2026-12-20T13:00:00+09:00",
+  "base_commit": "c3b48894e349b184120d96a61d8e728fe02a5f51",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 3,
+    "first_directory_confirmations": 3,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "GitBook",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a576f075ec4819196c203b7049542be",
+      "version": "1.0.0",
+      "detail_path": "inventory/plugin_details/gitbook_2026-12-20.json",
+      "finding": "提供元のFAQは既定で変更リクエストを作り、権限があり明示的に頼んだ場合のみエージェントから公開可と説明。手動レビュー用プレビューと公開済みサイトは別。OAuthまたは個人トークンの説明があり、本人の権限範囲に従う。"
+    },
+    {
+      "name": "Mintlify",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a4d5a687f0881918be3cb8b4b93773d",
+      "version": "1.1.0",
+      "detail_path": "inventory/plugin_details/mintlify_2026-12-20.json",
+      "finding": "現行掲載本文はCodex向けの説明。提供元はChatGPT掲載からもOAuthで組織側の管理MCPに接続できると案内。旧索引のClaude表記・1.0.0で上書きしない。製品一般のCLIデプロイ条件をこの掲載に転用しない。"
+    },
+    {
+      "name": "ReadMe",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa86f7661308191b3aa762342e6197e",
+      "version": "1.1.0",
+      "detail_path": "inventory/plugin_details/readme_2026-12-20.json",
+      "finding": "提供元はChatGPT向けの公開プラグインと、読者が個別サイトのAPI仕様を見たりAPIを呼んだりする別のMCPを区別する。ページ変更・ブランチ準備と公開やAPI実行を同じ操作として記録しない。"
+    },
+    {
+      "name": "Document360",
+      "source_url": "https://chatgpt.com/plugins/document360",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/document360_2026-12-20.json",
+      "finding": "許可ユーザーによる検索、作成・更新、公開・非公開、割当変更を案内。検索と公開操作は別。"
+    },
+    {
+      "name": "Docusaurus",
+      "status": "今回の個別公開本文・IDは未確認。ディレクトリから除外されたとは断定しない。"
+    },
+    {
+      "name": "Fern",
+      "status": "今回の個別公開本文・IDは未確認。ディレクトリから除外されたとは断定しない。"
+    },
+    {
+      "name": "Read the Docs",
+      "status": "今回の個別公開本文・IDは未確認。ディレクトリから除外されたとは断定しない。"
+    }
+  ],
+  "scope_ja": "公開説明の確認のみ。アカウント接続、原稿送信、API呼び出し、変更リクエスト作成、公開を実施していない。辞書・公開版・Terraは変更なし。",
+  "next_resume": "ナレッジ共有とヘルプセンター公開（Helpjuice、Paligo、MadCap、Archbee、Sliteなど）を既存IDと照合。公開読者向け検索、社内限定文書、記事下書き、承認、実公開を区別。"
+}
