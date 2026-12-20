@@ -1,0 +1,55 @@
+{
+  "round": 1583,
+  "checked_at_jst": "2026-12-20T15:40:00+09:00",
+  "base_commit": "1f64c11b56d4fc886fc22778d780cd4ad0459b04",
+  "counts": {
+    "reread": 2,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "Rootly",
+      "id": "plugin_asdk_app_6a6919ef7d188191b49000ca0b86df79",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6919ef7d188191b49000ca0b86df79",
+      "detail": "inventory/plugin_details/rootly_2026-12-20.json",
+      "status": "公式説明確認済み・機能未検証"
+    },
+    {
+      "name": "incident.io",
+      "id": "plugin_asdk_app_6ac3f2cb2b608191b91136b4cf737358",
+      "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac3f2cb2b608191b91136b4cf737358",
+      "version": "1.20261207.599",
+      "existing_detail": "inventory/plugin_details/incident-io_2026-12-20.json",
+      "status": "既存詳細と同名・同版の公式本文確認",
+      "note": "掲載能力はRead/Write。障害調査、当番・エスカレーション、運用手順の作成を説明。指定した相手への実際の呼出しや公開ページの更新条件は本文から確定しない。"
+    },
+    {
+      "name": "Statuspage",
+      "url": "https://support.atlassian.com/statuspage/docs/what-are-the-different-apis-under-statuspage/",
+      "status": "提供元資料のみ・公開ディレクトリID保留",
+      "note": "認証を必要とする管理・更新と、ページ情報の取得APIは別。更新内容によって購読者への通知になる場合あり。"
+    },
+    {
+      "name": "PagerDuty",
+      "url": "https://support.pagerduty.com/main/changelog/may-mcp-announcements",
+      "status": "提供元MCP確認・公式掲載ID未確認",
+      "note": "製品ドキュメントの読取りと実際のアラート操作は別。"
+    },
+    {
+      "name": "Sentry",
+      "url": "https://docs.sentry.io/product/dashboards/sentry-dashboards/ai/mcp/",
+      "status": "提供元MCP確認・公式掲載ID未確認"
+    },
+    {
+      "name": "Better Stack",
+      "url": "https://betterstack.com/docs/mcp/",
+      "status": "提供元MCP確認・公式掲載ID未確認",
+      "note": "Codex等への連携と、ChatGPT公式掲載のIDを区別。"
+    }
+  ],
+  "scope_ja": "公開公式説明だけ確認。接続・当番通知・障害操作・公開ステータスの更新なし。辞書などは未変更。",
+  "next_resume": "開発運用の変更管理・機能フラグに進む。LaunchDarkly、Statsig、Unleash、ConfigCat、GrowthBookの掲載IDと既存記録を照合。実験結果の参照とフラグ変更・配信範囲を区別。"
+}
