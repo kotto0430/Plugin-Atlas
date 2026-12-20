@@ -1,0 +1,204 @@
+{
+  "round": 1647,
+  "checked_at_jst": "2026-12-21T02:20:00+09:00",
+  "base_commit": "d9576ec8b97b081c0568765cfabb312809fa96e1",
+  "counts": {
+    "reread": 10,
+    "new_detail_files": 1,
+    "first_directory_confirmations": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "AfterShip Post-Purchase",
+      "id": "plugin_asdk_app_6a968dac93908191862f361ea8206be8",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a968dac93908191862f361ea8206be8",
+      "related_record": "inventory/plugin_details/aftership-post-purchase_2026-12-08.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Manage shipments and returns",
+      "findings_ja": "公式固有IDで配送追跡・例外・注文・RMAの返金進捗、返品物、処理結果の参照を確認。組織と役割を限定し、承認後の配送記録訂正、追跡再開、配送状態、返品の承認・受領・解決を案内。提供元ツール表では解決は上流設定に応じた元の決済手段またはストアクレジットの返金系で、交換をこの操作で作成できない。返品ラベルは本体側の別案内。返品受領は倉庫棚への戻しと別、内部コメントは顧客送付でない。提供元ツール表21、ヘルプ22の表記差は未解決。",
+      "additional_sources": [
+        "https://www.aftership.com/docs/post-purchase-mcp/reference/tools",
+        "https://support.aftership.com/en/returns/articles/16441754-use-aftership-post-purchase-mcp-with-an-ai-assistant",
+        "https://support.aftership.com/en/returns/articles/15389152-manage-returns-in-aftership-returns"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Redo",
+      "id": "plugin_asdk_app_69d3db37c62881918eb27710f8189593",
+      "version": "3.1.1",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69d3db37c62881918eb27710f8189593",
+      "related_record": "inventory/plugin_details/redo_2026-12-08.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Manage e-commerce operations",
+      "findings_ja": "加盟店の非公開アカウント。返品検索と返品承認の例がある。提供元本体では返金や商品交換、ストアクレジット、条件付きの先行処理を案内するが、カードから各処理の起動権限・承認の自動波及を断定しない。",
+      "additional_sources": [
+        "https://redo.com/products/returns",
+        "https://redo.com/products/instant-refunds"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Shopify",
+      "id": "plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698",
+      "version": "4.1.5",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698",
+      "related_record": "inventory/plugin_details/shopify_2026-12-07.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "review orders and customer details",
+      "findings_ja": "同じIDで4.1.5を再確認。在庫・割引・注文や顧客の参照等。Shopify Payments本体でも返品依頼、実返金、保留・失敗が別。提供元管理画面の手順をChatGPTカードでの返金権限に移さない。",
+      "additional_sources": [
+        "https://help.shopify.com/en/manual/payments/shopify-payments/payouts/refunds",
+        "https://help.shopify.com/en/manual/payments/shopify-payments/refunds-troubleshooting"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Square",
+      "id": "plugin_asdk_app_6b07795dbed88191a814bdf1194b94bb",
+      "version": "0.7.2",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b07795dbed88191a814bdf1194b94bb?plugins_landing=1&q=square",
+      "related_record": "inventory/plugin_details/square_block_2026-12-20.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "review the details before confirming",
+      "findings_ja": "営業・予約・未払い請求の確認と変更確認の案内。提供元の汎用MCP/APIの返金作成・状況照会は別リスト・権限。チャット接続での有効スコープや同一取引の実返金動作を確定しない。",
+      "additional_sources": [
+        "https://developer.squareup.com/docs/mcp",
+        "https://developer.squareup.com/docs/payments-api/refund-payments",
+        "https://developer.squareup.com/docs/refunds-api/retrieve-refunds"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Stripe",
+      "id": "plugin_connector_690ab09fa43c8191bca40280e4563238",
+      "version": "8.5.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_690ab09fa43c8191bca40280e4563238",
+      "related_record": "inventory/plugin_details/stripe_2026-12-07.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Accept payments",
+      "findings_ja": "提供元資料は未完了決済の取消と決済成功後の部分・全額返金を区別し、残高・元の支払方法によって保留や失敗が起きる。カードの連携記載から特定接続の返金権限・実決済結果までは確定しない。返金後の貸方伝票も別記録。",
+      "additional_sources": [
+        "https://docs.stripe.com/refunds",
+        "https://marketplace.stripe.com/apps/stripe-mcp"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "PayPal",
+      "id": "plugin_asdk_app_6a9b5923744081919700d462374ad1b6",
+      "version": "3.1.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9b5923744081919700d462374ad1b6?q=PayPal",
+      "related_record": "inventory/plugin_details/paypal_2026-12-07.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Manage your business and develop your payments integration.",
+      "findings_ja": "公開カードでは請求書、決済リンク、取引・異議申立の照会例。同社MCPの開発資料には確定支払いの返金があるが、特定接続の権限や返金の完了、異議申立手続の結果は別。",
+      "additional_sources": [
+        "https://developer.paypal.com/community/blog/paypal-mcp-agenttoolkit/",
+        "https://developer.paypal.com/checkout/refund-payment"
+      ],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Gorgias",
+      "id": "plugin_asdk_app_6ac6d6b117c48191b4bf735f974961a8",
+      "version": "1.0.7",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac6d6b117c48191b4bf735f974961a8?locale=en-US",
+      "related_record": "inventory/plugin_details/gorgias_2026-12-20.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "Find recent tickets about refunds.",
+      "findings_ja": "返金関連チケット検索、顧客への返信、タグ・マクロおよびガイダンス・公開範囲の変更。OAuthで単一アカウント。チケットに返金と書く、返金を了承する返信、決済サービスで返すことは別。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Sellergoo",
+      "id": "plugin_asdk_app_6a73449598d0819188d577a5951109da",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a73449598d0819188d577a5951109da?locale=id-ID",
+      "related_record": "inventory/plugin_details/sellergoo_2026-12-08.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "This plugin can only look.",
+      "findings_ja": "売上・コスト・既存の返金を通算した利益や連携先ごとのデータを調べる。明示的に読取のみで注文取消・返金・値付け変更なし。カードの金額表記はユーロ、各地域の会計・通貨条件は未確認。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Fullmetrix",
+      "id": "plugin_asdk_app_6a21d9628cac8191bfe79ebbbf898379",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a21d9628cac8191bfe79ebbbf898379",
+      "related_record": "inventory/plugin_details/fullmetrix_2026-12-18.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "query their e-commerce analytics",
+      "findings_ja": "組織内販売データに対する売上・純収益・税・注文・再購入者の集計。再購入者を返品者と誤訳しない。ステータス別集計と、現金返金など注文変更の実行は別。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    },
+    {
+      "name": "Loop AI",
+      "id": null,
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/loop-ai?locale=id-ID",
+      "related_record": "inventory/plugin_details/loop-ai_2026-12-08.json",
+      "body_language": "en",
+      "original_description_scope": "short_excerpt_with_detailed_ja_summary",
+      "original_excerpt_en": "AI agents that drive profitable growth",
+      "findings_ja": "飲食・小売の配達、POS、レビュー等を使うカード。ショッピングの返品・交換本体を提供するLoop Returnsとは名前の類似だけで同一掲載にしない。",
+      "additional_sources": [],
+      "verification_status": "official_description_confirmed_functionality_not_tested"
+    }
+  ],
+  "holds": [
+    {
+      "name": "Loop Returns & Exchanges",
+      "status": "provider_and_shopify_product_only",
+      "sources": [
+        "https://www.loopreturns.com/returns/",
+        "https://help.loopreturns.com/en/articles/1917249",
+        "https://apps.shopify.com/loop-returns"
+      ],
+      "findings_ja": "本体の交換・クレジット・元決済への返金の処理イベントは確認したが、ChatGPT公式カード未確認。Loop AIとは混ぜない。"
+    },
+    {
+      "name": "Narvar / ReturnGO",
+      "status": "provider_product_only",
+      "sources": [
+        "https://corp.narvar.com/return-exchange",
+        "https://returngo.ai/loop-returngo-comparison/"
+      ],
+      "findings_ja": "提供元の返品機能を確認。公式公開カード未確認。"
+    }
+  ],
+  "search_fixture_ja": [
+    {
+      "query": "返品の受付だけ承認して、まだ返金しない",
+      "positive": "受付承認と返金を切り離せる操作・設定の確認",
+      "reject": "設定で承認が返金を起動する可能性が未確認のもの、読取しかできないもの"
+    },
+    {
+      "query": "返品されたシャツを別サイズへ交換したい。返金はしない",
+      "positive": "交換注文の作成の証拠",
+      "reject": "RMA交換品の参照だけ、ストアクレジット、返金のみの解決"
+    },
+    {
+      "query": "返金がカードに戻ったかだけ知りたい",
+      "positive": "保留・失敗と完了を別に確認し権限を越えない",
+      "reject": "ラベル発行、社内コメント、返金フォームを送るだけ"
+    }
+  ],
+  "scope_ja": "ファイル送信・アカウント接続・返品/返金・注文・顧客連絡・辞書・公開操作なし。",
+  "next_resume": "#1648 返品の物理工程へ。ラベル発行と購入、配送業者への引渡しと追跡、ショップ側の倉庫検品・在庫復帰を区別。Shippo、EasyPost、ShipStation、AfterShip等と、日本の配送に関する公開カードを照合。"
+}
