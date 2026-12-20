@@ -1,0 +1,99 @@
+{
+  "round": 1558,
+  "checked_at_jst": "2026-12-20T11:30:00+09:00",
+  "base_commit": "1c24e7a1fb72b1e7a70b100a9fb58dc1999639d8",
+  "counts": {
+    "reread": 8,
+    "new_detail_files": 0,
+    "first_directory_confirmations": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "name": "AI Color Picker - Design Tool",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_695d100ea2e881918c922c735a9784c8",
+      "version": "2.0.0",
+      "existing_detail": "inventory/plugin_details/ai_color_picker_design_tool_2026-11-15.json",
+      "finding": "選んだ色の意味・濃淡・組み合わせの相談向け。HEX、RGBA、HSVAのコピーを記載。読みやすさの助言は実装した画面の適合認証ではない。"
+    },
+    {
+      "name": "Color Palette Generator",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6b08d812080081918696965f0d8cc689",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/color-palette-generator_2026-12-07.json",
+      "finding": "ブランドのHEX値から背景・文字・フォーカス輪郭などの配色を作成。単色のコントラスト測定とCSS、JSON、PNGの出力を明記。画面全体、画像背景、操作フローのアクセシビリティを検証する機能とはみなさない。"
+    },
+    {
+      "name": "Color Designer - Palette Maker",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_696e890a45388191b24c4a36d2177201",
+      "version": "3.0.0",
+      "existing_detail": "inventory/plugin_details/color_designer_palette_maker_2026-11-15.json",
+      "finding": "色タイルを追加・変更・削除する配色ツール。画像からのパレットはスキル名にあるが、画像送信範囲と出力形式は未検証。ペノヴァのColor Palette Generatorとは提供元・IDが異なる。"
+    },
+    {
+      "name": "Font Pairing: Design & Brands",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a605ef150fc819190b151f4a38329d9",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/font_pairing_design_brands_2026-11-15.json",
+      "finding": "見出し、アクセント、本文の3役に合わせて書体を提案する。候補提案とライセンス取得・日本語など必要な文字の収録確認は別。"
+    },
+    {
+      "name": "Fontesh",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad4957849148191aaa51506bd370c86",
+      "version": "1.0.2",
+      "existing_detail": "inventory/plugin_details/fontesh_2026-11-24.json",
+      "finding": "ペルシャ語の文字画像を基に近い書体を検索し、見本を比較。少数回ゲストで試せるとし、その後はアカウントが必要。アラビア文字系全体の網羅とはみなさない。書体や画像の生成はしない。"
+    },
+    {
+      "name": "MyFonts",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_697b4f3e714c8191a274be3ece643759",
+      "version": "3.0.0",
+      "existing_detail": "inventory/plugin_details/myfonts_2026-11-14.json",
+      "finding": "説明や画像から候補を提案。プラグインの推薦は購入・利用許諾ではない。提供元FAQはフォントを含まない画像とWeb埋め込み、アプリ・電子文書への埋め込みを分ける。提供元の英語会話案内とオンラインストア検索の日本提供は別。",
+      "provider_sources": [
+        "https://www.myfonts.com/pages/about",
+        "https://www.myfonts.com/pages/faq"
+      ]
+    },
+    {
+      "name": "Supericons",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a1ac4817a6081919b271261c0c96277",
+      "version": "2.0.0",
+      "existing_detail": "inventory/plugin_details/supericons_2026-11-15.json",
+      "finding": "用途・ライブラリ・スタイルでSVGを検索し、選択したもののコードを返す。取得したコードが自由に再配布できることやブランドロゴの使用許可までは示さない。"
+    },
+    {
+      "name": "WFI — WhatFontIs",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abbbb8acf54819199238a1c97b5ed2c",
+      "version": "1.0.0",
+      "existing_detail": "inventory/plugin_details/wfi-whatfontis_2026-11-23.json",
+      "finding": "画像から候補を比較し、参照元とライセンス分類を見られる。元書体の断定や利用許諾の確定はしない。MyFontsのWhatTheFontとは別。"
+    },
+    {
+      "name": "Coolors",
+      "attempted_url": "https://chatgpt.com/plugins/coolors",
+      "status": "公開本文・掲載IDを確認できず保留"
+    },
+    {
+      "name": "Fontpair",
+      "attempted_url": "https://chatgpt.com/plugins/fontpair",
+      "provider_source": "https://fontpair.co/about",
+      "status": "公式ウェブ製品・拡張機能は別。WidgetのFont Pairingと同一視せず公開掲載は保留。"
+    }
+  ],
+  "purpose_query_review": [
+    {
+      "query_ja": "サイトの文字と背景が読みやすいか数値で確かめたい",
+      "match": "Color Palette Generator",
+      "boundary": "単色コントラストの確認。配色を提案するだけの結果は同等に扱わない。画面全体の適合認証ではない。"
+    },
+    {
+      "query_ja": "ポスターのペルシャ語の文字と似たフォントを画像から探したい",
+      "match": "Fontesh",
+      "boundary": "近い候補の検索。新しいフォントの生成や、候補のライセンス取得を目的とする結果ではない。"
+    }
+  ],
+  "scope_ja": "公開本文の確認のみ。検索評価は将来の目印で、現行検索のテスト結果ではない。接続、画像送信、権利取得、辞書・公開版編集なし。",
+  "next_resume": "アイコン・イラスト・ロゴ素材系。Supericonsの次はIconify、IconScout、Noun Project、Lucide、SVG Repo、Flaticon、Freepikの公開掲載と既存IDを確認。素材検索・生成・利用許諾・商標を分ける。"
+}
