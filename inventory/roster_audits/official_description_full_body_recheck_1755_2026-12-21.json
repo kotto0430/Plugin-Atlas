@@ -1,0 +1,83 @@
+{
+  "round": 1755,
+  "checked_at_jst": "2026-12-21T20:21:00+09:00",
+  "base_commit": "c7aaceaa8d4562d5f757df8b08684fa729be1480",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "counts": {
+    "official_bodies_confirmed": 4,
+    "reread": 3,
+    "first_official_bodies": 1,
+    "new_detail_files": 2,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "official_app_name": "BonjourRATP",
+      "provider": "RATP Smart Systems",
+      "version": "1.0.1",
+      "current_official_plugin_id": "plugin_asdk_app_6a4f53909ec081919b6fd5edf5d33e17",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a4f53909ec081919b6fd5edf5d33e17",
+      "existing_detail_path": "inventory/plugin_details/bonjourratp_2026-12-08.json",
+      "original_description_language": "fr",
+      "description_scope": "公式公開カードの主説明全体を確認。全文転載なし。",
+      "notes_ja": "イル＝ド＝フランスの交通網を乗り継ぎ、運行・工事・障害を反映して候補比較。実際の購入、段差なし経路の保証は主説明にない。"
+    },
+    {
+      "official_app_name": "How Walkable",
+      "provider": "Crunchy OÜ",
+      "version": "1.0.0",
+      "current_official_plugin_id": "plugin_asdk_app_6accc634bcf8819189c1bcaf0e227f0f",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6accc634bcf8819189c1bcaf0e227f0f",
+      "existing_detail_path": "inventory/plugin_details/how-walkable_2026-12-08.json",
+      "original_description_language": "en",
+      "description_scope": "公式公開カードの主説明全体を確認。全文転載なし。",
+      "notes_ja": "地図上の施設と街路密度から徒歩利便性を推定。歩道・坂・安全性・公共交通を採点せず、個々の経路を実際にたどって出した距離でもない。"
+    },
+    {
+      "official_app_name": "Metro MCP",
+      "provider": "Anurag Dhungana",
+      "version": "6.0.0",
+      "current_official_plugin_id": "plugin_asdk_app_6a9078f4d6dc8191be735cc1c2ff45b5",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9078f4d6dc8191be735cc1c2ff45b5",
+      "existing_detail_path": "inventory/plugin_details/metro-mcp_2026-12-08.json",
+      "original_description_language": "en",
+      "description_scope": "公式公開カードの主説明全体を確認。全文転載なし。",
+      "notes_ja": "DC・ニューヨーク市の運行情報とエレベーター障害の読み取り。障害通知と出入口から車両までの無段差保証は別。費用・ログイン・購入は不要と掲載。"
+    },
+    {
+      "official_app_name": "Movably",
+      "provider": "Tarik Davis",
+      "version": "0.2.0",
+      "current_official_plugin_id": "plugin_asdk_app_6aafa33ab3d0819183654e4739171263",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aafa33ab3d0819183654e4739171263",
+      "existing_detail_path": "inventory/plugin_details/movably_2026-12-08.json",
+      "original_description_language": "en",
+      "description_scope": "公式公開カードの主説明全体を確認。全文転載なし。",
+      "notes_ja": "ロンドンのTfL到着・エレベーター停止・段差なし経路、乗降用のスロープやトイレを確認。矛盾・欠落は未検証と表示し、National Railの範囲は限定的。"
+    }
+  ],
+  "detail_addenda": [
+    "inventory/plugin_details/bonjourratp_official_card_addendum_2026-12-21.json",
+    "inventory/plugin_details/how-walkable_official_id_addendum_2026-12-21.json"
+  ],
+  "supplementary_sources": [
+    {
+      "app": "Movably",
+      "source_url": "https://movably.io/privacy/",
+      "notes_ja": "公式方針では所在地・時刻・機能面の希望をホスト型連携経由で処理し必要な問い合わせをTfLへ送る。診断や全会話・自動位置取得を必要としないと説明。エラーログとホストの技術ログは別。"
+    }
+  ],
+  "search_validation_ja": [
+    {
+      "query": "駅から段差なしで移動したい",
+      "criterion": "段差なし項目と設備の未確認表示を持つ経路情報を対象地域で絞る。歩きやすさの推定点やエレベーター停止情報だけでは保証にならない。"
+    },
+    {
+      "query": "駅のエレベーターが今止まっていないか知りたい",
+      "criterion": "対象地域と停止情報の出典・取得時刻を確認し、該当が出ない場合は動いていると断定しない。"
+    }
+  ],
+  "scope_ja": "旧名簿とのID一致は未確認。接続・実住所入力・位置照会・乗車券購入・辞書公開なし。",
+  "next_resume": "交通情報と、実際に通れる経路、予約・購入の区別を別地域の未照合行で確認する。"
+}
