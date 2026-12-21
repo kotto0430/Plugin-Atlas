@@ -1,0 +1,66 @@
+{
+  "round": 1743,
+  "checked_at_jst": "2026-12-21T18:21:00+09:00",
+  "base_commit": "50a49bf76f706d6b34ea25b86c3de9d19ec977ce",
+  "baseline": "inventory/roster_audits/travel_consolidated_through_hold_recheck9_2026-12-09.json",
+  "counts": {
+    "positions_checked": 6,
+    "official_bodies_confirmed": 2,
+    "reread": 0,
+    "new_detail_files": 2,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "official_app_name": "Momego",
+      "provider": "Travelwhiz ltd",
+      "version": "2026.12.1",
+      "current_official_plugin_id": "plugin_asdk_app_6a6a205edb1c8191a4c265e4996aa9b2",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6a205edb1c8191a4c265e4996aa9b2",
+      "historical_roster_candidate": "atlas-pdf-travel-p03r04",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/momego_2026-12-21.json"
+    },
+    {
+      "official_app_name": "TravCozy",
+      "provider": "Vitalii Kozub",
+      "version": "1.1.0",
+      "current_official_plugin_id": "plugin_asdk_app_6a61c7e71c948191bab9d249d1116458",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a61c7e71c948191bab9d249d1116458",
+      "historical_roster_candidate": "atlas-pdf-travel-p04l20",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/travcozy_2026-12-21.json"
+    }
+  ],
+  "holds": [
+    {
+      "app": "Evaneos",
+      "position": "p03L11",
+      "attempted_url": "https://chatgpt.com/plugins/evaneos",
+      "notes_ja": "個別本文を取得できず、同一性未確認。"
+    },
+    {
+      "app": "VIPCars.com",
+      "position": "p04L38",
+      "attempted_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7db3c930808191b645d0c6534c2c3a",
+      "directory_source": "https://chatgpt.com/plugins?category=travel&open_in_app=&trk=article-ssr-frontend-pulse_little-text-block",
+      "notes_ja": "検索索引に同名表示。探索用の第三者索引からの公式リンクも既存の候補URLと一致するが、公式個別本文の直接取得は不可。機能や旧掲載のIDを確定しない。"
+    },
+    {
+      "app": "Simcorner eSIM",
+      "position": "p05L02",
+      "attempted_url": "https://chatgpt.com/plugins/simcorner-esim?locale=id-ID",
+      "directory_source": "https://chatgpt.com/plugins?category=travel&open_in_app=&trk=article-ssr-frontend-pulse_little-text-block",
+      "notes_ja": "索引の同名表示を確認できるが、個別本文は取得できず。提供元のスマホアプリの設定や購入機能をこの掲載に移さない。"
+    },
+    {
+      "app": "Zippy",
+      "position": "p06R12",
+      "attempted_url": "https://chatgpt.com/plugins/zippy?locale=id-ID",
+      "notes_ja": "個別本文を取得できず、同名別サービスを排除できない。"
+    }
+  ],
+  "scope_ja": "第三者索引のリンクは発見経路のみ。件数は公式個別主説明を直接読めたものだけ。旧画像の掲載ID、実動作未検証。接続、ファイル送信、メール転送、予約、辞書・公開版への変更なし。",
+  "next_resume": "旅行の残保留を公式のID付きURL優先で探す。特に交通検索と旅行予約の取込の目的語を分離し、本文が読めない候補は保留のままにする。"
+}
