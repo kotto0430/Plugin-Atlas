@@ -1,0 +1,69 @@
+{
+  "round": 1744,
+  "checked_at_jst": "2026-12-21T18:31:00+09:00",
+  "base_commit": "9395840ef144d837dad0c5fe39ccfcf06761f240",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "baseline": "inventory/roster_audits/travel_consolidated_through_hold_recheck9_2026-12-09.json",
+  "previous_audit": "inventory/roster_audits/official_description_full_body_recheck_1743_2026-12-21.json",
+  "counts": {
+    "positions_checked": 5,
+    "official_bodies_confirmed": 2,
+    "reread": 0,
+    "new_detail_files": 2,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "official_app_name": "Evaneos",
+      "provider": "Evaneos",
+      "version": "2.1.0",
+      "current_official_plugin_id": "plugin_asdk_app_69612510d5288191b6a4174252337e93",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69612510d5288191b6a4174252337e93",
+      "historical_roster_candidate": "atlas-pdf-travel-p03l11",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/evaneos_2026-12-21.json"
+    },
+    {
+      "official_app_name": "Zippy",
+      "provider": "NTimes.AI LLC",
+      "version": "1.0.6",
+      "current_official_plugin_id": "plugin_asdk_app_6ac3aedd1c948191ba3a573d6e647531",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac3aedd1c948191ba3a573d6e647531",
+      "historical_roster_candidate": "atlas-pdf-travel-p06r12",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/zippy-ntimes-ai_2026-12-21.json"
+    }
+  ],
+  "holds": [
+    {
+      "app": "McDreams Hotels",
+      "row": "p03L35",
+      "candidate_url": "https://chatgpt.com/plugins/plugin_asdk_app_698cab1901ec8191b56825a9e3bb69eb",
+      "notes_ja": "外部索引が示すURLを開いたが、公式個別本文なし。URLの識別子を旧行や現行公式IDとして確定しない。"
+    },
+    {
+      "app": "VIPCars.com",
+      "row": "p04L38",
+      "candidate_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7db3c930808191b645d0c6534c2c3a?locale=id-ID",
+      "notes_ja": "別言語のID付き表示でも本文未取得。"
+    },
+    {
+      "app": "Simcorner eSIM",
+      "row": "p05L02",
+      "notes_ja": "公式の旅行索引で同名を引けるが、個別本文を取得できず明示ID未確認。"
+    }
+  ],
+  "search_validation_ja": [
+    {
+      "query": "混雑しない時期に子連れで自然を楽しめる場所を探したい",
+      "criterion": "旅行先提案の候補。運賃・料金比較には使わない。"
+    },
+    {
+      "query": "荷物込みで直行便を比較して予約したい",
+      "criterion": "航空券の検索と条件比較を候補にし、外部へ進むリンクは予約成立と区別する。"
+    }
+  ],
+  "scope_ja": "2件は公式の現行掲載候補。旧画像の行にある名前だけでは同一性を確定せず、名簿カバーに加えない。接続・購入・予約・辞書登録・公開なし。",
+  "next_resume": "残った旅行保留は同じURLを繰り返すよりIDへの新しい導線がある候補を優先。ローカル名簿の機能誤結合監査も続ける。"
+}
