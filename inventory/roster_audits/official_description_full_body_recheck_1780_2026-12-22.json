@@ -1,0 +1,79 @@
+{
+  "round": 1780,
+  "checked_at_jst": "2026-12-22T00:30:00+09:00",
+  "base_commit": "a1d6cb1fed7e519512ab266be97377c045150317",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "counts": {
+    "official_bodies_confirmed": 3,
+    "reread": 3,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "totals": {
+    "official_bodies_today": 13,
+    "new_detail_files_today": 2,
+    "official_bodies_cumulative_including_rereads": 6715
+  },
+  "checks": [
+    {
+      "official_app_name": "Access Yami",
+      "provider": "Transocean Resources Management, Inc.",
+      "version": "1.3.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a07c378ac68819194581cf3cacd1078",
+      "current_official_plugin_id": "plugin_asdk_app_6a07c378ac68819194581cf3cacd1078",
+      "checked_on": "2026-12-22",
+      "original_description_language": "en",
+      "description_scope": "公開カード主説明全体を再確認。保存は独自要約で全文転載なし。",
+      "existing_detail_path": "inventory/plugin_details/access-yami_2026-12-19.json",
+      "notes_ja": "北米向けアジア食品・生活用品の検索、好み判定、商品候補や人気、連携先の実カートへの追加、外部Yamiの決済リンク。Accessの表示名からアクセシビリティ評価や障害支援と分類しない。商品の在庫や配送、価格・手数料・データ保持は未確認。",
+      "verification_status": "公式説明確認。公開サイトへのスキャン実行、ファイル入力、個人情報送信、連携、購入なし。"
+    },
+    {
+      "official_app_name": "Accessibility Repair",
+      "provider": "Guido Cattabianchi",
+      "version": "0.1.1",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abfe09f9cdc8191ae2c139c893d501f",
+      "current_official_plugin_id": "plugin_asdk_app_6abfe09f9cdc8191ae2c139c893d501f",
+      "checked_on": "2026-12-22",
+      "original_description_language": "en",
+      "description_scope": "公開カード主説明全体を再確認。保存は独自要約で全文転載なし。",
+      "existing_detail_path": "inventory/plugin_details/accessibility_repair_2026-12-19.json",
+      "notes_ja": "公開Webの1ページをデスクトップ幅で自動検査しWCAG 2.2 A/AAの項目・件数・根拠・修正候補・副作用を報告。キーボードフォーカス、ダイアログ、ARIA、ズーム、再配置、文字間隔などを指摘できても、実機のモバイル表示、複数画面の行程、実利用の操作と読み順、適合証明ではない。アプリのRead表示と製品名Repairには差があり、報告と実ファイルへの反映を区別。W3Cも自動検査だけでは不十分と説明。",
+      "verification_status": "公式説明確認。公開サイトへのスキャン実行、ファイル入力、個人情報送信、連携、購入なし。"
+    },
+    {
+      "official_app_name": "Speechify",
+      "provider": "Speechify, Inc.",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_694bc5ee1fb88191b40710e2bda75a27",
+      "current_official_plugin_id": "plugin_asdk_app_694bc5ee1fb88191b40710e2bda75a27",
+      "checked_on": "2026-12-22",
+      "original_description_language": "en",
+      "description_scope": "公開カード主説明全体を再確認。保存は独自要約で全文転載なし。",
+      "existing_detail_path": "inventory/plugin_details/speechify_2026-12-17.json",
+      "notes_ja": "PDF、貼り付け記事、ChatGPTの返答の読み上げ、単語の強調、速度変更。カードに50以上の声とウェブ・iOS・Androidの説明があるが、各端末のプラグインの同一機能や対応する日本語音声・料金は本文のみで未確定。PDFの章を要約して聞く例と、全ページを順序どおり読み上げることは別。読みの正確さ、ふりがな、数学記号、図の説明、PDFタグ検証、画面全体のスクリーンリーダー操作を保証しない。",
+      "verification_status": "公式説明確認。公開サイトへのスキャン実行、ファイル入力、個人情報送信、連携、購入なし。"
+    }
+  ],
+  "standards_context": {
+    "url": "https://www.w3.org/WAI/test-evaluate/tools/selecting/",
+    "language": "en",
+    "scope": "W3C WAIの自動測定と手動確認の区別。対象プラグインの性能保証ではない。"
+  },
+  "search_validation_ja": [
+    {
+      "query": "スマホで画面を拡大しても読めるか確認したい",
+      "criterion": "デスクトップの単一ページ自動検査をスマホ実機の読みやすさと同じ扱いにしない。"
+    },
+    {
+      "query": "PDFの図も含めて順番どおり聞きたい",
+      "criterion": "要約の読み上げ、本文の読み上げ、タグ順序・代替説明の検証を分ける。"
+    },
+    {
+      "query": "サイトのアクセシビリティを修正したい",
+      "criterion": "指摘と修正案を返す製品を自動書換えとして紹介せず、Access Yamiは名称だけで候補にしない。"
+    }
+  ],
+  "next": "未照合の日本語OCR、音声、文書の用途候補は読める公式情報を優先。"
+}
