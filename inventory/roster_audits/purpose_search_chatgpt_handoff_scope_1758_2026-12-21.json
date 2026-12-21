@@ -1,0 +1,69 @@
+{
+  "round": 1758,
+  "checked_at_jst": "2026-12-21T20:51:00+09:00",
+  "base_commit": "010502d4e6c3ab0b74f0cace6f467c9fd3d7eee2",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "audit": "purpose_search_chatgpt_handoff_scope",
+  "counts": {
+    "source_revisions_checked": 3,
+    "synthetic_cases": 6,
+    "official_bodies_confirmed": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "source_revisions": [
+    {
+      "branch": "dot/plugin-atlas-research",
+      "ref": "010502d4e6c3ab0b74f0cace6f467c9fd3d7eee2",
+      "index_blob": "27fc7d17ee843cc9e0651a6c2913c06326f3b9db",
+      "source_url": "https://github.com/kotto0430/Plugin-Atlas/blob/010502d4e6c3ab0b74f0cace6f467c9fd3d7eee2/index.html#L169-L185",
+      "same_q_only_handler": true
+    },
+    {
+      "branch": "feature/popular-17-v3-12-20261113",
+      "ref": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+      "index_blob": "27fc7d17ee843cc9e0651a6c2913c06326f3b9db",
+      "source_url": "https://github.com/kotto0430/Plugin-Atlas/blob/4048a0e342d67f3fb705db2f4a6aab4017550dc0/index.html#L169-L185",
+      "same_q_only_handler": true
+    },
+    {
+      "branch": "main",
+      "ref": "a940ba8d605b56224b839c8935dc64fa8f4fb092",
+      "index_blob": "8f94440a3e7e15a5d4fd5ee97be294d22a4a16cf",
+      "source_url": "https://github.com/kotto0430/Plugin-Atlas/blob/a940ba8d605b56224b839c8935dc64fa8f4fb092/index.html#L169-L185",
+      "same_q_only_handler": true
+    }
+  ],
+  "prompt_source_line": 140,
+  "launch_source_line": 184,
+  "copy_source_line": 185,
+  "tests": {
+    "same_display_name_same_url": true,
+    "ordinary_uses_display_name": true,
+    "mercari_special_copy": true,
+    "feature_prompt_override": true,
+    "query_keys_only_q": true,
+    "unknown_id_does_not_open": true,
+    "real_network_calls": 0
+  },
+  "related_records": [
+    "inventory/roster_audits/official_roster_id_crosswalk_2026-12-08.json",
+    "inventory/roster_audits/favorites_collision_recheck_899_2026-12-15.json",
+    "inventory/plugin_details/image-to-video-megascenes_2026-11-23.json",
+    "inventory/plugin_details/image_to_video_fasih_2026-11-15.json"
+  ],
+  "official_app_selection_help": "https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt",
+  "findings_ja": [
+    "3ブランチとも選択中のローカルIDでカードを引くが、移動先はChatGPTのトップで、qには例文の本文だけを入れる。既定の例文は名称の差し込み（Mercariは例外）。用途ボタン由来の例文はそれを上書きする。コピーも例文のみ。",
+    "同名2候補に同じ既定文が使われるテストでは、別IDでも同じURLになった。異なる文章が入る場合も、URLに掲載IDを渡す仕様とは別で、文字列が違うだけではアプリ選択を保証しない。",
+    "OpenAIのガイドは対応する会話の入力欄でアプリを指定する操作を案内。今回の結果はAtlasのURL構築範囲についてであり、ChatGPT側が文面から提案・選択できる条件や、Web・モバイルでの実際の挙動は未確認。"
+  ],
+  "future_acceptance_checks_ja": [
+    "承認されたプレビューで、確定IDの例と旧名簿の仮IDしかない同名例を各1件見る。最初のタップで例文を開く操作か、アプリの公式掲載を開く操作かが判別できること。",
+    "文言案は『依頼文をChatGPTで開く』。コピー操作と送信・接続の注意を維持し、確認済みの厳密な掲載IDがある場合だけ別の公式掲載リンクを検討。同名しか根拠がなければリンクを割り当てない。",
+    "Display Languageという固定英語表示は維持。スマホで別画面へ移った場合も説明が伝わるか、入力欄まで確認して終了。送信、連携、インストール、実データ操作をしない。"
+  ],
+  "scope_ja": "実装の読み取りと最小の模擬計算のみ。外部画面の遷移は実行せず、UI・辞書・翻訳・main・Terra・PR・本番を変更しない。公式本文の確認累計には加えない。",
+  "next_resume": "プレビュー変更は別途の明示承認まで保留。通常調査は既存名簿行の公式IDと現行説明の照合へ戻る。"
+}
