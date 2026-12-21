@@ -1,0 +1,95 @@
+{
+  "round": 1725,
+  "checked_at_jst": "2026-12-21T15:20:00+09:00",
+  "base_commit": "fbb3fc94c5df8d9ce67e5e8e169b49383f20125c",
+  "baseline": "inventory/roster_audits/entertainment_baseline_rows_2026-12-08.csv",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "official_app_name": "Comedy Skits",
+      "provider": "ManyMotions",
+      "version": "1.0.1",
+      "existing_detail_path": "inventory/plugin_details/comedy-skits_2026-12-08.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae334f9ff588191aa9baed610808c1d?locale=en-US",
+      "current_official_plugin_id": "plugin_asdk_app_6ae334f9ff588191aa9baed610808c1d",
+      "positions": [
+        "p05L16",
+        "p05L28"
+      ],
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カード主説明全体を閲覧、全文転載なし。",
+      "notes_ja": "現行ManyMotionsの同名カードは1ID。企画案はアカウント不要、動画生成は確認とサインインが必要。実在人物・実写素材の編集不可。旧台帳2位置のどちらにも確定付与しない。"
+    },
+    {
+      "official_app_name": "Gamechalk Score Keeper",
+      "provider": "Zovo",
+      "version": "1.1.0",
+      "existing_detail_path": "inventory/plugin_details/gamechalk-score-keeper_2026-12-08.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6acb8264df70819194c9ee17a886bab0?locale=en-US",
+      "current_official_plugin_id": "plugin_asdk_app_6acb8264df70819194c9ee17a886bab0",
+      "positions": [
+        "p03R29"
+      ],
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カード主説明全体を閲覧、全文転載なし。",
+      "notes_ja": "2〜12人に対応する採点ツールで、オンライン対戦は非対応と明記。得点は開いた画面内のみ。ダイス集計とダーツのCSVは持ち出せるが参加者間の同期とは別。"
+    },
+    {
+      "official_app_name": "GamesLike",
+      "provider": "GamesLike",
+      "version": "1.0.7",
+      "existing_detail_path": "inventory/plugin_details/gameslike_2026-12-08.json",
+      "source_url": "https://chatgpt.com/plugins/gameslike?locale=en-US",
+      "current_official_plugin_id": null,
+      "positions": [
+        "p04R34"
+      ],
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カード主説明全体を閲覧、全文転載なし。",
+      "notes_ja": "Steam作品を探す。グループ候補の参照には別アクセス、希望リスト変更は明示された書き込み権限。対応機種や所持の不明は不明のまま。推薦結果はオンライン協力可否の保証ではない。"
+    },
+    {
+      "official_app_name": "Impostor Party® Games",
+      "provider": "Impostor Party Games",
+      "version": "1.0.0",
+      "existing_detail_path": "inventory/plugin_details/impostor-party-games_2026-12-08.json",
+      "source_url": "https://chatgpt.com/plugins/impostor-party-games?locale=en-US",
+      "current_official_plugin_id": null,
+      "positions": [
+        "p03R25"
+      ],
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カード主説明全体を閲覧、全文転載なし。",
+      "notes_ja": "3〜20人が同じ1台を順に回して、ゲームカード上で役を見る形式。32言語を掲げるが、カードの主説明から個別言語や読み上げ対応は確定しない。結果共有は遠隔プレイとは別。"
+    }
+  ],
+  "collision": {
+    "name": "Comedy Skits",
+    "positions": [
+      "p05L16",
+      "p05L28"
+    ],
+    "rule": "現行1掲載を旧2位置のどちらにも自動統合しない。同名2箇所が同一か別かは旧IDなしでは決めない。"
+  },
+  "search_validation_ja": [
+    {
+      "query": "離れた友達と3人でオンライン協力ゲームを遊びたい",
+      "criterion": "同じ端末を回す遊び、得点記録、類似作品探しをオンライン協力そのものに分類しない。対応人数、機種、離れた端末での協力の根拠が必要。"
+    }
+  ],
+  "scope_ja": "娯楽台帳の重複名とゲーム用途を監査。プレイ・録画・生成・接続等は未実施。辞書・公開版は変更なし。",
+  "next_resume": "娯楽のプレイ用途から、実際にチャットで遊べるものと外部サービスでプレイする候補の区別を続ける。"
+}
