@@ -1,0 +1,116 @@
+{
+  "round": 1797,
+  "checked_at_jst": "2026-12-22T03:20:00+09:00",
+  "base_commit": "5db36c52bcbffd757503f5e143e3cf9ee2a72eea",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "counts": {
+    "official_bodies_confirmed": 4,
+    "reread": 4,
+    "new_detail_files": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "totals": {
+    "official_bodies_today": 78,
+    "new_detail_files_today": 12,
+    "official_bodies_cumulative_including_rereads": 6780
+  },
+  "checks": [
+    {
+      "name": "AirHelp",
+      "provider": "Alpic",
+      "version": "1.0.1",
+      "source_url": "https://chatgpt.com/plugins/airhelp?locale=id-ID",
+      "prior": "inventory/plugin_details/airhelp_2026-12-08.json",
+      "ui_locale": "id-ID",
+      "description_language": "en",
+      "checked_at_jst": "2026-12-22T03:20:00+09:00",
+      "summary_ja": "遅延・欠航・搭乗拒否や乗り継ぎ失敗について、便の情報から補償対象・見込額を調べ、対象なら請求手続きに進む。カードは上限600ユーロと表示。",
+      "limits_ja": "運賃の払い戻し、手荷物、旅行保険請求、实时の運航状況、宿・車の予約、旅程作成は非対応。見込額は受取額確定ではなく、資格確認と正式な提出・委任・入金を分ける。",
+      "evidence_scope": "公式公開本文・情報欄・接続注記を日本語で要約。全文転載なし。",
+      "data_ja": "接続時に関連チャット・メモリが共有され得るという掲載注記あり。入力や実際の共有・保持は未検証。",
+      "counted": true
+    },
+    {
+      "name": "Akasa Air",
+      "provider": "Akasa Air",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/akasa-air?locale=id-ID",
+      "prior": "inventory/plugin_details/akasa-air_2026-12-08.json",
+      "ui_locale": "id-ID",
+      "description_language": "en",
+      "checked_at_jst": "2026-12-22T03:20:00+09:00",
+      "summary_ja": "自社の国内線・国際線を探し、運航状況を確認し、Webチェックイン手順を案内する。",
+      "limits_ja": "チェックイン手順は完了や搭乗券発行とは別。便変更・航空券購入・返金や補償、運航予告の保証、料金と認証・保持は本文未確認。",
+      "evidence_scope": "公式公開本文・情報欄・接続注記を日本語で要約。全文転載なし。",
+      "data_ja": "接続時に関連チャット・メモリが共有され得るという掲載注記あり。入力や実際の共有・保持は未検証。",
+      "counted": true
+    },
+    {
+      "name": "Travel Advisory",
+      "provider": "Idarity Solutions LLC",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/travel-advisory?locale=id-ID",
+      "prior": "inventory/plugin_details/travel-advisory_2026-12-08.json",
+      "ui_locale": "id-ID",
+      "description_language": "en",
+      "checked_at_jst": "2026-12-22T03:20:00+09:00",
+      "summary_ja": "米国務省の渡航勧告と関連指標を用い、国ごとの警告・安全や健康リスク、統治・自由などの背景を比較し、家族旅行や単独旅行等の違いを説明。日次更新を掲げる。",
+      "limits_ja": "米国政府の公式アプリではなく承認も受けていないと表示。日本の外務省の見解、都市を対象にした個別リスク評価、直近の変化の即時反映、料金は本文で未確認。",
+      "evidence_scope": "公式公開本文・情報欄・接続注記を日本語で要約。全文転載なし。",
+      "data_ja": "接続時に関連チャット・メモリが共有され得るという掲載注記あり。入力や実際の共有・保持は未検証。",
+      "counted": true
+    },
+    {
+      "name": "Is It Safe To Travel?",
+      "provider": "Layer 3 Labs",
+      "version": "2.1.0",
+      "source_url": "https://chatgpt.com/plugins/is-it-safe-to-travel?locale=id-ID",
+      "prior": "inventory/plugin_details/is-it-safe-to-travel_2026-12-08.json",
+      "ui_locale": "id-ID",
+      "description_language": "en",
+      "checked_at_jst": "2026-12-22T03:20:00+09:00",
+      "summary_ja": "国または対応都市から英国FCDO・米国務省の参照可能な渡航助言と公式出典リンクを探す。応答や対象範囲が限られ、取得できない場合は利用不可と表示。",
+      "limits_ja": "都市名で検索できても都市固有の安全判定ではなく、国単位助言には地域例外があり得る。安全保証、予約、緊急対応は非対応。料金・認証は未確認。",
+      "evidence_scope": "公式公開本文・情報欄・接続注記を日本語で要約。全文転載なし。",
+      "data_ja": "接続時に関連チャット・メモリが共有され得るという掲載注記あり。入力や実際の共有・保持は未検証。",
+      "counted": true
+    }
+  ],
+  "provider_sources": [
+    {
+      "url": "https://www.airhelp.com/en-int/blog/how-to-connect-airhelp-to-chatgpt/",
+      "scope": "提供元の2026-09-18案内。見込判定にAirHelpアカウント不要、請求にはアカウントが関係。対応8言語の例に日本語なし。本文はEU・英国・トルコ・サウジ、現行カードはEU・英国・トルコ・ブラジルの取り扱い実績を記載し、表現と時点が違う。双方を足して現行対象国としない。",
+      "language": "en",
+      "checked_at_jst": "2026-12-22T03:20:00+09:00",
+      "counted": false
+    },
+    {
+      "url": "https://www.airhelp.com/en-int/our-fees/",
+      "scope": "国際向け一般料金表。資格確認無料、通常成功手数料35%（VAT込み）、法的手続き、会員、ブラジル等で条件が異なる。カード見込額を手取りや確定額とみなさない。",
+      "language": "en",
+      "checked_at_jst": "2026-12-22T03:20:00+09:00",
+      "counted": false
+    },
+    {
+      "url": "https://www.airhelp.com/en-int/app/",
+      "scope": "別製品のモバイル版は運航追跡をうたうがChatGPT掲載カードは明示的に非対応。",
+      "language": "en",
+      "checked_at_jst": "2026-12-22T03:20:00+09:00",
+      "counted": false
+    }
+  ],
+  "holds": [
+    {
+      "name": "Heymondo",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a033a6b479881919607ad7932d4816d?locale=id-ID",
+      "reason": "公開URLの読み取り本文なし。対象補償や保険手続きの範囲を再確認扱いにしない。",
+      "counted": false
+    }
+  ],
+  "search_validation_ja": [
+    "欠航の補償見込はAirHelp、Akasa便の現在の運航確認はAkasa Air。返金・保険請求はAirHelpに割り当てない。",
+    "現地の公式渡航勧告は出典政府と地域例外を表示。非取得は安全扱いしない。"
+  ],
+  "next": "他の公式IDか版差を優先し、移動の検索と運行通知・手配完了を分ける。辞書保留。"
+}

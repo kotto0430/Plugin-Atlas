@@ -1,0 +1,44 @@
+{
+  "name": "AirHelp",
+  "provider": "Alpic",
+  "version": "1.0.1",
+  "source_url": "https://chatgpt.com/plugins/airhelp?locale=id-ID",
+  "prior": "inventory/plugin_details/airhelp_2026-12-08.json",
+  "ui_locale": "id-ID",
+  "description_language": "en",
+  "checked_at_jst": "2026-12-22T03:20:00+09:00",
+  "summary_ja": "遅延・欠航・搭乗拒否や乗り継ぎ失敗について、便の情報から補償対象・見込額を調べ、対象なら請求手続きに進む。カードは上限600ユーロと表示。",
+  "limits_ja": "運賃の払い戻し、手荷物、旅行保険請求、实时の運航状況、宿・車の予約、旅程作成は非対応。見込額は受取額確定ではなく、資格確認と正式な提出・委任・入金を分ける。",
+  "evidence_scope": "公式公開本文・情報欄・接続注記を日本語で要約。全文転載なし。",
+  "data_ja": "接続時に関連チャット・メモリが共有され得るという掲載注記あり。入力や実際の共有・保持は未検証。",
+  "counted": true,
+  "sources": [
+    {
+      "url": "https://www.airhelp.com/en-int/blog/how-to-connect-airhelp-to-chatgpt/",
+      "scope": "提供元の2026-09-18案内。見込判定にAirHelpアカウント不要、請求にはアカウントが関係。対応8言語の例に日本語なし。本文はEU・英国・トルコ・サウジ、現行カードはEU・英国・トルコ・ブラジルの取り扱い実績を記載し、表現と時点が違う。双方を足して現行対象国としない。",
+      "language": "en",
+      "checked_at_jst": "2026-12-22T03:20:00+09:00",
+      "counted": false
+    },
+    {
+      "url": "https://www.airhelp.com/en-int/our-fees/",
+      "scope": "国際向け一般料金表。資格確認無料、通常成功手数料35%（VAT込み）、法的手続き、会員、ブラジル等で条件が異なる。カード見込額を手取りや確定額とみなさない。",
+      "language": "en",
+      "checked_at_jst": "2026-12-22T03:20:00+09:00",
+      "counted": false
+    },
+    {
+      "url": "https://www.airhelp.com/en-int/app/",
+      "scope": "別製品のモバイル版は運航追跡をうたうがChatGPT掲載カードは明示的に非対応。",
+      "language": "en",
+      "checked_at_jst": "2026-12-22T03:20:00+09:00",
+      "counted": false
+    }
+  ],
+  "scope_variance_ja": "現在のChatGPT側の対象制度、適用料金、アカウントが必要になる段階、正式申請と支払いの流れは実地で未確認。実便・個人情報を送信しない。",
+  "legacy_status": "旧掲載IDとの同一性未確定",
+  "verification_status": [
+    "公式説明確認済み",
+    "機能未検証"
+  ]
+}
