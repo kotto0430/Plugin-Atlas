@@ -1,0 +1,98 @@
+{
+  "round": 1756,
+  "checked_at_jst": "2026-12-21T20:31:00+09:00",
+  "base_commit": "94e02c08af6a3045eb06828ceb86255b7b6bcedd",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "counts": {
+    "official_bodies_confirmed": 5,
+    "reread": 5,
+    "new_detail_files": 2,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "official_app_name": "Direct Ferries",
+      "provider": "Direct Ferries Ltd",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69ea47b12e148191b170d295c4f98ba4",
+      "current_official_plugin_id": "plugin_asdk_app_69ea47b12e148191b170d295c4f98ba4",
+      "existing_detail_path": "inventory/plugin_details/direct-ferries_2026-12-08.json",
+      "original_description_language": "en",
+      "description_scope": "公式公開カードの主説明を最後まで確認。全文転載なし。",
+      "notes_ja": "4,000超の横断便をリアルタイムの料金と空きで比較する説明。車を伴う検索例はあるが、チャットから離れず決済や予約成立までできるかは本文で区別できない。"
+    },
+    {
+      "official_app_name": "Ferryhopper",
+      "provider": "Ferryhopper S.A.",
+      "version": "4.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_699d99b7c5ac81919ee04058aca52378",
+      "current_official_plugin_id": "plugin_asdk_app_699d99b7c5ac81919ee04058aca52378",
+      "existing_detail_path": "inventory/plugin_details/ferryhopper_2026-12-08.json",
+      "original_description_language": "en",
+      "description_scope": "公式公開カードの主説明を最後まで確認。全文転載なし。",
+      "notes_ja": "欧州・地中海の港、直行便、往復や島巡りを案内。最大5区間、料金目安、客室・車・ペット等の区間別の可否や欠航等を表示。予約はFerryhopperの外部サイト。"
+    },
+    {
+      "official_app_name": "Eurostar",
+      "provider": "Eurostar",
+      "version": "1.1.0",
+      "source_url": "https://chatgpt.com/plugins/eurostar",
+      "current_official_plugin_id": null,
+      "existing_detail_path": "inventory/plugin_details/eurostar_2026-12-08.json",
+      "original_description_language": "en",
+      "description_scope": "公式公開カードの主説明を最後まで確認。全文転載なし。",
+      "notes_ja": "冒頭にはチャットから離れず予約できるように読める案内がある一方、手順はEurostar.comの旅程入り買い物かごへの遷移を明記。空席・運賃選択を予約・決済の成立とみなさない。"
+    },
+    {
+      "official_app_name": "TrainPal",
+      "provider": "trainpal",
+      "version": "2.0.0",
+      "source_url": "https://chatgpt.com/plugins/trainpal",
+      "current_official_plugin_id": null,
+      "existing_detail_path": "inventory/plugin_details/trainpal_2026-12-08.json",
+      "original_description_language": "en",
+      "description_scope": "公式公開カードの主説明を最後まで確認。全文転載なし。",
+      "notes_ja": "英国と欧州の列車、発着・所要時間・乗継、表示できる場合の料金を比較。詳細・次の手順はTrainPal。価格の必ずの表示や、チャット内の購入完了は未確認。"
+    },
+    {
+      "official_app_name": "12Go",
+      "provider": "12Go Asia Pte. Ltd",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/12go",
+      "current_official_plugin_id": null,
+      "existing_detail_path": "inventory/plugin_details/12go_2026-12-08.json",
+      "original_description_language": "en",
+      "description_scope": "公式公開カードの主説明を最後まで確認。全文転載なし。",
+      "notes_ja": "バス・フェリー・鉄道・航空等を比較し、通貨・時刻・金額などで絞る。提供元のアプリ紹介ではアジアの移動に関して、予約完了は12Goの外部プラットフォームと明記。複数交通手段の候補が一括発券されるとは推定しない。"
+    }
+  ],
+  "detail_addenda": [
+    "inventory/plugin_details/direct-ferries_official_id_addendum_2026-12-21.json",
+    "inventory/plugin_details/ferryhopper_official_id_addendum_2026-12-21.json"
+  ],
+  "scope_differences": [
+    {
+      "name": "Eurostar",
+      "source_url": "https://chatgpt.com/plugins/eurostar",
+      "excerpts": [
+        "without leaving your chat",
+        "pre-loaded in the basket"
+      ],
+      "note_ja": "同一カードの冒頭と予約手順で、チャット内に残る範囲が異なるように読める。決済は外部導線の説明で、操作は未検証。"
+    },
+    {
+      "name": "12Go",
+      "source_url": "https://12go.asia/en/12Go-ChatGPT-App",
+      "note_ja": "提供元は候補選択後に12Goで予約を完了すると明記。チャットで経路を見つけたことと発券を区別。"
+    }
+  ],
+  "search_validation_ja": [
+    {
+      "query": "犬と車を乗せてフェリーで島を回りたい",
+      "criterion": "各区間で車とペットの可否を別々に確認できる候補を検討し、表示と予約・乗船確約を分ける。"
+    }
+  ],
+  "scope_ja": "現行のIDが読めた2件のみ追補し、旧行の明示IDの同一性は未確定。行程・乗客データの入力、接続、予約、支払い、辞書登録なし。",
+  "next_resume": "旧名簿側の確定候補や、公開説明で予約済みと誤解されやすい表示の監査を続ける。"
+}
