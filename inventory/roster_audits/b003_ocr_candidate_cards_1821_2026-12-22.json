@@ -1,0 +1,92 @@
+{
+  "round": 1821,
+  "checked_at_jst": "2026-12-22T07:20:00+09:00",
+  "base_commit": "c516add21e4b8bb3e98f972b942e4c4700260ea4",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "baseline": "inventory/roster_audits/productivity_b003_baseline_2026-12-09.json",
+  "counts": {
+    "official_bodies_confirmed": 2,
+    "reread": 1,
+    "new_detail_files": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0,
+    "visual_transcriptions_changed": 0,
+    "unresolved_rows_sampled": 4
+  },
+  "totals": {
+    "official_bodies_today": 147,
+    "new_detail_files_today": 44,
+    "official_bodies_cumulative_including_rereads": 6849
+  },
+  "checks": [
+    {
+      "name": "SavedIt",
+      "provider": "Tanmay Gupta",
+      "version": "2.1.0",
+      "official_id": "plugin_asdk_app_6a598a82752c819184971ffbaa72bb52",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a598a82752c819184971ffbaa72bb52?locale=id-ID",
+      "checked_at_jst": "2026-12-22T07:20:00+09:00",
+      "body_language": "en",
+      "ui_locale": "id-ID",
+      "historical_image": {
+        "row_id": "p06R03",
+        "path": "inventory/B003_verified/evidence/page-06.png",
+        "ocr_raw": "Savedit",
+        "historical_id_confirmed": false,
+        "image_reinspected": false,
+        "transcription_changed": false
+      },
+      "summary_ja": "保存した動画・レシピ・記事から必要な内容を読み、説明や手順の案内を行い、別の対応AIでも開けるノートを保存する。SavedItはiPhone・Android・Webを案内。",
+      "limits_ja": "必要な保存物だけ読むとカードにあり、保存・変更・共有・削除は許可を得ると説明。SavedItから切断可能。接続時にChatGPTが関連チャットやメモリを共有する場合がある。動画文字起こしは提供元が取得できる場合とし、あらゆる動画を読める・他AIへ無条件に公開すると解釈しない。料金・地域・個別データ保持は未確認。",
+      "body_scope_ja": "公開主説明の表示範囲を末尾まで確認。転載せず、接続・書込・共有・実動作検証なし。",
+      "counted": true,
+      "provider_sources": [
+        "https://saveditapp.com/docs/ai/setup",
+        "https://saveditapp.com/agents/details"
+      ],
+      "candidate_note_ja": "提供元が固定公式IDへリンク。現在の表記に大文字Iがあるが、旧画像の文字形や名称を置換しない。"
+    },
+    {
+      "name": "RemindMeIQ",
+      "provider": "Layer3Labs",
+      "version": "1.0.0",
+      "official_id": "plugin_asdk_app_69c991514d148191b4d47d358450eac0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69c991514d148191b4d47d358450eac0?locale=id-ID",
+      "checked_at_jst": "2026-12-22T07:20:00+09:00",
+      "body_language": "en",
+      "ui_locale": "id-ID",
+      "historical_image": {
+        "row_id": "p04R21",
+        "path": "inventory/B003_verified/evidence/page-04.png",
+        "ocr_raw": "RemindMelQ",
+        "historical_id_confirmed": false,
+        "image_reinspected": false,
+        "transcription_changed": false
+      },
+      "summary_ja": "日常タスクをリマインダーにし、優先度・分類・繰り返しを設定。ポイント・レベル・達成状況で進捗を管理する。",
+      "limits_ja": "通知チャネル、バックグラウンド通知の到達、端末・タイムゾーン間の同期、外部カレンダーへの書込み、料金・地域・保存期間は本文未確認。接続時に関連チャット・メモリの共有可能性あり。",
+      "body_scope_ja": "公開主説明の表示範囲を末尾まで確認。転載せず、接続・書込・共有・実動作検証なし。",
+      "counted": true,
+      "prior": "inventory/plugin_details/remindmeiq_2026-12-20.json",
+      "candidate_note_ja": "公式固定IDの表示はRemindMeIQ。旧画像転記のl/Iを変更する根拠としては使用せず、候補として記す。"
+    }
+  ],
+  "holds": [
+    {
+      "row_id": "p07L04",
+      "ocr_raw": "elgreja",
+      "name_hint": "eIgreja",
+      "candidate_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5ebcb956c88191af6b675e5022fd74",
+      "note_ja": "公開の索引から候補URLに到達。固定URLで初回は読込画面、言語別3経路で可読本文なし。名前やIDは一次本文で照合できず。候補の綴りを採用しない。",
+      "counted": false
+    },
+    {
+      "row_id": "p14L38",
+      "ocr_raw": "Chiedi a Lea...",
+      "provider_url": "https://leansoftware.it/termini-servizio/",
+      "note_ja": "提供元規約の検索表示にChiedi a LeaのChatGPTでの利用説明が出る。規約本文はツールで取得不可であり個別公式カード本文・ID・省略記号が表示名の一部かは保留。",
+      "counted": false
+    }
+  ],
+  "next": "旧画像のI/l推測補正、記号列の正規化、自動登録を行わない。次回はB003の確実な読める名簿行から、未検証の現在カードを優先。辞書を保留。"
+}
