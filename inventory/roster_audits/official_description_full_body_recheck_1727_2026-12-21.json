@@ -1,0 +1,96 @@
+{
+  "round": 1727,
+  "checked_at_jst": "2026-12-21T15:40:00+09:00",
+  "base_commit": "e1ff9479d94dc8c704034bf3137191bda4da1514",
+  "baseline": "inventory/roster_audits/entertainment_baseline_rows_2026-12-08.csv",
+  "counts": {
+    "reread": 5,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "official_app_name": "Fever Event Discovery",
+      "provider": "Fever",
+      "version": "1.0.0",
+      "position": "p02R01",
+      "existing_detail_path": "inventory/plugin_details/fever-event-discovery_2026-12-08.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69cbe34102fc819188af6e0df6aec880?locale=en-US",
+      "current_official_plugin_id": "plugin_asdk_app_69cbe34102fc819188af6e0df6aec880",
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カード主説明全体を確認。全文転載なし。",
+      "notes_ja": "都市・日付・種類・距離・価格などで検索比較。世界向けとの説明から全都市の網羅や購入・予約の成立は導けない。"
+    },
+    {
+      "official_app_name": "GoTickets",
+      "provider": "GoTickets",
+      "version": "1.0.0",
+      "position": "p03L19",
+      "existing_detail_path": "inventory/plugin_details/gotickets_2026-12-08.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab68d6e8c188191b7291dfe322ce6af?locale=en-US",
+      "current_official_plugin_id": "plugin_asdk_app_6ab68d6e8c188191b7291dfe322ce6af",
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カード主説明全体を確認。全文転載なし。",
+      "notes_ja": "手数料込みと案内する掲載価格のほか席、アクセシビリティ、引渡し方法を比較し、外部決済に進むURLを返す。個別席の利用条件や決済の成立とは別。"
+    },
+    {
+      "official_app_name": "Ticketbox.vn",
+      "provider": "Ticketbox",
+      "version": "1.0.0",
+      "position": "p02L06",
+      "existing_detail_path": "inventory/plugin_details/ticketbox-vn_2026-12-08.json",
+      "source_url": "https://chatgpt.com/plugins/ticketbox-vn?locale=en-US",
+      "current_official_plugin_id": null,
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カード主説明全体を確認。全文転載なし。",
+      "notes_ja": "ベトナムの催しを検索。越語・英語。購入先は外部のticketbox.vnで、掲載価格と最終支払額や手数料までは一致確認していない。"
+    },
+    {
+      "official_app_name": "Wix Events Discovery",
+      "provider": "Wix",
+      "version": "1.0.0",
+      "position": "p03R02",
+      "existing_detail_path": "inventory/plugin_details/wix-events-discovery_2026-12-08.json",
+      "source_url": "https://chatgpt.com/plugins/wix-events-discovery?locale=en-US",
+      "current_official_plugin_id": null,
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カード主説明全体を確認。全文転載なし。",
+      "notes_ja": "Wix主催者サイトの対面催し中心。表示額には税・手数料が含まれない場合がある。予約・購入は行わず主催者ページに進む。成人限定は対象外、オンラインのみは不確実。"
+    },
+    {
+      "official_app_name": "Eventbrite",
+      "provider": "Eventbrite",
+      "version": "2.0.0",
+      "position": "p01L11",
+      "existing_detail_path": "inventory/plugin_details/eventbrite_2026-12-08.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a0da0b7e3bc81918024f32099b2405b",
+      "current_official_plugin_id": "plugin_asdk_app_6a0da0b7e3bc81918024f32099b2405b",
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カード主説明全体を確認。全文転載なし。",
+      "notes_ja": "場所、日付、会場、価格と催しへのリンク。購入・予約成立は本文に記載なし。名称URLと既存IDのカードでは主説明が同じなので重複計上しない。"
+    }
+  ],
+  "search_validation_ja": [
+    {
+      "query": "手数料込みの値段でイベントを探したい",
+      "criterion": "税や手数料が含まれない可能性のある表示額と、手数料込みとして案内される掲載額を比較時に区別。どちらも確定した支払額とはみなさない。"
+    },
+    {
+      "query": "車いすで行ける席を予約したい",
+      "criterion": "アクセシビリティ項目での比較は予約の成立や個別席の適合確認に置き換えない。"
+    }
+  ],
+  "scope_ja": "娯楽台帳5位置の現行公式本文を確認。実際の会場、空き、価格、支払い、予約は調査していない。既存記録・辞書・公開版に変更なし。",
+  "next_resume": "イベント発見とは別に、通知や日程予約で第三者に届く操作がある候補を比較する。"
+}
