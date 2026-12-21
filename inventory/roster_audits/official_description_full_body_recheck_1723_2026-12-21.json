@@ -1,0 +1,82 @@
+{
+  "round": 1723,
+  "checked_at_jst": "2026-12-21T15:00:00+09:00",
+  "base_commit": "3a690e70f2b6991567ac80d62428aad210ea021e",
+  "baseline": "inventory/roster_audits/entertainment_baseline_rows_2026-12-08.csv",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "position": "p01R15",
+      "official_app_name": "Movie Pick",
+      "provider": "Artem Breineng",
+      "version": "2.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69433950f9308191b3537d4cacf1e23f",
+      "current_official_plugin_id": "plugin_asdk_app_69433950f9308191b3537d4cacf1e23f",
+      "existing_detail_path": "inventory/plugin_details/movie-pick_2026-12-08.json",
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カード主説明全体を確認。全文転載なし。",
+      "notes_ja": "SNS動画のURLから登場映画を候補として探し、好みの推薦や視聴評価、見たい作品を管理。動画そのもののダウンロード、視聴先、提供地域の確認とは別。"
+    },
+    {
+      "position": "p04L34",
+      "official_app_name": "GoodWatch",
+      "provider": "GoodWatch",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/goodwatch",
+      "current_official_plugin_id": null,
+      "existing_detail_path": "inventory/plugin_details/goodwatch_2026-12-08.json",
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カード主説明全体を確認。全文転載なし。",
+      "notes_ja": "国・選択サービス・情報鮮度で変化する配信情報を案内し、未知は未知。読み取り専用が選べる。5作品の共有リストは公開またはリンク所持者向けで、自分用の視聴記録とは別。再生は外部。"
+    },
+    {
+      "position": "p04R16",
+      "official_app_name": "O'Hara Where to Watch",
+      "provider": "Brad O'Hara",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac25f2c3fe48191aae6db2c73d49740?locale=en-US",
+      "current_official_plugin_id": "plugin_asdk_app_6ac25f2c3fe48191aae6db2c73d49740",
+      "existing_detail_path": "inventory/plugin_details/ohara-where-to-watch_2026-12-08.json",
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カード主説明全体を確認。全文転載なし。",
+      "notes_ja": "米・英・加のみを本文に明記。Watchmode由来の配信・無料・レンタル・購入候補と対応するリンク。推薦、再生、ダウンロード、配信アカウントへのアクセスはない。日本の配信確認には流用しない。"
+    },
+    {
+      "position": "p02R19",
+      "official_app_name": "CineOS",
+      "provider": "CineOS",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a60a513907881919ca0e120f0963692?locale=en-US",
+      "current_official_plugin_id": "plugin_asdk_app_6a60a513907881919ca0e120f0963692",
+      "existing_detail_path": "inventory/plugin_details/cineos_2026-12-20.json",
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カード主説明全体を確認。全文転載なし。",
+      "notes_ja": "英国の劇場上映と予約先リンク。配信、実予約、音声ガイドや字幕の有無とは別。名称スラッグで本文が出なくても確認できた現行IDを候補参照として残す。"
+    }
+  ],
+  "holds": [
+    {
+      "position": "p01L30",
+      "name": "Movie Find: Film Lookup+Search",
+      "status": "similar_candidate_not_merged",
+      "attempted_name_url": "https://chatgpt.com/plugins/movie-find-film-lookup-search",
+      "separate_existing_candidate_detail": "inventory/plugin_details/moviefind_maxim_dubovitsky_2026-12-20.json",
+      "notes_ja": "名称URLでは本文未取得。別表記のMovieFindの既存詳細があるが、旧行のIDや提供元を確認できないため同一扱いしない。"
+    }
+  ],
+  "scope_ja": "娯楽台帳5位置を精査。おすすめ、配信先、劇場時刻、予約の成立、音声ガイドは別。映画の実際の配信や購入・予約は調査対象外。既存データ、辞書・公開版は変更なし。",
+  "next_resume": "映画・視聴候補のうち国や配信種別が曖昧な別行を検証、または娯楽カテゴリの同名候補へ移る。"
+}
