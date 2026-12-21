@@ -1,0 +1,86 @@
+{
+  "round": 1737,
+  "checked_at_jst": "2026-12-21T17:20:00+09:00",
+  "base_commit": "c01274b995dd73ba4e44c80d3d6639c729c3b1d5",
+  "baseline": "inventory/roster_audits/finance_consolidated_through_recheck27_2026-12-09.json",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "official_app_name": "PayPal",
+      "provider": "PayPal, Inc.",
+      "version": "3.1.0",
+      "position": "p01L21",
+      "existing_detail_path": "inventory/plugin_details/paypal_2026-12-07.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9b5923744081919700d462374ad1b6?q=PayPal",
+      "current_official_plugin_id": "plugin_asdk_app_6a9b5923744081919700d462374ad1b6",
+      "known_working_roster_id_match": false,
+      "historical_image_id_recovered": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公式公開カード主説明全体を確認、全文転載なし。",
+      "notes_ja": "請求書や決済リンクの作成例、取引・紛争・請求状況を調べる例。作成やリンク取得は、顧客への送信、入金、返金が行われた証拠ではない。"
+    },
+    {
+      "official_app_name": "Stripe",
+      "provider": "Stripe",
+      "version": "8.5.0",
+      "position": "p01L03",
+      "existing_detail_path": "inventory/plugin_details/stripe_2026-12-07.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_690ab09fa43c8191bca40280e4563238",
+      "current_official_plugin_id": "plugin_connector_690ab09fa43c8191bca40280e4563238",
+      "known_working_roster_id_match": true,
+      "historical_image_id_recovered": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公式公開カード主説明全体を確認、全文転載なし。",
+      "notes_ja": "事業の決済・収益化の実装支援、顧客や売れ筋の確認例。名称やStripe Payスキルの表示だけで、現在のアカウント権限で個別の決済・返金が実行可能とは断定しない。"
+    },
+    {
+      "official_app_name": "Intuit QuickBooks",
+      "provider": "Intuit QuickBooks",
+      "version": "6.0.8",
+      "position": null,
+      "existing_detail_path": "inventory/plugin_details/intuit_quickbooks_2026-12-20.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_697aea3231288191b28a0061066e51bd",
+      "current_official_plugin_id": "plugin_asdk_app_697aea3231288191b28a0061066e51bd",
+      "known_working_roster_id_match": false,
+      "historical_image_id_recovered": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公式公開カード主説明全体を確認、全文転載なし。",
+      "notes_ja": "損益、資金繰り、売掛・買掛や接続企業間の集約と、請求・見積・支払い等の管理を掲げる。見直し用請求書の作成例を、顧客送信や支払い成立と同一視しない。"
+    },
+    {
+      "official_app_name": "Invoice Master",
+      "provider": "Enrique Moreno Tent",
+      "version": "1.1.0",
+      "position": null,
+      "existing_detail_path": "inventory/plugin_details/invoice-master_2026-12-21.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6af3682b43808191a14c66688e8decc9",
+      "current_official_plugin_id": "plugin_asdk_app_6af3682b43808191a14c66688e8decc9",
+      "known_working_roster_id_match": false,
+      "historical_image_id_recovered": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公式公開カード主説明全体を確認、全文転載なし。",
+      "notes_ja": "Premiumの売掛レポートを利用できる1組織へ拡張読み取り。実際に記録された受取金額と請求金額を分け、通貨別に保持。書き込み操作や入金の実行ではない。"
+    }
+  ],
+  "search_validation_ja": [
+    {
+      "query": "先月請求した額ではなく、実際に入金された額を確認したい",
+      "criterion": "請求書総額と記録済み入金、未収残高を分ける。通貨を勝手に足し合わせず、支払いリンクの作成や請求書発行で入金扱いにしない。"
+    },
+    {
+      "query": "請求書の案だけ作って、先方にはまだ送らない",
+      "criterion": "案や記録の作成と送付・請求・回収を分離。送信なしの保証は表示される操作条件で確認する。"
+    }
+  ],
+  "scope_ja": "既存詳細4件の境界を比較。利用者の記録を読まず、資金・請求書・顧客データの操作は未実施。辞書・公開版に変更なし。",
+  "next_resume": "決済文脈の他候補で地域違いの同名カード、請求書の書き出しと電子送達などを区別する。"
+}
