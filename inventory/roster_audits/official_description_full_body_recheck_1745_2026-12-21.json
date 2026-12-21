@@ -1,0 +1,65 @@
+{
+  "round": 1745,
+  "checked_at_jst": "2026-12-21T18:41:00+09:00",
+  "base_commit": "f6a4318e5c75d88be05dc20818fac8ad2c7e8bb3",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "baseline": "inventory/roster_audits/travel_consolidated_through_hold_recheck9_2026-12-09.json",
+  "counts": {
+    "positions_checked": 5,
+    "official_bodies_confirmed": 3,
+    "reread": 0,
+    "new_detail_files": 3,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "official_app_name": "KKday",
+      "provider": "KKday",
+      "version": "1.0.0",
+      "current_official_plugin_id": "plugin_asdk_app_69781f1401008191af257cc1fdf085fa",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69781f1401008191af257cc1fdf085fa",
+      "historical_roster_candidate": "atlas-pdf-travel-p01r42",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/kkday_2026-12-21.json"
+    },
+    {
+      "official_app_name": "Marriott Bonvoy",
+      "provider": "Marriott International",
+      "version": "2.0.0",
+      "current_official_plugin_id": "plugin_asdk_app_6a736035c5608191904a2398aaadeab7",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a736035c5608191904a2398aaadeab7",
+      "historical_roster_candidate": "atlas-pdf-travel-p01l15",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/marriott-bonvoy_2026-12-21.json"
+    },
+    {
+      "official_app_name": "Swarm by Foursquare",
+      "provider": "Foursquare Labs",
+      "version": "1.0.0",
+      "current_official_plugin_id": "plugin_asdk_app_6a749de17d108191a74ab570120cd27e",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a749de17d108191a74ab570120cd27e",
+      "historical_roster_candidate": "atlas-pdf-travel-p01r18",
+      "historical_listing_id_confirmed": false,
+      "detail_path": "inventory/plugin_details/swarm-by-foursquare_2026-12-21.json"
+    }
+  ],
+  "holds": [
+    {
+      "app": "MobiMatter",
+      "position": "p06L32",
+      "provider_url": "https://mobimatter.com/chatgpt",
+      "status": "provider_preview_only",
+      "notes_ja": "提供元はeSIM比較後に自社サイトへ進む流れをプレビューする一方、近日公開と明記。手順案内は現行ChatGPT掲載の証明ではなく、公式個別本文とIDは未確認。"
+    },
+    {
+      "app": "Trains on Map",
+      "position": "p05L01",
+      "candidate_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac0a05d68c08191bbc97962184a32de",
+      "status": "no_readable_body",
+      "notes_ja": "ID形式の候補URLで本文が取れない。路線・地域・遅延の仕様は確定しない。"
+    }
+  ],
+  "scope_ja": "外部索引は公式カードURLの発見のみ。SwarmMemoはファイル名が類似する別候補で結合しない。公式カードで読めた3件のみを新規本文として扱い、旧行IDの同一性は未確定。検索・記録書き込み・予約は実行せず、辞書も変更しない。",
+  "next_resume": "旅行の未確認行は提供元の予告・ディレクトリ索引・個別本文を区別し、別の公式アクセス経路が見つかったときのみ更新。次は未確認の教育・調査用途も対象にする。"
+}
