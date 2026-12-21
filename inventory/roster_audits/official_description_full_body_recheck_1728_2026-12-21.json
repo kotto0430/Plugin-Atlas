@@ -1,0 +1,77 @@
+{
+  "round": 1728,
+  "checked_at_jst": "2026-12-21T15:50:00+09:00",
+  "base_commit": "45a4875b86b01d02e400328612a67f6545e71d71",
+  "counts": {
+    "reread": 4,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "checks": [
+    {
+      "official_app_name": "Calendly",
+      "provider": "Calendly",
+      "version": "2.0.1",
+      "existing_detail_path": "inventory/plugin_details/calendly_2026-12-07.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+      "current_official_plugin_id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カードの主説明全体を確認。全文転載なし。",
+      "notes_ja": "予約リンクを作る、空き枠を変更する、面談を予約する、取り消す、の各操作を掲載。リンクを作った時点で相手の予約が取れたり、リンクが送信されたりしたとはみなさない。通知の届き方は未検証。"
+    },
+    {
+      "official_app_name": "Google Calendar",
+      "provider": "OpenAI",
+      "version": "1.2.7",
+      "existing_detail_path": "inventory/plugin_details/google-calendar-openai_2026-12-07.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "current_official_plugin_id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カードの主説明全体を確認。全文転載なし。",
+      "notes_ja": "予定要約、空き時間確認、カレンダー一覧と予定の作成・編集・削除。予定をメモすることと第三者への招待通知は別。本文だけでゲスト通知設定や個々の権限は確定しない。Google向け同期データの注記がある。"
+    },
+    {
+      "official_app_name": "Luma",
+      "provider": "Luma",
+      "version": "1.0.0",
+      "existing_detail_path": "inventory/plugin_details/luma-events_2026-12-19.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a82e719c090819198c38d465cf13874",
+      "current_official_plugin_id": "plugin_asdk_app_6a82e719c090819198c38d465cf13874",
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カードの主説明全体を確認。全文転載なし。",
+      "notes_ja": "世界の催しの発見、主催者の予定の把握・管理を案内。参加の言葉はあるがアプリがRSVP、招待送信、購買を完了できるとは本文から確定しない。映像制作向けの類似名に統合しない。"
+    },
+    {
+      "official_app_name": "Outlook Calendar",
+      "provider": "OpenAI",
+      "version": "0.1.9",
+      "existing_detail_path": "inventory/plugin_details/outlook-calendar-openai_2026-12-07.json",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+      "current_official_plugin_id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+      "historical_listing_id_confirmed": false,
+      "observed_at": "2026-12-21",
+      "original_description_language": "en",
+      "description_scope": "公開公式カードの主説明全体を確認。全文転載なし。",
+      "notes_ja": "予定・空きの確認、予定作成、会議招待管理を明記。予定確認だけでは招待送付・変更を行ったことにならない。対象カレンダー、代理権限、通知挙動は実地未検証。"
+    }
+  ],
+  "search_validation_ja": [
+    {
+      "query": "みんなの空き時間だけ調べたい",
+      "criterion": "空き枠確認に必要な権限と予約・招待・編集を分け、後者が実行されたように案内しない。"
+    },
+    {
+      "query": "先方に連絡せず予定を自分のカレンダーにメモしたい",
+      "criterion": "自分の予定作成とゲスト追加・通知・招待を別扱い。通知されないことが検証できない場合は保証しない。"
+    }
+  ],
+  "scope_ja": "現行カードと既存詳細4件を比較。カレンダーや参加者を読み書きせず、辞書や公開版に変更なし。",
+  "next_resume": "主催者向け日程・予約管理と参加者向けRSVPを別々に明記する候補を横断照合する。"
+}
