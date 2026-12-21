@@ -1,0 +1,98 @@
+{
+  "round": 1799,
+  "checked_at_jst": "2026-12-22T03:40:00+09:00",
+  "base_commit": "edea366ff16ce8576a9234f7a2b5cadf40718b3f",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "counts": {
+    "official_bodies_confirmed": 3,
+    "reread": 2,
+    "new_detail_files": 1,
+    "new_historical_ids": 0,
+    "full_republications": 0
+  },
+  "totals": {
+    "official_bodies_today": 85,
+    "new_detail_files_today": 13,
+    "official_bodies_cumulative_including_rereads": 6787
+  },
+  "checks": [
+    {
+      "name": "Bolt",
+      "provider": "Bolt Technology OÜ",
+      "version": "1.0.0",
+      "source_url": "https://chatgpt.com/plugins/bolt?locale=id-ID",
+      "checked_at_jst": "2026-12-22T03:40:00+09:00",
+      "description_language": "en",
+      "ui_locale": "id-ID",
+      "summary_ja": "今すぐの配車と予定時刻を指定した配車の見積もりを比較し、予約完了のためBoltを開く。",
+      "limits_ja": "見積もりは確定運賃・配車済み・到着保証ではない。アプリの対象都市、認証、取消・手数料は本文未確認。",
+      "evidence_scope": "公開された公式本文を要約。全文転載なし。アプリ接続・予約・決済・送信は実行せず。",
+      "data_ja": "接続時に関連会話やメモリを共有し得ると掲載。実際の共有・保持は未検証。",
+      "counted": true
+    },
+    {
+      "name": "SparkSpot",
+      "provider": "Sparkspot BV",
+      "version": "5.0.0",
+      "source_url": "https://chatgpt.com/plugins/sparkspot?locale=id-ID",
+      "checked_at_jst": "2026-12-22T03:40:00+09:00",
+      "description_language": "en",
+      "ui_locale": "id-ID",
+      "summary_ja": "目的地付近の民間駐車区画を探し、空き、予約、決済に進むサービスを案内。ベルギーのブルージュでEV充電を条件にする例が掲載される。",
+      "limits_ja": "EV充電設備の存在は利用可能な充電器や規格・料金の保証ではない。チャット内決済・予約確定、対象地域、車両情報や支払い情報の伝達経路は未確認。",
+      "evidence_scope": "公開された公式本文を要約。全文転載なし。アプリ接続・予約・決済・送信は実行せず。",
+      "data_ja": "接続時に関連会話やメモリを共有し得ると掲載。実際の共有・保持は未検証。",
+      "counted": true
+    },
+    {
+      "name": "Limodia",
+      "provider": "Limodia",
+      "version": "2.0.0",
+      "source_url": "https://chatgpt.com/plugins/limodia",
+      "checked_at_jst": "2026-12-22T03:40:00+09:00",
+      "description_language": "en",
+      "ui_locale": "en",
+      "summary_ja": "米国都市の運転手付き車両サービスを比較し、乗降地点からルート見積もりを表示。迎えの時刻が決まると事業者の予約ページに進むリンクを返す。",
+      "limits_ja": "会話例は予約と表現するが、本文はリンクを返す範囲。カードは事業者ページ、提供元の案内はLimodiaの決済と記述。リンク先が条件で変わるかは未確認、チャット内での確定・決済とは扱わない。",
+      "evidence_scope": "公開された公式本文を要約。全文転載なし。アプリ接続・予約・決済・送信は実行せず。",
+      "data_ja": "接続時に関連会話やメモリを共有し得ると掲載。実際の共有・保持は未検証。",
+      "counted": true
+    }
+  ],
+  "provider_sources": [
+    {
+      "url": "https://limodia.com/chatgpt",
+      "scope": "提供元は利用無料と表示し、検索をチャットで始め外部の事前入力済み決済画面で確認・支払いと説明。これは乗車代金が無料という意味ではない。掲載の料率例は確定料金にしない。",
+      "language": "en",
+      "checked_at_jst": "2026-12-22T03:40:00+09:00",
+      "counted": false
+    },
+    {
+      "url": "https://limodia.com/policy",
+      "scope": "§16.1–2: 都市・乗降地点・迎えの日時・人数・希望車両が検索時に届き得る。検索では氏名・連絡先・カード情報を求めないとするが、検索以外や目的地を含む位置情報まで匿名とはいえない。検索条件を広告やプロファイルに使わないとの記載は提供元説明。",
+      "language": "en",
+      "checked_at_jst": "2026-12-22T03:40:00+09:00",
+      "counted": false
+    }
+  ],
+  "holds": [
+    {
+      "name": "Uber",
+      "url": "https://chatgpt.com/plugins/uber",
+      "reason": "ブランド名のほか、料金とETAという短い説明の反復のみ。掲載の提供元は一般表記。配車・予約完了や提供元同一性とせず計上しない。",
+      "counted": false
+    },
+    {
+      "name": "Sail",
+      "url": "https://chatgpt.com/plugins/sail",
+      "reason": "本文取得できず。",
+      "counted": false
+    }
+  ],
+  "search_validation_ja": [
+    "今か明日の配車の目安はBolt。予約完了はBolt側。",
+    "運転手付きの車を料金で比較するLimodia。検索に位置情報を使う。",
+    "駐車区画を探すSparkSpot。充電条件・予約確定・決済は別。"
+  ],
+  "next": "同じ名でも配車とレストラン宅配の別カードを混同せず、乗降補助など個別設備の掲載IDか新版を優先する。辞書は保留。"
+}
