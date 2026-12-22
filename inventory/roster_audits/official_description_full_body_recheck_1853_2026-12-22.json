@@ -1,0 +1,103 @@
+{
+  "round": 1853,
+  "checked_at_jst": "2026-12-22T12:40:00+09:00",
+  "base_commit": "cc897685441494effbba5892e1466a289f966396",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "counts": {
+    "official_bodies_confirmed": 3,
+    "existing_detail_files_rechecked": 2,
+    "new_detail_files": 1,
+    "new_historical_ids": 0,
+    "holds_without_body": 3
+  },
+  "totals": {
+    "official_bodies_today": 240,
+    "new_detail_files_today": 83,
+    "official_bodies_cumulative_including_rereads": 6942
+  },
+  "checks": [
+    {
+      "checked_at_jst": "2026-12-22T12:40:00+09:00",
+      "ui_locale": "id-ID",
+      "scope_ja": "公式公開主説明を末尾まで確認し独自に要約。接続、素材送信、文字起こし、全文転載、実動作検証なし。",
+      "counted": true,
+      "name": "SRT Subtitle Translator",
+      "provider": "NAIF JALWA N ALOTAIBI",
+      "version": "1.1.0",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/srt-subtitle-translator?locale=id-ID",
+      "body_languages": [
+        "en",
+        "ar"
+      ],
+      "old_image": {
+        "row_id": "p11L12",
+        "table": "inventory/B003_verified/rows.csv",
+        "historical_identity_confirmed": false
+      },
+      "summary_ja": "既存SRTファイルか貼り付けた字幕を翻訳。時刻と番号、書式を保持すると説明し、短いプレビューと検証済みSRTファイルを出力。二言語字幕や指定語彙も案内。アラビア語・英語を例示。",
+      "limits_ja": "ファイル分析が可能なセッションが前提。別のAPIキーや翻訳サービスのアカウントは不要との説明。動画から音声や字幕を抽出する機能ではない。対応言語の全一覧、日本語の行折りや表示、保持期間、料金・地域は未確認。公開前に翻訳品質を確認するよう案内。"
+    },
+    {
+      "checked_at_jst": "2026-12-22T12:40:00+09:00",
+      "ui_locale": "id-ID",
+      "scope_ja": "公式公開主説明を末尾まで確認し独自に要約。接続、素材送信、文字起こし、全文転載、実動作検証なし。",
+      "counted": true,
+      "name": "Yaps Video Captions",
+      "version": "0.1.12",
+      "official_id": "plugins_6a62d3f761cc8191a80ec2c2ca87357a",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a62d3f761cc8191a80ec2c2ca87357a?locale=id-ID",
+      "body_languages": [
+        "en"
+      ],
+      "summary_ja": "端末で音声を文字起こしし、文面や区切り・見た目を調整し、元動画を保持して字幕を焼き込んだ別MP4を作る。",
+      "limits_ja": "Yapsアプリ・サインイン済みアカウント・ローカルモデル・FFmpegを確認。ローカル操作可能なDesktop WorkかCodexが必要でWeb・クラウドは不可。別SRT翻訳用ではない。旧名Yaps Subtitle Generatorに割り当てない。",
+      "prior": "inventory/plugin_details/yaps_video_captions_2026-11-16.json"
+    },
+    {
+      "checked_at_jst": "2026-12-22T12:40:00+09:00",
+      "ui_locale": "id-ID",
+      "scope_ja": "公式公開主説明を末尾まで確認し独自に要約。接続、素材送信、文字起こし、全文転載、実動作検証なし。",
+      "counted": true,
+      "name": "Yaps Meeting Transcription",
+      "version": "0.1.11",
+      "official_id": "plugins_6a685ba7e9f88191a67928b6701ed72b",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a685ba7e9f88191a67928b6701ed72b?locale=id-ID",
+      "body_languages": [
+        "en"
+      ],
+      "old_image": {
+        "row_id": "p09R40",
+        "table": "inventory/B003_verified/rows.csv",
+        "historical_identity_confirmed": false
+      },
+      "summary_ja": "録音済み会議素材から時刻付き・話者ラベル付きの編集可能な文字起こしを作成。話者名の訂正や再割当、書出し。",
+      "limits_ja": "端末上の処理が必要。Apple Silicon向けの別エンジンが案内される。話者ラベルは本人認証・氏名の自動確定ではない。ライブ録音や字幕焼付は本文から確認しない。",
+      "prior": "inventory/plugin_details/yaps-meeting-transcription_2026-12-16.json"
+    }
+  ],
+  "holds": [
+    {
+      "row_id": "p03L11",
+      "name": "Transcriptor",
+      "attempted_url": "https://chatgpt.com/plugins/transcriptor?locale=id-ID",
+      "status": "public_body_unread",
+      "counted": false
+    },
+    {
+      "row_id": "p09R06",
+      "name": "Yaps Subtitle Generator",
+      "attempted_url": "https://chatgpt.com/plugins/yaps-subtitle-generator?locale=id-ID",
+      "status": "public_body_unread",
+      "counted": false
+    },
+    {
+      "row_id": "p07R30",
+      "name": "Transcript LOL",
+      "attempted_url": "https://chatgpt.com/plugins/transcript-lol?locale=id-ID",
+      "status": "public_body_unread",
+      "counted": false
+    }
+  ],
+  "next": "既存SRT翻訳、新規文字起こし、動画焼き込み、話者識別の用途を別に管理。固定IDの新しい証拠がある行を優先する。"
+}
