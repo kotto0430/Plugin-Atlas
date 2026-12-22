@@ -1,0 +1,88 @@
+{
+  "round": 1836,
+  "checked_at_jst": "2026-12-22T09:50:00+09:00",
+  "base_commit": "5fb84c9d92919353fd17db02e2b95dcd46daa22d",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "baseline": "inventory/roster_audits/business_baseline_rows_2026-12-08.csv",
+  "counts": {
+    "official_bodies_confirmed": 3,
+    "existing_detail_files_rechecked": 3,
+    "new_detail_files": 0,
+    "new_historical_ids": 0
+  },
+  "totals": {
+    "official_bodies_today": 198,
+    "new_detail_files_today": 75,
+    "official_bodies_cumulative_including_rereads": 6900
+  },
+  "checks": [
+    {
+      "name": "Zendrop",
+      "provider": "Zendrop",
+      "version": "1.0.0",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/zendrop?locale=id-ID",
+      "checked_at_jst": "2026-12-22T09:50:00+09:00",
+      "ui_locale": "id-ID",
+      "body_language": "en",
+      "old_image": {
+        "row_id": "p01R32",
+        "path": "inventory/B013_business/page01.json",
+        "historical_identity_confirmed": false
+      },
+      "prior": "inventory/plugin_details/zendrop_2026-12-08.json",
+      "summary_ja": "商品カタログ検索、連携先ストアへの商品追加・取り込み、店舗・注文・請求・業績の確認を案内。発送や追跡の設定、発送費用の確認、注文処理や取消・住所・商品紐付けに確認段階のある操作を説明。",
+      "limits_ja": "費用プレビューと発送確定は別。提供元の汎用MCP説明をカードの権限や利用範囲にそのまま足さない。固定IDは未確認。",
+      "data_ja": "公式カードに関連チャット・メモリを共有し得るとの注記。料金・提供地域・保存や削除の細目は本文未確認。",
+      "scope_ja": "公式の公開主説明を末尾まで確認し、日本語で要約。全文転載・接続・発注・支払・実動作検証なし。",
+      "counted": true
+    },
+    {
+      "name": "Syncee AI Dropship & Wholesale",
+      "provider": "Syncee",
+      "version": "1.0.0",
+      "official_id": "plugin_asdk_app_6a06f0d924b081918013900062d4c0af",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a06f0d924b081918013900062d4c0af?locale=en-US",
+      "checked_at_jst": "2026-12-22T09:50:00+09:00",
+      "ui_locale": "en-US",
+      "body_language": "en",
+      "old_image": {
+        "row_id": "p02L06",
+        "path": "inventory/B013_business/page02.json",
+        "historical_identity_confirmed": false
+      },
+      "prior": "inventory/plugin_details/syncee-ai-dropship-wholesale_2026-12-08.json",
+      "summary_ja": "卸売・直送向けの商品を画像、分類、価格、所在地、人気、利益率などで検索。売れ筋の参照、店舗への追加、注文や実績の参照も説明。",
+      "limits_ja": "利益率条件は利益の保証ではない。商品追加とストアでの公開、仕入れ発注、発送確定は別。対応店舗・購入条件の詳細は未確認。",
+      "data_ja": "公式カードに関連チャット・メモリを共有し得るとの注記。料金・提供地域・保存や削除の細目は本文未確認。",
+      "scope_ja": "公式の公開主説明を末尾まで確認し、日本語で要約。全文転載・接続・発注・支払・実動作検証なし。",
+      "counted": true
+    },
+    {
+      "name": "HoneyBook",
+      "provider": "HoneyBook, Inc",
+      "version": "1.2.1",
+      "official_id": "plugin_asdk_app_6a7c329c161c8191a8df623446a34000",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7c329c161c8191a8df623446a34000?locale=en-US",
+      "checked_at_jst": "2026-12-22T09:50:00+09:00",
+      "ui_locale": "en-US",
+      "body_language": "en",
+      "old_image": {
+        "row_id": "p01L12",
+        "path": "inventory/B013_business/page01.json",
+        "historical_identity_confirmed": false
+      },
+      "prior": "inventory/plugin_details/honeybook_2026-12-07.json",
+      "summary_ja": "問い合わせ、見積・提案、契約、請求、支払いを扱う。予約データに基づく見込み客の優先づけ、保存済みひな形から提案の下書き、未払い確認と支払依頼の作成を案内。",
+      "limits_ja": "HoneyBookアカウントと対象資源ごとの許可が必要。送信前レビューと顧客への送信は別。支払依頼は入金、提案表示は契約成立ではない。",
+      "data_ja": "公式カードに関連チャット・メモリを共有し得るとの注記。料金・提供地域・保存や削除の細目は本文未確認。",
+      "scope_ja": "公式の公開主説明を末尾まで確認し、日本語で要約。全文転載・接続・発注・支払・実動作検証なし。",
+      "counted": true
+    }
+  ],
+  "search_fixture_ja": {
+    "query": "ネットショップに商品を足して発送まで頼みたい",
+    "separate": "商品検索、販売店への登録・公開、販売後に客へ発送、発送費の確認、キャンセルを区別する。商品追加だけでは発送可としない。辞書・サイト未変更。"
+  },
+  "next": "再読中心のB013を区切り、新規本文または未確認固定IDの回収を優先。"
+}
