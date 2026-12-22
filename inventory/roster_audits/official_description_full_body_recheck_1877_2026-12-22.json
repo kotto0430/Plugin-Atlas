@@ -1,0 +1,93 @@
+{
+  "round": 1877,
+  "checked_at_jst": "2026-12-22T16:40:00+09:00",
+  "base_commit": "24bde79885e69b46d680b9f110be89a51c73bd32",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "counts": {
+    "official_bodies_confirmed": 3,
+    "new_detail_files": 2,
+    "existing_detail_files_rechecked": 3,
+    "new_historical_ids": 0
+  },
+  "totals": {
+    "official_bodies_today": 324,
+    "new_detail_files_today": 116,
+    "official_bodies_cumulative_including_rereads": 7026
+  },
+  "checks": [
+    {
+      "name": "VideoCallTranslator",
+      "provider": "Sevenfires AI LLC",
+      "version": "1.0.1",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/videocalltranslator?search=a",
+      "checked_at_jst": "2026-12-22T16:40:00+09:00",
+      "body_language": "en",
+      "ui_locale": "unspecified",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "existing_detail": "inventory/plugin_details/videocalltranslator_2026-12-07.json",
+      "old_image": {
+        "table": "inventory/B005_communication/rows.csv",
+        "row_id": "p02R20",
+        "historical_identity_confirmed": false
+      },
+      "short_excerpt": "you open the call yourself",
+      "summary_ja": "アカウント上に二人用の通話室を作成し、ホスト用とゲスト用のリンクを返す。41言語の音声翻訳と字幕。公式言語一覧に日本語とインドネシア語あり。",
+      "limits_ja": "ホストは18歳以上で前払の分数を使う。ゲストはアカウント・アプリ不要。アシスタントは通話開始・参加・招待送信・分数購入をしない。具体の発音、遅延、国内の端末動作、固定ID未確認。",
+      "counted": true,
+      "account_data_ja": "提供元では通話音声・映像の録画はせず、字幕・文字起こしはブラウザー内。翻訳は外部処理サービスを通るため通信の暗号化とエンドツーエンド暗号化を区別。音声クリップ削除が失敗した場合は委託先に残る場合あり。通話詳細は180日。通話室リンクを知る人がホスト在室時に参加できるので共有先に注意。",
+      "supplemental_sources": [
+        "https://videocalltranslator.com/privacy",
+        "https://videocalltranslator.com/languages",
+        "https://videocalltranslator.com/faq"
+      ]
+    },
+    {
+      "name": "CALL-E",
+      "provider": "AI Rudder Pte Ltd",
+      "version": "9.1.2",
+      "official_id": "plugin_asdk_app_6985b1b1d23081919592a355865b08c2",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6985b1b1d23081919592a355865b08c2?search=a",
+      "checked_at_jst": "2026-12-22T16:40:00+09:00",
+      "body_language": "en",
+      "ui_locale": "unspecified",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "existing_detail": "inventory/plugin_details/call-e_2026-12-07.json",
+      "old_image": {
+        "table": "inventory/B005_communication/rows.csv",
+        "row_id": "p01L07",
+        "historical_identity_confirmed": false
+      },
+      "short_excerpt": "Batch calling is unavailable",
+      "summary_ja": "問い合わせや伝言などを一件ずつ依頼。既存通話の状態・結果・利用可能な文字起こしや録音を確認できる場合がある。",
+      "limits_ja": "準備だけでは発信しない。最新カードは即時発信を明示され初回から必要情報が揃うと追加確認なしで開始、情報追加や編集後は最新準備の確認が必要と説明。予定対応のホストでは許可付き単発、リマインダーだけでは発信せず一括不可。接続地域、料金、録音条件の実動作未確認。",
+      "counted": true
+    },
+    {
+      "name": "VoiceLake",
+      "provider": "Metropolis Corp",
+      "version": "1.0.5",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/voicelake?search=a",
+      "checked_at_jst": "2026-12-22T16:40:00+09:00",
+      "body_language": "en",
+      "ui_locale": "unspecified",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "existing_detail": "inventory/plugin_details/voicelake_2026-12-07.json",
+      "old_image": {
+        "table": "inventory/B005_communication/rows.csv",
+        "row_id": "p02L12",
+        "historical_identity_confirmed": false
+      },
+      "short_excerpt": "distinguish unavailable metrics from zero",
+      "summary_ja": "利用権限がある集計モデルを明示選択し、件数・キューや拠点の待ち時間など、定義・出典・鮮度つきの指標を参照する。",
+      "limits_ja": "既定1日、最大31日、最大500行。直接識別子・生の通話レコードは返さず、モデル変更や同期・更新は行わない。録音・通話翻訳とは別。",
+      "counted": true
+    }
+  ],
+  "notes_ja": "通話室作成、実際の発信、既存通話の統計を分離。接続、録音、第三者への連絡、招待送信、課金なし。",
+  "next_ja": "B005の通話と文字の翻訳・本文翻訳・既存記録処理を別々に照合。"
+}
