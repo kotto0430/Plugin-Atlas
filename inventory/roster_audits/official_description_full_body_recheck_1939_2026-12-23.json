@@ -1,0 +1,98 @@
+{
+  "round": 1939,
+  "checked_at_jst": "2026-12-23T03:00:00+09:00",
+  "base_commit": "c531ed5f7f48ef56af342b103393bd76c5e9c627",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "baseline": "inventory/roster_audits/business_coverage_rows_2026-12-08.csv",
+  "counts": {
+    "official_bodies_confirmed": 1,
+    "new_detail_files": 0,
+    "existing_detail_files_rechecked": 1,
+    "new_historical_ids": 0,
+    "holds_without_body": 3,
+    "full_text_republished": 0
+  },
+  "totals": {
+    "official_bodies_today": 48,
+    "new_detail_files_today": 0,
+    "official_bodies_cumulative_including_rereads": 7199
+  },
+  "checks": [
+    {
+      "checked_at_jst": "2026-12-23T03:00:00+09:00",
+      "name": "Flexport",
+      "provider": "Flexport Inc",
+      "version": "1.0.1",
+      "official_id": "plugin_asdk_app_6a905b5abe3c8191ba1c34f1edd52afe",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a905b5abe3c8191ba1c34f1edd52afe?search=a",
+      "existing_detail": "inventory/plugin_details/flexport_2026-12-08.json",
+      "historical_image": {
+        "batch": "B013",
+        "row_id": "p06R32",
+        "historical_id_confirmed": false
+      },
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "short_excerpt": "request rates, and create freight bookings",
+      "summary_ja": "物流参照情報を検索し、貨物を追跡・一覧、見積依頼と価格を確認、新規料金を照会し、貨物予約を作成すると説明。提供元の一般MCP資料は現在の貨物・料金を中心とし、過去実績の分析は未提供としている。",
+      "limits_ja": "追跡、既存見積の参照、新規料金照会、予約作成、料金の支払いを別操作として扱う。提供元の一般MCPでは管理者による組織の有効化と利用者自身の認証が必要で、業者の予約権限と価格閲覧権限は別。表示見積と確定費用、地域、固定IDでの各承認・課金条件は未検証。",
+      "data_ja": "出荷、経路、価格、貨物、アカウント内の住所を扱い得る。提供元は個々の利用者に結び付いた権限と取消を説明。OpenAIは接続時に関連会話・メモリを共有し得ると記載。サービスや組織の保存期間は未確認。",
+      "provider_sources": [
+        "https://www.flexport.com/technology/flexport-mcp/"
+      ]
+    },
+    {
+      "checked_at_jst": "2026-12-23T03:00:00+09:00",
+      "name": "lemlist",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/lemlist",
+      "existing_provider_source": "https://help.lemlist.com/en/articles/15565596-how-to-use-the-lemlist-mcp-from-claude-or-chatgpt",
+      "historical_image": {
+        "batch": "B013",
+        "row_id": "p01R34",
+        "historical_id_confirmed": false
+      },
+      "body_status": "current_public_listing_body_unavailable",
+      "counted": false,
+      "live_tested": false,
+      "summary_ja": "直接表示で本文を取得できず保留。カテゴリの短い表示、提供元MCP資料、別サービスの記述からこの掲載の機能や旧IDは確定しない。"
+    },
+    {
+      "checked_at_jst": "2026-12-23T03:00:00+09:00",
+      "name": "Juicebox",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/juicebox",
+      "existing_provider_source": "https://juicebox.ai/blog/introducing-the-juicebox-mcp-server",
+      "historical_image": {
+        "batch": "B013",
+        "row_id": "p02R17",
+        "historical_id_confirmed": false
+      },
+      "body_status": "current_public_listing_body_unavailable",
+      "counted": false,
+      "live_tested": false,
+      "summary_ja": "直接表示で本文を取得できず保留。カテゴリの短い表示、提供元MCP資料、別サービスの記述からこの掲載の機能や旧IDは確定しない。"
+    },
+    {
+      "checked_at_jst": "2026-12-23T03:00:00+09:00",
+      "name": "cowork24",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/cowork24",
+      "existing_provider_source": null,
+      "historical_image": {
+        "batch": "B013",
+        "row_id": "p04R26",
+        "historical_id_confirmed": false
+      },
+      "body_status": "current_public_listing_body_unavailable",
+      "counted": false,
+      "live_tested": false,
+      "summary_ja": "直接表示で本文を取得できず保留。カテゴリの短い表示、提供元MCP資料、別サービスの記述からこの掲載の機能や旧IDは確定しない。"
+    }
+  ],
+  "next": "B013の残りの提供元資料のみの行から、業務の目的検索に有用な候補（後半の見積・文書・在庫）を拾う。初出の固定IDがなければ旧IDの確定に数えない。辞書変更なし。"
+}
