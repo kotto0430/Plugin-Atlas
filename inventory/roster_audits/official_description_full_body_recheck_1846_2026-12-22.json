@@ -1,0 +1,104 @@
+{
+  "round": 1846,
+  "checked_at_jst": "2026-12-22T11:30:00+09:00",
+  "base_commit": "94e4e8c606652684fa2ddcb48dbdbb43a36d85eb",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "baseline": "inventory/roster_audits/communication_consolidated_2026-12-08.json",
+  "counts": {
+    "official_bodies_confirmed": 3,
+    "existing_detail_files_rechecked": 3,
+    "new_detail_files": 0,
+    "new_historical_ids": 0
+  },
+  "totals": {
+    "official_bodies_today": 213,
+    "new_detail_files_today": 79,
+    "official_bodies_cumulative_including_rereads": 6915
+  },
+  "checks": [
+    {
+      "name": "Fyxer",
+      "version": "1.0.0",
+      "provider": "Fyxer",
+      "source_url": "https://chatgpt.com/plugins/fyxer?locale=en-US",
+      "checked_at_jst": "2026-12-22T11:30:00+09:00",
+      "body_language": "en",
+      "ui_locale": "en-US",
+      "official_fixed_id": null,
+      "prior": "inventory/plugin_details/fyxer_b005_official_card_scope_2026-12-22.json",
+      "old_image": {
+        "source_row_ids": [
+          "p01R09"
+        ],
+        "roster_id": "atlas-pdf-fyxer",
+        "historical_identity_confirmed": false
+      },
+      "summary_ja": "メール下書き。過去メールの文体、予定、会議記録を使う。公式本文はCodex向けと明記。",
+      "limits_ja": "直接送信や自動送信の機能を本文から確定しない。",
+      "data_ja": "料金・対象地域・保存や削除の細目は主説明で未確認。版は直近保存済みと一致。",
+      "scope_ja": "公開主説明を末尾まで確認し日本語要約。接続、入力、送信、投稿、全文転載なし。",
+      "counted": true
+    },
+    {
+      "name": "Missive",
+      "version": "1.0.3",
+      "provider": "Missive App",
+      "source_url": "https://chatgpt.com/plugins/missive?locale=en-US",
+      "checked_at_jst": "2026-12-22T11:30:00+09:00",
+      "body_language": "en",
+      "ui_locale": "en-US",
+      "official_fixed_id": null,
+      "prior": "inventory/plugin_details/missive_b005_official_card_scope_2026-12-22.json",
+      "old_image": {
+        "source_row_ids": [
+          "p01R31"
+        ],
+        "roster_id": "atlas-pdf-missive",
+        "historical_identity_confirmed": false
+      },
+      "summary_ja": "共有受信箱を検索し、下書き・返信送信・担当割当・内部メモ・カレンダー等を操作。",
+      "limits_ja": "外部返信とチーム内メモは別。管理者によるルール作成は個別返信の許可とは異なり、以後の処理を変え得る。",
+      "data_ja": "料金・対象地域・保存や削除の細目は主説明で未確認。版は直近保存済みと一致。",
+      "scope_ja": "公開主説明を末尾まで確認し日本語要約。接続、入力、送信、投稿、全文転載なし。",
+      "counted": true
+    },
+    {
+      "name": "Publer",
+      "version": "1.0.4",
+      "provider": "Kalemi",
+      "source_url": "https://chatgpt.com/plugins/publer?locale=en-US",
+      "checked_at_jst": "2026-12-22T11:30:00+09:00",
+      "body_language": "en",
+      "ui_locale": "en-US",
+      "official_fixed_id": null,
+      "prior": "inventory/plugin_details/publer_b005_official_card_scope_2026-12-22.json",
+      "old_image": {
+        "source_row_ids": [
+          "p02R02"
+        ],
+        "roster_id": "atlas-pdf-publer",
+        "historical_identity_confirmed": false
+      },
+      "summary_ja": "通常は下書き、明示の指示があれば予約・公開。削除は確認が必要と説明。",
+      "limits_ja": "下書きが保存されたことを公開成功と扱わず、予約時刻、投稿先、公開状態を個別に確認する必要がある。",
+      "data_ja": "料金・対象地域・保存や削除の細目は主説明で未確認。版は直近保存済みと一致。",
+      "scope_ja": "公開主説明を末尾まで確認し日本語要約。接続、入力、送信、投稿、全文転載なし。",
+      "counted": true
+    }
+  ],
+  "search_fixture_ja": [
+    {
+      "query": "取引先に送るメールの返信案を作りたい",
+      "include": "FyxerとMissiveの下書き機能を対象にし、送信や自動化を候補採用の必要条件にしない。"
+    },
+    {
+      "query": "チームのやりとりの内部メモを書きたい",
+      "include": "外部メールとソーシャル公開を一般的な「投稿」で混ぜず、内部メモを個別に表示する。"
+    },
+    {
+      "query": "SNS投稿を明日の昼に予約したい",
+      "include": "Publerの下書きと公開予約を別扱いし、タイムゾーンと予約成否は実利用で確認。"
+    }
+  ],
+  "next": "スラッグ以外のIDは未取得。追加証拠なしの再試行を止め、次は別グループの未取得カードを優先。検索試験例は未実装、辞書保留。"
+}
