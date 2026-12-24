@@ -1,0 +1,911 @@
+{
+  "round": 2141,
+  "checked_at_jst": "2026-12-24T12:30:00+09:00",
+  "base_commit": "da4f2cbf7f3d2e3dc5f1911b9e557cb4c794d2d5",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "main_base": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+  "previous_crosswalk": "inventory/roster_audits/official_description_full_body_recheck_2140_2026-12-24.json",
+  "counts": {
+    "official_bodies_confirmed": 6,
+    "new_detail_files": 0,
+    "existing_detail_files_rechecked": 6,
+    "new_historical_ids": 0,
+    "full_text_republished": 0,
+    "total_selected_body_candidate_positions": 543,
+    "baseline_card_pending_further_crosswalk": 22,
+    "body_count_scope_pending": 0,
+    "state_distribution": {
+      "provider_only": 27,
+      "body_unretrieved": 11,
+      "repeat_position": 1,
+      "baseline_card_pending_further_crosswalk": 22,
+      "selected_explicit_full_body_candidate": 543
+    }
+  },
+  "totals": {
+    "official_bodies_today": 337,
+    "new_detail_files_today": 21,
+    "official_bodies_cumulative_including_rereads": 8110
+  },
+  "checks": [
+    {
+      "checked_at_jst": "2026-12-24T12:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "name": "Alice Flights",
+      "provider": "BTL Travel",
+      "version": "1.0.1",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/alice-flights?locale=id-ID",
+      "historical_image": {
+        "batch": "B010",
+        "row_id": "p05R36",
+        "roster_id": "atlas-pdf-travel-p05r36",
+        "historical_id_confirmed": false
+      },
+      "existing_detail": "inventory/plugin_details/alice-flights_2026-12-08.json",
+      "short_excerpt": "Alice only searches.",
+      "summary_ja": "世界の航空券の価格、座席状況、所要・乗継を最良/最安/最速で比較、イスラエル発着・国内の空港に特に対応、ヘブライ語では右から左へ表示、alice.co.ilへの予約リンク。",
+      "limits_ja": "専用MCP規約8/2：1読取検索ツール、無料・アカウント不要だが匿名トークンによる承認、予約/仮確保/支払/変更/取消不可。価格と座席は検索時の提供値、購入時確定。紹介ID、結果大量抽出・転載不可。",
+      "data_ja": "専用方針7/30 v2.2：ルート、日付、人数、搭乗クラス、言語、匿名OAuth、サーバーログ・検索条件のテレメトリ。応答後にコネクタの検索入力は保持しないとの表現だが、テレメトリ90日、プラットフォームに個人識別子なしの検索結果記録、ログ最長3日。Azure EU、航空・配信先へ検索パラメータのみ、域外処理あり得る。本文はClaudeの接続/解除等を中心に記述、ChatGPT側固有の扱いは別。16歳未満向けでない。",
+      "additional_sources": [
+        {
+          "url": "https://mcp.alice.co.il/terms",
+          "language": "en",
+          "scope": "専用MCP規約",
+          "updated": "2026-08-02"
+        },
+        {
+          "url": "https://mcp.alice.co.il/privacy",
+          "language": "en",
+          "scope": "専用MCP方針、Claude中心記述",
+          "updated": "2026-07-30"
+        }
+      ]
+    },
+    {
+      "checked_at_jst": "2026-12-24T12:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "name": "Destiny Blue",
+      "provider": "Mehmet Ozan Cili",
+      "version": "1.0.4",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/destiny-blue?locale=id-ID",
+      "historical_image": {
+        "batch": "B010",
+        "row_id": "p05R40",
+        "roster_id": "atlas-pdf-travel-p05r40",
+        "historical_id_confirmed": false
+      },
+      "existing_detail": "inventory/plugin_details/destiny-blue_2026-12-08.json",
+      "short_excerpt": "Booking is completed on the website",
+      "summary_ja": "会話で宿の空室・見積、航空券/レンタカー候補、予算・日付変更、天候・潮・地域観光を比較して旅程を調整。現在の宿検索はフロリダ州DestinのPelican Beach ResortのDestin Condo Getaways対象物件。",
+      "limits_ja": "機能欄の予約と規約の範囲を区別。10/9専用規約では全Destin宿の検索ではなく対象物件、短縮案あり、既存予約参照・取消・変更、持主連絡、仮確保、支払なし。OwnerRez/Stripe外部決済後に確認。一般直接予約20%返金不可前金・残額30日前、清掃等180米ドル、税13%、預り金300米ドル、最大6名、原則25歳以上（既婚例外）等は実契約優先。",
+      "data_ja": "12/11専用節：日付・人数・対象部屋・予算・短い質問/要望・署名済結果トークンを受領。ログには日時・人数・総額・分類・質問長・地域/端末・鍵付ハッシュ等を保存、質問原文/要望文/予算はログ保存しない。トークン2時間、暗号化ではなく署名・チャット側に残り得る。Vercelログ1日、Supabase米東部のツールログ90日、集計は別、OwnerRezへ物件・日付・人数、解除は既往ログ削除でない。Web独自チャット/音声は会話・文字起こし・記憶等の処理・ログと解析が別、コネクタは別AIモデルや広告分析呼出なしと記載。",
+      "additional_sources": [
+        {
+          "url": "https://www.destincondogetaways.com/terms",
+          "language": "en",
+          "scope": "ChatGPT専用範囲と外部宿泊契約",
+          "updated": "2026-10-09"
+        },
+        {
+          "url": "https://www.destincondogetaways.com/privacy",
+          "language": "en",
+          "scope": "AI助手専用節とWebチャットの差",
+          "updated": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "checked_at_jst": "2026-12-24T12:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "name": "MR. ALPS",
+      "provider": "Home of Outdoors",
+      "version": "1.0.2",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/mr-alps?locale=id-ID",
+      "historical_image": {
+        "batch": "B010",
+        "row_id": "p06L08",
+        "roster_id": "atlas-pdf-travel-p06l08",
+        "historical_id_confirmed": false
+      },
+      "existing_detail": "inventory/plugin_details/mr-alps_2026-12-08.json",
+      "short_excerpt": "Read-only, no account, no login.",
+      "summary_ja": "世界の山岳地点（スキー場、ハイキング地域、村）を今日・明日・週末の予報、積雪、営業中リフト/コース、車/鉄道所要時間で100点評価、理由、現況・ライブカメラを返す。36活動（スキー各種、登山、スノーシュー、そり、サイクリング、クライミング、水辺、パラグライダー、温泉、自然、景勝鉄道、文化、市場、子どもクラブ等）。近隣宿の観測最低泊単価。",
+      "limits_ja": "読み取り専用・登録不要。予報/宿料金/推奨スコアは参考情報、安全可否や空室・価格保証・登山ガイドではない。一般規約16歳以上、ルート難度/状態/立入条件等は現地公式確認が必要。大規模データ抽出・転載不可。",
+      "data_ja": "共通AI助手専用節：活動・場所・出発地・日付・成人数・予算、AI名、国、時間/応答など。氏名/メール/会話/アカウント不取得、IPを保存しないと記載。Cloudflare/Supabase経由、PostHog EUイベント最大7年、出発市町村をPhotonへ地理照会。本人のStrava/Garmin等の別接続、GPS記録/共有、写真投稿を検索コネクタの権限と混同しない。",
+      "additional_sources": [
+        {
+          "url": "https://mralps.com/en/terms",
+          "language": "en",
+          "scope": "一般規約、情報提供と安全・年齢",
+          "updated": null
+        },
+        {
+          "url": "https://mralps.com/en/privacy",
+          "language": "en",
+          "scope": "MR. ALPS/MR. WINDS共通のAI助手専用節",
+          "updated": null
+        }
+      ]
+    },
+    {
+      "checked_at_jst": "2026-12-24T12:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "name": "DRIVR",
+      "provider": "DRIVR",
+      "version": "1.0.1",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/drivr?locale=id-ID",
+      "historical_image": {
+        "batch": "B010",
+        "row_id": "p06L10",
+        "roster_id": "atlas-pdf-travel-p06l10",
+        "historical_id_confirmed": false
+      },
+      "existing_detail": "inventory/plugin_details/drivr_2026-12-08.json",
+      "short_excerpt": "new cars and rental offers only",
+      "summary_ja": "チュニジア新車をメーカー・モデル・車体・燃料・変速機・TND価格から検索、仕様や最近の値動き、4台まで比較、類似車と割安候補。市内・日予算でレンタカーを検索、代理店のWhatsApp/電話を表示。",
+      "limits_ja": "チュニジア限定、中古車不可、予約・支払い不可、代理店と直接契約。一般Web/アプリ規約18歳以上、機能により登録、掲載価格・在庫・仕様の正確性保証なし。元車両データの収集・転載は行わない。",
+      "data_ja": "一般2026年5月方針：登録/待機リストの氏名・メール、IP、端末、利用・概略位置等を提供・改善・不正防止に処理、必要期間保存。解析Google Analytics等、広告Cookieなしと説明。WhatsAppのDrivo問い合わせではMetaと提供元がメッセージ・電話を処理。ChatGPT検索の専用保持/認証未確認、連絡先表示と送信は別。",
+      "additional_sources": [
+        {
+          "url": "https://drivr.tn/en/terms",
+          "language": "en",
+          "scope": "一般Web・モバイル規約",
+          "updated": "2026-05"
+        },
+        {
+          "url": "https://drivr.tn/en/privacy",
+          "language": "en",
+          "scope": "一般Web・アプリ、WhatsApp方針",
+          "updated": "2026-05"
+        }
+      ]
+    },
+    {
+      "checked_at_jst": "2026-12-24T12:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "name": "Earth Roulette",
+      "provider": "Ihor Varyvoda",
+      "version": "1.1.1",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/earth-roulette?locale=id-ID",
+      "historical_image": {
+        "batch": "B010",
+        "row_id": "p06L11",
+        "roster_id": "atlas-pdf-travel-p06l11",
+        "historical_id_confirmed": false
+      },
+      "existing_detail": "inventory/plugin_details/earth-roulette_2026-12-08.json",
+      "short_excerpt": "Flight fares are the lowest prices seen recently, not live quotes.",
+      "summary_ja": "数千都市・地域のランダム旅行先、大陸・活動・日予算・月平均気象で絞込、観光ガイド、空港・ツアー・宿リンク。出発空港から今月〜11か月先、予算上限で候補、片道運賃の月/日比較。",
+      "limits_ja": "結果英語、情報・価格欠けあり。運賃は観測キャッシュ、宿・ツアー料金も過去照会であり現在の空席/価格保証なし。読取・登録不要、外部アフィリエイトリンク経由の契約。一般Web/モバイルアカウントや購読は別。",
+      "data_ja": "専用AI助手節10/11：送信検索条件はDB保存しない、送信元サーバーIPはメモリ最大1分（流量制限）、運賃キャッシュは個人情報なし。Cloudflare処理、Travelpayoutsに空港/旅行月/通貨のみ、外部予約先に流入元タグ。会話・氏名・連絡先不取得。一般アプリのアカウント削除は購読取消とは別。",
+      "additional_sources": [
+        {
+          "url": "https://earthroulette.com/terms",
+          "language": "en",
+          "scope": "一般Web規約",
+          "updated": "2023-03-29"
+        },
+        {
+          "url": "https://earthroulette.com/privacy",
+          "language": "en",
+          "scope": "AI助手専用節とアカウント削除",
+          "updated": "2026-10-11"
+        }
+      ]
+    },
+    {
+      "checked_at_jst": "2026-12-24T12:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "name": "MR. WINDS",
+      "provider": "Home of Outdoors",
+      "version": "1.0.2",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/mr-winds?locale=id-ID",
+      "historical_image": {
+        "batch": "B010",
+        "row_id": "p06L14",
+        "roster_id": "atlas-pdf-travel-p06l14",
+        "historical_id_confirmed": false
+      },
+      "existing_detail": "inventory/plugin_details/mr-winds_2026-12-08.json",
+      "short_excerpt": "the best day in the next 7 days",
+      "summary_ja": "世界のカイトサーフ、ウインドサーフ、ウイングフォイル、サーフ、帆走・ボート・マリーナを風向・風速・波高・うねり周期・予報、車/鉄道所要時間から100点評価、理由、今後7日の候補日、地点現況リンク、周辺宿観測最低泊単価。",
+      "limits_ja": "読み取り専用・登録不要。天候、海象、安全性、運航可否の保証ではない。宿参考価格と外部予約成立は別。カードの規約/方針リンクはMR. ALPSと同じだが掲載・活動範囲は別。",
+      "data_ja": "共用のAI助手向け方針には検索に必要な活動/地域/出発市・日付・人数/上限価格、ホストAI・国・実行時刻等の処理とPostHog EUで最大7年イベント保管、Cloudflare/Supabase、Photonで出発市の地理照会。会話・氏名・連絡先・アカウントは受けずIP非保存とし、一般Webや別の運動記録接続には適用範囲を広げない。",
+      "additional_sources": [
+        {
+          "url": "https://mralps.com/en/terms",
+          "language": "en",
+          "scope": "一般規約、情報提供と安全・年齢",
+          "updated": null
+        },
+        {
+          "url": "https://mralps.com/en/privacy",
+          "language": "en",
+          "scope": "MR. ALPS/MR. WINDS共通のAI助手専用節",
+          "updated": null
+        }
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "row_id": "p01L34",
+      "display_name": "Virgin Australia",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p01l34",
+      "baseline_detail": "inventory/plugin_details/virgin-australia_2026-12-08.json",
+      "baseline_url": "https://www.virginaustralia.com/au/en/about-us/policies/legal/terms-of-use/chatgpt-app/",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p01L35",
+      "display_name": "GuruWalk: Tours & Activities",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p01l35",
+      "baseline_detail": "inventory/plugin_details/guruwalk-tours-activities_2026-12-08.json",
+      "baseline_url": "https://ai.guruwalk.com/docs/chatgpt",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p01R14",
+      "display_name": "Princess Cruises",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p01r14",
+      "baseline_detail": "inventory/plugin_details/princess-cruises_2026-12-08.json",
+      "baseline_url": "https://www.princess.com/news/news-releases/2026/09/princess-cruises-becomes-first-global-cruise-line-to-launch-AI-powered-cruise-planning-app",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p01R19",
+      "display_name": "IHG Hotels & Resorts",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p01r19",
+      "baseline_detail": null,
+      "baseline_url": null,
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p03L30",
+      "display_name": "Yoteiko",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p03l30",
+      "baseline_detail": "inventory/plugin_details/yoteiko_2026-12-08.json",
+      "baseline_url": "https://yoteiko.com/ai",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p03L35",
+      "display_name": "McDreams Hotels",
+      "state": "body_unretrieved",
+      "roster_id": "atlas-pdf-travel-p03l35",
+      "baseline_detail": null,
+      "baseline_url": "https://chatgpt.com/plugins/mcdreams-hotels?locale=id-ID",
+      "hold_reconciliation": {
+        "position": "p03L35",
+        "previous_delta": "inventory/roster_audits/travel_hold_evidence_reconciliation_1839_2026-12-22.json",
+        "status": "public_body_unread",
+        "detail": null,
+        "official_id": null,
+        "roster_id": "atlas-pdf-travel-p03l35",
+        "historical_name": "McDreams Hotels",
+        "historical_listing_id_confirmed": false
+      }
+    },
+    {
+      "row_id": "p03L38",
+      "display_name": "Stayonomy",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p03l38",
+      "baseline_detail": "inventory/plugin_details/stayonomy_2026-12-08.json",
+      "baseline_url": "https://stayonomy.com/privacy",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p03L41",
+      "display_name": "Traffik Yacht Radar",
+      "state": "body_unretrieved",
+      "roster_id": "atlas-pdf-travel-p03l41",
+      "baseline_detail": null,
+      "baseline_url": "https://chatgpt.com/plugins/traffik-yacht-radar?locale=id-ID",
+      "hold_reconciliation": {
+        "position": "p03L41",
+        "status": "public_body_unread",
+        "attempted_url": "https://chatgpt.com/plugins/traffik-yacht-radar?locale=id-ID",
+        "note_ja": "公開本文を取得できず。名称スラッグの結果だけで掲載の不在や終了を断定しない。",
+        "roster_id": "atlas-pdf-travel-p03l41",
+        "historical_name": "Traffik Yacht Radar",
+        "historical_listing_id_confirmed": false
+      }
+    },
+    {
+      "row_id": "p03R07",
+      "display_name": "Condor",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p03r07",
+      "baseline_detail": "inventory/plugin_details/condor_2026-12-08.json",
+      "baseline_url": "https://condor-newsroom.condor.com/en/us/news-article/from-the-first-travel-idea-to-the-right-flight-condor-app-now-available-in-chatgpt-1/",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p03R13",
+      "display_name": "Heymondo",
+      "state": "body_unretrieved",
+      "roster_id": "atlas-pdf-travel-p03r13",
+      "baseline_detail": "inventory/plugin_details/heymondo_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a033a6b479881919607ad7932d4816d?locale=id-ID",
+      "hold_reconciliation": "2138: current direct fixed-ID and slug URLs not readable; older French indexed candidate only."
+    },
+    {
+      "row_id": "p03R19",
+      "display_name": "Shqiponja eSIM",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p03r19",
+      "baseline_detail": "inventory/plugin_details/shqiponja-esim_2026-12-08.json",
+      "baseline_url": "https://shqiponjaesim.com/privacy",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p03R25",
+      "display_name": "easyJet",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p03r25",
+      "baseline_detail": "inventory/plugin_details/easyjet_2026-12-08.json",
+      "baseline_url": "https://www.easyjet.com/en/news/airline/story/easyjet-chatgpt-flights-package-holidays",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p03R41",
+      "display_name": "Aman",
+      "state": "body_unretrieved",
+      "roster_id": "atlas-pdf-travel-p03r41",
+      "baseline_detail": null,
+      "baseline_url": "https://chatgpt.com/plugins/aman?locale=id-ID",
+      "hold_reconciliation": {
+        "position": "p03R41",
+        "status": "public_body_unread",
+        "attempted_url": "https://chatgpt.com/plugins/aman?locale=id-ID",
+        "note_ja": "公開本文を取得できず。名称スラッグの結果だけで掲載の不在や終了を断定しない。",
+        "roster_id": "atlas-pdf-travel-p03r41",
+        "historical_name": "Aman",
+        "historical_listing_id_confirmed": false
+      }
+    },
+    {
+      "row_id": "p03R44",
+      "display_name": "AgentRoam",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p03r44",
+      "baseline_detail": "inventory/plugin_details/agentroam_2026-12-08.json",
+      "baseline_url": "https://agentroam.ai/developers",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p04L01",
+      "display_name": "The Visa Services",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p04l01",
+      "baseline_detail": "inventory/plugin_details/the-visa-services_2026-12-08.json",
+      "baseline_url": "https://mcp.thevisa.com/terms",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p04L02",
+      "display_name": "Piazza in Festa",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p04l02",
+      "baseline_detail": "inventory/plugin_details/piazza-in-festa_2026-12-08.json",
+      "baseline_url": "https://piazzainfesta.it/integrazioni/assistenti",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p04L04",
+      "display_name": "JPS — Award Search & Watch",
+      "state": "body_unretrieved",
+      "roster_id": "atlas-pdf-travel-p04l04",
+      "baseline_detail": null,
+      "baseline_url": "https://chatgpt.com/plugins/jps-award-search-watch?locale=id-ID",
+      "hold_reconciliation": {
+        "position": "p04L04",
+        "status": "public_body_unread",
+        "attempted_url": "https://chatgpt.com/plugins/jps-award-search-watch?locale=id-ID",
+        "note_ja": "公開本文を取得できず。名称スラッグの結果だけで掲載の不在や終了を断定しない。",
+        "roster_id": "atlas-pdf-travel-p04l04",
+        "historical_name": "JPS — Award Search & Watch",
+        "historical_listing_id_confirmed": false
+      }
+    },
+    {
+      "row_id": "p04L17",
+      "display_name": "Worldschedule",
+      "state": "repeat_position",
+      "roster_id": "atlas-pdf-travel-p02l39",
+      "baseline_detail": "inventory/plugin_details/worldschedule_2026-12-08.json",
+      "baseline_url": null,
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p04L34",
+      "display_name": "Flight Queue",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p04l34",
+      "baseline_detail": "inventory/plugin_details/flight-queue_2026-12-08.json",
+      "baseline_url": "https://flightqueue.com/chatgpt",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p04L38",
+      "display_name": "VIPCars.com",
+      "state": "body_unretrieved",
+      "roster_id": "atlas-pdf-travel-p04l38",
+      "baseline_detail": null,
+      "baseline_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7db3c930808191b645d0c6534c2c3a",
+      "hold_reconciliation": {
+        "position": "p04L38",
+        "previous_delta": "inventory/roster_audits/travel_hold_evidence_reconciliation_1839_2026-12-22.json",
+        "status": "public_body_unread",
+        "detail": null,
+        "official_id": null,
+        "roster_id": "atlas-pdf-travel-p04l38",
+        "historical_name": "VIPCars.com",
+        "historical_listing_id_confirmed": false
+      }
+    },
+    {
+      "row_id": "p04L39",
+      "display_name": "Andeor",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p04l39",
+      "baseline_detail": "inventory/plugin_details/andeor_2026-12-08.json",
+      "baseline_url": "https://www.andeor.travel/blog/andeor-chatgpt-mauritius-experiences",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p04L40",
+      "display_name": "StayThere",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p04l40",
+      "baseline_detail": "inventory/plugin_details/staythere_2026-12-08.json",
+      "baseline_url": "https://staythere.ai/connect/mcp",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p04R30",
+      "display_name": "Ivon",
+      "state": "body_unretrieved",
+      "roster_id": "atlas-pdf-travel-p04r30",
+      "baseline_detail": null,
+      "baseline_url": "https://chatgpt.com/plugins/ivon?locale=id-ID",
+      "hold_reconciliation": {
+        "position": "p04R30",
+        "status": "public_body_unread",
+        "attempted_url": "https://chatgpt.com/plugins/ivon?locale=id-ID",
+        "note_ja": "公開本文を取得できず。名称スラッグの結果だけで掲載の不在や終了を断定しない。",
+        "roster_id": "atlas-pdf-travel-p04r30",
+        "historical_name": "Ivon",
+        "historical_listing_id_confirmed": false
+      }
+    },
+    {
+      "row_id": "p04R42",
+      "display_name": "WonderKit",
+      "state": "body_unretrieved",
+      "roster_id": "atlas-pdf-travel-p04r42",
+      "baseline_detail": null,
+      "baseline_url": "https://chatgpt.com/plugins/wonderkit?locale=id-ID",
+      "hold_reconciliation": {
+        "position": "p04R42",
+        "status": "public_body_unread",
+        "attempted_url": "https://chatgpt.com/plugins/wonderkit?locale=id-ID",
+        "note_ja": "公開本文を取得できず。名称スラッグの結果だけで掲載の不在や終了を断定しない。",
+        "roster_id": "atlas-pdf-travel-p04r42",
+        "historical_name": "WonderKit",
+        "historical_listing_id_confirmed": false
+      }
+    },
+    {
+      "row_id": "p04R44",
+      "display_name": "Speed Cameras Radar",
+      "state": "body_unretrieved",
+      "roster_id": "atlas-pdf-travel-p04r44",
+      "baseline_detail": null,
+      "baseline_url": null,
+      "hold_reconciliation": {
+        "position": "p04R44",
+        "status": "public_body_unread",
+        "attempted_url": "https://chatgpt.com/plugins/speed-cameras-radar?locale=id-ID",
+        "note_ja": "公開本文を取得できず。名称スラッグの結果だけで掲載の不在や終了を断定しない。",
+        "roster_id": "atlas-pdf-travel-p04r44",
+        "historical_name": "Speed Cameras Radar",
+        "historical_listing_id_confirmed": false
+      }
+    },
+    {
+      "row_id": "p05L01",
+      "display_name": "Trains on Map",
+      "state": "body_unretrieved",
+      "roster_id": "atlas-pdf-travel-p05l01",
+      "baseline_detail": null,
+      "baseline_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac0a05d68c08191bbc97962184a32de",
+      "hold_reconciliation": {
+        "position": "p05L01",
+        "previous_delta": "inventory/roster_audits/travel_hold_evidence_reconciliation_1839_2026-12-22.json",
+        "status": "public_body_unread",
+        "detail": null,
+        "official_id": null,
+        "roster_id": "atlas-pdf-travel-p05l01",
+        "historical_name": "Trains on Map",
+        "historical_listing_id_confirmed": false
+      }
+    },
+    {
+      "row_id": "p05L02",
+      "display_name": "Simcorner eSIM",
+      "state": "body_unretrieved",
+      "roster_id": "atlas-pdf-travel-p05l02",
+      "baseline_detail": null,
+      "baseline_url": "https://chatgpt.com/plugins/simcorner-esim?locale=id-ID",
+      "hold_reconciliation": {
+        "position": "p05L02",
+        "previous_delta": "inventory/roster_audits/travel_hold_evidence_reconciliation_1839_2026-12-22.json",
+        "status": "public_body_unread",
+        "detail": null,
+        "official_id": null,
+        "roster_id": "atlas-pdf-travel-p05l02",
+        "historical_name": "Simcorner eSIM",
+        "historical_listing_id_confirmed": false
+      }
+    },
+    {
+      "row_id": "p05L11",
+      "display_name": "Gangwaze",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p05l11",
+      "baseline_detail": "inventory/plugin_details/gangwaze_2026-12-08.json",
+      "baseline_url": "https://gangwaze.com/ai-agents",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p05L30",
+      "display_name": "CarJet",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p05l30",
+      "baseline_detail": "inventory/plugin_details/carjet_2026-12-08.json",
+      "baseline_url": "https://www.carjet.com/developers.htm",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p05L41",
+      "display_name": "chucho — Book Direct",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p05l41",
+      "baseline_detail": "inventory/plugin_details/chucho-book-direct_2026-12-08.json",
+      "baseline_url": "https://chucho.ai/book-direct/?source=nav-home",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p05R29",
+      "display_name": "Matchday Parking",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p05r29",
+      "baseline_detail": "inventory/plugin_details/matchday-parking_2026-12-08.json",
+      "baseline_url": "https://matchdayparking.com/chatgpt-privacy",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p05R32",
+      "display_name": "Voyscout.com",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p05r32",
+      "baseline_detail": "inventory/plugin_details/voyscout-com_2026-12-08.json",
+      "baseline_url": "https://voyscout.com/chatgpt",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p05R35",
+      "display_name": "TomTom Maps",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p05r35",
+      "baseline_detail": "inventory/plugin_details/tomtom-maps_2026-12-08.json",
+      "baseline_url": "https://docs.tomtom.com/tomtom-maps-mcp/documentation/interactive-maps",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06L18",
+      "display_name": "333travel",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p06l18",
+      "baseline_detail": "inventory/plugin_details/333travel_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/333travel?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06L21",
+      "display_name": "GoVola",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p06l21",
+      "baseline_detail": "inventory/plugin_details/govola_2026-12-08.json",
+      "baseline_url": "https://mcp.govola.com/docs",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06L23",
+      "display_name": "Compi",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p06l23",
+      "baseline_detail": "inventory/plugin_details/compi_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/compi?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06L30",
+      "display_name": "Axel",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p06l30",
+      "baseline_detail": "inventory/plugin_details/axel_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/axel?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06L32",
+      "display_name": "MobiMatter",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p06l32",
+      "baseline_detail": null,
+      "baseline_url": "https://mobimatter.com/chatgpt",
+      "hold_reconciliation": {
+        "position": "p06L32",
+        "previous_delta": "inventory/roster_audits/travel_hold_evidence_reconciliation_1838_2026-12-22.json",
+        "status": "provider_preview_only",
+        "detail": null,
+        "official_id": null,
+        "roster_id": "atlas-pdf-travel-p06l32",
+        "historical_name": "MobiMatter",
+        "historical_listing_id_confirmed": false
+      }
+    },
+    {
+      "row_id": "p06L34",
+      "display_name": "Fernweh Charge",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p06l34",
+      "baseline_detail": "inventory/plugin_details/fernweh-charge_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/fernweh-charge?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06L35",
+      "display_name": "Dubai Table",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p06l35",
+      "baseline_detail": "inventory/plugin_details/dubai-table_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/dubai-table?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06L36",
+      "display_name": "Dove Living",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p06l36",
+      "baseline_detail": "inventory/plugin_details/dove-living_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/dove-living?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06L37",
+      "display_name": "Autalo car rental",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p06l37",
+      "baseline_detail": "inventory/plugin_details/autalo-car-rental_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/autalo-car-rental?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06L42",
+      "display_name": "Faralya Hotels",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p06l42",
+      "baseline_detail": "inventory/plugin_details/faralya-hotels_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/faralya-hotels?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06L43",
+      "display_name": "FlightSeatMap",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p06l43",
+      "baseline_detail": "inventory/plugin_details/flightseatmap_2026-12-08.json",
+      "baseline_url": "https://flightseatmap.com/docs/quickstart",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06R14",
+      "display_name": "DFW International Airport",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p06r14",
+      "baseline_detail": "inventory/plugin_details/dfw-international-airport_2026-12-08.json",
+      "baseline_url": "https://www.dfwairport.com/find-dfw-flight-information-in-chatgpt/",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06R15",
+      "display_name": "Nantes IA par Infotan",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p06r15",
+      "baseline_detail": "inventory/plugin_details/nantes-ia-par-infotan_2026-12-08.json",
+      "baseline_url": "https://infotan.fr/nantes-ia",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06R16",
+      "display_name": "Domus Aedes",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p06r16",
+      "baseline_detail": "inventory/plugin_details/domus-aedes_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/domus-aedes?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06R22",
+      "display_name": "Decolar",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p06r22",
+      "baseline_detail": "inventory/plugin_details/decolar_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae4db008ab081918fad0ba4acaf39f5?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06R40",
+      "display_name": "China Footnotes",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p06r40",
+      "baseline_detail": "inventory/plugin_details/china-footnotes_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/china-footnotes?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06R41",
+      "display_name": "Camper Champ",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p06r41",
+      "baseline_detail": "inventory/plugin_details/camper-champ_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/camper-champ?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06R43",
+      "display_name": "Awayfolk",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p06r43",
+      "baseline_detail": "inventory/plugin_details/awayfolk_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab76ed01ec8819190514d43cf689f25?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06R44",
+      "display_name": "Extreme Wind",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p06r44",
+      "baseline_detail": "inventory/plugin_details/extreme-wind_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/extreme-wind?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p06R46",
+      "display_name": "Filinvest Hospitality",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p06r46",
+      "baseline_detail": "inventory/plugin_details/filinvest-hospitality_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/filinvest-hospitality?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p07L01",
+      "display_name": "Foyard",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p07l01",
+      "baseline_detail": "inventory/plugin_details/foyard_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/foyard?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p07L21",
+      "display_name": "cyah",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p07l21",
+      "baseline_detail": "inventory/plugin_details/cyah_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/cyah?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p07L26",
+      "display_name": "Reelzy",
+      "state": "provider_only",
+      "roster_id": "atlas-pdf-travel-p07l26",
+      "baseline_detail": "inventory/plugin_details/reelzy_2026-12-08.json",
+      "baseline_url": "https://reelzy.co/help/reelzy-in-chatgpt-and-claude",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p07R03",
+      "display_name": "Be Well Packed",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p07r03",
+      "baseline_detail": "inventory/plugin_details/be-well-packed_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/be-well-packed?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p07R04",
+      "display_name": "Clematis Street",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p07r04",
+      "baseline_detail": "inventory/plugin_details/clematis-street_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/clematis-street?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p07R16",
+      "display_name": "BookFique",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p07r16",
+      "baseline_detail": "inventory/plugin_details/bookfique_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/bookfique?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p07R20",
+      "display_name": "Bonder",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p07r20",
+      "baseline_detail": "inventory/plugin_details/bonder_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/bonder?locale=id-ID",
+      "hold_reconciliation": null
+    },
+    {
+      "row_id": "p07R24",
+      "display_name": "Airfare Brain",
+      "state": "baseline_card_pending_further_crosswalk",
+      "roster_id": "atlas-pdf-travel-p07r24",
+      "baseline_detail": "inventory/plugin_details/airfare-brain_2026-12-08.json",
+      "baseline_url": "https://chatgpt.com/plugins/airfare-brain?locale=id-ID",
+      "hold_reconciliation": null
+    }
+  ],
+  "next": "B010基準カード未照合22。公式本文再確認を継続。辞書保留。"
+}
