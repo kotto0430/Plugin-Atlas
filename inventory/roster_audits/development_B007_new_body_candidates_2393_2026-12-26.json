@@ -1,0 +1,400 @@
+{
+  "audit_number": 2393,
+  "checked_at_jst": "2026-12-26T06:30:00+09:00",
+  "scope": "B007 S07の6位置。Android品質検証、予定実行、ストアレビューと翻訳、API資料、共同作業リスト、決済要求の参照。辞書翻訳公開保留。",
+  "base_manifest": "inventory/roster_audits/development_B007_chrome_position_manifest_2234_2026-12-25.json",
+  "previous_round": "inventory/roster_audits/development_B007_new_body_candidates_2392_2026-12-26.json",
+  "checks": [
+    {
+      "name": "Test Android Apps",
+      "official_app_name": "Test Android Apps",
+      "provider": "OpenAI",
+      "version": "0.1.2",
+      "category": "Developer Tools",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/test-android-apps",
+      "checked_at_jst": "2026-12-26T06:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S07-089",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_07_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Reproduce issues, inspect UI",
+      "summary_ja": "Androidエミュレータでアプリのビルド種類を選んでインストール、起動・UI操作・ツリー参照、スクリーンショット、ログ取得、CPU/描画時間・メモリ/リーク関連の計測証拠を収集し、再現や性能比較を支援。Emulator QA、Android Performanceの2スキル。",
+      "limits_ja": "短URLのみ、固定ID未取得。公式ソース0.1.2 MITライセンス、Android開発環境・稼働エミュレータ・ADB・対象依存のビルド/性能計測ツールが必要。カードRead/Interactiveでもビルド・インストールや入力などテスト環境の状態変化あり。実機全機種の適合・性能保証やストア公開ではない。料金別明記なし、Codex利用枠と環境費用別。",
+      "data_ja": "ローカルの端末/エミュレータを利用し、画像・UI/アプリログ・メモリ等の成果物を生成、機密情報を含み得る。専用外部ホストやログ保持期限の記載なし、実行の保存先/共有範囲はホストとユーザー設定に依存。公開ソースmanifestにOpenAIの一般規約・方針、Codex一般の契約別処理を参照。ローカル検証と出力のAI共有を同一視しない。",
+      "additional_sources": [
+        {
+          "url": "https://github.com/openai/plugins/blob/main/plugins/test-android-apps/.codex-plugin/plugin.json",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://github.com/openai/plugins/blob/main/plugins/test-android-apps/skills/android-emulator-qa/SKILL.md",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://github.com/openai/plugins/blob/main/plugins/test-android-apps/skills/android-performance/SKILL.md",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カードに一般会話/メモリ共有注意文の表示なし。AIホストの処理は別。",
+      "new_detail_path": "inventory/plugin_details/test-android-apps-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Aeon",
+      "official_app_name": "Aeon",
+      "provider": "Aeon Inc",
+      "version": "0.1.0",
+      "category": "Developer Tools",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/aeon",
+      "checked_at_jst": "2026-12-26T06:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S07-090",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_07_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Run your own scheduled agent",
+      "summary_ja": "自分のGitHubリポジトリとActions上でスキルを定期実行する独立OSS基盤の運用スキル。設定、スケジュール・スキル変更、動かない処理の診断、方針・文体設定、ローカル過去コーディング会話から自動化候補を抽出する支援。",
+      "limits_ja": "短URLのみ、固定ID未取得。Codexのローカルチェックアウトと端末CLI/git/gh・GitHub認可、利用するAI契約等が別。一般OSS MIT、GitHub Actions/モデル/外部ツールの費用・利用枠別。提供元リポジトリはDiel Cloudへ改称・リダイレクトを確認。現行ホスト/MCP製品の機能を掲載0.1.0 operator consoleに混同しない。リポジトリ公開と非公開、自動実行の書込/外部連絡範囲に注意。",
+      "data_ja": "カードと提供元方針は会話抽出を自身の端末で処理し提供元へ送らないと説明。自分のGitHubに設定・記憶・実行ログ等を保存し使用AIが処理、公開リポジトリは公開範囲に注意。12/14改定の別ホストDiel CloudではGitHub認可リポジトリの読み書き/ログを取得し接続クライアントへ、鍵はGitHubに保存、接続解除は最大1時間、サイト解析等別。本カードの固有期限未記載。",
+      "additional_sources": [
+        {
+          "url": "https://github.com/aeonfun/aeon",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://github.com/aeonfun/aeon/blob/main/LICENSE",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://github.com/aeonfun/aeon/blob/main/llms.txt",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://www.aeon.fun/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カードに一般会話/メモリ共有注意文の表示なし。AIホストと別ホスト処理は別。",
+      "new_detail_path": "inventory/plugin_details/aeon-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "countrymanager",
+      "official_app_name": "countrymanager",
+      "provider": "superview llc",
+      "version": "1.0.1",
+      "category": "Developer Tools",
+      "official_id": null,
+      "source_url": "https://chatgpt.com/plugins/countrymanager",
+      "checked_at_jst": "2026-12-26T06:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S07-091",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_07_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Mobile apps: reviews and text",
+      "summary_ja": "接続App Store/Google Playのレビューを一括管理し、本来の本文・翻訳・感情分類・タグ・チームメモ・返信履歴、テーマと根拠レビュー、国別評価を比較。レビュー言語で返信案を下書き保存し、別送信権限で投稿。選択したローカライズ案件の言語別文字列、未訳・用語集を照合しAI翻訳案を作成。",
+      "limits_ja": "短URLのみ固定ID未取得。サインイン時に組織と許可範囲、返信下書きとストア投稿を分け管理者による送信権限、翻訳の検証済み指定は人のみ。一般の自動ルールによる承認/配信はカード内の下書きと区別。事業向け一般契約無料/試用なし（資料サンプルデモのみ）、Starter年払い換算€41/月（年492、通常49/月）3アプリ3席、Team€124（年1488）10アプリ8席、Business€249（年2988）50アプリ50席、翻訳はTeam/Businessのみ、VAT別、iOS/Android別カウント。",
+      "data_ja": "アカウント、組織、ストア認証（暗号化）、公開レビュー名/文章/評価/国/版、返信/下書き・文字列・翻訳・通知先を処理。関連文章を翻訳/分類/返信などのAI提供元に送る、契約上学習不可、ストアへの投稿は別。ドイツ保存・日次暗号化バックアップ、委託処理米国等、アカウント期間・レビューは連携期間、解除で認証情報即時削除、アカウント削除時消去/匿名化・法定例外、バックアップ周期の具体期限なし。解析/広告Cookieなし。",
+      "additional_sources": [
+        {
+          "url": "https://countrymanager.app/terms",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://countrymanager.app/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://countrymanager.app/pricing",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://countrymanager.app/chatgpt",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/countrymanager-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Kangaroo Rewards API",
+      "official_app_name": "Kangaroo Rewards API",
+      "provider": "Kangaroo Rewards",
+      "version": "0.4.5",
+      "category": "Developer Tools",
+      "official_id": "plugins_6ac7a2f462f48191b126dbb6e4a82bde",
+      "source_url": "https://chatgpt.com/plugins/plugins_6ac7a2f462f48191b126dbb6e4a82bde",
+      "checked_at_jst": "2026-12-26T06:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S07-092",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_07_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "API guidance and code examples",
+      "summary_ja": "Kangaroo Rewards APIの資料に基づき質問へ回答し利用言語のコード例を提示する開発支援スキル。認証、顧客・特典等の操作方法を理解するための資料支援。",
+      "limits_ja": "公式固定IDのカードはスキルのみ、実運用アカウントやポイント変更が自動でできるとの説明なし。一般別APIは開発者登録無料、加盟店アカウント/権限と本人認可が必要、顧客情報・特典などの参照/更新は別。開発者登録無料と既存加盟店の料金契約・商用稼働を区別し、掲載スキル費用未記載。別のKangaroo Rewardsアプリや旧API GPTと統合しない。",
+      "data_ja": "一般提供元Mobicept Inc方針は自社アカウント/ログ・マーケティングなどの管理者としての処理と加盟店会員情報の処理委託を区別、加盟店側の通知適用。一般APIライセンスは個人情報取り扱いの開示・プライバシー適法性を求める。専用スキルが顧客情報へ直接接続する証拠なし、スキル固有の保存期限・学習条件・利用経路未確認。ホストへ入力するデータは別。",
+      "additional_sources": [
+        {
+          "url": "https://api.kangaroorewards.com/docs/business.html",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://loyalty.kangaroorewards.com/privacy-policy/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://loyalty.kangaroorewards.com/terms-of-use/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://loyalty.kangaroorewards.com/privacy-and-security/dpa/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://www.kangaroorewards.com/upload/media/api-license-agreement.pdf",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カードに一般会話/メモリ共有注意文の表示なし。ホスト処理別。",
+      "new_detail_path": "inventory/plugin_details/kangaroo-rewards-api-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Hamloy",
+      "official_app_name": "Hamloy",
+      "provider": "Rahmakyan",
+      "version": "1.1.0",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6acd20a7028c81919828392fb98074d7",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6acd20a7028c81919828392fb98074d7",
+      "checked_at_jst": "2026-12-26T06:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S07-093",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_07_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Coordinate your coding agents",
+      "summary_ja": "複数のコーディングAIと利用者がタスク、本人にしかできない依頼、本人の判断を要する質問を共有ボードにまとめ、依存関係/担当・進行状況・回答・完了・メモを記録して進行管理。PCやスマホから閲覧。",
+      "limits_ja": "本人の参加プロジェクトに限定、記録の読取/書込・本人の回答で依存条件を解除、エージェントの起動/コード実行/外部アカウント操作はしない。一般Free自分の1案件、Pro無制限€8/月または€80/年、Team€8/人/月または€80/人/年、チーム初回14日カード不要、AIホスト費用別。",
+      "data_ja": "ドイツHetzner DB/バックアップ、ロゴ西欧Cloudflare、メール・任意ログイン・通知委託（一部米国）。共有案件の参加者はリスト/発言者・メール等閲覧、Markdown書出。自社AIなし、リストでモデル学習なし、接続AIのデータ扱いは各契約別。アカウント保有期間、自己削除即時・他人所有案件の記入は残る、サポート削除30日、バックアップ30日、エラー記録30日（内容を含み得る）、サーバログはローテーション。広告や外部解析なし、自社訪問集計あり。",
+      "additional_sources": [
+        {
+          "url": "https://hamloy.com/terms",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://hamloy.com/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://hamloy.com/pricing",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/hamloy-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "402MCP",
+      "official_app_name": "402MCP",
+      "provider": "Blokhaus Inc",
+      "version": "1.1.1",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ad26007caa08191a059aa5e88635341",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad26007caa08191a059aa5e88635341",
+      "checked_at_jst": "2026-12-26T06:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S07-094",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_07_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Decode HTTP 402 payments",
+      "summary_ja": "HTTP 402の応答を読み、対応する決済規格と支払要求の内容・期限等を解析し、条件に合わせた決済方式候補と比較根拠を示す。公開URLの402対応確認や公開情報のレジストリ参照。",
+      "limits_ja": "参照専用、支払い・送金・資金保管不可。一般無料・アカウント不要、公開URL確認は1回の接続を行うため許可された対象のみ、内部アドレス不可・リダイレクトなし・回数制限あり。評価は編集上の比較で金融/投資/法律/安全性助言ではない、第三者の課金と受取側検証は別。一般レジストリCC BY4.0（帰属表示必要）、コード・npm MIT、カード原文の再配布許可までは確認せず。",
+      "data_ja": "提供元は入力を応答生成に用いDB保存せず、学習・広告・販売なし。ただしCloudflareの技術ログにはIP/時刻/URLとクエリ等が入る、Workerログ最大7日、サイト閲覧集計FarwatchはMCP/APIに適用されない。URL確認先にサーバからリクエスト、npmローカル処理は別実装で公開レジストリ取得とプローブの外部通信あり、完全オフライン設定別。問い合わせ保持必要期間。機密決済要求や認証情報は扱わない。",
+      "additional_sources": [
+        {
+          "url": "https://402mcp.org/terms",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://402mcp.org/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/402mcp-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    }
+  ],
+  "holds": [],
+  "counts": {
+    "official_bodies_confirmed": 6,
+    "new_detail_files": 6,
+    "new_historical_ids": 0,
+    "full_text_republished": 0,
+    "catalog_rows": 3941,
+    "accessibility_named_rows": 289,
+    "scroll_named_rows": 734,
+    "named_source_rows": 1023,
+    "unreadable_slots_reported_separately": 2,
+    "casefolded_distinct_names": 1018,
+    "duplicate_name_groups": 5,
+    "duplicate_name_excess_rows": 5,
+    "catalog_name_matched_positions": 25,
+    "catalog_name_matched_distinct_names": 24,
+    "catalog_name_unmatched_positions": 998,
+    "catalog_name_unmatched_distinct_names": 994,
+    "prior_name_match_flags_changed": 0,
+    "selected_prior_body_candidate_positions": 24,
+    "prior_body_via_catalog_fixed_id_positions": 22,
+    "prior_body_name_only_positions": 2,
+    "distinct_selected_reference_keys": 927,
+    "catalog_match_scope_unverified": 0,
+    "unmatched_names_not_yet_reconciled": 95,
+    "selected_catalog_match_body_positions": 25,
+    "unmatched_positions_initial_filename_screening": 12,
+    "unmatched_positions_with_existing_detail_candidates": 5,
+    "unmatched_positions_with_prior_body_candidate": 1,
+    "selected_body_candidate_positions": 928,
+    "day20_audit_files_scanned": 144,
+    "day20_audit_fetch_failures": 0,
+    "day20_named_audit_entries": 39,
+    "day20_positions_with_named_refs": 32,
+    "day20_positions_with_full_body_evidence": 8,
+    "day20_new_selected_positions": 7,
+    "day20_scope_unverified": 20,
+    "day20_other_holds": 4,
+    "unmatched_positions_without_selected_body_candidate": 95,
+    "day21_audit_files_scanned": 140,
+    "day21_audit_fetch_failures": 0,
+    "day21_named_audit_entries": 16,
+    "day21_positions_with_named_refs": 9,
+    "day21_new_selected_positions": 5,
+    "day22_audit_files_scanned": 133,
+    "day22_audit_fetch_failures": 0,
+    "day22_named_audit_entries": 6,
+    "day22_positions_with_named_refs": 5,
+    "day22_new_selected_positions": 3,
+    "day23_audit_files_scanned": 142,
+    "day23_audit_fetch_failures": 0,
+    "day23_named_audit_entries": 0,
+    "day24_audit_files_scanned": 118,
+    "day24_audit_fetch_failures": 0,
+    "day24_named_audit_entries": 0,
+    "prior_creative_evidence_index_entries": 957,
+    "prior_creative_new_selected_positions": 2,
+    "day18_audit_files_scanned": 144,
+    "day18_named_audit_entries": 0,
+    "day19_audit_files_scanned": 144,
+    "day19_named_audit_entries": 2,
+    "day15to17_audit_files_scanned": 303,
+    "day15to17_audit_fetch_failures": 0,
+    "day15to17_named_audit_entries": 2,
+    "day15to17_new_prior_selected_positions": 1,
+    "day12to14_audit_files_scanned": 432,
+    "day12to14_audit_fetch_failures": 0,
+    "day12to14_named_audit_entries": 1,
+    "day12to14_new_prior_selected_positions": 1,
+    "day9to11_audit_files_scanned": 347,
+    "day9to11_audit_fetch_failures": 0,
+    "day9to11_named_audit_entries": 2,
+    "all_standard_audit_files_scanned": 2047,
+    "state_distribution": {
+      "body_candidate": 928,
+      "no_selected_evidence_in_reviewed_scope": 60,
+      "body_hold": 9,
+      "body_hold_in_scope": 1,
+      "scope_identity_hold": 13,
+      "provider_only_body_hold": 12
+    },
+    "new_catalog_unmatched_details": 6
+  },
+  "totals": {
+    "official_bodies_today": 234,
+    "new_detail_files_today": 234,
+    "official_bodies_cumulative_including_rereads": 9378
+  },
+  "next": "B007 #2244の未照合位置から#2245–2393確認・保留位置を除外してS07継続。"
+}
