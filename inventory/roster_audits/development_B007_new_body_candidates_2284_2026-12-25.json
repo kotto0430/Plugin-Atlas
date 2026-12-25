@@ -1,0 +1,414 @@
+{
+  "audit_number": 2284,
+  "checked_at_jst": "2026-12-25T12:20:00+09:00",
+  "scope": "B007旧名称6位置。Vapi旧版と別ID後継2件、Replay.io現行本文保留、Logfireアクセス制御、Auth0技能と管理MCP、Bits & Bolts Remote、React Nativeバンドル区分。",
+  "base_manifest": "inventory/roster_audits/development_B007_chrome_position_manifest_2234_2026-12-25.json",
+  "previous_round": "inventory/roster_audits/development_B007_new_body_candidates_2283_2026-12-25.json",
+  "checks": [
+    {
+      "name": "Pydantic Logfire",
+      "official_app_name": "Pydantic Logfire",
+      "provider": "Pydantic Services Inc",
+      "version": "1.0.0",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6a9a83e37cc4819188896feeab8966ea",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9a83e37cc4819188896feeab8966ea",
+      "checked_at_jst": "2026-12-25T12:20:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "A11-274",
+        "source_file": "inventory/B007_developer_tools/chrome_partial_names_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Query and manage telemetry",
+      "summary_ja": "アプリケーションのテレメトリ検索、例外の原因調査、ダッシュボード/アラート作成、監視連携の設定、非公開ワークスペースのプロンプト・変数管理。",
+      "limits_ja": "提供元MCP文書：権限スコープと組織設定で機能が制限される。Advanced向け管理制御で外部MCPを閲覧専用にでき、通常のPersonal/Team/Growthではこの組織一括制御は不可。データ閲覧と変更、通知チャンネルは別。一般料金は月1000万レコード込み、Personal追加課金なし上限、Team/Growth超過$2/100万。",
+      "data_ja": "テレメトリにはログ、例外、モデル入出力やツール引数/結果等の利用者由来の情報が含まれ得る。料金表の保持はPersonal/Team30日、Growth最大90日、Advanced個別/長期。アクセス権、ホストへ返る情報、一般プライバシー方針とMCP固有の保存/学習は別。",
+      "additional_sources": [
+        {
+          "url": "https://pydantic.dev/docs/logfire/guides/mcp-server/",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://pydantic.dev/docs/logfire/manage/mcp-access/",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://pydantic.dev/pricing",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://pydantic.dev/legal/privacy-policy",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の関連会話・記憶の共有可能性、提供元規約および設定での解除に関する一般注意。",
+      "new_detail_path": "inventory/plugin_details/pydantic-logfire-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Vapi",
+      "official_app_name": "Vapi (Deprecated, Skills Only)",
+      "provider": "Vapi",
+      "version": "1.3.2",
+      "category": "Developer Tools",
+      "official_id": "plugins_6a99b26dd5f08191ae2c40cf2f63d2b2",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a99b26dd5f08191ae2c40cf2f63d2b2",
+      "checked_at_jst": "2026-12-25T12:20:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "A11-276",
+        "source_file": "inventory/B007_developer_tools/chrome_partial_names_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "This skills-only Vapi plugin is deprecated.",
+      "summary_ja": "旧版は音声助手、プロンプト、通話、キャンペーン、電話番号、複数助手、Webhook、外部ツール、構造化出力、シミュレーション等の技能11種。現在カードが非推奨であることを明記。",
+      "limits_ja": "旧技能のみの固定ID。公式カードに明示された後継は別IDのVapi 1.4.0（OAuthホスト型MCP）。旧版を現行MCP接続済みとしては扱わず、案内と実際の操作を区別。価格・旧ホスト固有条件未記載。",
+      "data_ja": "旧技能側カードに共有注意の明示なし。提供元の現行音声サービス一般方針は別。旧版技能のホスト処理、データ保存期間は未確認。",
+      "additional_sources": [
+        {
+          "url": "https://github.com/VapiAI/skills",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6af4ce1d1ab48191a416867774b11af1",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カード上に個別のデータ共有注意文を確認できず。提供元情報と実動作は別。",
+      "new_detail_path": "inventory/plugin_details/vapi-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Vapi",
+      "official_app_name": "Vapi",
+      "provider": "Vapi",
+      "version": "1.4.0",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6af4ce1d1ab48191a416867774b11af1",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6af4ce1d1ab48191a416867774b11af1",
+      "checked_at_jst": "2026-12-25T12:20:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "A11-276",
+        "source_file": "inventory/B007_developer_tools/chrome_partial_names_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "candidate_only_not_selected": true,
+      "relation": "旧版カードから明示された後継固定ID。旧位置を二重計数しない。",
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Connect your Vapi account",
+      "summary_ja": "別IDの後継はOAuthで音声AIリソースを参照・管理し、助手/プロンプト/ツール/通話/キャンペーン/複数助手/電話番号/Webhook/構造化出力/シミュレーションの計画・設定・検証技能11種。",
+      "limits_ja": "旧版から明示リンクされた新しいMCP版。計画・設定・シミュレーションと実際の架電、番号手配等を区別し、後者は本調査では実施なし。提供元料金は通話時間に加えてモデル、音声、文字起こし、電話費用など。具体のアカウント料金未検証。",
+      "data_ja": "リンクされた2023/9/9方針は助手設定や台本を維持中保持、通話音声/文字化/ログを設定に応じ保存しAI改善に使う場合があると記載。最新製品文書のZDRはCore/Pro対象、通話終了後の内容を保持しないが費用・履歴等メタデータは残る。既定録音/文字化/ログあり、外部音声/AI/電話処理、独自ストレージは別。60日保持拡張は別オプション。Google Workspaceデータについての学習禁止は通話データ全般へ拡張不可。",
+      "additional_sources": [
+        {
+          "url": "https://vapi.ai/privacy",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://docs.vapi.ai/security-and-privacy/zero-data-retention",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://docs.vapi.ai/security-and-privacy/data-flow",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://docs.vapi.ai/billing/pricing-and-success-packages",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://docs.vapi.ai/billing/manage-packages-and-add-ons",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の関連会話・記憶の共有可能性、提供元規約および設定での解除に関する一般注意。",
+      "new_detail_path": "inventory/plugin_details/vapi-mcp-successor-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Auth0",
+      "official_app_name": "Auth0",
+      "provider": "Auth0",
+      "version": "2.1.1",
+      "category": "Developer Tools",
+      "official_id": "plugins_6a9979f1a0b88191a19cc6b0d9c2ebc8",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a9979f1a0b88191a19cc6b0d9c2ebc8",
+      "checked_at_jst": "2026-12-25T12:20:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "A11-277",
+        "source_file": "inventory/B007_developer_tools/chrome_partial_names_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Add Auth0 to your application",
+      "summary_ja": "ログイン、多要素認証、SSO、組織別権限、RBAC、ログイン画面のカスタマイズ、独自ドメイン、ブランド設定、認証エラー調査、JWT検証、トークン管理、Clerk/Firebase/Cognitoから移行の支援。React/Next.js/Vue/Nuxt/Angular、Express、Flask、Spring Boot、Go、Swift、Android、Flutter、PHP/Laravel、ASP.NET Core、React Native/Expo/Ionic、.NET MAUI等。技能1種。",
+      "limits_ja": "カードは技能形式。提供元GitHubの別MCP管理サーバー機能や実際のテナント変更と混同しない。Auth0一般料金表ではFree月$0、外部利用者最大25,000/月（用途等条件あり）、詳細はプラン依存。特定プラグイン料金未記載。",
+      "data_ja": "提供元資料にデータの最小化、アクセス/訂正/消去、同意やセキュリティ管理機能のガイドあり。利用者/テナント情報を扱う実アクセスとコード相談は別であり、技能固有の転送/保持期間・学習方針は未確認。",
+      "additional_sources": [
+        {
+          "url": "https://github.com/auth0/agent-skills",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://github.com/auth0/auth0-mcp-server",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://auth0.com/pricing",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://auth0.com/docs/secure/data-privacy-and-compliance",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カード上に個別のデータ共有注意文を確認できず。提供元情報と実動作は別。",
+      "new_detail_path": "inventory/plugin_details/auth0-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Bits & Bolts Remote",
+      "official_app_name": "Bits & Bolts Remote",
+      "provider": "OpenAI",
+      "version": "1.0.23",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6abadab6e7d881919e7491d52c7846e8",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abadab6e7d881919e7491d52c7846e8",
+      "checked_at_jst": "2026-12-25T12:20:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "A11-278",
+        "source_file": "inventory/B007_developer_tools/chrome_partial_names_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Explore plugin extensions",
+      "summary_ja": "ChatGPT/Codex内のサンプルCAD部品ライブラリでMCP拡張機能を体験。部品閲覧、CADファイル表示、サイドバー、ファイルビューア、入力欄メンション、フォーム、設定、引用、ディープリンク等。技能2種。",
+      "limits_ja": "ホストの対応拡張によって利用可能機能が異なる。サンプルデモであり実製造や設計品質を保証しない。公式ソースのローカルBits & BoltsとホストされたRemote版は区別する。具体価格未記載。",
+      "data_ja": "カードには関連する会話や記憶の共有可能性があり、OpenAIの方針に従う。公式拡張仕様には設定をサーバーに保存する例やローカルのファイル機能もあるが、Remote版の固有ログ/ファイル送信/保持の範囲は未確認。実ファイルを送っていない。",
+      "additional_sources": [
+        {
+          "url": "https://github.com/openai/mcp-extensions/blob/main/plugins/bits-and-bolts/README.md",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://github.com/openai/mcp-extensions/blob/main/docs/spec.md",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の関連会話・記憶の共有可能性、提供元規約および設定での解除に関する一般注意。",
+      "new_detail_path": "inventory/plugin_details/bits-bolts-remote-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Building React Native Apps",
+      "official_app_name": "Building React Native Apps",
+      "provider": "Callstack",
+      "version": "0.2.0",
+      "category": "Developer Tools",
+      "official_id": "plugins_6a751d8c3654819190ad85f8d12867d1",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a751d8c3654819190ad85f8d12867d1",
+      "checked_at_jst": "2026-12-25T12:20:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "A11-279",
+        "source_file": "inventory/B007_developer_tools/chrome_partial_names_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Build and maintain RN apps",
+      "summary_ja": "React Nativeアプリの設計、性能、ナビゲーション、TVプラットフォーム、再利用ライブラリ、版更新を支援。技能5種（ライブラリ作成、一般最適化、TV、ナビゲーション、アップグレード）。",
+      "limits_ja": "提供元GitHubの同名同版の技能群はMITソース（カード転載は別）。別バンドルTesting React Native Apps、Migrating to React Nativeのテスト/端末操作や移行機能と混ぜない。編集能力と実行・実機試験は別。具体価格や対応RN版条件はカードに未記載。",
+      "data_ja": "技能提供元は公開資料を配布。ホストのコード処理・利用許可は別で、固有のデータ転送、保持、学習方針未確認。",
+      "additional_sources": [
+        {
+          "url": "https://github.com/callstackincubator/agent-skills",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://www.callstack.com/blog/announcing-codex-plugins-for-react-native-development",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カード上に個別のデータ共有注意文を確認できず。提供元情報と実動作は別。",
+      "new_detail_path": "inventory/plugin_details/building-react-native-apps-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    }
+  ],
+  "holds": [
+    {
+      "position": "A11-275",
+      "name": "Replay.io",
+      "state": "body_hold",
+      "official_id": "plugin_asdk_app_69f2257291c881919607448f14509d37",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f2257291c881919607448f14509d37",
+      "reason": "固定IDの素URL・追跡付き・カテゴリ付きURLとも現行本文0行。4か月前の公式検索索引はReplayI IO 1.0.0、短いTime travel debugging表示。現行本文確認とはしない。",
+      "provider_sources": [
+        {
+          "url": "https://docs.replay.io/reference/security-and-privacy/privacy-principles",
+          "scope": "一般Replay録画は既定非公開、共有先に限定、削除可能。QAプロジェクトはチーム共有。カード範囲は未確認。",
+          "language": "en"
+        },
+        {
+          "url": "https://docs.replay.io/basics/debugging/overview",
+          "scope": "提供元の録画再生・MCP解析の一般説明。",
+          "language": "en"
+        },
+        {
+          "url": "https://www.replay.io/privacy-policy",
+          "scope": "一般方針、米国ホスト、契約・目的に必要期間。",
+          "language": "en"
+        }
+      ],
+      "historical_id_confirmed": false
+    }
+  ],
+  "counts": {
+    "official_bodies_confirmed": 6,
+    "new_detail_files": 6,
+    "new_historical_ids": 0,
+    "full_text_republished": 0,
+    "catalog_rows": 3941,
+    "accessibility_named_rows": 289,
+    "scroll_named_rows": 734,
+    "named_source_rows": 1023,
+    "unreadable_slots_reported_separately": 2,
+    "casefolded_distinct_names": 1018,
+    "duplicate_name_groups": 5,
+    "duplicate_name_excess_rows": 5,
+    "catalog_name_matched_positions": 25,
+    "catalog_name_matched_distinct_names": 24,
+    "catalog_name_unmatched_positions": 998,
+    "catalog_name_unmatched_distinct_names": 994,
+    "prior_name_match_flags_changed": 0,
+    "selected_prior_body_candidate_positions": 24,
+    "prior_body_via_catalog_fixed_id_positions": 22,
+    "prior_body_name_only_positions": 2,
+    "distinct_selected_reference_keys": 292,
+    "catalog_match_scope_unverified": 0,
+    "unmatched_names_not_yet_reconciled": 730,
+    "selected_catalog_match_body_positions": 25,
+    "unmatched_positions_initial_filename_screening": 12,
+    "unmatched_positions_with_existing_detail_candidates": 5,
+    "unmatched_positions_with_prior_body_candidate": 1,
+    "selected_body_candidate_positions": 293,
+    "day20_audit_files_scanned": 144,
+    "day20_audit_fetch_failures": 0,
+    "day20_named_audit_entries": 39,
+    "day20_positions_with_named_refs": 32,
+    "day20_positions_with_full_body_evidence": 8,
+    "day20_new_selected_positions": 7,
+    "day20_scope_unverified": 20,
+    "day20_other_holds": 4,
+    "unmatched_positions_without_selected_body_candidate": 730,
+    "day21_audit_files_scanned": 140,
+    "day21_audit_fetch_failures": 0,
+    "day21_named_audit_entries": 16,
+    "day21_positions_with_named_refs": 9,
+    "day21_new_selected_positions": 5,
+    "day22_audit_files_scanned": 133,
+    "day22_audit_fetch_failures": 0,
+    "day22_named_audit_entries": 6,
+    "day22_positions_with_named_refs": 5,
+    "day22_new_selected_positions": 3,
+    "day23_audit_files_scanned": 142,
+    "day23_audit_fetch_failures": 0,
+    "day23_named_audit_entries": 0,
+    "day24_audit_files_scanned": 118,
+    "day24_audit_fetch_failures": 0,
+    "day24_named_audit_entries": 0,
+    "prior_creative_evidence_index_entries": 957,
+    "prior_creative_new_selected_positions": 2,
+    "day18_audit_files_scanned": 144,
+    "day18_named_audit_entries": 0,
+    "day19_audit_files_scanned": 144,
+    "day19_named_audit_entries": 2,
+    "day15to17_audit_files_scanned": 303,
+    "day15to17_audit_fetch_failures": 0,
+    "day15to17_named_audit_entries": 2,
+    "day15to17_new_prior_selected_positions": 1,
+    "day12to14_audit_files_scanned": 432,
+    "day12to14_audit_fetch_failures": 0,
+    "day12to14_named_audit_entries": 1,
+    "day12to14_new_prior_selected_positions": 1,
+    "day9to11_audit_files_scanned": 347,
+    "day9to11_audit_fetch_failures": 0,
+    "day9to11_named_audit_entries": 2,
+    "all_standard_audit_files_scanned": 2047,
+    "state_distribution": {
+      "body_candidate": 293,
+      "no_selected_evidence_in_reviewed_scope": 714,
+      "body_hold": 5,
+      "body_hold_in_scope": 1,
+      "scope_identity_hold": 8,
+      "provider_only_body_hold": 2
+    },
+    "new_catalog_unmatched_details": 6
+  },
+  "totals": {
+    "official_bodies_today": 394,
+    "new_detail_files_today": 242,
+    "official_bodies_cumulative_including_rereads": 8743
+  },
+  "next": "B007 #2244未照合位置を#2245–2284確認・保留済み位置を除いて続行。辞書・翻訳・公開版は保留。"
+}
