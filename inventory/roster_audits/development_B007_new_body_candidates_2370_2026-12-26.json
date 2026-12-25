@@ -1,0 +1,400 @@
+{
+  "audit_number": 2370,
+  "checked_at_jst": "2026-12-26T02:40:00+09:00",
+  "scope": "B007 S06の6位置。継続性能計測、公開ドメイン資料、地理境界、iOSストア情報、クラウド学習、許可済みサイト安全性確認。#2244未照合から#2245–2369処理を除外、辞書翻訳公開保留。",
+  "base_manifest": "inventory/roster_audits/development_B007_chrome_position_manifest_2234_2026-12-25.json",
+  "previous_round": "inventory/roster_audits/development_B007_new_body_candidates_2369_2026-12-26.json",
+  "checks": [
+    {
+      "name": "Bencher",
+      "official_app_name": "Bencher",
+      "provider": "Bencher",
+      "version": "0.6.18",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ad5be4f4e108191b3447b372bf3244e",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad5be4f4e108191b3447b372bf3244e",
+      "checked_at_jst": "2026-12-26T02:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S06-028",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_06_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Continuous Benchmarking",
+      "summary_ja": "ソフトの性能退行をマージ前に見つける継続計測。ローカル/エージェント/CIから同じ種類の専用実行機でベンチマークを実行し、ブランチ、実行環境、テスト、測定種別ごとの結果を記録・グラフ化、調整可能な統計解析で変化を検出する。機能テストと性能テストを区別。",
+      "limits_ja": "公開プロジェクトのみFree、ジョブ同時1・5分・日65,535指標、未登録1分/日255指標。公開結果は第三者閲覧可。Pro月$100から（アクティブ計測系列250まで、375まで150、500まで200）、実行$1/h別、1か月試用カード要・30日後自動移行。Enterprise/自前別、解約後データは維持。クラウド実行Linux x86_64、ARM64予定。MCP固有追加費用未確認。",
+      "data_ja": "提供元方針の対象にMCP含む。計測結果・出力・リポジトリ名/commit/端末識別とクラウドジョブ設定/ファイル/ログ等が保存され、公開案件では第三者へ公開の可能性。MCP結果は接続AIホストへ。案件/アカウントは削除依頼まで（退会30日内、例外）、バックアップ最大12か月、サーバーログ30日、認可トークン1h・更新30日、接続承認最大1年。自前運用でも開始連絡/既定毎日統計（管理者/案件等）、有効Plusライセンスで日次停止。Webの一部操作再現/エラー診断、サポート用AI委託先非学習、広告利用なしと説明。",
+      "additional_sources": [
+        {
+          "url": "https://bencher.dev/legal/terms-of-use/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://bencher.dev/legal/privacy/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://bencher.dev/legal/subscription/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://bencher.dev/pricing/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/bencher-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "DomScan",
+      "official_app_name": "DomScan",
+      "provider": "Esteve Castells",
+      "version": "1.0.1",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ad54d1576708191ab962225c45aaf6d",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad54d1576708191ab962225c45aaf6d",
+      "checked_at_jst": "2026-12-26T02:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S06-029",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_06_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Domain intelligence",
+      "summary_ja": "正当な公開ドメイン名調査とサイト保守に使う読取専用情報サービス。登録状況、公開ドメイン記録、DNS、証明書、公開サイトの状態・SEO、概算評価を参照し、根拠付きで結果を返す。取得不可・不完全は不明。",
+      "limits_ja": "OAuth接続、アカウントクレジット消費あり。空き・評価は推定、購入可否は登録業者で確認、未取得≠空き/安全。一般枠無料UTC月1,000、無繰越、月契約枠も期末失効、一度購入枠は無期限、対象失敗時払い戻しあり。18歳以上または保護者同意。別一般API全機能をこの読取カードと混同せず、能動調査/個人追跡等の手順は収録しない。",
+      "data_ja": "一般個人情報/Google OAuth/チーム、APIの経路・時間・状態・消費等と内容を制限したプレビュー30日。バッチ/結果/Webhook設定24hは別処理、セッション30日、OAuth state10分、濫用対策cookie2年、バックアップ周期別。Hetzner/Cloudflare/Google/PostHog他、任意解析と画面操作再現、Stripe/Cuentica、提供元は広告のために売却・貸出・共有しない。MCP単体の追加保持・学習条件未確認。",
+      "additional_sources": [
+        {
+          "url": "https://domscan.net/legal/terms",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://domscan.net/legal/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/domscan-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Geocode AI",
+      "official_app_name": "Geocode AI",
+      "provider": "Meter",
+      "version": "0.6.8",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6adfad7793908191ae6e8c689980c3f9",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6adfad7793908191ae6e8c689980c3f9",
+      "checked_at_jst": "2026-12-26T02:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S06-030",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_06_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Boundaries and area polygons",
+      "summary_ja": "地名または座標から行政区域等の境界を地図に表示、GeoJSONの面データを取得。下位区分、座標が含まれる区分の確認、複数境界の結合、自然文記述をもとに領域を構成。5技能のAPI/領域/境界/フィードバック/チーム。",
+      "limits_ja": "カードのMCPは認証あり、一般サイトの公開検索/プレビューと別。一般Free月100 units/分60リクエスト、検索無料、境界1単位、文章による領域50（最大2）。Starter$29/2000 units、Pro$79/20000 units月、翌月繰越なし、上限に達すると停止。地理境界は公式法的確定ではなく用途に応じ確認。OSM ODbL帰属/派生DB条件、UK ONS OGLv3/米国Census ZIP公共データの別帰属、素材ライセンス≠カード転載許可。",
+      "data_ja": "アカウント/キー毎の操作・消費/キャッシュ・時間を記録、位置包含判定の点は保存しないとの方針、境界キャッシュは共通で利用者と紐付けない。領域テキストはClaude API、地名は公開地図資料を参照、通常ログを除き処理後非保持/非学習。Google試用cookie最大30日、GA識別cookie最大2年（地域/同意条件別、DNT/GPCで停止）、初回流入90日、Vercelログ・Supabase・OpenFreeMap地図/Sentry等、未認証IP制限1日まで。利用記録の保存上限は未確認。",
+      "additional_sources": [
+        {
+          "url": "https://geocodeai.dev/terms",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://geocodeai.dev/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://geocodeai.dev/pricing",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/geocode-ai-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "MetaRun",
+      "official_app_name": "MetaRun",
+      "provider": "Hysa Tech",
+      "version": "1.0.1",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6abfa7c5d93481918b17e3aed9ce54dd",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abfa7c5d93481918b17e3aed9ce54dd",
+      "checked_at_jst": "2026-12-26T02:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S06-031",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_06_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Price and localize iOS apps",
+      "summary_ja": "iOS App Store公開価格を175ストア地域で購買力・Big Mac指数・Spotify料金等に基づきApple価格段階へ換算、25地域の掲載言語点検、AI検索での推薦・他社/引用元確認は未認証でも可能。認可した自作アプリの掲載文・版・ビルド・レビュー・価格・検索順位、翻訳/編集草案を一括比較、審査前の必要情報の不足点確認、レビュー返信や申請支援。",
+      "limits_ja": "自作アプリはMetaRun+App Store Connect接続、読取または変更準備許可、字幕30・キーワード100文字、実変更は利用者がカード上でApply、審査は別確認、モデルが押せない。審査通過・売上/順位保証なし、履歴復元は副作用全解消を保証しない。Google Play予定のみ。一般14日試用1アプリ/25 actions、カード不要。月Starter$15/150 actions/2アプリ、Pro$39/500/10、Studio$99/2000/無制限。IDE MCPはPro以上、ChatGPT公開検索と同じ制約と断定不可。一般追加250 actions$10、上限停止、履歴30/90/365日。",
+      "data_ja": "App Store Connect鍵は提供元サーバーで暗号化、AIに渡らず切断/退会で消去、ChatGPT専用トークン1時間で失効。一般MILOの会話・音声・画像・ストアデータはGoogle Gemini有料API処理で非学習と説明、記憶編集/削除可。アカウント、会話/記憶/案件は削除まで、履歴プラン別、ログ/画面再現は期間限定だが具体日数未確認、PostHog cookieなしでも画面再現あり。退会後試用濫用防止用ハッシュ保持、EU/米国、Paddle/Supabase/Vercel/Sentry/Apple等。",
+      "additional_sources": [
+        {
+          "url": "https://metarun.dev/terms",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://metarun.dev/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://metarun.dev/pricing",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://metarun.dev/features/chatgpt",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/metarun-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Terraform Academy",
+      "official_app_name": "Terraform Academy",
+      "provider": "Terraform Academy",
+      "version": "1.5.1",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6add201d615081918e982a818f499f51",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6add201d615081918e982a818f499f51",
+      "checked_at_jst": "2026-12-26T02:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S06-032",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_06_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Cloud & Terraform cert prep",
+      "summary_ja": "Terraform Associate(004)・Authoring and Operations ProfessionalとAWS/Azure/GCP/Kubernetes/Docker等の学習・認定対策。1問ずつ解説付き演習、HCL設定の指導、構文の学習、ガイド付き実習、基礎コース、時限問題、ゲーム、達成度/進捗を記録。ChatGPT内の学習であり正式認定や本番クラウド操作とは別。",
+      "limits_ja": "TA-GPTの規約はサイト/アプリ/ChatGPT共通アカウント・契約・進捗。Free/Pro/MAX、一般Pro月$9.99、MAXは一般申込$24.99、別levelupページ$19.99の表示差あり、決済価格・MCPの細かな日次枠は未確定。Apple試用3日とStripe自動更新は購入経路別。教材・問題の転載不可、勉強用個人ライセンス、合格保証なし。名前のMAX付き過去索引は現行固定IDや旧IDの同一性確定と別。",
+      "data_ja": "2026-11-7専用方針：メール、契約状態、修了講座/問題/学習の達成度、TA-GPT呼出/回答/実習提出結果、OpenAIの匿名化識別子をハッシュ化して保存。提出コードそのものは保存しないと説明、Supabase認証/DB、Stripe支払い、OpenAIリクエスト処理、アカウント/進捗はアカウント存在期間。売却なし、カード情報を取得しない。削除後のバックアップ/個別ログ期限、AI学習条件未明示。",
+      "additional_sources": [
+        {
+          "url": "https://www.terraformacademy.app/max/terms.html",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://www.terraformacademy.app/max/privacy.html",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://www.terraformacademy.app/max/subscribe.html",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://www.terraformacademy.app/levelup",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://www.terraformacademy.app/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/terraform-academy-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Scan.now",
+      "official_app_name": "Scan.now",
+      "provider": "Targa Limited",
+      "version": "0.1.4",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ac12028181c819191a16527e59340e3",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac12028181c819191a16527e59340e3",
+      "checked_at_jst": "2026-12-26T02:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S06-033",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_06_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Website security and phishing",
+      "summary_ja": "許可された公開サイトの安全性に関する受動的な情報確認と、不審な公開リンクのフィッシング兆候の評価。公開通信やページから観察できる情報をまとめる読取専用ツール。結果は時点の判断材料、安全/脆弱性を保証しない。",
+      "limits_ja": "MCPは匿名2ツール、認証鍵なし、許可を確認して公開サイトだけ、非公開ネットワークや認証回避/悪用なし。別Webの有料/能動診断は対象外。一般サイト無料25ページ・日次上限、Lite月$7.99/10監査、Pro月$19.99/100監査、成功時消費/繰越なしはWeb料金でありMCP固有料金未記載。具体攻撃・探索手順は収録しない。",
+      "data_ja": "MCP専用方針：入力URL/公開対象情報/結果は処理中メモリのみ、返答後破棄。Web版のリンク保存30日と別でMCPは保存レポートなし。レート制御1時間、接続ログのIP24時間後切り詰め、非識別集計保持。接続AIホストに結果返却、対象サイトに通常の要求、公開照会事業者にホスト名、構成によって不審URLをGoogle Safe Browsingに送信。無関係会話/ファイル/決済は受けない、広告・売却・学習なしと方針、外部ホストは別。",
+      "additional_sources": [
+        {
+          "url": "https://scan.now/terms",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://mcp.scan.now/privacy-policy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://scan.now/mcp",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://scan.now/premium",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/scan-now-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    }
+  ],
+  "holds": [],
+  "counts": {
+    "official_bodies_confirmed": 6,
+    "new_detail_files": 6,
+    "new_historical_ids": 0,
+    "full_text_republished": 0,
+    "catalog_rows": 3941,
+    "accessibility_named_rows": 289,
+    "scroll_named_rows": 734,
+    "named_source_rows": 1023,
+    "unreadable_slots_reported_separately": 2,
+    "casefolded_distinct_names": 1018,
+    "duplicate_name_groups": 5,
+    "duplicate_name_excess_rows": 5,
+    "catalog_name_matched_positions": 25,
+    "catalog_name_matched_distinct_names": 24,
+    "catalog_name_unmatched_positions": 998,
+    "catalog_name_unmatched_distinct_names": 994,
+    "prior_name_match_flags_changed": 0,
+    "selected_prior_body_candidate_positions": 24,
+    "prior_body_via_catalog_fixed_id_positions": 22,
+    "prior_body_name_only_positions": 2,
+    "distinct_selected_reference_keys": 793,
+    "catalog_match_scope_unverified": 0,
+    "unmatched_names_not_yet_reconciled": 229,
+    "selected_catalog_match_body_positions": 25,
+    "unmatched_positions_initial_filename_screening": 12,
+    "unmatched_positions_with_existing_detail_candidates": 5,
+    "unmatched_positions_with_prior_body_candidate": 1,
+    "selected_body_candidate_positions": 794,
+    "day20_audit_files_scanned": 144,
+    "day20_audit_fetch_failures": 0,
+    "day20_named_audit_entries": 39,
+    "day20_positions_with_named_refs": 32,
+    "day20_positions_with_full_body_evidence": 8,
+    "day20_new_selected_positions": 7,
+    "day20_scope_unverified": 20,
+    "day20_other_holds": 4,
+    "unmatched_positions_without_selected_body_candidate": 229,
+    "day21_audit_files_scanned": 140,
+    "day21_audit_fetch_failures": 0,
+    "day21_named_audit_entries": 16,
+    "day21_positions_with_named_refs": 9,
+    "day21_new_selected_positions": 5,
+    "day22_audit_files_scanned": 133,
+    "day22_audit_fetch_failures": 0,
+    "day22_named_audit_entries": 6,
+    "day22_positions_with_named_refs": 5,
+    "day22_new_selected_positions": 3,
+    "day23_audit_files_scanned": 142,
+    "day23_audit_fetch_failures": 0,
+    "day23_named_audit_entries": 0,
+    "day24_audit_files_scanned": 118,
+    "day24_audit_fetch_failures": 0,
+    "day24_named_audit_entries": 0,
+    "prior_creative_evidence_index_entries": 957,
+    "prior_creative_new_selected_positions": 2,
+    "day18_audit_files_scanned": 144,
+    "day18_named_audit_entries": 0,
+    "day19_audit_files_scanned": 144,
+    "day19_named_audit_entries": 2,
+    "day15to17_audit_files_scanned": 303,
+    "day15to17_audit_fetch_failures": 0,
+    "day15to17_named_audit_entries": 2,
+    "day15to17_new_prior_selected_positions": 1,
+    "day12to14_audit_files_scanned": 432,
+    "day12to14_audit_fetch_failures": 0,
+    "day12to14_named_audit_entries": 1,
+    "day12to14_new_prior_selected_positions": 1,
+    "day9to11_audit_files_scanned": 347,
+    "day9to11_audit_fetch_failures": 0,
+    "day9to11_named_audit_entries": 2,
+    "all_standard_audit_files_scanned": 2047,
+    "state_distribution": {
+      "body_candidate": 794,
+      "no_selected_evidence_in_reviewed_scope": 198,
+      "body_hold": 9,
+      "body_hold_in_scope": 1,
+      "scope_identity_hold": 12,
+      "provider_only_body_hold": 9
+    },
+    "new_catalog_unmatched_details": 6
+  },
+  "totals": {
+    "official_bodies_today": 100,
+    "new_detail_files_today": 100,
+    "official_bodies_cumulative_including_rereads": 9244
+  },
+  "next": "B007 #2244の未照合位置から#2245–2370確認・保留位置を除外してS06継続。"
+}
