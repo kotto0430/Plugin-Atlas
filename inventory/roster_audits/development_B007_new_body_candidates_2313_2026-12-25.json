@@ -1,0 +1,365 @@
+{
+  "audit_number": 2313,
+  "checked_at_jst": "2026-12-25T17:10:00+09:00",
+  "scope": "B007 S02の6位置。ドキュメント差異、静的宣言、サイト制作、署名評価証拠、SEO比較、UI一貫性。",
+  "base_manifest": "inventory/roster_audits/development_B007_chrome_position_manifest_2234_2026-12-25.json",
+  "previous_round": "inventory/roster_audits/development_B007_new_body_candidates_2312_2026-12-25.json",
+  "checks": [
+    {
+      "name": "SSOT Check",
+      "official_app_name": "SSOT Check",
+      "provider": "Conor Bronsdon",
+      "version": "0.1.4",
+      "category": "Developer Tools",
+      "official_id": "plugins_6aa23d8065008191b8a097db3a210244",
+      "source_url": "https://chatgpt.com/plugins/plugins_6aa23d8065008191b8a097db3a210244",
+      "checked_at_jst": "2026-12-25T17:10:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-072",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Check documentation drift",
+      "summary_ja": "ドキュメントの転記済み事実が古くなっていないか、管理した単一の参照元マニフェストと比較して一致/相違のファイル位置を報告。未登録の重複、維持される説明への参照不足、リポジトリをまたぐ責任分担の不明点も調査。監査は修正案、明示修正依頼時に範囲限定編集。Python3.9以上・依存なしCLI。",
+      "limits_ja": "現行カードSSOT Check、提供元の旧ソースURLはContext Driftへ転送され、追加で技能の古さや文脈上限検査等を記載。現行カードに追加機能全てが含まれるとはしない。正典マニフェストが誤りなら比較も誤る。公開ソースMIT、価格不明。",
+      "data_ja": "提供元現行方針ではファイル本文/値・パス・ブランチ・コミット等を読取しレポート出力。通常通信なしで提供元に監査データ送らず。別の明示fetchはリモート情報更新、接続先の方針別。現行リポジトリは任意の明示ローカル修正機能あり、カードの監査/ホスト編集と区別。秘密・規制機微情報の監査は避け、保存/会話/ログの保持は環境側。",
+      "additional_sources": [
+        {
+          "url": "https://github.com/conorbronsdon/context-drift",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://github.com/conorbronsdon/context-drift/blob/main/docs/privacy.md",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カード上に個別共有注意文を確認できず。提供元情報と実動作は別。",
+      "new_detail_path": "inventory/plugin_details/ssot-check-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Nexo YAML Iron",
+      "official_app_name": "Nexo YAML Iron",
+      "provider": "NSC Labs",
+      "version": "2026.1.1",
+      "category": "Developer Tools",
+      "official_id": "plugins_6aa1b27bfa9481919ddf8e2ec393c495",
+      "source_url": "https://chatgpt.com/plugins/plugins_6aa1b27bfa9481919ddf8e2ec393c495",
+      "checked_at_jst": "2026-12-25T17:10:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-073",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Kubernetes relationship review",
+      "summary_ja": "利用者が渡したKubernetes YAMLの宣言資源間の関係をローカルで読み取り、確認できたつながり・不明点・不足根拠を構造化して説明。ワークロード/Service/Ingress、設定・秘密、サービスアカウント・永続ボリューム要求・名前空間等、カード記載の13種に対応。",
+      "limits_ja": "macOS ARM64デスクトップ用。カードは対応宣言/フィールドの関係検査で、完全なスキーマ検証・稼働中クラスタの状態・安全性とは別。提供元一般紹介はService/Deployment/Ingressを中心に説明するが専用方針は各版の対応範囲次第と明記。現行版にテレメトリ収集/production 7T解釈なし。価格不明。",
+      "data_ja": "専用方針：供給YAMLの名称・ラベル・設定テキスト等処理、Secretのキー名などメタデータは含む場合あり値とバイナリは構造化出力では非表示。ただしAIホストへの元YAML送信前に自動編集するわけではない。実資格情報を渡さず。分析器は認証不要・クラスタ通信/変更/提供元送信なし、遠隔保存なし。ホスト会話や保存レポートは別、アンインストールでも削除されない。",
+      "additional_sources": [
+        {
+          "url": "https://newssourcecrawler.com/nexo/index.html",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://newssourcecrawler.com/nexo/privacy.html",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カード上に個別共有注意文を確認できず。提供元情報と実動作は別。",
+      "new_detail_path": "inventory/plugin_details/nexo-yaml-iron-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "UiChemy AI Website Builder",
+      "official_app_name": "UiChemy AI Website Builder",
+      "provider": "POSIMYTH INC",
+      "version": "2.0.0",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ac4a55535548191baa5b230057d5b0e",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac4a55535548191baa5b230057d5b0e",
+      "checked_at_jst": "2026-12-25T17:10:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-074",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Build websites in ChatGPT",
+      "summary_ja": "事業説明や顧客ブリーフから複数ページ、LP、ポートフォリオ、EC用画面を作成。提供元の1000超セクション例を利用し、配色・字体・文章・構成・アニメーション・ロゴ等を会話/編集画面で調整。WooCommerce用の商品/カート/決済/アカウント画面、ブログ、独自セクション、配色比較、モバイル確認、SEO監査/ページ設定。サイトのプレビューとElementor/Gutenberg向け出力、Astro/EmDash/Cloudflare公開・ロールバック、HTML/React/Next.js（CMS構成別）等コード取得。",
+      "limits_ja": "OAuthで自分のアカウントのプロジェクトのみ・一部作成権限が必要。削除・編集済みセクション上書き・公開/非公開は承認別。プレビュー24h/恒久は契約次第、ダウンロードは全ログイン利用者・リンク15分。Cloudflare初回接続別、WordPressは本人ログイン・案内、独自ドメイン/DNS/ホスト変更なし。Figma変換は別。決済画面作成は実決済の稼働を保証しない。All-in-one Free月1000credits、1サイト5ページ、Designer月換算8ドル年96/4000、Studio26ドル年312/12000、Agency44ドル年528/20000、期間限定上限・税別。Composer単体/買切とAI利用・ホスト費は別。現行価格は公式文書の表示、実契約条件未確認。",
+      "data_ja": "11/20方針：アカウント・利用、添付物、プロジェクト、プロンプトと結果、素材を処理し、一部の入力を版履歴等に保持。匿名化されたデータはAI改善に利用され得る。OpenAI/Google/Anthropic、分析・ホスト・Paddle等委託先。米国/EU/インド処理、解約後30日出力期間、その後削除され得る、バックアップ例外。18歳未満対象外。顧客データは利用側の権限/DPA要確認。共同編集・公開・ダウンロード先のデータは別。",
+      "additional_sources": [
+        {
+          "url": "https://uichemy.com/legal/privacy-policy/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://uichemy.com/legal/terms-of-service/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://docs.uichemy.com/accounts/plans-billing/pricing-plans",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://uichemy.com/uichemy-studio/chatgpt-plugin/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時に関連チャット・メモリが共有され得る旨あり。解除・ホスト方針と提供元保持は別。",
+      "new_detail_path": "inventory/plugin_details/uichemy-ai-website-builder-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "EvalDossier",
+      "official_app_name": "EvalDossier",
+      "provider": "Miguel Herrero",
+      "version": "0.2.1",
+      "category": "Developer Tools",
+      "official_id": "plugins_6a6c5cc4536c819182995d26bf292816",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a6c5cc4536c819182995d26bf292816",
+      "checked_at_jst": "2026-12-25T17:10:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-075",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Check signed dossier integrity",
+      "summary_ja": "受け取った署名付きの評価記録をローカルで検証する技能。形式・整合性・署名・呼出元が指定した対象者/一意値等との一致を調べ、記載された根拠の種類を報告、固定の合成素材を使う適合確認を含む。",
+      "limits_ja": "ネット・アカウント・資格情報・外部評価器・決済なし。署名整合性は作業品質や事実性、署名者の権限/独立性/信頼性や支払承認を証明しない。提供元Codex版0.2.1、別Claude/OpenClaw0.2.2、ユーザー追加SDK評価器は別ネットワーク動作も可能。サンプル鍵は公開試験用。料金不明。",
+      "data_ja": "公開提供元資料では同梱実行器は外部サーバー・接続・キー永続化なし。入力ファイルと結果はローカルホスト処理、実行用一時ファイル等の残り得るデータとホスト会話は別。秘密鍵を会話に含めない、署名と公開の権限は別。独立の保持方針未確認。",
+      "additional_sources": [
+        {
+          "url": "https://github.com/miguel-herrero-systems/evaldossier/blob/main/README.md",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://github.com/miguel-herrero-systems/evaldossier/blob/main/docs/SDK.md",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://github.com/miguel-herrero-systems/evaldossier/blob/main/SECURITY.md",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カード上に個別共有注意文を確認できず。提供元情報と実動作は別。",
+      "new_detail_path": "inventory/plugin_details/evaldossier-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "LovableSEO",
+      "official_app_name": "LovableSEO",
+      "provider": "LovableSEO",
+      "version": "1.0.0",
+      "category": "Developer Tools",
+      "official_id": "plugins_6abd2dc106688191b8fa5e025a95adf1",
+      "source_url": "https://chatgpt.com/plugins/plugins_6abd2dc106688191b8fa5e025a95adf1",
+      "checked_at_jst": "2026-12-25T17:10:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-076",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Check React route SEO",
+      "summary_ja": "Lovable/Reactのページで保存済み生HTMLと表示後DOMを比較し、タイトル、正規URL、検索ロボット指示、リンクなどを点検。問題を特定して限定修正後に同様の確認を行う支援技能、ローカルPython比較器。",
+      "limits_ja": "公式Lovable本体とは独立したMITの技能。保存データの比較が中心で実際の検索登録や順位保証なし。提供元現行READMEにはサイト移行のサイトマップ/HTTP記録/対応表照合も記載、現行カード版の全機能とは断定しない。別の有料SEOサービスや自動公開とは区別、価格不明。",
+      "data_ja": "9/30提供元方針：サーバー接続・アカウント・計測なし、Pythonは渡したローカルファイルを読み標準出力に報告、提供元はファイルを受領しない。ホスト処理、ウェブ閲覧や明示した外部操作は別。秘密・個人情報を持つHTMLやサポート投稿に注意。保持は利用環境に依存。",
+      "additional_sources": [
+        {
+          "url": "https://github.com/smrht/lovableseo-agent-plugin",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://github.com/smrht/lovableseo-agent-plugin/blob/main/PRIVACY.md",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カード上に個別共有注意文を確認できず。提供元情報と実動作は別。",
+      "new_detail_path": "inventory/plugin_details/lovableseo-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "ui-consistency",
+      "official_app_name": "ui-consistency",
+      "provider": "Kamen Kurtev",
+      "version": "1.11.0",
+      "category": "Developer Tools",
+      "official_id": "plugins_6ac0bf67b4a48191bf31b40c1b3c28e8",
+      "source_url": "https://chatgpt.com/plugins/plugins_6ac0bf67b4a48191bf31b40c1b3c28e8",
+      "checked_at_jst": "2026-12-25T17:10:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-078",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Pages built like your others",
+      "summary_ja": "既存プロジェクトのページ、共有UI部品、テーマ、デザイン値、入力検証・エラー表示規則を読み、新ページ/フォーム/変更を既存の方式で設計・実装し、別の確認工程で手本と照合する技能。HTML/CSS含む各種UI、単一/複数パッケージ構成を対象、アクセシビリティ等10技能。",
+      "limits_ja": "コードがない会話のみでは既存設計を参照できない。別エージェント確認はホスト機能次第、実画面やユーザー操作・アクセシビリティの保証ではない。独立サーバーなし、設定不要、変更対象は指示範囲。料金未確認。",
+      "data_ja": "提供元方針：技能指示に従うホストがコードを読み/書き、既存ブラウザで表示し得る。プラグイン独自送信/サーバー/計測なし。別配布のセッションフックは固定テキストと実行環境種類のみ読取、配布先依存。チェックリスト/計画は作業外の一時ファイル、終了時削除と説明、別タスク計画/引継ぎ先保存やHTMLプレビューはその環境に残り得る。フィードバックは匿名化案を提示し投稿は本人。ホストのモデル処理・保存は別。",
+      "additional_sources": [
+        {
+          "url": "https://github.com/kamenkurtev/ui-consistency",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://github.com/kamenkurtev/ui-consistency/blob/main/PRIVACY.md",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カード上に個別共有注意文を確認できず。提供元情報と実動作は別。",
+      "new_detail_path": "inventory/plugin_details/ui-consistency-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    }
+  ],
+  "holds": [],
+  "counts": {
+    "official_bodies_confirmed": 6,
+    "new_detail_files": 6,
+    "new_historical_ids": 0,
+    "full_text_republished": 0,
+    "catalog_rows": 3941,
+    "accessibility_named_rows": 289,
+    "scroll_named_rows": 734,
+    "named_source_rows": 1023,
+    "unreadable_slots_reported_separately": 2,
+    "casefolded_distinct_names": 1018,
+    "duplicate_name_groups": 5,
+    "duplicate_name_excess_rows": 5,
+    "catalog_name_matched_positions": 25,
+    "catalog_name_matched_distinct_names": 24,
+    "catalog_name_unmatched_positions": 998,
+    "catalog_name_unmatched_distinct_names": 994,
+    "prior_name_match_flags_changed": 0,
+    "selected_prior_body_candidate_positions": 24,
+    "prior_body_via_catalog_fixed_id_positions": 22,
+    "prior_body_name_only_positions": 2,
+    "distinct_selected_reference_keys": 459,
+    "catalog_match_scope_unverified": 0,
+    "unmatched_names_not_yet_reconciled": 563,
+    "selected_catalog_match_body_positions": 25,
+    "unmatched_positions_initial_filename_screening": 12,
+    "unmatched_positions_with_existing_detail_candidates": 5,
+    "unmatched_positions_with_prior_body_candidate": 1,
+    "selected_body_candidate_positions": 460,
+    "day20_audit_files_scanned": 144,
+    "day20_audit_fetch_failures": 0,
+    "day20_named_audit_entries": 39,
+    "day20_positions_with_named_refs": 32,
+    "day20_positions_with_full_body_evidence": 8,
+    "day20_new_selected_positions": 7,
+    "day20_scope_unverified": 20,
+    "day20_other_holds": 4,
+    "unmatched_positions_without_selected_body_candidate": 563,
+    "day21_audit_files_scanned": 140,
+    "day21_audit_fetch_failures": 0,
+    "day21_named_audit_entries": 16,
+    "day21_positions_with_named_refs": 9,
+    "day21_new_selected_positions": 5,
+    "day22_audit_files_scanned": 133,
+    "day22_audit_fetch_failures": 0,
+    "day22_named_audit_entries": 6,
+    "day22_positions_with_named_refs": 5,
+    "day22_new_selected_positions": 3,
+    "day23_audit_files_scanned": 142,
+    "day23_audit_fetch_failures": 0,
+    "day23_named_audit_entries": 0,
+    "day24_audit_files_scanned": 118,
+    "day24_audit_fetch_failures": 0,
+    "day24_named_audit_entries": 0,
+    "prior_creative_evidence_index_entries": 957,
+    "prior_creative_new_selected_positions": 2,
+    "day18_audit_files_scanned": 144,
+    "day18_named_audit_entries": 0,
+    "day19_audit_files_scanned": 144,
+    "day19_named_audit_entries": 2,
+    "day15to17_audit_files_scanned": 303,
+    "day15to17_audit_fetch_failures": 0,
+    "day15to17_named_audit_entries": 2,
+    "day15to17_new_prior_selected_positions": 1,
+    "day12to14_audit_files_scanned": 432,
+    "day12to14_audit_fetch_failures": 0,
+    "day12to14_named_audit_entries": 1,
+    "day12to14_new_prior_selected_positions": 1,
+    "day9to11_audit_files_scanned": 347,
+    "day9to11_audit_fetch_failures": 0,
+    "day9to11_named_audit_entries": 2,
+    "all_standard_audit_files_scanned": 2047,
+    "state_distribution": {
+      "body_candidate": 460,
+      "no_selected_evidence_in_reviewed_scope": 540,
+      "body_hold": 9,
+      "body_hold_in_scope": 1,
+      "scope_identity_hold": 8,
+      "provider_only_body_hold": 5
+    },
+    "new_catalog_unmatched_details": 6
+  },
+  "totals": {
+    "official_bodies_today": 561,
+    "new_detail_files_today": 409,
+    "official_bodies_cumulative_including_rereads": 8910
+  },
+  "next": "B007 #2244未照合位置を#2245–2313確認・保留済み位置を除いて続行。辞書・翻訳・公開版は保留。"
+}
