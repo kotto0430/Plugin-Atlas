@@ -1,0 +1,380 @@
+{
+  "audit_number": 2362,
+  "checked_at_jst": "2026-12-26T01:20:00+09:00",
+  "scope": "B007 S05の6位置。ソフト販売/ホスト、アラビア文字レンダリング、認可済み端末操作2件、VOD管理、Web資料。#2244未照合位置から#2245–2361を除外、辞書翻訳公開保留。",
+  "base_manifest": "inventory/roster_audits/development_B007_chrome_position_manifest_2234_2026-12-25.json",
+  "previous_round": "inventory/roster_audits/development_B007_new_body_candidates_2361_2026-12-26.json",
+  "checks": [
+    {
+      "name": "Yard",
+      "official_app_name": "Yard",
+      "provider": "Magic Engineering, LLC",
+      "version": "0.1.0",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ae54df182b88191aa61a28d5cd6f0bf",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae54df182b88191aa61a28d5cd6f0bf?open_in_app=",
+      "checked_at_jst": "2026-12-26T01:20:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S05-075",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_05_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Manage software on Yard",
+      "summary_ja": "ソフトウェアの案件作成/管理・価格設定・リリース公開、ホストサービス/サンドボックス管理、顧客と販売情報参照。選択チームの権限によるOAuth接続、購入処理そのものはYardの決済画面。",
+      "limits_ja": "同名部分一致のFoyard/Square Yardsとは別。Basic無料3案件/1GiB/月10万request・10GiB転送、Pro有料月/年価格表示不足で定額未確認、無制限案件/10GiB/月100万request・100GiB転送。一般売上手数料4.9%+$0.50、出金$1.50+国際2%。2027/1/1からBasicまたはPro試用も登録カードがあれば超過課金、カードなしはサービス停止（決済/ダウンロード/ライセンス照合は残る）。Pro解約後はPro専用ライセンス等が動作停止。公開/価格/削除/招待は別の承認対象。",
+      "data_ja": "MCPの操作主体、対象、成否を記録、ファイル・秘密値・引数データは保存しないがDBクエリSQL本文4KBまで記録（パラメータ/結果なし）。読取記録30日、変更/削除1年、切断では消えず、チーム設定変更履歴はチーム/案件存続中、個人削除で匿名化。未決済checkoutも販売者にメール等を表示し案件中保持（早期削除依頼可）。一般利用ログ90日、購入7年、アカウント削除後30日例外あり。米国処理、Stripe/Cloudflare/PlanetScale/AWS等。Googleデータ限定非学習の記載、全データへの一般保証とは別。",
+      "additional_sources": [
+        {
+          "url": "https://yard.sh/terms",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://yard.sh/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://yard.sh/pricing",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/yard-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Harakah Arabic Motion",
+      "official_app_name": "Harakah Arabic Motion",
+      "provider": "Amro Alemam",
+      "version": "0.5.1",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ad90e79ab288191b84fd955c3b3f127",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad90e79ab288191b84fd955c3b3f127?open_in_app=",
+      "checked_at_jst": "2026-12-26T01:20:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S05-076",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_05_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Fix Arabic in motion code",
+      "summary_ja": "アラビア文字の字形結合、右から左方向、非対応フォント、字間、数字体系、Canvas/3D文字等が動く映像で崩れる問題をRemotion/HyperFrames/GSAP/HTMLコードから指摘。行ごとの説明、安全な修正版にコメントを付与し、文字単位のアニメーションを維持するよう補助。新規構成の方向/順序/文字分割等の助言。",
+      "limits_ja": "MCPは1ファイル最大20万文字、ローカルを直接開けずフレーム描画も不可、翻訳/文章執筆ではない。アカウント不要、harakah-fixer 0.5.0を使用するとのカード（掲載版0.5.1と別）。ローカル版とホスト版違い、コード/技能/サイトコードMIT、フォント個別ライセンス。Pro待機リストあり、ホストの価格・回数明示未確認。全ブラウザや描画結果の保証なし。",
+      "data_ja": "ホスト版はファイルのコード全体と少数の設定をCloudflare Workers上メモリ処理、結果後に破棄、コード/結果ログなし・学習に使わない。技術要求情報はCloudflare限定期間、集計は操作種別/時刻のみ、個人/エラー本文等除外。ローカル版のコード送信なし、初回npm取得情報やホストAIは別。Web GA4最長14か月、cookie最長2年、GPC/DNT/欧州タイムゾーン時GAなし。Pro任意登録メール/時刻/言語をKV保存、期間未明示。",
+      "additional_sources": [
+        {
+          "url": "https://harakah.si/terms/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "ar/en"
+        },
+        {
+          "url": "https://harakah.si/privacy/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "ar/en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/harakah-arabic-motion-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Trueway Commander",
+      "official_app_name": "Trueway Commander",
+      "provider": "Trueway",
+      "version": "1.0.5",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ac0ff8371a88191b65066ef6839e0fe",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac0ff8371a88191b65066ef6839e0fe",
+      "checked_at_jst": "2026-12-26T01:20:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S05-077",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_05_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Control paired computers",
+      "summary_ja": "明示的に許諾されたWindows端末の作業状況確認、ファイル管理、開発作業の実行結果確認、連携解除を支援する。端末選択と本人認可が前提。",
+      "limits_ja": "公式カードは接続可能表示だが提供元はPrivate Beta、既存アカウントのみ継続、新規販売停止・将来招待制予定。過去のFree 1台/5000遠隔call月・ローカル無制限は廃止前の条件を含むため現在新規利用可能と記録しない。端末のOSユーザー権限で動くため隔離環境ではなく、変更や外部通信を伴い得る。設定/接続手順や操作例は保存しない。",
+      "data_ja": "2026-11-05方針：中継時に引数・結果を処理するが完了後保存しない、再実行防止用の非可逆照合値10分。端末側の履歴とは別。アカウント、端末、利用量は削除まで、削除後も最小記録保持、支払・同意・問い合わせは必要期間、技術ログ短期。Cloudflare/Okta/Google/OpenAI/Stripe/Link/GitHub等、米国外含む地域移転あり。学習条件未確認。",
+      "additional_sources": [
+        {
+          "url": "https://trueway.pl/commander",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://trueway.pl/commander/terms",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://trueway.pl/commander/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/trueway-commander-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "MCPENROUZ",
+      "official_app_name": "MCPENROUZ",
+      "provider": "PENROUZ",
+      "version": "1.0.2",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6aae128d93a48191a419528a7808eb61",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aae128d93a48191a419528a7808eb61",
+      "checked_at_jst": "2026-12-26T01:20:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S05-078",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_05_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Work on authorized computers",
+      "summary_ja": "権限を付与された自分自身の端末やサーバーのファイル、開発作業、稼働状態をAIから確認・管理するサービス。提供元の案内はWindows/macOS/Linux。",
+      "limits_ja": "PENROUZ IDによる認可、端末ごとの許可範囲が前提。読取と変更・実行権限が別、端末OS権限での処理はファイル範囲に隔離されない旨。設定手順やコマンド例は保存しない。Free新規2台/直近60分100受付job（失敗後も返却されない）、繰越なし、Plus 690 RUB/30日・5台/500jobは準備中で未販売・手動更新予定。AI契約別、既存枠は異なり得る。",
+      "data_ja": "2026-09-19方針：操作内容は中継・配信のために処理し配信後/短期処理期間に消去、永続コンテンツアーカイブなし。認可/機器/権限/処理状態/IP等、セキュリティ監査メタデータ通常30日以内、認証期限または失効まで、基盤/認証委託と選択AIが処理。販売/ツールデータの広告利用なし、学習について明記未確認。連携解除と保存済みAI側情報の削除は別。",
+      "additional_sources": [
+        {
+          "url": "https://mcp.penrouz.com/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://mcp.penrouz.com/terms",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://mcp.penrouz.com/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://mcp.penrouz.com/pricing",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/mcpenrouz-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Kollus",
+      "official_app_name": "Kollus",
+      "provider": "Catenoid",
+      "version": "1.0.2",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ac4710334408191a9d48b0eacc23b9f",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac4710334408191a9d48b0eacc23b9f",
+      "checked_at_jst": "2026-12-26T01:20:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S05-079",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_05_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Explore Kollus videos and docs",
+      "summary_ja": "映像配信運営者向け、Kollus公式ガイド/API/サンプル検索・索引、VOD内容・カテゴリ/チャンネル/エンコード設定・日別視聴指標とランキング照会。確認済み依頼内容/連絡先で技術サポートに送信可能。",
+      "limits_ja": "公式本番10ツール。アカウント情報は認可済みKollusアカウントとVOD API権限必要。アップロード/削除/設定変更/ライブ操作不可。2026-11-03日本語公式告知はLive照会/JWT確認も本番では非対応、旧ベータとは別。資料検索≠動画アップロード、送信≠回答。MCP価格は明示確認できず、一般契約費用別。",
+      "data_ja": "韓国一般方針は視聴者識別子・再生進捗等を契約中に取扱い、運営者に適法な同意義務。AWS韓/日/米/欧州、一般AI字幕/要約処理はOpenAI/Google、契約/APIで学習不使用設定、短期処理あり得る（カードのChatGPT経由とは別）。契約/支払5年、紛争3年、初回特典識別ハッシュ退会後1年、未決済72h後停止・60日後全削除、過去試用者新規未決済workspace15日で削除。MCP固有の保持・学習条件は未確認。問い合わせは本人承認後に連絡先と内容送信。",
+      "additional_sources": [
+        {
+          "url": "https://docs.kollus.com/ja/announcements/service/mcp/",
+          "scope": "本番MCP公式告知",
+          "language": "ja"
+        },
+        {
+          "url": "https://c-terms-kr.kollus.com/account/terms_of_use",
+          "scope": "一般規約",
+          "language": "ko"
+        },
+        {
+          "url": "https://c-terms-kr.kollus.com/account/privacy_policy",
+          "scope": "一般個人情報方針",
+          "language": "ko"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/kollus-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "String",
+      "official_app_name": "String",
+      "provider": "String",
+      "version": "1.0.0",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ad977595d008191854e61c90429e576",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad977595d008191854e61c90429e576?open_in_app=",
+      "checked_at_jst": "2026-12-26T01:20:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S05-080",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_05_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "LLM-ready web data for agents",
+      "summary_ja": "合法的に閲覧できる公開Webページの検索、Markdown化、サイト内ページ一覧、出典を参照した回答を支援。本文は情報取得中心だが機能欄にAPI要求送信もあり、書込等を伴う外部処理は別。",
+      "limits_ja": "一般規約は18歳以上、アカウント/認可が必要な場合あり、業務内利用限定・データ再配布書面許可必要、アクセス制約遵守と適法な権限前提。一般Web Access Free初回勤務メール$5/個人$1分、未使用失効なし、Starter$19/Growth$99/Scale$499/Volume$999月・繰越、Enterprise$2500〜。要求別単価で消費、MCP固有費用未確認。別のホストブラウザ/監視/データ販売機能を同一視しない。",
+      "data_ja": "規約は送信先URLや取得内容を機械学習訓練に使わないと記載。デバッグ要求捕捉/コード生成や抽出成果物30日、監視90日、レスポンスキャッシュ現時点なし、一般利用ログ必要期間。サイト/ポータル再生記録30日、集計イベント12か月、アカウント終了時の個人データは合理期間中に消去または匿名化（法定例外）。Enterpriseの無保持は別契約。公開データにも個人情報を含み得る。私的な個人情報取得や制約回避の説明は扱わない。",
+      "additional_sources": [
+        {
+          "url": "https://usestring.ai/terms",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://usestring.ai/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://usestring.ai/pricing",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/string-b007_2026-12-26.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    }
+  ],
+  "holds": [],
+  "counts": {
+    "official_bodies_confirmed": 6,
+    "new_detail_files": 6,
+    "new_historical_ids": 0,
+    "full_text_republished": 0,
+    "catalog_rows": 3941,
+    "accessibility_named_rows": 289,
+    "scroll_named_rows": 734,
+    "named_source_rows": 1023,
+    "unreadable_slots_reported_separately": 2,
+    "casefolded_distinct_names": 1018,
+    "duplicate_name_groups": 5,
+    "duplicate_name_excess_rows": 5,
+    "catalog_name_matched_positions": 25,
+    "catalog_name_matched_distinct_names": 24,
+    "catalog_name_unmatched_positions": 998,
+    "catalog_name_unmatched_distinct_names": 994,
+    "prior_name_match_flags_changed": 0,
+    "selected_prior_body_candidate_positions": 24,
+    "prior_body_via_catalog_fixed_id_positions": 22,
+    "prior_body_name_only_positions": 2,
+    "distinct_selected_reference_keys": 746,
+    "catalog_match_scope_unverified": 0,
+    "unmatched_names_not_yet_reconciled": 276,
+    "selected_catalog_match_body_positions": 25,
+    "unmatched_positions_initial_filename_screening": 12,
+    "unmatched_positions_with_existing_detail_candidates": 5,
+    "unmatched_positions_with_prior_body_candidate": 1,
+    "selected_body_candidate_positions": 747,
+    "day20_audit_files_scanned": 144,
+    "day20_audit_fetch_failures": 0,
+    "day20_named_audit_entries": 39,
+    "day20_positions_with_named_refs": 32,
+    "day20_positions_with_full_body_evidence": 8,
+    "day20_new_selected_positions": 7,
+    "day20_scope_unverified": 20,
+    "day20_other_holds": 4,
+    "unmatched_positions_without_selected_body_candidate": 276,
+    "day21_audit_files_scanned": 140,
+    "day21_audit_fetch_failures": 0,
+    "day21_named_audit_entries": 16,
+    "day21_positions_with_named_refs": 9,
+    "day21_new_selected_positions": 5,
+    "day22_audit_files_scanned": 133,
+    "day22_audit_fetch_failures": 0,
+    "day22_named_audit_entries": 6,
+    "day22_positions_with_named_refs": 5,
+    "day22_new_selected_positions": 3,
+    "day23_audit_files_scanned": 142,
+    "day23_audit_fetch_failures": 0,
+    "day23_named_audit_entries": 0,
+    "day24_audit_files_scanned": 118,
+    "day24_audit_fetch_failures": 0,
+    "day24_named_audit_entries": 0,
+    "prior_creative_evidence_index_entries": 957,
+    "prior_creative_new_selected_positions": 2,
+    "day18_audit_files_scanned": 144,
+    "day18_named_audit_entries": 0,
+    "day19_audit_files_scanned": 144,
+    "day19_named_audit_entries": 2,
+    "day15to17_audit_files_scanned": 303,
+    "day15to17_audit_fetch_failures": 0,
+    "day15to17_named_audit_entries": 2,
+    "day15to17_new_prior_selected_positions": 1,
+    "day12to14_audit_files_scanned": 432,
+    "day12to14_audit_fetch_failures": 0,
+    "day12to14_named_audit_entries": 1,
+    "day12to14_new_prior_selected_positions": 1,
+    "day9to11_audit_files_scanned": 347,
+    "day9to11_audit_fetch_failures": 0,
+    "day9to11_named_audit_entries": 2,
+    "all_standard_audit_files_scanned": 2047,
+    "state_distribution": {
+      "body_candidate": 747,
+      "no_selected_evidence_in_reviewed_scope": 246,
+      "body_hold": 9,
+      "body_hold_in_scope": 1,
+      "scope_identity_hold": 11,
+      "provider_only_body_hold": 9
+    },
+    "new_catalog_unmatched_details": 6
+  },
+  "totals": {
+    "official_bodies_today": 53,
+    "new_detail_files_today": 53,
+    "official_bodies_cumulative_including_rereads": 9197
+  },
+  "next": "B007 #2244の未照合位置から#2245–2362確認・保留位置を除外してS05継続。"
+}
