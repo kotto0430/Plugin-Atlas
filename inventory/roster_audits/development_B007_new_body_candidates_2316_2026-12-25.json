@@ -1,0 +1,385 @@
+{
+  "audit_number": 2316,
+  "checked_at_jst": "2026-12-25T17:40:00+09:00",
+  "scope": "B007 S02の6位置。通信カテゴリ変更、音声仕様書、API設計、社内ホスト、ASO調査、音声同名類似の区別。",
+  "base_manifest": "inventory/roster_audits/development_B007_chrome_position_manifest_2234_2026-12-25.json",
+  "previous_round": "inventory/roster_audits/development_B007_new_body_candidates_2315_2026-12-25.json",
+  "checks": [
+    {
+      "name": "Samva",
+      "official_app_name": "Samva",
+      "provider": "Samva",
+      "version": "1.2.1",
+      "category": "Communication",
+      "official_id": "plugin_asdk_app_6a8ebcc4c4c48191b5a3a53638f7b972",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8ebcc4c4c48191b5a3a53638f7b972",
+      "checked_at_jst": "2026-12-25T17:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-091",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Email and WhatsApp for agents",
+      "summary_ja": "接続した組織のメール・WhatsAppの顧客問い合わせや過去約束を確認、返信案・未返信要約・配信状況・承認待ちを整理。連絡先、メールテンプレート、予定送信、キャンペーンも扱う。",
+      "limits_ja": "旧B007名に対し現行カテゴリCommunication。アカウントと組織選択、組織権限・承認ルールが必要。WhatsAppは業務番号接続、顧客最終発言から24時間経過後は承認済みテンプレートのみ。現在料金Free月500/日100・カード不要、旧検索3000/月は古い。Starter月$5から、WhatsApp有料プラン、送信クレジットとMeta別請求、AI利用枠別。閲覧/下書き≠送信承認。",
+      "data_ja": "一般方針では顧客入力・出力の汎用モデル学習禁止、委託AIも同様（安全目的保持例外）。新規モデル入出力ログ無効、旧ログは期限まで残り得る。診断7日、明示共有サポート最大24h。削除時は現行メールボックスアクセスで発見できない会話が残る場合あり、法務/バックアップ等例外。別Samva Agentsのカレンダー予約・同期は本カードの機能と同一視しない。",
+      "additional_sources": [
+        {
+          "url": "https://samva.dev/legal/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://samva.dev/pricing",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://samva.dev/docs/channels/whatsapp",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/samva-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "saymd",
+      "official_app_name": "saymd",
+      "provider": "Viktor Kondás",
+      "version": "1.1.0",
+      "category": "Developer Tools",
+      "official_id": "plugins_6aa7de5bf4f48191b8eb88fcf33e2f24",
+      "source_url": "https://chatgpt.com/plugins/plugins_6aa7de5bf4f48191b8eb88fcf33e2f24",
+      "checked_at_jst": "2026-12-25T17:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-092",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Voice inbox for your repo",
+      "summary_ja": "音声メモを構造化Markdown仕様書、または依存関係を含む順序付き作業ファイルへ変換する技能。ローカルCLI、リポジトリの既存ファイル参照、MCPによる作業キュー管理、任意のTelegram音声受信箱から同期。",
+      "limits_ja": "1.1.0では無料MIT CLI・ローカル音声認識はキー不要、初回エンジン/約574MBモデル/必要なffmpeg取得と検証、以後オフライン認識。現行READMEではNode24+, macOS/Linux、WindowsはWSLか音声ファイル入力のみ。Free録音最大60秒、85以上の入力言語。同じ言語出力、他言語出力や分割・ground・MCPは別Pro Local €49買切り/12か月更新、Cloud €9月/€79年、300分/月目安。外部STT料金別。旧READMEのBYOK必須は旧版。",
+      "data_ja": "ローカル音声・文字起こしは提供元に送らないが仕様生成にホストAIを使えばそのホスト処理は別。自前キー時音声は選択STTへ、構造化用LLM処理も別。Telegram任意Cloudは音声を保存せずノートは同期/破棄/30日で削除、ライセンスキー・プロジェクト名送信、ファイル名マップは任意。カードは分析・テレメトリなし。専用privacyページ取得不能、カードと現行READMEで確認。",
+      "additional_sources": [
+        {
+          "url": "https://github.com/kondasviktor/saymd",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://saymd.app/privacy.html",
+          "scope": "取得不能・リンクのみ",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カード上に個別共有注意文を確認できず。",
+      "new_detail_path": "inventory/plugin_details/saymd-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Swagger",
+      "official_app_name": "Swagger",
+      "provider": "Smartbear",
+      "version": "1.0.0",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6a674eeea0f08191a1dea7623eb958b3",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a674eeea0f08191a1dea7623eb958b3",
+      "checked_at_jst": "2026-12-25T17:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-093",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Design and publish APIs",
+      "summary_ja": "SwaggerのAPIカタログや定義、組織ルールを調べ、非公開APIを新規作成/更新し、ガバナンス規則による評価・修正や開発者ポータル文書の管理・公開に使う。",
+      "limits_ja": "提供元ChatGPTアプリ資料ではSmartBear運営のリモートMCP、OAuth2.0、既存Swaggerアクセス・ChatGPTプラグイン利用権限が必要。追加専用アカウントやセルフホスト不要。検索/検査と変更/公開は別操作。定義や文書公開≠実際のAPIサーバ稼働、規則検査≠安全保証。Swagger製品試用や契約の条件別、個別適用料金未確認。",
+      "data_ja": "OAuthトークン保存・自動更新を提供元説明。会話・API定義・規則等のツール処理と提供元一般プライバシー方針を参照。アプリ固有の入力保持期間、AI学習利用、公開先の実権限は未確認。",
+      "additional_sources": [
+        {
+          "url": "https://support.smartbear.com/swagger/docs/studio/ai-features-in-studio/swagger-mcp-server/chatgpt-app/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://smartbear.com/privacy/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://support.smartbear.com/administration/docs/en/smartbear-admin/subscriptions/trial-subscription.html",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/swagger-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "keelson",
+      "official_app_name": "keelson",
+      "provider": "STRICTUS LLC",
+      "version": "0.6.7",
+      "category": "Developer Tools",
+      "official_id": "plugins_6aae1bba16cc81919d7ff709c496e1ec",
+      "source_url": "https://chatgpt.com/plugins/plugins_6aae1bba16cc81919d7ff709c496e1ec",
+      "checked_at_jst": "2026-12-25T17:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-094",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Deploy web apps on Keelson",
+      "summary_ja": "KeelsonホスティングのローカルCLIを使うWebアプリ導入・運用技能。ログイン、展開、状態・ログ・診断、秘密情報管理、構成ファイル・ホスト環境への適応。MCPサーバーは同梱しない。",
+      "limits_ja": "無料MIT技能と有料ホスティング別。カードkeelson.runは取得不能、同社keelson.dev現行サイト。社内アプリ用途で一般公開/SaaSは個別同意がなければ規約で対象外。14日試用Starter/Plusカード不要、Teamカード必要、登録済決済手段なら自動有料化。日本税込月3300/8800/19800円、利用者数でなく開発者・同時稼働枠等の制限。停止・休眠は稼働枠を消費しないが保管容量別。",
+      "data_ja": "9/19方針：顧客アプリコード/DB/ファイル/ログ等はホスト・バックアップ・サポート等目的で処理、個人情報を自社広告には使わない。日本DB≠日本限定（認証/決済/ログ等国外委託あり）。PostHog、Sentry、Google/Meta広告計測。ログ7/14/30日プラン別。削除受付後バックアップ最大30日、契約終了後原則30日以内削除対象、復元保証なし。",
+      "additional_sources": [
+        {
+          "url": "https://keelson.dev/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://keelson.dev/pricing/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://keelson.dev/privacy/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://keelson.dev/terms/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カード上に個別共有注意文を確認できず。",
+      "new_detail_path": "inventory/plugin_details/keelson-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Sonar ASO",
+      "official_app_name": "Sonar ASO",
+      "provider": "Edge Analytics s.r.o.",
+      "version": "1.0.0",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ab4efdf6b2081918af783da376edf18",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab4efdf6b2081918af783da376edf18",
+      "checked_at_jst": "2026-12-25T17:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-095",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "App store optimization",
+      "summary_ja": "iOS App Store/Google Play向けキーワード調査、アプリ掲載文監査・競合比較、検索難度・人気・レビュー分析。既存Sonar接続時は順位・不足キーワード・追跡と通知設定、スクリーンショット案をSonar内で作成。",
+      "limits_ja": "限定的な匿名照会と、権限/契約依存のアカウント機能を分離。人気/売上は推定、履歴は追跡データが存在する範囲。書込ツールは閲覧と別。ストアへの掲載公開は行わない。提供元公開価格Indie $29月/Agency $149月、7日試用カード必須・自動課金。別のAPIクレジット購入方式あり、登録50クレジット案内。現行サイトのレビュー返信などはカードに自動転用しない。",
+      "data_ja": "3/24方針ではClerk認証、Stripe決済、Vercelホスト、Upstashキャッシュ/処理待ち、同意型Google Analytics。アカウント有効中保持、削除後30日（法令例外）。提供元がプラグイン固有検索語や連携アプリ情報をどこまで保存するか、AI学習利用は未確認。",
+      "additional_sources": [
+        {
+          "url": "https://trysonar.app/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://trysonar.app/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://trysonar.app/terms",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/sonar-aso-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "VoiceLab",
+      "official_app_name": "VoiceLab",
+      "provider": "VoiceLab",
+      "version": "1.0.4",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6abe4899cbb081918c17cf28290df7b8",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abe4899cbb081918c17cf28290df7b8",
+      "checked_at_jst": "2026-12-25T17:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-096",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Voice AI in one platform",
+      "summary_ja": "テキスト読み上げ、タイミング付き音声文字起こし、吹替、会議録音の文字起こしとAIノート、雑音除去、音声エージェントとの連携。ChatGPT添付、公開HTTPSリンク、小規模base64音声を入力、音声/モデル一覧、Aisha LLMチャットにも対応説明。",
+      "limits_ja": "ウズベキスタンのVoiceLabとカナダ14930398 Canada Inc.のVoiceLabs(別ID plugin_asdk_app_6a7ae345f2dc8191bd52864d8358632a)を分離。MCP OAuth接続と生成時クレジット消費。提供元Free月2000共有クレジット、読み上げ約2分又は文字起こし20分等。33言語TTSに日本語掲載、全機能日本語対応未確認。別APIの声クローン・会議自動参加をカード能力と同一視しない。",
+      "data_ja": "11/18方針：入力音声、プロンプト、書き起こし、生成物を処理、保持は製品設定依存。外部推論提供元へ送信される場合あり、開示または適切な同意なしに私的内容を公開基盤モデル/第三者モデル学習に使わないと説明。ウズベキスタン以外処理あり。PostHogマスク済み再生/操作メタデータ、匿名化とは別。録音・声利用の権利/同意必須。別Meeting AIのカレンダー解除は録音やノートの削除ではない。",
+      "additional_sources": [
+        {
+          "url": "https://voicelab.uz/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://voicelab.uz/pricing",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://voicelab.uz/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://docs.voicelab.uz/mcp/quickstart",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/voicelab-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    }
+  ],
+  "holds": [],
+  "counts": {
+    "official_bodies_confirmed": 6,
+    "new_detail_files": 6,
+    "new_historical_ids": 0,
+    "full_text_republished": 0,
+    "catalog_rows": 3941,
+    "accessibility_named_rows": 289,
+    "scroll_named_rows": 734,
+    "named_source_rows": 1023,
+    "unreadable_slots_reported_separately": 2,
+    "casefolded_distinct_names": 1018,
+    "duplicate_name_groups": 5,
+    "duplicate_name_excess_rows": 5,
+    "catalog_name_matched_positions": 25,
+    "catalog_name_matched_distinct_names": 24,
+    "catalog_name_unmatched_positions": 998,
+    "catalog_name_unmatched_distinct_names": 994,
+    "prior_name_match_flags_changed": 0,
+    "selected_prior_body_candidate_positions": 24,
+    "prior_body_via_catalog_fixed_id_positions": 22,
+    "prior_body_name_only_positions": 2,
+    "distinct_selected_reference_keys": 476,
+    "catalog_match_scope_unverified": 0,
+    "unmatched_names_not_yet_reconciled": 546,
+    "selected_catalog_match_body_positions": 25,
+    "unmatched_positions_initial_filename_screening": 12,
+    "unmatched_positions_with_existing_detail_candidates": 5,
+    "unmatched_positions_with_prior_body_candidate": 1,
+    "selected_body_candidate_positions": 477,
+    "day20_audit_files_scanned": 144,
+    "day20_audit_fetch_failures": 0,
+    "day20_named_audit_entries": 39,
+    "day20_positions_with_named_refs": 32,
+    "day20_positions_with_full_body_evidence": 8,
+    "day20_new_selected_positions": 7,
+    "day20_scope_unverified": 20,
+    "day20_other_holds": 4,
+    "unmatched_positions_without_selected_body_candidate": 546,
+    "day21_audit_files_scanned": 140,
+    "day21_audit_fetch_failures": 0,
+    "day21_named_audit_entries": 16,
+    "day21_positions_with_named_refs": 9,
+    "day21_new_selected_positions": 5,
+    "day22_audit_files_scanned": 133,
+    "day22_audit_fetch_failures": 0,
+    "day22_named_audit_entries": 6,
+    "day22_positions_with_named_refs": 5,
+    "day22_new_selected_positions": 3,
+    "day23_audit_files_scanned": 142,
+    "day23_audit_fetch_failures": 0,
+    "day23_named_audit_entries": 0,
+    "day24_audit_files_scanned": 118,
+    "day24_audit_fetch_failures": 0,
+    "day24_named_audit_entries": 0,
+    "prior_creative_evidence_index_entries": 957,
+    "prior_creative_new_selected_positions": 2,
+    "day18_audit_files_scanned": 144,
+    "day18_named_audit_entries": 0,
+    "day19_audit_files_scanned": 144,
+    "day19_named_audit_entries": 2,
+    "day15to17_audit_files_scanned": 303,
+    "day15to17_audit_fetch_failures": 0,
+    "day15to17_named_audit_entries": 2,
+    "day15to17_new_prior_selected_positions": 1,
+    "day12to14_audit_files_scanned": 432,
+    "day12to14_audit_fetch_failures": 0,
+    "day12to14_named_audit_entries": 1,
+    "day12to14_new_prior_selected_positions": 1,
+    "day9to11_audit_files_scanned": 347,
+    "day9to11_audit_fetch_failures": 0,
+    "day9to11_named_audit_entries": 2,
+    "all_standard_audit_files_scanned": 2047,
+    "state_distribution": {
+      "body_candidate": 477,
+      "no_selected_evidence_in_reviewed_scope": 522,
+      "body_hold": 9,
+      "body_hold_in_scope": 1,
+      "scope_identity_hold": 8,
+      "provider_only_body_hold": 6
+    },
+    "new_catalog_unmatched_details": 6
+  },
+  "totals": {
+    "official_bodies_today": 578,
+    "new_detail_files_today": 426,
+    "official_bodies_cumulative_including_rereads": 8927
+  },
+  "next": "B007 #2244未照合位置を#2245–2316確認・保留済み位置を除いて続行。辞書・翻訳・公開版は保留。"
+}
