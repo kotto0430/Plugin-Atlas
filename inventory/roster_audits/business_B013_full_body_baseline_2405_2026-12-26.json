@@ -1,0 +1,82 @@
+{
+  "audit_number": 2405,
+  "checked_at_jst": "2026-12-26T08:30:00+09:00",
+  "scope": "B013 Business PDF 637 positions; prioritize actual pinned 3941 roster rather than out-of-roster chrome names. Evidence baseline only, no new body count.",
+  "basis_commit": "1f7c408474882e34b53af05df5669b12b38c890a",
+  "terra_base": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "main_base": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+  "sources": [
+    "inventory/roster_audits/business_baseline_rows_2026-12-08.csv",
+    "inventory/roster_audits/business_coverage_rows_2026-12-08.csv",
+    "inventory/roster_audits/business_current_body_evidence_crosswalk_1972_2026-12-23.json",
+    "inventory/roster_audits/fixed_id_recent_full_body_evidence_1927_2026-12-23.json",
+    "inventory/roster_audits/official_description_full_body_recheck_1935_2026-12-23.json",
+    "inventory/roster_audits/development_B007_final_position_crosswalk_2404_2026-12-26.json"
+  ],
+  "counts": {
+    "official_bodies_confirmed": 0,
+    "new_detail_files": 0,
+    "new_historical_ids": 0,
+    "full_text_republished": 0,
+    "roster_rows": 3941,
+    "baseline_positions": 637,
+    "distinct_normalized_names": 637,
+    "exact_current_roster_name_positions": 637,
+    "distinct_roster_name_match_ids": 637,
+    "unique_roster_match_positions": 637,
+    "selected_body_candidate_positions": 142,
+    "selected_prior_b013_1972": 120,
+    "selected_fixed_roster_prior": 22,
+    "selected_new_b007_current_id": 0,
+    "state_distribution": {
+      "body_candidate": 142,
+      "pending_full_body_evidence_reconciliation": 454,
+      "prior_provider_or_body_hold_pending_recheck": 38,
+      "scope_hold": 3
+    },
+    "baseline_referenced_path_missing": 0
+  },
+  "totals": {
+    "official_bodies_today": 293,
+    "new_detail_files_today": 293,
+    "official_bodies_cumulative_including_rereads": 9437
+  },
+  "notes": [
+    "12/8の公式カード569個別記録と提供元資料34は維持。短い抜粋+要約の存在のみを全文末尾確認の新たな証明としない。",
+    "B013には他カテゴリの名簿行もある。画像名、現在の候補ID、名簿固定IDを区別し、旧PDF識別子は確認できていない。",
+    "選択根拠探索の優先順：既存の標準監査の位置/固定現行ID/正確な既存詳細パスでリンク、名称単独は未確定候補。先行監査に根拠がなかったものだけ公式を再取得。既存範囲保留は維持。",
+    "比較対象のB002は338観測/289名称、B003は1308表示位置/1296判読可能/1288名称（12保留、3継続除外）、うち45名称が現名簿と正確一致、B004は87位置。先に名簿内の不足を調べ、B003等の名簿外は別キュー。B001未確認。",
+    "この142位置は今回の限定照合の根拠数。残り495位置を新規未調査とは断定しない。標準本文監査や他区分の既存証拠をこれから確認。"
+  ],
+  "next": "B013について#1936–直近標準本文監査の既存根拠を位置/明示現在ID/既存詳細パスで突合、名称候補単独は別欄。選定根拠不足位置から再調査。",
+  "position_shards": [
+    {
+      "path": "inventory/roster_audits/business_B013_full_body_baseline_2405_2026-12-26_p01.json",
+      "rows": 86
+    },
+    {
+      "path": "inventory/roster_audits/business_B013_full_body_baseline_2405_2026-12-26_p02.json",
+      "rows": 94
+    },
+    {
+      "path": "inventory/roster_audits/business_B013_full_body_baseline_2405_2026-12-26_p03.json",
+      "rows": 92
+    },
+    {
+      "path": "inventory/roster_audits/business_B013_full_body_baseline_2405_2026-12-26_p04.json",
+      "rows": 92
+    },
+    {
+      "path": "inventory/roster_audits/business_B013_full_body_baseline_2405_2026-12-26_p05.json",
+      "rows": 91
+    },
+    {
+      "path": "inventory/roster_audits/business_B013_full_body_baseline_2405_2026-12-26_p06.json",
+      "rows": 92
+    },
+    {
+      "path": "inventory/roster_audits/business_B013_full_body_baseline_2405_2026-12-26_p07.json",
+      "rows": 90
+    }
+  ]
+}
