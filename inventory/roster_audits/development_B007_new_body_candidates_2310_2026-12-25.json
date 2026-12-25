@@ -1,0 +1,354 @@
+{
+  "audit_number": 2310,
+  "checked_at_jst": "2026-12-25T16:40:00+09:00",
+  "scope": "B007 S02の6位置。配送API、品質と効率比較、通信、架空リスク分析、根拠鮮度、分散型アプリ仕様。",
+  "base_manifest": "inventory/roster_audits/development_B007_chrome_position_manifest_2234_2026-12-25.json",
+  "previous_round": "inventory/roster_audits/development_B007_new_body_candidates_2309_2026-12-25.json",
+  "checks": [
+    {
+      "name": "Ship24 Tracking API",
+      "official_app_name": "Ship24 Tracking API",
+      "provider": "Ship24 Limited",
+      "version": "1.0.0",
+      "category": "Developer Tools",
+      "official_id": "plugins_6aace9b25cc8819185620a8407053ddb",
+      "source_url": "https://chatgpt.com/plugins/plugins_6aace9b25cc8819185620a8407053ddb",
+      "checked_at_jst": "2026-12-25T16:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-054",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Integrate shipment tracking",
+      "summary_ja": "荷物追跡APIを自分のアプリへ統合する開発支援技能。API仕様・データ構造、Webhook対定期取得、配送会社識別と必須項目、状態の正規化、Node SDK、障害・利用制限、通知受信試験を扱う7技能。自分のコードから自分のキーを用いてShip24と通信。",
+      "limits_ja": "技能そのものは配送状況を自動照会する接続ではない。契約とAPIキーが別途必要。提供元資料では荷物単位API無料10個/月、Pro1000個39ドル/月等・超過0.045ドル/個から、別の呼出回数単位無料100回/月、Pro1万回99ドル/月等・超過0.015ドル/回から。荷物単位と回数単位、All-in-one Tracking Solutionは別商品。6か月超の荷物対象外、配送会社の情報/対応状況に依存、デモ番号と実荷物を区別。",
+      "data_ja": "追跡番号と配送会社、配送先国・郵便番号・発送日等を外部APIに送る場合がある。結果通知先/追跡記録を作成する処理と閲覧は別。配送証拠写真等は別有料機能。提供元プライバシー方針URL試行は取得不可、具体保持・二次利用未確認、技能とホスト会話の取扱いは別。",
+      "additional_sources": [
+        {
+          "url": "https://docs.ship24.com/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://help.ship24.com/en/article/ship24-pricing-and-plans-explained-425d9d/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://docs.ship24.com/trackers",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://docs.ship24.com/support/help/no-tracking-results",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カード上に個別共有注意文を確認できず。提供元情報と実動作は別。",
+      "new_detail_path": "inventory/plugin_details/ship24-tracking-api-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "CompText Benchmark",
+      "official_app_name": "CompText Benchmark",
+      "provider": "CompText Labs",
+      "version": "0.1.5",
+      "category": "Developer Tools",
+      "official_id": "plugins_6a8b1e75fc008191a65fa89587954dc6",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a8b1e75fc008191a65fa89587954dc6",
+      "checked_at_jst": "2026-12-25T16:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-055",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Benchmark Raw vs CompText.",
+      "summary_ja": "未変換の文脈とCompText形式の実験を実行・調査・比較し、品質指標とトークン等の効率指標を別々に評価、比較の根拠を残す技能。実行・調査・比較の3技能。",
+      "limits_ja": "ベンチマーク結果は設定や対象、モデル等に依存し、あらゆる課題で品質向上や削減を保証しない。別Context/Evidence/Guardとは別。価格不明、実際のモデル/環境利用料別。",
+      "data_ja": "提供元0.1.x個別方針：技能のみ、自社ホスト/意図的テレメトリなし。成果物は選んだ実行環境に残り、ホストや外部実行サービスを利用する場合は各方針に従う。認証情報・機微な本番データを比較素材に置かず、不要な生ログを出さない。保持期間は実行環境に依存。",
+      "additional_sources": [
+        {
+          "url": "https://github.com/ProfRandom92/comptext-marketplace/blob/main/plugins/comptext-benchmark/PRIVACY.md",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カード上に個別共有注意文を確認できず。提供元情報と実動作は別。",
+      "new_detail_path": "inventory/plugin_details/comptext-benchmark-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Bird",
+      "official_app_name": "Bird",
+      "provider": "Bird",
+      "version": "0.107.1",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ac74d2aa37481918759cbb0ea8aa6c6",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac74d2aa37481918759cbb0ea8aa6c6",
+      "checked_at_jst": "2026-12-25T16:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-056",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Operate Bird from your agent",
+      "summary_ja": "開発用通信サービスBirdをエージェントから操作する。メール、SMS、WhatsApp Business、SIP通話、Realtime用資源の設定/配信、受信対応、配信結果・失敗確認。メールアドレス取得、電話番号購入、SMS送信者・キャンペーン登録準備、SIP関連設定も記載。アカウントなしのメール認証/ヘッダー分析/資料検索と、認証が必要な操作を区別。",
+      "limits_ja": "標準MCPはOAuthと既存権限、解除可能。通信の送信・購入・登録・設定変更は明示承認が必要で、キャリアの最終SMS到達確認は常に得られない。WhatsApp business番号/Meta条件、既存個人番号移行に注意。米国10DLC等承認必要、フリーダイヤル登録は管理画面。CLI/MCP自体の無料と送信/通話/番号レンタル利用料別。メールFree月1,000日50件、Startup月15ドル残高方式、SMS等は国・提供元手数料次第、別料金。",
+      "data_ja": "8/31一般方針の製品別表では送信Email本文最大72h、宛先/件名/通信記録6か月、SMS/Voice内容等6か月（地域によって法定長期化）、WhatsApp/連絡先等は契約期間。別Mailbox料金ページの保管30日と送信Email本文保持は別。通信事業者/Meta等連携、利用者側の適法な同意・宛先管理必要。機微情報は特別契約なし不可。請求等最長10年、マーケティング等別。接続で会話・メモリ共有の可能性あり、専用MCP保持は未確定。",
+      "additional_sources": [
+        {
+          "url": "https://bird.com/legal/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://bird.com/pricing",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://bird.com/pricing/email",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://bird.com/docs/knowledge-base/billing/plans-and-pricing",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時に関連チャット・メモリが共有され得る旨あり。解除・ホスト方針と提供元保持は別。",
+      "new_detail_path": "inventory/plugin_details/bird-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "VEDA Demo Analyst",
+      "official_app_name": "VEDA Demo Analyst",
+      "provider": "VEDA",
+      "version": "1.0.0",
+      "category": "Developer Tools",
+      "official_id": "plugins_6a9ddbde4d288191b343f998bb82ea5c",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a9ddbde4d288191b343f998bb82ea5c",
+      "checked_at_jst": "2026-12-25T16:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-057",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Explore synthetic cyber risk",
+      "summary_ja": "公開デモの架空のサイバーリスク情報を読取・整理し、デモ資産やリスクの概要と経営層向け資料を作る技能。デモ対象と本番環境の区別を保つ用途。",
+      "limits_ja": "本番環境への接続や実在組織の検証は含まれず、読み取り専用。架空データを本物の脆弱性・動作検証・監査判断として扱わない。具体的な攻撃手順・実行は調査対象外。価格・利用条件の補足不明。",
+      "data_ja": "カードは合成データ境界を明記。実データの投入や接続を実施していない。提供元を確実に同定できるプライバシー文書未取得、ホストの会話保持・第三者処理を保証しない。",
+      "additional_sources": [],
+      "platform_notice": "カード上に個別共有注意文を確認できず。提供元情報と実動作は別。",
+      "new_detail_path": "inventory/plugin_details/veda-demo-analyst-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "CompText Evidence",
+      "official_app_name": "CompText Evidence",
+      "provider": "CompText Labs",
+      "version": "0.1.0",
+      "category": "Developer Tools",
+      "official_id": "plugins_6a8b1cb4ad708191b172159923fa5f5b",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a8b1cb4ad708191b172159923fa5f5b",
+      "checked_at_jst": "2026-12-25T16:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-058",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Verify evidence freshness",
+      "summary_ja": "最後に成功した変更より検証根拠が後に作られたか、イベントの順序を照合して完了主張の鮮度を確認する技能。",
+      "limits_ja": "新しい根拠であることは検証内容の妥当性・網羅性・作成者の本人性や作業完了を保証しない。実際の試験・変更操作は別。CompText Benchmark/Context/Guardと別。価格不明。",
+      "data_ja": "提供元0.1.x専用方針：技能のみで自社ホストとテレメトリなし。イベント順序、種別、成功状態等の限定メタデータを想定し、プロンプト・コード・生コマンド/出力、資格情報・環境値を含めない設計。ホストの会話/作業履歴は独自方針、保持期間未確認。",
+      "additional_sources": [
+        {
+          "url": "https://github.com/ProfRandom92/comptext-marketplace/blob/main/plugins/comptext-evidence/PRIVACY.md",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カード上に個別共有注意文を確認できず。提供元情報と実動作は別。",
+      "new_detail_path": "inventory/plugin_details/comptext-evidence-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "TokenOS dApp Builder",
+      "official_app_name": "TokenOS dApp Builder",
+      "provider": "TokenOS",
+      "version": "1.0.3",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ac05ce87ebc8191b85353abc012c937",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac05ce87ebc8191b85353abc012c937",
+      "checked_at_jst": "2026-12-25T16:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S02-059",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_02_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Idea to buildable dApp spec",
+      "summary_ja": "利用者のアプリ案を分散型アプリの仕様書へ整理。機能・UIページ/部品・データモデル・対応チェーンとウォレット/契約連携、技術構成、作業手順、モデル選択と利用クレジット概算を提示。入力補完済み開発環境へのリンクを出す。対象例はNFT、DAO、ゲーム、ダッシュボード等。",
+      "limits_ja": "このカードの機能は仕様・モデル/機能情報提供であり、別ブラウザIDEでの生成・公開・契約デプロイ・資産操作は別段階。対応記載Solana/Base/Robinhood Chain/Ethereum/Arbitrum、実対応は選ぶ機能による。非カストディで署名/資産操作は本人のウォレット、金融・法務・安全助言でない。新規ウォレット一度40クレジットの条件付き付与、生成はモデル/入力長別消費、IDEホスト料金・チェーン手数料別。現行額/制限は都度確認。",
+      "data_ja": "提供元プラットフォーム方針：入力文・設計分解・コード・成果物・ログ・プレビュー・ウォレットの公開情報を収集、AI委託先(OpenAI/Anthropic/Google等)に処理用送信。ビルド/運用データはアカウント有効期間と終了後必要期間、公開チェーン記録は削除不可。米国処理、別ノード運用/審査の本人確認記録10年、生体照合はDidit EU保持別であり通常仕様作成で本人確認必須とは確認できない。広告/分析の一般方針あり。非カストディは会話不保存ではない。",
+      "additional_sources": [
+        {
+          "url": "https://tokenos.ai/chatgpt-apps/dapp-builder",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://tokenos.ai/docs/credits",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://tokenos.ai/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時に関連チャット・メモリが共有され得る旨あり。解除・ホスト方針と提供元保持は別。",
+      "new_detail_path": "inventory/plugin_details/tokenos-dapp-builder-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    }
+  ],
+  "holds": [],
+  "counts": {
+    "official_bodies_confirmed": 6,
+    "new_detail_files": 6,
+    "new_historical_ids": 0,
+    "full_text_republished": 0,
+    "catalog_rows": 3941,
+    "accessibility_named_rows": 289,
+    "scroll_named_rows": 734,
+    "named_source_rows": 1023,
+    "unreadable_slots_reported_separately": 2,
+    "casefolded_distinct_names": 1018,
+    "duplicate_name_groups": 5,
+    "duplicate_name_excess_rows": 5,
+    "catalog_name_matched_positions": 25,
+    "catalog_name_matched_distinct_names": 24,
+    "catalog_name_unmatched_positions": 998,
+    "catalog_name_unmatched_distinct_names": 994,
+    "prior_name_match_flags_changed": 0,
+    "selected_prior_body_candidate_positions": 24,
+    "prior_body_via_catalog_fixed_id_positions": 22,
+    "prior_body_name_only_positions": 2,
+    "distinct_selected_reference_keys": 442,
+    "catalog_match_scope_unverified": 0,
+    "unmatched_names_not_yet_reconciled": 580,
+    "selected_catalog_match_body_positions": 25,
+    "unmatched_positions_initial_filename_screening": 12,
+    "unmatched_positions_with_existing_detail_candidates": 5,
+    "unmatched_positions_with_prior_body_candidate": 1,
+    "selected_body_candidate_positions": 443,
+    "day20_audit_files_scanned": 144,
+    "day20_audit_fetch_failures": 0,
+    "day20_named_audit_entries": 39,
+    "day20_positions_with_named_refs": 32,
+    "day20_positions_with_full_body_evidence": 8,
+    "day20_new_selected_positions": 7,
+    "day20_scope_unverified": 20,
+    "day20_other_holds": 4,
+    "unmatched_positions_without_selected_body_candidate": 580,
+    "day21_audit_files_scanned": 140,
+    "day21_audit_fetch_failures": 0,
+    "day21_named_audit_entries": 16,
+    "day21_positions_with_named_refs": 9,
+    "day21_new_selected_positions": 5,
+    "day22_audit_files_scanned": 133,
+    "day22_audit_fetch_failures": 0,
+    "day22_named_audit_entries": 6,
+    "day22_positions_with_named_refs": 5,
+    "day22_new_selected_positions": 3,
+    "day23_audit_files_scanned": 142,
+    "day23_audit_fetch_failures": 0,
+    "day23_named_audit_entries": 0,
+    "day24_audit_files_scanned": 118,
+    "day24_audit_fetch_failures": 0,
+    "day24_named_audit_entries": 0,
+    "prior_creative_evidence_index_entries": 957,
+    "prior_creative_new_selected_positions": 2,
+    "day18_audit_files_scanned": 144,
+    "day18_named_audit_entries": 0,
+    "day19_audit_files_scanned": 144,
+    "day19_named_audit_entries": 2,
+    "day15to17_audit_files_scanned": 303,
+    "day15to17_audit_fetch_failures": 0,
+    "day15to17_named_audit_entries": 2,
+    "day15to17_new_prior_selected_positions": 1,
+    "day12to14_audit_files_scanned": 432,
+    "day12to14_audit_fetch_failures": 0,
+    "day12to14_named_audit_entries": 1,
+    "day12to14_new_prior_selected_positions": 1,
+    "day9to11_audit_files_scanned": 347,
+    "day9to11_audit_fetch_failures": 0,
+    "day9to11_named_audit_entries": 2,
+    "all_standard_audit_files_scanned": 2047,
+    "state_distribution": {
+      "body_candidate": 443,
+      "no_selected_evidence_in_reviewed_scope": 558,
+      "body_hold": 9,
+      "body_hold_in_scope": 1,
+      "scope_identity_hold": 8,
+      "provider_only_body_hold": 4
+    },
+    "new_catalog_unmatched_details": 6
+  },
+  "totals": {
+    "official_bodies_today": 544,
+    "new_detail_files_today": 392,
+    "official_bodies_cumulative_including_rereads": 8893
+  },
+  "next": "B007 #2244未照合位置を#2245–2310確認・保留済み位置を除いて続行。辞書・翻訳・公開版は保留。"
+}
