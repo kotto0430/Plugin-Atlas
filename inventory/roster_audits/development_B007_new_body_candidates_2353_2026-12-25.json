@@ -1,0 +1,375 @@
+{
+  "audit_number": 2353,
+  "checked_at_jst": "2026-12-25T23:50:00+09:00",
+  "scope": "B007 S05の6位置。DB基盤・要望分析・Web状況・開発参照・公開チェーン条件・性能確認。#2244未照合位置から#2245–2352確認・保留除外、辞書翻訳公開保留。",
+  "base_manifest": "inventory/roster_audits/development_B007_chrome_position_manifest_2234_2026-12-25.json",
+  "previous_round": "inventory/roster_audits/development_B007_new_body_candidates_2352_2026-12-25.json",
+  "checks": [
+    {
+      "name": "MCPBackend",
+      "official_app_name": "MCPBackend",
+      "provider": "Cnames",
+      "version": "1.1.0",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ab825f7a2808191b7917e71ccdbca0f",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab825f7a2808191b7917e71ccdbca0f",
+      "checked_at_jst": "2026-12-25T23:50:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S05-021",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_05_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Manage schemas and APIs",
+      "summary_ja": "プロジェクト、DBスキーマ、API仕様、利用状況の確認。案件・表の作成、認証・行単位アクセス制御、サーバー側APIキーやWebhook、チーム権限の管理。プロジェクト内の実データは別データAPI。",
+      "limits_ja": "構成管理とレコード操作を区別。権限変更は開示範囲を変更するため事前確認が重要。既存DBへ接続する汎用DBコネクタとは別。提供元無料1プロジェクト、50MB、5表、月1万行書込・100万行読取（別のAPI要求制限もあり）、有料月$19/49/99。全機能同枠設計で容量差、上限時停止・超過課金なしとの説明。実契約・実機能は未検証。",
+      "data_ja": "専用規約は接続や操作の許可を利用者が選ぶ。アカウント・ワークスペースは必要期間。認可フロー10分、アクセス1時間、更新28日、動的クライアント90日（継続時更新）、失効と保存記録削除では別。運用記録は安全や会計等の必要条件で保管。ホスト提供元の処理や個別学習・削除期限は明確な保証未確認。",
+      "additional_sources": [
+        {
+          "url": "https://mcpbackend.com/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://mcpbackend.com/privacy/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://mcpbackend.com/terms/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/mcpbackend-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "WishKit",
+      "official_app_name": "WishKit",
+      "provider": "WishKit LLC",
+      "version": "1.0.1",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ad1b25c31d481919af838a8cbc5d9de",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad1b25c31d481919af838a8cbc5d9de",
+      "checked_at_jst": "2026-12-25T23:50:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S05-022",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_05_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Feature requests and reviews",
+      "summary_ja": "iOSアプリ/Webの要望や投票、取り込んだApp Storeレビューを自然文で調べ、票数、伸びている要望、課金者の要望、レビュー内容、次の対応候補を整理。",
+      "limits_ja": "ChatGPT連携は読取専用、要望追加・編集・削除不可。一般製品の管理画面での返信公開等と区別。無料1案件/要望最初5表示（以降も保管）、SDKと無制限投稿者、Premium$15月、Enterprise$39月（年払い$150/390）。データ範囲はプランと権限、依頼・投票者の個人情報は別許可時のみ共有と説明。",
+      "data_ja": "App Store Connect認証鍵を暗号化保存、解除/削除まで。既公開レビューと返信を保持、解除やアカウント削除等で終了。自社利用者コンテンツは削除/利用者除去/案件終了まで。MCPは接続記録・日次件数・ツール名/日時/結果/件数をログ、質問/引数/結果本文なし。分野分類の外部AIは指示目的のみ、学習に用いない契約との説明。匿名集計の公開は10顧客以上。一般Web解析/広報・広告の他処理、MCPログ期限・ホスト学習/保持条件未確認。",
+      "additional_sources": [
+        {
+          "url": "https://www.wishkit.io/pricing",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://www.wishkit.io/privacy-policy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://www.wishkit.io/terms-of-use",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/wishkit-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Zovo Website Status Checker",
+      "official_app_name": "Zovo Website Status Checker",
+      "provider": "Zovo",
+      "version": "1.0.0",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ad38912efc4819195035c821624a07c",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad38912efc4819195035c821624a07c",
+      "checked_at_jst": "2026-12-25T23:50:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S05-023",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_05_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Check if a website is up",
+      "summary_ja": "公開HTTP(S)サイトのその時点の応答、転送、到達可否、時間、ページ情報、基本ヘッダーなどを外部ネットワークから調べる。最大10件の一覧CSV。",
+      "limits_ja": "定時監視/履歴ではなく単発確認。JavaScript不実行、公開サイトの標準HTTP(S)のみ、非公開等の対象不可、Zovo自身のサイトも対象外。自動アクセス拒否やページ不存在は全体停止とは別。ヘッダー評価は安全性・完全検証の証明でない。共通有料バンドルと本機能の料金条件は区別、個別料金枠未確認。",
+      "data_ja": "入出力メモリ処理・提供元DB/ログなし・AI学習に使用しないとの説明。CSVダウンロードURL自体に内容が入る方式で元ファイルはサーバー保管しないがURLを知る者が閲覧可、失効時刻明記なし。Cloudflareネットワーク処理と利用件数3か月、AIホスト側保存は別。",
+      "additional_sources": [
+        {
+          "url": "https://site-status.zovo.one/terms",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://site-status.zovo.one/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/zovo-website-status-checker-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Dev Facts Check",
+      "official_app_name": "Dev Facts Check",
+      "provider": "Agent Tools",
+      "version": "1.2.0",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ac270d84d308191a705ef6dcfa59c9d",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac270d84d308191a705ef6dcfa59c9d",
+      "checked_at_jst": "2026-12-25T23:50:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S05-024",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_05_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "EOL, licences, browsers, RFCs",
+      "summary_ja": "ソフトウェア版のサポート終了日/サポート周期、リポジトリの実行環境指定ファイル、SPDXライセンス識別子と承認状況、ブラウザ機能の対応、RFC状態・要約、パッケージのリリース差を出典と日付付きで整理する参照ツール。endoflife.date、SPDX、webstatus.dev、RFC Editor/IETF、GitHubを参照。",
+      "limits_ja": "EOLのコミュニティ資料はメーカーで再確認、ライセンス識別は法的利用許諾判断でない。他掲載Package Health Checkとは別、脆弱性やソフト品質診断を行わない。一般規約で上限内無料、別APIキー/有料クレジットあり。MCP専用限度未確認。",
+      "data_ja": "カードでは回答キャッシュ数時間と長期の日次件数のみ保持するという説明、共通方針はdevfactsを対象に明記し秘匿処理したツール入力ログ14日・運用監視ログを保つと記載。キャッシュは公開情報6h/ライセンス・RFC24hと明記。カードと共通方針の差を記録し、ログ対象範囲・秘匿処理の有効性・学習条件は未確認。ホストの方針は別。",
+      "additional_sources": [
+        {
+          "url": "https://tools.openkrill.app/terms",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://tools.openkrill.app/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/dev-facts-check-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "InsumerAPI",
+      "official_app_name": "InsumerAPI",
+      "provider": "InsumerAPI",
+      "version": "0.2.7",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ac02f0983b0819189bdf9074149a9bb",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac02f0983b0819189bdf9074149a9bb",
+      "checked_at_jst": "2026-12-25T23:50:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S05-025",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_05_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Wallet auth for AI agents",
+      "summary_ja": "公開ブロックチェーンのウォレットが指定条件を満たすか、署名付きの真偽結果。トークン/NFT所有・登録や証明等の条件を37チェーンで確認し、別の信頼プロフィールは公開状態の事実の集合（155確認/27チェーン、評価点や意見なし）として説明。加盟店の割引資格照会等。",
+      "limits_ja": "カードのホストMCPはアカウント/キー不要、共有の日次署名結果枠に達するとUTC翌0時まで不可。1回最大10条件。売買、送金、価格、通常の正確な残高、ポートフォリオ額は対象外。別REST/APIには無料10検証/100要求日、月$29/1000・$99/5000クレジット、取引を伴う従量決済等の別条件。照会と支払・コード記録作成は別。信用評価や本人属性の保証ではない。",
+      "data_ja": "方針は検証対象アドレスと条件を保存しない、公開チェーン読取先に送信、通常真偽のみ。別APIの明示証明や旧v1の一部応答は生データ例外。結果の成否・日時・キーや支払者関連の運用記録あり、一般要求ログ30日。本人認証や支払側ウォレットは検証対象と違い保持し得る、支払精算90日。独立事業者Skye Metaやパス機能の別方針、AIチャット別機能・ホストによる処理/学習条件とは区別。実際の照会・支払なし。",
+      "additional_sources": [
+        {
+          "url": "https://insumermodel.com/pricing",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://insumermodel.com/privacy-policy/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://insumermodel.com/developers/",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://insumermodel.com/terms-of-service/",
+          "scope": "提供元規約・API条件",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/insumerapi-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "InferGauge",
+      "official_app_name": "InferGauge",
+      "provider": "Nexus Corporation DBA InferGauge",
+      "version": "1.0.0",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6ae2276f551c8191a35d7a2413d54f1f",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae2276f551c8191a35d7a2413d54f1f",
+      "checked_at_jst": "2026-12-25T23:50:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "S05-026",
+        "source_file": "inventory/B007_developer_tools/chrome_scroll_05_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Load test your AI endpoints",
+      "summary_ja": "自己の認可済みAI/LLMサービス性能計測を支援。応答遅延、最初/後続トークン時間、処理量、エラー、成功有効量、品質、費用推計。既存結果、実行間の比較、SLA・劣化指標、開発CI用の性能判定構成を作る。",
+      "limits_ja": "試験構成案の作成と実際の負荷試験は別。実行は自分の端末/CI上、ChatGPT内や提供元MCPでは行わない。無料10回/月、Developer$10/月20回、Team$49/月、企業別。追加条件は契約に依存。費用推定・支出制限は提供元見積で、モデル側の請求制御保証でない。負荷実行や具体的設定・第三者対象の試験は行わず認可済み開発計測の一般説明のみ。",
+      "data_ja": "カード・方針はプロンプト・モデル応答・鍵・非公開サービスURLが利用者側に留まり、性能計測指標と結果要約のみ同期と説明。アカウント/テスト履歴・構成・請求/認証記録、接続トークン90日・利用時刻記録、アカウント削除30日内（法的例外）、セキュリティログ90日、バックアップ35日。米国処理・自己ホスト契約は別、ホストAIの保管/学習は別。",
+      "additional_sources": [
+        {
+          "url": "https://www.infergauge.com/pricing",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://www.infergauge.com/privacy",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://www.infergauge.com/terms",
+          "scope": "提供元技術・料金・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の会話/メモリ共有注意文あり。",
+      "new_detail_path": "inventory/plugin_details/infergauge-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    }
+  ],
+  "holds": [],
+  "counts": {
+    "official_bodies_confirmed": 6,
+    "new_detail_files": 6,
+    "new_historical_ids": 0,
+    "full_text_republished": 0,
+    "catalog_rows": 3941,
+    "accessibility_named_rows": 289,
+    "scroll_named_rows": 734,
+    "named_source_rows": 1023,
+    "unreadable_slots_reported_separately": 2,
+    "casefolded_distinct_names": 1018,
+    "duplicate_name_groups": 5,
+    "duplicate_name_excess_rows": 5,
+    "catalog_name_matched_positions": 25,
+    "catalog_name_matched_distinct_names": 24,
+    "catalog_name_unmatched_positions": 998,
+    "catalog_name_unmatched_distinct_names": 994,
+    "prior_name_match_flags_changed": 0,
+    "selected_prior_body_candidate_positions": 24,
+    "prior_body_via_catalog_fixed_id_positions": 22,
+    "prior_body_name_only_positions": 2,
+    "distinct_selected_reference_keys": 693,
+    "catalog_match_scope_unverified": 0,
+    "unmatched_names_not_yet_reconciled": 329,
+    "selected_catalog_match_body_positions": 25,
+    "unmatched_positions_initial_filename_screening": 12,
+    "unmatched_positions_with_existing_detail_candidates": 5,
+    "unmatched_positions_with_prior_body_candidate": 1,
+    "selected_body_candidate_positions": 694,
+    "day20_audit_files_scanned": 144,
+    "day20_audit_fetch_failures": 0,
+    "day20_named_audit_entries": 39,
+    "day20_positions_with_named_refs": 32,
+    "day20_positions_with_full_body_evidence": 8,
+    "day20_new_selected_positions": 7,
+    "day20_scope_unverified": 20,
+    "day20_other_holds": 4,
+    "unmatched_positions_without_selected_body_candidate": 329,
+    "day21_audit_files_scanned": 140,
+    "day21_audit_fetch_failures": 0,
+    "day21_named_audit_entries": 16,
+    "day21_positions_with_named_refs": 9,
+    "day21_new_selected_positions": 5,
+    "day22_audit_files_scanned": 133,
+    "day22_audit_fetch_failures": 0,
+    "day22_named_audit_entries": 6,
+    "day22_positions_with_named_refs": 5,
+    "day22_new_selected_positions": 3,
+    "day23_audit_files_scanned": 142,
+    "day23_audit_fetch_failures": 0,
+    "day23_named_audit_entries": 0,
+    "day24_audit_files_scanned": 118,
+    "day24_audit_fetch_failures": 0,
+    "day24_named_audit_entries": 0,
+    "prior_creative_evidence_index_entries": 957,
+    "prior_creative_new_selected_positions": 2,
+    "day18_audit_files_scanned": 144,
+    "day18_named_audit_entries": 0,
+    "day19_audit_files_scanned": 144,
+    "day19_named_audit_entries": 2,
+    "day15to17_audit_files_scanned": 303,
+    "day15to17_audit_fetch_failures": 0,
+    "day15to17_named_audit_entries": 2,
+    "day15to17_new_prior_selected_positions": 1,
+    "day12to14_audit_files_scanned": 432,
+    "day12to14_audit_fetch_failures": 0,
+    "day12to14_named_audit_entries": 1,
+    "day12to14_new_prior_selected_positions": 1,
+    "day9to11_audit_files_scanned": 347,
+    "day9to11_audit_fetch_failures": 0,
+    "day9to11_named_audit_entries": 2,
+    "all_standard_audit_files_scanned": 2047,
+    "state_distribution": {
+      "body_candidate": 694,
+      "no_selected_evidence_in_reviewed_scope": 300,
+      "body_hold": 9,
+      "body_hold_in_scope": 1,
+      "scope_identity_hold": 10,
+      "provider_only_body_hold": 9
+    },
+    "new_catalog_unmatched_details": 6
+  },
+  "totals": {
+    "official_bodies_today": 795,
+    "new_detail_files_today": 643,
+    "official_bodies_cumulative_including_rereads": 9144
+  },
+  "next": "B007 #2244の未照合位置から#2245–2353確認・保留済み位置を除外してS05継続。"
+}
