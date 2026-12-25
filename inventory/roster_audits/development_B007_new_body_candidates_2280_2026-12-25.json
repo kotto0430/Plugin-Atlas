@@ -1,0 +1,354 @@
+{
+  "audit_number": 2280,
+  "checked_at_jst": "2026-12-25T11:40:00+09:00",
+  "scope": "B007旧名称6位置。1Password秘密値と実行環境、ApyHub EUの地域とAPI別条件、Webcmdローカル記憶、Fingerprint利用者データ、BitsWeave接続と保存、gstackホスト依存。",
+  "base_manifest": "inventory/roster_audits/development_B007_chrome_position_manifest_2234_2026-12-25.json",
+  "previous_round": "inventory/roster_audits/development_B007_new_body_candidates_2279_2026-12-25.json",
+  "checks": [
+    {
+      "name": "1Password Developer Tools",
+      "official_app_name": "1Password Developer Tools",
+      "provider": "1Password",
+      "version": "0.3.0",
+      "category": "Developer Tools",
+      "official_id": "plugins_6a8f9d0180648191a781fc7d2351bf34",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a8f9d0180648191a781fc7d2351bf34",
+      "checked_at_jst": "2026-12-25T11:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "A11-250",
+        "source_file": "inventory/B007_developer_tools/chrome_partial_names_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Codex does not get access to the underlying secrets.",
+      "summary_ja": "Codexから端末内の1Password MCPを利用し、開発環境の一覧確認、環境変数の準備、ローカル.envマウント設定を支援。技能1種、読み取り・書き込み・対話を含む。",
+      "limits_ja": "提供元の環境機能は1Passwordアカウント、Mac/Windows/Linuxのデスクトップアプリと管理者による許可が前提。iOS/Androidでは環境機能非対応。カードでは価格・プラン具体額なし。秘密値をCodexに渡さないという説明と、実行したアプリへの秘密値供給とは別。作成・更新を実行していない。",
+      "data_ja": "カードは秘密値へのCodexアクセスなしと説明。1Password一般方針は暗号化済み保管内容の復号不可、アカウント関連情報・利用データは別扱い。環境機能ではマウント先プログラムが値を読めるため共有時の確認が必要。MCP固有のログ保持期間は未確認。",
+      "additional_sources": [
+        {
+          "url": "https://www.1password.dev/environments",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://1password.com/legal/privacy",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://support.1password.com/1password-privacy/",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カード上に個別のデータ共有注意文を確認できず。提供元情報と実動作は別。",
+      "new_detail_path": "inventory/plugin_details/1password-developer-tools-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "ApyHub EU",
+      "official_app_name": "ApyHub EU",
+      "provider": "APYHUB",
+      "version": "1.0.0",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6a9ee7d263108191856c3dad41bebe0b",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9ee7d263108191856c3dad41bebe0b",
+      "checked_at_jst": "2026-12-25T11:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "A11-251",
+        "source_file": "inventory/B007_developer_tools/chrome_partial_names_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Each endpoint returns its own cost and certification metadata.",
+      "summary_ja": "用途でAPIを探し、選んだAPIを呼ぶ。文書・画像の形式変換、文書生成、OCR・文字抽出、メール・電話・VAT・IBAN・税番号の検証、情報補完・地理/IP情報、通貨/単位換算、QR/バーコード、圧縮ファイル、AI処理など。",
+      "limits_ja": "検索と仕様確認は実際のAPI呼出しとは別。APIごとに費用・認証情報・個別ライセンスが異なる。EU用はアカウント地域との一致が必要。外部提供APIは独自処理地域・保持条件あり。特定APIや価格の実動作未確認。",
+      "data_ja": "2026/4/18方針：API呼出しのエンドポイント・日時・状態・時間・ワークスペースID等の記録90日、要求/応答本文はログ保存しない。入力は実処理先API提供者へ送られる場合あり。学習・販売用途なしと記載。主データFrankfurt、バックアップDublin、決済・メール等は域外処理もあり。退会30日、請求書7年、サポート終了2年後匿名化。EUという名前だけで全処理のEU内完結は保証しない。",
+      "additional_sources": [
+        {
+          "url": "https://apyhub.com/privacy",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://apyhub.com/terms",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://apyhub.com/blog/what-is-an-mcp-connector",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://apyhub.com/",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の関連会話・記憶の共有可能性、提供元規約および設定での解除に関する一般注意。",
+      "new_detail_path": "inventory/plugin_details/apyhub-eu-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Webcmd",
+      "official_app_name": "Webcmd",
+      "provider": "AgentRHQ",
+      "version": "0.8.4",
+      "category": "Developer Tools",
+      "official_id": "plugins_6a7d937e47d88191ad562cccf0413b9e",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a7d937e47d88191ad562cccf0413b9e",
+      "checked_at_jst": "2026-12-25T11:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "A11-252",
+        "source_file": "inventory/B007_developer_tools/chrome_partial_names_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Webcmd keeps sitemap memory locally",
+      "summary_ja": "Codexの技能でブラウザの表示確認・操作・入力・情報抽出・通信調査を支援し、再訪時の画面構造をローカルに記録して探索を減らす。認証済みの業務用サイトでも利用する設計。",
+      "limits_ja": "npm CLIが必要。提供元の説明では初回利用時に自動導入する場合がある。認証・実操作は別であり、読み取り専用という保証はない。操作先の権限と利用規約が必要。費用やホスト別可否はカード未記載。",
+      "data_ja": "提供元文書は利用者本人のサインイン待ちと、構造知識の端末内保持を説明。ローカルとホスト型のプロファイル・記憶・履歴は同期しないとの提供元記事あり。ログの具体的な保存期限・モデル処理・第三者共有の専用方針は確認できず。",
+      "additional_sources": [
+        {
+          "url": "https://webcmd.dev/docs",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://webcmd.dev/docs/browser-task-design",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://webcmd.dev/article/building-an-x-bot-that-knows-when-to-stay-quiet",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "カード上に個別のデータ共有注意文を確認できず。提供元情報と実動作は別。",
+      "new_detail_path": "inventory/plugin_details/webcmd-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "Fingerprint",
+      "official_app_name": "Fingerprint",
+      "provider": "Fingerprint",
+      "version": "1.0.0",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_69d3e530928c819191a9738ef3f4def6",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69d3e530928c819191a9738ef3f4def6",
+      "checked_at_jst": "2026-12-25T11:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "A11-253",
+        "source_file": "inventory/B007_developer_tools/chrome_partial_names_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Query fraud & device signals",
+      "summary_ja": "自社のFingerprintワークスペースの不正利用兆候・端末情報・アクセス傾向を会話で調べ、ログインや購入手続などで異常の調査を支援。開発者向け導入・設定の相談、複数フレームワーク用技能14種。",
+      "limits_ja": "接続アカウントが必要。新規登録可との説明だが、利用全体が無料とは限らない。兆候は本人の身元や不正の確定ではない。提供元契約では契約上許容される利用範囲、アクセス制限、利用者への説明/同意が必要。検索機能と開発支援を区別。実データへのアクセスなし。",
+      "data_ja": "2026/11/1一般方針：顧客サイト利用者の情報処理では通常顧客が管理者、提供元が処理者。利用/端末情報をサービス提供・改善に利用。契約は個人情報含む訪問データの保存地域を米国/EU/インドから選択可能、非個人派生データは別地域あり。提供元契約上の利用データ共有条件あり。MCP固有の保持期間・学習区分は未確認。",
+      "additional_sources": [
+        {
+          "url": "https://docs.fingerprint.com/docs/privacy-policy",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        },
+        {
+          "url": "https://docs.fingerprint.com/docs/terms-of-service",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の関連会話・記憶の共有可能性、提供元規約および設定での解除に関する一般注意。",
+      "new_detail_path": "inventory/plugin_details/fingerprint-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "BitsWeave",
+      "official_app_name": "BitsWeave",
+      "provider": "BitsWeave",
+      "version": "1.0.0",
+      "category": "Developer Tools",
+      "official_id": "plugin_asdk_app_6a8cf9cd5e8c8191b5e44b8acf980ae2",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8cf9cd5e8c8191b5e44b8acf980ae2",
+      "checked_at_jst": "2026-12-25T11:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "A11-254",
+        "source_file": "inventory/B007_developer_tools/chrome_partial_names_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Your tools and context",
+      "summary_ja": "組織の文書・決定・課題・ノート・作業履歴を関連付けて複数AIから利用するためのコンテキスト管理。OAuthでアクセスし、過去の判断や会社情報を検索、複数記録を横断してまとめ、新規作成/更新も可能。別にGitHubやメール等の接続を有効化するとその情報も対象になる。",
+      "limits_ja": "OAuth・組織の権限が必要。提供元方針ではMCPの課金・オンボーディング・プラットフォーム管理は禁止。検索と書込みは別で、外部サービス連携は別設定。価格具体額は未確認。カード内のClaude言及とChatGPTの利用は別のホストとして記録。",
+      "data_ja": "2026/10/3方針：接続先認証情報はBitsWeaveが保持しエージェントは直接保持しない。外部サービスのイベント等を組織に取り込み、モデル処理に必要な内容をOpenRouter経由の非保持/非学習エンドポイントへ送るとの説明。自社モデル学習・データ販売なし。アカウント/組織稼働中の記録保持、認証情報は接続削除または退会まで、ログ期限は数値なし。接続解除とデータ削除は別。ブラウザ拡張は明示保存時にタブ名/URLのみと説明。",
+      "additional_sources": [
+        {
+          "url": "https://bitsweave.com/privacy",
+          "scope": "提供元補足資料・方針等",
+          "language": "en"
+        }
+      ],
+      "platform_notice": "接続時の関連会話・記憶の共有可能性、提供元規約および設定での解除に関する一般注意。",
+      "new_detail_path": "inventory/plugin_details/bitsweave-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    },
+    {
+      "name": "gstack Workflows",
+      "official_app_name": "gstack Workflows",
+      "provider": "Mamdouh Aboammar",
+      "version": "0.1.0",
+      "category": "Developer Tools",
+      "official_id": "plugins_6a8936fa5798819182ef2a60f1c08a71",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a8936fa5798819182ef2a60f1c08a71",
+      "checked_at_jst": "2026-12-25T11:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end",
+      "retention": "short_excerpt_and_independent_ja_summary",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_chrome": {
+        "batch": "B007",
+        "position": "A11-255",
+        "source_file": "inventory/B007_developer_tools/chrome_partial_names_2026-11-13.json",
+        "historical_id_confirmed": false
+      },
+      "catalog_status": "名簿3,941件に同名および固定ID一致なし。名簿カバー数には加えない。",
+      "short_excerpt": "Plan, review, QA, and ship",
+      "summary_ja": "gstack開発手順のChatGPT/Codex向け構成。製品企画、設計レビュー、根本原因調査、コード・品質・デザイン・安全性確認、仕様や文書作成、公開準備、リポジトリ状態、性能計測、文脈引き継ぎ、ブラウザ、iOS開発、作業範囲管理。技能57種が画面に表示。",
+      "limits_ja": "処理はホスト側の実際の能力に依存し、ネイティブブラウザ・端末・ペアリング・gbrain・ローカル実行は対応Codexホストのみの任意機能。レビュー/提案と実際の変更・公開は別。gstack本体と同一機能保証なし。料金・ホスト条件詳細未記載。",
+      "data_ja": "独立した保存・共有・学習・利用条件の提供元方針、同じ作者に紐付く公開資料は今回確認できず。カードに個別のデータ共有文言なし。技能の存在からデータ送信なしとは断定しない。",
+      "additional_sources": [],
+      "platform_notice": "カード上に個別のデータ共有注意文を確認できず。提供元情報と実動作は別。",
+      "new_detail_path": "inventory/plugin_details/gstack-workflows-b007_2026-12-25.json",
+      "verification_status": "公式本文確認済み・機能未検証・旧掲載ID未確定"
+    }
+  ],
+  "holds": [],
+  "counts": {
+    "official_bodies_confirmed": 6,
+    "new_detail_files": 6,
+    "new_historical_ids": 0,
+    "full_text_republished": 0,
+    "catalog_rows": 3941,
+    "accessibility_named_rows": 289,
+    "scroll_named_rows": 734,
+    "named_source_rows": 1023,
+    "unreadable_slots_reported_separately": 2,
+    "casefolded_distinct_names": 1018,
+    "duplicate_name_groups": 5,
+    "duplicate_name_excess_rows": 5,
+    "catalog_name_matched_positions": 25,
+    "catalog_name_matched_distinct_names": 24,
+    "catalog_name_unmatched_positions": 998,
+    "catalog_name_unmatched_distinct_names": 994,
+    "prior_name_match_flags_changed": 0,
+    "selected_prior_body_candidate_positions": 24,
+    "prior_body_via_catalog_fixed_id_positions": 22,
+    "prior_body_name_only_positions": 2,
+    "distinct_selected_reference_keys": 269,
+    "catalog_match_scope_unverified": 0,
+    "unmatched_names_not_yet_reconciled": 753,
+    "selected_catalog_match_body_positions": 25,
+    "unmatched_positions_initial_filename_screening": 12,
+    "unmatched_positions_with_existing_detail_candidates": 5,
+    "unmatched_positions_with_prior_body_candidate": 1,
+    "selected_body_candidate_positions": 270,
+    "day20_audit_files_scanned": 144,
+    "day20_audit_fetch_failures": 0,
+    "day20_named_audit_entries": 39,
+    "day20_positions_with_named_refs": 32,
+    "day20_positions_with_full_body_evidence": 8,
+    "day20_new_selected_positions": 7,
+    "day20_scope_unverified": 20,
+    "day20_other_holds": 4,
+    "unmatched_positions_without_selected_body_candidate": 753,
+    "day21_audit_files_scanned": 140,
+    "day21_audit_fetch_failures": 0,
+    "day21_named_audit_entries": 16,
+    "day21_positions_with_named_refs": 9,
+    "day21_new_selected_positions": 5,
+    "day22_audit_files_scanned": 133,
+    "day22_audit_fetch_failures": 0,
+    "day22_named_audit_entries": 6,
+    "day22_positions_with_named_refs": 5,
+    "day22_new_selected_positions": 3,
+    "day23_audit_files_scanned": 142,
+    "day23_audit_fetch_failures": 0,
+    "day23_named_audit_entries": 0,
+    "day24_audit_files_scanned": 118,
+    "day24_audit_fetch_failures": 0,
+    "day24_named_audit_entries": 0,
+    "prior_creative_evidence_index_entries": 957,
+    "prior_creative_new_selected_positions": 2,
+    "day18_audit_files_scanned": 144,
+    "day18_named_audit_entries": 0,
+    "day19_audit_files_scanned": 144,
+    "day19_named_audit_entries": 2,
+    "day15to17_audit_files_scanned": 303,
+    "day15to17_audit_fetch_failures": 0,
+    "day15to17_named_audit_entries": 2,
+    "day15to17_new_prior_selected_positions": 1,
+    "day12to14_audit_files_scanned": 432,
+    "day12to14_audit_fetch_failures": 0,
+    "day12to14_named_audit_entries": 1,
+    "day12to14_new_prior_selected_positions": 1,
+    "day9to11_audit_files_scanned": 347,
+    "day9to11_audit_fetch_failures": 0,
+    "day9to11_named_audit_entries": 2,
+    "all_standard_audit_files_scanned": 2047,
+    "state_distribution": {
+      "body_candidate": 270,
+      "no_selected_evidence_in_reviewed_scope": 738,
+      "body_hold": 4,
+      "body_hold_in_scope": 1,
+      "scope_identity_hold": 8,
+      "provider_only_body_hold": 2
+    },
+    "new_catalog_unmatched_details": 6
+  },
+  "totals": {
+    "official_bodies_today": 370,
+    "new_detail_files_today": 218,
+    "official_bodies_cumulative_including_rereads": 8719
+  },
+  "next": "B007 #2244未照合位置を#2245–2280確認・保留済み位置を除いて続行。辞書・翻訳・公開版は保留。"
+}
