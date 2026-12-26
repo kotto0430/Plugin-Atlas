@@ -1,0 +1,349 @@
+{
+  "audit_number": 2441,
+  "checked_at_jst": "2026-12-26T14:30:00+09:00",
+  "scope": "旅行の提供元参照のみ/固定ID探索対象7行の再確認。",
+  "previous_crosswalk": "inventory/roster_audits/roster_3941_hold_recheck_2440_count_correction_2026-12-26.json",
+  "counts": {
+    "roster_rows": 3941,
+    "official_bodies_confirmed": 7,
+    "new_detail_files": 1,
+    "new_historical_ids": 0,
+    "full_text_republished": 0,
+    "hold_rows_rechecked": 7,
+    "recovered_body_candidates": 7,
+    "still_held": 0,
+    "roster_rows_with_explicit_body_refs": 3810,
+    "state_distribution": {
+      "fixed_roster_id_body_candidate": 118,
+      "local_or_name_body_candidate": 3664,
+      "documented_hold": 131,
+      "primary_fixed_with_short_reference_retained": 23,
+      "version_specific_primary_fixed_candidate": 4,
+      "multiple_current_reference_candidates": 1
+    }
+  },
+  "totals": {
+    "official_bodies_today": 384,
+    "new_detail_files_today": 311,
+    "official_bodies_cumulative_including_rereads": 9528
+  },
+  "checks": [
+    {
+      "name": "StayThere",
+      "roster_id": "atlas-pdf-travel-p04l40",
+      "roster_position": 1975,
+      "provider": "William Wright Thayer",
+      "version": "1.2.5",
+      "official_id": "plugin_asdk_app_6a93345c44e48191944a26fcf66bcc26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a93345c44e48191944a26fcf66bcc26",
+      "previous_detail_path": "inventory/plugin_details/staythere_2026-12-08.json",
+      "short_excerpt": "Find direct vacation stays",
+      "summary_ja": "対応する宿泊施設管理システム横断で貸別荘を探し、空きと料金・物件情報を確認し、ホスト直接予約のページに移動。",
+      "limits_ja": "公開MCPは無料・認証不要・読取専用。宿泊予約作成・支払・物件変更不可。",
+      "data_ja": "11/23方針：旅行条件・公開物件ID等の構造化引数のみ、全文会話は受領しない。MCPイベントは365日保存、セッション仮名化、検索条件・返答価格等を含み得る。物件の直接予約システムにも日程等を送信。ホストの別認証で予約データを受領することがあるが公開検索とは別。",
+      "additional_sources": [
+        "https://staythere.ai/connect/mcp",
+        "https://staythere.ai/privacy"
+      ],
+      "category": "Travel",
+      "checked_at_jst": "2026-12-26T14:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end; indexed official page through App/Information heading; no expansion shown",
+      "storage_scope": "short_excerpt_and_independent_ja_summary; no full republication",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_id_confirmed": false,
+      "roster_match_status": "current name/provider candidate; historical ID unconfirmed"
+    },
+    {
+      "name": "Speed Cameras Radar",
+      "roster_id": "atlas-pdf-travel-p04r44",
+      "roster_position": 2025,
+      "provider": "Bigdream Mobile SL",
+      "version": "1.0.2",
+      "official_id": "plugin_asdk_app_6a2ad16e9824819185f3e87d58515084",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a2ad16e9824819185f3e87d58515084",
+      "new_detail_path": "inventory/plugin_details/speed-cameras-radar_current_fixed_id_2026-12-26.json",
+      "short_excerpt": "Find road speed cameras",
+      "summary_ja": "道路の速度取締りカメラに関する地図情報を参照する旅行アプリ。検索対象に上限があり対応国に依存。",
+      "limits_ja": "具体的な取締り回避・位置検索は実施せず。大量データ出力を制限、実際の対応国や精度未確認。交通法規遵守が前提。",
+      "data_ja": "6/11専用方針：入力された位置や経路、技術メタデータを処理。識別子をハッシュ化、ホスト等のログは別。地図/経路提供者に情報が渡り得る。描画用の一時データ、レート制限情報などに別保存期間。継続的端末GPS追跡や決済なしとの説明。モバイルアプリの方針とは別。",
+      "additional_sources": [
+        "https://www.socialsmap.com/speedcameras-mcp-privacy-policy.html"
+      ],
+      "category": "Travel",
+      "checked_at_jst": "2026-12-26T14:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end; indexed official page through App/Information heading; no expansion shown",
+      "storage_scope": "short_excerpt_and_independent_ja_summary; no full republication",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_id_confirmed": false,
+      "roster_match_status": "current name/provider candidate; historical ID unconfirmed"
+    },
+    {
+      "name": "Gangwaze",
+      "roster_id": "atlas-pdf-travel-p05l11",
+      "roster_position": 2038,
+      "provider": "Gangwaze",
+      "version": "1.0.0",
+      "official_id": "plugin_asdk_app_6abafe064a3881919cb6bb2ac34854c8",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abafe064a3881919cb6bb2ac34854c8",
+      "previous_detail_path": "inventory/plugin_details/gangwaze_2026-12-08.json",
+      "short_excerpt": "Find the perfect cruise",
+      "summary_ja": "航路、日程、船会社、客室種別・予算等でクルーズを検索、複数航海の比較・運賃履歴・値下がり、船や客室情報、船会社の特徴・服装規定・飲料パッケージ・港の案内・現地体験・月別気候を参照。",
+      "limits_ja": "データの範囲や価格は変動する。予約、支払、取消、変更不可。特定の船/個人追跡は行わない。",
+      "data_ja": "カードに一般のチャット/メモリ共有注意。提供元ガイドにはAI用の情報検索を案内するが、個別ログ保存期間等未確認。",
+      "additional_sources": [
+        "https://gangwaze.com/ai-agents"
+      ],
+      "category": "Travel",
+      "checked_at_jst": "2026-12-26T14:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end; indexed official page through App/Information heading; no expansion shown",
+      "storage_scope": "short_excerpt_and_independent_ja_summary; no full republication",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_id_confirmed": false,
+      "roster_match_status": "current name/provider candidate; historical ID unconfirmed"
+    },
+    {
+      "name": "CarJet",
+      "roster_id": "atlas-pdf-travel-p05l30",
+      "roster_position": 2057,
+      "provider": "ABEL GARGALLO MONSERRATE",
+      "version": "1.1.0",
+      "official_id": "plugin_asdk_app_6ab2f1da20688191b790661e381d72b0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab2f1da20688191b790661e381d72b0",
+      "previous_detail_path": "inventory/plugin_details/carjet_2026-12-08.json",
+      "short_excerpt": "Compare car rental prices",
+      "summary_ja": "レンタカーを場所・日時から検索して最安候補の変速機、定員、燃料、距離条件、取消、保証金と詳細リンクを提示。空港・駅・都市の公式ページ探しやヘルプセンター出典で質問に回答。",
+      "limits_ja": "認証不要。検索時点価格で予約はcarjet.comで完了。9/22の公開MCPガイドではリンク20分、毎分10/日200件IP単位、全体1000件/日。希望条件が適用されない場合もある。",
+      "data_ja": "提供元MCPガイド：ツール名、時間、成否、短縮ハッシュ化IPをログ。質問本文、回答断片、生IPは保存しないと記述。個人情報送信不要。一般Web予約時の処理とは別。",
+      "additional_sources": [
+        "https://www.carjet.com/developers.htm"
+      ],
+      "category": "Travel",
+      "checked_at_jst": "2026-12-26T14:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end; indexed official page through App/Information heading; no expansion shown",
+      "storage_scope": "short_excerpt_and_independent_ja_summary; no full republication",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_id_confirmed": false,
+      "roster_match_status": "current name/provider candidate; historical ID unconfirmed"
+    },
+    {
+      "name": "chucho — Book Direct",
+      "roster_id": "atlas-pdf-travel-p05l41",
+      "roster_position": 2068,
+      "provider": "Pathos Inc",
+      "version": "0.2.9",
+      "official_id": "plugin_asdk_app_6abf4cf827fc819197bfe6ccf5a61927",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abf4cf827fc819197bfe6ccf5a61927",
+      "previous_detail_path": "inventory/plugin_details/chucho-book-direct_2026-12-08.json",
+      "short_excerpt": "Same home. Book direct.",
+      "summary_ja": "別荘・貸家・ヴィラ等を目的地、人数、寝室、設備で英語/スペイン語検索、写真・詳細を比較。ホストの実価格・空きまたは例示価格を区別。対応物件には承認後に問合せを送れる。",
+      "limits_ja": "手数料・税が含まれない場合あり。価格/空き/規約の最終確認はホスト。問合せ送信≠予約作成・確定。",
+      "data_ja": "10/29専用節：検索入力、公開ID等を受領、検索は製品分析ログに記録しない。カード閲覧/ホストリンク等のイベントは一時セッションIDを使用、現在自動消去期限なし。見積条件をホストの公開サイトへ送信、診断ログは30日または10万件で整理。問合せ案は暗号化30分、承認後の実送信データは期限自動消去なし。連絡先を製品分析へ入れない。動画URL調査は別機能。",
+      "additional_sources": [
+        "https://chucho.ai/privacy/"
+      ],
+      "category": "Travel",
+      "checked_at_jst": "2026-12-26T14:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end; indexed official page through App/Information heading; no expansion shown",
+      "storage_scope": "short_excerpt_and_independent_ja_summary; no full republication",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_id_confirmed": false,
+      "roster_match_status": "current name/provider candidate; historical ID unconfirmed"
+    },
+    {
+      "name": "Matchday Parking",
+      "roster_id": "atlas-pdf-travel-p05r29",
+      "roster_position": 2102,
+      "provider": "Matchdayparking.com Concertparking.com",
+      "version": "1.0.0",
+      "official_id": "plugin_asdk_app_6ab66ab6c1a081919236ce850e33b053",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab66ab6c1a081919236ce850e33b053",
+      "previous_detail_path": "inventory/plugin_details/matchday-parking_2026-12-08.json",
+      "short_excerpt": "Find & book stadium parking",
+      "summary_ja": "英国の主要競技場の試合やコンサート向け駐車場を検索。イベント、車種別価格、予約手数料、開場、住所、徒歩所要等を比較。",
+      "limits_ja": "空きと価格の公開情報のみ読取。予約・車両登録番号入力・決済は外部の提供元サイト。",
+      "data_ja": "9/25専用方針：検索条件のみ、検索保存なし。ホスティングVercelの時刻・パス・IPログ最大30日。予約リンクに流入判別タグ、外部サイトでStripe決済。広告/プロファイル転用や販売なしとの説明。",
+      "additional_sources": [
+        "https://matchdayparking.com/chatgpt-privacy"
+      ],
+      "category": "Travel",
+      "checked_at_jst": "2026-12-26T14:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end; indexed official page through App/Information heading; no expansion shown",
+      "storage_scope": "short_excerpt_and_independent_ja_summary; no full republication",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_id_confirmed": false,
+      "roster_match_status": "current name/provider candidate; historical ID unconfirmed"
+    },
+    {
+      "name": "Voyscout.com",
+      "roster_id": "atlas-pdf-travel-p05r32",
+      "roster_position": 2105,
+      "provider": "MICHAEL SABRNAK",
+      "version": "1.0.0",
+      "official_id": "plugin_asdk_app_6aac4fa4c6948191a3351ef68a5cb888",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aac4fa4c6948191a3351ef68a5cb888",
+      "previous_detail_path": "inventory/plugin_details/voyscout-com_2026-12-08.json",
+      "short_excerpt": "Flight & package prices",
+      "summary_ja": "47目的地の過去航空券・パッケージ旅行価格を比較。観測期間、直近値と過去値、2〜8目的地を並べる読取専用5機能。",
+      "limits_ja": "CZK価格、過去観測値であって現行確定見積・購入推奨ではない。予約・予約リンクなし、認証/APIキーなし。データセットはCC BY 4.0（帰属表示）と本文に明記するが説明文章への許可とは別。",
+      "data_ja": "一般方針は自前分析・ハッシュ化IP、任意アカウントはメール、同意により再訪とアカウント連携、個別コネクタ保存期間不明。",
+      "additional_sources": [
+        "https://voyscout.com/chatgpt",
+        "https://voyscout.com/privacy?lang=en"
+      ],
+      "category": "Travel",
+      "checked_at_jst": "2026-12-26T14:30:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end; indexed official page through App/Information heading; no expansion shown",
+      "storage_scope": "short_excerpt_and_independent_ja_summary; no full republication",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_id_confirmed": false,
+      "roster_match_status": "current name/provider candidate; historical ID unconfirmed"
+    }
+  ],
+  "holds": [],
+  "changes": [
+    {
+      "roster_id": "atlas-pdf-travel-p04l40",
+      "name": "StayThere",
+      "from": "documented_hold",
+      "to": "local_or_name_body_candidate",
+      "selected": {
+        "key": "plugin_asdk_app_6a93345c44e48191944a26fcf66bcc26",
+        "provider": "William Wright Thayer",
+        "version": "1.2.5",
+        "source": "inventory/roster_audits/roster_3941_hold_recheck_2441_2026-12-26.json",
+        "round": 2441,
+        "name": "StayThere",
+        "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a93345c44e48191944a26fcf66bcc26",
+        "body_status": "public_main_description_read_to_end; indexed official page through App/Information heading; no expansion shown",
+        "detail_path": "inventory/plugin_details/staythere_2026-12-08.json"
+      }
+    },
+    {
+      "roster_id": "atlas-pdf-travel-p04r44",
+      "name": "Speed Cameras Radar",
+      "from": "documented_hold",
+      "to": "local_or_name_body_candidate",
+      "selected": {
+        "key": "plugin_asdk_app_6a2ad16e9824819185f3e87d58515084",
+        "provider": "Bigdream Mobile SL",
+        "version": "1.0.2",
+        "source": "inventory/roster_audits/roster_3941_hold_recheck_2441_2026-12-26.json",
+        "round": 2441,
+        "name": "Speed Cameras Radar",
+        "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a2ad16e9824819185f3e87d58515084",
+        "body_status": "public_main_description_read_to_end; indexed official page through App/Information heading; no expansion shown",
+        "detail_path": "inventory/plugin_details/speed-cameras-radar_current_fixed_id_2026-12-26.json"
+      }
+    },
+    {
+      "roster_id": "atlas-pdf-travel-p05l11",
+      "name": "Gangwaze",
+      "from": "documented_hold",
+      "to": "local_or_name_body_candidate",
+      "selected": {
+        "key": "plugin_asdk_app_6abafe064a3881919cb6bb2ac34854c8",
+        "provider": "Gangwaze",
+        "version": "1.0.0",
+        "source": "inventory/roster_audits/roster_3941_hold_recheck_2441_2026-12-26.json",
+        "round": 2441,
+        "name": "Gangwaze",
+        "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abafe064a3881919cb6bb2ac34854c8",
+        "body_status": "public_main_description_read_to_end; indexed official page through App/Information heading; no expansion shown",
+        "detail_path": "inventory/plugin_details/gangwaze_2026-12-08.json"
+      }
+    },
+    {
+      "roster_id": "atlas-pdf-travel-p05l30",
+      "name": "CarJet",
+      "from": "documented_hold",
+      "to": "local_or_name_body_candidate",
+      "selected": {
+        "key": "plugin_asdk_app_6ab2f1da20688191b790661e381d72b0",
+        "provider": "ABEL GARGALLO MONSERRATE",
+        "version": "1.1.0",
+        "source": "inventory/roster_audits/roster_3941_hold_recheck_2441_2026-12-26.json",
+        "round": 2441,
+        "name": "CarJet",
+        "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab2f1da20688191b790661e381d72b0",
+        "body_status": "public_main_description_read_to_end; indexed official page through App/Information heading; no expansion shown",
+        "detail_path": "inventory/plugin_details/carjet_2026-12-08.json"
+      }
+    },
+    {
+      "roster_id": "atlas-pdf-travel-p05l41",
+      "name": "chucho — Book Direct",
+      "from": "documented_hold",
+      "to": "local_or_name_body_candidate",
+      "selected": {
+        "key": "plugin_asdk_app_6abf4cf827fc819197bfe6ccf5a61927",
+        "provider": "Pathos Inc",
+        "version": "0.2.9",
+        "source": "inventory/roster_audits/roster_3941_hold_recheck_2441_2026-12-26.json",
+        "round": 2441,
+        "name": "chucho — Book Direct",
+        "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abf4cf827fc819197bfe6ccf5a61927",
+        "body_status": "public_main_description_read_to_end; indexed official page through App/Information heading; no expansion shown",
+        "detail_path": "inventory/plugin_details/chucho-book-direct_2026-12-08.json"
+      }
+    },
+    {
+      "roster_id": "atlas-pdf-travel-p05r29",
+      "name": "Matchday Parking",
+      "from": "documented_hold",
+      "to": "local_or_name_body_candidate",
+      "selected": {
+        "key": "plugin_asdk_app_6ab66ab6c1a081919236ce850e33b053",
+        "provider": "Matchdayparking.com Concertparking.com",
+        "version": "1.0.0",
+        "source": "inventory/roster_audits/roster_3941_hold_recheck_2441_2026-12-26.json",
+        "round": 2441,
+        "name": "Matchday Parking",
+        "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab66ab6c1a081919236ce850e33b053",
+        "body_status": "public_main_description_read_to_end; indexed official page through App/Information heading; no expansion shown",
+        "detail_path": "inventory/plugin_details/matchday-parking_2026-12-08.json"
+      }
+    },
+    {
+      "roster_id": "atlas-pdf-travel-p05r32",
+      "name": "Voyscout.com",
+      "from": "documented_hold",
+      "to": "local_or_name_body_candidate",
+      "selected": {
+        "key": "plugin_asdk_app_6aac4fa4c6948191a3351ef68a5cb888",
+        "provider": "MICHAEL SABRNAK",
+        "version": "1.0.0",
+        "source": "inventory/roster_audits/roster_3941_hold_recheck_2441_2026-12-26.json",
+        "round": 2441,
+        "name": "Voyscout.com",
+        "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aac4fa4c6948191a3351ef68a5cb888",
+        "body_status": "public_main_description_read_to_end; indexed official page through App/Information heading; no expansion shown",
+        "detail_path": "inventory/plugin_details/voyscout-com_2026-12-08.json"
+      }
+    }
+  ],
+  "notes": [
+    "第三者索引を公式リンク発見にのみ使用。公式固定ID本文7件を直接確認、既存記録6件を再リンク、新規1件。直接予約へのリンク、申込送信、確定予約を区別。歴史的ID/実動作/全文再配布許可は未確認。辞書・翻訳・公開変更なし。"
+  ],
+  "next": "未試行の旅行固定ID探索（TomTom Maps・GoVola等）及び他カテゴリ候補を続行。"
+}
