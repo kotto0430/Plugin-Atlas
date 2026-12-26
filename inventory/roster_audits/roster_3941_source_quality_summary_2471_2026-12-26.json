@@ -1,0 +1,137 @@
+{
+  "audit_number": 2471,
+  "checked_at_jst": "2026-12-26T19:30:00+09:00",
+  "scope": "一次調査の全本文参照根拠の品質監査集計、後続追補の優先キュー。",
+  "previous_audit": "inventory/roster_audits/roster_3941_source_quality_audit_2470_2026-12-26.json",
+  "counts": {
+    "roster_rows": 3941,
+    "roster_rows_with_explicit_body_refs": 3832,
+    "documented_holds": 109,
+    "source_files_cumulative": 1118,
+    "unique_row_key_source_pairs_cumulative": 4104,
+    "all_exact_current_reference_key_matches": 4104,
+    "with_basic_8_fields_in_at_least_one_reference": 3778,
+    "core_gaps_in_every_reference": 54,
+    "priority_queue_rows": 1345,
+    "priority_counts": {
+      "1": 54,
+      "2": 67,
+      "3": 626,
+      "4": 598
+    },
+    "flag_counts": {
+      "core_metadata_gaps_in_every_reference": 54,
+      "runtime_status_not_machine_detected": 192,
+      "permission_status_not_machine_detected": 322,
+      "pricing_no_separate_field_or_keyword": 383,
+      "constraints_no_separate_field_or_keyword": 77,
+      "data_no_separate_field_or_keyword": 77,
+      "short_summary_under_80_chars_heuristic": 673
+    },
+    "official_bodies_confirmed": 0,
+    "new_detail_files": 0,
+    "full_text_republished": 0
+  },
+  "integrity": {
+    "expected": 4104,
+    "actual": 4104,
+    "dups": 0,
+    "missing": [],
+    "extra": [],
+    "done": 1118,
+    "fileUnique": 1118,
+    "fileMissing": [],
+    "exact": 4104,
+    "fields": {
+      "provider": 4037,
+      "version": 4104,
+      "official_url": 4104,
+      "observed_date": 4104,
+      "body_language": 4060,
+      "body_scope": 4060,
+      "retention_scope": 4060,
+      "summary": 4104,
+      "limits_separate": 3781,
+      "data_separate": 3763,
+      "pricing_separate": 1158,
+      "pricing_mentioned": 3511,
+      "data_mentioned": 3808,
+      "limits_mentioned": 3716,
+      "not_live_tested": 3857,
+      "license_not_confirmed": 3682
+    },
+    "coreMissingRefs": 67,
+    "coreMissingBreakdown": {
+      "provider": 67,
+      "body_language": 44,
+      "body_scope": 44,
+      "retention_scope": 44
+    },
+    "bodyRefRows": 3832,
+    "allCoreRows": 3778,
+    "noCoreRows": 54,
+    "noCoreKeys": 54,
+    "thinRowsLt80": 673,
+    "thinRowsLt120": 1344,
+    "holds": 109,
+    "bodyReferenceMissingRow": [],
+    "bodyPointerRows": 144
+  },
+  "totals": {
+    "official_bodies_today": 440,
+    "new_detail_files_today": 326,
+    "official_bodies_cumulative_including_rereads": 9584
+  },
+  "parts": [
+    {
+      "path": "inventory/roster_audits/roster_3941_source_quality_summary_2471_2026-12-26_queue_01.json",
+      "rows": 200,
+      "first_priority": 1,
+      "last_priority": 3
+    },
+    {
+      "path": "inventory/roster_audits/roster_3941_source_quality_summary_2471_2026-12-26_queue_02.json",
+      "rows": 200,
+      "first_priority": 3,
+      "last_priority": 3
+    },
+    {
+      "path": "inventory/roster_audits/roster_3941_source_quality_summary_2471_2026-12-26_queue_03.json",
+      "rows": 200,
+      "first_priority": 3,
+      "last_priority": 3
+    },
+    {
+      "path": "inventory/roster_audits/roster_3941_source_quality_summary_2471_2026-12-26_queue_04.json",
+      "rows": 200,
+      "first_priority": 3,
+      "last_priority": 4
+    },
+    {
+      "path": "inventory/roster_audits/roster_3941_source_quality_summary_2471_2026-12-26_queue_05.json",
+      "rows": 200,
+      "first_priority": 4,
+      "last_priority": 4
+    },
+    {
+      "path": "inventory/roster_audits/roster_3941_source_quality_summary_2471_2026-12-26_queue_06.json",
+      "rows": 200,
+      "first_priority": 4,
+      "last_priority": 4
+    },
+    {
+      "path": "inventory/roster_audits/roster_3941_source_quality_summary_2471_2026-12-26_queue_07.json",
+      "rows": 145,
+      "first_priority": 4,
+      "last_priority": 4
+    }
+  ],
+  "notes_ja": [
+    "全1,118参照元ファイル、4,104行・キー・元ファイルの組を確認。4,159参照発生の重複を除く数。全て明示的な現行参照キーに一致。144参照では本文ポインタの先を検証。",
+    "基本8項目は提供元、版、URL、確認日、原文言語、本文閲覧範囲、保存範囲、日本語要約。67参照に欄の欠けがあり、54名簿行はどの参照でも8項目が揃わない。",
+    "優先キュー1,345行は機械検出の注意候補であり、1,345未調査アプリではない。短文80文字未満は文字量の目安のみ。料金・条件・データの語句未検出は未記載・不明・別出典を区別し、この数から無料/無制限/共有なしと結論しない。",
+    "優先1=基本欄欠け54行、優先2=条件・データの未検出67行、優先3=要約が短い626行、優先4=料金・実動作・許諾などの記述検出要確認598行。重複優先度は最上位だけ。",
+    "旧画像ID・翻訳・辞書統合・機能利用の承認ではない。保留109行は別枠で保持。辞書・翻訳・本番は未変更。"
+  ],
+  "next": "優先1の54行から個別の公式主説明を再確認し、必要なら出典・詳細要約・未確認事項を追補。"
+}
