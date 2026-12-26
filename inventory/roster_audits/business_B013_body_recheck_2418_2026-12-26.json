@@ -1,0 +1,334 @@
+{
+  "audit_number": 2418,
+  "checked_at_jst": "2026-12-26T10:40:00+09:00",
+  "scope": "B013残り提供元・本文保留5位置の固定ID再確認。",
+  "previous_round": "inventory/roster_audits/business_B013_body_recheck_2417_2026-12-26.json",
+  "counts": {
+    "official_bodies_confirmed": 4,
+    "new_detail_files": 1,
+    "new_historical_ids": 0,
+    "full_text_republished": 0,
+    "roster_rows": 3941,
+    "baseline_positions": 637,
+    "distinct_normalized_names": 637,
+    "exact_current_roster_name_positions": 637,
+    "distinct_roster_name_match_ids": 637,
+    "unique_roster_match_positions": 637,
+    "selected_body_candidate_positions": 628,
+    "selected_prior_b013_1972": 120,
+    "selected_fixed_roster_prior": 22,
+    "selected_new_b007_current_id": 0,
+    "state_distribution": {
+      "body_candidate": 628,
+      "body_hold": 4,
+      "scope_hold": 4,
+      "provider_only_body_hold": 1
+    },
+    "baseline_referenced_path_missing": 0,
+    "standard_audit_files_scanned_this_round": 347,
+    "standard_audit_files_scanned_total": 2069,
+    "audit_fetch_failures": 0,
+    "checked_entries": 1019,
+    "positions_with_refs": 25,
+    "newly_selected_positions": 4,
+    "older_linked_scope_unspecified_positions": 0,
+    "additional_distinct_identity_body_observed_not_counted": 0
+  },
+  "totals": {
+    "official_bodies_today": 330,
+    "new_detail_files_today": 296,
+    "official_bodies_cumulative_including_rereads": 9474
+  },
+  "checks": [
+    {
+      "official_id": "plugin_asdk_app_6a86eae639388191ab2d63432aedaeed",
+      "provider": "Dillien",
+      "version": "1.0.0",
+      "short_excerpt": "browse folder and file structures, and download files directly into your conversation",
+      "summary_ja": "仮想データルームのアクセス権がある部屋一覧、フォルダ・文書構造の閲覧、文書を会話に取り込む。提供元案内はChatGPTで各文書の確認・要約・質問回答、他の連携Sagaでは選択文書・要求一覧の別コピー取り込みと区別している。",
+      "limits_ja": "Dillienアカウント、既存ユーザー自身の権限、組織による許可。提供元案内はChatGPT全プラン利用可と記載、Dillien側は一般料金€600/室/月税別、企業別見積、月次更新。カードは読み取り、提供元はアップロード・移動・変更不可と明記。実際の操作・ファイルアクセスは未検証。",
+      "data_ja": "機密取引文書が会話へ渡ることとデータルームの既存アクセス権を分ける。提供元一般方針はGDPRに応じた安全措置と目的に必要な期間の個人データ保管。コネクターへの転送済み文書のAI側保持・学習条件は別、実際の転送・利用権限は未確認。",
+      "additional_sources": [
+        "https://dillien.com/articles/ai/connect-ai-assistants",
+        "https://dillien.com/user-terms",
+        "https://dillien.com/privacy-policy",
+        "https://dillien.com/pricing"
+      ],
+      "name": "Dillien VDR",
+      "official_app_name": "Dillien VDR",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a86eae639388191ab2d63432aedaeed",
+      "previous_detail_path": "inventory/plugin_details/dillien-vdr_2026-12-08.json",
+      "previous_provider": "Dillien",
+      "previous_version": null,
+      "category": "Business & Operations",
+      "checked_at_jst": "2026-12-26T10:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end; indexed official page through App/Skills/Information heading; no description expansion shown",
+      "storage_scope": "short_excerpt_and_independent_ja_summary; no full republication",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_image": {
+        "batch": "B013",
+        "row_id": "p07L45",
+        "name": "Dillien VDR",
+        "historical_id_confirmed": false
+      },
+      "roster_match": {
+        "id": "atlas-pdf-business-p07l45",
+        "position": 3930,
+        "name": "Dillien VDR",
+        "category": "Business"
+      },
+      "roster_match_status": "historical position name match; not an established old listing ID",
+      "platform_notice": "接続時関連会話・メモリ共有可能性の一般注意あり。",
+      "verification_status": "official_description_confirmed_not_runtime_tested"
+    },
+    {
+      "official_id": "plugin_asdk_app_6a6b9ba227408191a9b71ea02651d532",
+      "provider": "Mextic",
+      "version": "1.0.2",
+      "short_excerpt": "ask about your vehicle fleet and cold rooms in plain language",
+      "summary_ja": "自社の車両フリート運用と低温物流のデータ照会。車両運用・燃料効率・整備予定、冷蔵設備と冷凍/冷蔵車の温度状況・温度警報や集計。位置情報を含む業務システムのため個人の追跡・位置特定手順は案内しない。提供元方針は外部アシスタントからの作成・変更・削除不可、内蔵Mextorの管理機能と分離。",
+      "limits_ja": "Mextic契約と既存車両割当権限内。一般規約は契約モジュール・稼働ユニット数別の月額、年払い12か月に対し11か月相当前払・原則返金なし、未払い時停止等。掲載固有の料金・地域は未確認。",
+      "data_ja": "提供元方針のAI節は問い合わせと必要なフリート情報をOpenAI/Anthropicへ送り回答生成、認証情報は送信しない。外部アシスタント接続は必要権限で読取り専用、技術利用ログのみ保持し応答本文保存なし、Mextorの会話履歴保存とは別。GPS等のテレメトリは通常2年、顧客契約存続+5年、法律例外。米国等への移転と関連委託先明記。実データなし。",
+      "additional_sources": [
+        "https://mextic.app/politicas-servicio",
+        "https://mextic.app/aviso-de-privacidad"
+      ],
+      "identity_note": "旧画像名のみで提供元未特定だった位置。現在の固定ID・提供元を確認したが旧掲載ID不明。",
+      "name": "Mextic IoT",
+      "official_app_name": "Mextic IoT",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6b9ba227408191a9b71ea02651d532",
+      "previous_detail_path": null,
+      "previous_provider": null,
+      "previous_version": null,
+      "category": "Business & Operations",
+      "checked_at_jst": "2026-12-26T10:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end; indexed official page through App/Skills/Information heading; no description expansion shown",
+      "storage_scope": "short_excerpt_and_independent_ja_summary; no full republication",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_image": {
+        "batch": "B013",
+        "row_id": "p07R28",
+        "name": "Mextic IoT",
+        "historical_id_confirmed": false
+      },
+      "roster_match": {
+        "id": "atlas-pdf-business-p07r28",
+        "position": 3903,
+        "name": "Mextic IoT",
+        "category": "Business"
+      },
+      "roster_match_status": "historical position name match; not an established old listing ID",
+      "platform_notice": "接続時関連会話・メモリ共有可能性の一般注意あり。",
+      "verification_status": "official_description_confirmed_not_runtime_tested",
+      "new_detail_path": "inventory/plugin_details/mextic-iot_full_body_2026-12-26_2418.json"
+    },
+    {
+      "official_id": "plugin_asdk_app_6a948144b3508191b8ad48ea756f6fd2",
+      "provider": "Laps Ventures UG (haftungsbeschraenkt)",
+      "version": "1.0.0",
+      "short_excerpt": "check enhancement costs and credits, manage property records, and start AI photo enhancements",
+      "summary_ja": "不動産写真や物件一覧、編集費用・残高確認、物件記録管理、AI写真補正開始。提供元FAQは物件作成・改名・削除、処理状態、プリセットを挙げるが画像データは直接コネクターに送らず物件用の専用ブラウザアップロードの別手順。一般商品では外観・内観、空色、不要な物体、仮想家具配置、動画など。広告掲載や実物状態を誤認させない確認が必要。",
+      "limits_ja": "接続した口座のみ、閲覧無料、補正は通常と同一クレジット、事前に費用と残高提示・確認を求めると説明。一般商品は3写真無料カード不要、2K1クレジット/4K2、€0.60～1.00/クレジット、買切り有効期限なし。返金や再編集の条件は商品規約に依存。",
+      "data_ja": "主な保管場所EU、委託先に画像・指示・結果を提供し得る、自社モデル訓練なし、第三者プロバイダーの処理は別。MCP使用記録は365日後削除、解除で取得済データや写真は消去されない。原画像と結果は削除等まで保管。無料ツール公開ギャラリーは事前同意、個別URLは保有者閲覧可能な場合あり。撮影・アップロード・課金未実施。",
+      "additional_sources": [
+        "https://immopix.ai/en/faq/immopix-in-ai-assistants/",
+        "https://immopix.ai/en/pricing/",
+        "https://immopix.ai/en/terms/",
+        "https://immopix.ai/en/privacy/",
+        "https://immopix.ai/en/faq/what-image-quality/"
+      ],
+      "name": "Immopix",
+      "official_app_name": "Immopix",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a948144b3508191b8ad48ea756f6fd2",
+      "previous_detail_path": "inventory/plugin_details/immopix_2026-12-08.json",
+      "previous_provider": "Immopix",
+      "previous_version": null,
+      "category": "Business & Operations",
+      "checked_at_jst": "2026-12-26T10:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end; indexed official page through App/Skills/Information heading; no description expansion shown",
+      "storage_scope": "short_excerpt_and_independent_ja_summary; no full republication",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_image": {
+        "batch": "B013",
+        "row_id": "p07R41",
+        "name": "Immopix",
+        "historical_id_confirmed": false
+      },
+      "roster_match": {
+        "id": "atlas-pdf-business-p07r41",
+        "position": 3916,
+        "name": "Immopix",
+        "category": "Business"
+      },
+      "roster_match_status": "historical position name match; not an established old listing ID",
+      "platform_notice": "接続時関連会話・メモリ共有可能性の一般注意あり。",
+      "verification_status": "official_description_confirmed_not_runtime_tested"
+    },
+    {
+      "official_id": "plugin_asdk_app_6afae33cff7481918ba820d27f7ee0ae",
+      "provider": "Abakus Financial, Inc.",
+      "version": "1.0.1",
+      "short_excerpt": "All data stays scoped to your Abacor workspace.",
+      "summary_ja": "会計事務所の既存クライアント会議記録・文字起こし・要約検索、依頼・約束・未対応事項の整理、次のカレンダー会議の事前準備、連携した業務管理システムの会社・連絡先確認。商品自体は会議録音・要約・アクション抽出を行うと紹介するが、このコネクターの説明は既存データの照会中心。新規録音や外部送信とは区別。",
+      "limits_ja": "既存Abacorワークスペース・閲覧権限、会社契約次第。一般商品は14日無料試用カード不要、席・使用量別価格、会議/email/収益支援は一般プラットフォーム機能。新規録音の参加者同意、メール送信や契約・会計判断は別。実動作未検証。",
+      "data_ja": "FAQは要求時だけ取得、コネクターに保持しない、ChatGPT保持/学習は利用プラン・設定によると説明。方針取得表示は要約形式で、ワークスペース中は会議記録等の失効なし、削除請求又は口座閉鎖から90日以内、法令・係争・バックアップ例外。メール解除と過去同期データ消去は別。具体的な機密情報送信は未実施。",
+      "additional_sources": [
+        "https://help.abacor.com/articles/3395915-connect-abacor-to-chatgpt",
+        "https://www.abacor.com/pricing",
+        "https://www.abacor.com/terms",
+        "https://www.abacor.com/privacy",
+        "https://www.abacor.com/terms-of-service"
+      ],
+      "name": "Abacor",
+      "official_app_name": "Abacor",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6afae33cff7481918ba820d27f7ee0ae",
+      "previous_detail_path": "inventory/plugin_details/abacor_2026-12-08.json",
+      "previous_provider": "Abacor",
+      "previous_version": null,
+      "category": "Business & Operations",
+      "checked_at_jst": "2026-12-26T10:40:00+09:00",
+      "body_language": "en",
+      "body_status": "public_main_description_read_to_end; indexed official page through App/Skills/Information heading; no description expansion shown",
+      "storage_scope": "short_excerpt_and_independent_ja_summary; no full republication",
+      "full_republication_license_verified": false,
+      "counted": true,
+      "live_tested": false,
+      "historical_image": {
+        "batch": "B013",
+        "row_id": "p07R45",
+        "name": "Abacor",
+        "historical_id_confirmed": false
+      },
+      "roster_match": {
+        "id": "atlas-pdf-business-p07r45",
+        "position": 3931,
+        "name": "Abacor",
+        "category": "Business"
+      },
+      "roster_match_status": "historical position name match; not an established old listing ID",
+      "platform_notice": "接続時関連会話・メモリ共有可能性の一般注意あり。",
+      "verification_status": "official_description_confirmed_not_runtime_tested"
+    }
+  ],
+  "holds": [
+    {
+      "name": "Trooth Network",
+      "historical_image": {
+        "batch": "B013",
+        "row_id": "p07R44",
+        "name": "Trooth Network",
+        "historical_id_confirmed": false
+      },
+      "roster_match": {
+        "id": "atlas-pdf-business-p07r44",
+        "position": 3919,
+        "name": "Trooth Network",
+        "category": "Business"
+      },
+      "previous_detail_path": "inventory/plugin_details/trooth-network_2026-12-08.json",
+      "official_id_candidate": "plugin_asdk_app_6a9361d2ee7481919a8c706c3ff5388f",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9361d2ee7481919a8c706c3ff5388f",
+      "alternate_url": "https://chatgpt.com/plugins/trooth-network",
+      "provider_source": "https://trust.trooth.co/docs/chatgpt-codex",
+      "body_status": "current fixed ID, short URL and linked provider directory page unreadable; provider evidence only",
+      "counted": false,
+      "note_ja": "提供元DocsのChatGPT追加リンクも同固定ID、直接本文0行。外部索引は旧1.1.0の公開会社記録読み取りと非掲載フラグ、ただし非掲載は公式には未確認。同社旧公開記録ガイドはサインイン不要、新しいworkspace用ガイドは認証付き編集等を別記。公開カードの現行範囲を推測しない。",
+      "provider_sources": [
+        "https://trust.trooth.co/docs/chatgpt-codex",
+        "https://trust.trooth.co/docs/agents",
+        "https://trust.trooth.co/ai-policy"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "row_id": "p07L45",
+      "name": "Dillien VDR",
+      "from": "prior_provider_or_body_hold_pending_recheck",
+      "to": "body_candidate",
+      "selected": {
+        "round": 2418,
+        "path": "inventory/roster_audits/business_B013_body_recheck_2418_2026-12-26.json",
+        "name": "Dillien VDR",
+        "id": "plugin_asdk_app_6a86eae639388191ab2d63432aedaeed",
+        "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a86eae639388191ab2d63432aedaeed",
+        "provider": "Dillien",
+        "version": "1.0.0",
+        "body_status": "public_main_description_read_to_end; indexed official page through App/Skills/Information heading; no description expansion shown",
+        "match_basis": "fixed ID candidate directly read, provider product agrees with historical provider documentation; old image ID unconfirmed"
+      }
+    },
+    {
+      "row_id": "p07R28",
+      "name": "Mextic IoT",
+      "from": "prior_provider_or_body_hold_pending_recheck",
+      "to": "body_candidate",
+      "selected": {
+        "round": 2418,
+        "path": "inventory/roster_audits/business_B013_body_recheck_2418_2026-12-26.json",
+        "name": "Mextic IoT",
+        "id": "plugin_asdk_app_6a6b9ba227408191a9b71ea02651d532",
+        "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6b9ba227408191a9b71ea02651d532",
+        "provider": "Mextic",
+        "version": "1.0.2",
+        "body_status": "public_main_description_read_to_end; indexed official page through App/Skills/Information heading; no description expansion shown",
+        "match_basis": "fixed ID current name and body confirmed; name-only historical position candidate, old image ID unconfirmed"
+      }
+    },
+    {
+      "row_id": "p07R41",
+      "name": "Immopix",
+      "from": "prior_provider_or_body_hold_pending_recheck",
+      "to": "body_candidate",
+      "selected": {
+        "round": 2418,
+        "path": "inventory/roster_audits/business_B013_body_recheck_2418_2026-12-26.json",
+        "name": "Immopix",
+        "id": "plugin_asdk_app_6a948144b3508191b8ad48ea756f6fd2",
+        "url": "https://chatgpt.com/plugins/plugin_asdk_app_6a948144b3508191b8ad48ea756f6fd2",
+        "provider": "Laps Ventures UG (haftungsbeschraenkt)",
+        "version": "1.0.0",
+        "body_status": "public_main_description_read_to_end; indexed official page through App/Skills/Information heading; no description expansion shown",
+        "match_basis": "fixed ID candidate directly read, provider product agrees with historical provider documentation; old image ID unconfirmed"
+      }
+    },
+    {
+      "row_id": "p07R44",
+      "name": "Trooth Network",
+      "from": "prior_provider_or_body_hold_pending_recheck",
+      "to": "body_hold",
+      "reason": "current fixed ID, short URL and linked provider directory page unreadable; provider evidence only"
+    },
+    {
+      "row_id": "p07R45",
+      "name": "Abacor",
+      "from": "prior_provider_or_body_hold_pending_recheck",
+      "to": "body_candidate",
+      "selected": {
+        "round": 2418,
+        "path": "inventory/roster_audits/business_B013_body_recheck_2418_2026-12-26.json",
+        "name": "Abacor",
+        "id": "plugin_asdk_app_6afae33cff7481918ba820d27f7ee0ae",
+        "url": "https://chatgpt.com/plugins/plugin_asdk_app_6afae33cff7481918ba820d27f7ee0ae",
+        "provider": "Abakus Financial, Inc.",
+        "version": "1.0.1",
+        "body_status": "public_main_description_read_to_end; indexed official page through App/Skills/Information heading; no description expansion shown",
+        "match_basis": "fixed ID candidate directly read, provider product agrees with historical provider documentation; old image ID unconfirmed"
+      }
+    }
+  ],
+  "notes": [
+    "4件現行固定ID本文確認。Troothは提供元公式リンク先も本文0行、旧情報と現行提供元機能説明は区別。Mextic IoT詳細1件追加。",
+    "Dillien機密文書の閲覧と外部AI保持、Mextic内蔵AIと外部読取、Immopixの写真編集課金と公開リンク、Abacor接続解除と過去記録削除を分ける。旧画像ID確定なし、辞書・翻訳・公開版未変更。"
+  ],
+  "next": "B013の範囲保留4位置（STACK、Domotz、SciLeads、Motive）を提供元/識別根拠で最終確認。本文保留5は根拠と条件を残す。"
+}
