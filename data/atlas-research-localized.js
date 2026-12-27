@@ -17,7 +17,8 @@ globalThis.atlasResearchV1 = {
     "inventory/atlas_translation/pilot_0013_2026-12-27.json",
     "inventory/atlas_translation/pilot_0014_2026-12-27.json",
     "inventory/atlas_translation/pilot_0015_2026-12-27.json",
-    "inventory/atlas_translation/pilot_0016_2026-12-27.json"
+    "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+    "inventory/atlas_translation/pilot_0017_2026-12-27.json"
   ],
   "labels": {
     "ja": [
@@ -5743,6 +5744,365 @@ globalThis.atlasResearchV1 = {
           "conditions": "Runway 계정·요금제·모델에 따르며 일부 유료다. 생성·재생성 크레딧 소모, 구매는 Runway에서 한다. Ad Director는 제안·견적 승인·진행·중지를 설명하지만 일반 생성은 ChatGPT 권한 설정에 따라 확인 없이 시작할 수 있다는 제공자 안내가 있다. Runway Dev API 크레딧과 SNS 공개는 별개다. 각 상한 동시 달성·요금·지역 미확인.",
           "data": "사진·영상·파일·기존 소재를 사용하고 결과물은 연결된 Runway 작업 공간에 저장된다고 안내한다. 소재·인물 권리, 공유 범위·삭제·보존 별도 확인 필요.",
           "aliases": "상품 사진 광고 제작 이미지 내 문자 번역 이미지 레이어 분리 영상 부분 편집 동작 전이 영상 클립 연결 음성 생성 3D GLB"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_6952b3a3f1e881918951582d59483c78": {
+      "name": "Scite",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Scite",
+      "version": "2.1.0",
+      "checked_on": "2026-12-24",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6952b3a3f1e881918951582d59483c78?locale=id-ID",
+      "provider_sources": [
+        "https://scite.ai/policy",
+        "https://scite.ai/blog/introducing-scite-chatgpt-app",
+        "https://scite.ai/blog/scite-mcp-institutional-access",
+        "https://openai.com/business/plugins/scite/"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "科学論文を検索・閲覧し、引用箇所の文脈や引用関係グラフを調べ、文献表を整形する。引用の採否を記録し、論文・メモをCollectionsで整理。",
+          "conditions": "提供元ChatGPT版案内ではScite契約が必要で7日試用あり。書誌・引用の一節と全文アクセスは別。所属機関契約の全文リンクは案内されるが全論文アクセス・引用精度・医学的結論を保証しない。料金・地域・件数枠未確認。",
+          "data": "3/26一般サービス方針は検索・端末・投稿・認証等を運営・個別化・マーケティング・安全に使用、Customer DataはAI学習等に使わないと説明。公開プロフィール/著者情報、広告Cookie、委託や法的開示はあり得る。アカウント情報契約中＋10年、マーケティングは最後の接触から最長10年、法定例外・削除請求あり。連携固有ログ・Collections共有未検証。",
+          "aliases": "科学論文検索 引用文脈確認 引用グラフ 文献表整理 論文メモ"
+        },
+        "en": {
+          "description": "Search and read scientific articles, inspect citation contexts and graphs, format bibliographies, record citation decisions and organize papers and notes in Collections.",
+          "conditions": "Provider ChatGPT guidance says a Scite subscription is required and offers a 7-day trial. Bibliographic data and citation passages differ from full-text access. Institutional full-text links are described but not access to every paper, citation accuracy or medical conclusions. Fees, regions and quotas unverified.",
+          "data": "The March 26 general policy describes search, device, posts and authentication data for operations, personalization, marketing and safety; says Customer Data is not used for AI training and similar purposes. Public profiles/author information, ad cookies, processors and legal disclosure may occur. Account data is retained during contract plus 10 years, marketing up to 10 years after last contact, with statutory exceptions and deletion requests. Integration logs and Collections sharing unverified.",
+          "aliases": "scientific paper search citation context citation graphs bibliography organize paper notes"
+        },
+        "eo": {
+          "description": "Serĉu kaj legu sciencajn artikolojn, inspektu citkuntekstojn kaj grafojn, formatu bibliografiojn, registru citdecidojn kaj ordigu artikolojn kaj notojn en Collections.",
+          "conditions": "Gvido por ChatGPT de provizanto diras ke necesas Scite-abono kun 7-taga provo. Bibliografiaj datumoj kaj citaĵaj fragmentoj diferencas de plenteksta aliro. Instituciaj plentekstaj ligiloj priskribitaj, sed ne garantiitaj ĉiuj artikoloj, cita precizeco aŭ medicinaj konkludoj. Kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "data": "La ĝenerala politiko de la 26-a de marto priskribas uzon de serĉo, aparatoj, afiŝoj kaj aŭtentikigo por funkciado, personigo, merkatado kaj sekureco; Customer Data ne uzata por AI-trejnado kaj similaj celoj. Publikaj profiloj/aŭtorinformoj, reklamaj kuketoj, prilaborantoj kaj laŭleĝa malkaŝo eblas. Kontdatumoj dum kontrakto plus 10 jaroj, merkatado ĝis 10 jaroj post lasta kontakto, leĝaj esceptoj kaj forigpetoj. Integriĝaj registroj kaj Collections-kundivido nekontrolitaj.",
+          "aliases": "serĉi sciencajn artikolojn citkunteksto citgrafo bibliografio artikolnotoj"
+        },
+        "fr": {
+          "description": "Recherche et lit des articles scientifiques, examine contextes et graphes de citation, formate bibliographies, note les décisions de citation et organise articles et notes dans Collections.",
+          "conditions": "Le guide ChatGPT du fournisseur exige un abonnement Scite et propose 7 jours d'essai. Données bibliographiques et passages cités distincts de l'accès au texte intégral. Liens institutionnels décrits, sans garantie d'accès à chaque article, d'exactitude des citations ni de conclusions médicales. Tarifs, régions et quotas non vérifiés.",
+          "data": "La politique générale du 26 mars décrit données de recherche, appareil, publications et authentification pour fonctionnement, personnalisation, marketing et sécurité ; Customer Data non utilisé pour entraînement IA et objectifs similaires. Profils publics/auteurs, cookies publicitaires, sous-traitants et divulgation légale possibles. Compte conservé contrat + 10 ans, marketing jusqu'à 10 ans après dernier contact, exceptions légales et demandes de suppression. Journaux d'intégration et partage Collections non vérifiés.",
+          "aliases": "recherche articles scientifiques contexte citation graphe citations bibliographie notes articles"
+        },
+        "es": {
+          "description": "Busca y lee artículos científicos, inspecciona contextos y grafos de citas, formatea bibliografías, registra decisiones sobre citas y organiza artículos y notas en Collections.",
+          "conditions": "La guía ChatGPT del proveedor exige suscripción Scite y ofrece prueba de 7 días. Datos bibliográficos y pasajes citados distintos del acceso al texto completo. Se describen enlaces institucionales, sin garantizar todos los artículos, exactitud de citas ni conclusiones médicas. Tarifas, regiones y cuotas sin verificar.",
+          "data": "La política general del 26 de marzo describe datos de búsqueda, dispositivo, publicaciones y autenticación para operación, personalización, marketing y seguridad; Customer Data no se usa para entrenamiento IA y fines similares. Posibles perfiles públicos/autores, cookies publicitarias, procesadores y divulgación legal. Cuenta durante contrato + 10 años, marketing hasta 10 años tras último contacto, excepciones legales y solicitudes de borrado. Registros de integración y uso compartido Collections sin verificar.",
+          "aliases": "buscar artículos científicos contexto citas grafo citas bibliografía notas artículos"
+        },
+        "de": {
+          "description": "Sucht und liest wissenschaftliche Artikel, prüft Zitationskontext und -graphen, formatiert Bibliografien, dokumentiert Zitationsentscheidungen und organisiert Artikel und Notizen in Collections.",
+          "conditions": "ChatGPT-Leitfaden verlangt Scite-Abonnement und bietet 7 Tage Test. Bibliografische Angaben und zitierte Passagen unterscheiden sich vom Volltextzugriff. Institutionelle Volltextlinks beschrieben, ohne Garantie aller Artikel, Zitiergenauigkeit oder medizinischer Schlüsse. Gebühren, Regionen und Kontingente ungeprüft.",
+          "data": "Allgemeine Richtlinie vom 26. März beschreibt Such-, Geräte-, Beitrags- und Authentifizierungsdaten für Betrieb, Personalisierung, Marketing und Sicherheit; Customer Data nicht für KI-Training und ähnliche Zwecke. Öffentliche Profile/Autoreninformationen, Werbe-Cookies, Auftragsverarbeiter und rechtliche Offenlegung möglich. Kontodaten Vertragsdauer + 10 Jahre, Marketing bis 10 Jahre nach letztem Kontakt, gesetzliche Ausnahmen und Löschanträge. Integrationslogs und Collections-Freigabe ungeprüft.",
+          "aliases": "wissenschaftliche Artikelsuche Zitationskontext Zitationsgraph Bibliografie Artikelnotizen"
+        },
+        "pt": {
+          "description": "Pesquisa e lê artigos científicos, examina contextos e grafos de citações, formata bibliografias, regista decisões e organiza artigos e notas em Collections.",
+          "conditions": "Guia ChatGPT do fornecedor exige subscrição Scite e oferece 7 dias de teste. Dados bibliográficos e passagens citadas distintos de acesso integral. Ligações institucionais descritas, sem garantia de todos os artigos, precisão de citações ou conclusões médicas. Taxas, regiões e quotas não verificadas.",
+          "data": "Política geral de 26 de março descreve dados de pesquisa, dispositivo, publicações e autenticação para operação, personalização, marketing e segurança; Customer Data não usado em treino IA e fins semelhantes. Perfis públicos/autores, cookies publicitários, processadores e divulgação legal possíveis. Conta durante contrato + 10 anos, marketing até 10 anos do último contacto, exceções legais e pedidos de eliminação. Registos de integração e partilha Collections não verificados.",
+          "aliases": "pesquisar artigos científicos contexto citações grafo citações bibliografia notas artigos"
+        },
+        "zh": {
+          "description": "搜索和阅读科研论文，检查引用上下文和引用关系图，整理参考文献，记录引用取舍并在 Collections 整理论文及笔记。",
+          "conditions": "提供商 ChatGPT 指南要求 Scite 订阅，提供7天试用。书目、引用片段与全文访问不同。介绍机构订阅全文链接，但不保证全部论文访问、引用准确性或医学结论。费用、地区、配额未核实。",
+          "data": "3月26日一般政策称搜索、设备、发布及认证等数据用于运营、个性化、营销和安全，Customer Data 不用于 AI 训练等用途。可能有公开个人资料/作者信息、广告 Cookie、委托处理和法律披露。账户数据保留合同期间加10年，营销最长至最后联系后10年，有法定例外及删除请求。集成日志和 Collections 共享未核实。",
+          "aliases": "科研论文搜索 引用上下文 引用关系图 参考文献整理 论文笔记"
+        },
+        "ko": {
+          "description": "과학 논문을 검색·읽고 인용 문맥·인용 그래프를 조사하며 문헌 목록을 정리하고 인용 채택 판단을 기록해 Collections에 논문·메모를 정리한다.",
+          "conditions": "제공자 ChatGPT 안내는 Scite 구독 필요와 7일 체험을 설명한다. 서지·인용 구절과 전문 접근은 별개다. 기관 구독 전문 링크는 안내하나 전체 논문 접근·인용 정확성·의학적 결론 보장 없음. 요금·지역·한도 미확인.",
+          "data": "3월26일 일반 정책은 검색·기기·게시·인증 등을 운영·개인화·마케팅·안전에 사용하며 Customer Data는 AI 학습 등 용도로 사용하지 않는다고 설명한다. 공개 프로필/저자 정보·광고 쿠키·위탁·법적 공개 가능. 계정 계약 기간+10년, 마케팅 마지막 연락 후 최대10년, 법적 예외·삭제 요청. 연동 로그·Collections 공유 미확인.",
+          "aliases": "과학 논문 검색 인용 문맥 인용 그래프 참고문헌 정리 논문 메모"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd": {
+      "name": "SharePoint",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "OpenAI",
+      "version": "0.1.8",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd?search=a",
+      "provider_sources": [
+        "https://help.openai.com/en/articles/12143177-sharepoint-app-and-setup-in-chatgpt"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "SharePointサイトと対応するOneDriveファイルを検索・比較・要約し、フォルダ管理・資料共有を案内。",
+          "conditions": "Microsoft職場/学校アカウント、既存権限、必要なEntra同意とChatGPTワークスペースの操作有効化が条件。ライブアクセスと同期、読取と変更・共有は別。接続で権限は拡張されない。ヘルプの検索/取得は1ファイル100 MiB上限で直接添付枠とは別。料金・地域・その他枠未確認。",
+          "data": "実アクセス可能な資料とサイト許可リスト等の設定に従う。資料要約、フォルダ編集、共有リンクによる閲覧範囲変更は別。実際の送信・同期・保持未検証。",
+          "aliases": "SharePoint資料検索 OneDrive文書要約 文書比較 フォルダ管理"
+        },
+        "en": {
+          "description": "Search, compare and summarize files in SharePoint sites and supported OneDrive accounts; the card describes folder management and document sharing.",
+          "conditions": "Requires Microsoft work/school account, existing permissions, applicable Entra consent and enabled ChatGPT workspace actions. Live access differs from sync; reading differs from editing/sharing. Connection does not expand permissions. Help specifies 100 MiB per file for search/retrieval, distinct from direct attachment limits. Fees, regions and other quotas unverified.",
+          "data": "Uses documents accessible to the connected account subject to site allowlists and other settings. Summarizing, editing folders and changing access via sharing links are distinct. Actual transfer, synchronization and retention are unverified.",
+          "aliases": "SharePoint document search OneDrive document summary compare documents folder management"
+        },
+        "eo": {
+          "description": "Serĉu, komparu kaj resumu dosierojn en SharePoint-retejoj kaj subtenataj OneDrive-kontoj; la karto priskribas dosierujadministradon kaj dokumentkundividon.",
+          "conditions": "Necesas Microsoft laborlerneja konto, ekzistantaj permesoj, aplikebla Entra-konsento kaj ebligitaj ChatGPT-laborspacaj agoj. Viva aliro diferencas de sinkronigo; legado de redaktado/kundivido. Konekto ne vastigas rajtojn. Helpo indikas 100 MiB por dosiero por serĉo/akiro, aparte de rektaj aldonaĵoj. Kotizoj, regionoj kaj aliaj kvotoj nekontrolitaj.",
+          "data": "Traktas dokumentojn alireblajn al konektita konto laŭ reteja permeslisto kaj aliaj agordoj. Resumado, redakti dosierujojn kaj ŝanĝi aliron per ligiloj estas apartaj. Transdono, sinkronigo kaj konservado nekontrolitaj.",
+          "aliases": "SharePoint-dokumentserĉo OneDrive-dokumentresumo kompari dokumentojn dosierujadministrado"
+        },
+        "fr": {
+          "description": "Recherche, compare et résume les fichiers des sites SharePoint et OneDrive compatibles ; la fiche décrit gestion des dossiers et partage de documents.",
+          "conditions": "Compte Microsoft professionnel/scolaire, droits existants, consentement Entra applicable et actions de l'espace ChatGPT activées requis. Accès direct distinct de la synchronisation ; lecture distincte de modification/partage. Connexion n'élargit pas les droits. L'aide indique 100 MiB par fichier pour recherche/récupération, distinct de la limite de pièce jointe directe. Tarifs, régions et autres quotas non vérifiés.",
+          "data": "Utilise les documents accessibles sous réserve des listes de sites autorisés et autres réglages. Résumer, modifier dossiers et changer accès via liens sont distincts. Transfert, synchronisation et conservation non vérifiés.",
+          "aliases": "recherche documents SharePoint résumer documents OneDrive comparer documents gérer dossiers"
+        },
+        "es": {
+          "description": "Busca, compara y resume archivos de sitios SharePoint y OneDrive compatibles; la ficha describe gestión de carpetas y compartir documentos.",
+          "conditions": "Requiere cuenta laboral/escolar Microsoft, permisos existentes, consentimiento Entra aplicable y acciones habilitadas en espacio ChatGPT. Acceso directo difiere de sincronización; lectura de edición/uso compartido. Conectar no amplía permisos. Ayuda indica 100 MiB por archivo para búsqueda/recuperación, distinto del límite de adjunto directo. Tarifas, regiones y otras cuotas sin verificar.",
+          "data": "Usa documentos accesibles según listas de sitios permitidos y otros ajustes. Resumir, editar carpetas y cambiar acceso mediante enlaces son distintos. Transferencia, sincronización y conservación sin verificar.",
+          "aliases": "buscar documentos SharePoint resumir documentos OneDrive comparar documentos gestionar carpetas"
+        },
+        "de": {
+          "description": "Sucht, vergleicht und fasst Dateien auf SharePoint-Sites und unterstütztem OneDrive zusammen; Karte nennt Ordnerverwaltung und Dokumentfreigabe.",
+          "conditions": "Microsoft-Geschäfts-/Schulkonto, bestehende Rechte, ggf. Entra-Zustimmung und aktivierte ChatGPT-Arbeitsbereichsaktionen erforderlich. Livezugriff getrennt von Sync; Lesen von Bearbeiten/Teilen. Verbindung erweitert keine Rechte. Hilfe nennt 100 MiB pro Datei für Suche/Abruf, getrennt vom direkten Anhangslimit. Gebühren, Regionen und sonstige Kontingente ungeprüft.",
+          "data": "Nutzt zugängliche Dokumente unter Berücksichtigung von Site-Freigabelisten und Einstellungen. Zusammenfassen, Ordner bearbeiten und Zugriff über Links ändern sind getrennt. Übertragung, Sync und Speicherung ungeprüft.",
+          "aliases": "SharePoint-Dokumentensuche OneDrive-Dokumentzusammenfassung Dokumente vergleichen Ordnerverwaltung"
+        },
+        "pt": {
+          "description": "Pesquisa, compara e resume ficheiros de sites SharePoint e OneDrive compatíveis; a ficha descreve gestão de pastas e partilha de documentos.",
+          "conditions": "Requer conta Microsoft profissional/escolar, permissões existentes, consentimento Entra aplicável e ações ChatGPT ativadas. Acesso direto difere de sincronização; leitura de edição/partilha. Ligar não amplia direitos. Ajuda indica 100 MiB por ficheiro para pesquisa/obtenção, distinto do limite de anexo direto. Taxas, regiões e outras quotas não verificadas.",
+          "data": "Usa documentos acessíveis segundo listas de sites permitidos e outros ajustes. Resumir, editar pastas e alterar acesso por ligações são distintos. Transferência, sincronização e retenção não verificadas.",
+          "aliases": "pesquisar documentos SharePoint resumir documentos OneDrive comparar documentos gerir pastas"
+        },
+        "zh": {
+          "description": "搜索、比较和总结 SharePoint 站点及受支持 OneDrive 文件，卡片介绍文件夹管理及文档共享。",
+          "conditions": "需要 Microsoft 工作/学校账户、现有权限、适用的 Entra 同意及启用 ChatGPT 工作区操作。实时访问与同步、读取与编辑/共享不同。连接不会扩大权限。帮助称搜索/获取每文件上限100 MiB，与直接附件上限不同。费用、地区及其他配额未核实。",
+          "data": "按账户可访问文档及站点允许名单等设置操作。总结、编辑文件夹及通过共享链接改变访问范围不同。实际传输、同步及保留未核实。",
+          "aliases": "SharePoint文档搜索 OneDrive文档摘要 比较文档 管理文件夹"
+        },
+        "ko": {
+          "description": "SharePoint 사이트와 지원 OneDrive 파일을 검색·비교·요약하고 폴더 관리·문서 공유를 안내한다.",
+          "conditions": "Microsoft 직장/학교 계정, 기존 권한·해당 Entra 동의·ChatGPT 작업 공간 작업 활성화 필요. 라이브 접근과 동기화, 읽기와 변경·공유는 별개다. 연결은 권한을 확대하지 않는다. 도움말상 검색/취득 파일당 100 MiB는 직접 첨부 한도와 다르다. 요금·지역·기타 한도 미확인.",
+          "data": "연결 계정 접근 문서와 사이트 허용 목록 등 설정에 따른다. 문서 요약·폴더 편집·공유 링크 접근 변경은 별개다. 실제 전송·동기화·보존 미확인.",
+          "aliases": "SharePoint 문서 검색 OneDrive 문서 요약 문서 비교 폴더 관리"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5": {
+      "name": "Shop",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Shopify",
+      "version": "1.4.0",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5?search=a",
+      "provider_sources": [
+        "https://help.shop.app/en/shop/shopping/personal-agents",
+        "https://help.shop.app/en/shop/shopping/make-purchases-in-shop"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "買い手向け。複数ストアの商品・価格・選択肢を検索比較し、カート準備、対応経路の決済・注文・配送確認を案内。Shopログインによる保存住所・Shop Pay・個人化、非対応店で承認付き一度限りのカード決済も掲載。",
+          "conditions": "検索・カート・購入承認・注文成立は別。Shopアカウント、店舗・地域・承認対応による。非Shop Payは対象制限あり。表示価格と税・送料・手数料を含む最終総額・返品条件は別。固有料金・日本対応未確認。",
+          "data": "Shop情報・承認明細（店、品目、税・送料、合計）を必要段階で共有し得る。配送先・注文記録と決済操作の範囲は別。カード情報の具体取得・保持未検証。",
+          "aliases": "商品価格比較 複数店舗から商品検索 買い物候補 カート準備 配送追跡"
+        },
+        "en": {
+          "description": "For shoppers: compare products, prices and options across stores, prepare carts and use supported checkout, order and delivery tracking routes. Shop login enables saved addresses, Shop Pay and personalization; the card also describes approval-based one-time payment cards at non-Shop-Pay stores.",
+          "conditions": "Search, cart, purchase approval and successful order are separate. Depends on Shop account, merchant, region and approval support. Non-Shop-Pay is eligibility-limited. Listed price differs from final total including tax, shipping and fees and return conditions. Listing fees and Japan availability unverified.",
+          "data": "Shop and purchase approval details (merchant, items, tax, shipping, total) may be shared as needed. Delivery addresses and order records differ from payment actions. Specific card data access and retention unverified.",
+          "aliases": "compare product prices search multiple stores shopping candidates prepare cart delivery tracking"
+        },
+        "eo": {
+          "description": "Por aĉetantoj: komparu produktojn, prezojn kaj elektojn tra butikoj, preparu ĉarojn kaj uzu subtenatajn pagajn, mendajn kaj liversekvajn vojojn. Shop-ensaluto ebligas adresojn, Shop Pay kaj personigon; karto ankaŭ priskribas aprobitan unufojan kartpagon ĉe butikoj sen Shop Pay.",
+          "conditions": "Serĉo, ĉaro, aĉetaprobo kaj sukcesa mendo apartaj. Dependas de Shop-konto, butiko, regiono kaj aproba subteno. Ne-Shop-Pay limigita laŭ elekteblo. Montra prezo malsamas de fina sumo kun imposto, liverkosto kaj kotizoj kaj revenkondiĉoj. Listigaj kotizoj kaj Japana havebleco nekontrolitaj.",
+          "data": "Shop-informoj kaj aprobdetaloj (butiko, eroj, imposto, liverkosto, sumo) povas esti kundividataj laŭbezono. Liveradresoj kaj mendohistorio diferencas de pagaj agoj. Specifa kartdatumaliro kaj konservado nekontrolitaj.",
+          "aliases": "kompari produktoprezojn serĉi plurajn butikojn aĉetkandidatoj prepari ĉaron sekvi liveron"
+        },
+        "fr": {
+          "description": "Pour acheteurs : compare produits, prix et variantes de plusieurs boutiques, prépare paniers et utilise les parcours compatibles de paiement, commande et suivi. Connexion Shop pour adresses enregistrées, Shop Pay et personnalisation ; carte à usage unique après approbation dans certaines boutiques sans Shop Pay.",
+          "conditions": "Recherche, panier, approbation et commande réussie sont distincts. Dépend du compte Shop, boutique, région et éligibilité d'approbation. Hors Shop Pay sous conditions. Prix affiché différent du total final taxes/livraison/frais et conditions de retour. Tarifs et disponibilité Japon non vérifiés.",
+          "data": "Informations Shop et détails d'approbation (boutique, articles, taxes, livraison, total) peuvent être partagés au besoin. Adresse et historique de commande distincts des actions de paiement. Accès aux données de carte et conservation non vérifiés.",
+          "aliases": "comparer prix produits rechercher plusieurs boutiques choix achats préparer panier suivi colis"
+        },
+        "es": {
+          "description": "Para compradores: compara productos, precios y variantes entre tiendas, prepara carritos y usa vías compatibles de pago, pedidos y seguimiento. Inicio Shop para direcciones guardadas, Shop Pay y personalización; tarjeta de un solo uso con aprobación en tiendas sin Shop Pay elegibles.",
+          "conditions": "Búsqueda, carrito, aprobación y pedido exitoso son distintos. Depende de cuenta Shop, tienda, región y soporte de aprobación. Sin Shop Pay sujeto a elegibilidad. Precio mostrado difiere del total impuestos/envío/comisiones y condiciones de devolución. Tarifas y disponibilidad en Japón sin verificar.",
+          "data": "Datos Shop y detalles de aprobación (tienda, artículos, impuestos, envío, total) pueden compartirse cuando sea necesario. Dirección e historial de pedido distintos de operaciones de pago. Acceso a datos de tarjeta y conservación sin verificar.",
+          "aliases": "comparar precios productos buscar varias tiendas opciones de compra preparar carrito seguimiento entrega"
+        },
+        "de": {
+          "description": "Für Käufer: vergleicht Produkte, Preise und Varianten mehrerer Shops, bereitet Warenkörbe vor und nutzt unterstützte Zahlungs-, Bestell- und Lieferverfolgungswege. Shop-Anmeldung ermöglicht gespeicherte Adressen, Shop Pay und Personalisierung; Einmalkarte nach Freigabe bei geeigneten Shops ohne Shop Pay.",
+          "conditions": "Suche, Warenkorb, Kaufbestätigung und erfolgreiche Bestellung getrennt. Abhängig von Shop-Konto, Händler, Region und Freigabeunterstützung. Ohne Shop Pay gilt Eignungsbeschränkung. Angezeigter Preis unterscheidet sich vom Endbetrag mit Steuer/Versand/Gebühren und Rückgabebedingungen. Gebühren und Japan-Verfügbarkeit ungeprüft.",
+          "data": "Shop-Daten und Freigabedetails (Händler, Artikel, Steuer, Versand, Gesamtbetrag) können bedarfsgerecht geteilt werden. Lieferadresse und Bestellhistorie getrennt von Zahlungsaktionen. Karten-Datenzugriff und Speicherung ungeprüft.",
+          "aliases": "Produktpreise vergleichen mehrere Shops durchsuchen Kaufoptionen Warenkorb vorbereiten Lieferung verfolgen"
+        },
+        "pt": {
+          "description": "Para compradores: compara produtos, preços e variantes entre lojas, prepara carrinhos e usa vias compatíveis de pagamento, encomendas e seguimento. Sessão Shop para moradas guardadas, Shop Pay e personalização; cartão de uso único após aprovação em lojas elegíveis sem Shop Pay.",
+          "conditions": "Pesquisa, carrinho, aprovação e encomenda concluída são distintos. Depende de conta Shop, loja, região e suporte de aprovação. Sem Shop Pay sujeito a elegibilidade. Preço indicado difere do total com imposto/envio/taxas e condições de devolução. Taxas e disponibilidade Japão não verificadas.",
+          "data": "Dados Shop e detalhes de aprovação (loja, itens, imposto, envio, total) podem ser partilhados quando necessário. Morada e histórico de encomenda distintos de ações de pagamento. Acesso a dados do cartão e retenção não verificados.",
+          "aliases": "comparar preços produtos pesquisar várias lojas opções compra preparar carrinho acompanhar entrega"
+        },
+        "zh": {
+          "description": "面向买家：搜索比较多家商店商品、价格和选项，准备购物车并通过受支持路径查看结账、订单和配送。登录 Shop 可用保存地址、Shop Pay 和个性化；卡片还介绍符合条件的非 Shop Pay 商店经批准使用一次性支付卡。",
+          "conditions": "搜索、购物车、购买批准及订单成立不同。取决于 Shop 账户、商店、地区和审批支持。非 Shop Pay 有资格限制。显示价格不同于含税、运费及手续费的最终总价和退货条件。卡片费用及日本可用性未核实。",
+          "data": "可能按需共享 Shop 信息及购买审批明细（店铺、商品、税、运费、合计）。配送地址、订单记录与支付操作不同。卡信息具体访问和保留未核实。",
+          "aliases": "商品价格比较 多店商品搜索 购物候选 准备购物车 配送跟踪"
+        },
+        "ko": {
+          "description": "구매자용. 여러 상점 상품·가격·선택지를 검색 비교하고 장바구니 준비, 지원 결제·주문·배송 확인을 안내한다. Shop 로그인으로 저장 주소·Shop Pay·개인화, 지원 조건에서 비 Shop Pay 상점 승인 후 일회용 카드 결제도 설명한다.",
+          "conditions": "검색·장바구니·구매 승인·주문 성립은 별개다. Shop 계정·상점·지역·승인 지원에 따른다. 비 Shop Pay는 대상 제한이 있다. 표시 가격과 세금·배송비·수수료 포함 최종 금액 및 반품 조건은 별개다. 개별 요금·일본 지원 미확인.",
+          "data": "Shop 정보·승인 명세(상점·상품·세금·배송비·합계)를 필요 시 공유할 수 있다. 배송 주소·주문 기록과 결제 작업은 별개다. 카드 데이터 접근·보존 미확인.",
+          "aliases": "상품 가격 비교 여러 상점 상품 검색 쇼핑 후보 장바구니 준비 배송 추적"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698": {
+      "name": "Shopify",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Shopify",
+      "version": "4.1.4",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698?search=a",
+      "provider_sources": [
+        "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-plugin-for-chatgpt",
+        "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/setting-up-a-store-created-with-ai",
+        "https://shopify.dev/docs/api/usage/access-scopes"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "販売者向け。自然文からオンライン店舗制作・商品追加を支援し、既存店では拠点別在庫・割引コード・注文・顧客情報・売上分析を案内。店舗販売、B2B、外部市場、越境、デジタル商品等はShopify全体の説明も含む。",
+          "conditions": "Shopifyアカウント・店舗権限が必要。ChatGPT側掲載でShopify App Storeとは別。店舗制作と公開・決済設定・販売開始、売上閲覧と在庫/割引変更を区別。一般API権限はこの版の全操作を保証しない。店舗プラン・決済手数料・ChatGPT契約は別。料金・地域・チャネル対応未確認。買い手向けShopと別。",
+          "data": "店舗の在庫、売上、注文、顧客情報を扱い得る。買い手個人のShop Payや保存住所の連携と区別。実取得・共有・保持未検証。",
+          "aliases": "ネットショップ制作 商品追加 在庫管理 割引コード 売上分析 注文管理"
+        },
+        "en": {
+          "description": "For merchants: build online stores and add products from natural language; manage location-specific inventory, discount codes, orders, customer data and sales analysis for existing stores. Physical, B2B, marketplaces, cross-border and digital sales also describe the wider Shopify service.",
+          "conditions": "Requires Shopify account and store permissions. Listed in ChatGPT, not Shopify App Store. Store creation differs from publishing, payment setup and starting sales; reading sales differs from inventory/discount changes. General API scopes do not guarantee all operations in this version. Store plans, payment fees and ChatGPT subscription are separate. Prices, regions and channel support unverified. Distinct from shopper-facing Shop.",
+          "data": "May handle store inventory, revenue, order and customer data. Distinguish from buyers' own Shop Pay and saved address connections. Actual retrieval, sharing and retention unverified.",
+          "aliases": "build online store add products inventory management discount codes sales analysis order management"
+        },
+        "eo": {
+          "description": "Por vendistoj: konstruu retbutikojn kaj aldonu produktojn el natura lingvo; administru lokspecifan stokon, rabatkodojn, mendojn, klientdatumojn kaj vendanalizon por ekzistantaj butikoj. Fizika, B2B, merkateja, translanda kaj cifereca vendo ankaŭ priskribas la pli vastan Shopify-servon.",
+          "conditions": "Necesas Shopify-konto kaj butikpermesoj. Listigita en ChatGPT, aparte de Shopify App Store. Butikkreado diferencas de publikigo, pagagordado kaj vendokomenco; vendorigardo de stoko/rabatŝanĝoj. Ĝeneralaj API-rajtoj ne garantias ĉiujn agojn de ĉi tiu versio. Butikplanoj, pagokotizoj kaj ChatGPT-abono apartaj. Prezoj, regionoj kaj kanalsubteno nekontrolitaj. Aparta de Shop por aĉetantoj.",
+          "data": "Povas trakti butikstokojn, enspezojn, mendojn kaj klientdatumojn. Distingi de propraj Shop Pay kaj adreskonektoj de aĉetantoj. Reala akiro, kundivido kaj konservado nekontrolitaj.",
+          "aliases": "konstrui retbutikon aldoni produktojn administri stokon rabatkodoj vendanalizo mendoj"
+        },
+        "fr": {
+          "description": "Pour commerçants : crée des boutiques en ligne et ajoute des produits en langage naturel ; gère stocks par emplacement, codes promo, commandes, clients et analyses de vente des boutiques existantes. Magasins physiques, B2B, marketplaces, international et numérique décrivent aussi Shopify au sens large.",
+          "conditions": "Compte Shopify et droits boutique requis. Fiche dans ChatGPT, distincte du Shopify App Store. Création boutique distincte de publication, paiement et démarrage des ventes ; consulter ventes distinct de changer stocks/remises. Droits API généraux ne garantissent pas chaque opération. Forfait boutique, frais de paiement et abonnement ChatGPT distincts. Tarifs, régions et canaux non vérifiés. Différent de Shop acheteur.",
+          "data": "Peut traiter stock, recettes, commandes et clients. Distinguer du Shop Pay et des adresses personnelles des acheteurs. Collecte, partage et conservation réels non vérifiés.",
+          "aliases": "créer boutique en ligne ajouter produits gérer stocks codes promo analyse ventes gestion commandes"
+        },
+        "es": {
+          "description": "Para vendedores: crea tiendas online y añade productos en lenguaje natural; gestiona inventario por ubicación, descuentos, pedidos, clientes y análisis de ventas. Venta física, B2B, mercados, internacional y digital también describen Shopify en general.",
+          "conditions": "Requiere cuenta Shopify y permisos de tienda. Ficha ChatGPT distinta de Shopify App Store. Crear tienda no equivale a publicar, configurar pago o iniciar ventas; consultar ventas distinto de cambiar inventario/descuentos. Permisos API generales no garantizan todas operaciones. Planes de tienda, comisiones de pago y suscripción ChatGPT separados. Tarifas, regiones y canales sin verificar. Distinto de Shop comprador.",
+          "data": "Puede tratar inventario, ingresos, pedidos y clientes. Distinguir de Shop Pay y direcciones personales del comprador. Recogida, intercambio y conservación reales sin verificar.",
+          "aliases": "crear tienda online añadir productos gestión inventario códigos descuento análisis ventas gestionar pedidos"
+        },
+        "de": {
+          "description": "Für Händler: erstellt Online-Shops und fügt Produkte in natürlicher Sprache hinzu; verwaltet standortbezogene Bestände, Rabattcodes, Bestellungen, Kundendaten und Verkaufsanalysen bestehender Shops. Stationär, B2B, Marktplätze, international und digital beschreiben auch Shopify insgesamt.",
+          "conditions": "Shopify-Konto und Shop-Rechte erforderlich. ChatGPT-Eintrag getrennt vom Shopify App Store. Shop-Erstellung ≠ Veröffentlichung, Zahlungseinrichtung oder Verkaufsstart; Umsätze lesen ≠ Bestands-/Rabattänderung. Allgemeine API-Rechte garantieren nicht alle Aktionen. Shop-Tarif, Zahlungsgebühren und ChatGPT-Abo getrennt. Preise, Regionen und Kanäle ungeprüft. Getrennt von Shop für Käufer.",
+          "data": "Kann Bestand, Umsatz, Bestellungen und Kundendaten verarbeiten. Getrennt von Käufer-Shop-Pay und gespeicherten Adressen. Abruf, Weitergabe und Speicherung ungeprüft.",
+          "aliases": "Online-Shop erstellen Produkte hinzufügen Bestandsverwaltung Rabattcodes Verkaufsanalyse Bestellverwaltung"
+        },
+        "pt": {
+          "description": "Para vendedores: cria lojas online e adiciona produtos em linguagem natural; gere inventário por localização, códigos de desconto, encomendas, clientes e análise de vendas. Venda física, B2B, mercados, internacional e digital também descrevem Shopify em geral.",
+          "conditions": "Requer conta Shopify e permissões de loja. Ficha ChatGPT distinta de Shopify App Store. Criar loja difere de publicar, configurar pagamento ou iniciar vendas; consultar vendas difere de alterar inventário/descontos. Permissões API gerais não garantem todas as operações. Plano loja, taxas pagamento e subscrição ChatGPT separados. Preços, regiões e canais não verificados. Distinto de Shop comprador.",
+          "data": "Pode tratar inventário, receitas, encomendas e clientes. Distinguir do Shop Pay e moradas pessoais dos compradores. Obtenção, partilha e retenção reais não verificadas.",
+          "aliases": "criar loja online adicionar produtos gerir inventário códigos desconto analisar vendas gerir encomendas"
+        },
+        "zh": {
+          "description": "面向商家：根据自然语言帮助创建网店和添加商品；为已有店铺管理分地点库存、折扣码、订单、客户信息及销售分析。线下、B2B、市场平台、跨境及数字商品也含 Shopify 整体服务说明。",
+          "conditions": "需要 Shopify 账户及店铺权限。ChatGPT 卡片不同于 Shopify App Store。创建店铺与发布、设置收款及开售不同；查看销售与修改库存/折扣不同。通用 API 权限不保证该版本所有操作。店铺套餐、支付费及 ChatGPT 订阅不同。费用、地区、渠道未核实。不同于买家 Shop。",
+          "data": "可能处理店铺库存、营收、订单、客户信息。不同于买家个人 Shop Pay 及保存地址连接。实际获取、共享及保留未核实。",
+          "aliases": "创建网店 添加商品 库存管理 折扣码 销售分析 订单管理"
+        },
+        "ko": {
+          "description": "판매자용. 자연어로 온라인 점포 제작·상품 추가를 지원하고 기존 점포의 위치별 재고·할인 코드·주문·고객 정보·매출 분석을 안내한다. 오프라인·B2B·마켓플레이스·해외·디지털 상품은 Shopify 전체 서비스 설명도 포함한다.",
+          "conditions": "Shopify 계정·점포 권한 필요. ChatGPT 카드로 Shopify App Store와 별개다. 점포 제작과 공개·결제 설정·판매 시작, 매출 조회와 재고/할인 변경은 별개다. 일반 API 권한이 이 버전 모든 작업을 보장하지 않는다. 점포 요금제·결제 수수료·ChatGPT 구독은 별개다. 요금·지역·채널 지원 미확인. 구매자용 Shop과 다르다.",
+          "data": "점포 재고·매출·주문·고객 정보를 다룰 수 있다. 구매자의 개인 Shop Pay·저장 주소 연결과 구별한다. 실제 취득·공유·보존 미확인.",
+          "aliases": "온라인 쇼핑몰 제작 상품 추가 재고 관리 할인 코드 매출 분석 주문 관리"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_695cdd7e863c819192b88beffc2033b6": {
+      "name": "Similarweb",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Similarweb Inc",
+      "version": "2.0.0",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_695cdd7e863c819192b88beffc2033b6?search=a",
+      "provider_sources": [
+        "https://docs.similarweb.com/api-v5/mcp/available-integrations/chatgpt-integration",
+        "https://support.similarweb.com/hc/en-us/articles/360002329778-Similarweb-vs-Direct-Measurement",
+        "https://support.similarweb.com/hc/en-us/articles/207698639-What-does-Not-enough-data-mean",
+        "https://support.similarweb.com/hc/en-us/articles/36898263400477-Integrations-Hub"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "Webサイト・アプリの市場データから競合トラフィック、流入経路・参照元、上位キーワード、利用者属性・地域、業界比較を調べ、マーケティング・市場分析を支援。",
+          "conditions": "即時応答はリアルタイム実測ではない。Similarweb推計とサイト所有者の計測は別。データ少数のサイト等は比較できない場合。提供元カスタムChatGPT MCPのAPI対応有料契約とデータクレジットは掲載ID固有条件とは未確定。料金・地域・枠未確認。",
+          "data": "対象ドメイン・アプリ、語句、調査意図を扱い得る。集計属性・推計は個人追跡・生データ閲覧と異なる。実際の送信・保存・再利用未検証。",
+          "aliases": "競合サイト流入分析 上位検索語 流入経路比較 市場分析 利用者属性比較"
+        },
+        "en": {
+          "description": "Use web and app market data to compare competitor traffic, acquisition channels and referrers, top keywords, audience attributes and geography and industry benchmarks, supporting marketing and market analysis.",
+          "conditions": "Immediate answers are not real-time direct measurements. Similarweb estimates differ from site owners' measurement; sites with insufficient data may not be comparable. Provider custom ChatGPT MCP guidance on paid API plans and data credits does not establish identical listing-specific terms. Fees, regions and quotas unverified.",
+          "data": "May handle target domains, app names, terms and research intent. Aggregate audience estimates differ from individual tracking or raw data access. Actual transfer, retention and reuse unverified.",
+          "aliases": "competitor website traffic analysis top search terms compare acquisition channels market analysis audience comparison"
+        },
+        "eo": {
+          "description": "Uzu retajn kaj aplikaĵajn merkatdatumojn por kompari konkurantan trafikon, akirkanalojn kaj referencfontojn, ĉefajn ŝlosilvortojn, spektantarojn kaj geografion kaj industriajn komparojn, helpante merkatadon kaj merkat-analizon.",
+          "conditions": "Tujaj respondoj ne estas realtempaj rektaj mezuroj. Similarweb-taksoj diferencas de mezurado de retejmastroj; retejoj kun malmultaj datumoj eble ne kompareblaj. Gvido pri propra ChatGPT MCP kun pagaj API-planoj kaj datumkreditoj ne pruvas samajn listigajn kondiĉojn. Kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "data": "Povas trakti celdomajnojn, aplikaĵnomojn, serĉvortojn kaj esplorintencon. Entutaj spektantartaksoj diferencas de individua spurado aŭ krudaj datumoj. Transdono, konservado kaj reuzo nekontrolitaj.",
+          "aliases": "konkuranta reteja trafikanalizo ĉefaj serĉvortoj kompari akirkanalojn merkat-analizo spektantarkomparo"
+        },
+        "fr": {
+          "description": "Utilise les données de marché web et apps pour comparer trafic concurrent, canaux d'acquisition et référents, mots-clés principaux, caractéristiques et régions d'audience et références sectorielles, pour marketing et analyse de marché.",
+          "conditions": "Réponse immédiate n'est pas mesure directe en temps réel. Estimations Similarweb distinctes des mesures des propriétaires ; sites pauvres en données parfois non comparables. Guide MCP personnalisé ChatGPT sur forfaits API payants et crédits de données n'établit pas les mêmes conditions pour la fiche. Tarifs, régions et quotas non vérifiés.",
+          "data": "Peut traiter domaines cibles, noms d'apps, termes et intention de recherche. Estimations agrégées distinctes du suivi individuel ou de l'accès aux données brutes. Transfert, conservation et réutilisation non vérifiés.",
+          "aliases": "analyser trafic concurrents mots-clés principaux comparer canaux acquisition analyse marché comparer audiences"
+        },
+        "es": {
+          "description": "Usa datos de mercado web y apps para comparar tráfico competidor, canales de adquisición y referencias, palabras clave principales, atributos y regiones de audiencia y referencias sectoriales.",
+          "conditions": "Respuesta inmediata no es medición directa en tiempo real. Estimaciones Similarweb difieren de medición del propietario; sitios con pocos datos quizá no comparables. Guía MCP personalizado ChatGPT sobre planes API de pago y créditos no establece condiciones idénticas para la ficha. Tarifas, regiones y cuotas sin verificar.",
+          "data": "Puede tratar dominios objetivo, nombres de apps, términos e intención de investigación. Estimaciones agregadas distintas de seguimiento individual o acceso a datos brutos. Transferencia, conservación y reutilización sin verificar.",
+          "aliases": "analizar tráfico competidor palabras clave principales comparar canales adquisición análisis mercado comparar audiencia"
+        },
+        "de": {
+          "description": "Nutzt Web-/App-Marktdaten zum Vergleich von Wettbewerbertraffic, Akquisekanälen und Referrern, Top-Keywords, Publikumsmerkmalen und Regionen sowie Branchenbenchmarks für Marketing und Marktanalyse.",
+          "conditions": "Sofortige Antwort ist keine unmittelbare Echtzeitmessung. Similarweb-Schätzungen unterscheiden sich von Messungen der Webseitenbetreiber; bei wenigen Daten eventuell kein Vergleich möglich. Anbieterleitfaden für Custom-ChatGPT-MCP mit API-Zahltarifen und Datencredits belegt keine identischen Kartenbedingungen. Gebühren, Regionen und Kontingente ungeprüft.",
+          "data": "Kann Zieldomains, App-Namen, Begriffe und Rechercheabsicht verarbeiten. Aggregierte Schätzungen unterscheiden sich von individuellem Tracking oder Rohdatenzugriff. Übertragung, Speicherung und Wiederverwendung ungeprüft.",
+          "aliases": "Wettbewerbertraffic analysieren Top-Suchbegriffe Akquisekanäle vergleichen Marktanalyse Publikum vergleichen"
+        },
+        "pt": {
+          "description": "Usa dados de mercado web e apps para comparar tráfego concorrente, canais de aquisição e referências, palavras-chave principais, atributos e regiões de público e comparação setorial para marketing e análise de mercado.",
+          "conditions": "Resposta imediata não é medição direta em tempo real. Estimativas Similarweb diferem da medição dos proprietários; sites com poucos dados podem não ser comparáveis. Guia MCP personalizado ChatGPT sobre planos API pagos e créditos não estabelece condições idênticas da ficha. Taxas, regiões e quotas não verificadas.",
+          "data": "Pode tratar domínios alvo, nomes de apps, termos e intenção de pesquisa. Estimativas agregadas diferem de rastreio individual ou acesso a dados brutos. Transferência, retenção e reutilização não verificadas.",
+          "aliases": "analisar tráfego concorrente palavras-chave principais comparar canais aquisição análise mercado comparar públicos"
+        },
+        "zh": {
+          "description": "利用网站和应用市场数据比较竞品流量、获客渠道和来源、热门关键词、受众属性及地区、行业基准，用于营销和市场分析。",
+          "conditions": "即时响应不等于实时直接计量。Similarweb 估算不同于网站所有者的测量；数据较少的网站可能无法比较。提供商自定义 ChatGPT MCP 指南的付费 API 套餐和数据积分未证明该卡片条件相同。费用、地区及配额未核实。",
+          "data": "可能处理目标域名、应用名、搜索词和调查意图。汇总受众估算不同于个人跟踪或原始数据访问。实际传输、保留及再利用未核实。",
+          "aliases": "竞品网站流量分析 热门搜索词 获客渠道比较 市场分析 受众属性比较"
+        },
+        "ko": {
+          "description": "웹·앱 시장 데이터로 경쟁사 트래픽, 유입 경로·참조원, 상위 키워드, 이용자 특성·지역, 업계 비교를 조사해 마케팅·시장 분석을 지원한다.",
+          "conditions": "즉시 응답은 실시간 직접 측정이 아니다. Similarweb 추정과 사이트 소유자 측정은 다르며 데이터가 적은 사이트는 비교가 불가할 수 있다. 제공자 맞춤 ChatGPT MCP의 유료 API 계약·데이터 크레딧 조건이 이 카드와 같다고 확인되지 않았다. 요금·지역·한도 미확인.",
+          "data": "대상 도메인·앱명·검색어·조사 의도를 다룰 수 있다. 집계 속성·추정과 개인 추적·원본 데이터 조회는 다르다. 실제 전송·보존·재사용 미확인.",
+          "aliases": "경쟁 사이트 유입 분석 상위 검색어 유입 경로 비교 시장 분석 이용자 특성 비교"
         }
       },
       "live_tested": false
