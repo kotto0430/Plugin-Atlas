@@ -1,0 +1,587 @@
+{
+  "schema_version": 1,
+  "batch": 26,
+  "created_at_jst": "2026-12-28T04:30:00+09:00",
+  "research_parent": "933c2839864d22d52c455af8c689b5991c5726c7",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Source staging for current official fixed-ID observations associated with local/name-based historical roster candidates, without automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "現行の掲載ID別独立翻訳。旧画像IDとの同一性は未確定。既存本文確認を根拠とし、今回の本文再確認ではない。",
+    "B006創作用途へ移行。OpenArt/Kreaの旧版はクロスウォークで確認、個別詳細パスなし。TerraのAI Voice Generator、Gamma、AI Video Makerの原記録を参照・維持。Gammaは8.1.0の品質追補を優先。声複製未確認、顔参照拒否、Kreaの3D手順不明とプラン別公開性を保持。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a42dbbe74c081918a592a0aad65ca26": {
+      "observed_official_id": "plugin_asdk_app_6a42dbbe74c081918a592a0aad65ca26",
+      "name": "OpenArt",
+      "provider": "OpenArt Inc",
+      "version": "1.9.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a42dbbe74c081918a592a0aad65ca26",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2194_2026-12-24.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/roster_audits/creative_B006_prior_body_evidence_crosswalk_2192_2026-12-24.json",
+          "scope": "earlier_version_trace_reference_not_full_body",
+          "version": "1.7.0",
+          "trace_round": 905
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://openart.ai/terms/",
+        "https://openart.ai/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-openart",
+        "name": "OpenArt",
+        "position": 308,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "画像・動画生成編集、商品写真から広告、UGC風広告、宣伝映像、生活場面商品、SNS、映画風動画。複数フック/画風、キャラ・マスコット・ブランド一貫性、モデル比較。本文Seedance 2.5/Kling 4.0/GPT Image 2.5/Nano Banana Pro/Wan 3.0等、技能欄キャラシート・広告案・撮影計画・話者・サイズ変更。",
+          "conditions": "OpenArtアカウント接続。一般規約生成クレジットと契約機能別、期間中消費量変更あり、解約後未使用有料枠アクセス不可。具体額・上限・モデル契約条件不明。",
+          "data": "結果OpenArtプロジェクト保存。一般方針プロンプト・参照画像・アップロード・生成媒体収集、既定非公開で本人公開選択時共有、処理保存モデレーション、顔解析機能は当該目的。個別モデルへの転送保持未確認。",
+          "aliases": "画像生成,動画生成,商品広告,キャラクター一貫性,キャラクターシート,絵コンテ"
+        },
+        "en": {
+          "description": "Generate/edit images and videos, product-photo ads, UGC-style ads, promotional clips, lifestyle product visuals, social assets and cinematic videos. Multiple hooks/styles, consistent characters/mascots/brands, model comparison. Listing names Seedance 2.5, Kling 4.0, GPT Image 2.5, Nano Banana Pro, Wan 3.0 etc.; skills include character sheets, ad concepts, shot planning, speakers and resizing.",
+          "conditions": "Connect OpenArt account. General terms distinguish generation credits and subscription features, consumption can change during subscription, no unused paid quota access after cancellation. Exact prices/limits/model entitlements unknown.",
+          "data": "Results stored in OpenArt projects. General policy collects prompts, reference images, uploads and generated media; private by default, shared if user chooses publication, processed/stored/moderated, face analysis for relevant function. Individual model transfers/retention unverified.",
+          "aliases": "image generation,video generation,product ads,character consistency,character sheet,storyboard"
+        },
+        "eo": {
+          "description": "Generu/redaktu bildojn kaj videojn, reklamojn el produktfotoj, UGC-stilajn reklamojn, varbajn filmetojn, vivstilajn produktbildojn, sociretajn materialojn kaj kinajn videojn. Pluraj hokoj/stiloj, konsekvencaj roluloj/maskotoj/markoj, modelkomparo. Listo nomas Seedance 2.5, Kling 4.0, GPT Image 2.5, Nano Banana Pro, Wan 3.0 ktp.; kapabloj inkluzivas rolulfoliojn, reklamkonceptojn, filmplanadon, parolantojn kaj regrandigon.",
+          "conditions": "Konektu OpenArt-konton. Ĝeneralaj kondiĉoj distingas generajn kreditojn kaj abonfunkciojn, konsumo povas ŝanĝiĝi dum abono, neuzata pagkvoto ne alirebla post nuligo. Prezoj/limoj/modelaj rajtoj nekonataj.",
+          "data": "Rezultoj konservataj en OpenArt-projektoj. Ĝenerala politiko kolektas instrukciojn, referencbildojn, alŝutojn kaj generitajn mediojn; defaŭlte privataj, dividitaj laŭ uzanta publikigo, traktado/konservado/moderigo, vizaĝanalizo por koncerna funkcio. Individumodela transigo/konservado nekonfirmitaj.",
+          "aliases": "bildgenerado,videogenerado,produktreklamoj,rolula konsekvenco,rolulfolio,scenplano"
+        },
+        "fr": {
+          "description": "Générer/modifier images et vidéos, pubs depuis photos produit, style UGC, clips promotionnels, visuels lifestyle, réseaux sociaux et vidéos cinéma. Accroches/styles multiples, cohérence personnages/mascottes/marques, comparaison modèles. Fiche cite Seedance 2.5, Kling 4.0, GPT Image 2.5, Nano Banana Pro, Wan 3.0 etc.; compétences fiches personnages, concepts pubs, plans de tournage, intervenants, redimensionnement.",
+          "conditions": "Connecter compte OpenArt. Conditions générales distinguent crédits/fonctions abonnement, consommation peut changer durant abonnement, crédits payants non utilisés inaccessibles après résiliation. Prix/limites/droits modèles inconnus.",
+          "data": "Résultats stockés dans projets OpenArt. Politique collecte prompts, références, imports et médias générés; privé par défaut, partage si publication choisie, traitement/stockage/modération, analyse visage pour fonction concernée. Transferts/rétention par modèle non vérifiés.",
+          "aliases": "génération images,génération vidéo,pub produit,cohérence personnage,fiche personnage,storyboard"
+        },
+        "es": {
+          "description": "Generar/editar imágenes y vídeos, anuncios desde fotos producto, estilo UGC, clips promoción, visuales estilo vida, redes y vídeos cine. Varias ideas/estilos, personajes/mascotas/marcas coherentes, comparar modelos. Ficha cita Seedance 2.5, Kling 4.0, GPT Image 2.5, Nano Banana Pro, Wan 3.0 etc.; habilidades fichas personaje, ideas anuncios, plan tomas, hablantes, redimensionar.",
+          "conditions": "Conectar cuenta OpenArt. Términos distinguen créditos generación y funciones suscripción, consumo puede variar, créditos pagados no usados inaccesibles tras cancelar. Precios/límites/derechos modelos desconocidos.",
+          "data": "Resultados guardados en proyectos OpenArt. Política recopila prompts, imágenes referencia, cargas y medios generados; privado por defecto, comparte si usuario publica, procesa/guarda/modera, análisis facial para función pertinente. Transferencias/retención por modelo sin verificar.",
+          "aliases": "generar imágenes,generar vídeos,anuncios producto,consistencia personajes,ficha personaje,guion gráfico"
+        },
+        "de": {
+          "description": "Bilder/Videos erzeugen und bearbeiten, Produktfoto-Werbung, UGC-Stil, Werbeclips, Lifestyle-Produktbilder, Social-Material und Filmvideos. Mehrere Hooks/Stile, konsistente Figuren/Maskottchen/Marken, Modellvergleich. Eintrag nennt Seedance 2.5, Kling 4.0, GPT Image 2.5, Nano Banana Pro, Wan 3.0 etc.; Skills Figurenblätter, Werbeideen, Drehplanung, Sprecher, Größenänderung.",
+          "conditions": "OpenArt-Konto verbinden. Allgemeine Bedingungen trennen Generierungscredits und Abo-Funktionen, Verbrauch kann sich während Abo ändern, ungenutzte Bezahlcredits nach Kündigung unzugänglich. Preise/Limits/Modellrechte unbekannt.",
+          "data": "Ergebnisse in OpenArt-Projekten gespeichert. Richtlinie erfasst Prompts, Referenzen, Uploads und generierte Medien; privat standardmäßig, Freigabe bei Nutzerveröffentlichung, Verarbeitung/Speicherung/Moderation, Gesichtsanalyse zweckgebunden. Einzelmodell-Übertragung/Aufbewahrung ungeprüft.",
+          "aliases": "Bildgenerierung,Videogenerierung,Produktwerbung,Figurenkonsistenz,Figurenblatt,Storyboard"
+        },
+        "pt": {
+          "description": "Gerar/editar imagens e vídeos, anúncios de fotos produto, estilo UGC, clipes promocionais, visuais lifestyle, redes e vídeos cinema. Vários ganchos/estilos, personagens/mascotes/marcas consistentes, comparar modelos. Ficha cita Seedance 2.5, Kling 4.0, GPT Image 2.5, Nano Banana Pro, Wan 3.0 etc.; habilidades fichas personagem, conceitos anúncios, plano de filmagem, falantes, redimensionar.",
+          "conditions": "Conectar conta OpenArt. Termos separam créditos geração e recursos assinatura, consumo pode mudar, créditos pagos não usados inacessíveis após cancelar. Preços/limites/direitos modelos desconhecidos.",
+          "data": "Resultados salvos em projetos OpenArt. Política coleta prompts, referências, uploads e mídia gerada; privado padrão, compartilha se usuário publica, processamento/armazenamento/moderação, análise facial para recurso relevante. Transferência/retenção por modelo não verificada.",
+          "aliases": "geração imagens,geração vídeos,anúncios produto,consistência personagens,ficha personagem,storyboard"
+        },
+        "zh": {
+          "description": "生成编辑图片视频，从商品照制作广告、UGC风广告、宣传片、生活场景商品、社媒及电影风视频。多种创意风格、人物吉祥物品牌一致性及模型比较。目录列Seedance 2.5、Kling 4.0、GPT Image 2.5、Nano Banana Pro、Wan 3.0等；技能含角色表广告构想拍摄计划说话者缩放。",
+          "conditions": "需连接OpenArt账户。通用条款区分生成额度和订阅功能，订阅中消耗可变，取消后未用付费额度不可访问。具体价格限制模型权益未知。",
+          "data": "结果存OpenArt项目。通用政策收集提示词参考图上传及生成媒体，默认私密、用户选择公开才共享，处理保存审核，面部分析用于对应功能。个别模型传输保留未核实。",
+          "aliases": "图片生成,视频生成,商品广告,角色一致性,角色设定表,分镜"
+        },
+        "ko": {
+          "description": "이미지·영상 생성 편집, 상품 사진 광고·UGC풍 광고·홍보 영상·생활 장면 상품·SNS·영화풍 영상. 여러 훅/화풍, 캐릭터·마스코트·브랜드 일관성, 모델 비교. 목록 Seedance 2.5/Kling 4.0/GPT Image 2.5/Nano Banana Pro/Wan 3.0 등, 스킬 캐릭터 시트·광고안·촬영 계획·화자·크기 변경.",
+          "conditions": "OpenArt 계정 연결. 일반 약관 생성 크레딧과 구독 기능 구분, 기간 중 소비량 변경 가능, 해지 후 미사용 유료 한도 접근 불가. 구체 가격·한도·모델 권리 미확인.",
+          "data": "결과 OpenArt 프로젝트 저장. 일반 정책 프롬프트·참조 이미지·업로드·생성 미디어 수집, 기본 비공개·사용자 공개 선택 시 공유, 처리·저장·검토, 얼굴 분석은 해당 기능 목적. 모델별 전송/보관 미확인.",
+          "aliases": "이미지 생성,영상 생성,상품 광고,캐릭터 일관성,캐릭터 시트,스토리보드"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_698f531bfb808191933a0dedad26a8c7": {
+      "observed_official_id": "plugin_asdk_app_698f531bfb808191933a0dedad26a8c7",
+      "name": "AI Voice Generator",
+      "provider": "Level 2 Labs, Inc.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-09",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_698f531bfb808191933a0dedad26a8c7",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_58_2026-12-09.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-09"
+        },
+        {
+          "path": "inventory/plugin_details/ai_voice_generator_level2_2026-11-15.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-15",
+          "version": "1.0.0",
+          "provider": "Level 2 Labs, Inc."
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2508_2026-12-27.json",
+          "index": 9,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.aidocmaker.com/terms-of-service",
+        "https://www.aidocmaker.com/privacy-policy",
+        "https://www.aidocmaker.com/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-ai-voice-generator",
+        "name": "AI Voice Generator",
+        "position": 309,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "手持ち原稿からナレーション・オーディオブック向け合成音声、音声全体アクセスとの説明。低い声の例あり。",
+          "conditions": "声複製とは未確認。形式・契約・文字数・言語・地域・料金・音声種類不明。別IDのAI VoiceoverのMP3等条件を流用しない。",
+          "data": "原稿を音声生成処理。保持・公開・ダウンロード条件未確認。関連チャット・メモリ共有可能性。実生成未実施。",
+          "aliases": "文章読み上げ,ナレーション,オーディオブック,合成音声"
+        },
+        "en": {
+          "description": "Generate synthetic narration/audiobook audio from supplied scripts; listing describes access to full recording, example of deeper voice.",
+          "conditions": "Voice cloning not established. Format, contract, text limit, languages, region, pricing and voice choices unknown. Do not import MP3 conditions from separate AI Voiceover ID.",
+          "data": "Processes script to generate speech. Retention, visibility and download conditions unknown. Relevant chat/memory may be shared. Generation not tested.",
+          "aliases": "text to speech,narration,audiobook,synthetic voice"
+        },
+        "eo": {
+          "description": "Generu sintezan rakontan/aŭdlibron sonon el donita skripto; listo priskribas aliron al tuta registraĵo, ekzemplo de pli profunda voĉo.",
+          "conditions": "Voĉklonado nekonfirmita. Formato, kontrakto, tekstlimo, lingvoj, regiono, prezo kaj voĉelektoj nekonataj. Ne transprenu MP3-kondiĉojn de aparta AI Voiceover-ID.",
+          "data": "Traktas skripton por generi parolon. Konservado, videbleco kaj elŝutkondiĉoj nekonataj. Rilata babilejo/memoro eble dividita. Generado neprovita.",
+          "aliases": "teksto al parolo,rakonto,aŭdlibro,sinteza voĉo"
+        },
+        "fr": {
+          "description": "Générer narration/audio de livre audio synthétique depuis script fourni; fiche décrit accès à l'enregistrement complet, exemple voix plus grave.",
+          "conditions": "Clonage de voix non établi. Format, contrat, limite texte, langues, région, prix et choix voix inconnus. Ne pas reprendre conditions MP3 de l'ID AI Voiceover distinct.",
+          "data": "Traite script pour synthèse. Rétention, visibilité et conditions téléchargement inconnues. Chats/mémoire pertinents partageables. Génération non testée.",
+          "aliases": "texte en parole,narration,livre audio,voix synthétique"
+        },
+        "es": {
+          "description": "Generar narración/audio de audiolibros sintético desde guion; ficha describe acceso a grabación completa y ejemplo voz más grave.",
+          "conditions": "Clonación voz no establecida. Formato, contrato, límite texto, idiomas, región, precio y voces desconocidos. No trasladar condiciones MP3 de ID AI Voiceover distinto.",
+          "data": "Procesa guion para voz. Retención, visibilidad y descarga desconocidas. Chat/memoria pertinentes pueden compartirse. Generación no probada.",
+          "aliases": "texto a voz,narración,audiolibro,voz sintética"
+        },
+        "de": {
+          "description": "Synthetische Hörbuch-/Erzählstimme aus Skript erzeugen; Eintrag beschreibt Zugriff auf gesamte Aufnahme, Beispiel tiefere Stimme.",
+          "conditions": "Stimmklonen nicht bestätigt. Format, Vertrag, Textlimit, Sprache, Region, Preis und Stimmen unbekannt. Keine MP3-Bedingungen von separater AI Voiceover-ID übernehmen.",
+          "data": "Skript zur Sprachgenerierung verarbeitet. Speicherung, Sichtbarkeit und Downloadbedingungen unbekannt. Relevanter Chat/Speicher teilbar. Generierung ungeprüft.",
+          "aliases": "Text zu Sprache,Erzählstimme,Hörbuch,synthetische Stimme"
+        },
+        "pt": {
+          "description": "Gerar narração/áudio de audiolivro sintético de roteiro; ficha descreve acesso à gravação completa, exemplo de voz mais grave.",
+          "conditions": "Clonagem voz não estabelecida. Formato, contrato, limite texto, idiomas, região, preço e vozes desconhecidos. Não copiar condições MP3 de ID AI Voiceover distinto.",
+          "data": "Processa roteiro para fala. Retenção, visibilidade e download desconhecidos. Chats/memória relevantes compartilháveis. Geração não testada.",
+          "aliases": "texto para fala,narração,audiolivro,voz sintética"
+        },
+        "zh": {
+          "description": "按提供稿件生成合成旁白有声书音频，目录称可访问完整录音，有低沉声音示例。",
+          "conditions": "未确认声音克隆。格式合同字数语言地区价格声线未知，不沿用另一ID AI Voiceover的MP3条件。",
+          "data": "处理稿件生成语音，保留可见及下载条件未核实。可能共享相关聊天及记忆，未实际生成。",
+          "aliases": "文本转语音,旁白,有声书,合成语音"
+        },
+        "ko": {
+          "description": "원고 기반 합성 내레이션·오디오북 음성, 전체 녹음 접근 설명, 낮은 목소리 예시.",
+          "conditions": "음성 복제 미확인. 형식·계약·글자 수·언어·지역·가격·음성 종류 미확인. 별도 ID AI Voiceover MP3 조건 적용 금지.",
+          "data": "원고 음성 생성 처리, 보관·공개·다운로드 조건 미확인. 관련 채팅·메모리 공유 가능, 실제 생성 미실시.",
+          "aliases": "텍스트 음성 변환,내레이션,오디오북,합성 음성"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_698a098735908191989f5788d7ee317e": {
+      "observed_official_id": "plugin_asdk_app_698a098735908191989f5788d7ee317e",
+      "name": "Gamma",
+      "provider": "Gamma Tech, Inc.",
+      "version": "8.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_698a098735908191989f5788d7ee317e",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_priority1_quality_recheck_2472_2026-12-26.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_03_2026-12-09.json",
+          "index": 0,
+          "scope": "earlier_version_body_detail_explicitly_versioned",
+          "checked_on": "2026-12-09",
+          "version": "8.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/gamma_2026-11-29.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-11-29",
+          "version": "8.0.0",
+          "provider": "Gamma Tech, Inc."
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "key": "plugin_asdk_app_698a098735908191989f5788d7ee317e",
+          "provider": null,
+          "version": "8.0.0",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_03_2026-12-09.json",
+          "round": 3,
+          "name": "Gamma"
+        }
+      ],
+      "provider_sources": [
+        "https://help.gamma.app/en/articles/11048534-how-does-gamma-protect-my-data-and-privacy",
+        "https://gamma.app/terms"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-gamma",
+        "name": "Gamma",
+        "position": 310,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "プレゼン・文書・Webページ作成、既存作品を隣パネルで開く、指定スライド改訂、PDF/PowerPoint出力。既定テーマ・テンプレート・画像・言語・枚数・保存先設定、対応アカウントPPTX取込。",
+          "conditions": "8.1.0（旧8.0.0）。取込はアカウント依存。読取・書込・対話表示あり、自動公開・料金・地域・個別枠不明。",
+          "data": "本体ヘルプはクラウド保存、文書画像接続先取込・アカウント情報収集可能性、学習利用設定/削除選択、サポート等例外アクセス。接続時関連会話・メモリ共有と本体方針別。",
+          "aliases": "プレゼン作成,スライド編集,文書作成,Webページ作成,PowerPoint出力"
+        },
+        "en": {
+          "description": "Create presentations, documents and web pages; open existing work in side panel, revise specific slides, export PDF/PowerPoint. Configure default theme, template, images, language, slide count and folder; supported accounts import PPTX.",
+          "conditions": "8.1.0 (was 8.0.0). Import account-dependent. Read/write/interactive displayed; automatic publishing, price, regions and quotas unknown.",
+          "data": "Product help describes cloud storage, document/image/connector imports and possible account data collection, training-use settings and deletion options, exceptional support access. Related chat/memory sharing on connection distinct from product policy.",
+          "aliases": "presentation creation,slide editing,document creation,web page creation,PowerPoint export"
+        },
+        "eo": {
+          "description": "Kreu prezentojn, dokumentojn kaj retpaĝojn; malfermu ekzistantajn verkojn en flanka panelo, reviziu specifajn lumbildojn, eksportu PDF/PowerPoint. Agordu defaŭltan temon, ŝablonon, bildojn, lingvon, kvanton kaj dosierujon; subtenataj kontoj importas PPTX.",
+          "conditions": "8.1.0 (antaŭe 8.0.0). Importo dependas de konto. Lego/skribo/interago montrataj; aŭtomata publikigo, prezo, regionoj kaj kvotoj nekonataj.",
+          "data": "Produkta helpo priskribas nuban konservadon, dokumentajn/bildajn/konektilajn importojn kaj eblan kontdatumkolekton, trejnaduzagordojn kaj forigelektojn, esceptan subtenaliron. Rilata babilejo/memoro ĉe konekto aparta de produkta politiko.",
+          "aliases": "prezentkreado,lumbildredakto,dokumentkreado,retpaĝkreado,PowerPoint-eksporto"
+        },
+        "fr": {
+          "description": "Créer présentations, documents et pages web; ouvrir travaux existants en panneau latéral, réviser certaines diapositives, exporter PDF/PowerPoint. Configurer thème, modèle, images, langue, nombre de slides et dossier par défaut; comptes compatibles importent PPTX.",
+          "conditions": "8.1.0 (avant 8.0.0). Import selon compte. Lecture/écriture/interactif affichés; publication auto, prix, régions et quotas inconnus.",
+          "data": "Aide produit: stockage cloud, imports documents/images/connecteurs et collecte compte possible, réglages entraînement/suppression, accès support exceptionnel. Partage chat/mémoire à connexion distinct de politique produit.",
+          "aliases": "créer présentation,modifier slides,créer document,créer page web,export PowerPoint"
+        },
+        "es": {
+          "description": "Crear presentaciones, documentos y webs; abrir existentes en panel lateral, revisar diapositivas específicas, exportar PDF/PowerPoint. Configurar tema, plantilla, imágenes, idioma, número y carpeta; cuentas compatibles importan PPTX.",
+          "conditions": "8.1.0 (antes 8.0.0). Importación según cuenta. Lectura/escritura/interacción mostradas; publicación automática, precio, regiones y límites desconocidos.",
+          "data": "Ayuda producto: nube, importar documentos/imágenes/conectores y posible recogida de cuenta, ajustes entrenamiento y borrado, acceso soporte excepcional. Compartir chat/memoria al conectar distinto política producto.",
+          "aliases": "crear presentación,editar diapositivas,crear documentos,crear web,exportar PowerPoint"
+        },
+        "de": {
+          "description": "Präsentationen, Dokumente und Webseiten erstellen; bestehende Werke im Seitenpanel öffnen, bestimmte Folien überarbeiten, PDF/PowerPoint exportieren. Standardthema, Vorlage, Bilder, Sprache, Folienzahl und Ordner einstellen; unterstützte Konten importieren PPTX.",
+          "conditions": "8.1.0 (vorher 8.0.0). Import kontoabhängig. Lesen/Schreiben/Interaktiv angezeigt; automatische Veröffentlichung, Preis, Regionen und Limits unbekannt.",
+          "data": "Produkthilfe nennt Cloud-Speicherung, Dokument-/Bild-/Connector-Importe und mögliche Kontodatenerhebung, Trainings-/Löscheinstellungen, Ausnahmezugriff Support. Chat/Speicher-Weitergabe bei Verbindung getrennt von Produktrichtlinie.",
+          "aliases": "Präsentation erstellen,Folien bearbeiten,Dokumente erstellen,Webseite erstellen,PowerPoint-Export"
+        },
+        "pt": {
+          "description": "Criar apresentações, documentos, páginas web; abrir existentes no painel lateral, revisar slides específicos, exportar PDF/PowerPoint. Configurar tema, modelo, imagens, idioma, quantidade de slides e pasta; contas compatíveis importam PPTX.",
+          "conditions": "8.1.0 (antes 8.0.0). Importação depende conta. Leitura/escrita/interação exibidas; publicação auto, preço, regiões e limites desconhecidos.",
+          "data": "Ajuda produto descreve nuvem, importação documentos/imagens/conectores e possível coleta conta, opções treino/exclusão, acesso excepcional suporte. Compartilhar chat/memória ao conectar distinto da política produto.",
+          "aliases": "criar apresentação,editar slides,criar documentos,criar página web,exportar PowerPoint"
+        },
+        "zh": {
+          "description": "创建演示文档网页，侧栏打开现有作品、修改指定幻灯片、导出PDF/PowerPoint。默认主题模板图片语言页数文件夹设置，支持账户导入PPTX。",
+          "conditions": "8.1.0（旧8.0.0），导入依账户。显示读写交互，自动发布价格地区额度未知。",
+          "data": "产品帮助云存储，文档图片连接导入及可能收集账户信息，训练设置删除选项，支持等例外访问。连接时聊天记忆共享与产品政策有别。",
+          "aliases": "制作演示,幻灯片编辑,文档创建,网页制作,PowerPoint导出"
+        },
+        "ko": {
+          "description": "프레젠테이션·문서·웹페이지 생성, 기존 작품 옆 패널 열기, 지정 슬라이드 수정, PDF/PowerPoint 출력. 기본 테마·템플릿·이미지·언어·슬라이드 수·폴더 설정, 지원 계정 PPTX 가져오기.",
+          "conditions": "8.1.0(이전8.0.0), 가져오기 계정 의존. 읽기·쓰기·대화 표시, 자동 게시·가격·지역·한도 미확인.",
+          "data": "제품 도움말 클라우드 저장, 문서·이미지·연결 가져오기 및 계정 정보 수집 가능, 학습 설정·삭제 선택, 지원 등 예외 접근. 연결 관련 채팅·메모리 공유와 제품 정책 별도.",
+          "aliases": "발표 자료 만들기,슬라이드 편집,문서 작성,웹페이지 만들기,PowerPoint 출력"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a1f42809af88191ae3055304a69523a": {
+      "observed_official_id": "plugin_asdk_app_6a1f42809af88191ae3055304a69523a",
+      "name": "AI Video Maker",
+      "provider": "InfoseekAI",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a1f42809af88191ae3055304a69523a?category=creativity",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_384_2026-12-12.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/ai_video_maker_infoseek_2026-11-15.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-15",
+          "version": "3.0.0",
+          "provider": "InfoseekAI"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://infoseek.ai/terms",
+        "https://infoseek.ai/terms/privacy.html",
+        "https://infoseek.ai/mcp/a7034de3f7/seedance-video"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-ai-video-maker",
+        "name": "AI Video Maker",
+        "position": 312,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "自然言語と任意画像・映像・音声参照でSeedance 2/2.5短尺動画生成、編集延長DL共有。",
+          "conditions": "Infoseekアカウント案内。専用方針は同意があっても顔入り参照拒否、機微情報入力不可。定額不要従量制、解像度/尺/音声設定等で変動、Stripe、金額地域不明。",
+          "data": "指示・参照媒体・設定処理、必要時モデル/配信保管先共有、学習不使用との説明。一時参照24h以内削除の場合、生成物/共有リンク削除期限等まで、ログキャッシュ無期限可能。実送信未検証。",
+          "aliases": "短尺動画生成,商品紹介動画,動画延長,動画編集,テキスト動画"
+        },
+        "en": {
+          "description": "Generate short Seedance 2/2.5 videos from natural language and optional image/video/audio references, edit, extend, download and share.",
+          "conditions": "Infoseek account described. Dedicated policy rejects references containing faces even with consent; avoid sensitive data. Usage-based, no subscription required, varies by resolution/duration/audio etc.; Stripe, exact price/regions unknown.",
+          "data": "Processes prompts, references and settings, shares with model/delivery/storage processors as needed; says no training. Temporary references may be deleted within 24h, outputs/shared links until deletion/expiry etc., logs/cache may persist indefinitely. Actual transfer untested.",
+          "aliases": "short video generation,product video,extend video,video editing,text to video"
+        },
+        "eo": {
+          "description": "Generu mallongajn Seedance 2/2.5-videojn el natura lingvo kaj laŭvolaj bild/video/sonreferencoj, redaktu, plilongigu, elŝutu kaj dividu.",
+          "conditions": "Infoseek-konto priskribita. Speciala politiko rifuzas referencojn kun vizaĝoj eĉ kun konsento; evitu sentemajn datumojn. Laŭuza pago sen abono, varias laŭ distingivo/daŭro/sono; Stripe, prezo/regionoj nekonataj.",
+          "data": "Traktas instrukciojn, referencojn kaj agordojn, dividas kun model/liver/stokprocesantoj laŭ bezono; deklaras neniun trejnadon. Provizoraj referencoj eble forigitaj ene de24h, eligoj/ligiloj ĝis forigo/eksvalidiĝo ktp., logoj/kaŝmemoro eble senfine. Fakta transigo neprovita.",
+          "aliases": "mallonga videogenerado,produkta video,plilongigi videon,videoredakto,teksto al video"
+        },
+        "fr": {
+          "description": "Générer vidéos courtes Seedance 2/2.5 depuis langage naturel et références image/vidéo/audio facultatives, éditer, prolonger, télécharger et partager.",
+          "conditions": "Compte Infoseek annoncé. Politique spécifique refuse références avec visages même consentis; éviter données sensibles. Paiement à l'usage sans abonnement, selon résolution/durée/audio etc.; Stripe, prix/régions inconnus.",
+          "data": "Traite prompts, références et réglages, partage nécessaire modèles/livraison/stockage; annonce sans entraînement. Références temporaires éventuellement supprimées ≤24h, résultats/liens jusqu'à suppression/expiration etc., logs/cache potentiellement indéfinis. Transfert réel non testé.",
+          "aliases": "génération vidéo courte,vidéo produit,prolonger vidéo,édition vidéo,texte en vidéo"
+        },
+        "es": {
+          "description": "Generar vídeos cortos Seedance 2/2.5 desde lenguaje natural y referencias opcionales imagen/vídeo/audio, editar, ampliar, descargar y compartir.",
+          "conditions": "Cuenta Infoseek anunciada. Política específica rechaza referencias con caras aun con consentimiento; evitar información sensible. Pago por uso sin suscripción, resolución/duración/audio etc.; Stripe, precio/región desconocidos.",
+          "data": "Procesa prompts, referencias y ajustes, comparte con modelos/entrega/almacenamiento necesarios; declara no entrenar. Referencias temporales pueden borrarse ≤24h, resultados/enlaces hasta borrar/caducar etc., logs/caché pueden durar indefinidamente. Transferencia real sin probar.",
+          "aliases": "generar vídeo corto,vídeo producto,extender vídeo,editar vídeo,texto a vídeo"
+        },
+        "de": {
+          "description": "Kurze Seedance 2/2.5-Videos aus natürlicher Sprache und optionalen Bild/Video/Audio-Referenzen generieren, bearbeiten, verlängern, herunterladen, teilen.",
+          "conditions": "Infoseek-Konto beschrieben. Spezifische Richtlinie lehnt Gesichtsreferenzen auch mit Einwilligung ab; keine sensiblen Daten. Nutzungsabhängig ohne Abo, nach Auflösung/Dauer/Audio etc.; Stripe, Preis/Region unbekannt.",
+          "data": "Verarbeitet Prompts, Referenzen, Einstellungen, teilt nötigenfalls mit Modell-/Liefer-/Speicherdiensten; laut Angaben kein Training. Temporäre Referenzen ggf. binnen24h gelöscht, Ergebnisse/Links bis Löschung/Ablauf etc., Logs/Cache ggf. unbegrenzt. Tatsächliche Übermittlung ungeprüft.",
+          "aliases": "Kurzvideo generieren,Produktvideo,Video verlängern,Videobearbeitung,Text zu Video"
+        },
+        "pt": {
+          "description": "Gerar vídeos curtos Seedance 2/2.5 de linguagem natural e referências opcionais imagem/vídeo/áudio, editar, estender, baixar e compartilhar.",
+          "conditions": "Conta Infoseek anunciada. Política específica rejeita referências com rostos mesmo consentidos; evitar dados sensíveis. Cobrança por uso sem assinatura, varia resolução/duração/áudio etc.; Stripe, preço/região desconhecidos.",
+          "data": "Processa prompts, referências e ajustes, compartilha com modelos/entrega/armazenamento necessários; declara sem treino. Referências temporárias podem ser apagadas ≤24h, resultados/links até exclusão/expiração etc., logs/cache podem permanecer indefinidamente. Transferência real não testada.",
+          "aliases": "gerar vídeo curto,vídeo produto,estender vídeo,editar vídeo,texto para vídeo"
+        },
+        "zh": {
+          "description": "自然语言及可选图片视频音频参考生成Seedance 2/2.5短视频，编辑延长下载分享。",
+          "conditions": "说明Infoseek账户。专用政策即使有同意也拒含脸参考，不输入敏感信息。按用量无须订阅，随分辨率时长音频等变化，Stripe，具体价地区未知。",
+          "data": "处理提示参考设置，按需共享模型分发存储处理方，称不训练。临时参考可能24小时内删，输出分享链接至删除到期等，日志缓存可能无限保留。实际传输未试。",
+          "aliases": "短视频生成,商品介绍视频,延长视频,视频编辑,文本转视频"
+        },
+        "ko": {
+          "description": "자연어와 선택 이미지·영상·음성 참조로 Seedance 2/2.5 짧은 영상 생성, 편집·연장·다운로드·공유.",
+          "conditions": "Infoseek 계정 안내. 전용 정책 동의 있어도 얼굴 포함 참조 거부, 민감 정보 입력 금지. 구독 불필요 종량제, 해상도·길이·음성 설정 등 변동, Stripe, 금액·지역 미확인.",
+          "data": "지시·참조·설정 처리, 필요 모델·전달/저장처 공유, 학습 미사용 설명. 임시 참조24h 내 삭제 경우, 생성물·공유 링크 삭제/만료까지 등, 로그/캐시 무기한 가능. 실제 전송 미검증.",
+          "aliases": "짧은 영상 생성,상품 소개 영상,영상 연장,영상 편집,텍스트 영상"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a456b312b388191823141ebd1b0f461": {
+      "observed_official_id": "plugin_asdk_app_6a456b312b388191823141ebd1b0f461",
+      "name": "Krea",
+      "provider": "Krea AI, Inc.",
+      "version": "3.0.2",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a456b312b388191823141ebd1b0f461",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2194_2026-12-24.json",
+          "index": 5,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/roster_audits/creative_B006_prior_body_evidence_crosswalk_2192_2026-12-24.json",
+          "scope": "earlier_version_trace_reference_not_full_body",
+          "version": "3.0.0",
+          "trace_round": 906
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.krea.ai/terms",
+        "https://www.krea.ai/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-krea",
+        "name": "Krea",
+        "position": 313,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "指示・商品写真・スケッチ・ロゴから商品写真、包装モックアップ、広告、キャンペーン画像、絵コンテ、販売画像、静止画/ロゴ短ループ動画。画像編集、画像/動画アップスケール、背景除去、ムードボード/保存スタイル統一、適合モデル選択・改善、単品/一括。",
+          "conditions": "Kreaアカウント、Interactive/Read/Write。一般規約プラン別非公開モードと更新条件。見出し3Dだが本文に3D手順出力なし、料金上限・モデル条件未確認。",
+          "data": "提出物（アップロード投稿生成保存）非公開モードはプラン依存、ない契約では他利用者可視の場合。一般方針アカウント利用情報・委託分析広告。接続固有転送/学習/保持/公開既定未確認。",
+          "aliases": "商品画像,包装モックアップ,広告画像,絵コンテ,画像背景除去,画像動画高画質化"
+        },
+        "en": {
+          "description": "Create product photos, packaging mockups, ads, campaign images, storyboards, marketplace images, short loops from stills/logos using prompts, photos, sketches or logos. Edit images, upscale images/video, remove backgrounds, maintain style with moodboards/saved styles, model selection/refinement, single/batch generation.",
+          "conditions": "Krea account; Interactive/Read/Write. General terms plan-based private mode and renewal. Headline mentions 3D but body lacks 3D workflow/output; prices, quotas and model conditions unknown.",
+          "data": "Submissions (uploads/posts/generated/saved) private mode depends on plan; other users may see without private mode. General policy account/usage, processors/analytics/ads. Connector-specific transfer/training/retention/default visibility unverified.",
+          "aliases": "product images,packaging mockup,ad images,storyboard,background removal,image video upscale"
+        },
+        "eo": {
+          "description": "Kreu produktfotojn, pakaĵmaketojn, reklamojn, kampanjbildojn, scenplanojn, vendoplacbildojn, mallongajn buklojn el senmovaj bildoj/logo per instrukcioj/fotoj/skizoj/logo. Bildredakto, bild/video-plialtigo, fonforigo, stilunuigo per moodboard/konservitaj stiloj, modelelektado/plibonigo, unuopa/masa generado.",
+          "conditions": "Krea-konto; Interactive/Read/Write. Ĝeneralaj kondiĉoj privateca reĝimo laŭ plano kaj renovigo. Titolo mencias 3D sed korpo ne 3D-procezon/eligon; prezoj, kvotoj kaj modelkondiĉoj nekonataj.",
+          "data": "Submetaĵoj (alŝutoj/afiŝoj/generitaj/konservitaj) privata reĝimo laŭ plano; aliaj uzantoj eble vidas sen ĝi. Ĝenerala politiko konto/uzo, procesantoj/analitiko/reklamoj. Konektila transigo/trejnado/konservado/defaŭlta videbleco nekonfirmitaj.",
+          "aliases": "produktbildoj,pakaĵmaketo,reklambildoj,scenplano,fonforigo,bildvideo-plialtigo"
+        },
+        "fr": {
+          "description": "Créer photos produit, maquettes emballage, pubs, images campagne, storyboards, visuels marketplace, boucles courtes depuis images/logo avec prompts/photos/croquis/logo. Éditer images, upscaler image/vidéo, retirer fond, cohérence moodboard/styles, choix modèle/affinage, génération simple/lot.",
+          "conditions": "Compte Krea; Interactive/Read/Write. Conditions mode privé selon forfait et renouvellement. Titre 3D mais corps sans processus/sortie 3D; prix, quotas, modèles inconnus.",
+          "data": "Soumissions (imports/posts/générations/sauvegardes) mode privé selon forfait; autres utilisateurs peuvent voir sans mode privé. Politique générale compte/usage, sous-traitants/analyse/pub. Transfert/entraînement/rétention/visibilité par défaut propres au connecteur non vérifiés.",
+          "aliases": "images produit,maquette emballage,images pub,storyboard,suppression fond,upscale image vidéo"
+        },
+        "es": {
+          "description": "Crear fotos producto, maquetas empaque, anuncios, imágenes campañas, guiones gráficos, marketplace, bucles cortos desde imagen/logo con prompts/fotos/bocetos/logo. Editar, ampliar resolución imagen/vídeo, quitar fondo, coherencia moodboard/estilos, elegir modelo/refinar, generar individual/lote.",
+          "conditions": "Cuenta Krea; Interactive/Read/Write. Términos modo privado según plan y renovación. Título 3D pero cuerpo sin flujo/resultado 3D; precio, límites y modelos desconocidos.",
+          "data": "Envíos (cargas/posts/generados/guardados) modo privado depende plan; otros usuarios pueden ver sin él. Política general cuenta/uso, procesadores/análisis/ads. Transferencia/entrenamiento/retención/visibilidad predeterminada del conector sin verificar.",
+          "aliases": "imágenes producto,maqueta empaque,imágenes anuncios,guion gráfico,quitar fondo,mejorar resolución"
+        },
+        "de": {
+          "description": "Produktfotos, Verpackungsmockups, Werbung, Kampagnenbilder, Storyboards, Marktplatzbilder, kurze Loops aus Standbild/Logo per Prompt/Fotos/Skizzen/Logo erstellen. Bildbearbeitung, Bild-/Video-Upscale, Hintergrund entfernen, Stil mit Moodboard/gespeichertem Stil, Modellwahl/Verfeinerung, Einzel-/Batchgenerierung.",
+          "conditions": "Krea-Konto; Interactive/Read/Write. Bedingungen Privatmodus je Plan und Verlängerung. Titel 3D, Haupttext kein 3D-Ablauf/Ergebnis; Preise, Limits, Modelle unbekannt.",
+          "data": "Einreichungen (Uploads/Posts/generiert/gespeichert) Privatmodus planabhängig; ohne ihn ggf. für andere sichtbar. Allgemeine Richtlinie Konto/Nutzung, Dienstleister/Analyse/Werbung. Connector-Transfer/Training/Aufbewahrung/Standardsichtbarkeit ungeprüft.",
+          "aliases": "Produktbilder,Verpackungsmockup,Werbebilder,Storyboard,Hintergrundentfernung,Bild Video Upscale"
+        },
+        "pt": {
+          "description": "Criar fotos produto, mockups embalagem, anúncios, imagens campanha, storyboards, marketplace, loops curtos de imagens/logo usando prompts/fotos/esboços/logo. Editar imagens, upscale imagem/vídeo, remover fundo, consistência moodboard/estilos, escolher/refinar modelo, geração individual/lote.",
+          "conditions": "Conta Krea; Interactive/Read/Write. Termos modo privado conforme plano e renovação. Título 3D mas corpo sem fluxo/saída 3D; preço, limites e modelos desconhecidos.",
+          "data": "Envios (uploads/posts/gerados/salvos) modo privado depende plano; outros usuários podem ver sem ele. Política geral conta/uso, processadores/análises/anúncios. Transferência/treino/retenção/visibilidade padrão conector não verificados.",
+          "aliases": "imagens produto,mockup embalagem,imagens anúncios,storyboard,remover fundo,upscale imagem vídeo"
+        },
+        "zh": {
+          "description": "按提示商品照草图标志制作商品图包装模型广告营销图分镜卖场图，静图标志短循环视频。图片编辑、图视频超分、去背景、情绪板保存风格一致、适合模型选择改善、单批生成。",
+          "conditions": "需Krea账户，显示Interactive/Read/Write。通用条款套餐决定私密模式及续订。标题含3D但正文无3D流程输出，价额度模型条件未知。",
+          "data": "提交物（上传帖子生成保存）私密模式依套餐，无私密模式他人可能可见。通用政策账户使用委托分析广告。连接特定传输训练保留默认可见未核实。",
+          "aliases": "商品图,包装模型,广告图,分镜,去背景,图视频超分"
+        },
+        "ko": {
+          "description": "지시·상품 사진·스케치·로고로 상품 이미지, 포장 목업, 광고·캠페인 이미지, 스토리보드, 마켓 이미지, 정지 이미지/로고 짧은 루프 영상. 이미지 편집, 이미지/영상 업스케일, 배경 제거, 무드보드/저장 스타일 일관성, 모델 선택·개선, 단일/일괄 생성.",
+          "conditions": "Krea 계정, Interactive/Read/Write. 일반 약관 플랜별 비공개 모드·갱신. 제목 3D이나 본문 3D 절차·출력 없음, 가격·한도·모델 조건 미확인.",
+          "data": "제출물(업로드·게시·생성·저장) 비공개 모드 플랜 의존, 없는 플랜 다른 사용자 열람 가능. 일반 정책 계정·이용·위탁/분석·광고. 연결 특유 전송·학습·보관·기본 공개 미확인.",
+          "aliases": "상품 이미지,포장 목업,광고 이미지,스토리보드,배경 제거,이미지 영상 업스케일"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "Continue local/name historical candidates with single current fixed-ID evidence; no website mapping until identity and scale design are resolved."
+}
