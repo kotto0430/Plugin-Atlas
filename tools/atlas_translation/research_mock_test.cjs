@@ -3,12 +3,12 @@ const vm=require('node:vm'),fs=require('node:fs'),path=require('node:path'),asse
 const root=path.resolve(__dirname,'../..'),html=fs.readFileSync(path.join(root,'index.html'),'utf8'),source=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)][0][1],data=fs.readFileSync(path.join(root,'data/atlas-research-localized.js'),'utf8');
 function init(withResearch,stored=new Map([['pluginAtlasFavorites_v1','["airtable"]']])){
  const els=new Map();let doc;
- class E{constructor(){this.value='';this.children=[];this.attrs={};this.dataset={};this.style={};this.options=[{},{}];this.isConnected=true;const s=new Set;this.classList={add:x=>s.add(x),remove:x=>s.delete(x),contains:x=>s.has(x),toggle:(x,v)=>{if(v===undefined)v=!s.has(x);v?s.add(x):s.delete(x);return v}}}replaceChildren(){for(const child of this.children)child.detach();this.children=[]}detach(){this.isConnected=false;if(doc.activeElement===this)doc.activeElement=doc.body;for(const child of this.children)child.detach()}append(...x){this.children.push(...x)}setAttribute(k,v){this.attrs[k]=v}getAttribute(k){return this.attrs[k]}scrollIntoView(){}focus(){doc.activeElement=this}}
+ class E{constructor(){this.value='';this.children=[];this.attrs={};this.dataset={};this.style={};this.options=[{},{}];this.isConnected=true;const s=new Set;this.classList={add:x=>s.add(x),remove:x=>s.delete(x),contains:x=>s.has(x),toggle:(x,v)=>{if(v===undefined)v=!s.has(x);v?s.add(x):s.delete(x);return v}}}replaceChildren(){for(const child of this.children)child.detach();this.children=[]}detach(){this.isConnected=false;if(doc.activeElement===this)doc.activeElement=doc.body;for(const child of this.children)child.detach()}append(...x){this.children.push(...x)}setAttribute(k,v){this.attrs[k]=v}getAttribute(k){return this.attrs[k]}removeAttribute(k){delete this.attrs[k]}scrollIntoView(){}focus(){doc.activeElement=this}}
  const get=id=>{if(!els.has(id))els.set(id,new E);return els.get(id)};const starter=['comic','mail','used'].map(k=>{const e=new E;e.dataset.starter=k;return e});
  doc={getElementById:get,createElement:()=>new E,querySelector:x=>starter.find(e=>x.includes(e.dataset.starter)),querySelectorAll:()=>starter,documentElement:{},body:new E,activeElement:null,addEventListener(){}};
- const ctx=vm.createContext({document:doc,localStorage:{getItem:k=>stored.get(k)||null,setItem:(k,v)=>stored.set(k,v)},navigator:{languages:['ja-JP']},console});
+ const opened=[];const ctx=vm.createContext({window:{open:(...args)=>opened.push(args)},document:doc,localStorage:{getItem:k=>stored.get(k)||null,setItem:(k,v)=>stored.set(k,v)},navigator:{languages:['ja-JP']},console});
  if(withResearch)vm.runInContext(data,ctx);vm.runInContext(source,ctx);
- return {get,starter,stored,active:()=>doc.activeElement,run:s=>vm.runInContext(s,ctx)};
+ return {get,starter,stored,opened,active:()=>doc.activeElement,run:s=>vm.runInContext(s,ctx)};
 }
 function search(x,q){x.get('search').value=q;x.get('search').oninput();return Array.from(x.run('visible().map(p=>p.name)'))}
 function starterSearch(x,key){x.starter.find(e=>e.dataset.starter===key).onclick();return Array.from(x.run('visible().map(p=>p.name)'))}
@@ -44,6 +44,35 @@ for(const l of lang){a.get('lang').onchange({target:{value:l}});for(const id of 
  }}
 for(const id of integrated){b.run('openDetail('+JSON.stringify(id)+')');assert(b.get('researchPanel').classList.contains('hide'));b.run('closeDetail()')}
 const unintegrated=ids.find(id=>!integrated.includes(id));if(unintegrated){a.run('openDetail('+JSON.stringify(unintegrated)+')');assert(a.get('researchPanel').classList.contains('hide'))}
+
+function legacyNoticeTest(x,langs){
+ const legacyId='plugin_asdk_app_69e8c7f174a08191a28b6da96c8062c4',url='https://chatgpt.com/plugins/datadog-plugin';
+ const otherId=x.run('catalog.find(p=>p.name==="Datadog Experiments").id');
+ const before=Array.from(x.run('favorites'));x.run('toggleFavorite('+JSON.stringify(legacyId)+')');
+ for(const l of langs){
+  x.get('lang').onchange({target:{value:l}});
+  assert.deepEqual(search(x,'datadog'),['Datadog','Datadog Experiments']);
+  const legacy=x.get('cards').children[0],other=x.get('cards').children[1];
+  assert(legacy.children[1].children[0].classList.contains('legacyBadge'));
+  assert(!other.children[1].children[0].classList.contains('legacyBadge'));
+  assert.equal(legacy.children[0].children[2].textContent,'★');
+  x.run('openDetail('+JSON.stringify(legacyId)+')');
+  assert(!x.get('legacyWarning').classList.contains('hide'));assert(x.get('legacyWarningText').textContent);
+  assert.equal(x.get('legacySuccessor').getAttribute('href'),url);
+  assert.equal(x.get('launch').textContent,x.get('legacySuccessor').textContent);
+  assert(x.get('copy').classList.contains('hide'));assert(x.get('dialogPrompt').classList.contains('hide'));
+  x.get('launch').onclick();assert.deepEqual(x.opened.at(-1),[url,'_blank','noopener,noreferrer']);
+  x.run('closeDetail()');x.run('openDetail('+JSON.stringify(otherId)+')');
+  assert(x.get('legacyWarning').classList.contains('hide'));assert.equal(x.get('legacySuccessor').getAttribute('href'),undefined);
+  assert(!x.get('copy').classList.contains('hide'));assert(!x.get('dialogPrompt').classList.contains('hide'));
+  x.get('launch').onclick();assert(x.opened.at(-1)[0].startsWith('https://chatgpt.com/?q='));
+  x.run('closeDetail()');
+ }
+ x.run('toggleFavorite('+JSON.stringify(legacyId)+')');assert.deepEqual(Array.from(x.run('favorites')),before);
+ return 'nine_locales_badge_official_link_no_id_migration_and_experiments_unaffected_mock';
+}
+const legacyNotice=legacyNoticeTest(a,lang);
+
 async function finish(){
  const f=init(true),pick=f.run('catalog.find(p=>p.name==="Health").id'),initial=Array.from(f.run('favorites'));
  f.run('toggleFavorite('+JSON.stringify(pick)+')');const expected=[...initial,pick];assert.deepEqual(Array.from(f.run('favorites')),expected);
@@ -52,6 +81,6 @@ async function finish(){
  const exported=JSON.parse(reload.run('JSON.stringify(capture.data)'));assert.equal(exported.format,'plugin-atlas-favorites');assert.equal(exported.version,1);assert.deepEqual(exported.apps.map(p=>p.id),expected);
  const empty=init(true,new Map());await empty.get('favoritesFile').onchange({target:{files:[{size:JSON.stringify(exported).length,text:async()=>JSON.stringify(exported)}],value:''}});assert.deepEqual(Array.from(empty.run('favorites')),expected);
  await empty.get('favoritesFile').onchange({target:{files:[{size:JSON.stringify(exported).length,text:async()=>JSON.stringify(exported)}],value:''}});assert.deepEqual(Array.from(empty.run('favorites')),expected);empty.run('toggleFavorite('+JSON.stringify(pick)+')');assert.deepEqual(Array.from(empty.run('favorites')),initial);
- console.log(JSON.stringify({type:'mock_DOM_not_real_browser',catalog:ids.length,integrated:integrated.length,locale_detail_renders:renders,oldSearch,starter:'pass',fallback_without_data:'pass',new_search:'pass',favorite:'toggle_reload_export_import_duplicate_toggle_pass_mock',keyboard_focus:favoriteFocusTest(),negative_capability_search:negative,affirmative_search:'Actively added'}));
+ console.log(JSON.stringify({type:'mock_DOM_not_real_browser',catalog:ids.length,integrated:integrated.length,locale_detail_renders:renders,oldSearch,starter:'pass',fallback_without_data:'pass',new_search:'pass',favorite:'toggle_reload_export_import_duplicate_toggle_pass_mock',keyboard_focus:favoriteFocusTest(),legacyNotice,negative_capability_search:negative,affirmative_search:'Actively added'}));
 }
 finish().catch(e=>{console.error(e);process.exitCode=1});
