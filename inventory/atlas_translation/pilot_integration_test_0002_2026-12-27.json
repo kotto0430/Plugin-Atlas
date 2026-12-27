@@ -1,0 +1,41 @@
+{
+  "batch": 2,
+  "scope": "固定ID5行の試訳を現行の表示データに加えて検証",
+  "base_commit": "955633a14265451236d8f198983f7a949a2d82d4",
+  "checked_at_jst": "2026-12-27T20:34:00+09:00",
+  "source_batch": "inventory/atlas_translation/pilot_0002_2026-12-27.json",
+  "counts": {
+    "new_rows": 5,
+    "new_locale_records": 45,
+    "integrated_rows_cumulative": 8,
+    "locale_records_cumulative": 72,
+    "official_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "tests": {
+    "generator": "pass",
+    "syntax_check": "pass",
+    "mock_DOM": {
+      "catalog": 3941,
+      "integrated": 8,
+      "locale_detail_renders": 72,
+      "old_search_prior_order_preserved": true,
+      "added_to_mail": [
+        "Actively",
+        "Apollo.io"
+      ],
+      "starter": "pass",
+      "fallback_without_data": "pass",
+      "new_search": "pass",
+      "favorite": "pass"
+    },
+    "real_browser": "not_run; prior executable absent/download 403/loopback connection refused",
+    "production": "not_published"
+  },
+  "notes_ja": [
+    "メール検索に営業情報を含む2件も候補追加、既存結果順序とメールスターターは維持。",
+    "一般MCPの条件を固定掲載の動作保証にせず、旧画像ID・実動作・ネイティブ校正は未確認。",
+    "生成元の5件はstage時点のwebsite_integrated=falseを残し、本監査で画面統合済みを示す。"
+  ],
+  "next": "固定ID位置9（Attio）以降。最新の生成データを確認し、同じ方式で追補。"
+}
