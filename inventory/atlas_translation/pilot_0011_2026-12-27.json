@@ -1,0 +1,500 @@
+{
+  "schema_version": 1,
+  "batch": 11,
+  "created_at_jst": "2026-12-27T22:00:00+09:00",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "research_parent": "040e068875a212aeae820c5521c6b974c4fbeea8",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "固定ID5件の照合。位置54は今回の固定ID一致の選択対象外。Linearは他モードの権限を転用せず、Lovableは掲載と提供元手順の違い、MagicPathはファイルアクセス条件と本番公開の区別、Metabaseはクエリとインスタンス・埋込み、Meticulateは下書き承認と実送信を区別。",
+    "TerraのMagicPath原本及び既存ガイドを保存。本文新再読・実動作・ネイティブ校正なし。"
+  ],
+  "counts": {
+    "roster_ids_exact_source_aligned": 5,
+    "localized_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_69a089a326dc8191b32a3f2553f5be2c": {
+      "roster_id": "plugin_asdk_app_69a089a326dc8191b32a3f2553f5be2c",
+      "name": "Linear",
+      "provider": "Linear Orbit, Inc",
+      "version": "5.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69a089a326dc8191b32a3f2553f5be2c?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1904_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/linear_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1770_2026-12-21.json",
+          "index": 3,
+          "checked_on": "2026-12-21"
+        }
+      ],
+      "provider_sources": [
+        "https://linear.app/docs/mcp",
+        "https://linear.app/integrations/codex",
+        "https://linear.app/integrations/chatgpt"
+      ],
+      "existing_ui_guide": "legacyLocalized.Linear",
+      "locales": {
+        "ja": {
+          "description": "CodexからLinearの課題・プロジェクト・チーム作業を管理し、対象課題を整理して次の行動や優先順位を明らかにする。提供元MCP案内は権限に応じた新規課題・更新・コメントを説明。",
+          "conditions": "閲覧スコープを限定する接続と更新を許された接続は別。深掘り調査や課題からCodexを呼ぶ別機能から、この掲載のコード変更・PR作成権限は推定しない。料金・プラン制限・地域・通知や削除の仕様は未確認。",
+          "data": "チーム課題・プロジェクト情報を扱い、既存のアクセス権に従う。参照、課題作成・更新、コメント投稿は別。保管・再共有は未検証。",
+          "aliases": "課題を整理 プロジェクト進捗 チーム課題管理 課題の優先順位"
+        },
+        "en": {
+          "description": "Manage Linear issues, projects and team workflows from Codex, triaging issues and clarifying priorities and next steps. The provider MCP guide describes creating, updating and commenting on issues when permitted.",
+          "conditions": "Read-limited access differs from a connection approved for updates. Separate deep research or invoking Codex from an issue does not establish code editing or PR creation rights for this listing. Prices, plan caps, regions, notification and deletion behavior are unverified.",
+          "data": "Handles team issues and project information within existing access rights. Reading, creating or updating issues, and posting comments are distinct. Retention and resharing are unverified.",
+          "aliases": "triage issues project progress team issue management issue prioritization"
+        },
+        "eo": {
+          "description": "Administru taskojn, projektojn kaj teamajn laborfluojn de Linear el Codex, ordigante taskojn kaj klarigante prioritatojn kaj sekvajn agojn. La MCP-gvidilo de la provizanto priskribas kreadon, ĝisdatigon kaj komentadon de taskoj laŭ permesoj.",
+          "conditions": "Limigita lega aliro diferencas de konekto aprobita por ĝisdatigoj. Aparta profunda esploro aŭ alvoko de Codex el tasko ne pruvas rajtojn redakti kodon aŭ krei PR en ĉi tiu listigo. Prezoj, planlimoj, regionoj, sciigoj kaj forigo nekontrolitaj.",
+          "data": "Traktas teamajn taskojn kaj projektinformojn laŭ ekzistantaj alirrajtoj. Legado, kreado aŭ ĝisdatigo kaj komentado estas apartaj. Konservado kaj plua kundivido nekontrolitaj.",
+          "aliases": "ordigi taskojn projektprogreso teamaj taskoj prioritatigi taskojn"
+        },
+        "fr": {
+          "description": "Gère les tickets, projets et flux d'équipe Linear depuis Codex, trie les tickets et clarifie priorités et prochaines actions. Le guide MCP du fournisseur décrit création, mise à jour et commentaire selon les droits.",
+          "conditions": "L'accès limité en lecture diffère d'une connexion autorisée à modifier. La recherche approfondie ou l'appel de Codex depuis un ticket sont des fonctions distinctes qui ne prouvent pas les droits d'édition de code ou de création de PR de cette fiche. Tarifs, limites des forfaits, régions, notifications et suppression non vérifiés.",
+          "data": "Traite tickets et informations de projet selon les droits existants. Lecture, création ou modification de tickets et commentaires sont distincts. Conservation et repartage non vérifiés.",
+          "aliases": "trier tickets avancement projet gestion tickets équipe priorité tickets"
+        },
+        "es": {
+          "description": "Gestiona incidencias, proyectos y flujos de equipo de Linear desde Codex, clasificando incidencias y aclarando prioridades y próximos pasos. La guía MCP del proveedor describe crear, actualizar y comentar incidencias según permisos.",
+          "conditions": "El acceso limitado a lectura difiere de una conexión autorizada para actualizar. La investigación profunda o invocar Codex desde una incidencia son funciones distintas y no acreditan permisos para editar código ni crear PR en esta ficha. Precios, límites de planes, regiones, notificaciones y eliminación sin verificar.",
+          "data": "Trata incidencias de equipo e información de proyectos según derechos existentes. Leer, crear o actualizar incidencias y publicar comentarios son acciones distintas. Conservación y redistribución sin verificar.",
+          "aliases": "clasificar incidencias progreso proyecto gestionar incidencias de equipo priorizar incidencias"
+        },
+        "de": {
+          "description": "Verwaltet Linear-Issues, Projekte und Teamabläufe aus Codex, sortiert Issues und klärt Prioritäten sowie nächste Schritte. Der MCP-Leitfaden beschreibt Erstellen, Aktualisieren und Kommentieren von Issues mit Berechtigung.",
+          "conditions": "Lesebeschränkter Zugriff unterscheidet sich von einer für Änderungen freigegebenen Verbindung. Separate Tiefenrecherche oder Codex-Aufruf aus einem Issue belegen keine Codebearbeitungs- oder PR-Erstellungsrechte dieser Karte. Preise, Tarifgrenzen, Regionen, Benachrichtigungen und Löschen ungeprüft.",
+          "data": "Verarbeitet Team-Issues und Projektinformationen gemäß vorhandenen Zugriffsgenehmigungen. Lesen, Erstellen oder Ändern von Issues und Kommentieren sind getrennt. Speicherung und erneute Weitergabe ungeprüft.",
+          "aliases": "Issues sortieren Projektfortschritt Team-Issue-Verwaltung Issue-Priorisierung"
+        },
+        "pt": {
+          "description": "Gere issues, projetos e fluxos de equipa do Linear através do Codex, classificando issues e clarificando prioridades e próximos passos. O guia MCP do fornecedor descreve criar, atualizar e comentar issues com permissão.",
+          "conditions": "O acesso limitado à leitura difere de ligação autorizada a atualizar. Pesquisa aprofundada ou invocar Codex a partir de um issue são funções distintas e não comprovam direitos de editar código ou criar PR nesta ficha. Preços, limites de planos, regiões, notificações e eliminação não verificados.",
+          "data": "Trata issues da equipa e informação de projetos segundo os direitos existentes. Ler, criar ou atualizar issues e comentar são ações distintas. Retenção e nova partilha não verificadas.",
+          "aliases": "classificar issues progresso projeto gerir issues da equipa priorizar issues"
+        },
+        "zh": {
+          "description": "在 Codex 中管理 Linear 的问题、项目和团队工作流，对问题分类并明确优先级和下一步行动。提供商 MCP 指南介绍按权限创建、更新和评论问题。",
+          "conditions": "限制为只读的连接与获准更新的连接不同。独立深度研究功能或从问题调用 Codex 不证明该卡片具备修改代码或创建 PR 权限。价格、套餐限制、地区、通知和删除行为未核实。",
+          "data": "按现有访问权限处理团队问题和项目信息。读取、创建或更新问题、发表评论均为不同操作。保留和再次共享未核实。",
+          "aliases": "问题分类 项目进度 团队问题管理 问题优先级"
+        },
+        "ko": {
+          "description": "Codex에서 Linear 이슈·프로젝트·팀 워크플로를 관리하고 이슈를 분류해 우선순위와 다음 행동을 정리한다. 제공자 MCP 안내는 권한에 따른 새 이슈 생성·갱신·댓글을 설명한다.",
+          "conditions": "읽기 범위 제한 연결과 수정 승인 연결은 별개다. 별도 심층 조사나 이슈에서 Codex 호출 기능이 이 카드의 코드 변경·PR 생성 권한을 의미하지 않는다. 가격·요금제 한도·지역·알림·삭제 동작 미확인.",
+          "data": "기존 접근 권한 내 팀 이슈·프로젝트 정보를 다룬다. 조회, 이슈 생성·갱신, 댓글 게시가 별개다. 보존·재공유 미확인.",
+          "aliases": "이슈 분류 프로젝트 진행 팀 이슈 관리 이슈 우선순위"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_693a0a79ffe48191901173077edcf914": {
+      "roster_id": "plugin_asdk_app_693a0a79ffe48191901173077edcf914",
+      "name": "Lovable",
+      "provider": "Lovable Labs",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_693a0a79ffe48191901173077edcf914?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1905_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/lovable_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        }
+      ],
+      "provider_sources": [
+        "https://docs.lovable.dev/tips-tricks/chatgpt-app"
+      ],
+      "existing_ui_guide": "additionalLocalized.Lovable",
+      "locales": {
+        "ja": {
+          "description": "自然文の要件からWebアプリのプロジェクト、TypeScript等のコード、動作プレビューを生成し、追加指示による改良、コード差分、DB・外部連携、プロジェクト知識、公開URLを案内。",
+          "conditions": "公式カードは広い操作を示す一方、提供元のChatGPT向け手順は初期生成後の編集・公開をLovable側で行う。ChatGPT内で全操作が完結するとは未確認。生成クレジット、公開コスト、DB/外部サービス費用、地域は未確認。",
+          "data": "要件・コード・プロジェクト情報とDB/外部サービス接続を扱い得る。公開URLは第三者閲覧に影響し得る別操作。可視範囲・保存は未検証。",
+          "aliases": "文章からWebアプリを作る アプリ試作 動作プレビュー コード差分"
+        },
+        "en": {
+          "description": "Generate a web app project, code such as TypeScript and a working preview from natural-language requirements. The card describes refinement, code diffs, database and external integrations, project knowledge and public URLs.",
+          "conditions": "The card describes broad functionality, while the provider's ChatGPT workflow places editing and publishing after initial generation in Lovable itself. Completion of all operations in ChatGPT is unverified. Generation credits, publishing costs, database or external service costs and regions are unverified.",
+          "data": "May handle requirements, code, project information and database or external connections. A public URL is a separate operation that may affect third-party access. Visibility and retention are unverified.",
+          "aliases": "build web app from text app prototype working preview code diff"
+        },
+        "eo": {
+          "description": "Generu retaplikaĵan projekton, kodon kiel TypeScript kaj funkcian antaŭrigardon el naturlingvaj postuloj. La karto priskribas rafinadon, koddiferencojn, datumbazajn kaj eksterajn integriĝojn, projektan scion kaj publikajn URL-ojn.",
+          "conditions": "La karto priskribas vastajn funkciojn, sed la ChatGPT-laborfluo de la provizanto metas redaktadon kaj publikigon post komenca generado en Lovable mem. Plenumo de ĉiuj agoj en ChatGPT nekontrolita. Generadkreditoj, publikigkostoj, datumbazaj aŭ eksteraj kostoj kaj regionoj nekontrolitaj.",
+          "data": "Povas trakti postulojn, kodon, projektinformojn kaj datumbazajn aŭ eksterajn konektojn. Publika URL estas aparta ago kiu povas influi aliron de aliaj. Videbleco kaj konservado nekontrolitaj.",
+          "aliases": "krei retaplikaĵon el teksto aplikaĵa prototipo funkcia antaŭrigardo koddiferencoj"
+        },
+        "fr": {
+          "description": "Génère un projet d'application web, du code tel que TypeScript et un aperçu fonctionnel depuis des exigences en langage naturel. La fiche décrit l'affinage, les différences de code, les intégrations de bases de données et externes, les connaissances projet et les URL publiques.",
+          "conditions": "La fiche décrit des fonctions étendues, mais le parcours ChatGPT du fournisseur place l'édition et la publication après la génération initiale dans Lovable. La réalisation de toutes les opérations dans ChatGPT n'est pas vérifiée. Crédits de génération, coûts de publication, bases ou services externes et régions non vérifiés.",
+          "data": "Peut traiter exigences, code, informations projet et connexions aux bases ou services externes. Une URL publique est une opération distincte pouvant modifier l'accès de tiers. Visibilité et conservation non vérifiées.",
+          "aliases": "créer application web depuis texte prototype application aperçu fonctionnel différences de code"
+        },
+        "es": {
+          "description": "Genera un proyecto de aplicación web, código como TypeScript y una vista previa funcional a partir de requisitos en lenguaje natural. La ficha describe ajustes, diferencias de código, bases de datos e integraciones externas, conocimiento del proyecto y URL públicas.",
+          "conditions": "La ficha describe funciones amplias, pero el flujo de ChatGPT del proveedor sitúa la edición y publicación posteriores a la generación inicial en Lovable. No se ha verificado completar todas las operaciones en ChatGPT. Créditos de generación, costes de publicación, bases o servicios externos y regiones sin verificar.",
+          "data": "Puede tratar requisitos, código, información de proyecto y conexiones a bases de datos o servicios externos. Una URL pública es una operación distinta que puede afectar al acceso de terceros. Visibilidad y conservación sin verificar.",
+          "aliases": "crear aplicación web desde texto prototipo de aplicación vista previa funcional diferencias de código"
+        },
+        "de": {
+          "description": "Erstellt aus natürlichsprachlichen Anforderungen ein Web-App-Projekt, Code etwa in TypeScript und eine funktionsfähige Vorschau. Die Karte beschreibt Verfeinerung, Code-Diffs, Datenbank- und externe Integrationen, Projektwissen und öffentliche URLs.",
+          "conditions": "Die Karte nennt umfangreiche Funktionen, der ChatGPT-Leitfaden des Anbieters verortet Bearbeitung und Veröffentlichung nach der anfänglichen Generierung jedoch in Lovable selbst. Alle Aktionen in ChatGPT abzuschließen ist ungeprüft. Generierungskontingente, Veröffentlichungskosten, Datenbank-/Dienstkosten und Regionen ungeprüft.",
+          "data": "Kann Anforderungen, Code, Projektinformationen und Datenbank- oder externe Verbindungen verarbeiten. Eine öffentliche URL ist eine separate Aktion, die den Zugriff Dritter beeinflussen kann. Sichtbarkeit und Speicherung ungeprüft.",
+          "aliases": "Web-App aus Text erstellen App-Prototyp funktionierende Vorschau Code-Diff"
+        },
+        "pt": {
+          "description": "Gera um projeto de aplicação web, código como TypeScript e pré-visualização funcional a partir de requisitos em linguagem natural. A ficha descreve refinamento, diferenças de código, bases de dados e integrações externas, conhecimento do projeto e URLs públicas.",
+          "conditions": "A ficha descreve funções abrangentes, mas o fluxo ChatGPT do fornecedor indica edição e publicação no Lovable após a geração inicial. Não está verificado concluir todas as operações no ChatGPT. Créditos de geração, custos de publicação, bases de dados ou serviços externos e regiões não verificados.",
+          "data": "Pode tratar requisitos, código, informação do projeto e ligações a bases de dados ou serviços externos. URL pública é ação distinta que pode afetar acesso de terceiros. Visibilidade e retenção não verificadas.",
+          "aliases": "criar aplicação web a partir de texto protótipo aplicação pré-visualização funcional diferenças de código"
+        },
+        "zh": {
+          "description": "从自然语言需求生成 Web 应用项目、TypeScript 等代码和可运行预览。卡片介绍后续调整、代码差异、数据库及外部集成、项目知识和公开 URL。",
+          "conditions": "卡片描述广泛功能，但提供商的 ChatGPT 工作流说明初次生成后在 Lovable 中编辑和发布。未核实能否在 ChatGPT 内完成所有操作。生成积分、发布成本、数据库或外部服务费用及地区未核实。",
+          "data": "可能处理需求、代码、项目信息及数据库或外部服务连接。公开 URL 是可能影响第三方访问的独立操作。可见范围及保留未核实。",
+          "aliases": "文字创建Web应用 应用原型 可运行预览 代码差异"
+        },
+        "ko": {
+          "description": "자연어 요구사항으로 웹 앱 프로젝트, TypeScript 등 코드, 작동 미리보기를 생성한다. 카드에는 추가 개선, 코드 차이, DB·외부 연동, 프로젝트 지식, 공개 URL 안내가 있다.",
+          "conditions": "카드는 넓은 기능을 안내하지만 제공자의 ChatGPT 절차는 초기 생성 후 편집·공개를 Lovable에서 진행하도록 한다. ChatGPT 안에서 모든 작업 완료 가능 여부는 미확인이다. 생성 크레딧·공개 비용·DB/외부 서비스 비용·지역 미확인.",
+          "data": "요구사항·코드·프로젝트 정보 및 DB·외부 서비스 연결을 다룰 수 있다. 공개 URL은 외부 열람에 영향을 줄 수 있는 별도 작업이다. 가시 범위·보존 미확인.",
+          "aliases": "글로 웹 앱 만들기 앱 프로토타입 작동 미리보기 코드 차이"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a883213fb288191aa91f89a5db31f60": {
+      "roster_id": "plugin_asdk_app_6a883213fb288191aa91f89a5db31f60",
+      "name": "MagicPath",
+      "provider": "MagicPath",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a883213fb288191aa91f89a5db31f60?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1905_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/magicpath_2026-11-14.json",
+          "checked_on": "2026-11-14",
+          "scope": "Terra original same version retained"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_03_2026-12-09.json",
+          "index": 1,
+          "checked_on": "2026-12-09",
+          "scope": "same version prior body record"
+        }
+      ],
+      "provider_sources": [],
+      "existing_ui_guide": "legacyLocalized.MagicPath",
+      "locales": {
+        "ja": {
+          "description": "共有キャンバスでWebサイト、UI、ダッシュボードの対話型試作、レイアウト・テーマの比較、メモや要件からフロー図・ワイヤーフレーム・ユーザー導線を作り、チームのレビューリンクを案内。",
+          "conditions": "React UIの持込みやReact/TypeScriptの書出しはファイルにアクセスできるコーディング環境向けとの説明。試作やレビューリンクは本番公開とは別。料金・利用枠・地域は未確認。",
+          "data": "設計・素材・メモ・既存コードの入力、チーム保存・レビューリンク発行を分ける。リンク閲覧者・保持期間は未検証。",
+          "aliases": "UIプロトタイプ ワイヤーフレーム ユーザー導線 フロー図 デザイン比較"
+        },
+        "en": {
+          "description": "Create interactive website, UI and dashboard prototypes on a shared canvas; compare layouts and themes and turn notes or requirements into flowcharts, wireframes and user journeys. The card describes team review links.",
+          "conditions": "Importing existing React UI or exporting React/TypeScript is described for coding environments with file access. Prototyping and review links are distinct from production publishing. Prices, quotas and regions are unverified.",
+          "data": "Distinguish supplying designs, materials, notes and existing code from team storage and issuing review links. Link audience and retention are unverified.",
+          "aliases": "UI prototype wireframe user journey flowchart compare designs"
+        },
+        "eo": {
+          "description": "Kreu interagajn prototipojn de retejoj, UI kaj paneloj sur komuna kanvaso; komparu aranĝojn kaj temojn kaj transformu notojn aŭ postulojn en fludiagramojn, dratkadron kaj uzantovojojn. La karto priskribas teamajn reviziajn ligilojn.",
+          "conditions": "Importo de ekzistanta React-UI aŭ eksporto de React/TypeScript estas priskribitaj por kodmedio kun dosieraliro. Prototipado kaj reviziaj ligiloj diferencas de produkta publikigo. Prezoj, kvotoj kaj regionoj nekontrolitaj.",
+          "data": "Apartigu enigon de dezajnoj, materialoj, notoj kaj ekzistanta kodo de teama konservado kaj kreado de reviziaj ligiloj. Ligilaj spektantoj kaj konservado nekontrolitaj.",
+          "aliases": "UI-prototipo dratkadro uzantovojo fludiagramo kompari dezajnojn"
+        },
+        "fr": {
+          "description": "Crée des prototypes interactifs de sites, interfaces et tableaux de bord sur un canevas partagé ; compare dispositions et thèmes et transforme notes ou exigences en diagrammes, maquettes filaires et parcours utilisateur. La fiche décrit des liens de revue d'équipe.",
+          "conditions": "L'import d'une interface React existante ou l'export React/TypeScript sont décrits pour un environnement de code avec accès aux fichiers. Prototypes et liens de revue ne sont pas une publication en production. Tarifs, quotas et régions non vérifiés.",
+          "data": "Distinguer apport de designs, ressources, notes et code existant du stockage d'équipe et de la création de liens de revue. Audience des liens et conservation non vérifiées.",
+          "aliases": "prototype interface maquette filaire parcours utilisateur diagramme comparer designs"
+        },
+        "es": {
+          "description": "Crea prototipos interactivos de sitios, interfaces y paneles en un lienzo compartido; compara diseños y temas y transforma notas o requisitos en diagramas de flujo, wireframes y recorridos de usuario. La ficha describe enlaces de revisión de equipo.",
+          "conditions": "Importar una interfaz React existente o exportar React/TypeScript se describe para entornos de código con acceso a archivos. Prototipos y enlaces de revisión no equivalen a publicación en producción. Precios, cuotas y regiones sin verificar.",
+          "data": "Distinguir introducir diseños, materiales, notas y código existente de almacenar en equipo y emitir enlaces de revisión. Audiencia de enlaces y conservación sin verificar.",
+          "aliases": "prototipo interfaz wireframe recorrido de usuario diagrama de flujo comparar diseños"
+        },
+        "de": {
+          "description": "Erstellt interaktive Website-, UI- und Dashboard-Prototypen auf einer gemeinsamen Leinwand; vergleicht Layouts und Themen und macht aus Notizen oder Anforderungen Flussdiagramme, Wireframes und Nutzerpfade. Die Karte beschreibt Team-Review-Links.",
+          "conditions": "Import bestehender React-Oberflächen oder Export von React/TypeScript wird für Programmierumgebungen mit Dateizugriff beschrieben. Prototyping und Review-Links sind nicht gleich Produktivveröffentlichung. Preise, Kontingente und Regionen ungeprüft.",
+          "data": "Eingabe von Designs, Material, Notizen und vorhandenem Code von Teamspeicherung und Erstellen von Review-Links trennen. Zielgruppe der Links und Speicherung ungeprüft.",
+          "aliases": "UI-Prototyp Wireframe Nutzerpfad Flussdiagramm Designvergleich"
+        },
+        "pt": {
+          "description": "Cria protótipos interativos de sites, interfaces e dashboards numa tela partilhada; compara layouts e temas e transforma notas ou requisitos em fluxogramas, wireframes e percursos de utilizador. A ficha descreve ligações de revisão de equipa.",
+          "conditions": "Importar UI React existente ou exportar React/TypeScript é descrito para ambientes de código com acesso a ficheiros. Prototipagem e ligações de revisão são distintas de publicação em produção. Preços, quotas e regiões não verificados.",
+          "data": "Distinguir fornecer designs, materiais, notas e código existente de guardar na equipa e criar ligações de revisão. Público das ligações e retenção não verificados.",
+          "aliases": "protótipo UI wireframe percurso de utilizador fluxograma comparar designs"
+        },
+        "zh": {
+          "description": "在共享画布上制作网站、UI 和仪表盘的交互原型，比较布局和主题，并将笔记或需求转换为流程图、线框图和用户路径。卡片介绍团队评审链接。",
+          "conditions": "导入已有 React UI 或导出 React/TypeScript 的说明适用于可访问文件的编程环境。原型和评审链接与正式发布不同。价格、配额及地区未核实。",
+          "data": "输入设计、素材、笔记、代码，与团队存储和生成评审链接不同。链接访问者及保留未核实。",
+          "aliases": "UI原型 线框图 用户路径 流程图 比较设计"
+        },
+        "ko": {
+          "description": "공유 캔버스에서 웹사이트·UI·대시보드의 인터랙티브 프로토타입을 만들고 레이아웃·테마를 비교하며 메모·요구사항을 흐름도·와이어프레임·사용자 동선으로 변환한다. 팀 검토 링크를 안내한다.",
+          "conditions": "기존 React UI 가져오기나 React/TypeScript 내보내기는 파일 접근이 가능한 코딩 환경용 설명이다. 프로토타입과 검토 링크는 실제 서비스 공개와 별개다. 가격·한도·지역 미확인.",
+          "data": "디자인·소재·메모·기존 코드 입력과 팀 저장·검토 링크 발행은 구별한다. 링크 열람자와 보존 기간 미확인.",
+          "aliases": "UI 프로토타입 와이어프레임 사용자 동선 흐름도 디자인 비교"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "Plugin_b823126599908191973c3f6b7592b1c5": {
+      "roster_id": "Plugin_b823126599908191973c3f6b7592b1c5",
+      "name": "Metabase",
+      "provider": "Metabase",
+      "version": "0.1.5-6b3927081bed",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/Plugin_b823126599908191973c3f6b7592b1c5?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1905_2026-12-22.json",
+          "index": 2,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/metabase_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2500_2026-12-27.json",
+          "index": 6,
+          "checked_on": "2026-12-27",
+          "scope": "triage only"
+        }
+      ],
+      "provider_sources": [
+        "https://www.metabase.com/docs/latest/ai/mcp",
+        "https://www.metabase.com/docs/latest/embedding/introduction"
+      ],
+      "existing_ui_guide": "additionalLocalized.Metabase",
+      "locales": {
+        "ja": {
+          "description": "Metabaseの表、指標、フィールド値を調べ、クエリを実行する。カードにはインスタンス立上げ・ダッシュボード埋込みと読取・書込表示もある。",
+          "conditions": "提供元の一般MCP案内では既存利用者の権限と管理者機能制御、クエリ権限を区別する。起動・埋込み公開・書込みはクエリ条件とは別。エディション・料金・地域・容量・個別操作は未確認。",
+          "data": "会話内のグラフ表示と外部サイト埋込みは別。認証付き埋込み・公開リンクなどの経路があり、実際の閲覧者権限・データ共有・保持は未検証。",
+          "aliases": "Metabase表検索 指標調査 クエリ実行 フィールド値確認 ダッシュボード分析"
+        },
+        "en": {
+          "description": "Explore Metabase tables, metrics and field values and execute queries. The card also lists creating instances, dashboard embedding and read/write access.",
+          "conditions": "The provider's general MCP guidance distinguishes existing user permissions, administrator feature controls and query permissions. Instance setup, publishing embeds and writes differ from querying. Editions, prices, regions, capacity and specific operations are unverified.",
+          "data": "Charts in chat and embedding in an external website differ. Embedding may use authenticated or public-link routes; actual viewer permissions, sharing and retention are unverified.",
+          "aliases": "Metabase table search metrics research run queries inspect field values dashboard analysis"
+        },
+        "eo": {
+          "description": "Esploru tabelojn, metrikojn kaj kampovalorojn de Metabase kaj plenumu demandojn. La karto ankaŭ listigas starigon de instancoj, enmetadon de paneloj kaj legan/skriban aliron.",
+          "conditions": "La ĝenerala MCP-gvido de la provizanto distingas ekzistantajn uzantopermesojn, administran funkciokontrolon kaj demandopermesojn. Instancostarigo, publikigo de enmetaĵoj kaj skribado diferencas de demandado. Eldonoj, prezoj, regionoj, kapacito kaj individuaj agoj nekontrolitaj.",
+          "data": "Grafikaĵoj en babilejo diferencas de enmetado en ekstera retejo. Enmeto povas uzi aŭtentikigitajn aŭ publikajn ligilojn; efektivaj spektantopermesoj, kundivido kaj konservado nekontrolitaj.",
+          "aliases": "serĉi tabelojn Metabase esplori metrikojn plenumi demandojn kampovaloroj panela analizo"
+        },
+        "fr": {
+          "description": "Explore les tables, métriques et valeurs de champs Metabase et exécute des requêtes. La fiche mentionne aussi création d'instances, intégration de tableaux de bord et lecture/écriture.",
+          "conditions": "Le guide MCP général du fournisseur distingue les droits utilisateur existants, les contrôles de fonctions administrateur et les droits de requête. Configuration d'instance, publication d'intégrations et écritures diffèrent des requêtes. Éditions, tarifs, régions, capacité et opérations précises non vérifiés.",
+          "data": "Graphiques dans le chat et intégration dans un site externe sont distincts. L'intégration peut passer par authentification ou lien public ; droits réels des lecteurs, partage et conservation non vérifiés.",
+          "aliases": "rechercher tables Metabase analyser métriques exécuter requêtes valeurs de champs analyse tableau de bord"
+        },
+        "es": {
+          "description": "Explora tablas, métricas y valores de campos de Metabase y ejecuta consultas. La ficha también menciona crear instancias, insertar paneles y acceso de lectura/escritura.",
+          "conditions": "La guía MCP general del proveedor distingue permisos existentes, controles de funciones de administrador y permisos de consulta. Crear instancias, publicar inserciones y escribir difiere de consultar. Ediciones, precios, regiones, capacidad y operaciones concretas sin verificar.",
+          "data": "Los gráficos en el chat y la inserción en webs externas son distintos. La inserción puede usar autenticación o enlaces públicos; permisos reales de espectadores, intercambio y conservación sin verificar.",
+          "aliases": "buscar tablas Metabase investigar métricas ejecutar consultas valores de campos analizar panel"
+        },
+        "de": {
+          "description": "Untersucht Metabase-Tabellen, Kennzahlen und Feldwerte und führt Abfragen aus. Die Karte nennt auch Instanzeinrichtung, Dashboard-Einbettung und Lese-/Schreibzugriff.",
+          "conditions": "Der allgemeine MCP-Leitfaden des Anbieters unterscheidet bestehende Nutzerrechte, administrative Funktionssteuerung und Abfragerechte. Instanzeinrichtung, Veröffentlichung von Einbettungen und Schreibaktionen unterscheiden sich vom Abfragen. Editionen, Preise, Regionen, Kapazität und Einzelaktionen ungeprüft.",
+          "data": "Diagramme im Chat und Einbettung in externe Websites sind getrennt. Einbettungen können authentifizierte oder öffentliche Links verwenden; tatsächliche Betrachterrechte, Weitergabe und Speicherung ungeprüft.",
+          "aliases": "Metabase-Tabellensuche Kennzahlen recherchieren Abfragen ausführen Feldwerte prüfen Dashboardanalyse"
+        },
+        "pt": {
+          "description": "Explora tabelas, métricas e valores de campos no Metabase e executa consultas. A ficha também menciona criar instâncias, incorporar dashboards e acesso de leitura/escrita.",
+          "conditions": "O guia MCP geral distingue permissões existentes, controlo administrativo de funcionalidades e permissões de consulta. Criar instâncias, publicar incorporações e escrever difere de consultar. Edições, preços, regiões, capacidade e operações específicas não verificados.",
+          "data": "Gráficos no chat e incorporação em site externo são distintos. Pode haver incorporação autenticada ou ligação pública; permissões reais de visualização, partilha e retenção não verificadas.",
+          "aliases": "pesquisar tabelas Metabase investigar métricas executar consultas valores de campos análise dashboard"
+        },
+        "zh": {
+          "description": "探索 Metabase 表格、指标与字段值并执行查询。卡片还列出实例创建、仪表盘嵌入和读写访问。",
+          "conditions": "提供商一般 MCP 指南区分现有用户权限、管理员功能控制和查询权限。实例启动、嵌入发布和写入与执行查询不同。版本类型、价格、地区、容量及具体操作未核实。",
+          "data": "聊天内图表与外部网站嵌入不同。嵌入可能使用认证或公开链接；实际访问权限、共享与保留未核实。",
+          "aliases": "Metabase表搜索 指标调查 执行查询 字段值查看 仪表盘分析"
+        },
+        "ko": {
+          "description": "Metabase 표·지표·필드값을 조사하고 쿼리를 실행한다. 카드에는 인스턴스 시작, 대시보드 임베드 및 읽기·쓰기 표시도 있다.",
+          "conditions": "제공자의 일반 MCP 안내는 기존 사용자 권한·관리자 기능 제어·쿼리 권한을 구별한다. 인스턴스 설정·임베드 공개·쓰기와 쿼리는 별개다. 에디션·가격·지역·용량·개별 작업 미확인.",
+          "data": "채팅 내 그래프 표시와 외부 사이트 임베드는 다르다. 인증형·공개 링크 등의 경로가 있으며 실제 열람자 권한·데이터 공유·보존 미확인.",
+          "aliases": "Metabase 표 검색 지표 조사 쿼리 실행 필드값 확인 대시보드 분석"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69f8fe2bcac08191b6025acec161ce1e": {
+      "roster_id": "plugin_asdk_app_69f8fe2bcac08191b6025acec161ce1e",
+      "name": "Meticulate",
+      "provider": "Sales Armada, Inc.",
+      "version": "4.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f8fe2bcac08191b6025acec161ce1e?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1907_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/meticulate_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        }
+      ],
+      "provider_sources": [],
+      "existing_ui_guide": "additionalLocalized.Meticulate",
+      "locales": {
+        "ja": {
+          "description": "B2Bの営業候補企業・担当者を調査し、対象リストと営業計画・連絡順序を管理。送信下書きの確認・承認、送信実績参照、対象条件・文章編集、連絡先補足、変更前の試験を案内。",
+          "conditions": "下書き承認・調整の反映・実送信の条件や時刻は別。公開説明から有効化・自動送信の承認手順や権限を推定しない。アカウント契約・料金・利用枠・地域未確認。",
+          "data": "個人の連絡先、送信状態・履歴、営業リストと文章を扱う可能性。実際の共有先・保持期間・送信は未検証。",
+          "aliases": "B2B営業先調査 見込み客リスト 営業メール下書きレビュー 送信実績確認 営業計画"
+        },
+        "en": {
+          "description": "Research B2B prospects and contacts and manage target lists, outreach plans and sequences. The card describes reviewing and approving outbound drafts, viewing sending history, adjusting targets and messaging, enriching contacts and testing changes before applying them.",
+          "conditions": "Draft approval, applying adjustments and actual sending conditions or timing are distinct. The public description does not establish activation or automatic sending permissions and approval steps. Account terms, prices, quotas and regions are unverified.",
+          "data": "May handle personal contacts, sending status and history, sales lists and messaging. Actual recipients, retention and sending are unverified.",
+          "aliases": "B2B prospect research prospect lists outreach draft review sending history sales planning"
+        },
+        "eo": {
+          "description": "Esploru B2B-vendajn perspektivojn kaj kontaktojn kaj administru cellistojn, kontaktoplanojn kaj sinsekvojn. La karto priskribas revizion kaj aprobon de elsendaj malnetoj, rigardon de sendohistorio, ĝustigon de celoj kaj tekstoj, kompletigon de kontaktoj kaj testadon antaŭ apliko.",
+          "conditions": "Aprobo de malneto, apliko de ŝanĝoj kaj realaj sendokondiĉoj aŭ tempo estas apartaj. Publika priskribo ne pruvas permesojn aŭ aproboprocedojn por aktivigo aŭ aŭtomata sendado. Kontaj kondiĉoj, prezoj, kvotoj kaj regionoj nekontrolitaj.",
+          "data": "Povas trakti personajn kontaktojn, sendostaton kaj historion, vendolistojn kaj mesaĝtekstojn. Realaj ricevantoj, konservado kaj sendado nekontrolitaj.",
+          "aliases": "B2B-perspektiva esploro listoj de eblaj klientoj revizii kontakto-malnetojn sendohistorio venda planado"
+        },
+        "fr": {
+          "description": "Recherche prospects B2B et contacts ; gère listes cibles, plans et séquences de prospection. La fiche décrit la revue et validation des brouillons sortants, l'historique d'envoi, l'ajustement des cibles et messages, l'enrichissement des contacts et l'essai avant application.",
+          "conditions": "Validation du brouillon, application des ajustements et conditions ou horaires d'envoi réel sont distincts. La description publique n'établit pas les droits ni procédures d'activation ou d'envoi automatique. Conditions de compte, tarifs, quotas et régions non vérifiés.",
+          "data": "Peut traiter coordonnées personnelles, historique et état d'envoi, listes et textes commerciaux. Destinataires réels, conservation et envoi non vérifiés.",
+          "aliases": "recherche prospects B2B listes prospects revoir brouillons prospection historique envoi plan commercial"
+        },
+        "es": {
+          "description": "Investiga prospectos B2B y contactos y gestiona listas objetivo, planes y secuencias de contacto. La ficha describe revisar y aprobar borradores salientes, consultar historial de envíos, ajustar destinatarios y mensajes, enriquecer contactos y probar cambios antes de aplicarlos.",
+          "conditions": "Aprobar borradores, aplicar ajustes y las condiciones u horarios del envío efectivo son distintos. La descripción pública no establece derechos ni pasos de aprobación para activar o enviar automáticamente. Condiciones de cuenta, precios, cuotas y regiones sin verificar.",
+          "data": "Puede tratar contactos personales, estado e historial de envíos, listas y textos comerciales. Destinatarios reales, conservación y envío sin verificar.",
+          "aliases": "investigar prospectos B2B listas de prospectos revisar borradores comerciales historial de envíos planificación comercial"
+        },
+        "de": {
+          "description": "Recherchiert B2B-Interessenten und Kontakte und verwaltet Ziellisten, Vertriebspläne und Kontaktsequenzen. Die Karte beschreibt Prüfen und Freigeben ausgehender Entwürfe, Versandhistorie, Anpassung von Zielgruppen und Texten, Kontaktanreicherung und Tests vor Übernahme von Änderungen.",
+          "conditions": "Entwurfsfreigabe, Übernahme von Änderungen sowie tatsächliche Versandbedingungen oder -zeitpunkte sind getrennt. Die öffentliche Beschreibung belegt keine Rechte oder Freigabeschritte für Aktivierung oder automatischen Versand. Kontobedingungen, Preise, Kontingente und Regionen ungeprüft.",
+          "data": "Kann persönliche Kontaktdaten, Versandstatus und -historie, Vertriebslisten sowie Texte verarbeiten. Tatsächliche Empfänger, Speicherung und Versand ungeprüft.",
+          "aliases": "B2B-Interessenten recherchieren Interessentenlisten Vertriebsentwürfe prüfen Versandhistorie Vertriebsplanung"
+        },
+        "pt": {
+          "description": "Pesquisa potenciais clientes B2B e contactos e gere listas-alvo, planos e sequências de contacto. A ficha descreve rever e aprovar rascunhos de saída, consultar histórico de envios, ajustar alvos e mensagens, completar contactos e testar alterações antes de aplicar.",
+          "conditions": "Aprovar rascunho, aplicar ajustes e condições ou horários de envio efetivo são distintos. A descrição pública não comprova direitos nem etapas de aprovação para ativação ou envio automático. Condições da conta, preços, quotas e regiões não verificados.",
+          "data": "Pode tratar contactos pessoais, estado e histórico de envio, listas e textos comerciais. Destinatários reais, retenção e envio não verificados.",
+          "aliases": "pesquisar potenciais clientes B2B listas de oportunidades rever rascunhos comerciais histórico de envios plano comercial"
+        },
+        "zh": {
+          "description": "调查 B2B 销售目标公司和联系人，管理目标名单、外联计划及联系顺序。卡片介绍审查和批准外联草稿、查看发送历史、调整目标和文案、补充联系人信息、应用修改前测试。",
+          "conditions": "批准草稿、应用调整与实际发送条件或时间不同。公开说明不证明激活或自动发送的审批流程及权限。账户条件、价格、配额和地区未核实。",
+          "data": "可能处理个人联系方式、发送状态与历史、销售名单及文案。实际共享接收方、保留和发送未核实。",
+          "aliases": "B2B销售线索调查 潜在客户名单 外联草稿审查 发送历史 销售计划"
+        },
+        "ko": {
+          "description": "B2B 영업 후보 회사·담당자를 조사하고 대상 목록과 영업 계획·연락 순서를 관리한다. 발송 초안 검토·승인, 발송 이력 조회, 대상·문구 조정, 연락처 보완, 적용 전 테스트를 안내한다.",
+          "conditions": "초안 승인·조정 적용·실제 발송 조건이나 시각은 별개다. 공개 설명으로 활성화 또는 자동 발송 승인 절차와 권한을 추정하지 않는다. 계정 조건·가격·한도·지역 미확인.",
+          "data": "개인 연락처, 발송 상태·이력, 영업 목록·문구를 다룰 수 있다. 실제 공유 대상·보존 기간·발송 미확인.",
+          "aliases": "B2B 영업 대상 조사 잠재 고객 목록 영업 초안 검토 발송 이력 영업 계획"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "名簿57行目以降の未統合固定ID候補。"
+}
