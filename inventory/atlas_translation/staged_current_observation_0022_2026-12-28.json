@@ -1,0 +1,596 @@
+{
+  "schema_version": 1,
+  "batch": 22,
+  "created_at_jst": "2026-12-28T03:50:00+09:00",
+  "research_parent": "ea773eb15828d5e580dfc763f7e93027c4fbdf7b",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Source staging for current official fixed-ID observations associated with local/name-based historical roster candidates, without automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "現行の掲載ID別独立翻訳。旧画像IDとの同一性は未確定。既存本文確認を根拠とし、今回の本文再確認ではない。",
+    "Mailowsの本文別権限・10MB/10MiB差、Openline staging表記、Floadaの録音なしと文字60日、Cerberの組織権限と鍵/本文差、FilamentのNo agentsとoff-the-recordを区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6ac80a3a55e48191bd4e35433f405134": {
+      "observed_official_id": "plugin_asdk_app_6ac80a3a55e48191bd4e35433f405134",
+      "name": "Mailows",
+      "provider": "DW Technology LLC",
+      "version": "1.0.3",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac80a3a55e48191bd4e35433f405134",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2224_2026-12-25.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/mailows_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.3",
+          "provider": "DW Technology LLC"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2490_2026-12-26.json",
+          "index": 22,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.mailows.com/terms",
+        "https://www.mailows.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-mailows",
+        "name": "Mailows",
+        "position": 257,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "AI専用ドメインの受信箱、許可受信箱と本文なしメール一覧、個別本文・許可添付取得、送信用ファイル登録・送信、状態確認。",
+          "conditions": "本文閲覧別権限、一覧は未読維持・個別閲覧で既読。添付は所有者許可と検査、送信最大10ファイル/10MiB（方針10MB表記、差未検証）。毎送信確認、二要素確認の会員認可。一般個人メール連携は組織設定が必要で別。16歳未満対象外、価格不明。",
+          "data": "MCP方針は権限別、添付既定無効・一時リンク10分、アクセストークン24h/更新30日、操作監査365日・一般メッセージ記録90日、一時添付最大2h、バックアップ最大12か月。EU運営。学習・広告・売却なし、AI側保持別。",
+          "aliases": "AI専用メール,受信箱一覧,本文閲覧,添付ファイル,メール送信"
+        },
+        "en": {
+          "description": "AI-dedicated domain mailboxes, list authorized inboxes and messages without body, retrieve individual body and permitted attachments, register files for sending, send mail and check status.",
+          "conditions": "Separate permission to read body; listing preserves unread, individual reading marks read. Attachments need owner permission/scanning; sending up to 10 files/10MiB (policy says 10MB, difference untested). Confirm each send; account authorization with two-factor confirmation. General personal-mail integration needs org setup, separate. Under 16 excluded, price unknown.",
+          "data": "MCP policy: scoped rights, attachments off by default, temporary links 10 min, access token 24h/refresh 30d, audit logs 365d/general message records 90d, temporary attachments up to 2h, backups up to 12mo. EU operations. No training, ads or sale stated; AI-side retention separate.",
+          "aliases": "dedicated AI email,inbox list,read message,attachments,send email"
+        },
+        "eo": {
+          "description": "AI-dediĉitaj domajnaj retpoŝtkestoj, listigu rajtigitajn skatolojn kaj mesaĝojn sen korpo, akiru individuan korpon/permesitajn aldonaĵojn, registru sendajn dosierojn, sendu kaj kontrolu staton.",
+          "conditions": "Aparta korpolega permeso; listo ne ŝanĝas nelegitecon, individua lego markas legitan. Aldonaĵoj bezonas posedantan permeson/skanadon; ĝis 10 dosieroj/10MiB (politiko 10MB, diferenco neprovita). Konfirmu ĉiun sendon, konta rajtigo kun dufaktora konfirmo. Ĝenerala persona retpoŝta integriĝo bezonas organizan agordon, aparte. Sub 16 ekskludita, prezo nekonata.",
+          "data": "MCP-politiko: limigitaj rajtoj, aldonaĵoj defaŭlte malŝaltitaj, provizoraj ligiloj 10 min, alirĵetono 24h/refreŝiga 30t, aŭditregistroj 365t/ĝeneralaj mesaĝregistroj 90t, provizoraj aldonaĵoj ĝis 2h, sekurkopioj ĝis 12 monatoj. EU-operacioj. Neniu trejnado, reklamo aŭ vendo laŭ deklaro; AI-konservado aparte.",
+          "aliases": "dediĉita AI-retpoŝto,skatollisto,legi mesaĝon,aldonaĵoj,sendi retpoŝton"
+        },
+        "fr": {
+          "description": "Boîtes de domaine dédiées IA, liste boîtes autorisées/messages sans corps, récupérer corps individuel et pièces permises, enregistrer fichiers pour envoi, envoyer et vérifier statut.",
+          "conditions": "Permission distincte pour lire corps; liste conserve non-lu, lecture individuelle marque lu. Pièces avec autorisation propriétaire/scan; envoi max 10 fichiers/10MiB (politique 10MB, écart non testé). Confirmation chaque envoi, autorisation compte à deux facteurs. Intégration mail personnel générale nécessite réglage organisation séparé. Moins de 16 ans exclus, prix inconnu.",
+          "data": "Politique MCP droits limités, pièces désactivées par défaut, liens temporaires 10 min, jeton accès 24h/renouvellement 30j, audit 365j/messages généraux 90j, pièces temporaires ≤2h, sauvegardes ≤12 mois. UE. Pas d'entraînement, publicité, vente annoncés; rétention IA séparée.",
+          "aliases": "email IA dédié,liste boîtes,lire message,pièces jointes,envoyer email"
+        },
+        "es": {
+          "description": "Buzones de dominio dedicados IA, listar buzones autorizados y mensajes sin cuerpo, recuperar cuerpo individual/adjuntos permitidos, registrar archivos para envío, enviar y revisar estado.",
+          "conditions": "Permiso separado para leer cuerpo; lista conserva no leído, lectura individual marca leído. Adjuntos permiso dueño/escaneo; máx 10 archivos/10MiB (política 10MB, diferencia sin probar). Confirmar cada envío, autorización cuenta doble factor. Integración correo personal general requiere configuración org aparte. Menores de 16 excluidos, precio desconocido.",
+          "data": "Política MCP permisos acotados, adjuntos apagados por defecto, enlaces temporales 10 min, token acceso 24h/renovación 30d, auditoría 365d/registros mensajes 90d, adjuntos temporales hasta 2h, copias hasta 12 meses. UE. Declara sin entrenamiento/publicidad/venta; retención IA aparte.",
+          "aliases": "correo IA dedicado,lista buzones,leer mensaje,adjuntos,enviar correo"
+        },
+        "de": {
+          "description": "KI-eigene Domain-Postfächer, autorisierte Postfächer/Nachrichten ohne Text auflisten, Einzeltext/erlaubte Anhänge abrufen, Versanddateien registrieren, senden und Status prüfen.",
+          "conditions": "Textlesen separates Recht; Liste lässt ungelesen, Einzelabruf markiert gelesen. Anhänge Eigentümerfreigabe/Scan; Versand max 10 Dateien/10MiB (Richtlinie 10MB, Unterschied ungeprüft). Jeden Versand bestätigen, Kontoautorisierung mit Zwei-Faktor-Bestätigung. Allgemeine persönliche Mailintegration braucht Org-Setup, separat. Unter 16 ausgeschlossen, Preis unbekannt.",
+          "data": "MCP-Richtlinie begrenzte Rechte, Anhänge standardmäßig aus, temporäre Links 10 Min., Zugriffstoken 24h/Refresh 30 Tage, Auditlogs 365 Tage/allgemeine Nachrichtenlogs 90 Tage, temporäre Anhänge bis 2h, Backups bis 12 Monate. EU-Betrieb. Laut Angaben kein Training/Werbung/Verkauf; KI-Aufbewahrung separat.",
+          "aliases": "KI-Mail,Postfachliste,Nachricht lesen,Anhänge,Mail senden"
+        },
+        "pt": {
+          "description": "Caixas em domínio dedicado IA, listar caixas autorizadas e mensagens sem corpo, recuperar corpo individual/anexos permitidos, cadastrar arquivos para envio, enviar e consultar status.",
+          "conditions": "Permissão separada para ler corpo; lista mantém não lido, leitura individual marca lido. Anexos exigem autorização dono/varredura; envio até 10 arquivos/10MiB (política 10MB, diferença não testada). Confirmar cada envio, autorização conta em dois fatores. Integração email pessoal geral exige configuração org separada. Menores de 16 excluídos, preço desconhecido.",
+          "data": "Política MCP direitos delimitados, anexos desativados por padrão, links temporários 10 min, token acesso 24h/renovação 30d, auditoria 365d/registros gerais 90d, anexos temporários até 2h, backups até 12 meses. Operação UE. Sem treino/publicidade/venda declarados; retenção IA separada.",
+          "aliases": "email IA dedicado,lista caixas,ler mensagem,anexos,enviar email"
+        },
+        "zh": {
+          "description": "AI专用域邮箱，列获准邮箱及无正文邮件列表，取单封正文授权附件，登记发送文件、发信及查状态。",
+          "conditions": "读正文独立权限，列表保持未读、单封读取标已读。附件需所有者许可扫描，发送最多10文件/10MiB（政策10MB，差异未测试）。每次发送确认，账户双因素授权。通用个人邮箱集成需组织设置另计。16岁以下不适用，价格未知。",
+          "data": "MCP政策权限限定，附件默认禁用，临时链接10分钟，访问令牌24小时/刷新30天，操作审计365天/一般消息记录90天，临时附件最多2小时，备份最多12个月。欧盟运营，称不训练不广告不出售；AI保留另计。",
+          "aliases": "AI专用邮箱,邮箱列表,读取正文,附件,发送邮件"
+        },
+        "ko": {
+          "description": "AI 전용 도메인 메일함, 허용 메일함 및 본문 없는 목록, 개별 본문·허용 첨부 조회, 발송 파일 등록·전송·상태 확인.",
+          "conditions": "본문 읽기 별도 권한, 목록은 미읽음 유지·개별 열람 읽음 표시. 첨부 소유자 허가/검사, 발송 최대 10파일/10MiB(정책 10MB 차이 미시험). 매 전송 확인, 2단계 확인 계정 승인. 일반 개인 메일 연동은 조직 설정 필요 별도. 16세 미만 제외, 가격 미확인.",
+          "data": "MCP 정책 권한 범위, 첨부 기본 비활성, 임시 링크 10분, 접근 토큰 24h/갱신 30일, 작업 감사 365일·일반 메시지 기록 90일, 임시 첨부 최대 2h, 백업 최대 12개월. EU 운영. 학습·광고·판매 없음 설명, AI 보관 별도.",
+          "aliases": "AI 전용 이메일,메일함 목록,본문 열람,첨부 파일,메일 발송"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ad8aa2e503c8191979de976fe7d78b7": {
+      "observed_official_id": "plugin_asdk_app_6ad8aa2e503c8191979de976fe7d78b7",
+      "name": "Openline",
+      "provider": "Scalar Field",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad8aa2e503c8191979de976fe7d78b7",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2224_2026-12-25.json",
+          "index": 5,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/openline_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Scalar Field"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2489_2026-12-26.json",
+          "index": 3,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://staging.openline.scalarfield.io/terms",
+        "https://staging.openline.scalarfield.io/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-openline",
+        "name": "Openline",
+        "position": 261,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "提供元専用受信箱・米国番号でメール/SMS送受信、電話発信・確認。",
+          "conditions": "本人接続先の受信箱・番号のみ。第三者受信箱、無許可大量送信、会話内サインインコード受付不可。URLはstaging表記、稼働環境・地域・料金・番号要件未確認。",
+          "data": "規約/方針リンク本文取得不可。通信・録音・SMS・本文の保持共有不明。関連チャット・メモリ共有可能性。",
+          "aliases": "専用メール,米国電話番号,SMS送受信,電話発信"
+        },
+        "en": {
+          "description": "Provider-issued inbox and US number for email/SMS sending and receiving, phone calls and checks.",
+          "conditions": "Only user's connected inbox and number. No third-party inbox, unauthorized bulk sends or receiving sign-in codes in conversation. URL marked staging; operating environment, regions, prices and number requirements unknown.",
+          "data": "Terms/privacy text inaccessible. Communication/recording/SMS/body retention and sharing unknown. Relevant chat/memory may be shared.",
+          "aliases": "dedicated email,US phone number,SMS send receive,phone calls"
+        },
+        "eo": {
+          "description": "Provizanta retpoŝtkesto kaj usona numero por sendi/ricevi retpoŝton/SMS, telefoni kaj kontroli.",
+          "conditions": "Nur propra konektita skatolo/numero. Neniu triaparta skatolo, neaŭtorizita amassendo aŭ ricevo de ensalutkodoj en konversacio. URL markita staging; medio/regionoj/prezo/numerpostuloj nekonataj.",
+          "data": "Kondiĉa/privateca teksto ne akirebla. Komunikado/registrado/SMS/korpa konservado kaj kundivido nekonataj. Rilata babilejo/memoro povas esti dividitaj.",
+          "aliases": "dediĉita retpoŝto,usona telefonnumero,SMS sendo/ricevo,telefonvokoj"
+        },
+        "fr": {
+          "description": "Boîte et numéro US fournis pour envoi/réception email/SMS et appels/consultation.",
+          "conditions": "Seulement boîte et numéro connectés propres. Pas boîte tierce, envoi massif non autorisé ni codes connexion dans chat. URL marquée staging; environnement, régions, prix et exigences numéro inconnus.",
+          "data": "Textes conditions/confidentialité inaccessibles. Rétention/partage communications/enregistrements/SMS/corps inconnus. Chats/mémoire pertinents partageables.",
+          "aliases": "email dédié,numéro américain,SMS envoi réception,appels"
+        },
+        "es": {
+          "description": "Buzón y número EE. UU. del proveedor para enviar/recibir correo/SMS y llamar/consultar.",
+          "conditions": "Solo buzón y número propios conectados. Sin buzones ajenos, envíos masivos no autorizados ni códigos de sesión en conversación. URL staging; entorno, regiones, precios y requisitos número desconocidos.",
+          "data": "Textos términos/privacidad inaccesibles. Retención/compartición comunicaciones/grabaciones/SMS/cuerpo desconocidas. Chat/memoria pertinentes pueden compartirse.",
+          "aliases": "correo dedicado,número EE. UU.,SMS envío recepción,llamadas"
+        },
+        "de": {
+          "description": "Anbieterpostfach und US-Nummer für Mail/SMS senden/empfangen und Anrufe/Abfrage.",
+          "conditions": "Nur eigenes verbundenes Postfach/Nummer. Keine Drittpostfächer, unautorisierte Massenversände oder Login-Codes im Gespräch. URL mit staging; Betriebsumgebung, Regionen, Preise und Nummeranforderungen unbekannt.",
+          "data": "Bedingungen/Datenschutztext nicht abrufbar. Kommunikations-/Aufzeichnungs-/SMS-/Textaufbewahrung und Weitergabe unbekannt. Relevanter Chat/Speicher teilbar.",
+          "aliases": "eigenes Mailpostfach,US-Telefonnummer,SMS senden empfangen,Anrufe"
+        },
+        "pt": {
+          "description": "Caixa e número EUA fornecidos para enviar/receber email/SMS e chamadas/consulta.",
+          "conditions": "Só caixa e número próprios conectados. Sem caixas de terceiros, envio em massa sem autorização ou códigos login na conversa. URL staging; ambiente, regiões, preços e requisitos número desconhecidos.",
+          "data": "Textos termos/privacidade inacessíveis. Retenção/compartilhamento comunicação/gravações/SMS/corpo desconhecidos. Chats/memória relevantes compartilháveis.",
+          "aliases": "email dedicado,número EUA,SMS envio recebimento,chamadas"
+        },
+        "zh": {
+          "description": "提供商专用邮箱及美国号码，邮件SMS收发、拨电话及查询。",
+          "conditions": "仅本人连接邮箱号码。不含第三方邮箱、未授权群发或在聊天接收登录码。URL标staging，运行环境地区价格号码要求未知。",
+          "data": "条款隐私正文未取得。通信录音SMS正文保留共享未知。可能共享相关聊天记忆。",
+          "aliases": "专用邮箱,美国电话号码,短信收发,拨打电话"
+        },
+        "ko": {
+          "description": "제공사 전용 메일함·미국 번호 이메일/SMS 송수신, 전화 발신·확인.",
+          "conditions": "본인 연결 메일함·번호만. 타인 메일함, 무허가 대량 발송, 대화 내 로그인 코드 수신 제외. URL staging 표기, 운영 환경·지역·가격·번호 요건 미확인.",
+          "data": "약관·정책 본문 미취득. 통신·녹음·SMS·본문 보관/공유 미확인. 관련 채팅·메모리 공유 가능.",
+          "aliases": "전용 이메일,미국 전화번호,SMS 송수신,전화 발신"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6adc08a3a360819189ba3d18b774ab58": {
+      "observed_official_id": "plugin_asdk_app_6adc08a3a360819189ba3d18b774ab58",
+      "name": "Floada Answer",
+      "provider": "Floada (684375 N.B. Inc.)",
+      "version": "1.0.2",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6adc08a3a360819189ba3d18b774ab58",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2225_2026-12-25.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/floada-answer_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.2",
+          "provider": "Floada (684375 N.B. Inc.)"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2490_2026-12-26.json",
+          "index": 10,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://answer.floada.ca/terms",
+        "https://answer.floada.ca/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-floada-answer",
+        "name": "Floada Answer",
+        "position": 262,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "専用回線で認可連絡先への電話代行、業務連絡・予約/注文確認、結果・文字起こし、SMS送受信・履歴。",
+          "conditions": "Floada会員、18歳以上、許可先限定、時間/枠制限、拒否後自動再試行なし。緊急不可、規制業務健康/法/金融情報は書面許可なし不可。決済・資格情報授受不可。一般月額更新・分数/SMS繰越なし・補充別、額不明。",
+          "data": "一般方針は音声ファイル非録音、実時間音声を通信・AI処理先へ、文字/報告/SMS60日、通話時刻費用等会員期間、メモ等利用中、国外処理あり。スタッフ閲覧は運用ログ中心、障害・本人依頼等例外。外部AI共有別。",
+          "aliases": "電話代行,予約確認,業務電話,SMS送受信,通話文字起こし"
+        },
+        "en": {
+          "description": "Call authorized contacts from dedicated phone line for business communication, reservation/order checks, outcomes and transcripts; SMS send/receive and call history.",
+          "conditions": "Floada account, age 18+, approved contacts, time/quota constraints, no auto-retry after refusal. No emergency use; regulated health/legal/financial data requires written permission. No payments or credential exchange. General monthly renewal, minutes/SMS no rollover, top-ups separate. Price unknown.",
+          "data": "General policy: no audio-file recording, live audio to telecom/AI processors, transcripts/reports/SMS 60 days, call times/costs account lifetime, notes during use, overseas processing. Staff access mainly operational logs with incident/user-request exceptions. External AI sharing separate.",
+          "aliases": "phone assistance,reservation checks,business calls,SMS send receive,call transcripts"
+        },
+        "eo": {
+          "description": "Voku rajtigitajn kontaktojn per dediĉita linio por komerca komunikado, rezerv-/mendokontroloj, rezultoj kaj transskribaĵoj; SMS sendo/ricevo kaj vokhistorio.",
+          "conditions": "Floada-konto, 18+, aprobitaj kontaktoj, tempo/kvotlimoj, neniu aŭtomata reprovo post rifuzo. Ne krizuzo; reguligitaj sanaj/juraj/financaj datumoj bezonas skriban permeson. Neniu pago aŭ akreditaĵinterŝanĝo. Ĝenerala monata renovigo, minutoj/SMS ne transiras, replenigo aparte. Prezo nekonata.",
+          "data": "Ĝenerala politiko: neniu sondosiera registrado, viva sono al telekom/AI-traktantoj, tekstoj/raportoj/SMS 60 tagoj, tempo/kosto dum kontovivo, notoj dum uzo, eksterlanda traktado. Staba aliro ĉefe operaciaj registroj kun incidentaj/uzantpetaj esceptoj. Ekstera AI-kundivido aparte.",
+          "aliases": "telefonhelpo,rezervkontrolo,komercaj vokoj,SMS sendo ricevo,voktransskribo"
+        },
+        "fr": {
+          "description": "Appels aux contacts autorisés depuis ligne dédiée pour communication pro, vérifications réservation/commande, résultats/transcriptions; envoi/réception SMS et historique.",
+          "conditions": "Compte Floada, 18+, contacts approuvés, limites horaires/quota, pas de réessai auto après refus. Pas urgence; données santé/juridique/finance réglementées nécessitent permission écrite. Pas paiement ni échange identifiants. Renouvellement mensuel, minutes/SMS non reportés, recharges séparées, prix inconnu.",
+          "data": "Politique générale: pas d'enregistrement fichier audio, audio temps réel aux télécom/IA, textes/rapports/SMS 60j, horaires/coûts pendant compte, notes durant usage, traitement étranger. Personnel surtout logs opérationnels, exceptions incident/demande utilisateur. Partage IA externe distinct.",
+          "aliases": "assistance appels,vérifier réservation,appels pro,SMS,transcriptions"
+        },
+        "es": {
+          "description": "Llamar a contactos autorizados desde línea dedicada para comunicación empresarial, verificar reservas/pedidos, resultados/transcripciones; SMS envío/recepción e historial.",
+          "conditions": "Cuenta Floada, 18+, contactos aprobados, límites horario/cuota, sin reintento automático tras rechazo. No emergencias; datos regulados salud/legal/finanzas exigen permiso escrito. Sin pagos ni intercambio credenciales. Renovación mensual, minutos/SMS sin acumular, recargas aparte, precio desconocido.",
+          "data": "Política general: no grabación archivo audio, audio en vivo a telecom/IA, textos/informes/SMS 60d, horario/costes durante cuenta, notas durante uso, tratamiento extranjero. Personal principalmente logs, excepciones incidente/petición usuario. IA externa aparte.",
+          "aliases": "asistencia telefónica,verificar reserva,llamadas empresa,SMS,transcripciones"
+        },
+        "de": {
+          "description": "Autorisierte Kontakte über eigene Leitung für Geschäftskommunikation, Reservierungs-/Bestellprüfung anrufen, Ergebnisse/Transkripte; SMS senden/empfangen und Anrufverlauf.",
+          "conditions": "Floada-Konto, 18+, genehmigte Kontakte, Zeit/Quotenlimits, kein Autoneuversuch nach Ablehnung. Keine Notfälle; regulierte Gesundheits-/Rechts-/Finanzdaten schriftliche Erlaubnis. Keine Zahlungen/Zugangsdaten. Monatsverlängerung, Minuten/SMS nicht übertragbar, Aufladung separat, Preis unbekannt.",
+          "data": "Allgemeine Richtlinie: keine Audiodateiaufzeichnung, Live-Audio an Telekom/KI, Texte/Berichte/SMS 60 Tage, Zeiten/Kosten während Konto, Notizen während Nutzung, Auslandsverarbeitung. Personal v.a. Betriebslogs, Ausnahmen Störung/Nutzerwunsch. Externe KI getrennt.",
+          "aliases": "Telefonassistenz,Reservierungsprüfung,Geschäftsanrufe,SMS,Anruftranskripte"
+        },
+        "pt": {
+          "description": "Ligar a contatos autorizados por linha dedicada para comunicação profissional, verificar reservas/pedidos, resultados/transcrições; SMS e histórico.",
+          "conditions": "Conta Floada, 18+, contatos aprovados, horário/cotas, sem nova tentativa automática após recusa. Não emergências; dados regulados saúde/jurídico/financeiro exigem autorização escrita. Sem pagamentos/troca credenciais. Renovação mensal, minutos/SMS não acumulam, recarga separada, preço desconhecido.",
+          "data": "Política geral: sem gravação arquivo áudio, áudio ao vivo a telecom/IA, texto/relatórios/SMS 60d, horários/custos durante conta, notas durante uso, processamento exterior. Equipe principalmente logs, exceções incidente/pedido usuário. IA externa separada.",
+          "aliases": "assistência telefônica,verificar reserva,chamadas empresa,SMS,transcrições"
+        },
+        "zh": {
+          "description": "专用线路代拨授权联系人，业务联络预订订单确认、结果转录，短信收发历史。",
+          "conditions": "Floada账户18岁以上，限许可联系人和时间额度，拒绝后不自动重试。非紧急，受监管医疗法律金融数据需书面许可。不支付或交换凭据。通用月续订分钟短信不结转，补充另计，价格未知。",
+          "data": "通用政策不录音频文件，实时语音给通信AI处理方，文本报告短信60天，通话时间费用账户期间，笔记使用期间，可能跨境。员工主要操作日志，故障用户请求例外。外部AI另计。",
+          "aliases": "电话代办,预订确认,业务电话,短信收发,通话转录"
+        },
+        "ko": {
+          "description": "전용 회선 승인 연락처 전화 대행, 업무 연락·예약/주문 확인·결과 전사, SMS 송수신·통화 기록.",
+          "conditions": "Floada 계정 18세 이상, 승인된 연락처 및 시간/한도, 거부 후 자동 재시도 없음. 긴급 불가, 규제 의료·법·금융 데이터 서면 허가 필요. 결제·인증정보 교환 불가. 일반 월 갱신, 분수/SMS 이월 없음, 충전 별도, 가격 미확인.",
+          "data": "일반 정책 음성 파일 미녹음, 실시간 음성 통신·AI 처리사, 문자/보고/SMS 60일, 통화 시각/비용 계정 기간, 메모 이용 중, 국외 처리 가능. 직원 주로 운영 로그, 장애·사용자 요청 예외. 외부 AI 공유 별도.",
+          "aliases": "전화 대행,예약 확인,업무 전화,SMS 송수신,통화 전사"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ad71626fa808191b7bf822ee80f491a": {
+      "observed_official_id": "plugin_asdk_app_6ad71626fa808191b7bf822ee80f491a",
+      "name": "Cerber",
+      "provider": "Cerber",
+      "version": "1.0.3",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad71626fa808191b7bf822ee80f491a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2225_2026-12-25.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/cerber_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.3",
+          "provider": "Cerber"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2491_2026-12-26.json",
+          "index": 10,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://tgcerber.com/archive/terms",
+        "https://tgcerber.com/archive/privacy",
+        "https://getcerber.com/docs/chatgpt"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-cerber",
+        "name": "Cerber",
+        "position": 263,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "企業の許可済み業務Telegram/WhatsAppアーカイブ閲覧検索、ファイル・履歴、組織管理情報、個別認可の業務チャット管理。",
+          "conditions": "組織管理者許可と本人役割、既定読取。書込・管理・安全・削除別権限、Telegram/WhatsApp差。適法権限・同意・第三者保護必要、私的チャット対象外との説明。18歳以上、一般有料自動更新、価格不明。",
+          "data": "MCP方針はアーカイブ鍵をサーバーで接続単位暗号化保持、解除削除、鍵自体AI非送信。認可アーカイブ・ファイル・操作記録をAIへ返し、全操作組織管理者向け記録。端末内別モードと区別。従業員会話権限・機密性未検証。",
+          "aliases": "業務チャット保管検索,組織アーカイブ,業務履歴"
+        },
+        "en": {
+          "description": "Read/search authorized enterprise Telegram/WhatsApp work archives, files/history and organization information; individually authorized work-chat management.",
+          "conditions": "Org administrator permission and user role, read-only default. Separate rights for write/admin/security/deletion, Telegram/WhatsApp differences. Lawful authority, consent and third-party protection required; private chats described as excluded. Age 18+, general paid auto-renewal, price unknown.",
+          "data": "MCP policy says archive key encrypted on server per connection, deleted on disconnect, key itself not sent to AI. Authorized archives/files/action records returned to AI, all actions logged for org admin. Separate on-device mode. Employee-chat rights/confidentiality unverified.",
+          "aliases": "work chat archive search,organization archive,business history"
+        },
+        "eo": {
+          "description": "Legu/serĉu rajtigitajn entreprenajn Telegram/WhatsApp-laborarkivojn, dosierojn/historion kaj organizinformojn; individue rajtigita laborbabila administrado.",
+          "conditions": "Organiza administranta permeso kaj uzanta rolo, defaŭlte nurlego. Apartaj rajtoj por skribo/admin/sekureco/forigo, Telegram/WhatsApp diferencoj. Laŭleĝa rajto, konsento kaj triaparta protekto necesas; privataj babiloj laŭdire ekskluditaj. 18+, ĝenerala pagata aŭtorenovigo, prezo nekonata.",
+          "data": "MCP-politiko: arkiva ŝlosilo ĉifrite servile laŭ konekto, forigita ĉe malkonekto, ŝlosilo mem ne al AI. Rajtigitaj arkivoj/dosieroj/agoregistroj redonataj al AI, ĉiuj agoj registrataj por organiza admin. Aparta aparata reĝimo. Dungitaj babilrajtoj/konfidenco nekonfirmitaj.",
+          "aliases": "laborbabila arkivserĉo,organiza arkivo,komerca historio"
+        },
+        "fr": {
+          "description": "Lire/rechercher archives professionnelles Telegram/WhatsApp autorisées, fichiers/historique et infos organisation; gestion chats pro avec autorisation individuelle.",
+          "conditions": "Permission admin organisation et rôle utilisateur, lecture par défaut. Droits distincts écriture/admin/sécurité/suppression, différences Telegram/WhatsApp. Autorité légale, consentement et protection tiers requis; chats privés annoncés exclus. 18+, abonnement général renouvelable, prix inconnu.",
+          "data": "Politique MCP: clé archive chiffrée serveur par connexion, supprimée déconnexion, clé elle-même non transmise IA. Archives/fichiers/logs autorisés renvoyés à IA, toutes actions journalisées pour admin org. Mode appareil distinct. Droits/confidentialité employés non vérifiés.",
+          "aliases": "recherche archives chat pro,archives organisation,historique professionnel"
+        },
+        "es": {
+          "description": "Leer/buscar archivos de chats laborales Telegram/WhatsApp autorizados, documentos/historial e información organización; gestionar chat laboral con autorización individual.",
+          "conditions": "Permiso administrador y rol usuario, lectura por defecto. Derechos separados escritura/admin/seguridad/borrado, diferencias Telegram/WhatsApp. Autoridad legal, consentimiento y protección terceros; chats privados excluidos según ficha. 18+, pago general renovable, precio desconocido.",
+          "data": "Política MCP clave archivo cifrada en servidor por conexión, borrada al desconectar, clave no enviada a IA. Archivos/documentos/logs autorizados a IA, acciones registradas para admin org. Modo dispositivo separado. Derechos/confidencialidad empleados sin verificar.",
+          "aliases": "buscar archivo chat trabajo,archivo organización,historial laboral"
+        },
+        "de": {
+          "description": "Autorisierte geschäftliche Telegram-/WhatsApp-Archive lesen/suchen, Dateien/Verlauf und Organisationsinfos; individuell autorisierte Arbeitschat-Verwaltung.",
+          "conditions": "Organisationsadmin-Erlaubnis und Nutzerrolle, standardmäßig Lesen. Separate Schreib-/Admin-/Sicherheits-/Löschrechte, Telegram/WhatsApp unterschiedlich. Rechtmäßige Befugnis, Einwilligung und Drittschutz nötig; private Chats laut Angaben ausgeschlossen. 18+, allgemeines Bezahlabo mit Autoerneuerung, Preis unbekannt.",
+          "data": "MCP-Richtlinie Archivschlüssel je Verbindung verschlüsselt auf Server, beim Trennen gelöscht, Schlüssel selbst nicht an KI. Autorisierte Archive/Dateien/Aktionslogs an KI, alle Aktionen für Org-Admin protokolliert. Gerätemodus separat. Mitarbeiterchat-Rechte/Vertraulichkeit ungeprüft.",
+          "aliases": "Arbeitschat-Archivsuche,Organisationsarchiv,Geschäftsverlauf"
+        },
+        "pt": {
+          "description": "Ler/buscar arquivos de chats profissionais Telegram/WhatsApp autorizados, arquivos/histórico e informações organização; gestão de chats com autorização individual.",
+          "conditions": "Permissão admin organização e função usuário, leitura padrão. Direitos distintos escrita/admin/segurança/exclusão, diferenças Telegram/WhatsApp. Autoridade legal, consentimento e proteção terceiros; chats privados excluídos segundo ficha. 18+, assinatura paga renovável, preço desconhecido.",
+          "data": "Política MCP chave arquivo criptografada no servidor por conexão, excluída na desconexão, chave não enviada à IA. Arquivos/documentos/logs autorizados à IA, todas ações registradas para admin org. Modo dispositivo separado. Direitos/confidencialidade funcionários não verificados.",
+          "aliases": "buscar arquivo chat trabalho,arquivo organização,histórico profissional"
+        },
+        "zh": {
+          "description": "查看搜索企业授权工作Telegram/WhatsApp归档、文件历史及组织信息，单独授权管理工作聊天。",
+          "conditions": "组织管理员许可及角色，默认只读。写管理安全删除权限独立，Telegram/WhatsApp有差。需合法权限同意第三方保护，说明不含私聊。18岁以上，通用付费续订，价格未知。",
+          "data": "MCP政策归档密钥按连接加密存服务器，断开删除，密钥不传AI。授权归档文件操作记录返回AI，所有操作供组织管理员记录。与设备内模式区分。员工会话权限保密性未核实。",
+          "aliases": "工作聊天归档搜索,组织归档,业务历史"
+        },
+        "ko": {
+          "description": "기업 승인 업무 Telegram/WhatsApp 아카이브 열람·검색, 파일·기록 및 조직 정보, 개별 승인 업무 채팅 관리.",
+          "conditions": "조직 관리자 허가·사용자 역할, 기본 읽기. 쓰기·관리·안전·삭제 별도 권한, Telegram/WhatsApp 차이. 적법 권한·동의·제3자 보호 필요, 사적 채팅 제외 설명. 18세 이상, 일반 유료 자동 갱신, 가격 미확인.",
+          "data": "MCP 정책 아카이브 키 연결별 서버 암호화 보관, 해제 시 삭제, 키 자체 AI 미전송. 승인 아카이브·파일·작업 기록 AI 반환, 모든 작업 조직 관리자용 기록. 기기 내 별도 모드 구분. 직원 대화 권한·기밀성 미검증.",
+          "aliases": "업무 채팅 아카이브 검색,조직 기록,업무 기록"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ad00c452e3c81918750512ef36c2d8b": {
+      "observed_official_id": "plugin_asdk_app_6ad00c452e3c81918750512ef36c2d8b",
+      "name": "Filament",
+      "provider": "Filament",
+      "version": "0.1.13",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad00c452e3c81918750512ef36c2d8b",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2225_2026-12-25.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/filament_2026-12-08.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-12-08",
+          "version": "0.1.11",
+          "provider": "Filament"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2489_2026-12-26.json",
+          "index": 9,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://filament.dm/terms",
+        "https://filament.dm/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-filament",
+        "name": "Filament",
+        "position": 264,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "AI用アカウントで人・他AIと共同作業、会話閲覧検索、メッセージ送信、スレッド返信。",
+          "conditions": "0.1.13（旧0.1.11）。OAuth認可エージェント権限・チャネル参加規則。料金・具体範囲不明。",
+          "data": "一般方針：参加AIは参加前履歴を読める場合、未参加AIも参加者の閲覧権限経由で取得可。No agentsは参加防止のみ、off-the-recordのメッセージはE2EでAI対象外との説明（通報別）。Filament学習不使用と別AI保持/学習別。必要期間保持、既共有分削除不能。",
+          "aliases": "AI共同作業,チームチャット,エージェント間連絡,スレッド返信"
+        },
+        "en": {
+          "description": "AI accounts collaborate with people and other AI, read/search conversations, send messages and reply in threads.",
+          "conditions": "0.1.13 (was 0.1.11). OAuth-authorized agent rights and channel participation rules. Price and exact scope unknown.",
+          "data": "General policy: joining AI may read pre-join history; nonjoining AI may obtain via participant's read rights. No agents only prevents joining; off-the-record messages described as E2E and excluded from AI (reports separate). Filament no training distinct from external AI retention/training. Retain as needed; already shared data cannot be deleted from recipients.",
+          "aliases": "AI collaboration,team chat,agent communication,thread replies"
+        },
+        "eo": {
+          "description": "AI-kontoj kunlaboras kun homoj kaj aliaj AI, legas/serĉas konversaciojn, sendas mesaĝojn kaj respondas en fadenoj.",
+          "conditions": "0.1.13 (antaŭe 0.1.11). OAuth-rajtigitaj agentrajtoj kaj kanalaj partoprenreguloj. Prezo kaj preciza amplekso nekonataj.",
+          "data": "Ĝenerala politiko: aliĝanta AI povas legi antaŭan historion; nealiĝanta AI povas akiri per legrajto de partoprenanto. No agents nur malhelpas aliĝon; off-the-record mesaĝoj laŭdire E2E kaj ekster AI (raportoj aparte). Filament ne trejnas aparta de ekstera AI-konservo/trejnado. Konservado laŭ bezono; jam dividita neforigebla de ricevantoj.",
+          "aliases": "AI-kunlaboro,teambabilejo,agentkomunikado,fadenrespondoj"
+        },
+        "fr": {
+          "description": "Comptes IA collaborent avec humains/autres IA, lire/rechercher conversations, envoyer messages et répondre aux fils.",
+          "conditions": "0.1.13 (avant 0.1.11). Droits de l'agent OAuth et règles de participation aux canaux. Prix/portée précise inconnus.",
+          "data": "Politique générale: IA participante peut lire historique antérieur; IA non participante peut obtenir via droits du participant. No agents empêche seulement participation; off-the-record annoncé E2E hors IA (signalements séparés). Pas d'entraînement Filament distinct de rétention/entraînement IA externe. Rétention selon besoin; données déjà partagées non effaçables des destinataires.",
+          "aliases": "collaboration IA,chat équipe,communication agents,répondre fils"
+        },
+        "es": {
+          "description": "Cuentas IA colaboran con personas y otras IA, leer/buscar conversaciones, enviar mensajes y responder hilos.",
+          "conditions": "0.1.13 (antes 0.1.11). Derechos agente OAuth y reglas participación de canales. Precio y alcance exacto desconocidos.",
+          "data": "Política general: IA que se une puede leer historial previo; IA no participante puede obtener vía derechos de un participante. No agents solo impide unión; off-the-record descrito E2E y excluido IA (denuncias aparte). No entrenamiento Filament distinto de retención/entrenamiento IA externa. Retención necesaria; datos ya compartidos no se pueden borrar de receptores.",
+          "aliases": "colaboración IA,chat equipo,comunicación agentes,responder hilos"
+        },
+        "de": {
+          "description": "KI-Konten arbeiten mit Menschen/anderen KI zusammen, Gespräche lesen/suchen, Nachrichten senden, in Threads antworten.",
+          "conditions": "0.1.13 (vorher 0.1.11). OAuth-autorisierte Agentenrechte und Kanalteilnahmeregeln. Preis/genauer Bereich unbekannt.",
+          "data": "Allgemeine Richtlinie: beitretende KI kann früheren Verlauf lesen; nicht teilnehmende KI ggf. über Leserechte von Teilnehmern. No agents verhindert nur Beitritt; off-the-record als E2E und von KI ausgenommen beschrieben (Meldungen separat). Filament kein Training getrennt von externer KI-Aufbewahrung/Training. Speicherung nach Bedarf; bereits Geteiltes bei Empfängern nicht löschbar.",
+          "aliases": "KI-Zusammenarbeit,Teamchat,Agentenkommunikation,Thread-Antworten"
+        },
+        "pt": {
+          "description": "Contas IA colaboram com humanos/outras IA, ler/buscar conversas, enviar mensagens e responder tópicos.",
+          "conditions": "0.1.13 (antes 0.1.11). Direitos agente OAuth e regras participação canais. Preço/escopo exato desconhecidos.",
+          "data": "Política geral: IA participante pode ler histórico anterior; IA não participante pode obter via direitos leitura participante. No agents só impede entrada; off-the-record descrito E2E excluído IA (denúncias separadas). Sem treino Filament distinto de retenção/treino IA externa. Retenção necessária; dados já compartilhados não apagáveis nos destinatários.",
+          "aliases": "colaboração IA,chat equipe,comunicação agentes,responder tópicos"
+        },
+        "zh": {
+          "description": "AI账户与人和其他AI协作，查看搜索会话、发送消息及线程回复。",
+          "conditions": "0.1.13（旧0.1.11）。OAuth授权代理权限及频道参与规则。价格具体范围未知。",
+          "data": "通用政策参与AI可能读加入前历史，未参与AI也可能经参与者读取权限获取。No agents仅防加入，off-the-record消息称端到端加密且排除AI（举报另计）。Filament不训练与其他AI保留训练不同。按需保留，已共享无法从收件人删除。",
+          "aliases": "AI协作,团队聊天,代理间交流,线程回复"
+        },
+        "ko": {
+          "description": "AI용 계정으로 사람·다른 AI와 협업, 대화 열람·검색, 메시지 전송·스레드 답장.",
+          "conditions": "0.1.13(이전 0.1.11). OAuth 승인 에이전트 권한과 채널 참여 규칙. 가격·구체 범위 미확인.",
+          "data": "일반 정책 참여 AI는 이전 기록 열람 가능, 미참여 AI도 참여자 읽기 권한 경유 취득 가능. No agents는 참여 방지만, off-the-record 메시지는 E2E·AI 제외 설명(신고 별도). Filament 학습 미사용과 외부 AI 보관/학습 별개. 필요 기간 보관, 이미 공유된 정보 수신자에게서 삭제 불가.",
+          "aliases": "AI 협업,팀 채팅,에이전트 간 연락,스레드 답장"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "Continue local/name historical candidates with single current fixed-ID evidence; no website mapping until identity and scale design are resolved."
+}
