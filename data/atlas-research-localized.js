@@ -22,7 +22,8 @@ globalThis.atlasResearchV1 = {
     "inventory/atlas_translation/pilot_0018_2026-12-27.json",
     "inventory/atlas_translation/pilot_0019_2026-12-27.json",
     "inventory/atlas_translation/pilot_0020_2026-12-27.json",
-    "inventory/atlas_translation/pilot_0021_2026-12-27.json"
+    "inventory/atlas_translation/pilot_0021_2026-12-27.json",
+    "inventory/atlas_translation/pilot_0022_2026-12-27.json"
   ],
   "labels": {
     "ja": [
@@ -7534,6 +7535,364 @@ globalThis.atlasResearchV1 = {
           "conditions": "초안/미리보기, CMS 항목 공개, 전체 사이트 공개, Cloud 배포는 별개다. 선택·승인된 작업 공간·사이트 권한에 따른다. 기능 추가가 향후 지속 지원 보장은 아니다. 카드 요금·한도와 사이트 계약·호스팅 비용은 별개다. 지역 미확인.",
           "data": "미공개 CMS·사이트 지표·코드를 다룰 수 있다. 공개 범위와 연결 권한은 별개다. 실제 전송·보존·외부 공유 미확인.",
           "aliases": "Webflow 사이트 설계 CMS 편집 CMS 현지화 사이트 성능 분석 AI 검색 가시성"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_694a52cfaa3c819192bea84eaa254968": {
+      "name": "Windsor.ai",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Windsor.ai",
+      "version": "4.3.0",
+      "checked_on": "2026-12-23",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_694a52cfaa3c819192bea84eaa254968?search=a",
+      "provider_sources": [
+        "https://windsor.ai/documentation/mcp/chatgpt-plugins/windsor-ai/",
+        "https://windsor.ai/pricing/"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "広告・SNS・解析・CRM・EC・決済を横断して広告費、クリック、成果、検索語、流入、商品掲載、売上やリードを分析。対応先では広告、予算、入札、対象、素材、店舗情報やレビュー返信、投稿・コメントなどの変更も案内。",
+          "conditions": "変更前に確認が必要と掲載。書込みなしの接続元は読取り専用。Meta/Googleの新規広告は停止状態で作成され、配信・支出とは別。Instagram投稿はBusiness/Creator向け、予約・DMは非対応、YouTube予約とは別。掲載350以上、旧提供元ガイド375以上の集計差は未解決。個別料金、地域、実際の権限・確認動作は未確認。",
+          "data": "広告費、リード、顧客・注文、投稿・動画情報を扱い得る。取得・保存・共有範囲未確認。",
+          "aliases": "広告横断効果分析 広告費比較 マーケティング指標 SNS分析 広告予算調整"
+        },
+        "en": {
+          "description": "Analyzes ad spend, clicks, conversions, search terms, traffic, listings, sales and leads across advertising, social, analytics, CRM, commerce and payments. Supported sources also offer changes to ads, budgets, bids, targeting, assets, business information, review replies, posts and comments.",
+          "conditions": "The listing says changes require confirmation; sources without write actions are read-only. New Meta/Google ads start paused, distinct from delivery and spending. Instagram posting is for Business/Creator accounts; scheduling and DMs are excluded, unlike YouTube scheduling. The listing's 350+ and earlier provider guide's 375+ source counts remain unreconciled. Individual pricing, regions, permissions and actual confirmation behavior are unverified.",
+          "data": "May handle ad spend, leads, customer/order and post/video information. Retrieval, retention and sharing scope are unverified.",
+          "aliases": "cross channel ad performance ad spend comparison marketing metrics social analytics advertising budget adjustment"
+        },
+        "eo": {
+          "description": "Analizas reklamelspezojn, klakojn, konvertiĝojn, serĉvortojn, trafikon, produktolistigojn, vendojn kaj perspektivajn klientojn tra reklamado, sociaj retoj, analitiko, CRM, komerco kaj pagoj. Kongruaj fontoj ankaŭ ofertas ŝanĝojn al reklamoj, buĝetoj, ofertoj, celado, materialoj, komercaj informoj, recenzrespondoj, afiŝoj kaj komentoj.",
+          "conditions": "La priskribo postulas konfirmon antaŭ ŝanĝo; fontoj sen skribfunkcio estas nurlegeblaj. Novaj reklamoj de Meta/Google komenciĝas paŭzitaj, aparte de dissendado kaj elspezado. Instagram-afiŝado celas Business/Creator-kontojn; planado kaj privataj mesaĝoj ne estas subtenataj, male al planado de YouTube. La 350+ fontoj en la listigo kaj 375+ en la antaŭa provizanta gvidilo ne estas akordigitaj. Individuaj prezoj, regionoj, permesoj kaj reala konfirmado restas nekontrolitaj.",
+          "data": "Povas trakti reklamelspezojn, perspektivajn klientojn, klientajn kaj mendajn informojn, afiŝojn kaj filmetojn. Akirado, konservado kaj kundivido ne estas kontrolitaj.",
+          "aliases": "transkanala reklamanalizo kompari reklamelspezojn merkataj indikiloj analizi sociajn retojn reklam buĝeto"
+        },
+        "fr": {
+          "description": "Analyse dépenses publicitaires, clics, conversions, requêtes, trafic, fiches produits, ventes et prospects à travers publicité, réseaux sociaux, analytique, CRM, commerce et paiements. Les sources compatibles permettent aussi de modifier annonces, budgets, enchères, ciblage, contenus, informations d'établissement, réponses aux avis, publications et commentaires.",
+          "conditions": "La fiche indique une confirmation préalable aux modifications; les sources sans écriture restent en lecture seule. Les nouvelles annonces Meta/Google sont mises en pause, indépendamment de la diffusion et des dépenses. Instagram vise les comptes Business/Creator, sans programmation ni messages privés, contrairement à la programmation YouTube. L'écart entre les 350+ sources de la fiche et les 375+ de l'ancien guide reste inexpliqué. Tarifs individuels, régions, droits et confirmation effective non vérifiés.",
+          "data": "Peut traiter dépenses publicitaires, prospects, clients, commandes, publications et vidéos. Collecte, conservation et partage non vérifiés.",
+          "aliases": "analyse publicitaire multicanal comparer dépenses publicitaires indicateurs marketing analyse réseaux sociaux budget publicitaire"
+        },
+        "es": {
+          "description": "Analiza gasto publicitario, clics, conversiones, búsquedas, tráfico, fichas de productos, ventas y prospectos entre publicidad, redes sociales, analítica, CRM, comercio y pagos. Las fuentes compatibles también permiten cambios en anuncios, presupuestos, pujas, segmentación, materiales, información comercial, respuestas a reseñas, publicaciones y comentarios.",
+          "conditions": "La ficha indica confirmación previa; fuentes sin escritura son de solo lectura. Los anuncios nuevos de Meta/Google empiezan pausados, aparte de difusión y gasto. Instagram se dirige a cuentas Business/Creator, sin programación ni mensajes directos, a diferencia de la programación de YouTube. No se concilian las 350+ fuentes de la ficha y las 375+ de la guía anterior. Precios individuales, regiones, permisos y confirmación real sin verificar.",
+          "data": "Puede manejar gasto publicitario, prospectos, clientes, pedidos, publicaciones y vídeos. Captación, retención y uso compartido no verificados.",
+          "aliases": "análisis publicitario multicanal comparar gasto publicitario métricas de marketing análisis redes sociales presupuesto publicitario"
+        },
+        "de": {
+          "description": "Analysiert Werbeausgaben, Klicks, Conversions, Suchbegriffe, Traffic, Produktlistungen, Umsatz und Leads über Werbung, soziale Medien, Analytics, CRM, Handel und Zahlungen hinweg. Unterstützte Quellen bieten auch Änderungen an Anzeigen, Budgets, Geboten, Zielgruppen, Materialien, Unternehmensdaten, Bewertungsantworten, Beiträgen und Kommentaren.",
+          "conditions": "Laut Eintrag sind Änderungen zu bestätigen; Quellen ohne Schreibaktionen sind schreibgeschützt. Neue Meta-/Google-Anzeigen starten pausiert, getrennt von Auslieferung und Ausgaben. Instagram-Posts sind für Business-/Creator-Konten, ohne Planung oder Direktnachrichten; YouTube-Planung ist davon getrennt. 350+ Quellen im Eintrag und 375+ im früheren Anbieterleitfaden sind nicht abgeglichen. Individuelle Preise, Regionen, Rechte und tatsächliche Bestätigung ungeprüft.",
+          "data": "Kann Werbeausgaben, Leads, Kunden- und Bestelldaten, Beiträge und Videos verarbeiten. Abruf, Speicherung und Weitergabe ungeprüft.",
+          "aliases": "kanalübergreifende Werbeanalyse Werbeausgaben vergleichen Marketingkennzahlen Social Media Analyse Werbebudget"
+        },
+        "pt": {
+          "description": "Analisa despesas publicitárias, cliques, conversões, pesquisas, tráfego, fichas de produtos, vendas e potenciais clientes entre publicidade, redes sociais, análise, CRM, comércio e pagamentos. Fontes compatíveis também permitem alterar anúncios, orçamentos, licitações, segmentação, materiais, informações comerciais, respostas a avaliações, publicações e comentários.",
+          "conditions": "A ficha indica confirmação antes de alterações; fontes sem escrita são de leitura apenas. Novos anúncios Meta/Google começam pausados, independentemente da divulgação e despesa. Instagram destina-se a contas Business/Creator, sem agendamento ou mensagens diretas, ao contrário do agendamento YouTube. As 350+ fontes da ficha e 375+ do guia anterior não estão reconciliadas. Preços individuais, regiões, permissões e confirmação efetiva não verificados.",
+          "data": "Pode tratar despesas publicitárias, potenciais clientes, dados de clientes e encomendas, publicações e vídeos. Recolha, retenção e partilha não verificadas.",
+          "aliases": "análise publicitária multicanal comparar despesas publicidade indicadores marketing análise redes sociais orçamento publicidade"
+        },
+        "zh": {
+          "description": "跨广告、社交媒体、分析、CRM、电商和支付分析广告费用、点击、转化、搜索词、流量、商品展示、销售及线索。支持的来源还提供广告、预算、竞价、受众、素材、商家信息、评价回复、帖子和评论的修改功能。",
+          "conditions": "页面称修改前须确认；无写入功能的来源只读。Meta/Google 新广告初始暂停，区别于投放和支出。Instagram 发帖面向 Business/Creator 账户，不支持定时或私信，与 YouTube 定时不同。页面的350多个来源与旧提供商指南的375多个尚未核对。具体价格、地区、权限及实际确认行为未核实。",
+          "data": "可能处理广告支出、线索、客户及订单、帖子和视频。获取、保存、共享范围未核实。",
+          "aliases": "跨渠道广告成效分析 比较广告支出 营销指标 社媒分析 广告预算调整"
+        },
+        "ko": {
+          "description": "광고·소셜 미디어·분석·CRM·전자상거래·결제의 광고비, 클릭, 전환, 검색어, 유입, 상품 목록, 매출과 잠재 고객을 분석한다. 지원되는 소스에서는 광고, 예산, 입찰, 타깃, 소재, 업체 정보, 리뷰 답변, 게시물과 댓글의 변경도 안내한다.",
+          "conditions": "변경 전 확인이 필요하다고 명시하며 쓰기 기능 없는 소스는 읽기 전용이다. Meta/Google 신규 광고는 일시 중지 상태로 생성되며 집행·지출과 별개다. Instagram 게시물은 Business/Creator 계정용으로 예약·DM은 미지원이며 YouTube 예약과 다르다. 목록의 350개 이상과 기존 제공사 가이드의 375개 이상은 차이 미해결. 개별 요금, 지역, 권한과 실제 확인 동작은 미검증이다.",
+          "data": "광고비, 잠재 고객, 고객·주문, 게시물·영상 정보를 처리할 수 있다. 취득·보존·공유 범위 미확인.",
+          "aliases": "교차 채널 광고 성과 분석 광고비 비교 마케팅 지표 소셜 분석 광고 예산 조정"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_6a91fcd93878819188347d20f83fe2ee": {
+      "name": "WisdomAI",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Wisdom AI, Inc.",
+      "version": "1.0.1",
+      "checked_on": "2026-12-23",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a91fcd93878819188347d20f83fe2ee?search=a",
+      "provider_sources": [
+        "https://openai.com/business/plugins/wisdomai/",
+        "https://wisdomai.mintlify.app/settings/connected-apps",
+        "https://www.wisdom.ai/partners/openai"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "企業データを質問し、指標定義・カタログ・意味モデルを選び、行列単位の権限を適用してクエリを作成・検証・再試行する。文書、クエリログ、dbt、BIから文脈を補い、定義の変更案を専門家の確認・版管理へ回す。",
+          "conditions": "正確性の保証ではない。定義変更の提案と承認、クエリ修正とDB書込みは別。社内設置も選択肢で、全テナント共通ではない。料金・地域・プラン未確認。",
+          "data": "完全社内設置の例では文脈や照会を社内に留め回答のみ外に渡すと説明。回答にも機微情報が含まれ得る。実際の送信・ログ保持未確認。",
+          "aliases": "社内指標定義確認 企業データ分析 BI出典確認 意味モデル"
+        },
+        "en": {
+          "description": "Queries enterprise data using metric definitions, catalogs and semantic models, applying row/column permissions to build, validate and retry queries. Adds context from documents, query logs, dbt and BI, and routes proposed definition changes to expert review and version control.",
+          "conditions": "Accuracy is not guaranteed. Proposing and approving definition changes, or revising queries and writing to a database, are distinct. On-premises deployment is an option, not universal. Price, regions and plans unverified.",
+          "data": "The fully on-premises example keeps context and queries inside the organization and sends only answers outside, according to the listing. Answers can still contain sensitive information. Actual transfers and log retention unverified.",
+          "aliases": "enterprise metric definition verification enterprise data analysis BI source checking semantic model"
+        },
+        "eo": {
+          "description": "Esploras entreprenajn datumojn per difinoj de indikiloj, katalogoj kaj semantikaj modeloj, aplikante permesojn laŭ vicoj kaj kolumnoj por konstrui, validigi kaj reprovi demandojn. Aldonas kuntekston el dokumentoj, demandoregistroj, dbt kaj BI, kaj transdonas proponitajn difinŝanĝojn al fakula revizio kaj versikontrolo.",
+          "conditions": "Precizeco ne estas garantiita. Proponi kaj aprobi difinŝanĝojn, aŭ korekti demandojn kaj skribi al datumbazo, estas malsamaj agoj. Loka instalado estas eblo, ne universala. Prezoj, regionoj kaj planoj nekontrolitaj.",
+          "data": "La plene loka ekzemplo laŭ la listigo konservas kuntekston kaj demandojn interne kaj elsendas nur respondojn. Respondoj povas enhavi sentemajn informojn. Realaj transdonoj kaj konservado de protokoloj nekontrolitaj.",
+          "aliases": "kontroli difinojn de indikiloj entreprena datumanalizo BI fontkontrolo semantika modelo"
+        },
+        "fr": {
+          "description": "Interroge les données d'entreprise en choisissant définitions d'indicateurs, catalogues et modèles sémantiques, avec autorisations par ligne et colonne pour construire, vérifier et relancer les requêtes. Enrichit le contexte via documents, journaux, dbt et BI; soumet les modifications de définition proposées aux experts et au contrôle de versions.",
+          "conditions": "Exactitude non garantie. Proposer et approuver une modification de définition, corriger une requête et écrire en base sont des actions différentes. L'installation sur site est une option, non universelle. Tarifs, régions et forfaits non vérifiés.",
+          "data": "Selon la fiche, l'exemple entièrement sur site conserve contexte et requêtes en interne et transmet uniquement les réponses, qui peuvent encore contenir des données sensibles. Transferts et conservation des journaux non vérifiés.",
+          "aliases": "vérifier définitions des indicateurs analyse données entreprise vérifier sources BI modèle sémantique"
+        },
+        "es": {
+          "description": "Consulta datos empresariales mediante definiciones de métricas, catálogos y modelos semánticos, aplicando permisos de fila y columna para construir, validar y reintentar consultas. Enriquece el contexto con documentos, registros, dbt y BI; remite cambios propuestos de definiciones a revisión experta y control de versiones.",
+          "conditions": "No garantiza exactitud. Proponer y aprobar cambios de definición, corregir consultas y escribir en la base son acciones distintas. La instalación local es opcional, no universal. Precios, regiones y planes sin verificar.",
+          "data": "Según la ficha, el ejemplo totalmente local mantiene contexto y consultas dentro de la empresa y envía solo respuestas, que aún pueden contener información sensible. Transferencias y retención de registros sin verificar.",
+          "aliases": "verificar definiciones de métricas análisis de datos empresariales verificar fuentes BI modelo semántico"
+        },
+        "de": {
+          "description": "Befragt Unternehmensdaten mit Kennzahlendefinitionen, Katalogen und semantischen Modellen und berücksichtigt Zeilen-/Spaltenberechtigungen beim Erstellen, Prüfen und Wiederholen von Abfragen. Ergänzt Kontext aus Dokumenten, Abfrageprotokollen, dbt und BI; leitet vorgeschlagene Definitionsänderungen zur Fachprüfung und Versionskontrolle weiter.",
+          "conditions": "Genauigkeit nicht garantiert. Vorschlag und Freigabe einer Definitionsänderung sowie Abfragekorrektur und Datenbankschreiben sind getrennt. Lokale Bereitstellung ist optional, nicht universell. Preise, Regionen und Tarife ungeprüft.",
+          "data": "Laut Eintrag verbleiben bei vollständig lokaler Bereitstellung Kontext und Abfragen intern; nur Antworten gehen nach außen und können sensible Daten enthalten. Tatsächliche Übertragung und Protokollspeicherung ungeprüft.",
+          "aliases": "Kennzahlendefinitionen prüfen Unternehmensdatenanalyse BI Quellenprüfung semantisches Modell"
+        },
+        "pt": {
+          "description": "Consulta dados empresariais por definições de indicadores, catálogos e modelos semânticos, aplicando permissões por linha e coluna ao construir, validar e repetir consultas. Enriquece contexto com documentos, registos, dbt e BI, e encaminha alterações propostas de definições para revisão por especialistas e controlo de versões.",
+          "conditions": "Exatidão não garantida. Propor e aprovar alterações de definições, corrigir consultas e escrever na base de dados são ações distintas. Instalação local é opção, não universal. Preços, regiões e planos não verificados.",
+          "data": "Segundo a ficha, o exemplo totalmente local mantém contexto e consultas internamente e envia só respostas, que ainda podem conter informação sensível. Transferências e retenção de registos não verificadas.",
+          "aliases": "verificar definições indicadores análise dados empresariais verificação fontes BI modelo semântico"
+        },
+        "zh": {
+          "description": "通过指标定义、数据目录和语义模型查询企业数据，应用行列权限构建、验证并重试查询。利用文档、查询日志、dbt 和 BI 补充上下文，将定义修改建议交给专家审查和版本管理。",
+          "conditions": "不保证准确。提出和批准定义修改、修正查询和写入数据库均是不同操作。本地部署仅是选项，并非所有租户如此。价格、地区、套餐未核实。",
+          "data": "页面称完全本地部署示例将上下文及查询留在企业内部，仅发送答案，但答案仍可能含敏感信息。实际传输及日志保留未核实。",
+          "aliases": "核实企业指标定义 企业数据分析 BI来源核实 语义模型"
+        },
+        "ko": {
+          "description": "기업 데이터의 지표 정의, 카탈로그, 의미 모델을 활용하고 행·열 권한을 적용해 쿼리를 작성·검증·재시도한다. 문서, 쿼리 로그, dbt, BI로 맥락을 보완하고 정의 변경안을 전문가 검토 및 버전 관리로 넘긴다.",
+          "conditions": "정확성을 보장하지 않는다. 정의 변경 제안과 승인, 쿼리 수정과 DB 쓰기는 별개다. 온프레미스는 선택지이며 모든 테넌트의 공통 방식이 아니다. 요금, 지역, 플랜 미확인.",
+          "data": "완전 온프레미스 예시는 맥락과 쿼리를 내부에 두고 답변만 외부로 전달한다고 설명한다. 답변에도 민감 정보가 포함될 수 있다. 실제 전송·로그 보존 미확인.",
+          "aliases": "사내 지표 정의 확인 기업 데이터 분석 BI 출처 확인 의미 모델"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_6947eaa4edd081919561e4ee3a2e5dcc": {
+      "name": "Wix",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Wix.com",
+      "version": "21.0.0",
+      "checked_on": "2026-12-23",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6947eaa4edd081919561e4ee3a2e5dcc?search=a",
+      "provider_sources": [
+        "https://support.wix.com/en/article/wix-harmony-editor-creating-a-site-from-chatgpt",
+        "https://support.wix.com/en/article/wix-headless-creating-a-site-and-working-with-ai-tools"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "指示からサイトを作成、または外部で作ったコードやサイトを持込み、Wixのホスティング・ドメインで公開する経路を案内。販売、決済、予約、イベント、顧客管理、コンテンツ・フォーム更新も掲載。",
+          "conditions": "試作、公開、独自ドメイン接続、販売準備、決済成立は別。提供元のHarmonyとHeadlessは別経路。接続、サイト権限、料金・地域、具体的な対応範囲未検証。全機能無料とは限らない。",
+          "data": "サイト素材、フォーム、顧客情報を扱い得る。公開前後の閲覧範囲、顧客記録アクセス、決済情報は別。保持・転送・共有未確認。",
+          "aliases": "Wix店舗サイト制作 ウェブサイト作成 予約サイト オンライン販売準備 フォーム更新"
+        },
+        "en": {
+          "description": "Offers website creation from instructions or a path to bring in externally built code/sites and publish through Wix hosting and domains. Lists commerce, payments, bookings, events, customer management and content/form updates.",
+          "conditions": "Prototyping, publishing, custom domain connection, sales setup and completed payments are distinct. Provider guides for Harmony and Headless describe separate routes. Connection, site permissions, pricing, regions and exact supported scope unverified; not all features necessarily free.",
+          "data": "May handle site assets, forms and customer information. Pre/post-publication visibility, customer record access and payment information differ. Retention, transfer and sharing unverified.",
+          "aliases": "Wix storefront website creation build booking website online store setup update forms"
+        },
+        "eo": {
+          "description": "Ofertas kreadon de retejo laŭ instrukcioj aŭ vojon por importi ekstere kreitajn kodon/retejojn kaj publikigi per gastigado kaj domajnoj de Wix. Listigas vendadon, pagojn, rezervojn, eventojn, klientadministradon kaj ĝisdatigojn de enhavo aŭ formularoj.",
+          "conditions": "Prototipado, publikigo, propra domajno, vendopreparo kaj plenumita pago estas apartaj. La gvidiloj pri Harmony kaj Headless priskribas apartajn vojojn. Konekto, retejaj permesoj, prezoj, regionoj kaj efektiva amplekso nekontrolitaj; ne ĉiuj funkcioj nepre senpagaj.",
+          "data": "Povas trakti retejajn materialojn, formularojn kaj klientinformojn. Videbleco antaŭ kaj post publikigo, aliro al klientregistroj kaj paginformoj diferencas. Konservado, transdono kaj kundivido nekontrolitaj.",
+          "aliases": "Wix krei butikan retejon konstrui rezervan retejon prepari retbutikon ĝisdatigi formularojn"
+        },
+        "fr": {
+          "description": "Propose de créer un site à partir d'instructions ou d'importer du code ou un site externe pour le publier via l'hébergement et les domaines Wix. Présente vente, paiements, réservations, événements, gestion clients et mise à jour de contenus/formulaires.",
+          "conditions": "Prototype, publication, domaine personnalisé, préparation des ventes et paiement effectué sont distincts. Les guides Harmony et Headless décrivent des voies séparées. Connexion, droits du site, prix, régions et périmètre précis non vérifiés; toutes les fonctions ne sont pas nécessairement gratuites.",
+          "data": "Peut traiter ressources du site, formulaires et données clients. Visibilité avant/après publication, accès aux fiches clients et données de paiement sont distincts. Conservation, transfert et partage non vérifiés.",
+          "aliases": "Wix créer site marchand créer site de réservation préparer boutique en ligne modifier formulaires"
+        },
+        "es": {
+          "description": "Ofrece crear un sitio a partir de instrucciones o incorporar código o sitios externos y publicarlos con el alojamiento y dominios de Wix. Enumera ventas, pagos, reservas, eventos, gestión de clientes y actualización de contenido/formularios.",
+          "conditions": "Prototipo, publicación, dominio propio, preparación de ventas y pago completado son distintos. Las guías Harmony y Headless son rutas separadas. Conexión, permisos del sitio, precios, regiones y alcance exacto sin verificar; no todo es necesariamente gratuito.",
+          "data": "Puede manejar recursos del sitio, formularios y datos de clientes. Visibilidad antes y después de publicar, acceso a registros de clientes y datos de pago son distintos. Retención, transferencia e intercambio sin verificar.",
+          "aliases": "Wix crear sitio comercial crear web reservas preparar tienda en línea actualizar formularios"
+        },
+        "de": {
+          "description": "Bietet Website-Erstellung nach Anweisung oder die Übernahme extern erstellten Codes bzw. von Sites zur Veröffentlichung über Wix-Hosting und Domains. Nennt Verkauf, Zahlungen, Buchungen, Veranstaltungen, Kundenverwaltung sowie Inhalts- und Formularupdates.",
+          "conditions": "Prototyp, Veröffentlichung, eigene Domain, Verkaufsvorbereitung und abgeschlossene Zahlung sind getrennt. Harmony und Headless sind unterschiedliche Wege laut Anbieterleitfäden. Verbindung, Site-Berechtigungen, Preise, Regionen und genauer Umfang ungeprüft; nicht alle Funktionen müssen kostenlos sein.",
+          "data": "Kann Site-Materialien, Formulare und Kundendaten verarbeiten. Sichtbarkeit vor/nach Veröffentlichung, Zugriff auf Kundendaten und Zahlungsinformationen unterscheiden sich. Speicherung, Übertragung und Weitergabe ungeprüft.",
+          "aliases": "Wix Ladenwebsite erstellen Buchungswebsite erstellen Onlineshop vorbereiten Formulare aktualisieren"
+        },
+        "pt": {
+          "description": "Permite criar um site a partir de instruções ou importar código/sites externos para publicar com alojamento e domínios Wix. Inclui vendas, pagamentos, reservas, eventos, gestão de clientes e atualização de conteúdos/formulários.",
+          "conditions": "Protótipo, publicação, domínio próprio, preparação de vendas e pagamento concluído são distintos. Guias Harmony e Headless descrevem vias separadas. Ligação, permissões, preços, regiões e âmbito exato não verificados; nem todas as funções são necessariamente gratuitas.",
+          "data": "Pode tratar recursos do site, formulários e dados de clientes. Visibilidade antes/depois de publicar, acesso a registos de clientes e dados de pagamento são distintos. Retenção, transferência e partilha não verificadas.",
+          "aliases": "Wix criar site de loja criar site de reservas preparar loja online atualizar formulários"
+        },
+        "zh": {
+          "description": "根据指令创建网站，或引入外部制作的代码或网站，经 Wix 托管和域名发布。列出销售、支付、预约、活动、客户管理及内容表单更新。",
+          "conditions": "原型、发布、自定义域名连接、销售准备及支付完成是不同环节。提供商 Harmony 与 Headless 指南属于不同路径。连接、网站权限、价格、地区及具体支持范围未核实；不代表全部免费。",
+          "data": "可能处理网站素材、表单和客户信息。发布前后可见性、客户记录访问及支付信息需区分。保留、传输、共享未核实。",
+          "aliases": "Wix商家网站制作 创建预约网站 网店准备 更新表单"
+        },
+        "ko": {
+          "description": "지시로 웹사이트를 만들거나 외부에서 만든 코드·사이트를 가져와 Wix 호스팅 및 도메인으로 게시하는 경로를 안내한다. 판매, 결제, 예약, 이벤트, 고객 관리 및 콘텐츠·양식 업데이트도 명시한다.",
+          "conditions": "시제품, 게시, 독자 도메인 연결, 판매 준비, 결제 성립은 별개다. Harmony와 Headless는 제공사 안내의 별도 경로다. 연결, 사이트 권한, 요금, 지역, 세부 지원 범위 미검증이며 모든 기능이 무료라는 뜻은 아니다.",
+          "data": "사이트 자료, 양식, 고객 정보를 처리할 수 있다. 게시 전후 공개 범위, 고객 기록 접근, 결제 정보는 별개다. 보존·전송·공유 미확인.",
+          "aliases": "Wix 매장 사이트 제작 웹사이트 만들기 예약 사이트 온라인 상점 준비 양식 업데이트"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_6a2b62fd753c8191bcff02ac79b54c6b": {
+      "name": "WordPress",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Automattic Inc.",
+      "version": "5.4.0",
+      "checked_on": "2026-12-23",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a2b62fd753c8191bcff02ac79b54c6b?search=a",
+      "provider_sources": [
+        "https://wordpress.com/support/mcp/connect-chatgpt/",
+        "https://wordpress.com/ai/chatgpt/",
+        "https://wordpress.com/support/mcp/"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "WordPressで会話からサイトを作成し、既存ページ、メニュー、ドメイン、アクセス統計やデザインを確認・変更する。WordPress.comとJetpack接続済みサイトが対象。",
+          "conditions": "WordPress.com認証とサイトごとの操作権限・承認設定が前提。下書きと公開、デザイン調整と本番反映は別。提供元MCPは無料サイト・Jetpack接続済み自前サイトにも案内するが、ホスティングやドメイン機能すべてが無料ではない。自前サイト全般、個別料金・地域・実動作未確認。",
+          "data": "記事、設定、アクセス統計を扱い得る。公開後の可視性、実際の取得・保存・共有未確認。",
+          "aliases": "WordPressページ更新 ブログサイト作成 メニュー編集 アクセス統計確認"
+        },
+        "en": {
+          "description": "Creates WordPress sites conversationally and reviews or modifies existing pages, menus, domains, traffic statistics and designs. Covers WordPress.com and Jetpack-connected sites.",
+          "conditions": "Requires WordPress.com authentication and site-specific permissions/approval settings. Drafting and publishing, design edits and production changes are distinct. Provider MCP guidance includes free sites and Jetpack-connected self-hosted sites, not free hosting/domain features across the board. All self-hosted sites, individual pricing, regions and actual behavior are unverified.",
+          "data": "May handle articles, settings and traffic statistics. Publication visibility and actual retrieval, retention and sharing unverified.",
+          "aliases": "WordPress page updates create blog site menu editing traffic statistics"
+        },
+        "eo": {
+          "description": "Kreas WordPress-retejojn per konversacio kaj kontrolas aŭ modifas ekzistantajn paĝojn, menuojn, domajnojn, trafikstatistikojn kaj dezajnojn. Celas WordPress.com kaj retejojn konektitajn per Jetpack.",
+          "conditions": "Postulas aŭtentikigon de WordPress.com kaj retejajn permesojn kaj aprobagordojn. Malneto kaj publikigo, dezajnŝanĝo kaj produktada ĝisdatigo estas apartaj. La provizanta MCP-gvidilo inkluzivas senpagajn retejojn kaj memgastigatajn retejojn kun Jetpack, ne ĉiujn gastigajn aŭ domajnajn funkciojn senpage. Ĉiuj memgastigataj retejoj, individuaj prezoj, regionoj kaj reala funkciado nekontrolitaj.",
+          "data": "Povas trakti artikolojn, agordojn kaj trafikstatistikojn. Videbleco post publikigo, reala akiro, konservado kaj kundivido nekontrolitaj.",
+          "aliases": "WordPress ĝisdatigi paĝojn krei blogon redakti menuon trafikstatistikoj"
+        },
+        "fr": {
+          "description": "Crée des sites WordPress par conversation et consulte ou modifie pages, menus, domaines, statistiques de trafic et designs existants. Concerne WordPress.com et les sites reliés à Jetpack.",
+          "conditions": "Authentification WordPress.com et droits/réglages d'approbation par site requis. Brouillon et publication, retouche de design et mise en production sont distincts. Le guide MCP inclut les sites gratuits et auto-hébergés reliés à Jetpack, sans rendre gratuits tous les services d'hébergement/domaines. Compatibilité de tous les sites auto-hébergés, tarifs, régions et fonctionnement réel non vérifiés.",
+          "data": "Peut traiter articles, réglages et statistiques de trafic. Visibilité après publication, collecte, conservation et partage réels non vérifiés.",
+          "aliases": "WordPress mise à jour pages créer blog modifier menus statistiques trafic"
+        },
+        "es": {
+          "description": "Crea sitios WordPress por conversación y consulta o modifica páginas, menús, dominios, estadísticas de tráfico y diseños existentes. Abarca WordPress.com y sitios conectados mediante Jetpack.",
+          "conditions": "Requiere autenticación de WordPress.com y permisos/aprobaciones por sitio. Borrador y publicación, cambio de diseño y puesta en producción son distintos. La guía MCP incluye sitios gratuitos y autohospedados conectados con Jetpack, no todas las funciones de alojamiento/dominio gratuitas. Compatibilidad con todos los sitios autohospedados, precios, regiones y funcionamiento real sin verificar.",
+          "data": "Puede manejar artículos, ajustes y estadísticas de tráfico. Visibilidad tras publicar, obtención, retención e intercambio reales sin verificar.",
+          "aliases": "WordPress actualizar páginas crear blog editar menú estadísticas de tráfico"
+        },
+        "de": {
+          "description": "Erstellt WordPress-Sites im Dialog und prüft oder ändert bestehende Seiten, Menüs, Domains, Traffic-Statistiken und Designs. Für WordPress.com und über Jetpack verbundene Sites.",
+          "conditions": "WordPress.com-Authentifizierung sowie Site-spezifische Rechte und Freigabeeinstellungen erforderlich. Entwurf und Veröffentlichung sowie Designänderung und Produktivübernahme sind getrennt. MCP-Anbieterhinweise umfassen kostenlose und Jetpack-verbundene selbst gehostete Sites, nicht generell kostenlose Hosting-/Domainfunktionen. Unterstützung aller selbst gehosteten Sites, Preise, Regionen und tatsächliches Verhalten ungeprüft.",
+          "data": "Kann Artikel, Einstellungen und Traffic-Statistiken verarbeiten. Sichtbarkeit nach Veröffentlichung sowie tatsächlicher Abruf, Speicherung und Weitergabe ungeprüft.",
+          "aliases": "WordPress Seiten aktualisieren Blog erstellen Menü bearbeiten Besucherstatistik"
+        },
+        "pt": {
+          "description": "Cria sites WordPress por conversa e consulta ou altera páginas, menus, domínios, estatísticas de tráfego e designs existentes. Abrange WordPress.com e sites ligados a Jetpack.",
+          "conditions": "Requer autenticação WordPress.com e permissões/aprovações por site. Rascunho e publicação, alteração do design e aplicação em produção são distintos. O guia MCP inclui sites gratuitos e autoalojados ligados a Jetpack, não todas as funções de alojamento/domínio gratuitas. Compatibilidade com todos os sites autoalojados, preços, regiões e funcionamento efetivo não verificados.",
+          "data": "Pode tratar artigos, configurações e estatísticas de tráfego. Visibilidade após publicação, recolha, retenção e partilha efetivas não verificadas.",
+          "aliases": "WordPress atualizar páginas criar blogue editar menus estatísticas tráfego"
+        },
+        "zh": {
+          "description": "通过对话创建 WordPress 网站，查看或修改现有页面、菜单、域名、访问统计及设计。面向 WordPress.com 与通过 Jetpack 连接的网站。",
+          "conditions": "需 WordPress.com 认证及各网站的操作权限与批准设置。草稿与发布、设计修改与正式生效均不同。提供商 MCP 指南包括免费网站及 Jetpack 连接的自建网站，但并非所有托管、域名功能都免费。是否支持所有自建站、具体价格、地区及实际行为未核实。",
+          "data": "可能处理文章、设置、访问统计。发布后可见性及实际获取、保留、共享未核实。",
+          "aliases": "WordPress页面更新 创建博客网站 编辑菜单 访问统计"
+        },
+        "ko": {
+          "description": "대화로 WordPress 사이트를 만들고 기존 페이지, 메뉴, 도메인, 방문 통계 및 디자인을 확인·변경한다. WordPress.com과 Jetpack 연결 사이트가 대상이다.",
+          "conditions": "WordPress.com 인증과 사이트별 권한·승인 설정이 전제다. 초안과 게시, 디자인 변경과 운영 반영은 별개다. 제공사 MCP 안내는 무료 사이트와 Jetpack 연결 자체 호스팅 사이트도 포함하지만 모든 호스팅·도메인 기능이 무료라는 뜻은 아니다. 모든 자체 호스팅 사이트 지원, 개별 요금, 지역, 실제 동작 미확인.",
+          "data": "기사, 설정, 방문 통계를 처리할 수 있다. 게시 후 공개 범위와 실제 취득·보존·공유 미확인.",
+          "aliases": "WordPress 페이지 업데이트 블로그 사이트 제작 메뉴 편집 방문 통계"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_6a193ef5e804819197c25f88d92d6bf7": {
+      "name": "Zoho CRM",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Zoho",
+      "version": "2.0.0",
+      "checked_on": "2026-12-23",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a193ef5e804819197c25f88d92d6bf7?search=a",
+      "provider_sources": [
+        "https://www.zoho.com/crm/developer/docs/mcp/overview.html",
+        "https://www.zoho.com/crm/developer/docs/mcp/permissions.html",
+        "https://help.zoho.com/portal/id/community/topic/zoho-crm-with-built-in-mcp-support"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "Zoho CRMの営業自動化・分析・カスタマイズをCodexで支援。今期の未決着案件とリスク、取引先の連絡先・最近の活動、組織設定やユーザーアクセス監査を用例に挙げる。",
+          "conditions": "案件閲覧と編集・配信、アクセス監査と権限変更は別。提供元一般MCPのサーバー・権限制約は掲載版の書込み保証ではない。料金、地域、書込み範囲、Codex以外での同等性未確認。",
+          "data": "商談、人物情報、活動履歴、組織アクセス情報を扱い得る。実際の取得・送信・保存範囲未確認。",
+          "aliases": "Zoho商談リスク確認 CRM営業分析 取引先活動確認 ユーザーアクセス監査"
+        },
+        "en": {
+          "description": "Supports Zoho CRM sales automation, analysis and customization through Codex. Examples include open deals and risks this quarter, account contacts and recent activity, organization settings and user access audits.",
+          "conditions": "Viewing deals versus editing or sending, and auditing access versus changing permissions, are separate. Provider general MCP server and permission restrictions do not establish write scope for this listing. Pricing, regions, write scope and equivalence outside Codex unverified.",
+          "data": "May handle deals, personal information, activity history and organization access information. Actual retrieval, transmission and retention unverified.",
+          "aliases": "Zoho deal risk review CRM sales analysis account activity review user access audit"
+        },
+        "eo": {
+          "description": "Subtenas vendan aŭtomatigon, analizon kaj agordadon de Zoho CRM per Codex. Ekzemploj estas malfermaj komercaj ŝancoj kaj riskoj de la kvarono, kontokontaktoj kaj lastatempa agado, organizaj agordoj kaj revizio de uzantaliro.",
+          "conditions": "Vidi ŝancojn diferencas de redaktado aŭ sendado; revizii aliron diferencas de ŝanĝi permesojn. Ĝeneralaj MCP-servilaj kaj permesaj limoj de la provizanto ne establas skribamplekson por ĉi tiu listigo. Prezoj, regionoj, skribamplekso kaj ekvivalento ekster Codex nekontrolitaj.",
+          "data": "Povas trakti komercajn ŝancojn, personajn informojn, agadhistorion kaj organizajn alirdatumojn. Reala akiro, transdono kaj konservado nekontrolitaj.",
+          "aliases": "Zoho kontroli riskojn de komercaj ŝancoj CRM venda analizo kontroli klientagadon revizii uzantalirojn"
+        },
+        "fr": {
+          "description": "Aide à l'automatisation commerciale, l'analyse et la personnalisation de Zoho CRM via Codex. Exemples: affaires ouvertes et risques du trimestre, contacts et activité récente des comptes, réglages d'organisation et audit des accès utilisateurs.",
+          "conditions": "Consulter une affaire diffère de la modifier ou d'envoyer; auditer les accès diffère de modifier les droits. Les restrictions générales des serveurs MCP et autorisations du fournisseur ne prouvent pas les possibilités d'écriture de cette fiche. Tarifs, régions, écritures et équivalence hors Codex non vérifiés.",
+          "data": "Peut traiter affaires, données personnelles, historique d'activité et informations d'accès organisationnel. Collecte, transmission et conservation réelles non vérifiées.",
+          "aliases": "Zoho revue des risques commerciaux analyse ventes CRM activité des comptes audit accès utilisateurs"
+        },
+        "es": {
+          "description": "Ayuda con automatización comercial, análisis y personalización de Zoho CRM mediante Codex. Ejemplos: oportunidades abiertas y riesgos del trimestre, contactos de cuentas y actividad reciente, configuración de organización y auditoría de accesos de usuarios.",
+          "conditions": "Consultar oportunidades no equivale a editar o enviar; auditar accesos no equivale a cambiar permisos. Las restricciones generales del servidor MCP y permisos del proveedor no establecen el alcance de escritura de esta ficha. Precios, regiones, escritura y equivalencia fuera de Codex sin verificar.",
+          "data": "Puede manejar oportunidades, datos personales, historial de actividad e información de acceso organizativo. Obtención, transmisión y retención reales sin verificar.",
+          "aliases": "Zoho revisar riesgos de oportunidades análisis comercial CRM actividad de cuentas auditoría acceso usuarios"
+        },
+        "de": {
+          "description": "Unterstützt Vertriebsautomatisierung, Analyse und Anpassung von Zoho CRM über Codex. Beispiele sind offene Deals und Risiken des Quartals, Kontakte und jüngste Aktivitäten von Kundenkonten, Organisationseinstellungen und Nutzerzugriffsprüfungen.",
+          "conditions": "Deals einsehen ist nicht dasselbe wie Bearbeiten oder Versenden; Zugriffsprüfung unterscheidet sich von Rechteänderung. Allgemeine MCP-Server- und Berechtigungsgrenzen des Anbieters belegen keine Schreibrechte dieses Eintrags. Preise, Regionen, Schreibumfang und Gleichwertigkeit außerhalb Codex ungeprüft.",
+          "data": "Kann Deals, personenbezogene Daten, Aktivitätsverläufe und organisatorische Zugriffsinformationen verarbeiten. Tatsächlicher Abruf, Übertragung und Speicherung ungeprüft.",
+          "aliases": "Zoho Dealrisiken prüfen CRM Vertriebsanalyse Kundenaktivitäten prüfen Nutzerzugriff auditieren"
+        },
+        "pt": {
+          "description": "Apoia automatização comercial, análise e personalização do Zoho CRM via Codex. Exemplos: negócios em aberto e riscos do trimestre, contactos e atividade recente das contas, configurações organizacionais e auditoria de acessos de utilizadores.",
+          "conditions": "Consultar negócios é diferente de editar ou enviar; auditar acessos não é alterar permissões. Restrições gerais de servidor MCP e permissões do fornecedor não comprovam o âmbito de escrita desta ficha. Preços, regiões, escrita e equivalência fora do Codex não verificados.",
+          "data": "Pode tratar negócios, dados pessoais, histórico de atividade e informações de acesso organizacional. Recolha, transmissão e retenção efetivas não verificadas.",
+          "aliases": "Zoho rever riscos comerciais análise vendas CRM atividade das contas auditoria acesso utilizadores"
+        },
+        "zh": {
+          "description": "通过 Codex 辅助 Zoho CRM 的销售自动化、分析及自定义。示例包括本季度未结商机和风险、客户联系人与近期活动、组织设置及用户访问审计。",
+          "conditions": "查看商机与编辑或发送不同；审计访问与修改权限不同。提供商一般 MCP 的服务器和权限限制不能证明此上架版本的写入范围。价格、地区、写入范围及 Codex 之外的等效性未核实。",
+          "data": "可能处理商机、个人信息、活动历史及组织访问数据。实际获取、传输与保留范围未核实。",
+          "aliases": "Zoho商机风险审查 CRM销售分析 查看客户活动 用户访问审计"
+        },
+        "ko": {
+          "description": "Codex를 통해 Zoho CRM의 영업 자동화, 분석, 맞춤 설정을 지원한다. 이번 분기 미결 영업 기회와 위험, 거래처 연락처 및 최근 활동, 조직 설정과 사용자 접근 감사가 예시다.",
+          "conditions": "영업 기회 조회와 수정·전송, 접근 감사와 권한 변경은 별개다. 제공사의 일반 MCP 서버 및 권한 제한이 이 목록의 쓰기 범위를 입증하지 않는다. 요금, 지역, 쓰기 범위, Codex 외부에서의 동등성 미확인.",
+          "data": "영업 기회, 개인 정보, 활동 이력 및 조직 접근 정보를 처리할 수 있다. 실제 취득·전송·보존 범위 미확인.",
+          "aliases": "Zoho 영업 기회 위험 확인 CRM 영업 분석 거래처 활동 확인 사용자 접근 감사"
         }
       },
       "live_tested": false
