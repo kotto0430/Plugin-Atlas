@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "batch": 32,
+  "created_at_jst": "2026-12-28T05:30:00+09:00",
+  "research_parent": "7ef5231d8fa2546eb7b54ab547f3a532d93941ae",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Source staging for current official fixed-ID observations associated with local/name-based historical roster candidates, without automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "現行の掲載ID別独立翻訳。旧画像IDとの同一性は未確定。既存本文確認を根拠とし、今回の本文再確認ではない。",
+    "Terra原記録5件参照。Pixlie指示案と実動画、Website Builderの公開不可・紹介リンク入力保存差、Font Pairing無料と書体権利、Glinded楽曲と保持、invideo3.4.0の出力形式未検証を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a363d9805ac8191b0970c5104c8845a": {
+      "observed_official_id": "plugin_asdk_app_6a363d9805ac8191b0970c5104c8845a",
+      "name": "Pixlie",
+      "provider": "Brightforge Software Inc",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-09",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a363d9805ac8191b0970c5104c8845a?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_18_2026-12-09.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-09"
+        },
+        {
+          "path": "inventory/plugin_details/pixlie_2026-11-15.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-15",
+          "version": "1.0.0",
+          "provider": "Brightforge Software Inc"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2508_2026-12-27.json",
+          "index": 22,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://pixlys.com/terms/",
+        "https://pixlys.com/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-pixlie",
+        "name": "Pixlie",
+        "position": 341,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "文章→動画・画像→動画・既存動画画風変更用の指示文、除外指示、カメラ、比率・長さ提案、3～5カット絵コンテ・作例・制作助言。",
+          "conditions": "ChatGPT内で動画レンダリング・契約販売・クレジット処理なし。生成は別Pixlie Studio。外部価格・ログイン・上限地域不明。",
+          "data": "指示文作成と外部生成素材入力保持は別。連携固有保存送信先未確認、外部へ指示素材送信なし。",
+          "aliases": "動画プロンプト,絵コンテ案,カメラワーク,動画指示文"
+        },
+        "en": {
+          "description": "Prepare prompts for text-to-video, image-to-video and video restyling, negative prompts, camera, aspect/length suggestions, 3–5-shot storyboard, examples and production advice.",
+          "conditions": "No rendering, subscription sales or credit handling inside ChatGPT; generation in separate Pixlie Studio. External prices, login, quotas and regions unknown.",
+          "data": "Prompt creation distinct from external generation input/retention. Connector storage/destinations unknown; nothing sent externally.",
+          "aliases": "video prompts,storyboard draft,camera direction,video instructions"
+        },
+        "eo": {
+          "description": "Preparu instrukciojn por teksto-al-video, bildo-al-video kaj videostilŝanĝo, negativajn instrukciojn, kameraon, proporcion/daŭron, 3–5-pafojn scenplanojn, ekzemplojn kaj konsilon.",
+          "conditions": "Neniu bildigo, abonvendo aŭ kredittraktado en ChatGPT; generado en aparta Pixlie Studio. Eksteraj prezoj, ensaluto, kvotoj kaj regionoj nekonataj.",
+          "data": "Instrukcikreado aparta de ekstera generado/enigkonservado. Konektila stokado/cellokoj nekonataj; nenio sendita ekstere.",
+          "aliases": "videinstrukcioj,scenplano,kameraa direkto,videopromptoj"
+        },
+        "fr": {
+          "description": "Préparer prompts texte/image vers vidéo et restylage vidéo, négatifs, caméra, ratio/durée, storyboard 3–5 plans, exemples et conseils.",
+          "conditions": "Pas rendu, vente abonnement ni crédits dans ChatGPT; génération Pixlie Studio séparé. Prix, connexion, quotas/régions externes inconnus.",
+          "data": "Création prompts distincte entrées/rétention génération externe. Stockage/destinations inconnus, aucun envoi externe.",
+          "aliases": "prompts vidéo,storyboard,direction caméra,instructions vidéo"
+        },
+        "es": {
+          "description": "Preparar prompts texto/imagen a vídeo y cambio estilo vídeo, negativos, cámara, proporción/duración, guion 3–5 tomas, ejemplos y consejos.",
+          "conditions": "Sin render, venta suscripción ni créditos en ChatGPT; generar Pixlie Studio aparte. Precios, login, límites/regiones externos desconocidos.",
+          "data": "Crear prompts distinto de entradas/retención generación externa. Almacenamiento/destinos desconocidos, nada enviado fuera.",
+          "aliases": "prompts vídeo,guion gráfico,cámara,instrucciones vídeo"
+        },
+        "de": {
+          "description": "Prompts Text/Bild zu Video und Videostilwechsel, Negativprompts, Kamera, Verhältnis/Länge, Storyboard 3–5 Shots, Beispiele/Beratung.",
+          "conditions": "Kein Rendering, Abokauf oder Credits in ChatGPT; Generierung separates Pixlie Studio. Externe Preise, Login, Limits/Regionen unbekannt.",
+          "data": "Prompterstellung getrennt von externen Eingaben/Aufbewahrung. Connector-Speicher/Ziele unbekannt, nichts extern gesendet.",
+          "aliases": "Videoprompts,Storyboard,Kameraführung,Videoanweisungen"
+        },
+        "pt": {
+          "description": "Preparar prompts texto/imagem para vídeo e mudança estilo, negativos, câmera, proporção/duração, storyboard3–5 tomadas, exemplos e orientação.",
+          "conditions": "Sem renderização, venda assinatura ou créditos no ChatGPT; gerar Pixlie Studio separado. Preços, login, cotas/regiões externos desconhecidos.",
+          "data": "Criação prompts distinta entradas/retenção geração externa. Armazenamento/destinos desconhecidos, nada enviado fora.",
+          "aliases": "prompts vídeo,storyboard,direção câmera,instruções vídeo"
+        },
+        "zh": {
+          "description": "准备文生视频图生视频视频改风格提示、负面提示镜头比例时长建议3–5镜分镜示例制作指导。",
+          "conditions": "ChatGPT内不渲染视频卖订阅处理额度，生成在独立Pixlie Studio。外部价格登录额度地区未知。",
+          "data": "提示创建与外部生成输入保留区别。连接存储目的地未知，未向外发送。",
+          "aliases": "视频提示词,分镜草稿,镜头设计,视频指令"
+        },
+        "ko": {
+          "description": "텍스트/이미지 영상·기존 영상 화풍 변경 지시, 제외 지시·카메라·비율/길이, 3~5컷 스토리보드·예시·조언.",
+          "conditions": "ChatGPT 내 영상 렌더·구독 판매·크레딧 처리 없음, 별도 Pixlie Studio 생성. 외부 가격·로그인·한도·지역 미확인.",
+          "data": "프롬프트 작성과 외부 생성 입력/보관 별개. 연결 저장·전송처 미확인, 외부 전송 없음.",
+          "aliases": "영상 프롬프트,스토리보드,카메라 연출,영상 지시"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ac4d9a4b16c81919b4d9ffec195ba1e": {
+      "observed_official_id": "plugin_asdk_app_6ac4d9a4b16c81919b4d9ffec195ba1e",
+      "name": "Website Builder",
+      "provider": "AI Research Plus",
+      "version": "2.3.20",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac4d9a4b16c81919b4d9ffec195ba1e?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_417_2026-12-12.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/website_builder_ai_research_plus_2026-11-15.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-11-15",
+          "version": "2.3.9",
+          "provider": "AI Research Plus"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.airesearchplus.com/terms/",
+        "https://www.airesearchplus.com/privacy/",
+        "https://www.airesearchplus.com/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-website-builder",
+        "name": "Website Builder",
+        "position": 342,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link",
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "チャットで複数頁サイト文章・レスポンシブコード下書き（トップ/会社/サービス/料金/問合せ/FAQ）、SEO見出しメタ構造化、フォーム予約店舗構成。共有HTML/文章のSEO・内容・導線・アクセシビリティ技術評価、Tailwind/React/Next.js/Vue/Bootstrap/WordPress変換案内。",
+          "conditions": "URL巡回・ホスト公開・ドメイン登録・管理接続なし。法律頁ひな型、料金/レビュー/連絡先は本人確認。5問からスポンサー開示付き外部ビルダー紹介リンク。App欄Website Maker。一般規約プラグイン無料、外部有料別、13歳/未成年保護者許可、枠地域不明。",
+          "data": "カード診断頁・概要非保存と方針の直近入出力コピー（概要/企画名/生成リンク等、次回置換まで）差、診断HTMLとリンク概要適用境界不明。紹介リンク開いた時のみEmergentへ概要企画名紹介コード等送信との方針。実リンク操作なし。",
+          "aliases": "ホームページ文章,Webコード下書き,HTML診断,SEO改善,アクセシビリティ評価"
+        },
+        "en": {
+          "description": "Draft multi-page site copy and responsive code in chat (home/about/services/pricing/contact/FAQ), SEO headings/metadata/structured data, form/booking/store layouts. Review supplied HTML/text for SEO, content, conversion, accessibility and technical issues; conversion guidance Tailwind/React/Next.js/Vue/Bootstrap/WordPress.",
+          "conditions": "No URL crawling, hosting, live publishing, domain registration or admin connection. Legal templates only, user verifies prices/reviews/contact. Five answers generate external builder referral link with sponsor disclosure. App field Website Maker. General terms plugin free, external cost separate; 13+, minors parental permission, quotas/regions unknown.",
+          "data": "Listing says no saved audit page/brief; policy retains recent I/O copies (brief/project name/generated link etc. until replaced by next request). Boundary between audit HTML and link brief unclear. Policy says only opening referral sends brief/name/referral code etc. to Emergent. Link not used.",
+          "aliases": "website copy,web code draft,HTML audit,SEO improvement,accessibility review"
+        },
+        "eo": {
+          "description": "Malnetu plurpaĝan retejan tekston kaj respondeman kodon (hejmo/pri/servoj/prezoj/kontakto/FAQ), SEO-titolojn/metadatumojn/strukturitajn datumojn, formularajn/rezervajn/butikajn aranĝojn. Taksi donitan HTML/tekston pri SEO, enhavo, konverto, alireblo kaj tekniko; konvertgvidado Tailwind/React/Next.js/Vue/Bootstrap/WordPress.",
+          "conditions": "Neniu URL-rampado, gastigado, reala publikigo, domajnregistrado aŭ administra konekto. Juraj ŝablonoj, uzanto kontrolas prezojn/recenzojn/kontakton. Kvin respondoj generas eksteran konstruilligon kun sponsorindiko. App Website Maker. Ĝeneralaj kondiĉoj senpaga kromprogramo, ekstera kosto aparte; 13+, neplenaĝulo gepatra permeso, kvotoj/regionoj nekonataj.",
+          "data": "Listo diras ne konservi aŭditpaĝon/projektskizon; politiko konservas lastajn I/O-kopiojn (skizo/projektnomo/ligilo ktp. ĝis anstataŭo per sekva peto). Limo inter aŭdita HTML kaj ligilskizo neklara. Nur malfermi referligon laŭ politiko sendas skizon/nomon/referkodon al Emergent. Ligilo ne uzita.",
+          "aliases": "reteja teksto,retkoda malneto,HTML-aŭdito,SEO-plibonigo,alirebla takso"
+        },
+        "fr": {
+          "description": "Brouillons texte/code responsive multi-pages (accueil/à propos/services/prix/contact/FAQ), titres/métadonnées SEO, données structurées, formulaires/réservations/boutiques. Évaluer HTML/texte fourni SEO, contenu, conversion, accessibilité et technique; conversion Tailwind/React/Next.js/Vue/Bootstrap/WordPress.",
+          "conditions": "Pas exploration URL, hébergement, publication, domaine ni admin. Pages juridiques modèles, prix/avis/contact à vérifier. Cinq réponses génèrent lien affilié constructeur externe avec indication sponsor. Champ App Website Maker. Plugin gratuit selon conditions, coût externe distinct; 13+, mineurs accord parental, quotas/régions inconnus.",
+          "data": "Fiche dit pas conservation page audit/brief; politique retient copies récentes entrées/sorties (brief/nom/lien jusqu'à remplacement prochaine requête). Limite HTML audit vs brief lien inconnue. Politique dit ouverture lien transmet brief/nom/code à Emergent. Lien non utilisé.",
+          "aliases": "texte site,brouillon code web,audit HTML,amélioration SEO,accessibilité"
+        },
+        "es": {
+          "description": "Redactar texto/código responsive multipágina (inicio/quiénes somos/servicios/precio/contacto/FAQ), encabezados/metadatos SEO, datos estructurados, formularios/reservas/tiendas. Evaluar HTML/texto dado SEO, contenido, conversión, accesibilidad y técnica; conversión Tailwind/React/Next.js/Vue/Bootstrap/WordPress.",
+          "conditions": "Sin rastrear URL, alojamiento, publicar, dominio ni administración. Páginas legales plantillas, usuario verifica precios/reseñas/contacto. Cinco respuestas generan enlace referido externo con aviso patrocinio. Campo App Website Maker. Plugin gratis según términos, externos aparte; 13+, menores permiso parental, cuotas/regiones desconocidos.",
+          "data": "Ficha dice no guardar página auditoría/brief; política retiene copias recientes E/S (brief/nombre/enlace hasta siguiente solicitud). Límite HTML auditado vs brief enlace incierto. Política solo abrir enlace transmite brief/nombre/código a Emergent. Enlace no usado.",
+          "aliases": "texto web,borrador código,auditoría HTML,mejora SEO,accesibilidad"
+        },
+        "de": {
+          "description": "Mehrseitige Webinhalte/responsiven Code entwerfen (Start/Über uns/Dienste/Preise/Kontakt/FAQ), SEO-Überschriften/Metadaten/Strukturdaten, Formular/Buchung/Shop. Geliefertes HTML/Text auf SEO, Inhalt, Conversion, Barrierefreiheit/Technik prüfen; Umwandlung Tailwind/React/Next.js/Vue/Bootstrap/WordPress.",
+          "conditions": "Kein URL-Crawl, Hosting, Livepublikation, Domainregistrierung/Admin. Rechtstexte Vorlagen, Nutzer prüft Preise/Rezensionen/Kontakt. Fünf Antworten erzeugen externen Baukasten-Referral-Link mit Sponsorhinweis. App-Feld Website Maker. Plugin laut Bedingungen gratis, externe Kosten separat; 13+, Minderjährige Elternzustimmung, Quoten/Region unbekannt.",
+          "data": "Eintrag keine Auditseite/Brief speichern; Richtlinie hält letzte I/O-Kopien (Brief/Projektname/Link bis nächste Anfrage). Grenze Audit-HTML vs Linkbrief unklar. Laut Richtlinie erst Linköffnung sendet Brief/Name/Referralcode etc. an Emergent. Link nicht genutzt.",
+          "aliases": "Website-Text,Webcode-Entwurf,HTML-Audit,SEO verbessern,Barrierefreiheit"
+        },
+        "pt": {
+          "description": "Rascunhar texto/código responsivo multipágina (início/sobre/serviços/preços/contato/FAQ), títulos/metadados SEO, dados estruturados, formulários/reservas/lojas. Avaliar HTML/texto fornecido SEO, conteúdo, conversão, acessibilidade/técnica; conversão Tailwind/React/Next.js/Vue/Bootstrap/WordPress.",
+          "conditions": "Sem rastrear URL, hospedar, publicar, registrar domínio ou admin. Páginas legais modelos, usuário verifica preços/avaliações/contato. Cinco respostas geram link indicação externo com divulgação patrocínio. App Website Maker. Plugin grátis segundo termos, externos separados; 13+, menores autorização responsáveis, cotas/regiões desconhecidas.",
+          "data": "Ficha diz não guardar página auditoria/brief; política retém cópias recentes E/S (brief/nome/link até próximo pedido). Limite HTML auditado vs brief link incerto. Política só abrir link transmite brief/nome/código a Emergent. Link não usado.",
+          "aliases": "texto site,rascunho código web,auditoria HTML,melhoria SEO,acessibilidade"
+        },
+        "zh": {
+          "description": "聊天拟多页网站文字响应式代码（首页关于服务价格联系FAQ）、SEO标题元数据结构数据表单预订店铺布局。评价提供HTML文字SEO内容转化无障碍技术，Tailwind/React/Next.js/Vue/Bootstrap/WordPress转换指南。",
+          "conditions": "不爬URL托管发布注册域名连接管理。法律页模板，本人核价格评论联系方式。5问生成有赞助披露外部建站推荐链接。App栏Website Maker。通用条款插件免费外部另费，13岁及未成年监护许可，额度地区未知。",
+          "data": "目录称不存诊断页概要，政策留最近输入输出副本（概要项目名生成链接至下次替换）。诊断HTML与链接概要边界不清。政策仅打开推荐链接才向Emergent送概要名称推荐码等。未操作链接。",
+          "aliases": "网站文案,网页代码草稿,HTML诊断,SEO改善,无障碍评价"
+        },
+        "ko": {
+          "description": "채팅 다중 페이지 문구·반응형 코드 초안(홈/소개/서비스/가격/문의/FAQ), SEO 제목·메타·구조화 데이터, 폼/예약/상점 구성. 제공 HTML/문구 SEO·내용·전환·접근성·기술 평가, Tailwind/React/Next.js/Vue/Bootstrap/WordPress 변환 안내.",
+          "conditions": "URL 크롤링·호스팅·공개·도메인 등록·관리 연결 없음. 법률 페이지 템플릿, 가격·리뷰·연락처 본인 확인. 5문답 외부 빌더 추천 링크·후원 공개. App란 Website Maker. 일반 약관 플러그인 무료 외부 비용 별도, 13세·미성년 보호자 허가, 한도/지역 미확인.",
+          "data": "목록 진단 페이지/개요 미저장, 정책 최근 입출력 사본 보관(개요·프로젝트명·생성 링크 등 다음 요청 대체까지). 진단 HTML vs 링크 개요 경계 미확인. 추천 링크 열 때만 Emergent 개요·이름·추천 코드 전송 정책. 링크 미사용.",
+          "aliases": "홈페이지 문구,웹 코드 초안,HTML 진단,SEO 개선,접근성 평가"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a605ef150fc819190b151f4a38329d9": {
+      "observed_official_id": "plugin_asdk_app_6a605ef150fc819190b151f4a38329d9",
+      "name": "Font Pairing: Design & Brands",
+      "provider": "Widget",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-09",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a605ef150fc819190b151f4a38329d9?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_07_2026-12-09.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-09"
+        },
+        {
+          "path": "inventory/plugin_details/font_pairing_design_brands_2026-11-15.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-15",
+          "version": "1.0.0",
+          "provider": "Widget"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2508_2026-12-27.json",
+          "index": 23,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.widget.olutely.com/terms",
+        "https://www.widget.olutely.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-font-pairing-design-brands",
+        "name": "Font Pairing: Design & Brands",
+        "position": 343,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "企画・読者・業界・ブランド雰囲気から見出し/アクセント/本文3書体を役割付き提案、手持ち1書体から残り・方向比較再提案。Webアプリ印刷ブランド資料。",
+          "conditions": "方針外部ログイン不要、規約現時点無料。書体ファイル取得・日本語字種不明、第三者ライセンス配布商用別。13歳又は地域最低年齢。",
+          "data": "方針入出力・識別アプリログ保持せず外部API送信なし。一方規約は運用安全の最小技術情報保持や診断短期取得余地。範囲実処理未知。",
+          "aliases": "フォント組み合わせ,見出し書体,本文書体,ブランド書体"
+        },
+        "en": {
+          "description": "Suggest three fonts for heading/accent/body by project, audience, industry and brand mood; build from one existing font, compare/revise directions. Web, app, print, brand and presentations.",
+          "conditions": "Policy no external login, terms currently free. Font file retrieval/Japanese glyphs unknown, third-party license/distribution/commercial use separate. Age 13 or local minimum.",
+          "data": "Policy says no retained I/O or identifying app logs, no input sent to external API. Terms allow minimal operational/security technical data and brief diagnostics. Scope/actual processing unknown.",
+          "aliases": "font pairing,heading font,body font,brand typography"
+        },
+        "eo": {
+          "description": "Sugestu tri tiparojn por titolo/akcento/korpo laŭ projekto, publiko, industrio kaj marka etoso; komencu de unu tiparo, komparu/reviziu direktojn. Retejo, apo, preso, marko, prezentoj.",
+          "conditions": "Politiko neniu ekstera ensaluto, kondiĉoj nun senpaga. Tipardosiero/japanaj signoj nekonataj, triaparta licenco/distribuo/komerca uzo apartaj. 13 aŭ loka minimumo.",
+          "data": "Politiko neniu konservita I/O aŭ identiga aplogoj, neniu enigo al ekstera API. Kondiĉoj permesas minimumajn operaciajn/sekurecajn teknikajn datumojn kaj mallongajn diagnozojn. Amplekso/traktado nekonataj.",
+          "aliases": "tiparkombino,titoltiparo,korpotiparo,marka tipografio"
+        },
+        "fr": {
+          "description": "Suggérer trois polices titre/accent/corps selon projet, public, secteur, ambiance marque; partir d'une police, comparer/revoir orientations. Web, app, print, marque, présentation.",
+          "conditions": "Politique sans login externe, conditions actuellement gratuit. Fichiers/glyphes japonais inconnus, licences tiers/distribution/commercial distincts. 13 ans ou minimum local.",
+          "data": "Politique dit pas de rétention entrées/sorties/logs identifiants, pas d'envoi à API externe. Conditions autorisent minimum technique opération/sécurité et diagnostics courts. Portée réelle inconnue.",
+          "aliases": "association polices,police titre,police corps,typographie marque"
+        },
+        "es": {
+          "description": "Sugerir tres fuentes título/acento/cuerpo según proyecto, público, industria y marca; partir de una, comparar/revisar direcciones. Web, app, impresión, marca y presentaciones.",
+          "conditions": "Política sin login externo, términos ahora gratis. Archivo fuente/glifos japonés desconocidos, licencia terceros/distribución/comercial aparte. 13 o mínimo local.",
+          "data": "Política dice sin retener E/S/logs identificadores, no input a API externa. Términos permiten datos técnicos mínimos operación/seguridad y diagnóstico corto. Alcance real desconocido.",
+          "aliases": "combinación fuentes,fuente título,fuente cuerpo,tipografía marca"
+        },
+        "de": {
+          "description": "Drei Schriften für Überschrift/Akzent/Fließtext nach Projekt, Publikum, Branche und Marke empfehlen; von einer vorhandenen ausgehen, Richtungen vergleichen/überarbeiten. Web, App, Druck, Marke und Präsentation.",
+          "conditions": "Richtlinie kein externer Login, Bedingungen derzeit gratis. Schriftdateien/japanische Zeichen unbekannt, Drittlizenz/Verteilung/kommerziell separat. 13 oder lokales Mindestalter.",
+          "data": "Richtlinie keine I/O- oder identifizierenden App-Logs, kein Input an externe API. Bedingungen erlauben minimale technische Betriebs-/Sicherheitsdaten und kurze Diagnose. Umfang/Verarbeitung unbekannt.",
+          "aliases": "Schriften kombinieren,Überschriftenschrift,Fließtextschrift,Markentypografie"
+        },
+        "pt": {
+          "description": "Sugerir três fontes título/destaque/corpo conforme projeto, público, setor e marca; partir de uma existente, comparar/revisar direção. Web, app, impressão, marca e apresentações.",
+          "conditions": "Política sem login externo, termos atualmente grátis. Arquivos/glifos japonês desconhecidos, licenças terceiros/distribuição/comercial à parte. 13 ou mínimo local.",
+          "data": "Política sem retenção E/S/logs identificadores, sem input API externa. Termos permitem mínimo técnico operação/segurança e diagnóstico breve. Escopo real desconhecido.",
+          "aliases": "combinação fontes,fonte título,fonte corpo,tipografia marca"
+        },
+        "zh": {
+          "description": "按项目读者行业品牌氛围推荐标题强调正文三字体，可从已有一种出发比较修改方向。网页应用印刷品牌演示。",
+          "conditions": "政策无需外部登录，条款现免费。字体文件获取日语字形未知，第三方许可分发商用另计。13岁或当地最低。",
+          "data": "政策称不保留输入输出识别日志、不传外部API；条款允必要运营安全最少技术数据及短期诊断。实际范围未知。",
+          "aliases": "字体搭配,标题字体,正文字体,品牌字体"
+        },
+        "ko": {
+          "description": "기획·독자·업종·브랜드 분위기 제목/강조/본문 3서체 제안, 기존1서체 기반 나머지·방향 비교 수정. 웹·앱·인쇄·브랜드·자료.",
+          "conditions": "정책 외부 로그인 불필요, 약관 현재 무료. 파일 취득·일본어 글자 미확인, 제3자 라이선스·배포·상업 별도. 13세 또는 지역 최소.",
+          "data": "정책 입출력·식별 로그 보관 없음·외부 API 미전송. 약관 운영/안전 최소 기술 정보 및 진단 단기 수집 가능. 실제 범위 미확인.",
+          "aliases": "글꼴 조합,제목 글꼴,본문 글꼴,브랜드 글꼴"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69fd9641d8f481919205e2a41e8bc658": {
+      "observed_official_id": "plugin_asdk_app_69fd9641d8f481919205e2a41e8bc658",
+      "name": "Glinded for Birthday Videos",
+      "provider": "Glinded, Inc.",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-09",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69fd9641d8f481919205e2a41e8bc658?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_09_2026-12-09.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-09"
+        },
+        {
+          "path": "inventory/plugin_details/glinded_birthday_videos_2026-11-15.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-15",
+          "version": "3.0.0",
+          "provider": "Glinded, Inc."
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2508_2026-12-27.json",
+          "index": 24,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.glinded.com/terms",
+        "https://www.glinded.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-glinded-for-birthday-videos",
+        "name": "Glinded for Birthday Videos",
+        "position": 344,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "写真・動画・希望から音楽、遷移、画面文字付き祝い動画。楽曲カタログ選択、プレビュー・編集・DL、誕生日/記念/卒業/成人/家族行事。",
+          "conditions": "有償条件あり得る曲とCC、曲別許諾価格不明。一般18歳以上、一部登録要、地域素材枠不明。対象者同意必要。",
+          "data": "方針原寸素材Glinded保存先、AIはプレビュー参照、直接添付別。Glinded制作外部AI APIは学習不使用と説明、アシスタント会話別。最終アクセス通常30日・試用7日で素材成果等削除。",
+          "aliases": "誕生日動画,記念日動画,写真動画,お祝い動画,卒業動画"
+        },
+        "en": {
+          "description": "Make celebration videos from photos/videos and requests with music, transitions and on-screen text. Choose catalog music, preview/edit/download; birthdays, anniversaries, graduation, adulthood and family events.",
+          "conditions": "Catalog includes potentially paid and Creative Commons tracks; song-specific rights/prices unspecified. General age 18+, some features require registration, region/material limits unknown. Subject consent required.",
+          "data": "Policy original-size assets uploaded to Glinded, AI gets previews/references, direct assistant attachments separate. External AI APIs used by Glinded said not to train on data, assistant conversation separate. Materials/results deleted typically 30 days after last access, trial projects 7 days.",
+          "aliases": "birthday video,anniversary video,photo video,celebration video,graduation video"
+        },
+        "eo": {
+          "description": "Kreu festvideojn el fotoj/videoj kaj deziroj kun muziko, transiroj kaj ekranoteksto. Elektu katalogmuzikon, antaŭvidu/redaktu/elŝutu; naskiĝtagoj, datrevenoj, diplomiĝo, plenaĝo kaj familiaj eventoj.",
+          "conditions": "Katalogo havas eble pagatajn kaj Creative Commons-trakojn; po-kantaj rajtoj/prezoj ne indikitaj. Ĝenerale18+, iuj funkcioj registriĝo, regiono/materiallimoj nekonataj. Konsento de personoj necesa.",
+          "data": "Politiko originalgrandaj materialoj al Glinded, AI ricevas antaŭvidojn/referencojn, rektaj asistantaj aldonaĵoj apartaj. Eksteraj AI-API uzitaj de Glinded laŭdire ne trejnas per datumoj, asistanta babilejo aparta. Materialoj/rezultoj kutime forigitaj30t post lasta aliro, provprojektoj7t.",
+          "aliases": "naskiĝtaga video,datrevena video,fotvideo,festvideo,diplomiĝa video"
+        },
+        "fr": {
+          "description": "Créer vidéos célébration avec photos/vidéos et souhaits, musique/transitions/texte écran. Choisir catalogue, aperçu/édition/téléchargement; anniversaire, commémoration, diplôme, majorité, famille.",
+          "conditions": "Catalogue titres potentiellement payants et Creative Commons; droits/prix par titre non précisés. Général18+, certaines fonctions inscription, régions/limites inconnues. Consentement personnes requis.",
+          "data": "Politique: fichiers pleine taille vers Glinded, IA reçoit aperçus/références, pièces directes assistant distinctes. API IA externes Glinded annoncées sans entraînement, chat assistant distinct. Matériaux/résultats supprimés normalement30j après dernier accès, essai7j.",
+          "aliases": "vidéo anniversaire,vidéo commémoration,vidéo photos,vidéo fête,vidéo diplôme"
+        },
+        "es": {
+          "description": "Crear vídeos celebración de fotos/vídeos y deseos, música/transiciones/texto pantalla. Elegir catálogo, vista/editar/descargar; cumpleaños, aniversario, graduación, mayoría y familia.",
+          "conditions": "Catálogo pistas potencialmente pagas y Creative Commons; derechos/precios por pista no indicados. General18+, algunas funciones registro, regiones/límites desconocidos. Consentimiento personas requerido.",
+          "data": "Política originales subidos Glinded, IA recibe vistas/referencias, adjuntos directos asistente aparte. APIs IA externas de Glinded no entrenan según indica, chat asistente distinto. Materiales/resultados borrados normalmente30d tras último acceso, prueba7d.",
+          "aliases": "vídeo cumpleaños,vídeo aniversario,vídeo fotos,vídeo celebración,vídeo graduación"
+        },
+        "de": {
+          "description": "Feiervideos aus Fotos/Videos und Wunsch, Musik/Übergänge/Bildschirmtext. Musikkatalog wählen, Vorschau/Bearbeiten/Download; Geburtstag, Jubiläum, Abschluss, Volljährigkeit, Familie.",
+          "conditions": "Katalog ggf. Bezahltracks und Creative Commons; Trackrechte/-preise unbekannt. Allgemein18+, manche Funktionen Registrierung, Regionen/Materiallimits unbekannt. Einwilligung der Personen nötig.",
+          "data": "Richtlinie Originalmaterial zu Glinded, KI Vorschau/Referenzen, direkte Assistentenanhänge separat. Externe KI-APIs von Glinded laut Angaben kein Training, Assistentenchat separat. Material/Ergebnisse meist30 Tage nach letztem Zugriff gelöscht, Test7 Tage.",
+          "aliases": "Geburtstagsvideo,Jubiläumsvideo,Fotovideo,Feiervideo,Abschlussvideo"
+        },
+        "pt": {
+          "description": "Criar vídeos celebração de fotos/vídeos e desejos, música/transições/texto tela. Escolher catálogo, prévia/editar/baixar; aniversário, comemoração, formatura, maioridade e família.",
+          "conditions": "Catálogo faixas potencialmente pagas e Creative Commons; direitos/preços por faixa desconhecidos. Geral18+, alguns recursos cadastro, regiões/limites desconhecidos. Consentimento pessoas necessário.",
+          "data": "Política originais enviados Glinded, IA recebe prévias/referências, anexos diretos assistente separados. APIs IA externas Glinded declaradas sem treino, chat assistente separado. Materiais/resultados normalmente excluídos30d após último acesso, teste7d.",
+          "aliases": "vídeo aniversário,vídeo comemoração,vídeo fotos,vídeo festa,vídeo formatura"
+        },
+        "zh": {
+          "description": "从照片视频愿望制作音乐转场屏幕文字庆祝视频，选曲库预览编辑下载；生日纪念毕业成年家庭活动。",
+          "conditions": "曲库可能付费和Creative Commons，逐曲权利价格未知。通用18岁部分需注册，地区素材额度未知，需人物同意。",
+          "data": "政策原尺寸素材上传Glinded，AI收预览参考，直接助手附件另计。Glinded外部AI API称不训练，助手聊天独立。最后访问通常30天试用7天删素材结果。",
+          "aliases": "生日视频,纪念视频,照片视频,庆祝视频,毕业视频"
+        },
+        "ko": {
+          "description": "사진·영상·희망으로 음악·전환·화면 글자 축하 영상. 곡 목록 선택, 미리보기·편집·DL, 생일·기념·졸업·성인·가족 행사.",
+          "conditions": "유료 가능 곡 및 Creative Commons, 곡별 권리·가격 미확인. 일반18세 이상 일부 가입, 지역·소재 한도 미확인. 인물 동의 필요.",
+          "data": "정책 원본 크기 소재 Glinded 업로드, AI 미리보기·참조, 직접 첨부 별도. Glinded 외부 AI API 학습 미사용 설명, 어시스턴트 대화 별개. 마지막 접근 통상30일·체험7일 소재 결과 삭제.",
+          "aliases": "생일 영상,기념일 영상,사진 영상,축하 영상,졸업 영상"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6943c531f50c8191b40bcd2ca978c780": {
+      "observed_official_id": "plugin_asdk_app_6943c531f50c8191b40bcd2ca978c780",
+      "name": "invideo",
+      "provider": "Invideo Inc",
+      "version": "3.4.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6943c531f50c8191b40bcd2ca978c780?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_915_2026-12-15.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15"
+        },
+        {
+          "path": "inventory/plugin_details/invideo_2026-11-15.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-11-15",
+          "version": "3.2.0",
+          "provider": "Invideo Inc"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://invideo.io/privacy-policy/",
+        "https://invideo.io/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-invideo",
+        "name": "invideo",
+        "position": 347,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "文章・脚本・写真・既存映像から短編・広告・研修・解説動画、字幕・吹替・切り抜き・画角・編集。コード編集で再現性、提供元タイムライン/外部編集製品経路を説明。",
+          "conditions": "3.4.0（旧3.3.0）。提供元アカウント、複数モデル・ライセンス素材は説明のみ。互換形式・出力利用許諾・料金枠・脚本保持度未確認。",
+          "data": "脚本写真映像が素材になり得る。カード一般注意と提供元方針別、連携固有処理保持不明、送信生成なし。",
+          "aliases": "動画制作,研修動画,解説動画,字幕編集,吹替,動画切り抜き"
+        },
+        "en": {
+          "description": "Create short films, ad assets, training/explainer videos from text/scripts/photos/existing footage; captions, dubbing, clips, reframing and editing. Describes code-based reproducible edits, provider timeline and routes to external editors.",
+          "conditions": "3.4.0 (was 3.3.0). Provider account; multiple models/licensed stock described only. Compatible formats, output license, price/limits and script fidelity unknown.",
+          "data": "Scripts/photos/footage may be inputs. Listing general notice separate from provider policy, connector-specific processing/retention unknown; no transfer/generation performed.",
+          "aliases": "video creation,training video,explainer video,caption editing,dubbing,video clips"
+        },
+        "eo": {
+          "description": "Kreu mallongajn filmojn, reklamojn, trejn/klarigvideojn el teksto/skriptoj/fotoj/ekzistanta filmo; subtitoloj, dublado, klipoj, rekadrigo kaj redakto. Priskribas kode ripeteblan redakton, provizantan templinion kaj vojojn al eksteraj redaktiloj.",
+          "conditions": "3.4.0 (antaŭe3.3.0). Provizanta konto; pluraj modeloj/licencaj materialoj nur priskribitaj. Kongruaj formatoj, eliglicenco, prezo/limoj kaj skriptfideleco nekonataj.",
+          "data": "Skriptoj/fotoj/filmoj povas esti enigoj. Lista ĝenerala averto aparta de provizanta politiko, konektila traktado/konservado nekonataj; neniu transigo/generado.",
+          "aliases": "videokreado,trejnvideo,klarigvideo,subtitola redakto,dublado,videoklipoj"
+        },
+        "fr": {
+          "description": "Créer courts films, pub, vidéos formation/explicatives depuis textes/scripts/photos/vidéos; sous-titres, doublage, extraits, recadrage et montage. Édition reproductible par code, timeline fournisseur et voies éditeurs externes annoncées.",
+          "conditions": "3.4.0 (avant3.3.0). Compte; modèles multiples/médias licenciés annoncés. Formats compatibles, licence sortie, prix/limites et fidélité script inconnus.",
+          "data": "Scripts/photos/vidéos peuvent être entrées. Avis général distinct politique fournisseur, traitement/rétention connecteur inconnus; pas transfert/génération.",
+          "aliases": "création vidéo,vidéo formation,vidéo explicative,édition sous-titres,doublage,clips vidéo"
+        },
+        "es": {
+          "description": "Crear cortos, anuncios, formación/explicativos desde texto/guion/fotos/vídeos; subtítulos, doblaje, clips, reencuadre y edición. Describe edición reproducible por código, timeline proveedor y rutas editores externos.",
+          "conditions": "3.4.0 (antes3.3.0). Cuenta proveedor; modelos múltiples/material licenciado descritos. Formatos compatibles, licencia salida, precio/límites y fidelidad guion desconocidos.",
+          "data": "Guiones/fotos/vídeos pueden ser entradas. Aviso general distinto política proveedor, procesamiento/retención conector desconocidos; sin transferencia/generación.",
+          "aliases": "crear vídeo,vídeo formación,vídeo explicativo,editar subtítulos,doblaje,clips vídeo"
+        },
+        "de": {
+          "description": "Kurzfilme, Werbung, Schulungs-/Erklärvideos aus Text/Skript/Fotos/Altmaterial; Untertitel, Synchronisation, Clips, Neurahmen/Bearbeitung. Codebasierte reproduzierbare Edits, Anbieter-Timeline, Wege externe Editoren beschrieben.",
+          "conditions": "3.4.0 (vorher3.3.0). Anbieterkonto; mehrere Modelle/lizenziertes Material nur beschrieben. Kompatible Formate, Outputlizenz, Preis/Limits und Skripttreue unbekannt.",
+          "data": "Skripte/Fotos/Videos können Eingaben sein. Allgemeiner Hinweis getrennt von Anbieterpolitik, Connector-Verarbeitung/Aufbewahrung unbekannt; nichts übertragen/generiert.",
+          "aliases": "Videoerstellung,Schulungsvideo,Erklärvideo,Untertitelbearbeitung,Synchronisation,Videoclips"
+        },
+        "pt": {
+          "description": "Criar curtas, anúncios, vídeos treinamento/explicativos de texto/roteiros/fotos/vídeos; legendas, dublagem, clipes, reenquadrar e editar. Descreve edição reproduzível por código, timeline provedor e rotas editores externos.",
+          "conditions": "3.4.0 (antes3.3.0). Conta provedor; vários modelos/materiais licenciados descritos. Formatos compatíveis, licença saída, preço/limites e fidelidade roteiro desconhecidos.",
+          "data": "Roteiros/fotos/vídeos podem ser entradas. Aviso geral distinto política provedor, processamento/retenção conector desconhecidos; sem transferência/geração.",
+          "aliases": "criação vídeo,vídeo treinamento,vídeo explicativo,editar legendas,dublagem,clipes vídeo"
+        },
+        "zh": {
+          "description": "从文字脚本照片现有影像做短片广告培训解说视频，字幕配音剪辑改画幅编辑。描述代码可复现编辑、提供商时间线及外部编辑器路径。",
+          "conditions": "3.4.0（旧3.3.0），需提供商账户，多模型许可素材仅说明。兼容格式输出许可价格额度及原脚本保持未知。",
+          "data": "脚本照片视频可作素材。通用提示与提供商政策独立，连接处理保留未知，未传输生成。",
+          "aliases": "视频制作,培训视频,解说视频,字幕编辑,配音,视频剪辑"
+        },
+        "ko": {
+          "description": "문장·대본·사진·기존 영상으로 단편·광고·교육·설명 영상, 자막·더빙·클립·화각·편집. 코드 기반 재현 편집, 제공사 타임라인/외부 편집 제품 경로 설명.",
+          "conditions": "3.4.0(이전3.3.0). 제공사 계정, 여러 모델·라이선스 소재 설명만. 호환 형식·결과 라이선스·가격/한도·대본 유지 미확인.",
+          "data": "대본·사진·영상 소재 가능. 일반 안내와 제공사 정책 별개, 연결 고유 처리/보관 미확인, 전송·생성 없음.",
+          "aliases": "영상 제작,교육 영상,설명 영상,자막 편집,더빙,영상 클립"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "Continue local/name historical candidates with single current fixed-ID evidence; no website mapping until identity and scale design are resolved."
+}
