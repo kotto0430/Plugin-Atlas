@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "batch": 12,
+  "created_at_jst": "2026-12-27T22:10:00+09:00",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "research_parent": "358667cdcc6e45db54099843684a51eaa6c9fad9",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "Metricoolは12/27の再読記録#2504と提供元資料、ネイティブと手動MCP・料金枠を分離。Power BIはOpenAIのブラウザ操作スキルで提供元名・ローカル環境条件を保持。Mixpanelは行動分析と定義編集、monday.comはフロー設計と実稼働、MongoDB Atlasは管理型/Localと組織権限・監査を区別。",
+    "既存原本・ガイドを保持。今バッチでの公式本文再読・実動作・ネイティブ校正なし。"
+  ],
+  "counts": {
+    "roster_ids_exact_source_aligned": 5,
+    "localized_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_69d73fc8aa5c8191bec1583760b130c7": {
+      "roster_id": "plugin_asdk_app_69d73fc8aa5c8191bec1583760b130c7",
+      "name": "Metricool",
+      "provider": "Metricool Software S.L.",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-27",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69d73fc8aa5c8191bec1583760b130c7?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1904_2026-12-22.json",
+          "index": 2,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/metricool_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2504_2026-12-27.json",
+          "index": 0,
+          "checked_on": "2026-12-27",
+          "scope": "actual body reread and additional provider plan evidence"
+        }
+      ],
+      "provider_sources": [
+        "https://help.metricool.com/how-to-connect-metricools-mcp-with-chatgpt-0lrl3",
+        "https://help.metricool.com/mcp-limits-and-plan-requirements-h72jg",
+        "https://help.metricool.com/plans-add-ons-and-api-access-explained-xux1u"
+      ],
+      "existing_ui_guide": "additionalLocalized.Metricool",
+      "locales": {
+        "ja": {
+          "description": "接続したブランドのSNS・広告実績を調べ、予定投稿の確認・推奨時刻・投稿作成/更新、レビュー向け投稿・レビュー依頼を案内。",
+          "conditions": "Metricoolアカウントの認可と契約枠が必要。提供元案内ではFreeもMCP対応（1ブランド・月20投稿・分析30日）、完全機能の手動MCPとAPIは別条件（手動MCPのフル機能は有料、APIはAdvanced/Custom）。ネイティブ版は作成/更新後の直接リンク未対応。受信箱・コメント・Googleレビュー・自動リスト・Canva/Drive資料・広告/Smartlinks管理は一般MCP対象外。予約・レビュー・公開成功は別。個別料金・モバイル動作未確認。",
+          "data": "ブランド・広告の分析と素材保存・SNS公開を分ける。素材を公開リンクにする別手順は任意で秘密保持や削除を保証しない。実際の共有・保存期間未検証。",
+          "aliases": "SNS実績分析 投稿予定を確認 最適投稿時刻 投稿案作成 広告実績分析"
+        },
+        "en": {
+          "description": "Inspect social and ad performance for connected brands, check scheduled posts and recommended times, create or update posts, and prepare posts for review or request reviews.",
+          "conditions": "Requires authorized Metricool account and plan allowances. Provider guidance says MCP includes Free (1 brand, 20 posts/month, 30 days of analytics); full manual MCP functionality is paid, and the API requires Advanced/Custom. Native integration lacks direct links after creation or update. General MCP excludes inbox, comments, Google reviews, autolists, Canva/Drive assets and ad/Smartlinks management. Review, scheduling and successful publication differ. Individual fees and mobile operation are unverified.",
+          "data": "Brand and ad analysis differs from saving assets and publishing to social media. Separate optional public-link instructions for assets do not guarantee confidentiality or deletion. Actual sharing and retention are unverified.",
+          "aliases": "social media analytics scheduled posts best posting time create post draft ad performance analysis"
+        },
+        "eo": {
+          "description": "Esploru rezultojn de sociaj retoj kaj reklamoj por konektitaj markoj, kontrolu planitajn afiŝojn kaj rekomendatajn tempojn, kreu aŭ ĝisdatigu afiŝojn kaj preparu ilin por revizio aŭ petu revizion.",
+          "conditions": "Necesas rajtigita konto Metricool kaj planlimoj. La provizanto indikas MCP ankaŭ por Free (1 marko, 20 afiŝoj monate, 30 tagoj de analizo); plenfunkcia mana MCP estas paga kaj API postulas Advanced/Custom. La denaska integriĝo ne havas rektajn ligilojn post kreado aŭ ĝisdatigo. Ĝenerala MCP ekskludas enirkeston, komentojn, Google-recenzojn, aŭtomatajn listojn, Canva/Drive-materialojn kaj administradon de reklamoj/Smartlinks. Revizio, planado kaj sukcesa publikigo malsamas. Individuaj kotizoj kaj poŝtelefona funkciado nekontrolitaj.",
+          "data": "Analizo de markoj kaj reklamoj diferencas de konservado de materialoj kaj afiŝado. Aparta laŭvola publika ligilo por materialoj ne garantias konfidencon aŭ forigon. Kundivido kaj konservado nekontrolitaj.",
+          "aliases": "analizo sociaj retoj planitaj afiŝoj optimuma afiŝtempo krei malneton reklama analizo"
+        },
+        "fr": {
+          "description": "Consulte les performances sociales et publicitaires des marques connectées, vérifie les publications programmées et horaires recommandés, crée ou modifie des publications et les prépare pour revue ou demande une revue.",
+          "conditions": "Compte Metricool autorisé et quotas du forfait requis. Selon le fournisseur, MCP inclut Free (1 marque, 20 publications/mois, 30 jours d'analyse) ; MCP manuel complet est payant, API réservée à Advanced/Custom. L'intégration native n'a pas de lien direct après création ou mise à jour. MCP général exclut boîte, commentaires, avis Google, listes automatiques, ressources Canva/Drive et gestion publicitaire/Smartlinks. Revue, programmation et publication réussie sont distinctes. Tarifs individuels et usage mobile non vérifiés.",
+          "data": "Analyse des marques et publicités distincte du stockage des ressources et de la publication. Un lien public facultatif vers les ressources ne garantit ni confidentialité ni suppression. Partage et conservation réels non vérifiés.",
+          "aliases": "analyse réseaux sociaux publications programmées meilleur horaire préparer publication analyse publicitaire"
+        },
+        "es": {
+          "description": "Consulta rendimiento social y publicitario de marcas conectadas, revisa publicaciones programadas y horarios recomendados, crea o actualiza publicaciones y las prepara para revisión o solicita revisión.",
+          "conditions": "Requiere cuenta Metricool autorizada y límites del plan. Según el proveedor MCP incluye Free (1 marca, 20 publicaciones/mes, 30 días de análisis); MCP manual completo es de pago y API exige Advanced/Custom. La integración nativa no ofrece enlace directo tras crear o actualizar. MCP general excluye bandeja, comentarios, reseñas Google, listas automáticas, recursos Canva/Drive y gestión de anuncios/Smartlinks. Revisión, programación y publicación efectiva son distintas. Tarifas individuales y móvil sin verificar.",
+          "data": "Analizar marcas y anuncios es distinto de guardar materiales y publicar. El enlace público opcional para materiales no garantiza confidencialidad ni eliminación. Intercambio y conservación reales sin verificar.",
+          "aliases": "análisis redes sociales publicaciones programadas mejor horario preparar publicación análisis publicitario"
+        },
+        "de": {
+          "description": "Prüft Social-Media- und Werbeleistung verbundener Marken, geplante Beiträge und empfohlene Zeiten, erstellt oder aktualisiert Beiträge und bereitet sie zur Prüfung vor bzw. fordert diese an.",
+          "conditions": "Autorisiertes Metricool-Konto und Tarifkontingente erforderlich. Laut Anbieter MCP auch Free (1 Marke, 20 Beiträge/Monat, 30 Tage Analyse); vollständige manuelle MCP-Funktion kostenpflichtig, API Advanced/Custom. Native Integration bietet nach Erstellung/Änderung keinen Direktlink. Allgemeines MCP umfasst nicht Posteingang, Kommentare, Google-Rezensionen, Autolisten, Canva-/Drive-Ressourcen oder Werbe-/Smartlinks-Verwaltung. Prüfung, Planung und erfolgreiche Veröffentlichung getrennt. Einzelpreise und mobile Nutzung ungeprüft.",
+          "data": "Marken- und Werbeanalyse unterscheiden sich vom Speichern von Material und Veröffentlichung. Optionale öffentliche Links für Material garantieren weder Vertraulichkeit noch Löschung. Tatsächliche Weitergabe und Speicherung ungeprüft.",
+          "aliases": "Social-Media-Analyse geplante Beiträge beste Postingzeit Beitragsentwurf Werbeleistungsanalyse"
+        },
+        "pt": {
+          "description": "Consulta desempenho social e publicitário de marcas ligadas, verifica publicações agendadas e horários recomendados, cria ou atualiza publicações e prepara ou pede revisão.",
+          "conditions": "Requer conta Metricool autorizada e limites do plano. O fornecedor indica MCP também Free (1 marca, 20 publicações/mês, 30 dias de análise); MCP manual completo é pago e API exige Advanced/Custom. Integração nativa não tem ligação direta após criar/atualizar. MCP geral exclui caixa de entrada, comentários, avaliações Google, listas automáticas, recursos Canva/Drive e gestão de anúncios/Smartlinks. Revisão, agendamento e publicação bem-sucedida são distintos. Taxas individuais e funcionamento móvel não verificados.",
+          "data": "Analisar marcas e anúncios difere de guardar materiais e publicar. Ligação pública opcional para materiais não garante confidencialidade nem eliminação. Partilha e retenção reais não verificadas.",
+          "aliases": "análise redes sociais publicações agendadas melhor horário preparar publicação análise publicitária"
+        },
+        "zh": {
+          "description": "查看已连接品牌的社交媒体和广告表现、计划发布与推荐时间，创建或更新帖子，并准备待审核帖子或请求审核。",
+          "conditions": "需要授权 Metricool 账户及套餐额度。提供商称 MCP 支持 Free（1个品牌、每月20帖、30天分析）；完整手动 MCP 功能收费，API 需 Advanced/Custom。原生集成在创建或更新后不支持直接链接。一般 MCP 不支持收件箱、评论、Google 评价、自动列表、Canva/Drive 素材及广告/Smartlinks 管理。审核、预约和发布成功各自独立。具体费用与移动端未核实。",
+          "data": "品牌与广告分析不同于存储素材和社交发布。素材可选公开链接步骤不保证保密或删除。实际共享和保留未核实。",
+          "aliases": "社交媒体分析 查看计划发布 最佳发布时间 创建帖子草稿 广告表现分析"
+        },
+        "ko": {
+          "description": "연결한 브랜드의 SNS·광고 성과, 예약 게시물·추천 시각을 확인하고 게시물 생성·갱신, 검토용 게시물 및 검토 요청을 안내한다.",
+          "conditions": "승인된 Metricool 계정과 요금제 한도 필요. 제공자 안내상 MCP는 Free 포함(브랜드 1개, 월 게시물 20개, 분석 30일); 완전 기능 수동 MCP는 유료, API는 Advanced/Custom 필요. 기본 통합은 생성·갱신 후 직접 링크 미지원. 일반 MCP는 받은 편지함·댓글·Google 리뷰·자동 목록·Canva/Drive 자료·광고/Smartlinks 관리 제외. 검토·예약·공개 성공은 별개다. 개별 요금·모바일 동작 미확인.",
+          "data": "브랜드·광고 분석과 소재 저장·SNS 공개는 별개다. 소재용 공개 링크 안내는 선택 사항이며 비밀 유지·삭제를 보장하지 않는다. 실제 공유·보존 미확인.",
+          "aliases": "SNS 성과 분석 예약 게시물 확인 최적 게시 시간 게시물 초안 광고 성과 분석"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "Plugin_52b7f269362c819190348f32a2f9e7a9": {
+      "roster_id": "Plugin_52b7f269362c819190348f32a2f9e7a9",
+      "name": "Microsoft Power BI",
+      "provider": "OpenAI",
+      "version": "0.1.4",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/Plugin_52b7f269362c819190348f32a2f9e7a9?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1906_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/microsoft-power-bi_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2493_2026-12-26.json",
+          "index": 8,
+          "checked_on": "2026-12-26",
+          "scope": "triage only"
+        }
+      ],
+      "provider_sources": [
+        "https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-share-dashboards"
+      ],
+      "existing_ui_guide": "additionalLocalized.Microsoft Power BI",
+      "locales": {
+        "ja": {
+          "description": "サインイン済みのPower BI Web画面で既存レポートを確認し、図表作成やダッシュボード・ワークスペースの変更を行うブラウザ操作用スキル。",
+          "conditions": "ローカルブラウザにアクセスできるChatGPT DesktopまたはデスクトップCodex向け。Web版ChatGPT、モバイル、クラウドタスクは対象外と掲載。API/MCP接続なし。製品版・役割・既存ログイン・閲覧/編集/共有権限に依存。料金・地域・枠未確認。",
+          "data": "組織の既存権限で表示データを扱う。組織ワークスペースへの公開とインターネット一般公開は異なる。実際の閲覧者・転送・保存は未検証。",
+          "aliases": "Power BIレポート確認 Power BI図表作成 ダッシュボード作成"
+        },
+        "en": {
+          "description": "A browser-operation skill for inspecting reports in signed-in Power BI web UI, creating visuals and making dashboard or workspace changes.",
+          "conditions": "The card requires ChatGPT Desktop or desktop Codex with local browser access; ChatGPT web, mobile and cloud tasks are excluded. No API/MCP connection. Depends on edition, role, existing login and view/edit/share rights. Fees, regions and quotas are unverified.",
+          "data": "Uses visible organizational data with existing permissions. Publishing to an organizational workspace differs from public internet access. Actual audience, transfer and retention are unverified.",
+          "aliases": "inspect Power BI reports create Power BI visuals build dashboard"
+        },
+        "eo": {
+          "description": "Retumila operacia kapablo por inspekti raportojn en ensalutinta Power BI-retinterfaco, krei bildigojn kaj ŝanĝi panelojn aŭ laborspacojn.",
+          "conditions": "La karto postulas ChatGPT Desktop aŭ labortablan Codex kun loka retumilaliro; reteja ChatGPT, poŝtelefono kaj nubaj taskoj estas ekskluditaj. Neniu API/MCP-konekto. Dependas de eldono, rolo, ensaluto kaj rigardaj/redaktaj/kundividaj rajtoj. Kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "data": "Uzas videblajn organizajn datumojn laŭ ekzistantaj permesoj. Publikigo en organiza laborspaco diferencas de publika interreta aliro. Efektivaj spektantoj, transdono kaj konservado nekontrolitaj.",
+          "aliases": "inspekti Power BI-raportojn krei Power BI-bildigojn krei panelon"
+        },
+        "fr": {
+          "description": "Compétence de pilotage navigateur pour examiner les rapports dans l'interface web Power BI déjà connectée, créer des visuels et modifier tableaux de bord ou espaces de travail.",
+          "conditions": "La fiche exige ChatGPT Desktop ou Codex de bureau avec accès au navigateur local ; ChatGPT web, mobile et tâches cloud exclus. Aucune connexion API/MCP. Dépend de l'édition, du rôle, de la session existante et des droits de lecture, édition et partage. Tarifs, régions et quotas non vérifiés.",
+          "data": "Utilise les données visibles de l'organisation avec les droits existants. Publication dans un espace organisationnel distincte d'un accès Internet public. Audience, transfert et conservation réels non vérifiés.",
+          "aliases": "consulter rapports Power BI créer visuels Power BI créer tableau de bord"
+        },
+        "es": {
+          "description": "Habilidad de control del navegador para consultar informes en la interfaz web de Power BI con sesión iniciada, crear visualizaciones y cambiar paneles o espacios de trabajo.",
+          "conditions": "La ficha exige ChatGPT Desktop o Codex de escritorio con acceso al navegador local; excluye web, móvil y tareas en la nube. Sin conexión API/MCP. Depende de edición, rol, sesión y permisos de consulta, edición y uso compartido. Tarifas, regiones y cuotas sin verificar.",
+          "data": "Usa datos visibles de la organización según permisos existentes. Publicar en un espacio organizativo difiere del acceso público en Internet. Audiencia, transferencia y conservación reales sin verificar.",
+          "aliases": "consultar informes Power BI crear visualizaciones Power BI crear panel"
+        },
+        "de": {
+          "description": "Browserbedienungs-Skill zum Prüfen von Berichten in angemeldeter Power-BI-Weboberfläche, Erstellen von Visualisierungen und Ändern von Dashboards oder Arbeitsbereichen.",
+          "conditions": "Die Karte verlangt ChatGPT Desktop oder Desktop-Codex mit lokalem Browserzugriff; ChatGPT Web, Mobilgeräte und Cloud-Aufgaben ausgeschlossen. Keine API-/MCP-Verbindung. Abhängig von Edition, Rolle, bestehender Anmeldung und Lese-, Bearbeitungs- und Freigaberechten. Gebühren, Regionen und Kontingente ungeprüft.",
+          "data": "Nutzt sichtbare Organisationsdaten mit vorhandenen Rechten. Veröffentlichung im Organisationsarbeitsbereich ist etwas anderes als öffentlicher Internetzugriff. Tatsächliche Zielgruppe, Übertragung und Speicherung ungeprüft.",
+          "aliases": "Power BI-Berichte prüfen Power BI-Visualisierungen erstellen Dashboard erstellen"
+        },
+        "pt": {
+          "description": "Competência de operação do navegador para consultar relatórios na interface web Power BI com sessão iniciada, criar visuais e alterar dashboards ou espaços de trabalho.",
+          "conditions": "A ficha exige ChatGPT Desktop ou Codex de desktop com acesso local ao navegador; exclui ChatGPT web, móvel e tarefas cloud. Sem ligação API/MCP. Depende da edição, função, sessão e direitos de leitura, edição e partilha. Taxas, regiões e quotas não verificados.",
+          "data": "Usa dados visíveis da organização segundo permissões existentes. Publicação num espaço organizacional difere de acesso público na Internet. Público real, transferência e retenção não verificados.",
+          "aliases": "consultar relatórios Power BI criar visuais Power BI criar dashboard"
+        },
+        "zh": {
+          "description": "浏览器操作技能，在已登录的 Power BI 网页界面中查看报告、创建可视化以及修改仪表盘或工作区。",
+          "conditions": "卡片要求可访问本地浏览器的 ChatGPT Desktop 或桌面 Codex；不支持 ChatGPT 网页、移动端和云端任务。无 API/MCP 连接。取决于产品版本、角色、现有登录及查看/编辑/共享权限。费用、地区与配额未核实。",
+          "data": "使用组织已有权限所能看到的数据。发布到组织工作区不同于在互联网上公开。实际访问者、传输及保留未核实。",
+          "aliases": "查看Power BI报告 创建Power BI图表 制作仪表盘"
+        },
+        "ko": {
+          "description": "로그인된 Power BI 웹 화면에서 기존 보고서를 확인하고 시각화를 생성하며 대시보드·작업 공간을 변경하는 브라우저 작업용 스킬이다.",
+          "conditions": "카드상 로컬 브라우저 접근이 가능한 ChatGPT Desktop 또는 데스크톱 Codex 필요; 웹·모바일·클라우드 작업은 대상 외다. API/MCP 연결 없음. 제품 에디션·역할·기존 로그인·조회/편집/공유 권한에 따른다. 요금·지역·한도 미확인.",
+          "data": "기존 조직 권한으로 보이는 데이터를 다룬다. 조직 작업 공간 게시와 인터넷 일반 공개는 다르다. 실제 열람자·전송·보존 미확인.",
+          "aliases": "Power BI 보고서 확인 Power BI 시각화 생성 대시보드 만들기"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69b2e9aed45c8191b254b207dfcc2bb4": {
+      "roster_id": "plugin_asdk_app_69b2e9aed45c8191b254b207dfcc2bb4",
+      "name": "Mixpanel",
+      "provider": "Mixpanel",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69b2e9aed45c8191b254b207dfcc2bb4?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1906_2026-12-22.json",
+          "index": 2,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/mixpanel_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        }
+      ],
+      "provider_sources": [
+        "https://docs.mixpanel.com/docs/mcp"
+      ],
+      "existing_ui_guide": "additionalLocalized.Mixpanel",
+      "locales": {
+        "ja": {
+          "description": "既存の製品利用イベントをセグメント、ファネル、継続率で分析し、Lexiconのイベント分類・定義・説明を管理してデータ品質を改善する。説明追記や購入指標ダッシュボードを例示。",
+          "conditions": "MixpanelのOAuth接続、対象プロジェクト・役割別の読取/書込権限が前提。Mixpanel側から他サービスを利用する別機能とは区別。料金・地域・利用枠は未確認。",
+          "data": "行動分析結果の参照、イベント定義変更・ダッシュボード保存は別。個人行動データの共有範囲・保持は未検証。",
+          "aliases": "イベント分析 ファネル分析 継続率分析 Lexiconイベント定義 データ品質"
+        },
+        "en": {
+          "description": "Analyze existing product usage events through segments, funnels and retention; manage event taxonomy, definitions and descriptions in Lexicon to improve data quality. Examples include adding descriptions and creating purchase metric dashboards.",
+          "conditions": "Requires Mixpanel OAuth and project/role-specific read/write permissions. Separate from features that use external services from within Mixpanel. Prices, regions and quotas are unverified.",
+          "data": "Viewing behavioral analytics differs from changing event definitions or saving dashboards. Sharing scope for individual behavioral data and retention are unverified.",
+          "aliases": "event analytics funnel analysis retention analysis Lexicon event definitions data quality"
+        },
+        "eo": {
+          "description": "Analizu ekzistantajn produktuzajn eventojn laŭ segmentoj, funeloj kaj reteno; administru eventklasifikon, difinojn kaj priskribojn en Lexicon por plibonigi datumkvaliton. Ekzemploj inkluzivas priskribojn kaj panelojn pri aĉetmetrikoj.",
+          "conditions": "Necesas Mixpanel OAuth kaj projektaj/rolaj legaj kaj skribaj permesoj. Aparta de funkcioj kiuj uzas eksterajn servojn ene de Mixpanel. Prezoj, regionoj kaj kvotoj nekontrolitaj.",
+          "data": "Rigardo de kondutanalizo diferencas de ŝanĝo de eventdifinoj aŭ konservado de paneloj. Amplekso de kundivido de individuaj kondutdatumoj kaj konservado nekontrolitaj.",
+          "aliases": "eventanalizo funela analizo retenanalizo Lexicon-eventdifinoj datumkvalito"
+        },
+        "fr": {
+          "description": "Analyse les événements d'utilisation par segment, entonnoir et rétention ; gère classification, définitions et descriptions dans Lexicon pour améliorer la qualité des données. Exemples : ajouter des descriptions et créer des tableaux de bord d'achat.",
+          "conditions": "OAuth Mixpanel et droits lecture/écriture selon projet et rôle nécessaires. Distinct des fonctions utilisant des services externes depuis Mixpanel. Tarifs, régions et quotas non vérifiés.",
+          "data": "Consulter l'analyse comportementale diffère de modifier les définitions ou enregistrer les tableaux de bord. Partage des données comportementales individuelles et conservation non vérifiés.",
+          "aliases": "analyse événements analyse entonnoir analyse rétention définitions Lexicon qualité des données"
+        },
+        "es": {
+          "description": "Analiza eventos de uso existentes por segmentos, embudos y retención; gestiona clasificación, definiciones y descripciones en Lexicon para mejorar calidad de datos. Ejemplos: añadir descripciones y crear paneles de métricas de compra.",
+          "conditions": "Requiere OAuth de Mixpanel y permisos de lectura/escritura según proyecto y rol. Distinto de funciones que usan servicios externos desde Mixpanel. Precios, regiones y cuotas sin verificar.",
+          "data": "Consultar análisis de comportamiento difiere de modificar definiciones de eventos o guardar paneles. Alcance del intercambio de datos de comportamiento individual y conservación sin verificar.",
+          "aliases": "análisis eventos análisis embudo análisis retención definiciones Lexicon calidad de datos"
+        },
+        "de": {
+          "description": "Analysiert bestehende Produktnutzungsereignisse nach Segmenten, Funnels und Bindung; verwaltet Klassifikation, Definitionen und Beschreibungen in Lexicon zur Datenqualitätsverbesserung. Beispiele: Beschreibungen ergänzen und Kaufkennzahl-Dashboards erstellen.",
+          "conditions": "Mixpanel OAuth sowie projekt- und rollenabhängige Lese-/Schreibrechte erforderlich. Getrennt von Funktionen, die externe Dienste aus Mixpanel heraus nutzen. Preise, Regionen und Kontingente ungeprüft.",
+          "data": "Verhaltensanalysen ansehen unterscheidet sich von Ändern von Ereignisdefinitionen oder Speichern von Dashboards. Umfang der Weitergabe individueller Verhaltensdaten und Speicherung ungeprüft.",
+          "aliases": "Ereignisanalyse Funnelanalyse Bindungsanalyse Lexicon-Ereignisdefinitionen Datenqualität"
+        },
+        "pt": {
+          "description": "Analisa eventos de utilização existentes por segmentos, funis e retenção; gere classificação, definições e descrições no Lexicon para melhorar a qualidade dos dados. Exemplos: adicionar descrições e criar dashboards de métricas de compras.",
+          "conditions": "Requer OAuth Mixpanel e direitos de leitura/escrita por projeto e função. Distinto de funções que usam serviços externos a partir de Mixpanel. Preços, regiões e quotas não verificados.",
+          "data": "Consultar análises comportamentais difere de modificar definições de eventos ou guardar dashboards. Âmbito de partilha de dados comportamentais individuais e retenção não verificados.",
+          "aliases": "análise eventos análise funil análise retenção definições Lexicon qualidade dos dados"
+        },
+        "zh": {
+          "description": "利用现有产品使用事件进行分群、漏斗和留存分析；在 Lexicon 中管理事件分类、定义与描述以改善数据质量。示例包括补充描述和创建购买指标仪表盘。",
+          "conditions": "需要 Mixpanel OAuth 及按项目和角色分配的读写权限。不同于从 Mixpanel 内调用其他外部服务的功能。价格、地区及配额未核实。",
+          "data": "查看行为分析结果、修改事件定义及保存仪表盘不同。个人行为数据共享范围和保留未核实。",
+          "aliases": "事件分析 漏斗分析 留存分析 Lexicon事件定义 数据质量"
+        },
+        "ko": {
+          "description": "기존 제품 사용 이벤트를 세그먼트·퍼널·유지율로 분석하고 Lexicon 이벤트 분류·정의·설명을 관리해 데이터 품질을 개선한다. 설명 추가와 구매 지표 대시보드를 예시한다.",
+          "conditions": "Mixpanel OAuth 및 프로젝트·역할별 읽기/쓰기 권한 필요. Mixpanel 내부에서 외부 서비스를 사용하는 별도 기능과 구별한다. 요금·지역·한도 미확인.",
+          "data": "행동 분석 결과 조회, 이벤트 정의 변경 및 대시보드 저장은 별개다. 개인 행동 데이터 공유 범위와 보존 미확인.",
+          "aliases": "이벤트 분석 퍼널 분석 유지율 분석 Lexicon 이벤트 정의 데이터 품질"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_connector_690aabb71bf481918b8d5b614ed3fd4c": {
+      "roster_id": "plugin_connector_690aabb71bf481918b8d5b614ed3fd4c",
+      "name": "monday.com",
+      "provider": "monday.com",
+      "version": "2.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_690aabb71bf481918b8d5b614ed3fd4c?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1907_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/monday-com_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "index": 19,
+          "checked_on": "2026-12-27",
+          "scope": "triage only"
+        }
+      ],
+      "provider_sources": [
+        "https://developer.monday.com/api-reference/docs/mcp-connectors-governance",
+        "https://developer.monday.com/api-reference/docs/integrate-with-monday-mcp",
+        "https://support.monday.com/hc/en-us/articles/29491695661458-Connect-monday-MCP-with-ChatGPT"
+      ],
+      "existing_ui_guide": "legacyLocalized.monday.com",
+      "locales": {
+        "ja": {
+          "description": "ボードを検索し、項目・列の作成/変更、担当者・日程・進捗更新、チーム業務・CRM管理を案内。公式ナレッジ検索、複数段階の自動化、再利用コードの実行・保存、他エージェント構成も掲載。",
+          "conditions": "OAuthと既存アクセス権、管理者の接続統制が条件。提供元は全monday.comアカウントでMCPを用意すると説明するが、ChatGPT側条件と機能別費用・クレジット・枠は別。フロー設計と有効化・実行、他エージェントの権限は別に確認が必要。",
+          "data": "案件、顧客、ボードの参照、更新投稿、コード保存・下流処理有効化は別。作用先、通知、共有・保持は未検証。",
+          "aliases": "ボード検索 担当者割り当て 期限設定 進捗更新 プロジェクトボード CRM管理"
+        },
+        "en": {
+          "description": "Search boards, create or edit items and columns, assign owners, update dates and progress, and manage team work and CRM. The card also lists knowledge-base lookup, multi-step automation, reusable code execution/storage and configuring other agents.",
+          "conditions": "Requires OAuth, existing access and administrator connector governance. The provider offers MCP across monday.com accounts, but ChatGPT-side conditions and per-feature fees, credits and quotas are separate. Workflow design differs from activation and execution; permissions granted to other agents require separate checks.",
+          "data": "Reading deals, customers and boards, posting updates, storing code and enabling downstream actions are distinct. Destinations, notifications, sharing and retention are unverified.",
+          "aliases": "search boards assign owners set deadlines update progress project boards CRM management"
+        },
+        "eo": {
+          "description": "Serĉu panelojn, kreu aŭ redaktu erojn kaj kolumnojn, asignu respondeculojn, ĝisdatigu datojn kaj progreson kaj administru teamlaboron kaj CRM. La karto ankaŭ listigas scibazan konsulton, plurpaŝan aŭtomatigon, plenumon kaj konservadon de reuzebla kodo kaj agordon de aliaj agentoj.",
+          "conditions": "Necesas OAuth, ekzistanta aliro kaj administra konektilkontrolo. La provizanto ofertas MCP por monday.com-kontoj, sed ChatGPT-kondiĉoj kaj funkciaj kotizoj, kreditoj kaj kvotoj estas apartaj. Laborflua dezajno diferencas de aktivigo kaj plenumo; permesoj al aliaj agentoj bezonas apartan kontrolon.",
+          "data": "Legado de negocoj, klientoj kaj paneloj, afiŝado de ĝisdatigoj, konservado de kodo kaj aktivigo de postaj agoj estas apartaj. Celoj, sciigoj, kundivido kaj konservado nekontrolitaj.",
+          "aliases": "serĉi panelojn asigni respondeculojn fiksi limdatojn ĝisdatigi progreson projektpaneloj CRM"
+        },
+        "fr": {
+          "description": "Recherche des tableaux, crée ou modifie éléments et colonnes, assigne des responsables, met à jour échéances et avancement et gère travail d'équipe et CRM. La fiche mentionne aussi base de connaissances, automatisations multiétapes, exécution/stockage de code réutilisable et configuration d'autres agents.",
+          "conditions": "OAuth, droits existants et gouvernance administrateur requis. MCP est proposé par le fournisseur pour les comptes monday.com, mais conditions ChatGPT, frais, crédits et quotas par fonction sont distincts. Concevoir un flux diffère de l'activer ou l'exécuter ; droits d'autres agents à vérifier séparément.",
+          "data": "Consulter affaires, clients et tableaux, publier des mises à jour, stocker du code et activer des actions en aval sont distincts. Destinations, notifications, partage et conservation non vérifiés.",
+          "aliases": "rechercher tableaux attribuer responsables fixer échéances mettre à jour avancement tableaux projet CRM"
+        },
+        "es": {
+          "description": "Busca tableros, crea o edita elementos y columnas, asigna responsables, actualiza fechas y progreso y gestiona trabajo de equipo y CRM. La ficha también menciona base de conocimientos, automatización multietapa, ejecutar/guardar código reutilizable y configurar otros agentes.",
+          "conditions": "Requiere OAuth, acceso existente y gobernanza administrativa. El proveedor ofrece MCP para cuentas monday.com, pero condiciones de ChatGPT, tarifas, créditos y cuotas por función son distintos. Diseñar flujos difiere de activar y ejecutar; permisos de otros agentes requieren verificación separada.",
+          "data": "Consultar negocios, clientes y tableros, publicar actualizaciones, guardar código y activar acciones posteriores son distintos. Destinos, notificaciones, intercambio y conservación sin verificar.",
+          "aliases": "buscar tableros asignar responsables fijar plazos actualizar progreso tablero de proyecto CRM"
+        },
+        "de": {
+          "description": "Sucht Boards, erstellt oder ändert Elemente und Spalten, weist Verantwortliche zu, aktualisiert Termine und Fortschritt und verwaltet Teamarbeit und CRM. Die Karte nennt auch Wissensbasisabfragen, mehrstufige Automatisierung, Ausführen/Speichern wiederverwendbaren Codes und Konfiguration anderer Agenten.",
+          "conditions": "OAuth, bestehender Zugriff und administrative Connector-Steuerung erforderlich. Anbieter bietet MCP für monday.com-Konten an, ChatGPT-Bedingungen, funktionsbezogene Gebühren, Credits und Kontingente sind getrennt. Workflow-Entwurf ist nicht Aktivierung oder Ausführung; Rechte anderer Agenten separat prüfen.",
+          "data": "Lesen von Deals, Kunden und Boards, Posten von Updates, Codespeicherung und Aktivierung nachgelagerter Aktionen sind getrennt. Ziele, Benachrichtigungen, Weitergabe und Speicherung ungeprüft.",
+          "aliases": "Boards suchen Verantwortliche zuweisen Fristen setzen Fortschritt aktualisieren Projektboards CRM"
+        },
+        "pt": {
+          "description": "Pesquisa quadros, cria ou edita itens e colunas, atribui responsáveis, atualiza datas e progresso e gere trabalho de equipa e CRM. A ficha também menciona base de conhecimento, automatização multietapas, execução/armazenamento de código reutilizável e configuração de outros agentes.",
+          "conditions": "Requer OAuth, acesso existente e controlo administrativo de conectores. O fornecedor oferece MCP para contas monday.com, mas condições ChatGPT, taxas, créditos e quotas por função são distintos. Conceber fluxos difere de ativar e executar; permissões de outros agentes exigem verificação separada.",
+          "data": "Consultar negócios, clientes e quadros, publicar atualizações, guardar código e ativar ações a jusante são distintos. Destinos, notificações, partilha e retenção não verificados.",
+          "aliases": "pesquisar quadros atribuir responsáveis definir prazos atualizar progresso quadros projeto CRM"
+        },
+        "zh": {
+          "description": "搜索看板，创建或修改项目和列，分配负责人，更新日期和进度，管理团队工作及 CRM。卡片也列出知识库查询、多步骤自动化、运行和保存可复用代码、配置其他代理。",
+          "conditions": "需要 OAuth、现有访问权限及管理员连接器控制。提供商称 monday.com 账户均提供 MCP，但 ChatGPT 侧条件及各功能费用、积分和配额不同。设计流程与激活执行不同，授予其他代理权限需单独验证。",
+          "data": "读取交易、客户和看板，发布更新，保存代码及激活下游操作是不同操作。作用对象、通知、共享及保留未核实。",
+          "aliases": "搜索看板 分配负责人 设置截止日期 更新进度 项目看板 CRM管理"
+        },
+        "ko": {
+          "description": "보드 검색, 항목·열 생성 및 변경, 담당자 지정, 날짜·진행 갱신, 팀 업무·CRM 관리를 안내한다. 지식 기반 조회, 여러 단계 자동화, 재사용 코드 실행·저장, 다른 에이전트 구성도 카드에 있다.",
+          "conditions": "OAuth·기존 접근 권한·관리자 연결 통제 필요. 제공자는 monday.com 계정의 MCP 제공을 안내하지만 ChatGPT 측 조건과 기능별 비용·크레딧·한도는 별도다. 흐름 설계와 활성화·실행은 별개이며 다른 에이전트 권한은 따로 확인해야 한다.",
+          "data": "거래·고객·보드 조회, 업데이트 게시, 코드 저장·후속 처리 활성화는 별개다. 작용 대상·알림·공유·보존 미확인.",
+          "aliases": "보드 검색 담당자 지정 마감일 설정 진행 갱신 프로젝트 보드 CRM 관리"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a5fa5e2392c8191824fb0340191afba": {
+      "roster_id": "plugin_asdk_app_6a5fa5e2392c8191824fb0340191afba",
+      "name": "MongoDB Atlas",
+      "provider": "MongoDB",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5fa5e2392c8191824fb0340191afba?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1908_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/mongodb-atlas_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        }
+      ],
+      "provider_sources": [
+        "https://www.mongodb.com/docs/agent-plugins/",
+        "https://www.mongodb.com/docs/mcp-server/remote-mcp/access-models/",
+        "https://www.mongodb.com/docs/mcp-server/remote-mcp/security/",
+        "https://www.mongodb.com/company/blog/product-release-announcements/analyze-atlas-data-openai-chatgpt-work"
+      ],
+      "existing_ui_guide": "additionalLocalized.MongoDB Atlas",
+      "locales": {
+        "ja": {
+          "description": "MongoDBのクエリ、集計、件数、スキーマ・索引調査、性能改善・遅いクエリ分析、文書の追加/更新/削除、コレクション・索引・Atlasクラスタの作成/更新、ユーザー/IP許可、ストリーム処理の構成・監視、公式資料検索を案内。",
+          "conditions": "カードは広いクラスタ対応を示すが、提供元はAtlas管理型とMongoDB Localを区別。非Atlasへの接続は未確認。Atlas App Connectionsは組織のAI接続許可、読取専用/読書きモード、利用者ロールに制限される。検索と変更は別。ChatGPT Work Data統合とも別。独自料金・枠・地域・ファイル書出し未確認。",
+          "data": "OAuthで権限を委任し、パスワードや長期認証情報はAIクライアントへ渡さないとの提供元案内。検索結果の共有は別。組織監査イベントと全ツール呼出しログを区別。実際の転送先・保持・削除は未検証。",
+          "aliases": "MongoDBクエリ 集計 スキーマ確認 索引調査 遅いクエリ分析 Atlasクラスタ情報"
+        },
+        "en": {
+          "description": "The card describes MongoDB queries, aggregation, counts, schema/index inspection, performance and slow-query analysis, document inserts/updates/deletes, collection/index and Atlas cluster creation or updates, user/IP access settings, stream-processing setup and monitoring, and documentation search.",
+          "conditions": "The card describes broad cluster access, but the provider separates managed Atlas from MongoDB Local. Non-Atlas support is unverified. Atlas App Connections depend on organization AI enablement, read-only/read-write mode and user roles. Querying differs from changes and from ChatGPT Work Data integration. Specific fees, quotas, regions and file export are unverified.",
+          "data": "The provider says OAuth delegates permissions without exposing passwords or long-lived credentials to the AI client; this does not exclude query-result sharing. Organizational audit events differ from all-tool-call logs. Actual destinations, retention and deletion are unverified.",
+          "aliases": "MongoDB queries aggregation inspect schema index inspection slow query analysis Atlas cluster information"
+        },
+        "eo": {
+          "description": "La karto priskribas MongoDB-demandojn, agregadon, nombrojn, skemojn kaj indeksan inspektadon, rendimenton kaj analizon de malrapidaj demandoj, aldonon/ĝisdatigon/forigon de dokumentoj, kreadon aŭ ĝisdatigon de kolektoj, indeksoj kaj Atlas-aretoj, uzantajn/IP-alirajn agordojn, fluprilaboradon kaj monitoradon, kaj dokumentaran serĉadon.",
+          "conditions": "La karto priskribas vastan aret-aliron, sed la provizanto distingas administratan Atlas kaj MongoDB Local. Ne-Atlas-subteno nekontrolita. Atlas App Connections dependas de organiza AI-permeso, nurlega aŭ legskriba reĝimo kaj uzantoroloj. Demandado diferencas de ŝanĝoj kaj ChatGPT Work Data-integriĝo. Specifaj kotizoj, kvotoj, regionoj kaj dosiereksporto nekontrolitaj.",
+          "data": "La provizanto diras ke OAuth delegas permesojn sen doni pasvortojn aŭ longdaŭrajn akreditaĵojn al la AI-kliento; tio ne ekskludas kundividon de demandrezultoj. Organizaj reviziaj eventoj malsamas al registroj de ĉiuj ilvokoj. Realaj celoj, konservado kaj forigo nekontrolitaj.",
+          "aliases": "MongoDB-demandoj agregado skema inspektado indeksoj malrapidaj demandoj Atlas-aretinformoj"
+        },
+        "fr": {
+          "description": "La fiche décrit requêtes MongoDB, agrégations, comptages, inspection des schémas/index, analyse de performance et de requêtes lentes, insertion/modification/suppression de documents, création ou mise à jour de collections, index et clusters Atlas, accès utilisateur/IP, configuration et surveillance des flux et recherche documentaire.",
+          "conditions": "La fiche évoque un accès large aux clusters, mais le fournisseur distingue Atlas géré de MongoDB Local. Support hors Atlas non vérifié. Atlas App Connections dépend de l'autorisation IA de l'organisation, du mode lecture seule/lecture-écriture et des rôles utilisateur. Requête distincte de modification et de l'intégration ChatGPT Work Data. Frais spécifiques, quotas, régions et export de fichiers non vérifiés.",
+          "data": "Selon le fournisseur OAuth délègue les droits sans transmettre mots de passe ni identifiants longue durée au client IA ; cela n'exclut pas le partage des résultats. Les événements d'audit organisationnels diffèrent des journaux de tous les appels d'outils. Destinations, conservation et suppression réelles non vérifiées.",
+          "aliases": "requêtes MongoDB agrégation inspection schéma index analyse requêtes lentes informations cluster Atlas"
+        },
+        "es": {
+          "description": "La ficha describe consultas MongoDB, agregaciones, recuentos, inspección de esquemas e índices, análisis de rendimiento y consultas lentas, insertar/actualizar/eliminar documentos, crear o actualizar colecciones, índices y clústeres Atlas, acceso de usuarios/IP, configurar y supervisar flujos y buscar documentación.",
+          "conditions": "La ficha indica acceso amplio a clústeres, pero el proveedor distingue Atlas gestionado de MongoDB Local. Compatibilidad no Atlas sin verificar. Atlas App Connections depende de habilitación IA organizativa, modo solo lectura o lectura/escritura y roles. Consultar difiere de modificar y de la integración ChatGPT Work Data. Tarifas específicas, cuotas, regiones y exportación de archivos sin verificar.",
+          "data": "El proveedor indica que OAuth delega permisos sin exponer contraseñas ni credenciales duraderas al cliente IA; no excluye compartir resultados. Eventos de auditoría organizativos difieren de registros de todas las llamadas a herramientas. Destinos, conservación y eliminación reales sin verificar.",
+          "aliases": "consultas MongoDB agregación inspeccionar esquema índices análisis consultas lentas información clúster Atlas"
+        },
+        "de": {
+          "description": "Die Karte beschreibt MongoDB-Abfragen, Aggregation, Zählungen, Schema-/Indexprüfung, Leistungs- und Langsamabfrageanalyse, Einfügen/Ändern/Löschen von Dokumenten, Erstellen oder Aktualisieren von Collections, Indizes und Atlas-Clustern, Benutzer-/IP-Zugriff, Stream-Verarbeitung und Überwachung sowie Dokumentationssuche.",
+          "conditions": "Die Karte nennt breiten Clusterzugriff, der Anbieter unterscheidet verwaltetes Atlas von MongoDB Local. Nicht-Atlas-Unterstützung ungeprüft. Atlas App Connections hängen von organisatorischer KI-Freigabe, Lese-/Schreibmodus und Nutzerrollen ab. Abfragen unterscheiden sich von Änderungen und der ChatGPT Work Data-Integration. Spezifische Gebühren, Kontingente, Regionen und Dateiexport ungeprüft.",
+          "data": "Laut Anbieter delegiert OAuth Rechte ohne Passwörter oder langlebige Zugangsdaten an den KI-Client zu geben; dies schließt Weitergabe von Abfrageergebnissen nicht aus. Organisations-Auditereignisse unterscheiden sich von Logs aller Toolaufrufe. Tatsächliche Empfänger, Speicherung und Löschung ungeprüft.",
+          "aliases": "MongoDB-Abfragen Aggregation Schema prüfen Indexprüfung langsame Abfragen analysieren Atlas-Clusterinformationen"
+        },
+        "pt": {
+          "description": "A ficha descreve consultas MongoDB, agregação, contagens, inspeção de esquemas e índices, análise de desempenho e consultas lentas, inserir/atualizar/eliminar documentos, criar ou atualizar coleções, índices e clusters Atlas, acesso de utilizadores/IP, configurar e monitorizar streams e pesquisar documentação.",
+          "conditions": "A ficha refere acesso amplo a clusters, mas o fornecedor distingue Atlas gerido de MongoDB Local. Suporte fora de Atlas não verificado. Atlas App Connections depende de autorização de IA da organização, modo só leitura ou leitura/escrita e funções do utilizador. Consultar difere de alterar e de ChatGPT Work Data. Taxas específicas, quotas, regiões e exportação de ficheiros não verificados.",
+          "data": "Segundo o fornecedor OAuth delega permissões sem expor palavras-passe ou credenciais duradouras ao cliente IA; isso não exclui partilha de resultados. Eventos de auditoria organizacionais diferem de logs de todas as chamadas de ferramentas. Destinos, retenção e eliminação reais não verificados.",
+          "aliases": "consultas MongoDB agregação inspeção esquema índices análise consultas lentas informações cluster Atlas"
+        },
+        "zh": {
+          "description": "卡片介绍 MongoDB 查询、聚合、计数、模式与索引检查、性能及慢查询分析、文档新增/更新/删除、集合与索引及 Atlas 集群的创建或更新、用户/IP 访问设置、流处理配置与监控和文档搜索。",
+          "conditions": "卡片描述广泛的集群访问，但提供商区分托管 Atlas 与 MongoDB Local。非 Atlas 支持未核实。Atlas App Connections 受组织 AI 授权、只读/读写模式和用户角色限制。查询、变更及 ChatGPT Work Data 集成各不相同。具体费用、配额、地区及文件导出未核实。",
+          "data": "提供商称 OAuth 委派权限，不向 AI 客户端提供密码或长期凭据，但不排除查询结果共享。组织审计事件与全部工具调用日志不同。实际传输对象、保留及删除未核实。",
+          "aliases": "MongoDB查询 聚合 模式检查 索引检查 慢查询分析 Atlas集群信息"
+        },
+        "ko": {
+          "description": "카드는 MongoDB 쿼리·집계·개수·스키마와 인덱스 조사, 성능 및 느린 쿼리 분석, 문서 추가/갱신/삭제, 컬렉션·인덱스·Atlas 클러스터 생성/갱신, 사용자/IP 허용, 스트림 처리 구성·감시 및 문서 검색을 안내한다.",
+          "conditions": "카드는 넓은 클러스터 접근을 설명하지만 제공자는 관리형 Atlas와 MongoDB Local을 구별한다. 비 Atlas 지원 미확인. Atlas App Connections는 조직 AI 허용, 읽기 전용/읽기 쓰기 모드, 사용자 역할에 따라 제한된다. 조회와 변경 및 ChatGPT Work Data 통합은 별개다. 개별 요금·한도·지역·파일 내보내기 미확인.",
+          "data": "제공자는 OAuth 권한 위임 시 AI 클라이언트에 암호나 장기 자격 증명을 주지 않는다고 안내하나 쿼리 결과 공유가 배제되는 것은 아니다. 조직 감사 이벤트와 전체 도구 호출 로그는 다르다. 실제 전송 대상·보존·삭제 미확인.",
+          "aliases": "MongoDB 쿼리 집계 스키마 확인 인덱스 조사 느린 쿼리 분석 Atlas 클러스터 정보"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "名簿62行目以降の未統合固定ID候補。"
+}
