@@ -1,0 +1,514 @@
+{
+  "schema_version": 1,
+  "batch": 18,
+  "created_at_jst": "2026-12-27T23:10:00+09:00",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "research_parent": "672328509b39229ebfb623a48d4ccf3c43d3e15e",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "Slackの検索・下書き・送信と認証、SnowflakeのSQL実行と変更、Statsig最新再読と一般V3権限・レビュー、Stripe Sandboxと本番・決済承認、Structured繰返しProと外部カレンダー書戻しを区別。位置90は今回固定ID一致候補外。",
+    "既存原本・UIガイド保持。今回の新規本文再読・実動作・ネイティブ校正なし。"
+  ],
+  "counts": {
+    "roster_ids_exact_source_aligned": 5,
+    "localized_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_69a1d78e929881919bba0dbda1f6436d": {
+      "roster_id": "plugin_asdk_app_69a1d78e929881919bba0dbda1f6436d",
+      "name": "Slack",
+      "provider": "Slack",
+      "version": "0.1.8",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69a1d78e929881919bba0dbda1f6436d",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2209_2026-12-24.json",
+          "index": 1,
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/slack-chatgpt_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2505_2026-12-27.json",
+          "index": 30,
+          "checked_on": "2026-12-27",
+          "scope": "triage only"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1916_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22"
+        }
+      ],
+      "provider_sources": [
+        "https://help.openai.com/en/articles/12525822-using-slack-in-chatgpt"
+      ],
+      "existing_ui_guide": "legacyLocalized.Slack",
+      "locales": {
+        "ja": {
+          "description": "アクセス可能なSlackチャンネル・スレッドの議論を検索・要約し、決定事項、担当と次の手順を整理、返信案・会議議題を準備する。",
+          "conditions": "Slack既存権限、個別スコープとChatGPTワークスペース管理設定に従う。公式ヘルプは参加、リマインダー、アップロード、プロフィール更新などを条件付きで説明するが、書込み表示は特定のメッセージ送信を保証しない。意味検索はSlack AI Search有効の対象契約。Slack内@ChatGPTとは別。料金・枠未確認。",
+          "data": "アクセス可能な会話のみが前提、関連リクエスト/データをSlackへ送りSlack方針に従うとのヘルプ。タスク共有リンクはSlack認証・チャンネル権限を受け渡さない。実送信・保持・同期は未検証。",
+          "aliases": "Slackチャンネル要約 スレッド検索 決定事項整理 返信案 会議議題"
+        },
+        "en": {
+          "description": "Search and summarize discussions in accessible Slack channels and threads, organize decisions, owners and next steps, and prepare reply drafts and meeting agendas.",
+          "conditions": "Subject to existing Slack permissions, individual scopes and ChatGPT workspace admin settings. Official help describes joining, reminders, uploads and profile updates conditionally, but write access labels do not establish sending a particular message. Semantic search requires an eligible plan with Slack AI Search enabled. Separate from @ChatGPT inside Slack. Prices and quotas unverified.",
+          "data": "Only accessible conversations are included; help says relevant requests/data are sent to Slack under Slack's policy. Shared task links do not transfer Slack authentication or channel permissions. Actual transfer, retention and sync are unverified.",
+          "aliases": "Slack channel summary thread search organize decisions reply drafts meeting agenda"
+        },
+        "eo": {
+          "description": "Serĉu kaj resumu diskutojn en alireblaj Slack-kanaloj kaj fadenoj, ordigu decidojn, respondeculojn kaj sekvajn paŝojn, preparu respondmalnetojn kaj kunventagordojn.",
+          "conditions": "Dependas de ekzistantaj Slack-permesoj, individuaj ampleksoj kaj administraj ChatGPT-laborspacaj agordoj. Oficiala helpo kondiĉe priskribas aliĝon, memorigilojn, alŝutojn kaj profilĝisdatigon, sed skriba etikedo ne pruvas sendon de aparta mesaĝo. Semantika serĉo bezonas elekteblan planon kun Slack AI Search ebligita. Aparta de @ChatGPT ene de Slack. Prezoj kaj kvotoj nekontrolitaj.",
+          "data": "Nur alireblaj konversacioj; helpo diras ke koncernaj petoj/datumoj estas sendataj al Slack laŭ ĝia politiko. Kundividitaj taskligiloj ne transdonas Slack-aŭtentikigon aŭ kanalpermesojn. Realaj transdono, konservado kaj sinkronigo nekontrolitaj.",
+          "aliases": "resumi Slack-kanalojn serĉi fadenojn ordigi decidojn respondmalnetoj kunventagordo"
+        },
+        "fr": {
+          "description": "Recherche et résume les échanges Slack accessibles, organise décisions, responsables et prochaines étapes, prépare brouillons de réponse et ordres du jour.",
+          "conditions": "Soumis aux droits Slack existants, scopes et réglages administratifs ChatGPT. L'aide décrit sous conditions rejoindre, rappels, téléversement et modification de profil, mais l'étiquette écriture ne garantit pas l'envoi d'un message précis. Recherche sémantique avec forfait compatible et Slack AI Search activé. Distinct de @ChatGPT dans Slack. Tarifs et quotas non vérifiés.",
+          "data": "Uniquement conversations accessibles ; l'aide indique que les demandes/données pertinentes sont envoyées à Slack selon sa politique. Les liens de tâches partagés ne transfèrent pas l'authentification Slack ni les droits de canal. Transfert, conservation et synchronisation réels non vérifiés.",
+          "aliases": "résumé canal Slack rechercher fil organiser décisions brouillons réponse ordre du jour"
+        },
+        "es": {
+          "description": "Busca y resume conversaciones Slack accesibles, organiza decisiones, responsables y próximos pasos y prepara borradores de respuesta y agendas de reunión.",
+          "conditions": "Depende de permisos Slack existentes, scopes y ajustes administrativos ChatGPT. La ayuda describe bajo condiciones unirse, recordatorios, cargas y actualización de perfil, pero etiqueta de escritura no acredita enviar un mensaje concreto. Búsqueda semántica requiere plan compatible con Slack AI Search habilitado. Distinto de @ChatGPT dentro de Slack. Precios y cuotas sin verificar.",
+          "data": "Solo conversaciones accesibles; la ayuda indica que solicitudes/datos pertinentes se envían a Slack según su política. Enlaces de tareas compartidas no transfieren autenticación Slack ni permisos de canal. Transferencia, conservación y sincronización reales sin verificar.",
+          "aliases": "resumir canal Slack buscar hilos organizar decisiones borrador respuesta agenda reunión"
+        },
+        "de": {
+          "description": "Sucht und fasst zugängliche Slack-Kanal- und Thread-Diskussionen zusammen, ordnet Entscheidungen, Verantwortliche und nächste Schritte und bereitet Antwortentwürfe und Tagesordnungen vor.",
+          "conditions": "Abhängig von bestehenden Slack-Rechten, Scopes und ChatGPT-Admin-Einstellungen. Hilfe beschreibt Join, Erinnerungen, Uploads und Profiländerung unter Bedingungen; Schreiblabel belegt keinen bestimmten Nachrichtenversand. Semantische Suche erfordert geeigneten Tarif mit aktiviertem Slack AI Search. Getrennt von @ChatGPT in Slack. Preise und Kontingente ungeprüft.",
+          "data": "Nur zugängliche Gespräche; laut Hilfe gehen relevante Anfragen/Daten an Slack gemäß dessen Richtlinien. Geteilte Aufgabenlinks übertragen keine Slack-Authentifizierung oder Kanalrechte. Tatsächliche Übertragung, Speicherung und Sync ungeprüft.",
+          "aliases": "Slack-Kanal zusammenfassen Threads suchen Entscheidungen ordnen Antwortentwurf Tagesordnung"
+        },
+        "pt": {
+          "description": "Pesquisa e resume discussões Slack acessíveis, organiza decisões, responsáveis e próximos passos e prepara rascunhos de resposta e agendas de reunião.",
+          "conditions": "Depende de direitos Slack existentes, scopes e definições administrativas ChatGPT. A ajuda descreve sob condições adesão, lembretes, uploads e atualização de perfil, mas escrita não comprova envio de mensagem específica. Pesquisa semântica exige plano elegível com Slack AI Search ativo. Distinto de @ChatGPT no Slack. Preços e quotas não verificados.",
+          "data": "Só conversas acessíveis; ajuda indica envio de pedidos/dados relevantes ao Slack segundo a sua política. Ligações de tarefas partilhadas não transferem autenticação Slack ou direitos de canal. Transferência, retenção e sincronização reais não verificadas.",
+          "aliases": "resumo canal Slack pesquisar tópicos organizar decisões rascunhos resposta agenda reunião"
+        },
+        "zh": {
+          "description": "搜索并总结可访问的 Slack 频道和线程讨论，整理决定、负责人及下一步，准备回复草稿及会议议程。",
+          "conditions": "取决于现有 Slack 权限、单项范围和 ChatGPT 工作区管理设置。官方帮助有条件说明加入、提醒、上传及更新个人资料，但写权限标记不证明可发送特定消息。语义搜索需支持 Slack AI Search 并启用的套餐。不同于 Slack 内 @ChatGPT。费用及配额未核实。",
+          "data": "仅包括可访问对话；帮助称相关请求/数据按 Slack 政策发送至 Slack。共享任务链接不转移 Slack 认证或频道权限。实际传输、保留、同步未核实。",
+          "aliases": "Slack频道摘要 搜索线程 整理决定 回复草稿 会议议程"
+        },
+        "ko": {
+          "description": "접근 가능한 Slack 채널·스레드의 논의를 검색·요약하고 결정·담당자·다음 절차를 정리하며 답장 초안·회의 의제를 준비한다.",
+          "conditions": "기존 Slack 권한·개별 범위·ChatGPT 작업 공간 관리 설정에 따른다. 공식 도움말은 참가·리마인더·업로드·프로필 갱신을 조건부 안내하나 쓰기 표시가 특정 메시지 발송 가능을 보장하지 않는다. 의미 검색은 Slack AI Search 활성 지원 요금제 대상이다. Slack 내 @ChatGPT와 별개다. 가격·한도 미확인.",
+          "data": "접근 가능한 대화만 전제하며 도움말상 관련 요청/데이터는 Slack 정책에 따라 Slack에 전달된다. 작업 공유 링크는 Slack 인증·채널 권한을 넘기지 않는다. 실제 전송·보존·동기화 미확인.",
+          "aliases": "Slack 채널 요약 스레드 검색 결정 사항 정리 답장 초안 회의 의제"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "Plugin_2af00ca970e88191b55798e3995f2aa3": {
+      "roster_id": "Plugin_2af00ca970e88191b55798e3995f2aa3",
+      "name": "Snowflake",
+      "provider": "OpenAI",
+      "version": "0.1.9-6b3927081bed",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/Plugin_2af00ca970e88191b55798e3995f2aa3?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1916_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/snowflake_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        }
+      ],
+      "provider_sources": [
+        "https://openai.com/business/plugins/snowflake/",
+        "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp"
+      ],
+      "existing_ui_guide": "additionalLocalized.Snowflake",
+      "locales": {
+        "ja": {
+          "description": "SnowflakeのDB・スキーマ・テーブル・ウェアハウス、Cortex Search、Snowpark Container Services、管理型MCPや組織独自ツールを調べる。権限内のSQL生成・実行結果の確認・要約や分析を案内。",
+          "conditions": "クエリ説明/生成、実行、元データや管理設定変更は別。書込表示は任意の変更を保証しない。一般管理型MCPは設定ツールと権限に依存し、このIDの具体認可・料金・地域・枠未確認。",
+          "data": "組織のデータ・メタデータ・クエリ結果を扱う。結果の別利用者への共有は別操作。保持、モデル利用、行単位権限の実動作未検証。",
+          "aliases": "Snowflakeスキーマ調査 SQL結果分析 ウェアハウス確認 Cortex Search"
+        },
+        "en": {
+          "description": "Inspect Snowflake databases, schemas, tables, warehouses, Cortex Search, Snowpark Container Services, managed MCP and organization-specific tools. The listing describes authorized SQL generation, reviewing results, summaries and analysis.",
+          "conditions": "Explaining or generating a query, executing it and changing underlying data or admin settings are distinct. Write labels do not establish arbitrary modification. General managed MCP depends on configured tools and permissions; specific authorization, price, regions and quotas for this ID are unverified.",
+          "data": "Handles organization data, metadata and query results. Sharing results with another user is a distinct action. Retention, model use and actual row-level access are unverified.",
+          "aliases": "Snowflake schema inspection SQL result analysis warehouse inspection Cortex Search"
+        },
+        "eo": {
+          "description": "Inspektu Snowflake-datumbazojn, skemojn, tabelojn, datumstokejojn, Cortex Search, Snowpark Container Services, administratan MCP kaj organizajn ilojn. La listigo priskribas rajtigitan SQL-generadon, rezultkontrolon, resumojn kaj analizon.",
+          "conditions": "Klarigi aŭ generi demandon, plenumi ĝin kaj ŝanĝi bazdatumojn aŭ administrajn agordojn estas apartaj. Skriba etikedo ne pruvas ajnan ŝanĝon. Ĝenerala administrata MCP dependas de agorditaj iloj kaj permesoj; specifaj rajtigo, prezo, regionoj kaj kvotoj nekontrolitaj.",
+          "data": "Traktas organizajn datumojn, metadatumojn kaj demandrezultojn. Kundividi rezultojn al alia uzanto estas aparta ago. Konservado, modeluzo kaj reala viconivela aliro nekontrolitaj.",
+          "aliases": "Snowflake-skeminspektado SQL-rezultanalizo datumstokeja inspektado Cortex Search"
+        },
+        "fr": {
+          "description": "Inspecte bases, schémas, tables et entrepôts Snowflake, Cortex Search, Snowpark Container Services, MCP géré et outils spécifiques à l'organisation. La fiche décrit génération SQL autorisée, examen des résultats, résumés et analyse.",
+          "conditions": "Expliquer/générer une requête, l'exécuter et modifier données sous-jacentes ou réglages sont distincts. Étiquette écriture ne garantit pas toute modification. MCP géré général dépend des outils et droits configurés ; autorisation précise, tarifs, régions et quotas pour cet ID non vérifiés.",
+          "data": "Traite données organisationnelles, métadonnées et résultats. Partager avec un autre utilisateur est une action distincte. Conservation, usage des modèles et accès réel par ligne non vérifiés.",
+          "aliases": "inspecter schémas Snowflake analyser résultats SQL consulter entrepôt Cortex Search"
+        },
+        "es": {
+          "description": "Inspecciona bases, esquemas, tablas y almacenes Snowflake, Cortex Search, Snowpark Container Services, MCP gestionado y herramientas propias de la organización. La ficha describe generar SQL autorizado, revisar resultados, resumir y analizar.",
+          "conditions": "Explicar/generar una consulta, ejecutarla y cambiar datos subyacentes o ajustes son distintos. Etiqueta de escritura no acredita modificaciones arbitrarias. MCP gestionado general depende de herramientas y permisos; autorización, precios, regiones y cuotas de este ID sin verificar.",
+          "data": "Trata datos organizativos, metadatos y resultados. Compartir resultados con otro usuario es otra acción. Conservación, uso de modelos y acceso efectivo por fila sin verificar.",
+          "aliases": "inspeccionar esquemas Snowflake analizar resultados SQL revisar almacén Cortex Search"
+        },
+        "de": {
+          "description": "Untersucht Snowflake-Datenbanken, Schemata, Tabellen, Warehouses, Cortex Search, Snowpark Container Services, verwaltetes MCP und organisationsspezifische Tools. Karte nennt berechtigte SQL-Generierung, Ergebnisprüfung, Zusammenfassung und Analyse.",
+          "conditions": "Abfrage erklären/generieren, ausführen und Basisdaten oder Admin-Einstellungen ändern sind getrennt. Schreiblabel belegt keine beliebigen Änderungen. Allgemeines verwaltetes MCP hängt von Toolkonfiguration und Rechten ab; konkrete Freigabe, Preise, Regionen und Kontingente dieser ID ungeprüft.",
+          "data": "Verarbeitet Organisationsdaten, Metadaten und Abfrageergebnisse. Ergebnisse an andere Nutzer freigeben ist eine getrennte Aktion. Speicherung, Modellnutzung und tatsächliche Zeilenrechte ungeprüft.",
+          "aliases": "Snowflake-Schema prüfen SQL-Ergebnisse analysieren Warehouse prüfen Cortex Search"
+        },
+        "pt": {
+          "description": "Inspeciona bases, esquemas, tabelas e warehouses Snowflake, Cortex Search, Snowpark Container Services, MCP gerido e ferramentas da organização. A ficha descreve gerar SQL autorizado, consultar resultados, resumir e analisar.",
+          "conditions": "Explicar/gerar consulta, executar e alterar dados subjacentes ou definições são distintos. Etiqueta de escrita não comprova mudanças arbitrárias. MCP gerido geral depende de ferramentas e permissões; autorização, preço, regiões e quotas deste ID não verificados.",
+          "data": "Trata dados organizacionais, metadados e resultados. Partilhar resultados com outro utilizador é outra ação. Retenção, uso de modelos e acesso real ao nível de linha não verificados.",
+          "aliases": "inspecionar esquema Snowflake analisar resultados SQL consultar warehouse Cortex Search"
+        },
+        "zh": {
+          "description": "检查 Snowflake 数据库、模式、表、仓库、Cortex Search、Snowpark Container Services、托管 MCP 及组织自定义工具。卡片介绍权限内生成 SQL、查看结果、总结和分析。",
+          "conditions": "解释或生成查询、执行查询以及修改底层数据或管理设置不同。写入标记不保证任意修改。一般托管 MCP 取决于工具配置和权限；该 ID 具体授权、费用、地区、配额未核实。",
+          "data": "处理组织数据、元数据和查询结果。向其他用户共享结果为独立操作。保留、模型使用及实际行级访问权限未核实。",
+          "aliases": "Snowflake模式检查 SQL结果分析 仓库检查 Cortex Search"
+        },
+        "ko": {
+          "description": "Snowflake DB·스키마·테이블·웨어하우스, Cortex Search, Snowpark Container Services, 관리형 MCP·조직 전용 도구를 조사한다. 권한 내 SQL 생성·실행 결과 확인·요약·분석을 안내한다.",
+          "conditions": "쿼리 설명·생성, 실행, 원본 데이터·관리 설정 변경은 별개다. 쓰기 표시가 임의 변경을 보장하지 않는다. 일반 관리형 MCP는 설정 도구와 권한에 따라 이 ID의 개별 승인·가격·지역·한도 미확인이다.",
+          "data": "조직 데이터·메타데이터·쿼리 결과를 다룬다. 다른 사용자에게 결과 공유는 별개다. 보존·모델 이용·행 단위 권한 실제 동작 미확인.",
+          "aliases": "Snowflake 스키마 조사 SQL 결과 분석 웨어하우스 확인 Cortex Search"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6967f065ac9481918969c660ff7686e9": {
+      "roster_id": "plugin_asdk_app_6967f065ac9481918969c660ff7686e9",
+      "name": "Statsig",
+      "provider": "Statsig, LLC",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-27",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6967f065ac9481918969c660ff7686e9?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1917_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/statsig_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2504_2026-12-27.json",
+          "index": 22,
+          "checked_on": "2026-12-27",
+          "scope": "actual body reread and V3 provider source scope"
+        }
+      ],
+      "provider_sources": [
+        "https://docs.statsig.com/integrations/mcp/chatgpt-connector",
+        "https://docs.statsig.com/integrations/mcp/tool-reference",
+        "https://docs.statsig.com/integrations/mcp/overview",
+        "https://docs.statsig.com/compliance/ai_governance_security_privacy",
+        "https://docs.statsig.com/integrations/mcp/codex"
+      ],
+      "existing_ui_guide": "additionalLocalized.Statsig",
+      "locales": {
+        "ja": {
+          "description": "CodexからStatsig実験・機能ゲート・動的設定を参照・作成・管理し、指標定義、割当比率・対象規則を扱う。一般V3資料は18既定ツール、追加発見/操作・拡張ツール、監査ログも案内。",
+          "conditions": "既存の組織/プロジェクト権限とレビュー方針による。一般V3更新は既存リソース置換、書込権限と確認が必要。api_destructiveは削除以外の機微変更・レビューも含む。レビュー承認は変更コミットではない。ChatGPT通常OAuthはPersonal Console API Keys作成許可、企業認証は別方式。全V3操作のこの掲載対応、費用・地域・枠未確認。",
+          "data": "実験・指標・対象属性・ログを権限内参照し得る。一般AI方針の顧客データ学習に書面同意が必要との説明と、外部MCPの保持・処理は別。連携固有の送信・保持未検証。",
+          "aliases": "実験結果分析 機能ゲート管理 動的設定 指標定義 割当比率確認"
+        },
+        "en": {
+          "description": "Use Codex to inspect, create and manage Statsig experiments, feature gates and dynamic configs, metrics definitions, allocation ratios and targeting rules. General V3 docs describe 18 default tools, additional discovery/action and extended tools, and audit logs.",
+          "conditions": "Depends on existing organization/project permissions and review policies. General V3 updates replace resources and require write access and confirmation; api_destructive includes sensitive changes and review actions beyond deletion. Review approval is not a committed change. Regular ChatGPT OAuth requires permission to create Personal Console API Keys; enterprise authentication differs. Coverage of all V3 operations, prices, regions and quotas for this listing unverified.",
+          "data": "May access experiments, metrics, targeting attributes and logs within permissions. General AI policy requiring written consent for customer-data training is separate from external MCP hosting and processing. Integration-specific transfer and retention unverified.",
+          "aliases": "experiment result analysis feature gate management dynamic configuration metric definitions check allocation ratio"
+        },
+        "eo": {
+          "description": "Uzu Codex por inspekti, krei kaj administri Statsig-eksperimentojn, funkciopordegojn kaj dinamikajn agordojn, metrikdifinojn, asignoproporciojn kaj celregulojn. Ĝeneralaj V3-dokumentoj priskribas 18 defaŭltajn ilojn, pliajn malkovro/agilojn kaj etenditajn ilojn kaj reviziajn registrojn.",
+          "conditions": "Dependas de ekzistantaj organizaj/projektaj rajtoj kaj revizipolitikoj. Ĝeneralaj V3-ĝisdatigoj anstataŭigas rimedojn kaj bezonas skribrajton kaj konfirmon; api_destructive inkluzivas sentemajn ŝanĝojn kaj reviziajn agojn krom forigo. Revizia aprobo ne estas aplikita ŝanĝo. Ordinara ChatGPT OAuth bezonas permeson krei Personal Console API Keys; entreprena aŭtentikigo malsamas. Ĉiuj V3-agoj, prezoj, regionoj kaj kvotoj por listigo nekontrolitaj.",
+          "data": "Povas aliri eksperimentojn, metrikojn, celatributojn kaj registrojn laŭ rajtoj. Ĝenerala AI-politiko pri skriba konsento por klientdatuma trejnado diferencas de ekstera MCP-gastigo kaj prilaborado. Specifa transdono kaj konservado nekontrolitaj.",
+          "aliases": "analizi eksperimentrezultojn funkciopordegoj dinamika agordo metrikdifinoj kontroli asignoproporcion"
+        },
+        "fr": {
+          "description": "Utilise Codex pour inspecter, créer et gérer expériences, feature gates et configurations dynamiques Statsig, définitions de métriques, proportions et règles de ciblage. Documentation V3 générale : 18 outils par défaut, découverte/actions supplémentaires et outils étendus, journaux d'audit.",
+          "conditions": "Dépend des droits organisation/projet et politique de revue. Mises à jour V3 générales remplacent des ressources et exigent droits d'écriture et confirmation ; api_destructive couvre changements sensibles et revue au-delà de suppression. Approbation de revue n'est pas application du changement. OAuth ChatGPT ordinaire exige autorisation de créer Personal Console API Keys ; authentification entreprise distincte. Couverture V3, tarifs, régions et quotas non vérifiés.",
+          "data": "Peut accéder expériences, métriques, attributs de ciblage et journaux selon droits. La politique IA générale exige accord écrit pour entraîner sur données clients, distinct de l'hébergement/traitement MCP externe. Transfert et conservation spécifiques non vérifiés.",
+          "aliases": "analyse résultats expérience gestion feature gates configuration dynamique définitions métriques vérifier proportions"
+        },
+        "es": {
+          "description": "Usa Codex para consultar, crear y gestionar experimentos, feature gates y configuraciones dinámicas Statsig, definiciones de métricas, ratios y reglas de segmentación. Documentación V3 general: 18 herramientas predeterminadas, descubrimiento/acciones adicionales y herramientas extendidas, registros de auditoría.",
+          "conditions": "Depende de permisos de organización/proyecto y políticas de revisión. Actualizaciones V3 generales sustituyen recursos y exigen escritura y confirmación; api_destructive incluye cambios sensibles y revisión además de borrar. Aprobar revisión no aplica el cambio. OAuth normal ChatGPT exige autorizar creación de Personal Console API Keys; autenticación empresarial distinta. Cobertura V3, precios, regiones y cuotas sin verificar.",
+          "data": "Puede acceder a experimentos, métricas, atributos objetivo y registros según permisos. Política IA general exige consentimiento escrito para entrenar con datos de clientes, distinta de alojamiento/procesamiento MCP externo. Transferencia y conservación específicas sin verificar.",
+          "aliases": "análisis resultados experimentos gestión feature gates configuración dinámica definiciones métricas comprobar asignación"
+        },
+        "de": {
+          "description": "Nutzt Codex zum Prüfen, Erstellen und Verwalten von Statsig-Experimenten, Feature Gates, dynamischen Konfigurationen, Metrikdefinitionen, Zuweisungsquoten und Zielregeln. Allgemeine V3-Doku nennt 18 Standardtools, zusätzliche Discovery-/Aktions- und erweiterte Tools sowie Auditlogs.",
+          "conditions": "Abhängig von bestehenden Organisations-/Projektrechten und Review-Richtlinien. Allgemeine V3-Updates ersetzen Ressourcen und erfordern Schreibrecht und Bestätigung; api_destructive umfasst sensible Änderungen und Review-Aktionen neben Löschung. Review-Freigabe ist kein Commit. Reguläres ChatGPT OAuth benötigt Erstellrecht für Personal Console API Keys; Unternehmensauthentifizierung separat. V3-Abdeckung, Preise, Regionen und Kontingente ungeprüft.",
+          "data": "Kann Experimente, Metriken, Zielattribute und Logs gemäß Rechten verarbeiten. Allgemeine KI-Richtlinie zu schriftlicher Zustimmung für Kundendaten-Training ist getrennt von externem MCP-Hosting und -Verarbeitung. Spezifische Übertragung und Speicherung ungeprüft.",
+          "aliases": "Experimentergebnisse analysieren Feature-Gates verwalten dynamische Konfiguration Metrikdefinitionen Zuweisungsquote prüfen"
+        },
+        "pt": {
+          "description": "Usa Codex para consultar, criar e gerir experiências, feature gates e configurações dinâmicas Statsig, definições de métricas, proporções de distribuição e regras de segmentação. Documentação V3 geral: 18 ferramentas predefinidas, descoberta/ações adicionais e ferramentas estendidas, registos de auditoria.",
+          "conditions": "Depende de permissões organização/projeto e políticas de revisão. Atualizações V3 gerais substituem recursos e exigem escrita e confirmação; api_destructive inclui mudanças sensíveis e ações de revisão além de eliminação. Aprovação de revisão não aplica mudança. OAuth normal ChatGPT exige autorizar criação de Personal Console API Keys; autenticação empresarial distinta. Cobertura V3, preços, regiões e quotas não verificados.",
+          "data": "Pode aceder a experiências, métricas, atributos-alvo e registos segundo permissões. Política IA geral de consentimento escrito para treino com dados clientes distingue-se de alojamento/processamento MCP externo. Transferência e retenção específicas não verificadas.",
+          "aliases": "analisar resultados experiências gerir feature gates configuração dinâmica definições métricas verificar distribuição"
+        },
+        "zh": {
+          "description": "通过 Codex 查看、创建、管理 Statsig 实验、功能门控及动态配置，处理指标定义、分配比例和目标规则。一般 V3 文档介绍18个默认工具、额外发现/操作及扩展工具、审计日志。",
+          "conditions": "取决于组织/项目现有权限及评审政策。一般 V3 更新会替换既有资源，需写权限与确认；api_destructive 除删除外还含敏感修改和评审操作。评审批准并非提交变更。常规 ChatGPT OAuth 需要允许创建 Personal Console API Keys，企业认证为不同方式。该卡片全部 V3 操作、费用、地区及配额未核实。",
+          "data": "可能按权限查看实验、指标、目标属性和日志。一般 AI 政策要求用客户数据训练有书面同意，与外部 MCP 托管处理不同。集成具体传输和保留未核实。",
+          "aliases": "实验结果分析 功能门控管理 动态配置 指标定义 查看分配比例"
+        },
+        "ko": {
+          "description": "Codex에서 Statsig 실험·기능 게이트·동적 설정 조회·생성·관리, 지표 정의·할당 비율·대상 규칙을 다룬다. 일반 V3 자료는 기본 도구 18개, 추가 탐색/작업·확장 도구·감사 로그를 안내한다.",
+          "conditions": "기존 조직/프로젝트 권한 및 검토 정책에 따른다. 일반 V3 갱신은 기존 리소스 교체로 쓰기 권한·확인이 필요하며 api_destructive는 삭제 외 민감 변경·검토 작업도 포함한다. 검토 승인은 변경 커밋이 아니다. 일반 ChatGPT OAuth는 Personal Console API Keys 생성 허용 필요, 기업 인증은 별도다. 전체 V3 작업·가격·지역·한도 미확인.",
+          "data": "실험·지표·대상 속성·로그를 권한 내 조회할 수 있다. 일반 AI 정책의 고객 데이터 학습 서면 동의 설명과 외부 MCP 호스팅·처리는 별개다. 연동별 전송·보존 미확인.",
+          "aliases": "실험 결과 분석 기능 게이트 관리 동적 설정 지표 정의 할당 비율 확인"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_connector_690ab09fa43c8191bca40280e4563238": {
+      "roster_id": "plugin_connector_690ab09fa43c8191bca40280e4563238",
+      "name": "Stripe",
+      "provider": "Stripe",
+      "version": "8.5.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_690ab09fa43c8191bca40280e4563238?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1917_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/stripe_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        }
+      ],
+      "provider_sources": [
+        "https://docs.stripe.com/mcp",
+        "https://docs.stripe.com/skills"
+      ],
+      "existing_ui_guide": "additionalLocalized.Stripe",
+      "locales": {
+        "ja": {
+          "description": "Stripe決済・金融機能・収益モデル導入を支援し、MCPと実装推奨事項、顧客や売上商品確認、定期購入事業の設計を案内。導入計画、Connect、決済、プロジェクト、文書参照は別スキル。",
+          "conditions": "StripeアカウントOAuth時に環境・権限選択との提供元案内。Sandboxと本番は別。顧客/売上閲覧、請求書作成、決済成立、返金実行は別操作。汎用MCPの全ツール利用を保証しない。アカウント有効化・本人確認、決済手数料とアプリ料金、地域・実権限・枠は未確認。",
+          "data": "購入者情報、請求・売上・商品情報を扱い得る。接続許可と顧客決済承認は別。実際のカード取得、送信・保持未検証。",
+          "aliases": "Stripe決済導入 定期購入事業設計 売上商品確認 顧客情報確認 決済開発ガイド"
+        },
+        "en": {
+          "description": "Help integrate Stripe payments, financial features and monetization models, with MCP and implementation best practices, customer and top-product lookup and designing subscription businesses. Integration planning, Connect, payments, projects and documentation are separate skills.",
+          "conditions": "Provider describes choosing environment and permissions when connecting Stripe via OAuth. Sandbox differs from production. Reading customers/revenue, creating invoices, successful payments and refunds are distinct. General MCP tools are not all guaranteed here. Account activation/identity verification, payment fees versus app fees, regions, actual permissions and quotas are unverified.",
+          "data": "May handle buyer, billing, sales and product data. Connection authorization differs from customer payment approval. Actual card data retrieval, transfer and retention unverified.",
+          "aliases": "Stripe payment integration subscription business design top selling products customer information payment development guide"
+        },
+        "eo": {
+          "description": "Helpu integri Stripe-pagojn, financajn funkciojn kaj enspezmodelojn per MCP kaj efektivigaj praktikoj, konsulto de klientoj kaj plej vendataj produktoj kaj dezajno de abonaj entreprenoj. Integriĝplanado, Connect, pagoj, projektoj kaj dokumentaro estas apartaj kapabloj.",
+          "conditions": "Provizanto priskribas elekton de medio kaj permesoj dum OAuth-konekto. Sandbox diferencas de produktado. Legado de klientoj/enspezoj, kreo de fakturoj, sukcesaj pagoj kaj repagoj estas apartaj. Ĉiuj ĝeneralaj MCP-iloj ne garantiitaj. Kontaktivigo/identigkontrolo, pagokotizoj kontraŭ aplikaĵkotizoj, regionoj, realaj rajtoj kaj kvotoj nekontrolitaj.",
+          "data": "Povas trakti aĉetantajn, fakturajn, vendajn kaj produktajn datumojn. Konekta rajtigo diferencas de klienta pagaprobo. Reala kartdatumakiro, transdono kaj konservado nekontrolitaj.",
+          "aliases": "Stripe-paga integriĝo abona entreprendezajno plej vendataj produktoj klientinformoj paga evolugvidilo"
+        },
+        "fr": {
+          "description": "Aide à intégrer paiements Stripe, fonctions financières et monétisation avec MCP et bonnes pratiques, consultation de clients et produits vendus et conception d'abonnements. Plan d'intégration, Connect, paiements, projets et documentation sont des compétences distinctes.",
+          "conditions": "Le fournisseur décrit choix d'environnement et droits via OAuth. Sandbox distinct de production. Consultation clients/recettes, création de facture, paiement réussi et remboursement sont distincts. Tous les outils MCP généraux ne sont pas garantis. Activation, vérification d'identité, frais de paiement et frais d'app distincts, régions, droits et quotas non vérifiés.",
+          "data": "Peut traiter acheteurs, facturation, ventes et produits. Autorisation de connexion distincte du consentement au paiement. Récupération de données de carte, transfert et conservation non vérifiés.",
+          "aliases": "intégrer paiement Stripe concevoir abonnements produits les plus vendus informations clients guide développement paiement"
+        },
+        "es": {
+          "description": "Ayuda a integrar pagos Stripe, funciones financieras y monetización con MCP y buenas prácticas, consulta de clientes y productos vendidos y diseño de suscripciones. Planificación, Connect, pagos, proyectos y documentación son habilidades distintas.",
+          "conditions": "El proveedor describe elegir entorno y permisos vía OAuth. Sandbox distinto de producción. Consultar clientes/ingresos, crear facturas, pago exitoso y reembolsar son distintos. No se garantizan todas herramientas MCP generales. Activación, verificación de identidad, comisiones de pago frente a tarifas de app, regiones, permisos y cuotas sin verificar.",
+          "data": "Puede tratar compradores, facturación, ventas y productos. Autorizar conexión difiere de aprobar pago del cliente. Obtención de tarjeta, transferencia y conservación reales sin verificar.",
+          "aliases": "integrar pagos Stripe diseñar suscripciones productos más vendidos consultar clientes guía desarrollo pagos"
+        },
+        "de": {
+          "description": "Hilft bei Stripe-Zahlungsintegration, Finanzfunktionen und Monetarisierung mit MCP und Best Practices, Kunden- und Bestsellerabfragen sowie Abo-Geschäftsdesign. Integrationsplanung, Connect, Zahlungen, Projekte und Dokumentation sind separate Skills.",
+          "conditions": "Anbieter beschreibt Auswahl von Umgebung und Rechten bei OAuth. Sandbox getrennt von Produktion. Kunden/Umsatz lesen, Rechnungen erstellen, erfolgreiche Zahlungen und Rückerstattungen sind getrennt. Nicht alle generischen MCP-Tools garantiert. Kontoaktivierung/Identitätsprüfung, Zahlungsgebühren vs. App-Gebühren, Regionen, Rechte und Kontingente ungeprüft.",
+          "data": "Kann Käufer-, Rechnungs-, Verkaufs- und Produktdaten verarbeiten. Verbindungsfreigabe unterscheidet sich von Kundenzahlungszustimmung. Tatsächlicher Kartendatenabruf, Übertragung und Speicherung ungeprüft.",
+          "aliases": "Stripe-Zahlungsintegration Abo-Geschäftsdesign Bestseller prüfen Kundeninformationen Zahlungsentwicklungsleitfaden"
+        },
+        "pt": {
+          "description": "Ajuda a integrar pagamentos Stripe, funções financeiras e monetização com MCP e boas práticas, consulta de clientes e produtos vendidos e desenho de subscrições. Planeamento, Connect, pagamentos, projetos e documentação são competências distintas.",
+          "conditions": "Fornecedor descreve escolher ambiente e permissões via OAuth. Sandbox distinto de produção. Consultar clientes/receita, criar faturas, pagamento bem-sucedido e reembolso são distintos. Nem todas ferramentas MCP gerais garantidas. Ativação, verificação de identidade, taxas pagamento e app, regiões, direitos e quotas não verificados.",
+          "data": "Pode tratar compradores, faturação, vendas e produtos. Autorizar ligação difere de aprovação de pagamento do cliente. Obtenção de cartão, transferência e retenção reais não verificadas.",
+          "aliases": "integrar pagamentos Stripe desenhar subscrições produtos mais vendidos consultar clientes guia desenvolvimento pagamentos"
+        },
+        "zh": {
+          "description": "帮助集成 Stripe 支付、金融功能和营收模式，提供 MCP 和实施最佳实践，查看客户与畅销商品及设计订阅业务。集成规划、Connect、支付、项目及文档是不同技能。",
+          "conditions": "提供商介绍 Stripe OAuth 时选择环境和权限。Sandbox 与生产不同。查看客户/收入、创建发票、支付成功及退款执行是不同操作。通用 MCP 全部工具不保证可用。账户激活/身份验证、支付手续费与应用费用、地区、实际权限和配额未核实。",
+          "data": "可能处理买家、账单、销售及商品数据。连接授权不同于客户付款批准。实际银行卡数据获取、传输和保留未核实。",
+          "aliases": "Stripe支付集成 订阅业务设计 畅销商品查看 客户信息查看 支付开发指南"
+        },
+        "ko": {
+          "description": "Stripe 결제·금융 기능·수익 모델 도입, MCP·구현 권장 사항, 고객·판매 상품 확인·구독 사업 설계를 지원한다. 도입 계획·Connect·결제·프로젝트·문서 참조는 별도 스킬이다.",
+          "conditions": "제공자는 Stripe 계정 OAuth 때 환경·권한을 선택한다고 안내한다. Sandbox와 운영은 별개다. 고객/매출 조회·청구서 생성·결제 성립·환불 실행은 다르다. 일반 MCP 모든 도구를 보장하지 않는다. 계정 활성화·본인 확인, 결제 수수료와 앱 요금·지역·실제 권한·한도 미확인.",
+          "data": "구매자·청구·매출·상품 정보를 다룰 수 있다. 연결 승인과 고객 결제 승인은 별개다. 실제 카드 데이터 취득·전송·보존 미확인.",
+          "aliases": "Stripe 결제 도입 구독 사업 설계 잘 팔리는 상품 확인 고객 정보 확인 결제 개발 가이드"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69df87e6e6748191aca3ebded268f03b": {
+      "roster_id": "plugin_asdk_app_69df87e6e6748191aca3ebded268f03b",
+      "name": "Structured",
+      "provider": "unorderly GmbH",
+      "version": "2.2.1",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69df87e6e6748191aca3ebded268f03b?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1917_2026-12-22.json",
+          "index": 2,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/structured_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2494_2026-12-26.json",
+          "index": 16,
+          "checked_on": "2026-12-26",
+          "scope": "triage only"
+        }
+      ],
+      "provider_sources": [
+        "https://help.structured.app/en/articles/9871042",
+        "https://help.structured.app/en/articles/9872962"
+      ],
+      "existing_ui_guide": "additionalLocalized.Structured",
+      "locales": {
+        "ja": {
+          "description": "予定やタスクを単一の視覚的タイムラインにまとめ、今日の予定を表示する日次プランナー。提供元MCP案内はタスク作成・更新・完了・削除を説明。",
+          "conditions": "Structured Cloudアカウント接続と許可が必要。繰り返しタスクはStructured Proとの案内。閲覧と変更は別。他社カレンダー予定への直接書戻しは未確認。ChatGPTモデル要件、個別書込、料金・地域・枠未確認。",
+          "data": "タスク名、時刻、通知等を扱い、MCP編集はStructured予定に同期されるとの提供元説明。実送信・第三者可視性・保持未検証。",
+          "aliases": "時系列タスク整理 今日の予定 日次プランナー タスク更新"
+        },
+        "en": {
+          "description": "Daily planner that combines events and tasks into a single visual timeline and shows today's plan. Provider MCP guidance describes creating, updating, completing and deleting tasks.",
+          "conditions": "Requires connected Structured Cloud account and permission. Provider says recurring tasks require Structured Pro. Viewing differs from changes. Direct writeback to external calendars is unverified. ChatGPT model requirements, specific write actions, fees, regions and quotas unverified.",
+          "data": "Handles task names, times and notifications; provider says MCP edits synchronize to Structured schedule. Actual transfer, third-party visibility and retention unverified.",
+          "aliases": "timeline task organization today schedule daily planner update tasks"
+        },
+        "eo": {
+          "description": "Taga planilo kiu kunigas eventojn kaj taskojn en unu vida templinio kaj montras hodiaŭan planon. MCP-gvido de provizanto priskribas kreadon, ĝisdatigon, kompletigon kaj forigon de taskoj.",
+          "conditions": "Necesas konektita Structured Cloud-konto kaj permeso. La provizanto diras ripetaj taskoj postulas Structured Pro. Rigardo diferencas de ŝanĝoj. Rekta reskribo al eksteraj kalendaroj nekontrolita. ChatGPT-modelpostuloj, specifaj skribaj agoj, kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "data": "Traktas tasknomojn, tempojn kaj sciigojn; laŭ provizanto MCP-redaktoj sinkroniĝas al Structured-horaro. Realaj transdono, videbleco por aliaj kaj konservado nekontrolitaj.",
+          "aliases": "ordigi taskojn laŭ templinio hodiaŭa horaro taga planilo ĝisdatigi taskojn"
+        },
+        "fr": {
+          "description": "Planificateur quotidien qui réunit événements et tâches dans une frise visuelle et affiche la journée. Le guide MCP décrit création, modification, achèvement et suppression de tâches.",
+          "conditions": "Compte Structured Cloud connecté et autorisation requis. Tâches récurrentes nécessitent Structured Pro selon le fournisseur. Consultation distincte de modification. Écriture directe dans des agendas externes non vérifiée. Modèles ChatGPT, écritures précises, tarifs, régions et quotas non vérifiés.",
+          "data": "Traite noms de tâches, horaires et notifications ; le fournisseur indique que les modifications MCP se synchronisent vers Structured. Transfert réel, visibilité par tiers et conservation non vérifiés.",
+          "aliases": "organiser tâches chronologie programme du jour planificateur quotidien modifier tâches"
+        },
+        "es": {
+          "description": "Planificador diario que reúne eventos y tareas en una línea temporal visual y muestra el plan de hoy. Guía MCP describe crear, actualizar, completar y borrar tareas.",
+          "conditions": "Requiere cuenta Structured Cloud conectada y permiso. Tareas recurrentes requieren Structured Pro según proveedor. Consultar difiere de cambiar. Escritura directa en calendarios externos sin verificar. Modelos ChatGPT, escrituras específicas, tarifas, regiones y cuotas sin verificar.",
+          "data": "Trata nombres de tareas, horarios y notificaciones; proveedor indica que cambios MCP se sincronizan con Structured. Transferencia real, visibilidad por terceros y conservación sin verificar.",
+          "aliases": "organizar tareas cronología agenda hoy planificador diario actualizar tareas"
+        },
+        "de": {
+          "description": "Tagesplaner, der Termine und Aufgaben in einer visuellen Zeitachse vereint und den heutigen Plan zeigt. Anbieter-MCP-Leitfaden beschreibt Erstellen, Aktualisieren, Abschließen und Löschen von Aufgaben.",
+          "conditions": "Verbundenes Structured-Cloud-Konto und Rechte erforderlich. Laut Anbieter wiederkehrende Aufgaben mit Structured Pro. Ansicht getrennt von Änderungen. Direktes Rückschreiben in externe Kalender ungeprüft. ChatGPT-Modellanforderungen, konkrete Schreibaktionen, Gebühren, Regionen und Kontingente ungeprüft.",
+          "data": "Verarbeitet Aufgabennamen, Zeiten und Benachrichtigungen; laut Anbieter synchronisieren MCP-Änderungen in Structured. Tatsächliche Übertragung, Sichtbarkeit für Dritte und Speicherung ungeprüft.",
+          "aliases": "Aufgaben Zeitachse organisieren Tagesplan Tagesplaner Aufgaben aktualisieren"
+        },
+        "pt": {
+          "description": "Planeador diário que reúne eventos e tarefas numa linha temporal visual e mostra o plano de hoje. Guia MCP descreve criar, atualizar, concluir e eliminar tarefas.",
+          "conditions": "Requer conta Structured Cloud ligada e permissões. Tarefas recorrentes exigem Structured Pro segundo fornecedor. Consultar difere de alterar. Escrita direta em calendários externos não verificada. Modelos ChatGPT, escrita específica, taxas, regiões e quotas não verificados.",
+          "data": "Trata nomes de tarefas, horas e notificações; fornecedor diz que alterações MCP sincronizam com Structured. Transferência real, visibilidade de terceiros e retenção não verificadas.",
+          "aliases": "organizar tarefas cronologia agenda hoje planeador diário atualizar tarefas"
+        },
+        "zh": {
+          "description": "日程和任务合并到一条可视时间线，显示当天计划的日程工具。提供商 MCP 指南介绍任务创建、更新、完成及删除。",
+          "conditions": "需连接 Structured Cloud 账户并授权。提供商称重复任务需 Structured Pro。查看与变更不同。直接回写其他日历未核实。ChatGPT 模型要求、具体写入操作、费用、地区及配额未核实。",
+          "data": "处理任务名、时间及通知等；提供商称 MCP 编辑同步至 Structured 日程。实际传输、第三方可见性和保留未核实。",
+          "aliases": "时间线任务整理 今日计划 每日计划工具 更新任务"
+        },
+        "ko": {
+          "description": "일정과 작업을 하나의 시각적 타임라인에 모아 오늘의 계획을 표시하는 일일 플래너다. 제공자 MCP 안내는 작업 생성·갱신·완료·삭제를 설명한다.",
+          "conditions": "Structured Cloud 계정 연결 및 승인 필요. 반복 작업은 Structured Pro 필요라는 안내다. 조회와 변경은 별개다. 외부 캘린더 직접 쓰기 미확인. ChatGPT 모델 요건·개별 쓰기·요금·지역·한도 미확인.",
+          "data": "작업명·시간·알림 등을 다루며 제공자 안내상 MCP 편집은 Structured 일정에 동기화된다. 실제 전송·제3자 열람·보존 미확인.",
+          "aliases": "타임라인 작업 정리 오늘 일정 일일 플래너 작업 갱신"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "名簿94行目以降の未統合固定ID候補。"
+}
