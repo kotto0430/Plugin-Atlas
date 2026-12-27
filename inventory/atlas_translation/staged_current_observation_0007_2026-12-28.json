@@ -1,0 +1,567 @@
+{
+  "schema_version": 1,
+  "batch": 7,
+  "created_at_jst": "2026-12-28T01:20:00+09:00",
+  "research_parent": "4b688ef75843001f985bb26af6105016ff73f91f",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Source staging for current official fixed-ID observations associated with local/name-based historical roster candidates, without automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "単一参照ローカル候補の現行固定IDの個別確認を開始。Chessy、Malwarebytes、Shazam、Parallel、Flaim Fantasyを既存本文・個別詳細・必要な品質監査で確認。",
+    "Parallel 1.2.16と旧1.2.7、別提供元の同名財務アプリを分離。Shazam本体と連携の音声処理、Flaimのリーグ読取と賭け、Malwarebytes評判と端末診断を区別。",
+    "現行ID・提供元・版は確認記録を採用、旧名簿ID未確定。辞書・画面未統合。本文再読・実動作・ネイティブ校正なし。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_69a0e374670c819190761772d2092135": {
+      "observed_official_id": "plugin_asdk_app_69a0e374670c819190761772d2092135",
+      "name": "Chessy",
+      "provider": "Altmatter LLC",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69a0e374670c819190761772d2092135",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2112_2026-12-24.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/chessy-altmatter_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2494_2026-12-26.json",
+          "index": 15,
+          "scope": "existing_evidence_only_no_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://chess.altmatter.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "legacy-chessy",
+        "name": "Chessy",
+        "position": 16,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "会話内でチェスを対局し、利用者が白、ChatGPTが黒として指し手に応答する。",
+          "conditions": "提供元方針では専用アカウント不要。先後選択、解析、棋力設定、対局保存、料金・地域は未確認。13歳未満向けではないとの方針。",
+          "data": "2/26提供元方針では指し手・命令、勝敗、セッション時間、IP等を処理。ChatGPT会話履歴は取得・保存しないと説明。技術ログ最大90日、対局記録は限定期間（数値なし）、Cloudflare処理やホスト会話とは別。実際保持未確認。",
+          "aliases": "チェスAI対局 白黒チェス対戦"
+        },
+        "en": {
+          "description": "Plays chess in chat: the user plays White and ChatGPT replies as Black.",
+          "conditions": "Provider policy says no dedicated account is needed. Choice of color, analysis, strength settings, saved games, price and regions unverified. Policy says not intended for children under 13.",
+          "data": "Feb 26 policy describes moves/instructions, results, session duration and IP logs. Says it does not receive or store ChatGPT conversation history. Technical logs up to 90 days, game records retained for a limited unspecified period; Cloudflare and host chats are separate. Actual retention unverified.",
+          "aliases": "play chess against AI chess game White versus Black"
+        },
+        "eo": {
+          "description": "Ludas ŝakon en babilejo: la uzanto ludas blanke kaj ChatGPT respondas nigre.",
+          "conditions": "Provizanta politiko diras ke aparta konto ne necesas. Kolorelekto, analizo, fortagordo, konservitaj partioj, prezo kaj regionoj nekontrolitaj. Politiko ne celas infanojn sub 13 jaroj.",
+          "data": "Politiko de la 26-a de februaro priskribas movojn/instrukciojn, rezultojn, sesidaŭron kaj IP-protokolojn. Diras ke ĝi ne ricevas aŭ konservas historion de ChatGPT-konversacioj. Teknikaj protokoloj ĝis 90 tagoj, partijregistroj limigitan nespecifitan periodon; Cloudflare kaj gastigantaj babilejoj apartas. Reala konservado nekontrolita.",
+          "aliases": "ludi ŝakon kontraŭ AI ŝakpartio blankaj kontraŭ nigraj"
+        },
+        "fr": {
+          "description": "Joue aux échecs dans le chat: utilisateur blanc et ChatGPT noir répond aux coups.",
+          "conditions": "La politique fournisseur indique aucun compte dédié. Choix de couleur, analyse, difficulté, sauvegarde des parties, tarifs et régions non vérifiés. Non destiné aux moins de 13 ans selon la politique.",
+          "data": "Politique du 26 février: coups/instructions, résultats, durée, journaux IP. Indique ne pas recevoir ni conserver l'historique des chats ChatGPT. Journaux techniques jusqu'à 90 jours, parties conservées pendant une durée limitée non précisée; Cloudflare et chats hôtes distincts. Conservation réelle non vérifiée.",
+          "aliases": "jouer aux échecs contre IA partie blanc noir"
+        },
+        "es": {
+          "description": "Juega al ajedrez en el chat: el usuario lleva blancas y ChatGPT responde con negras.",
+          "conditions": "La política dice que no requiere cuenta propia. Elección de color, análisis, dificultad, guardado de partidas, precios y regiones sin verificar. No destinado a menores de 13 años.",
+          "data": "Política de 26 de febrero: jugadas/instrucciones, resultados, duración e IP. Afirma no recibir ni guardar historial de ChatGPT. Registros técnicos hasta 90 días y partidas por un periodo limitado no especificado; Cloudflare y chats del anfitrión separados. Retención real sin verificar.",
+          "aliases": "jugar ajedrez contra IA partida blancas negras"
+        },
+        "de": {
+          "description": "Spielt Schach im Chat: Nutzer spielt Weiß, ChatGPT antwortet als Schwarz.",
+          "conditions": "Anbieterrichtlinie nennt kein eigenes Konto nötig. Farbwahl, Analyse, Spielstärke, Spielspeicherung, Preise und Regionen ungeprüft. Laut Richtlinie nicht für unter 13-Jährige.",
+          "data": "Richtlinie vom 26. Februar beschreibt Züge/Anweisungen, Ergebnisse, Sitzungsdauer und IP-Logs. Behauptet keinen Empfang oder Speicherung des ChatGPT-Verlaufs. Techniklogs bis 90 Tage, Partien für begrenzte nicht bezifferte Dauer; Cloudflare und Host-Chats separat. Tatsächliche Speicherung ungeprüft.",
+          "aliases": "Schach gegen KI spielen Schachpartie Weiß Schwarz"
+        },
+        "pt": {
+          "description": "Joga xadrez no chat: utilizador joga de brancas e ChatGPT responde de pretas.",
+          "conditions": "Política indica não precisar de conta própria. Escolha de cor, análise, dificuldade, guardar partidas, preços e regiões não verificados. Não destinado a menores de 13 anos.",
+          "data": "Política de 26 de fevereiro: jogadas/instruções, resultados, duração e registos IP. Afirma não receber nem guardar histórico ChatGPT. Registos técnicos até 90 dias, partidas por período limitado não especificado; Cloudflare e chats do anfitrião separados. Retenção efetiva não verificada.",
+          "aliases": "jogar xadrez contra IA partida brancas pretas"
+        },
+        "zh": {
+          "description": "在对话中下国际象棋，由用户执白，ChatGPT 执黑回应走棋。",
+          "conditions": "提供商政策称无需专用账户。执子颜色选择、分析、棋力设置、棋局保存、价格及地区未核实。政策称不面向13岁以下儿童。",
+          "data": "2月26日政策称处理走棋、指令、胜负、会话时长及 IP 日志。不接收或保存 ChatGPT 对话历史。技术日志最长90天，棋局记录有限期限未给数值；Cloudflare 和宿主聊天不同。实际保留未核实。",
+          "aliases": "与AI下国际象棋 黑白棋局对弈"
+        },
+        "ko": {
+          "description": "대화에서 체스를 두며 사용자는 백, ChatGPT는 흑으로 응수한다.",
+          "conditions": "제공사 정책은 전용 계정 불필요를 설명한다. 선후 선택, 분석, 기력 설정, 대국 저장, 요금, 지역 미확인. 13세 미만을 대상으로 하지 않는다고 명시한다.",
+          "data": "2월 26일 정책은 수·명령, 승패, 세션 시간, IP 로그 등을 처리하고 ChatGPT 대화 기록을 수신·보존하지 않는다고 설명한다. 기술 로그 최대 90일, 대국 기록은 제한 기간(수치 없음), Cloudflare 및 호스트 대화와 별개다. 실제 보존 미확인.",
+          "aliases": "AI 체스 대국 백 흑 체스 경기"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6943d1778c8c81918f4c9ddf4849ca41": {
+      "observed_official_id": "plugin_asdk_app_6943d1778c8c81918f4c9ddf4849ca41",
+      "name": "Malwarebytes",
+      "provider": "Malwarebytes Inc.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6943d1778c8c81918f4c9ddf4849ca41",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_unlinked_rows_recheck_2424_2026-12-26.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/plugin_details/malwarebytes-link-check_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://help.malwarebytes.com/hc/en-us/articles/47976476399003-Using-Malwarebytes-in-ChatGPT",
+        "https://www.malwarebytes.com/legal/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "legacy-malwarebytes",
+        "name": "Malwarebytes",
+        "position": 54,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "legacy prior roster detail/provider/source recheck"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "不審なリンク・ドメイン・メール・電話番号の評判、リスクの手がかりを確認する。提供元の7/16連携案内ではスクリーンショットの照会と、不審内容の報告を別に選択できると説明。",
+          "conditions": "評判照会と端末全体のウイルススキャン・駆除・安全保証は別。提供元案内ではMalwarebytes購読・アカウント不要、ChatGPT無料・有料対応。独立Web製品とは別。上限、地域、誤検知・未検知、接続実動作未確認。",
+          "data": "入力リンクや連絡先を処理し得る。10/30一般方針は連絡・技術・機能データ、委託処理、金銭対価の個人データ販売なし、広告関連州法の共有例外を説明。端末内処理の説明と連携は別。固有保持・第三者提供未確認。",
+          "aliases": "不審リンク危険性照会 ドメイン評判確認 不審メール電話番号確認 スクリーンショット詐欺手がかり"
+        },
+        "en": {
+          "description": "Checks reputation and risk indicators for suspicious links, domains, emails and phone numbers. The provider's July 16 integration guide describes screenshot checks and separate optional suspicious-content reporting.",
+          "conditions": "Reputation lookup is not a device-wide malware scan, removal or safety guarantee. Provider says no Malwarebytes subscription/account needed, available to free and paid ChatGPT; separate from standalone web product. Quotas, regions, false positives/negatives and actual connection unverified.",
+          "data": "May process submitted links/contact details. Oct 30 general policy describes contact, technical and feature data, outsourced processing, no sale of personal data for money, and advertising-related state-law sharing exceptions. General on-device processing does not establish integration behavior. Specific retention and disclosure unverified.",
+          "aliases": "check suspicious link risk domain reputation suspicious email phone number screenshot scam indicators"
+        },
+        "eo": {
+          "description": "Kontrolas reputacion kaj riskindikojn de suspektindaj ligiloj, domajnoj, retpoŝtoj kaj telefonnumeroj. Provizanta integriĝgvidilo de la 16-a de julio priskribas kontroli ekrankopiojn kaj apartan laŭvolan raportadon de suspektinda enhavo.",
+          "conditions": "Reputacia konsulto ne estas tutaparata malware-skanado, forigo aŭ sekurecgarantio. Provizanto diras ke Malwarebytes-abono/konto ne necesas, por senpaga kaj pagita ChatGPT; aparta de memstara reta produkto. Kvotoj, regionoj, falsaj pozitivaj/negativaj rezultoj kaj reala konekto nekontrolitaj.",
+          "data": "Povas prilabori senditajn ligilojn/kontaktojn. Ĝenerala politiko de la 30-a de oktobro priskribas kontaktajn, teknikajn kaj funkciajn datumojn, eksteran prilaboradon, neniun monan vendon de personaj datumoj, kaj reklamrilatajn ŝtatleĝajn kundividajn esceptojn. Loka aparatprilaborado ne pruvas integriĝan funkciadon. Specifa konservado kaj malkaŝo nekontrolitaj.",
+          "aliases": "kontroli suspektindan ligilon domajna reputacio suspektindaj retpoŝto telefonnumero ekrankopia trompindiko"
+        },
+        "fr": {
+          "description": "Vérifie réputation et indices de risque de liens, domaines, e-mails et numéros suspects. Le guide du 16 juillet décrit vérification de captures d'écran et signalement facultatif séparé.",
+          "conditions": "Vérifier la réputation n'est ni analyser entièrement un appareil, ni supprimer un malware, ni garantir la sécurité. Fournisseur: aucun abonnement/compte Malwarebytes nécessaire, ChatGPT gratuit/payé; distinct du produit web autonome. Quotas, régions, faux positifs/négatifs et connexion réelle non vérifiés.",
+          "data": "Peut traiter liens/coordonnées fournis. Politique générale du 30 octobre: données de contact, techniques et fonctionnelles, sous-traitance, pas de vente de données personnelles contre argent, exceptions de partage publicitaire selon lois d'États. Traitement local général distinct de l'intégration. Conservation et divulgation propres non vérifiées.",
+          "aliases": "vérifier risque lien suspect réputation domaine e-mail numéro suspect capture écran fraude"
+        },
+        "es": {
+          "description": "Comprueba reputación e indicios de riesgo de enlaces, dominios, correos y teléfonos sospechosos. La guía del 16 de julio describe consultas de capturas y denuncia opcional separada.",
+          "conditions": "Consultar reputación no equivale a escaneo completo, eliminación de malware ni garantía de seguridad. Proveedor: no requiere suscripción/cuenta Malwarebytes, ChatGPT gratuito y de pago; distinto del producto web independiente. Cuotas, regiones, falsos positivos/negativos y conexión real sin verificar.",
+          "data": "Puede procesar enlaces/contactos aportados. Política general de 30 de octubre: datos de contacto, técnicos y funcionales, tratamiento subcontratado, no venta monetaria de datos personales, excepciones estatales de intercambio publicitario. Procesamiento local general distinto de integración. Retención y divulgación propias sin verificar.",
+          "aliases": "comprobar riesgo enlace sospechoso reputación dominio correo teléfono sospechoso captura fraude"
+        },
+        "de": {
+          "description": "Prüft Reputation und Risikohinweise verdächtiger Links, Domains, E-Mails und Telefonnummern. Integrationsleitfaden vom 16. Juli nennt Screenshotprüfung und separat wählbare Meldung verdächtiger Inhalte.",
+          "conditions": "Reputationsabfrage ist kein vollständiger Gerätescan, keine Malwareentfernung oder Sicherheitsgarantie. Anbieter: kein Malwarebytes-Abo/Konto nötig, kostenloses und bezahltes ChatGPT; separates Webprodukt. Kontingente, Regionen, Fehlalarme/übersehene Risiken und tatsächliche Verbindung ungeprüft.",
+          "data": "Kann eingegebene Links und Kontaktdaten verarbeiten. Allgemeine Richtlinie vom 30. Oktober nennt Kontakt-, Technik- und Funktionsdaten, Auftragsverarbeitung, keinen Verkauf personenbezogener Daten gegen Geld, werbebezogene US-Staaten-Ausnahmen zur Weitergabe. Allgemeine lokale Verarbeitung nicht auf Integration übertragen. Spezifische Speicherung/Weitergabe ungeprüft.",
+          "aliases": "verdächtigen Link Risiko prüfen Domainreputation verdächtige E-Mail Telefonnummer Screenshot Betrugshinweise"
+        },
+        "pt": {
+          "description": "Verifica reputação e indícios de risco de ligações, domínios, e-mails e telefones suspeitos. O guia de 16 de julho descreve consulta de capturas de ecrã e denúncia opcional separada.",
+          "conditions": "Consultar reputação não é análise completa do dispositivo, remoção de malware ou garantia de segurança. Fornecedor: sem subscrição/conta Malwarebytes, ChatGPT gratuito e pago; distinto do produto web independente. Quotas, regiões, falsos positivos/negativos e ligação real não verificados.",
+          "data": "Pode processar ligações/contactos fornecidos. Política geral de 30 de outubro: dados de contacto, técnicos e funcionais, subcontratação, não venda monetária de dados pessoais e exceções estaduais de partilha publicitária. Processamento local geral distinto da integração. Retenção e divulgação específicas não verificadas.",
+          "aliases": "verificar risco ligação suspeita reputação domínio e-mail telefone suspeito captura fraude"
+        },
+        "zh": {
+          "description": "查询可疑链接、域名、邮件、电话号码的信誉和风险线索。7月16日提供商集成指南称可核查截图，并另行选择举报可疑内容。",
+          "conditions": "信誉查询不同于整机病毒扫描、清除及安全保证。提供商称无需 Malwarebytes 订阅账户，免费及付费 ChatGPT 均支持，与独立网页产品不同。配额、地区、误报漏报及实际连接未核实。",
+          "data": "可能处理输入链接、联系信息。10月30日一般政策说明联系、技术、功能数据、委托处理、不以金钱出售个人数据及广告相关州法共享例外。设备本地处理的说明不代表此集成。专属保留及第三方提供未核实。",
+          "aliases": "可疑链接风险查询 域名信誉核查 可疑邮件电话核查 截图诈骗线索"
+        },
+        "ko": {
+          "description": "의심 링크·도메인·이메일·전화번호의 평판과 위험 단서를 확인한다. 제공사 7월 16일 연동 안내는 스크린샷 조회와 의심 내용 신고를 별도로 선택할 수 있다고 설명한다.",
+          "conditions": "평판 조회는 기기 전체 악성코드 검사·제거·안전 보장과 다르다. 제공사는 Malwarebytes 구독·계정 불필요, 무료·유료 ChatGPT 대응을 설명한다. 독립 웹 제품과 별개다. 한도, 지역, 오탐·미탐, 실제 연결 미확인.",
+          "data": "입력한 링크·연락처를 처리할 수 있다. 10월 30일 일반 정책은 연락·기술·기능 데이터, 위탁 처리, 금전 대가 개인 데이터 판매 없음, 광고 관련 주법상 공유 예외를 설명한다. 기기 내 처리 설명을 연동에 적용하지 않는다. 고유 보존·제3자 제공 미확인.",
+          "aliases": "의심 링크 위험 조회 도메인 평판 확인 의심 이메일 전화번호 확인 스크린샷 사기 단서"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6944570636288191b7944d8c4a3fb857": {
+      "observed_official_id": "plugin_asdk_app_6944570636288191b7944d8c4a3fb857",
+      "name": "Shazam",
+      "provider": "Apple Inc.",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6944570636288191b7944d8c4a3fb857",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2112_2026-12-24.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/shazam-apple_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_short_summary_sample_2488_2026-12-26.json",
+          "index": 5,
+          "scope": "same_body_quality_reread_no_new_material_gap",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.shazam.com/privacy/summary",
+        "https://support.apple.com/en-asia/guide/shazam/dev9748744b6/1.0/web/1.0"
+      ],
+      "roster_candidate": {
+        "id": "legacy-shazam",
+        "name": "Shazam",
+        "position": 84,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "周囲の曲を特定し、会話内で試聴して見つけた曲をShazamライブラリへ保存すると掲載。",
+          "conditions": "曲認識・試聴とApple Musicの全曲再生契約は別。実際の認識方法、マイク・録音許可、保存認証、端末、地域、価格未確認。",
+          "data": "一般Shazam方針は識別履歴、操作、端末、IP、未ログイン時Shazam ID、アカウント時の本人関連付け、匿名集計の共有可能性を説明。本体ガイドの認識音声非保存・Appleの端末音声非アクセスと、ChatGPT連携固有の音声経路・保持は別で未確認。",
+          "aliases": "周囲の曲名特定 音楽認識 曲試聴 発見曲ライブラリ保存"
+        },
+        "en": {
+          "description": "Listing describes identifying nearby music, previewing songs in chat and saving discoveries to a Shazam library.",
+          "conditions": "Song identification/preview differs from Apple Music full-playback subscription. Actual recognition method, microphone/recording permissions, save authentication, devices, regions and price unverified.",
+          "data": "General Shazam policy describes recognition history, activity, devices, IP, logged-out Shazam ID, account association and possible sharing of anonymous aggregates. Native guide says recognition audio is not recorded/stored and Apple cannot access captured device audio; integration-specific audio routing and retention remain unverified.",
+          "aliases": "identify nearby song music recognition song preview save discoveries library"
+        },
+        "eo": {
+          "description": "Listigo priskribas identigon de ĉirkaŭa muziko, antaŭaŭskultadon en babilejo kaj konservadon de trovaĵoj al Shazam-biblioteko.",
+          "conditions": "Kantidentigo/antaŭaŭskulto diferencas de Apple Music-plenreprodukta abono. Reala identigmetodo, mikrofonaj/registraj permesoj, aŭtentikigo por konservi, aparatoj, regionoj kaj prezo nekontrolitaj.",
+          "data": "Ĝenerala Shazam-politiko priskribas identighistorion, agadon, aparatojn, IP, Shazam-ID sen ensaluto, kontligon kaj eblan kundividon de anonimaj agregaĵoj. Ĉefa gvidilo diras ke identiga sono ne estas registrita/konservita kaj Apple ne aliras kaptitan aparatan sonon; integriĝspecifa sonvojo kaj konservado nekontrolitaj.",
+          "aliases": "identigi ĉirkaŭan kanton muzika rekono antaŭaŭskulti kanton konservi trovaĵojn"
+        },
+        "fr": {
+          "description": "La fiche décrit l'identification de musique environnante, l'écoute d'extraits dans le chat et l'ajout de découvertes à la bibliothèque Shazam.",
+          "conditions": "Reconnaissance/extrait et abonnement Apple Music pour lecture intégrale diffèrent. Méthode de reconnaissance, droits micro/enregistrement, authentification de sauvegarde, appareils, régions et prix non vérifiés.",
+          "data": "Politique Shazam générale: historique d'identification, activité, appareil, IP, ID Shazam sans connexion, association au compte et partage possible de données agrégées anonymes. Guide natif indique pas d'enregistrement/conservation du son de reconnaissance ni d'accès Apple au son capté; trajet audio et conservation propres à l'intégration non vérifiés.",
+          "aliases": "identifier chanson ambiante reconnaissance musique écouter extrait sauvegarder découvertes"
+        },
+        "es": {
+          "description": "La ficha describe identificar música cercana, escuchar muestras en el chat y guardar descubrimientos en biblioteca Shazam.",
+          "conditions": "Identificar/escuchar muestra no equivale a suscripción Apple Music de reproducción completa. Método de reconocimiento, permisos micrófono/grabación, autenticación de guardado, dispositivos, regiones y precio sin verificar.",
+          "data": "Política general Shazam: historial de reconocimiento, actividad, dispositivo, IP, ID Shazam sin iniciar sesión, asociación con cuenta y posible uso compartido de datos anónimos agregados. Guía nativa indica no grabar/guardar audio de identificación ni acceso Apple al sonido capturado; ruta y retención de audio de esta integración sin verificar.",
+          "aliases": "identificar canción ambiente reconocimiento música escuchar muestra guardar descubrimientos"
+        },
+        "de": {
+          "description": "Eintrag beschreibt Musikerkennung in der Umgebung, Hörproben im Chat und Speichern von Funden in der Shazam-Mediathek.",
+          "conditions": "Erkennung/Hörprobe unterscheidet sich vom Apple-Music-Abo für vollständige Wiedergabe. Erkennungsmethode, Mikrofon-/Aufnahmeberechtigungen, Speicheranmeldung, Geräte, Regionen und Preis ungeprüft.",
+          "data": "Allgemeine Shazam-Richtlinie nennt Erkennungsverlauf, Aktivitäten, Geräte, IP, Shazam-ID ohne Login, Kontozuordnung und mögliche Weitergabe anonymer Aggregate. Native Anleitung nennt keine Aufzeichnung/Speicherung des Erkennungstons und keinen Apple-Zugriff auf erfassten Geräteton; integrationsspezifischer Audioweg und Speicherung ungeprüft.",
+          "aliases": "Musik in Umgebung erkennen Songidentifikation Hörprobe Funde in Mediathek speichern"
+        },
+        "pt": {
+          "description": "A ficha descreve identificar música ambiente, ouvir amostras no chat e guardar descobertas na biblioteca Shazam.",
+          "conditions": "Reconhecimento/amostra difere de subscrição Apple Music para reprodução integral. Método, permissões de microfone/gravação, autenticação para guardar, dispositivos, regiões e preço não verificados.",
+          "data": "Política geral Shazam: histórico de identificação, atividade, dispositivo, IP, ID Shazam sem sessão, associação a conta e possível partilha de dados anónimos agregados. Guia nativo afirma não gravar/guardar som de reconhecimento nem acesso Apple ao áudio captado; percurso e retenção do áudio desta integração não verificados.",
+          "aliases": "identificar música ambiente reconhecimento música amostra guardar descobertas biblioteca"
+        },
+        "zh": {
+          "description": "页面称识别周围播放的歌曲、在对话内试听，并将识别结果保存至 Shazam 音乐库。",
+          "conditions": "歌曲识别、试听不同于 Apple Music 全曲播放订阅。实际识别方式、麦克风录制权限、保存认证、设备、地区、价格未核实。",
+          "data": "Shazam 一般政策说明识别历史、操作、设备、IP、未登录 Shazam ID、账户关联及匿名汇总可能共享。主应用指南称识别音频不录制保存、Apple 不访问设备采集音频；集成专属音频路径和保留未核实。",
+          "aliases": "识别周围歌曲 音乐识别 歌曲试听 保存识别结果"
+        },
+        "ko": {
+          "description": "주변 곡을 식별하고 대화에서 미리 듣고 발견한 곡을 Shazam 라이브러리에 저장한다고 명시한다.",
+          "conditions": "곡 인식·미리 듣기와 Apple Music 전체 재생 구독은 별개다. 실제 인식 방식, 마이크·녹음 권한, 저장 인증, 기기, 지역, 가격 미확인.",
+          "data": "일반 Shazam 정책은 곡 식별 기록, 활동, 기기, IP, 로그아웃 시 Shazam ID, 계정 연계, 익명 집계 공유 가능성을 설명한다. 본체 가이드는 인식 음성을 녹음·저장하지 않고 Apple이 기기 캡처 음성에 접근하지 않는다고 하나 연동 고유 음성 경로·보존 미확인.",
+          "aliases": "주변 노래 제목 식별 음악 인식 곡 미리 듣기 발견곡 라이브러리 저장"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69fb9378663481919a68e8a2109644e5": {
+      "observed_official_id": "plugin_asdk_app_69fb9378663481919a68e8a2109644e5",
+      "name": "Parallel",
+      "provider": "Parallel Web Systems",
+      "version": "1.2.16",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69fb9378663481919a68e8a2109644e5",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_unlinked_rows_recheck_2424_2026-12-26.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/plugin_details/parallel-web-systems_2026-12-07.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-12-07",
+          "version": "1.2.7"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://parallel.ai/mcp",
+        "https://parallel.ai/privacy-policy",
+        "https://parallel.ai/articles/best-mcp-servers-for-chatgpt"
+      ],
+      "roster_candidate": {
+        "id": "atlas-popular-parallel",
+        "name": "Parallel",
+        "position": 124,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "legacy prior roster detail/provider/source recheck"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "公開WebやPDF検索、指定ページの項目抽出、複数資料の出典付き調査・根拠比較、画像ソース検索、商品仕様・価格や航空便条件比較、Workでの継続監視を案内。",
+          "conditions": "Search/Fetch/Decisionsはアカウント不要で利用枠あり、Research/Shopping/Flight Search/監視にはParallelログイン。一般MCPの未認証低枠、OAuth/APIキー時の既存API同率課金を区別。ログイン制限ページ等を取得できるとは限らない。網羅性、価格・在庫、購入予約を保証しない。個別料金・地域・上限未確認。",
+          "data": "一般方針では個人データを必要期間保持、法令例外、匿名集約を保持し得る。法人EU選択Search API専用の要求応答非保持とChatGPT連携は別。実際の検索条件転送・保持・共有未確認。",
+          "aliases": "出典付き複数資料調査 公開PDF項目抽出 商品仕様価格比較 航空便条件比較 継続情報監視"
+        },
+        "en": {
+          "description": "Lists public web/PDF search, extraction from specified pages, multisource research with citations and evidence comparison, image-source search, product specifications/price and flight comparison, and ongoing monitoring in Work.",
+          "conditions": "Search/Fetch/Decisions have account-free quotas; Research/Shopping/Flight Search/monitoring need Parallel login. General MCP unauthenticated lower quotas and OAuth/API key pricing at existing API rates are distinct. Restricted/login pages may not be retrievable. No guarantee of completeness, prices, inventory, purchase or booking. Specific pricing, regions and limits unverified.",
+          "data": "General policy retains personal data as needed, with legal exceptions and possible anonymous aggregate retention. Dedicated enterprise EU Search API request/response non-retention is distinct from ChatGPT integration. Actual query transfer, retention and sharing unverified.",
+          "aliases": "cited multisource research public PDF field extraction product specification price comparison flight comparison ongoing monitoring"
+        },
+        "eo": {
+          "description": "Listigas publikan retan/PDF-serĉon, eltiron el specifitaj paĝoj, plurfontan esploron kun fontoj kaj pruvkomparo, bildfontan serĉon, produktajn specifojn/prezojn kaj flugkomparon, kaj daŭran monitoradon en Work.",
+          "conditions": "Search/Fetch/Decisions havas kvotojn sen konto; Research/Shopping/Flight Search/monitorado postulas Parallel-ensaluton. Ĝeneralaj malaltaj neaŭtentikigitaj MCP-kvotoj kaj OAuth/API-ŝlosilprezo laŭ ekzistanta API-tarifo apartas. Limigitaj/ensalutaj paĝoj eble ne akireblas. Ne garantias kompletecon, prezojn, stokon, aĉeton aŭ rezervon. Specifaj prezoj, regionoj kaj limoj nekontrolitaj.",
+          "data": "Ĝenerala politiko konservas personajn datumojn laŭ bezono, kun leĝaj esceptoj kaj ebla konservado de anonimaj agregaĵoj. Aparta entreprena EU Search API kun nekonservado de petoj/respondoj diferencas de ChatGPT-integriĝo. Reala transdono, konservado kaj kundivido de demandoj nekontrolitaj.",
+          "aliases": "plurfonta esploro kun citaĵoj eltiri kampojn de publika PDF kompari produktospecifojn prezojn flugkomparo monitorado"
+        },
+        "fr": {
+          "description": "Présente recherche web/PDF publics, extraction de pages ciblées, recherche multisource avec citations et comparaison de preuves, recherche de sources d'images, comparaison spécifications/prix/vols et veille continue dans Work.",
+          "conditions": "Search/Fetch/Decisions avec quotas sans compte; Research/Shopping/Flight Search/veille nécessitent connexion Parallel. Quotas MCP non authentifiés réduits et tarifs API existants via OAuth/clé distincts. Pages restreintes peuvent rester inaccessibles. Exhaustivité, prix, stocks, achat ou réservation non garantis. Tarifs, régions et limites précises non vérifiés.",
+          "data": "Politique générale: conservation selon besoin, exceptions légales, agrégats anonymes possibles. Non-conservation du Search API entreprise UE dédié distincte de l'intégration ChatGPT. Transfert, conservation et partage réels des requêtes non vérifiés.",
+          "aliases": "recherche multisource avec citations extraction PDF public comparer spécifications prix produits comparer vols veille continue"
+        },
+        "es": {
+          "description": "Incluye búsqueda web/PDF públicos, extracción de páginas concretas, investigación multifuente con citas y comparación de evidencias, búsqueda de fuentes de imágenes, comparación de especificaciones/precios/vuelos y seguimiento continuo en Work.",
+          "conditions": "Search/Fetch/Decisions con cuotas sin cuenta; Research/Shopping/Flight Search/seguimiento requieren sesión Parallel. Cuotas MCP no autenticadas bajas y tarifas API existentes mediante OAuth/clave son distintas. Páginas restringidas pueden no ser accesibles. No garantiza exhaustividad, precios, inventario, compra o reserva. Tarifas, regiones y límites concretos sin verificar.",
+          "data": "Política general: retención según necesidad, excepciones legales y posible conservación de agregados anónimos. No retención de solicitudes/respuestas en endpoint empresarial UE Search API distinto de integración ChatGPT. Transmisión, retención e intercambio reales de consultas sin verificar.",
+          "aliases": "investigación multifuente citada extracción campos PDF público comparar especificaciones precios productos comparar vuelos seguimiento continuo"
+        },
+        "de": {
+          "description": "Nennt öffentliche Web-/PDF-Suche, Extraktion aus bestimmten Seiten, Recherche mit mehreren Quellen und Belegvergleich, Bildquellensuche, Produktdaten-/Preis- und Flugvergleich sowie laufende Überwachung in Work.",
+          "conditions": "Search/Fetch/Decisions mit Kontingent ohne Konto; Research/Shopping/Flight Search/Überwachung benötigen Parallel-Login. Allgemeine MCP-Nichtauthentifizierungslimits und OAuth/API-Key-Preise zu vorhandenen API-Tarifen getrennt. Zugangsbegrenzte Seiten eventuell nicht abrufbar. Vollständigkeit, Preise, Bestand, Kauf oder Buchung nicht garantiert. Individuelle Preise, Regionen und Grenzen ungeprüft.",
+          "data": "Allgemeine Richtlinie: Speicherung nach Bedarf, gesetzliche Ausnahmen, anonyme Aggregate ggf. gespeichert. Nichtaufbewahrung von Anfragen/Antworten beim dedizierten EU-Enterprise-Search-API-Endpunkt ist separat. Tatsächliche Anfrageübertragung, Speicherung und Weitergabe ungeprüft.",
+          "aliases": "Recherche mit Quellenangaben öffentliche PDF Felder extrahieren Produktspezifikationen Preise vergleichen Flugvergleich laufende Überwachung"
+        },
+        "pt": {
+          "description": "Inclui pesquisa web/PDF públicos, extração de páginas específicas, investigação multifonte com citações e comparação de evidências, pesquisa de fontes de imagens, comparação de especificações/preços/voos e monitorização contínua em Work.",
+          "conditions": "Search/Fetch/Decisions com quotas sem conta; Research/Shopping/Flight Search/monitorização requerem sessão Parallel. Quotas MCP sem autenticação reduzidas e preços API existentes por OAuth/chave são distintos. Páginas restritas podem não ser acessíveis. Não garante exaustividade, preços, disponibilidade, compra ou reserva. Preços, regiões e limites específicos não verificados.",
+          "data": "Política geral: retenção conforme necessidade, exceções legais e possíveis agregados anónimos. Não retenção de pedidos/respostas do endpoint Search API empresarial UE dedicado distinta da integração ChatGPT. Transmissão, retenção e partilha efetivas de consultas não verificadas.",
+          "aliases": "investigação multifonte com citações extrair campos PDF público comparar especificações preços produtos comparar voos monitorização contínua"
+        },
+        "zh": {
+          "description": "列出公开网页和 PDF 搜索、指定页面字段提取、带来源多资料调查及证据比较、图片来源搜索、商品规格价格及航班比较、Work持续监测。",
+          "conditions": "Search/Fetch/Decisions 无需账户但有限额；Research/Shopping/Flight Search/监测需 Parallel 登录。一般 MCP 未认证低配额及 OAuth/API 密钥按现有 API 费率计费不同。受登录和访问限制页面可能无法获取。不保证全面性、价格库存、购买或预订。具体价格、地区及上限未核实。",
+          "data": "一般政策按需要保留个人数据，有法律例外，可能保留匿名汇总。企业 EU 专用 Search API 端点请求响应不保留与 ChatGPT 集成不同。实际查询传输、保留及共享未核实。",
+          "aliases": "带来源多资料调查 公开PDF字段提取 商品规格价格比较 航班条件比较 持续信息监测"
+        },
+        "ko": {
+          "description": "공개 웹·PDF 검색, 지정 페이지 항목 추출, 여러 자료 출처 조사·근거 비교, 이미지 출처 검색, 상품 사양·가격 및 항공편 비교, Work 지속 모니터링을 안내한다.",
+          "conditions": "Search/Fetch/Decisions는 계정 없이 한도 내 이용, Research/Shopping/Flight Search/모니터링은 Parallel 로그인 필요. 일반 MCP 미인증 낮은 한도와 OAuth/API 키 기존 API 동일 요율을 구분한다. 제한 페이지는 가져오지 못할 수 있다. 포괄성, 가격·재고, 구매·예약을 보장하지 않는다. 개별 가격·지역·한도 미확인.",
+          "data": "일반 정책은 필요 기간 개인 데이터 보존, 법적 예외, 익명 집계 보존 가능성을 설명한다. 기업 EU 전용 Search API 요청·응답 미보존은 ChatGPT 연동과 별개다. 실제 검색 전송·보존·공유 미확인.",
+          "aliases": "출처 있는 다중 자료 조사 공개 PDF 항목 추출 상품 사양 가격 비교 항공편 조건 비교 지속 정보 모니터링"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69a8f78087e081919e52cacacf00ff36": {
+      "observed_official_id": "plugin_asdk_app_69a8f78087e081919e52cacacf00ff36",
+      "name": "Flaim Fantasy",
+      "provider": "Flaim Fantasy LLC",
+      "version": "3.2.2",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69a8f78087e081919e52cacacf00ff36",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2112_2026-12-24.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/flaim-fantasy-llc_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "3.2.2"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://flaim.app/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-popular-flaim-fantasy",
+        "name": "Flaim Fantasy",
+        "position": 127,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "本人のファンタジースポーツリーグの編成、成績、対戦、順位、選手候補、移籍、ドラフト、過去シーズン情報を整理しゲーム判断資料を作る。ESPN・Yahooはアメフト、野球、バスケ、ホッケー、Sleeperはアメフト、バスケ対応と掲載。",
+          "conditions": "リーグ読取専用。編成変更・取引・選手追加削除不可。ESPNはPC Chrome初回同期、Yahooは認証、Sleeperはユーザー名。料金・地域未確認。賭けや金銭参加の操作とは別。",
+          "data": "12/9方針では許可したリーグの選手、対戦、規則、運営者名等をAIへ返し認証情報は渡さない。保存済み質問は画面表示の例外。接続情報は解除まで、退会でリーグや保存質問を削除、仮名生ログ90日・日次集計無期限、削除記録等例外。ホスト保持と実際共有未確認。",
+          "aliases": "ファンタジーリーグ成績比較 選手編成資料 ドラフト情報 過去シーズン分析"
+        },
+        "en": {
+          "description": "Organizes the user's fantasy sports league rosters, performance, matches, rankings, player candidates, trades, drafts and historical seasons for game analysis. Lists football, baseball, basketball and hockey for ESPN/Yahoo; football and basketball for Sleeper.",
+          "conditions": "League read-only; no lineup changes, trades or adding/removing players. ESPN initial sync through PC Chrome, Yahoo authentication, Sleeper username. Prices and regions unverified. Distinct from betting or monetary participation actions.",
+          "data": "Dec 9 policy describes returning authorized league players, matches, rules and manager names to AI, not credentials. Saved questions are an exception to UI-only display. Connection information until disconnect; account deletion removes league and saved questions, pseudonymous raw logs 90 days, daily aggregates indefinitely, deletion records and other exceptions. Host retention and actual sharing unverified.",
+          "aliases": "fantasy league performance comparison roster analysis draft information past season analysis"
+        },
+        "eo": {
+          "description": "Organizas la teamlistojn, rezultojn, matĉojn, rangojn, ludantajn kandidatojn, interŝanĝojn, draftojn kaj pasintajn sezonojn de la propra fantazia sportligo por ludanalizo. Listigas usonan piedpilkon, basbalon, korbopilkon kaj hokeon ĉe ESPN/Yahoo; usonan piedpilkon kaj korbopilkon ĉe Sleeper.",
+          "conditions": "Liga nurlegado; neniuj teamŝanĝoj, interŝanĝoj aŭ aldono/forigo de ludantoj. ESPN komenca sinkronigo per komputila Chrome, Yahoo-aŭtentikigo, Sleeper-uzantnomo. Prezoj kaj regionoj nekontrolitaj. Aparta de vetado aŭ mona partopreno.",
+          "data": "Politiko de la 9-a de decembro priskribas redonon al AI de rajtigitaj ligludantoj, matĉoj, reguloj kaj administrantnomoj, ne akreditaĵoj. Konservitaj demandoj estas ekrano-montra escepto. Konektoj ĝis malkonekto; kontforigo forigas ligon kaj konservitajn demandojn, pseŭdonomaj krudaj protokoloj 90 tagojn, tagaj agregaĵoj senlime, forigregistroj kaj aliaj esceptoj. Gastiganta konservado kaj reala kundivido nekontrolitaj.",
+          "aliases": "kompari fantaziligan agadon analizi teamliston draftinformoj analizi pasintan sezonon"
+        },
+        "fr": {
+          "description": "Organise effectifs, performances, matchs, classements, joueurs potentiels, échanges, drafts et saisons passées des ligues fantasy de l'utilisateur pour l'analyse. Football américain, baseball, basketball et hockey pour ESPN/Yahoo; football américain et basketball pour Sleeper.",
+          "conditions": "Ligues en lecture seule, pas de changement de composition, échange, ajout/retrait. Première synchronisation ESPN sur Chrome PC, authentification Yahoo, identifiant Sleeper. Tarifs et régions non vérifiés. Distinct des paris ou de la participation financière.",
+          "data": "Politique du 9 décembre: joueurs, matchs, règles et noms des administrateurs autorisés communiqués à l'IA, pas identifiants. Questions enregistrées comme exception à l'affichage. Connexion jusqu'à révocation; suppression du compte efface ligues et questions, journaux bruts pseudonymisés 90 jours, agrégats quotidiens sans limite, registres de suppression et autres exceptions. Conservation hôte et partage effectif non vérifiés.",
+          "aliases": "comparer performances ligue fantasy analyser effectifs informations draft analyse saisons passées"
+        },
+        "es": {
+          "description": "Organiza plantillas, rendimiento, partidos, rankings, candidatos, intercambios, drafts y temporadas previas de ligas fantasy del usuario para análisis. Fútbol americano, béisbol, baloncesto y hockey en ESPN/Yahoo; fútbol americano y baloncesto en Sleeper.",
+          "conditions": "Ligas de solo lectura; no cambios, intercambios ni añadir/quitar jugadores. ESPN requiere sincronización inicial Chrome PC, Yahoo autenticación, Sleeper nombre de usuario. Precios y regiones sin verificar. Distinto de apuestas o participación monetaria.",
+          "data": "Política de 9 de diciembre: jugadores, partidos, reglas y nombres de gestores de ligas autorizadas a IA, no credenciales. Preguntas guardadas son excepción a visualización. Conexión hasta desvincular; eliminación de cuenta borra ligas/preguntas, registros brutos seudónimos 90 días, agregados diarios indefinidos, registros de eliminación y otras excepciones. Retención del anfitrión e intercambio reales sin verificar.",
+          "aliases": "comparar rendimiento liga fantasy análisis plantilla información draft analizar temporadas anteriores"
+        },
+        "de": {
+          "description": "Ordnet Kader, Leistungen, Begegnungen, Ranglisten, Spielerkandidaten, Transfers, Drafts und vergangene Saisons der eigenen Fantasy-Ligen zur Spielanalyse. ESPN/Yahoo: American Football, Baseball, Basketball, Hockey; Sleeper: American Football, Basketball.",
+          "conditions": "Liga nur lesend, keine Aufstellungswechsel, Trades oder Spieler hinzufügen/entfernen. ESPN-Erstsynchronisierung via PC-Chrome, Yahoo-Authentifizierung, Sleeper-Nutzername. Preise und Regionen ungeprüft. Getrennt von Wetten oder monetärer Teilnahme.",
+          "data": "Richtlinie vom 9. Dezember: autorisierte Spieler, Begegnungen, Regeln, Manager-Namen an KI, keine Zugangsdaten. Gespeicherte Fragen sind Anzeigeausnahme. Verbindung bis Trennung; Kontolöschung löscht Liga/gespeicherte Fragen, pseudonyme Rohlogs 90 Tage, Tagesaggregate unbegrenzt, Löschprotokolle und weitere Ausnahmen. Host-Speicherung und tatsächliche Weitergabe ungeprüft.",
+          "aliases": "Fantasy Liga Leistung vergleichen Kaderanalyse Draftinformationen vergangene Saison analysieren"
+        },
+        "pt": {
+          "description": "Organiza plantéis, desempenho, jogos, classificações, candidatos, transferências, drafts e épocas anteriores das ligas fantasy do utilizador para análise. ESPN/Yahoo: futebol americano, basebol, basquetebol e hóquei; Sleeper: futebol americano e basquetebol.",
+          "conditions": "Ligas apenas leitura, sem alterações de equipa, trocas ou adicionar/remover jogadores. ESPN sincronização inicial Chrome PC, Yahoo autenticação, Sleeper nome de utilizador. Preços e regiões não verificados. Distinto de apostas ou participação monetária.",
+          "data": "Política de 9 de dezembro: jogadores, jogos, regras e nomes de gestores de ligas autorizadas para IA, sem credenciais. Perguntas guardadas são exceção de visualização. Ligação até desligar; eliminação da conta remove liga/perguntas, registos brutos pseudonimizados 90 dias, agregados diários indefinidos, registos de eliminação e outras exceções. Retenção do anfitrião e partilha efetiva não verificadas.",
+          "aliases": "comparar desempenho liga fantasy análise plantel informações draft análise épocas anteriores"
+        },
+        "zh": {
+          "description": "整理用户本人梦幻体育联盟的阵容、成绩、对阵、排名、球员候选、交易、选秀和历季信息，辅助游戏分析。页面称 ESPN/Yahoo 支持美式橄榄球、棒球、篮球、冰球，Sleeper 支持美式橄榄球、篮球。",
+          "conditions": "联盟只读，不可执行阵容调整、交易或增删球员。ESPN 首次同步用电脑 Chrome，Yahoo 认证，Sleeper 用户名。价格和地区未核实。不同于下注或金钱参与操作。",
+          "data": "12月9日政策称向 AI 返回获准联盟球员、比赛、规则、管理者姓名等，不传认证信息。已保存问题是界面显示例外。连接信息保留至断开；注销删除联盟和保存问题，假名原始日志90天、日汇总无限期、删除记录等例外。宿主保留及实际共享未核实。",
+          "aliases": "梦幻体育联盟成绩比较 阵容分析 选秀信息 历季分析"
+        },
+        "ko": {
+          "description": "본인 판타지 스포츠 리그의 로스터, 성적, 대진, 순위, 선수 후보, 트레이드, 드래프트, 이전 시즌 정보를 정리해 게임 판단 자료를 만든다. ESPN·Yahoo는 미식축구·야구·농구·하키, Sleeper는 미식축구·농구 대응을 명시한다.",
+          "conditions": "리그 읽기 전용으로 편성 변경·거래·선수 추가 삭제 불가. ESPN은 PC Chrome 최초 동기화, Yahoo 인증, Sleeper 사용자 이름. 가격·지역 미확인. 베팅이나 금전 참가 조작과 별개다.",
+          "data": "12월 9일 정책은 승인한 리그의 선수·대진·규칙·관리자 이름을 AI에 반환하되 인증 정보는 주지 않는다고 설명한다. 저장 질문은 화면 표시 예외다. 연결 정보는 해제까지, 계정 삭제 시 리그·저장 질문 삭제, 가명 원시 로그 90일·일별 집계 무기한, 삭제 기록 등 예외. 호스트 보존·실제 공유 미확인.",
+          "aliases": "판타지 리그 성적 비교 로스터 분석 드래프트 정보 이전 시즌 분석"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "名簿128行以降の単一現行固定ID・ローカル名簿候補。"
+}
