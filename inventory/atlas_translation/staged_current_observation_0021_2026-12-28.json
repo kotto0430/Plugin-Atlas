@@ -1,0 +1,603 @@
+{
+  "schema_version": 1,
+  "batch": 21,
+  "created_at_jst": "2026-12-28T03:40:00+09:00",
+  "research_parent": "bbddefaba92d9e37c4d7cbf4df30cf6dd9932917",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Source staging for current official fixed-ID observations associated with local/name-based historical roster candidates, without automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "現行の掲載ID別独立翻訳。旧画像IDとの同一性は未確定。既存本文確認を根拠とし、今回の本文再確認ではない。",
+    "DialAgentの通話成立と予約承諾、iZapの通信・業務分類重複を同一現行IDで一件、Fax.Plus高度セキュリティ口座非対応、OsmO1.21.0と旧版条件、Penround電子無償・米加印刷料金・日本語印刷不可を保持。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6ac01444f1848191b063d6d66747ef22": {
+      "observed_official_id": "plugin_asdk_app_6ac01444f1848191b063d6d66747ef22",
+      "name": "DialAgent",
+      "provider": "OSCARFED PTE. LTD.",
+      "version": "1.0.9",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac01444f1848191b063d6d66747ef22",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2221_2026-12-25.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/dialagent_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.9",
+          "provider": "OSCARFED PTE. LTD."
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2489_2026-12-26.json",
+          "index": 15,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://dialagent.com/terms",
+        "https://dialagent.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-dialagent",
+        "name": "DialAgent",
+        "position": 235,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "許可された電話番号への予約依頼、営業時間・空き確認等の電話代行、状態・結果・利用可能な文字起こし取得。",
+          "conditions": "サインイン、認可発信番号、宛先・目的・明示許可。通話10分、文字起こし部分的、録音提供なし、UIカード無効、結果テキスト。接続と相手の予約承諾は別。一般規約無料月枠/有料月年USD自動更新、繰越なし、所定接続失敗等は枠消費なし。価格不明。",
+          "data": "通話時AI告知、異議で終了。音声ファイル記録無効、文字起こし等は保持可能。認識・合成・モデル・通信・ホストへ必要情報処理、外部AIに状態/文字結果。学習は明示同意時のみ。シンガポール/EU/米等処理。",
+          "aliases": "電話代行,営業時間問い合わせ,空き確認,予約依頼,通話結果"
+        },
+        "en": {
+          "description": "Call authorized numbers on the user's behalf for reservation requests, opening hours and availability; retrieve status, outcome and available transcripts.",
+          "conditions": "Sign-in, authorized caller number, destination, purpose and explicit permission required. 10-minute calls; transcripts may be partial, no audio provided, UI card disabled, text results. Connection is not recipient acceptance of a booking. General terms free monthly quota/paid monthly or annual USD auto-renewal, no rollover, certain failed connections don't consume quota. Price unknown.",
+          "data": "Discloses AI on call and ends on objection. Audio-file recording disabled; transcripts may be retained. Necessary data to speech recognition/synthesis, models, telecom and hosting; status/text returned to external AI. Training only with explicit consent, processing Singapore/EU/US etc.",
+          "aliases": "phone call assistance,opening hours,check availability,reservation request,call results"
+        },
+        "eo": {
+          "description": "Voku rajtigitajn numerojn nome de uzanto por rezervpetoj, malfermhoroj kaj disponeblo; akiru staton, rezulton kaj disponeblajn transskribaĵojn.",
+          "conditions": "Necesas ensaluto, rajtigita voknumero, celo, intenco kaj eksplicita permeso. Vokoj 10 min; transskribo povas esti parta, neniu sonaĵo, UI-karto malŝaltita, teksta rezulto. Konekto ne signifas akceptitan rezervon. Ĝeneralaj kondiĉoj senpaga monata kvoto/pagata monata aŭ jara USD-aŭtorenovigo, neniu transiro, iuj malsukcesaj konektoj ne konsumas kvoton. Prezo nekonata.",
+          "data": "Anoncas AI en voko kaj finas ĉe obĵeto. Sondosiera registrado malŝaltita; transskribaĵoj eble konservataj. Bezonataj datumoj al parolrekono/sintezo, modeloj, telekomunikado kaj gastigado; stato/teksto al ekstera AI. Trejnado nur kun eksplicita konsento, traktado en Singapuro/EU/Usono ktp.",
+          "aliases": "telefonhelpo,malfermhoroj,disponeblo,rezervpeto,vokrezultoj"
+        },
+        "fr": {
+          "description": "Appeler des numéros autorisés pour demandes de réservation, horaires et disponibilité; récupérer statut, résultat et transcriptions disponibles.",
+          "conditions": "Connexion, numéro appelant autorisé, destinataire, but et permission explicite. Appel 10 min, transcription partielle possible, pas d'audio, carte UI désactivée, résultat texte. Connexion ne vaut pas acceptation réservation. Conditions générales quota mensuel gratuit/abonnement USD mensuel-annuel renouvelable, sans report, certains échecs sans consommation. Prix inconnu.",
+          "data": "Annonce IA à l'appel, termine si objection. Enregistrement fichier audio désactivé, transcriptions conservables. Données nécessaires à reconnaissance/synthèse, modèles, télécom/hébergement; état/texte vers IA externe. Entraînement seulement consentement explicite, traitement Singapour/UE/USA etc.",
+          "aliases": "assistance appel,horaires,disponibilité,demande réservation,résultat appel"
+        },
+        "es": {
+          "description": "Llamar a números autorizados para solicitudes de reserva, horario y disponibilidad; recuperar estado, resultado y transcripciones disponibles.",
+          "conditions": "Inicio sesión, número emisor autorizado, destino, propósito y permiso explícito. Llamada 10 min, transcripción parcial posible, sin audio, tarjeta UI desactivada, resultado textual. Conectar no equivale a reserva aceptada. Términos generales cuota mensual gratis/suscripción USD mensual-anual renovable, sin traslado, ciertos fallos no consumen cuota. Precio desconocido.",
+          "data": "Informa IA en llamada y termina si hay objeción. Grabación archivo audio desactivada, transcripciones pueden retenerse. Datos necesarios a reconocimiento/síntesis, modelos, telecom y alojamiento; estado/texto a IA externa. Entrenamiento solo consentimiento explícito, proceso Singapur/UE/EE. UU. etc.",
+          "aliases": "asistencia telefónica,horarios,disponibilidad,solicitud reserva,resultados llamada"
+        },
+        "de": {
+          "description": "Autorisierte Nummern im Nutzerauftrag für Reservierungsanfragen, Öffnungszeiten und Verfügbarkeit anrufen; Status, Ergebnis und verfügbare Transkripte abrufen.",
+          "conditions": "Anmeldung, autorisierte Anrufernummer, Ziel, Zweck und ausdrückliche Erlaubnis. 10-Min.-Anrufe, ggf. Teiltranskript, keine Audiodatei, UI-Karte deaktiviert, Textergebnis. Verbindung ist keine Buchungsannahme. Allgemeine Bedingungen Gratis-Monatskontingent/monatliches oder jährliches USD-Abo mit Autoerneuerung, kein Übertrag, bestimmte Fehlschläge ohne Verbrauch. Preis unbekannt.",
+          "data": "KI beim Anruf offengelegt, bei Widerspruch beendet. Audio-Dateiaufzeichnung aus; Transkripte ggf. gespeichert. Nötige Daten an Spracherkennung/Synthese, Modelle, Telekom und Hosting; Status/Text an externe KI. Training nur ausdrücklich zugestimmt, Verarbeitung Singapur/EU/USA usw.",
+          "aliases": "Telefonassistenz,Öffnungszeiten,Verfügbarkeit,Reservierungsanfrage,Anrufergebnis"
+        },
+        "pt": {
+          "description": "Ligar a números autorizados para pedidos de reserva, horário e disponibilidade; obter status, resultado e transcrições disponíveis.",
+          "conditions": "Login, número chamador autorizado, destino, objetivo e permissão explícita. Chamadas 10 min, transcrição possivelmente parcial, sem áudio, cartão UI desativado, resultado textual. Conexão não é aceite de reserva. Termos gerais cota mensal grátis/assinatura USD mensal-anual renovável, sem acumular, certas falhas sem consumo. Preço desconhecido.",
+          "data": "Informa IA na chamada e encerra se houver objeção. Gravação arquivo áudio desativada, transcrições podem ser retidas. Dados necessários a reconhecimento/síntese, modelos, telecom e hospedagem; status/texto à IA externa. Treino só com consentimento explícito, processo Singapura/UE/EUA etc.",
+          "aliases": "assistência telefônica,horários,disponibilidade,pedido reserva,resultados chamada"
+        },
+        "zh": {
+          "description": "代拨获许可号码请求预订、确认营业时间空档，获取状态结果及可用转录。",
+          "conditions": "需登录、授权主叫号码、目标目的及明确许可。通话10分钟，转录可能部分，无音频提供，UI卡片停用，文字结果。接通不等于对方接受预订。通用条款免费月额度/付费月年美元自动续订，不结转，特定失败不耗额度，价格未知。",
+          "data": "通话告知AI，异议结束。音频文件录制停用，转录可能保留。必要数据经语音识别合成模型通信托管，向外部AI返回状态文本。仅明确同意训练，新加坡欧盟美国等处理。",
+          "aliases": "电话代办,营业时间查询,空档确认,预订请求,通话结果"
+        },
+        "ko": {
+          "description": "허가된 전화번호로 예약 요청·영업시간·가능 여부 대행 통화, 상태·결과·가능한 전사 조회.",
+          "conditions": "로그인·승인 발신번호·대상·목적·명시 허가 필요. 통화 10분, 전사 일부 가능, 녹음 제공 없음, UI 카드 비활성, 결과 텍스트. 연결과 상대 예약 수락 별개. 일반 약관 무료 월 한도/유료 월·연 USD 자동 갱신, 이월 없음, 일부 연결 실패 한도 미소비. 가격 미확인.",
+          "data": "통화 시 AI 고지·이의 시 종료. 음성 파일 녹음 비활성, 전사 등 보관 가능. 음성 인식·합성·모델·통신·호스팅에 필요 데이터 처리, 외부 AI 상태/텍스트 결과. 학습 명시 동의만, 싱가포르/EU/미국 등 처리.",
+          "aliases": "전화 대행,영업시간 문의,가능 여부 확인,예약 요청,통화 결과"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a259d81ab048191b479aaddf47d0276": {
+      "observed_official_id": "plugin_asdk_app_6a259d81ab048191b479aaddf47d0276",
+      "name": "iZap",
+      "provider": "iZap Labs",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a259d81ab048191b479aaddf47d0276",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2232_2026-12-25.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/izap_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "iZap Labs"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://izap.ai/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-izap",
+        "name": "iZap",
+        "position": 242,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link",
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "認証済みiZap業務WhatsAppの会話量・人/AI対応量・時間集計、履歴検索・閲覧、連絡先、メッセージ/承認テンプレート送信、配信プレビュー・結果、顧客応答AI作成・指示変更。",
+          "conditions": "旧通信カテゴリ、現行Business & Operations。送信・キャンペーン・AI設定変更は別、プレビューは配信完了でない。料金未記載。",
+          "data": "12/12ポルトガル語方針iZap Labs LTDA、Versariはブランド。業務顧客指示でメッセージ・添付・相手情報処理。会話/媒体契約中+終了後最大90日、バックアップ90日、ログ最大12か月、税務5年。一般AI学習不使用、選択接続AIへ依頼対象送信、別方針。",
+          "aliases": "WhatsApp業務分析,会話検索,テンプレート送信,配信キャンペーン,顧客応答AI"
+        },
+        "en": {
+          "description": "Analyze authenticated iZap business WhatsApp volumes, human/AI handling and times; search/read history, contacts, send messages/approved templates, campaign previews/results, create customer-response AI and edit instructions.",
+          "conditions": "Historical Communication, current Business & Operations category. Sending, campaigns and AI-setting changes distinct; preview is not delivery. Pricing unspecified.",
+          "data": "Dec 12 Portuguese policy iZap Labs LTDA, Versari brand only. Processes messages, attachments and counterpart data on business customer instructions. Conversations/media during contract plus up to 90 days; backups 90 days, logs up to 12 months, tax records 5 years. No general AI training on customer chats; requested data sent to selected AI under separate policy.",
+          "aliases": "WhatsApp business analytics,conversation search,template sending,broadcast campaign,customer response AI"
+        },
+        "eo": {
+          "description": "Analizu aŭtentigitajn iZap-komercajn WhatsApp-kvantojn, homan/AI-traktadon kaj tempojn; serĉu/legu historion, kontaktojn, sendu mesaĝojn/aprobitajn ŝablonojn, kampanjajn antaŭvidojn/rezultojn, kreu klientrespondan AI kaj redaktu instrukciojn.",
+          "conditions": "Historia Communication, aktuala Business & Operations. Sendo, kampanjoj kaj AI-agordoj apartaj; antaŭvido ne livero. Prezo ne indikita.",
+          "data": "Portugallingva politiko 12 dec iZap Labs LTDA, Versari nur marko. Traktas mesaĝojn, aldonaĵojn kaj kontraŭpartiajn datumojn laŭ komerca kliento. Konversacioj/medio dum kontrakto plus ĝis 90 tagoj, sekurkopioj 90 tagoj, registroj ĝis 12 monatoj, impostaj registroj 5 jaroj. Neniu ĝenerala AI-trejnado per klientaj babiloj; petitaj datumoj al elektita AI laŭ aparta politiko.",
+          "aliases": "WhatsApp-komercanalizo,konversaciserĉo,ŝablonsendo,kampanjo,klientresponda AI"
+        },
+        "fr": {
+          "description": "Analyser volumes WhatsApp pro iZap authentifié, traitement humain/IA et délais; rechercher/lire historique, contacts, envoyer messages/modèles approuvés, aperçu/résultats campagnes, créer IA de réponse client et modifier instructions.",
+          "conditions": "Ancienne catégorie Communication, actuelle Business & Operations. Envoi, campagnes et changements IA distincts; aperçu pas livraison. Prix non indiqué.",
+          "data": "Politique portugaise du 12 déc. iZap Labs LTDA, Versari marque seule. Traite messages, pièces, données correspondants selon client pro. Conversations/médias pendant contrat +≤90 jours, sauvegarde 90 jours, logs ≤12 mois, fiscal 5 ans. Pas d'entraînement IA général sur chats clients; données demandées transmises IA choisie sous politique distincte.",
+          "aliases": "analyse WhatsApp pro,recherche conversations,envoi modèles,campagnes,IA réponse client"
+        },
+        "es": {
+          "description": "Analizar volúmenes WhatsApp empresarial iZap autenticado, atención humana/IA y tiempos; buscar/leer historial, contactos, enviar mensajes/plantillas aprobadas, vista previa/resultados campañas, crear IA de respuesta y modificar instrucciones.",
+          "conditions": "Categoría anterior Comunicación, actual Business & Operations. Envío, campañas y cambios IA distintos; vista previa no entrega. Precio no indicado.",
+          "data": "Política portuguesa 12 dic iZap Labs LTDA, Versari solo marca. Procesa mensajes, adjuntos y datos interlocutores según cliente empresarial. Conversaciones/medios durante contrato +≤90 días, copias 90 días, logs ≤12 meses, fiscales 5 años. Sin entrenamiento IA general con chats cliente; datos solicitados a IA elegida con política aparte.",
+          "aliases": "análisis WhatsApp empresarial,buscar conversaciones,enviar plantillas,campañas,IA respuesta cliente"
+        },
+        "de": {
+          "description": "Authentifizierte iZap-Geschäfts-WhatsApp-Mengen, Mensch/KI-Bearbeitung und Zeiten analysieren; Verlauf suchen/lesen, Kontakte, Nachrichten/genehmigte Vorlagen senden, Kampagnenvorschau/-ergebnisse, Kundenantwort-KI erstellen und Anweisungen ändern.",
+          "conditions": "Früher Kommunikation, aktuell Business & Operations. Versand, Kampagnen und KI-Einstellungen getrennt; Vorschau keine Zustellung. Preis nicht angegeben.",
+          "data": "Portugiesische Richtlinie 12. Dez. iZap Labs LTDA, Versari nur Marke. Nachrichten, Anhänge und Gegenüberdaten nach Geschäftskundenanweisung. Gespräche/Medien während Vertrag + bis 90 Tage, Backups 90 Tage, Logs bis 12 Monate, Steuerdaten 5 Jahre. Kein allgemeines KI-Training mit Kundenchats; angeforderte Daten an gewählte KI unter separater Richtlinie.",
+          "aliases": "WhatsApp-Geschäftsanalyse,Gesprächssuche,Vorlagen senden,Kampagnen,Kundenantwort-KI"
+        },
+        "pt": {
+          "description": "Analisar volumes WhatsApp empresarial iZap autenticado, atendimento humano/IA e tempos; pesquisar/ler histórico, contatos, enviar mensagens/modelos aprovados, prévia/resultados campanhas, criar IA de atendimento e alterar instruções.",
+          "conditions": "Categoria antiga Comunicação, atual Business & Operations. Envios, campanhas e alterações IA distintos; prévia não é entrega. Preço não informado.",
+          "data": "Política em português 12 dez iZap Labs LTDA, Versari só marca. Processa mensagens, anexos, dados interlocutores conforme cliente empresarial. Conversas/mídia durante contrato + até 90 dias, backups 90 dias, logs até 12 meses, fiscais 5 anos. Sem treino geral IA com conversas clientes; dados solicitados à IA escolhida sob política separada.",
+          "aliases": "análise WhatsApp empresarial,busca conversas,enviar modelos,campanhas,IA atendimento"
+        },
+        "zh": {
+          "description": "分析认证iZap企业WhatsApp会话量、人工AI处理量及时间，搜索查看历史联系人、发送消息批准模板、营销预览及结果、创建客服AI与修改指令。",
+          "conditions": "旧通信分类、现Business & Operations。发送营销及AI设置修改不同，预览非送达完成。价格未注明。",
+          "data": "12月12日葡语政策iZap Labs LTDA，Versari仅品牌。按企业客户指示处理消息附件对方信息。会话媒体合同中及结束后最多90天，备份90天，日志最多12个月，税务5年。不使用客户会话一般AI训练，向选定AI发送请求内容，独立政策。",
+          "aliases": "WhatsApp业务分析,会话搜索,发送模板,营销活动,客服AI"
+        },
+        "ko": {
+          "description": "인증된 iZap 업무 WhatsApp 대화량·사람/AI 처리량·시간 집계, 기록 검색/열람, 연락처, 메시지·승인 템플릿 발송, 캠페인 미리보기·결과, 고객 응답 AI 생성·지시 변경.",
+          "conditions": "이전 통신 분류, 현행 Business & Operations. 전송·캠페인·AI 설정 변경 별개, 미리보기는 전달 완료 아님. 가격 미기재.",
+          "data": "12/12 포르투갈어 정책 iZap Labs LTDA, Versari는 브랜드. 업무 고객 지시대로 메시지·첨부·상대 정보 처리. 대화/미디어 계약 중 및 종료 후 최대 90일, 백업 90일, 로그 최대 12개월, 세무 5년. 일반 AI 학습에 고객 대화 미사용, 선택 AI에 요청 내용 전송 및 별도 정책.",
+          "aliases": "WhatsApp 업무 분석,대화 검색,템플릿 발송,캠페인,고객 응답 AI"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6adf2fa3d4488191a8fdce841ab4821d": {
+      "observed_official_id": "plugin_asdk_app_6adf2fa3d4488191a8fdce841ab4821d",
+      "name": "Fax.Plus",
+      "provider": "Alohi",
+      "version": "1.0.2",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6adf2fa3d4488191a8fdce841ab4821d",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2222_2026-12-25.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/fax-plus_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.2",
+          "provider": "Alohi"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.alohi.com/terms-service",
+        "https://www.alohi.com/privacy-policy",
+        "https://help.alohi.com/hc/en-us/articles/31719392394652-How-to-use-Fax-Plus-with-ChatGPT"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-fax-plus",
+        "name": "Fax.Plus",
+        "position": 246,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "オンラインFAX添付文書送信、送達/待機/失敗状況と確認報告、受信一覧・検索・文書/1頁取得・既読/コメント、再送・未送信取消変更、連絡先/グループ/共有先、番号設定・会員/チーム情報閲覧。",
+          "conditions": "既存会員OAuth。Advanced Security Controls有効（HIPAA/PHIPA例）は接続不可。旧公式ヘルプはBasic/Premium/Business/Enterprise、無料対象外。番号購入解約・残高・招待・Webhook設定・一括削除不可、個別削除確認。送達は受信回線次第。一般月年自動更新・超過課金、料金不明。",
+          "data": "Alohi一般方針はスイスサーバー、契約/法/安全処理、外部委託・国外移転。携帯アドレス帳非収集と登録FAX連絡先MCPアクセスは別。認可データ読み書き、解除可。接続固有保持未確認。",
+          "aliases": "オンラインFAX,文書FAX送信,受信FAX確認,送達追跡,宛先管理"
+        },
+        "en": {
+          "description": "Send online fax documents/attachments, track delivered/pending/failed and confirmation reports, inbox/filter/document or single-page download/read status/comments, resend/cancel or amend unsent items, contacts/groups/sharing, view number settings/member/team info.",
+          "conditions": "Existing account OAuth. Advanced Security Controls enabled (e.g. HIPAA/PHIPA) cannot connect. Earlier official help lists Basic/Premium/Business/Enterprise, excludes free. No number purchase/cancel, balance, invites, webhook settings or bulk delete; individual deletion confirmation. Delivery depends on recipient line. General monthly/yearly auto-renewal and overages, price unknown.",
+          "data": "Alohi general policy Swiss servers, contract/legal/security processing, processors and international transfers. No mobile address-book collection distinct from MCP access to saved fax contacts. Authorized reads/writes, disconnect possible. Connector-specific retention unknown.",
+          "aliases": "online fax,send fax documents,received fax,delivery tracking,recipient management"
+        },
+        "eo": {
+          "description": "Sendu retfaksajn dokumentojn/aldonaĵojn, spuru liveritan/atendantan/malsukcesan kaj konfirmraportojn, enirkeston/filtrilojn/dokumentan aŭ unupaĝan elŝuton/legstaton/komentojn, resendu/nuligu aŭ ŝanĝu nesenditajn, kontaktoj/grupoj/kundivido, vidu numeragordojn/membrojn/teamon.",
+          "conditions": "Ekzistanta konto OAuth. Aktivaj Advanced Security Controls (ekz. HIPAA/PHIPA) ne povas konektiĝi. Pli frua oficiala helpo listigas Basic/Premium/Business/Enterprise, ne senpagan. Neniu numera aĉeto/nuligo, saldo, invitoj, webhook-agordoj aŭ amasforigo; individua forigo konfirmata. Livero dependas de ricevlinio. Ĝenerala monata/jara aŭtorenovigo kaj troa uzokosto, prezo nekonata.",
+          "data": "Ĝenerala Alohi-politiko: svisaj serviloj, kontrakta/leĝa/sekureca traktado, procesantoj kaj internaciaj transigoj. Nekolekto de poŝtelefona adresaro aparta de MCP-aliro al konservitaj faksaj kontaktoj. Rajtigitaj lego/skribo, malkonekto ebla. Konektila konservado nekonata.",
+          "aliases": "reta fakso,sendi fakson,ricevita fakso,liverspurado,ricevantadministrado"
+        },
+        "fr": {
+          "description": "Envoyer fax en ligne avec documents, suivre livré/attente/échec et rapport, boîte reçue/filtres/télécharger document ou page/lecture/commentaire, renvoyer/annuler-modifier non envoyés, contacts/groupes/partage, réglages numéro et membres/équipe.",
+          "conditions": "Compte existant OAuth. Advanced Security Controls activés (ex. HIPAA/PHIPA) incompatibles. Ancienne aide officielle Basic/Premium/Business/Enterprise, gratuit exclu. Pas achat/résiliation numéro, solde, invitation, configuration webhook ni suppression groupée; suppression individuelle confirmée. Livraison dépend ligne destinataire. Renouvellement mensuel/annuel et dépassements, prix inconnu.",
+          "data": "Politique Alohi générale serveurs suisses, traitement contrat/loi/sécurité, sous-traitants et transferts internationaux. Non-collecte carnet mobile distincte de l'accès MCP aux contacts fax enregistrés. Lecture/écriture autorisées, déconnexion possible. Rétention spécifique inconnue.",
+          "aliases": "fax en ligne,envoyer fax,fax reçus,suivi livraison,gestion destinataires"
+        },
+        "es": {
+          "description": "Enviar fax online con documentos, seguir entrega/espera/fallo e informe, bandeja/filtros/descarga documento o página/lectura/comentarios, reenviar/cancelar-modificar pendientes, contactos/grupos/compartir, consultar ajustes número/miembros/equipo.",
+          "conditions": "Cuenta existente OAuth. Advanced Security Controls activados (ej. HIPAA/PHIPA) no conectan. Ayuda anterior Basic/Premium/Business/Enterprise, no gratis. Sin compra/cancelación número, saldo, invitaciones, ajustes webhook ni borrado masivo; borrado individual confirmado. Entrega según línea destino. Renovación mensual/anual y exceso, precio desconocido.",
+          "data": "Política general Alohi servidores suizos, tratamiento contrato/ley/seguridad, terceros y transferencias internacionales. No recoger agenda móvil distinto de acceso MCP a contactos fax guardados. Lectura/escritura autorizadas, desconexión posible. Retención específica desconocida.",
+          "aliases": "fax online,enviar fax,fax recibidos,seguimiento entrega,gestionar destinatarios"
+        },
+        "de": {
+          "description": "Online-Fax mit Dokumenten senden, Zustellung/Warten/Fehler und Bestätigungsberichte, Eingang/Filter/Dokument oder Einzelseite downloaden/Lesestatus/Kommentare, erneut senden/ungesendetes stornieren/ändern, Kontakte/Gruppen/Freigaben, Nummerneinstellungen/Mitglieder/Team ansehen.",
+          "conditions": "Bestehendes Konto OAuth. Aktivierte Advanced Security Controls (z.B. HIPAA/PHIPA) nicht verbindbar. Frühere Hilfe Basic/Premium/Business/Enterprise, gratis ausgeschlossen. Kein Nummernkauf/-kündigung, Guthaben, Einladungen, Webhook-Einstellungen, Sammellöschen; Einzellöschen mit Bestätigung. Zustellung abhängig von Empfangsleitung. Allgemeine Monats-/Jahresautoerneuerung und Mehrverbrauch, Preis unbekannt.",
+          "data": "Alohi allgemein Schweizer Server, Vertrags-/Rechts-/Sicherheitsverarbeitung, Auftragsverarbeiter und internationale Übermittlung. Kein mobiles Adressbuch erfassen getrennt vom MCP-Zugriff auf gespeicherte Faxkontakte. Autorisiertes Lesen/Schreiben, trennbar. Spezifische Aufbewahrung unbekannt.",
+          "aliases": "Onlinefax,Fax senden,Faxeingang,Zustellverfolgung,Empfänger verwalten"
+        },
+        "pt": {
+          "description": "Enviar fax online com documentos, acompanhar entregue/pendente/falha e relatório, caixa/filtros/download documento ou página/leitura/comentários, reenviar/cancelar-alterar pendentes, contatos/grupos/compartilhar, consultar ajustes número/membros/equipe.",
+          "conditions": "Conta existente OAuth. Advanced Security Controls ativos (ex. HIPAA/PHIPA) não conectam. Ajuda anterior Basic/Premium/Business/Enterprise, grátis excluído. Sem compra/cancelamento número, saldo, convites, ajustes webhook ou exclusão em lote; exclusão individual confirmada. Entrega depende linha destino. Renovação mensal/anual e excedentes, preço desconhecido.",
+          "data": "Política geral Alohi servidores suíços, tratamento contrato/lei/segurança, terceiros e transferências internacionais. Não coletar agenda móvel difere de acesso MCP aos contatos fax salvos. Leitura/escrita autorizadas, desconexão possível. Retenção específica desconhecida.",
+          "aliases": "fax online,enviar fax,fax recebido,rastrear entrega,gerenciar destinatários"
+        },
+        "zh": {
+          "description": "在线传真附件发送、送达等待失败及确认报告、收件列表筛选文档单页下载已读评论、重发取消更改未发、联系人群组共享、号码设置会员团队信息查看。",
+          "conditions": "现有账户OAuth。启用Advanced Security Controls（如HIPAA/PHIPA）不可连接。旧帮助列Basic/Premium/Business/Enterprise，免费不支持。不含购退号码余额邀请Webhook设置批删，单删确认。送达依收件线路。通用月年续订及超额费，具体价未知。",
+          "data": "Alohi通用政策瑞士服务器，合同法律安全处理、外包及跨境传输。不收手机通讯录与MCP访问已保存传真联系人不同。授权读写、可断开，连接特定保留未知。",
+          "aliases": "在线传真,发送文件传真,接收传真,送达追踪,收件人管理"
+        },
+        "ko": {
+          "description": "온라인 팩스 첨부 문서 발송, 전달/대기/실패 및 확인 보고, 수신 목록·필터·문서/한 페이지 다운로드·읽음/댓글, 재전송·미발송 취소 수정, 연락처·그룹·공유, 번호 설정·회원/팀 정보 조회.",
+          "conditions": "기존 계정 OAuth. Advanced Security Controls 활성(HIPAA/PHIPA 등)은 연결 불가. 이전 도움말 Basic/Premium/Business/Enterprise, 무료 제외. 번호 구매/해지·잔액·초대·웹훅 설정·일괄 삭제 불가, 개별 삭제 확인. 전달은 수신 회선에 따름. 일반 월/연 자동 갱신·초과 과금, 요금 미확인.",
+          "data": "Alohi 일반 정책 스위스 서버, 계약·법·안전 처리, 위탁·국외 이전. 휴대폰 주소록 미수집과 저장 팩스 연락처 MCP 접근 구분. 승인 계정 읽기·쓰기, 해제 가능. 연결 고유 보관 미확인.",
+          "aliases": "온라인 팩스,팩스 문서 발송,수신 팩스,전달 추적,수신자 관리"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ad0ed3277688191b90bd9dafe5d6cd9": {
+      "observed_official_id": "plugin_asdk_app_6ad0ed3277688191b90bd9dafe5d6cd9",
+      "name": "OsmO AI Phone Calls",
+      "provider": "OsmO AI",
+      "version": "1.21.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad0ed3277688191b90bd9dafe5d6cd9",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_name_variant_review_2448_2026-12-26.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2223_2026-12-25.json",
+          "index": 2,
+          "scope": "earlier_version_body_detail_explicitly_versioned",
+          "checked_on": "2026-12-25",
+          "version": "1.17.0"
+        },
+        {
+          "path": "inventory/plugin_details/osmo_2026-12-08.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-12-08",
+          "version": "1.9.1",
+          "provider": "GetOsmO"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "key": "plugin_asdk_app_6ad0ed3277688191b90bd9dafe5d6cd9",
+          "provider": "OsmO AI",
+          "version": "1.17.0",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_2223_2026-12-25.json",
+          "round": 2223,
+          "name": "OsmO AI Phone Calls"
+        }
+      ],
+      "provider_sources": [
+        "https://getosmo.app/terms.html",
+        "https://getosmo.app/privacy.html",
+        "https://getosmo.app/ai-calls/chatgpt-phone-calls-setup"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-osmo",
+        "name": "OsmO",
+        "position": 251,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": {
+          "round": 2448,
+          "path": "inventory/roster_audits/roster_3941_name_variant_review_2448_2026-12-26.json",
+          "status": "current_app_section_exact_name",
+          "note_ja": "現行1.21.0、App欄OsmO。同固定IDで1.17.0の既存記録から版更新。米・加・英・豪・印の発信対応と明記、全通話/変更の確認、緊急用ではない。通話録音/文字起こしは利用可能な場合のみ。",
+          "automatic_dictionary_eligible": false,
+          "historical_id_confirmed": false
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "AI電話代行と通話結果、利用可能な録音・文字起こし。旧1.17.0は履歴・不在折返し・業者探索・複数/予約発信・通話中応答と引継ぎ・再試行・スクリーニングも案内。",
+          "conditions": "現行1.21.0、米加英豪印の発信対応、全通話/変更確認、緊急用でない。旧1.17.0はiOS/Android、許可・プラン・宛先条件、確認30分、変更/新規再発信別確認、同一依頼Keep Going別。旧1.9.1のゲスト2件/日・5分は現行未確認。価格不明。",
+          "data": "旧1.17.0連携方針は氏名/番号・要約/文字・期限付き録音リンク・設定/連絡先をAI返却、要求/返却ログ90日（録音リンク非記録）、既共有リンク期限は解除と別。録音・外部AI保持別、最新の詳細保持条件未確認。",
+          "aliases": "AI電話代行,通話結果,通話文字起こし,電話予約"
+        },
+        "en": {
+          "description": "AI phone call assistance and outcomes, recordings/transcripts when available. Earlier 1.17.0 also described history, missed-call callback, business search, multiple/scheduled calls, in-call questions/handoff, retries and screening.",
+          "conditions": "Current 1.21.0 supports outgoing calls US/CA/UK/AU/India; confirmation for all calls/changes, not for emergencies. Prior 1.17.0 iOS/Android, permission/plan/destination constraints, 30-min confirmation, new retries/changes separate, Keep Going same request distinct. Old 1.9.1 guest 2/day 5 min not confirmed current. Price unknown.",
+          "data": "Earlier 1.17.0 integration policy returns name/number, summaries/text, expiring recording links and settings/contacts to AI; request/response logs 90 days except recording links, shared link expiry separate from disconnect. Call records and external AI retention distinct; latest detailed retention unknown.",
+          "aliases": "AI phone calls,call results,call transcripts,scheduled calls"
+        },
+        "eo": {
+          "description": "AI-telefonhelpo kaj rezultoj, registradoj/transskribaĵoj kiam disponeblaj. Pli frua 1.17.0 ankaŭ priskribis historion, revokon de maltrafitaj vokoj, komercserĉon, plurajn/planitajn vokojn, dumvokajn demandojn/transdonon, reprovojn kaj filtradon.",
+          "conditions": "Aktuala 1.21.0 subtenas elirajn vokojn Usono/Kanado/Britio/Aŭstralio/Barato; konfirmo por ĉiuj vokoj/ŝanĝoj, ne krizservo. Antaŭa 1.17.0 iOS/Android, rajtoj/plano/celo, 30-minuta konfirmo, novaj reprovoj/ŝanĝoj aparte, Keep Going sama peto distinga. Malnova 1.9.1 gasto 2/tago 5 min ne konfirmita nun. Prezo nekonata.",
+          "data": "Antaŭa 1.17.0 politiko redonas nomon/numeron, resumojn/tekston, eksvalidiĝajn registradligilojn kaj agordojn/kontaktojn al AI; peto/respondo-logoj 90 tagoj krom registradligiloj, jam dividita ligilo eksvalidiĝas aparte de malkonekto. Vokregistro kaj ekstera AI-konservado apartaj; plej nova detalreteno nekonata.",
+          "aliases": "AI-vokoj,vokrezultoj,voktransskribo,planitaj vokoj"
+        },
+        "fr": {
+          "description": "Assistance d'appels IA, résultats, enregistrements/transcriptions si disponibles. Ancienne 1.17.0 décrivait aussi historique, rappel manqué, recherche commerces, appels multiples/planifiés, questions/transfert en appel, réessais et filtrage.",
+          "conditions": "1.21.0 appels sortants États-Unis/Canada/Royaume-Uni/Australie/Inde; confirmation tous appels/modifications, pas urgences. Ancienne 1.17.0 iOS/Android, droits/forfait/destination, confirmation 30 min, nouveaux réessais/modifs séparés, Keep Going même demande distinct. Ancien invité 1.9.1 2/jour 5 min non confirmé actuel. Prix inconnu.",
+          "data": "Politique intégration 1.17.0 antérieure renvoie nom/numéro, résumés/texte, liens enregistrements expirables, réglages/contacts à IA; logs requête/réponse 90 jours hors liens enregistrement, expiration lien partagé distincte déconnexion. Rétention appels/IA externe distinctes, détails actuels inconnus.",
+          "aliases": "appels IA,résultats appels,transcriptions,appels planifiés"
+        },
+        "es": {
+          "description": "Asistencia llamadas IA, resultados, grabaciones/transcripciones si disponibles. Anterior 1.17.0 describía historial, devolver perdidas, buscar empresas, múltiples/programadas, preguntas/transferencia en llamada, reintentos y filtrado.",
+          "conditions": "1.21.0 llamadas salientes EE. UU./Canadá/Reino Unido/Australia/India; confirmar llamadas/cambios, no emergencias. Anterior 1.17.0 iOS/Android, permisos/plan/destino, confirmación 30 min, nuevos reintentos/cambios aparte, Keep Going misma solicitud distinto. Antiguo invitado 1.9.1 2/día 5 min no confirmado actual. Precio desconocido.",
+          "data": "Política integración 1.17.0 devuelve nombre/número, resúmenes/texto, enlaces grabación con caducidad y ajustes/contactos a IA; logs solicitud/respuesta 90 días excepto enlaces grabación, caducidad enlaces compartidos distinta desconexión. Retención llamadas/IA externa separadas, detalle actual desconocido.",
+          "aliases": "llamadas IA,resultados llamadas,transcripciones,llamadas programadas"
+        },
+        "de": {
+          "description": "KI-Telefonassistenz und Ergebnisse, Aufzeichnungen/Transkripte soweit verfügbar. Frühere 1.17.0 nannte Verlauf, Rückruf verpasster Anrufe, Unternehmenssuche, mehrere/geplante Anrufe, Fragen/Übergabe im Anruf, Wiederholungen und Screening.",
+          "conditions": "1.21.0 ausgehende Anrufe USA/Kanada/UK/Australien/Indien; alle Anrufe/Änderungen bestätigen, kein Notdienst. Frühere 1.17.0 iOS/Android, Rechte/Plan/Ziel, 30-Min.-Bestätigung, neue Versuche/Änderungen separat, Keep Going selbe Anfrage separat. Alte 1.9.1 Gast 2/Tag 5 Min aktuell unbestätigt. Preis unbekannt.",
+          "data": "Frühere Integrationsrichtlinie 1.17.0 gibt Name/Nummer, Zusammenfassungen/Text, befristete Aufzeichnungslinks, Einstellungen/Kontakte an KI; Anfrage-/Antwortlogs 90 Tage außer Aufzeichnungslinks, geteilter Link läuft unabhängig vom Trennen ab. Anrufaufbewahrung und externe KI getrennt, aktuelle Details unbekannt.",
+          "aliases": "KI-Anrufe,Anrufergebnis,Anruftranskripte,geplante Anrufe"
+        },
+        "pt": {
+          "description": "Assistência telefônica IA e resultados, gravações/transcrições se disponíveis. Anterior 1.17.0 descrevia histórico, retorno perdidas, busca empresas, múltiplas/agendadas, perguntas/transferência durante chamada, novas tentativas e triagem.",
+          "conditions": "1.21.0 chamadas de saída EUA/Canadá/Reino Unido/Austrália/Índia; confirmar chamadas/alterações, não emergência. Anterior 1.17.0 iOS/Android, permissões/plano/destino, confirmação 30 min, novas tentativas/alterações separadas, Keep Going mesmo pedido distinto. Antigo convidado 1.9.1 2/dia 5 min não confirmado atual. Preço desconhecido.",
+          "data": "Política integração 1.17.0 anterior retorna nome/número, resumos/texto, links gravação temporários e ajustes/contatos à IA; logs pedido/resposta 90 dias exceto links gravação, validade link compartilhado independente desconexão. Retenção chamadas/IA externa separadas, detalhes atuais desconhecidos.",
+          "aliases": "chamadas IA,resultados chamadas,transcrições,chamadas agendadas"
+        },
+        "zh": {
+          "description": "AI代打电话和通话结果，可用时提供录音转录。旧1.17.0还述历史、未接回拨、商家搜索、多号预约发信、通话中问答交接、重试筛选。",
+          "conditions": "现1.21.0支持美加英澳印呼出，所有通话修改需确认，非紧急用途。旧1.17.0 iOS/Android、许可套餐号码条件、确认30分钟、新重试修改另确认，Keep Going同请求另计。旧1.9.1访客日2次5分钟现未确认。价格未知。",
+          "data": "旧1.17.0连接政策向AI返姓名号码摘要文本限时录音链接设置联系人；请求响应日志90天（录音链接不记录），已共享链接失效独立于断开。通话与外部AI保留不同，最新详细保留未知。",
+          "aliases": "AI代打电话,通话结果,通话转录,预约电话"
+        },
+        "ko": {
+          "description": "AI 전화 대행 및 통화 결과, 가능한 경우 녹음·전사. 이전 1.17.0은 기록·부재중 회신·업체 탐색·복수/예약 발신·통화 중 질문/인계·재시도·스크리닝도 안내.",
+          "conditions": "현행 1.21.0 미국·캐나다·영국·호주·인도 발신, 모든 통화/변경 확인, 긴급용 아님. 이전 1.17.0 iOS/Android, 권한·플랜·대상 조건, 30분 확인, 새 재시도/변경 별도, Keep Going 동일 요청 구분. 구 1.9.1 게스트 하루2건 5분 현행 미확인. 가격 미확인.",
+          "data": "이전 1.17.0 연동 정책 이름·번호·요약/텍스트·기간 제한 녹음 링크·설정/연락처 AI 반환, 요청/응답 로그 90일(녹음 링크 제외), 기존 공유 링크 만료와 해제 별개. 통화 기록/외부 AI 보관 별개, 최신 세부 조건 미확인.",
+          "aliases": "AI 전화 대행,통화 결과,통화 전사,예약 통화"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ad66d99e7f48191aca597f2a441777a": {
+      "observed_official_id": "plugin_asdk_app_6ad66d99e7f48191aca597f2a441777a",
+      "name": "Penround Group Cards",
+      "provider": "The Open Apps, Inc.",
+      "version": "1.0.2",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad66d99e7f48191aca597f2a441777a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2223_2026-12-25.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/penround-group-cards_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.2",
+          "provider": "The Open Apps, Inc."
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2491_2026-12-26.json",
+          "index": 4,
+          "scope": "same_version_material_gap_followup_preexisting",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://penround.ambientapp.ai/terms",
+        "https://penround.ambientapp.ai/privacy",
+        "https://penround.ambientapp.ai/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-penround-group-cards",
+        "name": "Penround Group Cards",
+        "position": 252,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "退職・誕生日・結婚・見舞い等共同署名カード、署名リンク、主催者承認、時刻指定メール/非公開リンク、米加の印刷ハードカバー冊子。",
+          "conditions": "署名にChatGPT会員不要、13歳以上、冊子成人/保護者許可。1宛先、署名文字のみ600文字、冊子承認3〜150件、主催者表紙写真可。電子全スクリプト世界対応、印刷中日韓・アラビア・ヘブライ・デーヴァナーガリー不可。電子開始/署名/送信無料。印刷米$39〜/加$48〜（国別表示/通貨税最終額要確認）、標準配送込、外部Stripe。印刷支払後2時間以内開始、開始前のみ取消変更、破損等30日報告。",
+          "data": "宛先メールカードUI内入力。署名者名本文は主催者、承認分受取人、OpenAI検査/UI提供。送信後12か月/未送信締切60日/未予約最終活動12か月、冊子24か月、受信者メール・技術ログ30日。印刷配送決済別委託。",
+          "aliases": "寄せ書き,共同署名カード,誕生日カード,送別カード,電子カード"
+        },
+        "en": {
+          "description": "Group signature cards for retirement, birthday, wedding and get-well; signature link, organizer approval, scheduled email/private link, printed hardcover keepsake in US/Canada.",
+          "conditions": "Signers need no ChatGPT account, age 13+; book adult or guardian permission. One recipient, text-only signatures up to 600 chars, 3–150 approved for book; organizer cover photo allowed. Digital worldwide/all scripts; print cannot handle Chinese/Japanese/Korean/Arabic/Hebrew/Devanagari. Digital start/sign/send free. Print US from $39, Canada from $48 (country display, verify currency/tax/total), standard shipping included, external Stripe. Printing starts within 2h after payment, cancel/change only before, report damage within 30 days.",
+          "data": "Recipient email entered in card UI. Signer names/text to organizer, approved entries to recipient, OpenAI checks/card UI. Retention after send 12mo, unsent deadline 60 days, unscheduled last activity 12mo, book 24mo, recipient email and technical logs 30 days. Print/shipping/payment processors separate.",
+          "aliases": "group cards,shared signatures,birthday card,farewell card,digital card"
+        },
+        "eo": {
+          "description": "Grupaj subskribkartoj por emeritiĝo, naskiĝtago, geedziĝo kaj resaniĝo; subskribligilo, organizanta aprobo, planita retpoŝto/privata ligilo, presita durkovrila memorlibro en Usono/Kanado.",
+          "conditions": "Subskribantoj ne bezonas ChatGPT-konton, 13+; libro plenkreskulo aŭ gepatra permeso. Unu ricevanto, nur tekstaj subskriboj ĝis 600 signoj, 3–150 aprobitaj por libro; organizanta kovrilfoto eblas. Cifereca tutmonde/ĉiuj skriboj; presado ne ĉina/japana/korea/araba/hebrea/devanagara. Cifereca kreo/subskribo/sendo senpaga. Presita Usono ekde $39, Kanado $48 (landmontrado, kontrolu valuton/imposton/finsumon), norma livero inkluzivita, ekstera Stripe. Presado komenciĝas ene de 2h post pago; nuligi/ŝanĝi nur antaŭe, damaĝo raportenda ene de 30 tagoj.",
+          "data": "Retpoŝto de ricevanto en karta UI. Nomoj/tekstoj al organizanto, aprobitaj al ricevanto, OpenAI-kontroloj/karta UI. Konservado post sendo 12 monatoj, nesendita limdato 60 tagoj, neplanita lasta ago 12 monatoj, libro 24 monatoj, ricevanta retpoŝto/logoj 30 tagoj. Preso/livero/pagprocesantoj apartaj.",
+          "aliases": "grupkartoj,kunaj subskriboj,naskiĝtaga karto,adiaŭkarto,cifereca karto"
+        },
+        "fr": {
+          "description": "Cartes à signatures collectives retraite, anniversaire, mariage, rétablissement; lien de signature, approbation organisateur, email planifié/lien privé, livre souvenir relié imprimé USA/Canada.",
+          "conditions": "Signataires sans compte ChatGPT, 13+; livre adulte ou autorisation parentale. Un destinataire, signatures texte 600 caractères, 3–150 approuvées pour livre; photo couverture organisateur possible. Numérique mondial/toutes écritures; impression non chinoise/japonaise/coréenne/arabe/hébraïque/devanagari. Création/signature/envoi numérique gratuits. Impression USA dès $39, Canada $48 (affichage pays, devise/taxes/total à vérifier), livraison standard incluse, Stripe externe. Impression commence sous 2h après paiement, annuler/modifier avant, signaler dommages sous 30 jours.",
+          "data": "Email destinataire dans UI carte. Noms/textes à organisateur, approuvés au destinataire, contrôles OpenAI/UI. Rétention après envoi 12 mois, non envoyé échéance 60j, non planifié dernière activité 12 mois, livre 24 mois, email destinataire/logs 30j. Imprimeur/livraison/paiement tiers distincts.",
+          "aliases": "carte collective,signatures communes,carte anniversaire,carte départ,carte numérique"
+        },
+        "es": {
+          "description": "Tarjetas de firmas grupales jubilación, cumpleaños, boda, recuperación; enlace firma, aprobación organizador, correo programado/enlace privado, libro recuerdo tapa dura impreso EE. UU./Canadá.",
+          "conditions": "Firmantes sin cuenta ChatGPT, 13+; libro adulto o permiso tutor. Un destinatario, firmas solo texto 600 caracteres, 3–150 aprobadas libro; foto portada organizador posible. Digital mundial/todas escrituras; impresión no chino/japonés/coreano/árabe/hebreo/devanagari. Crear/firmar/enviar digital gratis. Impresión EE. UU. desde $39, Canadá $48 (por país, comprobar moneda/impuestos/total), envío estándar incluido, Stripe externo. Impresión inicia dentro de 2h del pago, cancelar/modificar antes, daños informar 30 días.",
+          "data": "Email destinatario en UI tarjeta. Nombres/textos al organizador, aprobados al destinatario, controles OpenAI/UI. Retención tras envío 12 meses, no enviado plazo 60d, no programado última actividad 12 meses, libro 24 meses, email destinatario/logs 30d. Impresión/envío/pago terceros separados.",
+          "aliases": "tarjeta grupal,firmas conjuntas,tarjeta cumpleaños,despedida,tarjeta digital"
+        },
+        "de": {
+          "description": "Gruppensignaturkarten für Ruhestand, Geburtstag, Hochzeit, Genesung; Signaturlink, Veranstalterfreigabe, geplante E-Mail/privater Link, gedrucktes Hardcover-Erinnerungsbuch USA/Kanada.",
+          "conditions": "Unterzeichner ohne ChatGPT-Konto, 13+; Buch Erwachsene oder Zustimmung Sorgeberechtigter. Ein Empfänger, Signaturen nur Text 600 Zeichen, 3–150 genehmigte fürs Buch; Veranstalter-Titelfoto möglich. Digital weltweit/alle Schriften, Druck nicht Chinesisch/Japanisch/Koreanisch/Arabisch/Hebräisch/Devanagari. Digital erstellen/signieren/senden gratis. Druck USA ab $39, Kanada $48 (Länderanzeige, Währung/Steuer/Gesamt prüfen), Standardversand inkl., extern Stripe. Druck beginnt binnen 2h nach Zahlung, stornieren/ändern nur vorher, Schäden binnen 30 Tagen melden.",
+          "data": "Empfängermail im Karten-UI. Namen/Texte an Veranstalter, genehmigte an Empfänger, OpenAI-Prüfung/UI. Aufbewahrung nach Versand 12 Monate, ungesendet Frist 60 Tage, ungeplant letzte Aktivität 12 Monate, Buch 24 Monate, Empfängermail/Logs 30 Tage. Druck/Versand/Zahlung separate Dienstleister.",
+          "aliases": "Gruppenkarte,gemeinsame Unterschriften,Geburtstagskarte,Abschiedskarte,digitale Karte"
+        },
+        "pt": {
+          "description": "Cartões de assinaturas coletivas aposentadoria, aniversário, casamento, recuperação; link assinatura, aprovação organizador, email agendado/link privado, livro lembrança capa dura impresso EUA/Canadá.",
+          "conditions": "Signatários sem conta ChatGPT, 13+; livro adulto ou autorização responsável. Um destinatário, assinatura só texto 600 caracteres, 3–150 aprovadas livro; foto capa organizador possível. Digital mundial/todos sistemas escrita; impressão não chinês/japonês/coreano/árabe/hebraico/devanágari. Criar/assinar/enviar digital grátis. Impressão EUA desde $39, Canadá $48 (por país, verificar moeda/impostos/total), frete padrão incluído, Stripe externo. Impressão inicia em até 2h após pagamento, cancelar/mudar só antes, danos informar em 30 dias.",
+          "data": "Email destinatário na UI cartão. Nomes/textos ao organizador, aprovados ao destinatário, verificações OpenAI/UI. Retenção após envio 12 meses, não enviado prazo 60 dias, não agendado última atividade 12 meses, livro 24 meses, email destinatário/logs 30 dias. Impressão/envio/pagamento prestadores separados.",
+          "aliases": "cartão coletivo,assinaturas conjuntas,cartão aniversário,cartão despedida,cartão digital"
+        },
+        "zh": {
+          "description": "退休生日婚礼慰问等多人签名贺卡、签名链接、主办审核、定时邮件私密链接，美国加拿大精装印刷纪念册。",
+          "conditions": "签名无需ChatGPT账户，13岁以上，册子成年或监护许可。单收件人，仅文字签名600字符，册子批准3–150条，可主办封面照片。电子全球所有文字支持，印刷不支持中日韩阿拉伯希伯来天城文。电子创建签名发送免费。印刷美国$39起加拿大$48起（按国家显示，货币税总价需确认），含标准配送，外部Stripe。付款后2小时内开始印刷，仅此前取消修改，破损30天内报告。",
+          "data": "收件邮箱填卡片UI。签名姓名文字给主办，批准条目给收件人，OpenAI检查卡片UI。发送后12个月，未发送截止60天，未预约最后活动12个月，册子24个月，收件邮箱技术日志30天。印刷配送付款分别委托。",
+          "aliases": "多人签名贺卡,集体留言,生日贺卡,送别卡,电子贺卡"
+        },
+        "ko": {
+          "description": "퇴직·생일·결혼·문병 등 공동 서명 카드, 서명 링크, 주최자 승인, 지정 시간 이메일/비공개 링크, 미국·캐나다 인쇄 하드커버 기념책자.",
+          "conditions": "서명 ChatGPT 계정 불필요 13세 이상, 책자 성인 또는 보호자 허가. 수신자 1인, 문자만 600자, 책자 승인 3~150건, 주최자 표지 사진 가능. 전자 전세계 모든 문자, 인쇄 중일한·아랍·히브리·데바나가리 불가. 전자 생성/서명/발송 무료. 인쇄 미국 $39~ 캐나다 $48~(국가별 표시, 통화·세금·최종액 확인), 표준 배송 포함, 외부 Stripe. 결제 후 2시간 내 인쇄 시작, 전까지만 취소/수정, 파손 30일 내 신고.",
+          "data": "수신 이메일 카드 UI 입력. 서명자 이름·본문 주최자, 승인분 수신자, OpenAI 검사/UI 제공. 발송 후 12개월, 미발송 마감 60일, 미예약 마지막 활동 12개월, 책자 24개월, 수신 이메일·기술 로그 30일. 인쇄·배송·결제 별도 위탁.",
+          "aliases": "공동 서명 카드,단체 메시지,생일 카드,송별 카드,전자 카드"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "Continue local/name historical candidates with single current fixed-ID evidence; no website mapping until identity and scale design are resolved."
+}
