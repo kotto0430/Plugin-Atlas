@@ -1,0 +1,614 @@
+{
+  "schema_version": 1,
+  "batch": 16,
+  "created_at_jst": "2026-12-28T02:50:00+09:00",
+  "research_parent": "a20e5ecbc46d196881319f75fb217bbc4aa4c665",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Source staging for current official fixed-ID observations associated with local/name-based historical roster candidates, without automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "現行の掲載ID別の独立した翻訳資料。旧画像IDとの同一性は未確定。既存記録の本文確認を根拠とし、今の本文再確認ではない。",
+    "Dragの本人名義/送信確認、Enlazáの読取と送信権限・同意、SuperLinkin 1.2.2と旧1.2.1の条件、Brevoの本配信不可とテストメール例外、Inkboxの専用IDとグループ制約を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a9f1cf85ee0819187466e1aec1da69b": {
+      "observed_official_id": "plugin_asdk_app_6a9f1cf85ee0819187466e1aec1da69b",
+      "name": "Drag",
+      "provider": "DragApp.com Ltd",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9f1cf85ee0819187466e1aec1da69b",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1804_2026-12-22.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/drag_2026-12-07.json",
+          "scope": "prior_provider_only_detail_not_fixed_id_proof",
+          "checked_on": "2026-12-07",
+          "version": null,
+          "provider": "DragApp.com Ltd"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "index": 29,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.dragapp.com/blog/connect-shared-inbox-to-chatgpt-mcp/",
+        "https://www.dragapp.com/blog/shared-inbox-mcp/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-drag",
+        "name": "Drag",
+        "position": 176,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Gmail/Google Workspaceの共有受信箱を検索、社内知識に沿う返信下書き・送信、内部コメント、担当・ラベル、タスク・期限、WhatsApp、承認済みテンプレート、返信時間等の報告。",
+          "conditions": "DragのAPIアクセスと本人権限が必要、操作は本人名義でチームに表示。メール・WhatsApp送信前に確認するとの説明。提供元の旧補足はProを案内。具体料金・地域不明。",
+          "data": "関連チャット・記憶共有の可能性。チームのメッセージや担当情報を扱い、操作履歴を記録。接続キーは提供元ページで入力。保持期間未確認、接続サービスの保存説明をメールやChatGPT全履歴に拡張しない。",
+          "aliases": "共有受信箱,メール返信案,担当割当,WhatsApp返信,業務報告"
+        },
+        "en": {
+          "description": "Search shared Gmail/Google Workspace inboxes, draft and send replies using internal knowledge, add internal comments, assignments, labels, tasks and deadlines, use WhatsApp and approved templates, report response times.",
+          "conditions": "Drag API access and user's permissions required; actions visible to team in user's name. Listing describes confirmation before email/WhatsApp sends. Earlier provider guidance mentions Pro. Exact price and region unknown.",
+          "data": "Relevant chats/memory may be shared. Processes team messages/assignment information and records actions; enter connection key on provider page. Retention unknown; connector storage claims do not cover all email or ChatGPT history.",
+          "aliases": "shared inbox,email reply drafts,assign tasks,WhatsApp replies,response reports"
+        },
+        "eo": {
+          "description": "Serĉi komunajn Gmail/Google Workspace-enirkestojn, prepari kaj sendi respondojn laŭ interna scio, internaj komentoj, asignoj, etikedoj, taskoj kaj limdatoj, WhatsApp kaj aprobitaj ŝablonoj, raportoj pri respondtempo.",
+          "conditions": "Necesas Drag-API-aliro kaj uzantaj permesoj; agoj videblaj al teamo en la nomo de uzanto. La listo priskribas konfirmon antaŭ sendo de retpoŝto/WhatsApp. Pli frua provizanta gvido mencias Pro. Prezo kaj regiono nekonataj.",
+          "data": "Rilataj babilejoj/memoro povas esti dividitaj. Traktas teamajn mesaĝojn kaj asignojn, registras agojn; konektŝlosilo en provizanta paĝo. Konservado nekonata; konservada aserto ne ampleksas tutan retpoŝton aŭ ChatGPT-historion.",
+          "aliases": "komuna enirkesto,respondmalnetoj,taskasignado,WhatsApp-respondoj,raportoj"
+        },
+        "fr": {
+          "description": "Rechercher dans les boîtes partagées Gmail/Google Workspace, rédiger et envoyer des réponses selon les connaissances internes, commentaires, affectations, étiquettes, tâches et échéances, WhatsApp et modèles approuvés, rapports de délai de réponse.",
+          "conditions": "Accès API Drag et droits utilisateur requis; actions visibles par l'équipe au nom de l'utilisateur. Confirmation avant envoi mail/WhatsApp selon la fiche. Ancienne documentation fournisseur mentionne Pro. Prix et région inconnus.",
+          "data": "Chats/mémoire pertinents potentiellement partagés. Traite messages d'équipe et affectations, journalise les actions; clé sur page fournisseur. Conservation inconnue; la déclaration de stockage du connecteur ne couvre pas tous les mails ni l'historique ChatGPT.",
+          "aliases": "boîte partagée,brouillons email,affectation tâches,réponses WhatsApp,rapports"
+        },
+        "es": {
+          "description": "Buscar en bandejas compartidas Gmail/Google Workspace, redactar y enviar respuestas según información interna, comentarios internos, asignaciones, etiquetas, tareas y fechas, WhatsApp y plantillas aprobadas, informes de tiempos de respuesta.",
+          "conditions": "Acceso API Drag y permisos del usuario; acciones visibles al equipo a su nombre. La ficha indica confirmación antes de enviar email/WhatsApp. Guía anterior del proveedor menciona Pro. Precio y región desconocidos.",
+          "data": "Chat/memoria pertinentes pueden compartirse. Procesa mensajes y asignaciones del equipo, registra acciones; clave de conexión en página del proveedor. Retención desconocida; afirmaciones de almacenamiento no cubren todo el correo ni historial de ChatGPT.",
+          "aliases": "bandeja compartida,borradores,asignar tareas,respuestas WhatsApp,informes"
+        },
+        "de": {
+          "description": "Gemeinsame Gmail-/Google-Workspace-Postfächer durchsuchen, wissensbasierte Antwortentwürfe und Versand, interne Kommentare, Zuweisung, Labels, Aufgaben/Fristen, WhatsApp und genehmigte Vorlagen, Berichte über Antwortzeiten.",
+          "conditions": "Drag-API-Zugang und Nutzerrechte nötig; Aktionen im Team unter Nutzernamen sichtbar. Eintrag nennt Bestätigung vor Mail-/WhatsApp-Versand. Frühere Anbieteranleitung nennt Pro. Preis und Region unbekannt.",
+          "data": "Relevanter Chat/Speicher kann geteilt werden. Verarbeitet Teamnachrichten und Zuweisungen, protokolliert Aktionen; Verbindungsschlüssel auf Anbieterseite eingeben. Aufbewahrung unbekannt; Speicheraussagen gelten nicht für gesamte Mail-/ChatGPT-Historie.",
+          "aliases": "gemeinsames Postfach,Antwortentwürfe,Aufgabenzuweisung,WhatsApp-Antworten,Berichte"
+        },
+        "pt": {
+          "description": "Pesquisar caixas compartilhadas Gmail/Google Workspace, rascunhar e enviar com conhecimento interno, comentários internos, atribuições, rótulos, tarefas e prazos, WhatsApp e modelos aprovados, relatórios de tempo de resposta.",
+          "conditions": "Acesso API Drag e permissões do usuário; ações visíveis à equipe em seu nome. Ficha descreve confirmação antes de enviar e-mail/WhatsApp. Guia anterior menciona Pro. Preço e região desconhecidos.",
+          "data": "Chats/memória relevantes podem ser compartilhados. Processa mensagens e atribuições da equipe, registra ações; chave na página do provedor. Retenção desconhecida; declaração de armazenamento não abrange todo o histórico de e-mail ou ChatGPT.",
+          "aliases": "caixa compartilhada,rascunhos,atribuir tarefas,respostas WhatsApp,relatórios"
+        },
+        "zh": {
+          "description": "搜索Gmail/Google Workspace共享收件箱，按内部知识拟稿、发送回复，内部评论、分配、标签、任务期限、WhatsApp和已批准模板、回复时间报告。",
+          "conditions": "需Drag API访问及用户权限，团队可见本人名义操作。目录称邮件和WhatsApp发送前确认。旧提供商指南提到Pro。具体价格和地区未知。",
+          "data": "可能共享相关聊天及记忆。处理团队消息与分配信息，记录操作；连接密钥在提供商页面输入。保留期未知，连接器存储说明不代表全部邮件或ChatGPT历史。",
+          "aliases": "共享收件箱,回复草稿,任务分配,WhatsApp回复,业务报告"
+        },
+        "ko": {
+          "description": "Gmail/Google Workspace 공유 메일함 검색, 내부 지식에 따른 답장 초안·전송, 내부 댓글, 담당·라벨, 업무·기한, WhatsApp 및 승인된 템플릿, 답장 시간 보고.",
+          "conditions": "Drag API 접근 및 사용자 권한 필요, 사용자 명의 작업이 팀에 표시. 목록은 이메일·WhatsApp 전송 전 확인을 설명. 이전 제공사 안내는 Pro 언급. 구체 요금·지역 미확인.",
+          "data": "관련 채팅·메모리 공유 가능. 팀 메시지와 담당 정보를 처리하며 작업 기록, 연결 키는 제공사 페이지에서 입력. 보관 기간 미확인, 연결 서비스의 저장 설명을 전체 이메일·ChatGPT 기록에 적용하지 않음.",
+          "aliases": "공유 메일함,답장 초안,업무 배정,WhatsApp 답장,업무 보고"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ac93affe3508191abdb402eeffeb6d9": {
+      "observed_official_id": "plugin_asdk_app_6ac93affe3508191abdb402eeffeb6d9",
+      "name": "Enlazá para WhatsApp Business",
+      "provider": "MARTIN JOEL SASLAFSKY",
+      "version": "0.1.5",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac93affe3508191abdb402eeffeb6d9",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2215_2026-12-25.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/enlaza-para-whatsapp-business_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "0.1.5",
+          "provider": "MARTIN JOEL SASLAFSKY"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2491_2026-12-26.json",
+          "index": 36,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://enlaza.chat/terms",
+        "https://enlaza.chat/privacy",
+        "https://enlaza.chat/guide"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-enlaz-para-whatsapp-business",
+        "name": "Enlazá para WhatsApp Business",
+        "position": 186,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "WhatsApp Business会話、未返信探索、音声メモ文字起こし・写真・返信閲覧、メッセージと画像送信、送達確認、承認済みテンプレートでフォロー。",
+          "conditions": "本人管理番号と選択権限。読取と送信許可は別。応答窓外は承認済みテンプレート・受取人同意、Meta料金別。受付は送達保証でない。履歴はMetaと許可次第、具体プラン価格不明。",
+          "data": "西語方針：会話・文字起こし等はアカウント維持中、設定・診断と復旧コピー最大30日。試用資格の番号等指紋と財務記録は削除後も一部残る。Cloudflare、WAIA Connect、Meta、AI等処理、地域選択なし。削除は端末や第三者保有チャットを消さない。",
+          "aliases": "WhatsApp業務連絡,未返信検索,音声メモ文字起こし,画像送信,テンプレート返信"
+        },
+        "en": {
+          "description": "Review WhatsApp Business conversations and unanswered messages, transcribe voice notes, view photos/replies, send messages/images, check delivery and follow up using approved templates.",
+          "conditions": "User-controlled number and chosen permissions; read access is not send access. Outside reply window, approved template and recipient consent required; Meta charges separate. Acceptance not delivery guarantee. History depends on Meta and permissions; plan prices unknown.",
+          "data": "Spanish policy: conversations/transcripts while account active; settings/diagnostics and recovery copies up to 30 days. Some trial-number fingerprints and financial records remain after deletion. Cloudflare, WAIA Connect, Meta and AI processors; no region choice. Deletion does not erase device chats or third-party copies.",
+          "aliases": "WhatsApp business,unanswered messages,voice transcription,send images,template follow-ups"
+        },
+        "eo": {
+          "description": "Reviziu WhatsApp Business-konversaciojn kaj neresponditajn mesaĝojn, transskribu voĉnotojn, vidu fotojn/respondojn, sendu mesaĝojn/bildojn, kontrolu liveron kaj sekvu per aprobitaj ŝablonoj.",
+          "conditions": "Numero regata de uzanto kaj elektitaj permesoj; legrajto ne estas sendrajto. Ekster respondfenestro necesas aprobita ŝablono kaj konsento de ricevanto; kostoj de Meta aparte. Akcepto ne garantias liveron. Historio dependas de Meta kaj permesoj; planprezoj nekonataj.",
+          "data": "Hispanlingva politiko: konversacioj/transskribaĵoj dum aktiva konto; agordoj/diagnozoj kaj restaŭraj kopioj ĝis 30 tagoj. Iuj provperiodaj numeraj fingrospuroj kaj financaj registroj restas post forigo. Cloudflare, WAIA Connect, Meta kaj AI-traktantoj; neniu regiona elekto. Forigo ne viŝas aparatbabilejojn nek kopiojn de triaj.",
+          "aliases": "WhatsApp-komerco,neresponditaj mesaĝoj,voĉtransskribo,sendi bildojn,ŝablonaj sekvoj"
+        },
+        "fr": {
+          "description": "Consulter conversations WhatsApp Business et non-réponses, transcrire notes vocales, voir photos/réponses, envoyer messages/images, vérifier livraison et relancer avec modèles approuvés.",
+          "conditions": "Numéro contrôlé par l'utilisateur et droits choisis; lecture distincte de l'envoi. Hors fenêtre de réponse, modèle approuvé et consentement du destinataire; frais Meta séparés. Acceptation ne garantit pas livraison. Historique selon Meta et autorisations; tarifs inconnus.",
+          "data": "Politique espagnole: conversations/transcriptions tant que compte actif; réglages/diagnostics et copies de restauration jusqu'à 30 jours. Certaines empreintes de numéro d'essai et données financières restent après suppression. Traitants Cloudflare, WAIA Connect, Meta et IA; pas de choix de région. Suppression n'efface pas chats sur appareils ou copies tierces.",
+          "aliases": "WhatsApp professionnel,non-réponses,transcription vocale,envoi images,relances modèles"
+        },
+        "es": {
+          "description": "Revisar conversaciones WhatsApp Business y mensajes sin respuesta, transcribir notas de voz, ver fotos/respuestas, enviar mensajes/imágenes, verificar entrega y dar seguimiento con plantillas aprobadas.",
+          "conditions": "Número bajo control del usuario y permisos elegidos; leer no permite enviar. Fuera de ventana de respuesta, plantilla aprobada y consentimiento del destinatario; tarifas Meta aparte. Aceptación no garantiza entrega. Historial según Meta y permisos; precio de planes desconocido.",
+          "data": "Política en español: conversaciones/transcripciones durante la cuenta activa; ajustes/diagnósticos y copias de recuperación hasta 30 días. Algunas huellas de número de prueba y registros financieros permanecen tras borrar. Cloudflare, WAIA Connect, Meta e IA procesan; sin elección de región. Borrado no elimina chats del dispositivo ni copias de terceros.",
+          "aliases": "WhatsApp empresarial,sin respuesta,transcripción voz,enviar imágenes,seguimiento plantilla"
+        },
+        "de": {
+          "description": "WhatsApp-Business-Gespräche und unbeantwortete Nachrichten prüfen, Sprachnotizen transkribieren, Fotos/Antworten ansehen, Nachrichten/Bilder senden, Zustellung prüfen und mit genehmigten Vorlagen nachfassen.",
+          "conditions": "Vom Nutzer verwaltete Nummer und gewählte Rechte; Lesen ist keine Sendeberechtigung. Außerhalb Antwortfenster genehmigte Vorlage und Empfängereinwilligung, Meta-Gebühren separat. Annahme garantiert keine Zustellung. Verlauf abhängig von Meta und Rechten; Planpreise unbekannt.",
+          "data": "Spanische Richtlinie: Gespräche/Transkripte bei aktivem Konto; Einstellungen/Diagnose und Wiederherstellungskopien bis 30 Tage. Einige Testnummer-Fingerabdrücke und Finanzdaten bleiben nach Löschung. Cloudflare, WAIA Connect, Meta, KI-Verarbeiter; keine Regionswahl. Löschen entfernt keine Geräte-Chats/Drittkopien.",
+          "aliases": "WhatsApp Business,unbeantwortete Nachrichten,Sprachtranskription,Bilder senden,Vorlagen"
+        },
+        "pt": {
+          "description": "Revisar conversas WhatsApp Business e mensagens sem resposta, transcrever notas de voz, ver fotos/respostas, enviar mensagens/imagens, verificar entrega e acompanhar com modelos aprovados.",
+          "conditions": "Número controlado pelo usuário e permissões escolhidas; leitura não autoriza envio. Fora da janela de resposta, modelo aprovado e consentimento do destinatário; taxas Meta à parte. Aceitação não garante entrega. Histórico depende de Meta/permissões; preços desconhecidos.",
+          "data": "Política em espanhol: conversas/transcrições durante conta ativa; ajustes/diagnósticos e cópias de recuperação até 30 dias. Algumas impressões de números de teste e registros financeiros persistem após exclusão. Cloudflare, WAIA Connect, Meta e IA processam; sem escolha regional. Exclusão não apaga chats do dispositivo nem cópias de terceiros.",
+          "aliases": "WhatsApp empresarial,sem resposta,transcrição voz,enviar imagens,modelos"
+        },
+        "zh": {
+          "description": "查看WhatsApp Business会话和未回复，转录语音便笺、查看照片回复、发送消息图片、检查送达及用已批准模板跟进。",
+          "conditions": "需本人管理号码和选定权限，读取不等于发送许可。回复窗口外需批准模板和收件人同意，Meta费用另计。接受发送不保证送达。历史取决于Meta及权限，套餐具体价格未知。",
+          "data": "西语政策：会话转录在账户有效期内保留；设置诊断和恢复副本最长30天。删除后部分试用号码指纹和财务记录仍保留。Cloudflare、WAIA Connect、Meta及AI等处理，无地区选择。删除不清除设备聊天或第三方副本。",
+          "aliases": "WhatsApp业务,未回复搜索,语音转录,发送图片,模板跟进"
+        },
+        "ko": {
+          "description": "WhatsApp Business 대화·미응답 검색, 음성 메모 전사, 사진·답장 보기, 메시지·이미지 전송, 전달 확인 및 승인된 템플릿 후속 연락.",
+          "conditions": "본인 관리 번호와 선택 권한. 읽기와 전송 권한 별개. 응답 창 밖에서는 승인 템플릿과 수신자 동의 필요, Meta 요금 별도. 접수는 전달 보장 아님. 기록은 Meta 및 권한에 따름, 구체 가격 미확인.",
+          "data": "스페인어 정책: 대화·전사는 계정 유지 중, 설정·진단과 복구 사본 최대 30일. 삭제 후 일부 체험 번호 지문·재무 기록 남음. Cloudflare, WAIA Connect, Meta, AI 등 처리, 지역 선택 없음. 삭제는 기기 채팅이나 제3자 사본을 제거하지 않음.",
+          "aliases": "WhatsApp 업무,미응답 검색,음성 전사,이미지 전송,템플릿 후속 연락"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ac8aa15763881918c2052016e78932f": {
+      "observed_official_id": "plugin_asdk_app_6ac8aa15763881918c2052016e78932f",
+      "name": "LinkedIn by SuperLinkin",
+      "provider": "Appstronauts",
+      "version": "1.2.2",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac8aa15763881918c2052016e78932f",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_name_variant_review_2448_2026-12-26.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2215_2026-12-25.json",
+          "index": 3,
+          "scope": "earlier_version_body_detail_explicitly_versioned",
+          "checked_on": "2026-12-25",
+          "version": "1.2.1"
+        },
+        {
+          "path": "inventory/plugin_details/superlinkin-for-linkedin_2026-12-08.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-12-08",
+          "version": "1.2.1",
+          "provider": "Appstronauts"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "index": 31,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "key": "plugin_asdk_app_6ac8aa15763881918c2052016e78932f",
+          "provider": "Appstronauts",
+          "version": "1.2.1",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_2215_2026-12-25.json",
+          "round": 2215,
+          "name": "LinkedIn by SuperLinkin"
+        }
+      ],
+      "provider_sources": [
+        "https://superlinkin.com/terms/",
+        "https://superlinkin.com/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-superlinkin-for-linkedin",
+        "name": "SuperLinkin for LinkedIn",
+        "position": 187,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": {
+          "round": 2448,
+          "path": "inventory/roster_audits/roster_3941_name_variant_review_2448_2026-12-26.json",
+          "status": "prior_fixed_id_brand_and_scope",
+          "note_ja": "現行LinkedIn by SuperLinkin 1.2.2、App欄SuperLinkin。同一現行IDの1.2.1から版変更。検索・下書きは接続PC拡張、Proクラウド別。投稿/送信/予約は確認、履歴・添付の制約、検索内容の提供元サーバー通過と非保持・保存投稿の保持を区別。",
+          "automatic_dictionary_eligible": false,
+          "historical_id_confirmed": false
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "LinkedInの人物・文面検索、未返信・未読整理、要約・返信案。投稿・送信・予約は確認が必要。旧1.2.1ではラベル・スター・私的ノートやProクラウド受信箱も案内。",
+          "conditions": "現行1.2.2の検索・返信案は接続PC拡張、Proクラウド別。履歴・添付制約あり。旧版はAI利用権付きアカウント、投稿は公式連携、文面・時刻確認。価格不明。",
+          "data": "現行記録では検索内容は提供元サーバー経由だが非保持、保存投稿の保持は別。旧1.2.1の方針では要求と返却の内容非保存・非ログ、ProのUnipileセッション、保存投稿は本人削除まで、CRM選択送信は別。接続AI側の方針別。",
+          "aliases": "LinkedIn検索,返信案,投稿作成,投稿予約,受信箱整理"
+        },
+        "en": {
+          "description": "LinkedIn people/message search, unanswered/unread triage, summaries and reply drafts. Posting, sending and scheduling require confirmation. Earlier 1.2.1 also described labels, stars, private notes and a Pro cloud inbox.",
+          "conditions": "Current 1.2.2 search/drafts use connected computer extension; Pro cloud separate. History and attachment limits. Earlier version required account with AI entitlement, official posting integration and confirmation of text/time. Price unknown.",
+          "data": "Current record: search content passes through provider server without retention; saved posts retained separately. Earlier 1.2.1 policy: request/response content not stored/logged, Pro Unipile session, saved posts until user deletion, separate selected CRM transfers. Connected AI has its own policy.",
+          "aliases": "LinkedIn search,reply drafts,create posts,schedule posts,inbox triage"
+        },
+        "eo": {
+          "description": "Serĉi homojn/mesaĝojn de LinkedIn, ordigi neresponditajn/nelegitajn, resumi kaj malneti respondojn. Afiŝado, sendo kaj planado bezonas konfirmon. Pli frua 1.2.1 ankaŭ priskribis etikedojn, stelojn, privatajn notojn kaj Pro-nuban enirkeston.",
+          "conditions": "Aktuala 1.2.2 serĉas/malnetas per etendaĵo de konektita komputilo; Pro-nubo aparte. Limoj pri historio kaj aldonaĵoj. Pli frua versio postulis konton kun AI-rajto, oficialan afiŝan integriĝon kaj konfirmon de teksto/horo. Prezo nekonata.",
+          "data": "Aktuala registro: serĉenhavo pasas tra provizanta servilo sen konservado; konservitaj afiŝoj aparte. Politiko 1.2.1: peto/respondenhavo ne konservata aŭ registrata, Pro-sesio de Unipile, afiŝoj ĝis uzanta forigo, elektitaj CRM-transigoj aparte. Konektita AI havas propran politikon.",
+          "aliases": "LinkedIn-serĉo,respondmalnetoj,krei afiŝojn,plani afiŝojn,enirkesta ordigo"
+        },
+        "fr": {
+          "description": "Recherche de personnes/messages LinkedIn, tri non lus/sans réponse, résumés et brouillons. Publication, envoi et planification nécessitent confirmation. Version 1.2.1 antérieure décrivait aussi étiquettes, étoiles, notes privées et boîte cloud Pro.",
+          "conditions": "1.2.2: recherche/brouillons via extension de l'ordinateur connecté; cloud Pro séparé. Limites d'historique et de pièces. Version précédente: compte avec droits IA, intégration officielle de publication, validation texte/heure. Prix inconnu.",
+          "data": "Observation actuelle: contenu de recherche transite par serveur fournisseur sans rétention, posts sauvegardés conservés séparément. Politique 1.2.1: contenu requête/réponse non stocké/journalisé, session Pro Unipile, posts jusqu'à suppression, transfert CRM choisi séparé. IA connectée a sa politique.",
+          "aliases": "recherche LinkedIn,brouillons,créer posts,programmer posts,tri boîte"
+        },
+        "es": {
+          "description": "Buscar personas/mensajes LinkedIn, clasificar no leídos/sin respuesta, resúmenes y borradores. Publicar, enviar y programar requieren confirmación. Versión previa 1.2.1 describía etiquetas, estrellas, notas privadas y bandeja cloud Pro.",
+          "conditions": "1.2.2: búsqueda/borradores mediante extensión del ordenador conectado; nube Pro aparte. Límites de historial y adjuntos. Versión anterior: cuenta con derecho IA, integración oficial de publicación y confirmación texto/hora. Precio desconocido.",
+          "data": "Registro actual: contenido de búsqueda pasa por servidor proveedor sin conservarse, publicaciones guardadas se retienen aparte. Política 1.2.1: contenido de solicitudes/respuestas no almacenado ni registrado, sesión Pro Unipile, posts hasta borrado por usuario, transferencias CRM elegidas aparte. IA conectada tiene política propia.",
+          "aliases": "buscar LinkedIn,borradores,crear publicaciones,programar posts,ordenar bandeja"
+        },
+        "de": {
+          "description": "LinkedIn-Personen-/Nachrichtensuche, unbeantwortete/ungelesene Nachrichten, Zusammenfassungen und Entwürfe. Posten, Senden und Planen erfordern Bestätigung. Frühere 1.2.1 beschrieb auch Labels, Sterne, private Notizen und Pro-Cloud-Postfach.",
+          "conditions": "1.2.2: Suche/Entwürfe über Erweiterung des verbundenen Computers, Pro-Cloud separat. Verlaufs-/Anhangsgrenzen. Frühere Version: Konto mit KI-Berechtigung, offizielle Posting-Integration und Text-/Zeitbestätigung. Preis unbekannt.",
+          "data": "Aktueller Eintrag: Suchinhalte passieren Anbieterserver ohne Aufbewahrung; gespeicherte Posts separat. Richtlinie 1.2.1: Anfrage-/Antwortinhalte nicht gespeichert/protokolliert, Pro-Unipile-Sitzung, Posts bis Nutzerlöschung, ausgewählte CRM-Übermittlung separat. Verbundene KI hat eigene Richtlinie.",
+          "aliases": "LinkedIn-Suche,Antwortentwürfe,Posts erstellen,Posts planen,Postfach sortieren"
+        },
+        "pt": {
+          "description": "Buscar pessoas/mensagens LinkedIn, organizar não lidos/sem resposta, resumos e rascunhos. Publicar, enviar e agendar exigem confirmação. Versão anterior 1.2.1 também descrevia rótulos, estrelas, notas privadas e caixa cloud Pro.",
+          "conditions": "1.2.2: busca/rascunhos via extensão do computador conectado; cloud Pro separado. Limites de histórico e anexos. Versão anterior: conta com direito de IA, integração oficial de posts e confirmação de texto/horário. Preço desconhecido.",
+          "data": "Registro atual: conteúdo de busca passa pelo servidor sem retenção; posts salvos retidos separadamente. Política 1.2.1: conteúdo de pedidos/respostas sem armazenamento/log, sessão Pro Unipile, posts até exclusão pelo usuário, transferências CRM selecionadas separadas. IA conectada tem política própria.",
+          "aliases": "busca LinkedIn,rascunhos,criar posts,agendar posts,organizar caixa"
+        },
+        "zh": {
+          "description": "搜索LinkedIn联系人和消息，整理未读和未回复，摘要及回复草稿。发布、发送和预约需确认。旧1.2.1还描述标签、收藏星标、私密笔记及Pro云收件箱。",
+          "conditions": "现行1.2.2搜索拟稿使用连接电脑扩展，Pro云端另计。历史附件有限制。旧版要求有AI权益账户、官方发布集成及确认文字时间。价格未知。",
+          "data": "现行记录称搜索内容经提供商服务器但不保存，已保存帖子另行保留。旧1.2.1政策称请求响应内容不存储不记日志，Pro由Unipile持有会话，保存帖子直到用户删除，选定CRM传输另计。连接AI有独立政策。",
+          "aliases": "LinkedIn搜索,回复草稿,创建帖子,预约发布,收件箱整理"
+        },
+        "ko": {
+          "description": "LinkedIn 인물·메시지 검색, 미응답·미확인 정리, 요약·답장 초안. 게시·전송·예약은 확인 필요. 이전 1.2.1은 라벨·별표·개인 노트 및 Pro 클라우드 받은편지함도 안내.",
+          "conditions": "현행 1.2.2 검색·초안은 연결된 PC 확장, Pro 클라우드 별도. 기록·첨부 제한. 이전 버전은 AI 권한 계정, 공식 게시 연동, 문구·시간 확인 필요. 가격 미확인.",
+          "data": "현행 기록: 검색 내용은 제공사 서버 경유 후 미보관, 저장 게시글 보관은 별개. 1.2.1 정책: 요청·응답 본문 저장·로그 없음, Pro Unipile 세션, 저장 게시글은 사용자 삭제까지, 선택 CRM 전송 별도. 연결 AI 자체 정책 적용.",
+          "aliases": "LinkedIn 검색,답장 초안,게시글 작성,게시 예약,받은편지함 정리"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a8d9699480c8191b355912591c99178": {
+      "observed_official_id": "plugin_asdk_app_6a8d9699480c8191b355912591c99178",
+      "name": "Brevo",
+      "provider": "Brevo",
+      "version": "1.8.1",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8d9699480c8191b355912591c99178?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1820_2026-12-22.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/brevo_2026-12-07.json",
+          "scope": "prior_provider_only_detail_not_fixed_id_proof",
+          "checked_on": "2026-12-07",
+          "version": null,
+          "provider": "Brevo"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "index": 4,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.brevo.com/integrations/chatgpt-openai/",
+        "https://help.brevo.com/hc/en-us/articles/38787797249554-Brevo-plugin-for-ChatGPT-Use-your-Brevo-data-and-campaigns-in-ChatGPT"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-brevo",
+        "name": "Brevo",
+        "position": 189,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "メールキャンペーン指標・A/B結果分析、連絡先・セグメント参照、HTMLメールテンプレート、メール・SMSの下書きを生成して確認用にBrevoへ保存。",
+          "conditions": "本配信・予約・削除は不可。指定宛先へのテストメールは例外として可能。全Brevoプラン対応、旧提供元資料では追加プラグイン費用なし。別製品の送信権限・プラン上限・地域は未確認。",
+          "data": "既存Brevoアカウントのデータ参照・下書き保存、関連チャット・メモリ共有可能性。保持期間と連携先処理は未確認。別IDのLemonado Marketing Analyticsと混同しない。",
+          "aliases": "メールキャンペーン分析,A/Bテスト分析,HTMLメール作成,SMS下書き,テストメール"
+        },
+        "en": {
+          "description": "Analyze email campaign metrics and A/B results, inspect contacts/segments, generate HTML email templates and email/SMS drafts saved in Brevo for review.",
+          "conditions": "No live campaign dispatch, scheduling or deletion. Exception: test email to user-specified recipients. Supports all Brevo plans; earlier provider material says no added plugin fee. Other product send rights, plan limits and regions unknown.",
+          "data": "Reads existing Brevo account data and stores drafts; relevant chat/memory may be shared. Retention and downstream processing unknown. Separate ID for Lemonado Marketing Analytics is not Brevo.",
+          "aliases": "email campaign analytics,A/B results,HTML email templates,SMS drafts,test email"
+        },
+        "eo": {
+          "description": "Analizu retpoŝtkampanjajn mezurojn kaj A/B-rezultojn, vidu kontaktojn/segmentojn, generu HTML-retpoŝtajn ŝablonojn kaj retpoŝtajn/SMS-malnetojn konservatajn en Brevo por revizio.",
+          "conditions": "Neniu reala kampanjsendo, planado aŭ forigo. Escepto: testretpoŝto al ricevantoj indikitaj de uzanto. Ĉiuj Brevo-planoj; pli frua provizanta dokumento diras neniun aldonan kromprograman koston. Sendrajtoj de aliaj produktoj, kvotoj kaj regionoj nekonataj.",
+          "data": "Legas ekzistantajn Brevo-kontdatumojn kaj konservas malnetojn; rilata babilejo/memoro povas esti dividitaj. Konservado kaj posta traktado nekonataj. Aparta ID de Lemonado Marketing Analytics ne estas Brevo.",
+          "aliases": "kampanjanalizo,A/B-rezultoj,HTML-retpoŝtaj ŝablonoj,SMS-malnetoj,testretpoŝto"
+        },
+        "fr": {
+          "description": "Analyser les indicateurs de campagnes mail et résultats A/B, consulter contacts/segments, générer modèles HTML et brouillons mail/SMS sauvegardés dans Brevo pour révision.",
+          "conditions": "Pas d'envoi réel de campagne, programmation ni suppression. Exception: email de test aux destinataires désignés. Tous les forfaits Brevo; ancienne documentation annonce sans supplément plugin. Droits d'envoi d'autres produits, quotas et régions inconnus.",
+          "data": "Lit données du compte Brevo existant, sauvegarde brouillons; chats/mémoire pertinents potentiellement partagés. Rétention et traitements ultérieurs inconnus. ID distinct Lemonado Marketing Analytics n'est pas Brevo.",
+          "aliases": "analyse campagne email,résultats A/B,modèles HTML,brouillons SMS,email test"
+        },
+        "es": {
+          "description": "Analizar métricas de campañas de correo y resultados A/B, consultar contactos/segmentos, crear plantillas HTML y borradores email/SMS guardados en Brevo para revisión.",
+          "conditions": "No envío real de campañas, programación ni borrado. Excepción: correo de prueba a destinatarios indicados. Todos los planes Brevo; documento previo dice sin coste adicional del plugin. Permisos de envío de otros productos, límites y regiones desconocidos.",
+          "data": "Consulta datos de cuenta Brevo y guarda borradores; chat/memoria pertinentes pueden compartirse. Retención y procesamiento posterior desconocidos. ID distinto de Lemonado Marketing Analytics no es Brevo.",
+          "aliases": "análisis campañas email,resultados A/B,plantillas HTML,borradores SMS,correo prueba"
+        },
+        "de": {
+          "description": "E-Mail-Kampagnenmetriken und A/B-Ergebnisse analysieren, Kontakte/Segmente ansehen, HTML-Mailvorlagen und Mail-/SMS-Entwürfe erstellen und zur Prüfung in Brevo speichern.",
+          "conditions": "Kein echter Kampagnenversand, Planung oder Löschen. Ausnahme Testmail an bestimmte Empfänger. Alle Brevo-Pläne; frühere Anbieterinfo nennt keine zusätzliche Plugin-Gebühr. Senderechte anderer Produkte, Planlimits und Regionen unbekannt.",
+          "data": "Liest vorhandene Brevo-Kontodaten und speichert Entwürfe; relevanter Chat/Speicher kann geteilt werden. Aufbewahrung und Weiterverarbeitung unbekannt. Andere ID von Lemonado Marketing Analytics ist nicht Brevo.",
+          "aliases": "E-Mail-Kampagnenanalyse,A/B-Ergebnisse,HTML-Mailvorlagen,SMS-Entwürfe,Testmail"
+        },
+        "pt": {
+          "description": "Analisar métricas de campanhas de e-mail e resultados A/B, consultar contatos/segmentos, criar modelos HTML e rascunhos e-mail/SMS salvos em Brevo para revisão.",
+          "conditions": "Sem envio real de campanhas, agendamento ou exclusão. Exceção: e-mail de teste a destinatários indicados. Todos os planos Brevo; documento anterior diz sem taxa adicional do plugin. Permissões de outros produtos, limites e regiões desconhecidos.",
+          "data": "Lê dados da conta Brevo e salva rascunhos; chat/memória relevantes podem ser compartilhados. Retenção e processamento posterior desconhecidos. ID distinto Lemonado Marketing Analytics não é Brevo.",
+          "aliases": "análise campanhas e-mail,resultados A/B,modelos HTML,rascunhos SMS,e-mail teste"
+        },
+        "zh": {
+          "description": "分析邮件营销指标及A/B结果，查看联系人、细分群组，生成HTML邮件模板和邮件/SMS草稿并保存到Brevo供审查。",
+          "conditions": "不支持正式营销发送、预约或删除。例外可向指定收件人发测试邮件。支持所有Brevo套餐，旧提供商文档称不额外收插件费。其他产品发送权限、套餐限额及地区未知。",
+          "data": "读取现有Brevo账户数据及保存草稿，可能共享相关聊天和记忆。保留期及后续处理未知。另一ID的Lemonado Marketing Analytics并非Brevo。",
+          "aliases": "邮件营销分析,A/B结果,HTML邮件模板,SMS草稿,测试邮件"
+        },
+        "ko": {
+          "description": "이메일 캠페인 지표·A/B 결과 분석, 연락처·세그먼트 조회, HTML 이메일 템플릿 및 이메일·SMS 초안 생성 후 검토용 Brevo 저장.",
+          "conditions": "실제 캠페인 발송·예약·삭제 불가. 예외는 지정 수신자 테스트 이메일. 모든 Brevo 플랜 지원, 이전 제공사 자료는 추가 플러그인 비용 없음. 다른 제품 발송 권한·플랜 한도·지역 미확인.",
+          "data": "기존 Brevo 계정 데이터 조회 및 초안 저장, 관련 채팅·메모리 공유 가능. 보관 기간·후속 처리 미확인. 별도 ID Lemonado Marketing Analytics와 혼동 금지.",
+          "aliases": "이메일 캠페인 분석,A/B 결과,HTML 이메일 템플릿,SMS 초안,테스트 이메일"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a6bc49c188481918455b61154ce3963": {
+      "observed_official_id": "plugin_asdk_app_6a6bc49c188481918455b61154ce3963",
+      "name": "Inkbox",
+      "provider": "Inkbox",
+      "version": "1.0.6",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6bc49c188481918455b61154ce3963",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2215_2026-12-25.json",
+          "index": 5,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/inkbox_2026-12-07.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-12-07",
+          "version": "1.0.4",
+          "provider": "Inkbox"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://inkbox.ai/terms-of-service",
+        "https://inkbox.ai/privacy-policy",
+        "https://inkbox.ai/integrations"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-inkbox",
+        "name": "Inkbox",
+        "position": 190,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "専用AI通信IDのメール・電話・iMessage/SMS、Slack、WhatsApp、通話文字起こし、連絡先・ノート、A2Aの他AI連絡・委任。メール検索・下書き・送受信・転送、グループ要約。",
+          "conditions": "1.0.6（旧1.0.4）。選択した1 identity内、依頼時操作。接続だけで監視・送信開始しない。専用iMessageグループ最大20人、WhatsApp既存グループへ他者投稿後返信、新規グループ不可。共用iMessage初回端末接続、米SMS初回同意。電話番号は米加英豪、メール/A2A世界対応との説明。WhatsApp有効化必要、料金不明。",
+          "data": "一般方針MCP節はメール・添付・通話記録/文字起こし・連絡先・ノートを認可クライアントへ返すと説明。外部先独自規約、一般個人情報保持は関係・法的必要性次第、顧客データ別契約/DPA。固有保持期間未確認。",
+          "aliases": "AI専用メール,AI電話番号,通話文字起こし,メール送受信,AI間連絡"
+        },
+        "en": {
+          "description": "Dedicated AI identity for email, phone, iMessage/SMS, Slack, WhatsApp, call transcription, contacts/notes and A2A agent communication/delegation. Search, draft, send, receive and forward email, summarize groups.",
+          "conditions": "1.0.6 (previous 1.0.4); one selected identity, on-request actions. Connecting alone does not start monitoring or sending. Dedicated iMessage groups up to 20; WhatsApp reply in existing groups after another participant posts, no new groups. Shared iMessage needs initial device link, US SMS initial consent. Phone numbers US/CA/UK/AU, email/A2A described as global. WhatsApp activation required; pricing unknown.",
+          "data": "MCP section of general policy describes returning emails, attachments, call records/transcripts, contacts and notes to authorized clients. External services own terms; general retention depends on relationship/legal needs, customer data separate contract/DPA. Specific retention periods unverified.",
+          "aliases": "dedicated AI email,AI phone number,call transcription,email send receive,agent communication"
+        },
+        "eo": {
+          "description": "Dediĉita AI-komunika identeco por retpoŝto, telefono, iMessage/SMS, Slack, WhatsApp, voktransskribo, kontaktoj/notoj kaj A2A-komunikado/delego. Serĉu, malnetu, sendu, ricevu kaj plusendu retpoŝton, resumu grupojn.",
+          "conditions": "1.0.6 (antaŭa 1.0.4); unu elektita identeco, laŭpetaj agoj. Konekti sole ne komencas monitoradon aŭ sendon. Dediĉitaj iMessage-grupoj ĝis 20; WhatsApp-respondo en ekzistanta grupo post afiŝo de alia, neniu nova grupo. Komuna iMessage bezonas unuan aparatkonekton, usona SMS unuan konsenton. Telefonnumeroj Usono/Kanado/Britio/Aŭstralio; retpoŝto/A2A priskribitaj tutmonde. WhatsApp-aktivigo necesa; prezo nekonata.",
+          "data": "MCP-sekcio de ĝenerala politiko redonas mesaĝojn, aldonaĵojn, vokregistrojn/transskribaĵojn, kontaktojn/notojn al rajtigitaj klientoj. Eksteraj servoj havas proprajn kondiĉojn; ĝenerala konservado laŭ rilato/jura bezono, klientdatumoj laŭ aparta kontrakto/DPA. Precizaj periodoj nekonfirmitaj.",
+          "aliases": "dediĉita AI-retpoŝto,AI-telefonnumero,voktransskribo,retpoŝta komunikado,agentkomunikado"
+        },
+        "fr": {
+          "description": "Identité IA dédiée pour email, téléphone, iMessage/SMS, Slack, WhatsApp, transcription d'appels, contacts/notes et communication/délégation A2A. Rechercher, rédiger, envoyer, recevoir et transférer les mails, résumer les groupes.",
+          "conditions": "1.0.6 (ancienne 1.0.4); une identité choisie, actions sur demande. Connexion seule ne lance ni surveillance ni envoi. Groupes iMessage dédiés max. 20; WhatsApp réponse dans groupe existant après message d'un autre, pas de nouveau groupe. iMessage partagé nécessite liaison initiale, SMS USA consentement initial. Numéros États-Unis/Canada/Royaume-Uni/Australie; mail/A2A annoncés mondiaux. Activation WhatsApp requise; prix inconnu.",
+          "data": "Section MCP de politique générale: retour des mails, pièces, journaux/transcriptions, contacts/notes aux clients autorisés. Services externes propres conditions; rétention générale selon relation/besoins légaux, données clients sous contrat/DPA séparé. Durées précises non vérifiées.",
+          "aliases": "email IA dédié,numéro IA,transcription appels,envoi réception email,communication agents"
+        },
+        "es": {
+          "description": "Identidad IA dedicada para correo, teléfono, iMessage/SMS, Slack, WhatsApp, transcripción de llamadas, contactos/notas y comunicación/delegación A2A. Buscar, redactar, enviar, recibir y reenviar correos, resumir grupos.",
+          "conditions": "1.0.6 (previa 1.0.4); una identidad elegida, acciones a petición. Conectar no inicia vigilancia ni envío. Grupos iMessage dedicados hasta 20; WhatsApp responde grupos existentes después de otro mensaje, sin grupos nuevos. iMessage compartido requiere enlace inicial, SMS EE. UU. consentimiento inicial. Números EE. UU./Canadá/Reino Unido/Australia; email/A2A anunciados globales. Activar WhatsApp; precio desconocido.",
+          "data": "Sección MCP de política general devuelve correo, adjuntos, registros/transcripciones, contactos/notas a clientes autorizados. Servicios externos con términos propios; retención general según relación/necesidad legal, datos clientes bajo contrato/DPA separado. Plazos específicos sin verificar.",
+          "aliases": "correo IA dedicado,número IA,transcribir llamadas,enviar recibir correo,comunicación agentes"
+        },
+        "de": {
+          "description": "Eigene KI-Identität für E-Mail, Telefon, iMessage/SMS, Slack, WhatsApp, Anruftranskription, Kontakte/Notizen und A2A-Agentenkommunikation/Delegation. E-Mails suchen, entwerfen, senden, empfangen, weiterleiten, Gruppen zusammenfassen.",
+          "conditions": "1.0.6 (zuvor 1.0.4); eine gewählte Identität, Aktionen auf Anfrage. Verbindung allein startet keine Überwachung/Versand. Eigene iMessage-Gruppen bis 20; WhatsApp in bestehenden Gruppen nach Beitrag anderer antworten, keine neuen Gruppen. Geteiltes iMessage mit erster Geräteverbindung, US-SMS anfängliche Zustimmung. Nummern USA/CA/UK/AU; Mail/A2A laut Beschreibung weltweit. WhatsApp-Aktivierung nötig; Preis unbekannt.",
+          "data": "MCP-Abschnitt allgemeiner Richtlinie: Rückgabe von E-Mails, Anhängen, Anrufprotokollen/Transkripten, Kontakten/Notizen an autorisierte Clients. Externe Dienste eigene Bedingungen; allgemeine Aufbewahrung nach Beziehung/Recht, Kundendaten separater Vertrag/DPA. Genaue Fristen ungeprüft.",
+          "aliases": "eigene KI-Mail,KI-Telefonnummer,Anruftranskription,Mail senden empfangen,Agentenkommunikation"
+        },
+        "pt": {
+          "description": "Identidade IA dedicada para e-mail, telefone, iMessage/SMS, Slack, WhatsApp, transcrição de chamadas, contatos/notas e comunicação/delegação A2A. Buscar, rascunhar, enviar, receber e encaminhar e-mail, resumir grupos.",
+          "conditions": "1.0.6 (anterior 1.0.4); uma identidade escolhida, ações sob pedido. Conexão não inicia monitoramento/envio. Grupos iMessage dedicados até 20; WhatsApp responde grupo existente após outra mensagem, sem novos grupos. iMessage compartilhado exige vínculo inicial, SMS EUA consentimento inicial. Números EUA/Canadá/Reino Unido/Austrália, e-mail/A2A anunciados globais. Ativação WhatsApp necessária; preço desconhecido.",
+          "data": "Seção MCP da política geral devolve e-mails, anexos, registros/transcrições, contatos/notas a clientes autorizados. Serviços externos termos próprios; retenção geral conforme relação/necessidade legal, dados clientes contrato/DPA separado. Prazos específicos não verificados.",
+          "aliases": "e-mail IA dedicado,número IA,transcrição chamadas,enviar receber e-mail,comunicação agentes"
+        },
+        "zh": {
+          "description": "专用AI通信身份支持邮件、电话、iMessage/SMS、Slack、WhatsApp、通话转录、联系人和笔记、A2A代理间联系及委派。邮件搜索、拟稿、收发转发及群组摘要。",
+          "conditions": "1.0.6（旧1.0.4），在选定一个身份内按请求操作。连接本身不会启动监视或发送。专用iMessage群最多20人；WhatsApp只能在现有群他人发言后回复，不可新建群。共享iMessage需首次设备连接，美国SMS需初次同意。号码美加英澳，邮件/A2A称全球支持。需启用WhatsApp，价格未知。",
+          "data": "通用政策MCP章节称向获授权客户端返回邮件附件、通话记录转录、联系人笔记。外部服务独立条款，通用保留依关系及法律需求，客户数据另行合同/DPA。具体保留期未核实。",
+          "aliases": "AI专用邮箱,AI电话号码,通话转录,邮件收发,代理间联系"
+        },
+        "ko": {
+          "description": "AI 전용 통신 ID의 이메일·전화·iMessage/SMS, Slack, WhatsApp, 통화 전사, 연락처·노트, A2A 다른 AI 연락·위임. 이메일 검색·초안·송수신·전달, 그룹 요약.",
+          "conditions": "1.0.6(이전 1.0.4), 선택한 하나의 ID에서 요청 시 작업. 연결만으로 감시·전송 시작하지 않음. 전용 iMessage 그룹 최대 20명, WhatsApp 기존 그룹에서 타인 게시 후 답장, 새 그룹 불가. 공유 iMessage 최초 기기 연결, 미국 SMS 최초 동의. 전화번호 미국·캐나다·영국·호주, 이메일/A2A 세계 지원 안내. WhatsApp 활성화 필요, 가격 미확인.",
+          "data": "일반 정책 MCP 절은 이메일·첨부·통화 기록/전사·연락처·노트를 승인 클라이언트에 반환한다고 설명. 외부 서비스 자체 약관, 일반 보관은 관계·법적 필요에 따라, 고객 데이터 별도 계약/DPA. 구체 보관 기간 미확인.",
+          "aliases": "AI 전용 이메일,AI 전화번호,통화 전사,이메일 송수신,에이전트 연락"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "Continue local/name historical candidates with single current fixed-ID evidence; no website mapping until identity and scale design are resolved."
+}
