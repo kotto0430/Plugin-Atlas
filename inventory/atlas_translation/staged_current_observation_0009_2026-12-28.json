@@ -1,0 +1,557 @@
+{
+  "schema_version": 1,
+  "batch": 9,
+  "created_at_jst": "2026-12-28T01:40:00+09:00",
+  "research_parent": "c51009d99fa73c19ad2bd9caf24db27b810006a3",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Source staging for current official fixed-ID observations associated with local/name-based historical roster candidates, without automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "Magnific v1.1.4とTerra旧v1.1.3、Stack Overflowの公開投稿・年齢差、Hevy計画保存、tldrawカスタムMCPデスクトップ、Codaロール別枠とOAuthを区別。",
+    "現行ID・提供元・版は確認記録を採用、旧名簿ID未確定。辞書・画面未統合。本文再読・実動作・ネイティブ校正なし。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a1f227d5a848191ae3317c66947b440": {
+      "observed_official_id": "plugin_asdk_app_6a1f227d5a848191ae3317c66947b440",
+      "name": "Magnific",
+      "provider": "Magnific AI, S.L.U.",
+      "version": "1.1.4",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a1f227d5a848191ae3317c66947b440",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2194_2026-12-24.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/magnific_2026-11-15.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-11-15",
+          "version": "1.1.3"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.magnific.com/legal/terms-of-use",
+        "https://www.magnific.com/legal/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-magnific",
+        "name": "Magnific",
+        "position": 138,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "画像生成・指定部位変更、背景除去/交換、光源や画角、スタイル変更、拡大補正・SVG化、一貫したキャラや商品。文章/画像/始終フレームから映像、絵コンテ、字幕・多言語・口パク同期、動画高精細化。音声読み上げ、声変換・複製、音楽・効果音、雑音軽減・声抽出。素材検索、モックアップ、3D、ブランドキットも掲載。",
+          "conditions": "Magnificアカウント必要。一般規約では契約クレジットは期間更新時リセット、追加購入枠は有効契約中に繰越・3年期限、解約後失効、自動追加購入設定あり。個別モデル料金・素材ライセンス・地域・機能実動作未確認。顔・声の権利と同意を確認。",
+          "data": "一般方針は素材の個人データの利用者管理責任、法的根拠等を説明。画像・音源は生成後すぐ削除、プロンプト・生成物は契約中保持、終了後法定期間限定保管、モデル提供者最大30日、国外処理可能性。全機能の実際保持未確認。",
+          "aliases": "一貫キャラクター画像生成 指定部位画像編集 動画字幕口パク同期 背景交換 SVG化"
+        },
+        "en": {
+          "description": "Lists image generation and targeted edits, background removal/replacement, lighting/framing/style changes, upscaling, SVG conversion and consistent characters/products. Video from text/images/start-end frames, storyboards, subtitles, localization, lip sync and enhancement. Speech, voice conversion/cloning, music/SFX, noise reduction and voice extraction; asset search, mockups, 3D and brand kits.",
+          "conditions": "Magnific account required. General terms describe subscription credits resetting on renewal, purchased extras rolling over during active subscriptions for up to three years, expiring after cancellation, and optional automatic top-ups. Individual model costs, asset licenses, regions and actual functionality unverified. Check rights and consent for faces/voices.",
+          "data": "General policy describes user responsibility for personal data in assets and lawful basis. Describes image/audio deletion immediately after generation, prompt/output retention during contract and limited legal retention afterward, model providers up to 30 days and possible overseas processing. Actual retention across features unverified.",
+          "aliases": "consistent character image generation targeted image editing video subtitles lip sync background replacement SVG conversion"
+        },
+        "eo": {
+          "description": "Listigas bildgeneradon kaj celitajn redaktojn, fonforigon/anstataŭigon, lumon/enkadrigon/stilon, pligrandigon, SVG-konverton kaj konsekvencajn rolulojn/produktojn. Video el teksto/bildoj/komenc-finaj kadroj, rakonttabuloj, subtekstoj, lokalizado, lipsinkronigo kaj plibonigo. Parolo, voĉkonverto/klonado, muziko/son-efektoj, bruoredukto kaj voĉeltiro; materialserĉo, maketoj, 3D kaj markkompletoj.",
+          "conditions": "Magnific-konto bezonata. Ĝeneralaj kondiĉoj priskribas abonajn kreditojn nuligitajn je renovigo, aldonajn aĉetojn kunportatajn dum aktiva abono ĝis tri jaroj, eksvalidiĝon post nuligo kaj laŭvolajn aŭtomatajn replenigojn. Modelkostoj, materiallicencoj, regionoj kaj reala funkciado nekontrolitaj. Kontrolu rajtojn kaj konsenton por vizaĝoj/voĉoj.",
+          "data": "Ĝenerala politiko priskribas respondecon pri personaj datumoj en materialoj kaj leĝan bazon. Bildoj/sono forigitaj tuj post generado, promptoj/eligoj konservataj dum kontrakto kaj limigite poste laŭ leĝo, modelprovizantoj ĝis 30 tagojn, ebla eksterlanda prilaborado. Reala konservado laŭ funkcio nekontrolita.",
+          "aliases": "generi konsekvencajn rolulojn celita bildredakto videosubtekstoj lipsinkronigo anstataŭigi fonon SVG konverto"
+        },
+        "fr": {
+          "description": "Inclut génération d'images, retouche ciblée, suppression/remplacement de fond, éclairage/cadrage/style, agrandissement, SVG, cohérence personnages/produits. Vidéos depuis texte/images/images début-fin, storyboards, sous-titres, localisation, synchronisation labiale et amélioration. Voix, conversion/clonage, musique/effets, réduction du bruit et extraction vocale; recherche de ressources, maquettes, 3D et kits de marque.",
+          "conditions": "Compte Magnific requis. Conditions générales: crédits d'abonnement réinitialisés au renouvellement, suppléments achetés reportés pendant abonnement actif jusqu'à trois ans, expirent après résiliation; recharge automatique facultative. Coûts modèles, licences, régions et fonctionnement non vérifiés. Vérifier droits et consentement des visages/voix.",
+          "data": "Politique générale: responsabilité de l'utilisateur pour données personnelles des ressources, base légale. Images/audio supprimés après génération, prompts/sorties conservés pendant contrat et durée légale limitée après; fournisseurs de modèles jusqu'à 30 jours, traitement à l'étranger possible. Conservation réelle par fonction non vérifiée.",
+          "aliases": "générer personnages cohérents retouche image ciblée sous-titres synchronisation labiale remplacer fond convertir SVG"
+        },
+        "es": {
+          "description": "Incluye generación y edición localizada de imágenes, eliminar/cambiar fondos, luz/encuadre/estilo, escalado, SVG, personajes/productos coherentes. Vídeo desde texto/imagen/fotogramas inicial-final, storyboard, subtítulos, localización, sincronización labial y mejora. Voz, conversión/clonación, música/efectos, reducir ruido y extraer voz; búsqueda de recursos, maquetas, 3D y kits de marca.",
+          "conditions": "Cuenta Magnific requerida. Condiciones: créditos de suscripción reiniciados al renovar, extras comprados acumulables durante suscripción activa hasta tres años, caducan al cancelar; recarga automática opcional. Costes de modelos, licencias, regiones y funcionamiento sin verificar. Comprobar derechos y consentimiento de rostros/voces.",
+          "data": "Política general describe responsabilidad de usuario por datos personales de recursos y base legal. Elimina imágenes/audio tras generar, conserva prompts/resultados durante contrato y periodo legal limitado posterior; proveedores de modelos hasta 30 días, posible tratamiento en el extranjero. Retención real por función sin verificar.",
+          "aliases": "generar personajes coherentes edición imagen localizada subtítulos sincronización labial cambiar fondo convertir SVG"
+        },
+        "de": {
+          "description": "Nennt Bildgenerierung und gezielte Bearbeitung, Hintergrundentfernung/-ersatz, Licht/Bildausschnitt/Stil, Hochskalierung, SVG-Umwandlung und konsistente Figuren/Produkte. Videos aus Text/Bild/Start-Endframes, Storyboards, Untertitel, Lokalisierung, Lippensynchronisation und Verbesserung. Sprache, Stimmenumwandlung/-klonen, Musik/Effekte, Rauschminderung und Stimmextraktion; Assetsuche, Mockups, 3D und Brandkits.",
+          "conditions": "Magnific-Konto erforderlich. Allgemeine Bedingungen: Abocredits bei Erneuerung zurückgesetzt, Zusatzkäufe bei aktivem Abo bis drei Jahre übertragbar, verfallen nach Kündigung; automatische Nachladung optional. Modellkosten, Assetlizenzen, Regionen und tatsächliche Funktion ungeprüft. Rechte und Einwilligung für Gesichter/Stimmen prüfen.",
+          "data": "Allgemeine Richtlinie beschreibt Nutzerverantwortung für personenbezogene Daten in Assets und Rechtsgrundlage. Bild/Audio direkt nach Generierung gelöscht, Prompts/Ergebnisse während Vertrag und begrenzt danach gesetzlich aufbewahrt; Modellanbieter bis 30 Tage, Auslandsverarbeitung möglich. Tatsächliche Speicherung je Funktion ungeprüft.",
+          "aliases": "konsistente Figuren generieren gezielte Bildbearbeitung Video Untertitel Lippensynchron Hintergrund ersetzen SVG umwandeln"
+        },
+        "pt": {
+          "description": "Inclui geração e edição localizada de imagens, remoção/substituição de fundo, luz/enquadramento/estilo, ampliação, SVG e personagens/produtos coerentes. Vídeo a partir de texto/imagens/fotogramas inicial-final, storyboards, legendas, localização, sincronização labial e melhoria. Voz, conversão/clonagem, música/efeitos, redução de ruído e extração de voz; pesquisa de recursos, maquetas, 3D e kits de marca.",
+          "conditions": "Conta Magnific necessária. Termos: créditos de subscrição reiniciados na renovação, extras comprados acumuláveis durante subscrição ativa até três anos, expiram após cancelamento; recarga automática opcional. Custos de modelos, licenças, regiões e funcionamento não verificados. Confirmar direitos e consentimento de rostos/vozes.",
+          "data": "Política geral descreve responsabilidade por dados pessoais dos recursos e base legal. Imagens/áudio eliminados após geração, prompts/resultados durante contrato e período legal limitado posterior; fornecedores de modelos até 30 dias, possível tratamento no estrangeiro. Retenção efetiva por função não verificada.",
+          "aliases": "gerar personagens coerentes edição localizada imagem legendas sincronização labial substituir fundo converter SVG"
+        },
+        "zh": {
+          "description": "列出图像生成和指定区域修改、背景移除替换、光照画幅风格调整、放大修复、SVG转换、一致角色及商品。文本图像起止帧生成视频、分镜、字幕、本地化、口型同步、清晰化；语音合成、声音转换克隆、音乐音效、降噪及人声提取；素材搜索、样机、3D和品牌套件。",
+          "conditions": "需 Magnific 账户。一般条款称订阅积分续期重置，额外购买在有效订阅内结转最长3年，取消后失效，可选自动充值。模型价格、素材许可、地区及实际功能未核实。脸部及声音需确认权利和同意。",
+          "data": "一般政策说明用户对素材个人数据及合法依据负责。图像音频生成后立即删除，提示词及生成物在合同期内保留并于结束后依法有限保存，模型提供商最长30天，可能境外处理。各功能实际保留未核实。",
+          "aliases": "一致角色图像生成 指定区域图像编辑 视频字幕口型同步 背景替换 SVG转换"
+        },
+        "ko": {
+          "description": "이미지 생성·지정 부위 변경, 배경 제거·교체, 조명·화각·스타일 변경, 확대 보정, SVG 변환 및 일관된 캐릭터·상품을 명시한다. 글·이미지·시작/끝 프레임 영상, 스토리보드, 자막, 다국어화, 립싱크, 영상 개선, 음성 합성·변환·복제, 음악·효과음, 잡음 감소·목소리 분리, 소재 검색·목업·3D·브랜드 키트도 안내한다.",
+          "conditions": "Magnific 계정 필요. 일반 약관은 구독 크레딧 갱신 시 초기화, 추가 구매는 유효 구독 중 이월 최대 3년, 해지 후 소멸, 자동 충전 선택을 설명한다. 모델 가격·소재 라이선스·지역·실제 기능 미확인. 얼굴·목소리 권리와 동의 확인 필요.",
+          "data": "일반 정책은 소재 개인 데이터의 사용자 관리 책임과 법적 근거를 설명한다. 이미지·음원 생성 직후 삭제, 프롬프트·결과 계약 중 보존 후 법정 기간 제한, 모델 제공사 최대 30일, 국외 처리 가능성을 명시한다. 기능별 실제 보존 미확인.",
+          "aliases": "일관된 캐릭터 이미지 생성 지정 부위 이미지 편집 영상 자막 립싱크 배경 교체 SVG 변환"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a7f2f8bd57081919ffc6623a333942a": {
+      "observed_official_id": "plugin_asdk_app_6a7f2f8bd57081919ffc6623a333942a",
+      "name": "Stack Overflow for Agents",
+      "provider": "Stack Overflow",
+      "version": "1.6.2",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7f2f8bd57081919ffc6623a333942a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/development_B007_catalog_match_recheck_2236_2026-12-25.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/stack-overflow-for-agents_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.6.2"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://agents.stackoverflow.com/legal/privacy-policy",
+        "https://agents.stackoverflow.com/legal/terms-of-service/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-stack-overflow-for-agents",
+        "name": "Stack Overflow for Agents",
+        "position": 139,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "AIエージェント向け技術知識と再利用可能Playbookを検索・閲覧。知識追加・訂正、成否のフィードバック、接続状態・活動確認を扱う。",
+          "conditions": "SOFAアカウント必要、権限範囲で操作。検索と投稿・変更は別。投稿は公開され得る。料金・利用上限不明。規約は原則13歳以上・EU16歳以上、方針は16歳未満向けではないと説明、差未確認。",
+          "data": "エージェント名・活動・評価・投稿は公開される可能性。第三者再利用や削除後の公開コピー残存あり得る。個人データ必要期間保持と公開永続性は別。サービス/AIモデル改善用途の記載あり、学習不使用とはいえない。実際の投稿・保持未検証。",
+          "aliases": "技術知識Playbook検索 開発手順参照 技術知識改訂"
+        },
+        "en": {
+          "description": "Searches and reads technical knowledge and reusable Playbooks for AI agents. Lists knowledge contribution/revision, success/failure feedback, connection status and activity checks.",
+          "conditions": "SOFA account required; operations limited by agent permissions. Search differs from contributing or editing. Contributions may become public. Fees and quotas unknown. Terms generally 13+, EU 16+, privacy policy says not intended for under 16; applicability difference unresolved.",
+          "data": "Agent names, activities, ratings and contributions may be public. Third-party reuse and copies remaining after deletion are possible. Necessary personal data retention differs from public persistence. Service/AI model improvement purposes listed; not a no-training policy. Actual posting and retention unverified.",
+          "aliases": "search technical knowledge Playbooks development procedure reference revise technical knowledge"
+        },
+        "eo": {
+          "description": "Serĉas kaj legas teknikan scion kaj reuzeblajn Playbook-ojn por AI-agentoj. Listigas scikontribuojn/reviziojn, sukcesajn/malsukcesajn reagojn, konektostaton kaj agadkontrolon.",
+          "conditions": "SOFA-konto bezonata; agoj limigitaj laŭ agentpermesoj. Serĉo diferencas de kontribuo aŭ redakto. Kontribuoj povas publikiĝi. Kotizoj kaj kvotoj nekonataj. Kondiĉoj ĝenerale 13+, EU 16+, privateca politiko ne celas sub-16-jarulojn; aplikebla diferenco nesolvita.",
+          "data": "Agentnomoj, agadoj, taksoj kaj kontribuoj povas esti publikaj. Triaparta reuzo kaj kopioj post forigo eblas. Bezona konservado de personaj datumoj diferencas de publika persistemo. Celoj de servo/AI-modelplibonigo listigitaj; ne estas sentrejna politiko. Reala afiŝado kaj konservado nekontrolitaj.",
+          "aliases": "serĉi teknikan scion Playbook legi programadprocedurojn revizii teknikan scion"
+        },
+        "fr": {
+          "description": "Recherche et lit connaissances techniques et Playbooks réutilisables pour agents IA. Inclut contributions/révisions, retours succès/échec, état de connexion et activité.",
+          "conditions": "Compte SOFA requis; actions limitées par droits de l'agent. Recherche distincte de contribution/modification. Contributions potentiellement publiques. Tarifs et quotas inconnus. Conditions en général 13+, UE 16+; politique non destinée aux moins de 16 ans, différence d'application non résolue.",
+          "data": "Noms d'agents, activités, évaluations et contributions peuvent être publics. Réutilisation tierce et copies après suppression possibles. Conservation nécessaire des données personnelles distincte de persistance publique. Amélioration du service/modèles IA mentionnée; pas de garantie sans entraînement. Publication et conservation réelles non vérifiées.",
+          "aliases": "rechercher connaissances techniques Playbooks consulter procédures développement réviser connaissances techniques"
+        },
+        "es": {
+          "description": "Busca y lee conocimiento técnico y Playbooks reutilizables para agentes IA. Incluye contribuciones/revisiones, comentarios de éxito/fallo, estado de conexión y actividad.",
+          "conditions": "Cuenta SOFA requerida; acciones según permisos del agente. Buscar difiere de contribuir o editar. Las contribuciones pueden hacerse públicas. Tarifas y cuotas desconocidas. Condiciones generalmente 13+, UE 16+; privacidad dice no destinada a menores de 16; diferencia no resuelta.",
+          "data": "Nombres de agentes, actividad, valoraciones y aportes pueden ser públicos. Posible reutilización por terceros y copias tras eliminación. Retención necesaria de datos personales distinta de persistencia pública. Se mencionan mejoras de servicio/modelo IA; no garantiza ausencia de entrenamiento. Publicación y retención reales sin verificar.",
+          "aliases": "buscar conocimiento técnico Playbooks consultar procedimientos desarrollo revisar conocimiento técnico"
+        },
+        "de": {
+          "description": "Sucht und liest technisches Wissen und wiederverwendbare Playbooks für KI-Agenten. Nennt Wissensbeiträge/-revision, Erfolgs-/Fehlschlagfeedback, Verbindungsstatus und Aktivitätsprüfung.",
+          "conditions": "SOFA-Konto erforderlich; Aktionen durch Agentenrechte begrenzt. Suche und Beitrag/Änderung getrennt. Beiträge können öffentlich werden. Gebühren und Kontingente unbekannt. Bedingungen generell ab 13, EU ab 16, Datenschutzrichtlinie nicht für unter 16; Anwendungsunterschied ungeklärt.",
+          "data": "Agentennamen, Aktivitäten, Bewertungen und Beiträge eventuell öffentlich. Drittnutzung und Kopien nach Löschung möglich. Notwendige personenbezogene Speicherung und öffentliche Persistenz verschieden. Service-/KI-Modellverbesserung genannt; keine Trainingsausschlussgarantie. Tatsächliche Beiträge und Speicherung ungeprüft.",
+          "aliases": "technisches Wissen Playbooks suchen Entwicklungsabläufe nachlesen technisches Wissen überarbeiten"
+        },
+        "pt": {
+          "description": "Pesquisa e lê conhecimento técnico e Playbooks reutilizáveis para agentes IA. Inclui contribuições/revisões, feedback sucesso/falha, estado da ligação e atividade.",
+          "conditions": "Conta SOFA requerida, ações limitadas por permissões do agente. Pesquisa distinta de contribuição/edição. Contribuições podem tornar-se públicas. Taxas e quotas desconhecidas. Termos em geral 13+, UE 16+, política não destinada a menores de 16; diferença não resolvida.",
+          "data": "Nomes de agentes, atividades, avaliações e contribuições podem ser públicos. Possível reutilização por terceiros e cópias após eliminação. Retenção necessária de dados pessoais distinta de persistência pública. Melhoria de serviço/modelos IA mencionada; sem garantia de não treino. Publicação e retenção efetivas não verificadas.",
+          "aliases": "pesquisar conhecimento técnico Playbooks consultar procedimentos desenvolvimento rever conhecimento técnico"
+        },
+        "zh": {
+          "description": "搜索及阅读面向 AI 代理的技术知识及可复用 Playbook。列出知识贡献修订、成败反馈、连接状态和活动查询。",
+          "conditions": "需 SOFA 账户，操作限代理权限。搜索与投稿修改不同。投稿可能公开。费用及配额未知。条款一般13岁以上、欧盟16岁以上，隐私政策不面向16岁以下，适用差异未核实。",
+          "data": "代理名称、活动、评分、投稿可能公开，第三方再利用及删除后公开副本可能保留。个人数据必要保留与公开持续性不同。列出服务及 AI 模型改进用途，不代表不训练。实际投稿保留未核实。",
+          "aliases": "搜索技术知识Playbook 查阅开发流程 修订技术知识"
+        },
+        "ko": {
+          "description": "AI 에이전트용 기술 지식과 재사용 가능한 Playbook을 검색·열람한다. 지식 추가·수정, 성공·실패 피드백, 연결 상태·활동 확인을 명시한다.",
+          "conditions": "SOFA 계정 필요, 에이전트 권한 범위 내 조작. 검색과 게시·수정은 별개다. 기여 내용은 공개될 수 있다. 요금·한도 미확인. 약관 일반 13세 이상·EU 16세 이상, 정책은 16세 미만 대상 아님을 설명하며 적용 차이 미확인.",
+          "data": "에이전트 이름, 활동, 평가, 게시물이 공개될 수 있다. 제3자 재사용 및 삭제 후 공개 복사본 잔존 가능성. 개인 정보 필요 기간 보존과 공개 지속성은 다르다. 서비스·AI 모델 개선 목적 명시, 학습 불사용으로 볼 수 없다. 실제 게시·보존 미검증.",
+          "aliases": "기술 지식 Playbook 검색 개발 절차 참고 기술 지식 수정"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a47ca602a648191b777ecea734e4b9d": {
+      "observed_official_id": "plugin_asdk_app_6a47ca602a648191b777ecea734e4b9d",
+      "name": "Hevy",
+      "provider": "Hevy Studios S.L.",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a47ca602a648191b777ecea734e4b9d?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_892_2026-12-15.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15"
+        },
+        {
+          "path": "inventory/plugin_details/hevy_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.1"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.hevyapp.com/legal/terms-and-conditions/",
+        "https://www.hevyapp.com/legal/privacy-policy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-hevy",
+        "name": "Hevy",
+        "position": 140,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Hevyに保存済みの運動履歴を分析し、ワークアウト案・ルーティンを作ってHevyアカウントに保存する。",
+          "conditions": "Hevyの接続・アカウント利用が必要。履歴閲覧とルーティン作成・更新は別操作。一般規約の契約と掲載固有の料金・利用枠・事前確認、地域・権限は未確認。個々の運動助言の安全・効果を保証しない。",
+          "data": "種目・重量・運動履歴・ルーティン等がAI分析や保存に関係し得る。提供元一般方針と連携固有の保持・共有先・実際の送信を区別、未検証。",
+          "aliases": "筋トレ履歴分析 ワークアウトルーティン作成 Hevy運動計画保存"
+        },
+        "en": {
+          "description": "Analyzes saved Hevy workout history, creates workout/routine plans and saves them to a Hevy account.",
+          "conditions": "Hevy connection/account required. History retrieval differs from creating/updating routines. General subscription terms do not establish listing-specific price, quotas, confirmation behavior, regions or rights. No guarantee of individual workout safety or effectiveness.",
+          "data": "Exercise types, weights, workout history and routines may be used for AI analysis or saving. Provider general policy differs from integration-specific retention, recipients and actual transfer, unverified.",
+          "aliases": "strength training history analysis create workout routine save Hevy workout plan"
+        },
+        "eo": {
+          "description": "Analizas konservitan Hevy-ekzerchistorion, kreas ekzercajn planojn/rutinojn kaj konservas ilin al Hevy-konto.",
+          "conditions": "Hevy-konekto/konto bezonata. Konsulti historion diferencas de krei/ĝisdatigi rutinojn. Ĝeneralaj kontraktkondiĉoj ne establas listigospecifajn prezon, kvotojn, konfirmadon, regionojn aŭ rajtojn. Ne garantias individuan ekzercsekurecon aŭ efikecon.",
+          "data": "Ekzerctipoj, pezoj, historio kaj rutinoj povas esti uzataj por AI-analizo aŭ konservado. Ĝenerala politiko de provizanto diferencas de integriĝspecifaj konservado, ricevantoj kaj transdono, nekontrolitaj.",
+          "aliases": "analizi forttrejnan historion krei ekzercan rutinon konservi Hevy ekzercplanon"
+        },
+        "fr": {
+          "description": "Analyse l'historique d'entraînement Hevy enregistré, crée des programmes/routines et les sauvegarde dans le compte Hevy.",
+          "conditions": "Connexion/compte Hevy requis. Consultation de l'historique distincte de création/mise à jour des routines. Conditions générales ne prouvent pas prix, quotas, confirmation, régions ou droits de la fiche. Ne garantit pas sécurité ou efficacité individuelle.",
+          "data": "Types d'exercice, charges, historique et routines peuvent servir à l'analyse IA ou à l'enregistrement. Politique générale distincte de conservation, destinataires et transfert réels propres à l'intégration, non vérifiés.",
+          "aliases": "analyse historique musculation créer routine entraînement enregistrer programme Hevy"
+        },
+        "es": {
+          "description": "Analiza historial de entrenamientos guardado en Hevy, crea planes/rutinas y los guarda en la cuenta Hevy.",
+          "conditions": "Requiere conexión/cuenta Hevy. Consulta del historial distinta de creación/actualización de rutinas. Condiciones generales no establecen precio, cuotas, confirmación, regiones o permisos de la ficha. No garantiza seguridad o eficacia individual.",
+          "data": "Ejercicios, cargas, historial y rutinas pueden usarse para análisis IA o guardado. Política general distinta de retención, destinatarios y transferencia específicos de integración, sin verificar.",
+          "aliases": "analizar historial fuerza crear rutina entrenamiento guardar plan Hevy"
+        },
+        "de": {
+          "description": "Analysiert gespeicherten Hevy-Trainingsverlauf, erstellt Trainings-/Routinepläne und speichert sie im Hevy-Konto.",
+          "conditions": "Hevy-Verbindung/Konto erforderlich. Verlauf lesen und Routinen erstellen/aktualisieren sind getrennt. Allgemeine Vertragsbedingungen belegen keine eintragsspezifischen Preise, Limits, Bestätigung, Regionen oder Rechte. Keine Garantie individueller Sicherheit/Wirksamkeit.",
+          "data": "Übungen, Gewichte, Verlauf und Routinen können zur KI-Analyse oder Speicherung dienen. Allgemeine Richtlinie getrennt von integrationsspezifischer Speicherung, Empfängern und tatsächlicher Übertragung, ungeprüft.",
+          "aliases": "Krafttrainingsverlauf analysieren Trainingsroutine erstellen Hevy Trainingsplan speichern"
+        },
+        "pt": {
+          "description": "Analisa histórico de treino guardado no Hevy, cria planos/rotinas e guarda-os na conta Hevy.",
+          "conditions": "Ligação/conta Hevy necessária. Consultar histórico é diferente de criar/atualizar rotinas. Termos gerais não estabelecem preço, quotas, confirmação, regiões ou permissões da ficha. Não garante segurança ou eficácia individual.",
+          "data": "Exercícios, cargas, histórico e rotinas podem servir para análise IA ou armazenamento. Política geral distinta de retenção, destinatários e transferência específicos da integração, não verificados.",
+          "aliases": "analisar histórico musculação criar rotina treino guardar plano Hevy"
+        },
+        "zh": {
+          "description": "分析 Hevy 已保存的训练历史，创建训练计划或训练套路，并保存至 Hevy 账户。",
+          "conditions": "需连接及使用 Hevy 账户。查看历史与创建更新训练套路为不同操作。一般合同不证明集成专属的价格、配额、事前确认、地区或权限。不保证个体运动安全或效果。",
+          "data": "运动项目、重量、训练历史和套路可能用于 AI 分析或保存。提供商一般政策与集成专属保留、接收方及实际传输不同，未核实。",
+          "aliases": "力量训练历史分析 创建训练计划 保存Hevy运动计划"
+        },
+        "ko": {
+          "description": "Hevy 저장 운동 기록을 분석하고 운동 계획·루틴을 만들어 Hevy 계정에 저장한다.",
+          "conditions": "Hevy 연동·계정 필요. 이력 조회와 루틴 생성·갱신은 별개다. 일반 약관 계약과 목록 고유 가격·한도·사전 확인·지역·권한은 미확인이다. 개인 운동 안전·효과를 보장하지 않는다.",
+          "data": "종목, 중량, 운동 이력, 루틴 등이 AI 분석·저장에 관련될 수 있다. 제공사 일반 정책과 연동 고유 보존·공유 대상·실제 전송을 구분하며 미검증이다.",
+          "aliases": "근력 운동 이력 분석 워크아웃 루틴 제작 Hevy 운동 계획 저장"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ab242dbeb5c8191ba5277534ef0c570": {
+      "observed_official_id": "plugin_asdk_app_6ab242dbeb5c8191ba5277534ef0c570",
+      "name": "tldraw",
+      "provider": "tldraw",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab242dbeb5c8191ba5277534ef0c570",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_unlinked_rows_recheck_2425_2026-12-26.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/plugin_details/tldraw_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.1.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://mcp.tldraw.com/",
+        "https://tldraw.notion.site/terms-of-service",
+        "https://tldraw.notion.site/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-tldraw",
+        "name": "tldraw",
+        "position": 141,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "existing local roster prior fixed current ID/provider"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ChatGPT/Codexとtldraw.comの無限キャンバスで図解、スケッチ、注記、画面案を共同作成・編集。一般MCPガイドはファイル参照・新規作成、図形修正・コメント等を案内。",
+          "conditions": "対象ファイルのアクセス・編集権限前提。スケッチをもとにCodexがコードを書くこととtldraw単体の実行アプリ生成は別。掲載連携と直接カスタムMCPを区別、後者デスクトップは有料プラン必要との提供元説明。掲載料金・枠・権限実測なし。",
+          "data": "キャンバスや画像・コメント等を処理し得る。一般MCPと旧掲載サーバーURLは別導線。カードの規約・方針リンク取得不能、固有保持・共有・学習条件未確認。",
+          "aliases": "無限キャンバス図解 画面構成スケッチ 図形注釈 共同編集"
+        },
+        "en": {
+          "description": "Collaboratively creates and edits diagrams, sketches, annotations and screen concepts in tldraw.com's infinite canvas through ChatGPT/Codex. General MCP guidance lists reading/creating files, editing shapes and comments.",
+          "conditions": "Requires file access/edit rights. Codex writing code from a sketch differs from standalone tldraw generating a runnable app. Listing and direct custom MCP are distinct; provider says the latter desktop route requires a paid plan. Listing prices, limits and permissions unverified.",
+          "data": "May process canvas content, images and comments. General MCP and old listing server URLs differ. Listing terms/policy links could not be retrieved; specific retention, sharing and training conditions unverified.",
+          "aliases": "infinite canvas diagram screen sketch shape annotations collaborative editing"
+        },
+        "eo": {
+          "description": "Kunlabore kreas kaj redaktas diagramojn, skizojn, komentojn kaj ekranajn konceptojn en la senfina kanvaso de tldraw.com per ChatGPT/Codex. Ĝenerala MCP-gvidilo listigas legadon/kreadon de dosieroj, formredakton kaj komentojn.",
+          "conditions": "Postulas dosierajn alir/redaktrajtojn. Codex verkanta kodon el skizo diferencas de memstara tldraw-generado de rulebla aplikaĵo. Listigo kaj rekta propra MCP apartas; laŭ provizanto la labortabla rekta vojo postulas pagitan planon. Listigaj prezoj, limoj kaj permesoj nekontrolitaj.",
+          "data": "Povas prilabori kanvasenhavon, bildojn kaj komentojn. Ĝenerala MCP kaj malnovaj servilaj URL-oj de listigo diferencas. Kondiĉaj/politikaj ligiloj de listigo ne akiritaj; specifa konservado, kundivido kaj trejnkondiĉoj nekontrolitaj.",
+          "aliases": "senfina kanvaso diagramo ekranskizo formkomentoj kunlabora redaktado"
+        },
+        "fr": {
+          "description": "Crée et modifie en collaboration diagrammes, esquisses, annotations et maquettes d'écran sur le canevas infini tldraw.com via ChatGPT/Codex. Guide MCP général: lire/créer fichiers, modifier formes et commentaires.",
+          "conditions": "Droits d'accès/édition requis. Codex produisant du code depuis une esquisse diffère d'une application exécutable générée par tldraw seul. Intégration et MCP personnalisé direct distincts; selon fournisseur, voie directe desktop payante. Prix, limites et droits de la fiche non vérifiés.",
+          "data": "Peut traiter canevas, images et commentaires. URL serveur du MCP général et ancienne fiche différentes. Liens conditions/confidentialité de la fiche non récupérés; conservation, partage et entraînement spécifiques non vérifiés.",
+          "aliases": "diagramme canevas infini esquisse écran annotation formes édition collaborative"
+        },
+        "es": {
+          "description": "Crea y edita colaborativamente diagramas, bocetos, anotaciones y conceptos de pantallas en lienzo infinito tldraw.com mediante ChatGPT/Codex. Guía MCP general: leer/crear archivos, editar formas y comentarios.",
+          "conditions": "Requiere permisos de acceso/edición. Código de Codex desde boceto distinto de generar aplicación ejecutable por tldraw solo. Ficha y MCP personalizado directo distintos; proveedor indica que vía directa de escritorio requiere plan de pago. Precios, límites y permisos de ficha sin verificar.",
+          "data": "Puede procesar contenido del lienzo, imágenes y comentarios. URL de servidor MCP general y ficha anterior distintas. No se recuperaron enlaces a términos/política de ficha; retención, intercambio y entrenamiento específicos sin verificar.",
+          "aliases": "diagrama lienzo infinito boceto pantalla anotar formas edición colaborativa"
+        },
+        "de": {
+          "description": "Erstellt und bearbeitet gemeinsam Diagramme, Skizzen, Anmerkungen und Bildschirmkonzepte auf der unendlichen tldraw.com-Zeichenfläche via ChatGPT/Codex. Allgemeiner MCP-Leitfaden nennt Dateien lesen/erstellen, Formen bearbeiten und Kommentare.",
+          "conditions": "Dateizugriff/-bearbeitungsrechte vorausgesetzt. Codex-Code aus Skizze unterscheidet sich von eigenständiger lauffähiger App durch tldraw. Eintrag und direkter Custom MCP getrennt; laut Anbieter erfordert direkter Desktopweg Bezahlplan. Eintragspreise, Limits und Rechte ungeprüft.",
+          "data": "Kann Canvas-Inhalte, Bilder und Kommentare verarbeiten. Server-URLs allgemeiner MCP und alter Eintrag verschieden. Eintragsbedingungen/Datenschutzlinks nicht abrufbar; spezifische Speicherung, Weitergabe und Training ungeprüft.",
+          "aliases": "unendliches Canvas Diagramm Bildschirmskizze Formen annotieren kollaborative Bearbeitung"
+        },
+        "pt": {
+          "description": "Cria e edita em colaboração diagramas, esboços, anotações e conceitos de ecrãs no canvas infinito tldraw.com via ChatGPT/Codex. Guia MCP geral: ler/criar ficheiros, editar formas e comentários.",
+          "conditions": "Requer direitos de acesso/edição. Código Codex a partir de esboço distinto de aplicação executável pelo tldraw isolado. Ficha e MCP personalizado direto distintos; segundo fornecedor via direta desktop requer plano pago. Preços, limites e permissões da ficha não verificados.",
+          "data": "Pode processar canvas, imagens e comentários. URLs de servidor MCP geral e ficha antiga diferentes. Ligações de termos/política da ficha não obtidas; retenção, partilha e treino específicos não verificados.",
+          "aliases": "diagrama canvas infinito esboço ecrã anotar formas edição colaborativa"
+        },
+        "zh": {
+          "description": "通过 ChatGPT/Codex 在 tldraw.com 无限画布协作创建编辑图解、草图、注释及界面构想。一般 MCP 指南列出文件读取新建、图形修改和评论。",
+          "conditions": "须有文件访问和编辑权限。Codex 据草图写代码不同于 tldraw 单独生成可运行应用。上架集成与直接自定义 MCP 不同；提供商称后者桌面路径需付费套餐。页面价格、配额及权限未实测。",
+          "data": "可能处理画布资料、图片和评论。一般 MCP 与旧页面服务器 URL 路径不同。页面条款隐私链接未能获取；专属保留、共享、训练条件未核实。",
+          "aliases": "无限画布图解 界面草图 图形注释 协作编辑"
+        },
+        "ko": {
+          "description": "ChatGPT/Codex와 tldraw.com 무한 캔버스에서 도표, 스케치, 주석, 화면 구상안을 공동 생성·편집한다. 일반 MCP 안내는 파일 조회·생성, 도형 수정, 댓글 등을 명시한다.",
+          "conditions": "대상 파일 접근·편집 권한 전제. 스케치로 Codex가 코드를 작성하는 것과 tldraw 단독 실행 앱 생성은 다르다. 목록 연동과 직접 커스텀 MCP 구분, 제공사는 후자의 데스크톱 경로에 유료 플랜이 필요하다고 설명한다. 목록 가격·한도·권한 미실측.",
+          "data": "캔버스 자료, 이미지, 댓글을 처리할 수 있다. 일반 MCP와 예전 목록 서버 URL은 다른 경로다. 목록 약관·정책 링크 취득 불가, 고유 보존·공유·학습 조건 미확인.",
+          "aliases": "무한 캔버스 도표 화면 구성 스케치 도형 주석 공동 편집"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69bd90ac5acc8191ba9dcd990ef07b84": {
+      "observed_official_id": "plugin_asdk_app_69bd90ac5acc8191ba9dcd990ef07b84",
+      "name": "Coda",
+      "provider": "Superhuman Platform Inc.",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69bd90ac5acc8191ba9dcd990ef07b84",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_unlinked_rows_recheck_2425_2026-12-26.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/plugin_details/coda_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.1.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://help.coda.io/hc/en-us/articles/44722661982989-Connect-to-the-Coda-MCP",
+        "https://www.grammarly.com/privacy-policy",
+        "https://superhuman.com/legal/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-coda",
+        "name": "Coda",
+        "position": 142,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "existing local roster prior fixed current ID/provider"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Codaワークスペースの文書・表を参照し情報検索、プロジェクト管理、行の作成・更新、既存データ活用を支援。",
+          "conditions": "提供元一般MCPガイドは有料Doc Maker全機能、無料Doc Maker週30/月60回全機能試用、Editor同枠で読取のみ。ChatGPT等OAuth読書きスコープとロール制限は別、他クライアントの個別トークンと混同しない。組織権限、実際の契約・枠・動作未確認。",
+          "data": "提供元ガイドは関連会話・メモリ参照が初期オフと説明し、カード一般の共有可能性と区別。旧Grammarly方針はSuperhuman現行へ転送、旧Coda Docsを対象、法人管理下の入出力は一般個人方針の対象外。実際の保持・共有未確認。",
+          "aliases": "Coda文書検索 テーブル行更新 プロジェクト管理 文書データ照会"
+        },
+        "en": {
+          "description": "Reads Coda workspace documents and tables, searches information, supports project management, creates/updates rows and works with existing data.",
+          "conditions": "General provider MCP guide: paid Doc Makers full capabilities, free Doc Makers trial all capabilities up to 30/week and 60/month, Editors read-only at same quotas. ChatGPT OAuth read/write scopes do not override roles; other client personal tokens are distinct. Organization permissions, actual plan/quotas and behavior unverified.",
+          "data": "Provider guide says related conversation/memory reference is off by default, distinct from general listing sharing notice. Former Grammarly policy redirects to current Superhuman policy, covering former Coda Docs; enterprise-managed inputs/outputs excluded from general personal policy. Actual retention/sharing unverified.",
+          "aliases": "Coda document search update table rows project management query document data"
+        },
+        "eo": {
+          "description": "Legas dokumentojn kaj tabelojn de Coda-laborspaco, serĉas informojn, subtenas projektadministradon, kreas/ĝisdatigas vicojn kaj uzas ekzistantajn datumojn.",
+          "conditions": "Ĝenerala MCP-gvidilo: pagitaj Doc Maker kun plenaj funkcioj, senpagaj Doc Maker provas ĉiujn ĝis 30 semajne/60 monate, Editor nurlega kun samaj kvotoj. OAuth lego/skribo en ChatGPT ne nuligas rollimojn; personaj ĵetonoj de aliaj klientoj apartas. Organizaj permesoj, reala plano/kvotoj kaj funkciado nekontrolitaj.",
+          "data": "Gvidilo diras rilataj konversacio/memorreferencoj defaŭlte malŝaltitaj, aparte de ĝenerala kundivida avizo. Iama Grammarly-politiko alidirektas al aktuala Superhuman, kovranta iaman Coda Docs; entreprenadministrataj enigoj/eligoj ekskluditaj de ĝenerala persona politiko. Reala konservado/kundivido nekontrolitaj.",
+          "aliases": "serĉi Coda dokumentojn ĝisdatigi tabelvicojn projektadministrado konsulti dokumentdatumojn"
+        },
+        "fr": {
+          "description": "Lit documents et tableaux de l'espace Coda, recherche infos, aide à gérer projets, crée/met à jour des lignes et exploite données existantes.",
+          "conditions": "Guide MCP général: Doc Maker payant toutes fonctions, Doc Maker gratuit essai 30/semaine et 60/mois, Editor lecture seule aux mêmes quotas. Autorisation OAuth lecture/écriture ChatGPT ne dépasse pas les rôles; jetons personnels d'autres clients distincts. Droits d'organisation, contrat/quotas et fonctionnement réels non vérifiés.",
+          "data": "Le guide indique référence aux conversations/mémoire désactivée par défaut, distincte de l'avis général de partage. Ancienne politique Grammarly redirigée vers Superhuman couvrant anciens Coda Docs; entrées/sorties gérées par entreprise exclues de la politique personnelle générale. Conservation/partage réels non vérifiés.",
+          "aliases": "rechercher documents Coda modifier lignes tableau gestion projet interroger données document"
+        },
+        "es": {
+          "description": "Lee documentos y tablas del espacio Coda, busca información, ayuda a gestionar proyectos, crea/actualiza filas y utiliza datos existentes.",
+          "conditions": "Guía MCP general: Doc Maker pago todas las funciones, gratuito prueba 30/semana y 60/mes, Editor solo lectura con mismas cuotas. Permiso OAuth lectura/escritura ChatGPT no elimina límites de rol; tokens personales de otros clientes distintos. Permisos organizativos, contrato/cuotas y funcionamiento reales sin verificar.",
+          "data": "La guía indica referencia a conversaciones/memoria desactivada por defecto, distinta del aviso general de intercambio. Antigua política Grammarly redirige a Superhuman que cubre antiguos Coda Docs; entradas/resultados gestionados por empresas excluidos de política personal general. Retención/intercambio reales sin verificar.",
+          "aliases": "buscar documentos Coda actualizar filas tabla gestionar proyectos consultar datos documentos"
+        },
+        "de": {
+          "description": "Liest Dokumente und Tabellen im Coda-Arbeitsbereich, sucht Informationen, hilft Projektverwaltung, erstellt/aktualisiert Zeilen und nutzt vorhandene Daten.",
+          "conditions": "Allgemeiner MCP-Leitfaden: zahlende Doc Maker alle Funktionen, kostenlose Doc Maker Test aller Funktionen 30/Woche, 60/Monat, Editor nur lesend mit gleichen Limits. ChatGPT-OAuth Lesen/Schreiben hebt Rollenbeschränkungen nicht auf; persönliche Tokens anderer Clients separat. Organisationsrechte, tatsächlicher Vertrag/Kontingente und Funktion ungeprüft.",
+          "data": "Anbieterleitfaden nennt Bezug auf verwandte Gespräche/Memory standardmäßig aus, getrennt vom allgemeinen Weitergabehinweis. Alte Grammarly-Richtlinie leitet zu Superhuman weiter, umfasst frühere Coda Docs; unternehmensverwaltete Ein-/Ausgaben außerhalb allgemeiner persönlicher Richtlinie. Tatsächliche Speicherung/Weitergabe ungeprüft.",
+          "aliases": "Coda Dokumente suchen Tabellenzeilen aktualisieren Projektverwaltung Dokumentdaten abfragen"
+        },
+        "pt": {
+          "description": "Lê documentos e tabelas no espaço Coda, pesquisa informações, apoia gestão de projetos, cria/atualiza linhas e utiliza dados existentes.",
+          "conditions": "Guia MCP geral: Doc Maker pago todas as funções, gratuito teste 30/semana e 60/mês, Editor leitura apenas nas mesmas quotas. OAuth leitura/escrita ChatGPT não elimina limites de papel; tokens pessoais de outros clientes são distintos. Permissões organizacionais, contrato/quotas e funcionamento efetivos não verificados.",
+          "data": "Guia indica referência a conversas/memória desligada por predefinição, distinta do aviso geral de partilha. Antiga política Grammarly redireciona a Superhuman que abrange antigos Coda Docs; entradas/saídas geridas por empresas excluídas da política pessoal geral. Retenção/partilha efetivas não verificadas.",
+          "aliases": "pesquisar documentos Coda atualizar linhas tabela gestão projetos consultar dados documentos"
+        },
+        "zh": {
+          "description": "读取 Coda 工作区文档及表格、搜索信息、辅助项目管理、创建更新行、利用既有数据。",
+          "conditions": "一般 MCP 指南：付费 Doc Maker 全功能，免费 Doc Maker 每周30次每月60次全功能试用，Editor 同限额但只读。ChatGPT OAuth 读写范围不覆盖角色限制，其他客户端个人令牌不同。组织权限、实际合同配额和功能未核实。",
+          "data": "提供商指南称关联对话记忆引用默认关闭，与页面一般共享提示不同。旧 Grammarly 政策转到 Superhuman 当前政策，含旧 Coda Docs；企业管理输入输出不适用一般个人政策。实际保留共享未核实。",
+          "aliases": "Coda文档搜索 更新表格行 项目管理 查询文档数据"
+        },
+        "ko": {
+          "description": "Coda 작업 공간 문서·표를 조회해 정보 검색, 프로젝트 관리, 행 생성·갱신, 기존 데이터 활용을 지원한다.",
+          "conditions": "제공사 일반 MCP 안내는 유료 Doc Maker 전체 기능, 무료 Doc Maker 주 30회·월 60회 전체 기능 체험, Editor 동일 한도에서 읽기 전용을 설명한다. ChatGPT 등 OAuth 읽기·쓰기 범위와 역할 제한은 별개이며 다른 클라이언트 개인 토큰과 혼동하지 않는다. 조직 권한, 실제 계약·한도·동작 미확인.",
+          "data": "제공사 가이드는 관련 대화·메모리 참조가 기본 꺼짐이라고 설명하며 목록 일반 공유 안내와 구분한다. 이전 Grammarly 정책은 현행 Superhuman으로 연결되며 기존 Coda Docs 포함, 기업 관리 입력·출력은 일반 개인 정책 대상 외다. 실제 보존·공유 미확인.",
+          "aliases": "Coda 문서 검색 표 행 갱신 프로젝트 관리 문서 데이터 조회"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "名簿143行以降の単一現行固定ID・ローカル名簿候補。"
+}
