@@ -1,0 +1,565 @@
+{
+  "schema_version": 1,
+  "batch": 33,
+  "created_at_jst": "2026-12-28T05:40:00+09:00",
+  "research_parent": "e92c9d4b847c31d54fe4482113054e2a00e31737",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Source staging for current official fixed-ID observations associated with local/name-based historical roster candidates, without automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "現行の掲載ID別独立翻訳。旧画像IDとの同一性は未確定。既存本文確認を根拠とし、今回の本文再確認ではない。",
+    "Creative Claw声複製取消と削除・商用権、Picsart漫画編集性不明と共有素材、Everygen無制限条件・YouTube対象外、Pollo見積枠、Topview台本先提示・広告出稿別。Picsart/Everygen旧トレースは比較のみ。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a2528e2c49c8191a8015ba5475f177e": {
+      "observed_official_id": "plugin_asdk_app_6a2528e2c49c8191a8015ba5475f177e",
+      "name": "Creative Claw",
+      "provider": "Creative Claw",
+      "version": "5.8.13",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a2528e2c49c8191a8015ba5475f177e",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2196_2026-12-24.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/creative_claw_2026-11-14.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-11-14",
+          "version": "5.4.2",
+          "provider": "Creative Claw"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://creativeclaw.co/terms/",
+        "https://creativeclaw.co/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-creative-claw",
+        "name": "Creative Claw",
+        "position": 348,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "指示・写真・商品画像・台本・動画からモデル選択、映像画像生成加工、商品/UGC広告、同人物複数ショット、解説、音楽動画、参照広告再構成。60超言語/2000超声、音声設計、同意済み声複製、アバター口同期、歌/BGM/効果音、翻訳吹替・字幕・切抜・尺画角画風出演者変更。顔声・ブランド色書体ロゴ再利用。",
+          "conditions": "SNS投稿・ストック検索なし。Video Reviewは生成前設定確認、Auto即生成。一般規約Google OAuth、無料クレジット成果は個人評価のみ商用不可、購入後以前の無料成果も制限解除との説明。単価枠不明。",
+          "data": "専用方針普通素材と非公開声複製サンプル別、ElevenLabs/Cartesia等へ送付・同意範囲内別提供元コピー可能、認可ワークスペース利用者も利用。普通素材生成音声は共有URLの場合。元録音削除≠提供元複製削除・既出音声別。撤回・削除完了別。自社一般モデル学習なし、外部保持学習別。",
+          "aliases": "動画生成,画像編集,商品広告,キャラクター一貫性,吹替,字幕"
+        },
+        "en": {
+          "description": "Select models and generate/edit video/image materials from prompts, photos, product images, scripts and footage; product/UGC ads, recurring characters across shots, explainers, music videos, adapted reference ads. 60+ languages/2000+ voices, voice design, consensual cloning, avatars/lip sync, songs/BGM/SFX, dubbing/captions/clips/trim/reframe/restyle/cast changes. Reuse face/voice and brand colors/fonts/logos.",
+          "conditions": "No social posting or stock search. Video Review confirms settings before generation; Auto generates immediately. General terms Google OAuth; free-credit outputs personal evaluation only, noncommercial; purchase removes restriction for earlier free outputs too per terms. Rates/quotas unknown.",
+          "data": "Dedicated policy distinguishes ordinary media from private voice-clone samples, sent to ElevenLabs/Cartesia etc., possible copies at different providers under consent; authorized workspace users can use. Ordinary assets/generated audio may use shared URL. Deleting original recording not deletion of provider clone or prior audio; withdrawal/deletion completion distinct. No own general-model training; external retention/training separate.",
+          "aliases": "video generation,image editing,product ads,character consistency,dubbing,captions"
+        },
+        "eo": {
+          "description": "Elektu modelojn kaj generu/redaktu bildojn/videojn el instrukcioj, fotoj, produktoj, skriptoj kaj filmoj; produkt/UGC-reklamoj, samaj roluloj tra pafoj, klarigoj, muzikvideoj, adaptitaj reklamoj. 60+ lingvoj/2000+ voĉoj, voĉdezajno, konsenta klonado, avataroj/lipsinkronigo, kantoj/BGM/efektoj, dublado/subtitoloj/klipoj/tranĉo/rekadrigo/stilo/aktoro. Reuzu vizaĝon/voĉon kaj markkolorojn/tiparojn/logoojn.",
+          "conditions": "Neniu socireta afiŝo aŭ stokmaterialserĉo. Video Review konfirmas agordojn antaŭ generado; Auto tuj generas. Ĝenerala Google OAuth, senpag-kreditaj eligoj nur persona takso ne komerca; aĉeto laŭ kondiĉoj forigas limon ankaŭ por antaŭaj senpagaj eligoj. Tarifoj/kvotoj nekonataj.",
+          "data": "Speciala politiko distingas ordinarajn mediojn kaj privatajn voĉklonspecimenojn, senditajn al ElevenLabs/Cartesia ktp., eblaj kopioj laŭ konsento ĉe pluraj provizantoj; rajtigitaj laborspacanoj povas uzi. Ordinaraj materialoj/generita sono eble komuna URL. Forigo origina registrado ne forigas klonon ĉe provizanto aŭ antaŭan sonon; retiro/forigfino apartaj. Neniu propra ĝeneralmodela trejnado; ekstera konservado/trejnado aparte.",
+          "aliases": "videogenerado,bildredakto,produktreklamoj,rolula konsekvenco,dublado,subtitoloj"
+        },
+        "fr": {
+          "description": "Choisir modèles, générer/éditer vidéos/images à partir prompts/photos/produits/scripts/vidéos; pubs produit/UGC, personnages récurrents, explicatifs, clips musicaux, pubs adaptées. 60+ langues/2000+ voix, design voix, clonage consenti, avatars/lèvres, chansons/BGM/effets, doublage/sous-titres/clips/recadrage/style/acteurs. Réutiliser visage/voix et couleurs/polices/logo.",
+          "conditions": "Pas publication sociale ni recherche stock. Video Review valide paramètres avant génération; Auto immédiat. Conditions Google OAuth, sorties crédits gratuits évaluation personnelle non commerciale; achat retire restriction aussi pour anciennes sorties gratuites. Tarifs/quotas inconnus.",
+          "data": "Politique distingue médias ordinaires et échantillons clonage privés envoyés ElevenLabs/Cartesia etc., copies possibles chez autres sous consentement; membres autorisés espace peuvent utiliser. Matériaux/audio ordinaires URL partageable possible. Supprimer enregistrement original ne supprime pas clone fournisseur ni sons passés; retrait/achèvement suppression séparés. Pas entraînement modèle général propre; rétention/entraînement tiers distincts.",
+          "aliases": "génération vidéo,édition image,publicité produit,cohérence personnage,doublage,sous-titres"
+        },
+        "es": {
+          "description": "Elegir modelos y generar/editar vídeo/imagen de prompts/fotos/productos/guiones/vídeos; anuncios producto/UGC, personajes recurrentes, explicativos, musicales, anuncios adaptados. 60+ idiomas/2000+ voces, diseño voz, clonación consentida, avatares/labios, canciones/BGM/efectos, doblaje/subtítulos/recortes/reencuadre/estilo/reparto. Reusar cara/voz y colores/fuentes/logos marca.",
+          "conditions": "Sin publicar redes ni buscar stock. Video Review confirma ajustes antes de generar; Auto inmediato. Términos Google OAuth, créditos gratis solo evaluación personal no comercial; compra quita restricción también anteriores gratis. Tarifas/cotas desconocidas.",
+          "data": "Política distingue medios habituales y muestras privadas clonación enviadas ElevenLabs/Cartesia etc., posibles copias otros proveedores con consentimiento; miembros autorizados pueden usar. Material/audio común URL compartida posible. Borrar grabación original no borra clon ni audio previo; retiro y cierre borrado separados. Sin entrenamiento modelo general propio; retención/entrenamiento externo aparte.",
+          "aliases": "generar vídeos,editar imágenes,anuncios producto,coherencia personajes,doblaje,subtítulos"
+        },
+        "de": {
+          "description": "Modelle wählen, Video/Bild aus Prompts/Fotos/Produkten/Skripten/Clips erzeugen/bearbeiten; Produkt-/UGC-Werbung, wiederkehrende Figuren, Erklär-/Musikvideos, adaptierte Werbung. 60+ Sprachen/2000+ Stimmen, Stimmgestaltung, genehmigte Klone, Avatare/Lippensync, Songs/BGM/Effekte, Synchronisation/Untertitel/Clips/Schnitt/Bildausschnitt/Stil/Besetzung. Gesicht/Stimme/Markenfarben/Schrift/Logo wiederverwenden.",
+          "conditions": "Keine Socialposts/Stock-Suche. Video Review bestätigt vor Generierung Einstellungen; Auto sofort. Bedingungen Google OAuth, Gratiscredit-Ergebnisse nur persönliche nichtkommerzielle Bewertung; Kauf hebt Einschränkung auch früherer Gratisergebnisse auf. Preise/Quoten unbekannt.",
+          "data": "Richtlinie gewöhnliche Medien vs private Stimmklonproben an ElevenLabs/Cartesia etc., weitere Kopien innerhalb Einwilligung möglich; autorisierte Workspace-Nutzer können verwenden. Normales Material/Audio ggf. Freigabe-URL. Originallöschung nicht Anbieterklon-/Altlöschung; Widerruf/Löschabschluss getrennt. Kein eigenes allgemeines Modelltraining; externe Aufbewahrung/Training separat.",
+          "aliases": "Videogenerierung,Bildbearbeitung,Produktwerbung,Figurenkonsistenz,Synchronisation,Untertitel"
+        },
+        "pt": {
+          "description": "Escolher modelos e gerar/editar vídeo/imagem de prompts/fotos/produtos/roteiros/vídeos; anúncios produto/UGC, personagens recorrentes, explicativos, musicais e anúncios adaptados. 60+ idiomas/2000+ vozes, design voz, clonagem consentida, avatares/lábios, músicas/BGM/efeitos, dublagem/legendas/clipes/corte/reenquadrar/estilo/elenco. Reusar rosto/voz e cores/fontes/logos marca.",
+          "conditions": "Sem postar redes nem buscar stock. Video Review confirma ajustes antes de gerar; Auto imediato. Termos Google OAuth, créditos grátis só avaliação pessoal não comercial; compra remove restrição também anteriores grátis. Tarifas/cotas desconhecidas.",
+          "data": "Política distingue mídia comum e amostras privadas de clonagem enviadas ElevenLabs/Cartesia etc., cópias outras provedoras com consentimento; usuários autorizados do espaço podem usar. Material/áudio comum URL compartilhada possível. Apagar gravação original não apaga clone nem áudio anterior; retirada/ conclusão exclusão distintos. Sem treino modelo geral próprio; retenção/treino externo separados.",
+          "aliases": "geração vídeo,edição imagem,anúncios produto,consistência personagens,dublagem,legendas"
+        },
+        "zh": {
+          "description": "按提示照片商品图脚本视频选模型生成编辑图视频，商品UGC广告同人物多镜解说音乐视频参考广告改编。60多语言2000多声线、声音设计同意克隆、头像口型、歌曲BGM音效、翻译配音字幕剪辑裁切改画幅风格演员。面声及品牌颜色字体标志再用。",
+          "conditions": "不社媒发布或素材库搜索。Video Review生成前确认设置，Auto即时生成。通用Google OAuth，免费额度成果仅个人评估非商用，购买后旧免费成果也解除限制。单价额度未知。",
+          "data": "专用政策普通媒体与私密克隆样本不同，送ElevenLabs/Cartesia等，同意范围可复制至其他供应商，授权工作区成员也可用。普通素材生成音频可能共享URL。删原录音不等删供应商克隆或旧音频，撤回与删除完成不同。自家通用模型不训练，外部保留训练另计。",
+          "aliases": "视频生成,图片编辑,商品广告,角色一致性,配音,字幕"
+        },
+        "ko": {
+          "description": "지시·사진·상품 이미지·대본·영상 모델 선택 생성/편집, 상품/UGC 광고·동일 인물 다중 샷·설명·음악 영상·참고 광고 재구성. 60개 이상 언어/2000개 이상 음성, 음성 디자인·동의 복제·아바타 입 동기화·노래/BGM/효과음, 번역 더빙·자막·클립·트리밍·화각/화풍/출연자 변경. 얼굴·음성·브랜드 색·서체·로고 재사용.",
+          "conditions": "SNS 게시·스톡 검색 없음. Video Review 생성 전 설정 확인, Auto 즉시 생성. 일반 Google OAuth, 무료 크레딧 결과 개인 평가용 비상업, 구매 시 이전 무료 결과 제한도 해제 설명. 단가·한도 미확인.",
+          "data": "전용 정책 일반 미디어와 비공개 음성 복제 샘플 구분, ElevenLabs/Cartesia 등 전송, 동의 내 다른 제공사 복사 가능, 승인 워크스페이스 사용자도 사용. 일반 소재·생성 음성 공유 URL 가능. 원녹음 삭제는 제공사 복제·기존 음성 삭제 아님, 철회/삭제 완료 구분. 자체 일반 모델 학습 미사용, 외부 보관/학습 별도.",
+          "aliases": "영상 생성,이미지 편집,상품 광고,캐릭터 일관성,더빙,자막"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a18d4c190a0819186e6b129a09e931e": {
+      "observed_official_id": "plugin_asdk_app_6a18d4c190a0819186e6b129a09e931e",
+      "name": "Picsart",
+      "provider": "Picsart",
+      "version": "2.7.18",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a18d4c190a0819186e6b129a09e931e",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2196_2026-12-24.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/roster_audits/creative_B006_prior_body_evidence_crosswalk_2192_2026-12-24.json",
+          "scope": "prior_version_trace_reference_not_full_body",
+          "version": "2.7.6",
+          "trace_round": 916
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://picsart.com/terms-of-use/",
+        "https://picsart.com/privacy-policy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-picsart",
+        "name": "Picsart",
+        "position": 349,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "写真・映像・音声生成編集、録画・デザイン・アイデア短編動画、出力前確認、Picsart Drive素材閲覧整理。技能欄に漫画・キャラ・クリーチャー・短編ドラマ映画・吹替・切抜・動き付け等。",
+          "conditions": "生成アカウントサインイン・クレジット、Interactive/Read/Write。漫画編集性一貫性、価格モデル出力条件未確認。公開素材の他利用者許諾、商用タグ素材別。",
+          "data": "2023/11/16一般方針顔加工生成で顔形状解析、許可連絡先/第三者データ収集可能。一般規約共有素材公開・他利用者再利用時削除後残り得る。私的Driveと公開済素材別、連携固有保持AI処理先不明。",
+          "aliases": "画像編集,動画編集,漫画制作案,キャラクター制作,吹替,短編動画"
+        },
+        "en": {
+          "description": "Generate/edit photos, video and audio; turn recordings, designs and ideas into short videos, review before export, browse/organize Picsart Drive. Skills list comics, characters, creatures, short drama/film, dubbing, clips and animation.",
+          "conditions": "Generation requires sign-in and credits; Interactive/Read/Write. Comic editability/consistency, pricing, models and output conditions unknown. Public sharing grants rights to other users under terms; commercial-tagged assets separate.",
+          "data": "Nov 16 2023 general policy may analyze face geometry for image editing/generation and collect authorized contacts/third-party data. General terms shared materials public and may persist after deletion if reused. Private Drive vs shared assets distinct; connector-specific retention/AI processors unknown.",
+          "aliases": "image editing,video editing,comic creation ideas,character creation,dubbing,short videos"
+        },
+        "eo": {
+          "description": "Generu/redaktu fotojn, videojn kaj sonon; faru mallongajn videojn el registraĵoj, dezajnoj kaj ideoj, reviziu antaŭ eksporto, foliumu/ordigu Picsart Drive. Kapabloj listigas bildrakontojn, rolulojn, estaĵojn, mallongajn dramojn/filmojn, dubladon, klipojn kaj animadon.",
+          "conditions": "Generado bezonas ensaluton kaj kreditojn; Interactive/Read/Write. Bildrakonta redakteblo/konsekvenco, prezo, modeloj kaj eligo nekonataj. Publika kundivido donas rajtojn al aliaj laŭ kondiĉoj; komercetikeditaj materialoj aparte.",
+          "data": "Ĝenerala politiko 16 nov2023 eble analizas vizaĝformon por redakto/generado kaj kolektas rajtigitajn kontaktojn/triapartajn datumojn. Kondiĉoj dividitaj materialoj publikaj kaj eble restas post forigo se reuzataj. Privata Drive kontraŭ dividitaj materialoj apartaj; konektila konservado/AI-procesantoj nekonataj.",
+          "aliases": "bildredakto,videoredakto,bildrakontideoj,rolulkreado,dublado,mallongaj videoj"
+        },
+        "fr": {
+          "description": "Générer/éditer photo, vidéo et audio; transformer enregistrements/designs/idées en clips, revue avant export, parcourir/organiser Picsart Drive. Compétences BD, personnages, créatures, drames/courts films, doublage, extraits, animation.",
+          "conditions": "Génération compte/crédits; Interactive/Read/Write. Éditabilité/cohérence BD, prix, modèles, sorties inconnus. Partage public accorde droits aux autres selon conditions; assets marqués commerciaux distincts.",
+          "data": "Politique générale 16 nov2023 analyse géométrie visage possible édition/génération, collecte contacts autorisés/données tiers. Conditions médias partagés publics, peuvent persister après suppression si réutilisés. Drive privé distinct; rétention/IA connecteur inconnus.",
+          "aliases": "édition image,montage vidéo,idées BD,création personnage,doublage,vidéo courte"
+        },
+        "es": {
+          "description": "Generar/editar fotos, vídeo y audio; grabaciones/diseños/ideas a clips, revisar antes exportar, ver/organizar Picsart Drive. Habilidades cómics, personajes, criaturas, drama/cortos, doblaje, clips y animación.",
+          "conditions": "Generación cuenta/créditos; Interactive/Read/Write. Edición/coherencia cómic, precio, modelos y salida desconocidos. Compartir público concede derechos a otros según términos; materiales etiqueta comercial aparte.",
+          "data": "Política general 16 nov2023 puede analizar geometría cara para editar/generar y recoger contactos autorizados/datos terceros. Material compartido público puede persistir tras borrado si reutilizado. Drive privado distinto; retención/IA conexión desconocidos.",
+          "aliases": "editar imágenes,editar vídeo,ideas cómic,crear personajes,doblaje,vídeos cortos"
+        },
+        "de": {
+          "description": "Fotos/Videos/Audio generieren/bearbeiten, Aufnahmen/Designs/Ideen zu Kurzvideos, Prüfung vor Export, Picsart Drive ansehen/ordnen. Skills Comics, Figuren, Kreaturen, Kurzdrama/-film, Synchronisation, Clips, Animation.",
+          "conditions": "Generierung Login/Credits; Interactive/Read/Write. Comic-Editierbarkeit/Konsistenz, Preis, Modelle, Ausgabe unbekannt. Öffentliche Freigabe gewährt anderen Rechte laut Bedingungen; kommerziell markierte Assets separat.",
+          "data": "Allgemeine Richtlinie16.11.2023 ggf. Gesichtsgeometrieanalyse für Bearbeitung/Generierung und autorisierte Kontakte/Drittdaten. Geteiltes öffentlich, kann nach Löschen bei Wiederverwendung bleiben. Privates Drive separat; Connector-Aufbewahrung/KI-Verarbeiter unbekannt.",
+          "aliases": "Bildbearbeitung,Videobearbeitung,Comicideen,Figurenerstellung,Synchronisation,Kurzvideos"
+        },
+        "pt": {
+          "description": "Gerar/editar fotos, vídeo e áudio; gravações/designs/ideias em clipes, revisar antes exportar, ver/organizar Picsart Drive. Skills quadrinhos, personagens, criaturas, drama/curta, dublagem, clipes e animação.",
+          "conditions": "Geração login/créditos; Interactive/Read/Write. Editabilidade/coerência quadrinhos, preço, modelos e saída desconhecidos. Compartilhamento público concede direitos outros conforme termos; assets com etiqueta comercial separados.",
+          "data": "Política geral16 nov2023 pode analisar geometria facial para editar/gerar e coletar contatos autorizados/dados terceiros. Material compartilhado público pode permanecer após excluir se reutilizado. Drive privado distinto; retenção/IA conexão desconhecidos.",
+          "aliases": "editar imagem,editar vídeo,ideias quadrinhos,criar personagens,dublagem,vídeo curto"
+        },
+        "zh": {
+          "description": "图像视频音频生成编辑，录制设计想法成短视频，导出前审查，Picsart Drive素材查看整理。技能漫画角色生物短剧短片配音剪辑动画。",
+          "conditions": "生成需登录额度，Interactive/Read/Write。漫画可编辑一致性、价格模型输出未知。公开共享素材按条款给他人许可，商用标签另计。",
+          "data": "2023年11月16日通用政策编辑生成可分析脸形及收授权联系人第三方数据。共享素材公开，他人再用可能删除后仍在。私密Drive与共享区别；连接保留AI处理方未知。",
+          "aliases": "图片编辑,视频编辑,漫画创意,角色制作,配音,短视频"
+        },
+        "ko": {
+          "description": "사진·영상·음성 생성/편집, 녹화·디자인·아이디어 짧은 영상, 출력 전 검토, Picsart Drive 자료 조회·정리. 스킬 만화·캐릭터·크리처·단편 드라마/영화·더빙·클립·애니.",
+          "conditions": "생성 로그인·크레딧, Interactive/Read/Write. 만화 편집성/일관성·가격·모델·출력 미확인. 공개 공유 자료 타 사용자 이용 허락, 상업 태그 별도.",
+          "data": "2023/11/16 일반 정책 얼굴 편집/생성 얼굴 형태 분석 가능, 승인 연락처/제3자 데이터 수집 가능. 공유 자료 공개, 다른 사용자 재사용 시 삭제 후 남을 수 있음. 비공개 Drive와 공개 별개, 연결 고유 보관/AI 처리처 미확인.",
+          "aliases": "이미지 편집,영상 편집,만화 아이디어,캐릭터 제작,더빙,짧은 영상"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a7196b289e081919f53f36a387d971a": {
+      "observed_official_id": "plugin_asdk_app_6a7196b289e081919f53f36a387d971a",
+      "name": "Everygen",
+      "provider": "Viewmax LLC",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7196b289e081919f53f36a387d971a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2196_2026-12-24.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/roster_audits/creative_B006_prior_body_evidence_crosswalk_2192_2026-12-24.json",
+          "scope": "prior_version_trace_reference_not_full_body",
+          "version": "2.0.0",
+          "trace_round": 916
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://everygen.ai/terms",
+        "https://everygen.ai/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-everygen",
+        "name": "Everygen",
+        "position": 350,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "SNS映像・画像・ナレーション・台本・広告・字幕生成編集。個別素材または台本読み上げ画面字幕の完成短尺動画。",
+          "conditions": "カード価格枠不明。一般規約要約有料/クレジット、任意自動追加購入90日有効。「無制限」対象編集UTC月500、元20分以下・完成3分以下・超過クレジット。3日試用同時1編集各2出力等、生成枠有料開始後、終了前解約で自動課金回避。",
+          "data": "一般方針素材指示をAI委託、自社モデル学習なし、広告共有・顔声別方針。本体YouTube統計/承認投稿はMCP/API/他AIから不可との説明。メディア生成とYouTube管理別。",
+          "aliases": "短尺動画,台本動画化,ナレーション,字幕編集,SNS素材"
+        },
+        "en": {
+          "description": "Generate/edit social video, images, narration, scripts, ads and captions, as individual assets or finished short videos combining script, voice, scenes and captions.",
+          "conditions": "Listing price/limits unknown. General terms summary: paid plans/credits, optional auto top-up purchased credits valid 90d. Eligible unlimited editing 500 UTC calendar-month edits, source ≤20 min, output ≤3 min, overage credits. 3-day trial one simultaneous edit/2 outputs each etc.; generation credits after paid start, cancel before trial ends to avoid auto-charge.",
+          "data": "General policy assets/prompts to AI processors, no own model training, some ad sharing and separate face/voice terms. Product YouTube analytics/approved posting explicitly unavailable via MCP/API/other AI. Media generation separate from YouTube management.",
+          "aliases": "short video,script to video,narration,caption editing,social assets"
+        },
+        "eo": {
+          "description": "Generu/redaktu sociretan videon, bildojn, rakonton, skriptojn, reklamojn kaj subtitolojn, unuopaj materialoj aŭ finitaj mallongaj videoj kun skripto/voĉo/scenoj/subtitoloj.",
+          "conditions": "Lista prezo/limo nekonata. Ĝeneralaj kondiĉoj pagplanoj/kreditoj, laŭvola aŭtoplenigo aĉetkreditoj validas90t. Elektebla senlima redakto500 laŭ UTC kalendara monato, fonto≤20 min, eligo≤3 min, supero kreditoj. 3-taga provo unu samtempa redakto/2 eligoj ĉiu ktp.; generkreditoj post pagkomenco, nuligu antaŭ provfino por eviti aŭtoŝargon.",
+          "data": "Ĝenerala politiko materialoj/instrukcioj al AI-procesantoj, neniu propra modeltrejnado, iuj reklamkundividoj kaj apartaj vizaĝ/voĉkondiĉoj. Produkta YouTube-analizo/aprobita afiŝo eksplicite ne per MCP/API/alia AI. Mediogenerado aparta de YouTube-administrado.",
+          "aliases": "mallonga video,skripto al video,rakonto,subtitola redakto,socireta materialo"
+        },
+        "fr": {
+          "description": "Générer/éditer vidéos sociales, images, narrations, scripts, pubs, sous-titres, assets individuels ou clips complets script/voix/scènes/sous-titres.",
+          "conditions": "Prix/quotas fiche inconnus. Résumé conditions: payant/crédits, recharge auto optionnelle crédits achetés90j. Édition illimitée éligible500/mois UTC, source≤20min, résultat≤3min, dépassement crédits. Essai3j une édition simultanée/2 sorties chacune etc.; crédits génération après début payant, annuler avant fin essai évite débit.",
+          "data": "Politique générale assets/prompts aux IA, pas entraînement propre, partages pub et règles visage/voix distincts. Analyses/publication approuvée YouTube du produit indisponibles MCP/API/autre IA. Génération média distincte gestion YouTube.",
+          "aliases": "vidéo courte,script en vidéo,narration,édition sous-titres,assets sociaux"
+        },
+        "es": {
+          "description": "Generar/editar vídeo social, imágenes, narración, guiones, publicidad y subtítulos, materiales separados o clips completos guion/voz/escenas/subtítulos.",
+          "conditions": "Precio/cotas ficha desconocidos. Resumen términos planes pagos/créditos, recarga auto opcional créditos comprados90d. Edición ilimitada elegible500/mes calendario UTC, origen≤20min, salida≤3min, exceso créditos. Prueba3d una edición simultánea/2 salidas cada una; créditos generación tras pago, cancelar antes fin prueba evita cobro.",
+          "data": "Política material/prompts IA terceros, sin entrenamiento propio, publicidad y cara/voz aparte. Análisis/publicación aprobada YouTube producto no disponibles MCP/API/otras IA. Generar medios distinto gestionar YouTube.",
+          "aliases": "vídeo corto,guion a vídeo,narración,editar subtítulos,materiales redes"
+        },
+        "de": {
+          "description": "Socialvideos, Bilder, Sprechertext, Skripte, Werbung, Untertitel erzeugen/bearbeiten als Einzelmaterial oder fertige Kurzvideos aus Skript/Stimme/Szenen/Untertiteln.",
+          "conditions": "Eintragspreis/Limits unbekannt. Bedingungen-Zusammenfassung Bezahlpläne/Credits, optionale Autoaufladung Kaufcredits90T. Geeignete unbegrenzte Edits500/UTC-Kalendermonat, Quelle≤20min, Ausgabe≤3min, Mehrverbrauch Credits. Test3T ein gleichzeitiger Edit/je2 Ausgaben; Generierungscredits ab Bezahlbeginn, vor Testende kündigen vermeidet Belastung.",
+          "data": "Allgemeine Richtlinie Material/Prompts an KI-Verarbeiter, kein eigenes Modelltraining, Werbung/Gesicht/Stimme separat. Produkt-YouTube-Analyse/genehmigte Posts via MCP/API/andere KI ausdrücklich nicht verfügbar. Mediengenerierung getrennt YouTube-Verwaltung.",
+          "aliases": "Kurzvideo,Skript zu Video,Erzählstimme,Untertitelbearbeitung,Socialmaterial"
+        },
+        "pt": {
+          "description": "Gerar/editar vídeo redes, imagens, narração, roteiros, anúncios e legendas, materiais individuais ou vídeos curtos completos roteiro/voz/cenas/legendas.",
+          "conditions": "Preço/cotas ficha desconhecidos. Resumo termos planos pagos/créditos, recarga auto opcional créditos comprados90d. Edição ilimitada elegível500/mês calendário UTC, origem≤20min, saída≤3min, excedente créditos. Teste3d uma edição simultânea/2 saídas cada; créditos geração após início pago, cancelar antes fim teste evita cobrança.",
+          "data": "Política materiais/prompts a IA terceiros, sem treino próprio, anúncios e rosto/voz separados. Análise/postagem aprovada YouTube produto indisponíveis via MCP/API/outras IA. Gerar mídia distinto gerenciar YouTube.",
+          "aliases": "vídeo curto,roteiro para vídeo,narração,editar legendas,material redes"
+        },
+        "zh": {
+          "description": "生成编辑社媒视频图像旁白脚本广告字幕，可单素材或脚本语音场景字幕成片。",
+          "conditions": "目录价额度未知。通用条款摘要付费额度，可选自动补充购额90天。适用无限编辑UTC月500，源≤20分结果≤3分，超用额度。3天试用同时1编辑每2输出等，付费开始才生成额度，结束前取消避自动收费。",
+          "data": "通用政策素材提示送AI委托，自家模型不训练，部分广告共享及脸声另政。本体YouTube统计/批准发帖明确不从MCP/API/其他AI使用。媒体生成不同YouTube管理。",
+          "aliases": "短视频,脚本转视频,旁白,字幕编辑,社媒素材"
+        },
+        "ko": {
+          "description": "SNS 영상·이미지·내레이션·대본·광고·자막 생성/편집, 개별 소재 또는 대본/음성/장면/자막 완성 짧은 영상.",
+          "conditions": "목록 가격·한도 미확인. 일반 약관 요약 유료/크레딧, 선택 자동 충전 구매분90일. 대상 무제한 편집 UTC 월500, 원본≤20분·완성≤3분, 초과 크레딧. 3일 체험 동시1편집·각2출력 등, 생성 크레딧 유료 시작 후, 체험 종료 전 해지 자동과금 방지.",
+          "data": "일반 정책 소재·지시 AI 위탁, 자체 모델 학습 없음, 일부 광고 공유·얼굴/음성 별도. 본체 YouTube 통계/승인 게시 MCP/API/다른 AI로 불가 명시. 미디어 생성과 YouTube 관리 별개.",
+          "aliases": "짧은 영상,대본 영상화,내레이션,자막 편집,SNS 소재"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a851a2552d08191a3c1cbb2e04c49d5": {
+      "observed_official_id": "plugin_asdk_app_6a851a2552d08191a3c1cbb2e04c49d5",
+      "name": "Pollo AI",
+      "provider": "Pollo AI",
+      "version": "2.1.4",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a851a2552d08191a3c1cbb2e04c49d5?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_403_2026-12-12.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/pollo_ai_2026-11-14.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-11-14",
+          "version": "2.1.3",
+          "provider": "Pollo AI"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://pollo.ai/terms-and-conditions",
+        "https://pollo.ai/privacy-policy",
+        "https://pollo.ai/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-pollo-ai",
+        "name": "Pollo AI",
+        "position": 351,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "企画・商品リンク・台本素材から画像映像音声。Directorで順序・カット再生成・つなぎ・タイトル字幕音楽、MP4/MOV/WebM。広告短編、複数モデル、4K拡大・背景字幕除去・延長・再構図画風・100超言語口同期ローカライズ、人物商品場面画風再利用。",
+          "conditions": "Pollo AIアカウント接続、APIキー不要との説明。事前クレジット見積、最大12同時、100超モデル。契約価格枠・地域モデル上限不明。生成と広告配信別。",
+          "data": "Web/ChatGPT共有領域同期。一般方針モデル次第指示・添付画像動画画風を第三者AI送信。iOS写真処理と全連携削除保証別、固有保持学習メンバー権限未確認。",
+          "aliases": "動画生成,カット編集,画像生成,字幕追加,吹替,動画延長"
+        },
+        "en": {
+          "description": "Generate images, video and audio from ideas, product links, scripts and media. Director reorder/regenerate shots, transitions, titles/captions/music, MP4/MOV/WebM. Multiple models, ads/short films, 4K upscale, remove backgrounds/captions, extend/reframe/restyle, 100+ language lip-synced localization, reuse character/product/scene/style.",
+          "conditions": "Connect Pollo AI account, no API key described. Upfront credit estimates, up to 12 concurrent and 100+ models. Plan pricing/quotas, regions/model limits unknown. Creation not ad delivery.",
+          "data": "Shared workspace sync Web/ChatGPT. General policy may send prompt, attachments and style to third-party AI depending model. iOS photo processing not deletion guarantee for all integrations. Specific retention/training/member rights unknown.",
+          "aliases": "video generation,shot editing,image generation,add captions,dubbing,extend video"
+        },
+        "eo": {
+          "description": "Generu bildojn/videojn/sonon el ideoj, produktligiloj, skriptoj kaj medioj. Director reordigu/regeneru pafojn, transirojn, titolojn/subtitolojn/muzikon, MP4/MOV/WebM. Pluraj modeloj, reklamoj/kurtoj, 4K-plialtigo, forigu fonojn/subtitolojn, plilongigu/rekadrigu/stilŝanĝu, 100+ lingvoj lipsinkrona lokalizo, reuzu rolulo/produkto/sceno/stilo.",
+          "conditions": "Konektu Pollo AI-konton, neniu API-ŝlosilo laŭ listo. Antaŭaj kreditotaksoj, ĝis12 samtempe, 100+ modeloj. Planprezoj/kvotoj, regionoj/modelaj limoj nekonataj. Kreado ne reklamlivero.",
+          "data": "Komuna laborspaco sinkronigas Web/ChatGPT. Politiko povas sendi instrukcion, aldonaĵojn kaj stilon al triaparta AI laŭ modelo. iOS-fototraktado ne foriggarantio por ĉiuj konektoj. Specifa konservado/trejnado/membrorajtoj nekonataj.",
+          "aliases": "videogenerado,pafo-redakto,bildgenerado,aldoni subtitolojn,dublado,plilongigi videon"
+        },
+        "fr": {
+          "description": "Générer images/vidéo/audio depuis idées, liens produit, scripts et médias. Director réordonner/régénérer plans, transitions, titres/sous-titres/musique, MP4/MOV/WebM. Multiples modèles, pubs/courts, upscale4K, retirer fond/sous-titres, prolonger/recadrer/restyler, localisation lèvres100+ langues, réemploi personnage/produit/scène/style.",
+          "conditions": "Compte Pollo AI connecté, sans clé API selon fiche. Estimation crédits préalable, jusqu'à12 simultanés et100+ modèles. Prix/quotas forfait, régions/limites modèles inconnus. Création pas diffusion pubs.",
+          "data": "Espace partagé synchronisé Web/ChatGPT. Politique peut envoyer prompts, pièces, style aux IA tiers selon modèle. Traitement photo iOS pas garantie suppression globale. Rétention/entraînement/droits membres spécifiques inconnus.",
+          "aliases": "génération vidéo,montage plans,génération images,ajouter sous-titres,doublage,prolonger vidéo"
+        },
+        "es": {
+          "description": "Generar imágenes/vídeo/audio desde ideas, links producto, guiones y materiales. Director ordenar/regenerar tomas, transiciones, títulos/subtítulos/música, MP4/MOV/WebM. Modelos múltiples, anuncios/cortos, upscale4K, quitar fondo/subtítulos, ampliar/reencuadrar/estilo, localización labios100+ idiomas, reusar personaje/producto/escena/estilo.",
+          "conditions": "Cuenta Pollo AI conectada, sin API key según ficha. Estimaciones créditos previas, hasta12 simultáneos y100+ modelos. Precios/cotas, regiones/límites modelos desconocidos. Creación no difusión anuncios.",
+          "data": "Espacio compartido sync Web/ChatGPT. Política puede enviar prompts/adjuntos/estilo a IA terceros según modelo. Fotos iOS no garantía borrado todas conexiones. Retención/entrenamiento/derechos miembros desconocidos.",
+          "aliases": "generar vídeo,editar tomas,generar imágenes,añadir subtítulos,doblaje,extender vídeo"
+        },
+        "de": {
+          "description": "Bilder/Video/Audio aus Idee, Produktlink, Skript und Material erzeugen. Director Shots sortieren/regenerieren, Übergänge, Titel/Untertitel/Musik, MP4/MOV/WebM. Mehrere Modelle, Werbung/Kurzfilm, 4K-Upscale, Hintergrund/Untertitel entfernen, verlängern/neu rahmen/Stilwechsel, Lippensync-Lokalisierung100+ Sprachen, Figur/Produkt/Szene/Stil wiederverwenden.",
+          "conditions": "Pollo AI-Konto verbinden, kein API-Key laut Angaben. Credit-Vorschätzung, bis12 parallel, 100+ Modelle. Planpreise/Quoten, Regionen/Modelllimits unbekannt. Erstellung kein Werbeausspielen.",
+          "data": "Gemeinsamer Workspace Web/ChatGPT synchron. Richtlinie ggf. Prompt, Anhänge, Stil an Dritt-KI je Modell. iOS-Fotoverarbeitung keine Löschgarantie aller Integrationen. Spezifische Aufbewahrung/Training/Mitgliedsrechte unbekannt.",
+          "aliases": "Videogenerierung,Shotbearbeitung,Bildgenerierung,Untertitel hinzufügen,Synchronisation,Video verlängern"
+        },
+        "pt": {
+          "description": "Gerar imagem/vídeo/áudio de ideias, links produto, roteiros e mídias. Director ordenar/regenerar tomadas, transições, títulos/legendas/música, MP4/MOV/WebM. Modelos múltiplos, anúncios/curtas, upscale4K, remover fundo/legenda, estender/reenquadrar/estilo, localização labial100+ idiomas, reusar personagem/produto/cena/estilo.",
+          "conditions": "Conta Pollo AI conectada, sem chave API segundo ficha. Estimativa créditos prévia, até12 simultâneos e100+ modelos. Preços/cotas, regiões/limites modelos desconhecidos. Criação não veiculação.",
+          "data": "Espaço compartilhado sync Web/ChatGPT. Política pode enviar prompts/anexos/estilo a IA terceiros conforme modelo. Fotos iOS não garantia exclusão geral. Retenção/treino/direitos membros específicos desconhecidos.",
+          "aliases": "geração vídeo,editar tomadas,geração imagens,adicionar legendas,dublagem,estender vídeo"
+        },
+        "zh": {
+          "description": "从构想商品链接脚本素材生成图视频音频。Director重排重生成镜头转场标题字幕音乐，MP4/MOV/WebM，多模型广告短片，4K超分去背景字幕延长改画幅风格，100多语言口型本地化，人物商品场景风格再用。",
+          "conditions": "连接Pollo AI账户称无需API密钥。事前额度估计最多12并发100多模型，套餐价格额度地区模型上限未知。制作不同广告投放。",
+          "data": "Web/ChatGPT共享工作区同步。通用政策按模型可能传提示附件风格给第三方AI。iOS照片处理非所有集成删除保证。特定保留训练成员权限未知。",
+          "aliases": "视频生成,镜头编辑,图片生成,添加字幕,配音,视频延长"
+        },
+        "ko": {
+          "description": "기획·상품 링크·대본·소재 이미지 영상 음성 생성. Director 순서·컷 재생성·전환·제목/자막/음악, MP4/MOV/WebM. 다중 모델·광고 단편, 4K 확대·배경/자막 제거·연장·화각/화풍, 100개 이상 언어 입 동기화 현지화, 캐릭터/상품/장면/스타일 재사용.",
+          "conditions": "Pollo AI 계정 연결, API 키 불필요 설명. 사전 크레딧 추정, 최대12 동시·100개 이상 모델. 플랜 가격/한도·지역/모델 제한 미확인. 제작과 광고 집행 별개.",
+          "data": "Web/ChatGPT 공유 공간 동기화. 일반 정책 모델별 지시·첨부·스타일 제3자 AI 전송 가능. iOS 사진 처리를 모든 연동 삭제 보장으로 보지 않음. 고유 보관/학습/구성원 권한 미확인.",
+          "aliases": "영상 생성,컷 편집,이미지 생성,자막 추가,더빙,영상 연장"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a9fb9b1df58819183cf46812fc795df": {
+      "observed_official_id": "plugin_asdk_app_6a9fb9b1df58819183cf46812fc795df",
+      "name": "Topview",
+      "provider": "Topview AI",
+      "version": "1.1.8",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9fb9b1df58819183cf46812fc795df?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_860_2026-12-15.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15"
+        },
+        {
+          "path": "inventory/plugin_details/topview_2026-12-07.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-12-07",
+          "version": "1.1.1",
+          "provider": "Topview AI"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.topview.ai/terms",
+        "https://www.topview.ai/privacy-policy",
+        "https://www.topview.ai/plugin/chatgpt-plugin"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-topview",
+        "name": "Topview",
+        "position": 352,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "商品画像/ページ広告案・UGC動画・商品出品画像、台本から約10分動画、物語で揃えた登場人物短編、撮影構図/ホワイトボード、音声音楽効果音、販促資料調査。素材Board、長尺Canvas、ドラマ専用スタジオ。",
+          "conditions": "先に台本提示、素材利用権同意別。広告出稿記載なし。1.1.8（旧1.1.1）、具体機能差・クレジット単価枠未確認。",
+          "data": "一般方針生成媒体口座処理とカードの具体入力モデル処理保持別。成果Topview保存、個別保持未確認。",
+          "aliases": "商品広告動画,UGC動画,台本動画,物語短編,商品画像"
+        },
+        "en": {
+          "description": "Product image/page ad concepts, UGC-style videos and listing images; scripts to videos up to about 10 minutes, story shorts with consistent characters, shot composition/whiteboard, voice/music/SFX and promotion research. Board for assets, Canvas longer video, dedicated drama studio.",
+          "conditions": "Script presented first as described; material rights/consent separate. No ad placement described. 1.1.8 (was 1.1.1), exact feature changes, credit rates/quotas unknown.",
+          "data": "General policy generated media/account processing distinct from listing-specific input/model processing/retention. Outputs saved on Topview, precise retention unknown.",
+          "aliases": "product ad video,UGC video,script to video,short story film,product images"
+        },
+        "eo": {
+          "description": "Produktbild-/paĝreklamideoj, UGC-videoj kaj vendbildoj; skripto al video ĝis ĉirkaŭ10 min, rakontkurtoj kun konsekvencaj roluloj, pafo-kompono/blanktabulo, voĉo/muziko/efektoj kaj reklamesploro. Board por materialoj, Canvas longa video, drama studio.",
+          "conditions": "Skripto prezentata unue laŭ listo; materialrajtoj/konsento aparte. Neniu reklamlokigo priskribita. 1.1.8 (antaŭe1.1.1), precizaj funkciŝanĝoj, kredittarifoj/kvotoj nekonataj.",
+          "data": "Ĝenerala politiko generitaj medioj/konttraktado aparta de specifa enigo/modeltraktado/konservado. Eligoj konservataj en Topview, preciza konservado nekonata.",
+          "aliases": "produkta reklamvideo,UGC-video,skripto al video,rakontkurto,produktbildoj"
+        },
+        "fr": {
+          "description": "Concepts pubs depuis image/page produit, vidéos UGC et images listing; scripts vidéo jusqu'à env.10 min, histoires courtes personnages cohérents, composition/tableau blanc, voix/musique/effets, recherche promo. Board assets, Canvas vidéo longue, studio drama.",
+          "conditions": "Script présenté d'abord selon fiche; droits/consentement distincts. Pas diffusion pubs décrite. 1.1.8 (avant1.1.1), changements précis, tarifs crédits/quotas inconnus.",
+          "data": "Politique générale médias générés/compte distincte traitement entrée/modèles/rétention propre à fiche. Résultats sauvegardés Topview, rétention précise inconnue.",
+          "aliases": "vidéo pub produit,vidéo UGC,script en vidéo,court récit,images produit"
+        },
+        "es": {
+          "description": "Ideas anuncios desde imagen/página producto, vídeo UGC e imágenes venta; guion vídeo hasta aprox.10min, cortos historia personajes coherentes, composición/pizarra, voz/música/efectos, investigación promoción. Board materiales, Canvas largo, estudio drama.",
+          "conditions": "Guion primero según ficha; derechos/consentimiento aparte. Sin distribución anuncios descrita. 1.1.8 (antes1.1.1), cambios exactos, tarifas créditos/cuotas desconocidos.",
+          "data": "Política general medios generados/cuenta distinta procesamiento entrada/modelo/retención ficha. Resultados guardados Topview, retención precisa desconocida.",
+          "aliases": "vídeo anuncio producto,vídeo UGC,guion a vídeo,corto historia,imágenes producto"
+        },
+        "de": {
+          "description": "Werbeideen aus Produktbild/-seite, UGC-Videos und Listingbilder; Skripte zu Videos bis ca.10 Min., Storykurzfilm mit konsistenten Figuren, Bildkomposition/Whiteboard, Stimme/Musik/Effekte, Werberecherche. Board Material, Canvas Langvideo, Drama-Studio.",
+          "conditions": "Skript zuerst laut Eintrag, Materialrechte/Einwilligung separat. Keine Werbeplatzierung beschrieben. 1.1.8 (vorher1.1.1), genaue Funktionsänderungen, Credittarife/-quoten unbekannt.",
+          "data": "Allgemeine Richtlinie generierte Medien/Konto getrennt von Eintragsinput/Modellverarbeitung/Aufbewahrung. Ergebnisse auf Topview gespeichert, genaue Frist unbekannt.",
+          "aliases": "Produktwerbevideo,UGC-Video,Skript zu Video,Storykurzfilm,Produktbilder"
+        },
+        "pt": {
+          "description": "Ideias anúncios de imagem/página produto, vídeos UGC e imagens venda; roteiro vídeo até cerca10min, curtas história personagens consistentes, composição/quadro branco, voz/música/efeitos, pesquisa promoção. Board materiais, Canvas longo, estúdio drama.",
+          "conditions": "Roteiro primeiro segundo ficha; direitos/consentimento separados. Sem veiculação anúncios descrita. 1.1.8 (antes1.1.1), mudanças exatas, tarifas créditos/cotas desconhecidas.",
+          "data": "Política geral mídias geradas/conta distinta processamento entrada/modelo/retenção ficha. Resultados salvos Topview, prazo preciso desconhecido.",
+          "aliases": "vídeo anúncio produto,vídeo UGC,roteiro para vídeo,curta história,imagens produto"
+        },
+        "zh": {
+          "description": "商品图页面广告构想UGC视频商品图，脚本约10分钟视频，故事人物一致短片，拍摄构图白板、语音音乐音效推广研究。Board素材Canvas长视频专用短剧工作室。",
+          "conditions": "称先展示脚本，素材权同意另计。未述广告投放。1.1.8（旧1.1.1），功能差异额度单价上限未知。",
+          "data": "通用生成媒体账户处理与目录具体输入模型保留不同。成果存Topview，具体保留未知。",
+          "aliases": "商品广告视频,UGC视频,脚本转视频,故事短片,商品图"
+        },
+        "ko": {
+          "description": "상품 이미지/페이지 광고안·UGC풍 영상·판매 이미지, 대본 약10분 영상, 이야기 인물 일관 단편, 촬영 구도/화이트보드, 음성·음악·효과음, 홍보 조사. 소재 Board, 장편 Canvas, 드라마 전용 스튜디오.",
+          "conditions": "대본 먼저 표시 안내, 소재 권리·동의 별도. 광고 집행 미기재. 1.1.8(이전1.1.1), 구체 기능 차이·크레딧 단가·한도 미확인.",
+          "data": "일반 정책 생성 미디어/계정 처리와 목록 입력/모델 처리/보관 별개. 결과 Topview 저장, 구체 보관 미확인.",
+          "aliases": "상품 광고 영상,UGC 영상,대본 영상화,이야기 단편,상품 이미지"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "Continue local/name historical candidates with single current fixed-ID evidence; no website mapping until identity and scale design are resolved."
+}
