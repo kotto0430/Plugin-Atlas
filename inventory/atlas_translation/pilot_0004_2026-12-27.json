@@ -1,0 +1,496 @@
+{
+  "schema_version": 1,
+  "batch": 4,
+  "created_at_jst": "2026-12-27T20:50:00+09:00",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "research_parent": "524a680abfc86a0cec4ad916d5a1fd34edb173f5",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "固定ID一致5行の本文と個別詳細を照合。Canvaの版更新17.0.8を採用、17.0.4を過去資料として維持。Ads Managerの0.1.43と旧0.1.42を区別。",
+    "CanvaのMagic Layers、文字編集・レイヤー化を検索語にするが、吹き出しのセリフだけ編集できるとは確認していない。広告の公開・課金やClay/Close実送信を肯定用途語に含めない。ClickHouseは読取SQLと診断のみで復旧・支払を含めない。",
+    "実動作・ネイティブ校正未検証。全文転載なし。"
+  ],
+  "counts": {
+    "roster_ids_exact_source_aligned": 5,
+    "localized_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_connector_68df33b1a2d081918778431a9cfca8ba": {
+      "roster_id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+      "name": "Canva",
+      "provider": "Canva Pty Ltd.",
+      "version": "17.0.8",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2193_2026-12-24.json",
+          "index": 0,
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/canva_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1930_2026-12-23.json",
+          "index": 2,
+          "checked_on": "2026-12-23",
+          "scope": "旧版17.0.4"
+        }
+      ],
+      "provider_sources": [
+        "https://www.canva.com/policies/terms-of-use/",
+        "https://www.canva.com/policies/privacy-policy/",
+        "https://www.canva.com/help/connect-chatgpt-to-canva/"
+      ],
+      "existing_ui_guide": "legacyLocalized.Canva",
+      "locales": {
+        "ja": {
+          "description": "企画・文書・PDF・写真等から編集可能なプレゼン、SNS投稿、広告、動画、Webページ、履歴書、資料、招待状を作成。Magic Layersで平面画像を文字・物体・背景のレイヤーに分ける案内、画像生成・再スタイル化・背景除去、要素選択/配置/サイズ/文言/書式編集、ブランドキット作成・整合性検査、可読性・アクセシビリティ助言、SNS別サイズ・シリーズ、動画サムネイル、表データの一括デザインを説明。",
+          "conditions": "Canvaアカウント接続が必要。提供元案内はFree/Education含むアカウント、組織の管理者許可・ブランドテンプレートのプラン差に言及。Bulk Createは対象Enterprise。生成とMagic LayersにはCanva AIクレジットを使用し、消費量・地域・契約別上限は不明。作成、エディター仕上げ、書出し、外部投稿は別。このIDで17.0.4から17.0.8へ更新確認。",
+          "data": "成果はCanvaアカウントに保存され、添付・表・ブランド素材を持ち込める。一般規約は連携間の許可情報の送受信、AI学習設定・国外処理に言及。個別の転送内容・保持期間・公開権限は未確認。",
+          "aliases": "プレゼン作成 SNSデザイン ポスター 画像生成 画像レイヤー分離 背景除去 文字編集 ブランドキット サムネイル 一括デザイン"
+        },
+        "en": {
+          "description": "Creates editable presentations, social posts, ads, videos, web pages, résumés, documents and invitations from ideas, documents, PDFs and photos. Describes Magic Layers separating flat images into text/object/background layers; image generation, restyling, background removal, element layout/resizing/text/format editing, brand kits and consistency review, readability/accessibility advice, social variants, thumbnails and bulk designs from tables.",
+          "conditions": "Requires a Canva account. Provider guidance includes Free/Education accounts, admin permissions and plan-dependent brand templates. Bulk Create requires eligible Enterprise. Generation and Magic Layers use Canva AI credits; consumption, regions and plan limits unknown. Creation, editor finishing, export and external posting differ. Same ID observed updating 17.0.4 to 17.0.8.",
+          "data": "Outputs saved to Canva account; attachments, tables and brand assets may be imported. General policies discuss exchange of authorized information, AI training settings and overseas processing. Specific transfers, retention and publication access unverified.",
+          "aliases": "presentation design social graphics poster image generation image layer separation background removal text editing brand kit thumbnails bulk design"
+        },
+        "eo": {
+          "description": "Kreas redakteblajn prezentojn, sociajn afiŝojn, reklamojn, filmetojn, retpaĝojn, vivresumojn, dokumentojn kaj invitojn el ideoj, dokumentoj, PDF-oj kaj fotoj. Priskribas Magic Layers disigantan platajn bildojn en tekstajn, objektajn kaj fonajn tavolojn; bildgeneradon, restiligadon, fonforigon, aranĝon/grandigon/tekston/formaton, markilaron kaj konformkontrolon, konsilojn pri legebleco kaj alirebleco, variaĵojn por sociaj retoj, bildetojn kaj amasajn desegnaĵojn el tabeloj.",
+          "conditions": "Necesas Canva-konto. Gvidilo inkluzivas Free/Education, administrajn permesojn kaj laŭplanajn markŝablonojn. Bulk Create bezonas elekteblan Enterprise. Generado kaj Magic Layers uzas Canva AI-kreditojn; konsumo, regionoj kaj planlimoj nekonataj. Kreado, finredaktado, eksportado kaj ekstera publikigo estas apartaj. Sama ID ĝisdatigita de 17.0.4 al 17.0.8.",
+          "data": "Rezultoj konservataj en Canva-konto; aldonaĵoj, tabeloj kaj markmaterialoj importeblaj. Ĝeneralaj politikoj mencias interŝanĝon de rajtigitaj informoj, AI-trejnagordojn kaj eksterlandan prilaboradon. Specifaj transigoj, reteno kaj publikigrajtoj nekontrolitaj.",
+          "aliases": "prezentodezajno sociaj afiŝoj afiŝo bildgenerado disigi bildtavolojn fonforigo tekstredaktado markilaro bildetoj amasa desegnado"
+        },
+        "fr": {
+          "description": "Crée présentations modifiables, publications sociales, publicités, vidéos, pages Web, CV, documents et invitations depuis idées, documents, PDF et photos. Magic Layers sépare images planes en calques texte/objet/fond ; génération, changement de style, suppression du fond, position/taille/texte/format, kit de marque et contrôle de cohérence, lisibilité/accessibilité, variantes sociales, miniatures et création en masse depuis tableaux.",
+          "conditions": "Compte Canva requis. Guide inclut Free/Education, permissions admin et modèles de marque selon forfait. Bulk Create nécessite Enterprise éligible. Génération et Magic Layers utilisent des crédits IA Canva ; consommation, régions et limites inconnues. Création, finition dans l'éditeur, export et publication externe distincts. Même ID : 17.0.4 à 17.0.8.",
+          "data": "Résultats enregistrés dans Canva ; pièces jointes, tableaux et ressources de marque importables. Politiques générales : échange d'informations autorisées, réglages d'entraînement IA et traitement à l'étranger. Transferts, conservation et droits de publication précis non vérifiés.",
+          "aliases": "présentation design réseaux sociaux affiche génération image séparation calques suppression arrière-plan édition texte kit de marque miniature création en masse"
+        },
+        "es": {
+          "description": "Crea presentaciones editables, publicaciones sociales, anuncios, vídeos, páginas Web, currículos, documentos e invitaciones a partir de ideas, documentos, PDF y fotos. Magic Layers separa imágenes planas en capas de texto/objetos/fondo; generación, cambio de estilo, quitar fondo, posición/tamaño/texto/formato, kit de marca y coherencia, legibilidad/accesibilidad, variantes sociales, miniaturas y diseño masivo desde tablas.",
+          "conditions": "Requiere cuenta Canva. Guía incluye Free/Education, autorización administrativa y plantillas de marca según plan. Bulk Create exige Enterprise apto. Generación y Magic Layers consumen créditos IA Canva; consumo, regiones y límites desconocidos. Crear, terminar en editor, exportar y publicar externamente son distintos. Mismo ID actualizado 17.0.4 a 17.0.8.",
+          "data": "Resultados guardados en Canva; permite importar adjuntos, tablas y activos de marca. Políticas generales describen intercambio autorizado, ajustes de entrenamiento IA y procesamiento fuera del país. Transferencia, conservación y permisos de publicación concretos sin verificar.",
+          "aliases": "presentación diseño redes sociales cartel generar imágenes separar capas quitar fondo editar texto kit de marca miniaturas diseño masivo"
+        },
+        "de": {
+          "description": "Erstellt bearbeitbare Präsentationen, Social-Media-Posts, Anzeigen, Videos, Webseiten, Lebensläufe, Dokumente und Einladungen aus Ideen, Dokumenten, PDFs und Fotos. Magic Layers trennt flache Bilder in Text-/Objekt-/Hintergrundebenen; Bilderzeugung, Umgestaltung, Hintergrundentfernung, Layout/Größe/Text/Format, Brand Kit und Konsistenzprüfung, Lesbarkeit/Barrierefreiheit, Social-Varianten, Vorschaubilder und Massendesigns aus Tabellen beschrieben.",
+          "conditions": "Canva-Konto nötig. Anbieter nennt Free/Education, Admin-Freigabe und tarifabhängige Markenvorlagen. Bulk Create erfordert berechtigtes Enterprise. Generierung und Magic Layers verbrauchen Canva-KI-Credits; Verbrauch, Regionen und Tariflimits unbekannt. Erstellung, Editor-Fertigstellung, Export und externe Veröffentlichung getrennt. Gleiche ID von 17.0.4 auf 17.0.8 aktualisiert.",
+          "data": "Ergebnisse im Canva-Konto gespeichert; Anhänge, Tabellen, Markenmaterial importierbar. Allgemeine Richtlinien nennen autorisierten Informationsaustausch, KI-Trainingseinstellungen und Auslandsverarbeitung. Konkrete Transfers, Aufbewahrung und Veröffentlichungsrechte ungeprüft.",
+          "aliases": "Präsentation Social-Media-Design Poster Bilder erstellen Bildebenen trennen Hintergrund entfernen Textbearbeitung Brand Kit Vorschaubild Massendesign"
+        },
+        "pt": {
+          "description": "Cria apresentações editáveis, publicações sociais, anúncios, vídeos, páginas Web, currículos, documentos e convites a partir de ideias, documentos, PDF e fotos. Magic Layers separa imagens planas em camadas de texto/objeto/fundo; geração, mudança de estilo, remoção de fundo, posição/tamanho/texto/formato, kit de marca e consistência, legibilidade/acessibilidade, variantes sociais, miniaturas e design em massa a partir de tabelas.",
+          "conditions": "Conta Canva necessária. Guia inclui Free/Education, autorização administrativa e modelos de marca conforme plano. Bulk Create exige Enterprise elegível. Geração e Magic Layers usam créditos IA Canva; consumo, regiões e limites desconhecidos. Criação, acabamento no editor, exportação e publicação externa distintos. Mesmo ID atualizado 17.0.4 para 17.0.8.",
+          "data": "Resultados guardados no Canva; anexos, tabelas e ativos de marca importáveis. Políticas gerais tratam troca de informação autorizada, definições de treino IA e processamento internacional. Transferências, retenção e acesso de publicação específicos não verificados.",
+          "aliases": "apresentação design redes sociais cartaz gerar imagem separar camadas remover fundo editar texto kit de marca miniatura criação em massa"
+        },
+        "zh": {
+          "description": "由创意、文档、PDF 和照片制作可编辑演示文稿、社媒帖子、广告、视频、网页、简历、资料及邀请函。说明 Magic Layers 可将平面图像拆为文字、物体和背景图层；图像生成、风格修改、去背景、元素布局/尺寸/文字/格式编辑、品牌套件与一致性检查、可读性及无障碍建议、社媒尺寸变体、缩略图、基于表格的批量设计。",
+          "conditions": "需连接 Canva 账户。提供方指南包括 Free/Education、管理员授权和品牌模板套餐差异。Bulk Create 需适用 Enterprise。生成及 Magic Layers 使用 Canva AI 额度；消耗量、地区、套餐限额未核实。创作、编辑器精修、导出与外部发布不同。同 ID 由17.0.4更新至17.0.8。",
+          "data": "成果保存至 Canva 账户，可导入附件、表格和品牌素材。通用政策提及授权信息交换、AI 训练设置和境外处理。具体传输、保留期限和发布权限未核实。",
+          "aliases": "演示文稿 社媒设计 海报 图像生成 图层拆分 去背景 文字编辑 品牌套件 缩略图 批量设计"
+        },
+        "ko": {
+          "description": "기획·문서·PDF·사진으로 편집 가능한 프레젠테이션, SNS 게시물, 광고, 영상, 웹페이지, 이력서, 자료, 초대장을 만든다. Magic Layers로 평면 이미지를 문자·물체·배경 레이어로 분리, 이미지 생성·스타일 변경·배경 제거, 요소 배치·크기·문구·형식 수정, 브랜드 키트·일관성 점검, 가독성·접근성 조언, SNS별 변형, 썸네일, 표 기반 대량 디자인을 설명한다.",
+          "conditions": "Canva 계정 연결 필요. 제공사 안내는 Free/Education, 관리자 권한 및 브랜드 템플릿 요금제 차이를 언급한다. Bulk Create는 해당 Enterprise. 생성과 Magic Layers는 Canva AI 크레딧을 쓰며 소비량·지역·요금제 한도는 미확인. 제작·편집기 마무리·내보내기·외부 게시 별개. 동일 ID 17.0.4→17.0.8 확인.",
+          "data": "결과는 Canva 계정에 저장되고 첨부·표·브랜드 자료를 가져올 수 있다. 일반 정책은 승인 정보 교환, AI 학습 설정, 국외 처리를 설명한다. 개별 전송·보존·공개 권한 미확인.",
+          "aliases": "프레젠테이션 SNS 디자인 포스터 이미지 생성 레이어 분리 배경 제거 문자 편집 브랜드 키트 썸네일 대량 디자인"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_connector_1p_2eb0f69766cc81919c6912b2a2e0755a": {
+      "roster_id": "plugin_connector_1p_2eb0f69766cc81919c6912b2a2e0755a",
+      "name": "ChatGPT Ads Manager",
+      "provider": "OpenAI",
+      "version": "0.1.43",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_2eb0f69766cc81919c6912b2a2e0755a?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1931_2026-12-23.json",
+          "index": 0,
+          "checked_on": "2026-12-23"
+        },
+        {
+          "path": "inventory/plugin_details/chatgpt-ads-manager_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        }
+      ],
+      "provider_sources": [
+        "https://help.openai.com/en/articles/20001558-using-the-ads-manager-plugin-in-chatgpt-and-codex",
+        "https://help.openai.com/en/articles/20001216-billing-payment"
+      ],
+      "existing_ui_guide": "additionalLocalized.ChatGPT Ads Manager",
+      "locales": {
+        "ja": {
+          "description": "広告アカウント、キャンペーン、広告グループ、広告の検索・管理、成果・コンバージョン・変更履歴分析、画像素材アップロード、利用可能なセルフサービス設定を案内。",
+          "conditions": "対象アカウント・権限・提供条件に依存。定期レビューは提案のみ、草稿/プレビュー、素材アップロード、公開・配信は別操作。変更には差分確認と別途承認。広告請求ガイドのインプレッション等の購入方式は配信費用で掲載料金ではない。最低予算、料金・地域・上限未確認。0.1.42→0.1.43を確認。",
+          "data": "広告アカウント、成果、変更履歴、設定、制作素材を扱い得る。ログ・素材の送信、保持、第三者共有は未検証。",
+          "aliases": "広告成果分析 コンバージョン分析 キャンペーン管理 広告グループ 変更履歴 画像素材アップロード 広告アカウント"
+        },
+        "en": {
+          "description": "Describes searching and managing ad accounts, campaigns, ad groups and ads, analyzing performance, conversions and change history, uploading image assets and eligible self-service setup.",
+          "conditions": "Depends on account, permissions and availability. Periodic review is suggestions only; draft/preview, asset upload, publication and delivery differ. Changes require reviewing differences and separate approval. Billing guide's impression and other buying modes concern ad spend, not listing fees. Minimum budget, pricing, regions and limits unverified. Observed 0.1.42→0.1.43.",
+          "data": "May handle ad accounts, performance, change history, settings and creative assets. Actual transfer, retention and third-party sharing of logs/assets unverified.",
+          "aliases": "ad performance analysis conversion analytics campaign management ad groups change history image asset upload ad account"
+        },
+        "eo": {
+          "description": "Priskribas serĉadon kaj administradon de reklamkontoj, kampanjoj, reklamgrupoj kaj reklamoj, analizon de rendimento, konvertiĝoj kaj ŝanĝhistorio, alŝuton de bildmaterialoj kaj elekteblan memservan agordon.",
+          "conditions": "Dependas de konto, permesoj kaj havebleco. Perioda revizio nur sugestas; malneto/antaŭvido, alŝuto, publikigo kaj liverado estas apartaj. Ŝanĝoj postulas revizion de diferencoj kaj apartan aprobon. Aĉetmanieroj laŭ impresoj ktp en la fakturgvidilo rilatas al reklamspezo, ne listiga kotizo. Minimuma buĝeto, prezoj, regionoj kaj limoj nekontrolitaj. Observita 0.1.42→0.1.43.",
+          "data": "Povas trakti reklamkontojn, rendimenton, ŝanĝhistorion, agordojn kaj kreajn materialojn. Efektiva transigo, konservado kaj kundivido de protokoloj/materialoj kun triaj partioj nekontrolitaj.",
+          "aliases": "reklamrendimento konvertiĝa analizo kampanja administrado reklamgrupoj ŝanĝhistorio alŝuti bildmaterialojn reklamkonto"
+        },
+        "fr": {
+          "description": "Décrit recherche et gestion de comptes publicitaires, campagnes, groupes et annonces, analyse des résultats, conversions et historique des changements, téléversement d'images et configuration libre-service si éligible.",
+          "conditions": "Selon compte, droits et disponibilité. Revue périodique : suggestions seules ; brouillon/aperçu, ajout de ressources, publication et diffusion distincts. Modifications nécessitent examen des écarts et approbation séparée. Modes d'achat par impressions etc. du guide de facturation concernent la dépense publicitaire, pas le prix de la fiche. Budget minimal, prix, régions et limites non vérifiés. 0.1.42→0.1.43 observé.",
+          "data": "Peut traiter comptes, résultats, historique, paramètres et ressources publicitaires. Transfert, conservation et partage tiers des journaux/ressources non vérifiés.",
+          "aliases": "analyse performance publicitaire conversions gestion campagne groupes annonces historique changements téléverser images compte publicitaire"
+        },
+        "es": {
+          "description": "Describe búsqueda y gestión de cuentas publicitarias, campañas, grupos y anuncios, análisis de rendimiento, conversiones e historial de cambios, carga de imágenes y configuración de autoservicio si procede.",
+          "conditions": "Depende de cuenta, permisos y disponibilidad. Revisión periódica solo sugiere; borrador/vista previa, cargar materiales, publicar y difundir son distintos. Cambios requieren revisar diferencias y aprobación separada. Modos de compra por impresiones etc. del guía de facturación son gasto publicitario, no precio de la ficha. Presupuesto mínimo, precios, regiones y límites sin verificar. Observado 0.1.42→0.1.43.",
+          "data": "Puede tratar cuentas, rendimiento, historial, configuración y materiales creativos. Transferencia, retención e intercambio con terceros de registros/materiales sin verificar.",
+          "aliases": "análisis rendimiento anuncios conversiones gestionar campañas grupos anuncios historial cambios cargar imágenes cuenta publicitaria"
+        },
+        "de": {
+          "description": "Beschreibt Suche und Verwaltung von Werbekonten, Kampagnen, Anzeigengruppen und Anzeigen, Analyse von Leistung, Conversions und Änderungshistorie, Bildmaterial-Upload und Self-Service-Einstellung bei Eignung.",
+          "conditions": "Abhängig von Konto, Rechten und Verfügbarkeit. Regelmäßige Prüfung liefert nur Vorschläge; Entwurf/Vorschau, Material-Upload, Veröffentlichung und Auslieferung sind getrennt. Änderungen benötigen Differenzprüfung und separate Genehmigung. Kaufarten nach Impressionen usw. im Abrechnungsleitfaden betreffen Werbeausgaben, nicht Eintragspreis. Mindestbudget, Preise, Regionen, Limits ungeprüft. 0.1.42→0.1.43 beobachtet.",
+          "data": "Kann Werbekonten, Leistung, Änderungshistorie, Einstellungen und Kreativmaterial behandeln. Tatsächliche Übertragung, Speicherung und Weitergabe an Dritte von Logs/Materialien ungeprüft.",
+          "aliases": "Anzeigenleistung Conversion-Analyse Kampagnenverwaltung Anzeigengruppen Änderungshistorie Bildmaterial hochladen Werbekonto"
+        },
+        "pt": {
+          "description": "Descreve pesquisa e gestão de contas publicitárias, campanhas, grupos e anúncios, análise de desempenho, conversões e histórico de alterações, envio de imagens e configuração self-service quando elegível.",
+          "conditions": "Depende da conta, permissões e disponibilidade. Revisão periódica apenas sugere; rascunho/prévia, envio de materiais, publicação e difusão distintos. Alterações exigem rever diferenças e aprovação separada. Modos de compra por impressões etc. do guia de faturação são despesa publicitária, não preço da ficha. Orçamento mínimo, preços, regiões e limites não verificados. Observado 0.1.42→0.1.43.",
+          "data": "Pode tratar contas, desempenho, histórico, configurações e materiais criativos. Transferência, retenção e partilha com terceiros de registos/materiais não verificadas.",
+          "aliases": "análise desempenho anúncios conversões gerir campanhas grupos anúncios histórico alterações enviar imagens conta publicitária"
+        },
+        "zh": {
+          "description": "说明搜索和管理广告账户、广告系列、广告组与广告，分析效果、转化及变更历史，上传图片素材，以及符合条件的自助设置。",
+          "conditions": "取决于账户、权限和可用性。定期审查仅提供建议；草稿/预览、素材上传、发布及投放是不同操作。修改需审查差异并另行批准。账单指南中的展示次数等购买方式是广告投放费用，不是此页面价格。最低预算、价格、地区及限额未核实。确认0.1.42→0.1.43。",
+          "data": "可能涉及广告账户、效果、变更历史、设置、创意素材。日志/素材实际传输、保留与第三方共享未核实。",
+          "aliases": "广告效果分析 转化分析 广告系列管理 广告组 变更历史 上传图片素材 广告账户"
+        },
+        "ko": {
+          "description": "광고 계정, 캠페인, 광고 그룹과 광고를 검색·관리하고 성과·전환·변경 이력을 분석하며 이미지 소재 업로드 및 해당 계정의 셀프서비스 설정을 안내한다.",
+          "conditions": "대상 계정·권한·제공 조건에 의존한다. 정기 검토는 제안만, 초안·미리보기/소재 업로드/공개·광고 집행은 별개다. 변경 차이를 확인하고 별도 승인 필요. 청구 가이드의 노출 등 구매 방식은 집행 비용이며 목록 가격이 아니다. 최소 예산·가격·지역·한도 미확인. 0.1.42→0.1.43 확인.",
+          "data": "광고 계정·성과·변경 이력·설정 및 제작 소재를 처리할 수 있다. 로그·소재의 실제 전송·보존·제3자 공유 미확인.",
+          "aliases": "광고 성과 분석 전환 분석 캠페인 관리 광고 그룹 변경 이력 이미지 소재 업로드 광고 계정"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69377d07cd9c8191a988f06f15b8c674": {
+      "roster_id": "plugin_asdk_app_69377d07cd9c8191a988f06f15b8c674",
+      "name": "Clay for reps",
+      "provider": "Clay Inc",
+      "version": "7.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69377d07cd9c8191a988f06f15b8c674?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1931_2026-12-23.json",
+          "index": 1,
+          "checked_on": "2026-12-23"
+        },
+        {
+          "path": "inventory/plugin_details/clay-for-reps_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2498_2026-12-27.json",
+          "index": 35,
+          "checked_on": "2026-12-27",
+          "scope": "既存根拠監査、公式本文再読なし"
+        }
+      ],
+      "provider_sources": [
+        "https://university.clay.com/docs/using-clay-in-chatgpt"
+      ],
+      "existing_ui_guide": "additionalLocalized.Clay for reps",
+      "locales": {
+        "ja": {
+          "description": "営業先候補を発見・働きかけ準備する掲載。人物・会社検索、担当者情報の補完、個別営業文案、管理チームが設定した承認済み調査・評価・連絡準備プロセスを提供元が説明。",
+          "conditions": "Clayサインインが必要。営業担当者用MCPとワークスペース作成編集用MCPは別。承認済み処理は管理チーム設定による。提供元案内の試用500クレジット、消費後は補完なし検索無料または有料プラン、管理者上限設定を記録。掲載固有の現在価格・枠・地域は未確認。候補検索・補完・文案と実送信は別。",
+          "data": "人物・企業・勤務先・連絡先を検索/補完と文案に用い得る。連絡先情報提供は送信承認ではない。取得元、共有、保持、連絡送信は未検証。",
+          "aliases": "営業候補検索 企業検索 人物検索 連絡先情報補完 営業文案 営業責任者調査"
+        },
+        "en": {
+          "description": "Listing describes finding prospects and preparing engagement. Provider describes people/company search, contact enrichment, personalized outreach drafts and admin-preapproved research, scoring and outreach preparation workflows.",
+          "conditions": "Clay sign-in required. Rep-focused MCP is distinct from workspace creation/editing MCP. Approved workflows depend on admin setup. Provider guidance describes 500 trial credits; afterward free search without enrichment or paid plan, and admin credit caps. Current listing-specific price, quotas and regions unverified. Searching, enriching and drafting differ from actual sending.",
+          "data": "People, companies, employers and contact details may be used for search/enrichment and drafts. Providing contact information is not permission to send. Sources, sharing, retention and actual sending unverified.",
+          "aliases": "prospect search company search people search contact enrichment outreach drafts sales leader research"
+        },
+        "eo": {
+          "description": "Listigo priskribas trovi eblajn klientojn kaj prepari kontakton. Provizanto mencias serĉon de personoj/firmaoj, kontaktinforman riĉigon, individuajn vendomalnetojn kaj jam adminaprobitajn esplorajn, taksajn kaj kontaktpreparajn laborfluojn.",
+          "conditions": "Necesas ensaluti al Clay. MCP por vendistoj diferencas de MCP por krei/redakti laborspacojn. Aprobitaj fluoj dependas de administra agordo. Provizanto priskribas 500 provkreditojn; poste senpaga serĉo sen riĉigo aŭ pagata plano, kaj adminaj kreditlimoj. Nunaj listigaj prezoj, kvotoj kaj regionoj nekontrolitaj. Serĉo, riĉigo kaj malneto diferencas de efektiva sendo.",
+          "data": "Personoj, firmaoj, dungantoj kaj kontaktinformoj uzeblas por serĉo/riĉigo kaj malnetoj. Kontaktinformo ne estas senda aprobo. Fontoj, kundivido, reteno kaj efektiva sendo nekontrolitaj.",
+          "aliases": "serĉo de eblaj klientoj firmaoserĉo personserĉo kontaktoriĉigo vendomalnetoj esploro de vendgvidantoj"
+        },
+        "fr": {
+          "description": "La fiche décrit découverte de prospects et préparation du contact. Le fournisseur décrit recherche de personnes/entreprises, enrichissement de contacts, brouillons personnalisés et flux de recherche, évaluation et préparation préapprouvés par les administrateurs.",
+          "conditions": "Connexion Clay requise. MCP pour commerciaux distinct du MCP de création/édition d'espace de travail. Flux approuvés selon réglages admin. Guide : 500 crédits d'essai, puis recherche gratuite sans enrichissement ou forfait payant, plafonds admin. Prix, quotas et régions actuels propres à la fiche non vérifiés. Recherche, enrichissement et brouillon distincts de l'envoi.",
+          "data": "Personnes, entreprises, employeurs et contacts peuvent servir aux recherches/enrichissements et brouillons. Informations de contact ≠ autorisation d'envoi. Sources, partage, conservation et envoi réel non vérifiés.",
+          "aliases": "prospection recherche entreprises recherche personnes enrichissement contacts brouillons commerciaux recherche responsables commerciaux"
+        },
+        "es": {
+          "description": "La ficha describe descubrir prospectos y preparar contacto. El proveedor describe buscar personas/empresas, enriquecer contactos, borradores personalizados y flujos de investigación, calificación y preparación del contacto previamente aprobados.",
+          "conditions": "Requiere inicio en Clay. MCP para vendedores distinto del MCP para crear/editar espacios. Flujos aprobados dependen de ajustes administrativos. Guía: 500 créditos de prueba; después búsqueda gratis sin enriquecimiento o plan pago, límites administrativos. Precio, cuotas y regiones actuales de esta ficha sin verificar. Buscar, enriquecer y redactar difiere de enviar.",
+          "data": "Personas, empresas, empleadores y contactos pueden usarse para búsqueda/enriquecimiento y borradores. Contacto disponible no autoriza envío. Fuentes, intercambio, retención y envío real sin verificar.",
+          "aliases": "prospectos búsqueda empresas búsqueda personas enriquecer contactos borradores comerciales investigar responsables de ventas"
+        },
+        "de": {
+          "description": "Eintrag beschreibt Interessenten finden und Kontakt vorbereiten. Anbieter nennt Personen-/Firmensuche, Kontaktanreicherung, personalisierte Vertriebsentwürfe und admin-vorabgenehmigte Recherche-, Bewertungs- und Kontaktvorbereitungsabläufe.",
+          "conditions": "Clay-Anmeldung nötig. MCP für Vertriebsmitarbeiter unterscheidet sich vom MCP zur Arbeitsbereichserstellung/-bearbeitung. Genehmigte Abläufe hängen von Admin-Setup ab. Anbieterleitfaden: 500 Testcredits; danach kostenlose Suche ohne Anreicherung oder Bezahlplan, Admin-Kreditlimits. Aktuelle Eintragspreise, Quoten, Regionen ungeprüft. Suche, Anreicherung und Entwurf ≠ Versand.",
+          "data": "Personen, Firmen, Arbeitgeber und Kontaktdaten können für Suche/Anreicherung und Entwürfe genutzt werden. Kontaktdaten sind keine Sendeerlaubnis. Quellen, Weitergabe, Speicherung und tatsächlicher Versand ungeprüft.",
+          "aliases": "Interessentensuche Firmensuche Personensuche Kontaktanreicherung Vertriebsentwürfe Vertriebsleiter recherchieren"
+        },
+        "pt": {
+          "description": "Ficha descreve encontrar potenciais clientes e preparar contacto. Fornecedor descreve pesquisa de pessoas/empresas, enriquecimento de contactos, rascunhos personalizados e fluxos de pesquisa, avaliação e preparação pré-aprovados.",
+          "conditions": "Requer autenticação Clay. MCP para comerciais distinto do MCP de criação/edição de espaços. Fluxos aprovados dependem de definições administrativas. Guia: 500 créditos de teste; depois pesquisa gratuita sem enriquecimento ou plano pago, limites definidos pelo administrador. Preço, quotas e regiões da ficha não verificados. Pesquisa, enriquecimento e rascunho distintos de envio.",
+          "data": "Pessoas, empresas, empregadores e contactos podem servir para pesquisa/enriquecimento e rascunhos. Informação de contacto não autoriza envio. Fontes, partilha, retenção e envio real não verificados.",
+          "aliases": "prospeção pesquisa empresas pesquisa pessoas enriquecimento contactos rascunhos comerciais pesquisa responsáveis vendas"
+        },
+        "zh": {
+          "description": "页面说明发现潜在客户和准备联络。提供方介绍人员/企业搜索、联系人信息补充、个性化销售文案，以及由管理团队预先批准的调查、评分和联络准备工作流。",
+          "conditions": "需登录 Clay。销售人员 MCP 与工作区创建编辑 MCP 不同。批准流程依赖管理员设置。提供方指南说明500试用额度，耗尽后可继续免费搜索但不补充信息，或使用付费套餐；管理员可设额度上限。此页面具体当前价格、额度及地区未核实。搜索、补充及草稿与实际发送不同。",
+          "data": "可能使用人员、企业、雇主与联系方式进行搜索、补充及起草。提供联系人不等于批准发送。实际来源、共享、保留及发送未核实。",
+          "aliases": "销售线索搜索 企业搜索 人员搜索 联系信息补充 销售文案 销售负责人调查"
+        },
+        "ko": {
+          "description": "잠재 고객 발견과 연락 준비를 안내한다. 제공사는 인물·기업 검색, 연락처 정보 보완, 개인화된 영업 초안, 관리팀이 사전 승인한 조사·평가·연락 준비 워크플로를 설명한다.",
+          "conditions": "Clay 로그인 필요. 영업 담당자용 MCP와 작업 공간 만들기·편집용 MCP는 별개다. 승인 흐름은 관리자 설정에 의존. 제공사 가이드의 시험 크레딧 500, 소진 후 보완 없는 무료 검색 또는 유료 요금제, 관리자 크레딧 한도 설정을 기록한다. 목록 현재 가격·한도·지역 미확인. 검색·보완·초안과 실발송은 별개다.",
+          "data": "인물·기업·직장·연락처를 검색·보완 및 초안에 사용할 수 있다. 연락처 제공이 발송 승인은 아니다. 실제 출처·공유·보존·발송 미확인.",
+          "aliases": "잠재 고객 검색 기업 검색 인물 검색 연락처 정보 보완 영업 초안 영업 담당자 조사"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a57330f603c8191928119af462402b2": {
+      "roster_id": "plugin_asdk_app_6a57330f603c8191928119af462402b2",
+      "name": "ClickHouse",
+      "provider": "ClickHouse Inc",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a57330f603c8191928119af462402b2?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1931_2026-12-23.json",
+          "index": 2,
+          "checked_on": "2026-12-23"
+        },
+        {
+          "path": "inventory/plugin_details/clickhouse_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        }
+      ],
+      "provider_sources": [
+        "https://clickhouse.com/blog/chatgpt-data-plugin"
+      ],
+      "existing_ui_guide": "additionalLocalized.ClickHouse",
+      "locales": {
+        "ja": {
+          "description": "ClickHouse Cloudの組織・サービス、データベース、表、バックアップ、ClickPipes、請求額、Managed Postgres診断を調べ、読み取り専用SQLで集計する案内。",
+          "conditions": "接続利用者の既存Cloud権限範囲。SQL閲覧はデータ変更、診断は復旧、請求閲覧は支払いと別。WorkのData agentの説明も別導線で、掲載個別の権限と混同しない。Cloud/ChatGPT契約条件、料金・利用枠、対応地域・詳細権限未確認。",
+          "data": "組織構成、費用、スキーマと許可された照会結果が関係する。実際のデータ送受信、保持期間、保存地域、共有範囲は未検証。",
+          "aliases": "ClickHouse Cloud 読み取り専用 SQL集計 テーブル探索 バックアップ確認 ClickPipes 請求額確認 Postgres診断"
+        },
+        "en": {
+          "description": "Describes inspecting ClickHouse Cloud organizations/services, databases, tables, backups, ClickPipes, billing amounts and Managed Postgres diagnostics, with read-only SQL aggregation.",
+          "conditions": "Within connected user's existing Cloud rights. SQL reading differs from changing data, diagnostics from recovery, billing viewing from payment. Work Data agent documentation is a separate route, not listing-specific rights. Cloud/ChatGPT plan requirements, prices, quotas, regions and detailed permissions unverified.",
+          "data": "May involve organization structure, costs, schemas and authorized query results. Actual transfers, retention, storage regions and sharing scope unverified.",
+          "aliases": "ClickHouse Cloud read-only SQL aggregation table discovery backup review ClickPipes billing review Postgres diagnostics"
+        },
+        "eo": {
+          "description": "Priskribas inspektadon de organizoj kaj servoj de ClickHouse Cloud, datumbazoj, tabeloj, sekurkopioj, ClickPipes, fakturvaloroj kaj Managed Postgres-diagnozo, kun nurlega SQL-agregado.",
+          "conditions": "Ene de ekzistantaj Cloud-rajtoj de la konektita uzanto. SQL-legado diferencas de datumŝanĝo, diagnozo de restaŭro, fakturlegado de pago. Work Data agent-dokumentaro estas aparta vojo, ne listigaj rajtoj. Cloud/ChatGPT-plankondiĉoj, prezoj, kvotoj, regionoj kaj detalaj permesoj nekontrolitaj.",
+          "data": "Povas trakti organizstrukturon, kostojn, skemojn kaj rajtigitajn petrezultojn. Efektivaj transigoj, reteno, konservregionoj kaj kundivido nekontrolitaj.",
+          "aliases": "ClickHouse Cloud nurlega SQL-agregado tabelserĉo sekurkopikontrolo ClickPipes fakturkontrolo Postgres-diagnozo"
+        },
+        "fr": {
+          "description": "Décrit inspection des organisations/services ClickHouse Cloud, bases, tables, sauvegardes, ClickPipes, facturation et diagnostics Managed Postgres, avec agrégation SQL en lecture seule.",
+          "conditions": "Dans les droits Cloud existants de l'utilisateur connecté. Lire en SQL ≠ modifier ; diagnostic ≠ restauration ; consulter factures ≠ payer. La documentation Work Data agent est une voie distincte, pas les droits de cette fiche. Plans Cloud/ChatGPT, prix, quotas, régions et droits précis non vérifiés.",
+          "data": "Structure organisationnelle, coûts, schémas et résultats de requêtes autorisées peuvent être concernés. Transfert réel, conservation, régions de stockage et partage non vérifiés.",
+          "aliases": "ClickHouse Cloud SQL lecture seule agrégation tables contrôle sauvegardes ClickPipes facturation diagnostic Postgres"
+        },
+        "es": {
+          "description": "Describe consultar organizaciones/servicios ClickHouse Cloud, bases, tablas, copias de seguridad, ClickPipes, importes facturados y diagnóstico Managed Postgres, con agregación SQL de solo lectura.",
+          "conditions": "Dentro de permisos Cloud existentes del usuario conectado. Leer SQL difiere de modificar datos; diagnosticar de recuperar; consultar facturación de pagar. Documentación Work Data agent es una vía separada, no permisos propios de esta ficha. Planes Cloud/ChatGPT, precios, cuotas, regiones y permisos concretos sin verificar.",
+          "data": "Puede involucrar estructura organizativa, costes, esquemas y resultados autorizados. Transferencia real, retención, regiones de almacenamiento e intercambio sin verificar.",
+          "aliases": "ClickHouse Cloud SQL solo lectura agregación tablas consultar respaldos ClickPipes facturación diagnóstico Postgres"
+        },
+        "de": {
+          "description": "Beschreibt Prüfung von ClickHouse-Cloud-Organisationen/-Diensten, Datenbanken, Tabellen, Backups, ClickPipes, Abrechnungsbeträgen und Managed-Postgres-Diagnose, mit schreibgeschützter SQL-Aggregation.",
+          "conditions": "Innerhalb bestehender Cloud-Rechte des verbundenen Nutzers. SQL-Lesen ist nicht Datenänderung, Diagnose nicht Wiederherstellung, Abrechnung ansehen nicht Zahlung. Work-Data-Agent-Dokumentation ist separater Weg, keine eintragsspezifischen Rechte. Cloud/ChatGPT-Tarife, Preise, Kontingente, Regionen und genaue Rechte ungeprüft.",
+          "data": "Organisationsstruktur, Kosten, Schemas und autorisierte Abfrageergebnisse können betroffen sein. Tatsächliche Übertragung, Speicherzeit/-region und Weitergabe ungeprüft.",
+          "aliases": "ClickHouse Cloud SQL nur lesen Aggregation Tabellen Backups prüfen ClickPipes Abrechnung Postgres-Diagnose"
+        },
+        "pt": {
+          "description": "Descreve consulta de organizações/serviços ClickHouse Cloud, bases, tabelas, cópias de segurança, ClickPipes, faturação e diagnóstico Managed Postgres, com agregação SQL de leitura.",
+          "conditions": "Dentro dos direitos Cloud existentes do utilizador ligado. Ler SQL difere de alterar dados, diagnóstico de recuperação, consultar faturação de pagar. Documentação Work Data agent é uma via distinta, não direitos da ficha. Planos Cloud/ChatGPT, preços, quotas, regiões e permissões específicas não verificados.",
+          "data": "Pode envolver estrutura organizacional, custos, esquemas e resultados autorizados. Transferências reais, retenção, regiões de armazenamento e partilha não verificadas.",
+          "aliases": "ClickHouse Cloud SQL só leitura agregação tabelas consultar backups ClickPipes faturação diagnóstico Postgres"
+        },
+        "zh": {
+          "description": "说明查看 ClickHouse Cloud 组织和服务、数据库、表、备份、ClickPipes、账单金额与 Managed Postgres 诊断，并通过只读 SQL 汇总。",
+          "conditions": "限已连接用户现有 Cloud 权限。SQL 读取不同于修改数据，诊断不同于恢复，查看账单不同于支付。Work Data agent 文档属于另一入口，不代表本页面权限。Cloud/ChatGPT 套餐条件、价格、额度、地区及详细权限未核实。",
+          "data": "可能涉及组织结构、费用、模式和授权查询结果。实际传输、保留期限、存储地区及共享范围未核实。",
+          "aliases": "ClickHouse Cloud 只读SQL 汇总 表探索 备份查看 ClickPipes 账单查看 Postgres诊断"
+        },
+        "ko": {
+          "description": "ClickHouse Cloud 조직·서비스, DB·테이블, 백업, ClickPipes, 청구 금액, Managed Postgres 진단을 조회하고 읽기 전용 SQL로 집계하는 기능을 안내한다.",
+          "conditions": "연결 사용자의 기존 Cloud 권한 안에서 작동한다는 설명이다. SQL 읽기와 데이터 변경, 진단과 복구, 청구 열람과 결제는 별개다. Work Data agent 문서는 다른 경로이며 목록 개별 권한과 구분된다. Cloud/ChatGPT 계약·가격·한도·지역·세부 권한 미확인.",
+          "data": "조직 구조·비용·스키마·허용 쿼리 결과가 관련될 수 있다. 실제 송수신·보존 기간·저장 지역·공유 범위 미확인.",
+          "aliases": "ClickHouse Cloud 읽기 전용 SQL 집계 테이블 탐색 백업 확인 ClickPipes 청구 내역 Postgres 진단"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_694574813e548191bac45327be0a61d1": {
+      "roster_id": "plugin_asdk_app_694574813e548191bac45327be0a61d1",
+      "name": "Close",
+      "provider": "Elastic, Inc.",
+      "version": "2.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_694574813e548191bac45327be0a61d1?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1932_2026-12-23.json",
+          "index": 0,
+          "checked_on": "2026-12-23"
+        },
+        {
+          "path": "inventory/plugin_details/close_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        }
+      ],
+      "provider_sources": [
+        "https://help.close.com/integrations/chatgpt",
+        "https://developer.close.com/mcp"
+      ],
+      "existing_ui_guide": "additionalLocalized.Close",
+      "locales": {
+        "ja": {
+          "description": "CRMの見込み客、連絡先、商談、通話、メール、SMS、会議を参照し、商談要約、通話要約、会議準備、フォローアップ草案、記録更新、営業手順作成を案内。Close側エージェントの指示管理、行動確認、成績評価にも言及。",
+          "conditions": "接続先組織・許可操作の設定、既存の閲覧・作成・変更・削除権限、Business/Enterprise管理者制御に依存。旧機能欄にはメール/SMS送信への言及もあるが草案・実送信・電話は別。電話例はClose側エージェントであり掲載個別の許可を保証しない。旧Close CRM GPTは別。掲載料金、クレジット、通話/送信費、上限・地域は未確認。",
+          "data": "顧客・第三者情報や活動・通信履歴を扱い得る。提供元はChatGPTプラン・設定による学習利用差に言及。個別の外部送信・保存期間・削除・共有範囲は未確認。",
+          "aliases": "CRM商談要約 通話要約 会議準備 フォローアップ下書き 営業記録更新 営業手順 エージェント評価"
+        },
+        "en": {
+          "description": "Uses CRM leads, contacts, deals, calls, emails, SMS and meetings for deal/call summaries, meeting prep, follow-up drafts, record updates and sales procedures. Also mentions Close-side agent instructions, action review and performance evaluation.",
+          "conditions": "Depends on organization and allowed actions, existing read/create/edit/delete rights and Business/Enterprise admin controls. Earlier feature listing mentioned email/SMS sending, but drafts, actual sending and calls differ. Call examples are Close-side agents, not proof of listing-specific authorization. Old Close CRM GPT is separate. Listing pricing, credits, call/send costs, limits and regions unverified.",
+          "data": "May handle customer/third-party information and activity/communication history. Provider mentions training-use differences by ChatGPT plan/settings. Specific external sending, retention, deletion and sharing unverified.",
+          "aliases": "CRM deal summary call summary meeting prep follow-up drafts sales record updates sales process agent evaluation"
+        },
+        "eo": {
+          "description": "Uzas CRM-perspektivojn, kontaktojn, interkonsentojn, alvokojn, retpoŝtojn, SMS kaj kunvenojn por resumoj, kunvenpreparo, sekvaj kontaktmalnetoj, rikordĝisdatigo kaj vendproceduroj. Mencias ankaŭ instrukciojn, agokontrolon kaj rendimentotakson de agentoj ĉe Close.",
+          "conditions": "Dependas de organizaj/agoperitaj agordoj, ekzistantaj leg/kread/redakt/forigrajtigoj kaj Business/Enterprise-adminregado. Antaŭa listo menciis retpoŝtan/SMS-sendadon, sed malnetoj, efektiva sendo kaj alvokoj malsamas. Alvokekzemploj temas pri agentoj de Close, ne pri listigaj permesoj. Malnova Close CRM GPT estas aparta. Prezo, kreditoj, alvok-/sendokostoj, limoj kaj regionoj nekontrolitaj.",
+          "data": "Povas trakti klientajn/triajn informojn kaj agad-/komunikadhistorion. Provizanto mencias trejnuzajn diferencojn laŭ ChatGPT-plano/agordoj. Specifa ekstera sendo, reteno, forigo kaj kundivido nekontrolitaj.",
+          "aliases": "CRM resumo de interkonsentoj alvokresumo kunvenpreparo kontaktmalnetoj vendrikordĝisdatigo vendproceduro agentotakso"
+        },
+        "fr": {
+          "description": "Utilise prospects, contacts, affaires, appels, e-mails, SMS et réunions CRM pour résumés d'affaires/appels, préparation de réunions, brouillons de suivi, mise à jour de fiches et procédures commerciales. Mentionne instructions des agents Close, suivi des actions et évaluation.",
+          "conditions": "Selon organisation, actions autorisées, droits de lecture/création/modification/suppression et contrôle admin Business/Enterprise. Ancienne fiche de fonctionnalités mentionne envoi e-mail/SMS, mais brouillon, envoi et appel sont distincts. Exemples d'appels via agents Close, pas preuve d'autorisation de cette fiche. Ancien Close CRM GPT distinct. Prix, crédits, coûts d'envoi/appel, limites et régions non vérifiés.",
+          "data": "Peut traiter informations clients/tiers et historiques d'activité/communication. Fournisseur mentionne différences d'entraînement selon plan/réglages ChatGPT. Envoi externe, conservation, suppression et partage précis non vérifiés.",
+          "aliases": "CRM résumé affaires résumé appels préparer réunion brouillon suivi mettre à jour fiches procédures commerciales évaluer agents"
+        },
+        "es": {
+          "description": "Usa prospectos, contactos, operaciones, llamadas, correos, SMS y reuniones CRM para resúmenes, preparación de reuniones, borradores de seguimiento, actualizar registros y procedimientos comerciales. Menciona instrucciones, revisión de acciones y evaluación de agentes Close.",
+          "conditions": "Depende de organización, acciones autorizadas, derechos existentes de lectura/creación/edición/eliminación y control Business/Enterprise. Ficha anterior menciona envío de correo/SMS, pero borrador, envío y llamada son distintos. Ejemplos de llamadas son agentes Close, no prueba de autorización de ficha. Antiguo Close CRM GPT distinto. Precio, créditos, costes de llamadas/envíos, límites y regiones sin verificar.",
+          "data": "Puede tratar información de clientes/terceros e historiales de actividad/comunicación. Proveedor menciona diferencias de entrenamiento según plan/configuración ChatGPT. Envío externo, retención, eliminación e intercambio concretos sin verificar.",
+          "aliases": "CRM resumen oportunidades resumen llamadas preparar reuniones borradores seguimiento actualizar registros procedimientos comerciales evaluar agentes"
+        },
+        "de": {
+          "description": "Nutzt CRM-Interessenten, Kontakte, Deals, Anrufe, E-Mails, SMS und Meetings für Deal-/Gesprächszusammenfassungen, Vorbereitung, Nachfassentwürfe, Datensatzupdates und Vertriebsabläufe. Nennt auch Anweisungen, Aktionskontrolle und Leistungsbewertung von Close-Agenten.",
+          "conditions": "Abhängig von Organisation, erlaubten Aktionen, bestehenden Lese-/Erstell-/Änderungs-/Löschrechten und Business/Enterprise-Administratorkontrolle. Ältere Funktionsliste nennt E-Mail-/SMS-Versand, aber Entwurf, Versand und Anrufe sind getrennt. Anrufbeispiele betreffen Close-Agenten, nicht eintragsspezifische Freigabe. Alter Close CRM GPT separat. Preise, Credits, Anruf-/Versandkosten, Limits und Regionen ungeprüft.",
+          "data": "Kann Kunden-/Drittinformationen und Aktivitäts-/Kommunikationsverlauf verarbeiten. Anbieter nennt Trainingsnutzungsunterschiede je ChatGPT-Tarif/Einstellung. Externer Versand, Speicherung, Löschung und Freigabe im Detail ungeprüft.",
+          "aliases": "CRM Deal-Zusammenfassung Anrufzusammenfassung Gesprächsvorbereitung Nachfassentwurf Vertriebsdaten aktualisieren Vertriebsabläufe Agentenbewertung"
+        },
+        "pt": {
+          "description": "Usa potenciais clientes, contactos, negócios, chamadas, e-mails, SMS e reuniões CRM para resumos, preparação de reuniões, rascunhos de seguimento, atualização de registos e procedimentos comerciais. Refere instruções, revisão de ações e avaliação de agentes Close.",
+          "conditions": "Depende da organização, ações permitidas, direitos existentes de leitura/criação/edição/eliminação e controlo Business/Enterprise. Ficha anterior menciona envio de e-mail/SMS, mas rascunho, envio e chamada são distintos. Exemplos de chamadas são agentes Close, não prova de autorização nesta ficha. Antigo Close CRM GPT distinto. Preço, créditos, custos de chamadas/envios, limites e regiões não verificados.",
+          "data": "Pode tratar informações de clientes/terceiros e histórico de atividade/comunicação. Fornecedor refere diferenças de utilização para treino consoante plano/definições ChatGPT. Envio externo, retenção, eliminação e partilha específicos não verificados.",
+          "aliases": "CRM resumo negócios resumo chamadas preparar reuniões rascunhos seguimento atualizar registos procedimentos comerciais avaliar agentes"
+        },
+        "zh": {
+          "description": "利用 CRM 潜在客户、联系人、商机、电话、邮件、短信及会议进行商机及通话摘要、会议准备、跟进草稿、记录更新和销售流程编制。也提及 Close 侧代理的指令管理、行动检查及绩效评估。",
+          "conditions": "取决于组织、允许操作设置、现有读/建/改/删权限和 Business/Enterprise 管理控制。旧功能栏提及邮件/短信发送，但草稿、实际发送与电话不同。电话示例属于 Close 侧代理，不证明此页面具体授权。旧 Close CRM GPT 不同。价格、额度、通话/发送费用、限额及地区未核实。",
+          "data": "可能涉及客户及第三方信息、活动和通信历史。提供方提及 ChatGPT 套餐及设置的训练使用差异。具体外部发送、保留期限、删除和共享范围未核实。",
+          "aliases": "CRM商机摘要 通话摘要 会议准备 跟进草稿 销售记录更新 销售流程 代理评估"
+        },
+        "ko": {
+          "description": "CRM 잠재 고객, 연락처, 거래, 통화, 이메일, SMS, 회의를 활용해 거래·통화 요약, 회의 준비, 후속 연락 초안, 기록 수정, 영업 절차 작성을 안내한다. Close 측 에이전트 지시 관리·행동 확인·성과 평가도 언급한다.",
+          "conditions": "조직·허용 작업 설정, 기존 읽기·생성·변경·삭제 권한, Business/Enterprise 관리자 제어에 의존한다. 이전 기능란의 이메일/SMS 발송 언급과 초안·실제 발송·전화는 별개다. 전화 사례는 Close 측 에이전트이며 목록 권한 보장이 아니다. 기존 Close CRM GPT는 별개. 가격·크레딧·통화/발송 비용·한도·지역 미확인.",
+          "data": "고객·제3자 정보 및 활동·통신 이력을 사용할 수 있다. 제공사는 ChatGPT 요금제와 설정에 따른 학습 이용 차이를 언급한다. 개별 외부 전송·보존·삭제·공유 미확인.",
+          "aliases": "CRM 거래 요약 통화 요약 회의 준비 후속 연락 초안 영업 기록 수정 영업 절차 에이전트 평가"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "固定ID位置20以降。生成・肯定用途検索試験を継続。"
+}

@@ -1,0 +1,77 @@
+{
+  "batch": 4,
+  "scope": "固定ID5行の翻訳・表示統合と肯定用途語の追加検証",
+  "base_commit": "524a680abfc86a0cec4ad916d5a1fd34edb173f5",
+  "checked_at_jst": "2026-12-27T20:55:00+09:00",
+  "source_batch": "inventory/atlas_translation/pilot_0004_2026-12-27.json",
+  "counts": {
+    "new_rows": 5,
+    "new_locale_records": 45,
+    "integrated_rows_cumulative": 18,
+    "locale_records_cumulative": 162,
+    "official_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "tests": {
+    "generator": "pass",
+    "syntax_check": "pass",
+    "mock_DOM": {
+      "catalog": 3941,
+      "integrated": 18,
+      "locale_detail_renders": 162,
+      "old_search_exact_same": [
+        "Ahrefs",
+        "漫画",
+        "メール",
+        "中古品を探したい"
+      ],
+      "starter": "pass",
+      "fallback_without_data": "pass",
+      "new_search": "pass",
+      "favorite": "pass",
+      "negative_capability_search": {
+        "新規録画": {
+          "count": 0,
+          "unchanged": true
+        },
+        "コホート": {
+          "count": 0,
+          "unchanged": true
+        },
+        "個別メール送信": {
+          "count": 4,
+          "unchanged": true
+        },
+        "individual email sending": {
+          "count": 4,
+          "unchanged": true
+        },
+        "フキダシの文字だけ修正": {
+          "count": 0,
+          "unchanged": true
+        },
+        "広告を公開": {
+          "count": 0,
+          "unchanged": true
+        },
+        "CRM電話をかける": {
+          "count": 5,
+          "unchanged": true
+        },
+        "DBを復旧": {
+          "count": 0,
+          "unchanged": true
+        }
+      },
+      "affirmative_search": "営業先調査 adds Actively; 画像レイヤー分離 includes Canva; SQL集計 includes ClickHouse"
+    },
+    "real_browser": "not_run; prior environment limitation",
+    "production": "not_published"
+  },
+  "notes_ja": [
+    "新規検索は肯定根拠の用途語に限定。Magic Layersの既存平面画像レイヤー化とフキダシ文字だけ修正を区別。広告公開、CRM電話、DB復旧も追加候補なし。",
+    "GitHub rawの一時503は既存ファイルのコミット済みblob SHAと一致するローカル検証用コピーを使い解消。",
+    "実ブラウザ・動作・ネイティブ校正未検証。"
+  ],
+  "next": "固定ID位置20以降。次回は模擬試験で言語別に一度の切替を使用し各アプリの全言語詳細を検証（テスト数を減らさず実行時間を短縮）することも検討。"
+}

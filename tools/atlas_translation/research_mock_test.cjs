@@ -18,9 +18,9 @@ assert.deepEqual(Array.from(a.run('favorites')),Array.from(b.run('favorites')));
 const lang=Array.from(a.run('Object.keys(locale)'));assert.equal(lang.length,9);
 const oldSearch={};for(const q of ['Ahrefs','漫画','メール','中古品を探したい']){const old=search(b,q),current=search(a,q);assert.deepEqual(current.filter(x=>old.includes(x)),old,q+' lost/changed prior results');oldSearch[q]={unchanged:JSON.stringify(old)===JSON.stringify(current),added:current.filter(x=>!old.includes(x))};}
 for(const k of ['comic','mail','used'])assert.deepEqual(starterSearch(a,k),starterSearch(b,k));
-const qs=[['営業地域戦略','Actively'],['リンク獲得','Ahrefs'],['ロードマップ進捗','Airtable']];for(const [q,n] of qs)assert(search(a,q).includes(n),q);
+const qs=[['営業地域戦略','Actively'],['リンク獲得','Ahrefs'],['ロードマップ進捗','Airtable'],['画像レイヤー分離','Canva'],['SQL集計','ClickHouse']];for(const [q,n] of qs)assert(search(a,q).includes(n),q);
 // Negative capability searches: compare the legacy candidate list, not an assumed empty list.
-const negative={};for(const q of ['新規録画','コホート','個別メール送信','individual email sending']){const old=search(b,q),current=search(a,q);assert.deepEqual(current,old,'Unverified or broader-provider capability leaked into search: '+q);negative[q]={count:old.length,unchanged:true};}
+const negative={};for(const q of ['新規録画','コホート','個別メール送信','individual email sending','フキダシの文字だけ修正','広告を公開','CRM電話をかける','DBを復旧']){const old=search(b,q),current=search(a,q);assert.deepEqual(current,old,'Unverified or broader-provider capability leaked into search: '+q);negative[q]={count:old.length,unchanged:true};}
 const positive=search(a,'営業先調査');assert(positive.includes('Actively'));assert(!search(b,'営業先調査').includes('Actively'));
 const integrated=Array.from(a.run('Object.keys(researchData.records)'));let renders=0;
 for(const id of integrated){for(const l of lang){
