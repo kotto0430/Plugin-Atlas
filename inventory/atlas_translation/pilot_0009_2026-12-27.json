@@ -1,0 +1,500 @@
+{
+  "schema_version": 1,
+  "batch": 9,
+  "created_at_jst": "2026-12-27T21:40:00+09:00",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "research_parent": "a1408c200ebbbe087cabaa7adb8659b54580c9a0",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "固定ID照合5件。HeyGenは同一公式IDの名称・版変更を明示、Terraの4.7.0記録を保存。Granola、Hex、HG Insights、Higgsfieldの旧記録と後日の確認資料を分離。",
+    "Granolaは読み取り専用・履歴枠、HexはMCPのロール・権限、HeyGenは生成と投稿・同意、HG Insightsは推計と契約、HiggsfieldはクレジットとWeb無料生成の区別を保持。原文の転載なし。",
+    "本文新再読・実動作・ネイティブ校正なし。"
+  ],
+  "counts": {
+    "roster_ids_exact_source_aligned": 5,
+    "localized_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b": {
+      "roster_id": "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+      "name": "Granola",
+      "provider": "Granola",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1893_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/granola_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail and provider conditions"
+        }
+      ],
+      "provider_sources": [
+        "https://www.granola.ai/blog/chatgpt-security-for-meeting-notes-what-leaves-your-workspace-when-you-connect-granola",
+        "https://www.granola.ai/blog/granola-mcp-claude-chatgpt-cursor",
+        "https://docs.granola.ai/help-center/sharing/integrations/mcp-ema-openai"
+      ],
+      "existing_ui_guide": "legacyLocalized.Granola",
+      "locales": {
+        "ja": {
+          "description": "CodexでGranolaの過去の会議を話題・人物・会社・時期で検索し、会話を根拠に要件書、提案書、報告、スライド、コードや分析の背景を整理する。",
+          "conditions": "提供元のChatGPT向け案内ではBasicは30日、Business・Enterpriseは全履歴と書き起こしにアクセスできるが、許可された記録のみ。共有ノートの範囲は初期案内と後日の案内で異なる。料金・地域・個別設定は未確認。読取専用で新規録音・編集は確認していない。",
+          "data": "会議ノートがChatGPTへ渡り得る。生音声は対象外との案内。企業管理連携と本人OAuthは別。転送項目・保存期間は未検証。",
+          "aliases": "過去の会議検索 議事録を探す 会議の決定事項 要件書の根拠 提案書の根拠"
+        },
+        "en": {
+          "description": "Search past Granola meetings in Codex by topic, person, company or date and use the conversations as evidence for requirements, proposals, reports, slides, code context and analysis.",
+          "conditions": "The provider's ChatGPT guidance describes 30 days for Basic and full history and transcripts for Business and Enterprise, limited to authorized records. Shared-note scope differs between earlier and later guidance. Prices, regions and individual settings are unverified. Read-only; new recording or editing is not established.",
+          "data": "Meeting notes may be transferred to ChatGPT; raw audio is excluded according to the guidance. Enterprise-managed access differs from personal OAuth. Transfer fields and retention are unverified.",
+          "aliases": "find past meetings search meeting notes meeting decisions requirements evidence proposal evidence"
+        },
+        "eo": {
+          "description": "Serĉu pasintajn kunvenojn de Granola en Codex laŭ temo, persono, firmao aŭ dato kaj uzu la konversaciojn kiel pruvojn por postuloj, proponoj, raportoj, lumbildoj, koda kunteksto kaj analizo.",
+          "conditions": "La gvidilo de la provizanto por ChatGPT indikas 30 tagojn por Basic kaj plenan historion kaj transskribaĵojn por Business kaj Enterprise, nur por permesitaj registroj. La amplekso de komunaj notoj malsamas inter pli frua kaj posta gvido. Prezoj, regionoj kaj individuaj agordoj estas nekontrolitaj. Nur legado; nova registrado aŭ redaktado ne estas konfirmita.",
+          "data": "Kunvenaj notoj povas esti transdonataj al ChatGPT; laŭ la gvidilo kruda aŭdio estas ekskludita. Entreprena administrata aliro diferencas de persona OAuth. Transdonataj kampoj kaj konservodaŭro estas nekontrolitaj.",
+          "aliases": "serĉi pasintajn kunvenojn kunvenaj notoj decidoj postuloj pruvoj por propono"
+        },
+        "fr": {
+          "description": "Recherche les réunions Granola passées dans Codex par sujet, personne, entreprise ou date et utilise les échanges comme preuves pour les exigences, propositions, rapports, diapositives, contexte de code et analyses.",
+          "conditions": "Le guide ChatGPT du fournisseur indique 30 jours pour Basic et l'historique complet avec transcriptions pour Business et Enterprise, uniquement pour les documents autorisés. Le périmètre des notes partagées a évolué entre les guides. Tarifs, régions et réglages individuels non vérifiés. Lecture seule ; nouveaux enregistrements ou modifications non établis.",
+          "data": "Des notes de réunion peuvent être transmises à ChatGPT ; l'audio brut est exclu selon le guide. L'accès géré en entreprise diffère d'OAuth personnel. Champs transmis et conservation non vérifiés.",
+          "aliases": "retrouver une réunion notes de réunion décisions exigences preuves pour une proposition"
+        },
+        "es": {
+          "description": "Busca reuniones anteriores de Granola en Codex por tema, persona, empresa o fecha y usa las conversaciones como evidencia para requisitos, propuestas, informes, diapositivas, contexto de código y análisis.",
+          "conditions": "La guía de ChatGPT del proveedor indica 30 días para Basic e historial completo y transcripciones para Business y Enterprise, solo en registros autorizados. El alcance de las notas compartidas cambió entre guías. Precios, regiones y ajustes individuales sin verificar. Solo lectura; no se ha establecido la grabación nueva ni la edición.",
+          "data": "Las notas de reuniones pueden transferirse a ChatGPT; según la guía se excluye el audio original. El acceso gestionado por empresa difiere de OAuth personal. Campos transferidos y conservación sin verificar.",
+          "aliases": "buscar reuniones anteriores notas de reunión decisiones requisitos pruebas para propuestas"
+        },
+        "de": {
+          "description": "Sucht in Codex nach früheren Granola-Besprechungen nach Thema, Person, Unternehmen oder Datum und nutzt Gespräche als Belege für Anforderungen, Angebote, Berichte, Folien, Codekontext und Analysen.",
+          "conditions": "Der ChatGPT-Leitfaden des Anbieters nennt 30 Tage für Basic sowie vollständigen Verlauf und Transkripte für Business und Enterprise, nur für berechtigte Datensätze. Der Umfang geteilter Notizen unterscheidet sich zwischen früheren und späteren Hinweisen. Preise, Regionen und individuelle Einstellungen ungeprüft. Nur lesend; neue Aufzeichnung oder Bearbeitung nicht bestätigt.",
+          "data": "Besprechungsnotizen können an ChatGPT übermittelt werden; Rohaudio ist laut Leitfaden ausgeschlossen. Unternehmensverwalteter Zugriff ist von persönlichem OAuth zu unterscheiden. Übertragene Felder und Speicherdauer ungeprüft.",
+          "aliases": "frühere Besprechungen suchen Sitzungsnotizen Entscheidungen Anforderungen Belege für Angebote"
+        },
+        "pt": {
+          "description": "Pesquisa reuniões anteriores no Granola através do Codex por tema, pessoa, empresa ou data e usa conversas como evidência para requisitos, propostas, relatórios, diapositivos, contexto de código e análises.",
+          "conditions": "O guia do fornecedor para ChatGPT indica 30 dias para Basic e histórico completo e transcrições para Business e Enterprise, só para registos autorizados. O âmbito das notas partilhadas mudou entre guias. Preços, regiões e definições individuais não verificados. Só leitura; nova gravação ou edição não confirmada.",
+          "data": "As notas de reunião podem ser transferidas para ChatGPT; áudio bruto excluído segundo o guia. O acesso gerido pela empresa difere de OAuth pessoal. Campos transferidos e retenção não verificados.",
+          "aliases": "pesquisar reuniões anteriores notas de reunião decisões requisitos evidências para propostas"
+        },
+        "zh": {
+          "description": "在 Codex 中按主题、人员、公司或日期查找 Granola 以往的会议，利用对话作为需求文档、提案、报告、幻灯片、代码背景和分析的依据。",
+          "conditions": "提供商的 ChatGPT 指南说明 Basic 可查30天，Business 和 Enterprise 可访问完整历史及转录，但限有权限的记录。早期和后期指南对共享笔记的范围不同。价格、地区和个人设置未核实。只读；新录音或编辑尚未确认。",
+          "data": "会议笔记可能传给 ChatGPT；指南称不含原始音频。企业管理访问与个人 OAuth 不同。传输字段和保留时间未核实。",
+          "aliases": "查找过去的会议 会议笔记 会议决定 需求文档依据 提案依据"
+        },
+        "ko": {
+          "description": "Codex에서 주제·인물·회사·날짜로 Granola의 지난 회의를 찾아 대화를 요구사항, 제안서, 보고서, 슬라이드, 코드 맥락, 분석의 근거로 활용한다.",
+          "conditions": "제공자의 ChatGPT 안내는 Basic 30일, Business·Enterprise 전체 이력과 전사문 접근을 설명하며 허용된 기록만 해당한다. 공유 노트 범위는 초기와 이후 안내가 다르다. 가격·지역·개별 설정 미확인. 읽기 전용이며 새 녹음이나 편집은 확인되지 않았다.",
+          "data": "회의 노트가 ChatGPT에 전달될 수 있으며 안내상 원본 음성은 제외된다. 기업 관리 접근과 개인 OAuth는 별개다. 전송 항목과 보존 기간 미확인.",
+          "aliases": "과거 회의 검색 회의 노트 회의 결정 요구사항 근거 제안서 근거"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_connector_690a9430a270819196671dcb4c95898e": {
+      "roster_id": "plugin_connector_690a9430a270819196671dcb4c95898e",
+      "name": "Hex",
+      "provider": "Hex",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_690a9430a270819196671dcb4c95898e?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1902_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/hex_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail and provider conditions"
+        }
+      ],
+      "provider_sources": [
+        "https://learn.hex.tech/docs/api-integrations/mcp-server"
+      ],
+      "existing_ui_guide": "additionalLocalized.Hex",
+      "locales": {
+        "ja": {
+          "description": "Hex Agentでデータに質問し、新しい分析を始める。提供元MCPガイドではプロジェクト検索・参照、新規分析スレッド、権限に応じたノートブックの作成・セル編集・実行を説明。",
+          "conditions": "提供元の一般利用はExplorer以上、編集はEditor以上と個別プロジェクト編集権限が必要。既存プロジェクトでの新規ThreadとHex側起点Threadの継続には制約。カスタムURLは別経路。料金・計算枠・実権限は未確認。",
+          "data": "機密指定のデータ接続・出力は外部MCPで既定ではアクセス不可との案内。管理者許可で変わる。照会、実行、公開は別で、実際の転送・保持は未検証。",
+          "aliases": "データに質問 分析を始める 分析スレッド ノートブック分析"
+        },
+        "en": {
+          "description": "Ask data questions and start new analyses with Hex Agent. The provider's MCP guide describes searching and viewing projects, new analysis threads and, with permission, notebook creation, cell edits and execution.",
+          "conditions": "The provider requires Explorer or above for general use and Editor or above plus project edit permission for editing. New threads within existing projects and continuing threads started in Hex have restrictions. Custom URLs use a separate connection route. Price, compute quotas and actual permissions are unverified.",
+          "data": "The guide says sensitive data connections and outputs are unavailable to external MCP by default, subject to administrator permission. Querying, executing and publishing are distinct; actual transfer and retention are unverified.",
+          "aliases": "ask data questions start analysis analysis thread notebook analysis"
+        },
+        "eo": {
+          "description": "Demandu pri datumoj kaj komencu novajn analizojn per Hex Agent. La MCP-gvidilo de la provizanto priskribas serĉadon kaj rigardon de projektoj, novajn analizfadenojn kaj, kun permeso, kreadon de notlibroj, redaktadon kaj plenumon de ĉeloj.",
+          "conditions": "Por ĝenerala uzo necesas Explorer aŭ pli alta rolo; por redaktado Editor aŭ pli alta rolo kaj projekta redaktopermeso. Novaj fadenoj en ekzistantaj projektoj kaj daŭrigo de fadenoj komencitaj en Hex estas limigitaj. Propraj URL-oj uzas alian konektovojon. Prezo, komputadaj kvotoj kaj realaj permesoj ne kontrolitaj.",
+          "data": "Laŭ la gvidilo sentemaj datumkonektoj kaj eligoj defaŭlte ne haveblas al ekstera MCP, depende de administra permeso. Demando, plenumo kaj publikigo estas apartaj; efektiva transdono kaj konservado nekontrolitaj.",
+          "aliases": "demandi pri datumoj komenci analizon analiza fadeno notlibra analizo"
+        },
+        "fr": {
+          "description": "Interroge les données et lance de nouvelles analyses avec Hex Agent. Le guide MCP du fournisseur décrit la recherche et la consultation de projets, les fils d'analyse et, avec les droits requis, la création de notebooks, la modification et l'exécution des cellules.",
+          "conditions": "Le fournisseur exige Explorer ou supérieur pour l'usage courant, Editor ou supérieur et le droit de modifier le projet pour l'édition. Restrictions sur les nouveaux fils dans les projets existants et la reprise de fils commencés dans Hex. Les URL personnalisées utilisent une autre connexion. Tarifs, capacité de calcul et droits réels non vérifiés.",
+          "data": "Selon le guide, les connexions et résultats sensibles sont inaccessibles par défaut au MCP externe, sauf autorisation administrative. Consultation, exécution et publication sont distinctes ; transfert et conservation réels non vérifiés.",
+          "aliases": "interroger les données lancer une analyse fil d'analyse analyse notebook"
+        },
+        "es": {
+          "description": "Pregunta sobre datos e inicia nuevos análisis con Hex Agent. La guía MCP del proveedor describe la búsqueda y consulta de proyectos, hilos nuevos de análisis y, con permiso, creación de cuadernos, edición y ejecución de celdas.",
+          "conditions": "El proveedor exige Explorer o superior para uso general y Editor o superior más permiso de edición del proyecto para editar. Hay restricciones para hilos nuevos en proyectos existentes y continuar hilos iniciados en Hex. Las URL personalizadas usan otra conexión. Precio, cuotas de cálculo y permisos reales sin verificar.",
+          "data": "Según la guía, las conexiones y resultados sensibles no son accesibles desde MCP externo por defecto, salvo autorización administrativa. Consultar, ejecutar y publicar son acciones distintas; transferencia y conservación reales sin verificar.",
+          "aliases": "preguntar sobre datos iniciar análisis hilo de análisis análisis en cuaderno"
+        },
+        "de": {
+          "description": "Stellt Datenfragen und startet neue Analysen mit Hex Agent. Der MCP-Leitfaden des Anbieters beschreibt Projektsuche und -ansicht, neue Analyse-Threads und mit Berechtigung das Erstellen von Notebooks sowie Bearbeiten und Ausführen von Zellen.",
+          "conditions": "Für allgemeine Nutzung verlangt der Anbieter Explorer oder höher, für Bearbeitung Editor oder höher plus Projektbearbeitungsrecht. Neue Threads in bestehenden Projekten und die Fortsetzung in Hex begonnener Threads sind eingeschränkt. Eigene URLs nutzen einen anderen Verbindungsweg. Preise, Rechenkontingente und tatsächliche Rechte ungeprüft.",
+          "data": "Laut Leitfaden sind sensible Datenverbindungen und Ausgaben standardmäßig für externes MCP gesperrt, abhängig von Adminfreigaben. Abfrage, Ausführung und Veröffentlichung sind getrennt; tatsächliche Übertragung und Speicherung ungeprüft.",
+          "aliases": "Datenfragen neue Analyse Analyse-Thread Notebookanalyse"
+        },
+        "pt": {
+          "description": "Faz perguntas sobre dados e inicia novas análises com Hex Agent. O guia MCP do fornecedor descreve pesquisa e consulta de projetos, novos tópicos de análise e, com permissão, criação de notebooks, edição e execução de células.",
+          "conditions": "O fornecedor exige Explorer ou superior para uso geral e Editor ou superior mais permissão de edição do projeto para editar. Há restrições a novos tópicos em projetos existentes e à continuação de tópicos iniciados no Hex. URLs personalizadas usam outra ligação. Preço, quotas de cálculo e permissões reais não verificados.",
+          "data": "Segundo o guia, ligações e resultados sensíveis não estão acessíveis por MCP externo por predefinição, salvo autorização administrativa. Consultar, executar e publicar são distintos; transferência e retenção reais não verificadas.",
+          "aliases": "perguntar sobre dados iniciar análise tópico de análise análise notebook"
+        },
+        "zh": {
+          "description": "通过 Hex Agent 提问数据并开始新分析。提供商 MCP 指南介绍项目搜索与查看、新建分析线程，以及有权限时创建笔记本、编辑和执行单元格。",
+          "conditions": "提供商要求一般使用为 Explorer 或以上，编辑为 Editor 或以上且拥有项目编辑权限。现有项目内新建线程和继续在 Hex 内发起的线程有限制。自定义 URL 采用不同连接方式。价格、计算配额和实际权限未核实。",
+          "data": "指南称敏感数据连接及输出默认不向外部 MCP 开放，管理员授权可改变此设置。查询、执行和发布不是同一操作；实际传输及保留未核实。",
+          "aliases": "数据提问 新建分析 分析线程 笔记本分析"
+        },
+        "ko": {
+          "description": "Hex Agent로 데이터에 질문하고 새로운 분석을 시작한다. 제공자의 MCP 가이드는 프로젝트 검색·조회, 새 분석 스레드 및 권한에 따른 노트북 생성, 셀 편집·실행을 설명한다.",
+          "conditions": "일반 사용은 Explorer 이상, 편집은 Editor 이상과 프로젝트 편집 권한이 필요하다는 안내다. 기존 프로젝트의 새 스레드 및 Hex에서 시작한 스레드의 계속 사용에 제약이 있다. 맞춤 URL은 별도 연결 경로다. 가격·연산 한도·실제 권한 미확인.",
+          "data": "안내상 민감 데이터 연결과 출력은 외부 MCP에 기본 비공개이며 관리자 허용에 따라 달라진다. 조회·실행·공개는 별개이며 실제 전송·보존 미확인.",
+          "aliases": "데이터에 질문 새 분석 분석 스레드 노트북 분석"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4": {
+      "roster_id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "provider": "HeyGen Technology Inc.",
+      "version": "4.13.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1903_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/heygen_2026-11-15.json",
+          "checked_on": "2026-11-15",
+          "scope": "Terra historical 4.7.0 same listing; retained, not current version"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_name_variant_review_2448_2026-12-26.json",
+          "checked_on": "2026-12-26",
+          "scope": "same fixed ID, name evolution; not body reread"
+        }
+      ],
+      "provider_sources": [
+        "https://help.heygen.com/en/articles/18991499-what-is-heygen-mcp-and-how-to-use-it",
+        "https://help.heygen.com/en/articles/12092609-recording-your-consent-video",
+        "https://www.heygen.com/"
+      ],
+      "existing_ui_guide": "additionalLocalized.HeyGen",
+      "locales": {
+        "ja": {
+          "description": "名簿HeyGenと同一IDの掲載名HeyGen Computer（4.13.0）。文章・写真・資料・既存動画からアバター映像、広告、ナレーション、画像、複数場面動画を制作し、声設計・声変換、素材編集、背景処理、二人司会、長尺の縦型抜粋、吹替・字幕・口の動きの同期を案内する。",
+          "conditions": "HeyGenアカウントとプランのクレジットが必要。175以上は言語・方言の数で品質保証ではない。実在人物のVideo Digital Twinは提供元が同意動画を要求。SNS投稿や予約は制作とは別、有料条件・個別接続で未検証。",
+          "data": "素材、画像、文書、音声、動画の送信と出力取得、外部公開は別。選択ワークスペースで権限・クレジットが異なる。保持期間・公開範囲は未検証。",
+          "aliases": "アバター動画制作 AIナレーション 動画吹替 動画の字幕翻訳 長尺動画切り抜き 二人司会"
+        },
+        "en": {
+          "description": "The roster's HeyGen has the same ID as the listing HeyGen Computer (4.13.0). The card describes creating avatar videos, ads, narration, images and multi-scene videos from text, photos, documents or footage, plus voice design and conversion, editing, background processing, two presenters, vertical clips, dubbing, subtitles and lip sync.",
+          "conditions": "Requires a HeyGen account and plan credits. The 175+ figure refers to languages and dialects, not guaranteed quality. The provider requires a consent video for a real person's Video Digital Twin. Social posting or scheduling is separate from production, with paid conditions and untested individual connections.",
+          "data": "Sending materials, images, documents, voice and footage, retrieving outputs and publishing externally are distinct. Credits and permissions depend on the selected workspace. Retention and visibility are unverified.",
+          "aliases": "avatar video creation AI narration video dubbing subtitle translation long video clips two presenters"
+        },
+        "eo": {
+          "description": "La nomlista HeyGen havas la saman ID kiel HeyGen Computer (4.13.0). La karto priskribas kreadon de avataraj filmetoj, reklamoj, rakontvoĉoj, bildoj kaj plur-scena filmetoj el teksto, fotoj, dokumentoj aŭ filmaĵoj, kaj voĉdezajnon, voĉŝanĝon, redaktadon, fontraktadon, du prezentantojn, vertikalajn eltiraĵojn, dubladon, subtekstojn kaj lipsinkronigon.",
+          "conditions": "Necesas konto de HeyGen kaj kreditunuoj de la plano. 175+ rilatas al lingvoj kaj dialektoj, ne garantia kvalito. La provizanto postulas filmeton de konsento por Video Digital Twin de reala persono. Socia publikigo kaj planado estas apartaj de produktado, kun pagaj kondiĉoj kaj nekontrolitaj individuaj konektoj.",
+          "data": "Transdono de materialoj, bildoj, dokumentoj, voĉo kaj filmaĵoj, akiro de rezultoj kaj ekstera publikigo estas apartaj. Kreditoj kaj permesoj dependas de la elektita laborspaco. Konservodaŭro kaj videbleco nekontrolitaj.",
+          "aliases": "avataraj filmetoj AI rakontvoĉo dublado traduki subtekstojn vertikalaj eltiraĵoj du prezentantoj"
+        },
+        "fr": {
+          "description": "HeyGen du catalogue correspond par ID à HeyGen Computer (4.13.0). La fiche décrit la création de vidéos d'avatars, publicités, narrations, images et vidéos multiscènes à partir de texte, photos, documents ou séquences, ainsi que conception et conversion vocales, montage, traitement du fond, deux présentateurs, extraits verticaux, doublage, sous-titres et synchronisation labiale.",
+          "conditions": "Compte HeyGen et crédits du forfait nécessaires. Le chiffre 175+ désigne langues et dialectes, sans garantie de qualité. Le fournisseur exige une vidéo de consentement pour le Video Digital Twin d'une personne réelle. Publication ou programmation sociale distincte de la création, sous conditions payantes et sans essai des connexions individuelles.",
+          "data": "Transmission des ressources, images, documents, voix et vidéos, récupération des résultats et publication externe sont distinctes. Crédits et droits dépendent de l'espace choisi. Conservation et visibilité non vérifiées.",
+          "aliases": "vidéo avatar narration IA doublage vidéo traduction de sous-titres extraits verticaux deux présentateurs"
+        },
+        "es": {
+          "description": "HeyGen del catálogo tiene el mismo ID que HeyGen Computer (4.13.0). La ficha describe crear vídeos con avatares, anuncios, narración, imágenes y vídeos multiescena a partir de texto, fotos, documentos o vídeos, además de diseño y conversión de voz, edición, fondos, dos presentadores, clips verticales, doblaje, subtítulos y sincronización labial.",
+          "conditions": "Requiere cuenta de HeyGen y créditos del plan. 175+ se refiere a idiomas y dialectos, no a calidad garantizada. El proveedor exige un vídeo de consentimiento para el Video Digital Twin de una persona real. Publicar o programar en redes es distinto de producir, sujeto a condiciones de pago y conexiones individuales sin probar.",
+          "data": "Enviar materiales, imágenes, documentos, voz y vídeos, obtener resultados y publicar externamente son acciones distintas. Créditos y permisos dependen del espacio elegido. Conservación y visibilidad sin verificar.",
+          "aliases": "crear vídeo con avatar narración IA doblaje de vídeo traducir subtítulos clips verticales dos presentadores"
+        },
+        "de": {
+          "description": "HeyGen im Katalog hat dieselbe ID wie HeyGen Computer (4.13.0). Die Karte beschreibt Avatarvideos, Werbung, Sprechertexte, Bilder und Videos mit mehreren Szenen aus Text, Fotos, Dokumenten oder Material sowie Stimmdesign und -umwandlung, Bearbeitung, Hintergrundverarbeitung, zwei Moderatoren, vertikale Ausschnitte, Synchronisation, Untertitel und Lippensynchronität.",
+          "conditions": "HeyGen-Konto und Tarif-Credits erforderlich. 175+ bezeichnet Sprachen und Dialekte, keine Qualitätsgarantie. Für den Video Digital Twin einer realen Person verlangt der Anbieter ein Einwilligungsvideo. Social-Media-Veröffentlichung oder Planung ist getrennt von der Produktion, mit kostenpflichtigen Bedingungen und ungeprüften Einzelverbindungen.",
+          "data": "Übermitteln von Material, Bildern, Dokumenten, Stimme und Videos, Abrufen von Ergebnissen und externe Veröffentlichung sind getrennt. Credits und Rechte hängen vom gewählten Arbeitsbereich ab. Speicherdauer und Sichtbarkeit ungeprüft.",
+          "aliases": "Avatarvideo erstellen KI-Sprechertext Videodubbing Untertitel übersetzen vertikale Videoausschnitte zwei Moderatoren"
+        },
+        "pt": {
+          "description": "HeyGen no catálogo tem o mesmo ID de HeyGen Computer (4.13.0). A ficha descreve criação de vídeos de avatar, anúncios, narração, imagens e vídeos com várias cenas a partir de texto, fotos, documentos ou gravações, além de design e conversão de voz, edição, fundos, dois apresentadores, excertos verticais, dobragem, legendas e sincronização labial.",
+          "conditions": "Requer conta HeyGen e créditos do plano. 175+ refere-se a idiomas e dialetos, não a qualidade garantida. O fornecedor exige vídeo de consentimento para Video Digital Twin de uma pessoa real. Publicação ou agendamento social são distintos da produção, com condições pagas e ligações individuais não testadas.",
+          "data": "Enviar materiais, imagens, documentos, voz e vídeos, obter resultados e publicar externamente são ações distintas. Créditos e permissões dependem do espaço escolhido. Retenção e visibilidade não verificadas.",
+          "aliases": "criar vídeo de avatar narração IA dobragem de vídeo tradução de legendas excertos verticais dois apresentadores"
+        },
+        "zh": {
+          "description": "名簿中的 HeyGen 与 HeyGen Computer（4.13.0）为同一 ID。卡片介绍使用文字、照片、文档或现有视频制作数字人视频、广告、旁白、图片和多场景视频，以及声音设计与转换、编辑、背景处理、双人主持、竖屏片段、配音、字幕和口型同步。",
+          "conditions": "需要 HeyGen 账户和套餐积分。175+ 指语言及方言数量，并非质量保证。提供商要求为真人 Video Digital Twin 提交同意视频。社交平台发布或预约与制作不同，有付费条件，单独连接未测试。",
+          "data": "发送素材、图像、文档、声音和视频、获取输出与对外发布是不同操作。积分和权限取决于所选工作区。保留时间和可见范围未核实。",
+          "aliases": "数字人视频制作 AI旁白 视频配音 字幕翻译 长视频竖屏剪辑 双人主持"
+        },
+        "ko": {
+          "description": "명부 HeyGen은 HeyGen Computer(4.13.0)와 같은 ID다. 카드에는 글·사진·문서·기존 영상으로 아바타 영상, 광고, 내레이션, 이미지, 여러 장면의 영상을 만들고 음성 설계·변환, 편집, 배경 처리, 두 진행자, 세로형 클립, 더빙·자막·입 모양 동기화를 하는 기능이 안내된다.",
+          "conditions": "HeyGen 계정과 요금제 크레딧 필요. 175+는 언어·방언 수이며 품질 보장이 아니다. 실존 인물 Video Digital Twin에는 제공자가 동의 영상을 요구한다. SNS 게시·예약은 제작과 별개이며 유료 조건 및 개별 연결은 미검증이다.",
+          "data": "소재·이미지·문서·음성·영상 전송, 결과물 취득 및 외부 공개는 별개다. 선택한 작업 공간에 따라 크레딧·권한이 달라진다. 보존 기간·공개 범위 미확인.",
+          "aliases": "아바타 영상 제작 AI 내레이션 영상 더빙 자막 번역 긴 영상 클립 두 진행자"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_694638aebbec8191a888262fa0ea8561": {
+      "roster_id": "plugin_asdk_app_694638aebbec8191a888262fa0ea8561",
+      "name": "HG Insights - RGI",
+      "provider": "HG Insights",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_694638aebbec8191a888262fa0ea8561?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1902_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/hg-insights-rgi_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail and provider conditions"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2505_2026-12-27.json",
+          "index": 29,
+          "checked_on": "2026-12-27",
+          "scope": "triage only; not a body reread"
+        }
+      ],
+      "provider_sources": [
+        "https://hginsights.com/product/rgi-agent-builder/"
+      ],
+      "existing_ui_guide": "additionalLocalized.HG Insights - RGI",
+      "locales": {
+        "ja": {
+          "description": "企業名・ドメインから技術構成、企業属性、意思決定者の連絡先、IT支出・契約関連データを調べ、対象市場や購買関心のシグナルを見て営業先を優先する。",
+          "conditions": "RGI DevelopersまたはRGI Agentsアカウントが必要。対象国、更新頻度、推計精度、価格・利用枠は未確認。購買関心は契約確定を意味しない。",
+          "data": "企業情報と個人連絡先は区別。照会は本人への連絡やCRM更新ではない。保持期間・再共有の許可は未確認。",
+          "aliases": "企業技術調査 IT支出推計 市場規模 営業先優先順位 意思決定者連絡先 購買関心"
+        },
+        "en": {
+          "description": "Research technology stacks, firmographics, decision-maker contacts, IT spending and contract-related data by company or domain; prioritize sales prospects using target markets and buying-interest signals.",
+          "conditions": "Requires an RGI Developers or RGI Agents account. Countries covered, update frequency, estimate accuracy, price and quotas are unverified. Buying interest does not establish a contract.",
+          "data": "Company information differs from personal contact details. A lookup is not outreach or a CRM update. Retention and resharing permissions are unverified.",
+          "aliases": "company technology research IT spend estimates market size sales prospect prioritization decision-maker contacts buying interest"
+        },
+        "eo": {
+          "description": "Esploru teknologiajn sistemojn, firmaajn atributojn, kontaktojn de decidantoj, IT-elspezojn kaj kontraktajn datumojn laŭ firmao aŭ domajno; prioritatu vendajn perspektivojn laŭ celmerkatoj kaj aĉetinteresaj signaloj.",
+          "conditions": "Necesas konto RGI Developers aŭ RGI Agents. Kovritaj landoj, ĝisdatigofteco, taksoprecizeco, prezo kaj kvotoj nekontrolitaj. Aĉetintereso ne pruvas kontrakton.",
+          "data": "Firmaaj informoj diferencas de personaj kontaktodetaloj. Konsulto ne estas kontakto aŭ CRM-ĝisdatigo. Konservado kaj permesoj por plua kundivido nekontrolitaj.",
+          "aliases": "firmaa teknologia esploro IT-elspezaj taksoj merkatgrandeco vendaj prioritatoj kontaktoj de decidantoj aĉetintereso"
+        },
+        "fr": {
+          "description": "Recherche par entreprise ou domaine les technologies, caractéristiques d'entreprise, coordonnées de décideurs, dépenses informatiques et données contractuelles ; priorise les prospects selon les marchés cibles et signaux d'intérêt d'achat.",
+          "conditions": "Compte RGI Developers ou RGI Agents nécessaire. Pays couverts, fréquence d'actualisation, précision des estimations, tarifs et quotas non vérifiés. Un signal d'achat n'établit pas un contrat.",
+          "data": "Informations d'entreprise et coordonnées personnelles sont distinctes. Consulter ne signifie ni contacter ni mettre à jour le CRM. Conservation et autorisation de repartage non vérifiées.",
+          "aliases": "technologies d'entreprise estimation des dépenses informatiques taille du marché priorisation des prospects coordonnées de décideurs intérêt d'achat"
+        },
+        "es": {
+          "description": "Investiga por empresa o dominio tecnologías, atributos empresariales, contactos de responsables de decisiones, gasto en TI y datos contractuales; prioriza prospectos según mercados objetivo y señales de interés de compra.",
+          "conditions": "Requiere una cuenta RGI Developers o RGI Agents. Países cubiertos, frecuencia de actualización, precisión de estimaciones, precio y cuotas sin verificar. El interés de compra no confirma un contrato.",
+          "data": "Los datos empresariales son distintos de los contactos personales. Consultar no equivale a contactar ni actualizar el CRM. Conservación y permisos de redistribución sin verificar.",
+          "aliases": "investigar tecnologías empresariales estimación gasto TI tamaño de mercado priorizar prospectos contactos de decisores interés de compra"
+        },
+        "de": {
+          "description": "Recherchiert nach Unternehmen oder Domain Technologiestacks, Unternehmensmerkmale, Entscheiderkontakte, IT-Ausgaben und Vertragsdaten; priorisiert Interessenten anhand von Zielmärkten und Kaufsignalen.",
+          "conditions": "Ein RGI Developers- oder RGI Agents-Konto ist erforderlich. Länderabdeckung, Aktualisierungshäufigkeit, Schätzgenauigkeit, Preis und Kontingente ungeprüft. Kaufinteresse ist kein Vertragsnachweis.",
+          "data": "Unternehmensinformationen sind von persönlichen Kontaktdaten zu trennen. Abfragen sind weder Kontaktaufnahme noch CRM-Aktualisierung. Speicherdauer und Weitergaberechte ungeprüft.",
+          "aliases": "Unternehmenstechnologien IT-Ausgaben schätzen Marktgröße Interessenten priorisieren Entscheiderkontakte Kaufinteresse"
+        },
+        "pt": {
+          "description": "Pesquisa por empresa ou domínio tecnologias, atributos empresariais, contactos de decisores, despesas de TI e dados contratuais; prioriza potenciais clientes com mercados-alvo e sinais de interesse de compra.",
+          "conditions": "Requer conta RGI Developers ou RGI Agents. Países abrangidos, frequência de atualização, precisão das estimativas, preço e quotas não verificados. Interesse de compra não confirma contrato.",
+          "data": "Informações empresariais e dados pessoais de contacto são distintos. Consultar não significa contactar nem atualizar CRM. Retenção e permissões de nova partilha não verificadas.",
+          "aliases": "pesquisa de tecnologia empresarial estimar despesa TI dimensão do mercado priorizar potenciais clientes contactos de decisores interesse de compra"
+        },
+        "zh": {
+          "description": "按公司或域名查询技术栈、企业属性、决策者联系方式、IT 支出及合同相关数据，依据目标市场和购买意向信号安排销售线索优先级。",
+          "conditions": "需要 RGI Developers 或 RGI Agents 账户。覆盖国家、更新频率、估算精度、价格和配额未核实。购买意向不代表合同已确定。",
+          "data": "企业信息与个人联系方式不同。查询并非联系本人或更新 CRM。保留时间与再次共享权限未核实。",
+          "aliases": "企业技术调查 IT支出估算 市场规模 销售线索优先级 决策者联系方式 购买意向"
+        },
+        "ko": {
+          "description": "회사명·도메인으로 기술 구성, 기업 속성, 의사결정자 연락처, IT 지출·계약 관련 데이터를 조사하고 목표 시장·구매 관심 신호로 영업 대상의 우선순위를 정한다.",
+          "conditions": "RGI Developers 또는 RGI Agents 계정 필요. 대상 국가, 갱신 주기, 추정 정확도, 가격·한도 미확인. 구매 관심이 계약을 확정하지 않는다.",
+          "data": "기업 정보와 개인 연락처는 구별한다. 조회는 본인에게 연락하거나 CRM을 갱신하는 것이 아니다. 보존 기간·재공유 권한 미확인.",
+          "aliases": "기업 기술 조사 IT 지출 추정 시장 규모 영업 대상 우선순위 의사결정자 연락처 구매 관심"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a3293e129088191abf0875820e839da": {
+      "roster_id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+      "name": "Higgsfield",
+      "provider": "Higgsfield AI, Inc.",
+      "version": "2.2.5",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a3293e129088191abf0875820e839da?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1903_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/higgsfield_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail and provider conditions"
+        }
+      ],
+      "provider_sources": [
+        "https://higgsfield.ai/creator-hub/help-center/integrations/how-do-i-connect-higgsfield-to-ai-agent"
+      ],
+      "existing_ui_guide": "additionalLocalized.Higgsfield",
+      "locales": {
+        "ja": {
+          "description": "文章・商品写真・参照素材から画像や販促動画を制作し、静止画のアニメーション化、既存映像の動き参照、被写体置換、キャラクターの外見調整と参照、演出・プリセット選択、文章からのナレーションを案内。",
+          "conditions": "Higgsfieldアカウントが必要。提供元の接続案内では生成ごとに標準クレジットを消費し、サイトの無制限・無料生成はChatGPTに適用されない。Website Builderのスキル表示は制作・公開保証ではなく、以前の案内では非対応。個別料金、規格、商用条件、モデル継続、投稿は未確認。",
+          "data": "参照画像・実在人物の素材・ブランド情報を送ることと成果物保存・公開は別。接続固有の保持期間、共有先、学習利用は未確認。",
+          "aliases": "商品写真から広告動画 静止画を動かす 動画の動き転用 被写体差し替え キャラクター参照 ナレーション生成"
+        },
+        "en": {
+          "description": "Creates images and promotional videos from text, product photos and references. The card describes animating stills, using motion references, replacing subjects, adjusting and referencing character appearance, selecting effects or presets, and generating narration from text.",
+          "conditions": "Requires a Higgsfield account. The provider's connection guide says generation uses standard credits and web unlimited or free generation does not apply in ChatGPT. A Website Builder skill label is not proof of creation or publication; earlier guidance said unsupported. Individual prices, specs, commercial terms, continued model availability and posting are unverified.",
+          "data": "Sending reference images, real-person materials and brand information differs from saving or publishing outputs. Integration-specific retention, recipients and training use are unverified.",
+          "aliases": "product photo to video ad animate still images motion reference subject replacement character reference narration generation"
+        },
+        "eo": {
+          "description": "Kreas bildojn kaj reklamajn filmetojn el teksto, produktfotoj kaj referencoj. La karto priskribas animadon de senmovaj bildoj, uzadon de movreferencoj, anstataŭigon de subjektoj, ĝustigon kaj referencon de rolula aspekto, elekton de efektoj aŭ antaŭagordoj kaj rakontvoĉon el teksto.",
+          "conditions": "Necesas konto de Higgsfield. La konektogvidilo de la provizanto diras, ke generado uzas normajn kreditunuojn kaj senlima aŭ senpaga generado rete ne validas en ChatGPT. Etikedo Website Builder ne pruvas kreadon aŭ publikigon; pli frua gvido diris nesubtenata. Individuaj prezoj, specifoj, komercaj kondiĉoj, daŭra modelhaveblo kaj afiŝado nekontrolitaj.",
+          "data": "Sendado de referencbildoj, materialoj de realaj homoj kaj markinformoj diferencas de konservado aŭ publikigo de rezultoj. Integriĝ-specifa konservado, ricevantoj kaj trejnada uzo nekontrolitaj.",
+          "aliases": "produktfoto al reklama filmeto animi senmovajn bildojn movreferenco anstataŭigi subjekton rolula referenco rakontvoĉo"
+        },
+        "fr": {
+          "description": "Crée des images et vidéos promotionnelles à partir de textes, photos de produits et références. La fiche décrit l'animation d'images fixes, les références de mouvement, le remplacement de sujets, l'ajustement et la référence d'apparence des personnages, les effets ou préréglages et la narration depuis du texte.",
+          "conditions": "Compte Higgsfield nécessaire. Selon le guide de connexion, la génération consomme des crédits standard et la gratuité ou l'illimité du site ne s'appliquent pas à ChatGPT. Un libellé Website Builder ne prouve ni création ni publication ; un guide antérieur indiquait non pris en charge. Tarifs individuels, spécifications, conditions commerciales, disponibilité durable des modèles et publication non vérifiés.",
+          "data": "Transmettre images de référence, ressources de personnes réelles et informations de marque est distinct de sauvegarder ou publier les résultats. Conservation, destinataires et usage d'entraînement propres à l'intégration non vérifiés.",
+          "aliases": "photo de produit en publicité vidéo animer une image fixe référence de mouvement remplacer un sujet référence de personnage narration"
+        },
+        "es": {
+          "description": "Crea imágenes y vídeos promocionales desde texto, fotos de productos y referencias. La ficha describe animar imágenes fijas, usar referencias de movimiento, sustituir sujetos, ajustar y referenciar el aspecto de personajes, elegir efectos o preajustes y generar narración desde texto.",
+          "conditions": "Requiere cuenta Higgsfield. La guía de conexión indica que la generación consume créditos estándar y el uso ilimitado o gratuito de la web no se aplica en ChatGPT. La etiqueta Website Builder no prueba creación ni publicación; una guía anterior decía no compatible. Precios individuales, especificaciones, condiciones comerciales, continuidad de modelos y publicación sin verificar.",
+          "data": "Enviar imágenes de referencia, materiales de personas reales e información de marca es distinto de guardar o publicar resultados. Conservación, destinatarios y uso para entrenamiento específicos de la integración sin verificar.",
+          "aliases": "foto de producto a anuncio vídeo animar imágenes fijas referencia de movimiento sustituir sujeto referencia de personaje narración"
+        },
+        "de": {
+          "description": "Erstellt Bilder und Werbevideos aus Text, Produktfotos und Vorlagen. Die Karte beschreibt Animation von Standbildern, Bewegungsreferenzen, Austausch von Motiven, Anpassung und Referenz des Aussehens von Figuren, Effekte oder Vorgaben und Sprechertext aus Text.",
+          "conditions": "Higgsfield-Konto erforderlich. Laut Verbindungsleitfaden werden Standard-Credits verbraucht; unbegrenzte oder kostenlose Webgenerierung gilt nicht in ChatGPT. Die Bezeichnung Website Builder beweist weder Erstellung noch Veröffentlichung; frühere Hinweise nannten sie nicht unterstützt. Einzelpreise, Spezifikationen, kommerzielle Bedingungen, dauerhafte Modellverfügbarkeit und Posting ungeprüft.",
+          "data": "Übermitteln von Referenzbildern, Material realer Personen und Markeninformationen ist vom Speichern bzw. Veröffentlichen der Ergebnisse zu unterscheiden. Integrationsspezifische Aufbewahrung, Empfänger und Trainingsnutzung ungeprüft.",
+          "aliases": "Produktfotos zu Werbevideos Standbilder animieren Bewegungsreferenz Motiv ersetzen Figurenreferenz Sprechertext erzeugen"
+        },
+        "pt": {
+          "description": "Cria imagens e vídeos promocionais a partir de texto, fotos de produtos e referências. A ficha descreve animação de imagens fixas, referências de movimento, substituição de sujeitos, ajuste e referência da aparência de personagens, efeitos ou predefinições e narração a partir de texto.",
+          "conditions": "Requer conta Higgsfield. O guia de ligação diz que a geração consome créditos standard e a geração ilimitada ou gratuita no site não se aplica no ChatGPT. O rótulo Website Builder não comprova criação ou publicação; um guia anterior indicava não suportado. Preços individuais, especificações, condições comerciais, continuidade dos modelos e publicação não verificados.",
+          "data": "Enviar imagens de referência, materiais de pessoas reais e informações de marca é distinto de guardar ou publicar resultados. Retenção, destinatários e utilização para treino específicos da integração não verificados.",
+          "aliases": "foto de produto para anúncio em vídeo animar imagens fixas referência de movimento substituir sujeito referência de personagem narração"
+        },
+        "zh": {
+          "description": "使用文本、商品照片和参考素材制作图像和推广视频。卡片介绍将静态图片动画化、参考既有视频的动作、替换主体、调整并参考角色外观、选择效果或预设以及从文字生成旁白。",
+          "conditions": "需要 Higgsfield 账户。提供商连接指南称每次生成消耗标准积分，网站的无限或免费生成不适用于 ChatGPT。Website Builder 技能标签不证明可制作或发布网站；早期指南称不支持。具体价格、规格、商用条件、模型持续可用性和发布功能未核实。",
+          "data": "发送参考图像、真人素材和品牌信息与保存或发布输出不同。此集成的保留期限、共享接收方及训练用途未核实。",
+          "aliases": "商品照片制作广告视频 静态图像动画 动作参考 主体替换 角色参考 旁白生成"
+        },
+        "ko": {
+          "description": "텍스트·상품 사진·참조 자료로 이미지와 홍보 영상을 제작한다. 카드에는 정지 이미지 애니메이션, 기존 영상의 동작 참조, 피사체 교체, 캐릭터 외형 조정·참조, 효과·프리셋 선택, 텍스트 내레이션 생성이 안내된다.",
+          "conditions": "Higgsfield 계정 필요. 제공자 연결 안내상 생성마다 표준 크레딧이 소모되며 웹사이트의 무제한·무료 생성은 ChatGPT에 적용되지 않는다. Website Builder 스킬 표시는 제작·공개 증거가 아니며 이전 안내에서는 미지원이었다. 개별 가격·규격·상업 조건·모델 지속 제공·게시 미확인.",
+          "data": "참조 이미지·실존 인물 소재·브랜드 정보 전송과 결과물 저장·공개는 별개다. 연동별 보존 기간·공유 대상·학습 이용 미확인.",
+          "aliases": "상품 사진 광고 영상 정지 이미지 움직이기 동작 참조 피사체 교체 캐릭터 참조 내레이션 생성"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "名簿46行目以降の未統合固定ID候補。"
+}

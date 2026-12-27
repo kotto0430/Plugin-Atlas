@@ -1,14 +1,14 @@
 'use strict';
 const vm=require('node:vm'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'../..'),html=fs.readFileSync(path.join(root,'index.html'),'utf8'),source=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)][0][1],data=fs.readFileSync(path.join(root,'data/atlas-research-localized.js'),'utf8');
-function init(withResearch){
- const els=new Map(),stored=new Map([['pluginAtlasFavorites_v1','["airtable"]']]);let doc;
+function init(withResearch,stored=new Map([['pluginAtlasFavorites_v1','["airtable"]']])){
+ const els=new Map();let doc;
  class E{constructor(){this.value='';this.children=[];this.attrs={};this.dataset={};this.style={};this.options=[{},{}];this.isConnected=true;const s=new Set;this.classList={add:x=>s.add(x),remove:x=>s.delete(x),contains:x=>s.has(x),toggle:(x,v)=>{if(v===undefined)v=!s.has(x);v?s.add(x):s.delete(x);return v}}}replaceChildren(){this.children=[]}append(...x){this.children.push(...x)}setAttribute(k,v){this.attrs[k]=v}getAttribute(k){return this.attrs[k]}scrollIntoView(){}focus(){doc.activeElement=this}}
  const get=id=>{if(!els.has(id))els.set(id,new E);return els.get(id)};const starter=['comic','mail','used'].map(k=>{const e=new E;e.dataset.starter=k;return e});
  doc={getElementById:get,createElement:()=>new E,querySelector:x=>starter.find(e=>x.includes(e.dataset.starter)),querySelectorAll:()=>starter,documentElement:{},body:new E,activeElement:null,addEventListener(){}};
  const ctx=vm.createContext({document:doc,localStorage:{getItem:k=>stored.get(k)||null,setItem:(k,v)=>stored.set(k,v)},navigator:{languages:['ja-JP']},console});
  if(withResearch)vm.runInContext(data,ctx);vm.runInContext(source,ctx);
- return {get,starter,run:s=>vm.runInContext(s,ctx)};
+ return {get,starter,stored,run:s=>vm.runInContext(s,ctx)};
 }
 function search(x,q){x.get('search').value=q;x.get('search').oninput();return Array.from(x.run('visible().map(p=>p.name)'))}
 function starterSearch(x,key){x.starter.find(e=>e.dataset.starter===key).onclick();return Array.from(x.run('visible().map(p=>p.name)'))}
@@ -18,7 +18,7 @@ assert.deepEqual(Array.from(a.run('favorites')),Array.from(b.run('favorites')));
 const lang=Array.from(a.run('Object.keys(locale)'));assert.equal(lang.length,9);
 const oldSearch={};for(const q of ['Ahrefs','漫画','メール','中古品を探したい']){const old=search(b,q),current=search(a,q);assert.deepEqual(current.filter(x=>old.includes(x)),old,q+' lost/changed prior results');oldSearch[q]={unchanged:JSON.stringify(old)===JSON.stringify(current),added:current.filter(x=>!old.includes(x))};}
 for(const k of ['comic','mail','used'])assert.deepEqual(starterSearch(a,k),starterSearch(b,k));
-const qs=[['営業地域戦略','Actively'],['リンク獲得','Ahrefs'],['ロードマップ進捗','Airtable'],['画像レイヤー分離','Canva'],['SQL集計','ClickHouse'],['ライブラリドキュメント','Context7'],['離脱分析','Datadog Experiments'],['字幕翻訳','Descript'],['キャラクター参照','fal'],['実装仕様書','Figma'],['会議文字起こし取得','Fireflies'],['コード説明','GitHub'],['予定分析','Google Calendar']];for(const [q,n] of qs)assert(search(a,q).includes(n),q);
+const qs=[['営業地域戦略','Actively'],['リンク獲得','Ahrefs'],['ロードマップ進捗','Airtable'],['画像レイヤー分離','Canva'],['SQL集計','ClickHouse'],['ライブラリドキュメント','Context7'],['離脱分析','Datadog Experiments'],['字幕翻訳','Descript'],['キャラクター参照','fal'],['実装仕様書','Figma'],['会議文字起こし取得','Fireflies'],['コード説明','GitHub'],['予定分析','Google Calendar'],['過去の会議検索','Granola'],['分析スレッド','Hex'],['動画吹替','HeyGen'],['IT支出推計','HG Insights - RGI'],['静止画を動かす','Higgsfield']];for(const [q,n] of qs)assert(search(a,q).includes(n),q);
 // Negative capability searches: compare the legacy candidate list, not an assumed empty list.
 const negative={};for(const q of ['新規録画','コホート','個別メール送信','individual email sending','フキダシの文字だけ修正','広告を公開','CRM電話をかける','DBを復旧','実験開始','パイプライン作成','声紋保存','SNSへ投稿','署名完了','リンクを相手に送信','オフライン処理','全社閲覧','新規録音','購入確定','無条件マージ','Meet録音','連絡先編集','共有設定変更']){const old=search(b,q),current=search(a,q);assert.deepEqual(current,old,'Unverified or broader-provider capability leaked into search: '+q);negative[q]={count:old.length,unchanged:true};}
 const positive=search(a,'営業先調査');assert(positive.includes('Actively'));assert(!search(b,'営業先調査').includes('Actively'));
@@ -34,4 +34,14 @@ for(const l of lang){a.get('lang').onchange({target:{value:l}});for(const id of 
  }}
 for(const id of integrated){b.run('openDetail('+JSON.stringify(id)+')');assert(b.get('researchPanel').classList.contains('hide'));b.run('closeDetail()')}
 const unintegrated=ids.find(id=>!integrated.includes(id));if(unintegrated){a.run('openDetail('+JSON.stringify(unintegrated)+')');assert(a.get('researchPanel').classList.contains('hide'))}
-console.log(JSON.stringify({type:'mock_DOM_not_real_browser',catalog:ids.length,integrated:integrated.length,locale_detail_renders:renders,oldSearch,starter:'pass',fallback_without_data:'pass',new_search:'pass',favorite:'pass',negative_capability_search:negative,affirmative_search:'Actively added'}));
+async function finish(){
+ const f=init(true),pick=f.run('catalog.find(p=>p.name==="Health").id'),initial=Array.from(f.run('favorites'));
+ f.run('toggleFavorite('+JSON.stringify(pick)+')');const expected=[...initial,pick];assert.deepEqual(Array.from(f.run('favorites')),expected);
+ const reload=init(true,f.stored);assert.deepEqual(Array.from(reload.run('favorites')),expected);
+ reload.run('globalThis.capture=null;saveJsonFile=(data,name)=>{globalThis.capture={data,name}}');reload.get('exportFavorites').onclick();
+ const exported=JSON.parse(reload.run('JSON.stringify(capture.data)'));assert.equal(exported.format,'plugin-atlas-favorites');assert.equal(exported.version,1);assert.deepEqual(exported.apps.map(p=>p.id),expected);
+ const empty=init(true,new Map());await empty.get('favoritesFile').onchange({target:{files:[{size:JSON.stringify(exported).length,text:async()=>JSON.stringify(exported)}],value:''}});assert.deepEqual(Array.from(empty.run('favorites')),expected);
+ await empty.get('favoritesFile').onchange({target:{files:[{size:JSON.stringify(exported).length,text:async()=>JSON.stringify(exported)}],value:''}});assert.deepEqual(Array.from(empty.run('favorites')),expected);empty.run('toggleFavorite('+JSON.stringify(pick)+')');assert.deepEqual(Array.from(empty.run('favorites')),initial);
+ console.log(JSON.stringify({type:'mock_DOM_not_real_browser',catalog:ids.length,integrated:integrated.length,locale_detail_renders:renders,oldSearch,starter:'pass',fallback_without_data:'pass',new_search:'pass',favorite:'toggle_reload_export_import_duplicate_toggle_pass_mock',negative_capability_search:negative,affirmative_search:'Actively added'}));
+}
+finish().catch(e=>{console.error(e);process.exitCode=1});

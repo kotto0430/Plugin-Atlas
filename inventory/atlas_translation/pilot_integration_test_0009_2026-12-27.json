@@ -1,0 +1,149 @@
+{
+  "batch": 9,
+  "checked_at_jst": "2026-12-27T21:43:00+09:00",
+  "base_commit": "a1408c200ebbbe087cabaa7adb8659b54580c9a0",
+  "main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+  "terra": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "source_batch": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+  "counts": {
+    "new_roster_rows": 5,
+    "new_localized_records": 45,
+    "integrated_roster_rows": 43,
+    "integrated_localized_records": 387,
+    "body_rereads": 0,
+    "native_reviewed": 0
+  },
+  "generator": "pass",
+  "javascript_syntax": "pass",
+  "mock_dom": {
+    "type": "mock_DOM_not_real_browser",
+    "catalog": 3941,
+    "integrated": 43,
+    "locale_detail_renders": 387,
+    "oldSearch": {
+      "Ahrefs": {
+        "unchanged": true,
+        "added": []
+      },
+      "漫画": {
+        "unchanged": true,
+        "added": []
+      },
+      "メール": {
+        "unchanged": false,
+        "added": [
+          "Google Contacts"
+        ]
+      },
+      "中古品を探したい": {
+        "unchanged": true,
+        "added": []
+      }
+    },
+    "starter": "pass",
+    "fallback_without_data": "pass",
+    "new_search": "pass",
+    "favorite": "toggle_reload_export_import_duplicate_toggle_pass_mock",
+    "negative_capability_search": {
+      "新規録画": {
+        "count": 0,
+        "unchanged": true
+      },
+      "コホート": {
+        "count": 0,
+        "unchanged": true
+      },
+      "個別メール送信": {
+        "count": 4,
+        "unchanged": true
+      },
+      "individual email sending": {
+        "count": 4,
+        "unchanged": true
+      },
+      "フキダシの文字だけ修正": {
+        "count": 0,
+        "unchanged": true
+      },
+      "広告を公開": {
+        "count": 0,
+        "unchanged": true
+      },
+      "CRM電話をかける": {
+        "count": 5,
+        "unchanged": true
+      },
+      "DBを復旧": {
+        "count": 0,
+        "unchanged": true
+      },
+      "実験開始": {
+        "count": 0,
+        "unchanged": true
+      },
+      "パイプライン作成": {
+        "count": 0,
+        "unchanged": true
+      },
+      "声紋保存": {
+        "count": 0,
+        "unchanged": true
+      },
+      "SNSへ投稿": {
+        "count": 0,
+        "unchanged": true
+      },
+      "署名完了": {
+        "count": 0,
+        "unchanged": true
+      },
+      "リンクを相手に送信": {
+        "count": 0,
+        "unchanged": true
+      },
+      "オフライン処理": {
+        "count": 0,
+        "unchanged": true
+      },
+      "全社閲覧": {
+        "count": 0,
+        "unchanged": true
+      },
+      "新規録音": {
+        "count": 0,
+        "unchanged": true
+      },
+      "購入確定": {
+        "count": 0,
+        "unchanged": true
+      },
+      "無条件マージ": {
+        "count": 0,
+        "unchanged": true
+      },
+      "Meet録音": {
+        "count": 0,
+        "unchanged": true
+      },
+      "連絡先編集": {
+        "count": 0,
+        "unchanged": true
+      },
+      "共有設定変更": {
+        "count": 0,
+        "unchanged": true
+      }
+    },
+    "affirmative_search": "Actively added"
+  },
+  "real_browser": "not_run",
+  "live_app_tests": "not_run",
+  "native_language_review": "not_run",
+  "notes_ja": [
+    "名簿・既存UI・Terraの記録原本は無変更。HeyGenの公式名変化と版差を本文に明記。",
+    "Granola/Hex/HeyGen/HG Insights/Higgsfieldの根拠付き肯定用途語を追加。制限や未確認機能を索引化しない。",
+    "お気に入りのダミー保存データで、旧短縮IDの移行、追加、再起動相当、実際のエクスポート・インポートハンドラ（ファイル生成部分のみモック）、重複再取込、解除を検証。実ブラウザのファイルダイアログは未検証。",
+    "別の隔離ハーネスによる既存コードの監査では旧main117行と専用ブランチ3941行を同一オリジンで開くと、旧mainが新規IDを削除して保存する。旧mainにない3824 IDが潜在対象。実ユーザーデータの消失報告ではない。旧mainとの比較は別オリジン・使い捨てプロファイルで行い、ロールバック前にはお気に入りJSONをエクスポート。公開前の互換性設計課題。mainは変更しない。"
+  ],
+  "next": "名簿46行目以降の固定ID候補。お気に入りの実ブラウザとロールバック互換性は公開判断前に別検証。"
+}
