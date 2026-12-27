@@ -21,7 +21,8 @@ globalThis.atlasResearchV1 = {
     "inventory/atlas_translation/pilot_0017_2026-12-27.json",
     "inventory/atlas_translation/pilot_0018_2026-12-27.json",
     "inventory/atlas_translation/pilot_0019_2026-12-27.json",
-    "inventory/atlas_translation/pilot_0020_2026-12-27.json"
+    "inventory/atlas_translation/pilot_0020_2026-12-27.json",
+    "inventory/atlas_translation/pilot_0021_2026-12-27.json"
   ],
   "labels": {
     "ja": [
@@ -7175,6 +7176,364 @@ globalThis.atlasResearchV1 = {
           "conditions": "승인 권한·관리자의 읽기/쓰기/검색 제어가 조건이다. 조회와 보드·카드 생성은 별개다. 카드 기한으로 외부 캘린더 시간을 확보하려면 별도 권한이 필요하다. 일반 MCP 모든 도구의 지원·요금·지역·한도 미확인.",
           "data": "제공자 인증·통신 암호화는 저장 위치·보존·공유 없음 보장이 아니다. 보드 공개 범위·카드 접근·조회 결과 공유는 별개다. 실제 전송·보존 미확인.",
           "aliases": "Trello 보드 만들기 기한 카드 확인 작업 추가 보드 검색"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_6a03b72913d88191b464189e99b02d38": {
+      "name": "Tripsy",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Tripsy LLC",
+      "version": "1.0.0",
+      "checked_on": "2026-12-23",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a03b72913d88191b464189e99b02d38?search=a",
+      "provider_sources": [
+        "https://tripsy.app/integrations/chatgpt",
+        "https://tripsy.app/mcp",
+        "https://tripsy.app/pro"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "接続したTripsyの旅程、行先、予約、活動、メモから日別まとめ、空き時間・宿近くの候補、移動日のチェック項目・リマインダー案を整理する。",
+          "conditions": "Tripsyアカウント必要。予約参照・予約情報追加と予約/支払い成立は別。チェック項目の案と通知設定も別。一般MCPの書類機能は所有者Pro・共同編集権が関係するが固定ID全操作未確認。オフラインはiPhone/iPad/Macネイティブ版でChatGPT接続ではない。料金・枠・地域未確認。",
+          "data": "行先・宿泊・活動・日付・予約情報を扱う。同行者共有や書類一時リンクと旅程照会は別。閲覧権限・実際の保存・共有未検証。",
+          "aliases": "旅程の日別まとめ 旅行予定の空き 宿周辺の候補 旅行前チェックリスト"
+        },
+        "en": {
+          "description": "Use connected Tripsy itineraries, destinations, reservations, activities and notes to produce day-by-day summaries, find schedule gaps and nearby options, and suggest travel-day checklists and reminders.",
+          "conditions": "Requires a Tripsy account. Viewing or adding reservation information differs from making bookings or payments; checklist suggestions differ from setting notifications. General MCP document features depend on owner's Pro plan and collaboration rights, but all actions for this ID unverified. Offline access refers to native iPhone/iPad/Mac apps, not the ChatGPT connection. Fees, quotas and regions unverified.",
+          "data": "Handles destinations, accommodation, activities, dates and reservation data. Sharing with companions and temporary document links differ from itinerary lookup. Viewer permissions, retention and sharing unverified.",
+          "aliases": "daily itinerary summary find itinerary gaps options near hotel travel checklist"
+        },
+        "eo": {
+          "description": "Uzu konektitajn Tripsy-itinerojn, celojn, rezervojn, agadojn kaj notojn por tagaj resumoj, horaraj breĉoj kaj proksimaj elektoj, kaj sugestu vojaĝtagajn kontrollistojn kaj memorigilojn.",
+          "conditions": "Necesas Tripsy-konto. Vidi aŭ aldoni rezervinformojn diferencas de reala rezervado aŭ pago; kontrollista sugesto de sciigagordo. Ĝeneralaj MCP-dokumentaj funkcioj dependas de Pro-plano de posedanto kaj kunredaktrajtoj, sed ĉiuj agoj por ĉi tiu ID nekontrolitaj. Senreta aliro rilatas al denaskaj iPhone/iPad/Mac-aplikaĵoj, ne ChatGPT-konekto. Kotizoj, kvotoj kaj regionoj nekontrolitaj.",
+          "data": "Traktas celojn, loĝadon, agadojn, datojn kaj rezervojn. Kundivido kun akompanantoj kaj provizoraj dokumentligiloj diferencas de itinera konsulto. Rigardrajtoj, konservado kaj kundivido nekontrolitaj.",
+          "aliases": "taga itinera resumo trovi itinerajn breĉojn proksimaj al hotelo vojaĝa kontrollisto"
+        },
+        "fr": {
+          "description": "Utilise itinéraires, destinations, réservations, activités et notes Tripsy connectés pour résumés par jour, créneaux libres, options près de l'hébergement et suggestions de listes et rappels de voyage.",
+          "conditions": "Compte Tripsy nécessaire. Consulter/ajouter des informations de réservation distinct de réserver ou payer ; suggestions de liste distinctes des notifications. Documents MCP généraux dépendants de Pro du propriétaire et droits collaboratifs, toutes actions pour cet ID non vérifiées. Hors ligne concerne apps natives iPhone/iPad/Mac, pas ChatGPT connecté. Tarifs, quotas et régions non vérifiés.",
+          "data": "Traite destinations, hébergements, activités, dates et réservations. Partage aux compagnons et liens documentaires temporaires distincts de la consultation. Droits, conservation et partage non vérifiés.",
+          "aliases": "résumé itinéraire quotidien créneaux libres voyage options près hébergement liste voyage"
+        },
+        "es": {
+          "description": "Usa itinerarios, destinos, reservas, actividades y notas Tripsy conectados para resúmenes diarios, huecos de agenda, opciones cerca del alojamiento y sugerencias de listas y recordatorios de viaje.",
+          "conditions": "Requiere cuenta Tripsy. Consultar o añadir información de reserva difiere de reservar o pagar; sugerir lista difiere de fijar notificaciones. Documentos MCP generales dependen del Pro del propietario y permisos colaborativos; todas acciones de este ID sin verificar. Sin conexión se refiere a apps nativas iPhone/iPad/Mac, no ChatGPT. Tarifas, cuotas y regiones sin verificar.",
+          "data": "Trata destinos, alojamiento, actividades, fechas y reservas. Compartir con acompañantes y enlaces temporales de documentos distintos de consultar itinerario. Permisos, conservación y uso compartido sin verificar.",
+          "aliases": "resumen itinerario diario buscar huecos opciones cerca hotel lista viaje"
+        },
+        "de": {
+          "description": "Nutzt verbundene Tripsy-Reisepläne, Ziele, Reservierungen, Aktivitäten und Notizen für Tageszusammenfassungen, freie Zeiten, Optionen nahe der Unterkunft und Reise-Checklisten-/Erinnerungsvorschläge.",
+          "conditions": "Tripsy-Konto nötig. Reservierungsinfos ansehen/hinzufügen ist keine Buchung/Zahlung; Checklisten-Vorschlag keine Benachrichtigung. Allgemeine MCP-Dokumentfunktionen hängen von Pro des Eigentümers und Mitbearbeitungsrechten ab; alle Aktionen dieser ID ungeprüft. Offline gilt für native iPhone-/iPad-/Mac-Apps, nicht ChatGPT-Verbindung. Gebühren, Kontingente und Regionen ungeprüft.",
+          "data": "Verarbeitet Ziele, Unterkunft, Aktivitäten, Daten und Reservierungen. Teilen mit Reisebegleitern und temporäre Dokumentlinks getrennt vom Abruf. Sichtrechte, Speicherung und Weitergabe ungeprüft.",
+          "aliases": "Reiseplan täglich zusammenfassen freie Zeiten finden Optionen nahe Hotel Reisecheckliste"
+        },
+        "pt": {
+          "description": "Usa itinerários, destinos, reservas, atividades e notas Tripsy ligados para resumos diários, espaços livres, opções perto do alojamento e sugestões de listas e lembretes de viagem.",
+          "conditions": "Requer conta Tripsy. Consultar/adicionar informação de reserva difere de reservar ou pagar; sugerir lista difere de definir notificações. Documentos MCP gerais dependem do Pro do proprietário e direitos colaborativos; todas ações deste ID não verificadas. Offline refere-se a apps nativas iPhone/iPad/Mac, não ChatGPT ligado. Taxas, quotas e regiões não verificadas.",
+          "data": "Trata destinos, alojamento, atividades, datas e reservas. Partilha com acompanhantes e ligações temporárias de documentos distintas de consultar itinerário. Permissões, retenção e partilha não verificadas.",
+          "aliases": "resumo diário itinerário espaços livres viagem opções perto alojamento lista viagem"
+        },
+        "zh": {
+          "description": "使用已连接 Tripsy 行程、目的地、预订、活动和笔记，按天总结、寻找空闲时间及住宿附近候选，提出出行日检查清单和提醒建议。",
+          "conditions": "需要 Tripsy 账户。查看/添加预订信息与订购或付款不同；清单建议与设置通知不同。一般 MCP 文档功能取决于所有者 Pro 及共同编辑权限，该固定 ID 全部操作未核实。离线指 iPhone/iPad/Mac 原生应用而非 ChatGPT 连接。费用、配额、地区未核实。",
+          "data": "处理目的地、住宿、活动、日期及预订。与旅伴共享及临时文档链接不同于查询行程。访问权限、保留、共享未核实。",
+          "aliases": "每日行程总结 查找旅行空闲时间 住宿附近候选 旅行检查清单"
+        },
+        "ko": {
+          "description": "연결한 Tripsy의 여정·목적지·예약·활동·메모로 일별 요약, 빈 시간·숙소 주변 후보, 이동일 체크리스트·리마인더 제안을 정리한다.",
+          "conditions": "Tripsy 계정 필요. 예약 조회·정보 추가와 예약/결제 성립은 별개며 체크리스트 제안과 알림 설정도 다르다. 일반 MCP 문서 기능은 소유자 Pro·공동 편집 권한에 따르나 이 ID 전체 작업 미확인. 오프라인은 iPhone/iPad/Mac 기본 앱 대상이며 ChatGPT 연결 아님. 요금·한도·지역 미확인.",
+          "data": "목적지·숙박·활동·날짜·예약 정보를 다룬다. 동행자 공유 및 임시 문서 링크는 여정 조회와 별개다. 열람 권한·보존·공유 미확인.",
+          "aliases": "일별 여행 일정 요약 여행 빈 시간 숙소 주변 후보 여행 체크리스트"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_connector_690a90ec05c881918afb6a55dc9bbaa1": {
+      "name": "Vercel",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Vercel Labs",
+      "version": "0.54.1",
+      "checked_on": "2026-12-23",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_690a90ec05c881918afb6a55dc9bbaa1?search=a",
+      "provider_sources": [
+        "https://vercel.com/docs/agent-resources/vercel-mcp",
+        "https://vercel.com/docs/agent-resources/vercel-plugin",
+        "https://vercel.com/docs/deployments",
+        "https://vercel.com/changelog/chatgpt-is-now-supported-on-vercel-mcp"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "VercelのWebアプリ・AIエージェント構築・配備を支援。Next.js、AI SDK、Workflow、ストレージ、デプロイ等の案内とMCPプロジェクト点検・管理。配備リスク棚卸し、構成選択、既存作業への接続を例示。",
+          "conditions": "資料・ログ閲覧と実変更・配備は別。プレビュー、保護配備、公開本番を区別。提供元は全VercelプランでMCP対象と説明するがOAuth、チーム権限、ツール、基盤・外部費用は個別条件。掲載料金・地域・枠未確認。",
+          "data": "プロジェクト、デプロイ、ログ・設定を扱い得る。ログ閲覧は機密値取得や外部共有ではない。実公開範囲・処理・保持未検証。",
+          "aliases": "Vercel配備リスク調査 Next.js開発支援 AI SDK開発 デプロイログ確認"
+        },
+        "en": {
+          "description": "Help build and deploy Vercel web apps and AI agents. Covers Next.js, AI SDK, Workflow, storage and deployments, with MCP project inspection and management. Examples include assessing deployment risks, choosing configuration and connecting to existing work.",
+          "conditions": "Reading docs/logs differs from actual changes or deployment. Preview, protected deployment and public production are distinct. Provider offers MCP across Vercel plans, but OAuth, team permissions, available tools and infrastructure/external costs are separate. Listing fees, regions and quotas unverified.",
+          "data": "May handle project, deployment, log and configuration data. Viewing logs is not accessing secrets or sharing externally. Actual visibility, processing and retention unverified.",
+          "aliases": "Vercel deployment risk review Next.js development AI SDK development deployment logs"
+        },
+        "eo": {
+          "description": "Helpu konstrui kaj deploji Vercel-retaplikaĵojn kaj AI-agentojn. Kovras Next.js, AI SDK, Workflow, stokadon kaj deplojadon kun MCP-projekta inspektado kaj administrado. Ekzemploj: taksi deplojriskojn, elekti agordon kaj konekti al ekzistanta laboro.",
+          "conditions": "Legado de dokumentoj/registroj diferencas de reala ŝanĝo aŭ deplojo. Antaŭrigardo, protektita deplojo kaj publika produktado apartaj. Provizanto ofertas MCP tra Vercel-planoj, sed OAuth, teamrajtoj, disponeblaj iloj kaj infrastrukturaj/eksteraj kostoj estas apartaj. Kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "data": "Povas trakti projektojn, deplojon, registrojn kaj agordojn. Rigardi registrojn ne estas aliri sekretojn aŭ ekstere kundividi. Reala videbleco, prilaborado kaj konservado nekontrolitaj.",
+          "aliases": "Vercel-deplojriska revizio Next.js-evoluigo AI SDK-evoluigo deplojregistroj"
+        },
+        "fr": {
+          "description": "Aide à construire et déployer apps web et agents IA sur Vercel. Couvre Next.js, AI SDK, Workflow, stockage et déploiements, et inspection/gestion de projets via MCP. Exemples : évaluer risques, choisir configuration et se relier au travail existant.",
+          "conditions": "Lire documentation/journaux distinct des changements ou déploiements réels. Aperçu, déploiement protégé et production publique distincts. MCP proposé pour les forfaits Vercel, mais OAuth, droits équipe, outils disponibles et coûts d'infrastructure/externes séparés. Tarifs, régions et quotas de la fiche non vérifiés.",
+          "data": "Peut traiter projets, déploiements, journaux et configurations. Consulter les logs n'est pas accéder aux secrets ni partager en externe. Visibilité, traitement et conservation réels non vérifiés.",
+          "aliases": "évaluer risques déploiement Vercel développement Next.js développement AI SDK journaux déploiement"
+        },
+        "es": {
+          "description": "Ayuda a crear y desplegar apps web y agentes IA en Vercel. Abarca Next.js, AI SDK, Workflow, almacenamiento y despliegue, inspección y gestión MCP de proyectos. Ejemplos: evaluar riesgos, elegir configuración y conectar a trabajo existente.",
+          "conditions": "Leer documentación/registros difiere de cambios o despliegues reales. Vista previa, despliegue protegido y producción pública distintos. MCP para planes Vercel, pero OAuth, permisos equipo, herramientas y costes de infraestructura/externos separados. Tarifas, regiones y cuotas de ficha sin verificar.",
+          "data": "Puede tratar proyectos, despliegues, registros y ajustes. Ver registros no implica acceder a secretos ni compartir fuera. Visibilidad, procesamiento y conservación reales sin verificar.",
+          "aliases": "evaluar riesgos despliegue Vercel desarrollo Next.js desarrollo AI SDK registros despliegue"
+        },
+        "de": {
+          "description": "Hilft Web-Apps und KI-Agenten auf Vercel zu entwickeln und deployen. Umfasst Next.js, AI SDK, Workflow, Speicher und Deployments sowie MCP-Projektprüfung und Verwaltung. Beispiele: Deploymentrisiken bewerten, Konfiguration wählen und bestehende Arbeit anbinden.",
+          "conditions": "Dokumentation/Logs lesen unterscheidet sich von realen Änderungen oder Deployment. Vorschau, geschütztes Deployment und öffentliche Produktion getrennt. MCP laut Anbieter für alle Vercel-Tarife, OAuth, Teamrechte, verfügbare Tools und Infrastruktur-/externe Kosten separat. Kartenpreise, Regionen, Kontingente ungeprüft.",
+          "data": "Kann Projekt-, Deployment-, Log- und Konfigurationsdaten verarbeiten. Logs ansehen ist kein Geheimnisabruf oder externe Weitergabe. Tatsächliche Sichtbarkeit, Verarbeitung und Speicherung ungeprüft.",
+          "aliases": "Vercel-Deploymentrisiko prüfen Next.js-Entwicklung AI-SDK-Entwicklung Deployment-Logs"
+        },
+        "pt": {
+          "description": "Ajuda a construir e implantar apps web e agentes IA em Vercel. Abrange Next.js, AI SDK, Workflow, armazenamento e implantações, inspeção e gestão MCP de projetos. Exemplos: avaliar riscos, escolher configuração e ligar trabalho existente.",
+          "conditions": "Ler documentação/registos difere de alterações ou implantação reais. Pré-visualização, implantação protegida e produção pública distintas. MCP disponível em planos Vercel, mas OAuth, direitos equipa, ferramentas e custos infraestrutura/externos separados. Taxas, regiões e quotas da ficha não verificadas.",
+          "data": "Pode tratar dados de projetos, implantações, registos e configuração. Consultar logs não é aceder a segredos ou partilhar fora. Visibilidade, processamento e retenção reais não verificados.",
+          "aliases": "avaliar riscos implantação Vercel desenvolvimento Next.js desenvolvimento AI SDK registos implantação"
+        },
+        "zh": {
+          "description": "支持在 Vercel 构建和部署 Web 应用及 AI 代理。涵盖 Next.js、AI SDK、Workflow、存储及部署，提供 MCP 项目检查和管理。示例包括盘点部署风险、选择配置及连接已有工作。",
+          "conditions": "查看文档/日志与实际变更、部署不同。预览、受保护部署和公开生产不同。提供商称 MCP 面向所有 Vercel 套餐；OAuth、团队权限、可用工具、基础设施及外部费用另有条件。卡片费用、地区和配额未核实。",
+          "data": "可能处理项目、部署、日志及配置。查看日志不意味着获取秘密值或对外共享。实际公开范围、处理及保留未核实。",
+          "aliases": "Vercel部署风险检查 Next.js开发支持 AI SDK开发 部署日志查看"
+        },
+        "ko": {
+          "description": "Vercel 웹 앱·AI 에이전트 구축·배포를 지원한다. Next.js·AI SDK·Workflow·저장소·배포와 MCP 프로젝트 점검·관리를 안내한다. 배포 위험 정리·구성 선택·기존 작업 연결을 예시한다.",
+          "conditions": "자료·로그 조회와 실제 변경·배포는 별개다. 미리보기·보호 배포·공개 운영을 구별한다. 제공자는 모든 Vercel 요금제 MCP 지원을 설명하나 OAuth·팀 권한·도구·인프라/외부 비용 조건은 개별이다. 카드 요금·지역·한도 미확인.",
+          "data": "프로젝트·배포·로그·설정을 다룰 수 있다. 로그 조회는 비밀 값 취득이나 외부 공유와 다르다. 실제 공개 범위·처리·보존 미확인.",
+          "aliases": "Vercel 배포 위험 조사 Next.js 개발 지원 AI SDK 개발 배포 로그 확인"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_69dd11f3e50c8191b1ca48d03cf7e2ad": {
+      "name": "vidIQ",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "vidIQ, Inc",
+      "version": "9.0.7",
+      "checked_on": "2026-12-26",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69dd11f3e50c8191b1ca48d03cf7e2ad",
+      "provider_sources": [
+        "https://vidiq.com/privacy/",
+        "https://support.vidiq.com/en/articles/15082430-vidiq-mcp"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "YouTube/Instagram/TikTokのトレンド・競合・推定需要、検索語、視聴維持・流入・コメント・自チャンネル分析を案内。タイトル/サムネ改善、脚本・画像・広告・字幕付き短尺切り抜き、映像編集・音声・背景音楽・アニメーション、投稿下書き/公開予約・履歴管理も掲載。",
+          "conditions": "同一ID 9.0.7。自アカウント接続が必要な分析・投稿と公開データ調査を分け、下書き・予約・公開成功は別。旧提供元MCP案内では本体AIとクレジット枠共有、一部残高確認等0、生成消費あり。現行単価・枠・地域・動画音楽の権利未確認。推定検索数やスコアは成果保証でない。",
+          "data": "一般方針はYouTube/TikTokチャンネル情報取得と広告・解析サービス共有を説明。YouTube認可解除等後30日内に認可データ削除（匿名集計・法的例外）。Google Workspace/Photos APIデータを一般モデル学習に使わない限定方針は他データに拡大しない。連携固有保持・再共有未検証。",
+          "aliases": "動画テーマ調査 YouTube競合分析 視聴維持分析 サムネイル改善 字幕付き短尺切り抜き 台本作成"
+        },
+        "en": {
+          "description": "Research YouTube/Instagram/TikTok trends, competitors, estimated demand, search terms, retention, traffic, comments and connected-channel analytics. Card also describes title/thumbnail improvement, scripts, images, ads, captioned short clips, video editing, voice, background music, animation, drafts, publishing/scheduling and history.",
+          "conditions": "Same fixed ID v9.0.7. Public research is distinct from analytics or posting requiring account connections; drafts, scheduling and successful publishing differ. Earlier provider MCP guide describes shared product AI credits, some balance checks at 0, generation consumes credits. Current rates, quotas, regions and video/music rights unverified. Estimated search volume and scores are not outcome guarantees.",
+          "data": "General policy describes collection of YouTube/TikTok channel info and sharing with advertising/analytics services. Authorized YouTube data deleted within 30 days of revoked access etc., with anonymous aggregate/legal exceptions. Limited policy against general-model training on Google Workspace/Photos API data is not a claim about other data. Integration retention and resharing unverified.",
+          "aliases": "video topic research YouTube competitor analysis audience retention thumbnail improvement captioned short clips script writing"
+        },
+        "eo": {
+          "description": "Esploru tendencojn de YouTube/Instagram/TikTok, konkurantojn, taksitan postulon, serĉvortojn, spektadretenon, trafikon, komentojn kaj konektitkanalan analizon. Karto ankaŭ priskribas plibonigi titolojn/bildetojn, skriptojn, bildojn, reklamojn, subtitolitajn mallongajn klipojn, redaktadon, voĉojn, fonmuzikon, animacion, afiŝmalnetojn, publikigon/planadon kaj historion.",
+          "conditions": "Sama fiksa ID v9.0.7. Publika esploro diferencas de analizo aŭ afiŝado postulanta kontkonekton; malneto, planado kaj sukcesa publikigo apartaj. Pli frua MCP-gvido priskribas komunajn produktajn AI-kreditojn, iuj saldo-kontroloj je 0, generado konsumas kreditojn. Nunaj tarifoj, kvotoj, regionoj kaj filmaj/muzikaj rajtoj nekontrolitaj. Taksita serĉkvanto kaj poentaroj ne garantias rezulton.",
+          "data": "Ĝenerala politiko priskribas akiri YouTube/TikTok-kanalinformojn kaj kundividi kun reklamaj/analizaj servoj. Rajtigitaj YouTube-datumoj forigitaj ene de 30 tagoj post nuligita rajtigo ktp., kun anonimaj agregaĵaj/leĝaj esceptoj. Limigita regulo kontraŭ ĝenerala modeltrejnado per Google Workspace/Photos API-datumoj ne aplikiĝas aŭtomate al aliaj. Integriĝa konservado kaj re-kundivido nekontrolitaj.",
+          "aliases": "esplori videajn temojn konkurantanalizo YouTube spektadreteno bildetplibonigo subtitolitaj mallongaj klipoj skriptado"
+        },
+        "fr": {
+          "description": "Recherche tendances YouTube/Instagram/TikTok, concurrents, demande estimée, mots-clés, rétention, trafic, commentaires et analyse de chaînes connectées. Carte décrit aussi titres/vignettes, scripts, images, publicités, extraits courts sous-titrés, montage, voix, musique de fond, animation, brouillons, publication/programmation et historique.",
+          "conditions": "Même ID v9.0.7. Recherche publique distincte d'analyse ou publication nécessitant connexion ; brouillon, programmation et publication réussie séparés. Ancien guide MCP indique crédits IA partagés avec produit, certaines consultations de solde à 0, génération consomme. Tarifs actuels, quotas, régions et droits vidéo/musique non vérifiés. Volumes estimés et scores ne garantissent pas les résultats.",
+          "data": "Politique générale décrit collecte d'informations de chaînes YouTube/TikTok et partage avec services publicité/analytique. Données YouTube autorisées supprimées dans les 30 jours après révocation etc., exceptions agrégats anonymes/légales. Restriction d'entraînement des modèles généraux sur données API Google Workspace/Photos non généralisable. Conservation et repartage de l'intégration non vérifiés.",
+          "aliases": "recherche thème vidéo analyse concurrents YouTube rétention audience améliorer vignette clips courts sous-titrés créer script"
+        },
+        "es": {
+          "description": "Investiga tendencias YouTube/Instagram/TikTok, competidores, demanda estimada, búsquedas, retención, tráfico, comentarios y analítica de canales conectados. También títulos/miniaturas, guiones, imágenes, anuncios, clips cortos subtitulados, edición, voz, música de fondo, animación, borradores, publicar/programar e historial.",
+          "conditions": "Mismo ID v9.0.7. Investigación pública distinta de análisis o publicación con conexión; borrador, programación y publicación efectiva separados. Guía MCP anterior describe créditos IA compartidos con producto, algunas consultas saldo a 0, generación los consume. Tarifas actuales, cuotas, regiones y derechos vídeo/música sin verificar. Volumen estimado y puntuaciones no garantizan resultados.",
+          "data": "Política general describe obtener datos de canales YouTube/TikTok y compartir con publicidad/analítica. Datos autorizados YouTube se eliminan dentro de 30 días tras revocación etc., excepciones agregados anónimos/legales. Restricción de entrenamiento de modelos generales con datos API Google Workspace/Photos no extensible a otros. Retención y redistribución de integración sin verificar.",
+          "aliases": "investigar temas vídeo análisis competidores YouTube retención audiencia mejorar miniaturas clips cortos subtitulados guiones"
+        },
+        "de": {
+          "description": "Recherchiert YouTube-/Instagram-/TikTok-Trends, Wettbewerber, geschätzte Nachfrage, Suchbegriffe, Wiedergabebindung, Traffic, Kommentare und verbundene Kanalstatistik. Karte nennt auch Titel/Thumbnails, Skripte, Bilder, Werbung, untertitelte Kurzclips, Bearbeitung, Stimme, Hintergrundmusik, Animation, Entwürfe, Veröffentlichung/Planung und Historie.",
+          "conditions": "Gleiche ID v9.0.7. Öffentliche Recherche getrennt von kontogebundener Analyse/Veröffentlichung; Entwurf, Planung und erfolgreiche Veröffentlichung getrennt. Frühere MCP-Doku nennt gemeinsame Produkt-KI-Credits, manche Saldoabfragen 0, Generierung verbraucht Credits. Aktuelle Preise, Kontingente, Regionen und Video-/Musikrechte ungeprüft. Geschätztes Suchvolumen und Scores garantieren keinen Erfolg.",
+          "data": "Allgemeine Richtlinie nennt YouTube-/TikTok-Kanalinfos und Weitergabe an Werbe-/Analysedienste. Autorisierte YouTube-Daten innerhalb 30 Tagen nach Widerruf etc. gelöscht, mit anonymen Aggregat-/Rechtsausnahmen. Begrenzte Richtlinie gegen allgemeines Modelltraining mit Google Workspace/Photos-API-Daten nicht auf andere Daten übertragen. Integrationsspeicherung und erneute Weitergabe ungeprüft.",
+          "aliases": "Videothemen recherchieren YouTube-Wettbewerbsanalyse Zuschauerbindung Thumbnail verbessern untertitelte Kurzclips Drehbuch erstellen"
+        },
+        "pt": {
+          "description": "Pesquisa tendências YouTube/Instagram/TikTok, concorrentes, procura estimada, termos, retenção, tráfego, comentários e análise de canais ligados. Ficha também descreve títulos/miniaturas, guiões, imagens, anúncios, clips curtos legendados, edição, voz, música fundo, animação, rascunhos, publicação/agendamento e histórico.",
+          "conditions": "Mesmo ID v9.0.7. Pesquisa pública distinta de análise ou publicação com conta ligada; rascunho, agendamento e publicação efetiva separados. Guia MCP anterior refere créditos IA partilhados do produto, algumas consultas saldo a 0, geração consome. Tarifas atuais, quotas, regiões e direitos de vídeo/música não verificados. Volume estimado e pontuações não garantem resultados.",
+          "data": "Política geral descreve recolha de informações YouTube/TikTok e partilha com publicidade/analítica. Dados YouTube autorizados eliminados em 30 dias após revogação etc., exceções agregados anónimos/legais. Restrição ao treino geral com dados API Google Workspace/Photos não generalizável. Retenção e nova partilha da integração não verificadas.",
+          "aliases": "pesquisar temas vídeo análise concorrentes YouTube retenção audiência melhorar miniatura clips curtos legendados criar guião"
+        },
+        "zh": {
+          "description": "研究 YouTube/Instagram/TikTok 趋势、竞品、估计需求、关键词、留存、流量、评论及已连接频道分析。还介绍标题/缩略图优化、脚本、图像、广告、带字幕短片、视频编辑、语音、背景音乐、动画、帖子草稿、发布/预约及历史。",
+          "conditions": "同一固定 ID v9.0.7。公开调研与需要连接账户的分析或发布不同，草稿、预约及发布成功不同。旧 MCP 指南称共享产品 AI 积分，部分余额查询为0，生成消耗积分。现行单价、配额、地区及视频/音乐权利未核实。估算搜索量和评分不保证结果。",
+          "data": "一般政策介绍获取 YouTube/TikTok 频道数据及向广告/分析服务共享。YouTube 授权数据在撤权等后30天内删除，有匿名汇总及法律例外。Google Workspace/Photos API 数据不用于一般模型训练的有限政策不推广至其他数据。具体集成保留及再共享未核实。",
+          "aliases": "视频主题调查 YouTube竞品分析 观看留存分析 优化缩略图 带字幕短片 脚本制作"
+        },
+        "ko": {
+          "description": "YouTube/Instagram/TikTok 트렌드·경쟁사·추정 수요·검색어·시청 유지율·유입·댓글·연결 채널 분석을 안내한다. 제목/썸네일 개선, 대본·이미지·광고·자막 짧은 클립·영상 편집·음성·배경 음악·애니메이션·초안/공개 예약·이력도 있다.",
+          "conditions": "동일 ID v9.0.7. 공개 조사와 계정 연결 분석·게시, 초안·예약·공개 성공은 별개다. 이전 MCP 안내는 제품 AI 크레딧 공유, 일부 잔액 조회 0·생성 차감을 설명한다. 현행 요금·한도·지역·영상/음악 권리 미확인. 검색 추정 수·점수는 결과 보장 아님.",
+          "data": "일반 정책은 YouTube/TikTok 채널 정보 취득과 광고·분석 서비스 공유를 설명한다. YouTube 승인 데이터는 권한 취소 등 후 30일 내 삭제(익명 집계·법적 예외). Google Workspace/Photos API 데이터 일반 모델 학습 금지 제한 정책을 다른 데이터에 확대하지 않는다. 연동별 보존·재공유 미확인.",
+          "aliases": "영상 주제 조사 YouTube 경쟁 분석 시청 유지율 분석 썸네일 개선 자막 짧은 클립 대본 제작"
+        }
+      },
+      "live_tested": false
+    },
+    "plugins_6a70fadd8f4881919c12bf1c3c81753b": {
+      "name": "VillageSQL Skills",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "VillageSQL",
+      "version": "1.0.0",
+      "checked_on": "2026-12-23",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a70fadd8f4881919c12bf1c3c81753b?search=a",
+      "provider_sources": [
+        "https://villagesql.com/agent-skills",
+        "https://openai.com/business/plugins/villagesql/"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "VillageSQL向け新規拡張の開発や既存PostgreSQL拡張の移植を支援するスキル。独自関数・データ型の追加を例示。",
+          "conditions": "一覧のMySQL表記と本文の移植先VillageSQLを区別。標準MySQL全環境でそのまま使えるとは未確認。開発案内、実DB接続、動作検証、本番導入は別。対応バージョン・料金・環境条件未確認。",
+          "data": "拡張のソース・設計が入力になり得る。実データ転送・保存・接続範囲は説明なし、未検証。",
+          "aliases": "VillageSQL拡張開発 PostgreSQL拡張移植 カスタム関数 データ型追加"
+        },
+        "en": {
+          "description": "Skills for developing new VillageSQL extensions and porting existing PostgreSQL extensions to VillageSQL. Examples include custom functions and data types.",
+          "conditions": "Distinguish MySQL wording in listings from the stated target VillageSQL. Use in all standard MySQL environments is not established. Development guidance, actual database connection, verification and production deployment are separate. Supported versions, fees and environment conditions unverified.",
+          "data": "Extension source and designs may be input. Specific data transfer, storage and connection scope not explained or verified.",
+          "aliases": "VillageSQL extension development port PostgreSQL extension custom functions data types"
+        },
+        "eo": {
+          "description": "Kapabloj por evoluigi novajn VillageSQL-etendaĵojn kaj porti ekzistantajn PostgreSQL-etendaĵojn al VillageSQL. Ekzemploj: propraj funkcioj kaj datumtipoj.",
+          "conditions": "Distingi MySQL-vortumon en listoj disde la deklarita celo VillageSQL. Uzo en ĉiuj normaj MySQL-medioj nekonfirmita. Evolugvido, reala datumbazkonekto, kontrolo kaj produkta deplojo apartaj. Subtenataj versioj, kotizoj kaj mediaj kondiĉoj nekontrolitaj.",
+          "data": "Etendaĵaj fontkodo kaj dezajnoj povas esti enigaĵoj. Specifa datumtransdono, konservado kaj konektamplekso ne klarigitaj aŭ kontrolitaj.",
+          "aliases": "VillageSQL-etendaĵevoluigo porti PostgreSQL-etendaĵon propraj funkcioj datumtipoj"
+        },
+        "fr": {
+          "description": "Compétences pour développer de nouvelles extensions VillageSQL et porter des extensions PostgreSQL existantes vers VillageSQL. Exemples : fonctions et types personnalisés.",
+          "conditions": "Distinguer la mention MySQL de la cible VillageSQL explicitement décrite. Compatibilité avec tous les environnements MySQL standard non établie. Conseil, connexion réelle à une base, validation et déploiement en production distincts. Versions, tarifs et conditions d'environnement non vérifiés.",
+          "data": "Code source et conception d'extension peuvent être fournis. Transfert, stockage et périmètre de connexion non décrits ni vérifiés.",
+          "aliases": "développer extension VillageSQL porter extension PostgreSQL fonctions personnalisées types de données"
+        },
+        "es": {
+          "description": "Habilidades para desarrollar nuevas extensiones VillageSQL y portar extensiones PostgreSQL existentes a VillageSQL. Ejemplos: funciones propias y tipos de datos.",
+          "conditions": "Distinguir mención MySQL del destino VillageSQL declarado. No se ha establecido uso en todo MySQL estándar. Guía, conexión real a base, verificación y producción son distintos. Versiones, tarifas y condiciones de entorno sin verificar.",
+          "data": "El código y diseño de extensiones pueden ser entradas. Transferencia, almacenamiento y alcance de conexión no descritos ni verificados.",
+          "aliases": "desarrollar extensión VillageSQL portar extensión PostgreSQL funciones personalizadas tipos de datos"
+        },
+        "de": {
+          "description": "Skills zum Entwickeln neuer VillageSQL-Erweiterungen und Portieren vorhandener PostgreSQL-Erweiterungen zu VillageSQL. Beispiele: benutzerdefinierte Funktionen und Datentypen.",
+          "conditions": "MySQL-Bezeichnung von genanntem Portierungsziel VillageSQL unterscheiden. Verwendung in allen Standard-MySQL-Umgebungen nicht belegt. Entwicklungsberatung, tatsächlicher DB-Zugriff, Prüfung und Produktivdeployment getrennt. Versionen, Gebühren und Umgebungsbedingungen ungeprüft.",
+          "data": "Erweiterungsquellcode und Entwürfe können Eingaben sein. Konkrete Datenübertragung, Speicherung und Verbindungsumfang nicht beschrieben oder geprüft.",
+          "aliases": "VillageSQL-Erweiterung entwickeln PostgreSQL-Erweiterung portieren eigene Funktionen Datentypen"
+        },
+        "pt": {
+          "description": "Competências para desenvolver novas extensões VillageSQL e portar extensões PostgreSQL existentes para VillageSQL. Exemplos: funções e tipos personalizados.",
+          "conditions": "Distinguir menção MySQL do destino VillageSQL. Uso em todos os ambientes MySQL padrão não confirmado. Orientação, ligação real à base, validação e implantação real distintos. Versões, taxas e condições do ambiente não verificadas.",
+          "data": "Código fonte e desenho de extensão podem ser entradas. Transferência, armazenamento e âmbito de ligação não descritos nem verificados.",
+          "aliases": "desenvolver extensão VillageSQL portar extensão PostgreSQL funções personalizadas tipos de dados"
+        },
+        "zh": {
+          "description": "支持开发新的 VillageSQL 扩展及将现有 PostgreSQL 扩展移植到 VillageSQL 的技能。示例包括添加自定义函数和数据类型。",
+          "conditions": "区分列表中的 MySQL 表述与正文明确的移植目标 VillageSQL。未确认可直接在所有标准 MySQL 环境使用。开发指导、实际数据库连接、验证及生产部署不同。支持版本、费用和环境条件未核实。",
+          "data": "扩展源码及设计可能成为输入。具体传输、保存和连接范围无说明且未核实。",
+          "aliases": "VillageSQL扩展开发 PostgreSQL扩展移植 自定义函数 数据类型添加"
+        },
+        "ko": {
+          "description": "VillageSQL 신규 확장 개발과 기존 PostgreSQL 확장을 VillageSQL로 이식하는 스킬이다. 사용자 정의 함수·데이터 유형 추가를 예시한다.",
+          "conditions": "목록 MySQL 표시와 본문 이식 대상 VillageSQL을 구별한다. 모든 표준 MySQL 환경에 적용 가능함은 미확인이다. 개발 안내·DB 연결·동작 검증·운영 도입은 별개다. 지원 버전·요금·환경 조건 미확인.",
+          "data": "확장 소스·설계가 입력될 수 있다. 구체 데이터 전송·저장·연결 범위는 설명 없고 미확인이다.",
+          "aliases": "VillageSQL 확장 개발 PostgreSQL 확장 이식 사용자 정의 함수 데이터 유형 추가"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_6a0783a98c4c8191841404d786d4a4b9": {
+      "name": "Webflow",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Webflow",
+      "version": "4.0.0",
+      "checked_on": "2026-12-23",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a0783a98c4c8191841404d786d4a4b9?search=a",
+      "provider_sources": [
+        "https://developers.webflow.com/mcp/installing/chatgpt",
+        "https://developers.webflow.com/mcp/reference/overview"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "Webflowワークスペースに接続してサイト設計・制作・管理、CMSの作成・編集・ローカライズ、カスタムコード、Webflow Cloud配備、サイト活動・性能・AI検索可視性分析を案内。",
+          "conditions": "下書き/プレビュー、CMS項目公開、全サイト公開、Cloud配備は別。選択・認可されたサイト/ワークスペース権限による。機能追加は将来の提供保証でない。掲載料金・回数枠とサイト契約・ホスティング費用は別。地域未確認。",
+          "data": "未公開CMS、サイト指標やコードを扱い得る。公開範囲と接続権限は別。実際の転送・保持・外部共有未検証。",
+          "aliases": "Webflowサイト設計 CMS編集 CMSローカライズ サイト性能分析 AI検索可視性"
+        },
+        "en": {
+          "description": "Connect a Webflow workspace to design, build and manage sites, author, edit and localize CMS content, use custom code, deploy to Webflow Cloud and analyze activity, performance and AI search visibility.",
+          "conditions": "Draft/preview, CMS item publishing, whole-site publishing and Cloud deployment are separate. Depends on selected and authorized workspace/site permissions. Added features do not guarantee future availability. Listing fees and quotas differ from site and hosting contracts. Regions unverified.",
+          "data": "May handle unpublished CMS content, site metrics and code. Publishing scope differs from connection permissions. Actual transfer, retention and external sharing unverified.",
+          "aliases": "Webflow site design CMS editing CMS localization site performance analysis AI search visibility"
+        },
+        "eo": {
+          "description": "Konektu Webflow-laborspacon por dezajni, konstrui kaj administri retejojn, verki/redakti/lokalizi CMS-enhavon, uzi propran kodon, deploji al Webflow Cloud kaj analizi agadon, rendimenton kaj AI-serĉvideblecon.",
+          "conditions": "Malneto/antaŭrigardo, publikigo de CMS-eroj, tuta retejo kaj Cloud-deplojo apartaj. Dependas de elektitaj kaj rajtigitaj laborspacaj/retejaj permesoj. Aldonitaj funkcioj ne garantias estontan haveblecon. Listigaj kotizoj kaj kvotoj diferencas de reteja/gastiga kontrakto. Regionoj nekontrolitaj.",
+          "data": "Povas trakti nepublikigitan CMS-enhavon, retejmetrikojn kaj kodon. Publikiga amplekso diferencas de konektrajtoj. Reala transdono, konservado kaj ekstera kundivido nekontrolitaj.",
+          "aliases": "Webflow-reteja dezajno CMS-redaktado CMS-lokalizo retejrendimenta analizo AI-serĉvidebleco"
+        },
+        "fr": {
+          "description": "Connecte un espace Webflow pour concevoir, créer et gérer des sites, créer/modifier/localiser le CMS, utiliser du code personnalisé, déployer sur Webflow Cloud et analyser activité, performance et visibilité IA.",
+          "conditions": "Brouillon/aperçu, publication d'élément CMS, site entier et déploiement Cloud distincts. Dépend des droits d'espace/site sélectionné et autorisé. Ajout de fonctions ne garantit pas disponibilité future. Tarifs et quotas de fiche distincts des contrats site/hébergement. Régions non vérifiées.",
+          "data": "Peut traiter CMS non publié, métriques et code. Périmètre de publication distinct des droits de connexion. Transfert, conservation et partage externe non vérifiés.",
+          "aliases": "design site Webflow édition CMS localisation CMS analyse performance site visibilité recherche IA"
+        },
+        "es": {
+          "description": "Conecta espacio Webflow para diseñar, crear y gestionar sitios, crear/editar/localizar contenido CMS, usar código personalizado, desplegar Webflow Cloud y analizar actividad, rendimiento y visibilidad de búsqueda IA.",
+          "conditions": "Borrador/vista previa, publicar un elemento CMS, sitio completo y despliegue Cloud son distintos. Depende de permisos de espacio/sitio seleccionado y autorizado. Funciones añadidas no garantizan disponibilidad futura. Tarifas y cuotas de ficha distintas de contratos de sitio/alojamiento. Regiones sin verificar.",
+          "data": "Puede tratar CMS sin publicar, métricas y código. Alcance de publicación distinto de permisos de conexión. Transferencia, conservación y uso compartido externo sin verificar.",
+          "aliases": "diseño web Webflow edición CMS localización CMS análisis rendimiento web visibilidad búsqueda IA"
+        },
+        "de": {
+          "description": "Verbindet Webflow-Arbeitsbereich für Website-Design, Erstellung und Verwaltung, CMS erstellen/bearbeiten/lokalisieren, eigenen Code, Webflow-Cloud-Deployment und Analyse von Aktivität, Performance und KI-Suchsichtbarkeit.",
+          "conditions": "Entwurf/Vorschau, einzelnes CMS-Element veröffentlichen, gesamte Website und Cloud-Deployment getrennt. Abhängig von ausgewählten und freigegebenen Arbeitsbereich-/Site-Rechten. Funktionszugänge garantieren keine künftige Verfügbarkeit. Kartenpreise/Kontingente getrennt von Site-/Hostingvertrag. Regionen ungeprüft.",
+          "data": "Kann unveröffentlichte CMS-Inhalte, Site-Metriken und Code verarbeiten. Veröffentlichungsumfang getrennt von Verbindungsrechten. Übertragung, Speicherung und externe Weitergabe ungeprüft.",
+          "aliases": "Webflow-Webdesign CMS bearbeiten CMS-Lokalisierung Website-Performanceanalyse KI-Suchsichtbarkeit"
+        },
+        "pt": {
+          "description": "Liga espaço Webflow para desenhar, construir e gerir sites, criar/editar/localizar conteúdo CMS, usar código personalizado, implantar Webflow Cloud e analisar atividade, desempenho e visibilidade pesquisa IA.",
+          "conditions": "Rascunho/pré-visualização, publicar item CMS, site inteiro e implantação Cloud distintos. Depende de direitos do espaço/site selecionado e autorizado. Funções adicionadas não garantem disponibilidade futura. Taxas e quotas da ficha distintas dos contratos site/alojamento. Regiões não verificadas.",
+          "data": "Pode tratar CMS não publicado, métricas e código. Âmbito de publicação distinto de permissões de ligação. Transferência, retenção e partilha externa não verificadas.",
+          "aliases": "design site Webflow edição CMS localização CMS análise desempenho visibilidade pesquisa IA"
+        },
+        "zh": {
+          "description": "连接 Webflow 工作区进行网站设计、制作和管理、CMS 内容创建/编辑/本地化、自定义代码、Webflow Cloud 部署及网站活动、性能和 AI 搜索可见度分析。",
+          "conditions": "草稿/预览、发布 CMS 项目、全站发布和 Cloud 部署不同。取决于选定且授权的工作区及站点权限。新增功能不保证未来持续提供。卡片费用、配额与站点合同和托管费用不同。地区未核实。",
+          "data": "可能处理未发布 CMS、网站指标及代码。公开范围与连接权限不同。实际传输、保留及外部共享未核实。",
+          "aliases": "Webflow网站设计 CMS编辑 CMS本地化 网站性能分析 AI搜索可见度"
+        },
+        "ko": {
+          "description": "Webflow 작업 공간 연결 후 사이트 설계·제작·관리, CMS 작성·편집·현지화, 맞춤 코드, Webflow Cloud 배포, 사이트 활동·성능·AI 검색 가시성 분석을 안내한다.",
+          "conditions": "초안/미리보기, CMS 항목 공개, 전체 사이트 공개, Cloud 배포는 별개다. 선택·승인된 작업 공간·사이트 권한에 따른다. 기능 추가가 향후 지속 지원 보장은 아니다. 카드 요금·한도와 사이트 계약·호스팅 비용은 별개다. 지역 미확인.",
+          "data": "미공개 CMS·사이트 지표·코드를 다룰 수 있다. 공개 범위와 연결 권한은 별개다. 실제 전송·보존·외부 공유 미확인.",
+          "aliases": "Webflow 사이트 설계 CMS 편집 CMS 현지화 사이트 성능 분석 AI 검색 가시성"
         }
       },
       "live_tested": false
