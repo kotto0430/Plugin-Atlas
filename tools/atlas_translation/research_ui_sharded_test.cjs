@@ -1,0 +1,88 @@
+'use strict';
+const vm=require('node:vm'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{webcrypto}=require('node:crypto');
+const root=path.resolve(__dirname,'../..'),read=file=>fs.readFileSync(path.join(root,file));
+const html=read('index.html').toString(),source=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)][0][1],loaderSrc=read('data/atlas-research-loader.js').toString(),canonicalSrc=read('data/atlas-research-localized.js').toString();
+const dir='data/atlas-research-shards/',manifest=JSON.parse(read(dir+'manifest.json')),first=manifest.record_ids[0],second=manifest.record_ids[1],group=manifest.id_to_group[first];
+const canon={};vm.runInNewContext(canonicalSrc,canon);const canonical=JSON.parse(JSON.stringify(canon.atlasResearchV1));
+function init({override,language='ja',fileMode=false}={}){
+ const els=new Map();let doc,ctx;
+ class E{constructor(){this.value='';this.children=[];this.attrs={};this.dataset={};this.style={};this.options=[{},{}];this.isConnected=true;const s=new Set;this.classList={add:x=>s.add(x),remove:x=>s.delete(x),contains:x=>s.has(x),toggle:(x,v)=>{if(v===undefined)v=!s.has(x);v?s.add(x):s.delete(x);return v}}}
+ replaceChildren(){for(const child of this.children)child.detach();this.children=[]}detach(){this.isConnected=false;if(doc.activeElement===this)doc.activeElement=doc.body;for(const child of this.children)child.detach()}append(...x){this.children.push(...x)}setAttribute(k,v){this.attrs[k]=v}getAttribute(k){return this.attrs[k]}removeAttribute(k){delete this.attrs[k]}scrollIntoView(){}focus(){doc.activeElement=this}remove(){this.detach()}}
+ const get=id=>{if(!els.has(id))els.set(id,new E);return els.get(id)},starter=['comic','mail','used'].map(k=>{const e=new E;e.dataset.starter=k;return e});
+ const requests=[],opened=[],stored=new Map([['pluginAtlasLang_v1',language]]);
+ doc={getElementById:get,createElement:()=>new E,querySelector:x=>starter.find(e=>x.includes(e.dataset.starter)),querySelectorAll:()=>starter,documentElement:{},body:new E,head:{append(script){requests.push(script.src);setImmediate(()=>{vm.runInContext(canonicalSrc,ctx);script.onload()})}},activeElement:null,addEventListener(){}};
+ ctx=vm.createContext({location:{protocol:fileMode?'file:':'https:'},window:{open:(...args)=>opened.push(args)},document:doc,localStorage:{getItem:k=>stored.get(k)||null,setItem:(k,v)=>stored.set(k,v)},navigator:{languages:[language]},URL,TextEncoder,TextDecoder,crypto:webcrypto,fetch:async(file,opt)=>{requests.push(file);const response=await override?.(file,opt);return response??new Response(read(file))},console});
+ vm.runInContext(loaderSrc,ctx);vm.runInContext(source,ctx);return {get,requests,opened,stored,active:()=>doc.activeElement,run:s=>vm.runInContext(s,ctx)};
+}
+const wait=async(predicate,message)=>{for(let n=0;n<200;n++){if(predicate())return;await new Promise(r=>setTimeout(r,5))}throw Error(message||'not settled')};
+const names=a=>Array.from(a.run('visible().map(p=>p.name)'));
+const query=(a,q)=>{a.get('search').value=q;a.get('search').oninput();return names(a)};
+const setLang=(a,l)=>a.get('lang').onchange({target:{value:l}});
+const open=(a,id)=>a.run('openDetail('+JSON.stringify(id)+')');
+const settled=a=>a.get('researchSearchState').classList.contains('hide');
+const detailText=a=>a.get('researchBody').children.map(e=>e.textContent||'').join(' ');
+let release;
+const gate=new Promise(r=>{release=r});
+(async()=>{
+ const a=init({language:'en',override:file=>file===dir+manifest.refs.ja.index.file?gate:null});
+ await wait(()=>settled(a),'initial index');
+ assert.equal(a.run('language'),'en');assert.equal(a.requests.length,2);assert.equal(a.requests[1],dir+manifest.refs.en.index.file);
+ assert.equal(a.run('catalog.length'),3941);assert.equal(a.get('cards').children.length,3941);
+ a.get('search').focus();query(a,'リンク獲得');assert(!settled(a));assert.equal(a.active(),a.get('search'));
+ assert(!names(a).includes('Ahrefs'));await wait(()=>a.requests.includes(dir+manifest.refs.ja.index.file),'JA fallback requested');
+ // Changing query while Japanese fallback is in flight must not apply to the new query.
+ query(a,'Airtable');assert(settled(a));const before=names(a);release();await new Promise(r=>setTimeout(r,30));assert.deepEqual(names(a),before);assert(settled(a));
+ query(a,'リンク獲得');await wait(()=>settled(a)&&names(a).includes('Ahrefs'),'fallback result');assert.equal(a.requests.length,3);
+ query(a,'営業先調査');assert(names(a).includes('Actively')&&names(a).includes('Meticulate'));assert.equal(a.active(),a.get('search'));
+ const cards=a.get('cards').children,idx=cards.findIndex(c=>c.children[0].children[1].children[0].textContent==='Actively'),button=cards[idx].children[1].children[1];
+ button.focus();button.onclick();assert.equal(a.active(),a.get('dialogClose'));await wait(()=>detailText(a).includes(canonical.records[first].locales.en.description),'detail');
+ assert.equal(a.requests.length,4);assert.equal(a.requests[3],dir+manifest.refs.en.details[group].file);
+ assert.equal(a.active(),a.get('dialogClose'));assert.equal(a.get('researchPanel').getAttribute('lang'),'en');
+ setLang(a,'ja');assert.equal(a.get('search').value,'営業先調査');await wait(()=>detailText(a).includes(canonical.records[first].locales.ja.description),'JA detail');
+ a.run('closeDetail()');assert.equal(a.active().dataset.atlasFocus,'detail:'+first);
+ open(a,second);await wait(()=>detailText(a).includes(canonical.records[second].locales.ja.description),'same group');
+ assert.equal(a.requests.length,5);a.run('closeDetail()');
+ // Explicit full export exact; no monolithic script request in hosted mode.
+ a.run('globalThis.capture=null;saveJsonFile=(data,name)=>{globalThis.capture={data,name}}');await a.get('download').onclick();
+ assert.equal(a.run('JSON.stringify(capture.data.researchDetails)'),JSON.stringify(canonical));assert.equal(a.requests.length,28);assert(!a.requests.some(x=>x.includes('localized.js')));
+ // Failure, retry and stale detail reply after closing/switching app.
+ let releaseDetail,fail=true;const delayed=new Promise(r=>{releaseDetail=r});
+ const b=init({override:file=>file===dir+manifest.refs.ja.details[group].file&&fail?delayed:null});
+ await wait(()=>settled(b));open(b,first);await wait(()=>b.requests.length===3);b.run('closeDetail()');open(b,second);
+ releaseDetail(new Response('failed',{status:503}));await wait(()=>detailText(b).includes('取得できません'));assert.equal(b.get('dialogTitle').textContent,canonical.records[second].name);
+ assert(b.get('dialogDescription').textContent);fail=false;b.get('researchBody').children[1].onclick();await wait(()=>detailText(b).includes(canonical.records[second].locales.ja.description));
+ assert.equal(b.get('dialogTitle').textContent,canonical.records[second].name);assert.equal(b.active(),b.get('dialogClose'));
+ // A delayed old-language success cannot replace the newer language's detail.
+ let releaseEn;const enGate=new Promise(r=>{releaseEn=r});
+ const race=init({language:'en',override:file=>file===dir+manifest.refs.en.details[group].file?enGate:null});
+ await wait(()=>settled(race));query(race,'Actively');open(race,first);
+ await wait(()=>race.requests.includes(dir+manifest.refs.en.details[group].file));
+ setLang(race,'ja');await wait(()=>detailText(race).includes(canonical.records[first].locales.ja.description));
+ releaseEn();await new Promise(r=>setTimeout(r,30));
+ assert.equal(race.get('researchPanel').getAttribute('lang'),'ja');
+ assert(detailText(race).includes(canonical.records[first].locales.ja.description));assert.equal(race.active(),race.get('dialogClose'));
+ race.run('closeDetail()');
+ // Failed selected index: no broken base search, retry, no swallowed export.
+ let indexFail=true;const c=init({override:file=>file===dir+manifest.refs.ja.index.file&&indexFail?new Response('failed',{status:503}):null});
+ await wait(()=>!c.get('researchSearchRetry').classList.contains('hide'));assert(query(c,'Airtable').includes('Airtable'));
+ await wait(()=>!c.get('researchSearchRetry').classList.contains('hide'));indexFail=false;c.get('researchSearchRetry').onclick();await wait(()=>settled(c));assert.equal(c.active(),c.get('search'));
+ // File mode loads old JS only, never the HTTP shards.
+ // The full loader round trip has all 1,062 detail records; exercise actual
+ // async UI for all nine selected languages and the legacy link (never open it).
+ const legacyId='plugin_asdk_app_69e8c7f174a08191a28b6da96c8062c4',legacyUrl='https://chatgpt.com/plugins/datadog-plugin';
+ a.run('closeDetail()');
+ for(const l of manifest.languages){
+  setLang(a,l);await wait(()=>settled(a));open(a,first);await wait(()=>detailText(a).includes(canonical.records[first].locales[l].description));
+  assert.equal(a.get('researchPanel').getAttribute('lang'),l);a.run('closeDetail()');
+  open(a,legacyId);assert(!a.get('legacyWarning').classList.contains('hide'));assert.equal(a.get('legacySuccessor').getAttribute('href'),legacyUrl);
+  assert(a.get('copy').classList.contains('hide'));a.run('closeDetail()');
+ }
+ assert.equal(a.requests.length,28);
+ let exportFail=true;const end=manifest.refs.ko.details[Object.keys(manifest.groups).at(-1)].file;
+ const e=init({override:file=>file===dir+end&&exportFail?new Response('failed',{status:503}):null});await wait(()=>settled(e));
+ e.run('globalThis.capture=null;saveJsonFile=(data,name)=>{globalThis.capture={data,name}}');await e.get('download').onclick();
+ assert.equal(e.run('capture'),null);assert(e.get('researchExportMessage').textContent.includes('失敗'));assert.equal(e.get('download').disabled,false);
+ exportFail=false;await e.get('download').onclick();assert.equal(e.run('JSON.stringify(capture.data.researchDetails)'),JSON.stringify(canonical));
+ const d=init({fileMode:true});await wait(()=>settled(d));assert.deepEqual(d.requests,['data/atlas-research-localized.js']);assert(query(d,'リンク獲得').includes('Ahrefs'));open(d,first);assert(detailText(d).includes(canonical.records[first].locales.ja.description));
+ console.log(JSON.stringify({type:'mock_DOM_fetch_not_browser',roster:3941,startupRequests:2,japaneseFallback:true,queryAndFocusPreserved:true,staleQueryIgnored:true,staleDetailLanguageIgnored:true,detailsOnDemand:true,detailRetry:true,selectedLocaleFailureRetry:true,canonicalExport:true,exportFailureRetry:true,nineLocaleUI:true,nineLocaleLegacy:true,offlineFileFallback:true,hostedMonolithRequests:0}));
+})().catch(e=>{console.error(e);process.exitCode=1});
