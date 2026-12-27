@@ -1,0 +1,58 @@
+{
+  "batch": 5,
+  "scope": "固定ID5行の翻訳・表示統合と旧US1版の検索境界、模擬試験効率化",
+  "base_commit": "cb24e7b4672f7b37039e75c3d7a507fd528a725c",
+  "checked_at_jst": "2026-12-27T21:06:00+09:00",
+  "source_batch": "inventory/atlas_translation/pilot_0005_2026-12-27.json",
+  "counts": {
+    "new_rows": 5,
+    "new_locale_records": 45,
+    "integrated_rows_cumulative": 23,
+    "locale_records_cumulative": 207,
+    "official_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "tests": {
+    "generator": "pass",
+    "syntax_check": "pass",
+    "mock_DOM": {
+      "catalog": 3941,
+      "integrated": 23,
+      "locale_detail_renders": 207,
+      "old_search_exact_same": [
+        "Ahrefs",
+        "漫画",
+        "メール",
+        "中古品を探したい"
+      ],
+      "starter": "pass",
+      "fallback_without_data": "pass",
+      "new_search": "pass",
+      "favorite": "pass",
+      "negative_capability_search": {
+        "新規録画": 0,
+        "コホート": 0,
+        "個別メール送信": 4,
+        "individual email sending": 4,
+        "フキダシの文字だけ修正": 0,
+        "広告を公開": 0,
+        "CRM電話をかける": 5,
+        "DBを復旧": 0,
+        "実験開始": 0,
+        "パイプライン作成": 0
+      },
+      "all_negative_sets_unchanged": true,
+      "affirmative_search": "Context7 library docs and Datadog Experiments drop-off, prior controls preserved",
+      "deprecated_alias_no_capabilities": true
+    },
+    "real_browser": "not_run; previous browser unavailable",
+    "production": "not_published"
+  },
+  "notes_ja": [
+    "Datadog固定IDは旧US1/廃止扱いであることを全言語の詳細に明記。新規研究索引は旧版識別語のみ、旧ガイド／名簿は削除しない。別掲載や一般MCPを書込・地域拡張として扱わない。",
+    "一般MCPの実験開始、旧公開DataBricksのパイプライン作成を否定検索に追加。既存候補集合を維持。",
+    "模擬試験は言語ごとに切り替え、全アプリ詳細を開閉して確認し、207詳細レンダーを完全実行。毎件の全画面再描画を省いたが表示確認数は削減なし。",
+    "実ブラウザ・動作・ネイティブ校正未検証。"
+  ],
+  "next": "固定ID位置25以降。廃止表示・別ID・肯定用途語を保ち続ける。"
+}
