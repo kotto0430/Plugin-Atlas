@@ -14,7 +14,8 @@ globalThis.atlasResearchV1 = {
     "inventory/atlas_translation/pilot_0010_2026-12-27.json",
     "inventory/atlas_translation/pilot_0011_2026-12-27.json",
     "inventory/atlas_translation/pilot_0012_2026-12-27.json",
-    "inventory/atlas_translation/pilot_0013_2026-12-27.json"
+    "inventory/atlas_translation/pilot_0013_2026-12-27.json",
+    "inventory/atlas_translation/pilot_0014_2026-12-27.json"
   ],
   "labels": {
     "ja": [
@@ -4670,6 +4671,362 @@ globalThis.atlasResearchV1 = {
           "conditions": "일부 작업은 API 조직·프로젝트 권한이 필요하다. 청구 조회와 결제 수단 변경·크레딧 구매는 별개다. API 사용료는 키를 소유한 API 조직에 청구되며 ChatGPT 구독과 별개다. ChatGPT/Codex용 카드이며 다른 클라이언트 이식판은 다를 수 있다. 구체 역할·지역·단가·한도·혜택 미확인.",
           "data": "조직 사용량·청구·키, 설정·코드를 다룰 수 있다. 프로젝트 키 생성과 비밀 정보 보관은 별개이며 키 값을 채팅에 입력하지 않는다. 실제 표시·저장 위치·보존·권한 미확인.",
           "aliases": "OpenAI API 사용량 확인 API 청구 조회 API 개발 가이드 에이전트 개발 API 오류 조사 API 마이그레이션"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_6abddd2c7e4c819191f1398c4bd8e9b3": {
+      "name": "OpenSEO",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "OpenSEO",
+      "version": "1.0.32",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abddd2c7e4c819191f1398c4bd8e9b3?search=a",
+      "provider_sources": [
+        "https://openseo.so/docs/chatgpt",
+        "https://openseo.so/pricing",
+        "https://openseo.so/privacy"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "保存プロジェクトを使い、キーワード候補、競合・被リンク、技術SEO監査、検索順位やGoogle Maps地域順位、Search Console/Analytics、AI回答での言及、コンテンツ差を分析し共有レポートを作る。",
+          "conditions": "公式掲載はOpenSEOホスト版に接続。セルフホスト・カスタム接続・Codexは別経路。提供元課金はChatGPTと別で接続確認やプロジェクト一覧はクレジット不要、従量調査は別。試用枠・追加購入/自動補充は任意。順位向上・AI推薦は保証しない。各プラン・地域・権限未確認。",
+          "data": "ホスト版方針はURL、語句、レポート、質問・監査クエリ、出力、認可した連携データを収集し得るとする。共有範囲・転送・保持未検証。",
+          "aliases": "SEOキーワード調査 被リンク分析 Google Maps順位 技術SEO監査 AI検索可視性 コンテンツ差"
+        },
+        "en": {
+          "description": "Use saved project context to research keywords, competitors, backlinks, technical SEO, search and Google Maps local rankings, Search Console/Analytics, mentions in AI answers, and content gaps; create shareable reports.",
+          "conditions": "The official listing connects to hosted OpenSEO. Self-hosted, custom connections and Codex use separate routes. Provider billing is separate from ChatGPT; connection checks and project lists do not use credits while metered research does. Trial credits, purchases and auto-reload are optional. Ranking improvements or AI recommendations are not guaranteed. Plan, region and permission details are unverified.",
+          "data": "The hosted service policy says it may collect URLs, keywords, reports, prompts and audit queries, outputs and authorized integration data. Sharing scope, transfer and retention are unverified.",
+          "aliases": "SEO keyword research backlink analysis Google Maps ranking technical SEO audit AI search visibility content gaps"
+        },
+        "eo": {
+          "description": "Uzu konservitan projektan kuntekston por esplori ŝlosilvortojn, konkurantojn, retligojn, teknikan SEO, serĉajn kaj lokajn Google Maps-rangojn, Search Console/Analytics, menciojn en AI-respondoj kaj enhavmankojn; kreu kundivideblajn raportojn.",
+          "conditions": "La oficiala listigo konektas gastigatan OpenSEO. Memgastigo, propraj konektoj kaj Codex havas apartajn vojojn. Fakturado de provizanto estas aparte de ChatGPT; konektokontrolo kaj projektlistoj ne uzas kreditojn, sed mezurata esploro jes. Provkreditoj, aĉeto kaj aŭtomata replenigo estas laŭvolaj. Rangoplibonigo aŭ AI-rekomendo ne garantiitaj. Planaj, regionaj kaj permesaj detaloj nekontrolitaj.",
+          "data": "Politiko de gastigata servo diras, ke ĝi povas kolekti URL-ojn, ŝlosilvortojn, raportojn, demandojn kaj kontrolpetojn, rezultojn kaj rajtigitajn integriĝajn datumojn. Amplekso de kundivido, transdono kaj konservado nekontrolitaj.",
+          "aliases": "SEO-ŝlosilvorta esploro analizi retligojn Google Maps-rango teknika SEO-kontrolo AI-serĉvidebleco enhavmankoj"
+        },
+        "fr": {
+          "description": "Utilise le contexte de projet enregistré pour étudier mots-clés, concurrents, backlinks, audit SEO technique, positions web et Google Maps locales, Search Console/Analytics, mentions dans les réponses IA et écarts de contenu ; crée des rapports partageables.",
+          "conditions": "La fiche officielle connecte OpenSEO hébergé. Auto-hébergement, connexion personnalisée et Codex empruntent des voies distinctes. Facturation fournisseur séparée de ChatGPT ; vérification de connexion et liste des projets sans crédits, recherches mesurées distinctes. Crédits d'essai, achat et recharge automatique facultatifs. Amélioration des positions ou recommandations IA non garanties. Forfaits, régions et droits non vérifiés.",
+          "data": "La politique hébergée indique qu'URL, mots-clés, rapports, demandes et requêtes d'audit, résultats et données d'intégrations autorisées peuvent être recueillis. Partage, transfert et conservation non vérifiés.",
+          "aliases": "recherche mots-clés SEO analyse backlinks classement Google Maps audit SEO technique visibilité recherche IA lacunes contenu"
+        },
+        "es": {
+          "description": "Usa proyectos guardados para investigar palabras clave, competidores, enlaces entrantes, auditoría SEO técnica, rankings web y locales de Google Maps, Search Console/Analytics, menciones en respuestas IA y brechas de contenido; crea informes compartibles.",
+          "conditions": "La ficha oficial conecta OpenSEO alojado. Autoalojamiento, conexión personalizada y Codex usan rutas distintas. Facturación del proveedor separada de ChatGPT; comprobar conexión y listar proyectos no consume créditos, investigación medida sí. Créditos de prueba, compra y recarga automática opcionales. No se garantizan mejoras de posición ni recomendaciones IA. Planes, regiones y permisos sin verificar.",
+          "data": "La política alojada indica que puede recopilar URL, palabras clave, informes, solicitudes y consultas de auditoría, resultados y datos de integraciones autorizadas. Alcance de intercambio, transferencia y conservación sin verificar.",
+          "aliases": "investigación palabras clave SEO análisis backlinks ranking Google Maps auditoría SEO técnica visibilidad búsqueda IA brechas contenido"
+        },
+        "de": {
+          "description": "Nutzt gespeicherten Projektkontext für Keyword-, Wettbewerbs- und Backlinkrecherche, technische SEO-Audits, Such- und lokale Google-Maps-Rankings, Search Console/Analytics, Erwähnungen in KI-Antworten und Inhaltslücken; erstellt teilbare Berichte.",
+          "conditions": "Offizielle Karte verbindet gehostetes OpenSEO. Self-Hosting, benutzerdefinierte Verbindung und Codex sind eigene Wege. Anbieterabrechnung getrennt von ChatGPT; Verbindungsprüfung und Projektliste ohne Credits, verbrauchsbasierte Recherche separat. Testcredits, Kauf und automatische Aufladung optional. Keine Garantie besserer Rankings oder KI-Empfehlungen. Tarif-, Regions- und Rechtdetails ungeprüft.",
+          "data": "Die Richtlinie des Hostingdienstes nennt mögliche Erfassung von URLs, Keywords, Berichten, Fragen und Auditabfragen, Ausgaben und autorisierten Integrationsdaten. Freigabeumfang, Übertragung und Speicherung ungeprüft.",
+          "aliases": "SEO-Keywordrecherche Backlinkanalyse Google-Maps-Ranking technisches SEO-Audit KI-Suchsichtbarkeit Inhaltslücken"
+        },
+        "pt": {
+          "description": "Usa contexto de projeto guardado para pesquisar palavras-chave, concorrentes, backlinks, auditoria técnica SEO, posições web e locais do Google Maps, Search Console/Analytics, menções em respostas IA e lacunas de conteúdo; cria relatórios partilháveis.",
+          "conditions": "A ficha oficial liga OpenSEO alojado. Autoalojamento, ligação personalizada e Codex usam vias distintas. Faturação do fornecedor separada de ChatGPT; verificar ligação e listar projetos não consome créditos, pesquisa medida é distinta. Créditos de teste, compra e recarga automática opcionais. Não garante melhores posições nem recomendações IA. Planos, regiões e permissões não verificados.",
+          "data": "A política do alojamento indica possível recolha de URLs, palavras-chave, relatórios, pedidos e consultas de auditoria, resultados e dados de integrações autorizadas. Partilha, transferência e retenção não verificadas.",
+          "aliases": "pesquisa palavras-chave SEO análise backlinks posição Google Maps auditoria técnica SEO visibilidade pesquisa IA lacunas conteúdo"
+        },
+        "zh": {
+          "description": "使用已保存项目背景研究关键词、竞品、反向链接、技术 SEO 审计、搜索及 Google Maps 本地排名、Search Console/Analytics、AI 回答提及情况和内容差距，创建可共享报告。",
+          "conditions": "官方卡片连接托管版 OpenSEO；自托管、自定义连接及 Codex 是其他路径。提供商计费与 ChatGPT 不同；连接检查及项目列表不消耗积分，按量调查另计。试用积分、购买、自动充值为可选。排名提升或 AI 推荐无保证。套餐、地区和权限详情未核实。",
+          "data": "托管版政策称可能收集 URL、关键词、报告、问题与审计查询、输出和获授权集成数据。共享范围、传输和保留未核实。",
+          "aliases": "SEO关键词研究 反向链接分析 Google Maps排名 技术SEO审计 AI搜索可见度 内容差距"
+        },
+        "ko": {
+          "description": "저장된 프로젝트 맥락으로 키워드·경쟁사·백링크·기술 SEO 감사, 검색과 Google Maps 지역 순위, Search Console/Analytics, AI 답변 언급, 콘텐츠 격차를 분석하고 공유 보고서를 만든다.",
+          "conditions": "공식 카드는 호스팅 OpenSEO 연결이며 자체 호스팅·맞춤 연결·Codex는 별도 경로다. 제공자 과금과 ChatGPT는 별개다. 연결 확인·프로젝트 목록은 크레딧을 쓰지 않지만 종량 조사와 다르다. 체험 크레딧·구매·자동 충전은 선택 사항이다. 순위 상승·AI 추천 보장 없음. 요금제·지역·권한 미확인.",
+          "data": "호스팅 정책상 URL·키워드·보고서·질문·감사 쿼리·출력 및 승인된 연동 데이터가 수집될 수 있다. 공유 범위·전송·보존 미확인.",
+          "aliases": "SEO 키워드 조사 백링크 분석 Google Maps 순위 기술 SEO 감사 AI 검색 가시성 콘텐츠 격차"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_695d84e2f06c8191861b9bac9b3fd53b": {
+      "name": "Otter.ai",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Otter.ai",
+      "version": "3.0.0",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_695d84e2f06c8191861b9bac9b3fd53b?search=a",
+      "provider_sources": [
+        "https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server",
+        "https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server.md"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "既存Otter会議をキーワード、日付、参加者、フォルダ・チャンネルで検索し、議事要約、タスク、メタデータ、発言者付き文字起こしを取得。会議準備、過去の決定確認、複数会議横断要約を案内。",
+          "conditions": "個人/企業OtterワークスペースとOAuth認可が前提。既存会議の取得は新規録音、録音ボット参加、招待、議事録の外部送信ではない。掲載固有料金・検索量・地域未確認。",
+          "data": "参加者・発言・会議内容を扱う。提供元は明示認可された会議のみと説明。録音同意、共有会議やフォルダからの伝播・保持・削除・再共有は未検証。",
+          "aliases": "過去の会議文字起こし 発言者付き議事録 会議検索 複数会議要約 決定事項確認"
+        },
+        "en": {
+          "description": "Search existing Otter meetings by keyword, date, participant, folder or channel and retrieve summaries, action items, metadata and speaker-attributed transcripts. The listing describes meeting preparation, checking prior decisions and cross-meeting summaries.",
+          "conditions": "Requires personal or business Otter workspace and OAuth authorization. Retrieving archives is distinct from recording new meetings, adding a recording bot, invitations or sending minutes externally. Listing-specific plan prices, search limits and regions are unverified.",
+          "data": "Handles participants, speech and prior meeting contents. Provider says access is limited to explicitly authorized meetings. Recording consent, propagation from shared meetings/folders, retention, deletion and resharing are unverified.",
+          "aliases": "past meeting transcripts speaker-attributed meeting notes meeting search cross-meeting summary check decisions"
+        },
+        "eo": {
+          "description": "Serĉu ekzistantajn Otter-kunvenojn laŭ ŝlosilvorto, dato, partoprenanto, dosierujo aŭ kanalo kaj akiru resumojn, agadpunktojn, metadatumojn kaj transskribaĵojn kun parolantoj. La listigo priskribas preparadon, kontrolon de antaŭaj decidoj kaj plurkunvenajn resumojn.",
+          "conditions": "Necesas persona aŭ komerca Otter-laborspaco kaj OAuth-rajtigo. Akiri arkivon diferencas de nova registrado, aldono de registrada roboto, invito aŭ ekstera sendo de protokolo. Listigaj prezoj, serĉlimoj kaj regionoj nekontrolitaj.",
+          "data": "Traktas partoprenantojn, parolon kaj pasintan kunvenenhavon. Provizanto diras aliro limigita al eksplicite rajtigitaj kunvenoj. Registra konsento, disvastiĝo de komunaj kunvenoj/dosierujoj, konservado, forigo kaj plua kundivido nekontrolitaj.",
+          "aliases": "pasintaj kunventransskribaĵoj notoj kun parolantoj kunvenserĉo plurkunvena resumo kontroli decidojn"
+        },
+        "fr": {
+          "description": "Recherche les réunions Otter existantes par mot-clé, date, participant, dossier ou canal et récupère résumés, actions, métadonnées et transcriptions avec attribution des intervenants. La fiche décrit préparation, vérification des décisions passées et synthèse multi-réunions.",
+          "conditions": "Espace Otter personnel ou professionnel et autorisation OAuth requis. Récupérer les archives diffère d'un nouvel enregistrement, d'ajouter un robot d'enregistrement, d'inviter ou d'envoyer des comptes rendus à l'extérieur. Tarifs spécifiques, limites de recherche et régions non vérifiés.",
+          "data": "Traite participants, paroles et contenu des réunions passées. Le fournisseur indique un accès limité aux réunions explicitement autorisées. Consentement d'enregistrement, propagation des réunions/dossiers partagés, conservation, suppression et repartage non vérifiés.",
+          "aliases": "transcriptions réunions passées intervenants identifiés rechercher réunions synthèse multi-réunions vérifier décisions"
+        },
+        "es": {
+          "description": "Busca reuniones existentes de Otter por palabra clave, fecha, participante, carpeta o canal y recupera resúmenes, tareas, metadatos y transcripciones con hablantes identificados. La ficha describe preparar reuniones, revisar decisiones y resumir varias reuniones.",
+          "conditions": "Requiere espacio Otter personal o empresarial y autorización OAuth. Recuperar archivos difiere de grabar nuevas reuniones, añadir un bot, invitar o enviar actas fuera. Precios específicos, límites de búsqueda y regiones sin verificar.",
+          "data": "Trata participantes, intervenciones y contenido de reuniones anteriores. El proveedor dice acceso limitado a reuniones autorizadas explícitamente. Consentimiento de grabación, propagación de reuniones/carpetas compartidas, conservación, eliminación y redistribución sin verificar.",
+          "aliases": "transcripciones reuniones anteriores actas con hablantes buscar reuniones resumen varias reuniones revisar decisiones"
+        },
+        "de": {
+          "description": "Sucht vorhandene Otter-Besprechungen nach Stichwort, Datum, Teilnehmer, Ordner oder Kanal und ruft Zusammenfassungen, Aufgaben, Metadaten und Transkripte mit Sprecherzuordnung ab. Die Karte nennt Vorbereitung, frühere Entscheidungen und besprechungsübergreifende Zusammenfassungen.",
+          "conditions": "Persönlicher oder geschäftlicher Otter-Arbeitsbereich und OAuth-Freigabe erforderlich. Archivabruf ist nicht neue Aufzeichnung, Aufnahmebot hinzufügen, Einladung oder externer Protokollversand. Spezifische Preise, Suchlimits und Regionen ungeprüft.",
+          "data": "Verarbeitet Teilnehmer, Äußerungen und frühere Besprechungsinhalte. Anbieter nennt Zugriff nur auf ausdrücklich freigegebene Meetings. Aufnahmeeinwilligung, Weitergabe aus geteilten Meetings/Ordnern, Speicherung, Löschung und erneute Weitergabe ungeprüft.",
+          "aliases": "frühere Besprechungstranskripte Sprecherzuordnung Besprechungssuche mehrere Meetings zusammenfassen Entscheidungen prüfen"
+        },
+        "pt": {
+          "description": "Pesquisa reuniões Otter existentes por palavra-chave, data, participante, pasta ou canal e obtém resumos, ações, metadados e transcrições com orador identificado. A ficha descreve preparação, verificação de decisões e síntese de várias reuniões.",
+          "conditions": "Requer espaço Otter pessoal ou empresarial e autorização OAuth. Obter arquivos difere de nova gravação, adicionar bot de gravação, convidar ou enviar atas externamente. Preços específicos, limites de pesquisa e regiões não verificados.",
+          "data": "Trata participantes, falas e conteúdo de reuniões anteriores. Segundo fornecedor acesso só a reuniões explicitamente autorizadas. Consentimento de gravação, propagação de reuniões/pastas partilhadas, retenção, eliminação e nova partilha não verificados.",
+          "aliases": "transcrições reuniões anteriores atas com oradores pesquisar reuniões resumo várias reuniões verificar decisões"
+        },
+        "zh": {
+          "description": "按关键词、日期、参与者、文件夹或频道搜索已有 Otter 会议，获取摘要、行动项、元数据和标注发言人的转录。卡片介绍会议准备、查看过去决定及跨会议总结。",
+          "conditions": "需要个人或企业 Otter 工作区及 OAuth 授权。获取归档与新录音、添加录音机器人、发邀请或对外发送纪要不同。具体费用、搜索额度及地区未核实。",
+          "data": "处理参与者、发言及过去会议内容。提供商称仅访问明确授权的会议。录音同意、共享会议/文件夹传播、保留、删除及再次共享未核实。",
+          "aliases": "历史会议转录 发言人标注会议纪要 会议搜索 跨会议总结 查看决定"
+        },
+        "ko": {
+          "description": "기존 Otter 회의를 키워드·날짜·참가자·폴더·채널별로 검색해 요약·작업·메타데이터·화자 표시 전사문을 취득한다. 회의 준비, 과거 결정 확인, 여러 회의 종합 요약을 안내한다.",
+          "conditions": "개인 또는 기업 Otter 작업 공간과 OAuth 승인 필요. 아카이브 취득은 새 녹음·녹음 봇 참가·초대·회의록 외부 전송과 별개다. 개별 가격·검색량·지역 미확인.",
+          "data": "참가자·발언·과거 회의 내용을 다룬다. 제공자는 명시 승인된 회의만 접근 가능하다고 안내한다. 녹음 동의·공유 회의/폴더 전파·보존·삭제·재공유 미확인.",
+          "aliases": "과거 회의 전사 화자 표시 회의록 회의 검색 여러 회의 요약 결정 사항 확인"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d": {
+      "name": "Outlook Calendar",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "OpenAI",
+      "version": "0.1.9",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d?search=a",
+      "provider_sources": [
+        "https://help.openai.com/en/articles/12512241-outlook-email-and-calendar-apps-in-chatgpt"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "Outlookの空き状況、会議準備、週次予定の整理・重複確認、集中枠候補、予定作成・招待管理を案内。",
+          "conditions": "Microsoftアカウント、対象カレンダーの既存共有/委任権限、必要に応じEntra管理者同意、ChatGPTワークスペース設定が条件。共有予定表作成・更新・回答・取消・削除は対応条件次第。空き確認・返答案と実変更・招待通知は別。接続でMicrosoft新規権限は付かない。追加料金・地域・枠未確認。",
+          "data": "予定名、時刻、場所、説明、参加者、空き情報を扱い得る。検索で全件が見つかる保証なし。実際の転送・保持・共有範囲未検証。",
+          "aliases": "Outlook空き時間確認 会議予定調整 予定重複確認 週次予定整理 集中時間候補"
+        },
+        "en": {
+          "description": "Check Outlook availability, prepare meetings, organize weekly schedules, identify conflicts and focus-time options, create events and manage invitations.",
+          "conditions": "Requires Microsoft account, existing calendar sharing/delegation rights, Entra admin consent where applicable and ChatGPT workspace settings. Creating, editing, responding, cancelling or deleting in shared calendars depends on supported conditions. Availability and response drafts differ from actual changes and invitation notifications. Connecting grants no new Microsoft rights. Extra fees, regions and quotas are unverified.",
+          "data": "May handle event names, times, places, descriptions, participants and availability. Search is not guaranteed to retrieve all results. Actual transfer, retention and sharing scope are unverified.",
+          "aliases": "check Outlook availability plan meetings find conflicts organize weekly schedule focus time options"
+        },
+        "eo": {
+          "description": "Kontrolu Outlook-haveblecon, preparu kunvenojn, ordigu semajnajn horarojn, trovu konfliktojn kaj fokusajn tempojn, kreu eventojn kaj administru invitojn.",
+          "conditions": "Necesas Microsoft-konto, ekzistantaj kundividaj/delegitaj kalendaraj rajtoj, Entra-administra konsento laŭbezone kaj ChatGPT-laborspacaj agordoj. Krei, redakti, respondi, nuligi aŭ forigi en komunaj kalendaroj dependas de subtenataj kondiĉoj. Havebleco kaj respondmalnetoj diferencas de realaj ŝanĝoj kaj invitosciigoj. Konekto ne donas novajn Microsoft-rajtojn. Kromkotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "data": "Povas trakti eventnomojn, tempojn, lokojn, priskribojn, partoprenantojn kaj haveblecon. Serĉo ne garantias ĉiujn rezultojn. Realaj transdono, konservado kaj kundivido nekontrolitaj.",
+          "aliases": "kontroli Outlook-haveblecon plani kunvenojn trovi konfliktojn ordigi semajnon fokustempo"
+        },
+        "fr": {
+          "description": "Vérifie les disponibilités Outlook, prépare les réunions, organise les agendas hebdomadaires, repère conflits et créneaux de concentration, crée des événements et gère les invitations.",
+          "conditions": "Compte Microsoft, droits de partage/délégation déjà existants, consentement administrateur Entra si nécessaire et réglages de l'espace ChatGPT requis. Création, modification, réponse, annulation ou suppression dans les calendriers partagés dépendent des conditions prises en charge. Disponibilités et brouillons de réponse distincts des modifications et notifications. Connexion ne confère aucun nouveau droit Microsoft. Frais supplémentaires, régions et quotas non vérifiés.",
+          "data": "Peut traiter titres, heures, lieux, descriptions, participants et disponibilités. La recherche ne garantit pas tous les résultats. Transfert, conservation et périmètre réels non vérifiés.",
+          "aliases": "vérifier disponibilités Outlook planifier réunion conflits agenda organiser semaine créneau concentration"
+        },
+        "es": {
+          "description": "Comprueba disponibilidad en Outlook, prepara reuniones, organiza agendas semanales, identifica conflictos y bloques de concentración, crea eventos y gestiona invitaciones.",
+          "conditions": "Requiere cuenta Microsoft, permisos de uso compartido/delegación existentes, consentimiento administrador Entra cuando corresponda y ajustes del espacio ChatGPT. Crear, editar, responder, cancelar o eliminar en calendarios compartidos depende de condiciones compatibles. Disponibilidad y borradores de respuesta difieren de cambios y avisos reales. Conectar no otorga derechos Microsoft nuevos. Tarifas adicionales, regiones y cuotas sin verificar.",
+          "data": "Puede tratar nombres, horas, lugares, descripciones, participantes y disponibilidad. La búsqueda no garantiza todos los resultados. Transferencia, conservación y alcance real de intercambio sin verificar.",
+          "aliases": "consultar disponibilidad Outlook planificar reuniones conflictos agenda organizar semana bloques concentración"
+        },
+        "de": {
+          "description": "Prüft Outlook-Verfügbarkeit, bereitet Besprechungen vor, organisiert Wochenplanung, erkennt Überschneidungen und Fokuszeitoptionen, erstellt Termine und verwaltet Einladungen.",
+          "conditions": "Microsoft-Konto, bestehende Kalenderfreigabe-/Delegationsrechte, ggf. Entra-Adminzustimmung und ChatGPT-Arbeitsbereichseinstellungen erforderlich. Erstellen, Ändern, Antworten, Absagen oder Löschen geteilter Kalender abhängig von unterstützten Bedingungen. Verfügbarkeit und Antwortentwürfe unterscheiden sich von tatsächlichen Änderungen und Einladungsbenachrichtigungen. Verbindung verleiht keine neuen Microsoft-Rechte. Zusatzkosten, Regionen und Kontingente ungeprüft.",
+          "data": "Kann Terminbezeichnungen, Zeiten, Orte, Beschreibungen, Teilnehmer und Verfügbarkeit verarbeiten. Suche garantiert keine vollständigen Ergebnisse. Tatsächliche Übertragung, Speicherung und Weitergabeumfang ungeprüft.",
+          "aliases": "Outlook-Verfügbarkeit prüfen Meetings planen Terminkonflikte Wochenplanung Fokuszeit"
+        },
+        "pt": {
+          "description": "Verifica disponibilidade Outlook, prepara reuniões, organiza agenda semanal, identifica conflitos e períodos de concentração, cria eventos e gere convites.",
+          "conditions": "Requer conta Microsoft, direitos existentes de partilha/delegação, consentimento administrativo Entra se aplicável e definições do espaço ChatGPT. Criar, editar, responder, cancelar ou eliminar em calendários partilhados depende das condições suportadas. Disponibilidade e rascunhos são distintos de alterações e avisos efetivos. Ligar não concede novos direitos Microsoft. Taxas adicionais, regiões e quotas não verificadas.",
+          "data": "Pode tratar nomes, horas, locais, descrições, participantes e disponibilidade. Pesquisa não garante todos os resultados. Transferência, retenção e âmbito real de partilha não verificados.",
+          "aliases": "verificar disponibilidade Outlook planear reuniões conflitos de agenda organizar semana tempo concentração"
+        },
+        "zh": {
+          "description": "查看 Outlook 空闲时间、准备会议、整理每周日程、检查冲突及专注时间候选，创建日程并管理邀请。",
+          "conditions": "需要 Microsoft 账户、现有日历共享/委托权限、必要时 Entra 管理员同意及 ChatGPT 工作区设置。共享日历创建、更新、回复、取消和删除取决于支持条件。查询空闲和回复草稿不同于实际更改及邀请通知。连接不授予新 Microsoft 权限。额外费用、地区与配额未核实。",
+          "data": "可能处理日程名称、时间、地点、描述、参与者及空闲信息。搜索不保证找齐所有结果。实际传输、保留和共享范围未核实。",
+          "aliases": "查看Outlook空闲时间 安排会议 检查日程冲突 整理每周日程 专注时间"
+        },
+        "ko": {
+          "description": "Outlook 빈 시간 확인, 회의 준비, 주간 일정 정리, 중복 확인과 집중 시간 후보, 일정 생성·초대 관리를 안내한다.",
+          "conditions": "Microsoft 계정·기존 일정 공유/위임 권한·필요시 Entra 관리자 동의·ChatGPT 작업 공간 설정 필요. 공유 캘린더 생성·수정·응답·취소·삭제는 지원 조건에 따른다. 빈 시간 확인·응답 초안과 실제 변경·초대 알림은 별개다. 연결이 새 Microsoft 권한을 부여하지 않는다. 추가 비용·지역·한도 미확인.",
+          "data": "일정명·시간·장소·설명·참석자·빈 시간 정보를 다룰 수 있다. 검색 결과 전체가 보장되지는 않는다. 실제 전송·보존·공유 범위 미확인.",
+          "aliases": "Outlook 빈 시간 확인 회의 일정 조율 일정 중복 확인 주간 일정 정리 집중 시간 후보"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_connector_1p_6bcb5879c73c819196abc70016166099": {
+      "name": "Outlook Email",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "OpenAI",
+      "version": "0.1.8",
+      "checked_on": "2026-12-24",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "provider_sources": [
+        "https://help.openai.com/en/articles/12512241-outlook-email-and-calendar-apps-in-chatgpt"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "仕事用Outlookメール検索、スレッド要約、返信案、要返信メールの緊急度・フォローアップ整理を案内。公式ヘルプは対応共有/委任メールボックスで読取・既読変更・移動・平文送信、対応条件で連絡先操作も説明。",
+          "conditions": "返信案と実送信は別。Microsoft Graph権限・Entra管理者許可、ChatGPT操作設定、正確な対象メールボックス・代理送信権限が必要。共有/委任メール添付取得はヘルプで非対応。独自料金・地域・送信枠・全件取得未確認。",
+          "data": "件名・送受信者・時刻・本文等を扱う。代理名義はMicrosoft側権限次第。対応Enterpriseでは機密ラベルを検索・読取・操作から除外できる。実際の転送・保持・削除は未検証。",
+          "aliases": "Outlookメール検索 スレッド要約 返信案を作る フォローアップ整理 要返信メール確認"
+        },
+        "en": {
+          "description": "Search work Outlook mail, summarize threads, draft replies, prioritize messages needing response and organize follow-up. Official help also describes reading, read/unread changes, moving and plain-text sending in supported shared/delegated mailboxes and contact operations under supported conditions.",
+          "conditions": "Drafting and sending are distinct. Requires Microsoft Graph permissions, Entra admin approval where applicable, ChatGPT action settings, correct mailbox and delegated sending permission. Help says shared/delegated mailbox attachment retrieval is unsupported. Listing-specific fees, regions, sending quotas and complete retrieval are unverified.",
+          "data": "Handles subject, sender/recipient, time and body. Delegated sender identity depends on Microsoft permissions. Supported Enterprise settings can exclude sensitivity-labelled content from search, reading and actions. Actual transfer, retention and deletion are unverified.",
+          "aliases": "Outlook mail search summarize email thread draft replies organize follow-up find unanswered mail"
+        },
+        "eo": {
+          "description": "Serĉu laboran Outlook-retpoŝton, resumu fadenojn, preparu respondmalnetojn, prioritatu respondendaĵojn kaj ordigu sekvajn agojn. Oficiala helpo ankaŭ priskribas legadon, legita/nelegita-statuson, movadon kaj plattekstan sendadon en subtenataj komunaj/delegitaj leterkestoj kaj kontaktajn agojn laŭ kondiĉoj.",
+          "conditions": "Malnetado kaj sendado diferencas. Necesas Microsoft Graph-permesoj, Entra-administra aprobo laŭbezone, ChatGPT-agagordoj, ĝusta leterkesto kaj delegita sendrajto. Helpo diras nesubtenata akiro de aldonaĵoj en komunaj/delegitaj leterkestoj. Listigaj kotizoj, regionoj, sendokvotoj kaj kompleta akiro nekontrolitaj.",
+          "data": "Traktas temlinion, sendinton/ricevanton, tempon kaj enhavon. Delegita sendidenteco dependas de Microsoft-rajtoj. Subtenata Enterprise-agordo povas ekskludi sentem-etikedan enhavon de serĉo, legado kaj agoj. Realaj transdono, konservado kaj forigo nekontrolitaj.",
+          "aliases": "serĉi Outlook-retpoŝton resumi retpoŝtfadenon prepari respondon ordigi sekvajn agojn trovi neresponditajn mesaĝojn"
+        },
+        "fr": {
+          "description": "Recherche les e-mails professionnels Outlook, résume les fils, prépare les réponses, priorise les messages à traiter et organise le suivi. L'aide officielle décrit aussi lecture, état lu/non lu, déplacement et envoi texte simple dans les boîtes partagées/déléguées compatibles et opérations de contacts selon conditions.",
+          "conditions": "Brouillon et envoi distincts. Droits Microsoft Graph, accord Entra si applicable, réglages d'action ChatGPT, boîte correcte et droit d'envoi délégué requis. Récupération des pièces jointes des boîtes partagées/déléguées non prise en charge selon l'aide. Tarifs spécifiques, régions, quotas et exhaustivité non vérifiés.",
+          "data": "Traite objet, expéditeur/destinataire, heure et corps. Identité d'envoi délégué dépend des droits Microsoft. Réglages Enterprise compatibles peuvent exclure les contenus étiquetés sensibles de la recherche, lecture et actions. Transfert, conservation et suppression réels non vérifiés.",
+          "aliases": "recherche e-mail Outlook résumer fil préparer réponse organiser suivi trouver mails sans réponse"
+        },
+        "es": {
+          "description": "Busca correo de trabajo Outlook, resume hilos, redacta respuestas, prioriza mensajes pendientes y organiza seguimiento. La ayuda oficial también describe lectura, cambio leído/no leído, mover y envío en texto plano en buzones compartidos/delegados compatibles y operaciones de contactos según condiciones.",
+          "conditions": "Borrador y envío son distintos. Requiere permisos Microsoft Graph, aprobación Entra cuando corresponda, ajustes de acciones ChatGPT, buzón correcto y permiso de envío delegado. Recuperar adjuntos de buzones compartidos/delegados no es compatible según ayuda. Tarifas específicas, regiones, cuotas y recuperación completa sin verificar.",
+          "data": "Trata asunto, remitente/destinatario, hora y cuerpo. Identidad de envío delegado depende de permisos Microsoft. Ajustes Enterprise compatibles pueden excluir contenido etiquetado sensible de búsqueda, lectura y acciones. Transferencia, conservación y eliminación reales sin verificar.",
+          "aliases": "buscar correo Outlook resumir hilo redactar respuesta organizar seguimiento encontrar correos pendientes"
+        },
+        "de": {
+          "description": "Sucht geschäftliche Outlook-Mails, fasst Threads zusammen, entwirft Antworten, priorisiert offene Nachrichten und organisiert Nachverfolgung. Offizielle Hilfe nennt außerdem Lesen, Gelesen/Ungelesen-Status, Verschieben und Klartextversand in unterstützten geteilten/delegierten Postfächern sowie Kontaktaktionen unter Bedingungen.",
+          "conditions": "Entwurf und Versand getrennt. Microsoft-Graph-Rechte, ggf. Entra-Freigabe, ChatGPT-Aktionseinstellungen, korrektes Postfach und delegiertes Versandrecht nötig. Anhangabruf in geteilten/delegierten Postfächern laut Hilfe nicht unterstützt. Spezifische Gebühren, Regionen, Versandkontingente und vollständiger Abruf ungeprüft.",
+          "data": "Verarbeitet Betreff, Absender/Empfänger, Zeit und Inhalt. Delegierte Absenderidentität hängt von Microsoft-Rechten ab. Unterstützte Enterprise-Einstellungen können vertraulich markierte Inhalte von Suche, Lesen und Aktionen ausschließen. Tatsächliche Übertragung, Speicherung und Löschung ungeprüft.",
+          "aliases": "Outlook-Mail suchen Thread zusammenfassen Antwort entwerfen Nachverfolgung offene E-Mails"
+        },
+        "pt": {
+          "description": "Pesquisa correio de trabalho Outlook, resume conversas, prepara respostas, prioriza mensagens por responder e organiza seguimento. A ajuda oficial também descreve leitura, estado lido/não lido, movimentação e envio em texto simples em caixas partilhadas/delegadas compatíveis e ações de contactos sob condições.",
+          "conditions": "Rascunho e envio são distintos. Requer permissões Microsoft Graph, aprovação Entra se aplicável, definições de ações ChatGPT, caixa correta e permissão de envio delegado. Obter anexos de caixas partilhadas/delegadas não suportado segundo ajuda. Taxas específicas, regiões, quotas e obtenção completa não verificadas.",
+          "data": "Trata assunto, remetente/destinatário, hora e corpo. Identidade do envio delegado depende das permissões Microsoft. Definições Enterprise compatíveis podem excluir conteúdos com etiqueta sensível de pesquisa, leitura e ações. Transferência, retenção e eliminação reais não verificadas.",
+          "aliases": "pesquisar correio Outlook resumir conversa preparar resposta organizar seguimento mensagens por responder"
+        },
+        "zh": {
+          "description": "搜索工作 Outlook 邮件、总结会话、拟写回复、按紧急程度整理待回复邮件和后续跟进。官方帮助还介绍在受支持共享/委托邮箱中的读取、已读状态修改、移动、纯文本发送及符合条件的联系人操作。",
+          "conditions": "拟稿与发送不同。需要 Microsoft Graph 权限、适用时 Entra 管理员批准、ChatGPT 操作设置、正确邮箱及委托发送权限。帮助称不支持获取共享/委托邮箱附件。具体费用、地区、发送配额及完整获取未核实。",
+          "data": "处理主题、发件人/收件人、时间及正文。委托发件身份依 Microsoft 权限而定。受支持 Enterprise 设置可排除带敏感标签内容的搜索、读取和操作。实际传输、保留及删除未核实。",
+          "aliases": "Outlook邮件搜索 邮件会话总结 拟写回复 整理跟进 查看待回复邮件"
+        },
+        "ko": {
+          "description": "업무용 Outlook 메일 검색, 스레드 요약, 답장 초안, 답장 필요 메일 우선순위 및 후속 대응을 안내한다. 공식 도움말은 지원되는 공유/위임 메일함의 읽기·읽음 상태 변경·이동·일반 텍스트 발송 및 조건부 연락처 작업도 설명한다.",
+          "conditions": "초안과 실제 발송은 별개다. Microsoft Graph 권한·필요시 Entra 승인·ChatGPT 작업 설정·정확한 메일함·위임 발송 권한 필요. 도움말상 공유/위임 메일함 첨부 취득 미지원. 개별 비용·지역·발송 한도·전체 취득 미확인.",
+          "data": "제목·발신자/수신자·시간·본문을 다룬다. 위임 발신자 표시는 Microsoft 권한에 따른다. 지원 Enterprise 설정은 민감도 레이블 콘텐츠를 검색·읽기·작업에서 제외할 수 있다. 실제 전송·보존·삭제 미확인.",
+          "aliases": "Outlook 메일 검색 스레드 요약 답장 초안 후속 대응 정리 미응답 메일 확인"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_6a0783e216e48191957d34a5381e3b06": {
+      "name": "Outreach",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Outreach Corporation",
+      "version": "1.0.0",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a0783e216e48191957d34a5381e3b06?search=a",
+      "provider_sources": [
+        "https://support.outreach.io/support/solutions/articles/159000425158",
+        "https://support.outreach.io/support/solutions/articles/159000432173-mcp-connectors",
+        "https://support.outreach.io/support/solutions/articles/159000437911-outreach-skills-in-chatgpt",
+        "https://support.outreach.io/support/solutions/articles/159000425158-outreach-mcp-server-overview"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "止まった見込み客を抽出し、アカウント別営業シーケンスと反応を確認し、複数システムの営業情報を組み合わせてフォローアップ文案を作る。売上向上の訴求は実測なし。",
+          "conditions": "文案例は実送信の根拠ではない。提供元は外部AI向けMCP Serverと外部情報をOutreachへ持ち込む読取MCP Connectorsを区別。一般Serverの作成/削除はこの掲載で未確定。Outreach SkillsのAmplify追加契約・クレジット・組織設定・API上限は個別掲載全体に適用と断定しない。料金・枠・地域未確認。",
+          "data": "既存の担当者権限に従い顧客情報・反応履歴・シーケンスを扱うとの案内。実際の取得・外部送信・保持は未検証。",
+          "aliases": "停滞した見込み客 営業シーケンス確認 反応履歴 営業フォローアップ文案"
+        },
+        "en": {
+          "description": "Identify stalled prospects, inspect account-specific outreach sequences and responses, combine sales information across systems and draft follow-up messaging. Revenue improvement is a provider claim, not measured.",
+          "conditions": "Draft examples do not establish sending. The provider distinguishes an MCP Server for external AI from read-only MCP Connectors bringing external information into Outreach. General Server create/delete functions are not established for this listing. Outreach Skills documentation on Amplify add-on, credits, settings and API limits does not determine all listing requirements. Fees, quotas and regions are unverified.",
+          "data": "Provider guidance describes customer data, response history and sequences within existing user permissions. Actual retrieval, external sending and retention are unverified.",
+          "aliases": "stalled prospects review sales sequences response history sales follow-up drafts"
+        },
+        "eo": {
+          "description": "Identigu haltintajn perspektivojn, inspektu kontaktsinsekvojn kaj respondojn laŭ konto, kombinu vendajn informojn de pluraj sistemoj kaj preparu sekvajn mesaĝojn. Enspeza plibonigo estas provizanta aserto, ne mezurita.",
+          "conditions": "Malnetaj ekzemploj ne pruvas sendadon. La provizanto distingas MCP Server por ekstera AI de nurlegaj MCP Connectors alportantaj eksterajn informojn al Outreach. Ĝeneralaj Server-kreaj/forigaj funkcioj ne konfirmitaj por ĉi tiu listigo. Outreach Skills-dokumentaro pri Amplify-aldono, kreditoj, agordoj kaj API-limoj ne determinas ĉiujn listigajn kondiĉojn. Kotizoj, kvotoj kaj regionoj nekontrolitaj.",
+          "data": "Laŭ gvido klientdatumoj, respondhistorio kaj sinsekvoj sekvas ekzistantajn uzantopermesojn. Reala akiro, ekstera sendado kaj konservado nekontrolitaj.",
+          "aliases": "haltintaj perspektivoj revizii vendosinsekvojn respondhistorio sekvaj vendomalnetoj"
+        },
+        "fr": {
+          "description": "Identifie les prospects bloqués, consulte les séquences et réactions par compte, combine les informations de vente de plusieurs systèmes et prépare les messages de relance. Amélioration des revenus alléguée par le fournisseur, non mesurée.",
+          "conditions": "Les exemples de brouillons ne prouvent pas l'envoi. Le fournisseur distingue MCP Server pour IA externe et MCP Connectors en lecture seule qui apportent des informations externes dans Outreach. Création/suppression du Server général non établies pour cette fiche. Les conditions Outreach Skills concernant l'option Amplify, crédits, réglages et limites API ne déterminent pas toutes celles de la fiche. Tarifs, quotas et régions non vérifiés.",
+          "data": "Selon le guide, informations clients, réactions et séquences suivent les droits existants. Collecte, envoi externe et conservation réels non vérifiés.",
+          "aliases": "prospects bloqués consulter séquences commerciales historique réactions brouillons relances"
+        },
+        "es": {
+          "description": "Identifica prospectos estancados, revisa secuencias y respuestas por cuenta, combina datos comerciales de varios sistemas y redacta seguimientos. La mejora de ingresos es una afirmación del proveedor, no medida.",
+          "conditions": "Ejemplos de borradores no prueban envío. El proveedor distingue MCP Server para IA externa de MCP Connectors de solo lectura que traen información a Outreach. Creación/eliminación del Server general no establecidas para esta ficha. Los requisitos de Outreach Skills sobre complemento Amplify, créditos, ajustes y límites API no determinan todos los de la ficha. Tarifas, cuotas y regiones sin verificar.",
+          "data": "Según la guía, datos de clientes, historial de respuestas y secuencias siguen permisos existentes. Obtención, envío externo y conservación reales sin verificar.",
+          "aliases": "prospectos estancados revisar secuencias comerciales historial respuestas borradores seguimiento comercial"
+        },
+        "de": {
+          "description": "Identifiziert stagnierende Interessenten, prüft kontoabhängige Vertriebssequenzen und Reaktionen, kombiniert Informationen mehrerer Systeme und entwirft Follow-ups. Umsatzsteigerung ist eine Anbieterbehauptung, nicht gemessen.",
+          "conditions": "Entwurfsbeispiele belegen keinen Versand. Anbieter trennt MCP Server für externe KI von nur lesenden MCP Connectors für externe Daten in Outreach. Allgemeine Server-Erstell-/Löschfunktionen sind für diese Karte ungeprüft. Outreach-Skills-Angaben zu Amplify-Zusatzvertrag, Credits, Einstellungen und API-Grenzen bestimmen nicht alle Kartenbedingungen. Gebühren, Kontingente und Regionen ungeprüft.",
+          "data": "Laut Anbieter folgen Kundendaten, Reaktionshistorie und Sequenzen vorhandenen Nutzerrechten. Tatsächlicher Abruf, externer Versand und Speicherung ungeprüft.",
+          "aliases": "stagnierende Interessenten Vertriebssequenzen prüfen Reaktionshistorie Follow-up-Entwürfe Vertrieb"
+        },
+        "pt": {
+          "description": "Identifica potenciais clientes estagnados, consulta sequências e reações por conta, combina informação comercial de vários sistemas e prepara mensagens de seguimento. Aumento de receita é alegação do fornecedor, não medida.",
+          "conditions": "Exemplos de rascunho não comprovam envio. O fornecedor distingue MCP Server para IA externa de MCP Connectors só de leitura que introduzem informação externa no Outreach. Criação/eliminação do Server geral não confirmadas nesta ficha. Indicações de Outreach Skills sobre complemento Amplify, créditos, definições e limites API não determinam todas as condições da ficha. Taxas, quotas e regiões não verificadas.",
+          "data": "Segundo o guia, dados de clientes, histórico de respostas e sequências seguem direitos existentes. Obtenção, envio externo e retenção reais não verificados.",
+          "aliases": "potenciais clientes estagnados consultar sequências comerciais histórico respostas rascunhos seguimento"
+        },
+        "zh": {
+          "description": "识别停滞的销售线索，查看各账户外联顺序和反馈，整合多系统销售资料并拟写跟进文案。提高营收为提供商主张，未实测。",
+          "conditions": "草稿示例不证明可实际发送。提供商区分供外部 AI 使用的 MCP Server 和将外部信息引入 Outreach 的只读 MCP Connectors。一般 Server 的创建/删除不证明该卡片支持。Outreach Skills 关于 Amplify 附加合同、积分、组织设置、API 上限的要求不能决定该卡片全部条件。费用、配额、地区未核实。",
+          "data": "提供商称按现有用户权限处理客户信息、反馈历史及外联顺序。实际获取、外部发送及保留未核实。",
+          "aliases": "停滞销售线索 查看外联顺序 客户反馈历史 销售跟进草稿"
+        },
+        "ko": {
+          "description": "정체된 잠재 고객을 추출하고 계정별 영업 시퀀스·반응을 확인하며 여러 시스템의 영업 정보를 조합해 후속 문안을 작성한다. 매출 개선은 제공자 주장으로 실측하지 않았다.",
+          "conditions": "초안 예시가 실제 발송 증거는 아니다. 제공자는 외부 AI용 MCP Server와 외부 정보를 Outreach에 넣는 읽기 전용 MCP Connectors를 구별한다. 일반 Server의 생성·삭제는 이 카드에서 미확인이다. Outreach Skills의 Amplify 추가 계약·크레딧·조직 설정·API 한도가 이 카드 전체 조건인지 단정하지 않는다. 요금·한도·지역 미확인.",
+          "data": "기존 담당자 권한에 따라 고객 정보·반응 이력·시퀀스를 다룬다는 안내다. 실제 취득·외부 전송·보존 미확인.",
+          "aliases": "정체된 잠재 고객 영업 시퀀스 확인 반응 이력 영업 후속 문안"
         }
       },
       "live_tested": false
