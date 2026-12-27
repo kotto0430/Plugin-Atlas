@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "batch": 8,
+  "created_at_jst": "2026-12-27T21:30:00+09:00",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "research_parent": "af44f6cf1a3d0bd8d7ff1100136fb3f2399fa794",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "固定ID一致5件を本文・個別詳細・品質監査で照合。Google同期待ちの学習/例外/削除/解除条件を独自整理し4件に各言語で明示。Terra継承の既存ガイドは保全。",
+    "GitHubの通常ChatGPT読取とCodex書込、Gmail下書き/実送信、Calendar空き枠/確定とMeet録画、ContactsのReadと全社/個人情報外部送信、Drive資料閲覧/共有設定変更を別扱い。",
+    "実動作・ネイティブ校正未検証。原文転載なし。"
+  ],
+  "counts": {
+    "roster_ids_exact_source_aligned": 5,
+    "localized_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_connector_1p_1a69035c238881919c4190932b2df699": {
+      "roster_id": "plugin_connector_1p_1a69035c238881919c4190932b2df699",
+      "name": "GitHub",
+      "provider": "OpenAI",
+      "version": "0.1.13-77c10e110b37",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_1a69035c238881919c4190932b2df699?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1897_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/github-openai_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "index": 18,
+          "checked_on": "2026-12-27",
+          "scope": "既存根拠の品質監査、公式本文再読なし"
+        }
+      ],
+      "provider_sources": [
+        "https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt"
+      ],
+      "existing_ui_guide": "legacyLocalized.GitHub",
+      "locales": {
+        "ja": {
+          "description": "許可されたリポジトリ、Issue、PRを検索・参照し、コード/文書から仕組みを説明、PR変更・レビュー・テスト不足の要点、コミットやマージ済みPRから進捗報告を作る。CIや公開ワークフローの利用例、一部Codex機能に必要と掲載。",
+          "conditions": "接続方式、GitHub組織設定・リポジトリ権限、ChatGPTの体験で操作差があり得る。公式ヘルプは通常ChatGPTでの検索・読取りとCodexの編集・pushを区別。Interactive/Writeだけで直接push・マージ・公開・リリース権限があると断定しない。掲載料金・枠・契約・地域未確認。",
+          "data": "閲覧許可したコード・文書・Issue・PRを回答根拠に使う。閲覧と変更書込み、公開ブランチ更新は別。実際の取得・処理範囲、保存期間、共有/変更可能対象は未検証。",
+          "aliases": "GitHubコード検索 リポジトリ文書 Issue検索 PRレビュー 変更履歴 コミット進捗 コード説明 テスト不足確認"
+        },
+        "en": {
+          "description": "Searches authorized repositories, issues and PRs, explains code and docs, summarizes PR changes, reviews and testing gaps, and reports progress from commits and merged PRs. Card mentions CI and publishing workflows and requirement for some Codex features.",
+          "conditions": "Available actions may vary by connection, GitHub organization/repository rights and ChatGPT experience. Official help distinguishes ordinary ChatGPT search/read from Codex editing/push. Interactive/Write alone does not establish direct push, merge, release or publication rights. Listing price, quotas, plans and regions unverified.",
+          "data": "Permitted code, docs, issues and PRs may support responses. Viewing, writing changes and updating a publishing branch differ. Actual retrieval, processing, retention, sharing and modifiable scope unverified.",
+          "aliases": "GitHub code search repository docs issues PR review change history commit progress code explanation testing gaps"
+        },
+        "eo": {
+          "description": "Serĉas rajtigitajn deponejojn, Issue-ojn kaj PR-ojn, klarigas kodon/dokumentojn, resumas PR-ŝanĝojn, reviziojn kaj testomankojn, raportas progreson el commit-oj kaj kunfanditaj PR-oj. Karto mencias CI, publikigajn fluojn kaj bezonon por iuj Codex-funkcioj.",
+          "conditions": "Agoj povas varii laŭ konekto, GitHub-organizaj/deponejaj rajtoj kaj ChatGPT-medio. Oficiala helpo distingas ordinaran ChatGPT-serĉon/legadon de Codex-redakto/push. Interactive/Write sola ne pruvas rektan push, kunfandan, eldonan aŭ publikigan rajton. Prezo, kvotoj, planoj kaj regionoj nekontrolitaj.",
+          "data": "Rajtigitaj kodo, dokumentoj, Issue-oj kaj PR-oj povas subteni respondojn. Legado, skribado kaj publikbranĉa ĝisdatigo estas apartaj. Efektiva akiro, prilaborado, reteno, kundivido kaj modifamplekso nekontrolitaj.",
+          "aliases": "GitHub kodserĉo deponejaj dokumentoj Issue PR-revizio ŝanĝhistorio commit-progreso kodklarigo testomankoj"
+        },
+        "fr": {
+          "description": "Recherche dépôts, issues et PR autorisés, explique code et documents, résume modifications PR, revues et lacunes de tests, rapporte l'avancement via commits/PR fusionnées. La fiche mentionne CI, flux de publication et nécessité pour certaines fonctions Codex.",
+          "conditions": "Actions selon connexion, droits GitHub organisation/dépôt et expérience ChatGPT. Guide officiel distingue recherche/lecture dans ChatGPT ordinaire de l'édition/push Codex. Interactive/Write ne prouve pas droits de push, fusion, release ou publication. Prix, quotas, contrats et régions non vérifiés.",
+          "data": "Code, documentation, issues et PR autorisés peuvent étayer les réponses. Consultation, écriture des modifications et mise à jour de branche de publication distinctes. Récupération, traitement, conservation, partage et périmètre de modification non vérifiés.",
+          "aliases": "recherche code GitHub documentation dépôt issues revue PR historique modifications progression commits explication code lacunes tests"
+        },
+        "es": {
+          "description": "Busca repositorios, issues y PR autorizados, explica código y documentos, resume cambios, revisiones y carencias de pruebas, informa progreso desde commits y PR fusionadas. Ficha menciona CI, publicación y requisito para ciertas funciones Codex.",
+          "conditions": "Acciones según conexión, derechos de organización/repositorio GitHub y experiencia ChatGPT. Ayuda oficial distingue búsqueda/lectura ChatGPT habitual de edición/push Codex. Interactive/Write no prueba derechos de push directo, merge, release o publicación. Precio, cuotas, contratos y regiones sin verificar.",
+          "data": "Código, documentos, issues y PR permitidos pueden fundamentar respuestas. Leer, escribir cambios y actualizar rama de publicación son distintos. Obtención, tratamiento, retención, intercambio y alcance modificable sin verificar.",
+          "aliases": "buscar código GitHub documentación repositorio issues revisión PR historial cambios progreso commits explicar código pruebas faltantes"
+        },
+        "de": {
+          "description": "Sucht autorisierte Repositories, Issues und PRs, erklärt Code/Dokumente, fasst PR-Änderungen, Reviews und Testlücken zusammen, berichtet Fortschritt aus Commits und gemergten PRs. Karte nennt CI, Veröffentlichungsworkflows und Voraussetzung für manche Codex-Funktionen.",
+          "conditions": "Aktionen je Verbindung, GitHub-Organisations-/Repositoryrechten und ChatGPT-Umgebung. Offizielle Hilfe trennt gewöhnliche ChatGPT-Suche/Lesen von Codex-Bearbeitung/Push. Interactive/Write allein belegt keine direkten Push-, Merge-, Release- oder Veröffentlichungsrechte. Preis, Kontingente, Tarif und Regionen ungeprüft.",
+          "data": "Erlaubter Code, Dokumente, Issues und PRs können Antworten begründen. Lesen, Änderungen schreiben und Veröffentlichungsbranch aktualisieren getrennt. Abruf, Verarbeitung, Speicherung, Weitergabe und Änderungsumfang ungeprüft.",
+          "aliases": "GitHub Codesuche Repository-Dokumente Issues PR-Review Änderungshistorie Commit-Fortschritt Code erklären Testlücken"
+        },
+        "pt": {
+          "description": "Pesquisa repositórios, issues e PR autorizados, explica código/documentos, resume alterações, revisões e lacunas de testes, relata progresso por commits e PR integrados. Ficha menciona CI, fluxos de publicação e requisito para algumas funções Codex.",
+          "conditions": "Ações conforme ligação, direitos GitHub de organização/repositório e experiência ChatGPT. Ajuda oficial distingue pesquisa/leitura ChatGPT normal de edição/push Codex. Interactive/Write não comprova direitos de push direto, merge, release ou publicação. Preço, quotas, planos e regiões não verificados.",
+          "data": "Código, documentos, issues e PR autorizados podem fundamentar respostas. Ler, escrever alterações e atualizar ramo de publicação distintos. Obtenção, processamento, retenção, partilha e âmbito modificável não verificados.",
+          "aliases": "pesquisar código GitHub documentos repositório issues revisão PR histórico alterações progresso commits explicar código lacunas testes"
+        },
+        "zh": {
+          "description": "搜索和查阅获授权的代码仓库、Issue 和 PR，根据代码与文档解释原理，整理 PR 变化、评审和测试缺口，从提交及已合并 PR 制作进展报告。页面提及 CI、发布工作流及某些 Codex 功能需要此连接。",
+          "conditions": "连接方式、GitHub 组织和仓库权限及 ChatGPT 使用环境可能影响操作。官方帮助区分普通 ChatGPT 搜索/读取与 Codex 编辑/push。仅 Interactive/Write 不证明可直接 push、合并、发布或发行。页面价格、额度、套餐及地区未核实。",
+          "data": "获准读取的代码、文档、Issue 和 PR 可作为回答依据。查看、写入修改与更新发布分支不同。实际获取、处理、保留、共享及可修改范围未核实。",
+          "aliases": "GitHub代码搜索 仓库文档 Issue搜索 PR评审 变更历史 提交进度 代码解释 测试缺口"
+        },
+        "ko": {
+          "description": "허가된 리포지토리·Issue·PR을 검색·참조하고 코드·문서로 구조를 설명하며 PR 변경·리뷰·테스트 부족을 요약하고 커밋과 병합된 PR에서 진행 보고서를 만든다. CI·공개 워크플로와 일부 Codex 기능에 필요하다고 표시한다.",
+          "conditions": "연결 방식·GitHub 조직/저장소 권한·ChatGPT 환경에 따라 작업이 달라질 수 있다. 공식 도움말은 일반 ChatGPT 검색·읽기와 Codex 편집·push 구분. Interactive/Write만으로 직접 push·병합·릴리스·공개 권한을 보장하지 않는다. 가격·한도·계약·지역 미확인.",
+          "data": "허가된 코드·문서·Issue·PR이 응답 근거가 될 수 있다. 열람·변경 쓰기·공개 브랜치 수정은 별개다. 실제 취득·처리·보존·공유·변경 범위 미확인.",
+          "aliases": "GitHub 코드 검색 리포지토리 문서 Issue 검색 PR 리뷰 변경 이력 커밋 진척 코드 설명 테스트 부족"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_connector_1p_95d39881713c8191931482a62d6edff9": {
+      "roster_id": "plugin_connector_1p_95d39881713c8191931482a62d6edff9",
+      "name": "Gmail",
+      "provider": "OpenAI",
+      "version": "0.1.10",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_95d39881713c8191931482a62d6edff9",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2209_2026-12-24.json",
+          "index": 0,
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/gmail-openai_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1896_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22",
+          "scope": "同ID補足"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2499_2026-12-27.json",
+          "index": 13,
+          "checked_on": "2026-12-27",
+          "scope": "既存根拠の品質監査、公式本文再読なし"
+        }
+      ],
+      "provider_sources": [
+        "https://help.openai.com/en/articles/10408842-google-app-data-controls-faq"
+      ],
+      "existing_ui_guide": "legacyLocalized.Gmail",
+      "locales": {
+        "ja": {
+          "description": "受信箱の動き・メールスレッドを要約・整理し、返信の下書き、決定・保留・次の対応、担当者・期限付き対応表、監査担当者への返信案を作成する例。",
+          "conditions": "Interactive/Write。Googleアカウント接続、許可済み権限・管理/ワークスペース設定に依存。返信案作成、下書き保存、実送信、ラベル変更は別で、本文では送信条件を確認できない。掲載料金・契約・利用枠・地域未確認。",
+          "data": "許可範囲のメール本文、添付、宛先を扱い得る。会話参照と受信箱変更は別。 Google同期の注意とFAQは、直接同期したデータのパーソナライズ利用、一般化モデル学習の対象外（フィードバック・回答への包含は例外となり得る）を説明。手動貼付は別。会話の削除でその会話のアプリデータを削除できるという案内だが、接続解除、チャット削除、メモリ削除は別操作。実際の取得・保持範囲未検証。",
+          "aliases": "受信箱整理 メール要約 スレッド整理 返信下書き メール返信案 対応事項 決定事項 期限整理"
+        },
+        "en": {
+          "description": "Summarizes inbox activity and threads, organizes email, drafts replies, decisions, open questions and next actions, and examples of owner/deadline tables and audit replies.",
+          "conditions": "Interactive/Write. Requires Google connection and authorized rights, organization/workspace settings. Drafting text, saving a draft, sending and label changes differ; card does not establish sending conditions. Listing price, plan, limits and regions unverified.",
+          "data": "May handle authorized message text, attachments and recipients. Reading conversations differs from changing the inbox. Google sync notice and FAQ describe personalization using directly synced data and exclusion from generalized model training (feedback or inclusion in responses may be exceptions). Manual pasting is separate. Deleting a conversation can delete app data used in that conversation, but disconnecting, chat deletion and memory deletion are separate. Actual retrieval and retention unverified.",
+          "aliases": "inbox organization email summaries thread organization draft reply email reply draft action items decisions deadlines"
+        },
+        "eo": {
+          "description": "Resumas enirkestan agadon kaj fadenojn, ordigas retpoŝton, preparas respondmalnetojn, decidojn, malfermitajn demandojn kaj sekvajn agojn, ekzemplojn de respondeculaj/templimaj tabeloj kaj revizoraj respondoj.",
+          "conditions": "Interactive/Write. Necesas Google-konekto, rajtigitaj permesoj kaj organizaj/laborspacaj agordoj. Malnetoteksto, konservi malneton, sendi kaj ŝanĝi etikedojn malsamas; karto ne konfirmas sendokondiĉojn. Prezo, plano, limoj kaj regionoj nekontrolitaj.",
+          "data": "Povas trakti rajtigitan mesaĝtekston, aldonaĵojn kaj ricevantojn. Legi konversaciojn diferencas de ŝanĝi enirkeston. La Google-sinkroniga averto kaj FAQ priskribas personigon per rekte sinkronigitaj datumoj kaj ekskludon de ĝenerala modeltrejnado (retrosciigo aŭ inkludo en respondo povas esti esceptoj). Mana algluo apartas. Forigi konversacion povas forigi aplikaĵdatumojn uzitajn en ĝi; malkonekto, forigo de babilo kaj memoro estas apartaj. Efektiva akiro kaj reteno nekontrolitaj.",
+          "aliases": "ordigi enirkeston resumoj retpoŝto ordigi fadenojn respondmalneto retpoŝta respondo agadlisto decidoj templimoj"
+        },
+        "fr": {
+          "description": "Résume activité de boîte de réception et fils, organise le courrier, rédige brouillons de réponse, décisions, points en suspens et actions suivantes ; exemples de tableaux responsables/échéances et réponse à l'auditeur.",
+          "conditions": "Interactive/Write. Connexion Google, permissions et réglages organisation/espace requis. Rédiger, sauvegarder le brouillon, envoyer et changer les libellés sont distincts ; conditions d'envoi non établies. Prix, forfait, limites et régions non vérifiés.",
+          "data": "Peut traiter texte, pièces jointes et destinataires autorisés. Lire des conversations diffère de modifier la boîte. L'avis de synchronisation Google et la FAQ décrivent la personnalisation via données synchronisées directement et leur exclusion de l'entraînement des modèles généraux (avis utilisateur ou inclusion dans les réponses peuvent être des exceptions). Le collage manuel est distinct. Supprimer la conversation peut supprimer ses données d'application, mais déconnecter, supprimer le chat et la mémoire sont distincts. Récupération et conservation effectives non vérifiées.",
+          "aliases": "organiser boîte réception résumer e-mails fils de discussion brouillon réponse réponse mail actions décisions échéances"
+        },
+        "es": {
+          "description": "Resume actividad de bandeja y conversaciones, organiza correos, redacta respuestas, decisiones, pendientes y próximos pasos; ejemplos de tablas de responsables/plazos y respuestas de auditoría.",
+          "conditions": "Interactive/Write. Requiere conexión Google, permisos autorizados y configuración del espacio/organización. Redactar, guardar borrador, enviar y cambiar etiquetas son distintos; ficha no confirma condiciones de envío. Precio, plan, límites y regiones sin verificar.",
+          "data": "Puede tratar texto, adjuntos y destinatarios autorizados. Leer conversaciones difiere de modificar bandeja. El aviso de sincronización Google y la FAQ describen personalización con datos sincronizados directamente y exclusión del entrenamiento generalizado (comentarios del usuario o inclusión en respuestas pueden ser excepciones). Pegar manualmente es distinto. Eliminar una conversación puede eliminar los datos de aplicación usados allí; desconectar, eliminar chat y memoria son operaciones distintas. Obtención y retención reales sin verificar.",
+          "aliases": "organizar bandeja resumir correo organizar hilos borrador respuesta respuesta correo acciones decisiones plazos"
+        },
+        "de": {
+          "description": "Fasst Posteingang und Mailverläufe zusammen, ordnet E-Mails, erstellt Antwortentwürfe, Entscheidungen, offene Punkte und nächste Schritte; Beispiele Zuständigkeiten/Fristen und Antwort an Prüfer.",
+          "conditions": "Interactive/Write. Google-Verbindung, autorisierte Rechte und Organisations-/Workspace-Einstellungen nötig. Entwurf erstellen, speichern, versenden und Labels ändern getrennt; Sendebedingungen durch Karte nicht belegt. Preis, Tarif, Limits und Regionen ungeprüft.",
+          "data": "Kann berechtigte Mailtexte, Anhänge und Empfänger verarbeiten. Verläufe lesen unterscheidet sich von Posteingangsänderung. Google-Synchronisierungshinweis und FAQ beschreiben Personalisierung mit direkt synchronisierten Daten und Ausschluss vom allgemeinen Modelltraining (Feedback oder Aufnahme in Antworten können Ausnahmen sein). Manuelles Einfügen getrennt. Löschen eines Chats kann die darin verwendeten App-Daten löschen; Trennen, Chat- und Speicherlöschung sind getrennte Vorgänge. Tatsächlicher Abruf und Speicherung ungeprüft.",
+          "aliases": "Posteingang organisieren E-Mails zusammenfassen Mailverlauf Antwortentwurf Mailantwort Aufgaben Entscheidungen Fristen"
+        },
+        "pt": {
+          "description": "Resume atividade da caixa e conversas, organiza e-mails, prepara rascunhos de resposta, decisões, pendências e ações; exemplos de tabelas responsáveis/prazos e resposta a auditor.",
+          "conditions": "Interactive/Write. Ligação Google, permissões e definições organizacionais/espaço necessárias. Redigir, guardar rascunho, enviar e alterar etiquetas são distintos; condições de envio não comprovadas. Preço, plano, limites e regiões não verificados.",
+          "data": "Pode tratar texto, anexos e destinatários autorizados. Ler conversas difere de modificar caixa de entrada. Aviso de sincronização Google e FAQ descrevem personalização com dados sincronizados diretamente e exclusão do treino de modelos gerais (feedback ou inclusão em respostas podem ser exceções). Colagem manual é distinta. Eliminar uma conversa pode eliminar dados da app usados nela; desligar, eliminar conversa e memória são ações distintas. Obtenção e retenção reais não verificadas.",
+          "aliases": "organizar caixa entrada resumir e-mails conversas rascunho resposta resposta e-mail ações decisões prazos"
+        },
+        "zh": {
+          "description": "汇总收件箱动态及邮件会话，整理邮件，准备回复草稿，提取决策、待定事项、后续行动、带负责人和期限的行动表，以及向审计人员回复的示例。",
+          "conditions": "Interactive/Write。需连接 Google 账户并遵守授权权限、组织及工作区设置。撰写回复、保存草稿、实际发送、修改标签不同；页面未确认发送条件。价格、套餐、额度和地区未核实。",
+          "data": "可能处理权限内的邮件正文、附件和收件人。查看会话不同于修改收件箱。 Google 同步提示及 FAQ 说明，直接同步数据可用于个性化，不用于通用模型训练（反馈或包含于回答中的情况可能例外）。手动粘贴不同。删除对话可删除该对话使用的应用数据，但解除连接、删除对话及删除记忆是不同操作。实际获取及保留范围未核实。",
+          "aliases": "收件箱整理 邮件摘要 邮件会话整理 回复草稿 邮件回复建议 行动事项 决策 期限"
+        },
+        "ko": {
+          "description": "받은편지함 동향·메일 스레드를 요약·정리하고 답장 초안, 결정·보류·후속 조치, 담당자·기한 표, 감사 담당 답장 예시를 만든다.",
+          "conditions": "Interactive/Write. Google 계정 연결, 허용 권한 및 조직·작업 공간 설정에 의존한다. 답장 작성·초안 저장·실발송·라벨 변경은 별개이며 본문에서 발송 조건 미확인. 가격·계약·한도·지역 미확인.",
+          "data": "권한 내 메일 본문·첨부·수신자를 처리할 수 있다. 대화 참조와 받은편지함 변경 별개다. Google 동기화 안내와 FAQ는 직접 동기화한 데이터의 개인화 이용 및 일반 모델 학습 제외(피드백 또는 응답에 포함된 경우 예외 가능)를 설명한다. 수동 붙여넣기는 별개다. 대화 삭제 시 해당 대화 앱 데이터도 삭제할 수 있다는 안내지만 연결 해제·채팅 삭제·메모리 삭제는 별개다. 실제 취득·보존 미검증.",
+          "aliases": "받은편지함 정리 메일 요약 스레드 정리 답장 초안 메일 답장 제안 대응 사항 결정 사항 기한 정리"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0": {
+      "roster_id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "name": "Google Calendar",
+      "provider": "OpenAI",
+      "version": "1.2.7",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_f8509de903288191b14a160c6c5d20b0?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1896_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/google-calendar-openai_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2493_2026-12-26.json",
+          "index": 6,
+          "checked_on": "2026-12-26",
+          "scope": "既存根拠の品質監査、公式本文再読なし"
+        }
+      ],
+      "provider_sources": [
+        "https://help.openai.com/ja-jp/articles/10408842-google-app-data-controls-faq",
+        "https://help.openai.com/en/articles/10408842-google-app-data-controls-faq"
+      ],
+      "existing_ui_guide": "legacyLocalized.Google Calendar",
+      "locales": {
+        "ja": {
+          "description": "日程の要約、空き時間確認、カレンダー一覧、イベント作成・更新・削除を案内。会議準備、数週間の予定分析、次の会議の参加者等をまとめる例もある。",
+          "conditions": "Interactive/Write。接続Googleアカウント・組織設定と対象カレンダー権限。空き確認と予定確定、共有カレンダーへの書込、招待送出・通知の有無は別。Google Meet許可は録音・要約へのアクセス保証でない。料金・プラン・枠・地域未確認。",
+          "data": "空き枠、イベント詳細、参加者、会議資料は異なる情報。実際の通知・共有は未検証。 Google同期の注意とFAQは、直接同期したデータのパーソナライズ利用、一般化モデル学習の対象外（フィードバック・回答への包含は例外となり得る）を説明。手動貼付は別。会話の削除でその会話のアプリデータを削除できるという案内だが、接続解除、チャット削除、メモリ削除は別操作。実際の取得・保持範囲未検証。",
+          "aliases": "予定要約 空き時間確認 カレンダー一覧 イベント作成 イベント更新 会議準備 予定分析"
+        },
+        "en": {
+          "description": "Describes schedule summaries, availability checks, calendar listing and creating/updating/deleting events. Examples include meeting prep, multiweek schedule analysis and briefings about next meeting participants.",
+          "conditions": "Interactive/Write. Connected Google account, organization settings and calendar permissions apply. Availability differs from final scheduling, shared-calendar writing and sending invitations/notifications. Google Meet permission does not guarantee access to recordings or summaries. Pricing, plan, limits and regions unverified.",
+          "data": "Free/busy slots, event details, attendees and meeting materials are distinct information. Actual notification and sharing unverified. Google sync notice and FAQ describe personalization using directly synced data and exclusion from generalized model training (feedback or inclusion in responses may be exceptions). Manual pasting is separate. Deleting a conversation can delete app data used in that conversation, but disconnecting, chat deletion and memory deletion are separate. Actual retrieval and retention unverified.",
+          "aliases": "schedule summary availability check calendar list create events update events meeting prep schedule analysis"
+        },
+        "eo": {
+          "description": "Priskribas horarresumojn, disponebleckontrolon, kalendarliston kaj kreadon/ĝisdatigon/forigon de eventoj. Ekzemploj: kunvenpreparo, plursemana analizo kaj antaŭinformoj pri venonta kunveno/partoprenantoj.",
+          "conditions": "Interactive/Write. Konektita Google-konto, organizaj agordoj kaj kalendarrajtoj validas. Disponebleco diferencas de fina rezervado, skribado en komuna kalendaro kaj invitoj/sciigoj. Google Meet-permeso ne garantias aliron al registraĵoj aŭ resumoj. Prezo, plano, limoj kaj regionoj nekontrolitaj.",
+          "data": "Libera/okupita tempo, eventdetaloj, partoprenantoj kaj kunvenmaterialoj estas apartaj informoj. Efektivaj sciigoj kaj kundivido nekontrolitaj. La Google-sinkroniga averto kaj FAQ priskribas personigon per rekte sinkronigitaj datumoj kaj ekskludon de ĝenerala modeltrejnado (retrosciigo aŭ inkludo en respondo povas esti esceptoj). Mana algluo apartas. Forigi konversacion povas forigi aplikaĵdatumojn uzitajn en ĝi; malkonekto, forigo de babilo kaj memoro estas apartaj. Efektiva akiro kaj reteno nekontrolitaj.",
+          "aliases": "horarresumo disponebleckontrolo kalendarlisto krei eventojn ĝisdatigi eventojn kunvenpreparo horaranalizo"
+        },
+        "fr": {
+          "description": "Décrit résumés d'agenda, disponibilités, liste de calendriers, création/modification/suppression d'événements. Exemples : préparation de réunions, analyse sur plusieurs semaines, briefing participants de prochaine réunion.",
+          "conditions": "Interactive/Write. Connexion Google, paramètres organisation et droits calendriers applicables. Créneaux disponibles ≠ confirmation, écriture sur agenda partagé ni envoi d'invitations/notifications. Permission Google Meet ne garantit pas accès à enregistrements/résumés. Prix, forfait, limites et régions non vérifiés.",
+          "data": "Créneaux libre/occupé, détails, participants et documents de réunion sont distincts. Notification et partage réels non vérifiés. L'avis de synchronisation Google et la FAQ décrivent la personnalisation via données synchronisées directement et leur exclusion de l'entraînement des modèles généraux (avis utilisateur ou inclusion dans les réponses peuvent être des exceptions). Le collage manuel est distinct. Supprimer la conversation peut supprimer ses données d'application, mais déconnecter, supprimer le chat et la mémoire sont distincts. Récupération et conservation effectives non vérifiées.",
+          "aliases": "résumé agenda vérifier disponibilité liste calendriers créer événement modifier événement préparer réunion analyse agenda"
+        },
+        "es": {
+          "description": "Describe resumen de agenda, disponibilidad, lista de calendarios y crear/actualizar/eliminar eventos. Ejemplos: preparar reuniones, análisis de varias semanas e información de los participantes de la próxima reunión.",
+          "conditions": "Interactive/Write. Aplican cuenta Google, ajustes de organización y permisos del calendario. Disponibilidad distinta de confirmar, escribir calendarios compartidos y enviar invitaciones/notificaciones. Permiso Google Meet no garantiza acceso a grabaciones o resúmenes. Precio, plan, límites y regiones sin verificar.",
+          "data": "Franjas libres/ocupadas, detalles del evento, asistentes y materiales de reunión son datos distintos. Notificación e intercambio reales sin verificar. El aviso de sincronización Google y la FAQ describen personalización con datos sincronizados directamente y exclusión del entrenamiento generalizado (comentarios del usuario o inclusión en respuestas pueden ser excepciones). Pegar manualmente es distinto. Eliminar una conversación puede eliminar los datos de aplicación usados allí; desconectar, eliminar chat y memoria son operaciones distintas. Obtención y retención reales sin verificar.",
+          "aliases": "resumir agenda comprobar disponibilidad lista calendarios crear eventos actualizarlos preparar reunión analizar agenda"
+        },
+        "de": {
+          "description": "Beschreibt Terminübersichten, Verfügbarkeit, Kalenderliste und Erstellen/Aktualisieren/Löschen von Ereignissen. Beispiele: Meetingvorbereitung, Wochenanalyse, Briefing zu Teilnehmenden des nächsten Termins.",
+          "conditions": "Interactive/Write. Verbundenes Google-Konto, Organisationssettings und Kalenderrechte gelten. Verfügbarkeit ist nicht Terminbestätigung, Schreiben in geteilte Kalender oder Einladung/Benachrichtigung senden. Google-Meet-Rechte garantieren keinen Aufnahme-/Zusammenfassungszugriff. Preis, Tarif, Limits und Regionen ungeprüft.",
+          "data": "Frei/Belegt-Zeiten, Details, Teilnehmende und Meetingunterlagen sind unterschiedliche Daten. Tatsächliche Benachrichtigung/Freigabe ungeprüft. Google-Synchronisierungshinweis und FAQ beschreiben Personalisierung mit direkt synchronisierten Daten und Ausschluss vom allgemeinen Modelltraining (Feedback oder Aufnahme in Antworten können Ausnahmen sein). Manuelles Einfügen getrennt. Löschen eines Chats kann die darin verwendeten App-Daten löschen; Trennen, Chat- und Speicherlöschung sind getrennte Vorgänge. Tatsächlicher Abruf und Speicherung ungeprüft.",
+          "aliases": "Terminübersicht Verfügbarkeit Kalenderliste Ereignis erstellen aktualisieren Meetingvorbereitung Terminanalyse"
+        },
+        "pt": {
+          "description": "Descreve resumos de agenda, disponibilidade, lista de calendários e criar/atualizar/eliminar eventos. Exemplos: preparação de reuniões, análise de várias semanas e briefing dos próximos participantes.",
+          "conditions": "Interactive/Write. Conta Google, definições organizacionais e permissões do calendário aplicam-se. Disponibilidade difere de confirmação, escrita em calendário partilhado e enviar convites/notificações. Permissão Google Meet não garante acesso a gravações/resumos. Preço, plano, limites e regiões não verificados.",
+          "data": "Horários livre/ocupado, detalhes, participantes e materiais de reunião são informações distintas. Notificação e partilha reais não verificadas. Aviso de sincronização Google e FAQ descrevem personalização com dados sincronizados diretamente e exclusão do treino de modelos gerais (feedback ou inclusão em respostas podem ser exceções). Colagem manual é distinta. Eliminar uma conversa pode eliminar dados da app usados nela; desligar, eliminar conversa e memória são ações distintas. Obtenção e retenção reais não verificadas.",
+          "aliases": "resumo agenda verificar disponibilidade lista calendários criar evento atualizar evento preparar reunião analisar agenda"
+        },
+        "zh": {
+          "description": "说明日程摘要、空闲时间检查、列出日历及创建、更新、删除事件。示例包括会议准备、多周日程分析及下一场会议参与者简报。",
+          "conditions": "Interactive/Write。遵循连接的 Google 账户、组织设置及目标日历权限。空闲检查不同于确认安排、写入共享日历、发送邀请或通知。Google Meet 权限不保证可获取录音或摘要。价格、套餐、额度及地区未核实。",
+          "data": "空闲/忙碌时段、事件详情、参与者及会议资料是不同信息。实际通知和共享未核实。 Google 同步提示及 FAQ 说明，直接同步数据可用于个性化，不用于通用模型训练（反馈或包含于回答中的情况可能例外）。手动粘贴不同。删除对话可删除该对话使用的应用数据，但解除连接、删除对话及删除记忆是不同操作。实际获取及保留范围未核实。",
+          "aliases": "日程摘要 检查空闲时间 日历列表 创建事件 更新事件 会议准备 日程分析"
+        },
+        "ko": {
+          "description": "일정 요약·가능 시간 확인·캘린더 목록, 이벤트 생성·수정·삭제를 안내한다. 회의 준비·수 주 일정 분석·다음 회의 참가자 브리핑 등 예시가 있다.",
+          "conditions": "Interactive/Write. 연결 Google 계정·조직 설정·캘린더 권한 적용. 가능 시간 확인과 일정 확정, 공유 캘린더 쓰기, 초대·알림 발송은 별개다. Google Meet 권한이 녹화·요약 접근을 보장하지 않는다. 가격·계약·한도·지역 미확인.",
+          "data": "빈 시간/바쁨, 일정 세부 정보, 참가자·회의 자료는 다른 유형이다. 실제 알림·공유 미검증. Google 동기화 안내와 FAQ는 직접 동기화한 데이터의 개인화 이용 및 일반 모델 학습 제외(피드백 또는 응답에 포함된 경우 예외 가능)를 설명한다. 수동 붙여넣기는 별개다. 대화 삭제 시 해당 대화 앱 데이터도 삭제할 수 있다는 안내지만 연결 해제·채팅 삭제·메모리 삭제는 별개다. 실제 취득·보존 미검증.",
+          "aliases": "일정 요약 가능 시간 확인 캘린더 목록 이벤트 생성 이벤트 수정 회의 준비 일정 분석"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_connector_1p_c97194162860819190a6f840a61b9889": {
+      "roster_id": "plugin_connector_1p_c97194162860819190a6f840a61b9889",
+      "name": "Google Contacts",
+      "provider": "OpenAI",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_c97194162860819190a6f840a61b9889?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1896_2026-12-22.json",
+          "index": 2,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/google-contacts-openai_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2493_2026-12-26.json",
+          "index": 5,
+          "checked_on": "2026-12-26",
+          "scope": "既存根拠の品質監査、公式本文再読なし"
+        }
+      ],
+      "provider_sources": [
+        "https://help.openai.com/ja-jp/articles/10408842-google-app-data-controls-faq",
+        "https://help.openai.com/en/articles/10408842-google-app-data-controls-faq"
+      ],
+      "existing_ui_guide": "additionalLocalized.Google Contacts",
+      "locales": {
+        "ja": {
+          "description": "保存済みGoogle連絡先、アクセス可能な組織ディレクトリから氏名・メール・会社・ドメインで検索し、メールアドレス、電話、住所、誕生日、所属を照会する。",
+          "conditions": "Read表示。接続アカウントの権限と組織管理設定に依存。公開Web検索・無条件の全組織アクセス、連絡先編集、相手への送信は本文から未確認。掲載料金・契約・利用枠・地域未確認。",
+          "data": "個人の連絡先や組織情報の照会は第三者送信ではない。閲覧可能範囲は権限依存。 Google同期の注意とFAQは、直接同期したデータのパーソナライズ利用、一般化モデル学習の対象外（フィードバック・回答への包含は例外となり得る）を説明。手動貼付は別。会話の削除でその会話のアプリデータを削除できるという案内だが、接続解除、チャット削除、メモリ削除は別操作。実際の取得・保持範囲未検証。",
+          "aliases": "連絡先検索 人名検索 会社名検索 メールアドレス照会 電話番号照会 誕生日照会 組織ディレクトリ"
+        },
+        "en": {
+          "description": "Searches saved Google contacts and accessible organization directories by name, email, company or domain, and looks up email addresses, phone numbers, addresses, birthdays and affiliations.",
+          "conditions": "Read label. Depends on connected account rights and organization settings. Public web search, unrestricted organization access, editing contacts and sending to others are not established by card. Listing price, plan, limits and regions unverified.",
+          "data": "Looking up personal contact or organization information is not sending it to another party; viewable scope depends on authorization. Google sync notice and FAQ describe personalization using directly synced data and exclusion from generalized model training (feedback or inclusion in responses may be exceptions). Manual pasting is separate. Deleting a conversation can delete app data used in that conversation, but disconnecting, chat deletion and memory deletion are separate. Actual retrieval and retention unverified.",
+          "aliases": "contact search name search company search email address lookup phone number lookup birthday lookup organization directory"
+        },
+        "eo": {
+          "description": "Serĉas konservitajn Google-kontaktojn kaj alireblajn organizajn katalogojn laŭ nomo, retpoŝto, firmao aŭ domajno, kaj konsultas retpoŝtadresojn, telefonnumerojn, adresojn, naskiĝtagojn kaj afiliiĝojn.",
+          "conditions": "Etikedo Read. Dependas de konektitaj kontorajtoj kaj organizaj agordoj. Publika retserĉo, senlima organiza aliro, kontaktredaktado kaj sendo al aliaj ne estas konfirmitaj de karto. Prezo, plano, limoj kaj regionoj nekontrolitaj.",
+          "data": "Konsulti personajn kontaktojn aŭ organizinformojn ne estas sendo al alia partio; videbla amplekso dependas de rajtigo. La Google-sinkroniga averto kaj FAQ priskribas personigon per rekte sinkronigitaj datumoj kaj ekskludon de ĝenerala modeltrejnado (retrosciigo aŭ inkludo en respondo povas esti esceptoj). Mana algluo apartas. Forigi konversacion povas forigi aplikaĵdatumojn uzitajn en ĝi; malkonekto, forigo de babilo kaj memoro estas apartaj. Efektiva akiro kaj reteno nekontrolitaj.",
+          "aliases": "kontaktserĉo nomserĉo firmaoserĉo retpoŝtadreso telefonnumero naskiĝtago organiza adresaro"
+        },
+        "fr": {
+          "description": "Recherche contacts Google enregistrés et annuaires d'organisation accessibles par nom, e-mail, entreprise ou domaine, et consulte e-mails, téléphones, adresses, anniversaires et affiliations.",
+          "conditions": "Indiqué Read. Selon droits du compte connecté et réglages organisation. Recherche Web publique, accès global sans restriction, édition de contacts et envoi à autrui non établis par la fiche. Prix, forfait, limites et régions non vérifiés.",
+          "data": "Consulter des coordonnées personnelles ou organisationnelles n'est pas les envoyer à un tiers ; périmètre selon autorisation. L'avis de synchronisation Google et la FAQ décrivent la personnalisation via données synchronisées directement et leur exclusion de l'entraînement des modèles généraux (avis utilisateur ou inclusion dans les réponses peuvent être des exceptions). Le collage manuel est distinct. Supprimer la conversation peut supprimer ses données d'application, mais déconnecter, supprimer le chat et la mémoire sont distincts. Récupération et conservation effectives non vérifiées.",
+          "aliases": "recherche contacts recherche nom société consulter adresse mail téléphone anniversaire annuaire organisation"
+        },
+        "es": {
+          "description": "Busca contactos Google guardados y directorios accesibles por nombre, correo, empresa o dominio, y consulta correos, teléfonos, direcciones, cumpleaños y afiliaciones.",
+          "conditions": "Marcado Read. Según derechos de cuenta conectada y ajustes organizativos. Búsqueda web pública, acceso organizativo ilimitado, editar contactos y enviar a otros no establecidos por ficha. Precio, plan, límites y regiones sin verificar.",
+          "data": "Consultar datos de contacto personales u organizativos no equivale a enviarlos a terceros; alcance según autorización. El aviso de sincronización Google y la FAQ describen personalización con datos sincronizados directamente y exclusión del entrenamiento generalizado (comentarios del usuario o inclusión en respuestas pueden ser excepciones). Pegar manualmente es distinto. Eliminar una conversación puede eliminar los datos de aplicación usados allí; desconectar, eliminar chat y memoria son operaciones distintas. Obtención y retención reales sin verificar.",
+          "aliases": "buscar contactos buscar nombre empresa consultar correo teléfono cumpleaños directorio organizativo"
+        },
+        "de": {
+          "description": "Sucht gespeicherte Google-Kontakte und zugängliche Organisationsverzeichnisse nach Name, E-Mail, Firma oder Domain; ruft E-Mail-Adressen, Telefon, Anschrift, Geburtstage und Zugehörigkeit ab.",
+          "conditions": "Kennzeichnung Read. Abhängig von Kontorechten und Organisationseinstellungen. Öffentliche Websuche, uneingeschränkter Organisationszugriff, Kontakte bearbeiten und an Dritte senden nicht durch Karte belegt. Preis, Vertrag, Limits und Regionen ungeprüft.",
+          "data": "Persönliche Kontaktdaten oder Organisationsinfo ansehen ist nicht Weitergabe; sichtbarer Umfang nach Berechtigung. Google-Synchronisierungshinweis und FAQ beschreiben Personalisierung mit direkt synchronisierten Daten und Ausschluss vom allgemeinen Modelltraining (Feedback oder Aufnahme in Antworten können Ausnahmen sein). Manuelles Einfügen getrennt. Löschen eines Chats kann die darin verwendeten App-Daten löschen; Trennen, Chat- und Speicherlöschung sind getrennte Vorgänge. Tatsächlicher Abruf und Speicherung ungeprüft.",
+          "aliases": "Kontaktsuche Namenssuche Firmensuche E-Mail-Adresse Telefonnummer Geburtstag Organisationsverzeichnis"
+        },
+        "pt": {
+          "description": "Pesquisa contactos Google guardados e diretórios organizacionais acessíveis por nome, e-mail, empresa ou domínio, consulta endereços de e-mail, telefones, moradas, aniversários e afiliações.",
+          "conditions": "Marcado Read. Depende de permissões da conta ligada e definições organizacionais. Pesquisa pública Web, acesso global sem restrições, edição e envio a terceiros não estabelecidos. Preço, plano, limites e regiões não verificados.",
+          "data": "Consultar contactos pessoais ou informação organizacional não equivale a enviar a terceiros; âmbito visível depende de autorização. Aviso de sincronização Google e FAQ descrevem personalização com dados sincronizados diretamente e exclusão do treino de modelos gerais (feedback ou inclusão em respostas podem ser exceções). Colagem manual é distinta. Eliminar uma conversa pode eliminar dados da app usados nela; desligar, eliminar conversa e memória são ações distintas. Obtenção e retenção reais não verificadas.",
+          "aliases": "pesquisar contactos pesquisar nome empresa consultar e-mail telefone aniversário diretório organização"
+        },
+        "zh": {
+          "description": "从已保存的 Google 联系人及可访问的组织目录按姓名、邮箱、企业或域名搜索，查询邮箱地址、电话、地址、生日及所属单位。",
+          "conditions": "标示 Read。依赖已连接账户权限与组织管理设置。页面未确认公开网页搜索、无条件全组织访问、编辑联系人及向对方发送。价格、套餐、额度及地区未核实。",
+          "data": "查看个人联系方式或组织信息不同于发送给第三方；可查看范围受授权控制。 Google 同步提示及 FAQ 说明，直接同步数据可用于个性化，不用于通用模型训练（反馈或包含于回答中的情况可能例外）。手动粘贴不同。删除对话可删除该对话使用的应用数据，但解除连接、删除对话及删除记忆是不同操作。实际获取及保留范围未核实。",
+          "aliases": "联系人搜索 姓名搜索 企业搜索 邮箱地址查询 电话查询 生日查询 组织目录"
+        },
+        "ko": {
+          "description": "저장된 Google 연락처 및 접근 가능한 조직 디렉터리에서 이름·이메일·회사·도메인으로 검색하고 이메일·전화번호·주소·생일·소속을 조회한다.",
+          "conditions": "Read 표기. 연결 계정 권한 및 조직 관리자 설정에 의존한다. 공개 웹 검색·무조건 전 조직 접근·연락처 수정·상대에게 전송은 본문에서 미확인. 가격·계약·한도·지역 미확인.",
+          "data": "개인 연락처·조직 정보 조회는 제3자에게 보내는 것과 다르며 열람 범위는 인가에 의존한다. Google 동기화 안내와 FAQ는 직접 동기화한 데이터의 개인화 이용 및 일반 모델 학습 제외(피드백 또는 응답에 포함된 경우 예외 가능)를 설명한다. 수동 붙여넣기는 별개다. 대화 삭제 시 해당 대화 앱 데이터도 삭제할 수 있다는 안내지만 연결 해제·채팅 삭제·메모리 삭제는 별개다. 실제 취득·보존 미검증.",
+          "aliases": "연락처 검색 이름 검색 회사 검색 이메일 주소 조회 전화번호 조회 생일 조회 조직 디렉터리"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7": {
+      "roster_id": "plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7",
+      "name": "Google Drive",
+      "provider": "OpenAI",
+      "version": "0.1.28",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1897_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/google-drive-openai_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        }
+      ],
+      "provider_sources": [
+        "https://help.openai.com/ja-jp/articles/10408842-google-app-data-controls-faq",
+        "https://help.openai.com/en/articles/10408842-google-app-data-controls-faq"
+      ],
+      "existing_ui_guide": "legacyLocalized.Google Drive",
+      "locales": {
+        "ja": {
+          "description": "Drive内の資料を探し、要約・リスク/対応事項整理、ブランド資料を参照した書直し、共有フォルダ由来の進捗草案を作る。Docs・Sheets・Slides、Driveの管理、コメントのスキルを分けて表示。",
+          "conditions": "Interactive/Write。接続アカウント・権限・管理設定による。アクセス・編集・共有は別権限で、Docs等の追加認可にGoogle管理者許可が必要な場合あり。既存資料閲覧で共有設定が変わるとは限らず、公開やすべての編集・URLアクセスを保証しない。料金・同期や書込の契約・枠・地域未確認。",
+          "data": "許可範囲のDriveファイル、文書・表計算・スライド、コメントを扱い得る。既存閲覧、編集、共有範囲変更、直接同期と手動貼付は別。 Google同期の注意とFAQは、直接同期したデータのパーソナライズ利用、一般化モデル学習の対象外（フィードバック・回答への包含は例外となり得る）を説明。手動貼付は別。会話の削除でその会話のアプリデータを削除できるという案内だが、接続解除、チャット削除、メモリ削除は別操作。実際の取得・保持範囲未検証。",
+          "aliases": "Google Drive資料検索 文書要約 リスク整理 ブランド資料 書き直し 進捗草案 Google Docs Sheets Slides コメント管理"
+        },
+        "en": {
+          "description": "Finds Drive materials, summarizes and organizes risks/actions, rewrites based on brand documents and drafts progress reports from shared folders. Lists separate Docs, Sheets, Slides, Drive management and comments skills.",
+          "conditions": "Interactive/Write. Depends on connected account, permissions and admin settings. Access, editing and sharing differ; Google administrator approval may be needed for additional Docs etc. permissions. Viewing material does not change sharing or guarantee publication, all edits or URL access. Pricing, sync/write plan, limits and regions unverified.",
+          "data": "May handle permitted Drive files, documents, spreadsheets, slides and comments. Reading, editing, widening sharing, directly synced data and manual pasting differ. Google sync notice and FAQ describe personalization using directly synced data and exclusion from generalized model training (feedback or inclusion in responses may be exceptions). Manual pasting is separate. Deleting a conversation can delete app data used in that conversation, but disconnecting, chat deletion and memory deletion are separate. Actual retrieval and retention unverified.",
+          "aliases": "Google Drive document search document summaries risk review brand documents rewriting progress draft Google Docs Sheets Slides comment management"
+        },
+        "eo": {
+          "description": "Trovas Drive-materialojn, resumas kaj ordigas riskojn/taskojn, reverkas uzante markdokumentojn kaj preparas progresmalnetojn el komunaj dosierujoj. Listigas apartajn Docs, Sheets, Slides, Drive-administradon kaj komentajn kapablojn.",
+          "conditions": "Interactive/Write. Dependas de konektita konto, rajtoj kaj administraj agordoj. Aliro, redakto kaj kundivido diferencas; administra Google-aprobo povas esti bezonata por pliaj Docs-permesoj. Legado ne ŝanĝas kundividajn agordojn nek garantias publikigon, ĉiujn redaktojn aŭ aliron per URL. Prezo, sinkroniga/skriba plano, limoj kaj regionoj nekontrolitaj.",
+          "data": "Povas trakti rajtigitajn Drive-dosierojn, dokumentojn, kalkultabelojn, diapozitivojn kaj komentojn. Legado, redakto, vastigo de kundivido, rekta sinkronigo kaj mana algluo apartas. La Google-sinkroniga averto kaj FAQ priskribas personigon per rekte sinkronigitaj datumoj kaj ekskludon de ĝenerala modeltrejnado (retrosciigo aŭ inkludo en respondo povas esti esceptoj). Mana algluo apartas. Forigi konversacion povas forigi aplikaĵdatumojn uzitajn en ĝi; malkonekto, forigo de babilo kaj memoro estas apartaj. Efektiva akiro kaj reteno nekontrolitaj.",
+          "aliases": "Google Drive dokumentserĉo dokumentresumo riskrevizio markdokumentoj reverki progresmalneto Google Docs Sheets Slides komentadministrado"
+        },
+        "fr": {
+          "description": "Recherche documents Drive, résume et organise risques/actions, réécrit d'après dossiers de marque et prépare rapports d'avancement à partir de dossiers partagés. Compétences distinctes Docs, Sheets, Slides, gestion Drive et commentaires.",
+          "conditions": "Interactive/Write. Selon compte, permissions et administration. Accès, édition et partage distincts ; autorisation admin Google peut être nécessaire pour droits supplémentaires Docs etc. Consulter ne change pas les permissions de partage et ne garantit pas publication, toute édition ou accès URL. Prix, forfait sync/écriture, limites et régions non vérifiés.",
+          "data": "Peut traiter fichiers, documents, feuilles, diapositives et commentaires autorisés. Lecture, édition, élargir le partage, synchronisation directe et collage manuel distincts. L'avis de synchronisation Google et la FAQ décrivent la personnalisation via données synchronisées directement et leur exclusion de l'entraînement des modèles généraux (avis utilisateur ou inclusion dans les réponses peuvent être des exceptions). Le collage manuel est distinct. Supprimer la conversation peut supprimer ses données d'application, mais déconnecter, supprimer le chat et la mémoire sont distincts. Récupération et conservation effectives non vérifiées.",
+          "aliases": "rechercher documents Google Drive résumé documents examiner risques documents marque réécriture brouillon avancement Docs Sheets Slides commentaires"
+        },
+        "es": {
+          "description": "Busca materiales Drive, resume riesgos y acciones, reescribe a partir de documentos de marca y prepara informes de avance desde carpetas compartidas. Lista habilidades separadas Docs, Sheets, Slides, gestión Drive y comentarios.",
+          "conditions": "Interactive/Write. Según cuenta, permisos y ajustes. Acceso, edición y compartir distintos; autorización admin Google puede ser necesaria para permisos adicionales Docs etc. Leer no cambia permisos ni garantiza publicar, editar todo o acceder por URL. Precio, plan sincronización/escritura, límites y regiones sin verificar.",
+          "data": "Puede manejar archivos, documentos, hojas, diapositivas y comentarios permitidos. Leer, editar, ampliar acceso, sincronizar directamente y pegar manualmente son distintos. El aviso de sincronización Google y la FAQ describen personalización con datos sincronizados directamente y exclusión del entrenamiento generalizado (comentarios del usuario o inclusión en respuestas pueden ser excepciones). Pegar manualmente es distinto. Eliminar una conversación puede eliminar los datos de aplicación usados allí; desconectar, eliminar chat y memoria son operaciones distintas. Obtención y retención reales sin verificar.",
+          "aliases": "buscar documentos Google Drive resumir documentos riesgos materiales marca reescribir borrador avance Docs Sheets Slides comentarios"
+        },
+        "de": {
+          "description": "Findet Drive-Unterlagen, fasst Risiken/Aufgaben zusammen, überarbeitet nach Markenunterlagen und erstellt Fortschrittsentwürfe aus geteilten Ordnern. Separate Skills für Docs, Sheets, Slides, Drive-Verwaltung und Kommentare.",
+          "conditions": "Interactive/Write. Abhängig von Konto, Berechtigungen und Verwaltung. Zugriff, Redaktion und Freigabe verschieden; Google-Administratorfreigabe für Zusatzrechte bei Docs usw. möglich. Lesen ändert Freigaben nicht und garantiert keine Veröffentlichung, jede Bearbeitung oder URL-Zugriff. Preis, Sync-/Schreibtarif, Limits und Regionen ungeprüft.",
+          "data": "Kann berechtigte Drive-Dateien, Dokumente, Tabellen, Folien und Kommentare verarbeiten. Lesen, bearbeiten, Freigaben erweitern, direkt synchronisieren und manuell einfügen getrennt. Google-Synchronisierungshinweis und FAQ beschreiben Personalisierung mit direkt synchronisierten Daten und Ausschluss vom allgemeinen Modelltraining (Feedback oder Aufnahme in Antworten können Ausnahmen sein). Manuelles Einfügen getrennt. Löschen eines Chats kann die darin verwendeten App-Daten löschen; Trennen, Chat- und Speicherlöschung sind getrennte Vorgänge. Tatsächlicher Abruf und Speicherung ungeprüft.",
+          "aliases": "Google Drive Dokumentensuche Dokumentzusammenfassung Risiken Markenunterlagen umschreiben Fortschrittsentwurf Docs Sheets Slides Kommentarverwaltung"
+        },
+        "pt": {
+          "description": "Pesquisa materiais Drive, resume riscos/ações, reescreve com documentos de marca e prepara relatórios de progresso a partir de pastas partilhadas. Lista competências separadas Docs, Sheets, Slides, gestão Drive e comentários.",
+          "conditions": "Interactive/Write. Depende de conta, permissões e gestão. Acesso, edição e partilha distintos; aprovação admin Google pode ser necessária para direitos adicionais Docs etc. Ler não altera partilha nem garante publicação, toda edição ou acesso por URL. Preço, plano de sincronização/escrita, limites e regiões não verificados.",
+          "data": "Pode tratar ficheiros, documentos, folhas, diapositivos e comentários permitidos. Ler, editar, alargar partilha, sincronização direta e colagem manual distintos. Aviso de sincronização Google e FAQ descrevem personalização com dados sincronizados diretamente e exclusão do treino de modelos gerais (feedback ou inclusão em respostas podem ser exceções). Colagem manual é distinta. Eliminar uma conversa pode eliminar dados da app usados nela; desligar, eliminar conversa e memória são ações distintas. Obtenção e retenção reais não verificadas.",
+          "aliases": "pesquisar documentos Google Drive resumo documentos riscos materiais marca reescrever relatório progresso Docs Sheets Slides comentários"
+        },
+        "zh": {
+          "description": "在 Drive 中查找资料，整理摘要、风险与行动事项，参考品牌资料改写文档，并从共享文件夹准备进展草案。分别列有 Docs、Sheets、Slides、Drive 文件管理及评论技能。",
+          "conditions": "Interactive/Write。依赖连接账户权限和管理设置。访问、编辑和共享权限不同，Docs 等追加授权可能需 Google 管理员许可。查看资料不自动更改共享权限，也不保证公开、所有编辑或 URL 访问。价格、同步/写入套餐、额度及地区未核实。",
+          "data": "可能处理权限内 Drive 文件、文档、表格、幻灯片及评论。查看、修改、扩大共享、直接同步和手动粘贴不同。 Google 同步提示及 FAQ 说明，直接同步数据可用于个性化，不用于通用模型训练（反馈或包含于回答中的情况可能例外）。手动粘贴不同。删除对话可删除该对话使用的应用数据，但解除连接、删除对话及删除记忆是不同操作。实际获取及保留范围未核实。",
+          "aliases": "Google Drive资料搜索 文档摘要 风险整理 品牌资料 改写 进度报告草稿 Google Docs Sheets Slides 评论管理"
+        },
+        "ko": {
+          "description": "Drive 자료를 찾아 요약·위험/대응 사항을 정리하고 브랜드 자료를 참고해 고쳐 쓰며 공유 폴더 바탕 진척 초안을 만든다. Docs·Sheets·Slides·Drive 관리·댓글 스킬을 구분 표시한다.",
+          "conditions": "Interactive/Write. 연결 계정·권한·관리 설정에 의존한다. 접근·수정·공유 권한은 다르며 Docs 등 추가 권한에 Google 관리자 허가가 필요할 수 있다. 기존 자료 열람이 공유 설정 변경, 공개, 모든 수정 또는 URL 접근을 보장하지 않는다. 가격·동기화/쓰기 계약·한도·지역 미확인.",
+          "data": "허가된 Drive 파일, 문서·스프레드시트·슬라이드·댓글을 처리할 수 있다. 열람·수정·공유 범위 확대·직접 동기화·수동 붙여넣기 별개다. Google 동기화 안내와 FAQ는 직접 동기화한 데이터의 개인화 이용 및 일반 모델 학습 제외(피드백 또는 응답에 포함된 경우 예외 가능)를 설명한다. 수동 붙여넣기는 별개다. 대화 삭제 시 해당 대화 앱 데이터도 삭제할 수 있다는 안내지만 연결 해제·채팅 삭제·메모리 삭제는 별개다. 실제 취득·보존 미검증.",
+          "aliases": "Google Drive 자료 검색 문서 요약 위험 정리 브랜드 자료 고쳐 쓰기 진척 초안 Google Docs Sheets Slides 댓글 관리"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "固定ID位置41以降。"
+}
