@@ -1,0 +1,379 @@
+{
+  "schema_version": 1,
+  "batch": 1,
+  "created_at_jst": "2026-12-27T20:10:00+09:00",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "research_parent": "11bc3450bdbac1f424e674d3ba8a18262d13325f",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "固定IDの完全一致を既存公式本文確認記録と個別詳細で突合。TerraのREADMEに当該個別ファイルは見つからず、Terra基準から継承した既存サイト内ガイドは保持。",
+    "Ahrefsの過去提供元の枠表は連携固有価格・現行版と分離。Airtableの品質監査#2507は既存根拠照合で本文再読として計上しない。",
+    "実動作・最新料金は未検証。訳文は独自要約から作成、ネイティブ校正と画面統合は未実施。"
+  ],
+  "counts": {
+    "roster_ids_exact_source_aligned": 3,
+    "localized_records": 27,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a15fca0d57c8191a204ffdd12fbbef2": {
+      "roster_id": "plugin_asdk_app_6a15fca0d57c8191a204ffdd12fbbef2",
+      "name": "Actively",
+      "provider": "Taurus Labs, Inc",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a15fca0d57c8191a204ffdd12fbbef2?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1928_2026-12-23.json",
+          "index": 0,
+          "checked_on": "2026-12-23"
+        },
+        {
+          "path": "inventory/plugin_details/actively_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        }
+      ],
+      "provider_sources": [
+        "https://www.actively.ai/blog/actively-now-available-in-chatgpt",
+        "https://openai.com/business/plugins/actively/"
+      ],
+      "existing_ui_guide": "additionalLocalized.Actively",
+      "locales": {
+        "ja": {
+          "description": "営業先単位で稼働するActivelyのエージェントを参照し、見込み客や連絡先を調査し、商談準備、次の行動提案、優先順位、営業地域戦略を整理する。CRM・通話記録・メール・外部のシグナルを組み合わせる。",
+          "conditions": "既存のActivelyの営業データ・エージェントが前提。ChatGPT WorkやCodex、ワークスペース設定・管理者承認で利用可否が異なり得る。継続監視と依頼時の照会は別。自動送信、CRM直接変更、料金・利用枠・対応CRM・地域は未確認。購買シグナルは契約を保証しない。",
+          "data": "取引先・連絡先、CRM、通話の文字起こし、メールを分析資料として扱い得る。実際の取得・共有範囲、保存期間は未確認。",
+          "aliases": "営業先調査 見込み客優先順位 商談準備 次の行動 営業地域戦略 CRM"
+        },
+        "en": {
+          "description": "Uses Actively agents for individual accounts to research prospects and contacts, prepare for sales conversations, suggest next steps, prioritize accounts and plan sales territories. Combines CRM information, call records, emails and external signals.",
+          "conditions": "Assumes existing Actively sales data and agents. Availability may depend on ChatGPT Work or Codex, workspace settings and administrator approval. Ongoing monitoring is distinct from an on-demand query. Automatic sending, direct CRM edits, price, quotas, supported CRMs and regions remain unverified. Buying signals do not guarantee a contract.",
+          "data": "May use account and contact information, CRM records, call transcripts and emails for analysis. Actual retrieval and sharing scope and retention periods are unverified.",
+          "aliases": "sales prospect research lead prioritization meeting preparation next action territory planning CRM"
+        },
+        "eo": {
+          "description": "Uzante la agentojn de Actively por unuopaj klientkontoj, ĝi esploras eblajn klientojn kaj kontaktojn, preparas vendajn interparolojn, proponas sekvajn agojn, prioritatas kontojn kaj planas vendajn teritoriojn. Ĝi kombinas CRM-informojn, alvokregistrojn, retpoŝtojn kaj eksterajn signalojn.",
+          "conditions": "Ĝi antaŭsupozas ekzistantajn vendajn datumojn kaj agentojn de Actively. Havebleco povas dependi de ChatGPT Work aŭ Codex, laborspacaj agordoj kaj administra aprobo. Daŭra monitorado diferencas de laŭpeta konsulto. Aŭtomata sendado, rektaj CRM-ŝanĝoj, prezo, kvotoj, subtenataj CRM-sistemoj kaj regionoj restas nekontrolitaj. Aĉetsignaloj ne garantias kontrakton.",
+          "data": "Datumoj pri kontoj kaj kontaktoj, CRM-registroj, transskriboj de alvokoj kaj retpoŝtoj povas servi por analizo. La efektivaj ampleksoj de akiro kaj kundivido kaj konservoperiodoj estas nekontrolitaj.",
+          "aliases": "esplori eblajn klientojn prioritatigi kontaktojn prepari vendan kunvenon sekva ago venda teritorio CRM"
+        },
+        "fr": {
+          "description": "S'appuie sur les agents Actively associés à chaque compte pour étudier les prospects et contacts, préparer les échanges commerciaux, proposer les prochaines actions, hiérarchiser les comptes et planifier les territoires de vente. Combine données CRM, comptes rendus d'appels, e-mails et signaux externes.",
+          "conditions": "Suppose des données commerciales et agents Actively existants. La disponibilité peut dépendre de ChatGPT Work ou Codex, des réglages de l'espace de travail et de l'accord de l'administrateur. Une surveillance continue n'est pas une consultation à la demande. Envoi automatique, modification directe du CRM, tarifs, quotas, CRM compatibles et régions non vérifiés. Les signaux d'achat ne garantissent pas un contrat.",
+          "data": "Les données des comptes et contacts, informations CRM, transcriptions d'appels et e-mails peuvent servir à l'analyse. Étendue réelle de la collecte et du partage, durée de conservation non vérifiées.",
+          "aliases": "prospection commerciale prioriser les prospects préparer un rendez-vous prochaine action territoire de vente CRM"
+        },
+        "es": {
+          "description": "Utiliza agentes de Actively para cuentas individuales a fin de investigar contactos y clientes potenciales, preparar conversaciones de venta, proponer próximos pasos, priorizar cuentas y planificar territorios comerciales. Combina información de CRM, registros de llamadas, correos y señales externas.",
+          "conditions": "Presupone datos comerciales y agentes existentes de Actively. La disponibilidad puede depender de ChatGPT Work o Codex, la configuración del espacio de trabajo y la aprobación del administrador. El seguimiento continuo no equivale a una consulta a petición. No se han verificado el envío automático, las modificaciones directas del CRM, precios, cuotas, CRM compatibles ni regiones. Las señales de compra no garantizan un contrato.",
+          "data": "Puede usar información de cuentas y contactos, registros del CRM, transcripciones de llamadas y correos para analizar. No se han verificado el alcance real de la obtención ni del intercambio de datos o su conservación.",
+          "aliases": "investigar prospectos priorizar clientes potenciales preparar una reunión comercial próximo paso territorio comercial CRM"
+        },
+        "de": {
+          "description": "Nutzt Actively-Agenten für einzelne Kundenkonten, um Interessenten und Kontakte zu recherchieren, Verkaufsgespräche vorzubereiten, nächste Schritte vorzuschlagen, Konten zu priorisieren und Vertriebsgebiete zu planen. Verbindet CRM-Informationen, Gesprächsaufzeichnungen, E-Mails und externe Signale.",
+          "conditions": "Setzt vorhandene Actively-Vertriebsdaten und Agenten voraus. Verfügbarkeit kann von ChatGPT Work oder Codex, Arbeitsbereichseinstellungen und Administratorfreigabe abhängen. Laufende Überwachung ist nicht dasselbe wie eine Abfrage auf Anfrage. Automatischer Versand, direkte CRM-Änderungen, Preise, Kontingente, unterstützte CRM-Systeme und Regionen sind ungeprüft. Kaufsignale garantieren keinen Vertrag.",
+          "data": "Konto- und Kontaktinformationen, CRM-Daten, Gesprächstranskripte und E-Mails können der Analyse dienen. Tatsächlicher Umfang von Abruf und Weitergabe sowie Speicherdauer sind ungeprüft.",
+          "aliases": "Vertriebsrecherche Interessenten priorisieren Verkaufsgespräch vorbereiten nächste Schritte Vertriebsgebiet CRM"
+        },
+        "pt": {
+          "description": "Usa agentes da Actively por conta para pesquisar potenciais clientes e contactos, preparar conversas de vendas, sugerir próximos passos, priorizar contas e planear territórios comerciais. Combina dados de CRM, registos de chamadas, e-mails e sinais externos.",
+          "conditions": "Pressupõe dados comerciais e agentes já existentes na Actively. A disponibilidade pode depender do ChatGPT Work ou Codex, das definições do espaço de trabalho e da aprovação do administrador. A monitorização contínua é distinta de uma consulta a pedido. Envio automático, alterações diretas no CRM, preços, quotas, CRMs compatíveis e regiões não foram verificados. Sinais de compra não garantem um contrato.",
+          "data": "Informações de contas e contactos, registos de CRM, transcrições de chamadas e e-mails podem servir para análise. O âmbito efetivo da obtenção e partilha e o período de retenção não foram verificados.",
+          "aliases": "pesquisar potenciais clientes priorizar oportunidades preparar reunião comercial próximos passos território comercial CRM"
+        },
+        "zh": {
+          "description": "利用 Actively 按客户账户运行的代理调查潜在客户及联系人、准备销售洽谈、提出后续行动、排列客户优先级并规划销售区域。结合 CRM 信息、通话记录、电子邮件和外部信号。",
+          "conditions": "以已有的 Actively 销售数据和代理为前提。可用性可能取决于 ChatGPT Work 或 Codex、工作区设置和管理员批准。连续监测不等于按请求查询。自动发送、直接修改 CRM、价格、配额、支持的 CRM 和地区均未核实。购买信号不保证签约。",
+          "data": "可能使用客户账户、联系人、CRM 记录、通话转录及邮件进行分析。实际获取与共享范围、保留期限尚未核实。",
+          "aliases": "销售线索调查 潜在客户优先级 准备销售洽谈 后续行动 销售区域 CRM"
+        },
+        "ko": {
+          "description": "고객 계정별 Actively 에이전트를 활용해 잠재 고객과 연락처를 조사하고 영업 상담을 준비하며 다음 행동을 제안하고 계정 우선순위와 영업 지역 전략을 정리한다. CRM 정보, 통화 기록, 이메일, 외부 신호를 결합한다.",
+          "conditions": "기존 Actively 영업 데이터와 에이전트를 전제로 한다. ChatGPT Work 또는 Codex, 작업 공간 설정 및 관리자 승인에 따라 이용 가능성이 달라질 수 있다. 지속 모니터링과 요청 시 조회는 별개다. 자동 발송, CRM 직접 수정, 가격, 한도, 지원 CRM과 지역은 미확인이다. 구매 신호가 계약을 보장하지 않는다.",
+          "data": "계정·연락처 정보, CRM 기록, 통화 녹취문, 이메일을 분석 자료로 사용할 수 있다. 실제 취득·공유 범위 및 보존 기간은 미확인이다.",
+          "aliases": "영업 대상 조사 잠재 고객 우선순위 영업 상담 준비 다음 행동 영업 지역 전략 CRM"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6966958473488191b775fdb667c52eab": {
+      "roster_id": "plugin_asdk_app_6966958473488191b775fdb667c52eab",
+      "name": "Ahrefs",
+      "provider": "Ahrefs Pte. Ltd.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6966958473488191b775fdb667c52eab?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1928_2026-12-23.json",
+          "index": 1,
+          "checked_on": "2026-12-23"
+        },
+        {
+          "path": "inventory/plugin_details/ahrefs_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        }
+      ],
+      "provider_sources": [
+        "https://docs.ahrefs.com/en/mcp/docs/chatgpt-web",
+        "https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp",
+        "https://ahrefs.com/seo-mcp"
+      ],
+      "existing_ui_guide": "legacyLocalized.Ahrefs",
+      "provider_plan_reference": {
+        "observed_on": "2026-12-07",
+        "scope": "provider_SEO_MCP_not_verified_for_listing",
+        "rows": [
+          [
+            "Lite",
+            100,
+            200000
+          ],
+          [
+            "Standard",
+            250,
+            800000
+          ],
+          [
+            "Advanced",
+            500,
+            2000000
+          ],
+          [
+            "Enterprise",
+            null,
+            4000000
+          ]
+        ],
+        "enterprise_rows": "unlimited",
+        "enterprise_api_units_alternative": "custom"
+      },
+      "locales": {
+        "ja": {
+          "description": "検索語・順位・流入傾向・被リンク・競合指標や、AI検索とLLMでのブランド言及を分析。露出割合、伸ばせそうな語、時系列比較、リンク獲得の方向性を検討し、会話内レポートを作れると説明。",
+          "conditions": "順位・流入の推計はサイト所有者の実測や順位改善・AI推薦の保証ではない。提供元のカスタムSEO MCPに関する対象プラン、開発モード、API枠はこの固定IDの個別料金・利用枠とは別。提供元の旧枠表は別途参照、現行版の個別条件・地域は未確認。",
+          "data": "対象ドメイン・検索語・調査内容が外部に送られ得る。訪問履歴や顧客の生データ取得、入力保持・再利用の実態は未確認。",
+          "aliases": "SEO 検索順位 キーワード調査 被リンク 競合分析 ブランド言及 AI検索"
+        },
+        "en": {
+          "description": "Analyzes search terms, rankings, traffic trends, backlinks, competitor metrics and brand mentions in AI search and LLMs. Describes assessing visibility share, promising terms, trends over time and link-building directions, and combining analyses into reports in chat.",
+          "conditions": "Ranking and traffic estimates are not the site owner's measured data or guarantees of better rankings or AI recommendations. The provider's custom SEO MCP plans, developer mode and API allowances are separate from this listing's pricing and usage limits. Earlier provider quota figures are retained separately; current version conditions and regions are unverified.",
+          "data": "Target domains, search terms and research inputs may be sent externally. Access to raw visitor or customer data, input retention and reuse are unverified.",
+          "aliases": "SEO search ranking keyword research backlinks competitor analysis brand mentions AI search"
+        },
+        "eo": {
+          "description": "Analizas serĉvortojn, rangojn, tendencojn de trafiko, alidirektajn ligilojn, konkurantajn indikilojn kaj menciojn de markoj en AI-serĉado kaj LLM-oj. La priskribo mencias videblecan parton, promesplenajn vortojn, tempajn komparojn, ligilakiron kaj raportojn en la babilado.",
+          "conditions": "Taksoj de rangoj kaj trafiko ne estas mezuroj de la retejposedanto nek garantioj pri pli bonaj rangoj aŭ AI-rekomendoj. La planoj, programista reĝimo kaj API-kvotoj de la propra SEO MCP de la provizanto diferencas de ĉi tiu listigo. Antaŭaj provizantaj kvotoj estas aparte konservitaj; nunaj versiokondiĉoj kaj regionoj estas nekontrolitaj.",
+          "data": "Celaj domajnoj, serĉvortoj kaj esplorenigaĵoj povas esti senditaj ekstere. Aliro al krudaj vizitanto- aŭ klientdatumoj, konservado kaj reuzo de enigaĵoj estas nekontrolitaj.",
+          "aliases": "SEO serĉrangoj esplori ŝlosilvortojn retligiloj konkuranta analizo markmencioj AI-serĉado"
+        },
+        "fr": {
+          "description": "Analyse requêtes, positions, tendances de trafic, liens entrants, indicateurs des concurrents et mentions de marque dans les recherches IA et LLM. Décrit l'étude de la part de visibilité, des mots-clés prometteurs, des évolutions temporelles, des pistes de création de liens et des rapports dans la conversation.",
+          "conditions": "Les estimations ne sont ni des mesures du propriétaire du site ni des garanties de classement ou de recommandation par l'IA. Les offres, le mode développeur et les quotas API du MCP SEO personnalisé du fournisseur sont distincts des tarifs et limites de cette fiche. Anciens quotas du fournisseur conservés séparément ; conditions actuelles et régions non vérifiées.",
+          "data": "Domaines cibles, requêtes et données d'analyse peuvent être envoyés à l'extérieur. Accès aux données brutes des visiteurs ou clients, conservation et réutilisation des saisies non vérifiés.",
+          "aliases": "SEO positionnement recherche de mots-clés liens entrants analyse concurrentielle mentions de marque recherche IA"
+        },
+        "es": {
+          "description": "Analiza términos de búsqueda, posiciones, tendencias de tráfico, enlaces entrantes, métricas de competidores y menciones de marca en búsquedas con IA y LLM. Describe el análisis de cuota de visibilidad, palabras prometedoras, cambios temporales, estrategias de enlaces e informes en el chat.",
+          "conditions": "Las estimaciones no son mediciones reales del propietario ni garantías de mejorar posiciones o recomendaciones de IA. Los planes, modo de desarrollador y cuotas API del MCP SEO personalizado del proveedor son distintos de los precios y límites de esta ficha. Las cuotas anteriores se conservan por separado; condiciones actuales y regiones sin verificar.",
+          "data": "Los dominios objetivo, términos y datos de investigación pueden enviarse a servicios externos. Acceso a datos brutos de visitantes o clientes, conservación y reutilización de entradas sin verificar.",
+          "aliases": "SEO posicionamiento investigar palabras clave enlaces entrantes análisis de competencia menciones de marca búsqueda IA"
+        },
+        "de": {
+          "description": "Analysiert Suchbegriffe, Rankings, Traffic-Trends, Backlinks, Wettbewerbskennzahlen und Markenerwähnungen in KI-Suche und LLMs. Beschreibt die Bewertung von Sichtbarkeitsanteilen, vielversprechenden Begriffen, zeitlichen Vergleichen, Linkaufbau und Berichten im Chat.",
+          "conditions": "Schätzwerte sind weder Messdaten des Website-Betreibers noch Garantien für bessere Rankings oder KI-Empfehlungen. Tarife, Entwicklermodus und API-Kontingente des eigenen SEO-MCP des Anbieters sind nicht mit Preisen und Grenzen dieses Eintrags gleichzusetzen. Frühere Anbieter-Kontingente werden separat dokumentiert; aktuelle Bedingungen und Regionen ungeprüft.",
+          "data": "Zieldomains, Suchbegriffe und Rechercheeingaben können extern übertragen werden. Zugriff auf rohe Besucher- oder Kundendaten, Speicherung und Wiederverwendung der Eingaben ungeprüft.",
+          "aliases": "SEO Suchranking Keyword-Recherche Backlinks Wettbewerbsanalyse Markenerwähnungen KI-Suche"
+        },
+        "pt": {
+          "description": "Analisa termos de pesquisa, classificações, tendências de tráfego, backlinks, métricas de concorrentes e menções de marca em pesquisas por IA e LLM. Descreve a avaliação da quota de visibilidade, termos promissores, comparações temporais, estratégias de links e relatórios na conversa.",
+          "conditions": "As estimativas não são medições do proprietário do site nem garantias de melhor classificação ou recomendação de IA. Planos, modo de programador e quotas API do MCP SEO personalizado do fornecedor são distintos dos preços e limites desta ficha. Quotas anteriores preservadas em separado; condições atuais e regiões não verificadas.",
+          "data": "Domínios-alvo, termos de pesquisa e dados da análise podem ser enviados externamente. Acesso a dados brutos de visitantes ou clientes, retenção e reutilização das entradas não verificados.",
+          "aliases": "SEO classificação de pesquisa pesquisa de palavras-chave backlinks análise de concorrência menções de marca pesquisa IA"
+        },
+        "zh": {
+          "description": "分析搜索词、排名、流量趋势、反向链接、竞争指标及品牌在 AI 搜索和 LLM 中的提及情况。说明可评估曝光份额、有潜力的关键词、时间变化与链接获取方向，并在对话中整理报告。",
+          "conditions": "排名和流量估算不等于网站所有者的实测，也不保证排名改善或 AI 推荐。提供方自定义 SEO MCP 的套餐、开发者模式和 API 配额与此固定页面的价格及使用限额不同。旧配额表另存；当前版本具体条件及地区未核实。",
+          "data": "目标域名、搜索词和研究内容可能被传至外部。访问原始访客或客户数据、输入保留及再利用情况尚未核实。",
+          "aliases": "SEO 搜索排名 关键词研究 反向链接 竞争分析 品牌提及 AI搜索"
+        },
+        "ko": {
+          "description": "검색어, 순위, 유입 추세, 백링크, 경쟁 지표와 AI 검색·LLM의 브랜드 언급을 분석한다. 노출 비율, 유망 키워드, 시계열 비교, 링크 확보 방향을 살피고 대화에서 보고서를 작성할 수 있다고 설명한다.",
+          "conditions": "순위·유입 추정은 사이트 소유자의 실측이나 순위 개선·AI 추천 보장이 아니다. 제공사의 맞춤형 SEO MCP 요금제, 개발자 모드, API 한도는 해당 목록의 가격과 사용 한도와 구분된다. 이전 제공사 한도표는 별도 보존하며 현재 버전 조건·지역은 미확인이다.",
+          "data": "대상 도메인, 검색어, 조사 내용이 외부로 전송될 수 있다. 방문자·고객 원시 데이터 접근, 입력 저장과 재사용은 미확인이다.",
+          "aliases": "SEO 검색 순위 키워드 조사 백링크 경쟁 분석 브랜드 언급 AI 검색"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_693ca6ce2db08191bb52d66743c65184": {
+      "roster_id": "plugin_asdk_app_693ca6ce2db08191bb52d66743c65184",
+      "name": "Airtable",
+      "provider": "Airtable",
+      "version": "7.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-21",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_693ca6ce2db08191bb52d66743c65184",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1770_2026-12-21.json",
+          "index": 0,
+          "checked_on": "2026-12-21"
+        },
+        {
+          "path": "inventory/plugin_details/airtable_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "checked_on": "2026-12-27",
+          "scope": "既存根拠の監査、本文再読なし"
+        }
+      ],
+      "provider_sources": [
+        "https://www.airtable.com/integrations/chatgpt"
+      ],
+      "existing_ui_guide": "legacyLocalized.Airtable",
+      "locales": {
+        "ja": {
+          "description": "接続先のAirtableベースの構造化データを質問・分析し、レコードを作成・更新する。ロードマップの進捗やリスクを整理し、文章・ランディングページの作業素材にもできるという説明。外部公開や削除機能を意味しない。",
+          "conditions": "提供元ガイド（12/7確認）は対象ベースに編集権限以上が必要で、Airtable・ChatGPTの無料・有料プランが対象と案内する。アカウント別の上限・機能差、行・ビューの範囲、削除、料金・対応言語・地域は未検証。",
+          "data": "依頼に関連するAirtableデータやビューが使われ、レコード変更もあり得る。全ベースへの権限、取得範囲、保持期間、再共有の実態は未確認。",
+          "aliases": "業務データ分析 レコード管理 レコード作成 データ更新 ロードマップ進捗 リスク整理"
+        },
+        "en": {
+          "description": "Queries and analyzes structured data in a connected Airtable base and creates or updates records. Describes organizing roadmap progress and risks and using data as material for writing or landing pages. This does not establish external publishing or deletion functions.",
+          "conditions": "The provider guide (checked December 7) says at least editor permissions for the target base are needed and free and paid Airtable and ChatGPT plans are eligible. Account limits and feature differences, row/view scope, deletion, pricing, supported languages and regions remain unverified.",
+          "data": "Relevant Airtable data and views may be used, and records may be changed. Access to the entire base, actual retrieval scope, retention and onward sharing are unverified.",
+          "aliases": "business data analysis record management create records update data roadmap progress risk review"
+        },
+        "eo": {
+          "description": "Permesas pridemandi kaj analizi strukturitajn datumojn en konektita Airtable-bazo, kaj krei aŭ ĝisdatigi rikordojn. La priskribo mencias ordigi progreson kaj riskojn de vojmapoj kaj uzi datumojn kiel materialon por tekstoj aŭ alteriĝaj paĝoj. Tio ne konfirmas eksteran publikigon aŭ forigon.",
+          "conditions": "La gvidilo de la provizanto (kontrolita la 7-an de decembro) diras, ke necesas almenaŭ redaktista permeso por la cela bazo kaj ke senpagaj kaj pagataj planoj de Airtable kaj ChatGPT estas elekteblaj. Kontaj limoj, funkciaj diferencoj, amplekso de vicoj kaj vidoj, forigo, prezoj, lingvoj kaj regionoj restas nekontrolitaj.",
+          "data": "Rilataj Airtable-datumoj kaj vidoj povas esti uzataj, kaj rikordoj povas esti ŝanĝataj. Aliro al la tuta bazo, efektiva akiramplekso, konservado kaj plua kundivido estas nekontrolitaj.",
+          "aliases": "analizi komercajn datumojn administri rikordojn krei rikordojn ĝisdatigi datumojn progreso de vojmapo ordigi riskojn"
+        },
+        "fr": {
+          "description": "Interroge et analyse des données structurées dans une base Airtable connectée et crée ou met à jour des enregistrements. Décrit l'organisation des avancées et risques d'une feuille de route et l'utilisation des données comme matière pour des textes ou pages de destination. Cela n'établit ni publication externe ni suppression.",
+          "conditions": "Le guide du fournisseur (vérifié le 7 décembre) indique qu'au moins les droits d'édition de la base cible sont nécessaires et que les offres gratuites et payantes d'Airtable et de ChatGPT sont admissibles. Limites par compte, différences fonctionnelles, périmètre des lignes et vues, suppression, prix, langues et régions non vérifiés.",
+          "data": "Les données et vues Airtable pertinentes peuvent être utilisées et les enregistrements modifiés. Accès à toute la base, périmètre réel de récupération, conservation et partage ultérieur non vérifiés.",
+          "aliases": "analyse de données d'entreprise gestion d'enregistrements créer des enregistrements mettre à jour les données avancement de feuille de route risques"
+        },
+        "es": {
+          "description": "Consulta y analiza datos estructurados en una base de Airtable conectada y crea o actualiza registros. Describe organizar avances y riesgos de una hoja de ruta y usar datos como material para textos o páginas de destino. No demuestra funciones de publicación externa ni eliminación.",
+          "conditions": "La guía del proveedor (consultada el 7 de diciembre) indica que se requieren permisos de edición como mínimo para la base objetivo y que son elegibles los planes gratuitos y de pago de Airtable y ChatGPT. Límites por cuenta, diferencias de funciones, alcance de filas y vistas, eliminación, precios, idiomas y regiones no verificados.",
+          "data": "Pueden utilizarse datos y vistas de Airtable relacionados con la solicitud y modificarse registros. Acceso a toda la base, alcance real de la obtención, conservación y cesión posterior no verificados.",
+          "aliases": "análisis de datos empresariales gestión de registros crear registros actualizar datos avance de hoja de ruta riesgos"
+        },
+        "de": {
+          "description": "Fragt strukturierte Daten in einer verbundenen Airtable-Base ab, analysiert sie und erstellt oder aktualisiert Datensätze. Beschreibt die Übersicht von Roadmap-Fortschritt und Risiken sowie Daten als Material für Texte oder Landingpages. Externes Veröffentlichen oder Löschen sind damit nicht belegt.",
+          "conditions": "Laut Anbieterleitfaden (am 7. Dezember geprüft) sind mindestens Bearbeitungsrechte für die Ziel-Base nötig; kostenlose und kostenpflichtige Airtable- und ChatGPT-Tarife sind berechtigt. Kontolimits, Funktionsunterschiede, Zeilen-/Ansichtsbereich, Löschung, Preise, Sprachen und Regionen ungeprüft.",
+          "data": "Relevante Airtable-Daten und Ansichten können genutzt und Datensätze geändert werden. Zugriff auf die gesamte Base, tatsächlicher Abrufumfang, Speicherung und Weitergabe ungeprüft.",
+          "aliases": "Geschäftsdaten analysieren Datensatzverwaltung Datensätze erstellen Daten aktualisieren Roadmap-Fortschritt Risiken"
+        },
+        "pt": {
+          "description": "Consulta e analisa dados estruturados numa base Airtable ligada e cria ou atualiza registos. Descreve a organização do progresso e dos riscos de um roteiro e a utilização de dados como material para textos ou páginas de destino. Isto não comprova publicação externa ou eliminação.",
+          "conditions": "O guia do fornecedor (consultado em 7 de dezembro) indica que são necessárias pelo menos permissões de edição na base-alvo e que os planos gratuitos e pagos de Airtable e ChatGPT são elegíveis. Limites por conta, diferenças funcionais, âmbito de linhas e vistas, eliminação, preços, idiomas e regiões não verificados.",
+          "data": "Podem ser usados dados e vistas Airtable relevantes e os registos podem ser alterados. Acesso a toda a base, âmbito real de obtenção, retenção e partilha posterior não verificados.",
+          "aliases": "análise de dados comerciais gestão de registos criar registos atualizar dados progresso do roteiro riscos"
+        },
+        "zh": {
+          "description": "查询和分析已连接的 Airtable 数据库中的结构化数据，并创建或更新记录。说明可整理路线图进展和风险，并把数据用作文章或落地页的素材。这不代表可以对外发布或删除记录。",
+          "conditions": "提供方指南（12月7日确认）表示目标数据库至少需要编辑权限，Airtable 和 ChatGPT 的免费及付费套餐均适用。账户限额、功能差异、行与视图范围、删除、价格、支持语言和地区尚未验证。",
+          "data": "可能使用与请求相关的 Airtable 数据和视图，并修改记录。访问整个数据库、实际获取范围、保留期限及进一步共享均未核实。",
+          "aliases": "业务数据分析 记录管理 创建记录 更新数据 路线图进展 风险整理"
+        },
+        "ko": {
+          "description": "연결된 Airtable 베이스의 구조화된 데이터를 질문·분석하며 레코드를 생성하거나 수정한다. 로드맵 진행 상황과 위험을 정리하고 글이나 랜딩 페이지의 작업 자료로 사용할 수 있다고 설명한다. 외부 공개나 삭제 기능을 뜻하지 않는다.",
+          "conditions": "제공사 가이드(12월 7일 확인)는 대상 베이스에 최소 편집 권한이 필요하며 Airtable과 ChatGPT의 무료·유료 요금제가 대상이라고 안내한다. 계정 한도, 기능 차이, 행·뷰의 범위, 삭제, 가격, 지원 언어와 지역은 미확인이다.",
+          "data": "요청에 관련된 Airtable 데이터·뷰가 사용되고 레코드가 변경될 수 있다. 전체 베이스 접근, 실제 취득 범위, 보존 기간 및 추가 공유는 미확인이다.",
+          "aliases": "업무 데이터 분석 레코드 관리 레코드 생성 데이터 업데이트 로드맵 진행 위험 정리"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "同じスキーマで表示試験と静的回帰テスト。固定ID位置4以降の候補を続けて翻訳。",
+  "static_validation": {
+    "catalog_rows": 3941,
+    "unique_ids": 3941,
+    "checks": [
+      {
+        "id": "plugin_asdk_app_6a15fca0d57c8191a204ffdd12fbbef2",
+        "roster": true,
+        "id_in_url": true,
+        "langs": true,
+        "no_hold": true,
+        "fields": true,
+        "untested": true
+      },
+      {
+        "id": "plugin_asdk_app_6966958473488191b775fdb667c52eab",
+        "roster": true,
+        "id_in_url": true,
+        "langs": true,
+        "no_hold": true,
+        "fields": true,
+        "untested": true
+      },
+      {
+        "id": "plugin_asdk_app_693ca6ce2db08191bb52d66743c65184",
+        "roster": true,
+        "id_in_url": true,
+        "langs": true,
+        "no_hold": true,
+        "fields": true,
+        "untested": true
+      }
+    ],
+    "all_passed": true,
+    "ui_test": "not_run"
+  }
+}
