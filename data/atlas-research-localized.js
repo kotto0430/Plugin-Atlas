@@ -10,7 +10,8 @@ globalThis.atlasResearchV1 = {
     "inventory/atlas_translation/pilot_0006_2026-12-27.json",
     "inventory/atlas_translation/pilot_0007_2026-12-27.json",
     "inventory/atlas_translation/pilot_0008_2026-12-27.json",
-    "inventory/atlas_translation/pilot_0009_2026-12-27.json"
+    "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+    "inventory/atlas_translation/pilot_0010_2026-12-27.json"
   ],
   "labels": {
     "ja": [
@@ -3250,6 +3251,358 @@ globalThis.atlasResearchV1 = {
           "conditions": "Higgsfield 계정 필요. 제공자 연결 안내상 생성마다 표준 크레딧이 소모되며 웹사이트의 무제한·무료 생성은 ChatGPT에 적용되지 않는다. Website Builder 스킬 표시는 제작·공개 증거가 아니며 이전 안내에서는 미지원이었다. 개별 가격·규격·상업 조건·모델 지속 제공·게시 미확인.",
           "data": "참조 이미지·실존 인물 소재·브랜드 정보 전송과 결과물 저장·공개는 별개다. 연동별 보존 기간·공유 대상·학습 이용 미확인.",
           "aliases": "상품 사진 광고 영상 정지 이미지 움직이기 동작 참조 피사체 교체 캐릭터 참조 내레이션 생성"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_6a323a8a890c819190480c9044395170": {
+      "name": "Hostinger Mail",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Hostinger",
+      "version": "1.0.0",
+      "checked_on": "2026-12-24",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a323a8a890c819190480c9044395170",
+      "provider_sources": [
+        "https://www.hostinger.com/support/how-to-connect-hostinger-mail-to-chatgpt/",
+        "https://www.hostinger.com/agentic-mail/chatgpt",
+        "https://www.hostinger.com/support/how-to-use-agentic-mail-in-hostinger/"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "認証したHostinger Mailのメールボックスとフォルダの閲覧、検索、メール読取り・送信、メッセージやWebhook状態の管理を案内。",
+          "conditions": "Hostinger Mail認証・承認済み1メールボックスが前提。提供元案内ではBusiness Email契約に含まれ、送信は確認後。常時監視は別のAgentic Mail API/Webhookのワークフローで、チャット操作とは別。個別料金・地域・送信枠・権限は未確認。",
+          "data": "メール本文、ヘッダー、フォルダ、Webhook状態を扱い得る。Webhook変更と外部送信は読取りと別。添付範囲、イベント内容、保持・送信先は未検証。",
+          "aliases": "ホスティンガーメール検索 メールボックス閲覧 フォルダを探す メール整理 メール送信"
+        },
+        "en": {
+          "description": "The card describes browsing and searching folders and mailboxes in authenticated Hostinger Mail, reading and sending mail, and managing messages or webhook state.",
+          "conditions": "Requires authentication and one approved mailbox. The provider says this is included with Business Email and sending follows confirmation. Continuous inbox monitoring uses separate Agentic Mail API/webhook workflows, not ordinary chat actions. Individual prices, regions, sending quotas and permissions are unverified.",
+          "data": "May handle message contents, headers, folders and webhook state. Webhook changes and external sending are distinct from reading. Attachment scope, event payloads, retention and destinations are unverified.",
+          "aliases": "Hostinger mail search browse mailbox find folders organize mail send email"
+        },
+        "eo": {
+          "description": "La karto priskribas foliumadon kaj serĉadon de dosierujoj kaj leterkestoj en aŭtentikigita Hostinger Mail, legadon kaj sendadon de retpoŝto, kaj administradon de mesaĝoj aŭ webhook-stato.",
+          "conditions": "Necesas aŭtentikigo kaj unu aprobita leterkesto. La provizanto diras, ke tio estas inkluzivita en Business Email, kaj sendado sekvas konfirmon. Daŭra kontrolo de enirkesto uzas apartajn laborfluojn de Agentic Mail API/webhook, ne ordinarajn babilejajn agojn. Individuaj prezoj, regionoj, sendokvotoj kaj permesoj nekontrolitaj.",
+          "data": "Ĝi povas trakti enhavon de mesaĝoj, kapliniojn, dosierujojn kaj webhook-staton. Webhook-ŝanĝoj kaj ekstera sendado diferencas de legado. Aldonaĵoj, eventaj datumoj, konservado kaj ricevantoj nekontrolitaj.",
+          "aliases": "serĉi Hostinger-retpoŝton foliumi leterkeston trovi dosierujojn ordigi retpoŝton sendi retpoŝton"
+        },
+        "fr": {
+          "description": "La fiche décrit la consultation et la recherche de dossiers et boîtes Hostinger Mail authentifiées, la lecture et l'envoi d'e-mails et la gestion des messages ou de l'état des webhooks.",
+          "conditions": "Authentification et une boîte autorisée nécessaires. Selon le fournisseur, inclus avec Business Email ; envoi après confirmation. La surveillance continue utilise des workflows Agentic Mail API/webhook distincts des actions de chat. Tarifs individuels, régions, quotas d'envoi et droits non vérifiés.",
+          "data": "Peut traiter le contenu, les en-têtes, dossiers et états de webhooks. Modification de webhooks et envoi externe distincts de la lecture. Périmètre des pièces jointes, données d'événement, conservation et destinataires non vérifiés.",
+          "aliases": "rechercher mails Hostinger consulter boîte trouver dossiers organiser e-mails envoyer un e-mail"
+        },
+        "es": {
+          "description": "La ficha describe consultar y buscar carpetas y buzones de Hostinger Mail autenticado, leer y enviar correo y gestionar mensajes o el estado de webhooks.",
+          "conditions": "Requiere autenticación y un buzón autorizado. Según el proveedor, está incluido con Business Email y el envío requiere confirmación. La supervisión continua usa flujos separados de Agentic Mail API/webhook, no acciones de chat ordinarias. Precios individuales, regiones, cuotas de envío y permisos sin verificar.",
+          "data": "Puede tratar contenido, encabezados, carpetas y estado de webhooks. Modificar webhooks y enviar fuera son acciones distintas de leer. Alcance de adjuntos, datos de eventos, conservación y destinos sin verificar.",
+          "aliases": "buscar correo Hostinger consultar buzón encontrar carpetas organizar correo enviar correo"
+        },
+        "de": {
+          "description": "Die Karte beschreibt das Durchsuchen authentifizierter Hostinger-Mail-Postfächer und Ordner, Lesen und Senden von E-Mails sowie Verwaltung von Nachrichten oder Webhook-Status.",
+          "conditions": "Authentifizierung und ein freigegebenes Postfach erforderlich. Laut Anbieter in Business Email enthalten; Versand nach Bestätigung. Laufende Postfachüberwachung nutzt separate Agentic-Mail-API-/Webhook-Workflows, nicht normale Chataktionen. Einzelpreise, Regionen, Versandkontingente und Rechte ungeprüft.",
+          "data": "Kann Nachrichteninhalte, Header, Ordner und Webhook-Status verarbeiten. Webhook-Änderungen und externer Versand unterscheiden sich vom Lesen. Anhangsumfang, Ereignisdaten, Speicherdauer und Empfänger ungeprüft.",
+          "aliases": "Hostinger E-Mail-Suche Postfach durchsuchen Ordner finden E-Mails ordnen E-Mail senden"
+        },
+        "pt": {
+          "description": "A ficha descreve consulta e pesquisa de pastas e caixas de correio autenticadas do Hostinger Mail, leitura e envio de e-mails e gestão de mensagens ou estado de webhooks.",
+          "conditions": "Requer autenticação e uma caixa autorizada. Segundo o fornecedor, incluído em Business Email e envio após confirmação. A monitorização contínua usa fluxos separados de Agentic Mail API/webhook, não ações normais no chat. Preços individuais, regiões, quotas de envio e permissões não verificados.",
+          "data": "Pode tratar conteúdo de mensagens, cabeçalhos, pastas e estado de webhooks. Alterar webhooks e enviar externamente são operações distintas da leitura. Âmbito de anexos, dados de eventos, retenção e destinos não verificados.",
+          "aliases": "pesquisar correio Hostinger consultar caixa encontrar pastas organizar e-mails enviar e-mail"
+        },
+        "zh": {
+          "description": "卡片介绍浏览和搜索已认证 Hostinger Mail 的邮箱与文件夹、读取和发送邮件，以及管理邮件或 Webhook 状态。",
+          "conditions": "需要认证及一个已授权邮箱。提供商称此功能包含在 Business Email 中，发送前需确认。持续监控使用独立的 Agentic Mail API/Webhook 工作流，不属于普通聊天操作。具体价格、地区、发送配额和权限未核实。",
+          "data": "可能处理邮件内容、邮件头、文件夹及 Webhook 状态。修改 Webhook 和向外发送与读取不同。附件范围、事件数据、保留期限及接收方未核实。",
+          "aliases": "Hostinger邮件搜索 查看邮箱 查找文件夹 整理邮件 发送邮件"
+        },
+        "ko": {
+          "description": "인증된 Hostinger Mail 메일함·폴더 조회와 검색, 메일 읽기·발송, 메시지 및 Webhook 상태 관리를 안내한다.",
+          "conditions": "인증 및 승인된 메일함 하나가 필요하다. 제공자 안내상 Business Email에 포함되며 확인 후 발송한다. 상시 감시는 별도 Agentic Mail API/Webhook 워크플로이며 일반 채팅 작업과 다르다. 개별 가격·지역·발송 한도·권한 미확인.",
+          "data": "메일 내용, 헤더, 폴더, Webhook 상태를 다룰 수 있다. Webhook 변경과 외부 발송은 읽기와 별개다. 첨부 범위·이벤트 데이터·보존·전송 대상 미확인.",
+          "aliases": "Hostinger 메일 검색 메일함 조회 폴더 찾기 메일 정리 메일 발송"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14": {
+      "name": "HubSpot",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "HubSpot",
+      "version": "7.1.0",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14?search=a",
+      "provider_sources": [
+        "https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "権限のある取引・会社・連絡先・チケット・活動ログを参照・分析し、報告や商談準備に活用する。権限に応じた取引段階変更、通話・メールの活動記録、タスク作成を案内。",
+          "conditions": "HubSpotとOpenAIのアカウントが必要。提供元は全HubSpotプラン対応、管理者・App Marketplace権限による接続とオブジェクト別権限を案内。保存レポートやBuyer Intentの読取りは更新とは別、メール活動記録は送信機能を意味しない。個別料金・地域・枠は未確認。",
+          "data": "CRM顧客・取引・サポート情報・活動履歴を扱う。参照、更新、ファイル作成は別操作。許可されたデータのみという条件は保持・外部共有を保証しない。",
+          "aliases": "CRM分析 取引段階更新 営業報告 商談準備 活動記録 タスク作成"
+        },
+        "en": {
+          "description": "View and analyze authorized deals, companies, contacts, tickets and activity logs for reports and sales preparation. The card describes updating deal stages, logging calls and emails, and creating tasks where permitted.",
+          "conditions": "Requires HubSpot and OpenAI accounts. The provider describes all HubSpot plans, administrator or App Marketplace access and object-specific permissions. Reading saved reports or Buyer Intent differs from editing; logging email activity does not establish sending. Individual fees, regions and quotas are unverified.",
+          "data": "Handles CRM customer, deal, support and activity data. Reading, updating and creating files have distinct effects. Access to authorized data does not guarantee retention or external-sharing practices.",
+          "aliases": "CRM analysis update deal stage sales reporting meeting preparation activity logging task creation"
+        },
+        "eo": {
+          "description": "Rigardu kaj analizu permesitajn negocojn, firmaojn, kontaktojn, biletojn kaj agadregistrojn por raportoj kaj venda preparado. La karto priskribas ĝisdatigon de negocaj stadioj, registradon de alvokoj kaj retpoŝta agado, kaj kreadon de taskoj laŭ permesoj.",
+          "conditions": "Necesas kontoj de HubSpot kaj OpenAI. La provizanto priskribas ĉiujn HubSpot-planojn, administran aŭ App Marketplace-aliron kaj objektospecifajn permesojn. Legado de konservitaj raportoj aŭ Buyer Intent diferencas de redaktado; agada registrado de retpoŝto ne pruvas sendadon. Individuaj kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "data": "Traktas klientajn, negocajn, subtenajn kaj agadatumojn de CRM. Legado, ĝisdatigo kaj dosierkreado havas apartajn efikojn. Permesita aliro ne garantias konservadon aŭ eksteran kundividon.",
+          "aliases": "CRM-analizo ĝisdatigi negocan stadion venda raportado prepari kunvenon agadregistro krei taskon"
+        },
+        "fr": {
+          "description": "Consulte et analyse les transactions, entreprises, contacts, tickets et activités autorisés pour les rapports et la préparation commerciale. La fiche décrit la mise à jour des étapes des transactions, la journalisation d'appels et d'e-mails, et la création de tâches selon les droits.",
+          "conditions": "Comptes HubSpot et OpenAI nécessaires. Le fournisseur décrit tous les forfaits HubSpot, l'accès administrateur ou App Marketplace et les droits par objet. Lire des rapports enregistrés ou Buyer Intent diffère de modifier ; journaliser un e-mail n'établit pas l'envoi. Frais individuels, régions et quotas non vérifiés.",
+          "data": "Traite données clients, transactions, support et activités CRM. Lecture, mise à jour et création de fichiers ont des effets distincts. L'accès autorisé ne garantit pas la conservation ni le partage externe.",
+          "aliases": "analyse CRM mettre à jour étape transaction rapport commercial préparation rendez-vous journal d'activité créer tâche"
+        },
+        "es": {
+          "description": "Consulta y analiza negocios, empresas, contactos, tickets y actividades autorizados para informes y preparación comercial. La ficha describe actualizar etapas de negocios, registrar llamadas y correos y crear tareas según permisos.",
+          "conditions": "Requiere cuentas de HubSpot y OpenAI. El proveedor indica todos los planes de HubSpot, acceso de administrador o App Marketplace y permisos por objeto. Leer informes guardados o Buyer Intent no equivale a modificar; registrar actividad de correo no confirma el envío. Tarifas individuales, regiones y cuotas sin verificar.",
+          "data": "Trata datos CRM de clientes, negocios, soporte y actividades. Consultar, actualizar y crear archivos tienen efectos distintos. Acceso autorizado no garantiza conservación o intercambio externo.",
+          "aliases": "análisis CRM actualizar etapa de negocio informe comercial preparar reunión registrar actividad crear tareas"
+        },
+        "de": {
+          "description": "Liest und analysiert berechtigte Deals, Unternehmen, Kontakte, Tickets und Aktivitäten für Berichte und Vertriebsvorbereitung. Die Karte beschreibt das Aktualisieren von Deal-Phasen, Protokollieren von Anrufen und E-Mails sowie Erstellen von Aufgaben je nach Recht.",
+          "conditions": "HubSpot- und OpenAI-Konto erforderlich. Anbieter nennt alle HubSpot-Tarife, Administrator- oder App-Marketplace-Zugriff und objektspezifische Rechte. Gespeicherte Berichte oder Buyer Intent lesen ist keine Änderung; E-Mail-Aktivitäten protokollieren belegt keinen Versand. Einzelgebühren, Regionen und Kontingente ungeprüft.",
+          "data": "Verarbeitet CRM-Kunden-, Deal-, Support- und Aktivitätsdaten. Lesen, Aktualisieren und Dateierstellung haben unterschiedliche Auswirkungen. Berechtigter Datenzugriff garantiert keine Speicherung oder externe Weitergabepraxis.",
+          "aliases": "CRM-Analyse Deal-Phase aktualisieren Vertriebsbericht Gesprächsvorbereitung Aktivitäten protokollieren Aufgabe erstellen"
+        },
+        "pt": {
+          "description": "Consulta e analisa negócios, empresas, contactos, tickets e atividades autorizados para relatórios e preparação comercial. A ficha descreve atualizar fases de negócios, registar chamadas e e-mails e criar tarefas consoante as permissões.",
+          "conditions": "Requer contas HubSpot e OpenAI. O fornecedor indica todos os planos HubSpot, acesso de administrador ou App Marketplace e permissões por objeto. Ler relatórios guardados ou Buyer Intent difere de editar; registar atividade de e-mail não comprova envio. Taxas individuais, regiões e quotas não verificadas.",
+          "data": "Trata dados CRM de clientes, negócios, apoio e atividades. Consultar, atualizar e criar ficheiros têm efeitos distintos. Acesso autorizado não garante práticas de retenção ou partilha externa.",
+          "aliases": "análise CRM atualizar fase do negócio relatório comercial preparar reunião registar atividade criar tarefas"
+        },
+        "zh": {
+          "description": "读取和分析获授权的交易、公司、联系人、工单及活动日志，用于报告和销售准备。卡片介绍按权限更新交易阶段、记录通话及邮件活动、创建任务。",
+          "conditions": "需要 HubSpot 和 OpenAI 账户。提供商称支持所有 HubSpot 套餐，并说明管理员或 App Marketplace 权限和对象级权限。读取已保存报告或 Buyer Intent 与更新不同，记录邮件活动并不证明能发送邮件。具体费用、地区和配额未核实。",
+          "data": "处理 CRM 客户、交易、支持与活动数据。读取、更新、创建文件具有不同影响。授权数据访问不保证保留或对外共享行为。",
+          "aliases": "CRM分析 更新交易阶段 销售报告 销售会议准备 活动记录 创建任务"
+        },
+        "ko": {
+          "description": "권한이 있는 거래·회사·연락처·티켓·활동 로그를 조회·분석하여 보고와 영업 준비에 활용한다. 권한에 따른 거래 단계 변경, 통화·메일 활동 기록, 작업 생성이 안내된다.",
+          "conditions": "HubSpot 및 OpenAI 계정 필요. 제공자는 모든 HubSpot 요금제, 관리자 또는 App Marketplace 접근 및 객체별 권한을 안내한다. 저장된 보고서나 Buyer Intent 읽기는 수정과 별개이며 메일 활동 기록이 발송 기능을 의미하지 않는다. 개별 요금·지역·한도 미확인.",
+          "data": "CRM 고객·거래·지원·활동 데이터를 다룬다. 조회·갱신·파일 생성은 영향이 다르다. 허용된 데이터 접근이 보존·외부 공유 관행을 보장하지 않는다.",
+          "aliases": "CRM 분석 거래 단계 갱신 영업 보고 상담 준비 활동 기록 작업 생성"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_connector_6a99cb684648819088fe4d6a0e373614": {
+      "name": "iCloud Calendar",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "OpenAI",
+      "version": "1.0.3",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_6a99cb684648819088fe4d6a0e373614?search=a",
+      "provider_sources": [
+        "https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "AppleのiCloudカレンダーと予定を確認・管理し、公開案内では予定の更新も示す。カードの情報欄は読取・書込。",
+          "conditions": "iCloud Mailとは別に接続し、主Apple AccountのメールとAppleのアプリ用パスワードを接続フォームに入力する。通常パスワードを会話に入力しない。連絡先は読取専用。予定作成・繰り返し・招待通知など個別仕様、料金・地域・利用枠は未確認。",
+          "data": "予定・参加者・連絡先の閲覧と更新・通知を区別。連携解除だけではApple側のアプリ用パスワードは失効しないとの案内。保持と共有範囲は未検証。",
+          "aliases": "iCloud予定確認 カレンダー管理 予定を更新 Appleカレンダー"
+        },
+        "en": {
+          "description": "View and manage calendars and events in Apple's iCloud; public guidance also describes updating events. The card lists read and write access.",
+          "conditions": "Connect separately from iCloud Mail using the primary Apple Account email and an Apple app-specific password in the connection form. Do not enter the normal password in chat. Contacts are read-only. Individual event creation, recurrence and invitation notification behavior, fees, regions and quotas are unverified.",
+          "data": "Distinguish viewing events, attendees and contacts from updates or notifications. Guidance says disconnecting alone does not revoke Apple's app-specific password. Retention and sharing scope are unverified.",
+          "aliases": "check iCloud events manage calendar update events Apple calendar"
+        },
+        "eo": {
+          "description": "Rigardu kaj administru kalendarojn kaj eventojn en iCloud de Apple; publika gvido ankaŭ priskribas ĝisdatigon de eventoj. La karto indikas legadon kaj skribadon.",
+          "conditions": "Konektu aparte de iCloud Mail per la ĉefa retpoŝtadreso de Apple Account kaj pasvorto por aplikaĵo de Apple en la konekta formularo. Ne enigu la ordinaran pasvorton en babilejon. Kontaktoj estas nurlegeblaj. Eventokreado, ripetoj, invitaj sciigoj, kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "data": "Rigardado de eventoj, partoprenantoj kaj kontaktoj diferencas de ĝisdatigoj aŭ sciigoj. Laŭ gvido nur malkonekti ne nuligas la aplikaĵan pasvorton ĉe Apple. Konservado kaj kundivida amplekso nekontrolitaj.",
+          "aliases": "kontroli iCloud-eventojn administri kalendaron ĝisdatigi eventojn Apple-kalendaro"
+        },
+        "fr": {
+          "description": "Consulte et gère les calendriers et événements iCloud d'Apple ; les indications publiques décrivent aussi la mise à jour d'événements. La fiche indique lecture et écriture.",
+          "conditions": "Connexion séparée d'iCloud Mail avec l'e-mail principal du compte Apple et un mot de passe spécifique à l'application dans le formulaire. Ne pas saisir le mot de passe habituel dans le chat. Contacts en lecture seule. Création d'événements, récurrence, notifications d'invitation, tarifs, régions et quotas non vérifiés.",
+          "data": "Distinguer consultation des événements, participants et contacts des modifications ou notifications. Selon le guide, déconnecter ne révoque pas le mot de passe spécifique chez Apple. Conservation et périmètre du partage non vérifiés.",
+          "aliases": "consulter événements iCloud gérer calendrier mettre à jour événements calendrier Apple"
+        },
+        "es": {
+          "description": "Consulta y gestiona calendarios y eventos de iCloud de Apple; la guía pública también describe actualizar eventos. La ficha indica lectura y escritura.",
+          "conditions": "Conecta por separado de iCloud Mail con el correo principal de Apple Account y una contraseña específica de app de Apple en el formulario de conexión. No introduzcas la contraseña normal en el chat. Contactos de solo lectura. Creación de eventos, recurrencia, avisos de invitación, tarifas, regiones y cuotas sin verificar.",
+          "data": "Distingue consultar eventos, asistentes y contactos de actualizar o notificar. Según la guía, desconectar no revoca por sí solo la contraseña específica de Apple. Conservación y alcance de intercambio sin verificar.",
+          "aliases": "consultar eventos iCloud gestionar calendario actualizar eventos calendario Apple"
+        },
+        "de": {
+          "description": "Zeigt und verwaltet Kalender und Termine in Apples iCloud; öffentliche Hinweise beschreiben auch Terminaktualisierungen. Die Karte nennt Lese- und Schreibzugriff.",
+          "conditions": "Separat von iCloud Mail mit der Haupt-E-Mail des Apple Accounts und einem anwendungsspezifischen Apple-Passwort im Verbindungsformular verbinden. Normales Passwort nicht im Chat eingeben. Kontakte nur lesbar. Terminerstellung, Wiederholung, Einladungsbenachrichtigungen, Gebühren, Regionen und Kontingente ungeprüft.",
+          "data": "Termin-, Teilnehmer- und Kontaktansicht sind von Änderungen oder Benachrichtigungen zu unterscheiden. Laut Leitfaden widerruft Trennen allein das anwendungsspezifische Passwort bei Apple nicht. Speicherdauer und Weitergabeumfang ungeprüft.",
+          "aliases": "iCloud-Termine prüfen Kalender verwalten Termine aktualisieren Apple-Kalender"
+        },
+        "pt": {
+          "description": "Consulta e gere calendários e eventos no iCloud da Apple; as indicações públicas também descrevem atualização de eventos. A ficha indica leitura e escrita.",
+          "conditions": "Ligar separadamente do iCloud Mail com o e-mail principal da Conta Apple e uma palavra-passe específica de app da Apple no formulário. Não inserir a palavra-passe normal no chat. Contactos só de leitura. Criação de eventos, repetição, avisos de convite, taxas, regiões e quotas não verificados.",
+          "data": "Distinguir consulta de eventos, participantes e contactos de atualizações ou notificações. Segundo o guia, desligar não revoga por si a palavra-passe específica na Apple. Retenção e âmbito de partilha não verificados.",
+          "aliases": "consultar eventos iCloud gerir calendário atualizar eventos calendário Apple"
+        },
+        "zh": {
+          "description": "查看和管理 Apple iCloud 日历及日程，公开指南还提到更新日程。卡片标注读取和写入。",
+          "conditions": "与 iCloud Mail 分开连接，在连接表单中使用 Apple Account 主邮箱和 Apple App 专用密码。不要在聊天中输入普通密码。联系人只读。具体日程创建、重复及邀请通知、费用、地区和配额未核实。",
+          "data": "查看日程、参与者及联系人与更新和通知不同。指南称仅断开连接不会撤销 Apple 端的 App 专用密码。保留期限和共享范围未核实。",
+          "aliases": "查看iCloud日程 管理日历 更新日程 Apple日历"
+        },
+        "ko": {
+          "description": "Apple iCloud 캘린더와 일정을 조회·관리하며 공개 안내에는 일정 갱신도 있다. 카드에는 읽기·쓰기 권한이 표시된다.",
+          "conditions": "iCloud Mail과 별도로 연결하며 Apple Account 주 이메일과 Apple 앱 전용 암호를 연결 양식에 입력한다. 일반 암호는 채팅에 입력하지 않는다. 연락처는 읽기 전용이다. 일정 생성·반복·초대 알림 등 개별 동작, 요금·지역·한도 미확인.",
+          "data": "일정·참석자·연락처 조회와 변경·알림은 별개다. 안내상 연결 해제만으로 Apple의 앱 전용 암호가 철회되지 않는다. 보존 및 공유 범위 미확인.",
+          "aliases": "iCloud 일정 확인 캘린더 관리 일정 갱신 Apple 캘린더"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_connector_6a99cb6846448190875813bf1e8e5504": {
+      "name": "iCloud Mail",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "OpenAI",
+      "version": "1.0.3",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_6a99cb6846448190875813bf1e8e5504?search=a",
+      "provider_sources": [
+        "https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "iCloud Mailのメールを検索・閲覧し、受信箱を把握・管理する案内。情報欄は読取・書込。",
+          "conditions": "Calendarとは別接続。iCloudメールアドレスとAppleのアプリ用パスワードを接続フォームに使用し、通常パスワードを会話に入力しない。連絡先は読取専用。送信・削除・下書き・添付など個別操作、料金・地域・利用枠は未確認。",
+          "data": "既存メールの閲覧・管理、外部送信、連絡先変更は別。連携解除だけでApple側アプリ用パスワードは失効しないとの案内。共有・保持は未検証。",
+          "aliases": "iCloudメール検索 受信箱を把握 メールを読む iCloudメール管理"
+        },
+        "en": {
+          "description": "Search and view iCloud Mail messages and understand or manage the inbox. The card lists read and write access.",
+          "conditions": "Connect separately from Calendar. Use the iCloud email address and Apple's app-specific password in the connection form; do not enter the normal password in chat. Contacts are read-only. Sending, deletion, drafts, attachments, fees, regions and quotas are unverified.",
+          "data": "Reading or managing existing mail, external sending and changing contacts are distinct. Guidance says disconnecting alone does not revoke Apple's app-specific password. Sharing and retention are unverified.",
+          "aliases": "search iCloud Mail inbox overview read email manage iCloud mail"
+        },
+        "eo": {
+          "description": "Serĉu kaj rigardu mesaĝojn en iCloud Mail kaj komprenu aŭ administru la enirkeston. La karto indikas legadon kaj skribadon.",
+          "conditions": "Konektu aparte de Calendar. Uzu la retpoŝtadreson de iCloud kaj pasvorton por aplikaĵo de Apple en la konekta formularo; ne enigu la ordinaran pasvorton en babilejon. Kontaktoj estas nurlegeblaj. Sendado, forigo, malnetoj, aldonaĵoj, kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "data": "Legado aŭ administrado de ekzistanta retpoŝto, ekstera sendado kaj ŝanĝo de kontaktoj estas apartaj. Laŭ gvido nur malkonekti ne nuligas la aplikaĵan pasvorton ĉe Apple. Kundivido kaj konservado nekontrolitaj.",
+          "aliases": "serĉi iCloud Mail superrigardi enirkeston legi retpoŝton administri iCloud-retpoŝton"
+        },
+        "fr": {
+          "description": "Recherche et consulte les e-mails d'iCloud Mail et aide à comprendre ou gérer la boîte de réception. La fiche indique lecture et écriture.",
+          "conditions": "Connexion séparée de Calendar. Utiliser l'adresse iCloud et un mot de passe spécifique à l'application Apple dans le formulaire ; ne pas saisir le mot de passe habituel dans le chat. Contacts en lecture seule. Envoi, suppression, brouillons, pièces jointes, tarifs, régions et quotas non vérifiés.",
+          "data": "Lecture ou gestion des e-mails existants, envoi externe et modification des contacts sont distincts. Selon le guide, déconnecter ne révoque pas le mot de passe spécifique chez Apple. Partage et conservation non vérifiés.",
+          "aliases": "rechercher e-mails iCloud vue boîte de réception lire e-mail gérer iCloud Mail"
+        },
+        "es": {
+          "description": "Busca y consulta mensajes de iCloud Mail y ayuda a comprender o gestionar la bandeja de entrada. La ficha indica lectura y escritura.",
+          "conditions": "Conexión independiente de Calendar. Usa el correo iCloud y la contraseña específica de app de Apple en el formulario; no introduzcas la contraseña normal en el chat. Contactos de solo lectura. Envío, eliminación, borradores, adjuntos, tarifas, regiones y cuotas sin verificar.",
+          "data": "Leer o gestionar correo existente, enviar fuera y modificar contactos son acciones distintas. Según la guía, desconectar no revoca por sí solo la contraseña específica de Apple. Intercambio y conservación sin verificar.",
+          "aliases": "buscar iCloud Mail revisar bandeja leer correo gestionar correo iCloud"
+        },
+        "de": {
+          "description": "Sucht und liest Nachrichten in iCloud Mail und hilft bei Übersicht oder Verwaltung des Posteingangs. Die Karte nennt Lese- und Schreibzugriff.",
+          "conditions": "Separat von Calendar verbinden. iCloud-E-Mail-Adresse und anwendungsspezifisches Apple-Passwort im Verbindungsformular nutzen; normales Passwort nicht im Chat eingeben. Kontakte nur lesbar. Versand, Löschen, Entwürfe, Anhänge, Gebühren, Regionen und Kontingente ungeprüft.",
+          "data": "Lesen oder Verwalten vorhandener E-Mails, externer Versand und Kontaktänderungen sind getrennt. Laut Leitfaden widerruft Trennen allein das anwendungsspezifische Passwort bei Apple nicht. Weitergabe und Speicherung ungeprüft.",
+          "aliases": "iCloud Mail suchen Posteingang überblicken E-Mail lesen iCloud-Mail verwalten"
+        },
+        "pt": {
+          "description": "Pesquisa e consulta mensagens do iCloud Mail e ajuda a compreender ou gerir a caixa de entrada. A ficha indica leitura e escrita.",
+          "conditions": "Ligação separada de Calendar. Usar o endereço iCloud e a palavra-passe específica de app da Apple no formulário; não inserir a palavra-passe normal no chat. Contactos só de leitura. Envio, eliminação, rascunhos, anexos, taxas, regiões e quotas não verificados.",
+          "data": "Ler ou gerir correio existente, enviar externamente e alterar contactos são ações distintas. Segundo o guia, desligar não revoga por si a palavra-passe específica na Apple. Partilha e retenção não verificadas.",
+          "aliases": "pesquisar iCloud Mail visão da caixa de entrada ler e-mail gerir correio iCloud"
+        },
+        "zh": {
+          "description": "搜索和查看 iCloud Mail 中的邮件，了解或管理收件箱。卡片标注读取和写入。",
+          "conditions": "与 Calendar 分开连接，在连接表单中使用 iCloud 邮箱地址和 Apple App 专用密码，不要在聊天中输入普通密码。联系人只读。发送、删除、草稿、附件、费用、地区和配额未核实。",
+          "data": "查看或管理现有邮件、外部发送与修改联系人是不同操作。指南称仅断开连接不会撤销 Apple 端的 App 专用密码。共享和保留未核实。",
+          "aliases": "搜索iCloud邮件 查看收件箱 阅读邮件 管理iCloud邮件"
+        },
+        "ko": {
+          "description": "iCloud Mail의 메일을 검색·조회하고 받은 편지함을 파악·관리한다. 카드에는 읽기·쓰기 권한이 표시된다.",
+          "conditions": "Calendar와 별도 연결한다. iCloud 메일 주소와 Apple 앱 전용 암호를 연결 양식에 사용하며 일반 암호는 채팅에 입력하지 않는다. 연락처는 읽기 전용이다. 발송·삭제·초안·첨부 등 개별 작업, 요금·지역·한도 미확인.",
+          "data": "기존 메일 읽기·관리, 외부 발송, 연락처 변경은 별개다. 안내상 연결 해제만으로 Apple 앱 전용 암호가 철회되지 않는다. 공유·보존 미확인.",
+          "aliases": "iCloud 메일 검색 받은 편지함 확인 메일 읽기 iCloud 메일 관리"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4": {
+      "name": "Klaviyo",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Klaviyo",
+      "version": "4.1.1",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4?search=a",
+      "provider_sources": [
+        "https://help.klaviyo.com/hc/en-us/articles/44510690715931"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "メール・SMSの開封、クリック、転換、帰属売上や配信フローの離脱を分析し、配信時刻・テスト・対象層の改善を提案する。メール・SMS案、配信フロー、顧客リストやセグメントの作成を案内。",
+          "conditions": "対応ChatGPT画面、Klaviyo OAuthと操作権限が必要。提供元ヘルプのキャンペーン・フロー表は最大20行で配信枠とは別。実送信は確認後。帰属売上は因果関係の証明ではない。料金・地域・送信枠未確認。",
+          "data": "指標参照、顧客リスト・セグメント変更、メール/SMS実送信は別。取得する顧客項目、保持期間・共有範囲は未検証。",
+          "aliases": "メール配信分析 SMS配信分析 開封率分析 配信フロー改善 キャンペーン案 顧客セグメント"
+        },
+        "en": {
+          "description": "Analyze email and SMS opens, clicks, conversions, attributed revenue and flow drop-offs; suggest timing, test and audience improvements. The card describes preparing email/SMS campaigns, flows, customer lists and segments.",
+          "conditions": "Requires a supported ChatGPT app screen, Klaviyo OAuth and operation permissions. The provider help describes campaign and flow tables limited to 20 rows, distinct from sending quotas. Actual sending follows confirmation. Attributed revenue is not proof of causation. Fees, regions and sending quotas are unverified.",
+          "data": "Viewing metrics, changing customer lists or segments, and actually sending email/SMS are distinct. Customer fields retrieved, retention and sharing scope are unverified.",
+          "aliases": "email campaign analytics SMS analytics open rate flow improvement campaign drafts customer segmentation"
+        },
+        "eo": {
+          "description": "Analizu malfermojn de retpoŝto kaj SMS, klakojn, konvertiĝojn, atribuitajn enspezojn kaj forlasojn de laborfluoj; proponu plibonigojn de tempo, testoj kaj celgrupoj. La karto priskribas preparadon de retpoŝtaj/SMS-kampanjoj, fluoj, klientlistoj kaj segmentoj.",
+          "conditions": "Necesas subtenata ChatGPT-aplikaĵa ekrano, Klaviyo OAuth kaj operaciaj permesoj. La helpilo de la provizanto indikas maksimume 20 vicojn en kampanjaj kaj fluaj tabeloj, aparte de sendokvotoj. Efektiva sendado sekvas konfirmon. Atribuita enspezo ne pruvas kaŭzecon. Kotizoj, regionoj kaj sendokvotoj nekontrolitaj.",
+          "data": "Rigardi metrikojn, ŝanĝi klientlistojn aŭ segmentojn kaj efektive sendi retpoŝton/SMS estas apartaj. Akiritaj klientaj kampoj, konservado kaj kundivida amplekso nekontrolitaj.",
+          "aliases": "retpoŝta kampanja analizo SMS-analizo malfermoprocento plibonigi fluon kampanjaj malnetoj klientsegmentado"
+        },
+        "fr": {
+          "description": "Analyse ouvertures, clics, conversions, revenus attribués et abandons des flux e-mail/SMS ; propose des améliorations de calendrier, tests et audiences. La fiche décrit la préparation de campagnes, flux, listes et segments clients.",
+          "conditions": "Écran d'application ChatGPT compatible, OAuth Klaviyo et droits nécessaires. L'aide fournisseur indique 20 lignes maximum dans les tableaux de campagnes et flux, distinct des quotas d'envoi. Envoi effectif après confirmation. Le revenu attribué ne prouve pas la causalité. Tarifs, régions et quotas d'envoi non vérifiés.",
+          "data": "Consulter les métriques, modifier listes ou segments clients et envoyer effectivement e-mails/SMS sont distincts. Champs clients obtenus, conservation et partage non vérifiés.",
+          "aliases": "analyse campagnes e-mail analyse SMS taux d'ouverture amélioration des flux brouillons campagnes segmentation clients"
+        },
+        "es": {
+          "description": "Analiza aperturas, clics, conversiones, ingresos atribuidos y abandonos de flujos de correo/SMS; sugiere mejoras de horario, pruebas y audiencias. La ficha describe preparar campañas, flujos, listas y segmentos de clientes.",
+          "conditions": "Requiere interfaz de app ChatGPT compatible, OAuth de Klaviyo y permisos de operación. La ayuda del proveedor indica un máximo de 20 filas en tablas de campañas y flujos, distinto de cuotas de envío. El envío efectivo es posterior a la confirmación. Ingresos atribuidos no prueban causalidad. Tarifas, regiones y cuotas sin verificar.",
+          "data": "Consultar métricas, modificar listas o segmentos de clientes y enviar realmente correo/SMS son acciones distintas. Campos de clientes obtenidos, conservación y alcance de intercambio sin verificar.",
+          "aliases": "análisis campañas correo análisis SMS tasa de apertura mejorar flujos borradores de campaña segmentación de clientes"
+        },
+        "de": {
+          "description": "Analysiert Öffnungen, Klicks, Konversionen, zugeordneten Umsatz und Abbrüche in E-Mail-/SMS-Flows; schlägt Verbesserungen bei Zeitpunkt, Tests und Zielgruppen vor. Die Karte beschreibt das Vorbereiten von Kampagnen, Flows, Kundenlisten und Segmenten.",
+          "conditions": "Unterstützte ChatGPT-App-Ansicht, Klaviyo OAuth und Aktionsrechte erforderlich. Anbieterhilfe nennt maximal 20 Zeilen in Kampagnen- und Flow-Tabellen, getrennt von Versandkontingenten. Tatsächlicher Versand nach Bestätigung. Zugeordneter Umsatz ist kein Kausalitätsnachweis. Gebühren, Regionen und Versandkontingente ungeprüft.",
+          "data": "Metriken lesen, Kundenlisten oder Segmente ändern und E-Mails/SMS tatsächlich versenden sind getrennt. Abgerufene Kundenfelder, Speicherung und Weitergabeumfang ungeprüft.",
+          "aliases": "E-Mail-Kampagnenanalyse SMS-Analyse Öffnungsrate Flows verbessern Kampagnenentwürfe Kundensegmentierung"
+        },
+        "pt": {
+          "description": "Analisa aberturas, cliques, conversões, receita atribuída e desistências em fluxos de e-mail/SMS; sugere melhorias de horários, testes e públicos. A ficha descreve preparação de campanhas, fluxos, listas e segmentos de clientes.",
+          "conditions": "Requer interface de app ChatGPT compatível, OAuth Klaviyo e permissões de operação. A ajuda do fornecedor indica máximo de 20 linhas nas tabelas de campanhas e fluxos, distinto de quotas de envio. Envio efetivo após confirmação. Receita atribuída não prova causalidade. Taxas, regiões e quotas não verificadas.",
+          "data": "Consultar métricas, alterar listas ou segmentos de clientes e enviar efetivamente e-mail/SMS são ações distintas. Campos de clientes obtidos, retenção e âmbito de partilha não verificados.",
+          "aliases": "análise campanhas e-mail análise SMS taxa de abertura melhorar fluxos rascunhos de campanha segmentação clientes"
+        },
+        "zh": {
+          "description": "分析邮件和短信的打开、点击、转化、归因收入及流程流失，提出发送时间、测试和受众改进建议。卡片介绍准备邮件/短信活动、流程、客户列表和细分群体。",
+          "conditions": "需要受支持的 ChatGPT 应用界面、Klaviyo OAuth 及操作权限。提供商帮助称活动及流程表格最多20行，与发送配额不同。实际发送须经确认。归因收入不证明因果关系。费用、地区、发送配额未核实。",
+          "data": "查看指标、修改客户列表或细分群体、实际发送邮件或短信不同。取得的客户字段、保留期限和共享范围未核实。",
+          "aliases": "邮件营销分析 短信分析 打开率分析 优化营销流程 活动草稿 客户细分"
+        },
+        "ko": {
+          "description": "메일·SMS 열람, 클릭, 전환, 귀속 매출 및 플로 이탈을 분석하고 발송 시점·테스트·대상 개선을 제안한다. 메일/SMS 캠페인, 플로, 고객 목록과 세그먼트 작성이 안내된다.",
+          "conditions": "지원되는 ChatGPT 앱 화면, Klaviyo OAuth 및 작업 권한 필요. 제공자 도움말의 캠페인·플로 표는 최대 20행으로 발송 한도와 별개다. 실제 발송은 확인 후 진행한다. 귀속 매출은 인과관계 증명이 아니다. 요금·지역·발송 한도 미확인.",
+          "data": "지표 조회, 고객 목록·세그먼트 변경, 메일/SMS 실제 발송은 별개다. 취득 고객 항목, 보존 기간·공유 범위 미확인.",
+          "aliases": "메일 캠페인 분석 SMS 분석 열람률 분석 발송 플로 개선 캠페인 초안 고객 세분화"
         }
       },
       "live_tested": false
