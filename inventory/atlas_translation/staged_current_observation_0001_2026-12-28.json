@@ -1,0 +1,637 @@
+{
+  "schema_version": 1,
+  "batch": 1,
+  "created_at_jst": "2026-12-28T00:20:00+09:00",
+  "research_parent": "d6283fa9744f67afca6b49e117c8b8e165585b96",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Current fixed-ID translations for mixed-reference historical roster candidates; source staging only, never automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "3,941行を全20分割表で確認。118固定名簿IDは統合済み、混合参照の27行は旧名簿がローカルIDであり同一性未確定。今回5件は現行固定IDの事実に限った翻訳素材。",
+    "Nowistay 3.1.0短URLと3.2.0固定IDの版差は保持。既存短URLと旧画像IDは同一性の根拠にしない。",
+    "生成JS・index.html・既存辞書には追加しない。本文再読、実動作、ネイティブ校正なし。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_69c4d4163c8c819183a9bdcf6d2ac262": {
+      "observed_official_id": "plugin_asdk_app_69c4d4163c8c819183a9bdcf6d2ac262",
+      "name": "Trip.com",
+      "provider": "Trip.com Group Limited",
+      "version": "6.1.3",
+      "source_language": "en",
+      "checked_on": "2026-12-21",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69c4d4163c8c819183a9bdcf6d2ac262",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1668_2026-12-21.json",
+          "index": 10,
+          "scope": "fixed_id_primary_current_body",
+          "checked_on": "2026-12-21"
+        },
+        {
+          "path": "inventory/plugin_details/trip-com_2026-12-08.json",
+          "scope": "same_version_short_url_context_not_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "6.1.3"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "key": "https://chatgpt.com/plugins/trip-com",
+          "provider": "Trip.com Group Limited",
+          "version": "6.1.3",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_864_2026-12-15.json",
+          "round": 864,
+          "name": "Trip.com"
+        }
+      ],
+      "provider_sources": [
+        "https://www.trip.com/ask/questions/trip.com-manage-booking.html",
+        "https://www.trip.com/ask/questions/trip.com-plugin-in-chatgpt.html"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l02",
+        "position": 1671,
+        "state": "primary_fixed_with_short_reference_retained",
+        "reference_reconciliation": {
+          "round": 2426,
+          "path": "inventory/roster_audits/roster_3941_multiple_reference_reconciliation_2426_2026-12-26.json",
+          "decision": "単一の固定ID・同じ既存詳細パス・提供元の本文根拠を優先候補にする。短URLは元の別観測として残す。旧名簿IDの確定や短URLと固定IDの完全同一性の保証ではない。"
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "航空券・宿・鉄道などの旅行候補を検索・比較し、旅程の検討を助ける。",
+          "conditions": "提供元の予約管理案内は依頼・確認の経路でありカード内で変更が完了するとは限らない。料金・空き・予約確定を区別し、条件は予約先や航空会社で要確認。地域、契約、権限、料金未検証。",
+          "data": "日程、旅行先、人数などの検索情報や予約情報が関係し得る。予約番号、氏名、決済情報の送信・保持・共有は未確認。",
+          "aliases": "航空券宿鉄道比較 旅行旅程検討 旅行候補検索"
+        },
+        "en": {
+          "description": "Finds and compares travel options including flights, accommodation and rail, and helps plan itineraries.",
+          "conditions": "Provider booking-management guidance covers requests and confirmation, not necessarily completed changes within the listing. Price, availability and confirmed booking differ; check conditions with booking destination/airline. Regions, plans, permissions and fees unverified.",
+          "data": "May involve dates, destinations, party size, other search criteria and booking information. Transmission, retention and sharing of booking codes, names and payment details unverified.",
+          "aliases": "compare flights accommodation rail plan itinerary find travel options"
+        },
+        "eo": {
+          "description": "Serĉas kaj komparas vojaĝeblecojn inkluzive de flugoj, loĝado kaj trajnoj, kaj helpas plani itinerojn.",
+          "conditions": "La rezervadministra gvidilo de la provizanto traktas petojn kaj konfirmon, ne nepre kompletigitajn ŝanĝojn en la listigo. Prezo, havebleco kaj konfirmita rezervo malsamas; kontrolu kondiĉojn ĉe la rezervservo/flugkompanio. Regionoj, planoj, permesoj kaj kotizoj nekontrolitaj.",
+          "data": "Povas impliki datojn, celojn, nombron de vojaĝantoj, aliajn serĉkondiĉojn kaj rezervinformojn. Transdono, konservado kaj kundivido de rezervkodoj, nomoj kaj pagdatumoj nekontrolitaj.",
+          "aliases": "kompari flugojn loĝadon trajnojn plani itineron serĉi vojaĝeblecojn"
+        },
+        "fr": {
+          "description": "Recherche et compare des options de voyage, dont vols, hébergements et trains, et aide à planifier l'itinéraire.",
+          "conditions": "Le guide de gestion des réservations du fournisseur décrit demandes et confirmations, pas nécessairement des modifications réalisées dans la fiche. Prix, disponibilité et réservation confirmée diffèrent; vérifier les conditions auprès du service de réservation ou de la compagnie. Régions, forfaits, droits et frais non vérifiés.",
+          "data": "Peut impliquer dates, destinations, nombre de voyageurs, autres critères et données de réservation. Transmission, conservation et partage des codes de réservation, noms et données de paiement non vérifiés.",
+          "aliases": "comparer vols hébergements trains planifier itinéraire rechercher options voyage"
+        },
+        "es": {
+          "description": "Busca y compara opciones de viaje, incluidos vuelos, alojamientos y trenes, y ayuda a planificar itinerarios.",
+          "conditions": "La guía de gestión de reservas del proveedor trata solicitudes y confirmación, no necesariamente modificaciones realizadas en la ficha. Precio, disponibilidad y reserva confirmada son distintos; comprobar condiciones en destino de reserva/aerolínea. Regiones, planes, permisos y tarifas sin verificar.",
+          "data": "Puede implicar fechas, destinos, número de viajeros, otros criterios e información de reserva. Transmisión, retención e intercambio de códigos, nombres y datos de pago sin verificar.",
+          "aliases": "comparar vuelos alojamiento tren planificar itinerario buscar opciones viaje"
+        },
+        "de": {
+          "description": "Sucht und vergleicht Reiseoptionen wie Flüge, Unterkünfte und Bahnverbindungen und unterstützt die Reiseplanung.",
+          "conditions": "Anbieterhinweise zur Buchungsverwaltung behandeln Anfragen und Bestätigung, nicht zwingend abgeschlossene Änderungen im Eintrag. Preis, Verfügbarkeit und bestätigte Buchung unterscheiden sich; Bedingungen beim Buchungsdienst bzw. der Fluggesellschaft prüfen. Regionen, Tarife, Rechte und Gebühren ungeprüft.",
+          "data": "Kann Daten, Ziele, Personenzahl, andere Suchkriterien und Buchungsinformationen betreffen. Übertragung, Speicherung und Weitergabe von Buchungscodes, Namen und Zahlungsdaten ungeprüft.",
+          "aliases": "Flüge Unterkünfte Bahn vergleichen Reiseroute planen Reiseoptionen suchen"
+        },
+        "pt": {
+          "description": "Pesquisa e compara opções de viagem, incluindo voos, alojamento e comboios, e ajuda a planear itinerários.",
+          "conditions": "O guia de gestão de reservas do fornecedor descreve pedidos e confirmação, não necessariamente alterações concluídas na ficha. Preço, disponibilidade e reserva confirmada são distintos; confirmar condições no destino da reserva/companhia aérea. Regiões, planos, permissões e taxas não verificados.",
+          "data": "Pode envolver datas, destinos, número de viajantes, outros critérios e informações de reserva. Transmissão, retenção e partilha de códigos, nomes e dados de pagamento não verificadas.",
+          "aliases": "comparar voos alojamento comboios planear itinerário pesquisar opções viagem"
+        },
+        "zh": {
+          "description": "搜索及比较航班、住宿、铁路等旅行选项，辅助行程规划。",
+          "conditions": "提供商预订管理指南描述请求和确认，不代表此应用内完成更改。价格、库存和确认预订不同；条件需在预订端或航空公司核实。地区、套餐、权限、费用未核实。",
+          "data": "可能涉及日期、目的地、人数、其他搜索条件和预订信息。预订编号、姓名及支付信息的传输、保留和共享未核实。",
+          "aliases": "比较机票住宿铁路 规划旅行行程 搜索旅行选项"
+        },
+        "ko": {
+          "description": "항공편·숙소·철도 등 여행 후보를 검색·비교하고 여행 일정 계획을 돕는다.",
+          "conditions": "제공사 예약 관리 안내는 요청·확인 경로이며 목록 안에서 변경이 완료된다는 뜻은 아니다. 가격, 재고, 예약 확정은 다르며 예약처·항공사 조건 확인이 필요하다. 지역, 계약, 권한, 요금 미검증.",
+          "data": "일정, 목적지, 인원 등 검색 조건 및 예약 정보 관련 가능. 예약 번호, 이름, 결제 정보 전송·보존·공유 미확인.",
+          "aliases": "항공 숙소 철도 비교 여행 일정 계획 여행 후보 검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6943d405cbac8191bc7aa723c333335e": {
+      "observed_official_id": "plugin_asdk_app_6943d405cbac8191bc7aa723c333335e",
+      "name": "komoot",
+      "provider": "komoot GmbH",
+      "version": "3.2.1",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6943d405cbac8191bc7aa723c333335e",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1794_2026-12-22.json",
+          "index": 0,
+          "scope": "fixed_id_primary_current_body",
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/komoot_2026-12-08.json",
+          "scope": "same_version_short_url_context_not_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "3.2.1"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "key": "https://chatgpt.com/plugins/komoot",
+          "provider": "komoot GmbH",
+          "version": "3.2.1",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_1764_2026-12-21.json",
+          "round": 1764,
+          "name": "komoot"
+        },
+        {
+          "key": "https://chatgpt.com/plugins/komoot",
+          "provider": "komoot GmbH",
+          "version": "3.2.1",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_705_2026-12-14.json",
+          "round": 705,
+          "name": "komoot"
+        },
+        {
+          "key": "plugin_asdk_app_6943d405cbac8191bc7aa723c333335e",
+          "provider": "komoot GmbH",
+          "version": "3.2.1",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_1654_2026-12-21.json",
+          "round": 1654,
+          "name": "komoot"
+        }
+      ],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l06",
+        "position": 1675,
+        "state": "primary_fixed_with_short_reference_retained",
+        "reference_reconciliation": {
+          "round": 2426,
+          "path": "inventory/roster_audits/roster_3941_multiple_reference_reconciliation_2426_2026-12-26.json",
+          "decision": "単一の固定ID・同じ既存詳細パス・提供元の本文根拠を優先候補にする。短URLは元の別観測として残す。旧名簿IDの確定や短URLと固定IDの完全同一性の保証ではない。"
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ハイキング、自転車、ランニング、MTB、ツーリングの既存コース・景勝地・山小屋を探し、距離の希望に応じた片道・周回ルートを計画して見どころを整理しGPXを出力。",
+          "conditions": "アカウント不要と掲載。活動記録、逐次ナビ、外部保存ルートの編集は非対応。料金・地域、通行可否や安全、端末でのGPX読込み未検証。",
+          "data": "場所や距離、ルート条件を扱い得る。実際の位置情報・会話の送信、保持、共有先未確認。",
+          "aliases": "ハイキング周回ルート計画 GPX出力 自転車コース検索 山小屋検索"
+        },
+        "en": {
+          "description": "Finds existing routes, scenic spots and huts for hiking, cycling, running, MTB and touring; plans new point-to-point or loop routes for chosen distances, highlights points of interest and exports GPX.",
+          "conditions": "Listing says no account needed. Activity recording, turn-by-turn navigation and editing routes saved outside the plugin are unsupported. Costs, regions, current passability, safety and GPX import on devices unverified.",
+          "data": "May handle locations, distances and route preferences. Actual location/conversation transfer, retention and recipients unverified.",
+          "aliases": "hiking loop route planning GPX export cycling route search mountain huts"
+        },
+        "eo": {
+          "description": "Serĉas ekzistantajn itinerojn, belvidejojn kaj montkabanojn por marŝado, biciklado, kurado, MTB kaj bicikloturismo; planas novajn unudirektajn aŭ rondajn itinerojn laŭ distanco, montras vidindaĵojn kaj eksportas GPX.",
+          "conditions": "Listigo diras ke konto ne necesas. Agadregistrado, laŭturna navigado kaj redaktado de ekstere konservitaj itineroj ne subtenataj. Kostoj, regionoj, aktuala traireblo, sekureco kaj GPX-importo en aparatoj nekontrolitaj.",
+          "data": "Povas trakti lokojn, distancojn kaj itinerpreferojn. Reala transdono de loko/konversacio, konservado kaj ricevantoj nekontrolitaj.",
+          "aliases": "plani rondan marŝitineron eksporti GPX serĉi biciklitinerojn montkabanoj"
+        },
+        "fr": {
+          "description": "Recherche itinéraires existants, points de vue et refuges pour randonnée, vélo, course, VTT et cyclotourisme; crée des parcours aller simple ou en boucle selon la distance, indique les points d'intérêt et exporte GPX.",
+          "conditions": "La fiche indique qu'aucun compte n'est nécessaire. Enregistrement d'activité, navigation virage par virage et modification de parcours sauvegardés hors plugin non pris en charge. Tarifs, régions, praticabilité, sécurité et import GPX sur les appareils non vérifiés.",
+          "data": "Peut traiter lieux, distances et préférences d'itinéraire. Transfert réel de localisation/conversation, conservation et destinataires non vérifiés.",
+          "aliases": "planifier randonnée en boucle exporter GPX rechercher parcours vélo refuges"
+        },
+        "es": {
+          "description": "Busca rutas existentes, lugares panorámicos y refugios para senderismo, ciclismo, carrera, MTB y cicloturismo; planifica rutas de ida o circulares según la distancia, indica puntos de interés y exporta GPX.",
+          "conditions": "La ficha dice que no requiere cuenta. No admite registrar actividades, navegación giro a giro ni editar rutas guardadas fuera del plugin. Costes, regiones, transitabilidad actual, seguridad e importación GPX en dispositivos sin verificar.",
+          "data": "Puede manejar lugares, distancias y preferencias de ruta. Transmisión real de ubicación/conversación, retención y destinatarios sin verificar.",
+          "aliases": "planificar senderismo circular exportar GPX buscar rutas bicicleta refugios montaña"
+        },
+        "de": {
+          "description": "Sucht bestehende Routen, Aussichtspunkte und Hütten für Wandern, Radfahren, Laufen, MTB und Touren; plant neue Strecken oder Rundwege für gewünschte Distanzen, zeigt Sehenswürdigkeiten und exportiert GPX.",
+          "conditions": "Laut Eintrag kein Konto nötig. Aktivitätsaufzeichnung, Abbiegenavigation und Bearbeitung extern gespeicherter Routen nicht unterstützt. Gebühren, Regionen, aktuelle Passierbarkeit, Sicherheit und GPX-Import auf Geräten ungeprüft.",
+          "data": "Kann Orte, Distanzen und Routenvorlieben verarbeiten. Tatsächliche Übertragung von Standort/Gespräch, Speicherung und Empfänger ungeprüft.",
+          "aliases": "Wanderrundweg planen GPX exportieren Fahrradrouten suchen Berghütten"
+        },
+        "pt": {
+          "description": "Pesquisa percursos existentes, miradouros e abrigos para caminhada, ciclismo, corrida, BTT e cicloturismo; planeia trajetos novos de ida ou circulares segundo distância, indica pontos de interesse e exporta GPX.",
+          "conditions": "A ficha indica que não precisa de conta. Registo de atividades, navegação curva a curva e edição de rotas guardadas fora do plugin não suportados. Custos, regiões, transitabilidade atual, segurança e importação GPX em dispositivos não verificados.",
+          "data": "Pode tratar locais, distâncias e preferências de percurso. Transmissão efetiva de localização/conversa, retenção e destinatários não verificados.",
+          "aliases": "planear caminhada circular exportar GPX pesquisar percursos ciclismo abrigos montanha"
+        },
+        "zh": {
+          "description": "查找徒步、骑行、跑步、山地车和旅行骑行的现有路线、景点和山间小屋；按距离规划单程或环线路线，列出兴趣点并导出 GPX。",
+          "conditions": "页面称无需账户。不支持活动记录、逐转向导航、修改插件外保存的路线。价格、地区、当前通行性、安全及设备 GPX 导入未核实。",
+          "data": "可能处理地点、距离和路线偏好。实际位置或对话传输、保留及接收方未核实。",
+          "aliases": "徒步环线规划 导出GPX 搜索骑行路线 山间小屋搜索"
+        },
+        "ko": {
+          "description": "하이킹·자전거·달리기·MTB·투어링의 기존 코스, 경승지, 산장을 찾고 원하는 거리에 따른 편도·순환 경로를 계획하여 볼거리를 정리하고 GPX를 출력한다.",
+          "conditions": "계정이 필요 없다고 명시한다. 활동 기록, 턴바이턴 내비게이션, 플러그인 외부 저장 경로 편집은 미지원. 요금, 지역, 현재 통행 가능 여부, 안전 및 기기의 GPX 가져오기 미검증.",
+          "data": "장소, 거리, 경로 조건을 처리할 수 있다. 실제 위치·대화 전송, 보존, 공유 대상 미확인.",
+          "aliases": "하이킹 순환 경로 계획 GPX 출력 자전거 코스 검색 산장 검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_697889aa44408191a672657ce9a3dde1": {
+      "observed_official_id": "plugin_asdk_app_697889aa44408191a672657ce9a3dde1",
+      "name": "MakeMyTrip",
+      "provider": "MakeMyTrip",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-21",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_697889aa44408191a672657ce9a3dde1",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1668_2026-12-21.json",
+          "index": 7,
+          "scope": "fixed_id_primary_current_body",
+          "checked_on": "2026-12-21"
+        },
+        {
+          "path": "inventory/plugin_details/makemytrip_2026-12-08.json",
+          "scope": "same_version_short_url_context_not_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "3.0.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "key": "https://chatgpt.com/plugins/makemytrip",
+          "provider": "MakeMyTrip",
+          "version": "3.0.0",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_730_2026-12-14.json",
+          "round": 730,
+          "name": "MakeMyTrip"
+        }
+      ],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l08",
+        "position": 1677,
+        "state": "primary_fixed_with_short_reference_retained",
+        "reference_reconciliation": {
+          "round": 2426,
+          "path": "inventory/roster_audits/roster_3941_multiple_reference_reconciliation_2426_2026-12-26.json",
+          "decision": "単一の固定ID・同じ既存詳細パス・提供元の本文根拠を優先候補にする。短URLは元の別観測として残す。旧名簿IDの確定や短URLと固定IDの完全同一性の保証ではない。"
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "航空便、ホテル、配車・車の候補と価格を会話で検索する。提供元はリアルタイムの在庫・価格を案内。",
+          "conditions": "表示価格・在庫と、本人の支払い・予約確定通知は別。既存予約変更の手順、対象地域、手数料、認証・支払い経路、実際の更新頻度は未確認。",
+          "data": "目的地、日程、人数等を扱い得る。予約情報や旅行者情報の送信・保管・共有は未確認。",
+          "aliases": "航空便ホテル配車検索 旅行候補価格比較"
+        },
+        "en": {
+          "description": "Searches flights, hotels and car/cab options with prices through chat. Provider describes real-time inventory and prices.",
+          "conditions": "Displayed prices and availability differ from personal payment and confirmed bookings. Existing booking changes, regions, fees, authentication/payment route and actual refresh frequency unverified.",
+          "data": "May handle destination, dates and party size. Transfer, retention and sharing of booking or traveler information unverified.",
+          "aliases": "search flights hotels cabs compare travel option prices"
+        },
+        "eo": {
+          "description": "Serĉas flugojn, hotelojn kaj aŭtojn/taksiojn kun prezoj per babilejo. Provizanto priskribas realtempajn haveblecon kaj prezojn.",
+          "conditions": "Montritaj prezoj kaj havebleco diferencas de persona pago kaj konfirmita rezervo. Ŝanĝoj de ekzistantaj rezervoj, regionoj, kotizoj, aŭtentikigo kaj pagvojo kaj reala ĝisdatiga ofteco nekontrolitaj.",
+          "data": "Povas trakti celon, datojn kaj nombron de vojaĝantoj. Transdono, konservado kaj kundivido de rezervaj aŭ vojaĝantaj informoj nekontrolitaj.",
+          "aliases": "serĉi flugojn hotelojn taksiojn kompari vojaĝprezojn"
+        },
+        "fr": {
+          "description": "Recherche vols, hôtels et voitures/taxis avec prix dans le chat. Le fournisseur annonce disponibilités et prix en temps réel.",
+          "conditions": "Prix affichés et disponibilité diffèrent du paiement personnel et de la réservation confirmée. Modifications de réservation, régions, frais, authentification/paiement et fréquence réelle d'actualisation non vérifiés.",
+          "data": "Peut traiter destination, dates et nombre de voyageurs. Transfert, conservation et partage d'informations de réservation ou de voyageurs non vérifiés.",
+          "aliases": "chercher vols hôtels taxis comparer prix voyage"
+        },
+        "es": {
+          "description": "Busca vuelos, hoteles y coches/taxis con precios en el chat. El proveedor indica inventario y precios en tiempo real.",
+          "conditions": "Precios y disponibilidad mostrados no equivalen a pago personal y reserva confirmada. Cambios de reservas existentes, regiones, tarifas, autenticación y pago, frecuencia real de actualización sin verificar.",
+          "data": "Puede manejar destino, fechas y número de viajeros. Transferencia, retención e intercambio de información de reservas o viajeros sin verificar.",
+          "aliases": "buscar vuelos hoteles taxis comparar precios viaje"
+        },
+        "de": {
+          "description": "Sucht Flüge, Hotels und Auto-/Taxiangebote samt Preisen im Chat. Anbieter nennt Verfügbarkeit und Preise in Echtzeit.",
+          "conditions": "Angezeigte Preise und Verfügbarkeit unterscheiden sich von persönlicher Zahlung und bestätigter Buchung. Änderungen bestehender Buchungen, Regionen, Gebühren, Authentifizierungs-/Zahlungsweg und tatsächliche Aktualisierungshäufigkeit ungeprüft.",
+          "data": "Kann Ziel, Datum und Personenzahl verarbeiten. Übertragung, Speicherung und Weitergabe von Buchungs- oder Reisendendaten ungeprüft.",
+          "aliases": "Flüge Hotels Taxis suchen Reisepreise vergleichen"
+        },
+        "pt": {
+          "description": "Pesquisa voos, hotéis e carros/táxis com preços no chat. O fornecedor indica disponibilidade e preços em tempo real.",
+          "conditions": "Preços e disponibilidade exibidos não equivalem a pagamento pessoal e reserva confirmada. Alterações de reservas existentes, regiões, taxas, autenticação/pagamento e frequência efetiva de atualização não verificados.",
+          "data": "Pode tratar destino, datas e número de viajantes. Transferência, retenção e partilha de informações de reservas ou viajantes não verificadas.",
+          "aliases": "pesquisar voos hotéis táxis comparar preços viagem"
+        },
+        "zh": {
+          "description": "在对话中搜索航班、酒店、车辆或出租车及价格。提供商称库存和价格实时更新。",
+          "conditions": "展示价格及库存不同于本人付款和预订确认。现有预订更改、地区、费用、认证支付路径及实际更新频率未核实。",
+          "data": "可能处理目的地、日期和人数。预订或旅客信息的传输、保留及共享未核实。",
+          "aliases": "搜索航班酒店出租车 比较旅行价格"
+        },
+        "ko": {
+          "description": "대화에서 항공편·호텔·차량·택시 후보와 가격을 검색한다. 제공사는 실시간 재고·가격을 안내한다.",
+          "conditions": "표시 가격·재고는 본인 결제 및 예약 확정과 별개다. 기존 예약 변경, 지역, 수수료, 인증·결제 경로, 실제 갱신 빈도 미확인.",
+          "data": "목적지, 일정, 인원 등을 처리할 수 있다. 예약 및 여행자 정보의 전송·보존·공유 미확인.",
+          "aliases": "항공 호텔 택시 검색 여행 후보 가격 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69450d740e508191bdb697e0ac33717d": {
+      "observed_official_id": "plugin_asdk_app_69450d740e508191bdb697e0ac33717d",
+      "name": "Turkish Airlines",
+      "provider": "Turkish Technology",
+      "version": "2.1.1",
+      "source_language": "en",
+      "checked_on": "2026-12-21",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69450d740e508191bdb697e0ac33717d",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1668_2026-12-21.json",
+          "index": 13,
+          "scope": "fixed_id_primary_current_body",
+          "checked_on": "2026-12-21"
+        },
+        {
+          "path": "inventory/plugin_details/turkish-airlines_2026-12-08.json",
+          "scope": "same_version_short_url_context_not_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.1.1"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "key": "https://chatgpt.com/plugins/turkish-airlines",
+          "provider": "Turkish Technology",
+          "version": "2.1.1",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_867_2026-12-15.json",
+          "round": 867,
+          "name": "Turkish Airlines"
+        },
+        {
+          "key": "plugin_asdk_app_69450d740e508191bdb697e0ac33717d",
+          "provider": "Turkish Technology",
+          "version": "2.1.1",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_1655_2026-12-21.json",
+          "round": 1655,
+          "name": "Turkish Airlines"
+        },
+        {
+          "key": "plugin_asdk_app_69450d740e508191bdb697e0ac33717d",
+          "provider": "Turkish Technology",
+          "version": "2.1.1",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_1656_2026-12-21.json",
+          "round": 1656,
+          "name": "Turkish Airlines"
+        }
+      ],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l12",
+        "position": 1681,
+        "state": "primary_fixed_with_short_reference_retained",
+        "reference_reconciliation": {
+          "round": 2426,
+          "path": "inventory/roster_audits/roster_3941_multiple_reference_reconciliation_2426_2026-12-26.json",
+          "decision": "単一の固定ID・同じ既存詳細パス・提供元の本文根拠を優先候補にする。短URLは元の別観測として残す。旧名簿IDの確定や短URLと固定IDの完全同一性の保証ではない。"
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Turkish Airlinesの運賃・客室等級・価格カレンダー、航空券・宿泊セット、運航状況、既存予約、手荷物、イスタンブール経由滞在を調べる。予約変更・チェックインリンクや手荷物案件管理を案内。",
+          "conditions": "予約照会にはPNRまたは航空券番号と姓が必要。リンク生成と変更・搭乗手続き成立は別。購入・決済は外部航空会社サイト。地域、料金、本人確認、手荷物操作の詳細未検証。",
+          "data": "予約識別子、氏名、旅程や手荷物案件情報を扱い得る。入力・転送・保持・共有範囲は未確認。",
+          "aliases": "トルコ航空運航状況 運賃カレンダー 予約照会 チェックインリンク 手荷物案件"
+        },
+        "en": {
+          "description": "Looks up Turkish Airlines fares, cabin classes, price calendars, flight/hotel bundles, flight status, existing bookings, baggage and Istanbul stopovers. Lists links for booking changes and check-in, and baggage case management.",
+          "conditions": "Booking lookup needs PNR or ticket number and surname. Generating links differs from completed change/check-in. Purchases and payments take place on the airline's external site. Regions, fees, identity checks and detailed baggage operations unverified.",
+          "data": "May handle booking identifiers, names, itineraries and baggage case information. Input, transfer, retention and sharing scope unverified.",
+          "aliases": "Turkish Airlines flight status fare calendar booking lookup check-in link baggage case"
+        },
+        "eo": {
+          "description": "Konsultas tarifojn, kabinklasojn, prezkalendarojn, flughotelajn pakaĵojn, flugstaton, rezervojn, pakaĵojn kaj Istanbulajn interhaltojn de Turkish Airlines. Listigas ligilojn por rezervŝanĝoj kaj enbordiĝa registrado, kaj administradon de pakaĵkazoj.",
+          "conditions": "Rezervkonsulto bezonas PNR aŭ biletnumeron kaj familinomon. Generi ligilon diferencas de efektiva ŝanĝo aŭ enbordiĝa registrado. Aĉetoj kaj pagoj okazas ĉe ekstera flugkompania retejo. Regionoj, kotizoj, identecaj kontroloj kaj detalaj pakaĵagoj nekontrolitaj.",
+          "data": "Povas trakti rezervidentigilojn, nomojn, itinerojn kaj pakaĵkazajn informojn. Enigo, transdono, konservado kaj kundivido nekontrolitaj.",
+          "aliases": "Turkish Airlines flugstato tarifkalendaro rezervkonsulto ligilo por enbordiĝo pakaĵkazo"
+        },
+        "fr": {
+          "description": "Consulte tarifs, classes, calendrier de prix, forfaits vol/hôtel, état des vols, réservations, bagages et escales à Istanbul de Turkish Airlines. Propose des liens de modification et d'enregistrement et le suivi des dossiers bagages.",
+          "conditions": "La consultation d'une réservation requiert PNR ou numéro de billet et nom. Générer un lien diffère de modifier ou terminer l'enregistrement. Achats et paiements sur le site externe de la compagnie. Régions, tarifs, identité et opérations bagages détaillées non vérifiés.",
+          "data": "Peut traiter références de réservation, noms, itinéraires et informations de dossiers bagages. Saisie, transfert, conservation et partage non vérifiés.",
+          "aliases": "Turkish Airlines état vol calendrier tarifs consulter réservation lien enregistrement dossier bagages"
+        },
+        "es": {
+          "description": "Consulta tarifas, clases, calendarios de precios, paquetes vuelo/hotel, estado de vuelos, reservas, equipaje y escalas en Estambul de Turkish Airlines. Incluye enlaces para cambios y facturación, y gestión de casos de equipaje.",
+          "conditions": "Consultar una reserva requiere PNR o número de billete y apellido. Generar enlaces no equivale a cambio o facturación completados. Compras y pagos en el sitio externo de la aerolínea. Regiones, tarifas, identidad y operaciones de equipaje sin verificar.",
+          "data": "Puede manejar identificadores de reserva, nombres, itinerarios e información de equipaje. Entrada, transferencia, retención e intercambio sin verificar.",
+          "aliases": "Turkish Airlines estado vuelo calendario tarifas consultar reserva enlace facturación caso equipaje"
+        },
+        "de": {
+          "description": "Fragt Turkish-Airlines-Tarife, Kabinenklassen, Preiskalender, Flug-/Hotelpakete, Flugstatus, Buchungen, Gepäck und Istanbul-Stopover ab. Nennt Links für Buchungsänderung und Check-in sowie Gepäckfall-Verwaltung.",
+          "conditions": "Buchungsabfrage benötigt PNR oder Ticketnummer und Nachnamen. Linkerstellung ist nicht abgeschlossene Änderung oder Check-in. Kauf und Zahlung auf externer Airline-Site. Regionen, Gebühren, Identitätsprüfung und detaillierte Gepäckaktionen ungeprüft.",
+          "data": "Kann Buchungskennungen, Namen, Reiserouten und Gepäckfallinformationen verarbeiten. Eingabe, Übertragung, Speicherung und Weitergabe ungeprüft.",
+          "aliases": "Turkish Airlines Flugstatus Tarifkalender Buchung abrufen Check-in Link Gepäckfall"
+        },
+        "pt": {
+          "description": "Consulta tarifas, classes, calendários de preços, pacotes voo/hotel, estado de voos, reservas, bagagem e escalas em Istambul da Turkish Airlines. Inclui ligações para alterações e check-in e gestão de casos de bagagem.",
+          "conditions": "Consultar reserva requer PNR ou número de bilhete e apelido. Gerar ligação é distinto de concluir alteração/check-in. Compras e pagamentos no site externo da companhia. Regiões, taxas, identidade e operações de bagagem não verificadas.",
+          "data": "Pode tratar identificadores de reserva, nomes, itinerários e informações de bagagem. Entrada, transferência, retenção e partilha não verificadas.",
+          "aliases": "Turkish Airlines estado voo calendário tarifas consultar reserva ligação check-in caso bagagem"
+        },
+        "zh": {
+          "description": "查询土耳其航空票价、舱位等级、价格日历、机酒套餐、航班状态、现有预订、行李和伊斯坦布尔中转停留。列出更改预订和值机链接、行李问题案件管理。",
+          "conditions": "查询预订需 PNR 或票号及姓氏。生成链接不同于完成更改或值机。购买支付在航空公司外部网站。地区、费用、身份验证及行李操作细节未核实。",
+          "data": "可能处理预订标识、姓名、行程及行李案件信息。输入、传输、保留及共享范围未核实。",
+          "aliases": "土耳其航空航班状态 票价日历 查询预订 值机链接 行李案件"
+        },
+        "ko": {
+          "description": "터키항공 운임·객실 등급·가격 달력, 항공권·숙박 패키지, 운항 상태, 기존 예약, 수하물, 이스탄불 경유 체류를 조회한다. 예약 변경·체크인 링크, 수하물 사례 관리를 안내한다.",
+          "conditions": "예약 조회는 PNR 또는 항공권 번호와 성이 필요하다. 링크 생성과 변경·체크인 완료는 별개다. 구매·결제는 외부 항공사 사이트에서 진행한다. 지역, 요금, 본인 확인, 수하물 세부 동작 미검증.",
+          "data": "예약 식별자, 이름, 일정, 수하물 사례 정보를 처리할 수 있다. 입력·전송·보존·공유 범위 미확인.",
+          "aliases": "터키항공 운항 상태 운임 달력 예약 조회 체크인 링크 수하물 사례"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69c018134d508191b3a46476b0440d51": {
+      "observed_official_id": "plugin_asdk_app_69c018134d508191b3a46476b0440d51",
+      "name": "Nowistay",
+      "provider": "Nowistay",
+      "version": "3.2.0",
+      "source_language": "en",
+      "checked_on": "2026-12-21",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69c018134d508191b3a46476b0440d51",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1658_2026-12-21.json",
+          "index": 6,
+          "scope": "fixed_id_primary_current_body",
+          "checked_on": "2026-12-21"
+        },
+        {
+          "path": "inventory/plugin_details/nowistay_2026-12-08.json",
+          "scope": "earlier_version_short_url_not_used_for_current_function_claims",
+          "checked_on": "2026-12-08",
+          "version": "3.1.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "key": "https://chatgpt.com/plugins/nowistay",
+          "provider": "Nowistay",
+          "version": "3.2.0",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_765_2026-12-14.json",
+          "round": 765,
+          "name": "Nowistay"
+        },
+        {
+          "key": "https://chatgpt.com/plugins/nowistay",
+          "provider": "Nowistay",
+          "version": "3.1.0",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_1657_2026-12-21.json",
+          "round": 1657,
+          "name": "Nowistay"
+        }
+      ],
+      "provider_sources": [
+        "https://www.nowistay.com/help/how-to-connect-chatgpt-claude-to-nowistay-mcp",
+        "https://www.nowistay.com/use-chatgpt-claude-manage-vacation-rental-properties"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l31",
+        "position": 1700,
+        "state": "version_specific_primary_fixed_candidate",
+        "reference_reconciliation": {
+          "round": 2426,
+          "path": "inventory/roster_audits/roster_3941_multiple_reference_reconciliation_2426_2026-12-26.json",
+          "decision": "単一の固定ID・同じ既存詳細パス・提供元の本文根拠を優先候補にする。短URLは元の別観測として残す。旧名簿IDの確定や短URLと固定IDの完全同一性の保証ではない。 表示版が異なるので料金、機能、利用条件は版別に管理し混ぜない。 3.1.0の短URL記録と現行3.2.0を区別。"
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "短期賃貸ホスト向けに予約、ゲスト記録・メッセージ、口コミ、タスク、案内、非公開ノートを統合して扱う。提供元の現行ガイドはプレビュー・確認後のプラットフォーム内、WhatsAppまたはメールでのゲスト連絡を説明。",
+          "conditions": "対象施設・権限・契約が必要。案内ページの閲覧・修正、ゲスト連絡、公開レビュー返信は別。プレビューと送信は別。固有料金、地域、操作権限・確認挙動未検証。3.1.0の短URL記録の条件は混ぜない。",
+          "data": "予約・宿泊客・非公開施設情報が関わる。外部送信と閲覧を区別。実際の保持・転送・共有未確認。",
+          "aliases": "短期賃貸ゲスト記録 宿泊案内編集 予約管理 プレビュー付きゲストメッセージ レビュー返信"
+        },
+        "en": {
+          "description": "Handles bookings, guest records/messages, reviews, tasks, guides and private notes for short-term rental hosts. Current provider guides describe guest messaging through the platform, WhatsApp or email after preview and confirmation.",
+          "conditions": "Requires eligible property, permissions and subscription. Viewing/editing guides, guest messaging and public review replies are separately scoped. Preview and sending differ. Specific pricing, regions, permissions and confirmation behavior unverified. Do not mix conditions from the version 3.1.0 short-URL record.",
+          "data": "Involves booking, guest and private property information. Viewing and external sending differ. Actual retention, transfer and sharing unverified.",
+          "aliases": "short term rental guest records edit guest guide booking management preview guest message review reply"
+        },
+        "eo": {
+          "description": "Traktas rezervojn, gastoregistrojn kaj mesaĝojn, recenzojn, taskojn, gvidilojn kaj privatajn notojn por luigantoj de mallongtempaj loĝejoj. Aktualaj provizantaj gvidiloj priskribas mesaĝojn al gastoj per platformo, WhatsApp aŭ retpoŝto post antaŭrigardo kaj konfirmo.",
+          "conditions": "Postulas elekteblan loĝejon, permesojn kaj abonon. Vidi/redakti gvidilojn, sendi gastomesaĝojn kaj publike respondi recenzojn estas aparte limigitaj agoj. Antaŭrigardo kaj sendado malsamas. Specifaj prezoj, regionoj, permesoj kaj konfirmado nekontrolitaj. Ne miksu kondiĉojn de la mallong-URL-versio 3.1.0.",
+          "data": "Rilatas rezervajn, gastajn kaj privatajn loĝejinformojn. Vido kaj ekstera sendado malsamas. Reala konservado, transdono kaj kundivido nekontrolitaj.",
+          "aliases": "gastoregistroj mallongtempa luado redakti gvidilon administri rezervojn antaŭrigardi gastomesaĝon respondi recenzon"
+        },
+        "fr": {
+          "description": "Gère réservations, fiches et messages voyageurs, avis, tâches, guides et notes privées pour les hôtes de locations de courte durée. Les guides actuels du fournisseur décrivent l'envoi aux voyageurs via plateforme, WhatsApp ou e-mail après aperçu et confirmation.",
+          "conditions": "Logement éligible, droits et abonnement requis. Consultation/modification des guides, messages et réponses publiques aux avis ont des périmètres distincts. Aperçu et envoi diffèrent. Tarifs précis, régions, droits et confirmation réelle non vérifiés. Ne pas mélanger avec les conditions de la version 3.1.0 à URL courte.",
+          "data": "Concerne réservations, voyageurs et informations privées du logement. Consultation et envoi externe diffèrent. Conservation, transfert et partage réels non vérifiés.",
+          "aliases": "location courte durée fiches voyageurs modifier guide gestion réservations aperçu message réponse avis"
+        },
+        "es": {
+          "description": "Gestiona reservas, registros y mensajes de huéspedes, reseñas, tareas, guías y notas privadas para anfitriones de alquileres de corta duración. Las guías actuales describen mensajes por plataforma, WhatsApp o correo tras vista previa y confirmación.",
+          "conditions": "Requiere propiedad elegible, permisos y suscripción. Consultar/editar guías, mensajes y respuestas públicas a reseñas son ámbitos distintos. Vista previa y envío difieren. Precios, regiones, permisos y confirmación reales sin verificar. No mezclar condiciones de versión 3.1.0 con URL corta.",
+          "data": "Implica reservas, huéspedes e información privada de propiedades. Consulta y envío externo difieren. Retención, transferencia e intercambio reales sin verificar.",
+          "aliases": "registros huéspedes alquiler corta duración editar guía gestionar reservas vista previa mensaje respuesta reseña"
+        },
+        "de": {
+          "description": "Verwaltet Buchungen, Gästedaten/-nachrichten, Bewertungen, Aufgaben, Gästeleitfäden und private Notizen für Kurzzeitvermietende. Aktuelle Anbieterleitfäden beschreiben Gästenachrichten über Plattform, WhatsApp oder E-Mail nach Vorschau und Bestätigung.",
+          "conditions": "Berechtigte Unterkunft, Rechte und Abonnement nötig. Leitfaden lesen/ändern, Gästenachrichten und öffentliche Bewertungsantworten haben getrennte Berechtigungen. Vorschau und Versand unterscheiden sich. Preise, Regionen, Rechte und tatsächliche Bestätigung ungeprüft. Bedingungen des Kurz-URL-Eintrags Version 3.1.0 nicht vermischen.",
+          "data": "Buchungs-, Gäste- und private Unterkunftsdaten betroffen. Lesen und externes Versenden unterscheiden sich. Tatsächliche Speicherung, Übertragung und Weitergabe ungeprüft.",
+          "aliases": "Kurzzeitvermietung Gästedaten Gästeleitfaden bearbeiten Buchungsverwaltung Nachrichtenvorschau Bewertungsantwort"
+        },
+        "pt": {
+          "description": "Gere reservas, registos e mensagens de hóspedes, avaliações, tarefas, guias e notas privadas para anfitriões de alojamentos de curta duração. Guias atuais descrevem mensagens via plataforma, WhatsApp ou e-mail após pré-visualização e confirmação.",
+          "conditions": "Requer propriedade elegível, permissões e subscrição. Consultar/editar guias, mensagens e respostas públicas a avaliações são âmbitos distintos. Pré-visualização e envio diferem. Preços, regiões, permissões e confirmação efetiva não verificados. Não misturar condições da versão 3.1.0 com URL curta.",
+          "data": "Envolve reservas, hóspedes e informações privadas da propriedade. Consulta e envio externo diferem. Retenção, transferência e partilha efetivas não verificadas.",
+          "aliases": "registos hóspedes alojamento curta duração editar guia gerir reservas pré-visualizar mensagem responder avaliação"
+        },
+        "zh": {
+          "description": "面向短租房东处理预订、住客记录和消息、评价、任务、指南及私密笔记。提供商当前指南描述预览和确认后，通过平台内、WhatsApp 或电子邮件联系住客。",
+          "conditions": "需符合条件的房源、权限和订阅。查看编辑指南、住客联系、公开回复评价是不同操作。预览与发送不同。具体价格、地区、权限和确认行为未核实。不得混用短链接3.1.0版本条件。",
+          "data": "涉及预订、住客和私密房源信息。查看与外部发送不同。实际保留、传输和共享未核实。",
+          "aliases": "短租住客记录 编辑住宿指南 预订管理 住客消息预览 回复评价"
+        },
+        "ko": {
+          "description": "단기 임대 호스트의 예약, 게스트 기록·메시지, 리뷰, 과제, 안내서, 비공개 노트를 통합해 처리한다. 제공사 현행 안내는 미리보기·확인 후 플랫폼 내, WhatsApp 또는 이메일로 게스트에게 연락하는 기능을 설명한다.",
+          "conditions": "대상 숙소, 권한, 계약이 필요하다. 안내서 조회·수정, 게스트 연락, 공개 리뷰 답변은 별개 작업이다. 미리보기와 전송은 다르다. 개별 요금, 지역, 권한 및 확인 동작 미검증. 짧은 URL의 3.1.0 버전 조건과 혼용하지 않는다.",
+          "data": "예약, 숙박객, 비공개 숙소 정보가 관련된다. 조회와 외부 전송을 구분한다. 실제 보존·전송·공유 미확인.",
+          "aliases": "단기 임대 게스트 기록 숙박 안내서 편집 예약 관리 게스트 메시지 미리보기 리뷰 답변"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理混合候補1715行 Wikiloc以降。"
+}
