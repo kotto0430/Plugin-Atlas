@@ -1,0 +1,514 @@
+{
+  "schema_version": 1,
+  "batch": 24,
+  "created_at_jst": "2026-12-28T00:10:00+09:00",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "research_parent": "a08b8554acf8da82b62dc8c0bb9d2b861161dc82",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "固定ID5件の各根拠を突合。IBKRの本人発注・約定と照会、Consensusの全文と書誌・一般方針、Fitness AIの無料参照と保存期間、Base44のプレビューと公開、Booking.comの外部予約を分離。",
+    "既存ガイド・Terra原本維持。独自要約の訳文、本文再読・実動作・ネイティブ校正なし。"
+  ],
+  "counts": {
+    "roster_ids_exact_source_aligned": 5,
+    "localized_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_69bc11db874881918718abaca20b68ce": {
+      "roster_id": "plugin_asdk_app_69bc11db874881918718abaca20b68ce",
+      "name": "Interactive Brokers (IBKR)",
+      "provider": "Interactive Brokers",
+      "version": "8.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69bc11db874881918718abaca20b68ce?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1926_2026-12-23.json",
+          "index": 0,
+          "checked_on": "2026-12-23"
+        },
+        {
+          "path": "inventory/plugin_details/interactive-brokers_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "index": 23,
+          "checked_on": "2026-12-27",
+          "scope": "existing_evidence_only_no_reread"
+        }
+      ],
+      "provider_sources": [
+        "https://www.interactivebrokers.com/support/faq/content/connecting-ibkr-account-ai-platform-1437187133",
+        "https://www.interactivebrokers.com/en/trading/ai-integrations.php",
+        "https://www.interactivebrokers.com/en/general/about/mediaRelations/6-22-26.php"
+      ],
+      "existing_ui_guide": null,
+      "locales": {
+        "ja": {
+          "description": "IBKR口座の保有銘柄、残高、損益、配分、未約定注文、市場・過去データを照会。取引指示案を口座側に確認・承認用として渡す。",
+          "conditions": "指示案転送・本人発注・約定は別。ChatGPTは市場への直接発注を行わないと掲載。投資推奨ではない。提供元は既存口座連携の追加費用なしと説明するが、取引手数料や相場データ契約、リアルタイム性、対象市場・地域は個別確認が必要。",
+          "data": "保有残高・損益・注文状況を扱い得る。提供元は認証パスワードやAPIキーをAI提供元と共有しないと説明。実際の取得・転送・保持・権限未確認。",
+          "aliases": "IBKR保有銘柄確認 証券口座残高 ポートフォリオ配分 市場過去データ 注文案確認"
+        },
+        "en": {
+          "description": "Queries IBKR account holdings, balance, profit/loss, allocation, open orders, market and historical data. Sends draft trade instructions to the account for user review and approval.",
+          "conditions": "Draft transfer, personal order submission and execution are distinct; the listing says ChatGPT does not submit directly to markets. Not investment advice. The provider describes no extra charge for existing-account integration, but commissions, market data subscriptions, timeliness, markets and regions require separate verification.",
+          "data": "May handle holdings, balance, P/L and order status. Provider says authentication passwords and API keys are not shared with the AI provider. Actual retrieval, transfer, retention and permissions unverified.",
+          "aliases": "IBKR holdings review brokerage account balance portfolio allocation historical market data review draft order"
+        },
+        "eo": {
+          "description": "Konsultas la posedaĵojn, saldon, profiton/perdon, distribuon, neplenumitajn mendojn, merkatajn kaj historiajn datumojn de IBKR-konto. Transdonas malnetajn komercinstrukciojn al la konto por uzanta revizio kaj aprobo.",
+          "conditions": "Transdono de malneto, persona mendosendo kaj plenumo malsamas; la listigo diras ke ChatGPT ne sendas mendojn rekte al merkato. Ne investkonsilo. La provizanto priskribas neniun aldonan koston por ligi ekzistantan konton, sed komisionoj, merkataj abonoj, aktualeco, merkatoj kaj regionoj bezonas apartan kontrolon.",
+          "data": "Povas trakti posedaĵojn, saldon, profiton/perdon kaj mendostaton. La provizanto diras ke aŭtentikigaj pasvortoj kaj API-ŝlosiloj ne estas kundividataj kun la AI-provizanto. Reala akiro, transdono, konservado kaj permesoj nekontrolitaj.",
+          "aliases": "IBKR kontroli posedaĵojn saldo de maklerista konto biletuja distribuo historiaj merkataj datumoj revizii mendmalneton"
+        },
+        "fr": {
+          "description": "Consulte titres détenus, solde, gains/pertes, allocation, ordres ouverts et données de marché actuelles ou historiques du compte IBKR. Transmet des projets d'instructions au compte pour examen et approbation par l'utilisateur.",
+          "conditions": "Transmission du projet, passage personnel de l'ordre et exécution sont distincts; la fiche indique que ChatGPT ne transmet pas directement d'ordres au marché. Pas un conseil d'investissement. Le fournisseur indique aucun surcoût de liaison à un compte existant; commissions, abonnements aux données, actualité, marchés et régions restent à vérifier.",
+          "data": "Peut traiter positions, solde, gains/pertes et statut des ordres. Le fournisseur indique que mots de passe et clés API ne sont pas partagés avec le fournisseur IA. Collecte, transfert, conservation et droits réels non vérifiés.",
+          "aliases": "IBKR vérifier positions solde compte titres allocation portefeuille données historiques marché vérifier projet ordre"
+        },
+        "es": {
+          "description": "Consulta posiciones, saldo, ganancias/pérdidas, asignación, órdenes abiertas y datos actuales e históricos del mercado en IBKR. Transmite borradores de instrucciones a la cuenta para revisión y aprobación del usuario.",
+          "conditions": "Transferir borrador, presentar personalmente una orden y ejecutarla son distintos; la ficha indica que ChatGPT no coloca órdenes directamente en el mercado. No es consejo de inversión. El proveedor indica integración sin coste adicional con cuenta existente; comisiones, suscripciones de datos, actualidad, mercados y regiones requieren verificación separada.",
+          "data": "Puede manejar posiciones, saldo, ganancias/pérdidas y estado de órdenes. El proveedor afirma que contraseñas de autenticación y claves API no se comparten con el proveedor IA. Obtención, transferencia, retención y permisos reales sin verificar.",
+          "aliases": "IBKR consultar posiciones saldo cuenta de valores distribución cartera datos históricos mercado revisar borrador orden"
+        },
+        "de": {
+          "description": "Fragt Bestände, Saldo, Gewinn/Verlust, Portfolioverteilung, offene Aufträge sowie Markt- und historische Daten des IBKR-Kontos ab. Übergibt Handelsentwürfe zur Prüfung und Freigabe durch den Nutzer an das Konto.",
+          "conditions": "Entwurfsübertragung, persönliche Auftragserteilung und Ausführung sind getrennt; laut Eintrag erteilt ChatGPT keine direkten Marktaufträge. Keine Anlageberatung. Anbieter nennt keine Zusatzkosten für bestehende Konten; Provisionen, Marktdatenabos, Aktualität, Märkte und Regionen gesondert prüfen.",
+          "data": "Kann Bestände, Saldo, Gewinn/Verlust und Auftragsstatus verarbeiten. Anbieter erklärt, Authentifizierungspasswörter und API-Schlüssel würden nicht mit dem KI-Anbieter geteilt. Tatsächlicher Abruf, Übertragung, Speicherung und Rechte ungeprüft.",
+          "aliases": "IBKR Bestände prüfen Depotkontostand Portfolioaufteilung historische Marktdaten Auftragsentwurf prüfen"
+        },
+        "pt": {
+          "description": "Consulta ativos, saldo, ganhos/perdas, alocação, ordens abertas e dados de mercado atuais e históricos da conta IBKR. Envia propostas de instruções à conta para revisão e aprovação pelo utilizador.",
+          "conditions": "Transferir proposta, emitir pessoalmente a ordem e executá-la são distintos; a ficha indica que ChatGPT não envia ordens diretamente ao mercado. Não é aconselhamento de investimento. O fornecedor indica ligação sem custo adicional à conta existente; comissões, subscrições de dados, atualidade, mercados e regiões requerem confirmação separada.",
+          "data": "Pode tratar ativos, saldo, ganhos/perdas e estado das ordens. O fornecedor afirma que palavras-passe e chaves API não são partilhadas com o fornecedor IA. Recolha, transferência, retenção e permissões efetivas não verificadas.",
+          "aliases": "IBKR consultar ativos saldo conta corretora alocação carteira dados históricos mercado rever proposta ordem"
+        },
+        "zh": {
+          "description": "查询 IBKR 持仓、余额、损益、配置、未成交订单、市场与历史数据。将交易指令草案传至账户，由用户核对和批准。",
+          "conditions": "草案传输、本人下单、市场成交不同。页面称 ChatGPT 不直接向市场下单。不是投资推荐。提供商称现有账户集成无额外费用，但佣金、行情订阅、实时性、市场和地区需另行核实。",
+          "data": "可能处理持仓、余额、损益和订单状态。提供商称认证密码和 API 密钥不与 AI 提供商共享。实际获取、传输、保留及权限未核实。",
+          "aliases": "IBKR持仓查询 证券账户余额 投资组合配置 历史市场数据 核对订单草案"
+        },
+        "ko": {
+          "description": "IBKR 계좌의 보유 종목, 잔액, 손익, 배분, 미체결 주문, 시세 및 과거 데이터를 조회한다. 거래 지시 초안을 계좌로 전달해 사용자가 검토·승인하도록 한다.",
+          "conditions": "초안 전달, 본인 주문, 체결은 별개다. ChatGPT는 시장에 직접 주문하지 않는다고 명시한다. 투자 추천이 아니다. 제공사는 기존 계좌 연동의 추가 비용이 없다고 설명하나 거래 수수료, 시세 구독, 실시간성, 대상 시장 및 지역은 별도 확인이 필요하다.",
+          "data": "보유 자산, 잔액, 손익, 주문 상태를 처리할 수 있다. 제공사는 인증 비밀번호와 API 키를 AI 제공사와 공유하지 않는다고 설명한다. 실제 취득·전송·보존·권한 미확인.",
+          "aliases": "IBKR 보유 종목 확인 증권 계좌 잔액 포트폴리오 배분 과거 시세 주문 초안 검토"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4": {
+      "roster_id": "plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4",
+      "name": "Consensus",
+      "provider": "Consensus",
+      "version": "5.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2081_2026-12-24.json",
+          "index": 0,
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/consensus_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1926_2026-12-23.json",
+          "index": 1,
+          "checked_on": "2026-12-23",
+          "scope": "same_version_plan_and_limit_evidence"
+        }
+      ],
+      "provider_sources": [
+        "https://consensus.app/home/privacy-policy/",
+        "https://help.consensus.app/en/articles/10059020-consensus-in-chatgpt",
+        "https://help.consensus.app/en/articles/10055108-consensus-research-database"
+      ],
+      "existing_ui_guide": null,
+      "locales": {
+        "ja": {
+          "description": "自然文からSemantic Scholar、OpenAlex、PubMed等の公称4億超論文を検索。年・研究設計・人対象・分野で絞り、著者・誌名・年・引用数・抄録・DOIを確認し、要約・レビュー・根拠表に文献リンクを付ける。",
+          "conditions": "提供元は無料プラン対応、月間利用枠はサービス間共通と案内。検索・抄録・全文閲覧・結論の妥当性は別。網羅性、個別料金・枠未確認。診断や治療の代替ではない。",
+          "data": "12/9一般方針では入力・アップロード・回答を処理し外部AI委託時に本人識別子を添付せず、AI学習に使わないと説明。履歴・アカウント削除、法的・業務上の保存、外部AI短期間保持を案内。連携固有の保持未確認。",
+          "aliases": "査読論文根拠表 学術研究レビュー 研究設計で論文検索 科学的根拠調査"
+        },
+        "en": {
+          "description": "Searches a stated 400+ million academic papers from sources including Semantic Scholar, OpenAlex and PubMed using natural-language questions. Filters by year, study design, human subjects and field; retrieves authors, journals, years, citation counts, abstracts and DOIs, and links sources in summaries, reviews and evidence tables.",
+          "conditions": "Provider says free plan is supported with shared monthly quotas across services. Search, abstract, full-text access and validity of findings differ. Coverage, specific price and quota unverified. Not a replacement for diagnosis or treatment.",
+          "data": "Dec 9 general policy describes processing inputs, uploads and responses, not attaching personal identifiers when using external AI vendors and not using them for AI training. Describes history/account deletion, legal/business retention and short external-AI retention. Integration-specific retention unverified.",
+          "aliases": "peer reviewed evidence table academic literature review study design paper search scientific evidence research"
+        },
+        "eo": {
+          "description": "Serĉas laŭ naturaj demandoj en laŭdire pli ol 400 milionoj da sciencaj artikoloj el Semantic Scholar, OpenAlex, PubMed kaj aliaj fontoj. Filtras laŭ jaro, studodezajno, homaj partoprenantoj kaj fako; akiras aŭtorojn, revuojn, jarojn, citnombrojn, resumojn kaj DOI, kaj ligas fontojn en resumoj, recenzoj kaj pruvoj-tabeloj.",
+          "conditions": "Provizanto diras ke senpaga plano estas subtenata kaj monata kvoto komuna inter servoj. Serĉo, resumo, plenoteksta aliro kaj valideco de rezultoj malsamas. Kovro, specifa prezo kaj kvoto nekontrolitaj. Ne anstataŭas diagnozon aŭ kuracadon.",
+          "data": "Ĝenerala politiko de la 9-a de decembro priskribas prilaboradon de enigoj, alŝutoj kaj respondoj, ne aldonadon de personaj identigiloj al eksteraj AI-provizantoj kaj neuzon por AI-trejnado. Priskribas forigon de historio/konto, juran/komercan konservadon kaj mallongan eksteran AI-konservadon. Integriĝspecifa konservado nekontrolita.",
+          "aliases": "tabelo de fakule reviziitaj pruvoj akademia literaturrecenzo serĉi laŭ studodezajno sciencaj pruvoj"
+        },
+        "fr": {
+          "description": "Recherche par questions naturelles dans plus de 400 millions d'articles selon la fiche, dont Semantic Scholar, OpenAlex et PubMed. Filtres par année, méthode, sujets humains et discipline; auteurs, revues, années, citations, résumés, DOI et liens dans synthèses, revues et tableaux de preuves.",
+          "conditions": "Le fournisseur annonce un forfait gratuit et des quotas mensuels communs entre services. Recherche, résumé, texte intégral et validité des conclusions diffèrent. Couverture, tarifs et quotas précis non vérifiés. Ne remplace pas un diagnostic ou un traitement.",
+          "data": "La politique générale du 9 décembre décrit le traitement des entrées, fichiers et réponses, l'absence d'identifiants personnels joints aux prestataires IA externes et l'absence d'utilisation pour l'entraînement IA. Suppression historique/compte, conservation légale/commerciale et courte rétention IA externe décrites. Conservation propre à l'intégration non vérifiée.",
+          "aliases": "tableau preuves articles évalués revue littérature scientifique rechercher par méthode étude recherche preuves scientifiques"
+        },
+        "es": {
+          "description": "Busca mediante preguntas naturales entre más de 400 millones de artículos según la ficha, incluidos Semantic Scholar, OpenAlex y PubMed. Filtra por año, diseño, sujetos humanos y disciplina; obtiene autores, revistas, años, citas, resúmenes y DOI, con enlaces en síntesis, revisiones y tablas de evidencia.",
+          "conditions": "El proveedor indica plan gratuito y cuotas mensuales compartidas entre servicios. Búsqueda, resumen, texto completo y validez de conclusiones son distintos. Cobertura, precio y cuota concretos sin verificar. No sustituye diagnóstico ni tratamiento.",
+          "data": "La política general del 9 de diciembre describe tratamiento de entradas, cargas y respuestas, no adjuntar identificadores personales a proveedores IA externos y no usarlos para entrenamiento IA. Describe eliminación de historial/cuenta, conservación legal/comercial y retención externa breve. Retención específica de integración sin verificar.",
+          "aliases": "tabla evidencia revisada por pares revisión literatura científica buscar por diseño estudio evidencia científica"
+        },
+        "de": {
+          "description": "Durchsucht laut Eintrag mehr als 400 Millionen Fachartikel, u.a. aus Semantic Scholar, OpenAlex und PubMed, per natürlicher Frage. Filtert nach Jahr, Studiendesign, menschlichen Teilnehmern und Fachgebiet; ruft Autoren, Zeitschriften, Jahre, Zitierungen, Abstracts und DOI ab und verlinkt Quellen in Übersichten und Evidenztabellen.",
+          "conditions": "Anbieter nennt kostenlosen Tarif und gemeinsame Monatskontingente über Dienste hinweg. Suche, Abstract, Volltextzugriff und Gültigkeit der Ergebnisse unterscheiden sich. Abdeckung, konkrete Preise und Kontingente ungeprüft. Kein Ersatz für Diagnose/Behandlung.",
+          "data": "Allgemeine Richtlinie vom 9. Dezember beschreibt Verarbeitung von Eingaben, Uploads und Antworten, keine Beifügung persönlicher Identifikatoren bei externen KI-Dienstleistern und keine KI-Trainingsnutzung. Löschen von Verlauf/Konto, rechtliche/geschäftliche Speicherung und kurze externe KI-Speicherung beschrieben. Integrationsspezifische Speicherung ungeprüft.",
+          "aliases": "Peer Review Evidenztabelle wissenschaftliche Literaturübersicht Studiendesign Artikelsuche wissenschaftliche Evidenz"
+        },
+        "pt": {
+          "description": "Pesquisa por perguntas naturais mais de 400 milhões de artigos segundo a ficha, incluindo Semantic Scholar, OpenAlex e PubMed. Filtra por ano, desenho, participantes humanos e área; obtém autores, revistas, anos, citações, resumos e DOI e liga fontes em sínteses, revisões e tabelas de evidência.",
+          "conditions": "O fornecedor indica plano gratuito e quotas mensais comuns entre serviços. Pesquisa, resumo, texto integral e validade das conclusões são distintos. Cobertura, preço e quota específicos não verificados. Não substitui diagnóstico ou tratamento.",
+          "data": "A política geral de 9 de dezembro descreve tratamento de entradas, carregamentos e respostas, não anexar identificadores pessoais aos prestadores IA externos e não usar para treino de IA. Descreve eliminação de histórico/conta, retenção legal/comercial e curta retenção IA externa. Retenção específica da integração não verificada.",
+          "aliases": "tabela evidência revisão por pares revisão literatura científica pesquisar por desenho estudo evidência científica"
+        },
+        "zh": {
+          "description": "通过自然语言问题搜索页面宣称的4亿多篇学术论文，包括 Semantic Scholar、OpenAlex、PubMed 等来源。按年份、研究设计、人体研究、领域筛选，获取作者、期刊、年份、引用数、摘要及 DOI，在总结、综述和证据表中附文献链接。",
+          "conditions": "提供商称免费套餐也支持，月度配额跨服务共享。搜索、摘要、全文访问和结论有效性不同。覆盖范围、具体价格和配额未核实。不代替诊断或治疗。",
+          "data": "12月9日一般政策称处理输入、上传、回答，委托外部 AI 时不附个人标识，不用于 AI 训练。说明历史及账户删除、法律或业务保留、外部 AI 短期保留。集成专属保留未核实。",
+          "aliases": "同行评审论文证据表 学术文献综述 按研究设计搜索论文 科学证据调查"
+        },
+        "ko": {
+          "description": "자연어 질문으로 Semantic Scholar, OpenAlex, PubMed 등에서 목록 기준 4억 건 이상의 학술 논문을 검색한다. 연도·연구 설계·인간 대상·분야로 필터링하고 저자·학술지·연도·인용 수·초록·DOI를 확인해 요약·리뷰·근거 표에 문헌 링크를 붙인다.",
+          "conditions": "제공사는 무료 플랜 지원, 서비스 간 월간 한도 공유를 안내한다. 검색, 초록, 전문 열람, 결과 타당성은 별개다. 포괄성, 개별 가격·한도 미확인. 진단·치료를 대체하지 않는다.",
+          "data": "12월 9일 일반 정책은 입력·업로드·응답을 처리하고 외부 AI 위탁 시 개인 식별자를 첨부하지 않으며 AI 학습에 사용하지 않는다고 설명한다. 기록·계정 삭제, 법적·업무상 보존, 외부 AI 단기 보존을 안내한다. 연동별 보존 기간 미확인.",
+          "aliases": "동료 심사 논문 근거 표 학술 문헌 리뷰 연구 설계별 논문 검색 과학적 근거 조사"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69beacb8780c81919104bb111b56346b": {
+      "roster_id": "plugin_asdk_app_69beacb8780c81919104bb111b56346b",
+      "name": "Fitness AI Connector",
+      "provider": "FMP",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69beacb8780c81919104bb111b56346b?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1926_2026-12-23.json",
+          "index": 2,
+          "checked_on": "2026-12-23"
+        },
+        {
+          "path": "inventory/plugin_details/fitness-ai-connector_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_100_2026-12-10.json",
+          "index": 2,
+          "checked_on": "2026-12-10"
+        }
+      ],
+      "provider_sources": [
+        "https://fmp.it.com/en/fitness-ai/privacy/",
+        "https://fmp.it.com/en/fitness-ai/terms/"
+      ],
+      "existing_ui_guide": null,
+      "locales": {
+        "ja": {
+          "description": "Garminウェアラブルの歩数・心拍・睡眠・ストレス・HRV、運動ペース・心拍ゾーン・ラップを分析し、週比較・長期傾向を整理する独立アプリ。Garmin認可Health APIと出典表示を掲載。",
+          "conditions": "医療診断とは別。12/23確認の提供元方針で無料参照は当日・前日、長期参照は契約による。Garmin側の運動記録作成はこの掲載で確認されていない。料金、地域、機器別動作未検証。",
+          "data": "提供元方針では米国オレゴンで暗号化保存、無料枠最長4日、Basic契約中最長10年（一部旧方式5年）と説明し、接続AIへの健康データ提供を案内。提供元の削除とGarmin・接続AI側の記録は別。実際の転送・保持未確認。",
+          "aliases": "Garmin睡眠傾向分析 心拍ゾーン確認 ランニングラップ比較 歩数週比較 HRV"
+        },
+        "en": {
+          "description": "Independent app for analyzing Garmin wearable steps, heart rate, sleep, stress, HRV, workout pace, heart-rate zones and lap splits, with weekly comparisons and long-term trends. Lists Garmin-authorized Health API access and attribution.",
+          "conditions": "Not medical diagnosis. Provider policy checked Dec 23 limits free viewing to today and yesterday; longer access depends on plan. Creating workouts in Garmin was not established for this listing. Costs, regions and device behavior unverified.",
+          "data": "Provider policy describes encrypted storage in Oregon, USA, up to four days on Free and up to ten years during Basic subscription (five years in some older arrangements), and provision of health data to connected AI. Provider deletion is separate from Garmin and connected AI records. Actual transfer and retention unverified.",
+          "aliases": "Garmin sleep trend analysis heart rate zone review running splits comparison weekly steps HRV"
+        },
+        "eo": {
+          "description": "Sendependa aplikaĵo por analizi paŝojn, korfrekvencon, dormon, streson, HRV, ekzercan ritmon, korfrekvencajn zonojn kaj rondirtempojn de Garmin-porteblaj aparatoj, kun semajnaj komparoj kaj longtempaj tendencoj. Listigas Garmin-rajtigitan Health API kaj fontindikon.",
+          "conditions": "Ne medicina diagnozo. La provizanta politiko kontrolita la 23-an de decembro limigas senpagan vidon al hodiaŭ kaj hieraŭ; pli longa aliro dependas de plano. Krei Garmin-ekzercojn ne estas konfirmita por ĉi tiu listigo. Kostoj, regionoj kaj aparata funkciado nekontrolitaj.",
+          "data": "Politiko priskribas ĉifritan stokadon en Oregono, Usono, ĝis kvar tagoj ĉe Free kaj ĝis dek jaroj dum Basic-abono (kvin jaroj ĉe iuj pli malnovaj aranĝoj), kaj donadon de sanaj datumoj al konektita AI. Forigo ĉe provizanto diferencas de registroj ĉe Garmin kaj AI. Reala transdono kaj konservado nekontrolitaj.",
+          "aliases": "Garmin dormotendencoj korfrekvencaj zonoj kompari kurajn rondirojn semajnaj paŝoj HRV"
+        },
+        "fr": {
+          "description": "Application indépendante analysant les pas, fréquence cardiaque, sommeil, stress, VFC, allure, zones cardiaques et temps intermédiaires des appareils Garmin; comparaisons hebdomadaires et tendances longues. Indique accès autorisé à Health API de Garmin et mention de la source.",
+          "conditions": "Pas un diagnostic médical. La politique consultée le 23 décembre limite la consultation gratuite à aujourd'hui et hier; l'accès plus long dépend du forfait. Création d'entraînements dans Garmin non établie pour cette fiche. Prix, régions et fonctionnement par appareil non vérifiés.",
+          "data": "Politique fournisseur: stockage chiffré dans l'Oregon, États-Unis, jusqu'à quatre jours en Free et dix ans durant l'abonnement Basic (cinq ans dans certains anciens dispositifs); transmission de données de santé à l'IA connectée. Suppression fournisseur distincte des données Garmin/IA. Transfert et conservation réels non vérifiés.",
+          "aliases": "Garmin tendances sommeil zones cardiaques comparer temps course pas hebdomadaires VFC"
+        },
+        "es": {
+          "description": "Aplicación independiente que analiza pasos, frecuencia cardíaca, sueño, estrés, VFC, ritmo, zonas cardíacas y parciales de Garmin, con comparaciones semanales y tendencias largas. Indica acceso autorizado a Health API de Garmin y atribución.",
+          "conditions": "No es diagnóstico médico. La política consultada el 23 de diciembre limita acceso gratuito a hoy y ayer; el acceso prolongado depende del plan. No se estableció la creación de entrenamientos en Garmin para esta ficha. Costes, regiones y funcionamiento por dispositivo sin verificar.",
+          "data": "La política indica almacenamiento cifrado en Oregón, EE. UU., hasta cuatro días en Free y diez años durante Basic (cinco años en algunos esquemas anteriores), y entrega de datos de salud a IA conectada. Eliminación del proveedor distinta de registros Garmin/IA. Transferencia y retención reales sin verificar.",
+          "aliases": "Garmin analizar tendencia sueño zonas cardíacas comparar parciales carrera pasos semanales VFC"
+        },
+        "de": {
+          "description": "Unabhängige App zur Analyse von Garmin-Schritten, Herzfrequenz, Schlaf, Stress, HRV, Trainingstempo, Herzfrequenzzonen und Rundenzeiten mit Wochenvergleichen und Langzeittrends. Nennt Garmin-autorisierte Health API und Quellenangabe.",
+          "conditions": "Keine medizinische Diagnose. Am 23. Dezember geprüfte Richtlinie begrenzt kostenlosen Abruf auf heute und gestern; längerer Zugriff tarifabhängig. Erstellen von Garmin-Workouts für diesen Eintrag nicht bestätigt. Kosten, Regionen und Gerätefunktion ungeprüft.",
+          "data": "Anbieterrichtlinie nennt verschlüsselte Speicherung in Oregon, USA, bis vier Tage bei Free und bis zehn Jahre während Basic-Abo (in einigen älteren Varianten fünf Jahre), sowie Weitergabe von Gesundheitsdaten an verbundene KI. Löschung beim Anbieter ist von Garmin-/KI-Daten getrennt. Tatsächliche Übertragung und Speicherung ungeprüft.",
+          "aliases": "Garmin Schlaftrends Pulszonen prüfen Lauf-Rundenzeiten vergleichen Schritte Wochenvergleich HRV"
+        },
+        "pt": {
+          "description": "Aplicação independente que analisa passos, frequência cardíaca, sono, stress, VFC, ritmo, zonas cardíacas e tempos por volta de Garmin, com comparações semanais e tendências longas. Indica acesso autorizado à Health API da Garmin e atribuição.",
+          "conditions": "Não é diagnóstico médico. A política consultada em 23 de dezembro limita acesso gratuito a hoje e ontem; acesso prolongado depende do plano. Criação de treinos no Garmin não estabelecida para esta ficha. Custos, regiões e funcionamento por dispositivo não verificados.",
+          "data": "Política indica armazenamento cifrado no Oregon, EUA, até quatro dias no Free e dez anos durante Basic (cinco anos em certas modalidades antigas), e fornecimento de dados de saúde à IA ligada. Eliminação do fornecedor distinta dos registos Garmin/IA. Transferência e retenção efetivas não verificadas.",
+          "aliases": "Garmin tendências sono zonas cardíacas comparar voltas corrida passos semanais VFC"
+        },
+        "zh": {
+          "description": "独立应用分析 Garmin 可穿戴设备步数、心率、睡眠、压力、HRV、运动配速、心率区间和分圈，整理周对比和长期趋势。页面列出 Garmin 授权 Health API 及来源标注。",
+          "conditions": "不属于医疗诊断。12月23日查阅的提供商政策称免费查阅仅当日及前一日，长期查阅依套餐。此页面未确认可在 Garmin 创建训练记录。价格、地区和设备实际运行未核实。",
+          "data": "提供商政策称数据在美国俄勒冈州加密保存，Free 最长4天，Basic 订阅期间最长10年（部分旧方式5年），并向连接的 AI 提供健康数据。提供商删除与 Garmin 和连接 AI 的记录不同。实际传输、保留未核实。",
+          "aliases": "Garmin睡眠趋势分析 心率区间查看 跑步分圈比较 步数周对比 HRV"
+        },
+        "ko": {
+          "description": "Garmin 웨어러블의 걸음 수·심박·수면·스트레스·HRV, 운동 페이스·심박 구간·랩을 분석해 주간 비교와 장기 추세를 정리하는 독립 앱이다. Garmin 승인 Health API와 출처 표기를 명시한다.",
+          "conditions": "의료 진단과 별개다. 12월 23일 확인한 제공사 정책은 무료 조회 당일·전일, 장기 조회는 계약에 따른다고 설명한다. Garmin에서 운동 기록 생성은 이 목록에서 확인되지 않았다. 비용, 지역, 기기별 동작 미검증.",
+          "data": "제공사 정책은 미국 오리건 암호화 저장, Free 최대 4일, Basic 구독 중 최대 10년(일부 기존 방식 5년), 연결 AI에 건강 데이터 제공을 설명한다. 제공사 삭제와 Garmin 및 연결 AI 측 기록은 별개다. 실제 전송·보존 미확인.",
+          "aliases": "Garmin 수면 추세 분석 심박 구간 확인 러닝 랩 비교 주간 걸음 비교 HRV"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6952514760dc8191ab148f77c5794d46": {
+      "roster_id": "plugin_asdk_app_6952514760dc8191ab148f77c5794d46",
+      "name": "Base44",
+      "provider": "Base44",
+      "version": "4.0.2",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6952514760dc8191ab148f77c5794d46?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1925_2026-12-23.json",
+          "index": 1,
+          "checked_on": "2026-12-23"
+        },
+        {
+          "path": "inventory/plugin_details/base44_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        }
+      ],
+      "provider_sources": [
+        "https://docs.base44.com/Getting-Started/Quick-start-guide",
+        "https://docs.base44.com/Account-and-billing/Billing-and-plans"
+      ],
+      "existing_ui_guide": null,
+      "locales": {
+        "ja": {
+          "description": "自然文からWebアプリ・サイトを作り、ページ、DB、ログイン、ホスティングを用意。予約、ポータル、CRM、社内ツール、店舗の例を掲載。デザイン変更・機能追加、外部ツール連携、プレビュー、独自ドメイン公開、他サービスからの持込みを案内。",
+          "conditions": "試作・プレビュー・外部接続・公開・決済成立は別。一般サービスのAI作成・変更はクレジット消費、プレビューとは別。掲載版固有の枠、料金、支払機能の承認、地域・ドメイン条件未確認。",
+          "data": "入力要件、データモデル、認証・ストレージ、連携サービス情報を扱い得る。公開範囲、保持・共有未確認。",
+          "aliases": "自然文Webアプリ試作 ノーコード予約アプリ 顧客管理アプリ 社内ツール作成 ポータル制作"
+        },
+        "en": {
+          "description": "Creates web apps and sites from natural-language instructions with pages, database, login and hosting. Examples include bookings, portals, CRM, internal tools and stores. Lists design changes, feature additions, external tool integrations, preview, custom-domain publishing and importing from other services.",
+          "conditions": "Prototyping, preview, external connection, publishing and completed payments are separate. General Base44 AI creation/changes use credits, distinct from preview. Listing-specific quotas, pricing, payment authorization, regions and domain conditions unverified.",
+          "data": "May handle requirements, data models, authentication/storage and integration information. Publication visibility, retention and sharing unverified.",
+          "aliases": "natural language web app prototype no code booking app CRM app internal tool creation build portal"
+        },
+        "eo": {
+          "description": "Kreas retaplikaĵojn kaj retejojn laŭ naturaj instrukcioj kun paĝoj, datumbazo, ensaluto kaj gastigado. Ekzemploj: rezervoj, portaloj, CRM, internaj iloj kaj butikoj. Listigas dezajnŝanĝojn, funkciajn aldonojn, eksterajn integriĝojn, antaŭrigardon, publikigon ĉe propra domajno kaj importadon el aliaj servoj.",
+          "conditions": "Prototipo, antaŭrigardo, ekstera konekto, publikigo kaj plenumita pago estas apartaj. Ĝenerala Base44 AI-kreado/ŝanĝado uzas kreditojn, aparte de antaŭrigardo. Listigospecifaj kvotoj, prezoj, paga rajtigo, regionoj kaj domajnaj kondiĉoj nekontrolitaj.",
+          "data": "Povas trakti postulojn, datummodelojn, aŭtentikigon/stokadon kaj integriĝinformojn. Publikiga videbleco, konservado kaj kundivido nekontrolitaj.",
+          "aliases": "prototipi retaplikaĵon per natura lingvo senkoda rezerva aplikaĵo CRM interna ilo krei portalon"
+        },
+        "fr": {
+          "description": "Crée des applications web et sites à partir d'instructions naturelles avec pages, base de données, connexion et hébergement. Exemples: réservations, portails, CRM, outils internes, boutiques. Inclut modifications de design, ajout de fonctions, intégrations, aperçu, publication sur domaine personnalisé et import depuis d'autres services.",
+          "conditions": "Prototype, aperçu, connexion externe, publication et paiement effectué sont distincts. La création/modification IA du service général Base44 consomme des crédits, contrairement à l'aperçu. Quotas et tarifs propres à la fiche, autorisation de paiement, régions et conditions de domaine non vérifiés.",
+          "data": "Peut traiter exigences, modèles de données, authentification/stockage et informations d'intégration. Visibilité, conservation et partage non vérifiés.",
+          "aliases": "prototype application web langage naturel application réservation sans code CRM créer outil interne portail"
+        },
+        "es": {
+          "description": "Crea aplicaciones web y sitios mediante instrucciones naturales con páginas, base de datos, inicio de sesión y alojamiento. Ejemplos: reservas, portales, CRM, herramientas internas y tiendas. Incluye cambios de diseño, funciones, integraciones externas, vista previa, publicación en dominio propio e importación desde otros servicios.",
+          "conditions": "Prototipo, vista previa, conexión externa, publicación y pago completado son distintos. La creación/modificación IA del servicio general Base44 consume créditos, distinta de la vista previa. Cuotas y precios de esta ficha, autorización de pago, regiones y condiciones de dominio sin verificar.",
+          "data": "Puede manejar requisitos, modelos de datos, autenticación/almacenamiento e información de integración. Visibilidad, retención e intercambio sin verificar.",
+          "aliases": "prototipo aplicación web lenguaje natural aplicación reservas sin código CRM crear herramienta interna crear portal"
+        },
+        "de": {
+          "description": "Erstellt Web-Apps und Sites aus natürlichen Anweisungen mit Seiten, Datenbank, Login und Hosting. Beispiele: Buchungen, Portale, CRM, interne Tools und Shops. Nennt Designänderungen, Funktionserweiterungen, externe Integrationen, Vorschau, Veröffentlichung über eigene Domain und Import aus anderen Diensten.",
+          "conditions": "Prototyp, Vorschau, externe Verbindung, Veröffentlichung und abgeschlossene Zahlung sind getrennt. Allgemeine Base44-KI-Erstellung/-Änderungen verbrauchen Credits, anders als Vorschau. Eintragsspezifische Kontingente, Preise, Zahlungsfreigabe, Regionen und Domainbedingungen ungeprüft.",
+          "data": "Kann Anforderungen, Datenmodelle, Authentifizierung/Speicher und Integrationsinformationen verarbeiten. Sichtbarkeit, Speicherung und Weitergabe ungeprüft.",
+          "aliases": "Web-App Prototyp natürliche Sprache No-Code Buchungs-App CRM interne Tools erstellen Portal bauen"
+        },
+        "pt": {
+          "description": "Cria aplicações web e sites através de instruções naturais com páginas, base de dados, login e alojamento. Exemplos: reservas, portais, CRM, ferramentas internas e lojas. Inclui alterações de design, funcionalidades, integrações externas, pré-visualização, publicação em domínio próprio e importação de outros serviços.",
+          "conditions": "Protótipo, pré-visualização, ligação externa, publicação e pagamento concluído são distintos. A criação/alteração IA geral Base44 consome créditos, distinta da pré-visualização. Quotas e preços específicos da ficha, autorização de pagamento, regiões e condições de domínio não verificados.",
+          "data": "Pode tratar requisitos, modelos de dados, autenticação/armazenamento e informações de integração. Visibilidade, retenção e partilha não verificadas.",
+          "aliases": "protótipo aplicação web linguagem natural app reservas sem código CRM criar ferramenta interna portal"
+        },
+        "zh": {
+          "description": "通过自然语言创建 Web 应用和网站，提供页面、数据库、登录、托管。示例包括预约、门户、CRM、内部工具和商店。列出设计修改、功能添加、外部工具连接、预览、自定义域名发布、其他服务导入。",
+          "conditions": "原型、预览、外部连接、发布及支付完成不同。Base44 一般服务 AI 创建和修改消耗积分，与预览不同。上架版本专属配额、价格、支付授权、地区和域名条件未核实。",
+          "data": "可能处理需求、数据模型、认证、存储和集成信息。发布可见性、保留和共享未核实。",
+          "aliases": "自然语言Web应用原型 无代码预约应用 CRM应用 内部工具创建 门户制作"
+        },
+        "ko": {
+          "description": "자연어로 웹 앱·사이트를 만들고 페이지, DB, 로그인, 호스팅을 제공한다. 예약, 포털, CRM, 사내 도구, 매장을 예로 들며 디자인 변경·기능 추가, 외부 도구 연동, 미리보기, 독자 도메인 게시, 다른 서비스 가져오기를 안내한다.",
+          "conditions": "시제품, 미리보기, 외부 연결, 게시, 결제 성립은 별개다. 일반 Base44 AI 생성·변경은 크레딧을 소비하며 미리보기와 구분된다. 목록별 한도, 요금, 결제 권한, 지역·도메인 조건 미확인.",
+          "data": "요구 사항, 데이터 모델, 인증·저장소, 연동 정보를 처리할 수 있다. 공개 범위, 보존·공유 미확인.",
+          "aliases": "자연어 웹 앱 시제품 노코드 예약 앱 CRM 앱 사내 도구 제작 포털 제작"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69272cb413a081919685ec3c88d1744e": {
+      "roster_id": "plugin_asdk_app_69272cb413a081919685ec3c88d1744e",
+      "name": "Booking.com",
+      "provider": "Booking.com B.V.",
+      "version": "5.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69272cb413a081919685ec3c88d1744e?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1925_2026-12-23.json",
+          "index": 2,
+          "checked_on": "2026-12-23"
+        },
+        {
+          "path": "inventory/plugin_details/booking-com_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1657_2026-12-21.json",
+          "index": 2,
+          "checked_on": "2026-12-21"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_35_2026-12-09.json",
+          "index": 0,
+          "checked_on": "2026-12-09"
+        }
+      ],
+      "provider_sources": [
+        "https://news.booking.com/bookingcom-is-making-car-rentals-easier-with-app-in-chatgpt/",
+        "https://www.booking.com/content/terms.html",
+        "https://www.booking.com/content/privacy.html"
+      ],
+      "existing_ui_guide": null,
+      "locales": {
+        "ja": {
+          "description": "ホテル・貸別荘などの宿泊、レンタカー、航空便、観光体験を検索・比較し、候補からBooking.com側の予約ページに移動する。航空会社・価格の比較も掲載。",
+          "conditions": "予約を促す表現があるが、Booking.comへの移動が必要との記載。検索結果と指定日の在庫・最終料金、外部での予約成立・決済は別。地域、通貨、税・手数料、取消・返金、アカウント条件は予約先で要確認。",
+          "data": "日程、目的地、人数などの検索条件を扱い得る。本人情報・支払情報を求める外部予約画面とチャット内検索は別。実際の転送・保持未確認。",
+          "aliases": "宿泊航空便比較 貸別荘検索 レンタカー比較 観光体験検索 旅行予約候補"
+        },
+        "en": {
+          "description": "Searches and compares hotels, vacation rentals, rental cars, flights and local experiences, then links to the Booking.com booking page. Lists airline and price comparison.",
+          "conditions": "Although the listing encourages booking, it specifies navigation to Booking.com. Search results differ from availability on selected dates, final price, external booking and payment. Confirm regions, currency, taxes/fees, cancellation/refunds and account conditions at booking destination.",
+          "data": "May handle dates, destination, party size and other search criteria. External booking pages requesting identity and payment details are distinct from chat search. Actual transfer and retention unverified.",
+          "aliases": "compare accommodation and flights vacation rental search rental car comparison local experience search travel booking options"
+        },
+        "eo": {
+          "description": "Serĉas kaj komparas hotelojn, feriloĝejojn, luajn aŭtojn, flugojn kaj lokajn spertojn, poste ligas al la rezerva paĝo de Booking.com. Listigas komparon de flugkompanioj kaj prezoj.",
+          "conditions": "Kvankam la listigo instigas rezervi, ĝi precizigas transiron al Booking.com. Serĉrezultoj diferencas de havebleco je elektitaj datoj, fina prezo, ekstera rezervo kaj pago. Kontrolu regionojn, valuton, impostojn/kotizojn, nuligon/repagon kaj kontokondiĉojn ĉe la rezerva celo.",
+          "data": "Povas trakti datojn, celon, nombron de vojaĝantoj kaj aliajn serĉkondiĉojn. Eksteraj rezervopaĝoj postulantaj identecajn kaj pagajn datumojn diferencas de babileja serĉo. Reala transdono kaj konservado nekontrolitaj.",
+          "aliases": "kompari loĝadon kaj flugojn serĉi feriloĝejon kompari luaŭtojn serĉi lokajn spertojn vojaĝrezervaj ebloj"
+        },
+        "fr": {
+          "description": "Recherche et compare hôtels, locations de vacances, voitures de location, vols et expériences locales, puis renvoie vers la page de réservation Booking.com. Inclut comparaison des compagnies aériennes et prix.",
+          "conditions": "La fiche encourage à réserver mais précise le passage par Booking.com. Résultats de recherche, disponibilité aux dates choisies, prix final, réservation externe et paiement sont distincts. Vérifier régions, devise, taxes/frais, annulation/remboursement et compte sur le site de réservation.",
+          "data": "Peut traiter dates, destination, nombre de voyageurs et autres critères. Les pages externes demandant identité et paiement diffèrent de la recherche dans le chat. Transfert et conservation réels non vérifiés.",
+          "aliases": "comparer hébergement vols rechercher location vacances comparer voiture location rechercher expériences locales options voyage"
+        },
+        "es": {
+          "description": "Busca y compara hoteles, alojamientos vacacionales, alquiler de coches, vuelos y experiencias locales, y enlaza a la página de reservas de Booking.com. Incluye comparación de aerolíneas y precios.",
+          "conditions": "Aunque la ficha invita a reservar, especifica navegar a Booking.com. Resultados, disponibilidad en fechas elegidas, precio final, reserva externa y pago son distintos. Verificar regiones, moneda, impuestos/tasas, cancelación/reembolso y condiciones de cuenta en el destino de reserva.",
+          "data": "Puede manejar fechas, destino, número de viajeros y otros criterios. Las páginas externas que solicitan identidad y pago son distintas de la búsqueda en el chat. Transferencia y retención reales sin verificar.",
+          "aliases": "comparar alojamiento vuelos buscar alquiler vacacional comparar coches alquiler buscar experiencias locales opciones viaje"
+        },
+        "de": {
+          "description": "Sucht und vergleicht Hotels, Ferienunterkünfte, Mietwagen, Flüge und lokale Erlebnisse und verlinkt zur Booking.com-Buchungsseite. Nennt Vergleich von Fluggesellschaften und Preisen.",
+          "conditions": "Der Eintrag regt Buchungen an, verlangt jedoch den Wechsel zu Booking.com. Suchergebnisse, Verfügbarkeit zum gewählten Datum, Endpreis, externe Buchung und Zahlung sind getrennt. Regionen, Währung, Steuern/Gebühren, Storno/Erstattung und Kontobedingungen beim Buchungsziel prüfen.",
+          "data": "Kann Datum, Reiseziel, Personenzahl und weitere Suchkriterien verarbeiten. Externe Buchungsseiten mit Identitäts- und Zahlungsdaten unterscheiden sich von Chatsuche. Tatsächliche Übertragung und Speicherung ungeprüft.",
+          "aliases": "Unterkünfte Flüge vergleichen Ferienwohnung suchen Mietwagen vergleichen lokale Erlebnisse suchen Reisebuchungsoptionen"
+        },
+        "pt": {
+          "description": "Pesquisa e compara hotéis, alojamentos de férias, aluguer de carros, voos e experiências locais e liga à página de reserva Booking.com. Inclui comparação de companhias aéreas e preços.",
+          "conditions": "A ficha incentiva a reservar, mas especifica navegação para Booking.com. Resultados, disponibilidade nas datas escolhidas, preço final, reserva externa e pagamento são distintos. Confirmar regiões, moeda, impostos/taxas, cancelamento/reembolso e condições de conta no destino da reserva.",
+          "data": "Pode tratar datas, destino, número de viajantes e outros critérios. Páginas externas que pedem identidade e pagamento são distintas da pesquisa no chat. Transferência e retenção efetivas não verificadas.",
+          "aliases": "comparar alojamento voos pesquisar alojamento férias comparar aluguer carros pesquisar experiências locais opções viagem"
+        },
+        "zh": {
+          "description": "搜索并比较酒店、度假租赁住宿、租车、航班及当地体验，随后链接到 Booking.com 预订页面。列出航空公司和价格对比。",
+          "conditions": "页面鼓励预订，但注明需要前往 Booking.com。搜索结果、指定日期库存、最终价格、外部预订及支付不同。地区、货币、税费、取消退款、账户条件需在预订端核实。",
+          "data": "可能处理日期、目的地、人数及其他搜索条件。要求身份及支付信息的外部预订页面不同于对话搜索。实际传输、保留未核实。",
+          "aliases": "住宿航班比较 度假屋搜索 租车比较 当地体验搜索 旅行预订候选"
+        },
+        "ko": {
+          "description": "호텔·휴가용 숙소, 렌터카, 항공편, 현지 체험을 검색·비교하고 후보에서 Booking.com 예약 페이지로 이동한다. 항공사와 가격 비교도 명시한다.",
+          "conditions": "예약을 권하는 표현이 있으나 Booking.com으로 이동해야 한다고 명시한다. 검색 결과, 지정 날짜의 재고, 최종 가격, 외부 예약 성립 및 결제는 별개다. 지역, 통화, 세금·수수료, 취소·환불, 계정 조건은 예약처에서 확인해야 한다.",
+          "data": "일정, 목적지, 인원 등 검색 조건을 처리할 수 있다. 신원·결제 정보를 요구하는 외부 예약 화면과 채팅 검색은 다르다. 실제 전송·보존 미확인.",
+          "aliases": "숙박 항공편 비교 휴가 숙소 검색 렌터카 비교 현지 체험 검색 여행 예약 후보"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "単一固定ID候補118件の全体照合後、混合根拠固定IDは個別審査。名前のみの候補や保留は自動統合しない。"
+}
