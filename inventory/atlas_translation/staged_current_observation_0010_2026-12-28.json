@@ -1,0 +1,569 @@
+{
+  "schema_version": 1,
+  "batch": 10,
+  "created_at_jst": "2026-12-28T01:50:00+09:00",
+  "research_parent": "dd3524a3141079ebca827f696c31a9801ef91efe",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Source staging for current official fixed-ID observations associated with local/name-based historical roster candidates, without automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "Wrike版差と監査・削除なし、Gusto給与準備と承認実行、ClickUp旧プラン別枠、HoneyBook下書きと顧客送信、Mercury支払準備と承認を区別。",
+    "現行ID・提供元・版は確認記録を採用、旧名簿ID未確定。辞書・画面未統合。本文再読・実動作・ネイティブ校正なし。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_69df5cd50c68819189d47543ff2279e1": {
+      "observed_official_id": "plugin_asdk_app_69df5cd50c68819189d47543ff2279e1",
+      "name": "Wrike",
+      "provider": "Wrike, Inc.",
+      "version": "3.0.7",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69df5cd50c68819189d47543ff2279e1",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_unlinked_rows_recheck_2425_2026-12-26.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/plugin_details/wrike_2026-12-07.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-12-07",
+          "version": "3.0.6"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "index": 24,
+          "scope": "existing_evidence_only_no_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://help.wrike.com/hc/en-us/articles/34605829225746-Wrike-Model-Context-Protocol-MCP",
+        "https://help.wrike.com/hc/en-us/articles/209605669-Types-of-Plans-in-Wrike"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-wrike",
+        "name": "Wrike",
+        "position": 143,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "existing local roster prior fixed current ID/provider"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Wrikeのタスク・プロジェクト検索更新、会話や会議記録からタスク・担当・期限・工程表を整理しチーム作業に反映。Meeting Sync、Project Risk、Work Creation技能も掲載。",
+          "conditions": "提案・下書きと実際の共有・更新は別。一般MCPは利用者権限・認可・管理者の読書き設定に従い、削除なし、作成更新の監査ログを説明。契約、席、地域・実動作未確認。",
+          "data": "提供元MCPはWrike顧客データをAI訓練に使わないと説明。外部AI側処理・学習と内蔵AIは別。非公開業務、会議資料、担当期限を扱い得る。組織設定と実際保持・共有未確認。",
+          "aliases": "Wrike会議タスク整理 担当期限設定 プロジェクト工程表 タスク更新"
+        },
+        "en": {
+          "description": "Searches and updates Wrike tasks/projects, organizes tasks, assignees, deadlines and timelines from chats and meeting records for team work. Lists Meeting Sync, Project Risk and Work Creation skills.",
+          "conditions": "Proposals/drafts differ from actual team sharing/updates. General MCP guide describes user permissions, authorization, admin read/write settings, no deletion and logged creation/updates. Plans, seats, regions and actual behavior unverified.",
+          "data": "Provider MCP says Wrike customer data is not used for AI training. External AI processing/training differs from native AI. May handle private work, meeting materials, assignees and deadlines. Organization settings and actual retention/sharing unverified.",
+          "aliases": "Wrike meeting tasks organize assignee deadlines project timeline update tasks"
+        },
+        "eo": {
+          "description": "Serĉas kaj ĝisdatigas Wrike-taskojn/projektojn, ordigas taskojn, respondeculojn, limdatojn kaj templiniojn el konversacioj kaj kunvenregistroj por teamlaboro. Listigas Meeting Sync, Project Risk kaj Work Creation.",
+          "conditions": "Proponoj/malnetoj diferencas de realaj teamkundivido/ĝisdatigoj. Ĝenerala MCP-gvidilo priskribas uzantpermesojn, rajtigon, administrajn leg/skribagordojn, neniun forigon kaj registritajn kreojn/ĝisdatigojn. Planoj, sidlokoj, regionoj kaj reala funkciado nekontrolitaj.",
+          "data": "Provizanto diras ke Wrike-klientdatumoj ne estas uzataj por AI-trejnado. Ekstera AI-prilaborado/trejnado diferencas de propra AI. Povas trakti privatajn labordatumojn, kunvenmaterialojn, respondeculojn kaj limdatojn. Organizaj agordoj kaj realaj konservado/kundivido nekontrolitaj.",
+          "aliases": "Wrike ordigi kunventaskojn limdatoj respondeculoj projekta templinio ĝisdatigi taskojn"
+        },
+        "fr": {
+          "description": "Recherche et met à jour tâches/projets Wrike, organise tâches, responsables, échéances et calendriers depuis chats et comptes rendus pour l'équipe. Compétences Meeting Sync, Project Risk et Work Creation.",
+          "conditions": "Propositions/brouillons distincts du partage/mise à jour effectifs. Guide MCP général: droits utilisateur, autorisation, réglages lecture/écriture administrateur, pas de suppression, créations/mises à jour journalisées. Forfaits, sièges, régions et fonctionnement réel non vérifiés.",
+          "data": "MCP fournisseur indique pas d'entraînement IA sur données client Wrike. Traitement/entraînement IA externe distinct de l'IA intégrée. Peut traiter travaux privés, documents de réunion, responsables et échéances. Réglages organisationnels et conservation/partage non vérifiés.",
+          "aliases": "Wrike organiser tâches réunion responsables échéances calendrier projet modifier tâches"
+        },
+        "es": {
+          "description": "Busca y actualiza tareas/proyectos Wrike, organiza tareas, responsables, plazos y cronogramas desde chats y reuniones. Incluye Meeting Sync, Project Risk y Work Creation.",
+          "conditions": "Propuestas/borradores distintos de compartir/actualizar realmente. Guía MCP general: permisos de usuario, autorización, ajustes lectura/escritura administrador, sin eliminación y creación/actualización registradas. Planes, plazas, regiones y funcionamiento real sin verificar.",
+          "data": "MCP del proveedor afirma que no usa datos de clientes Wrike para entrenamiento IA. IA externa distinta de IA integrada. Puede manejar trabajo privado, materiales de reuniones, responsables y plazos. Ajustes organizativos y retención/intercambio reales sin verificar.",
+          "aliases": "Wrike organizar tareas reunión responsables plazos cronograma proyecto actualizar tareas"
+        },
+        "de": {
+          "description": "Sucht und aktualisiert Wrike-Aufgaben/Projekte, ordnet Aufgaben, Zuständige, Fristen und Zeitpläne aus Chats und Meetingaufzeichnungen für Teamarbeit. Nennt Meeting Sync, Project Risk, Work Creation.",
+          "conditions": "Vorschläge/Entwürfe unterscheiden sich von Teamfreigabe/Änderungen. Allgemeiner MCP-Leitfaden: Nutzerrechte, Autorisierung, Admin-Lese-/Schreibeinstellungen, keine Löschung, Erstellen/Ändern protokolliert. Tarife, Plätze, Regionen und tatsächliche Funktion ungeprüft.",
+          "data": "MCP-Anbieter sagt kein KI-Training mit Wrike-Kundendaten. Externe KI-Verarbeitung/Training getrennt von integrierter KI. Kann private Arbeit, Meetingmaterial, Zuständige und Fristen verarbeiten. Organisationseinstellungen und tatsächliche Speicherung/Weitergabe ungeprüft.",
+          "aliases": "Wrike Meetingaufgaben ordnen Zuständige Fristen Projektzeitplan Aufgaben aktualisieren"
+        },
+        "pt": {
+          "description": "Pesquisa e atualiza tarefas/projetos Wrike, organiza tarefas, responsáveis, prazos e cronogramas de chats e reuniões. Inclui Meeting Sync, Project Risk e Work Creation.",
+          "conditions": "Propostas/rascunhos distinguem-se de partilha/atualizações efetivas. Guia MCP geral: permissões de utilizador, autorização, definições leitura/escrita do administrador, sem eliminação, criação/alteração registadas. Planos, lugares, regiões e funcionamento não verificados.",
+          "data": "MCP fornecedor afirma não usar dados cliente Wrike para treino IA. IA externa difere da IA integrada. Pode tratar trabalho privado, materiais de reuniões, responsáveis e prazos. Definições organizacionais e retenção/partilha efetivas não verificadas.",
+          "aliases": "Wrike organizar tarefas reunião responsáveis prazos cronograma projeto atualizar tarefas"
+        },
+        "zh": {
+          "description": "搜索更新 Wrike 任务项目，从对话及会议记录整理任务、负责人、期限、时间线，用于团队工作。列出 Meeting Sync、Project Risk、Work Creation 技能。",
+          "conditions": "提案草稿不同于实际团队共享更新。一般 MCP 指南说明用户权限授权、管理员读写设置、不支持删除、创建更新记录审计日志。合同、席位、地区及实际行为未核实。",
+          "data": "提供商 MCP 称 Wrike 客户数据不用于 AI 训练。外部 AI 处理训练与内置 AI 不同。可能处理非公开工作、会议材料、负责人及期限。组织设置及实际保留共享未核实。",
+          "aliases": "Wrike会议任务整理 负责人期限设置 项目时间线 更新任务"
+        },
+        "ko": {
+          "description": "Wrike 작업·프로젝트 검색·갱신, 대화·회의 기록에서 작업, 담당, 기한, 타임라인을 정리해 팀 작업에 반영한다. Meeting Sync, Project Risk, Work Creation 기술도 명시한다.",
+          "conditions": "제안·초안과 실제 팀 공유·갱신은 별개다. 일반 MCP 안내는 사용자 권한·인증·관리자 읽기/쓰기 설정, 삭제 없음, 생성·갱신 감사 로그를 설명한다. 계약, 좌석, 지역, 실제 동작 미확인.",
+          "data": "제공사 MCP는 Wrike 고객 데이터를 AI 학습에 사용하지 않는다고 한다. 외부 AI 처리·학습과 내장 AI는 별개다. 비공개 업무, 회의 자료, 담당·기한을 처리할 수 있다. 조직 설정 및 실제 보존·공유 미확인.",
+          "aliases": "Wrike 회의 작업 정리 담당 기한 설정 프로젝트 타임라인 작업 업데이트"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6941e1d349208191b984b93cb344be5b": {
+      "observed_official_id": "plugin_asdk_app_6941e1d349208191b984b93cb344be5b",
+      "name": "Gusto",
+      "provider": "Gusto Inc",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6941e1d349208191b984b93cb344be5b?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_623_2026-12-13.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13"
+        },
+        {
+          "path": "inventory/plugin_details/gusto_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.1"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://support.gusto.com/article/250715155353740/connect-gusto-to-chatgpt-claude-and-slack",
+        "https://gusto.com/product/agents/chatgpt",
+        "https://gusto.com/legal/terms",
+        "https://gusto.com/legal/terms/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-gusto",
+        "name": "Gusto",
+        "position": 144,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "給与準備・過去実績比較、勤怠修正、表計算の勤務時間・チップ・立替経費反映、採用通知を使う入社手続き、構造化した人事給与照会を支援。",
+          "conditions": "提供元ガイドは給与管理者のみ接続、全権管理者の企業を選択し設定共通、変更に確認が必要と説明。給与準備と本人承認後の実行は別。連携追加料なしとの案内だがGusto契約と機能有効AI契約は別。対象プラン・枠・地域・権限未検証。",
+          "data": "給与・税・人事情報が選択AIに渡り得る。委任権限、従業員への通知・必要な同意、AI側保存を確認するよう案内。接続解除と既送信データ保持は別。実際の送信・保持・共有未確認。",
+          "aliases": "給与準備前回比較 勤怠立替精算照会 入社手続き準備 人事給与データ検索"
+        },
+        "en": {
+          "description": "Supports payroll preparation and prior-run comparison, time-sheet corrections, importing hours/tips/reimbursements from spreadsheets, onboarding from offer letters and structured HR/payroll queries.",
+          "conditions": "Provider guide restricts connection to payroll admins; full-admin companies selectable with shared settings, changes need confirmation. Payroll preparation differs from execution after approval. Provider says no extra integration fee; Gusto and AI service plans are separate. Specific plans, quotas, regions and rights unverified.",
+          "data": "Payroll, tax and HR data may reach the selected AI. Guide advises checking delegated permissions, employee notification/necessary consent and AI storage. Disconnecting differs from retention of previously transferred data. Actual transfer, retention and sharing unverified.",
+          "aliases": "prepare payroll compare previous payroll time sheet reimbursement review onboarding preparation HR payroll search"
+        },
+        "eo": {
+          "description": "Subtenas salajropreparon kaj antaŭan komparon, ĉeestkorektojn, importon de laborhoroj/trinkmonoj/repagoj el kalkultabeloj, enirproceduron el laborofertoj kaj strukturitajn HR/salajrajn konsultojn.",
+          "conditions": "Provizanta gvidilo limigas konekton al salajroadministrantoj; elekteblaj kompanioj kun plenaj administrrajtoj kaj komunaj agordoj, ŝanĝoj konfirmendaj. Prepari salajron diferencas de plenumo post aprobo. Nenio aldona integriĝkotizo laŭ provizanto; Gusto kaj AI-planoj apartas. Specifaj planoj, kvotoj, regionoj kaj permesoj nekontrolitaj.",
+          "data": "Salajraj, impostaj kaj HR-datumoj povas atingi elektitan AI. Gvidilo rekomendas kontroli delegitajn rajtojn, dungitan sciigon/bezonatan konsenton kaj AI-stokadon. Malkonekto diferencas de jamtransdonitaj datumoj. Reala transdono, konservado kaj kundivido nekontrolitaj.",
+          "aliases": "prepari salajron kompari antaŭan salajron laborhoroj repagoj prepari enirproceduron HR salajroserĉo"
+        },
+        "fr": {
+          "description": "Aide à préparer la paie et comparer les périodes précédentes, corriger les feuilles de temps, importer heures/pourboires/remboursements, préparer intégration depuis offres d'emploi et consulter les données RH/paie.",
+          "conditions": "Guide fournisseur: connexion aux admins paie uniquement; sociétés où admin complet, réglages communs, confirmation des modifications. Préparation distincte d'exécution après approbation. Aucun surcoût d'intégration annoncé; forfaits Gusto et IA distincts. Forfaits, quotas, régions et droits précis non vérifiés.",
+          "data": "Données paie, fiscales et RH peuvent parvenir à l'IA choisie. Guide conseille de vérifier délégation, information/consentement employés et stockage IA. Déconnexion distincte de conservation des données déjà transférées. Transfert/conservation/partage réels non vérifiés.",
+          "aliases": "préparer paie comparer paie précédente heures remboursements préparation onboarding recherche données RH paie"
+        },
+        "es": {
+          "description": "Ayuda a preparar nómina y comparar anteriores, corregir horas, importar horas/propinas/reembolsos, preparar incorporación desde ofertas y consultar datos estructurados RRHH/nómina.",
+          "conditions": "Guía: solo administradores de nómina pueden conectar; empresas de administrador pleno seleccionables, ajustes comunes y cambios con confirmación. Preparar nómina no es ejecutarla tras aprobación. Sin tarifa adicional de integración según proveedor; Gusto y plan IA separados. Planes, cuotas, regiones y permisos sin verificar.",
+          "data": "Datos de nómina, impuestos y RRHH pueden llegar a IA elegida. Guía aconseja revisar permisos delegados, notificación/consentimiento empleado y almacenamiento IA. Desconectar no equivale a borrar datos ya transferidos. Transferencia, retención e intercambio reales sin verificar.",
+          "aliases": "preparar nómina comparar nómina anterior revisar horas reembolsos preparar incorporación consultar RRHH nómina"
+        },
+        "de": {
+          "description": "Unterstützt Gehaltsabrechnungsvorbereitung und Vergleich früherer Läufe, Arbeitszeitkorrekturen, Import von Stunden/Trinkgeldern/Erstattungen, Onboarding aus Arbeitsangeboten und strukturierte HR-/Gehaltsabfragen.",
+          "conditions": "Anbieterleitfaden: Verbindung nur für Payroll-Admins; Firmen mit vollen Adminrechten wählbar, gemeinsame Einstellungen, Änderungen bestätigen. Vorbereitung getrennt von Ausführung nach Freigabe. Keine Integrationszusatzgebühr laut Anbieter; Gusto- und KI-Tarife separat. Konkrete Pläne, Kontingente, Regionen, Rechte ungeprüft.",
+          "data": "Gehalts-, Steuer- und HR-Daten können ausgewählte KI erreichen. Leitfaden empfiehlt delegierte Rechte, Mitarbeiterinformation/notwendige Einwilligung und KI-Speicherung zu prüfen. Trennung unterscheidet sich von Speicherung bereits übertragener Daten. Tatsächliche Übertragung/Speicherung/Weitergabe ungeprüft.",
+          "aliases": "Gehaltsabrechnung vorbereiten vorherige Abrechnung vergleichen Arbeitszeit Erstattungen prüfen Onboarding vorbereiten HR Gehaltsdaten"
+        },
+        "pt": {
+          "description": "Apoia preparação de salários e comparação anterior, correção de horas, importação de horas/gorjetas/reembolsos, integração de novos funcionários a partir de ofertas e consultas RH/salários.",
+          "conditions": "Guia: apenas administradores de salários podem ligar; empresas com administração total selecionáveis, definições comuns e confirmação de alterações. Preparar salários difere de executar após aprovação. Sem taxa adicional de integração segundo fornecedor; planos Gusto e IA separados. Planos, quotas, regiões e permissões não verificados.",
+          "data": "Dados de salários, impostos e RH podem chegar à IA selecionada. Guia recomenda verificar permissões delegadas, notificação/consentimento de empregados e armazenamento IA. Desligar difere da retenção de dados já transferidos. Transferência/retenção/partilha efetivas não verificadas.",
+          "aliases": "preparar salários comparar salários anteriores horas reembolsos integração funcionários consultar RH salários"
+        },
+        "zh": {
+          "description": "辅助薪资准备与前期工资对比、考勤更正、导入表格工时小费报销、根据录用通知准备入职、查询结构化人事薪资。",
+          "conditions": "提供商指南称仅工资管理员可连接、选择有完整管理员权限的公司且设置共享、变更需确认。薪资准备不同于批准后执行。称集成无额外费用，但 Gusto 合约及启用功能的 AI 套餐另计。具体套餐、配额、地区、权限未核实。",
+          "data": "薪资、税务、人事数据可能传给所选 AI。指南建议确认授权、员工通知必要同意及 AI 端保存。断开连接与已传数据保留不同。实际传输保留共享未核实。",
+          "aliases": "工资准备与上期对比 考勤报销核查 入职手续准备 人事薪资数据查询"
+        },
+        "ko": {
+          "description": "급여 준비 및 이전 내역 비교, 근태 수정, 표의 근무 시간·팁·상환 비용 반영, 채용 통지 기반 입사 절차 준비, 구조화된 인사·급여 조회를 지원한다.",
+          "conditions": "제공사 안내는 급여 관리자만 연결, 전체 관리자 권한 기업 선택·공통 설정, 변경 확인 필요를 설명한다. 급여 준비와 승인 후 실행은 별개다. 연동 추가 비용 없다는 안내이나 Gusto 계약과 AI 플랜은 별도다. 대상 플랜·한도·지역·권한 미검증.",
+          "data": "급여·세금·인사 정보가 선택 AI에 전달될 수 있다. 위임 권한, 직원 고지·필요 동의, AI 저장을 확인하도록 안내한다. 연결 해제와 기존 전송 데이터 보존은 다르다. 실제 전송·보존·공유 미확인.",
+          "aliases": "급여 준비 이전 비교 근태 상환 비용 조회 입사 절차 준비 인사 급여 데이터 검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69431e6d26b88191b4029488aeb42f5b": {
+      "observed_official_id": "plugin_asdk_app_69431e6d26b88191b4029488aeb42f5b",
+      "name": "ClickUp",
+      "provider": "ClickUp",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69431e6d26b88191b4029488aeb42f5b",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_unlinked_rows_recheck_2425_2026-12-26.json",
+          "index": 4,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/plugin_details/clickup_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.0.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://help.clickup.com/hc/en-us/articles/33335772678423-What-is-ClickUp-MCP",
+        "https://developer.clickup.com/docs/mcp-tools",
+        "https://clickup.com/security",
+        "https://clickup.com/terms/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-clickup",
+        "name": "ClickUp",
+        "position": 145,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "existing local roster prior fixed current ID/provider"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ClickUpのタスク検索・管理、文書ページ編集、コメント・スレッド返信、チャット、工数、カスタム項目、ワークスペース検索。変更はチームへリアルタイム同期と掲載。",
+          "conditions": "OAuthと既存権限が前提。閲覧・下書き・投稿・実更新を区別。一般MCPのEverything AIなし旧プラン24時間枠Free100/Unlimited300/Business1000/Business Plus2500/Enterprise5000回、他クライアントと共有。Add-onは分・トークン、新AI込みプラン別。掲載上限・価格・地域・動作未確認。",
+          "data": "業務文書、コメント、チャット、工数を権限内で扱い得る。ClickUp Brainの学習不使用説明は外部ChatGPTへ適用しない。一般MCPは既存外部連携の横断検索不可と説明。実際保持・送信共有未確認。",
+          "aliases": "ClickUpタスク更新 文書ページ編集 工数記録 コメント返信 ワークスペース検索"
+        },
+        "en": {
+          "description": "Lists ClickUp task search/management, document-page editing, comments/thread replies, chat, time tracking, custom fields and workspace search. Says changes sync to the team in real time.",
+          "conditions": "OAuth and existing permissions required. Viewing, drafting, posting and updating are distinct. General MCP legacy plans without Everything AI have 24-hour limits: Free 100, Unlimited 300, Business 1000, Business Plus 2500, Enterprise 5000, shared with other clients. Add-on uses minute/token limits; new AI-inclusive plans different. Listing limits, price, regions and operation unverified.",
+          "data": "May access/update authorized work documents, comments, chat and time data. ClickUp Brain no-training language does not automatically apply to external ChatGPT. General MCP says no cross-search of existing external integrations. Actual retention and transfer/sharing unverified.",
+          "aliases": "ClickUp update tasks edit document pages track time reply to comments workspace search"
+        },
+        "eo": {
+          "description": "Listigas ClickUp-taskoserĉon/administradon, dokumentpaĝredakton, komentojn/fadenrespondojn, babilejon, tempregistradon, proprajn kampojn kaj laborspacserĉon. Diras ke ŝanĝoj sinkroniĝas realtempe al teamo.",
+          "conditions": "OAuth kaj ekzistantaj permesoj bezonataj. Vidi, malneti, afiŝi kaj ĝisdatigi apartas. Ĝeneralaj malnovaj MCP-planoj sen Everything AI havas 24-horajn limojn: Free 100, Unlimited 300, Business 1000, Business Plus 2500, Enterprise 5000, komunaj kun aliaj klientoj. Add-on laŭ minutoj/tokenoj; novaj AI-planoj malsamas. Listigaj limoj, prezo, regionoj kaj funkciado nekontrolitaj.",
+          "data": "Povas aliri/ĝisdatigi rajtigitajn dokumentojn, komentojn, babilejon kaj tempdatumojn. ClickUp Brain-sentrejna aserto ne aŭtomate validas por ekstera ChatGPT. Ĝenerala MCP diras neniu transserĉo de ekzistantaj eksteraj integriĝoj. Reala konservado/transdono/kundivido nekontrolitaj.",
+          "aliases": "ClickUp ĝisdatigi taskojn redakti dokumentpaĝojn registri tempon respondi komentojn serĉi laborspacon"
+        },
+        "fr": {
+          "description": "Inclut recherche/gestion de tâches ClickUp, modification de pages, commentaires/réponses, chat, suivi du temps, champs personnalisés, recherche d'espace. Indique des changements synchronisés en temps réel.",
+          "conditions": "OAuth et droits existants requis. Lecture, brouillon, publication et modification distincts. Anciens forfaits MCP sans Everything AI: limites/24h Free 100, Unlimited 300, Business 1000, Business Plus 2500, Enterprise 5000, partagées entre clients. Add-on par minute/jeton; nouveaux forfaits IA distincts. Limites, prix, régions et fonctionnement de la fiche non vérifiés.",
+          "data": "Peut consulter/modifier documents, commentaires, chat et temps autorisés. Absence d'entraînement ClickUp Brain non transférable à ChatGPT externe. Guide MCP: pas de recherche transversale des intégrations externes existantes. Conservation/transfert/partage réels non vérifiés.",
+          "aliases": "ClickUp modifier tâches pages documents suivi temps répondre commentaires recherche espace"
+        },
+        "es": {
+          "description": "Incluye búsqueda y gestión de tareas ClickUp, edición de páginas, comentarios/respuestas, chat, tiempo, campos personalizados y búsqueda del espacio. Indica sincronización de cambios en tiempo real.",
+          "conditions": "OAuth y permisos existentes necesarios. Lectura, borrador, publicación y actualización distintos. Planes MCP antiguos sin Everything AI: límites/24h Free 100, Unlimited 300, Business 1000, Business Plus 2500, Enterprise 5000, compartidos con otros clientes. Add-on por minuto/token; nuevos planes IA distintos. Límites, precios, regiones y funcionamiento de ficha sin verificar.",
+          "data": "Puede acceder/editar documentos, comentarios, chat y tiempos autorizados. Declaración sin entrenamiento ClickUp Brain no aplica automáticamente a ChatGPT externo. Guía MCP: no búsqueda cruzada en integraciones externas existentes. Retención, transmisión e intercambio reales sin verificar.",
+          "aliases": "ClickUp actualizar tareas editar páginas seguimiento tiempo responder comentarios búsqueda espacio"
+        },
+        "de": {
+          "description": "Nennt ClickUp-Aufgabensuche/-verwaltung, Dokumentseitenbearbeitung, Kommentare/Threadantworten, Chat, Zeiterfassung, benutzerdefinierte Felder und Arbeitsbereichssuche. Änderungen laut Eintrag in Echtzeit synchronisiert.",
+          "conditions": "OAuth und bestehende Rechte nötig. Lesen, Entwurf, Beitrag und Änderung getrennt. Allgemeine alte MCP-Tarife ohne Everything AI: 24h-Limits Free 100, Unlimited 300, Business 1000, Business Plus 2500, Enterprise 5000, mit anderen Clients geteilt. Add-on Minuten/Token; neue KI-Tarife anders. Eintragsgrenzen, Preise, Regionen und Funktion ungeprüft.",
+          "data": "Kann autorisierte Arbeitsdokumente, Chat, Kommentare und Zeitdaten abrufen/ändern. ClickUp-Brain-Trainingsausschluss nicht automatisch auf externes ChatGPT anwendbar. Allgemeiner MCP nennt keine Quersuche vorhandener externer Integrationen. Tatsächliche Speicherung/Übertragung/Weitergabe ungeprüft.",
+          "aliases": "ClickUp Aufgaben aktualisieren Dokumentseiten bearbeiten Zeit erfassen Kommentare beantworten Arbeitsbereichssuche"
+        },
+        "pt": {
+          "description": "Inclui pesquisa/gestão de tarefas ClickUp, edição de páginas, comentários/respostas, chat, tempo, campos personalizados e pesquisa do espaço. Indica sincronização de alterações em tempo real.",
+          "conditions": "OAuth e permissões existentes necessários. Leitura, rascunho, publicação e atualização distintos. Planos MCP antigos sem Everything AI: limites/24h Free 100, Unlimited 300, Business 1000, Business Plus 2500, Enterprise 5000, partilhados com outros clientes. Add-on por minuto/token; novos planos IA distintos. Limites, preços, regiões e funcionamento da ficha não verificados.",
+          "data": "Pode aceder/editar documentos, comentários, chat e tempo autorizados. Declaração sem treino ClickUp Brain não se aplica automaticamente a ChatGPT externo. Guia MCP: sem pesquisa transversal de integrações externas existentes. Retenção, transferência e partilha efetivas não verificadas.",
+          "aliases": "ClickUp atualizar tarefas editar páginas registar tempo responder comentários pesquisar espaço"
+        },
+        "zh": {
+          "description": "列出 ClickUp 任务搜索管理、文档页面编辑、评论线程回复、聊天、工时、定制字段及工作区搜索。页面称变更实时同步给团队。",
+          "conditions": "需 OAuth 及现有权限。查看、草稿、发布、更新不同。一般 MCP 无 Everything AI 旧套餐24小时限额：Free100、Unlimited300、Business1000、Business Plus2500、Enterprise5000次，与其他客户端共享。附加套餐按分钟令牌，新含AI套餐不同。上架限额价格地区及实际行为未核实。",
+          "data": "可能在权限内读取更新工作文档、评论、聊天、工时。ClickUp Brain 不训练说明不自动适用外部 ChatGPT。一般 MCP 称不可跨现有外部集成搜索。实际保留传输共享未核实。",
+          "aliases": "ClickUp更新任务 编辑文档页面 工时记录 回复评论 工作区搜索"
+        },
+        "ko": {
+          "description": "ClickUp 작업 검색·관리, 문서 페이지 편집, 댓글·스레드 답변, 채팅, 시간 기록, 맞춤 필드, 작업 공간 검색을 명시한다. 변경이 팀에 실시간 동기화된다고 설명한다.",
+          "conditions": "OAuth와 기존 권한 필요. 열람·초안·게시·갱신은 별개다. 일반 MCP Everything AI 없는 이전 플랜 24시간 한도 Free100, Unlimited300, Business1000, Business Plus2500, Enterprise5000회, 다른 클라이언트와 공유. Add-on은 분·토큰, 새 AI 포함 플랜은 다르다. 목록 한도·가격·지역·동작 미확인.",
+          "data": "권한 내 업무 문서, 댓글·채팅, 시간 데이터를 조회·갱신할 수 있다. ClickUp Brain 학습 불사용 설명을 외부 ChatGPT에 적용하지 않는다. 일반 MCP는 기존 외부 연동 교차 검색 불가라고 설명한다. 실제 보존·전송·공유 미확인.",
+          "aliases": "ClickUp 작업 업데이트 문서 페이지 편집 시간 기록 댓글 답변 작업 공간 검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a7c329c161c8191a8df623446a34000": {
+      "observed_official_id": "plugin_asdk_app_6a7c329c161c8191a8df623446a34000",
+      "name": "HoneyBook",
+      "provider": "HoneyBook, Inc",
+      "version": "1.2.1",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7c329c161c8191a8df623446a34000?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_642_2026-12-14.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14"
+        },
+        {
+          "path": "inventory/plugin_details/honeybook_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.2.1"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.honeybook.com/product/integrations/chatgpt",
+        "https://help.honeybook.com/en/articles/11072609-honeybook-integrations-connect-with-popular-small-business-tools",
+        "https://www.honeybook.com/pricing",
+        "https://www.honeybook.com/legal/terms-of-service",
+        "https://www.honeybook.com/legal/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-honeybook",
+        "name": "HoneyBook",
+        "position": 146,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "小規模事業の問い合わせ・顧客・案件、提案・契約・請求・入金を照会。見込み客や未払いを整理、保存テンプレートから提案書・契約書・支払依頼を準備し連絡先・案件を更新する。",
+          "conditions": "HoneyBookアカウント・リソース別認可が必要。下書き確認と顧客送付は別、カードは本人が送るまで顧客に届かないと説明。提供元本体の対象は米国・カナダ、契約・取引手数料と連携追加料・枠は別。実際承認・送信未検証。",
+          "data": "許可した顧客、案件、予約・請求等を扱い得る。カードは要求ごとの分離環境、認証情報をモデルに渡さないと説明。認証情報と業務データは別。返却項目・保持・共有未確認。",
+          "aliases": "未払い案件確認 請求依頼下書き 提案契約テンプレート 顧客案件更新"
+        },
+        "en": {
+          "description": "Queries small-business inquiries, clients, projects, proposals, contracts, invoices and payments. Organizes prospects and unpaid balances, prepares proposals/contracts/payment requests from saved templates and updates contacts/projects.",
+          "conditions": "HoneyBook account and resource-level authorization required. Draft review differs from sending; listing says clients receive nothing until user sends it. Provider main service targets US/Canada. Subscription and transaction fees differ from integration extra fees/quotas. Actual approval and sending unverified.",
+          "data": "May process authorized clients, projects, bookings and invoices. Listing describes per-request isolation and credentials not passed to models. Credentials differ from business data. Returned fields, retention and sharing unverified.",
+          "aliases": "check unpaid projects draft payment request proposal contract templates update client projects"
+        },
+        "eo": {
+          "description": "Konsultas etkomercajn demandojn, klientojn, projektojn, proponojn, kontraktojn, fakturojn kaj pagojn. Ordigas eblajn klientojn kaj nepagitajn saldojn, preparas proponojn/kontraktojn/pagpetojn el konservitaj ŝablonoj kaj ĝisdatigas kontaktojn/projektojn.",
+          "conditions": "HoneyBook-konto kaj rimednivela rajtigo bezonataj. Malnetrevizio kaj sendado malsamas; listigo diras ke klientoj ricevas nenion ĝis uzanto sendas. Ĉefa servo celas Usonon/Kanadon. Abono/komercokotizoj diferencas de integriĝkotizoj/kvotoj. Reala aprobo kaj sendado nekontrolitaj.",
+          "data": "Povas trakti rajtigitajn klientojn, projektojn, rezervojn kaj fakturojn. Listigo priskribas petnivelan izolon kaj neniujn akreditaĵojn al modeloj. Akreditaĵoj diferencas de komercdatumoj. Redonataj kampoj, konservado kaj kundivido nekontrolitaj.",
+          "aliases": "kontroli nepagitajn projektojn malneti pagpeton proponaj kontraktaj ŝablonoj ĝisdatigi klientprojektojn"
+        },
+        "fr": {
+          "description": "Consulte demandes de petites entreprises, clients, projets, devis, contrats, factures et paiements. Organise prospects et impayés, prépare propositions/contrats/demandes de paiement depuis modèles et met à jour contacts/projets.",
+          "conditions": "Compte HoneyBook et autorisation par ressource requis. Vérifier le brouillon diffère d'envoyer; la fiche indique aucun envoi client tant que l'utilisateur ne l'envoie pas. Service principal cible États-Unis/Canada; abonnement/frais de transaction distincts des frais/quotas d'intégration. Validation et envoi réels non vérifiés.",
+          "data": "Peut traiter clients, projets, réservations et factures autorisés. Fiche décrit isolation par requête et identifiants non transmis aux modèles. Identifiants distincts des données métier. Champs retournés, conservation et partage non vérifiés.",
+          "aliases": "vérifier projets impayés brouillon demande paiement modèles devis contrat modifier projets clients"
+        },
+        "es": {
+          "description": "Consulta consultas de pequeños negocios, clientes, proyectos, propuestas, contratos, facturas y cobros. Organiza prospectos e impagos, prepara propuestas/contratos/solicitudes de pago desde plantillas y actualiza contactos/proyectos.",
+          "conditions": "Cuenta HoneyBook y autorización por recurso necesarias. Revisar borrador difiere de enviar; ficha afirma que clientes no reciben nada hasta envío del usuario. Servicio principal para EE. UU./Canadá. Suscripción y comisiones distintas de tarifas/cuotas de integración. Aprobación y envío reales sin verificar.",
+          "data": "Puede procesar clientes, proyectos, reservas y facturas autorizados. Ficha describe aislamiento por solicitud y credenciales no enviadas a modelos. Credenciales distintas de datos comerciales. Campos devueltos, retención e intercambio sin verificar.",
+          "aliases": "revisar proyectos impagados borrador solicitud pago plantillas propuestas contratos actualizar proyectos clientes"
+        },
+        "de": {
+          "description": "Fragt Anfragen kleiner Unternehmen, Kunden, Projekte, Angebote, Verträge, Rechnungen und Zahlungen ab. Ordnet Interessenten und offene Beträge, erstellt Entwürfe aus Vorlagen vor und aktualisiert Kontakte/Projekte.",
+          "conditions": "HoneyBook-Konto und ressourcenbezogene Autorisierung nötig. Entwurfsprüfung und Versand getrennt; laut Eintrag erreicht Kunden nichts bis Nutzer sendet. Hauptdienst USA/Kanada. Abonnement/Transaktionsgebühren getrennt von Integrationskosten/-limits. Tatsächliche Freigabe und Versand ungeprüft.",
+          "data": "Kann autorisierte Kunden, Projekte, Buchungen und Rechnungen verarbeiten. Eintrag nennt Isolation je Anfrage und keine Zugangsdaten an Modelle. Zugangsdaten und Geschäftsdaten verschieden. Rückgabefelder, Speicherung und Weitergabe ungeprüft.",
+          "aliases": "unbezahlte Projekte prüfen Zahlungsanforderung entwerfen Angebots Vertragsvorlagen Kundenprojekte aktualisieren"
+        },
+        "pt": {
+          "description": "Consulta pedidos de pequenas empresas, clientes, projetos, propostas, contratos, faturas e pagamentos. Organiza potenciais clientes e valores em atraso, prepara propostas/contratos/pedidos de pagamento de modelos e atualiza contactos/projetos.",
+          "conditions": "Conta HoneyBook e autorização por recurso necessárias. Rever rascunho difere de enviar; ficha indica nada chega aos clientes até envio do utilizador. Serviço principal EUA/Canadá. Subscrição e taxas transação distintas de taxas/quotas integração. Aprovação e envio efetivos não verificados.",
+          "data": "Pode processar clientes, projetos, reservas e faturas autorizados. Ficha descreve isolamento por pedido e credenciais não enviadas a modelos. Credenciais distintas de dados comerciais. Campos devolvidos, retenção e partilha não verificados.",
+          "aliases": "verificar projetos não pagos rascunho pedido pagamento modelos proposta contrato atualizar projetos clientes"
+        },
+        "zh": {
+          "description": "查询小型企业咨询、客户、项目、提案、合同、发票及回款，整理潜在客户及未付款，从保存模板准备提案合同付款请求，更新联系人及项目。",
+          "conditions": "需 HoneyBook 账户和按资源授权。草稿审核与向客户发送不同，页面称用户发送前客户不会收到。主服务面向美国加拿大，订阅交易费与集成额外费配额不同。实际批准发送未核实。",
+          "data": "可能处理授权客户、项目、预订发票。页面称逐请求隔离且认证凭证不传模型。凭证与业务数据不同。返回字段、保留及共享未核实。",
+          "aliases": "核查未付款项目 付款请求草稿 提案合同模板 更新客户项目"
+        },
+        "ko": {
+          "description": "소규모 사업 문의·고객·프로젝트·제안·계약·청구·입금을 조회한다. 잠재 고객과 미수금을 정리하고 저장 템플릿으로 제안서·계약서·지불 요청을 준비하며 연락처·프로젝트를 갱신한다.",
+          "conditions": "HoneyBook 계정과 리소스별 승인 필요. 초안 검토와 고객 발송은 별개며 사용자가 보내기 전 고객에게 도달하지 않는다고 명시한다. 본체 서비스 대상 미국·캐나다. 구독·거래 수수료와 연동 추가 비용·한도 별도. 실제 승인·발송 미검증.",
+          "data": "허용 고객, 프로젝트, 예약, 청구 등을 처리할 수 있다. 요청별 격리 환경 및 인증 정보를 모델에 전달하지 않는다고 설명한다. 인증 정보와 업무 데이터는 별개다. 반환 항목, 보존·공유 미확인.",
+          "aliases": "미입금 프로젝트 확인 지불 요청 초안 제안 계약 템플릿 고객 프로젝트 업데이트"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a17ae803744819187a3079d37479dae": {
+      "observed_official_id": "plugin_asdk_app_6a17ae803744819187a3079d37479dae",
+      "name": "Mercury",
+      "provider": "Mercury",
+      "version": "3.1.1",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a17ae803744819187a3079d37479dae?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_737_2026-12-14.json",
+          "index": 4,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14"
+        },
+        {
+          "path": "inventory/plugin_details/mercury_2026-12-07.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-12-07",
+          "version": "3.1.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://mercury.com/legal/terms",
+        "https://mercury.com/legal/privacy",
+        "https://mercury.com/mcp"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-mercury",
+        "name": "Mercury",
+        "position": 147,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Mercuryの個人・事業資金繰り、支出、取引メモ・分類、Mercury Booksの明細・請求・仕訳を扱う。既存受取人への支払・対象口座間振替の準備を案内。",
+          "conditions": "本人または組織がMercury内で支払・振替を確認承認する必要。アカウント・権限に依存、Mercuryは銀行ではなく提携銀行経由。Mercury Jetsとは別。3.1.0から3.1.1の機能差・個別料金・地域未確認。",
+          "data": "金融台帳、仕訳、取引等を許可範囲内で参照、分類等が変更され得る。一般方針の必要期間と固有連携は別。実際の取得・転送・保持・共有未検証。",
+          "aliases": "Mercury資金繰り確認 支出分類 仕訳請求確認 支払依頼準備"
+        },
+        "en": {
+          "description": "Handles personal/business cash flow, expenses, transaction notes/categories, and Mercury Books statements, invoices and journal entries. Lists preparation of payments to existing recipients and transfers between eligible accounts.",
+          "conditions": "User or organization must review/approve payment and transfer requests in Mercury. Account/permissions dependent; Mercury is not a bank and operates via partner banks. Separate from Mercury Jets. Differences between 3.1.0 and 3.1.1, specific fees and regions unverified.",
+          "data": "May access ledgers, journal entries and transactions within permissions and change categories. General necessary retention does not establish integration-specific retention. Actual retrieval, transfer, retention and sharing unverified.",
+          "aliases": "Mercury cash flow review expense categorization journal invoice review payment request preparation"
+        },
+        "eo": {
+          "description": "Traktas personan/komercan monfluon, elspezojn, transakciajn notojn/kategoriojn kaj Mercury Books-movojn, fakturojn kaj ĵurnalajn erojn. Listigas preparon de pagoj al ekzistantaj ricevantoj kaj transpagoj inter elekteblaj kontoj.",
+          "conditions": "Uzanto aŭ organizo devas revizii/aprobi pagpetojn kaj transpagojn en Mercury. Dependas de konto/permesoj; Mercury ne estas banko, funkcias per partnerbankoj. Aparta de Mercury Jets. Diferencoj inter 3.1.0 kaj 3.1.1, specifaj kotizoj kaj regionoj nekontrolitaj.",
+          "data": "Povas aliri librojn, ĵurnalajn erojn kaj transakciojn laŭ permesoj kaj ŝanĝi kategoriojn. Ĝenerala bezona konservado ne establas integriĝspecifan konservadon. Reala akiro, transdono, konservado kaj kundivido nekontrolitaj.",
+          "aliases": "Mercury monflua revizio kategorii elspezojn revizii ĵurnalajn erojn fakturojn prepari pagpeton"
+        },
+        "fr": {
+          "description": "Traite trésorerie personnelle/professionnelle, dépenses, notes/catégories de transactions, relevés, factures et écritures Mercury Books. Prépare des demandes de paiement à des bénéficiaires existants et virements entre comptes admissibles.",
+          "conditions": "L'utilisateur ou l'organisation doit vérifier/approuver les demandes dans Mercury. Dépend du compte/droits; Mercury n'est pas une banque, utilise des banques partenaires. Distinct de Mercury Jets. Différences 3.1.0/3.1.1, frais précis et régions non vérifiés.",
+          "data": "Peut consulter registres, écritures et transactions selon autorisation et modifier catégories. Conservation nécessaire générale distincte de l'intégration. Collecte, transfert, conservation et partage réels non vérifiés.",
+          "aliases": "Mercury vérifier trésorerie catégoriser dépenses vérifier écritures factures préparer demande paiement"
+        },
+        "es": {
+          "description": "Maneja flujo de caja personal/empresarial, gastos, notas/categorías de transacciones, extractos, facturas y asientos de Mercury Books. Prepara solicitudes de pago a destinatarios existentes y transferencias entre cuentas elegibles.",
+          "conditions": "Usuario u organización deben revisar/aprobar solicitudes en Mercury. Depende de cuenta/permisos; Mercury no es banco, opera mediante bancos asociados. Distinto de Mercury Jets. Diferencias 3.1.0/3.1.1, cargos específicos y regiones sin verificar.",
+          "data": "Puede consultar libros, asientos y transacciones dentro de permisos y modificar categorías. Retención necesaria general no establece retención de integración. Obtención, transferencia, retención e intercambio reales sin verificar.",
+          "aliases": "Mercury revisar flujo caja clasificar gastos revisar asientos facturas preparar solicitud pago"
+        },
+        "de": {
+          "description": "Verarbeitet private/geschäftliche Liquidität, Ausgaben, Transaktionsnotizen/-kategorien sowie Mercury Books-Auszüge, Rechnungen und Buchungen. Nennt Vorbereitung von Zahlungen an bestehende Empfänger und Überweisungen zwischen berechtigten Konten.",
+          "conditions": "Nutzer oder Organisation müssen Zahlungs-/Transferanfragen in Mercury prüfen und freigeben. Konto-/rechteabhängig; Mercury ist keine Bank, arbeitet über Partnerbanken. Separat von Mercury Jets. Änderungen 3.1.0/3.1.1, konkrete Gebühren und Regionen ungeprüft.",
+          "data": "Kann Kontobücher, Buchungssätze und Transaktionen im erlaubten Umfang abrufen und Kategorien ändern. Allgemeine nötige Speicherung bestimmt nicht Integrationsspeicherung. Tatsächlicher Abruf, Übertragung, Speicherung und Weitergabe ungeprüft.",
+          "aliases": "Mercury Liquidität prüfen Ausgaben kategorisieren Buchungen Rechnungen prüfen Zahlungsanfrage vorbereiten"
+        },
+        "pt": {
+          "description": "Trata tesouraria pessoal/empresarial, despesas, notas/categorias de transações, extratos, faturas e lançamentos Mercury Books. Prepara pedidos de pagamento a destinatários existentes e transferências entre contas elegíveis.",
+          "conditions": "Utilizador ou organização devem rever/aprovar pedidos na Mercury. Depende de conta/permissões; Mercury não é banco, atua por bancos parceiros. Distinto de Mercury Jets. Diferenças 3.1.0/3.1.1, taxas específicas e regiões não verificadas.",
+          "data": "Pode consultar livros, lançamentos e transações dentro das permissões e alterar categorias. Retenção necessária geral distinta da integração. Recolha, transferência, retenção e partilha efetivas não verificadas.",
+          "aliases": "Mercury rever tesouraria categorizar despesas rever lançamentos faturas preparar pedido pagamento"
+        },
+        "zh": {
+          "description": "处理 Mercury 个人企业现金流、支出、交易备注分类，以及 Mercury Books 明细、发票和分录。列出准备向现有收款人支付及合格账户间转账。",
+          "conditions": "本人或组织须在 Mercury 内审核批准付款转账请求。取决于账户权限；Mercury 非银行，通过合作银行服务。不同于 Mercury Jets。3.1.0与3.1.1的功能差异、具体费用、地区未核实。",
+          "data": "可能在获准范围读取财务台账、分录、交易并修改分类。一般必要保留不代表集成专属保留。实际获取传输保留共享未核实。",
+          "aliases": "Mercury现金流核查 支出分类 核查分录发票 准备付款请求"
+        },
+        "ko": {
+          "description": "Mercury의 개인·사업 현금 흐름, 지출, 거래 메모·분류, Mercury Books 명세·청구·분개를 다룬다. 기존 수취인 지불 및 대상 계좌 간 이체 준비를 안내한다.",
+          "conditions": "본인 또는 조직이 Mercury에서 지불·이체 요청을 검토·승인해야 한다. 계정·권한에 따르며 Mercury는 은행이 아니라 제휴 은행을 통한다. Mercury Jets와 별개다. 3.1.0/3.1.1 기능 차이, 개별 수수료, 지역 미확인.",
+          "data": "허용 범위에서 금융 원장·분개·거래를 조회하고 분류 등을 변경할 수 있다. 일반 정책의 필요 보존 기간과 연동 고유 보존은 다르다. 실제 수집·전송·보존·공유 미검증.",
+          "aliases": "Mercury 현금 흐름 확인 지출 분류 분개 청구 확인 지불 요청 준비"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "名簿148行以降の単一現行固定ID・ローカル名簿候補。"
+}
