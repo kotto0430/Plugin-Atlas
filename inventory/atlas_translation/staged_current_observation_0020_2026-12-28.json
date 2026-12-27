@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "batch": 20,
+  "created_at_jst": "2026-12-28T03:30:00+09:00",
+  "research_parent": "f15ba888302fa77b0e3662e677f70c34376f7357",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Source staging for current official fixed-ID observations associated with local/name-based historical roster candidates, without automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "現行の掲載ID別独立翻訳。旧画像IDとの同一性は未確定。既存本文確認を根拠とし、今回の本文再確認ではない。",
+    "CommSyncの一般AIと別エージェント・解除後残存、Avoma非公開会議の権限と保存チャット、ChatRook公開検索と私的会議、SealGate Beeperのローカル資格情報と本文転送・表記差、Lovekept米国推計と公開範囲を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6ab41ca8ad9c8191aff1e36e5b9c73d4": {
+      "observed_official_id": "plugin_asdk_app_6ab41ca8ad9c8191aff1e36e5b9c73d4",
+      "name": "CommSync",
+      "provider": "Haven Media Solutions",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab41ca8ad9c8191aff1e36e5b9c73d4",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2218_2026-12-25.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/commsync_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Haven Media Solutions"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://commsync.ai/terms",
+        "https://commsync.ai/privacy",
+        "https://commsync.ai/with/chatgpt"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-commsync",
+        "name": "CommSync",
+        "position": 211,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "業務SMS・メール共有受信箱。Twilio/JustCall/Quo/RingCentral/Telnyx等回線とGmail/Outlook/IMAPの連絡先統合、検索閲覧・優先整理・返信・連絡先管理。",
+          "conditions": "選択回線・ワークスペース権限内。一般規約18歳以上業務用、同意・拒否尊重、規定内自動返信別設定、AI出力確認。旧提供元資料7日試用はカード要・終了後課金、送信前確認説明。具体料金・実確認段階不明。",
+          "data": "OAuth/API認可回線の読取送信、所有者管理者・チーム共有・設定外部ツール別。一般AI機能はOpenRouter経由、学習・モデル保持なしとの説明。個人/ワークスペースAI切替とエージェント別。解除後取込済メール残存、別削除。",
+          "aliases": "共有受信箱,業務SMS,メール返信,連絡先統合"
+        },
+        "en": {
+          "description": "Shared business SMS/email inbox, phone routes such as Twilio/JustCall/Quo/RingCentral/Telnyx and Gmail/Outlook/IMAP contacts, search/read/prioritize/reply/manage contacts.",
+          "conditions": "Selected routes and workspace role. General terms 18+ business, consent and opt-out, rule-bound auto-reply separate configuration, review AI output. Earlier provider material: 7-day trial requires card and bills afterward, pre-send confirmation described. Exact price and actual confirmation flow unknown.",
+          "data": "OAuth/API authorized route read/send, owner/admin and team sharing, configured external tools separate. General AI via OpenRouter, describes no training/model retention. Personal/workspace AI switch distinct from agents. Imported mail remains after disconnect; separate deletion.",
+          "aliases": "shared inbox,business SMS,email replies,contact integration"
+        },
+        "eo": {
+          "description": "Komuna enirkesto por komercaj SMS/retpoŝto, telefonvojoj Twilio/JustCall/Quo/RingCentral/Telnyx kaj Gmail/Outlook/IMAP-kontaktoj, serĉo/lego/prioritato/respondo/kontaktadministrado.",
+          "conditions": "Elektitaj vojoj kaj laborspacaj rajtoj. Ĝeneralaj kondiĉoj 18+, komerca uzo, konsento kaj eliro, regullimigita aŭtorespondo aparte agordata, reviziu AI-eligon. Pli frua gvido: 7-taga provo kun karto kaj posta fakturado, antaŭsenda konfirmo priskribita. Prezo kaj fakta konfirmfluo nekonataj.",
+          "data": "OAuth/API-rajtigita lego/sendo, posedanto/administranto kaj teamkundivido, agorditaj eksteraj iloj aparte. Ĝenerala AI per OpenRouter, deklaras neniun trejnadon/modelan konservadon. Persona/laborspaca AI-ŝaltilo aparta de agentoj. Importita retpoŝto restas post malkonekto, aparta forigo.",
+          "aliases": "komuna enirkesto,komerca SMS,retpoŝtaj respondoj,kontaktintegriĝo"
+        },
+        "fr": {
+          "description": "Boîte partagée SMS/email pro, lignes Twilio/JustCall/Quo/RingCentral/Telnyx et contacts Gmail/Outlook/IMAP, recherche/lecture/priorisation/réponses/gestion contacts.",
+          "conditions": "Lignes choisies et droits espace. Conditions générales 18+, professionnel, consentement/désinscription, réponse auto selon règles à configurer séparément, vérifier sortie IA. Ancienne doc: essai 7 jours carte requise, facturation après, confirmation avant envoi décrite. Prix et confirmation réelle inconnus.",
+          "data": "OAuth/API lecture/envoi autorisés, droits propriétaire/admin et partage équipe, outils externes configurés distincts. IA générale via OpenRouter, annonce pas d'entraînement/rétention modèle. IA personnelle/espace distincte agents. Emails importés restent après déconnexion, suppression séparée.",
+          "aliases": "boîte partagée,SMS pro,réponses email,intégration contacts"
+        },
+        "es": {
+          "description": "Bandeja compartida SMS/email empresarial, líneas Twilio/JustCall/Quo/RingCentral/Telnyx y contactos Gmail/Outlook/IMAP, buscar/leer/priorizar/responder/gestionar contactos.",
+          "conditions": "Líneas seleccionadas y rol espacio. Términos generales 18+, negocios, consentimiento/baja, autorespuesta según reglas aparte, revisar salida IA. Doc previa: prueba 7 días tarjeta requerida y cobro posterior, confirmación previa descrita. Precio y flujo real desconocidos.",
+          "data": "OAuth/API lectura/envío autorizados, propietario/admin y equipo, herramientas externas configuradas aparte. IA general vía OpenRouter, declara sin entrenamiento/retención modelo. IA personal/espacio distinta de agentes. Correo importado permanece tras desconectar, borrado separado.",
+          "aliases": "bandeja compartida,SMS empresarial,respuestas correo,integración contactos"
+        },
+        "de": {
+          "description": "Gemeinsames Geschäfts-SMS-/Mail-Postfach, Leitungen Twilio/JustCall/Quo/RingCentral/Telnyx und Gmail/Outlook/IMAP-Kontakte; Suche/Lesen/Priorisieren/Antworten/Kontakte verwalten.",
+          "conditions": "Gewählte Leitungen und Workspace-Rolle. Allgemeine Bedingungen 18+, geschäftlich, Einwilligung/Abmeldung, regelgebundene Autoantwort separat, KI-Ausgabe prüfen. Frühere Doku: 7-Tage-Test mit Karte, danach Abrechnung, Versandbestätigung beschrieben. Preis und tatsächlicher Ablauf unbekannt.",
+          "data": "OAuth/API autorisiertes Lesen/Senden, Eigentümer/Admin und Teamfreigabe, konfigurierte externe Tools separat. Allgemeine KI über OpenRouter, laut Angaben kein Training/Modellspeicher. Persönliche/Workspace-KI getrennt von Agenten. Importierte Mail bleibt nach Trennen, separate Löschung.",
+          "aliases": "gemeinsames Postfach,Geschäfts-SMS,E-Mail-Antworten,Kontaktintegration"
+        },
+        "pt": {
+          "description": "Caixa compartilhada SMS/email empresarial, linhas Twilio/JustCall/Quo/RingCentral/Telnyx e contatos Gmail/Outlook/IMAP; busca/leitura/priorizar/responder/gerenciar contatos.",
+          "conditions": "Linhas escolhidas e função espaço. Termos gerais 18+, empresarial, consentimento/saída, autorresposta conforme regras separada, revisar saída IA. Doc anterior: teste 7 dias exige cartão e cobrança posterior, confirmação pré-envio descrita. Preço e fluxo real desconhecidos.",
+          "data": "OAuth/API leitura/envio autorizados, proprietário/admin e equipe, ferramentas externas configuradas separadas. IA geral via OpenRouter, declara sem treinamento/retenção modelo. IA pessoal/espaço distinta de agentes. Email importado permanece após desconexão, exclusão separada.",
+          "aliases": "caixa compartilhada,SMS empresarial,respostas email,integração contatos"
+        },
+        "zh": {
+          "description": "业务SMS邮件共享收件箱，集成Twilio/JustCall/Quo/RingCentral/Telnyx等线路与Gmail/Outlook/IMAP联系人，搜索阅读优先整理回复及联系人管理。",
+          "conditions": "选定线路和工作区权限。通用条款18岁业务用途、同意退订、规则内自动回复另设、复核AI输出。旧提供商资料7日试用需卡结束收费，描述发送前确认。具体价及实际确认流程未知。",
+          "data": "OAuth/API授权读取发送，所有者管理员与团队共享，配置外部工具另计。通用AI经OpenRouter，称不训练不模型保留。个人工作区AI切换与代理不同。断开后导入邮件仍在，另行删除。",
+          "aliases": "共享收件箱,业务短信,邮件回复,联系人集成"
+        },
+        "ko": {
+          "description": "업무 SMS·이메일 공유 메일함, Twilio/JustCall/Quo/RingCentral/Telnyx 등 회선과 Gmail/Outlook/IMAP 연락처 통합, 검색·열람·우선 정리·답장·연락처 관리.",
+          "conditions": "선택 회선·워크스페이스 역할 범위. 일반 약관 18세 이상 업무용, 동의·수신 거부 존중, 규칙 내 자동 답장 별도 설정, AI 출력 검토. 이전 자료 7일 체험 카드 필요·종료 후 과금, 전송 전 확인 설명. 가격·실제 확인 흐름 미확인.",
+          "data": "OAuth/API 승인 회선 읽기·전송, 소유자·관리자 및 팀 공유, 설정 외부 도구 별도. 일반 AI OpenRouter 경유, 학습·모델 보관 없음이라고 설명. 개인/워크스페이스 AI 전환과 에이전트 별개. 해제 후 가져온 메일 남음, 별도 삭제.",
+          "aliases": "공유 메일함,업무 SMS,이메일 답장,연락처 통합"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ac3596981c48191a219a3f24a838a91": {
+      "observed_official_id": "plugin_asdk_app_6ac3596981c48191a219a3f24a838a91",
+      "name": "Avoma",
+      "provider": "Avoma Inc.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac3596981c48191a219a3f24a838a91",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1803_2026-12-22.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/avoma_2026-12-07.json",
+          "scope": "prior_provider_only_detail_not_fixed_id_proof",
+          "checked_on": "2026-12-07",
+          "version": null,
+          "provider": "Avoma"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2491_2026-12-26.json",
+          "index": 22,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://help.avoma.com/members-configure-avoma-mcp-connector-in-chatgpt",
+        "https://help.avoma.com/admins-add-avoma-mcp-connector-in-chatgpt"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-avoma",
+        "name": "Avoma",
+        "position": 213,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "会議文字起こし・ノート・要約・評価表・利用状況・CRM案件段階を読む。会議結果・用途・公開範囲（公開/非公開/組織/チーム）を変更。",
+          "conditions": "本人・OAuth権限内。提供元はOrganization/EnterpriseまたはAPI Access追加、管理者設定を案内。権限により非公開会議取得可否が違う。現行掲載で常に管理者設定必要か、料金・上限不明。",
+          "data": "応答に含まれる会議詳細は保存チャットに残り得る。関連チャット・メモリ共有可能性。会議情報・録音保持/共有、実際の権限変更未検証。",
+          "aliases": "会議文字起こし検索,議事録要約,会議評価,CRM文脈,会議公開範囲"
+        },
+        "en": {
+          "description": "Read meeting transcripts, notes, summaries, scorecards, usage and CRM deal-stage context; update outcomes, purpose and meeting visibility (public/private/org/team).",
+          "conditions": "User and OAuth scopes. Provider guidance mentions Organization/Enterprise or API Access add-on and admin setup. Private meeting access depends on scope. Whether admin setup always required for this listing, prices and limits unknown.",
+          "data": "Meeting details in responses may persist in saved chats. Related chat/memory may be shared. Recording/meeting data retention/disclosure and actual permission changes untested.",
+          "aliases": "meeting transcript search,meeting notes,meeting assessment,CRM context,meeting visibility"
+        },
+        "eo": {
+          "description": "Legu kunvenajn transskribaĵojn, notojn, resumojn, taksfoliojn, uzadon kaj CRM-interkonsentan etapon; ĝisdatigu rezultojn, celon kaj videblecon (publika/privata/organizo/teamo).",
+          "conditions": "Uzantaj kaj OAuth-rajtoj. Provizanta gvido mencias Organization/Enterprise aŭ API Access-aldonon kaj administran agordon. Privata kunvenaliro dependas de amplekso. Ĉu adminagordo ĉiam necesas por listo, prezoj kaj limoj nekonataj.",
+          "data": "Kunvendetaloj en respondoj povas resti en konservitaj babiloj. Rilata babilejo/memoro eble dividita. Konservado/malkaŝo de registradoj/kunvendatumoj kaj faktaj rajtŝanĝoj neprovitaj.",
+          "aliases": "kunventransskriba serĉo,kunvennotoj,kunventakso,CRM-kunteksto,kunvenvidebleco"
+        },
+        "fr": {
+          "description": "Lire transcriptions, notes, résumés, évaluations, usage et étape CRM; modifier résultats, objectif et visibilité réunion (public/privé/organisation/équipe).",
+          "conditions": "Droits utilisateur/OAuth. Documentation fournisseur Organization/Enterprise ou option API Access et configuration admin. Accès réunion privée selon portée. Nécessité systématique admin pour fiche, prix et limites inconnus.",
+          "data": "Détails de réunion dans réponses peuvent rester dans chats sauvegardés. Chat/mémoire pertinents partageables. Rétention/divulgation enregistrements/données et changements réels de droits non testés.",
+          "aliases": "recherche transcription réunion,notes réunion,évaluation,contexte CRM,visibilité réunion"
+        },
+        "es": {
+          "description": "Leer transcripciones, notas, resúmenes, evaluaciones, uso y fase CRM; actualizar resultados, objetivo y visibilidad reunión (público/privado/organización/equipo).",
+          "conditions": "Permisos usuario/OAuth. Guía proveedor Organization/Enterprise o extra API Access y configuración admin. Acceso reunión privada depende alcance. Requisito admin siempre para ficha, precios/límites desconocidos.",
+          "data": "Detalle reunión en respuestas puede quedar en chats guardados. Chat/memoria pertinentes pueden compartirse. Retención/divulgación de grabaciones/datos y cambios reales de permisos sin probar.",
+          "aliases": "buscar transcripciones,notas reunión,evaluación reunión,contexto CRM,visibilidad"
+        },
+        "de": {
+          "description": "Meetingtranskripte, Notizen, Zusammenfassungen, Bewertungen, Nutzung und CRM-Dealphase lesen; Ergebnis, Zweck und Sichtbarkeit ändern (öffentlich/privat/Organisation/Team).",
+          "conditions": "Nutzer-/OAuth-Rechte. Anbieteranleitung Organization/Enterprise oder API Access-Addon und Admin-Setup. Private Meetings abhängig vom Scope. Ob Admin-Setup für Eintrag immer nötig, Preise/Limits unbekannt.",
+          "data": "Meetingdetails in Antworten können in gespeicherten Chats bleiben. Relevanter Chat/Speicher teilbar. Aufbewahrung/Weitergabe von Aufzeichnungen/Meetingdaten und echte Rechteänderungen ungeprüft.",
+          "aliases": "Meetingtranskript-Suche,Meetingnotizen,Meetingbewertung,CRM-Kontext,Meetingsichtbarkeit"
+        },
+        "pt": {
+          "description": "Ler transcrições, notas, resumos, avaliações, uso e etapa CRM; atualizar resultados, finalidade e visibilidade da reunião (pública/privada/organização/equipe).",
+          "conditions": "Direitos usuário/OAuth. Guia provedor Organization/Enterprise ou adicional API Access e configuração admin. Acesso reuniões privadas depende escopo. Necessidade admin sempre nesta ficha, preços/limites desconhecidos.",
+          "data": "Detalhes de reunião nas respostas podem permanecer em chats salvos. Chats/memória relevantes podem ser compartilhados. Retenção/divulgação de gravações/dados e alterações reais de permissões não testadas.",
+          "aliases": "buscar transcrições,notas reunião,avaliação reunião,contexto CRM,visibilidade"
+        },
+        "zh": {
+          "description": "读取会议转录笔记摘要评分表使用情况和CRM交易阶段，更新会议结果用途及可见性（公开私密组织团队）。",
+          "conditions": "用户及OAuth权限内。提供商指南Organization/Enterprise或API Access附加及管理员设置。私密会议取决于授权范围。现目录是否总需管理员、价格限额未知。",
+          "data": "回复中的会议详情可能留在已保存聊天。可能共享相关聊天记忆。会议录音信息保留共享及实际权限修改未测试。",
+          "aliases": "会议转录搜索,会议纪要,会议评估,CRM上下文,会议可见性"
+        },
+        "ko": {
+          "description": "회의 전사·노트·요약·평가표·사용 상황·CRM 거래 단계 조회. 회의 결과·목적·공개 범위(공개/비공개/조직/팀) 변경.",
+          "conditions": "본인·OAuth 권한 내. 제공사 Organization/Enterprise 또는 API Access 추가·관리자 설정 안내. 비공개 회의 조회는 범위에 따름. 현행 목록에서 항상 관리자 설정 필요 여부, 가격·한도 미확인.",
+          "data": "응답 회의 상세가 저장 채팅에 남을 수 있음. 관련 채팅·메모리 공유 가능. 녹음·회의 데이터 보관/공유 및 실제 권한 변경 미검증.",
+          "aliases": "회의 전사 검색,회의록 요약,회의 평가,CRM 맥락,회의 공개 범위"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6aa057b83aec8191b57d3113abb5ffa5": {
+      "observed_official_id": "plugin_asdk_app_6aa057b83aec8191b57d3113abb5ffa5",
+      "name": "ChatRook",
+      "provider": "Guy Sleiman",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa057b83aec8191b57d3113abb5ffa5",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2218_2026-12-25.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/chatrook_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Guy Sleiman"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2489_2026-12-26.json",
+          "index": 0,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.chatrook.com/terms",
+        "https://www.chatrook.com/privacy",
+        "https://www.chatrook.com/ai-reference"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-chatrook",
+        "name": "ChatRook",
+        "position": 216,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "公開ビデオルーム名・ID検索、直近人数・公開情報・参加リンク確認。",
+          "conditions": "公開検索ログイン不要、参加は別サイトの認証/アクセス条件。人数は会話稼働保証なし、部屋名利用者生成。非公開部屋・メッセージ・録音・会議作成・電話・決済対象外。一般サービスは18歳以上・会員必要、価格不明。",
+          "data": "一般方針は会話・録音/文字起こし等別機能・外部AI処理を説明。公開探索接続は私的内容を読まないとの説明。公開検索固有の取得・保持未確認。",
+          "aliases": "公開ビデオルーム検索,参加リンク,公開ルーム探索"
+        },
+        "en": {
+          "description": "Search public video rooms by name/ID, check recent participant counts, public details and join links.",
+          "conditions": "Public discovery no login; joining subject to separate site login/access. Counts not guarantee of active conversation; room names user-generated. No private rooms, messages, recordings, meeting creation, calls or payments. General service says 18+ and membership, price unknown.",
+          "data": "General policy covers separate conversation/recording/transcription features and external AI processing. Public discovery connector says it does not read private content. Search-specific collection and retention unverified.",
+          "aliases": "public video room search,join links,public room discovery"
+        },
+        "eo": {
+          "description": "Serĉu publikajn videĉambrojn laŭ nomo/ID, kontrolu lastatempan nombron, publikajn detalojn kaj aliĝligilojn.",
+          "conditions": "Publika serĉo sen ensaluto; aliĝo laŭ apartaj retejaj aŭtentigo/aliro. Nombro ne garantias aktivan konversacion; ĉambronomoj uzantkreitaj. Neniuj privataj ĉambroj, mesaĝoj, registradoj, kunvenkreado, vokoj aŭ pagoj. Ĝenerala servo 18+ kaj membreco, prezo nekonata.",
+          "data": "Ĝenerala politiko kovras apartajn konversaciajn/registrajn/transskribajn funkciojn kaj eksteran AI-traktadon. Publika serĉkonektilo deklaras ne legi privatan enhavon. Serĉa kolektado/konservado nekonfirmitaj.",
+          "aliases": "publika videĉambra serĉo,aliĝligiloj,publika ĉambro"
+        },
+        "fr": {
+          "description": "Rechercher salons vidéo publics par nom/ID, consulter effectifs récents, détails publics et liens d'accès.",
+          "conditions": "Recherche publique sans connexion; participation selon connexion/droits site distinct. Effectif ne garantit pas activité; noms créés par utilisateurs. Hors salons privés, messages, enregistrements, création réunions, appels et paiement. Service général 18+ et compte, prix inconnu.",
+          "data": "Politique générale couvre fonctions séparées conversations/enregistrements/transcription et traitement IA externe. Connecteur public dit ne pas lire contenu privé. Collecte/rétention propres à recherche non vérifiées.",
+          "aliases": "chercher salon vidéo public,lien accès,découvrir salons publics"
+        },
+        "es": {
+          "description": "Buscar salas de vídeo públicas por nombre/ID, consultar participantes recientes, datos públicos y enlaces de acceso.",
+          "conditions": "Búsqueda pública sin sesión; acceso según autenticación/permisos sitio separado. Cantidad no garantiza conversación activa; nombres de usuarios. Sin salas privadas, mensajes, grabaciones, crear reuniones, llamadas o pagos. Servicio general 18+ y registro, precio desconocido.",
+          "data": "Política general cubre funciones separadas conversación/grabación/transcripción y tratamiento IA externo. Conector público afirma no leer contenido privado. Recogida/retención propia de búsqueda sin verificar.",
+          "aliases": "buscar sala vídeo pública,enlace acceso,descubrir salas públicas"
+        },
+        "de": {
+          "description": "Öffentliche Videoräume nach Name/ID suchen, jüngste Teilnehmerzahl, öffentliche Details und Beitrittslinks ansehen.",
+          "conditions": "Öffentliche Suche ohne Login; Beitritt nach Anmeldung/Zugriff auf anderer Website. Zahl garantiert kein aktives Gespräch; Raumnamen nutzergeneriert. Keine privaten Räume, Nachrichten, Aufzeichnungen, Meeting-Erstellung, Anrufe oder Zahlungen. Allgemeiner Dienst 18+ und Mitgliedschaft, Preis unbekannt.",
+          "data": "Allgemeine Richtlinie behandelt separate Gesprächs-/Aufzeichnungs-/Transkriptfunktionen und externe KI. Öffentlicher Suchconnector liest laut Angaben keine privaten Inhalte. Suchspezifische Erhebung/Aufbewahrung ungeprüft.",
+          "aliases": "öffentliche Videoräume suchen,Beitrittslink,öffentliche Räume entdecken"
+        },
+        "pt": {
+          "description": "Buscar salas públicas de vídeo por nome/ID, consultar participantes recentes, detalhes públicos e links de entrada.",
+          "conditions": "Busca pública sem login; entrada conforme autenticação/acesso site separado. Contagem não garante conversa ativa; nomes gerados por usuários. Sem salas privadas, mensagens, gravações, criar reuniões, chamadas ou pagamentos. Serviço geral 18+ e conta, preço desconhecido.",
+          "data": "Política geral cobre funções separadas conversa/gravação/transcrição e IA externa. Conector público afirma não ler conteúdo privado. Coleta/retenção específica da busca não verificadas.",
+          "aliases": "buscar sala vídeo pública,link entrada,descobrir salas públicas"
+        },
+        "zh": {
+          "description": "按名称ID搜索公开视频房间，查看近期人数、公开信息及加入链接。",
+          "conditions": "公开搜索无需登录，加入需另站认证权限。人数不保证活跃对话，房名用户生成。不含私密房间消息录音会议创建电话支付。通用服务18岁及会员，价格未知。",
+          "data": "通用政策另述会话录音转录及外部AI处理。公开搜索连接称不读取私密内容。搜索专属收集保留未核实。",
+          "aliases": "公开视频房间搜索,加入链接,公开房间发现"
+        },
+        "ko": {
+          "description": "공개 영상 룸 이름/ID 검색, 최근 인원·공개 정보·참여 링크 확인.",
+          "conditions": "공개 검색 로그인 불필요, 참여는 별도 사이트 인증/접근 조건. 인원은 대화 활성 보장 아님, 룸 이름 사용자 생성. 비공개 룸·메시지·녹음·회의 생성·전화·결제 제외. 일반 서비스 18세 이상·회원 필요, 가격 미확인.",
+          "data": "일반 정책 대화·녹음/전사 등 별도 기능 및 외부 AI 처리 설명. 공개 탐색 연결은 사적 내용 읽지 않는다고 명시. 공개 검색 고유 수집·보관 미확인.",
+          "aliases": "공개 영상 룸 검색,참여 링크,공개 룸 탐색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ab248940e948191b276691e0e68a44a": {
+      "observed_official_id": "plugin_asdk_app_6ab248940e948191b276691e0e68a44a",
+      "name": "SealGate Beeper",
+      "provider": "SealGate",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab248940e948191b276691e0e68a44a?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_817_2026-12-15.json",
+          "index": 7,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15"
+        },
+        {
+          "path": "inventory/plugin_details/sealgate-beeper_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.1.0",
+          "provider": "SealGate"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "index": 35,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://sealgate.ai/terms-of-service",
+        "https://sealgate.ai/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-sealgate-beeper",
+        "name": "SealGate Beeper",
+        "position": 217,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Beeper経由でスレッド・メッセージ検索/要約、返信案、送信、アーカイブ、リマインダー。",
+          "conditions": "本人PCのBeeper接続とSealGate設定済みポリシーが必要。見出しSealGate Beeper、App欄Seagate Beeperの表記差。操作承認手順、料金・地域未確認。",
+          "data": "認証資格はローカルBeeperに残るとの説明だが、検索結果や本文が外部AIへ渡らないことを意味しない。方針本文再取得不可、保持不明。提供元処理とホスト側の会話処理別。",
+          "aliases": "Beeperメッセージ検索,会話要約,返信下書き,リマインダー"
+        },
+        "en": {
+          "description": "Search and summarize threads/messages via Beeper, draft replies, send, archive and manage reminders.",
+          "conditions": "Requires local Beeper connection on user's computer and configured SealGate policy. Title SealGate Beeper, app field Seagate Beeper spelling differs. Approval flow, price and region unknown.",
+          "data": "Credentials described as remaining in local Beeper; does not mean message text/search results never reach external AI. Policy body retrieval failed, retention unknown. Provider processing distinct from host conversation processing.",
+          "aliases": "Beeper message search,conversation summaries,reply drafts,reminders"
+        },
+        "eo": {
+          "description": "Serĉu kaj resumu fadenojn/mesaĝojn per Beeper, malnetu respondojn, sendu, arkivu kaj administru memorigilojn.",
+          "conditions": "Necesas loka Beeper-konekto en uzanta komputilo kaj agordita SealGate-politiko. Titolo SealGate Beeper, aplika kampo Seagate Beeper malsama literumo. Aproba fluo, prezo/regiono nekonataj.",
+          "data": "Akreditaĵoj laŭdire restas en loka Beeper; tio ne signifas ke mesaĝteksto/serĉrezultoj neniam atingas eksteran AI. Politika teksto ne reakirita, konservado nekonata. Provizanta kaj gastiganta konversacia traktado apartaj.",
+          "aliases": "Beeper-mesaĝserĉo,konversacia resumo,respondmalnetoj,memorigiloj"
+        },
+        "fr": {
+          "description": "Rechercher et résumer fils/messages via Beeper, brouillons, envoi, archivage et rappels.",
+          "conditions": "Connexion Beeper locale sur ordinateur et politique SealGate configurée. Titre SealGate Beeper, champ app Seagate Beeper, différence orthographique. Approbation, prix/région inconnus.",
+          "data": "Identifiants annoncés conservés dans Beeper local; ne signifie pas texte/résultats jamais transmis à IA externe. Texte politique non récupéré, rétention inconnue. Traitement fournisseur distinct de conversation hôte.",
+          "aliases": "recherche messages Beeper,résumé conversation,brouillons,rappels"
+        },
+        "es": {
+          "description": "Buscar y resumir hilos/mensajes vía Beeper, borradores, enviar, archivar y recordatorios.",
+          "conditions": "Conexión local Beeper en ordenador y política SealGate configurada. Título SealGate Beeper, campo app Seagate Beeper, diferencia ortográfica. Flujo aprobación, precio/región desconocidos.",
+          "data": "Credenciales descritas como locales en Beeper, no implica que texto/resultados nunca lleguen a IA externa. Texto política no recuperado, retención desconocida. Tratamiento proveedor distinto del anfitrión.",
+          "aliases": "buscar mensajes Beeper,resumir conversaciones,borradores,recordatorios"
+        },
+        "de": {
+          "description": "Threads/Nachrichten über Beeper suchen und zusammenfassen, Antwortentwürfe, senden, archivieren, Erinnerungen.",
+          "conditions": "Lokale Beeper-Verbindung am Nutzercomputer und konfigurierte SealGate-Richtlinie nötig. Titel SealGate Beeper, App-Feld Seagate Beeper abweichend. Freigabeablauf, Preis/Region unbekannt.",
+          "data": "Zugangsdaten laut Angaben lokal in Beeper; heißt nicht, dass Text/Suchergebnisse nie externe KI erreichen. Richtlinientext nicht erneut abrufbar, Aufbewahrung unbekannt. Anbieter- und Host-Verarbeitung getrennt.",
+          "aliases": "Beeper-Nachrichtensuche,Gesprächszusammenfassung,Antwortentwürfe,Erinnerungen"
+        },
+        "pt": {
+          "description": "Buscar e resumir conversas/mensagens via Beeper, rascunhos, enviar, arquivar e lembretes.",
+          "conditions": "Conexão local Beeper no computador e política SealGate configurada. Título SealGate Beeper, campo app Seagate Beeper grafia diferente. Aprovação, preço/região desconhecidos.",
+          "data": "Credenciais descritas locais no Beeper; não implica que texto/resultados nunca vão a IA externa. Texto política não recuperado, retenção desconhecida. Processamento provedor e host distintos.",
+          "aliases": "busca mensagens Beeper,resumo conversas,rascunhos,lembretes"
+        },
+        "zh": {
+          "description": "通过Beeper搜索摘要线程消息、回复草稿发送归档提醒。",
+          "conditions": "需本人电脑本地Beeper连接及配置SealGate政策。标题SealGate Beeper，App栏Seagate Beeper拼写差异。批准流程价格地区未知。",
+          "data": "称凭据留本地Beeper，不代表正文或搜索结果不传外部AI。政策正文再取得失败，保留未知。提供商处理与宿主会话处理不同。",
+          "aliases": "Beeper消息搜索,会话摘要,回复草稿,提醒"
+        },
+        "ko": {
+          "description": "Beeper 스레드·메시지 검색/요약, 답장 초안, 전송, 보관, 알림.",
+          "conditions": "본인 PC 로컬 Beeper 연결과 SealGate 설정 정책 필요. 제목 SealGate Beeper, App란 Seagate Beeper 표기 차이. 승인 절차·가격·지역 미확인.",
+          "data": "인증 정보 로컬 Beeper에 남는다고 안내하나 본문·검색 결과가 외부 AI에 전달되지 않는다는 뜻 아님. 정책 본문 재취득 실패, 보관 미확인. 제공사 처리와 호스트 대화 처리 구분.",
+          "aliases": "Beeper 메시지 검색,대화 요약,답장 초안,알림"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ac6f029221881918b9430ce1517fbda": {
+      "observed_official_id": "plugin_asdk_app_6ac6f029221881918b9430ce1517fbda",
+      "name": "Lovekept Obituaries",
+      "provider": "Lovekept",
+      "version": "1.1.2",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac6f029221881918b9430ce1517fbda",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2219_2026-12-25.json",
+          "index": 4,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/lovekept-obituaries_2026-12-08.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-12-08",
+          "version": "1.1.0",
+          "provider": "Lovekept"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://lovekept.co/terms-of-service",
+        "https://lovekept.co/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-lovekept-obituaries",
+        "name": "Lovekept Obituaries",
+        "position": 225,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "追悼ページプレビュー、架空例、既存/新規追悼文、写真、非公開案、公開・リンク共有・共同編集招待・芳名帳、式案内・出欠。米国は葬儀費用推計・業者支援・募金・供花選択。",
+          "conditions": "1.1.2（旧1.1.0）。プレビュー未ログイン、案保存は氏名/文・会員接続。公開は本人判断、費用は業者確認、募金/購入/入金は提供元サイト。一般規約無料ホスト、任意一括$49（メディア枠・パスワード保護等）、商品別料金。",
+          "data": "専用方針は指示、写真・招待配送情報、一般位置と匿名識別子のハッシュ、接続時氏名/メール。企画相談の質問は保存・計測送信なし、機能結果計測。写真メタデータ除去、他AI受領差。公開ページは可視設定変更まで誰でも閲覧。解除後も既保存残存、ChatGPT/Claudeトークン最大1時間。",
+          "aliases": "追悼ページ作成,追悼文,葬儀案内,芳名帳,出欠管理"
+        },
+        "en": {
+          "description": "Preview memorial pages and fictional examples, existing/new obituaries, photos, private drafts, publication/link sharing/co-editor invites/guestbook, ceremony notices and RSVP. US funeral estimates, providers/support, fundraising and flower options.",
+          "conditions": "1.1.2 (was 1.1.0). Preview no login; saving drafts needs name/text and account connection. User decides publication; verify costs with providers. Fundraising, purchases and payouts on provider site. General terms free hosting, optional one-time $49 upgrade (media quotas/password protection etc.); product charges separate.",
+          "data": "Dedicated policy covers instructions, photos/invite/delivery data, general location and hashed anonymous ID, name/email on connection. Planning questions not stored or sent to analytics, feature results measured. Photo metadata stripped; other AI receiving data differs. Public pages visible to anyone unless changed. Disconnect leaves stored data; ChatGPT/Claude tokens up to 1 hour.",
+          "aliases": "memorial page creation,obituary,funeral notice,guestbook,RSVP management"
+        },
+        "eo": {
+          "description": "Antaŭvidu memorigajn paĝojn kaj fikciajn ekzemplojn, ekzistantajn/novajn nekrologojn, fotojn, privatajn malnetojn, publikigon/ligilojn/kunredaktajn invitojn/gastlibron, ceremonian informon kaj ĉeeston. Usonaj funebraj kostotaksoj, provizantoj/subteno, monkolekto kaj floroj.",
+          "conditions": "1.1.2 (antaŭe 1.1.0). Antaŭvido sen ensaluto; konservi malneton bezonas nomon/tekston kaj kontkonekton. Uzanto decidas publikigon; konfirmu kostojn ĉe provizantoj. Monkolekto/aĉetoj/elpago en provizanta retejo. Ĝeneralaj kondiĉoj senpaga gastigado, laŭvola unufoja $49 ĝisdatigo (amaskomunikilkvoto/pasvortprotekto ktp.); produktkostoj aparte.",
+          "data": "Speciala politiko: instrukcioj, fotoj/invitaj/liverdatenoj, ĝenerala loko kaj haketita anonima ID, nomo/retpoŝto ĉe konekto. Planaj demandoj ne konservataj aŭ sendataj al analitiko, funkciaj rezultoj mezurataj. Fotometadatumoj forigitaj; aliaj AI ricevas malsame. Publikaj paĝoj videblaj al ĉiuj ĝis ŝanĝo. Malkonekto lasas konservitajn datumojn; ChatGPT/Claude-ĵetonoj ĝis 1h.",
+          "aliases": "memora paĝo,nekrologo,funebra anonco,gastlibro,ĉeestadministrado"
+        },
+        "fr": {
+          "description": "Prévisualiser pages commémoratives/exemples fictifs, avis existants/nouveaux, photos, brouillons privés, publier/partager liens/inviter coéditeurs/livre d'or, annonce cérémonie et RSVP. Estimations funéraires USA, prestataires/aide, collecte et fleurs.",
+          "conditions": "1.1.2 (avant 1.1.0). Aperçu sans connexion; sauvegarde brouillon nécessite nom/texte et compte. Utilisateur décide publication, confirmer coûts aux prestataires. Collecte, achat et versement sur site fournisseur. Conditions générales hébergement gratuit, option unique $49 (quotas média/protection mot de passe etc.), produits séparés.",
+          "data": "Politique dédiée: instructions, photos/invitation/livraison, localisation générale et ID anonyme haché, nom/email à connexion. Questions de planification non stockées ni envoyées à analyse, résultats fonctions mesurés. Métadonnées photo retirées, autres IA reçoivent différemment. Pages publiques visibles par tous sauf changement. Déconnexion laisse données stockées; jetons ChatGPT/Claude ≤1h.",
+          "aliases": "page commémorative,avis décès,annonce obsèques,livre d'or,gestion RSVP"
+        },
+        "es": {
+          "description": "Previsualizar memoriales y ejemplos ficticios, obituarios existentes/nuevos, fotos, borradores privados, publicar/compartir/enviar invitaciones coeditores/libro visitas, anuncio ceremonia y RSVP. EE. UU.: estimaciones funeral, proveedores/apoyo, recaudación y flores.",
+          "conditions": "1.1.2 (antes 1.1.0). Vista previa sin sesión, guardar borrador requiere nombre/texto y cuenta. Usuario decide publicar; confirmar costos con proveedores. Recaudación, compras y pagos en sitio proveedor. Términos generales alojamiento gratis, mejora opcional única $49 (cuotas medios/contraseña), cargos productos separados.",
+          "data": "Política dedicada: instrucciones, fotos/datos invitación/envío, ubicación general e ID anónimo hash, nombre/email al conectar. Preguntas planificación no guardadas ni enviadas a análisis, resultados funciones medidos. Metadatos foto quitados; otras IA reciben diferente. Páginas públicas visibles a cualquiera salvo cambio. Desconectar deja datos guardados; tokens ChatGPT/Claude ≤1h.",
+          "aliases": "página memorial,obituario,anuncio funeral,libro visitas,gestión RSVP"
+        },
+        "de": {
+          "description": "Gedenkseiten und fiktive Beispiele voranzeigen, vorhandene/neue Nachrufe, Fotos, private Entwürfe, Veröffentlichung/Linkfreigabe/Mitbearbeitereinladungen/Gästebuch, Feieranzeige/Zu-Absagen. USA: Bestattungskostenschätzung, Anbieter/Hilfe, Spenden und Blumen.",
+          "conditions": "1.1.2 (vorher 1.1.0). Vorschau ohne Login, Entwurf speichern braucht Name/Text und Konto. Nutzer entscheidet Veröffentlichung; Kosten beim Anbieter bestätigen. Spenden/Kauf/Auszahlung auf Anbieterseite. Allgemeine Bedingungen kostenloses Hosting, optional einmalig $49 (Medienkontingent/Passwortschutz etc.); Produktkosten separat.",
+          "data": "Spezifische Richtlinie: Anweisungen, Fotos/Einladungs-/Lieferdaten, grober Standort und gehashte anonyme ID, Name/Mail bei Verbindung. Planungsfragen weder gespeichert noch an Analyse gesendet, Funktionsergebnisse gemessen. Fotometadaten entfernt; andere KI erhält andere Daten. Öffentliche Seiten für alle sichtbar bis Änderung. Trennen lässt gespeicherte Daten; ChatGPT/Claude-Token ≤1h.",
+          "aliases": "Gedenkseite erstellen,Nachruf,Traueranzeige,Gästebuch,Zu-Absagen"
+        },
+        "pt": {
+          "description": "Prévia de memoriais e exemplos fictícios, obituários existentes/novos, fotos, rascunhos privados, publicar/compartilhar links/convidar coeditores/livro visitas, aviso cerimônia e RSVP. EUA: estimativas funeral, provedores/apoio, arrecadação e flores.",
+          "conditions": "1.1.2 (antes 1.1.0). Prévia sem login, salvar rascunho exige nome/texto e conta. Usuário decide publicação; confirmar custos com fornecedores. Arrecadação, compra e repasse no site do provedor. Termos gerais hospedagem grátis, melhoria opcional única $49 (cotas mídia/senha etc.), produtos à parte.",
+          "data": "Política específica: instruções, fotos/dados convite/entrega, localização geral e ID anônimo em hash, nome/email na conexão. Perguntas planejamento não salvas nem enviadas a análise, resultados medidos. Metadados foto removidos; outras IA recebem diferente. Páginas públicas visíveis a todos salvo mudança. Desconectar deixa dados armazenados; tokens ChatGPT/Claude ≤1h.",
+          "aliases": "página memorial,obituário,aviso funeral,livro visitas,gerenciar RSVP"
+        },
+        "zh": {
+          "description": "预览纪念页虚构示例、现有新讣告照片私密草稿、公开分享链接邀协作者留言簿、仪式通知及出席回复。美国葬礼费用估计、服务商支持、募捐及鲜花选择。",
+          "conditions": "1.1.2（旧1.1.0）。预览无需登录，保存草稿需姓名文本及账户连接。用户决定公开，费用向服务商确认。募捐购买支付在提供商网站。通用条款免费托管，可选一次$49升级（媒体额度密码保护等），商品另收费。",
+          "data": "专用政策处理指令、照片邀请配送信息、概略位置及哈希匿名ID、连接姓名邮件。规划问题不存不传统计，功能结果统计。照片去元数据，其他AI接收范围不同。公开页任何人可见除非改设置。断开仍留已有数据，ChatGPT/Claude令牌最长1小时。",
+          "aliases": "纪念页制作,讣告,葬礼通知,留言簿,出席管理"
+        },
+        "ko": {
+          "description": "추모 페이지 미리보기·가상 예시·기존/새 추모글·사진·비공개 초안, 공개·링크 공유·공동 편집 초대·방명록, 식 안내·참석 응답. 미국 장례 비용 추정·업체/지원·모금·꽃 선택.",
+          "conditions": "1.1.2(이전 1.1.0). 미리보기 로그인 불필요, 초안 저장 이름/글·계정 연결 필요. 공개 본인 판단, 비용 업체 확인. 모금·구매·입금 제공사 사이트. 일반 약관 무료 호스팅·선택 일회 $49 업그레이드(미디어 한도/비밀번호 보호 등), 상품 별도 요금.",
+          "data": "전용 정책 지시·사진·초대/배송 정보, 일반 위치·해시 익명 ID, 연결 이름/이메일. 기획 질문 저장·측정 전송 없음, 기능 결과 측정. 사진 메타데이터 제거, 다른 AI 수신 차이. 공개 페이지 설정 변경 전 누구나 열람. 해제 후 기존 저장 남음, ChatGPT/Claude 토큰 최대 1시간.",
+          "aliases": "추모 페이지 만들기,추모글,장례 안내,방명록,참석 관리"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "Continue local/name historical candidates with single current fixed-ID evidence; no website mapping until identity and scale design are resolved."
+}
