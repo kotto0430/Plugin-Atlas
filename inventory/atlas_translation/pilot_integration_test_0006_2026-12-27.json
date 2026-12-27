@@ -1,0 +1,60 @@
+{
+  "batch": 6,
+  "scope": "固定ID5行の翻訳・表示統合と関連する機能の境界試験",
+  "base_commit": "51f439e770006f4bc1f570b577b05e418271c397",
+  "checked_at_jst": "2026-12-27T21:15:00+09:00",
+  "source_batch": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+  "counts": {
+    "new_rows": 5,
+    "new_locale_records": 45,
+    "integrated_rows_cumulative": 28,
+    "locale_records_cumulative": 252,
+    "official_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "tests": {
+    "generator": "pass",
+    "syntax_check": "pass",
+    "mock_DOM": {
+      "catalog": 3941,
+      "integrated": 28,
+      "locale_detail_renders": 252,
+      "old_search_exact_same": [
+        "Ahrefs",
+        "漫画",
+        "メール",
+        "中古品を探したい"
+      ],
+      "starter": "pass",
+      "fallback_without_data": "pass",
+      "new_search": "pass",
+      "favorite": "pass",
+      "negative_capability_search": {
+        "新規録画": 0,
+        "コホート": 0,
+        "個別メール送信": 4,
+        "individual email sending": 4,
+        "フキダシの文字だけ修正": 0,
+        "広告を公開": 0,
+        "CRM電話をかける": 5,
+        "DBを復旧": 0,
+        "実験開始": 0,
+        "パイプライン作成": 0,
+        "声紋保存": 0,
+        "SNSへ投稿": 0,
+        "署名完了": 0,
+        "リンクを相手に送信": 0
+      },
+      "all_negative_sets_unchanged": true,
+      "affirmative_search": "字幕翻訳 includes Descript; キャラクター参照 includes fal; prior controls preserved"
+    },
+    "real_browser": "not_run; previous environment limitation",
+    "production": "not_published"
+  },
+  "notes_ja": [
+    "Terra fal旧データのblob一致を再確認。現在版の本文を独自日本語要約・9言語化、旧原文は維持。",
+    "DescriptのAI Speakersの個別音声条件は詳細に記載し、検索候補に入れない。字幕翻訳用途は維持。署名依頼と署名完了、共有リンクと実配信、外部SNS投稿を区別。",
+    "14否定テストは旧候補集合と一致。実ブラウザ・動作・ネイティブ校正未確認。"
+  ],
+  "next": "固定ID位置31以降。"
+}
