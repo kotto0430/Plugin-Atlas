@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "batch": 13,
+  "created_at_jst": "2026-12-27T22:20:00+09:00",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "research_parent": "ce7ced64dc7976a6ddda20c183c5c80b07ccab07",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "MotherDuckはDives内部共有と外部埋込みのプラン・基礎データ権限を分離。Neonは非本番推奨・OAuth権限とDBロール、Notionは自動接続と権限・記憶、Omniは一般MCPと個別掲載、OpenAI DevelopersはAPI請求閲覧と購入・ChatGPT契約を分離。",
+    "既存原本・UIガイド保持。今バッチでの新規公式本文再読・実動作・ネイティブ校正なし。"
+  ],
+  "counts": {
+    "roster_ids_exact_source_aligned": 5,
+    "localized_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_696a54f1c91c81919002b9153ce0e336": {
+      "roster_id": "plugin_asdk_app_696a54f1c91c81919002b9153ce0e336",
+      "name": "MotherDuck",
+      "provider": "MotherDuck Corporation",
+      "version": "5.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_696a54f1c91c81919002b9153ce0e336?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1908_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/motherduck_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        }
+      ],
+      "provider_sources": [
+        "https://motherduck.com/ecosystem/",
+        "https://motherduck.com/blog/give-your-agents-write-access/",
+        "https://motherduck.com/product/dives/",
+        "https://motherduck.com/docs/key-tasks/dives/embedding-dives/"
+      ],
+      "existing_ui_guide": "additionalLocalized.MotherDuck",
+      "locales": {
+        "ja": {
+          "description": "データウェアハウスを接続し、自然文で探索・検証・分析・可視化を反復する。掲載はSQL習熟や事前のセマンティックモデル不要と述べ、Divesという元データに追随する対話型可視化を保存・チーム共有できると案内。",
+          "conditions": "元表の書込み・ファイル書出し・パイプライン実行はカードで未確認。一般MCPは読取と権限付き書込みを区別。提供元の内部Divesは無料枠を含む各プランに含まれるが計算使用量は別、外部埋込みはBusiness/Enterprise対象。掲載固有料金・地域・書込みツール未確認。",
+          "data": "Dives保存・閲覧権限・基礎データアクセス・外部埋込みを区別。提供元の埋込み手順は非公開Diveと参照データを別途共有する条件。実際の転送項目・処理場所・保持未検証。",
+          "aliases": "自然文データ分析 データウェアハウス探索 対話型可視化 Dives チーム分析共有"
+        },
+        "en": {
+          "description": "Connect a data warehouse and iteratively explore, verify, analyze and visualize data in natural language. The listing says SQL expertise or a prebuilt semantic model is unnecessary and describes saving and sharing interactive Dives visualizations that follow underlying data.",
+          "conditions": "Writing source tables, file exports and pipeline execution are not established by the card. General MCP distinguishes reads from authorized writes. Provider plans include internal Dives even on Free, but compute usage is separate; external embedding is for Business/Enterprise. Listing-specific pricing, regions and write tools are unverified.",
+          "data": "Saving Dives, viewing rights, underlying data access and external embedding differ. The provider's embedding guide requires separate sharing of privately created Dives and referenced data. Actual transfer fields, processing location and retention are unverified.",
+          "aliases": "natural language data analysis warehouse exploration interactive visualization Dives share team analysis"
+        },
+        "eo": {
+          "description": "Konektu datumstokejon kaj ripete esploru, kontrolu, analizu kaj bildigu datumojn per natura lingvo. La listigo diras ke SQL-sperto aŭ antaŭa semantika modelo ne necesas kaj priskribas konservadon kaj kundividon de interagaj Dives-bildigoj kiuj sekvas bazajn datumojn.",
+          "conditions": "Skribado al fonttabeloj, dosiereksporto kaj plenumo de datumfluoj ne konfirmitaj de la karto. Ĝenerala MCP distingas legadon de rajtigita skribado. La planoj de la provizanto inkluzivas internajn Dives eĉ en Free, sed komputuzado estas aparta; ekstera enmeto por Business/Enterprise. Listigaj prezoj, regionoj kaj skribaj iloj nekontrolitaj.",
+          "data": "Konservi Dives, rigardaj rajtoj, aliro al bazdatumoj kaj ekstera enmeto malsamas. La enmeta gvidilo postulas apartan kundividon de privataj Dives kaj referencitaj datumoj. Transdonkampoj, prilaborejo kaj konservado nekontrolitaj.",
+          "aliases": "naturalingva datum-analizo esplori datumstokejon interaga bildigo Dives teama analizo"
+        },
+        "fr": {
+          "description": "Connecte un entrepôt de données et explore, vérifie, analyse et visualise les données en langage naturel. La fiche indique qu'une expertise SQL ou un modèle sémantique préalable n'est pas nécessaire ; elle décrit l'enregistrement et le partage de visualisations Dives interactives suivant les données sources.",
+          "conditions": "Écriture dans les tables sources, export de fichiers et exécution de pipelines non établis par la fiche. Le MCP général distingue lecture et écriture autorisée. Les forfaits incluent les Dives internes même en Free, mais le calcul est distinct ; intégration externe réservée à Business/Enterprise. Tarifs spécifiques, régions et outils d'écriture non vérifiés.",
+          "data": "Enregistrer Dives, droits de lecture, accès aux données sous-jacentes et intégration externe sont distincts. Le guide d'intégration exige un partage séparé des Dives privées et données référencées. Champs transmis, lieu de traitement et conservation non vérifiés.",
+          "aliases": "analyse données langage naturel explorer entrepôt visualisation interactive Dives partage analyse équipe"
+        },
+        "es": {
+          "description": "Conecta un almacén de datos y explora, verifica, analiza y visualiza datos en lenguaje natural de forma iterativa. La ficha indica que no se exige dominio de SQL ni un modelo semántico previo y describe guardar y compartir visualizaciones Dives interactivas que siguen los datos subyacentes.",
+          "conditions": "Escribir en tablas fuente, exportar archivos y ejecutar canalizaciones no están establecidos por la ficha. MCP general distingue lectura y escritura autorizada. Los planes incluyen Dives internos incluso Free, pero el cómputo es independiente; inserción externa para Business/Enterprise. Precios específicos, regiones y herramientas de escritura sin verificar.",
+          "data": "Guardar Dives, permisos de visualización, acceso a datos subyacentes e inserción externa son distintos. La guía de inserción exige compartir por separado Dives privados y datos referenciados. Campos transferidos, lugar de procesamiento y conservación sin verificar.",
+          "aliases": "análisis datos lenguaje natural explorar almacén visualización interactiva Dives compartir análisis equipo"
+        },
+        "de": {
+          "description": "Verbindet ein Data Warehouse und erkundet, prüft, analysiert und visualisiert Daten iterativ in natürlicher Sprache. Die Karte nennt keine erforderliche SQL-Expertise oder vorgefertigtes semantisches Modell und beschreibt das Speichern und Teilen interaktiver Dives-Visualisierungen anhand aktueller Quelldaten.",
+          "conditions": "Schreiben in Quelltabellen, Dateiexport und Pipeline-Ausführung nicht durch die Karte belegt. Allgemeines MCP trennt Lesen und berechtigtes Schreiben. Interne Dives sind laut Anbieter auch in Free enthalten, Rechennutzung separat; externe Einbettung für Business/Enterprise. Spezifische Preise, Regionen und Schreibwerkzeuge ungeprüft.",
+          "data": "Dives speichern, Sichtrechte, Zugriff auf Basisdaten und externe Einbettung unterscheiden sich. Einbettungsleitfaden verlangt getrennte Freigabe privater Dives und referenzierter Daten. Übertragene Felder, Verarbeitungsort und Speicherung ungeprüft.",
+          "aliases": "Datenanalyse natürliche Sprache Data Warehouse erkunden interaktive Visualisierung Dives Teamanalyse teilen"
+        },
+        "pt": {
+          "description": "Liga um armazém de dados e explora, verifica, analisa e visualiza dados em linguagem natural de forma iterativa. A ficha indica que não exige experiência SQL ou modelo semântico prévio e descreve guardar e partilhar visualizações Dives interativas que acompanham os dados subjacentes.",
+          "conditions": "Escrever em tabelas fonte, exportar ficheiros e executar pipelines não confirmados pela ficha. MCP geral distingue leitura e escrita autorizada. Os planos incluem Dives internos mesmo em Free, mas computação é separada; incorporação externa para Business/Enterprise. Preços específicos, regiões e ferramentas de escrita não verificados.",
+          "data": "Guardar Dives, direitos de consulta, acesso a dados subjacentes e incorporação externa são distintos. O guia de incorporação requer partilha separada de Dives privados e dados referenciados. Campos transferidos, local de processamento e retenção não verificados.",
+          "aliases": "análise dados linguagem natural explorar armazém visualização interativa Dives partilha análise equipa"
+        },
+        "zh": {
+          "description": "连接数据仓库，使用自然语言反复探索、验证、分析和可视化数据。卡片称不要求熟练 SQL 或预先建立语义模型，并介绍保存、团队共享随底层数据变化的交互式 Dives 可视化。",
+          "conditions": "未确认卡片支持写入源表、文件导出或执行管道。一般 MCP 区分读取与授权写入。提供商各套餐含内部 Dives（含 Free），计算用量另计；外部嵌入面向 Business/Enterprise。该卡片费用、地区及写入工具未核实。",
+          "data": "保存 Dives、查看权限、底层数据访问和外部嵌入不同。嵌入指南要求分别共享私有 Dives 和引用数据。实际传输字段、处理地点及保留未核实。",
+          "aliases": "自然语言数据分析 数据仓库探索 交互可视化 Dives 团队分析共享"
+        },
+        "ko": {
+          "description": "데이터 웨어하우스를 연결해 자연어로 탐색·검증·분석·시각화를 반복한다. 카드에서는 SQL 숙련이나 사전 시맨틱 모델이 필요 없다고 하며 기초 데이터 변화에 연동하는 Dives 인터랙티브 시각화 저장·팀 공유를 안내한다.",
+          "conditions": "원본 테이블 쓰기·파일 내보내기·파이프라인 실행은 카드에서 미확인이다. 일반 MCP는 읽기와 승인된 쓰기를 구별한다. 제공자 내부 Dives는 Free 포함 각 요금제에 있지만 연산 사용량은 별도이며 외부 임베드는 Business/Enterprise 대상이다. 개별 가격·지역·쓰기 도구 미확인.",
+          "data": "Dives 저장, 열람 권한, 기초 데이터 접근, 외부 임베드는 별개다. 제공자 임베드 안내는 비공개 Dives와 참조 데이터를 별도로 공유하도록 한다. 실제 전송 항목·처리 장소·보존 미확인.",
+          "aliases": "자연어 데이터 분석 데이터 웨어하우스 탐색 인터랙티브 시각화 Dives 팀 분석 공유"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69e0086d87088191a3edc052fa50c29f": {
+      "roster_id": "plugin_asdk_app_69e0086d87088191a3edc052fa50c29f",
+      "name": "Neon",
+      "provider": "Neon (A Databricks, Inc. company)",
+      "version": "3.0.10",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69e0086d87088191a3edc052fa50c29f?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1909_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/neon_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        }
+      ],
+      "provider_sources": [
+        "https://neon.com/docs/ai/neon-mcp-server",
+        "https://neon.com/faqs/protect-production-data-from-coding-agents"
+      ],
+      "existing_ui_guide": "additionalLocalized.Neon",
+      "locales": {
+        "ja": {
+          "description": "Neon Postgresのプロジェクトを管理し、SQL・トランザクション実行、スキーマ調査・比較、コピーオンライトの分離ブランチで移行試行、Auth/Data API設定、Functions/Object Storageログ調査、遅いクエリ改善、資料検索を案内。AI Gatewayも機能欄に掲載。",
+          "conditions": "OAuthで読取専用/フルアクセスを選択。操作前の確認・承認を求める説明は全操作で強制確認される保証ではない。提供元のMCPは開発・試験向けで本番利用非推奨。分離ブランチでの試験と本番反映は別。料金・SQL枠・地域未確認。",
+          "data": "スキーマ、クエリ結果、アプリログを扱い得る。OAuth選択とDBロールによる権限は別。実際の取得範囲・保持・処理場所未検証。",
+          "aliases": "Postgresスキーマ比較 SQL分析 分離ブランチ 移行試験 遅いクエリ調査"
+        },
+        "en": {
+          "description": "Manage Neon Postgres projects: SQL and transactions, schema inspection and comparison, migration trials in isolated copy-on-write branches, Auth/Data API settings, Functions/Object Storage log inspection, slow-query improvements and documentation search. AI Gateway is also listed.",
+          "conditions": "Choose read-only or full access through OAuth. The instruction to review and approve operations is not proof of enforced confirmation for every action. Provider MCP is intended for development and testing and not recommended for production. Branch trials differ from production deployment. Fees, SQL quotas and regions are unverified.",
+          "data": "May handle schemas, query results and application logs. OAuth selection differs from permissions imposed by database roles. Actual retrieval scope, retention and processing location are unverified.",
+          "aliases": "Postgres schema comparison SQL analysis isolated branch migration testing slow query research"
+        },
+        "eo": {
+          "description": "Administru Neon Postgres-projektojn: SQL kaj transakcioj, skeminspektado kaj komparo, migroprovoj en izolitaj kopio-ĉe-skribo-branĉoj, Auth/Data API-agordoj, Functions/Object Storage-registroj, plibonigo de malrapidaj demandoj kaj dokumentara serĉo. AI Gateway ankaŭ listigita.",
+          "conditions": "Elektu nurlegan aŭ plenan aliron per OAuth. Instrukcio kontroli kaj aprobi agojn ne pruvas trudatan konfirmon de ĉiu ago. La MCP de la provizanto estas por evoluigo kaj testado, ne rekomendata por produktado. Branĉprovoj diferencas de produktada deplojo. Kotizoj, SQL-kvotoj kaj regionoj nekontrolitaj.",
+          "data": "Povas trakti skemojn, demandrezultojn kaj aplikaĵajn registrojn. Elekto de OAuth diferencas de permesoj de datumbazaj roloj. Akiramplekso, konservado kaj prilaborejo nekontrolitaj.",
+          "aliases": "Postgres-skema komparo SQL-analizo izolita branĉo migrotesto malrapida demando"
+        },
+        "fr": {
+          "description": "Gère des projets Neon Postgres : SQL et transactions, inspection et comparaison de schémas, essais de migration en branches isolées copy-on-write, réglages Auth/Data API, journaux Functions/Object Storage, amélioration des requêtes lentes et recherche documentaire. AI Gateway est aussi mentionné.",
+          "conditions": "OAuth en lecture seule ou accès complet. La consigne de vérifier et approuver les actions ne prouve pas une confirmation obligatoire pour chacune. Le MCP du fournisseur est destiné au développement et aux tests, déconseillé en production. Essai en branche distinct du déploiement. Tarifs, quotas SQL et régions non vérifiés.",
+          "data": "Peut traiter schémas, résultats de requêtes et journaux d'applications. Choix OAuth distinct des droits liés au rôle de base. Étendue réelle, conservation et lieu de traitement non vérifiés.",
+          "aliases": "comparaison schémas Postgres analyse SQL branche isolée test de migration requêtes lentes"
+        },
+        "es": {
+          "description": "Gestiona proyectos Neon Postgres: SQL y transacciones, inspección y comparación de esquemas, pruebas de migración en ramas aisladas de copia en escritura, ajustes Auth/Data API, registros Functions/Object Storage, mejora de consultas lentas y búsqueda documental. También figura AI Gateway.",
+          "conditions": "OAuth de solo lectura o acceso completo. La indicación de revisar y aprobar operaciones no prueba confirmación obligatoria para todas. MCP del proveedor se destina a desarrollo y pruebas, no se recomienda en producción. Pruebas en ramas distintas de despliegue productivo. Tarifas, cuotas SQL y regiones sin verificar.",
+          "data": "Puede tratar esquemas, resultados de consultas y registros de aplicaciones. La selección OAuth difiere de permisos de roles de base de datos. Alcance real, conservación y lugar de procesamiento sin verificar.",
+          "aliases": "comparar esquemas Postgres análisis SQL rama aislada prueba migración consultas lentas"
+        },
+        "de": {
+          "description": "Verwaltet Neon-Postgres-Projekte: SQL und Transaktionen, Schemaansicht und -vergleich, Migrationstests in isolierten Copy-on-Write-Branches, Auth/Data-API-Einstellungen, Functions-/Object-Storage-Logs, Optimierung langsamer Abfragen und Dokusuche. AI Gateway ebenfalls aufgeführt.",
+          "conditions": "OAuth mit Nur-Lese- oder Vollzugriff wählbar. Aufforderung zur Prüfung und Freigabe von Aktionen beweist keine erzwungene Bestätigung für jede Aktion. Anbieter-MCP ist für Entwicklung und Tests gedacht, nicht für Produktion empfohlen. Branch-Tests sind kein Produktivdeployment. Gebühren, SQL-Kontingente und Regionen ungeprüft.",
+          "data": "Kann Schemata, Abfrageergebnisse und App-Logs verarbeiten. OAuth-Auswahl unterscheidet sich von Datenbankrollenrechten. Tatsächlicher Abrufumfang, Speicherung und Verarbeitungsort ungeprüft.",
+          "aliases": "Postgres-Schemavergleich SQL-Analyse isolierter Branch Migrationstest langsame Abfragen"
+        },
+        "pt": {
+          "description": "Gere projetos Neon Postgres: SQL e transações, inspeção e comparação de esquemas, testes de migração em ramos isolados copy-on-write, definições Auth/Data API, registos Functions/Object Storage, melhoria de consultas lentas e pesquisa documental. AI Gateway também listado.",
+          "conditions": "OAuth com só leitura ou acesso total. A instrução de rever e aprovar operações não prova confirmação obrigatória em todas. O MCP do fornecedor destina-se a desenvolvimento e testes, não recomendado em produção. Teste em ramo distinto da implantação em produção. Taxas, quotas SQL e regiões não verificadas.",
+          "data": "Pode tratar esquemas, resultados de consultas e registos de aplicações. Escolha OAuth difere de permissões dos papéis da base de dados. Âmbito real, retenção e local de processamento não verificados.",
+          "aliases": "comparar esquemas Postgres análise SQL ramo isolado teste migração consultas lentas"
+        },
+        "zh": {
+          "description": "管理 Neon Postgres 项目：SQL 与事务、模式检查及比较、在写时复制的隔离分支中试迁移、Auth/Data API 设置、Functions/Object Storage 日志检查、慢查询改进和文档搜索。功能栏还列出 AI Gateway。",
+          "conditions": "OAuth 可选只读或完全访问。要求操作前复核并批准不证明每项操作都强制确认。提供商 MCP 面向开发测试，不建议生产使用。隔离分支测试不同于生产部署。费用、SQL 配额和地区未核实。",
+          "data": "可能处理模式、查询结果和应用日志。OAuth 选择与数据库角色权限不同。实际获取范围、保留及处理地点未核实。",
+          "aliases": "Postgres模式比较 SQL分析 隔离分支 迁移测试 慢查询分析"
+        },
+        "ko": {
+          "description": "Neon Postgres 프로젝트 관리, SQL·트랜잭션 실행, 스키마 검사·비교, 쓰기 시 복사 방식의 격리 브랜치 마이그레이션 시험, Auth/Data API 설정, Functions/Object Storage 로그 조사, 느린 쿼리 개선 및 문서 검색을 안내한다. AI Gateway도 목록에 있다.",
+          "conditions": "OAuth 읽기 전용·전체 접근 선택 가능. 실행 전 확인·승인 안내가 모든 작업의 강제 확인을 보장하지 않는다. 제공자 MCP는 개발·시험용이며 운영 사용을 권장하지 않는다. 분리 브랜치 시험과 운영 반영은 별개다. 요금·SQL 한도·지역 미확인.",
+          "data": "스키마·쿼리 결과·앱 로그를 다룰 수 있다. OAuth 선택과 DB 역할 권한은 별개다. 실제 가져오기 범위·보존·처리 장소 미확인.",
+          "aliases": "Postgres 스키마 비교 SQL 분석 격리 브랜치 마이그레이션 시험 느린 쿼리 조사"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69c18c28f1188191bf5b8445c4ab0a2e": {
+      "roster_id": "plugin_asdk_app_69c18c28f1188191bf5b8445c4ab0a2e",
+      "name": "Notion",
+      "provider": "Notion",
+      "version": "3.0.9",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69c18c28f1188191bf5b8445c4ab0a2e?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1907_2026-12-22.json",
+          "index": 2,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/notion_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1770_2026-12-21.json",
+          "index": 4,
+          "checked_on": "2026-12-21"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "index": 20,
+          "checked_on": "2026-12-27",
+          "scope": "triage only"
+        }
+      ],
+      "provider_sources": [
+        "https://www.notion.com/help/use-notion-pages-in-chatgpt",
+        "https://www.notion.com/ja/help/notion-mcp"
+      ],
+      "existing_ui_guide": "legacyLocalized.Notion",
+      "locales": {
+        "ja": {
+          "description": "権限のあるNotionページ・DBを検索し、会話から文書・調査メモを作り、タスク・状態・DB・コメントを更新する。予定調整、再利用指針保存、Custom Agentsへの委任も掲載。",
+          "conditions": "アクセス権と管理設定が前提。自動接続は承認方法の変更で権限拡張ではない。提供元はチャット内操作と隣接ページ表示の管理設定、編集者が承認する提案と直接編集を区別。Notion指針とChatGPTメモリ、Notion予定と外部予定表は別。費用・Custom Agents枠・外部連携は未確認。",
+          "data": "個人/共有ページ、顧客・プロジェクト情報を扱い得る。ワークスペースのアクセス設定を引き継ぐ。チーム編集・外部公開・他エージェント委任は個別に閲覧者確認が必要。保持未検証。",
+          "aliases": "Notionページ検索 調査メモ保存 文書作成 タスク進捗管理 DB更新"
+        },
+        "en": {
+          "description": "Search authorized Notion pages and databases, create research notes and documents from chat, and update tasks, status, databases and comments. Scheduling, reusable guidance and delegation to Custom Agents are also listed.",
+          "conditions": "Requires access rights and administrative settings. Auto-connect changes approval method, not access scope. Provider distinguishes chat actions from adjacent-page display settings and suggested changes awaiting editor approval from direct editing. Notion guidance differs from ChatGPT memory, Notion scheduling from external calendars. Fees, Custom Agents quotas and external integrations are unverified.",
+          "data": "May handle personal/shared pages and customer or project information within workspace access settings. Team editing, external publishing and agent delegation require separate audience checks. Retention is unverified.",
+          "aliases": "search Notion pages save research notes create documents track tasks update database"
+        },
+        "eo": {
+          "description": "Serĉu rajtigitajn Notion-paĝojn kaj datumbazojn, kreu esplornotojn kaj dokumentojn el babilejo kaj ĝisdatigu taskojn, statojn, datumbazojn kaj komentojn. Planado, reuzeblaj gvidlinioj kaj delego al Custom Agents ankaŭ listigitaj.",
+          "conditions": "Necesas alirrajtoj kaj administraj agordoj. Aŭtomata konekto ŝanĝas aprobmetodon, ne aliramplekson. La provizanto distingas babilejajn agojn de flankpaĝaj agordoj kaj proponojn atendantajn redaktoran aprobon de rekta redaktado. Notion-gvidlinioj diferencas de ChatGPT-memoro, Notion-horaro de eksteraj kalendaroj. Kotizoj, Custom Agents-kvotoj kaj eksteraj integriĝoj nekontrolitaj.",
+          "data": "Povas trakti personajn/komunajn paĝojn kaj klientajn aŭ projektajn informojn laŭ laborspacaj aliragordoj. Teama redaktado, ekstera publikigo kaj delego postulas apartan kontrolon de spektantoj. Konservado nekontrolita.",
+          "aliases": "serĉi Notion-paĝojn konservi esplornotojn krei dokumentojn taskprogreso ĝisdatigi datumbazon"
+        },
+        "fr": {
+          "description": "Recherche les pages et bases Notion autorisées, crée notes de recherche et documents depuis le chat, met à jour tâches, états, bases et commentaires. Planification, consignes réutilisables et délégation aux Custom Agents sont aussi mentionnées.",
+          "conditions": "Droits et réglages administratifs requis. Auto-connect modifie le mode d'approbation, pas le périmètre des droits. Le fournisseur distingue actions dans le chat et réglages d'affichage adjacent, propositions soumises à validation d'un éditeur et édition directe. Consignes Notion et mémoire ChatGPT différentes, planification Notion et calendriers externes distincts. Frais, quotas Custom Agents et intégrations externes non vérifiés.",
+          "data": "Peut traiter pages personnelles ou partagées, informations clients et projets selon les droits de l'espace. Édition d'équipe, publication externe et délégation exigent de vérifier l'audience séparément. Conservation non vérifiée.",
+          "aliases": "rechercher pages Notion sauvegarder notes de recherche créer documents suivre tâches mettre à jour base"
+        },
+        "es": {
+          "description": "Busca páginas y bases Notion autorizadas, crea notas de investigación y documentos desde el chat y actualiza tareas, estados, bases y comentarios. También figuran planificación, instrucciones reutilizables y delegación a Custom Agents.",
+          "conditions": "Requiere permisos y ajustes administrativos. Auto-connect cambia el método de aprobación, no el alcance. El proveedor distingue acciones del chat de ajustes de páginas adyacentes y sugerencias pendientes de aprobación de editor de edición directa. Instrucciones Notion distintas de memoria ChatGPT; planificación Notion de calendarios externos. Tarifas, cuotas Custom Agents e integraciones externas sin verificar.",
+          "data": "Puede tratar páginas personales/compartidas e información de clientes o proyectos según acceso del espacio. Edición de equipo, publicación externa y delegación requieren comprobar audiencia separadamente. Conservación sin verificar.",
+          "aliases": "buscar páginas Notion guardar notas investigación crear documentos seguimiento tareas actualizar base datos"
+        },
+        "de": {
+          "description": "Sucht berechtigte Notion-Seiten und Datenbanken, erstellt Recherchenotizen und Dokumente aus Chat und aktualisiert Aufgaben, Status, Datenbanken und Kommentare. Terminplanung, wiederverwendbare Leitlinien und Delegation an Custom Agents ebenfalls genannt.",
+          "conditions": "Zugriffsrechte und administrative Einstellungen erforderlich. Auto-connect ändert Freigabemethode, nicht Zugriffsbereich. Anbieter unterscheidet Chataktionen von Einstellungen für Seitenanzeige daneben sowie auf Freigabe wartende Vorschläge von direkter Bearbeitung. Notion-Leitlinien ≠ ChatGPT-Memory, Notion-Planung ≠ externe Kalender. Gebühren, Custom-Agents-Kontingente und externe Integrationen ungeprüft.",
+          "data": "Kann persönliche/geteilte Seiten, Kunden- und Projektinformationen gemäß Arbeitsbereichsrechten verarbeiten. Team-Bearbeitung, externe Veröffentlichung und Delegation erfordern separate Zielgruppenprüfung. Speicherung ungeprüft.",
+          "aliases": "Notion-Seiten suchen Recherchenotizen speichern Dokumente erstellen Aufgabenfortschritt Datenbank aktualisieren"
+        },
+        "pt": {
+          "description": "Pesquisa páginas e bases Notion autorizadas, cria notas de investigação e documentos a partir do chat e atualiza tarefas, estados, bases e comentários. Agendamento, orientações reutilizáveis e delegação a Custom Agents também listados.",
+          "conditions": "Requer direitos de acesso e definições administrativas. Auto-connect altera o método de aprovação, não o âmbito do acesso. O fornecedor distingue ações no chat de definições de apresentação adjacente e sugestões que aguardam aprovação de editor de edição direta. Orientações Notion diferem da memória ChatGPT, agendamento Notion de calendários externos. Taxas, quotas Custom Agents e integrações externas não verificadas.",
+          "data": "Pode tratar páginas pessoais/partilhadas, informação de clientes ou projetos segundo acesso ao espaço. Edição de equipa, publicação externa e delegação exigem verificar público separadamente. Retenção não verificada.",
+          "aliases": "pesquisar páginas Notion guardar notas investigação criar documentos acompanhar tarefas atualizar base de dados"
+        },
+        "zh": {
+          "description": "搜索获授权 Notion 页面及数据库，从聊天创建研究笔记和文档，更新任务、状态、数据库及评论。还列出日程安排、保存可复用指引及委派 Custom Agents。",
+          "conditions": "需要访问权限及管理设置。Auto-connect 改变审批方式而非扩大权限。提供商区分聊天操作及侧边页面显示设置、等待编辑者批准的建议与直接编辑。Notion 指引不同于 ChatGPT 记忆，Notion 日程不同于外部日历。费用、Custom Agents 配额及外部集成未核实。",
+          "data": "可能按工作区访问设置处理个人/共享页面、客户或项目信息。团队编辑、对外发布及委派代理需分别核实访问者。保留未核实。",
+          "aliases": "搜索Notion页面 保存研究笔记 创建文档 任务进度管理 更新数据库"
+        },
+        "ko": {
+          "description": "권한 있는 Notion 페이지·DB를 검색하고 채팅에서 연구 메모·문서를 만들며 작업·상태·DB·댓글을 갱신한다. 일정 조정, 재사용 지침 저장, Custom Agents 위임도 목록에 있다.",
+          "conditions": "접근 권한·관리 설정 필요. Auto-connect는 승인 방식만 변경하고 접근 범위 확대가 아니다. 제공자는 채팅 내 작업과 옆 페이지 표시 설정, 편집자 승인 대기 제안과 직접 편집을 구별한다. Notion 지침과 ChatGPT 메모리, Notion 일정과 외부 캘린더는 별개다. 비용·Custom Agents 한도·외부 연동 미확인.",
+          "data": "작업 공간 접근 설정에 따라 개인/공유 페이지와 고객·프로젝트 정보를 다룰 수 있다. 팀 편집·외부 공개·에이전트 위임은 열람자 별도 확인 필요. 보존 미확인.",
+          "aliases": "Notion 페이지 검색 연구 메모 저장 문서 생성 작업 진행 관리 DB 갱신"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_694e8b8715108191a49fe2db4398d9e2": {
+      "roster_id": "plugin_asdk_app_694e8b8715108191a49fe2db4398d9e2",
+      "name": "Omni",
+      "provider": "Omni Analytics",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_694e8b8715108191a49fe2db4398d9e2?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1909_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/omni_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        }
+      ],
+      "provider_sources": [
+        "https://docs.omni.co/ai/mcp"
+      ],
+      "existing_ui_guide": "additionalLocalized.Omni",
+      "locales": {
+        "ja": {
+          "description": "組織が権限管理するBIデータから利用可能な分析モデルを列挙し、質問に合うトピックを選び、単発の分析クエリを作成・実行する。複数段階分析のOmni側AIへの委任、ジョブ状況確認、資料検索も案内。",
+          "conditions": "一般MCPには画像/PDF出力、アプリ書込み・公開機能もあるが、この掲載での提供は未確認。一般MCPでは管理者のAI設定・対象機能・ツール設定が必要。掲載固有料金、AIクレジット、地域は未確認。",
+          "data": "既存Omni権限とモデル別AIアクセス制限が適用され、クエリ結果が利用中AIクライアントへ届くとの一般MCP案内。組織固有設定・保持・削除は未検証。",
+          "aliases": "BI指標分析 分析モデル探索 分析クエリ実行 複数段階分析 ジョブ状況"
+        },
+        "en": {
+          "description": "List accessible analytical models in governed organizational BI data, select a topic relevant to a question, and create and run a single analytical query. The card also describes delegating multi-step analysis to Omni AI, checking job status and searching documentation.",
+          "conditions": "General MCP supports dashboard image/PDF export, app writes and publishing, but the listing does not establish these features. General MCP requires administrator AI, feature and tool settings. Listing-specific fees, AI credits and regions are unverified.",
+          "data": "General MCP guidance says existing Omni permissions and model-level AI access limits apply and results reach the active AI client. Organization-specific settings, retention and deletion are unverified.",
+          "aliases": "BI metrics analysis analytical model exploration execute analytical query multi-step analysis job status"
+        },
+        "eo": {
+          "description": "Listigu alireblajn analizmodelojn en regataj organizaj BI-datumoj, elektu konvenan temon kaj kreu kaj plenumu unu analizan demandon. La karto ankaŭ priskribas delegadon de plurpaŝa analizo al Omni AI, kontrolon de taskostato kaj dokumentaran serĉon.",
+          "conditions": "Ĝenerala MCP subtenas bildan/PDF-eksporton de paneloj, aplikaĵajn skribojn kaj publikigon, sed la listigo ne konfirmas tiujn funkciojn. Ĝenerala MCP bezonas administrajn agordojn de AI, funkcioj kaj iloj. Listigaj kotizoj, AI-kreditoj kaj regionoj nekontrolitaj.",
+          "data": "La ĝenerala MCP-gvido diras, ke ekzistantaj Omni-permesoj kaj AI-aliraj limoj laŭ modelo aplikiĝas kaj rezultoj atingas la uzatan AI-klienton. Organizaj agordoj, konservado kaj forigo nekontrolitaj.",
+          "aliases": "BI-metrika analizo analizmodela esploro plenumi analizan demandon plurpaŝa analizo taskostato"
+        },
+        "fr": {
+          "description": "Liste les modèles analytiques accessibles dans les données BI gouvernées de l'organisation, choisit un sujet adapté à la question et crée/exécute une requête analytique unique. La fiche décrit aussi délégation d'analyses multiétapes à Omni AI, suivi des tâches et recherche documentaire.",
+          "conditions": "Le MCP général propose export image/PDF de tableaux de bord, écriture applicative et publication, mais la fiche n'établit pas ces fonctions. MCP général nécessite réglages IA, fonctions et outils de l'administrateur. Tarifs spécifiques, crédits IA et régions non vérifiés.",
+          "data": "Le guide MCP général indique que droits Omni existants et restrictions IA par modèle s'appliquent et que les résultats parviennent au client IA actif. Réglages spécifiques, conservation et suppression non vérifiés.",
+          "aliases": "analyse métriques BI explorer modèles exécuter requête analytique analyse multiétapes suivi tâche"
+        },
+        "es": {
+          "description": "Enumera modelos analíticos accesibles en datos BI gobernados de la organización, selecciona un tema adecuado y genera y ejecuta una consulta analítica única. La ficha también describe delegar análisis multietapa a Omni AI, consultar estado de trabajos y buscar documentación.",
+          "conditions": "MCP general ofrece exportación de paneles en imagen/PDF, escritura en aplicaciones y publicación, pero la ficha no establece esas funciones. MCP general exige ajustes administrativos de IA, funciones y herramientas. Tarifas específicas, créditos IA y regiones sin verificar.",
+          "data": "La guía MCP general indica que se aplican permisos Omni existentes y límites de IA por modelo y los resultados llegan al cliente IA activo. Ajustes organizativos, conservación y eliminación sin verificar.",
+          "aliases": "análisis métricas BI explorar modelos ejecutar consulta analítica análisis multietapa estado trabajo"
+        },
+        "de": {
+          "description": "Listet zugängliche Analysemodelle in verwalteten Organisations-BI-Daten auf, wählt ein passendes Thema und erstellt und führt eine einzelne Analyseabfrage aus. Die Karte beschreibt auch Delegation mehrstufiger Analysen an Omni AI, Abfrage des Jobstatus und Dokusuche.",
+          "conditions": "Allgemeines MCP bietet Dashboard-Bild-/PDF-Export, App-Schreibaktionen und Veröffentlichung, doch die Karte belegt diese Funktionen nicht. Allgemeines MCP benötigt administrative KI-, Funktions- und Tool-Einstellungen. Spezifische Gebühren, KI-Credits und Regionen ungeprüft.",
+          "data": "Laut allgemeinem MCP-Leitfaden gelten bestehende Omni-Rechte und KI-Zugriffsgrenzen pro Modell; Ergebnisse gehen an den aktiven KI-Client. Organisationsspezifische Einstellungen, Speicherung und Löschung ungeprüft.",
+          "aliases": "BI-Kennzahlenanalyse Analysemodelle erkunden Analyseabfrage ausführen mehrstufige Analyse Jobstatus"
+        },
+        "pt": {
+          "description": "Lista modelos analíticos acessíveis nos dados BI governados da organização, escolhe tema adequado e cria e executa uma consulta analítica única. A ficha descreve também delegar análises multietapas à Omni AI, verificar estado de tarefas e pesquisar documentação.",
+          "conditions": "MCP geral inclui exportação de dashboards em imagem/PDF, escrita em aplicações e publicação, mas a ficha não confirma essas funções. MCP geral requer definições administrativas de IA, funções e ferramentas. Taxas específicas, créditos IA e regiões não verificados.",
+          "data": "O guia MCP geral diz que se aplicam direitos Omni existentes e limites de IA por modelo, chegando os resultados ao cliente IA ativo. Definições organizacionais, retenção e eliminação não verificadas.",
+          "aliases": "análise métricas BI explorar modelos executar consulta analítica análise multietapas estado tarefa"
+        },
+        "zh": {
+          "description": "列出组织治理下可访问的 BI 分析模型，选择适合问题的主题，生成并执行单次分析查询。卡片还介绍委派多步骤分析给 Omni AI、检查任务状态和文档搜索。",
+          "conditions": "一般 MCP 提供仪表盘图片/PDF 导出、应用写入和发布，但该卡片未确认这些功能。一般 MCP 需管理员 AI、功能及工具设置。卡片具体费用、AI 积分及地区未核实。",
+          "data": "一般 MCP 指南称现有 Omni 权限及模型级 AI 访问限制适用，查询结果传至使用中的 AI 客户端。组织特定设置、保留及删除未核实。",
+          "aliases": "BI指标分析 分析模型探索 执行分析查询 多步骤分析 任务状态"
+        },
+        "ko": {
+          "description": "조직에서 권한 관리하는 BI 데이터 중 접근 가능한 분석 모델을 나열하고 질문에 맞는 주제를 선택하여 단일 분석 쿼리를 생성·실행한다. 여러 단계 분석의 Omni AI 위임, 작업 상태 확인, 문서 검색도 안내한다.",
+          "conditions": "일반 MCP는 대시보드 이미지/PDF 내보내기, 앱 쓰기·공개를 지원하지만 이 카드에서 해당 기능은 미확인이다. 일반 MCP는 관리자 AI·기능·도구 설정이 필요하다. 개별 요금·AI 크레딧·지역 미확인.",
+          "data": "일반 MCP 안내는 기존 Omni 권한과 모델별 AI 접근 제한이 적용되며 결과가 사용 중인 AI 클라이언트로 전달된다고 설명한다. 조직별 설정·보존·삭제 미확인.",
+          "aliases": "BI 지표 분석 분석 모델 탐색 분석 쿼리 실행 여러 단계 분석 작업 상태"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_connector_1p_32dba5a7095c8191adca04ee30276304": {
+      "roster_id": "plugin_connector_1p_32dba5a7095c8191adca04ee30276304",
+      "name": "OpenAI Developers",
+      "provider": "OpenAI",
+      "version": "1.3.16",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_32dba5a7095c8191adca04ee30276304?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1910_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/openai-developers_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2503_2026-12-27.json",
+          "index": 4,
+          "checked_on": "2026-12-27",
+          "scope": "triage only"
+        }
+      ],
+      "provider_sources": [
+        "https://developers.openai.com/learn/developers-codex-plugin",
+        "https://developers.openai.com/api/docs/quickstart",
+        "https://developers.openai.com/api/docs/guides/api-keys",
+        "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+      ],
+      "existing_ui_guide": "additionalLocalized.OpenAI Developers",
+      "locales": {
+        "ja": {
+          "description": "OpenAI API Platform組織の利用状況・請求閲覧とAPIキー管理を掲載。開発ガイド、モデル選定、エージェント・画像・音声等の開発、移行とAPIエラー調査などの補助スキルを案内。",
+          "conditions": "API組織・プロジェクト権限が必要な操作がある。請求閲覧は支払方法変更・クレジット購入とは別。API利用料はキーを所有するAPI組織に請求され、ChatGPT契約と異なる。ChatGPT/Codex用掲載で別クライアント移植版は別。具体的なロール、地域、単価・枠・特典は未確認。",
+          "data": "組織利用・請求・キー、設定・コードを扱い得る。プロジェクトキー作成と秘密情報の保管は別。キーの値を会話に掲載しない。実際の表示・保存先・保持・権限は未検証。",
+          "aliases": "OpenAI API使用量確認 API請求閲覧 API開発ガイド エージェント開発 APIエラー調査 API移行"
+        },
+        "en": {
+          "description": "The listing describes viewing OpenAI API Platform organization usage and billing and managing API keys. Supporting skills include development guidance, model choice, agent, image and audio development, migration and API troubleshooting.",
+          "conditions": "Some operations require API organization/project permissions. Viewing billing differs from changing payment methods or buying credits. API use is billed to the API organization owning the key, separately from ChatGPT subscriptions. The listing is for ChatGPT/Codex; ports to other clients may differ. Specific roles, regions, rates, quotas and offers are unverified.",
+          "data": "May handle organization usage, billing, keys, configuration and code. Project-key creation differs from secret storage; do not put key values in chat. Actual display, storage, retention and access are unverified.",
+          "aliases": "OpenAI API usage billing view API development guide agent development API troubleshooting API migration"
+        },
+        "eo": {
+          "description": "La listigo priskribas rigardon de uzado kaj fakturado de organizo de OpenAI API Platform kaj administradon de API-ŝlosiloj. Helpaj kapabloj inkluzivas evoluigajn gvidilojn, modelelektadon, agentan, bildan kaj aŭdian evoluigon, migradon kaj API-problemsolvadon.",
+          "conditions": "Iuj agoj postulas permesojn de API-organizo aŭ projekto. Rigardi fakturadon diferencas de ŝanĝi pagmetodon aŭ aĉeti kreditojn. API-uzado fakturiĝas al la API-organizo posedanta la ŝlosilon, aparte de ChatGPT-abonoj. La listigo estas por ChatGPT/Codex; adaptaĵoj por aliaj klientoj povas malsami. Roloj, regionoj, tarifoj, kvotoj kaj ofertoj nekontrolitaj.",
+          "data": "Povas trakti organizan uzadon, fakturadon, ŝlosilojn, agordojn kaj kodon. Krei projektŝlosilon diferencas de konservi sekretojn; ne metu ŝlosilvalorojn en babilejon. Realaj montrado, konservloko, reteno kaj aliro nekontrolitaj.",
+          "aliases": "OpenAI API-uzado fakturado API-evoluigaj gvidiloj agenta evoluigo API-problemsolvado API-migrado"
+        },
+        "fr": {
+          "description": "La fiche décrit la consultation de l'utilisation et de la facturation d'une organisation OpenAI API Platform et la gestion des clés API. Compétences d'aide : guide de développement, choix de modèle, agents, image et audio, migration et dépannage API.",
+          "conditions": "Certaines opérations nécessitent des droits API d'organisation ou projet. Consulter la facturation diffère de modifier le paiement ou acheter des crédits. L'usage API est facturé à l'organisation propriétaire de la clé, séparément de l'abonnement ChatGPT. Fiche pour ChatGPT/Codex ; adaptations pour d'autres clients peuvent différer. Rôles, régions, tarifs, quotas et offres non vérifiés.",
+          "data": "Peut traiter utilisation, facturation, clés, paramètres et code. Créer une clé de projet n'est pas stocker un secret ; ne pas mettre les valeurs de clés dans le chat. Affichage, stockage, conservation et droits réels non vérifiés.",
+          "aliases": "utilisation OpenAI API consulter facturation guide développement API développement agents dépannage API migration API"
+        },
+        "es": {
+          "description": "La ficha describe consultar uso y facturación de una organización OpenAI API Platform y gestionar claves API. Habilidades de apoyo: guía de desarrollo, selección de modelos, agentes, imagen y audio, migración y solución de errores API.",
+          "conditions": "Algunas operaciones requieren permisos de organización o proyecto API. Consultar facturación difiere de cambiar métodos de pago o comprar créditos. El uso API se factura a la organización propietaria de la clave, por separado de ChatGPT. Ficha para ChatGPT/Codex; adaptaciones a otros clientes pueden diferir. Roles, regiones, tarifas, cuotas y ofertas sin verificar.",
+          "data": "Puede tratar uso, facturación, claves, configuración y código. Crear clave de proyecto es distinto de almacenar secretos; no pongas valores de claves en el chat. Visualización, almacenamiento, conservación y permisos reales sin verificar.",
+          "aliases": "uso OpenAI API consultar facturación guía desarrollo API desarrollo agentes errores API migración API"
+        },
+        "de": {
+          "description": "Die Karte beschreibt Einsicht in Nutzung und Abrechnung einer OpenAI-API-Platform-Organisation sowie API-Schlüsselverwaltung. Hilfskompetenzen: Entwicklungsleitfaden, Modellwahl, Agenten-, Bild- und Audioentwicklung, Migration und API-Fehlersuche.",
+          "conditions": "Manche Aktionen verlangen API-Organisations-/Projektrechte. Abrechnung ansehen ist weder Zahlungsmethoden ändern noch Credits kaufen. API-Nutzung wird der Organisation des Schlüssels unabhängig von ChatGPT-Abos berechnet. Karte für ChatGPT/Codex; Portierungen für andere Clients können abweichen. Rollen, Regionen, Tarife, Kontingente und Angebote ungeprüft.",
+          "data": "Kann Organisationsnutzung, Abrechnung, Schlüssel, Konfiguration und Code verarbeiten. Projektschlüssel erstellen unterscheidet sich von Geheimnisspeicherung; Schlüsselwerte nicht in Chat eingeben. Tatsächliche Anzeige, Speicherort, Dauer und Zugriff ungeprüft.",
+          "aliases": "OpenAI API-Nutzung Abrechnung ansehen API-Entwicklungsleitfaden Agentenentwicklung API-Fehlersuche API-Migration"
+        },
+        "pt": {
+          "description": "A ficha descreve consulta de utilização e faturação da organização OpenAI API Platform e gestão de chaves API. Competências de apoio: guia de desenvolvimento, seleção de modelos, desenvolvimento de agentes, imagem e áudio, migração e resolução de problemas API.",
+          "conditions": "Algumas operações exigem permissões de organização/projeto API. Consultar faturação difere de alterar pagamento ou comprar créditos. O uso API é faturado à organização proprietária da chave, separadamente da subscrição ChatGPT. Ficha para ChatGPT/Codex; adaptações a outros clientes podem diferir. Funções, regiões, tarifas, quotas e ofertas não verificadas.",
+          "data": "Pode tratar utilização, faturação, chaves, configuração e código. Criar chave de projeto é distinto de armazenar segredos; não colocar valores de chaves no chat. Visualização, armazenamento, retenção e acesso reais não verificados.",
+          "aliases": "utilização OpenAI API consultar faturação guia desenvolvimento API desenvolver agentes resolver erros API migração API"
+        },
+        "zh": {
+          "description": "卡片介绍查看 OpenAI API Platform 组织用量和账单，以及管理 API 密钥。辅助技能包括开发指南、模型选择、代理及图像/音频开发、迁移和 API 故障排查。",
+          "conditions": "部分操作需要 API 组织或项目权限。查看账单与修改支付方式、购买积分不同。API 用量向密钥所属 API 组织计费，与 ChatGPT 订阅分开。该卡片面向 ChatGPT/Codex，移植到其他客户端可能不同。具体角色、地区、单价、额度及优惠未核实。",
+          "data": "可能处理组织用量、账单、密钥、设置和代码。创建项目密钥与保存秘密信息不同；不要在聊天中输入密钥值。实际显示、保存位置、保留及权限未核实。",
+          "aliases": "OpenAI API用量查看 API账单查询 API开发指南 代理开发 API故障排查 API迁移"
+        },
+        "ko": {
+          "description": "OpenAI API Platform 조직의 사용량·청구 조회와 API 키 관리를 안내한다. 개발 가이드, 모델 선택, 에이전트·이미지·오디오 개발, 마이그레이션·API 오류 조사 등 지원 스킬도 있다.",
+          "conditions": "일부 작업은 API 조직·프로젝트 권한이 필요하다. 청구 조회와 결제 수단 변경·크레딧 구매는 별개다. API 사용료는 키를 소유한 API 조직에 청구되며 ChatGPT 구독과 별개다. ChatGPT/Codex용 카드이며 다른 클라이언트 이식판은 다를 수 있다. 구체 역할·지역·단가·한도·혜택 미확인.",
+          "data": "조직 사용량·청구·키, 설정·코드를 다룰 수 있다. 프로젝트 키 생성과 비밀 정보 보관은 별개이며 키 값을 채팅에 입력하지 않는다. 실제 표시·저장 위치·보존·권한 미확인.",
+          "aliases": "OpenAI API 사용량 확인 API 청구 조회 API 개발 가이드 에이전트 개발 API 오류 조사 API 마이그레이션"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "名簿67行目以降の未統合固定ID候補。"
+}
