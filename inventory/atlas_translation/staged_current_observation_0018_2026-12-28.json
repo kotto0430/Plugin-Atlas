@@ -1,0 +1,614 @@
+{
+  "schema_version": 1,
+  "batch": 18,
+  "created_at_jst": "2026-12-28T03:10:00+09:00",
+  "research_parent": "7e38d011e96a615a0677e00a978ffe87e1a3ffdc",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Source staging for current official fixed-ID observations associated with local/name-based historical roster candidates, without automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "現行の掲載ID別独立翻訳。旧画像IDとの同一性は未確定。既存本文確認を根拠とし、今回の本文再確認ではない。",
+    "FlowのMCPログ条件、Mailbox MCP 2.18.0の権限・料金・20MB添付とmailmcp別社、Webex開発者規約の範囲、InlineのE2E非対応、TimelinesAI 1.0.10と旧1.0.9の条件を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a17e2e56b3c819185564b85173300f6": {
+      "observed_official_id": "plugin_asdk_app_6a17e2e56b3c819185564b85173300f6",
+      "name": "flow - AI Collaboration tool",
+      "provider": "Madrascheck",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a17e2e56b3c819185564b85173300f6",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2216_2026-12-25.json",
+          "index": 4,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/flow-ai-collaboration-tool_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Madrascheck"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2489_2026-12-26.json",
+          "index": 19,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://flow.team/ko/terms",
+        "https://flow.team/ko/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-flow-ai-collaboration-tool",
+        "name": "flow - AI Collaboration tool",
+        "position": 198,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Flowワークスペース内のプロジェクト、タスク、予定、投稿、コメント、通知、Wikiを取得・作成・更新。",
+          "conditions": "サインイン利用者権限内。複数書込はプレビュー、不可逆変更は明示確認。韓国語一般規約は月/年契約・自動更新、ワークスペース単位AIクレジット、月次基本枠失効、追加購入別条件。価格・プラグイン消費枠不明。",
+          "data": "韓国語MCP方針はOAuth承認後に業務・予定・投稿・社員名/メール等を依頼範囲でAI転送、権限外除外、学習不使用・APIログ無効（例外最大30日）と説明。外部方針別、解除で以後転送停止。一般方針は退会後試用重複防止メール指紋90日、濫用記録1年、法定例外。",
+          "aliases": "プロジェクト管理,タスク作成,社内Wiki,予定管理,業務連携"
+        },
+        "en": {
+          "description": "Retrieve, create and update projects, tasks, schedules, posts, comments, notifications and wikis in a Flow workspace.",
+          "conditions": "Signed-in user's rights. Preview bulk writes, explicit confirmation for irreversible changes. Korean general terms describe monthly/annual auto-renewal, workspace AI credits, monthly base allowance expiry and separate add-on conditions. Prices and plugin consumption unknown.",
+          "data": "Korean MCP policy says OAuth-authorized work, schedules, posts, employee names/emails are passed to AI within request scope, excludes unauthorized projects, no training and API logging disabled (exceptions up to 30 days). External policies apply; disconnect stops future transfer. General policy retains trial-dedup email fingerprints 90 days after departure, abuse records one year, statutory exceptions.",
+          "aliases": "project management,create tasks,internal wiki,scheduling,work collaboration"
+        },
+        "eo": {
+          "description": "Akiru, kreu kaj ĝisdatigu projektojn, taskojn, planojn, afiŝojn, komentojn, sciigojn kaj vikiojn en Flow-laborspaco.",
+          "conditions": "Rajtoj de ensalutinta uzanto. Antaŭvido de amasaj skriboj, eksplicita konfirmo por neinversigeblaj ŝanĝoj. Koreaj ĝeneralaj kondiĉoj: monata/jara aŭtomata renovigo, AI-kreditoj laŭ laborspaco, monata baza kvoto eksvalidiĝas, apartaj aldonkondiĉoj. Prezo kaj kromprograma konsumo nekonataj.",
+          "data": "Korea MCP-politiko: OAuth-rajtigitaj laboroj, planoj, afiŝoj, dungitnomoj/retpoŝtoj al AI laŭ peto, ekskludas nerajtigitajn projektojn, neniu trejnado kaj API-protokoloj malŝaltitaj (esceptoj ĝis 30 tagoj). Eksteraj politikoj; malkonekto haltigas estontan transigon. Ĝenerala politiko konservas provduobligajn retpoŝtfingrospurojn 90 tagojn post foriro, misuzajn registrojn unu jaron, laŭleĝaj esceptoj.",
+          "aliases": "projektadministrado,krei taskojn,interna vikio,planado,laborpartnereco"
+        },
+        "fr": {
+          "description": "Récupérer, créer et modifier projets, tâches, agendas, posts, commentaires, notifications et wikis de l'espace Flow.",
+          "conditions": "Droits utilisateur connecté. Aperçu écritures groupées, confirmation explicite changements irréversibles. Conditions coréennes générales: abonnement mensuel/annuel renouvelé, crédits IA par espace, quota mensuel de base expire, ajouts distincts. Prix et consommation du plugin inconnus.",
+          "data": "Politique MCP coréenne: après OAuth, données de travail, agendas, posts, noms/emails employés envoyés à IA selon demande, projets non autorisés exclus, pas d'entraînement et logs API désactivés (exceptions ≤30 jours). Politiques externes; déconnexion arrête futurs transferts. Politique générale: empreintes email anti-doublon d'essai 90 jours après départ, abus 1 an, exceptions légales.",
+          "aliases": "gestion projet,créer tâches,wiki interne,agenda,collaboration"
+        },
+        "es": {
+          "description": "Obtener, crear y actualizar proyectos, tareas, agendas, publicaciones, comentarios, avisos y wikis en espacio Flow.",
+          "conditions": "Permisos del usuario autenticado. Vista previa de escrituras masivas, confirmación explícita para cambios irreversibles. Términos generales coreanos: renovación mensual/anual, créditos IA por espacio, cuota básica mensual caduca, extras separados. Precios y consumo del plugin desconocidos.",
+          "data": "Política MCP coreana: tras OAuth, trabajo, agendas, posts, nombres/emails de empleados pasan a IA según solicitud, excluye proyectos no autorizados, no entrenamiento y logs API desactivados (excepciones ≤30 días). Políticas externas, desconexión detiene transferencias futuras. Política general: huellas email anti-duplicado de prueba 90 días tras baja, abusos 1 año, excepciones legales.",
+          "aliases": "gestión proyectos,crear tareas,wiki interno,agenda,colaboración"
+        },
+        "de": {
+          "description": "Projekte, Aufgaben, Termine, Posts, Kommentare, Benachrichtigungen und Wikis im Flow-Workspace abrufen, erstellen und ändern.",
+          "conditions": "Rechte des angemeldeten Nutzers. Vorschau bei Sammelschreibvorgängen, ausdrückliche Bestätigung irreversibler Änderungen. Koreanische allgemeine Bedingungen: monatliche/jährliche automatische Verlängerung, KI-Credits je Workspace, Monatsgrundkontingent verfällt, Extras separat. Preis und Plugin-Verbrauch unbekannt.",
+          "data": "Koreanische MCP-Richtlinie: nach OAuth Arbeitsdaten, Termine, Posts, Mitarbeitername/-mail an KI im Anfrageumfang, unberechtigte Projekte ausgeschlossen, kein Training und API-Logs aus (Ausnahmen bis 30 Tage). Externe Richtlinien; Trennen stoppt künftige Übermittlung. Allgemein Test-Deduplizierungs-Mailfingerabdruck 90 Tage nach Austritt, Missbrauchslogs ein Jahr, gesetzliche Ausnahmen.",
+          "aliases": "Projektverwaltung,Aufgaben erstellen,internes Wiki,Terminplanung,Zusammenarbeit"
+        },
+        "pt": {
+          "description": "Consultar, criar e atualizar projetos, tarefas, agendas, posts, comentários, avisos e wikis no espaço Flow.",
+          "conditions": "Direitos do usuário conectado. Prévia de escrita em lote, confirmação explícita para mudanças irreversíveis. Termos gerais coreanos: renovação mensal/anual automática, créditos IA por espaço, cota básica mensal expira, extras separados. Preços e consumo do plugin desconhecidos.",
+          "data": "Política MCP coreana: após OAuth dados de trabalho, agendas, posts, nomes/e-mails de funcionários enviados à IA conforme pedido, exclui projetos não autorizados, sem treinamento e logs API desativados (exceções até 30 dias). Políticas externas, desconexão interrompe transferências futuras. Geral: impressões de e-mail antirrepetição de teste 90 dias após saída, abuso 1 ano, exceções legais.",
+          "aliases": "gestão projetos,criar tarefas,wiki interno,agenda,colaboração"
+        },
+        "zh": {
+          "description": "获取创建更新Flow工作区项目、任务、日程、帖子、评论、通知和Wiki。",
+          "conditions": "登录用户权限内。批量写入先预览，不可逆修改需明确确认。韩语通用条款：月/年自动续订、工作区AI额度、月度基本额度失效、额外购买另有条件。价格和插件消耗额度未知。",
+          "data": "韩语MCP政策称OAuth授权后按请求向AI传工作日程帖子员工姓名邮件等，排除未授权项目，不训练、API日志关闭（例外最多30天）。外部政策另计，断开后停止将来传输。通用政策退会后防重复试用邮箱指纹90天、滥用记录1年、法定例外。",
+          "aliases": "项目管理,创建任务,内部Wiki,日程管理,工作协作"
+        },
+        "ko": {
+          "description": "Flow 워크스페이스 프로젝트·업무·일정·게시물·댓글·알림·위키 조회 및 생성·수정.",
+          "conditions": "로그인 사용자 권한 범위. 일괄 쓰기 미리보기, 비가역 변경 명시 확인. 한국어 일반 약관 월/연 자동 갱신, 워크스페이스 AI 크레딧, 월 기본 한도 소멸, 추가 구매 별도 조건. 가격·플러그인 사용 한도 미확인.",
+          "data": "한국어 MCP 정책: OAuth 승인 후 요청 범위 업무·일정·게시물·직원명/이메일 AI 전송, 권한 밖 프로젝트 제외, 학습 미사용·API 로그 비활성화(예외 최대 30일). 외부 정책 별도, 해제 후 미래 전송 중지. 일반 정책은 탈퇴 후 체험 중복 방지 이메일 지문 90일, 남용 기록 1년, 법정 예외.",
+          "aliases": "프로젝트 관리,업무 생성,사내 위키,일정 관리,업무 협업"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a96d5e9880c8191aa2a97ec908b4f39": {
+      "observed_official_id": "plugin_asdk_app_6a96d5e9880c8191aa2a97ec908b4f39",
+      "name": "Mailbox MCP",
+      "provider": "BSolve IT Limited",
+      "version": "2.18.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a96d5e9880c8191aa2a97ec908b4f39",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2217_2026-12-25.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/mailbox-mcp_2026-12-08.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-12-08",
+          "version": "2.16.3",
+          "provider": "BSolve IT Limited"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://mailbox-mcp.com/terms/",
+        "https://mailbox-mcp.com/privacy/",
+        "https://mailbox-mcp.com/docs/chatgpt/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-mailbox-mcp",
+        "name": "Mailbox MCP",
+        "position": 200,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "既存Outlook/M365/Exchange/Hotmail/Live、Gmail/Workspace、iCloud、Yahoo、Fastmail、Zoho、GMX、IMAP等へサーバー接続。未読・未返信整理、フォルダ検索、スレッド/添付、返信・転送・別名送信・下書き・分類・移動・ごみ箱、送達/バウンス・ドメイン認証。対応先で予定・連絡先・空き時間・予定変更・不在、ルーティン、共有メール割当・承認待ち。",
+          "conditions": "2.18.0（旧2.16.3）。読取/下書き整理/送信削除の権限別、添付1通20MB、接続先依存。削除はごみ箱、未送信下書き置換のみ旧版非保存。空でないフォルダ削除不可、返信先変更は確認。一般規約：無料枠カード不要、Pro年£34.99+VAT/箱、追加日次枠2500/5000/10000、Team別契約。",
+          "data": "サーバーに本文コピーなしとの規約/方針。資格情報・操作ログ・設定保持、連絡先は約10分メモリ。AI返却内容はAI規約。一部連絡先/予定設定、チーム操作ログ、新規宛先ドメイン通知に件名等。退会時資格情報削除、返金後識別子指紋保持。",
+          "aliases": "複数メールボックス,メール検索,返信下書き,共有メール担当,予定表管理"
+        },
+        "en": {
+          "description": "Server connection to existing Outlook/M365/Exchange/Hotmail/Live, Gmail/Workspace, iCloud, Yahoo, Fastmail, Zoho, GMX and IMAP. Triage unread/unanswered, search folders, read threads/attachments, reply/forward/send as alias/draft/file/move/trash, delivery/bounce/domain authentication. Supported providers: calendar, contacts, availability, rescheduling, out-of-office, routines, shared inbox assignment and approvals.",
+          "conditions": "2.18.0 (was 2.16.3). Permission tiers read/draft and file/send and delete; attachments 20MB per email; provider-dependent. Trash not permanent deletion, only replacement of unsent draft loses prior version. Refuses nonempty folder deletion; confirms differing reply destination. General terms: free tier no card, Pro £34.99+VAT/year/mailbox, extra daily allowances 2500/5000/10000, Team separate contract.",
+          "data": "Terms/policy say no server copy of email body; credentials, action logs and settings retained. Contacts in memory about 10 min; AI-returned data under AI terms. Some contact/calendar settings, team action logs and new recipient-domain notices may include subject etc. Credentials deleted at account closure; identifier fingerprints retained after refund.",
+          "aliases": "multiple mailboxes,email search,reply drafts,shared inbox assignment,calendar management"
+        },
+        "eo": {
+          "description": "Servila konekto al Outlook/M365/Exchange/Hotmail/Live, Gmail/Workspace, iCloud, Yahoo, Fastmail, Zoho, GMX kaj IMAP. Nelegitaj/neresponditaj, dosierujserĉo, fadenoj/aldonaĵoj, respondo/plusendo/alinoma sendo/malneto/ordigo/movo/rubujo, livero/resalto/domajna aŭtentigo. Ĉe subtenataj: kalendaro, kontaktoj, libereco, replanado, foresto, rutinoj, komuna skatola asigno kaj aproboj.",
+          "conditions": "2.18.0 (antaŭe 2.16.3). Rajtniveloj lego/malneto kaj ordigo/sendo kaj forigo; aldonaĵoj 20MB po mesaĝo, laŭ provizanto. Rubujo ne konstanta forigo; nur anstataŭigo de nesendita malneto perdas antaŭan version. Rifuzas forigi ne-malplenan dosierujon, konfirmas malsaman respondcelon. Ĝeneralaj kondiĉoj: senpaga nivelo sen karto, Pro £34.99+VAT/jare/skatolo, ekstraj tagaj kvotoj 2500/5000/10000, Team apartkontrakte.",
+          "data": "Kondiĉoj/politiko diras neniun servilan korpokopion; akreditaĵoj, agoregistroj kaj agordoj konservataj. Kontaktoj memore ĉirkaŭ 10 min; AI-redonitaj datumoj laŭ AI-kondiĉoj. Iuj kontaktaj/kalendaraj agordoj, teamaj protokoloj kaj sciigoj pri novaj ricevdomajnoj povas enhavi temon ktp. Akreditaĵoj forigitaj ĉe kontofermo; identigilaj fingrospuroj retenitaj post repago.",
+          "aliases": "pluraj retpoŝtkestoj,retpoŝta serĉo,respondmalnetoj,komuna skatola asigno,kalendaradministrado"
+        },
+        "fr": {
+          "description": "Connexion serveur aux boîtes Outlook/M365/Exchange/Hotmail/Live, Gmail/Workspace, iCloud, Yahoo, Fastmail, Zoho, GMX et IMAP. Tri non lus/non-réponses, recherche dossiers, fils/pièces, réponse/transfert/envoi alias/brouillons/classement/déplacement/corbeille, livraison/rebonds/authentification domaine. Selon fournisseur: agenda, contacts, disponibilités, replanification, absence, routines, affectation boîte partagée et approbations.",
+          "conditions": "2.18.0 (avant 2.16.3). Droits lecture/brouillon et classement/envoi et suppression; pièces 20 Mo par mail, selon fournisseur. Corbeille non suppression définitive; seul remplacement brouillon non envoyé perd version précédente. Dossier non vide refusé, confirmation autre destinataire de réponse. Conditions générales: gratuit sans carte, Pro £34.99+TVA/an/boîte, quotas journaliers supplémentaires 2500/5000/10000, Team contrat distinct.",
+          "data": "Conditions/politique: pas de copie serveur du corps; identifiants, journaux et réglages conservés. Contacts en mémoire env. 10 min, données retournées à IA selon ses conditions. Certains réglages contacts/agenda, logs équipe et notifications de nouveau domaine destinataire peuvent inclure objet etc. Identifiants supprimés à fermeture, empreintes retenues après remboursement.",
+          "aliases": "boîtes multiples,recherche email,brouillons,affectation boîte partagée,agenda"
+        },
+        "es": {
+          "description": "Conexión de servidor a Outlook/M365/Exchange/Hotmail/Live, Gmail/Workspace, iCloud, Yahoo, Fastmail, Zoho, GMX e IMAP. Ordenar no leídos/sin respuesta, buscar carpetas, hilos/adjuntos, responder/reenviar/enviar alias/borradores/clasificar/mover/papelera, entrega/rebote/autenticación dominio. Según proveedor: calendario, contactos, disponibilidad, reprogramar, ausencia, rutinas, asignar buzón compartido y aprobaciones.",
+          "conditions": "2.18.0 (antes 2.16.3). Niveles lectura/borrador y clasificar/envío y borrado; adjuntos 20MB por email; depende proveedor. Papelera no borrado permanente; solo reemplazo borrador no enviado pierde versión anterior. Rechaza borrar carpeta no vacía, confirma destino de respuesta distinto. Términos generales: gratis sin tarjeta, Pro £34.99+IVA/año/buzón, cuotas diarias extra 2500/5000/10000, Team contrato separado.",
+          "data": "Términos/política: no copia de cuerpo en servidor; conserva credenciales, logs de acción y ajustes. Contactos en memoria aprox. 10 min, datos devueltos a IA sujetos a sus términos. Algunos ajustes contactos/calendario, registros equipo y avisos nuevo dominio pueden incluir asunto. Credenciales borradas al cerrar cuenta; huellas identificadores retenidas tras reembolso.",
+          "aliases": "múltiples buzones,buscar correos,borradores,asignar buzón compartido,calendario"
+        },
+        "de": {
+          "description": "Serververbindung zu Outlook/M365/Exchange/Hotmail/Live, Gmail/Workspace, iCloud, Yahoo, Fastmail, Zoho, GMX und IMAP. Ungelesene/unbeantwortete sortieren, Ordner suchen, Verläufe/Anhänge, antworten/weiterleiten/Aliasversand/Entwürfe/ordnen/verschieben/Papierkorb, Zustellung/Bounces/Domainauthentifizierung. Je Anbieter Kalender, Kontakte, Verfügbarkeit, Terminänderung, Abwesenheit, Routinen, gemeinsames Postfach zuweisen und Freigaben.",
+          "conditions": "2.18.0 (vorher 2.16.3). Rechte Lesen/Entwurf und Ablage/Senden und Löschen; Anhänge 20MB je Mail, anbieterabhängig. Papierkorb nicht endgültig; nur Ersetzen ungesendeten Entwurfs verliert Vorversion. Nichtleere Ordner nicht löschbar, abweichendes Antwortziel bestätigen. Allgemeine Bedingungen: gratis ohne Karte, Pro £34.99+MwSt/Jahr/Postfach, zusätzliche Tageskontingente 2500/5000/10000, Team separater Vertrag.",
+          "data": "Bedingungen/Richtlinie: keine Serverkopie des Mailtextes; Zugangsdaten, Aktionslogs und Einstellungen gespeichert. Kontakte ca. 10 Min. im Speicher; KI-Rückgaben unter KI-Bedingungen. Einige Kontakt-/Kalendereinstellungen, Teamlogs und neue Empfängerdomain-Hinweise ggf. mit Betreff. Zugangsdaten bei Kontoschließung gelöscht, Identifikator-Fingerabdrücke nach Rückerstattung behalten.",
+          "aliases": "mehrere Postfächer,Mail-Suche,Antwortentwürfe,gemeinsames Postfach zuweisen,Kalender"
+        },
+        "pt": {
+          "description": "Conexão servidor a Outlook/M365/Exchange/Hotmail/Live, Gmail/Workspace, iCloud, Yahoo, Fastmail, Zoho, GMX e IMAP. Triagem não lidos/sem resposta, busca pastas, conversas/anexos, responder/encaminhar/enviar alias/rascunho/classificar/mover/lixeira, entrega/rejeição/autenticação domínio. Conforme provedor: calendário, contatos, disponibilidade, reagendar, ausência, rotinas, atribuição caixa compartilhada e aprovações.",
+          "conditions": "2.18.0 (antes 2.16.3). Permissões leitura/rascunho e organizar/envio e exclusão; anexos 20MB por email, dependente provedor. Lixeira não exclusão permanente; só substituir rascunho não enviado perde versão anterior. Recusa excluir pasta não vazia, confirma destino resposta diferente. Termos gerais: grátis sem cartão, Pro £34.99+IVA/ano/caixa, cotas diárias extras 2500/5000/10000, Team contrato separado.",
+          "data": "Termos/política: sem cópia servidor do corpo, retém credenciais, logs e ajustes. Contatos em memória cerca de 10 min, dados retornados à IA sujeitos a termos dela. Alguns ajustes contatos/calendário, logs equipe e avisos novo domínio destinatário podem incluir assunto. Credenciais excluídas ao fechar conta, impressões identificadores mantidas após reembolso.",
+          "aliases": "várias caixas,buscar e-mails,rascunhos,atribuir caixa compartilhada,calendário"
+        },
+        "zh": {
+          "description": "服务器连接现有Outlook/M365/Exchange/Hotmail/Live、Gmail/Workspace、iCloud、Yahoo、Fastmail、Zoho、GMX、IMAP等。整理未读未回复、文件夹检索、会话附件、回复转发别名发送拟稿分类移动回收站、送达退信及域认证。支持方还可日历联系人空闲时间改期离岗设置、例行任务、共享邮箱分配及待批准。",
+          "conditions": "2.18.0（旧2.16.3）。读取/草稿整理/发送删除权限分级，每封附件20MB，依服务商。回收站非永久删除，仅替换未发草稿不保留旧版。拒删非空文件夹，回复目标不同需确认。通用条款免费无需卡，Pro每邮箱每年£34.99+增值税，额外日额度2500/5000/10000，Team另签合同。",
+          "data": "条款政策称服务器无邮件正文副本，保留凭据、操作日志设置。联系人内存约10分钟；AI返回内容受AI条款约束。部分联系人日历设置、团队日志及新收件域通知可能含主题等。销户删凭据，退款后保留标识符指纹。",
+          "aliases": "多邮箱管理,邮件搜索,回复草稿,共享邮箱分配,日历管理"
+        },
+        "ko": {
+          "description": "기존 Outlook/M365/Exchange/Hotmail/Live, Gmail/Workspace, iCloud, Yahoo, Fastmail, Zoho, GMX, IMAP 등에 서버 연결. 미확인·미응답 정리, 폴더 검색, 대화·첨부, 답장·전달·별칭 발송·초안·분류·이동·휴지통, 전달·반송·도메인 인증. 지원되는 곳에서 일정·연락처·빈 시간·일정 변경·부재 설정, 루틴, 공유 메일 담당·승인 대기.",
+          "conditions": "2.18.0(이전 2.16.3). 읽기/초안 및 정리/발송 삭제 권한 구분, 메일당 첨부 20MB, 제공사에 따름. 휴지통은 영구 삭제 아님, 미발송 초안 교체만 이전 버전 미보관. 비어 있지 않은 폴더 삭제 거부, 답장 대상 차이 확인. 일반 약관 무료 카드 불필요, Pro 연 £34.99+VAT/메일함, 추가 일일 한도 2500/5000/10000, Team 별도 계약.",
+          "data": "약관·정책은 서버 메일 본문 복제 없음, 인증정보·작업 로그·설정 보관. 연락처 메모리 약 10분, AI 반환 정보는 AI 약관. 일부 연락처·일정 설정, 팀 로그 및 새 수신 도메인 알림에 제목 등 포함 가능. 탈퇴 시 인증정보 삭제, 환불 후 식별자 지문 보관.",
+          "aliases": "복수 메일함,메일 검색,답장 초안,공유 메일 배정,일정 관리"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a82cea9fcf48191878002603b9bfb96": {
+      "observed_official_id": "plugin_asdk_app_6a82cea9fcf48191878002603b9bfb96",
+      "name": "Webex",
+      "provider": "Cisco Systems, Inc.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a82cea9fcf48191878002603b9bfb96",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2217_2026-12-25.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/webex_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Cisco Systems, Inc."
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2491_2026-12-26.json",
+          "index": 13,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://developer.webex.com/terms-of-service",
+        "https://www.cisco.com/c/en/us/about/legal/privacy.html",
+        "https://developer.webex.com/mcp/docs/webex-agentic-mcp-servers-chatgpt"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-webex",
+        "name": "Webex",
+        "position": 201,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Webex Suiteの会議・メッセージ・スペース、参加権限、ファイル、Webhook管理。Vidcast映像・文字起こし・ハイライト検索取得。",
+          "conditions": "接続とワークスペース権限に依存。具体の作成・変更・削除、契約・料金・地域は概要カード未確認。開発者規約は利用者料金の資料ではない。",
+          "data": "開発者規約はエンドユーザー許可なしのWebexデータ収集・保存・処理を禁止。Ciscoはユーザー契約・製品別方針で処理、リンクはCisco一般概要へ転送。接続固有保持未確認。",
+          "aliases": "Webex会議,メッセージ検索,スペース管理,動画文字起こし,Vidcast検索"
+        },
+        "en": {
+          "description": "Webex Suite meetings, messages, spaces, membership permissions, files and webhook management. Search/retrieve Vidcast videos, transcripts and highlights.",
+          "conditions": "Connection and workspace permissions apply. Exact create/change/delete scope, contract, prices and regions not confirmed by overview. Developer terms are not end-user pricing evidence.",
+          "data": "Developer terms prohibit Webex data collection/storage/processing without end-user authorization. Cisco processes under user agreement/product policies; privacy link redirects to general Cisco overview. Connector-specific retention unverified.",
+          "aliases": "Webex meetings,message search,space management,video transcripts,Vidcast search"
+        },
+        "eo": {
+          "description": "Webex Suite-kunvenoj, mesaĝoj, spacoj, partoprenrajtoj, dosieroj kaj webhook-administrado. Serĉi/akiri Vidcast-videojn, transskribaĵojn kaj elstaraĵojn.",
+          "conditions": "Konekto kaj laborspacaj rajtoj validas. Precizaj kreaj/ŝanĝaj/forigaj ampleksoj, kontrakto, prezoj kaj regionoj ne konfirmitaj de superrigardo. Programistaj kondiĉoj ne estas uzantpreza pruvo.",
+          "data": "Programistaj kondiĉoj malpermesas kolekti/konservi/trakti Webex-datumojn sen finuzanta rajtigo. Cisco traktas laŭ uzantkontrakto/produktaj politikoj; privateca ligilo redirektas al ĝenerala Cisco-paĝo. Konektila konservado nekonfirmita.",
+          "aliases": "Webex-kunvenoj,mesaĝserĉo,spacadministrado,videotransskribaĵoj,Vidcast-serĉo"
+        },
+        "fr": {
+          "description": "Réunions, messages, espaces, droits des membres, fichiers et webhooks de Webex Suite. Recherche/récupération vidéos Vidcast, transcriptions et temps forts.",
+          "conditions": "Dépend connexion/droits espace. Portée création/modification/suppression, contrat, prix et régions non confirmés par aperçu. Conditions développeur ne prouvent pas les tarifs utilisateur.",
+          "data": "Conditions développeur interdisent collecte/stockage/traitement des données Webex sans autorisation utilisateur final. Cisco traite selon contrat/politique produit; lien confidentialité redirige vers aperçu général Cisco. Rétention spécifique non vérifiée.",
+          "aliases": "réunions Webex,recherche messages,gestion espaces,transcriptions vidéo,recherche Vidcast"
+        },
+        "es": {
+          "description": "Reuniones, mensajes, espacios, permisos miembros, archivos y webhooks de Webex Suite. Buscar/recuperar vídeos Vidcast, transcripciones y destacados.",
+          "conditions": "Depende conexión y permisos del espacio. Alcance crear/modificar/borrar, contrato, precios y regiones no confirmados en resumen. Términos desarrollador no son prueba de precios del usuario.",
+          "data": "Términos desarrollador prohíben recopilar/guardar/procesar datos Webex sin autorización final. Cisco procesa según contrato/políticas producto; enlace privacidad redirige a resumen general Cisco. Retención específica sin verificar.",
+          "aliases": "reuniones Webex,buscar mensajes,gestión espacios,transcripciones vídeo,buscar Vidcast"
+        },
+        "de": {
+          "description": "Webex Suite-Meetings, Nachrichten, Spaces, Mitgliedsrechte, Dateien und Webhook-Verwaltung. Vidcast-Videos, Transkripte und Highlights suchen/abrufen.",
+          "conditions": "Verbindung und Workspace-Rechte gelten. Genaue Erstell-/Änder-/Löschrechte, Vertrag, Preise und Regionen nicht in Übersicht bestätigt. Entwicklerbedingungen kein Endnutzerpreisnachweis.",
+          "data": "Entwicklerbedingungen verbieten Erfassung/Speicherung/Verarbeitung von Webex-Daten ohne Endnutzererlaubnis. Cisco verarbeitet nach Nutzervertrag/Produktrichtlinien; Datenschutzlink zur allgemeinen Cisco-Übersicht. Connector-Aufbewahrung ungeprüft.",
+          "aliases": "Webex-Meetings,Nachrichtensuche,Spaces verwalten,Videotranskripte,Vidcast-Suche"
+        },
+        "pt": {
+          "description": "Reuniões, mensagens, espaços, permissões membros, arquivos e webhooks do Webex Suite. Buscar/recuperar vídeos Vidcast, transcrições e destaques.",
+          "conditions": "Depende conexão e permissões do espaço. Escopo criar/alterar/excluir, contrato, preços e regiões não confirmados no resumo. Termos desenvolvedor não provam preço usuário.",
+          "data": "Termos desenvolvedor proíbem coletar/armazenar/processar dados Webex sem autorização final. Cisco processa segundo contrato/políticas produto; link privacidade redireciona ao geral Cisco. Retenção específica não verificada.",
+          "aliases": "reuniões Webex,buscar mensagens,gerenciar espaços,transcrições vídeo,buscar Vidcast"
+        },
+        "zh": {
+          "description": "Webex Suite会议、消息、空间、成员权限、文件及Webhook管理，搜索获取Vidcast视频、转录及亮点。",
+          "conditions": "取决于连接和工作区权限。概览未核实具体增改删范围、合同、价格地区。开发者条款不代表用户价格。",
+          "data": "开发者条款禁止未经最终用户许可收集存储处理Webex数据。Cisco按用户合同及产品政策处理，隐私链接跳转通用Cisco概览。连接特定保留未核实。",
+          "aliases": "Webex会议,消息搜索,空间管理,视频转录,Vidcast搜索"
+        },
+        "ko": {
+          "description": "Webex Suite 회의·메시지·스페이스, 참여 권한, 파일 및 웹훅 관리. Vidcast 영상·전사·하이라이트 검색/조회.",
+          "conditions": "연결 및 워크스페이스 권한 적용. 구체 생성·변경·삭제, 계약·요금·지역은 개요에서 미확인. 개발자 약관은 사용자 요금 근거 아님.",
+          "data": "개발자 약관은 최종 사용자 동의 없는 Webex 데이터 수집·저장·처리 금지. Cisco는 사용자 계약·제품 정책에 따라 처리, 개인정보 링크 일반 Cisco 개요 이동. 연결 고유 보관 미확인.",
+          "aliases": "Webex 회의,메시지 검색,스페이스 관리,영상 전사,Vidcast 검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a660963e7b481918e10c08dd1e0430f": {
+      "observed_official_id": "plugin_asdk_app_6a660963e7b481918e10c08dd1e0430f",
+      "name": "Inline",
+      "provider": "Inline",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a660963e7b481918e10c08dd1e0430f",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2217_2026-12-25.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/inline_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Inline"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2489_2026-12-26.json",
+          "index": 8,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://inline.chat/legal/terms",
+        "https://inline.chat/legal/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-inline",
+        "name": "Inline",
+        "position": 202,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "業務チャットの人物・会話検索と閲覧、スレッド作成、ファイルアップロード、メッセージ送信。",
+          "conditions": "許可されたチャット範囲。一般規約は権限・同意・秘密保持、無料/ベータ/課金枠あり得る。具体料金、送信前確認、言語・地域未確認。",
+          "data": "方針はメッセージ・添付・認証情報・技術ログ・MCP入力処理、認可統合先・AI・参加者と共有。E2E暗号化なし、組織管理権限。必要期間保持、バックアップ・監査例外、一部ログ約90日。個人情報販売・メッセージ広告利用なし。",
+          "aliases": "業務チャット,人物検索,スレッド作成,ファイル共有,メッセージ送信"
+        },
+        "en": {
+          "description": "Search and read work-chat people/conversations, create threads, upload files and send messages.",
+          "conditions": "Authorized chat scope. General terms emphasize permission, consent and confidentiality; free/beta/paid tiers may exist. Exact pricing, pre-send confirmation, languages and regions unverified.",
+          "data": "Policy processes messages, attachments, credentials, technical logs and MCP inputs; shares with authorized integrations, AI and participants. No E2E encryption; organizational admin rights. Retention as needed, backup/audit exceptions, some logs about 90 days. No sale of personal data or message use for ads.",
+          "aliases": "work chat,people search,create threads,file sharing,send messages"
+        },
+        "eo": {
+          "description": "Serĉi kaj legi homojn/konversaciojn en labora babilejo, krei fadenojn, alŝuti dosierojn kaj sendi mesaĝojn.",
+          "conditions": "Rajtigita babileja amplekso. Ĝeneralaj kondiĉoj emfazas permeson, konsenton kaj konfidencadon; senpagaj/betaj/pagataj niveloj povas ekzisti. Prezo, antaŭsenda konfirmo, lingvoj kaj regionoj nekonfirmitaj.",
+          "data": "Politiko traktas mesaĝojn, aldonaĵojn, akreditaĵojn, teknikajn registrojn kaj MCP-enigojn; dividas kun rajtigitaj integriĝoj, AI kaj partoprenantoj. Neniu E2E-ĉifrado; organiza administrado. Konservado laŭ bezono, sekurkopiaj/aŭditaj esceptoj, iuj registroj ĉirkaŭ 90 tagojn. Neniu vendo de persondatumoj aŭ mesaĝa reklamuzo.",
+          "aliases": "labora babilejo,homserĉo,krei fadenojn,dosierkundivido,sendi mesaĝojn"
+        },
+        "fr": {
+          "description": "Rechercher et lire personnes/conversations de chat professionnel, créer fils, charger fichiers et envoyer messages.",
+          "conditions": "Périmètre autorisé. Conditions générales soulignent droits, consentement et confidentialité; gratuit/bêta/payant possibles. Prix, confirmation avant envoi, langues/régions non vérifiés.",
+          "data": "Politique traite messages, pièces, identifiants, logs techniques et entrées MCP; partage avec intégrations autorisées, IA et participants. Pas de chiffrement E2E; droits organisation. Rétention selon besoin, exceptions sauvegarde/audit, certains logs env.90 jours. Pas de vente données personnelles ni usage publicitaire des messages.",
+          "aliases": "chat professionnel,recherche personnes,créer fils,partager fichiers,envoyer messages"
+        },
+        "es": {
+          "description": "Buscar y leer personas/conversaciones del chat laboral, crear hilos, subir archivos y enviar mensajes.",
+          "conditions": "Ámbito autorizado. Términos generales exigen permisos, consentimiento y confidencialidad; pueden existir niveles gratis/beta/de pago. Precios, confirmación antes de enviar, idiomas y regiones sin verificar.",
+          "data": "Política procesa mensajes, adjuntos, credenciales, logs técnicos y entradas MCP; comparte con integraciones autorizadas, IA y participantes. Sin cifrado E2E; permisos administración organización. Retención según necesidad, excepciones copias/auditoría, algunos logs aprox.90 días. No venta datos personales ni uso publicidad de mensajes.",
+          "aliases": "chat laboral,buscar personas,crear hilos,compartir archivos,enviar mensajes"
+        },
+        "de": {
+          "description": "Personen/Gespräche im Arbeitschat suchen und lesen, Threads erstellen, Dateien hochladen und Nachrichten senden.",
+          "conditions": "Autorisierter Chatbereich. Allgemeine Bedingungen betonen Rechte, Einwilligung, Vertraulichkeit; gratis/Beta/Bezahlstufen möglich. Preis, Versandbestätigung, Sprachen/Regionen ungeprüft.",
+          "data": "Richtlinie verarbeitet Nachrichten, Anhänge, Zugangsdaten, technische Logs und MCP-Eingaben; teilt mit autorisierten Integrationen, KI und Beteiligten. Keine E2E-Verschlüsselung; Organisationsverwaltung. Speicherung nach Bedarf, Backup-/Audit-Ausnahmen, einige Logs ca.90 Tage. Kein Verkauf personenbezogener Daten oder Werbenutzung von Nachrichten.",
+          "aliases": "Arbeitschat,Personensuche,Threads erstellen,Dateien teilen,Nachrichten senden"
+        },
+        "pt": {
+          "description": "Buscar e ler pessoas/conversas do chat de trabalho, criar tópicos, enviar arquivos e mensagens.",
+          "conditions": "Escopo autorizado. Termos gerais enfatizam permissão, consentimento e confidencialidade; níveis grátis/beta/pagos possíveis. Preço, confirmação pré-envio, idiomas/regiões não verificados.",
+          "data": "Política processa mensagens, anexos, credenciais, logs técnicos e entradas MCP; compartilha com integrações autorizadas, IA e participantes. Sem criptografia E2E; administração organizacional. Retenção conforme necessidade, exceções backup/auditoria, alguns logs cerca de 90 dias. Sem venda de dados pessoais ou uso de mensagens em publicidade.",
+          "aliases": "chat trabalho,buscar pessoas,criar tópicos,compartilhar arquivos,enviar mensagens"
+        },
+        "zh": {
+          "description": "工作聊天中搜索查看人物及会话、创建线程、上传文件、发送消息。",
+          "conditions": "限授权聊天范围。通用条款强调权限同意保密，可能有免费测试付费层。具体价格、发送前确认、语言地区未核实。",
+          "data": "政策处理消息附件凭据技术日志及MCP输入，分享给授权集成、AI和参与者。无端到端加密，组织管理权限。按需保留，备份审计例外，部分日志约90天。不出售个人信息或以消息投放广告。",
+          "aliases": "工作聊天,人物搜索,创建线程,分享文件,发送消息"
+        },
+        "ko": {
+          "description": "업무 채팅 인물·대화 검색 및 열람, 스레드 생성, 파일 업로드, 메시지 전송.",
+          "conditions": "허용 채팅 범위. 일반 약관 권한·동의·기밀 유지, 무료/베타/유료 범위 가능. 구체 가격·전송 전 확인·언어·지역 미확인.",
+          "data": "정책 메시지·첨부·인증정보·기술 로그·MCP 입력 처리, 승인된 통합·AI·참여자에 공유. E2E 암호화 없음, 조직 관리 권한. 필요 기간 보관, 백업·감사 예외, 일부 로그 약 90일. 개인 정보 판매·메시지 광고 이용 없음.",
+          "aliases": "업무 채팅,인물 검색,스레드 생성,파일 공유,메시지 전송"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a26d97bd46081918642a70d07cf07d4": {
+      "observed_official_id": "plugin_asdk_app_6a26d97bd46081918642a70d07cf07d4",
+      "name": "WhatsApp by TimelinesAI",
+      "provider": "TimelinesAI",
+      "version": "1.0.10",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a26d97bd46081918642a70d07cf07d4",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_name_variant_review_2448_2026-12-26.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1804_2026-12-22.json",
+          "index": 1,
+          "scope": "earlier_version_body_detail_explicitly_versioned",
+          "checked_on": "2026-12-22",
+          "version": "1.0.9"
+        },
+        {
+          "path": "inventory/plugin_details/timelinesai-for-whatsapp_2026-12-07.json",
+          "scope": "prior_provider_only_detail_not_fixed_id_proof",
+          "checked_on": "2026-12-07",
+          "version": null,
+          "provider": "TimelinesAI"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "index": 32,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "key": "plugin_asdk_app_6a26d97bd46081918642a70d07cf07d4",
+          "provider": "TimelinesAI",
+          "version": "1.0.9",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_1804_2026-12-22.json",
+          "round": 1804,
+          "name": "WhatsApp by TimelinesAI"
+        }
+      ],
+      "provider_sources": [
+        "https://timelines.ai/whatsapp-mcp/chatgpt",
+        "https://timelines.ai/whatsapp-business-api-mcp/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-timelinesai-for-whatsapp",
+        "name": "TimelinesAI for WhatsApp",
+        "position": 203,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": {
+          "round": 2448,
+          "path": "inventory/roster_audits/roster_3941_name_variant_review_2448_2026-12-26.json",
+          "status": "prior_fixed_id_brand_and_scope",
+          "note_ja": "現行WhatsApp by TimelinesAI 1.0.10、App欄TimelinesAI、同一現行IDの1.0.9から変更。送信/更新・一括操作は実際の業務環境、確認を要する。接続番号と共有枠を使用、24時間返信枠とテンプレートを区別。",
+          "automatic_dictionary_eligible": false,
+          "historical_id_confirmed": false
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "WhatsAppのチーム会話で送信・更新・一括操作。旧1.0.9は検索・閲覧・返信・ラベル・担当・終了再開、通話録音リンク/文字起こし、残枠確認も案内。",
+          "conditions": "1.0.10では実業務環境の送信/更新・一括操作前確認、接続済み番号・共有枠使用、24時間返信と承認テンプレートを区別。旧提供元資料は全TimelinesAIプラン、QR/API番号を案内。WhatsApp限定。料金・継続自動返信未確認。",
+          "data": "認可番号・ワークスペース会話を扱う。関連チャット・メモリ共有可能性。旧資料のBusiness API専用コネクタの方針は別、履歴・添付保持未確認。実送信・更新未試験。",
+          "aliases": "WhatsApp返信,チーム会話管理,担当割当,承認テンプレート,会話検索"
+        },
+        "en": {
+          "description": "Send/update and bulk actions on team WhatsApp conversations. Earlier 1.0.9 also described search/read/reply/labels/assignment/close and reopen, call recording links/transcripts and remaining quota.",
+          "conditions": "1.0.10 requires confirmation for sending/updating/bulk actions in actual workspace; uses connected number and shared quota, distinguishes 24-hour reply window from approved templates. Earlier provider material mentions all TimelinesAI plans and QR/API numbers. WhatsApp only. Prices and ongoing auto-reply unverified.",
+          "data": "Handles authorized numbers/workspace chats. Relevant chat/memory may be shared. Earlier Business API-specific connector policy is separate; history/attachment retention unknown. Actual sends/updates not tested.",
+          "aliases": "WhatsApp replies,team conversation management,assign conversations,approved templates,search conversations"
+        },
+        "eo": {
+          "description": "Sendu/ĝisdatigu kaj faru amasagojn en teamaj WhatsApp-konversacioj. Pli frua 1.0.9 ankaŭ priskribis serĉi/legi/respondi/etikedi/asigni/fermi kaj remalfermi, registradligilojn/transskribaĵojn de vokoj kaj restantan kvoton.",
+          "conditions": "1.0.10 postulas konfirmon por sendo/ĝisdatigo/amasagoj en reala laborspaco; konektita numero kaj komuna kvoto, distingas 24-horan respondfenestron de aprobitaj ŝablonoj. Pli frua provizanta dokumento mencias ĉiujn TimelinesAI-planojn kaj QR/API-numerojn. Nur WhatsApp. Prezo kaj daŭraj aŭtorespondoj nekonfirmitaj.",
+          "data": "Traktas rajtigitajn numerojn/laborspacajn babilojn. Rilata babilejo/memoro povas esti dividitaj. Pli frua Business API-konektila politiko aparta; konservado de historio/aldonaĵoj nekonata. Realaj sendoj/ĝisdatigoj neprovitaj.",
+          "aliases": "WhatsApp-respondoj,teamaj konversacioj,asigni konversaciojn,aprobitaj ŝablonoj,serĉi konversaciojn"
+        },
+        "fr": {
+          "description": "Envoi/modification et actions groupées sur conversations WhatsApp d'équipe. Ancienne 1.0.9 décrivait recherche/lecture/réponse/étiquettes/affectation/fermeture-réouverture, liens d'enregistrements/transcriptions et quota restant.",
+          "conditions": "1.0.10 exige confirmation des envois/modifications/actions groupées dans espace réel; numéro connecté et quota commun, distingue fenêtre 24h et modèles approuvés. Ancienne doc indique tous forfaits TimelinesAI et numéros QR/API. WhatsApp uniquement. Prix et réponse automatique continue non vérifiés.",
+          "data": "Traite numéros autorisés et chats espace. Chat/mémoire pertinents potentiellement partagés. Ancienne politique du connecteur Business API spécifique distincte; rétention historique/pièces inconnue. Envois/modifications réels non testés.",
+          "aliases": "réponses WhatsApp,gestion conversations équipe,affecter conversations,modèles approuvés,recherche conversations"
+        },
+        "es": {
+          "description": "Enviar/actualizar y acciones masivas en conversaciones WhatsApp del equipo. Anterior 1.0.9 también describía buscar/leer/responder/etiquetar/asignar/cerrar-reabrir, enlaces de grabación/transcripciones y cuota restante.",
+          "conditions": "1.0.10 exige confirmación de envío/actualización/masivas en espacio real; número conectado y cuota común, distingue ventana 24h de plantillas aprobadas. Documentación previa menciona todos planes TimelinesAI y números QR/API. Solo WhatsApp. Precios y respuesta automática continua sin verificar.",
+          "data": "Procesa números autorizados y chats del espacio. Chat/memoria pertinentes pueden compartirse. Política del conector específico Business API separada; retención historial/adjuntos desconocida. Envíos/actualizaciones reales no probados.",
+          "aliases": "respuestas WhatsApp,gestión conversaciones equipo,asignar conversaciones,plantillas aprobadas,buscar conversaciones"
+        },
+        "de": {
+          "description": "Senden/Ändern und Sammelaktionen in Team-WhatsApp-Gesprächen. Frühere 1.0.9 nannte Suche/Lesen/Antwort/Labels/Zuweisung/Schließen-Öffnen, Anrufaufzeichnungslinks/Transkripte und Restkontingent.",
+          "conditions": "1.0.10 verlangt Bestätigung von Versand/Änderung/Sammelaktionen im realen Workspace; verbundene Nummer und gemeinsames Kontingent, unterscheidet 24h-Antwortfenster und genehmigte Vorlagen. Frühere Anbieterdoku nennt alle TimelinesAI-Pläne und QR/API-Nummern. Nur WhatsApp. Preise und laufende Autoantworten ungeprüft.",
+          "data": "Verarbeitet autorisierte Nummern/Workspace-Chats. Relevante Chats/Speicher teilbar. Richtlinie des früheren Business-API-spezifischen Connectors separat; Verlauf-/Anhangsaufbewahrung unbekannt. Echter Versand/Änderung nicht getestet.",
+          "aliases": "WhatsApp-Antworten,Teamgespräche verwalten,Gespräche zuweisen,genehmigte Vorlagen,Gespräche suchen"
+        },
+        "pt": {
+          "description": "Enviar/atualizar e ações em lote nas conversas WhatsApp da equipe. Anterior 1.0.9 também descrevia busca/leitura/resposta/rótulos/atribuição/fechar-reabrir, links gravação/transcrição de chamadas e cota restante.",
+          "conditions": "1.0.10 exige confirmação de envio/atualização/lote no espaço real; número conectado e cota compartilhada, distingue janela 24h de modelos aprovados. Documentação anterior menciona todos planos TimelinesAI e números QR/API. Só WhatsApp. Preços e resposta automática contínua não verificados.",
+          "data": "Processa números autorizados e chats do espaço. Chats/memória relevantes podem ser compartilhados. Política do conector específico Business API separada; retenção de histórico/anexos desconhecida. Envio/atualização real não testados.",
+          "aliases": "respostas WhatsApp,gestão conversas equipe,atribuir conversas,modelos aprovados,buscar conversas"
+        },
+        "zh": {
+          "description": "团队WhatsApp会话发送更新及批量操作。旧1.0.9另述搜索查看回复标签分配关闭重开、通话录音链接转录及剩余额度。",
+          "conditions": "1.0.10实际业务工作区发送更新批量操作需确认；连接号码及共享额度，区分24小时回复窗和批准模板。旧提供商资料称所有TimelinesAI套餐、QR/API号码。仅WhatsApp，价格及持续自动回复未核实。",
+          "data": "处理已授权号码及工作区会话，可能共享相关聊天记忆。旧Business API专用连接器政策独立，历史附件保留未知。实际发送更新未测试。",
+          "aliases": "WhatsApp回复,团队会话管理,分配会话,批准模板,会话搜索"
+        },
+        "ko": {
+          "description": "팀 WhatsApp 대화 전송·수정 및 일괄 작업. 이전 1.0.9는 검색·열람·답장·라벨·담당·종료/재개, 통화 녹음 링크/전사, 잔여 한도도 안내.",
+          "conditions": "1.0.10 실제 업무 환경 전송·수정·일괄 작업 전 확인, 연결 번호와 공유 한도 사용, 24시간 답장 창과 승인 템플릿 구분. 이전 제공사 자료 모든 TimelinesAI 플랜 및 QR/API 번호 안내. WhatsApp 전용, 가격·지속 자동 답장 미확인.",
+          "data": "승인 번호·워크스페이스 대화 처리. 관련 채팅·메모리 공유 가능. 이전 Business API 전용 연결의 정책은 별도, 기록·첨부 보관 미확인. 실제 전송·수정 미시험.",
+          "aliases": "WhatsApp 답장,팀 대화 관리,대화 배정,승인 템플릿,대화 검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "Continue local/name historical candidates with single current fixed-ID evidence; no website mapping until identity and scale design are resolved."
+}
