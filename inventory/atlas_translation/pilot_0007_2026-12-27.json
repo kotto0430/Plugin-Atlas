@@ -1,0 +1,507 @@
+{
+  "schema_version": 1,
+  "batch": 7,
+  "created_at_jst": "2026-12-27T21:20:00+09:00",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "research_parent": "84b4d7cbaa8b5f29d821a63162c1d0784dd25faa",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "5行の固定ID一致、本文・品質追補・個別記録照合。Terra継承の既存サイトガイドは保持。",
+    "Figma28.0.0と25.0.0、FirebaseローカルMCPと実データ送信、Firecrawlゼロ保持の適用範囲、Fireflies過去文字起こしと新録音/CRM直接更新、G2の企業関心と購入確定・個人同意を分ける。",
+    "実動作・ネイティブ校正未検証。全文転載なし。"
+  ],
+  "counts": {
+    "roster_ids_exact_source_aligned": 5,
+    "localized_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_connector_68df038e0ba48191908c8434991bbac2": {
+      "roster_id": "plugin_connector_68df038e0ba48191908c8434991bbac2",
+      "name": "Figma",
+      "provider": "Figma, Inc.",
+      "version": "28.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_68df038e0ba48191908c8434991bbac2",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2193_2026-12-24.json",
+          "index": 1,
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/figma_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1773_2026-12-21.json",
+          "index": 1,
+          "checked_on": "2026-12-21",
+          "scope": "同ID本文・版照合"
+        }
+      ],
+      "provider_sources": [
+        "https://www.figma.com/legal/tos/",
+        "https://www.figma.com/legal/privacy/",
+        "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT"
+      ],
+      "existing_ui_guide": "legacyLocalized.Figma",
+      "locales": {
+        "ja": {
+          "description": "FigJamでチームのアイデアを出し、Specで実装方針を文書化、Slidesで計画を共有。Figma Designのファイルを共同キャンバスで開き、選択部品を会話の文脈として手動・チャットの双方から改訂する。別技能にはデザイン生成、プロトタイプ、図、コード連携、モーション、3D等がある。",
+          "conditions": "接続が必要。ファイルアクセスはFigma側設定で管理し、リンク共有だけで設定変更しない。技能欄すべてが同権限で使えるとは未確認。FigmaのAI操作はクレジットを消費するとの案内、席料金・AI枠・ファイル権限・地域・ワークスペース可否未確認。25.0.0→28.0.0を区別。",
+          "data": "選択部品・共同キャンバスを文脈へ渡し得る。一般プライバシーはAI機能とコンテンツ学習設定を別に説明し、該当AIサービス委託先の独自モデル訓練を契約で禁止するとする。適用範囲に注意。連携固有の保持・追加共有未確認。",
+          "aliases": "FigJam 共同デザイン アイデア出し 実装仕様書 Figma Slides デザインキャンバス 要素選択 デザイン修正"
+        },
+        "en": {
+          "description": "Uses FigJam for team brainstorming, records implementation choices in Spec, shares plans in Slides and opens Figma Design files on a shared canvas, selecting elements for chat context and revising manually or via chat. Separate listed skills include design generation, prototyping, diagrams, code integration, motion and 3D.",
+          "conditions": "Requires connection. File access is managed in Figma; sharing a link does not change access settings. Not all listed skills verified under the same permissions. Figma AI actions are described as consuming credits; seat pricing, AI allowance, file permissions, regions and workspace availability unverified. Distinguish 25.0.0 from 28.0.0.",
+          "data": "Selected elements and shared canvas may be passed as context. General privacy guidance distinguishes AI features from content-training settings and describes contractual prohibitions on covered AI providers training their own models on inputs/outputs. Scope matters. Integration retention and further sharing unverified.",
+          "aliases": "FigJam collaborative design brainstorming implementation spec Figma Slides design canvas select elements design revisions"
+        },
+        "eo": {
+          "description": "Uzas FigJam por teama ideado, Spec por dokumenti realigajn decidojn, Slides por dividi planojn, kaj Figma Design-dosierojn en komuna kanvaso; elektas erojn por babilkunteksto kaj revizias mane aŭ babilante. Apartaj kapabloj mencias dezajngeneradon, prototipojn, diagramojn, kodintegriĝon, movbildon kaj 3D.",
+          "conditions": "Necesas konekto. Dosieraliro estas administrata en Figma; kundividi ligilon ne ŝanĝas aliragordojn. Ne ĉiuj listigitaj kapabloj kontrolitaj kun samaj rajtoj. Figma-AI-agoj konsumas kreditojn laŭ gvidilo; sidlokprezo, AI-kvoto, dosierrajtoj, regionoj kaj laborspaca havebleco nekontrolitaj. Distingu 25.0.0 kaj 28.0.0.",
+          "data": "Elektitaj eroj kaj komuna kanvaso povas servi kiel kunteksto. Ĝenerala privateca gvidilo apartigas AI-funkciojn kaj enhavtrejnajn agordojn kaj priskribas kontraktan malpermeson de alcelitaj AI-provizantoj trejni proprajn modelojn per enigoj/eligoj. Aplikeblo gravas. Aparta reteno kaj plua kundivido nekontrolitaj.",
+          "aliases": "FigJam komuna dezajno ideoj realiga specifo Figma Slides kanvaso elekti erojn dezajnrevizio"
+        },
+        "fr": {
+          "description": "FigJam pour brainstorming en équipe, Spec pour documenter les décisions d'implémentation, Slides pour partager des plans, fichiers Figma Design sur canevas commun ; sélection d'éléments comme contexte et révision manuelle ou par chat. Compétences distinctes listées : génération, prototypes, diagrammes, intégration code, motion et 3D.",
+          "conditions": "Connexion nécessaire. Accès gérés dans Figma ; partager un lien ne modifie pas les droits. Toutes les compétences sous les mêmes permissions non vérifiées. Actions IA Figma consomment des crédits selon guide ; prix des sièges, quotas IA, droits, régions et accès espace non vérifiés. Distinguer 25.0.0 et 28.0.0.",
+          "data": "Éléments sélectionnés et canevas peuvent servir de contexte. Politique générale distingue fonctions IA et réglages d'entraînement ; décrit l'interdiction contractuelle pour les prestataires IA concernés d'entraîner leurs propres modèles sur entrées/sorties. Périmètre à distinguer. Conservation de l'intégration et partage ultérieur non vérifiés.",
+          "aliases": "FigJam conception collaborative brainstorming spécification Figma Slides canevas sélection éléments révision design"
+        },
+        "es": {
+          "description": "FigJam para lluvia de ideas en equipo, Spec para documentar decisiones de implementación, Slides para compartir planes, archivos Figma Design en lienzo compartido; selecciona elementos para contexto y modifica manualmente o por chat. Habilidades aparte listan generación, prototipos, diagramas, integración de código, animación y 3D.",
+          "conditions": "Requiere conexión. Acceso gestionado en Figma; compartir enlace no cambia permisos. No todas las habilidades verificadas con iguales derechos. Operaciones IA Figma consumen créditos según guía; precio por plaza, cuota IA, permisos, región y disponibilidad del espacio sin verificar. Distinguir 25.0.0 y 28.0.0.",
+          "data": "Elementos seleccionados y lienzo pueden pasar como contexto. Política general distingue funciones IA de ajustes de entrenamiento y describe prohibición contractual a proveedores IA cubiertos de entrenar modelos propios con entradas/salidas. Distinguir alcance. Retención y cesión adicional no verificadas.",
+          "aliases": "FigJam diseño colaborativo ideas especificaciones Figma Slides lienzo seleccionar elementos revisar diseño"
+        },
+        "de": {
+          "description": "FigJam für Team-Ideen, Spec für Umsetzungsentscheidungen, Slides für Pläne, Figma-Design-Dateien auf gemeinsamer Arbeitsfläche; Elemente als Chat-Kontext wählen und manuell oder per Chat ändern. Separate Skills nennen Designgenerierung, Prototypen, Diagramme, Codeintegration, Motion und 3D.",
+          "conditions": "Verbindung nötig. Dateizugriff in Figma verwaltet; Linkfreigabe ändert Zugriffseinstellungen nicht. Nicht alle Skills mit denselben Rechten geprüft. Figma-KI-Aktionen verbrauchen laut Leitfaden Credits; Sitzpreis, KI-Limits, Dateirechte, Regionen und Workspace-Verfügbarkeit ungeprüft. 25.0.0 und 28.0.0 unterscheiden.",
+          "data": "Gewählte Elemente und Arbeitsfläche können als Kontext dienen. Allgemeine Datenschutzinformation trennt KI-Funktionen von Trainingseinstellungen und nennt vertragliches Verbot des Trainings eigener Modelle durch erfasste KI-Dienstleister mit Ein-/Ausgaben. Anwendungsbereich beachten. Speicherung und weitere Weitergabe ungeprüft.",
+          "aliases": "FigJam kollaboratives Design Ideen Umsetzungsspezifikation Figma Slides Arbeitsfläche Elemente wählen Design ändern"
+        },
+        "pt": {
+          "description": "FigJam para ideias em equipa, Spec para documentar decisões de implementação, Slides para partilhar planos, ficheiros Figma Design em tela partilhada; seleciona elementos como contexto e revê manualmente ou por chat. Competências separadas listam geração, protótipos, diagramas, integração de código, motion e 3D.",
+          "conditions": "Requer ligação. Acesso gerido no Figma; partilhar ligação não altera permissões. Nem todas as competências verificadas com os mesmos direitos. Operações IA Figma consomem créditos segundo guia; preço por lugar, quota IA, permissões, regiões e disponibilidade do espaço não verificados. Distinguir 25.0.0 e 28.0.0.",
+          "data": "Elementos selecionados e tela podem servir de contexto. Política geral distingue funções IA de definições de treino e descreve proibição contratual de prestadores IA abrangidos treinarem modelos próprios com entradas/saídas. Âmbito importa. Retenção e partilha posterior não verificadas.",
+          "aliases": "FigJam design colaborativo ideias especificação Figma Slides tela selecionar elementos revisão design"
+        },
+        "zh": {
+          "description": "用 FigJam 团队构思，Spec 记录实现决策，Slides 分享计划，在共享画布打开 Figma Design 文件，选择元素作为对话上下文并手工或对话修改。其他技能列有设计生成、原型、图示、代码连接、动效、3D等。",
+          "conditions": "需连接。文件权限由 Figma 设置管理，分享链接不会自动修改权限。未核实所有列出技能可用同样权限执行。指南称 Figma AI 操作消耗额度；席位费、AI额度、文件权限、地区及工作区可用性未核实。区分25.0.0与28.0.0。",
+          "data": "选中元素和共同画布可能作为上下文传递。通用隐私说明区分 AI 功能和内容训练设置，并说明合同禁止适用范围内的 AI 服务供应商用输入输出训练自身模型。需注意适用范围。此连接保留和进一步共享未核实。",
+          "aliases": "FigJam 协同设计 头脑风暴 实现规范 Figma Slides 设计画布 选择元素 设计修改"
+        },
+        "ko": {
+          "description": "FigJam 팀 아이디어 회의, Spec 구현 방향 문서화, Slides 계획 공유, 공동 캔버스에서 Figma Design 파일 열기, 요소 선택을 대화 맥락으로 전달해 수동·대화 편집을 설명한다. 별도 스킬에 디자인 생성, 프로토타입, 도표, 코드 연동, 모션·3D 등이 표시된다.",
+          "conditions": "연결 필요. 파일 접근은 Figma 설정에서 관리하며 링크 공유가 접근 설정을 자동 변경하지 않는다. 모든 스킬을 동일 권한으로 사용 가능한지 미확인. Figma AI 작업은 크레딧 소모 안내; 좌석 가격·AI 한도·파일 권한·지역·작업 공간 제공 여부 미확인. 25.0.0과28.0.0 구분.",
+          "data": "선택 요소와 공동 캔버스가 문맥으로 전달될 수 있다. 일반 개인정보 안내는 AI 기능과 콘텐츠 학습 설정을 구분하고 대상 AI 서비스 위탁사의 자체 모델 학습을 계약으로 금지한다고 설명한다. 적용 범위 주의. 개별 보존·추가 공유 미확인.",
+          "aliases": "FigJam 공동 디자인 아이디어 회의 구현 명세 Figma Slides 디자인 캔버스 요소 선택 디자인 수정"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugins_6a8ddf314ab88191864c208fda197798": {
+      "roster_id": "plugins_6a8ddf314ab88191864c208fda197798",
+      "name": "Firebase",
+      "provider": "Firebase",
+      "version": "1.2.0",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugins_6a8ddf314ab88191864c208fda197798?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1934_2026-12-23.json",
+          "index": 2,
+          "checked_on": "2026-12-23"
+        },
+        {
+          "path": "inventory/plugin_details/firebase_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        }
+      ],
+      "provider_sources": [
+        "https://firebase.google.com/docs/ai-assistance/agents/codex",
+        "https://firebase.google.com/docs/ai-assistance/mcp-server",
+        "https://firebase.google.com/pricing"
+      ],
+      "existing_ui_guide": "additionalLocalized.Firebase",
+      "locales": {
+        "ja": {
+          "description": "Codex用のFirebaseスキルとローカルMCPで、プロジェクト準備、バックエンド構成、Firestore照会、認証、Hosting配備、AI Logic、セキュリティルールのレビューを支援。別技能欄に分析、Crashlytics、Data Connect、Remote Config、Xcode設定等も表示。",
+          "conditions": "公式導入はCodex、Node.js/npm、Googleアカウントを前提とし、スキルだけとMCP含む導入を区別。資料やコード支援、クラウド照会、デプロイは別。Firebase本体のSpark無償枠とBlaze従量課金は製品・上限別、この掲載の具体料金・対象地域・利用枠・権限未検証。",
+          "data": "ローカルMCPはFirebase CLI認証を使う。一部ツールはリモートバックエンドへ中継するため、ローカル起動はオフライン・送信なしを意味しない。取得データ・保存・共有は操作別に未確認。",
+          "aliases": "Firebaseプロジェクト準備 バックエンド構成 Firestore照会 認証管理 Hosting配備 AI Logic セキュリティルールレビュー"
+        },
+        "en": {
+          "description": "Combines Firebase skills and local MCP for Codex: project setup, backend configuration, Firestore queries, authentication, Hosting deployment, AI Logic and security-rule review. Separate skills list analytics, Crashlytics, Data Connect, Remote Config and Xcode configuration.",
+          "conditions": "Official setup assumes Codex, Node.js/npm and Google account; skills-only differs from MCP installation. Documentation/code help, cloud query and deployment are distinct. Firebase Spark free allowance and Blaze pay-as-you-go depend on product/limits; listing-specific prices, regions, quotas and rights unverified.",
+          "data": "Local MCP uses Firebase CLI authorization. Some tools relay requests to remote backends; local launch does not imply offline or no transfer. Data retrieved, retention and sharing unverified per action.",
+          "aliases": "Firebase project setup backend configuration Firestore queries authentication management Hosting deployment AI Logic security rules review"
+        },
+        "eo": {
+          "description": "Kombinas Firebase-kapablojn kaj lokan MCP por Codex: projektpreparo, fonservila agordo, Firestore-petoj, aŭtentigo, Hosting-distribuado, AI Logic kaj revizio de sekurecaj reguloj. Apartaj kapabloj listigas analitikon, Crashlytics, Data Connect, Remote Config kaj Xcode-agordon.",
+          "conditions": "Oficiala agordo antaŭsupozas Codex, Node.js/npm kaj Google-konton; nuraj kapabloj diferencas de instalo kun MCP. Dokumenta/koda helpo, nuba konsulto kaj distribuado estas apartaj. Firebase Spark senpaga kvoto kaj Blaze laŭuza fakturado dependas de produkto/limoj; listigaj prezoj, regionoj, kvotoj kaj rajtoj nekontrolitaj.",
+          "data": "Loka MCP uzas Firebase CLI-aŭtentigon. Iuj iloj plusendas petojn al foraj serviloj; loka starto ne signifas senretan prilaboradon aŭ neniun sendon. Akiritaj datumoj, konservado kaj kundivido nekontrolitaj laŭ ago.",
+          "aliases": "Firebase projektpreparo fonservila agordo Firestore-petoj aŭtentigo Hosting-distribuado AI Logic revizii sekurecajn regulojn"
+        },
+        "fr": {
+          "description": "Combine compétences Firebase et MCP local pour Codex : préparation de projet, backend, requêtes Firestore, authentification, déploiement Hosting, AI Logic et examen des règles de sécurité. Compétences distinctes listent analytics, Crashlytics, Data Connect, Remote Config et Xcode.",
+          "conditions": "Installation officielle suppose Codex, Node.js/npm et compte Google ; compétences seules distinctes du MCP. Aide documentation/code, requêtes cloud et déploiement distincts. Spark gratuit et Blaze à l'usage dépendent du produit et des limites ; prix, régions, quotas et droits de cette fiche non vérifiés.",
+          "data": "MCP local utilise l'authentification Firebase CLI. Certains outils relaient vers des backends distants ; lancer localement ne veut pas dire hors ligne ou sans transfert. Données, conservation et partage non vérifiés par opération.",
+          "aliases": "Firebase préparation projet backend requêtes Firestore authentification déploiement Hosting AI Logic revue règles sécurité"
+        },
+        "es": {
+          "description": "Combina habilidades Firebase y MCP local para Codex: preparar proyecto, configurar backend, consultar Firestore, autenticar, desplegar Hosting, AI Logic y revisar reglas de seguridad. Habilidades separadas listan analítica, Crashlytics, Data Connect, Remote Config y Xcode.",
+          "conditions": "Configuración oficial presupone Codex, Node.js/npm y cuenta Google; instalar habilidades solas difiere de instalar MCP. Ayuda de documentación/código, consulta cloud y despliegue son distintos. Spark gratis y Blaze por consumo dependen del producto/límites; precio, región, cuotas y permisos de ficha sin verificar.",
+          "data": "MCP local usa autenticación Firebase CLI. Algunas herramientas reenvían solicitudes al backend remoto; arranque local no implica desconexión ni ausencia de envío. Datos recuperados, retención y cesión sin verificar por operación.",
+          "aliases": "Firebase preparar proyecto backend consultas Firestore autenticación despliegue Hosting AI Logic revisar reglas seguridad"
+        },
+        "de": {
+          "description": "Kombiniert Firebase-Skills und lokalen MCP für Codex: Projektvorbereitung, Backend-Konfiguration, Firestore-Abfragen, Authentifizierung, Hosting-Deployment, AI Logic und Prüfung von Sicherheitsregeln. Separate Skills nennen Analytics, Crashlytics, Data Connect, Remote Config und Xcode-Konfiguration.",
+          "conditions": "Offizielles Setup setzt Codex, Node.js/npm und Google-Konto voraus; reine Skills unterscheiden sich von MCP-Installation. Dokumentation/Codehilfe, Cloud-Abfrage und Deployment getrennt. Firebase Spark-Freikontingent und Blaze-Verbrauchspreise hängen von Produkten/Limits ab; Eintragspreise, Regionen, Kontingente und Rechte ungeprüft.",
+          "data": "Lokaler MCP nutzt Firebase-CLI-Authentifizierung. Manche Tools leiten Anfragen an Remote-Backends weiter; lokaler Start bedeutet nicht offline oder ohne Transfer. Datenabruf, Speicherung und Weitergabe je Vorgang ungeprüft.",
+          "aliases": "Firebase Projekt vorbereiten Backend konfigurieren Firestore-Abfrage Authentifizierung Hosting-Deployment AI Logic Sicherheitsregeln prüfen"
+        },
+        "pt": {
+          "description": "Combina competências Firebase e MCP local para Codex: preparação de projeto, configuração backend, consultas Firestore, autenticação, implementação Hosting, AI Logic e revisão de regras de segurança. Competências separadas incluem analytics, Crashlytics, Data Connect, Remote Config e Xcode.",
+          "conditions": "Configuração oficial pressupõe Codex, Node.js/npm e conta Google; apenas competências difere da instalação MCP. Apoio documentação/código, consulta cloud e implementação distintos. Spark gratuito e Blaze por consumo dependem de produto/limites; preço, regiões, quotas e permissões desta ficha não verificados.",
+          "data": "MCP local usa autenticação Firebase CLI. Algumas ferramentas encaminham pedidos para backends remotos; iniciar local não significa offline ou sem transferência. Dados obtidos, retenção e partilha não verificados por ação.",
+          "aliases": "Firebase preparação projeto configuração backend consultas Firestore autenticação implementação Hosting AI Logic revisão regras segurança"
+        },
+        "zh": {
+          "description": "为 Codex 组合 Firebase 技能与本地 MCP，支持准备项目、后端配置、Firestore 查询、认证、Hosting 部署、AI Logic 及安全规则审查。其他技能栏列有分析、Crashlytics、Data Connect、Remote Config 和 Xcode 配置等。",
+          "conditions": "官方安装以 Codex、Node.js/npm、Google 账户为前提，区分仅技能与含 MCP 安装。文档和代码辅助、云数据查询、部署是不同操作。Firebase Spark 免费额度和 Blaze 按量收费因产品和限额而异；此页面具体价格、地区、额度及权限未核实。",
+          "data": "本地 MCP 使用 Firebase CLI 认证。部分工具将请求转发至远程后端；本地运行不等于离线或无数据传输。实际获取、保留及共享按操作未核实。",
+          "aliases": "Firebase项目准备 后端配置 Firestore查询 认证管理 Hosting部署 AI Logic 安全规则审查"
+        },
+        "ko": {
+          "description": "Codex용 Firebase 스킬과 로컬 MCP로 프로젝트 준비·백엔드 구성·Firestore 조회·인증·Hosting 배포·AI Logic·보안 규칙 검토를 돕는다. 별도 스킬에 분석, Crashlytics, Data Connect, Remote Config, Xcode 설정 등도 표시된다.",
+          "conditions": "공식 설치는 Codex·Node.js/npm·Google 계정 전제이며 스킬만 설치와 MCP 포함 설치는 구분된다. 문서·코드 도움, 클라우드 조회, 배포 별개. Firebase Spark 무료 한도와 Blaze 종량제는 제품·한도에 따라 다르며 목록 가격·지역·한도·권한 미확인.",
+          "data": "로컬 MCP는 Firebase CLI 인증을 사용한다. 일부 도구는 원격 백엔드로 요청을 중계하므로 로컬 시작이 오프라인이나 전송 없음은 아니다. 취득 데이터·보존·공유는 작업별 미확인.",
+          "aliases": "Firebase 프로젝트 준비 백엔드 구성 Firestore 조회 인증 관리 Hosting 배포 AI Logic 보안 규칙 검토"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a314a73f8ac819195b0d55e36b9c609": {
+      "roster_id": "plugin_asdk_app_6a314a73f8ac819195b0d55e36b9c609",
+      "name": "Firecrawl",
+      "provider": "SideGuide Technologies Inc.",
+      "version": "2.13.0",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a314a73f8ac819195b0d55e36b9c609?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1934_2026-12-23.json",
+          "index": 3,
+          "checked_on": "2026-12-23"
+        },
+        {
+          "path": "inventory/plugin_details/firecrawl_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        }
+      ],
+      "provider_sources": [
+        "https://docs.firecrawl.dev/features/search",
+        "https://docs.firecrawl.dev/features/scrape",
+        "https://docs.firecrawl.dev/introduction",
+        "https://www.firecrawl.dev/blog/firecrawl-official-chatgpt-plugin"
+      ],
+      "existing_ui_guide": "additionalLocalized.Firecrawl",
+      "locales": {
+        "ja": {
+          "description": "Web検索、ページ・文書の内容抽出、構造化データ提供元の探索、開発資料・論文調査、ブラウザ操作、複数ページ収集、調査ジョブ、サイト差分監視、クレジット使用量確認を案内。",
+          "conditions": "検索、単一抽出、広い収集、提供元照会、監視設定は別。対象サイトのアクセス条件・取得権限・規約が適用。一般APIは検索・抽出のクレジット単位や追加消費が処理別。掲載固有無料枠、課金条件、監視運用、取得対象/容量・地域未確認。名簿ResearchとカードProductivityを分けて保持。",
+          "data": "URL、検索語、ページ・文書内容を処理し得る。一般APIのゼロ保持は処理・上流提供元により異なり、全ての掲載操作に適用とはみなさない。認証コンテンツ範囲、送信・保持・第三者共有未確認。",
+          "aliases": "Web検索 ページ抽出 文書抽出 構造化データ探索 開発資料 論文調査 複数ページ収集 サイト差分監視"
+        },
+        "en": {
+          "description": "Describes web search, extracting page/document content, finding structured-data providers, developer-documentation and paper research, browser actions, multipage collection, research jobs, site-change monitoring and checking credit usage.",
+          "conditions": "Search, single extraction, broad collection, provider query and monitor setup differ. Target site access conditions, permissions and terms apply. General API credit units and extra consumption vary by search/extraction. Listing free allowance, charges, monitoring operation, target/capacity and regions unverified. Roster Research versus card Productivity kept distinct.",
+          "data": "May process URLs, search terms, page/document text. General API zero-retention conditions vary by operation and upstream provider; not assumed for every listing action. Authentication content scope, transfers, retention and third-party sharing unverified.",
+          "aliases": "web search page extraction document extraction structured data discovery developer docs paper research multipage collection site change monitoring"
+        },
+        "eo": {
+          "description": "Priskribas retserĉon, ekstraktadon de paĝoj/dokumentoj, trovoprovizantojn de strukturitaj datumoj, esploron de programdokumentoj kaj artikoloj, retumilagojn, plurpaĝan kolektadon, esplortaskojn, retpaĝŝanĝan monitoradon kaj kredituzokontrolon.",
+          "conditions": "Serĉo, unuopa ekstrakto, vasta kolekto, provizanta konsulto kaj monitora agordo malsamas. Alirkondiĉoj, rajtoj kaj regularo de celretejo validas. Ĝeneralaj API-kreditunuoj kaj plia konsumo varias laŭ operacio. Senpaga kvoto, fakturado, monitora funkciado, celamplekso/kapacito kaj regionoj nekontrolitaj. Nomara Research aparta de karta Productivity.",
+          "data": "Povas prilabori URL-ojn, serĉvortojn kaj paĝan/dokumentan enhavon. Ĝeneralaj API-kondiĉoj de nula reteno varias laŭ operacio kaj provizanto; ne supozu por ĉiuj listigaj agoj. Aŭtentigita enhavamplekso, transigo, konservado kaj tria kundivido nekontrolitaj.",
+          "aliases": "retserĉo paĝa ekstrakto dokumenta ekstrakto strukturitaj datumoj programdokumentaro esplori artikolojn plurpaĝa kolekto monitori retejoŝanĝojn"
+        },
+        "fr": {
+          "description": "Décrit recherche Web, extraction de pages/documents, découverte de fournisseurs de données structurées, recherche de documentation et articles scientifiques, opérations navigateur, collecte multipage, tâches de recherche, surveillance de changements et suivi de crédits.",
+          "conditions": "Recherche, extraction unitaire, collecte étendue, requête fournisseur et configuration de surveillance distinctes. Conditions d'accès, droits et termes du site cible applicables. Unités et consommation API générales varient selon traitement. Quota gratuit, facturation, fonctionnement de surveillance, capacité/périmètre et régions de la fiche non vérifiés. Research du catalogue distinct de Productivity de la fiche.",
+          "data": "Peut traiter URL, requêtes et contenus de pages/documents. Conditions générales API de non-conservation varient selon opération et fournisseur amont ; non supposées pour tous les usages. Accès authentifié, transferts, conservation et partage tiers non vérifiés.",
+          "aliases": "recherche web extraction pages extraction documents données structurées documentation technique recherche articles collecte multipage surveillance changements site"
+        },
+        "es": {
+          "description": "Describe búsqueda web, extracción de páginas/documentos, descubrir proveedores de datos estructurados, investigación técnica y de artículos, acciones de navegador, colección multipágina, trabajos de investigación, vigilancia de cambios y consulta de créditos.",
+          "conditions": "Búsqueda, extracción unitaria, recolección amplia, consulta a proveedor y configurar vigilancia distintos. Aplican condiciones, permisos y términos del sitio objetivo. Unidades y consumo extra API generales varían según procesamiento. Cuota gratis, facturación, vigilancia, alcance/capacidad y regiones de ficha sin verificar. Research del catálogo separado de Productivity de la ficha.",
+          "data": "Puede procesar URL, consultas y contenido de páginas/documentos. Retención cero de API general depende de proceso y proveedor upstream; no asumir todas las acciones. Alcance de contenido autenticado, transferencias, retención y cesión a terceros sin verificar.",
+          "aliases": "búsqueda web extracción páginas documentos datos estructurados documentación técnica investigar artículos recopilar páginas vigilar cambios sitio"
+        },
+        "de": {
+          "description": "Beschreibt Websuche, Seiten-/Dokumentextraktion, Auffinden strukturierter Datenanbieter, Recherche in Entwicklerdokumentation und Fachartikeln, Browseraktionen, Mehrseitensammlung, Recherchjobs, Website-Änderungsüberwachung und Credit-Verbrauchsprüfung.",
+          "conditions": "Suche, Einzelextraktion, breite Sammlung, Anbieterabfrage und Überwachungseinrichtung getrennt. Zugangsbedingungen, Rechte und Regeln der Zielsite gelten. Allgemeine API-Crediteinheiten und Zusatzverbrauch je Verarbeitung verschieden. Freikontingent, Abrechnung, Überwachungsbetrieb, Zielumfang/Kapazität und Regionen ungeprüft. Katalog Research getrennt von Karte Productivity.",
+          "data": "Kann URLs, Suchbegriffe und Seiten-/Dokumentinhalte verarbeiten. Allgemeine API-Zero-Retention hängt von Vorgang und Upstream-Anbieter ab; nicht für alle Eintragsaktionen annehmen. Authentifizierter Inhalt, Transfer, Speicherung und Drittweitergabe ungeprüft.",
+          "aliases": "Websuche Seitenextraktion Dokumentextraktion strukturierte Daten Entwicklerdokumentation Literaturrecherche mehrere Seiten Website-Änderungen beobachten"
+        },
+        "pt": {
+          "description": "Descreve pesquisa Web, extração de páginas/documentos, descoberta de fornecedores de dados estruturados, pesquisa técnica e de artigos, ações de navegador, recolha multipágina, tarefas, vigilância de alterações e consulta de créditos.",
+          "conditions": "Pesquisa, extração individual, recolha ampla, consulta a fornecedor e configurar vigilância distintos. Condições, permissões e termos do site-alvo aplicam-se. Unidades e consumo extra API gerais variam por processamento. Quota gratuita, faturação, funcionamento da vigilância, âmbito/capacidade e regiões não verificados. Research do catálogo separado de Productivity da ficha.",
+          "data": "Pode processar URLs, termos e conteúdo de páginas/documentos. Retenção zero API geral varia com operação e fornecedor upstream; não assumida em todas as ações. Âmbito autenticado, transferências, retenção e partilha com terceiros não verificados.",
+          "aliases": "pesquisa web extração páginas documentos dados estruturados documentação técnica investigação artigos recolha multipágina vigiar alterações site"
+        },
+        "zh": {
+          "description": "说明网页搜索、网页及文档内容提取、寻找结构化数据提供方、开发文档和论文调查、浏览器操作、多页采集、调查任务、网站变化监测及查看额度使用。",
+          "conditions": "搜索、单页提取、大范围采集、向数据方查询和设置监测不同。需遵守目标网站访问条件、采集权限及条款。通用 API 的搜索、提取额度及额外消耗因处理而异。页面免费额度、收费、监测运行、采集范围/容量与地区未核实。名簿Research与页面Productivity分类分开。",
+          "data": "可能处理 URL、搜索词及网页/文档内容。通用 API 零保留条件因操作和上游提供方而异，不假定适用全部页面操作。认证内容获取范围、实际传输、保留与第三方共享未核实。",
+          "aliases": "网页搜索 网页提取 文档提取 结构化数据寻找 开发文档 论文调查 多页采集 网站变化监测"
+        },
+        "ko": {
+          "description": "웹 검색·페이지/문서 내용 추출·구조화 데이터 제공원 탐색·개발 문서와 논문 조사, 브라우저 조작·다중 페이지 수집·조사 작업·사이트 변경 모니터링·크레딧 사용량 조회를 안내한다.",
+          "conditions": "검색·단일 추출·광범위 수집·제공원 조회·감시 설정 별개. 대상 사이트 접근 조건·수집 권한·약관 적용. 일반 API 크레딧 단위와 추가 소모는 처리별 차이. 목록 무료 한도·과금·감시 운용·수집 범위/용량·지역 미확인. 명부 Research와 카드 Productivity 분류 구분.",
+          "data": "URL·검색어·페이지/문서 내용을 처리할 수 있다. 일반 API 무보존 조건은 처리·상위 제공원에 따라 다르며 목록 모든 작업에 적용된다고 보지 않는다. 인증 콘텐츠 범위·전송·보존·제3자 공유 미확인.",
+          "aliases": "웹 검색 페이지 추출 문서 추출 구조화 데이터 제공원 개발 문서 논문 조사 다중 페이지 수집 사이트 변경 모니터링"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_connector_6912075cb358819187346bcafb601db8": {
+      "roster_id": "plugin_connector_6912075cb358819187346bcafb601db8",
+      "name": "Fireflies",
+      "provider": "Fireflies",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-27",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_6912075cb358819187346bcafb601db8?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2502_2026-12-27.json",
+          "index": 22,
+          "checked_on": "2026-12-27"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1893_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/fireflies_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        }
+      ],
+      "provider_sources": [
+        "https://guide.fireflies.ai/articles/8272956938-learn-about-the-fireflies-mcp-server-model-context-protocol",
+        "https://guide.fireflies.ai/articles/3039542843-learn-about-fireflies-mcp-server-connect-your-ai-tool?lang=en",
+        "https://guide.fireflies.ai/articles/1290523833"
+      ],
+      "existing_ui_guide": "legacyLocalized.Fireflies",
+      "locales": {
+        "ja": {
+          "description": "Codexカードは既存会議から要点、意思決定、対応事項、感情傾向、顧客要望・問題を抽出し過去会話検索、CRM等の更新に言及。提供元のChatGPT接続ツールは本人プロフィール、全文文字起こし取得、条件付き過去文字起こし検索を掲載。",
+          "conditions": "ChatGPTはOAuthでAPI鍵不要。認可範囲を超える全社閲覧やこの接続単独でCRM更新が可能とは未確認。別API/MCPの音声アップロード条件・入力源別枠を既存文字起こし検索に転用しない。新規録音、既存閲覧、別サービス更新は別。費用・検索取得枠・契約・地域未確認。",
+          "data": "既存全文文字起こし・個人情報を返し得る。提供元の自社AI委託先の学習禁止契約と第三者MCP経由のデータ扱いは別で、第三者の削除・保存期間・非学習は保証しないと案内。接続先条件に従い、録音同意・共有範囲は未検証。",
+          "aliases": "過去会議検索 会議文字起こし取得 会議要約 決定事項 対応事項 顧客要望 感情傾向"
+        },
+        "en": {
+          "description": "Codex card describes extracting key points, decisions, action items, sentiment, customer requests/problems from existing meetings, searching past conversations and mentions CRM updates. Provider's ChatGPT connection tools list own profile, full transcript retrieval and conditional past-transcript search.",
+          "conditions": "ChatGPT uses OAuth without API key. Organization-wide access beyond authorization and direct CRM updates from this connection alone unverified. Separate API/MCP audio-upload conditions and source-specific allowances do not automatically apply to existing-transcript search. New recording, reading existing records and updating other services differ. Pricing, retrieval quotas, plan and regions unverified.",
+          "data": "May return full existing transcripts and personal information. Provider distinguishes no-training contracts with its own AI subcontractors from data sent through third-party MCP, for which deletion, retention and no-training are not guaranteed. Destination terms apply; recording consent and sharing scope unverified.",
+          "aliases": "past meeting search meeting transcript retrieval meeting summary decisions action items customer feedback sentiment"
+        },
+        "eo": {
+          "description": "Codex-karto priskribas eltiri ĉefpunktojn, decidojn, taskojn, sentojn, klientpetojn/problemojn el ekzistantaj kunvenoj, serĉi pasintajn konversaciojn kaj mencias CRM-ĝisdatigojn. La ChatGPT-konektgvidilo listigas propran profilon, tutan transskribon kaj kondiĉan serĉon de pasintaj transskriboj.",
+          "conditions": "ChatGPT uzas OAuth sen API-ŝlosilo. Tutorganiza aliro ekster rajtigo kaj rektaj CRM-ĝisdatigoj per ĉi tiu sola konekto nekontrolitaj. Apartaj API/MCP-sonalŝutkondiĉoj kaj font-specifaj kvotoj ne aŭtomate aplikiĝas al serĉo de ekzistantaj transskriboj. Nova registrado, legado kaj ŝanĝo de alia servo malsamas. Prezo, akirkvoto, plano kaj regionoj nekontrolitaj.",
+          "data": "Povas redoni tutajn ekzistantajn transskribojn kaj personajn informojn. Provizanto distingas netrejnajn kontraktojn kun propraj AI-subkontraktantoj de datumoj al tria MCP, sen garantii forigon, retenon aŭ netrejnadon tie. Kondiĉoj de ricevanto validas; registrado-konsento kaj kundividamplekso nekontrolitaj.",
+          "aliases": "serĉi pasintajn kunvenojn akiri transskribon kunvenresumo decidoj agadlisto klientpetoj sentanalizo"
+        },
+        "fr": {
+          "description": "Carte Codex : extrait points clés, décisions, actions, sentiment, demandes/problèmes clients de réunions existantes, recherche de conversations passées, mention de mise à jour CRM. Guide ChatGPT liste profil, récupération de transcription intégrale, recherche historique conditionnelle.",
+          "conditions": "OAuth ChatGPT sans clé API. Accès global au-delà des droits et mise à jour CRM directe par cette seule connexion non vérifiés. Conditions d'envoi audio d'une autre API/MCP et quotas selon source ne s'appliquent pas automatiquement à la recherche d'anciennes transcriptions. Nouvel enregistrement, lecture et mise à jour d'un autre service distincts. Prix, quotas de récupération, forfait et régions non vérifiés.",
+          "data": "Peut renvoyer transcriptions intégrales et données personnelles. Contrats sans entraînement de ses sous-traitants IA distincts des données transférées par MCP tiers, dont suppression, conservation et non-entraînement non garantis. Conditions du destinataire applicables ; consentement à enregistrer et périmètre de partage non vérifiés.",
+          "aliases": "rechercher réunions passées récupérer transcription résumé réunion décisions actions demandes clients sentiment"
+        },
+        "es": {
+          "description": "Ficha Codex: extrae puntos clave, decisiones, tareas, sentimiento, peticiones y problemas de clientes de reuniones existentes, busca conversaciones pasadas y menciona actualizar CRM. Guía ChatGPT lista perfil propio, recuperar transcripciones completas y búsqueda histórica condicional.",
+          "conditions": "OAuth ChatGPT sin clave API. Acceso organizativo más allá de derechos y actualización CRM directa mediante esta sola conexión sin verificar. Condiciones de carga de audio de otra API/MCP y cuotas por fuente no se aplican automáticamente a búsqueda de transcripciones existentes. Grabar, leer y actualizar otro servicio son distintos. Precio, cuotas de obtención, plan y regiones sin verificar.",
+          "data": "Puede devolver transcripciones completas e información personal. Proveedor distingue contratos sin entrenamiento de sus subcontratistas IA de datos enviados a MCP de terceros, sin garantizar borrado, retención ni no entrenamiento. Aplican condiciones de destino; consentimiento y alcance de intercambio sin verificar.",
+          "aliases": "buscar reuniones pasadas obtener transcripción resumen de reunión decisiones tareas peticiones clientes sentimiento"
+        },
+        "de": {
+          "description": "Codex-Karte: Kernaussagen, Entscheidungen, Aufgaben, Stimmung, Kundenwünsche und Probleme aus vorhandenen Meetings, frühere Gespräche suchen; CRM-Updates erwähnt. ChatGPT-Leitfaden nennt eigenes Profil, vollständiges Transkript und bedingte frühere Transkriptsuche.",
+          "conditions": "ChatGPT OAuth ohne API-Schlüssel. Organisationsweiter Zugriff außerhalb Freigaben und direkte CRM-Updates allein durch diese Verbindung ungeprüft. Audio-Upload anderer API/MCP und quellabhängige Quoten nicht automatisch für Transkriptsuche gültig. Neu aufnehmen, Vorhandenes lesen und anderen Dienst ändern getrennt. Preis, Abruflimits, Tarif und Regionen ungeprüft.",
+          "data": "Kann vollständige Transkripte und persönliche Informationen zurückgeben. Anbieter trennt Nicht-Trainingsverträge eigener KI-Unterauftragnehmer von Daten an Dritt-MCP, für die Löschung, Aufbewahrung und Nicht-Training nicht garantiert sind. Zielbedingungen gelten; Aufnahmezustimmung und Weitergabeumfang ungeprüft.",
+          "aliases": "frühere Meetings suchen Transkript abrufen Meeting-Zusammenfassung Entscheidungen Aufgaben Kundenwünsche Stimmung"
+        },
+        "pt": {
+          "description": "Ficha Codex: extrair pontos-chave, decisões, ações, sentimento, pedidos e problemas de reuniões existentes, procurar conversas anteriores, menciona atualizar CRM. Guia ChatGPT lista perfil próprio, transcrição completa e pesquisa anterior condicional.",
+          "conditions": "OAuth ChatGPT sem chave API. Acesso global além de direitos e atualização direta CRM por esta única ligação não verificados. Condições de envio áudio de outra API/MCP e quotas por fonte não se aplicam automaticamente à pesquisa de transcrições existentes. Gravar novo, ler e alterar outro serviço distintos. Preço, quotas de obtenção, plano e regiões não verificados.",
+          "data": "Pode devolver transcrições integrais e dados pessoais. Fornecedor distingue contratos sem treino com subcontratantes IA próprios de dados enviados via MCP terceiro, sem garantir eliminação, retenção ou não treino. Termos do destino aplicáveis; consentimento de gravação e partilha não verificados.",
+          "aliases": "pesquisar reuniões anteriores obter transcrição resumo reunião decisões ações pedidos clientes sentimento"
+        },
+        "zh": {
+          "description": "Codex 页面说明从已有会议提取要点、决策、行动事项、情绪倾向、客户需求与问题，搜索历史对话，并提及更新 CRM 等。提供方 ChatGPT 接入工具列表含个人资料、全文转录获取、带条件的历史转录搜索。",
+          "conditions": "ChatGPT OAuth 无需 API 密钥。超出授权的全组织查看、仅该连接直接更新 CRM 均未核实。其他 API/MCP 音频上传要求和按输入源的额度不自动适用已有转录搜索。新录音、现有记录查看、更新其他服务不同。价格、搜索获取额度、套餐及地区未核实。",
+          "data": "可能返回已有完整转录及个人信息。提供方区分其自有 AI 分包商不训练合同与经第三方 MCP 发送的数据，不保证后者的删除、保留期限或不训练。遵守接收端条件；录音同意和共享范围未核实。",
+          "aliases": "历史会议搜索 会议转录获取 会议摘要 决策 行动事项 客户需求 情绪倾向"
+        },
+        "ko": {
+          "description": "Codex 카드가 기존 회의의 요점·의사 결정·대응 사항·감정 경향·고객 요청과 문제 추출, 과거 대화 검색, CRM 등 업데이트를 언급한다. ChatGPT 제공사 연결 도구는 본인 프로필·전체 전사 취득·조건부 과거 전사 검색을 열거한다.",
+          "conditions": "ChatGPT OAuth로 API 키 불필요. 인가 범위를 초과한 전사적 조회나 해당 연결 단독 CRM 업데이트 미확인. 별도 API/MCP 음성 업로드 조건 및 입력원별 한도를 기존 전사 검색에 자동 적용하지 않는다. 신규 녹음·기존 열람·타서비스 업데이트 별개. 가격·검색 취득 한도·계약·지역 미확인.",
+          "data": "기존 전체 전사·개인정보를 반환할 수 있다. 제공사의 자체 AI 위탁사 학습 금지 계약과 제3자 MCP로 전송된 데이터는 별개이며 후자의 삭제·보존·비학습을 보장하지 않는다. 수신 조건 적용, 녹음 동의·공유 범위 미검증.",
+          "aliases": "과거 회의 검색 회의 전사 취득 회의 요약 결정 사항 대응 사항 고객 요청 감정 경향"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6998622475e081918795d4f4c5e42df4": {
+      "roster_id": "plugin_asdk_app_6998622475e081918795d4f4c5e42df4",
+      "name": "G2 MCP",
+      "provider": "G2",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6998622475e081918795d4f4c5e42df4?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1894_2026-12-22.json",
+          "index": 2,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/g2-mcp_2026-12-07.json",
+          "checked_on": "2026-12-07"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "index": 17,
+          "checked_on": "2026-12-27",
+          "scope": "既存根拠監査、公式本文再読なし"
+        }
+      ],
+      "provider_sources": [
+        "https://documentation.g2.com/docs/g2-mcp-server",
+        "https://documentation.g2.com/docs/buyer-intent"
+      ],
+      "existing_ui_guide": "additionalLocalized.G2 MCP",
+      "locales": {
+        "ja": {
+          "description": "製品データ・確認付きレビューでソフトウェアを比較し、Research BoardとBuyer Intentで企業の製品・競合の調査傾向を確認する。一般MCPは競合調査・レビュー評価・市場分析も案内。意向シグナルは調査活動で購入確定や個人判断ではない。",
+          "conditions": "カード例のボード作成と本文のボード参照、共有は別。契約・アカウント権限で閲覧制限、Market IntelligenceのEnterprise条件を全機能に広げない。Board作成権限や掲載料金・プラン・枠・地域未確認。",
+          "data": "公開レビュー・製品情報と契約権限が必要な企業意向データは区別。会社単位の調査情報で個人特定や同意を推定しない。開示、書込み、転送地域、保持・共有未確認。",
+          "aliases": "ソフトウェア比較 製品レビュー 製品調査 競合調査 Research Board 企業購入関心 Buyer Intent"
+        },
+        "en": {
+          "description": "Compares software using product data and verified reviews, and uses Research Board and Buyer Intent for companies' product/competitor research trends. General MCP also describes competitive research, review evaluation and market analysis. Intent signals reflect research, not purchase confirmation or individual buying decisions.",
+          "conditions": "Example board creation differs from main-text board reference and sharing. Contract/account rights restrict access; Market Intelligence Enterprise requirements do not extend to every feature. Board creation rights, listing price, plan, quota and regions unverified.",
+          "data": "Public reviews/product info are separate from contract-authorized company intent data. Company-level research does not imply personal identification or consent. Disclosure, writes, transfer location, retention and sharing unverified.",
+          "aliases": "software comparison product reviews product research competitor research Research Board company buying intent Buyer Intent"
+        },
+        "eo": {
+          "description": "Komparas programaron per produktdatumoj kaj kontrolitaj recenzoj, uzas Research Board kaj Buyer Intent por firmaaj produktaj/konkurantaj esplortendencoj. Ĝenerala MCP ankaŭ priskribas konkurantesploron, recenztakson kaj merkatan analizon. Intencsignaloj montras esploradon, ne konfirmitan aĉeton aŭ individuan decidon.",
+          "conditions": "Tabulkreada ekzemplo diferencas de tabulreferenco kaj kundivido. Kontraktaj/kontaj rajtoj limigas aliron; Enterprise-postuloj de Market Intelligence ne ĝeneraliĝas al ĉiuj funkcioj. Tabulkreadrajtoj, prezo, plano, kvoto kaj regionoj nekontrolitaj.",
+          "data": "Publikaj recenzoj/produktinformoj apartas de kontrakte rajtigitaj firmaaj intencdatumoj. Firmaa esplorado ne implicas individuan identigon aŭ konsenton. Malkaŝo, skribado, transiga regiono, reteno kaj kundivido nekontrolitaj.",
+          "aliases": "kompari programaron produktrecenzoj produktesploro konkurantesploro Research Board firmaaj aĉetintencoj Buyer Intent"
+        },
+        "fr": {
+          "description": "Compare des logiciels via données produit et avis vérifiés, utilise Research Board et Buyer Intent pour évaluer les tendances de recherche d'entreprises sur produits/concurrents. MCP général mentionne veille concurrentielle, évaluation des avis et analyse de marché. Signaux d'intention = recherche, pas achat confirmé ni décision individuelle.",
+          "conditions": "Exemple de création de board distinct de la consultation et du partage. Contrat et droits du compte limitent l'accès ; conditions Enterprise de Market Intelligence non généralisables. Droits de création, prix, formule, quotas et régions non vérifiés.",
+          "data": "Avis/données produits publics distincts des données d'intention entreprises soumises au contrat. Recherche au niveau société ne permet pas d'inférer identité ou consentement individuel. Divulgation, écriture, région de transfert, conservation et partage non vérifiés.",
+          "aliases": "comparer logiciels avis produits recherche produits veille concurrentielle Research Board intention d'achat entreprise Buyer Intent"
+        },
+        "es": {
+          "description": "Compara software con datos de producto y reseñas verificadas, usa Research Board y Buyer Intent para tendencias de investigación de empresas sobre productos y competidores. MCP general también describe inteligencia competitiva, evaluación de reseñas y análisis de mercado. Señales de intención son investigación, no compra confirmada ni decisión individual.",
+          "conditions": "Ejemplo de crear tablero difiere de consultar y compartir. Contrato y permisos de cuenta limitan acceso; requisitos Enterprise de Market Intelligence no son generales. Derechos de creación, precio, plan, cuotas y regiones sin verificar.",
+          "data": "Reseñas/datos públicos distintos de intención empresarial con acceso contractual. Investigación de empresa no implica identificar personas ni consentimiento. Divulgación, escritura, región de transferencia, retención y cesión sin verificar.",
+          "aliases": "comparar software reseñas productos investigar productos competidores Research Board intención de compra empresas Buyer Intent"
+        },
+        "de": {
+          "description": "Vergleicht Software anhand Produktdaten und verifizierter Bewertungen, nutzt Research Board und Buyer Intent für Firmenrecherche zu Produkten/Wettbewerbern. Allgemeiner MCP nennt Wettbewerbsrecherche, Bewertungsanalyse und Marktanalyse. Intent-Signale sind Recherche, kein bestätigter Kauf oder individuelle Entscheidung.",
+          "conditions": "Board-Erstellungsbeispiel getrennt von Board-Referenz und Freigabe. Vertrag und Kontorechte begrenzen Zugriff; Enterprise-Anforderung von Market Intelligence nicht verallgemeinern. Erstellrechte, Preis, Tarif, Kontingente und Regionen ungeprüft.",
+          "data": "Öffentliche Bewertungen und Produktinfos getrennt von vertragsgebundenen Unternehmens-Intent-Daten. Unternehmensrecherche impliziert keine Personenidentifikation oder Zustimmung. Offenlegung, Schreibzugriff, Transferregion, Speicherung und Freigabe ungeprüft.",
+          "aliases": "Software vergleichen Produktbewertungen Produktrecherche Wettbewerbsrecherche Research Board Unternehmenskaufinteresse Buyer Intent"
+        },
+        "pt": {
+          "description": "Compara software com dados de produto e avaliações verificadas, usa Research Board e Buyer Intent para tendências de pesquisa de empresas sobre produtos/concorrentes. MCP geral refere pesquisa competitiva, avaliação de opiniões e análise de mercado. Sinais de intenção representam pesquisa, não compra confirmada nem decisão pessoal.",
+          "conditions": "Exemplo de criar quadro difere de referenciar e partilhar. Contrato e direitos da conta limitam acesso; requisito Enterprise de Market Intelligence não é geral. Direitos de criação, preço, plano, quotas e regiões não verificados.",
+          "data": "Avaliações/dados públicos distintos de intenção empresarial sujeita a contrato. Pesquisa ao nível de empresa não implica identificação pessoal nem consentimento. Divulgação, escrita, região de transferência, retenção e partilha não verificados.",
+          "aliases": "comparar software avaliações produtos pesquisar produtos concorrentes Research Board intenção compra empresas Buyer Intent"
+        },
+        "zh": {
+          "description": "使用产品数据和经核验评价比较软件，通过 Research Board 与 Buyer Intent 调查企业对产品或竞品的研究趋势。通用 MCP 还介绍竞品调查、评价分析及市场分析。意向信号表示调研行为，不代表购买已确定或个人购买决定。",
+          "conditions": "示例中的创建看板与正文中的查阅及共享看板不同。合同及账户权限限制访问，不将 Market Intelligence 的 Enterprise 条件推广至全部功能。创建权限、页面价格、套餐、额度及地区未核实。",
+          "data": "区分公开产品信息/评价和需合同权限的企业意向数据。公司层面的调查不能推断个人身份或同意。披露、写入、传输地区、保留及共享未核实。",
+          "aliases": "软件比较 产品评价 产品调查 竞品研究 Research Board 企业购买兴趣 Buyer Intent"
+        },
+        "ko": {
+          "description": "제품 데이터와 검증 리뷰로 소프트웨어를 비교하고 Research Board와 Buyer Intent로 기업의 제품·경쟁사 조사 동향을 확인한다. 일반 MCP는 경쟁 조사·리뷰 평가·시장 분석도 안내한다. 의향 신호는 조사 행동이지 구매 확정이나 개인 구매 판단이 아니다.",
+          "conditions": "카드의 보드 생성 예시와 본문 보드 열람·공유는 별개다. 계약·계정 권한으로 열람 제한, Market Intelligence의 Enterprise 조건을 모든 기능에 일반화하지 않는다. 보드 생성 권한·가격·계약·한도·지역 미확인.",
+          "data": "공개 제품 정보·리뷰와 계약이 필요한 기업 의향 데이터를 구분한다. 기업 단위 조사로 개인 식별이나 동의를 추정하지 않는다. 공개·쓰기·전송 지역·보존·공유 미확인.",
+          "aliases": "소프트웨어 비교 제품 리뷰 제품 조사 경쟁사 조사 Research Board 기업 구매 관심 Buyer Intent"
+        }
+      },
+      "live_tested": false,
+      "identity_status": "exact_roster_fixed_id",
+      "historical_image_id_confirmed": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "固定ID位置36以降。"
+}
