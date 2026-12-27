@@ -1,0 +1,574 @@
+{
+  "schema_version": 1,
+  "batch": 11,
+  "created_at_jst": "2026-12-28T02:00:00+09:00",
+  "research_parent": "06d3342f1e03cb0892f505e31ceb4c408a87d8bf",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Source staging for current official fixed-ID observations associated with local/name-based historical roster candidates, without automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "PayPalは12/26品質再確認#2479の固定ID採用、Rhythm設定とチャット履歴、Werify収集と測定・送信確認、CALL-E 9.2.0の未来発信条件と旧9.1.1、AI Roleplay Chat Simulatorの提供元表示Widgetと旧Spheric Admin Ltdの版差・法的方針を区別。",
+    "現行ID・提供元・版は確認記録を採用、旧名簿ID未確定。辞書・画面未統合。本文再読・実動作・ネイティブ校正なし。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a9b5923744081919700d462374ad1b6": {
+      "observed_official_id": "plugin_asdk_app_6a9b5923744081919700d462374ad1b6",
+      "name": "PayPal",
+      "provider": "PayPal, Inc.",
+      "version": "3.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9b5923744081919700d462374ad1b6",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_priority2_quality_recheck_2479_2026-12-26.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/plugin_details/paypal_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "3.1.0",
+          "provider": "PayPal, Inc."
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "key": "plugin_asdk_app_6a9b5923744081919700d462374ad1b6",
+          "provider": "PayPal, Inc.",
+          "version": "3.1.0",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_1737_2026-12-21.json",
+          "round": 1737,
+          "name": "PayPal"
+        }
+      ],
+      "provider_sources": [
+        "https://developer.paypal.com/ai-tools/mcp-server"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-paypal",
+        "name": "PayPal",
+        "position": 148,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "事業の決済管理や決済連携開発を支援し、請求書・支払リンク作成、取引・異議申立て・請求状況の照会例を掲載。提供元MCP資料ではAPIと認可操作を説明。",
+          "conditions": "請求書作成・送信、リンク作成、支払成立、返金は別。アカウント・認可前提。一般MCP全機能がこの固定IDに対応する保証はない。手数料、地域、個別条件未確認。",
+          "data": "商取引・顧客・請求・支払記録を扱い得る。関連会話・メモリ共有注意と、固有の保持・学習・共有先を区別。実際のデータ取得・送信未検証。",
+          "aliases": "PayPal請求書準備 支払リンク作成 取引照会 異議申立て状況"
+        },
+        "en": {
+          "description": "Supports business payment management and payment integration development; examples include preparing invoices, creating payment links and checking transactions, disputes and invoice status. Provider MCP documentation describes APIs and authorized actions.",
+          "conditions": "Creating/sending invoices, generating links, completed payments and refunds are distinct. Account and authorization required. Not all general MCP functions necessarily supported by this listing. Fees, regions and individual account conditions unverified.",
+          "data": "May handle commerce, customer, invoice and payment records. General conversation/memory-sharing notice differs from integration-specific retention, training use and recipients. Actual access and transmission unverified.",
+          "aliases": "PayPal invoice preparation payment link creation transaction lookup dispute status"
+        },
+        "eo": {
+          "description": "Subtenas komercan pagadministradon kaj pagintegriĝan programadon; ekzemploj inkluzivas prepari fakturojn, krei pagligilojn kaj kontroli transakciojn, disputojn kaj fakturstatojn. Provizanta MCP-dokumentaro priskribas API-ojn kaj rajtigitajn agojn.",
+          "conditions": "Krei/sendi fakturojn, generi ligilojn, plenumitaj pagoj kaj repagoj malsamas. Konto kaj rajtigo necesaj. Ne ĉiuj ĝeneralaj MCP-funkcioj nepre subtenataj ĉi tie. Kotizoj, regionoj kaj individuaj kontokondiĉoj nekontrolitaj.",
+          "data": "Povas trakti komercajn, klientajn, fakturajn kaj pagajn registrojn. Ĝenerala babileja/memora kundivida avizo diferencas de integriĝspecifa konservado, trejnuzo kaj ricevantoj. Reala aliro kaj transdono nekontrolitaj.",
+          "aliases": "PayPal prepari fakturon krei pagligilon kontroli transakciojn disputstato"
+        },
+        "fr": {
+          "description": "Aide à gérer les paiements professionnels et développer des intégrations; exemples: préparer factures, créer liens de paiement, consulter transactions, litiges et statuts de facture. Documentation MCP décrit API et actions autorisées.",
+          "conditions": "Créer/envoyer factures, créer liens, paiement effectué et remboursement sont distincts. Compte et autorisation requis. Toutes les fonctions MCP générales ne sont pas garanties dans cette fiche. Frais, régions et conditions du compte non vérifiés.",
+          "data": "Peut traiter commerce, clients, factures et paiements. Avis général de partage conversation/mémoire distinct de conservation, entraînement et destinataires spécifiques. Accès et transmission réels non vérifiés.",
+          "aliases": "PayPal préparer facture créer lien de paiement consulter transaction état litige"
+        },
+        "es": {
+          "description": "Ayuda a gestionar pagos comerciales y desarrollar integraciones; ejemplos: preparar facturas, enlaces de pago y consultar transacciones, disputas y estados de factura. Documentación MCP describe API y acciones autorizadas.",
+          "conditions": "Crear/enviar facturas, enlaces, pagos completados y reembolsos son distintos. Cuenta y autorización necesarias. No garantiza todas las funciones MCP generales. Tarifas, regiones y condiciones individuales sin verificar.",
+          "data": "Puede manejar datos comerciales, clientes, facturas y pagos. Aviso general de intercambio conversación/memoria distinto de retención, entrenamiento y destinatarios específicos. Acceso y transmisión reales sin verificar.",
+          "aliases": "PayPal preparar factura crear enlace pago consultar transacciones estado disputa"
+        },
+        "de": {
+          "description": "Unterstützt geschäftliche Zahlungen und Zahlungsintegration; Beispiele Rechnungen vorbereiten, Zahlungslinks erstellen, Transaktionen, Konflikte und Rechnungsstatus prüfen. MCP-Anbieterdokumentation beschreibt APIs und autorisierte Aktionen.",
+          "conditions": "Rechnung erstellen/versenden, Linkerstellung, abgeschlossene Zahlung und Erstattung getrennt. Konto und Freigabe nötig. Nicht alle allgemeinen MCP-Funktionen hier garantiert. Gebühren, Regionen und Kontobedingungen ungeprüft.",
+          "data": "Kann Handel, Kunden, Rechnungs- und Zahlungsdaten verarbeiten. Allgemeiner Gesprächs-/Memory-Weitergabehinweis getrennt von spezifischer Speicherung, Training und Empfängern. Tatsächlicher Zugriff/Transfer ungeprüft.",
+          "aliases": "PayPal Rechnung vorbereiten Zahlungslink erstellen Transaktionen abrufen Konfliktstatus"
+        },
+        "pt": {
+          "description": "Apoia gestão de pagamentos comerciais e desenvolvimento de integrações; exemplos preparação de faturas, criação de ligações e consulta de transações, disputas e estado de faturas. Documentação MCP descreve APIs e ações autorizadas.",
+          "conditions": "Criar/enviar faturas, criar ligações, pagamento concluído e reembolso distintos. Conta e autorização necessárias. Nem todas as funções MCP gerais estão garantidas. Taxas, regiões e condições individuais não verificadas.",
+          "data": "Pode tratar comércio, clientes, faturas e pagamentos. Aviso geral de partilha conversa/memória distinto de retenção, treino e destinatários específicos. Acesso e transmissão efetivos não verificados.",
+          "aliases": "PayPal preparar fatura criar ligação pagamento consultar transação estado disputa"
+        },
+        "zh": {
+          "description": "辅助企业支付管理和支付集成开发，示例包括准备发票、创建付款链接、查询交易、争议及发票状态。提供商 MCP 文档说明 API 和授权操作。",
+          "conditions": "创建发票、发送、创建链接、付款完成和退款不同。需账户授权。不保证一般 MCP 全部功能在该页面可用。费用、地区、个人账户条件未核实。",
+          "data": "可能处理商业交易、客户、发票、付款记录。一般对话记忆共享提示与集成专属保留训练接收方不同。实际数据访问传输未核实。",
+          "aliases": "PayPal准备发票 创建付款链接 查询交易 查询争议状态"
+        },
+        "ko": {
+          "description": "사업 결제 관리와 결제 연동 개발을 지원하고 청구서·결제 링크 생성, 거래·분쟁·청구 상태 조회 예시를 명시한다. 제공사 MCP 자료는 API와 승인된 조작을 설명한다.",
+          "conditions": "청구서 생성·발송, 링크 생성, 결제 성립, 환불은 별개다. 계정·인증 전제. 일반 MCP 전체 기능의 목록 지원을 보장하지 않는다. 수수료, 지역, 개별 계정 조건 미확인.",
+          "data": "상거래, 고객, 청구, 결제 기록을 처리할 수 있다. 관련 대화·메모리 공유 일반 안내와 고유 보존·학습·공유 대상은 별개다. 실제 데이터 접근·전송 미검증.",
+          "aliases": "PayPal 청구서 준비 지불 링크 생성 거래 조회 분쟁 상태"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a5a888639c88191bdce50fdcf90c1b5": {
+      "observed_official_id": "plugin_asdk_app_6a5a888639c88191bdce50fdcf90c1b5",
+      "name": "Rhythm AI Personality Tuner",
+      "provider": "Rhythm Labs Inc",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5a888639c88191bdce50fdcf90c1b5",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2210_2026-12-25.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/rhythm-ai-personality-tuner-2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.1.0",
+          "provider": "Rhythm Labs Inc"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.meetrhythm.app/terms-of-use",
+        "https://www.meetrhythm.app/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-rhythm-ai-personality-tuner",
+        "name": "Rhythm AI Personality Tuner",
+        "position": 149,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "5カード・15調整項目で話し方の親しみ・専門性、率直さ、詳しさ、反論と共感、励まし・感情配慮を調節。前後プレビュー、会話へ反映、別チャットで呼出、Rhythmアプリ同期を案内。",
+          "conditions": "約1分と掲載。保存には無料Rhythmアカウント、新しい会話へ反映するには呼出が必要。固有料金・地域・全契約での動作未確認。",
+          "data": "専用方針は保存前の調整値、匿名ユーザー/会話ID、利用記録を取り、ChatGPT会話全文は受け取らないと説明。未保存設定7日、利用記録はさらに90日で削除、保存時アカウントへ移管。本体チャット履歴・通知と別。実際保持・転送未確認。",
+          "aliases": "AI話し方温かさ調整 返答詳しさ設定 共感率直さ調整 プレビューパーソナリティ"
+        },
+        "en": {
+          "description": "Adjusts conversational warmth/professionalism, directness, detail, challenge vs empathy, encouragement and emotional consideration via five cards and fifteen sliders. Lists before/after previews, applying in chat, recalling in another chat and syncing with Rhythm app.",
+          "conditions": "Listing says about one minute. Saving requires a free Rhythm account; recall needed in new chats. Individual pricing, regions and behavior across plans unverified.",
+          "data": "Dedicated policy says it collects unsaved settings, anonymous user/chat IDs and usage records but not full ChatGPT conversations. Unsaved settings seven days, usage records deleted after a further 90 days; saved settings move to account. Separate from main app chat history/notifications. Actual retention/transfer unverified.",
+          "aliases": "adjust AI conversation warmth response detail setting empathy directness adjustment preview personality"
+        },
+        "eo": {
+          "description": "Agordas konversacian varmecon/profesiecon, rektecon, detalojn, defion kontraŭ empatio, kuraĝigon kaj emocian zorgon per kvin kartoj kaj dek kvin glitiloj. Antaŭ/post antaŭrigardo, apliko en babilejo, revoko en alia babilejo kaj sinkronigo kun Rhythm listigitaj.",
+          "conditions": "Listigo diras ĉirkaŭ unu minuto. Konservo bezonas senpagan Rhythm-konton; revoko necesas en novaj babilejoj. Specifa prezo, regionoj kaj funkciado laŭ planoj nekontrolitaj.",
+          "data": "Aparta politiko diras ke ĝi kolektas nekonservitajn agordojn, anonimajn uzant-/babilej-ID-ojn kaj uzregistrojn, ne plenajn ChatGPT-konversaciojn. Nekonservitaj agordoj sep tagojn, uzregistroj forigitaj post pliaj 90 tagoj; konservitaj agordoj al konto. Aparta de ĉefaplikaĵa historio/sciigoj. Reala konservado/transdono nekontrolitaj.",
+          "aliases": "agordi AI varmecon respondodetalon empation rektecon antaŭrigardi personecon"
+        },
+        "fr": {
+          "description": "Règle chaleur/professionnalisme, franchise, détail, contradiction/empathie et encouragement avec cinq cartes et quinze curseurs. Aperçu avant/après, application dans le chat, rappel dans un nouveau chat et synchronisation Rhythm.",
+          "conditions": "La fiche indique environ une minute. Sauvegarde avec compte Rhythm gratuit, rappel nécessaire dans un nouveau chat. Tarifs, régions et fonctionnement selon forfaits non vérifiés.",
+          "data": "Politique dédiée: réglages non enregistrés, ID utilisateur/chat anonymes et données d'usage, pas conversations ChatGPT entières. Réglages non enregistrés sept jours, données d'usage supprimées après 90 jours supplémentaires, sauvegarde transférée au compte. Distinct de l'historique/notifications de l'application principale. Conservation/transfert réels non vérifiés.",
+          "aliases": "régler chaleur conversation IA détail réponses empathie franchise aperçu personnalité"
+        },
+        "es": {
+          "description": "Ajusta calidez/profesionalidad, franqueza, detalle, cuestionar/empatizar, ánimo y consideración emocional mediante cinco tarjetas y quince controles. Incluye vista previa antes/después, aplicar en chat, invocar en otro y sincronizar Rhythm.",
+          "conditions": "Ficha dice aproximadamente un minuto. Guardar requiere cuenta Rhythm gratuita; invocar en chats nuevos. Precios, regiones y funcionamiento según planes sin verificar.",
+          "data": "Política específica: configuraciones sin guardar, IDs anónimos usuario/chat y uso, no conversaciones completas ChatGPT. Ajustes sin guardar siete días, uso eliminado tras 90 días adicionales, guardados pasan a cuenta. Distinto de historial/notificaciones de app principal. Retención/transferencia reales sin verificar.",
+          "aliases": "ajustar calidez conversación IA nivel detalle empatía franqueza vista personalidad"
+        },
+        "de": {
+          "description": "Regelt Wärme/Professionalität, Direktheit, Detailgrad, Widerspruch/Empathie, Ermutigung und emotionale Rücksicht via fünf Karten und 15 Regler. Vorher-/Nachhervorschau, im Chat anwenden, in anderen Chats abrufen, Rhythm-App-Sync.",
+          "conditions": "Laut Eintrag etwa eine Minute. Speichern braucht kostenloses Rhythm-Konto, neue Chats benötigen Abruf. Individuelle Preise, Regionen und Funktion aller Tarife ungeprüft.",
+          "data": "Spezifische Richtlinie: ungespeicherte Einstellungen, anonyme Nutzer-/Chat-IDs und Nutzungsdaten, keine vollständigen ChatGPT-Gespräche. Ungespeichert sieben Tage, Nutzungsdaten nach weiteren 90 Tagen gelöscht; gespeichert ans Konto übertragen. Separat von Haupt-App-Verlauf/Meldungen. Tatsächliche Speicherung/Übertragung ungeprüft.",
+          "aliases": "KI Gesprächswärme einstellen Antwortdetail Empathie Direktheit einstellen Persönlichkeitsvorschau"
+        },
+        "pt": {
+          "description": "Ajusta calor/profissionalismo, franqueza, detalhe, desafio/empatia, incentivo e consideração emocional com cinco cartões e quinze controlos. Inclui pré-visualização antes/depois, aplicar no chat, chamar noutro e sincronizar Rhythm.",
+          "conditions": "Ficha indica cerca de um minuto. Guardar requer conta Rhythm gratuita; chamada necessária noutro chat. Preços, regiões e funcionamento por plano não verificados.",
+          "data": "Política específica: definições não guardadas, IDs anónimos utilizador/chat e uso, não conversas completas ChatGPT. Definições não guardadas sete dias, uso eliminado após mais 90 dias; guardadas passam à conta. Distinto de histórico/notificações da app principal. Retenção/transferência efetivas não verificadas.",
+          "aliases": "ajustar calor conversa IA detalhe resposta empatia franqueza pré-visualizar personalidade"
+        },
+        "zh": {
+          "description": "通过5张卡片、15个调节项设置亲和专业度、直率、细节、质疑与共情、鼓励及情感顾及。列出前后预览、应用于对话、其他聊天调用及 Rhythm 应用同步。",
+          "conditions": "页面称约1分钟。保存需免费 Rhythm 账户，新聊天需调用。具体价格、地区及各套餐实际行为未核实。",
+          "data": "专属政策称收集未保存设置、匿名用户聊天 ID、使用记录，不接收完整 ChatGPT 对话。未保存设置7天，使用记录再90天后删除，保存时转入账户。主应用聊天历史通知另计。实际保留传输未核实。",
+          "aliases": "调整AI对话亲和度 设置回答详细度 调整共情直率 预览性格"
+        },
+        "ko": {
+          "description": "5개 카드·15개 조정 항목으로 말투 친근함·전문성, 솔직함, 상세함, 반론과 공감, 격려·감정 배려를 조정한다. 변경 전후 미리보기, 대화 반영, 다른 채팅 호출, Rhythm 앱 동기화를 안내한다.",
+          "conditions": "약 1분이라고 명시한다. 저장은 무료 Rhythm 계정 필요, 새 채팅에는 호출 필요. 개별 요금·지역·모든 계약에서 실제 동작 미확인.",
+          "data": "전용 정책은 미저장 설정, 익명 사용자·대화 ID, 사용 기록을 수집하나 ChatGPT 전체 대화는 받지 않는다고 설명한다. 미저장 7일, 사용 기록 추가 90일 후 삭제, 저장 시 계정 이전. 본체 채팅 기록·알림과 별개다. 실제 보존·전송 미확인.",
+          "aliases": "AI 대화 친근함 조정 응답 상세도 설정 공감 솔직함 조정 성격 미리보기"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a70acb6aae4819199d90bb175f2c227": {
+      "observed_official_id": "plugin_asdk_app_6a70acb6aae4819199d90bb175f2c227",
+      "name": "Werify",
+      "provider": "Prakash Solutions",
+      "version": "2.2.9",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a70acb6aae4819199d90bb175f2c227",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2210_2026-12-25.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/werify-2026-12-07.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-12-07",
+          "version": "2.2.3",
+          "provider": "Prakash Solutions"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "index": 25,
+          "scope": "existing_evidence_only_no_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://werify.app/en/terms",
+        "https://werify.app/en/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-werify",
+        "name": "Werify",
+        "position": 150,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "WhatsAppアーカイブの全文検索・読み取り、利用可能な音声メモ文字起こし・添付。本人番号の連携、件数測定、指定履歴取込・新規取得の開始停止、ピン留め、グループ作成。メッセージ・素材・音声・投票・場所・連絡先送信、リアクション・転送・送信済み編集削除、グループ管理を掲載。",
+          "conditions": "アクセス可能な会話限定。送信やグループ変更は毎回確認と掲載。番号連携・件数測定だけでは取得開始しない。費用・取得範囲・実動作未確認。",
+          "data": "12/19.1方針はZIP取込と継続取得を区別、第三者会話を含むため適法根拠と権限必要。会話・添付・文字起こしは削除まで保持、自動期限なし。他顧客と混ぜず学習・販売なしとの説明。承認AI提供と委託先処理は別。実際送信・保持・共有未確認。",
+          "aliases": "WhatsApp履歴全文検索 音声メモ文字起こし 指定履歴取込 グループ管理"
+        },
+        "en": {
+          "description": "Searches and reads WhatsApp archives, available voice-note transcripts and attachments. Lists own-number linking, item counts, selected history imports, starting/stopping new capture, pinning and group creation; sends messages/media/audio/polls/locations/contacts, reactions/forwarding/editing/deleting sent messages and group management.",
+          "conditions": "Limited to accessible chats. Listing says confirmation required for sending and group changes each time. Pairing and counting alone do not start capture. Fees, collection scope and actual behavior unverified.",
+          "data": "Dec 19.1 policy distinguishes ZIP import and continuous capture; other people's conversations require lawful basis and authority. Chats, attachments and transcripts retained until deletion, no automatic expiry; claims isolation between customers, no training or sale. Sharing with authorized AI and vendor processing are distinct. Actual transfer, retention and sharing unverified.",
+          "aliases": "WhatsApp archive full text search voice note transcription selected history import group management"
+        },
+        "eo": {
+          "description": "Serĉas plenan tekston kaj legas WhatsApp-arkivojn, disponeblajn voĉnottransskribojn kaj aldonaĵojn. Listigas propran numerligon, nombradon, importon de elektita historio, komencon/ĉesigon de nova kaptado, fiksadon kaj grupkreadon; sendi mesaĝojn/materialojn/sonojn/enketojn/lokojn/kontaktojn, reagojn/plusendojn/redakton/forigon de senditaj mesaĝoj kaj grupadministradon.",
+          "conditions": "Limigita al alireblaj konversacioj. Listigo diras ke sendado kaj grupŝanĝoj ĉiufoje konfirmendaj. Parigo kaj nombrado sole ne komencas kaptadon. Kotizoj, akiramplekso kaj reala funkciado nekontrolitaj.",
+          "data": "Politiko 19 decembro.1 distingas ZIP-importon kaj daŭran kaptadon; aliaj homaj konversacioj postulas leĝan bazon kaj rajton. Konversacioj, aldonaĵoj kaj transskriboj ĝis forigo, neniu aŭtomata eksvalidiĝo; asertas klientizolon, neniun trejnadon aŭ vendon. Rajtigita AI-kundivido kaj ekstera prilaborado apartas. Reala transdono/konservado/kundivido nekontrolitaj.",
+          "aliases": "WhatsApp arkiva tekstoserĉo voĉnota transskribo importi elektitan historion grupadministrado"
+        },
+        "fr": {
+          "description": "Recherche plein texte dans archives WhatsApp, lit transcriptions vocales disponibles et pièces jointes. Liaison de numéro propre, comptage, import sélectionné, début/arrêt de collecte, épinglage/création groupe; envoi messages/médias/audio/sondages/lieux/contacts, réactions, transfert, édition/suppression et gestion de groupe.",
+          "conditions": "Chats accessibles uniquement. Confirmation à chaque envoi/modification de groupe selon fiche. Appairage/comptage ne lancent pas la collecte. Frais, périmètre et fonctionnement non vérifiés.",
+          "data": "Politique 19 décembre.1 distingue import ZIP et collecte continue; conversations de tiers requièrent base légale et autorité. Chats/pièces/transcriptions gardés jusqu'à suppression, pas d'expiration automatique; isolation clients, sans entraînement ni vente selon politique. Partage IA autorisée et sous-traitance séparés. Transfert/conservation/partage réels non vérifiés.",
+          "aliases": "WhatsApp recherche texte archives transcription notes vocales importer historique sélectionné gérer groupe"
+        },
+        "es": {
+          "description": "Busca texto completo en archivos WhatsApp, lee transcripciones de voz disponibles y adjuntos. Vincular número propio, contar historial, importar selección, iniciar/detener captura, fijar y crear grupos; enviar mensajes/medios/audio/encuestas/ubicación/contactos, reaccionar, reenviar, editar/borrar y gestionar grupos.",
+          "conditions": "Solo chats accesibles; ficha indica confirmar cada envío/cambio de grupo. Emparejar y contar no inicia captura. Tarifas, alcance y funcionamiento sin verificar.",
+          "data": "Política 19 diciembre.1 distingue ZIP y captura continua; conversaciones terceros requieren base legal y autorización. Chats/adjuntos/transcripciones retenidos hasta eliminación, sin caducidad automática; afirma aislamiento clientes, sin entrenamiento ni venta. Compartir IA autorizada y subcontratación distintos. Transferencia/retención/intercambio reales sin verificar.",
+          "aliases": "WhatsApp buscar texto archivo transcribir notas voz importar historial seleccionado gestionar grupos"
+        },
+        "de": {
+          "description": "Durchsucht WhatsApp-Archive im Volltext, liest verfügbare Sprachnotiztranskripte und Anhänge. Eigene Nummer verbinden, Mengen zählen, ausgewählte Historie importieren, neue Erfassung starten/stoppen, anheften und Gruppen erstellen; Nachrichten/Medien/Audio/Umfragen/Standorte/Kontakte senden, reagieren, weiterleiten, bearbeiten/löschen und Gruppen verwalten.",
+          "conditions": "Nur zugängliche Chats; Bestätigung bei jedem Versand/Gruppenwechsel laut Eintrag. Kopplung und Zählen starten keine Erfassung. Gebühren, Umfang und Funktion ungeprüft.",
+          "data": "Richtlinie 19.12.1 unterscheidet ZIP-Import und laufende Erfassung; Gespräche Dritter erfordern Rechtsgrundlage und Befugnis. Chats/Anhänge/Transkripte bis Löschung, kein automatischer Ablauf; behauptet Kundentrennung, kein Training/Verkauf. Freigabe an KI und Auftragsverarbeitung separat. Tatsächliche Übertragung/Speicherung/Weitergabe ungeprüft.",
+          "aliases": "WhatsApp Archiv Volltextsuche Sprachnotiz Transkription ausgewählten Verlauf importieren Gruppenverwaltung"
+        },
+        "pt": {
+          "description": "Pesquisa texto completo em arquivos WhatsApp, lê transcrições de voz disponíveis e anexos. Ligar número próprio, contar histórico, importar seleção, iniciar/parar captura, fixar/criar grupo; enviar mensagens/meios/áudio/sondagens/localização/contactos, reagir, encaminhar, editar/eliminar e gerir grupos.",
+          "conditions": "Apenas conversas acessíveis; confirmação em cada envio/alteração de grupo indicada. Emparelhamento e contagem não iniciam captura. Taxas, âmbito e funcionamento não verificados.",
+          "data": "Política 19 de dezembro.1 distingue importação ZIP e captura contínua; conversas terceiros exigem base legal e autoridade. Conversas/anexos/transcrições até eliminação, sem expiração automática; afirma isolamento clientes, sem treino/venda. Partilha IA autorizada e subcontratação distintas. Transferência/retenção/partilha efetivas não verificadas.",
+          "aliases": "WhatsApp pesquisa texto arquivo transcrever notas voz importar histórico selecionado gestão grupos"
+        },
+        "zh": {
+          "description": "全文搜索读取 WhatsApp 存档、可用语音备忘录转录、附件。列出本人号码连接、历史计数、指定历史导入、新捕获启停、置顶及建群；消息素材语音投票位置联系信息发送、回应、转发、已发消息编辑删除及群组管理。",
+          "conditions": "仅有权访问对话，页面称发送和群变更每次需确认。配对和测量本身不启动捕获。费用、获取范围及实际行为未核实。",
+          "data": "12月19.1日政策区分 ZIP 导入和持续捕获；含第三人对话需合法依据及权限。对话附件转录保存至删除，无自动过期，称客户隔离、不训练、不出售。获准 AI 共享与委托处理不同。实际传输保留共享未核实。",
+          "aliases": "WhatsApp存档全文搜索 语音备忘录转录 指定历史导入 群组管理"
+        },
+        "ko": {
+          "description": "WhatsApp 아카이브 전문 검색·열람, 가능한 음성 메모 전사·첨부를 지원한다. 본인 번호 연결, 이력 건수 측정, 지정 이력 가져오기·신규 수집 시작 중지, 고정·그룹 생성. 메시지·자료·음성·투표·위치·연락처 보내기, 반응·전달·전송본 수정 삭제, 그룹 관리 등을 명시한다.",
+          "conditions": "접근 가능한 대화만 대상이다. 발송·그룹 변경은 매번 확인한다고 명시한다. 번호 연결과 측정만으로 수집되지 않는다. 비용, 수집 범위, 실제 동작 미확인.",
+          "data": "12월 19.1 정책은 ZIP 가져오기와 지속 수집을 구분하며 타인 대화 포함 시 적법 근거·권한 필요를 설명한다. 대화·첨부·전사는 삭제까지 보존, 자동 만료 없음, 다른 고객과 분리 및 학습·판매 없음이라는 설명이다. 승인된 AI 제공과 위탁 처리 별개. 실제 전송·보존·공유 미확인.",
+          "aliases": "WhatsApp 아카이브 전문 검색 음성 메모 전사 지정 이력 가져오기 그룹 관리"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6985b1b1d23081919592a355865b08c2": {
+      "observed_official_id": "plugin_asdk_app_6985b1b1d23081919592a355865b08c2",
+      "name": "CALL-E",
+      "provider": "AI Rudder Pte Ltd",
+      "version": "9.2.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6985b1b1d23081919592a355865b08c2",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2210_2026-12-25.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/call-e_2026-12-07.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-12-07",
+          "version": "9.1.1",
+          "provider": "AI Rudder Pte Ltd"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.heycall-e.com/terms-of-service/",
+        "https://www.heycall-e.com/privacy-policy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-call-e",
+        "name": "CALL-E",
+        "position": 151,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "電話番号・聞きたいことから店舗問合せ、在庫確認、予約時間変更など電話代行。進行・結果、利用可能な文字起こし・録音を表示。準備のみ・過去結果閲覧では再発信しない。",
+          "conditions": "一度に1通話、バッチ不可。初回に今すぐ発信の明確な指示と必要情報が揃えば追加確認なしとの掲載。質問や変更後は確認。未来の発信は対応ホストの予約アクセス・本人許可が必要でリマインドのみでは不発信。料金・国番号・録音可否未確認。",
+          "data": "一般方針は番号・指示・受話者・通話内容、設定に応じ録音・書起こしを扱う。法的根拠・同意の責任、結果提供/安全等必要期間保持、録音無効化可能な場合。具体日数・実際送信共有未確認。",
+          "aliases": "店舗電話問い合わせ代行 在庫確認電話 予約時間変更電話 通話結果確認"
+        },
+        "en": {
+          "description": "Makes calls from a phone number and requested questions, such as store inquiries, stock checks and booking-time changes. Shows progress, results, available transcripts/recordings. Preparation only or viewing prior results does not redial.",
+          "conditions": "One call at a time, no batch. Listing says explicit immediate-call instruction with required details may proceed without extra confirmation; clarification or changed details need confirmation. Future calls require compatible host scheduling access and user permission; reminders alone do not call. Prices, country numbers and recording availability unverified.",
+          "data": "General policy handles numbers, instructions, recipients and call content, with recording/transcription as configured. Describes responsibility for lawful basis/consent, retention as needed for results/safety and possible recording opt-out. Specific duration and actual transfer/sharing unverified.",
+          "aliases": "make store inquiry call stock check call booking time change call review call results"
+        },
+        "eo": {
+          "description": "Telefonas laŭ numero kaj demandoj, ekzemple butikaj konsultoj, stokkontroloj kaj rezervhora ŝanĝo. Montras progreson, rezultojn, disponeblajn transskribojn/registraĵojn. Nurpreparo aŭ vidi antaŭajn rezultojn ne revokas.",
+          "conditions": "Unu voko samtempe, ne batch. Listigo diras ke eksplicita tuja vokordono kun necesaj detaloj povas daŭri sen aldona konfirmo; klarigo aŭ ŝanĝitaj detaloj bezonas konfirmon. Estontaj vokoj postulas kongruan gastigantan planadaliron kaj uzantpermeson; nura memorigo ne vokas. Prezoj, landnumeroj kaj registra havebleco nekontrolitaj.",
+          "data": "Ĝenerala politiko traktas numerojn, instrukciojn, ricevantojn kaj vokcontenido, registradon/transskribon laŭ agordoj. Priskribas respondecon pri leĝa bazo/konsento, konservadon laŭ rezultaj/sekurecaj bezonoj kaj eblan malŝalton de registrado. Specifa daŭro kaj reala transdono/kundivido nekontrolitaj.",
+          "aliases": "telefoni al butiko kontroli stokon per telefono ŝanĝi rezervhoron kontroli vokrezultojn"
+        },
+        "fr": {
+          "description": "Passe des appels à partir du numéro et des questions: renseignements en magasin, stock, changement d'heure de réservation. Affiche progression, résultats, transcriptions/enregistrements disponibles. Préparation seule/consultation de résultats ne rappelle pas.",
+          "conditions": "Un appel à la fois, pas de lot. Demande immédiate explicite avec détails requis peut partir sans confirmation supplémentaire selon la fiche; clarification/modification à confirmer. Appel futur requiert planification hôte compatible et autorisation utilisateur; rappel seul n'appelle pas. Tarifs, pays/numéros et enregistrement non vérifiés.",
+          "data": "Politique générale traite numéros, consignes, destinataires, contenu et enregistrement/transcription selon réglages. Responsabilité base légale/consentement, conservation nécessaire résultats/sécurité, désactivation possible. Durée précise et transfert/partage réels non vérifiés.",
+          "aliases": "appeler magasin vérifier stock par téléphone modifier heure réservation vérifier résultats appel"
+        },
+        "es": {
+          "description": "Llama a partir del número y preguntas, por ejemplo consultas a tiendas, existencias o cambio de hora de reserva. Muestra progreso, resultados, transcripciones/grabaciones disponibles. Preparar o ver resultados previos no vuelve a llamar.",
+          "conditions": "Una llamada cada vez, sin lotes. Solicitud inmediata explícita con datos necesarios puede proceder sin otra confirmación según ficha; aclaración/cambios requieren confirmación. Llamadas futuras requieren acceso de programación compatible del anfitrión y permiso; recordatorio solo no llama. Precios, números por país y grabación sin verificar.",
+          "data": "Política general trata números, instrucciones, destinatarios, contenido y grabación/transcripción según ajustes. Responsabilidad de base legal/consentimiento, retención necesaria para resultados/seguridad, posible desactivar grabación. Duración concreta y transferencia/intercambio reales sin verificar.",
+          "aliases": "llamar tienda consultar existencias por teléfono cambiar hora reserva revisar resultados llamada"
+        },
+        "de": {
+          "description": "Telefoniert anhand Nummer und Fragen, z.B. Geschäftsanfrage, Bestandsprüfung, Änderung einer Buchungszeit. Zeigt Fortschritt, Ergebnis, verfügbare Transkripte/Aufnahmen. Vorbereitung/alte Ergebnisse rufen nicht erneut an.",
+          "conditions": "Ein Anruf gleichzeitig, kein Batch. Laut Eintrag kann ausdrücklicher Sofortanruf mit nötigen Angaben ohne Zusatzbestätigung starten; Rückfragen/Änderungen bestätigen. Zukünftige Anrufe brauchen kompatiblen Host-Zeitplanungszugriff und Nutzerfreigabe; Erinnerung allein ruft nicht an. Preise, Ländernummern und Aufnahmeverfügbarkeit ungeprüft.",
+          "data": "Allgemeine Richtlinie verarbeitet Nummern, Anweisungen, Empfänger, Anrufinhalt und konfigurationsabhängig Aufnahme/Transkript. Rechtsgrundlage/Einwilligung, nötige Speicherung für Ergebnis/Sicherheit, mögliche Aufnahmeabschaltung. Konkrete Dauer und tatsächliche Übertragung/Weitergabe ungeprüft.",
+          "aliases": "Geschäft anrufen Bestand telefonisch prüfen Buchungszeit telefonisch ändern Anrufergebnis prüfen"
+        },
+        "pt": {
+          "description": "Faz chamadas a partir de número e perguntas, como consultas a lojas, stock ou alteração de hora de reserva. Mostra progresso, resultados, transcrições/gravações disponíveis. Preparação/consulta anterior não volta a ligar.",
+          "conditions": "Uma chamada de cada vez, sem lote. Pedido imediato explícito com detalhes necessários pode iniciar sem confirmação adicional segundo ficha; esclarecer/alterar exige confirmação. Chamadas futuras requerem acesso de agendamento compatível e permissão; lembrete sozinho não telefona. Preços, números por país e gravação não verificados.",
+          "data": "Política geral trata números, instruções, destinatários, conteúdo e gravação/transcrição conforme configuração. Responsabilidade por base legal/consentimento, retenção necessária para resultados/segurança, possível desativação de gravação. Prazo e transferência/partilha efetivas não verificados.",
+          "aliases": "telefonar loja verificar stock por telefone alterar hora reserva consultar resultados chamada"
+        },
+        "zh": {
+          "description": "依据电话号码和需询问事项代拨电话，如店铺咨询、库存核查、更改预订时间。显示进度、结果和可用转录录音。仅准备或查看既往结果不会重拨。",
+          "conditions": "一次一通，不支持批量。页面称首次明确立即拨号且所需信息齐全可不再确认；澄清或更改后需核对。未来拨号需支持的宿主调度权限及本人许可，仅提醒不会拨号。价格、国家号码支持及录音可用性未核实。",
+          "data": "一般政策处理号码、指令、接听者、通话内容、按设置录音转录，说明合法依据同意责任、为结果安全所需时间保存、可能禁用录音。具体保存时间及实际传输共享未核实。",
+          "aliases": "店铺电话咨询代办 电话查库存 电话更改预约时间 查看通话结果"
+        },
+        "ko": {
+          "description": "전화번호와 질문을 받아 매장 문의, 재고 확인, 예약 시간 변경 등의 전화 대행을 한다. 진행·결과, 이용 가능한 전사·녹음을 표시한다. 준비만 하거나 과거 결과를 조회해도 재발신하지 않는다.",
+          "conditions": "한 번에 한 통화, 일괄 불가. 최초 명시적 즉시 발신 지시와 정보가 충분하면 추가 확인 없이 가능하다고 명시한다. 확인 질문이나 변경 후 내용 확인이 필요하다. 미래 발신은 지원 호스트 예약 접근·본인 허용 필요, 알림만으로 발신하지 않는다. 가격, 국가 번호, 녹음 가능성 미확인.",
+          "data": "일반 정책은 번호·지시·수신자·통화 내용, 설정별 녹음·전사, 적법 근거·동의 책임, 결과·안전 관련 필요한 기간 보존, 가능한 경우 녹음 비활성화를 설명한다. 구체 기간·실제 전송·공유 미확인.",
+          "aliases": "매장 전화 문의 대행 재고 확인 전화 예약 시간 변경 전화 통화 결과 확인"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69b184a609e881919dea5be720cd7933": {
+      "observed_official_id": "plugin_asdk_app_69b184a609e881919dea5be720cd7933",
+      "name": "AI Roleplay Chat Simulator",
+      "provider": "Widget",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69b184a609e881919dea5be720cd7933",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2210_2026-12-25.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/ai-roleplay-chat-simulator_2026-12-08.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "Spheric Admin Ltd"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.widget.olutely.com/terms",
+        "https://www.widget.olutely.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-ai-roleplay-chat-simulator",
+        "name": "AI Roleplay Chat Simulator",
+        "position": 152,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "面接、交渉、友人への境界線、謝罪、相談、会議、接客、学校、旅行や語学をAI人物と模擬会話で練習。場面・性格・難易度・役柄を設定して言い回しを繰り返し、終了後の評価や振返りを求める。",
+          "conditions": "架空練習で実相手への通信・医療判断ではない。料金・枠・言語品質未確認。現行3.0.0は提供元表示Widget、旧2.0.0 Spheric Admin Ltdを保持。転送先方針では13歳未満対象外、サインイン・アカウント作成なし。",
+          "data": "リンク先方針は法的提供元Spheric Admin Ltd、一時的UI、入出力非保存、独自ログ・外部API送信なしと説明。基盤の一時通信とOpenAI会話保管は別。現行連携実際の呼出・保持・共有未確認。",
+          "aliases": "面接模擬会話 接客ロールプレイ 交渉練習 語学会話練習 謝罪言い回し練習"
+        },
+        "en": {
+          "description": "Practices interviews, negotiation, boundaries with friends, apologies, consultation, meetings, customer service, school, travel and languages through simulated AI conversations. Sets scenario, personality, difficulty and role; repeats phrasing and requests feedback/reflection afterward.",
+          "conditions": "Fictional practice, not communication with real people or medical judgment. Fees, quotas and language quality unverified. Current 3.0.0 lists Widget, earlier 2.0.0 Spheric Admin Ltd retained separately. Linked policy says not for under 13 and no account creation/sign-in.",
+          "data": "Linked policy names legal provider Spheric Admin Ltd and describes temporary UI, no input/output storage, no own logs or external API transmission. Platform temporary communication and OpenAI chat retention are distinct. Actual current invocation, storage and sharing unverified.",
+          "aliases": "mock interview conversation customer service roleplay negotiation practice language conversation apology practice"
+        },
+        "eo": {
+          "description": "Ekzercas intervjuojn, intertraktadon, amikajn limojn, pardonpetojn, konsultojn, kunvenojn, klientservon, lernejon, vojaĝojn kaj lingvojn per simulitaj AI-konversacioj. Agordas situacion, personecon, malfacilecon kaj rolon; ripetas esprimojn kaj petas postan pritakson/reflekton.",
+          "conditions": "Fikcia ekzerco, ne komunikado kun realaj homoj aŭ medicina juĝo. Kotizoj, kvotoj kaj lingva kvalito nekontrolitaj. Aktuala 3.0.0 listigas Widget, antaŭa 2.0.0 Spheric Admin Ltd retenita aparte. Ligita politiko ne celas sub-13-jarulojn kaj ne bezonas konton/ensaluton.",
+          "data": "Ligita politiko nomas leĝan provizanton Spheric Admin Ltd kaj priskribas provizoran UI, neniun eniga/eliga konservadon, proprajn protokolojn aŭ eksteran API-sendadon. Provizora platformkomunikado kaj OpenAI-babileja konservado apartas. Reala aktuala alvoko, konservado kaj kundivido nekontrolitaj.",
+          "aliases": "simulita intervjuo klientserva rolludo intertraktada ekzercado lingva konversacio pardonpeta ekzercado"
+        },
+        "fr": {
+          "description": "Entraîne aux entretiens, négociation, limites entre amis, excuses, consultations, réunions, service client, école, voyage et langues via dialogues simulés IA. Définition du scénario, personnalité, difficulté, rôle; répétition de formulations et demande de retour après l'exercice.",
+          "conditions": "Exercice fictif, pas de communication réelle ni de jugement médical. Tarifs, quotas et qualité des langues non vérifiés. Version 3.0.0 affiche Widget, ancienne 2.0.0 Spheric Admin Ltd conservée séparément. Politique liée: pas pour moins de 13 ans, sans création de compte/connexion.",
+          "data": "Politique liée nomme Spheric Admin Ltd comme fournisseur légal, interface temporaire, pas de sauvegarde entrées/sorties, journaux propres ni transmission API externe. Communication temporaire de plateforme et conservation OpenAI distinctes. Appels réels, conservation et partage actuels non vérifiés.",
+          "aliases": "entretien simulé jeu de rôle service client exercice négociation conversation langue pratiquer excuses"
+        },
+        "es": {
+          "description": "Practica entrevistas, negociación, límites con amigos, disculpas, consultas, reuniones, atención al cliente, escuela, viajes e idiomas mediante conversaciones simuladas IA. Configura escenario, personalidad, dificultad y papel; repite frases y pide evaluación/reflexión posterior.",
+          "conditions": "Práctica ficticia, no comunicación real ni juicio médico. Tarifas, cuotas y calidad lingüística sin verificar. Versión 3.0.0 muestra Widget; anterior 2.0.0 Spheric Admin Ltd preservada aparte. Política enlazada: no para menores de 13 y sin crear cuenta/iniciar sesión.",
+          "data": "Política enlazada identifica a Spheric Admin Ltd como proveedor legal, interfaz temporal, sin guardar entradas/resultados, registros propios ni transmisión API externa. Comunicación temporal de plataforma y retención ChatGPT distintas. Invocación, almacenamiento e intercambio reales actuales sin verificar.",
+          "aliases": "entrevista simulada rol atención cliente practicar negociación conversación idiomas practicar disculpas"
+        },
+        "de": {
+          "description": "Übt Interviews, Verhandlungen, Grenzen mit Freunden, Entschuldigungen, Beratung, Meetings, Kundenservice, Schule, Reisen und Sprachen mit simulierten KI-Gesprächen. Szenario, Persönlichkeit, Schwierigkeit und Rolle einstellen; Formulierungen wiederholen und Feedback/Reflexion erbitten.",
+          "conditions": "Fiktive Übung, keine reale Kommunikation oder medizinische Beurteilung. Gebühren, Kontingente, Sprachqualität ungeprüft. Aktuelles 3.0.0 zeigt Widget, früheres 2.0.0 Spheric Admin Ltd separat erhalten. Verlinkte Richtlinie: nicht unter 13, keine Kontoerstellung/Anmeldung.",
+          "data": "Verlinkte Richtlinie nennt Spheric Admin Ltd als rechtlichen Anbieter, temporäre UI, keine Ein-/Ausgabespeicherung, eigenen Logs oder externen API-Versand. Temporäre Plattformkommunikation und ChatGPT-Speicherung getrennt. Tatsächliche aktuelle Aufrufe, Speicherung und Weitergabe ungeprüft.",
+          "aliases": "simuliertes Bewerbungsgespräch Kundenservice Rollenspiel Verhandlung üben Sprachkonversation Entschuldigung üben"
+        },
+        "pt": {
+          "description": "Pratica entrevistas, negociação, limites com amigos, desculpas, consultas, reuniões, atendimento, escola, viagem e idiomas com diálogos simulados IA. Define cenário, personalidade, dificuldade e papel; repete formulações e pede avaliação/reflexão posterior.",
+          "conditions": "Exercício fictício, não comunicação real nem avaliação médica. Taxas, quotas e qualidade linguística não verificadas. Versão 3.0.0 mostra Widget, anterior 2.0.0 Spheric Admin Ltd mantida separadamente. Política ligada: não para menores de 13, sem conta/início de sessão.",
+          "data": "Política ligada identifica Spheric Admin Ltd como fornecedor legal, interface temporária, sem guardar entradas/saídas, registos próprios ou transmissão API externa. Comunicação temporária plataforma e conservação ChatGPT distintas. Invocação, armazenamento e partilha atuais efetivos não verificados.",
+          "aliases": "entrevista simulada roleplay atendimento praticar negociação conversa idiomas praticar desculpas"
+        },
+        "zh": {
+          "description": "通过 AI 人物模拟对话练习面试、谈判、朋友界限、道歉、咨询、会议、客服、学校、旅行及语言。设定场景、性格、难度和角色，反复练习措辞，结束后请求评价复盘。",
+          "conditions": "虚构练习，不是真人通信或医疗判断。费用、配额、语言质量未核实。当前3.0.0显示 Widget，旧2.0.0 Spheric Admin Ltd 分开保存。链接政策称不面向13岁以下，无需创建账户或登录。",
+          "data": "链接政策称法律提供方 Spheric Admin Ltd、临时 UI、不保存输入输出、无独立日志及外部 API 传输。平台临时通信与 OpenAI 对话保存不同。现行实际调用、保存及共享未核实。",
+          "aliases": "模拟面试 客服角色扮演 谈判练习 语言会话练习 道歉措辞"
+        },
+        "ko": {
+          "description": "면접, 협상, 친구 관계 경계, 사과·상담, 회의, 고객 응대, 학교, 여행, 어학을 AI 인물과 모의 대화로 연습한다. 상황·성격·난이도·역할을 설정해 표현을 반복하고 종료 후 평가·회고를 요청한다.",
+          "conditions": "가상 연습으로 실제 상대와 통신하거나 의료 판단을 하는 것이 아니다. 비용, 한도, 언어 품질 미확인. 현행 3.0.0 표시 제공사는 Widget, 이전 2.0.0 Spheric Admin Ltd 별도 유지. 연결 정책은 13세 미만 대상 아님, 계정 생성·로그인 없음이라고 설명한다.",
+          "data": "연결 정책은 법적 제공자 Spheric Admin Ltd, 임시 UI, 입출력 미보존, 자체 로그·외부 API 전송 없음이라고 설명한다. 플랫폼 임시 통신 및 OpenAI 대화 저장과 별개다. 현행 실제 호출·보존·공유 미확인.",
+          "aliases": "모의 면접 대화 고객 응대 역할극 협상 연습 어학 회화 연습 사과 표현"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "名簿153行以降の単一現行固定ID・ローカル名簿候補。"
+}
