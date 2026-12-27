@@ -1,0 +1,574 @@
+{
+  "schema_version": 1,
+  "batch": 23,
+  "created_at_jst": "2026-12-28T04:00:00+09:00",
+  "research_parent": "6d220258a797a3a8c33e372e16195ebedf284e93",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Source staging for current official fixed-ID observations associated with local/name-based historical roster candidates, without automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "現行の掲載ID別独立翻訳。旧画像IDとの同一性は未確定。既存本文確認を根拠とし、今回の本文再確認ではない。",
+    "Send & Retainの停止状態と有効化、BeyondSkyの支払と郵送/書留対象国、Slashyの自動化閲覧と作成未確認、Pluggzy予約投稿とLinkedInアウトリーチの取消差、BangerのE2E非対応・Journey承認を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6ac2279f7a9c8191abc34801f091a7eb": {
+      "observed_official_id": "plugin_asdk_app_6ac2279f7a9c8191abc34801f091a7eb",
+      "name": "Send & Retain Emails",
+      "provider": "Send & Retain",
+      "version": "1.0.6",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac2279f7a9c8191abc34801f091a7eb",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2225_2026-12-25.json",
+          "index": 5,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/send-retain-emails_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.6",
+          "provider": "Send & Retain"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "index": 37,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://sendandretain.com/terms",
+        "https://sendandretain.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-send-retain-emails",
+        "name": "Send & Retain Emails",
+        "position": 267,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "企業ブランドキット、通知/販促メールテンプレート・サンプルプレビュー、公開、イベント起点自動化、連絡先/セグメント、配信/反応・失敗記録、送信設定。",
+          "conditions": "アカウント・認証ドメイン・送信事業者必要。単発送信は1人、複数配信は承認有効化済み自動化のみ。停止状態作成と有効化確認を区別。停止スイッチ・任意日次枠、自動拒否登録、苦情抑止解除不可、メール限定。一般月更新、試用カード要、価格不明。",
+          "data": "一般方針API/MCP含む、顧客が連絡先処理根拠を担保。契約終了/削除等の30日以内削除条件、無償版保持別。送信事業者キーは専用設定画面のみ。接続固有詳細未確認。",
+          "aliases": "メールテンプレート,ブランドメール,イベント連動メール,配信実績,連絡先管理"
+        },
+        "en": {
+          "description": "Company brand kits, transactional/marketing email templates and sample previews, publishing, event-triggered automation, contacts/segments, delivery/engagement/failure records and sending settings.",
+          "conditions": "Account, verified domain and email provider required. One-off sends one recipient; multi-recipient only through approved activated automation. Create paused vs confirm activation distinct. Stop switch, optional daily limit, automatic opt-outs, complaint suppression cannot be removed, email only. General monthly renewal, card needed for trial, price unknown.",
+          "data": "General policy includes API/MCP; customer ensures lawful contact processing. Terms describe deletion within 30 days on termination/deletion etc., separate free-tier retention. Provider key only in dedicated settings. Connector-specific details unknown.",
+          "aliases": "email templates,branded email,event-triggered email,delivery metrics,contact management"
+        },
+        "eo": {
+          "description": "Firmaaj markilaroj, transakciaj/merkataj retpoŝtaj ŝablonoj kaj specimenaj antaŭvidoj, publikigo, eventa aŭtomatigo, kontaktoj/segmentoj, livero/reago/malsukcesoj kaj sendagordoj.",
+          "conditions": "Konto, konfirmita domajno kaj sendprovizanto necesas. Unuopa sendo al unu ricevanto; pluraj nur per aprobita aktivigita aŭtomatigo. Krei paŭzitan kaj konfirmi aktivigon apartaj. Haltŝaltilo, laŭvola taga kvoto, aŭtomataj malabonoj, plenda subpremo ne forigebla, nur retpoŝto. Ĝenerala monata renovigo, karto por provo, prezo nekonata.",
+          "data": "Ĝenerala politiko inkluzivas API/MCP; kliento certigas laŭleĝan kontaktotraktadon. Kondiĉoj forigo ene de 30 tagoj ĉe fino/forigo ktp., senpaga konservado aparte. Provizanta ŝlosilo nur en agorda paĝo. Konektilaj detaloj nekonataj.",
+          "aliases": "retpoŝtaj ŝablonoj,markaj retpoŝtoj,eventaj retpoŝtoj,livermezuroj,kontaktadministrado"
+        },
+        "fr": {
+          "description": "Kits de marque, modèles mail transactionnels/marketing et aperçus, publication, automatisation événementielle, contacts/segments, rapports de livraison/engagement/échec et réglages d'envoi.",
+          "conditions": "Compte, domaine vérifié et fournisseur d'envoi requis. Envoi ponctuel un destinataire; multiples seulement automatisation activée avec approbation. Création en pause et validation activation distinctes. Arrêt, quota quotidien optionnel, désinscriptions automatiques, suppression pour plaintes non réversible, email uniquement. Renouvellement mensuel, carte essai, prix inconnu.",
+          "data": "Politique générale API/MCP incluse; client garantit base légale contacts. Conditions suppression sous 30 jours à fin/suppression etc., rétention gratuite distincte. Clé fournisseur uniquement réglages dédiés. Détails connecteur inconnus.",
+          "aliases": "modèles email,email de marque,email événementiel,statistiques livraison,contacts"
+        },
+        "es": {
+          "description": "Kits de marca, plantillas email transaccional/marketing y vistas previas, publicación, automatización eventos, contactos/segmentos, métricas entrega/respuesta/fallos y ajustes envío.",
+          "conditions": "Cuenta, dominio verificado y proveedor email. Envío puntual un destinatario; múltiples solo automatización activada aprobada. Crear pausado y confirmar activación distinto. Interruptor parada, límite diario opcional, bajas automáticas, supresión quejas irreversible, solo correo. Renovación mensual, tarjeta prueba, precio desconocido.",
+          "data": "Política general incluye API/MCP; cliente garantiza base legal contactos. Borrado en 30 días al terminar/eliminar etc., retención gratis aparte. Clave proveedor solo ajustes dedicados. Detalles conector desconocidos.",
+          "aliases": "plantillas correo,email marca,email por evento,métricas entrega,contactos"
+        },
+        "de": {
+          "description": "Firmen-Brandkits, Transaktions-/Marketing-Mailvorlagen und Vorschau, Veröffentlichung, Ereignisautomatisierung, Kontakte/Segmente, Zustell-/Reaktions-/Fehlerberichte und Versandeinstellungen.",
+          "conditions": "Konto, verifizierte Domain und Versanddienst nötig. Einzelversand ein Empfänger, mehrere nur genehmigt aktivierte Automatisierung. Pausiert erstellen und Aktivierung bestätigen getrennt. Stoppschalter, optionales Tageslimit, Auto-Abmeldungen, Beschwerdesperre nicht aufhebbar, nur Mail. Monatsverlängerung, Test mit Karte, Preis unbekannt.",
+          "data": "Allgemeine Richtlinie inkl. API/MCP; Kunde sichert Rechtsgrundlage der Kontakte. Bedingungen Löschung binnen 30 Tagen bei Ende/Löschung etc., Gratis-Aufbewahrung separat. Anbieterschlüssel nur Einstellungsseite. Connector-Details unbekannt.",
+          "aliases": "Mailvorlagen,Markenmail,Ereignismail,Zustellstatistik,Kontaktverwaltung"
+        },
+        "pt": {
+          "description": "Kits de marca, modelos e-mail transacional/marketing e prévias, publicação, automação por evento, contatos/segmentos, métricas entrega/reação/falha e ajustes envio.",
+          "conditions": "Conta, domínio verificado e provedor de envio. Envio único um destinatário; múltiplos só automação aprovada ativada. Criar pausada e confirmar ativação separados. Botão parada, limite diário opcional, descadastros automáticos, bloqueio por reclamação irreversível, só e-mail. Renovação mensal, cartão teste, preço desconhecido.",
+          "data": "Política geral inclui API/MCP; cliente garante base legal contatos. Exclusão em 30 dias no término/exclusão etc., retenção grátis separada. Chave provedor só ajustes próprios. Detalhes conector desconhecidos.",
+          "aliases": "modelos email,email de marca,email por evento,métricas entrega,contatos"
+        },
+        "zh": {
+          "description": "企业品牌套件、交易营销邮件模板和示例预览、发布、事件自动化、联系人细分、送达互动失败记录及发送设置。",
+          "conditions": "需账户认证域名发送服务商。单次一收件人，多人仅批准启用的自动化。暂停状态创建与确认启用不同。停止开关可选日限额、自动退订、投诉抑制不可解除，仅邮件。通用月续订，试用需卡，价格未知。",
+          "data": "通用政策含API/MCP，客户确保联系人处理合法依据。终止删除等30天内删除条件，免费版保留另计。发送服务商密钥仅专用设置。连接特定详情未知。",
+          "aliases": "邮件模板,品牌邮件,事件邮件,送达统计,联系人管理"
+        },
+        "ko": {
+          "description": "기업 브랜드 키트·알림/마케팅 이메일 템플릿·샘플 미리보기, 게시, 이벤트 자동화, 연락처·세그먼트, 전달/반응/실패 기록, 발송 설정.",
+          "conditions": "계정·인증 도메인·발송 제공사 필요. 단발 1수신자, 복수는 승인 활성 자동화만. 일시 중지 생성과 활성 확인 별개. 중지 스위치·선택 일일 한도·자동 수신 거부, 불만 억제 해제 불가, 이메일 전용. 일반 월 갱신, 체험 카드 필요, 가격 미확인.",
+          "data": "일반 정책 API/MCP 포함, 고객이 연락처 처리 법적 근거 확보. 종료/삭제 등 30일 내 삭제 조건, 무료 보관 별도. 발송 제공사 키 전용 설정 화면만. 연결 고유 상세 미확인.",
+          "aliases": "이메일 템플릿,브랜드 이메일,이벤트 이메일,전달 통계,연락처 관리"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ad2416b54608191b5546461a4381883": {
+      "observed_official_id": "plugin_asdk_app_6ad2416b54608191b5546461a4381883",
+      "name": "BeyondSky Post",
+      "provider": "BeyondSky OÜ",
+      "version": "1.0.5",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad2416b54608191b5546461a4381883",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2226_2026-12-25.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/beyondsky-post_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.5",
+          "provider": "BeyondSky OÜ"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://getpostmcp.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-beyondsky-post",
+        "name": "BeyondSky Post",
+        "position": 268,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "手紙作成、PDF/Word添付、印刷レイアウト・見積・プレビュー後、外部決済して実物郵便発送。発送通知・書留追跡、解約通知や公的機関への手紙等。",
+          "conditions": "欧州34か国宛、A4最大20頁、書留は独・西・仏・スイス・ベルギー。支払前印刷・課金なし。不正・脅迫・なりすまし拒否、価格は見積。",
+          "data": "手紙内容・宛先・差出人・注文・技術ログ、印刷配送業者に必要共有。学習不使用。手紙ファイル処理後30日、未払い作成後30日、注文3年、会計最大7年、セキュリティログ最大12か月。カード情報Stripe処理。",
+          "aliases": "手紙作成,実物郵便,PDF郵送,書留追跡,解約通知郵送"
+        },
+        "en": {
+          "description": "Compose letters, attach PDF/Word, prepare print layout, quotation and preview, then send physical mail after external payment. Dispatch email and registered-mail tracking; cancellation notices and letters to public agencies.",
+          "conditions": "34 European destination countries, A4 up to 20 pages, registered mail Germany/Spain/France/Switzerland/Belgium. No printing or charge before payment. Rejects fraud, threats and impersonation; price by quote.",
+          "data": "Letter content, recipients, senders, orders and technical logs; necessary sharing with print/post providers. No training. Letter files 30 days after processing, unpaid 30 days after creation, orders 3 years, accounting up to 7 years, security logs up to 12 months. Stripe handles card data.",
+          "aliases": "letter writing,physical mail,mail PDF,registered mail tracking,cancellation letter"
+        },
+        "eo": {
+          "description": "Verku leterojn, aldonu PDF/Word, preparu presaranĝon, prezproponon kaj antaŭvidon, poste sendu fizikan poŝton post ekstera pago. Forsenda sciigo kaj registrita poŝtspurado; nuligaj anoncoj kaj leteroj al publikaj institucioj.",
+          "conditions": "34 eŭropaj cellandoj, A4 ĝis 20 paĝoj, registrita poŝto Germanio/Hispanio/Francio/Svislando/Belgio. Neniu preso aŭ fakturado antaŭ pago. Rifuzas fraŭdon, minacojn kaj falsidentecon; prezo laŭ takso.",
+          "data": "Leterenhavo, ricevanto, sendanto, mendo kaj teknikaj registroj; necesa kundivido kun pres/liverprovizantoj. Neniu trejnado. Leterdosieroj 30 tagojn post traktado, nepagitaj 30 tagojn post kreo, mendoj 3 jarojn, kontado ĝis 7 jaroj, sekurecaj registroj ĝis 12 monatoj. Stripe traktas kartdatumojn.",
+          "aliases": "leterverkado,fizika poŝto,PDF-poŝto,registrita spurado,nuliga letero"
+        },
+        "fr": {
+          "description": "Rédiger courrier, joindre PDF/Word, mise en page impression, devis et aperçu, puis courrier physique après paiement externe. Email d'expédition et suivi recommandé; résiliation et lettres aux administrations.",
+          "conditions": "34 pays européens, A4 max 20 pages, recommandé Allemagne/Espagne/France/Suisse/Belgique. Ni impression ni frais avant paiement. Refus fraude, menaces et usurpation; prix au devis.",
+          "data": "Contenu, destinataire, expéditeur, commande et logs techniques; partage nécessaire imprimeur/poste. Pas d'entraînement. Fichiers 30j après traitement, impayés 30j après création, commandes 3 ans, comptabilité ≤7 ans, sécurité ≤12 mois. Stripe traite carte.",
+          "aliases": "rédiger lettre,courrier physique,envoyer PDF par poste,suivi recommandé,lettre résiliation"
+        },
+        "es": {
+          "description": "Redactar cartas, adjuntar PDF/Word, diseño impresión, presupuesto y vista previa, luego correo físico tras pago externo. Aviso envío y seguimiento certificado; cartas de cancelación y organismos públicos.",
+          "conditions": "34 países europeos, A4 hasta 20 páginas, certificado Alemania/España/Francia/Suiza/Bélgica. Sin impresión ni cargo antes de pago. Rechaza fraude, amenazas y suplantación; precio por presupuesto.",
+          "data": "Contenido, destinatario, remitente, pedido y logs; compartir necesario imprenta/correo. Sin entrenamiento. Archivos 30d tras proceso, impagos 30d tras creación, pedidos 3 años, contabilidad hasta 7 años, seguridad hasta 12 meses. Stripe procesa tarjeta.",
+          "aliases": "redactar carta,correo físico,enviar PDF por correo,seguimiento certificado,carta cancelación"
+        },
+        "de": {
+          "description": "Briefe verfassen, PDF/Word anhängen, Drucklayout, Angebot und Vorschau, dann physischer Postversand nach externer Zahlung. Versandmail und Einschreiben-Tracking; Kündigung und Behördenbriefe.",
+          "conditions": "34 europäische Zielländer, A4 bis 20 Seiten, Einschreiben Deutschland/Spanien/Frankreich/Schweiz/Belgien. Kein Druck/keine Gebühr vor Zahlung. Betrug, Drohung, Identitätsmissbrauch abgelehnt; Preis nach Angebot.",
+          "data": "Briefinhalt, Empfänger, Absender, Auftrag und Techniklogs; nötige Weitergabe Druck/Post. Kein Training. Briefdateien 30 Tage nach Verarbeitung, unbezahlt 30 Tage nach Erstellung, Aufträge 3 Jahre, Buchhaltung bis 7 Jahre, Sicherheitslogs bis 12 Monate. Stripe verarbeitet Kartendaten.",
+          "aliases": "Brief verfassen,physische Post,PDF per Post,Einschreiben verfolgen,Kündigungsbrief"
+        },
+        "pt": {
+          "description": "Redigir cartas, anexar PDF/Word, layout impressão, orçamento e prévia, depois correio físico após pagamento externo. Aviso envio e rastreio registrado; cancelamento e cartas a órgãos públicos.",
+          "conditions": "34 países europeus, A4 até 20 páginas, registrado Alemanha/Espanha/França/Suíça/Bélgica. Sem impressão/cobrança antes pagamento. Rejeita fraude, ameaça e falsidade; preço por orçamento.",
+          "data": "Conteúdo, destinatário, remetente, pedido e logs; compartilhamento necessário impressão/correio. Sem treino. Arquivos 30d após processo, não pagos 30d após criação, pedidos 3 anos, contabilidade até 7 anos, segurança até 12 meses. Stripe trata cartão.",
+          "aliases": "redigir carta,correio físico,enviar PDF pelo correio,rastreio registrado,carta cancelamento"
+        },
+        "zh": {
+          "description": "写信附PDF/Word、打印布局报价预览，外部付款后寄实体邮件。发货通知及挂号追踪，取消通知和公共机关信件等。",
+          "conditions": "欧洲34国，A4最多20页，挂号德西法瑞比。付款前不打印收费。拒欺诈威胁冒名，价格按报价。",
+          "data": "信内容收件人寄件人订单技术日志，必要共享印刷邮递商。不用于训练。信文件处理后30天，未付款创建后30天，订单3年，会计最长7年，安全日志最多12个月。Stripe处理卡。",
+          "aliases": "写信,实体邮寄,PDF邮寄,挂号追踪,取消通知邮寄"
+        },
+        "ko": {
+          "description": "편지 작성·PDF/Word 첨부, 인쇄 레이아웃·견적·미리보기 후 외부 결제 실물 우편 발송. 발송 알림·등기 추적, 해지 통지·공공기관 편지 등.",
+          "conditions": "유럽 34국, A4 최대 20쪽, 등기 독일·스페인·프랑스·스위스·벨기에. 결제 전 인쇄·과금 없음. 사기·협박·사칭 거부, 가격 견적.",
+          "data": "편지 내용·수신/발신자·주문·기술 로그, 인쇄/배송사 필요 공유. 학습 미사용. 편지 파일 처리 후 30일, 미결제 작성 후 30일, 주문 3년, 회계 최대 7년, 보안 로그 최대 12개월. Stripe 카드 처리.",
+          "aliases": "편지 작성,실물 우편,PDF 우편,등기 추적,해지 통지 우편"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ad1824e3a94819196c9ffc46c93c5b3": {
+      "observed_official_id": "plugin_asdk_app_6ad1824e3a94819196c9ffc46c93c5b3",
+      "name": "Slashy",
+      "provider": "Karvix Inc.",
+      "version": "1.0.6",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad1824e3a94819196c9ffc46c93c5b3",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2226_2026-12-25.json",
+          "index": 5,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/slashy_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.6",
+          "provider": "Karvix Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.slashy.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-slashy",
+        "name": "Slashy",
+        "position": 274,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Gmail・Outlook検索閲覧・返信案・承認メール送信、Google/Outlook予定管理、フォロー、対応添付、定型文・記憶保存、既存リマインダー/自動化確認。",
+          "conditions": "アカウントと連携メール/カレンダー必要。既存自動化確認は新規作成変更を保証せず。カードRead/Write欄なし、価格不明、別機能Proseと区別。",
+          "data": "方針はメール予定等・添付・検索履歴処理、AI委託先の保持学習を契約禁止、自社暗号化記憶・会話履歴保持。アカウント削除7日以内、バックアップ7日（障害時14日）、ログ最大1年。解除しても既送信情報消えず。MCP共有・接続AI方針別。",
+          "aliases": "メール検索,返信下書き,予定管理,フォローアップ,定型文"
+        },
+        "en": {
+          "description": "Search/read Gmail and Outlook, draft replies and send approved email, manage Google/Outlook calendar, follow-ups, supported attachments, templates and memory, inspect existing reminders/automations.",
+          "conditions": "Account and connected mail/calendar required. Inspecting existing automations does not guarantee creation/changes. No Read/Write field in listing, price unknown; separate Prose feature distinct.",
+          "data": "Policy processes mail/calendar, attachments and search history; contracts prohibit AI providers' retention/training while own encrypted memory and chat history retained. Account deletion within 7 days, backups 7 days (incident 14), logs up to 1 year. Disconnect doesn't erase already sent information. MCP sharing and connected AI policy separate.",
+          "aliases": "email search,reply drafts,calendar management,follow-ups,templates"
+        },
+        "eo": {
+          "description": "Serĉu/legu Gmail kaj Outlook, malnetu kaj sendu aprobitan retpoŝton, administru Google/Outlook-kalendaron, sekvojn, subtenatajn aldonaĵojn, ŝablonojn kaj memoron, vidu ekzistantajn memorigojn/aŭtomatigojn.",
+          "conditions": "Konto kaj konektita retpoŝto/kalendaro necesaj. Inspekto de ekzistanta aŭtomatigo ne garantias kreon/ŝanĝon. Neniu Read/Write-kampo en listo, prezo nekonata; Prose aparta funkcio.",
+          "data": "Politiko traktas retpoŝton/kalendaron, aldonaĵojn kaj serĉhistorion; kontrakte malpermesas AI-provizantan konservadon/trejnadon dum propra ĉifrita memoro/babilhistorio konservata. Kontforigo ene de 7 tagoj, sekurkopioj 7t (incidento 14), logoj ĝis 1 jaro. Malkonekto ne forigas jam senditajn informojn. MCP-kundivido kaj AI-politiko apartaj.",
+          "aliases": "retpoŝta serĉo,respondmalnetoj,kalendaradministrado,sekvoj,ŝablonoj"
+        },
+        "fr": {
+          "description": "Rechercher/lire Gmail et Outlook, brouillons et envoi approuvé, agenda Google/Outlook, relances, pièces prises en charge, modèles/mémoire, consulter rappels/automatisations existants.",
+          "conditions": "Compte et mail/agenda connectés. Consulter automatisations ne garantit pas création/modification. Pas de champ Read/Write, prix inconnu; fonction Prose distincte.",
+          "data": "Politique traite mail/agenda, pièces et historique recherche; contrats interdisent rétention/entraînement aux IA prestataires, mais mémoire chiffrée/historique chat propres conservés. Suppression compte sous 7j, sauvegardes 7j (incident 14), logs ≤1 an. Déconnexion n'efface pas données déjà transmises. Partage MCP/politique IA séparés.",
+          "aliases": "recherche email,brouillons,agenda,relances,modèles"
+        },
+        "es": {
+          "description": "Buscar/leer Gmail y Outlook, borradores y envío aprobado, gestionar calendario Google/Outlook, seguimientos, adjuntos compatibles, plantillas/memoria, consultar recordatorios/automatizaciones existentes.",
+          "conditions": "Cuenta y correo/calendario conectado. Consultar automatizaciones no garantiza crear/cambiar. Sin campo Read/Write, precio desconocido; función Prose aparte.",
+          "data": "Política procesa email/calendario, adjuntos e historial búsqueda; contrato prohíbe retención/entrenamiento a proveedores IA pero conserva memoria cifrada e historial propio. Borrado cuenta 7d, copias 7d (incidente 14), logs hasta 1 año. Desconectar no borra datos enviados. Compartición MCP/política IA aparte.",
+          "aliases": "buscar correo,borradores,calendario,seguimientos,plantillas"
+        },
+        "de": {
+          "description": "Gmail/Outlook suchen/lesen, Antwortentwürfe und genehmigter Versand, Google-/Outlook-Kalender, Nachfassen, unterstützte Anhänge, Vorlagen/Speicher, bestehende Erinnerungen/Automatisierungen ansehen.",
+          "conditions": "Konto und verbundene Mail/Kalender nötig. Bestehende Automatisierung ansehen garantiert kein Erstellen/Ändern. Kein Read/Write-Feld, Preis unbekannt; Prose separat.",
+          "data": "Richtlinie verarbeitet Mail/Kalender, Anhänge, Suchverlauf; KI-Anbieter vertraglich kein Speichern/Training, eigener verschlüsselter Speicher und Chatverlauf bleiben. Kontolöschung binnen 7 Tagen, Backups 7 Tage (Störung 14), Logs bis 1 Jahr. Trennen löscht keine bereits gesendeten Infos. MCP-Weitergabe/KI-Richtlinie getrennt.",
+          "aliases": "Mail-Suche,Antwortentwürfe,Kalender,Nachfassen,Vorlagen"
+        },
+        "pt": {
+          "description": "Pesquisar/ler Gmail e Outlook, rascunhos e envio aprovado, calendário Google/Outlook, acompanhamento, anexos compatíveis, modelos/memória, consultar lembretes/automações existentes.",
+          "conditions": "Conta e correio/calendário conectado. Consultar aut. não garante criar/alterar. Sem campo Read/Write, preço desconhecido; Prose separado.",
+          "data": "Política processa email/calendário, anexos e histórico busca; contratos proíbem retenção/treino nos provedores IA, mantém memória criptografada/histórico próprio. Excluir conta em 7d, backups 7d (incidente 14), logs até 1 ano. Desconectar não apaga dados já enviados. Compartilhamento MCP/política IA separados.",
+          "aliases": "buscar email,rascunhos,calendário,acompanhamento,modelos"
+        },
+        "zh": {
+          "description": "搜索查看Gmail Outlook、回复草稿和批准发信，Google/Outlook日历、跟进、支持附件、模板记忆、查看现有提醒自动化。",
+          "conditions": "需账户及连接邮件日历。查看现有自动化不保证创建修改。目录无Read/Write栏，价格未知，Prose另计。",
+          "data": "政策处理邮件日历附件搜索历史，合同禁止AI供应商保留训练，自身加密记忆聊天历史保留。销户7天内，备份7天（故障14），日志最长1年。断开不删除已发送数据。MCP共享及连接AI政策另计。",
+          "aliases": "邮件搜索,回复草稿,日历管理,跟进,模板"
+        },
+        "ko": {
+          "description": "Gmail·Outlook 검색/열람·답장 초안·승인 이메일 발송, Google/Outlook 일정, 후속 연락, 지원 첨부, 템플릿·메모리 저장, 기존 알림/자동화 확인.",
+          "conditions": "계정과 연동 메일·일정 필요. 기존 자동화 확인은 생성·변경 보장 아님. 목록 Read/Write란 없음, 가격 미확인, 별도 Prose 기능 구분.",
+          "data": "정책 메일·일정·첨부·검색 기록 처리, AI 제공사 보관/학습 계약 금지, 자체 암호화 메모리·대화 기록 보관. 계정 삭제 7일 내, 백업 7일(장애 14일), 로그 최대1년. 해제는 이미 보낸 정보 삭제 아님. MCP 공유 및 연결 AI 정책 별도.",
+          "aliases": "메일 검색,답장 초안,일정 관리,후속 연락,템플릿"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6abf0c2ff08c8191aff6cccf56a7f3df": {
+      "observed_official_id": "plugin_asdk_app_6abf0c2ff08c8191aff6cccf56a7f3df",
+      "name": "Pluggzy",
+      "provider": "Breakcold",
+      "version": "0.5.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abf0c2ff08c8191aff6cccf56a7f3df",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2227_2026-12-25.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/pluggzy_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "0.5.0",
+          "provider": "Breakcold"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "index": 38,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://pluggzy.com/privacy",
+        "https://pluggzy.com/docs/apps/chatgpt"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-pluggzy",
+        "name": "Pluggzy",
+        "position": 275,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "LinkedIn・WhatsApp・Telegram・Instagram・Facebookの接続会話・未読・履歴・画像、返信案・承認送信・既読処理。LinkedIn人物/職歴検索・承認招待、Facebookページ返信・友人管理、Instagram事業/クリエイターDM・コメント・分析。複数SNS画像動画等投稿案・プレビュー・公開予約/確認。Work/Dotの新着・反応・既読・コメント・招待承諾・投稿結果・解除監視と返信案。",
+          "conditions": "接続アカウント権限・媒体制限。通常予約投稿は公開前取消可、LinkedIn予約アウトリーチの取消/停止/再開は不可。Instagram返信時間枠。価格不明。",
+          "data": "12/20方針は自社受信箱コピーなし、委託先WhatsApp履歴解除まで暗号化保持。朝要約既定AI処理停止可。投稿記録はワークスペース等削除まで、添付通常24h・下書き90日・失敗7日・予約公開まで。広告測定既定オン、店舗広告別機能。カードBreakcoldと方針Logike SAS表記差。",
+          "aliases": "SNS受信箱,SNS返信案,SNS投稿予約,LinkedIn検索,コメント管理"
+        },
+        "en": {
+          "description": "Connected LinkedIn, WhatsApp, Telegram, Instagram, Facebook conversations/unread/history/images; reply drafts, approved sends and mark read. LinkedIn people/career search and approved invites, Facebook page replies/friends, Instagram business/creator DMs/comments/analytics. Multi-social image/video post drafts, preview/schedule/check. Work/Dot monitor new messages, reactions, reads, comments, accepted invites, post results, disconnects and draft replies.",
+          "conditions": "Connected accounts, permissions and platform limits. Ordinary scheduled posts cancelable before publishing; scheduled LinkedIn outreach cannot be canceled/paused/resumed via plugin. Instagram reply windows. Pricing unknown.",
+          "data": "Dec 20 policy: no provider inbox copy, processor retains encrypted WhatsApp history until disconnect. Default morning AI summary can be disabled. Post records until workspace etc. deletion; attachments normally 24h, drafts 90d, failures 7d, scheduled until publication. Ad measurement on by default; shop/ads separate features. Listing Breakcold vs policy Logike SAS.",
+          "aliases": "social inbox,reply drafts,schedule social posts,LinkedIn search,comment management"
+        },
+        "eo": {
+          "description": "Konektitaj LinkedIn, WhatsApp, Telegram, Instagram, Facebook-konversacioj/nelegitaj/historio/bildoj; respondmalnetoj, aprobitaj sendoj kaj legmarko. LinkedIn hom/karieroserĉo kaj aprobitaj invitoj, Facebook-paĝaj respondoj/amikoj, Instagram komercaj/kreintaj DM/komentoj/analizo. Plurretaj bild/video afiŝmalnetoj, antaŭvido/planado/kontrolo. Work/Dot observas novajn mesaĝojn, reagojn, legstatusojn, komentojn, akceptitajn invitojn, afiŝrezultojn, malkonektojn kaj malnetas respondojn.",
+          "conditions": "Konektitaj kontoj, rajtoj kaj platformaj limoj. Ordinaraj planitaj afiŝoj nuligeblaj antaŭ publikigo; planita LinkedIn-ekstera kontakto ne nuligebla/paŭzebla/rekomencebla per kromprogramo. Instagram-respondfenestroj. Prezo nekonata.",
+          "data": "Politiko 20 dec: neniu provizanta enirkestkopio, prilaboranto konservas ĉifritan WhatsApp-historion ĝis malkonekto. Defaŭlta matena AI-resumo malŝaltebla. Afiŝregistroj ĝis laborspaca ktp. forigo; aldonaĵoj normale 24h, malnetoj 90t, malsukcesoj 7t, planitaj ĝis publikigo. Reklammezurado defaŭlte ŝaltita; butikoj/reklamoj apartaj funkcioj. Listo Breakcold kontraŭ politiko Logike SAS.",
+          "aliases": "socireta enirkesto,respondmalnetoj,plani afiŝojn,LinkedIn-serĉo,komentadministrado"
+        },
+        "fr": {
+          "description": "Conversations/non-lus/historique/images LinkedIn, WhatsApp, Telegram, Instagram, Facebook connectés; brouillons, envois approuvés et marquer lus. Recherche personnes/carrière LinkedIn et invitations approuvées, réponses pages/amis Facebook, DM/commentaires/analyses Instagram pro/créateur. Brouillons image/vidéo multi-réseaux, aperçu/planification/contrôle. Work/Dot surveillent nouveaux messages, réactions, lectures, commentaires, invitations acceptées, résultats et déconnexions; brouillons.",
+          "conditions": "Comptes connectés, autorisations et limites plateformes. Posts programmés ordinaires annulables avant publication; prospection LinkedIn programmée non annulable/pausable/reprenable via plugin. Fenêtres de réponse Instagram. Prix inconnu.",
+          "data": "Politique 20 déc.: pas de copie boîte par fournisseur, sous-traitant conserve historique WhatsApp chiffré jusqu'à déconnexion. Résumé IA matinal par défaut désactivable. Posts jusqu'à suppression espace etc.; pièces normalement 24h, brouillons 90j, échecs 7j, planifiés jusqu'à publication. Mesure pub activée par défaut; boutique/pub distinctes. Fiche Breakcold vs politique Logike SAS.",
+          "aliases": "boîte réseaux sociaux,brouillons,programmer posts,recherche LinkedIn,gestion commentaires"
+        },
+        "es": {
+          "description": "Conversaciones/no leídos/historial/imágenes LinkedIn, WhatsApp, Telegram, Instagram, Facebook conectados; borradores, envíos aprobados y marcar leídos. Búsqueda personas/carrera LinkedIn e invitaciones aprobadas, respuestas páginas/amigos Facebook, DM/comentarios/análisis Instagram empresa/creador. Borradores imagen/vídeo multi-red, vista previa/programar/revisar. Work/Dot monitorean nuevas entradas, reacciones, lecturas, comentarios, invitaciones aceptadas, resultados y desconexiones; borradores.",
+          "conditions": "Cuentas conectadas, permisos y límites plataforma. Posts programados normales cancelables antes de publicar; prospección LinkedIn programada no cancelable/pausable/reanudable vía plugin. Ventanas de respuesta Instagram. Precio desconocido.",
+          "data": "Política 20 dic: sin copia bandeja proveedor, procesador conserva historial WhatsApp cifrado hasta desconectar. Resumen IA matinal predeterminado desactivable. Registros posts hasta borrar espacio etc.; adjuntos normalmente 24h, borradores 90d, fallos 7d, programados hasta publicar. Medición anuncios activada, tiendas/anuncios funciones distintas. Ficha Breakcold vs política Logike SAS.",
+          "aliases": "bandeja redes,borradores,programar posts,buscar LinkedIn,gestionar comentarios"
+        },
+        "de": {
+          "description": "Verbundene LinkedIn-, WhatsApp-, Telegram-, Instagram-, Facebook-Gespräche/Ungelesene/Verlauf/Bilder; Antwortentwürfe, genehmigter Versand, Lesemarkierung. LinkedIn Personen/Karriere-Suche und genehmigte Einladungen, Facebook-Seitenantworten/Freunde, Instagram Business/Creator DMs/Kommentare/Analyse. Multi-Social Bild-/Video-Postentwürfe, Vorschau/Planung/Kontrolle. Work/Dot beobachten neue Nachrichten, Reaktionen, Lesestatus, Kommentare, angenommene Einladungen, Ergebnisse und Trennungen; Antwortentwürfe.",
+          "conditions": "Verbundene Konten, Berechtigungen und Plattformlimits. Normale geplante Posts vor Veröffentlichung stornierbar; geplante LinkedIn-Kontaktaufnahme nicht im Plugin stornier-/pausier-/fortsetzbar. Instagram-Antwortfenster. Preis unbekannt.",
+          "data": "Richtlinie 20. Dez.: keine Anbieterkopie des Postfachs, Dienstleister speichert verschlüsselten WhatsApp-Verlauf bis Trennen. Standard-KI-Morgenzusammenfassung deaktivierbar. Postlogs bis Workspace etc. gelöscht; Anhänge meist 24h, Entwürfe 90 Tage, Fehler 7 Tage, geplant bis Veröffentlichung. Werbemessung standardmäßig an; Shop/Werbung separat. Eintrag Breakcold vs Richtlinie Logike SAS.",
+          "aliases": "Social-Postfach,Antwortentwürfe,Posts planen,LinkedIn-Suche,Kommentare verwalten"
+        },
+        "pt": {
+          "description": "Conversas/não lidos/histórico/imagens LinkedIn, WhatsApp, Telegram, Instagram, Facebook conectados; rascunhos, envio aprovado e marcar lido. Busca pessoas/carreira LinkedIn e convites aprovados, respostas páginas/amigos Facebook, DM/comentários/análises Instagram empresa/criador. Rascunhos imagem/vídeo multi-redes, prévia/agendar/verificar. Work/Dot monitoram novas mensagens, reações, leituras, comentários, convites aceitos, resultados e desconexões; rascunhos.",
+          "conditions": "Contas conectadas, permissões e limites de plataforma. Posts agendados normais canceláveis antes de publicar; prospecção LinkedIn agendada não cancelável/pausável/retomável via plugin. Janelas resposta Instagram. Preço desconhecido.",
+          "data": "Política 20 dez: sem cópia caixa provedor, processador retém histórico WhatsApp criptografado até desconectar. Resumo IA matinal padrão desativável. Registros posts até excluir espaço etc.; anexos normalmente 24h, rascunhos 90d, falhas 7d, agendados até publicar. Medição anúncios padrão ativa; loja/anúncios separados. Ficha Breakcold vs política Logike SAS.",
+          "aliases": "caixa redes sociais,rascunhos,agendar posts,busca LinkedIn,gerenciar comentários"
+        },
+        "zh": {
+          "description": "已连接LinkedIn、WhatsApp、Telegram、Instagram、Facebook会话未读历史图片、回复草稿批准发送标已读。LinkedIn人物职业搜索及批准邀请，Facebook主页回复好友管理，Instagram企业创作者私信评论分析。多社媒图片视频草稿预览预约查看。Work/Dot可观察新消息反应已读评论邀请接受发布结果断开并拟回复。",
+          "conditions": "连接账户权限及平台限制。普通预约贴发布前可取消，LinkedIn预约外联不可在插件取消暂停恢复。Instagram回复时间窗。价格未知。",
+          "data": "12月20日政策称自身不存收件箱副本，委托方加密保留WhatsApp历史至断开。默认晨间AI摘要可关。帖子记录至工作区等删除，附件通常24小时、草稿90天、失败7天、预约至发布。广告测量默认开启，商店广告属另功能。目录Breakcold与政策Logike SAS有别。",
+          "aliases": "社媒收件箱,社媒回复草稿,预约帖子,LinkedIn搜索,评论管理"
+        },
+        "ko": {
+          "description": "연결된 LinkedIn·WhatsApp·Telegram·Instagram·Facebook 대화/미확인/기록/이미지, 답장 초안·승인 전송·읽음 처리. LinkedIn 인물/경력 검색·승인 초대, Facebook 페이지 답장·친구 관리, Instagram 사업/크리에이터 DM·댓글·분석. 다중 SNS 이미지/영상 게시 초안·미리보기·예약/확인. Work/Dot 새 메시지·반응·읽음·댓글·초대 수락·게시 결과·해제 확인과 답장 초안.",
+          "conditions": "연결 계정·권한·플랫폼 제한. 일반 예약 게시 전 취소 가능, LinkedIn 예약 외부 연락 취소/중지/재개 플러그인 불가. Instagram 답장 시간 창. 가격 미확인.",
+          "data": "12/20 정책 자체 받은편지함 사본 없음, 위탁사 WhatsApp 기록 해제까지 암호화 보관. 기본 아침 AI 요약 끄기 가능. 게시 기록 워크스페이스 등 삭제까지, 첨부 일반 24h·초안90일·실패7일·예약 게시까지. 광고 측정 기본 활성, 상점·광고 별도 기능. 목록 Breakcold와 정책 Logike SAS 구분.",
+          "aliases": "SNS 메일함,답장 초안,SNS 게시 예약,LinkedIn 검색,댓글 관리"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ac9703c04f48191a04abf109267dbf2": {
+      "observed_official_id": "plugin_asdk_app_6ac9703c04f48191a04abf109267dbf2",
+      "name": "Banger",
+      "provider": "BangerMail Inc.",
+      "version": "1.0.2",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac9703c04f48191a04abf109267dbf2",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2227_2026-12-25.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/banger_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.2",
+          "provider": "BangerMail Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://bangermail.com/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-banger",
+        "name": "Banger",
+        "position": 276,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "接続ワークスペースの商品別会社メールデザイン、製品通知・販促キャンペーン・自動送信フロー、受信箱・送信、連絡先と同意管理。配送の待機・送信・到達・失敗区別。",
+          "conditions": "ワークスペース方針内で依頼時実行。Journey有効化は具体送信定義確認、承認済み変更なしなら自動実行。料金・送信数不明。",
+          "data": "方針取得は再構成表示。検索・配信のためメール可読処理、提供元鍵管理の暗号化でE2Eではない。AI学習不使用との説明。公開サイト広告・解析既定オン、メール・連絡先含まない。具体保持未確認。",
+          "aliases": "会社メールデザイン,製品通知,メールキャンペーン,自動送信フロー,配信状態"
+        },
+        "en": {
+          "description": "Design company email by product in connected workspace, product notifications, marketing campaigns and automated sending journeys, inbox and sending, contact and consent management. Distinguishes queued, sent, delivered and failed.",
+          "conditions": "Runs on request within workspace policy. Journey activation requires review of exact sending definition; approved unchanged flow runs automatically. Price and sending counts unknown.",
+          "data": "Policy retrieved in reconstructed display. Emails processed in readable form for search/delivery; encryption with provider-managed keys, not E2E. States no AI training. Public website ads/analytics default on, excludes mails and contacts. Specific retention unverified.",
+          "aliases": "company email design,product notifications,email campaigns,automated email journeys,delivery status"
+        },
+        "eo": {
+          "description": "Desegnu firmaajn retpoŝtojn laŭ produkto en konektita laborspaco, produktosciojn, merkatajn kampanjojn kaj aŭtomatajn sendfluojn, enirkeston/sendon, kontaktojn/konsenton. Distingas atendanta, sendita, liverita kaj malsukcesa.",
+          "conditions": "Laŭpeta uzo laŭ laborspaca politiko. Aktivigo de Journey bezonas revizion de preciza sendodifino; aprobita senŝanĝa fluo aŭtomate funkcias. Prezo kaj sendnombro nekonataj.",
+          "data": "Politiko akirita kiel rekonstruita montrado. Retpoŝto legebla por serĉo/livero; ĉifrado per provizantaj ŝlosiloj, ne E2E. Deklaras neniun AI-trejnadon. Publikreteja reklamo/analitiko defaŭlte ŝaltitaj, sen retpoŝtoj/kontaktoj. Preciza konservado nekonfirmita.",
+          "aliases": "firmaa retpoŝta desegno,produktoscioj,retpoŝtkampanjoj,aŭtomataj sendfluoj,liverstato"
+        },
+        "fr": {
+          "description": "Designer emails entreprise par produit dans espace connecté, notifications produit, campagnes marketing et parcours automatisés, boîte/envoi, contacts et consentements. Distingue attente, envoyé, livré, échec.",
+          "conditions": "Exécution à la demande selon politique espace. Activation Journey requiert examen définition d'envoi exacte; flux approuvé inchangé automatique. Prix et volumes inconnus.",
+          "data": "Politique obtenue en affichage reconstruit. Emails lisibles pour recherche/livraison; chiffrement clés fournisseur, pas E2E. Pas d'entraînement IA annoncé. Pub/analyses du site public activées par défaut, excluent mails/contacts. Rétention précise non vérifiée.",
+          "aliases": "design email entreprise,notifications produit,campagnes email,parcours automatisés,statut livraison"
+        },
+        "es": {
+          "description": "Diseñar correo empresa por producto en espacio conectado, avisos producto, campañas marketing y flujos automáticos, bandeja/envío, contactos y consentimientos. Distingue cola, enviado, entregado, fallo.",
+          "conditions": "Ejecuta a petición según política espacio. Activar Journey exige revisar definición exacta envío; flujo aprobado sin cambios automático. Precio y volumen desconocidos.",
+          "data": "Política obtenida reconstruida. Correo legible para búsqueda/entrega; cifrado claves proveedor, no E2E. Declara sin entrenamiento IA. Ads/análisis del sitio público activos por defecto, excluyen correo/contactos. Retención específica sin verificar.",
+          "aliases": "diseño correo empresa,avisos producto,campañas email,flujos automáticos,estado entrega"
+        },
+        "de": {
+          "description": "Unternehmensmail je Produkt im verbundenen Workspace gestalten, Produktbenachrichtigungen, Marketingkampagnen und automatische Versandabläufe, Postfach/Versand, Kontakte/Einwilligungen. Wartend, gesendet, zugestellt, fehlgeschlagen getrennt.",
+          "conditions": "Auf Anfrage innerhalb Workspace-Richtlinie. Journey-Aktivierung erfordert genaue Versanddefinition prüfen; genehmigter unveränderter Ablauf automatisch. Preis und Mengen unbekannt.",
+          "data": "Richtlinie in rekonstruierter Anzeige erhalten. Mail lesbar für Suche/Zustellung verarbeitet; Verschlüsselung mit Anbieterschlüsseln, nicht E2E. Kein KI-Training laut Angaben. Öffentliche Website Werbung/Analyse standardmäßig an, ohne Mail/Kontakte. Genaue Aufbewahrung ungeprüft.",
+          "aliases": "Unternehmensmail gestalten,Produktmeldungen,Mailkampagnen,automatische Versandabläufe,Zustellstatus"
+        },
+        "pt": {
+          "description": "Design de e-mail empresarial por produto em espaço conectado, avisos produto, campanhas marketing e fluxos automáticos, caixa/envio, contatos e consentimentos. Distingue fila, enviado, entregue, falha.",
+          "conditions": "Executa sob pedido na política do espaço. Ativar Journey exige revisão definição exata envio; fluxo aprovado inalterado automático. Preços e volumes desconhecidos.",
+          "data": "Política obtida em exibição reconstruída. E-mails legíveis para busca/entrega; criptografia chaves provedor, não E2E. Declara sem treino IA. Anúncios/análises do site público ativos por padrão, sem emails/contatos. Retenção específica não verificada.",
+          "aliases": "design email empresarial,avisos produto,campanhas email,fluxos automáticos,status entrega"
+        },
+        "zh": {
+          "description": "连接工作区按产品设计公司邮件、产品通知营销活动自动发送流程、收件箱发送、联系人及同意管理。区分排队已发送送达失败。",
+          "conditions": "按请求及工作区政策执行。Journey启用需审查准确发送定义，批准未更改则自动运行。价格及发送量未知。",
+          "data": "政策为重构显示。邮件为搜索送达可读处理、提供商密钥加密非端到端。称不AI训练。公开网站广告分析默认开启，不含邮件联系人。具体保留未核实。",
+          "aliases": "公司邮件设计,产品通知,邮件营销,自动发送流程,送达状态"
+        },
+        "ko": {
+          "description": "연결 워크스페이스 상품별 회사 이메일 디자인, 제품 알림·마케팅 캠페인·자동 발송 흐름, 받은편지함/발송, 연락처·동의 관리. 대기·발송·전달·실패 구분.",
+          "conditions": "워크스페이스 정책 내 요청 시 실행. Journey 활성화 정확한 발송 정의 검토 필요, 승인 후 변경 없으면 자동 실행. 가격·발송량 미확인.",
+          "data": "정책 재구성 표시로 취득. 검색/전달용 메일 읽을 수 있게 처리, 제공사 키 암호화 E2E 아님. AI 학습 미사용 설명. 공개 사이트 광고·분석 기본 활성, 이메일·연락처 미포함. 구체 보관 미확인.",
+          "aliases": "회사 이메일 디자인,제품 알림,이메일 캠페인,자동 발송 흐름,전달 상태"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "Continue local/name historical candidates with single current fixed-ID evidence; no website mapping until identity and scale design are resolved."
+}
