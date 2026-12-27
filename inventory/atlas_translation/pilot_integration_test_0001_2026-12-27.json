@@ -1,0 +1,49 @@
+{
+  "batch": 1,
+  "checked_on": "2026-12-27",
+  "scope": "専用ブランチの固定ID3件の表示統合試験。公開なし。",
+  "base_commit": "1d336e1515583028af50b047fe23d23f4ec3bcbc",
+  "source_batch": "inventory/atlas_translation/pilot_0001_2026-12-27.json",
+  "counts": {
+    "translated_roster_rows": 3,
+    "locale_records": 27,
+    "website_pilot_integrated_rows": 3,
+    "roster_rows": 3941,
+    "official_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "tests": {
+    "data_projection_regenerated_identical": true,
+    "source_ids_same_and_unique": true,
+    "existing_catalog_locale_categories_legacy_additional_goal_unchanged": true,
+    "syntax_check": true,
+    "mock_detail_renders": 27,
+    "mock_sources": true,
+    "mock_unintegrated_and_missing_data_fallback": true,
+    "mock_old_favorite_id_migration": true,
+    "mock_existing_starter_unchanged": true,
+    "mock_old_search_prior_order_preserved": true,
+    "mock_old_search_added": {
+      "メール": [
+        "Actively"
+      ]
+    },
+    "mock_old_search_added_note_ja": "Activelyはメールを営業分析資料として扱うため追加候補。既存結果順位を保持。メール管理スターターの候補は不変。",
+    "mock_new_search": {
+      "営業地域戦略": "Actively",
+      "リンク獲得": "Ahrefs",
+      "ロードマップ進捗": "Airtable"
+    },
+    "browser_test": "not_run: local chromium executable absent; playwright shell download HTTP 403; separate cloud browser to loopback local test port ERR_CONNECTION_REFUSED",
+    "real_mobile_layout": "not_run",
+    "screen_reader": "not_run",
+    "native_translation_review": "not_run",
+    "actual_external_app_invocations": 0
+  },
+  "notes_ja": [
+    "既存HTMLの大規模分割なし。IDキーの別データを追加し、既存の説明・依頼例・名称キー・お気に入り・寄付パネルを維持。新規検索用途語は確認済み機能要約と用途タグのみ条件や未知項目は対象外。",
+    "試訳を9言語で表示するがネイティブ校正・実機未検証を明記。生成元データは変更しない。",
+    "既存の日本語手入力検索語クリアと全角英字の問題は基準で再現、今回未変更。"
+  ],
+  "next": "固定ID位置4以降の翻訳バッチ、同じ生成ツールで表示データを更新し模擬回帰検証。ブラウザ確認の別経路を探索。"
+}

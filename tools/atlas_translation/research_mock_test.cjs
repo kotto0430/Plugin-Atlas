@@ -1,0 +1,33 @@
+'use strict';
+const vm=require('node:vm'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'../..'),html=fs.readFileSync(path.join(root,'index.html'),'utf8'),source=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)][0][1],data=fs.readFileSync(path.join(root,'data/atlas-research-localized.js'),'utf8');
+function init(withResearch){
+ const els=new Map(),stored=new Map([['pluginAtlasFavorites_v1','["airtable"]']]);let doc;
+ class E{constructor(){this.value='';this.children=[];this.attrs={};this.dataset={};this.style={};this.options=[{},{}];this.isConnected=true;const s=new Set;this.classList={add:x=>s.add(x),remove:x=>s.delete(x),contains:x=>s.has(x),toggle:(x,v)=>{if(v===undefined)v=!s.has(x);v?s.add(x):s.delete(x);return v}}}replaceChildren(){this.children=[]}append(...x){this.children.push(...x)}setAttribute(k,v){this.attrs[k]=v}getAttribute(k){return this.attrs[k]}scrollIntoView(){}focus(){doc.activeElement=this}}
+ const get=id=>{if(!els.has(id))els.set(id,new E);return els.get(id)};const starter=['comic','mail','used'].map(k=>{const e=new E;e.dataset.starter=k;return e});
+ doc={getElementById:get,createElement:()=>new E,querySelector:x=>starter.find(e=>x.includes(e.dataset.starter)),querySelectorAll:()=>starter,documentElement:{},body:new E,activeElement:null,addEventListener(){}};
+ const ctx=vm.createContext({document:doc,localStorage:{getItem:k=>stored.get(k)||null,setItem:(k,v)=>stored.set(k,v)},navigator:{languages:['ja-JP']},console});
+ if(withResearch)vm.runInContext(data,ctx);vm.runInContext(source,ctx);
+ return {get,starter,run:s=>vm.runInContext(s,ctx)};
+}
+function search(x,q){x.get('search').value=q;x.get('search').oninput();return Array.from(x.run('visible().map(p=>p.name)'))}
+function starterSearch(x,key){x.starter.find(e=>e.dataset.starter===key).onclick();return Array.from(x.run('visible().map(p=>p.name)'))}
+const a=init(true),b=init(false),ids=Array.from(a.run('catalog.map(p=>p.id)'));assert.equal(ids.length,3941);assert.equal(new Set(ids).size,3941);
+assert.deepEqual(ids,Array.from(b.run('catalog.map(p=>p.id)')));
+assert.deepEqual(Array.from(a.run('favorites')),Array.from(b.run('favorites')));
+const lang=Array.from(a.run('Object.keys(locale)'));assert.equal(lang.length,9);
+const oldSearch={};for(const q of ['Ahrefs','漫画','メール','中古品を探したい']){const old=search(b,q),current=search(a,q);assert.deepEqual(current.filter(x=>old.includes(x)),old,q+' lost/changed prior results');oldSearch[q]={unchanged:JSON.stringify(old)===JSON.stringify(current),added:current.filter(x=>!old.includes(x))};}
+for(const k of ['comic','mail','used'])assert.deepEqual(starterSearch(a,k),starterSearch(b,k));
+const qs=[['営業地域戦略','Actively'],['リンク獲得','Ahrefs'],['ロードマップ進捗','Airtable']];for(const [q,n] of qs)assert(search(a,q).includes(n),q);
+const integrated=Array.from(a.run('Object.keys(researchData.records)'));let renders=0;
+for(const id of integrated){for(const l of lang){
+ a.get('lang').onchange({target:{value:l}});a.run('openDetail('+JSON.stringify(id)+')');
+ assert(!a.get('researchPanel').classList.contains('hide'));assert(a.get('researchHeading').textContent);const children=a.get('researchBody').children;
+ assert(children[1]?.textContent);assert(a.get('dialogDescription').textContent);
+ const sourceUrl=a.run('researchData.records['+JSON.stringify(id)+'].source_url');
+ assert(children.some(e=>e.children?.some(a=>a.href===sourceUrl)));
+ a.run('closeDetail()');renders++;
+ }}
+for(const id of integrated){b.run('openDetail('+JSON.stringify(id)+')');assert(b.get('researchPanel').classList.contains('hide'));b.run('closeDetail()')}
+const unintegrated=ids.find(id=>!integrated.includes(id));if(unintegrated){a.run('openDetail('+JSON.stringify(unintegrated)+')');assert(a.get('researchPanel').classList.contains('hide'))}
+console.log(JSON.stringify({type:'mock_DOM_not_real_browser',catalog:ids.length,integrated:integrated.length,locale_detail_renders:renders,oldSearch,starter:'pass',fallback_without_data:'pass',new_search:'pass',favorite:'pass'}));
