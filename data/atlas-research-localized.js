@@ -20,7 +20,8 @@ globalThis.atlasResearchV1 = {
     "inventory/atlas_translation/pilot_0016_2026-12-27.json",
     "inventory/atlas_translation/pilot_0017_2026-12-27.json",
     "inventory/atlas_translation/pilot_0018_2026-12-27.json",
-    "inventory/atlas_translation/pilot_0019_2026-12-27.json"
+    "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+    "inventory/atlas_translation/pilot_0020_2026-12-27.json"
   ],
   "labels": {
     "ja": [
@@ -6817,6 +6818,363 @@ globalThis.atlasResearchV1 = {
           "conditions": "Microsoft 직장/학교 계정 필수, 개인 계정 미지원. 기존 Microsoft 권한·조직 설정·ChatGPT 관리 승인에 따른다. Planner 요약과 편집은 별개다. 회의 기록은 접근 가능한 기존 전사문, 녹화는 메타데이터로 본체가 아니다. Teams 내 @ChatGPT와 정기 작업 승인도 별개다. 요금·지역·한도 미확인.",
           "data": "Teams/Microsoft 365 접근 권한을 넘지 않으며 지원 Enterprise 설정에서 팀·민감도 레이블 제한 가능. 게시·작업 변경·실제 취득·보존·공유 미확인.",
           "aliases": "Teams 메시지 검색 대화 요약 Planner 작업 관리 담당 기한 정리 공유 링크 정리"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_6aa240082b3c81919f204960ce7e0dc0": {
+      "name": "ThoughtSpot SpotterCode",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "ThoughtSpot",
+      "version": "1.0.0",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa240082b3c81919f204960ce7e0dc0?search=a",
+      "provider_sources": [
+        "https://developers.thoughtspot.com/docs/SpotterCode",
+        "https://developers.thoughtspot.com/docs/mcp-integration",
+        "https://openai.com/business/plugins/thoughtspot/"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "ThoughtSpotの埋込み分析をアプリに実装しライブデータ運用を支援する開発向け掲載。ReactでLiveboard埋込み、ダッシュボード・編集権限の一覧、タグ管理、認証期限切れの調査を例示。",
+          "conditions": "提供元SpotterCodeガイドは有効なEmbedded契約のAnalyticsライセンスでのMCPを説明。コード提案、既存Liveboard閲覧、タグ更新・公開は別。一般MCP全操作のこのID対応、契約額・地域・具体権限未確認。",
+          "data": "ダッシュボードの定義・タグ・編集者情報と、背後データ・認証情報を区別。埋込み閲覧者権限・転送・保持未検証。",
+          "aliases": "ThoughtSpot埋込み分析 React Liveboard ダッシュボード権限調査 認証問題調査"
+        },
+        "en": {
+          "description": "Developer guidance for embedding ThoughtSpot analytics into apps and working with live data. Examples include React Liveboard embedding, listing dashboards and editors, tagging, and troubleshooting expired authentication.",
+          "conditions": "Provider SpotterCode guide describes MCP for Analytics licenses with an active Embedded contract. Code suggestions, existing Liveboard access, tag updates and publication are separate. General MCP tools for this ID, specific contract price, regions and permissions unverified.",
+          "data": "Distinguish dashboard definitions, tags and editor information from underlying data and credentials. Embedded viewer rights, transfer and retention unverified.",
+          "aliases": "ThoughtSpot embedded analytics React Liveboard dashboard permission inspection authentication troubleshooting"
+        },
+        "eo": {
+          "description": "Evoluiga gvido por enmeti ThoughtSpot-analizon en aplikaĵojn kaj labori kun vivaj datumoj. Ekzemploj: Liveboard en React, listigi panelojn kaj redaktantojn, etikedado kaj diagnozi eksvalidan aŭtentikigon.",
+          "conditions": "SpotterCode-gvido de provizanto priskribas MCP por Analytics-licencoj kun aktiva Embedded-kontrakto. Kodproponoj, aliro al ekzistanta Liveboard, etikedŝanĝoj kaj publikigo apartaj. Ĝeneralaj MCP-iloj por ĉi tiu ID, specifa kontraktoprezo, regionoj kaj rajtoj nekontrolitaj.",
+          "data": "Distingi paneldifinojn, etikedojn kaj redaktorinformojn de bazdatumoj kaj akreditaĵoj. Enmetitaj rigardrajtoj, transdono kaj konservado nekontrolitaj.",
+          "aliases": "ThoughtSpot enmetita analizo React Liveboard panelrajtoj aŭtentikiga problemo"
+        },
+        "fr": {
+          "description": "Aide au développement d'analyses ThoughtSpot intégrées aux applications et l'exploitation de données live. Exemples : intégration Liveboard React, liste des tableaux et éditeurs, tags et dépannage d'authentification expirée.",
+          "conditions": "Guide SpotterCode du fournisseur décrit MCP pour licences Analytics avec contrat Embedded actif. Suggestions de code, accès Liveboard existant, modification de tags et publication distincts. Outils MCP généraux pour cet ID, prix contractuels, régions et permissions non vérifiés.",
+          "data": "Distinguer définitions, tags et éditeurs des données sous-jacentes et identifiants. Droits des lecteurs intégrés, transfert et conservation non vérifiés.",
+          "aliases": "analytique intégrée ThoughtSpot React Liveboard vérifier droits tableau de bord dépannage authentification"
+        },
+        "es": {
+          "description": "Guía de desarrollo para integrar analítica ThoughtSpot en apps y operar datos en vivo. Ejemplos: insertar Liveboard en React, listar paneles y editores, etiquetas y resolver autenticación caducada.",
+          "conditions": "Guía SpotterCode indica MCP en licencias Analytics con contrato Embedded activo. Sugerir código, acceder a Liveboard, actualizar etiquetas y publicar son distintos. Herramientas MCP generales para este ID, precios de contrato, regiones y permisos sin verificar.",
+          "data": "Distinguir definiciones, etiquetas y editores de datos subyacentes y credenciales. Derechos de visualización integrada, transferencia y conservación sin verificar.",
+          "aliases": "analítica integrada ThoughtSpot React Liveboard revisar permisos panel resolver autenticación"
+        },
+        "de": {
+          "description": "Entwicklungsunterstützung für eingebettete ThoughtSpot-Analysen und Live-Datenbetrieb. Beispiele: Liveboard in React einbetten, Dashboards und Bearbeiter auflisten, Tags und abgelaufene Authentifizierung prüfen.",
+          "conditions": "SpotterCode-Leitfaden nennt MCP für Analytics-Lizenzen mit aktivem Embedded-Vertrag. Codevorschläge, bestehender Liveboard-Zugriff, Tag-Änderungen und Veröffentlichung getrennt. Allgemeine MCP-Tools für diese ID, konkrete Vertragspreise, Regionen und Rechte ungeprüft.",
+          "data": "Dashboard-Definitionen, Tags und Bearbeiterinformationen von Basisdaten und Zugangsdaten unterscheiden. Eingebettete Betrachterrechte, Übertragung und Speicherung ungeprüft.",
+          "aliases": "ThoughtSpot eingebettete Analytik React Liveboard Dashboardrechte prüfen Authentifizierungsfehler"
+        },
+        "pt": {
+          "description": "Orientação de desenvolvimento para incorporar análises ThoughtSpot em apps e operar dados em direto. Exemplos: Liveboard em React, listar dashboards e editores, etiquetas e resolver autenticação expirada.",
+          "conditions": "Guia SpotterCode descreve MCP para licenças Analytics com contrato Embedded ativo. Sugestões de código, acesso a Liveboard, alterações de etiquetas e publicação separados. Ferramentas MCP gerais para este ID, preços, regiões e permissões não verificados.",
+          "data": "Distinguir definições, etiquetas e editores de dados subjacentes e credenciais. Direitos de visualização incorporada, transferência e retenção não verificados.",
+          "aliases": "análise incorporada ThoughtSpot React Liveboard verificar permissões dashboard resolver autenticação"
+        },
+        "zh": {
+          "description": "面向开发者，将 ThoughtSpot 分析嵌入应用并支持实时数据运营。示例包括 React 嵌入 Liveboard、列出仪表盘及编辑者权限、标签管理和排查认证过期。",
+          "conditions": "提供商 SpotterCode 指南介绍拥有有效 Embedded 合同的 Analytics 许可可用 MCP。代码建议、访问现有 Liveboard、标签修改和发布不同。一般 MCP 工具在该 ID 的支持、具体合同价格、地区及权限未核实。",
+          "data": "仪表盘定义、标签、编辑者信息与底层数据、认证凭据不同。嵌入查看者权限、传输及保留未核实。",
+          "aliases": "ThoughtSpot嵌入分析 React Liveboard 仪表盘权限检查 认证问题排查"
+        },
+        "ko": {
+          "description": "ThoughtSpot 분석을 앱에 임베드하고 라이브 데이터 운영을 지원하는 개발용 카드다. React Liveboard 임베드, 기존 대시보드·편집자 권한 목록, 태그 관리, 인증 만료 조사를 예시한다.",
+          "conditions": "제공자 SpotterCode 안내는 유효 Embedded 계약이 있는 Analytics 라이선스 MCP를 설명한다. 코드 제안·기존 Liveboard 접근·태그 변경·공개는 별개다. 일반 MCP 도구의 이 ID 지원·계약 가격·지역·권한 미확인.",
+          "data": "대시보드 정의·태그·편집자 정보와 기초 데이터·인증 정보를 구별한다. 임베드 열람 권한·전송·보존 미확인.",
+          "aliases": "ThoughtSpot 임베드 분석 React Liveboard 대시보드 권한 조사 인증 문제 조사"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_69ddbaba3fb48191a825f22c21b0599d": {
+      "name": "TickTick:To-Do List & Calendar",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Appest Inc",
+      "version": "2.0.0",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69ddbaba3fb48191a825f22c21b0599d?search=a",
+      "provider_sources": [
+        "https://openai.com/business/plugins/ticktick/",
+        "https://ticktick.com/",
+        "https://help.ticktick.com/articles/7055781452310380544"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "端末間ToDo同期、複数通知、カレンダー表示・連携、繰り返しタスク、記念日カウントダウン、メモ・買物リスト共有・習慣・チーム管理を紹介。ChatGPT例はタスク追加、タグ付きタスク移動/優先順位変更、完了集計。",
+          "conditions": "TickTickアカウント。カードは製品全体も説明するため、タスク変更例と習慣・カウントダウン・外部カレンダー変更は別。リマインダー設定と端末への通知到達も別。一般無料/Premiumと掲載個別料金・プラン・枠は別。地域・役割未確認。",
+          "data": "タスク名・タグ・期限・共有リスト・完了状況を扱い得る。同期状態、リスト可視性、外部カレンダー反映、送信・保持未検証。",
+          "aliases": "ToDoタスク追加 タグ移動 優先順位変更 完了タスク集計 タスク期限確認"
+        },
+        "en": {
+          "description": "Introduces cross-device ToDo sync, multiple reminders, calendar views and integrations, recurring tasks, countdowns, notes, shared shopping lists, habits and team management. ChatGPT examples add tasks, move tagged tasks/change priority and summarize completions.",
+          "conditions": "TickTick account required. Card covers the wider product, so task-change examples do not establish habit, countdown or external calendar edits. Setting reminders differs from delivery to devices. General Free/Premium features differ from listing-specific fees, plans and quotas. Regions and roles unverified.",
+          "data": "May handle task names, tags, deadlines, shared lists and completion. Sync state, list visibility, external calendar changes, transfer and retention unverified.",
+          "aliases": "add ToDo tasks move tagged tasks change priority summarize completed tasks check deadlines"
+        },
+        "eo": {
+          "description": "Prezentas transaparatan ToDo-sinkronigon, plurajn memorigilojn, kalendarajn vidojn kaj integriĝojn, ripetajn taskojn, retronombradon, notojn, komunajn aĉetlistojn, kutimojn kaj teamadministradon. ChatGPT-ekzemploj aldonas taskojn, movas etikeditajn taskojn/ŝanĝas prioritaton kaj resumas kompletigojn.",
+          "conditions": "Necesas TickTick-konto. Karto kovras tutan produkton, do taskŝanĝaj ekzemploj ne pruvas redaktadon de kutimoj, retronombrado aŭ eksteraj kalendaroj. Agordi memorigilon diferencas de livero al aparato. Ĝeneralaj Free/Premium-funkcioj diferencas de listigaj kotizoj, planoj kaj kvotoj. Regionoj kaj roloj nekontrolitaj.",
+          "data": "Povas trakti tasknomojn, etikedojn, limdatojn, komunajn listojn kaj kompletigon. Sinkronigo, listvidebleco, eksteraj kalendarŝanĝoj, transdono kaj konservado nekontrolitaj.",
+          "aliases": "aldoni ToDo-taskojn movi etikeditajn taskojn ŝanĝi prioritaton resumi kompletigitajn taskojn kontroli limdatojn"
+        },
+        "fr": {
+          "description": "Présente synchronisation ToDo multi-appareils, rappels, calendriers et intégrations, tâches récurrentes, comptes à rebours, notes, listes de courses partagées, habitudes et équipe. Exemples ChatGPT : ajout, déplacement par tag/changement de priorité, bilan des tâches terminées.",
+          "conditions": "Compte TickTick requis. La fiche décrit le produit global ; exemples de tâches ne prouvent pas édition des habitudes, comptes à rebours ou calendriers externes. Régler un rappel distinct de réception sur appareil. Free/Premium généraux distincts des tarifs, forfaits et quotas de la fiche. Régions et rôles non vérifiés.",
+          "data": "Peut traiter noms, tags, échéances, listes partagées et achèvement. Sync, visibilité des listes, modifications de calendrier externe, transfert et conservation non vérifiés.",
+          "aliases": "ajouter tâches ToDo déplacer tâches taggées changer priorité résumer tâches terminées vérifier échéances"
+        },
+        "es": {
+          "description": "Presenta sincronización ToDo entre dispositivos, varios recordatorios, calendarios e integraciones, tareas recurrentes, cuentas atrás, notas, listas de compra compartidas, hábitos y equipo. Ejemplos ChatGPT: añadir tareas, mover etiquetadas/cambiar prioridad y resumir completadas.",
+          "conditions": "Requiere cuenta TickTick. La ficha describe el producto general; ejemplos de tareas no confirman editar hábitos, cuentas atrás o calendarios externos. Configurar recordatorio difiere de recibirlo. Free/Premium generales difieren de tarifas, planes y cuotas de la ficha. Regiones y roles sin verificar.",
+          "data": "Puede tratar nombres, etiquetas, plazos, listas compartidas y finalización. Sincronización, visibilidad, cambios externos, transferencia y conservación sin verificar.",
+          "aliases": "añadir tareas ToDo mover tareas etiquetadas cambiar prioridad resumir tareas completadas consultar plazos"
+        },
+        "de": {
+          "description": "Stellt geräteübergreifenden ToDo-Sync, mehrere Erinnerungen, Kalenderansichten/-integrationen, wiederkehrende Aufgaben, Countdowns, Notizen, geteilte Einkaufslisten, Gewohnheiten und Teamverwaltung vor. ChatGPT-Beispiele: Aufgaben hinzufügen, getaggte Aufgaben verschieben/Priorität ändern und Erledigtes zusammenfassen.",
+          "conditions": "TickTick-Konto nötig. Karte beschreibt das Gesamtprodukt; Aufgabenbeispiele belegen keine Änderungen von Gewohnheiten, Countdowns oder externen Kalendern. Erinnerung einstellen unterscheidet sich vom Empfang. Allgemeine Free/Premium-Funktionen getrennt von Kartenpreisen, Tarifen und Kontingenten. Regionen und Rollen ungeprüft.",
+          "data": "Kann Aufgabennamen, Tags, Fristen, geteilte Listen und Abschlussstatus verarbeiten. Sync, Listensichtbarkeit, externe Kalenderänderungen, Übertragung und Speicherung ungeprüft.",
+          "aliases": "ToDo-Aufgaben hinzufügen getaggte Aufgaben verschieben Priorität ändern erledigte Aufgaben zusammenfassen Fristen prüfen"
+        },
+        "pt": {
+          "description": "Apresenta sincronização ToDo entre dispositivos, lembretes, calendários e integrações, tarefas recorrentes, contagens decrescentes, notas, listas compras partilhadas, hábitos e equipa. Exemplos ChatGPT: adicionar, mover tarefas etiquetadas/alterar prioridade e resumir concluídas.",
+          "conditions": "Requer conta TickTick. Ficha descreve produto completo; exemplos de tarefas não comprovam editar hábitos, contagens ou calendários externos. Configurar lembrete difere de receção no dispositivo. Free/Premium gerais distintos de preços, planos e quotas da ficha. Regiões e funções não verificadas.",
+          "data": "Pode tratar nomes, etiquetas, prazos, listas partilhadas e conclusão. Sincronização, visibilidade, alterações externas, transferência e retenção não verificadas.",
+          "aliases": "adicionar tarefas ToDo mover tarefas etiquetadas alterar prioridade resumir tarefas concluídas verificar prazos"
+        },
+        "zh": {
+          "description": "介绍跨设备待办同步、多个提醒、日历视图及集成、重复任务、纪念日倒计时、笔记、共享购物清单、习惯和团队管理。ChatGPT 示例为新增任务、移动带标签任务/更改优先级、总结已完成任务。",
+          "conditions": "需要 TickTick 账户。卡片描述完整产品；任务变更示例不证明可修改习惯、倒计时或外部日历。设置提醒与实际送达设备不同。一般免费/Premium 功能与卡片费用、套餐和配额不同。地区和角色未核实。",
+          "data": "可能处理任务名称、标签、截止日期、共享列表及完成状态。同步、列表可见性、外部日历变更、传输及保留未核实。",
+          "aliases": "添加待办任务 移动标签任务 更改优先级 汇总已完成任务 查看截止日期"
+        },
+        "ko": {
+          "description": "기기 간 ToDo 동기화·여러 알림·캘린더 표시 및 연동·반복 작업·기념일 카운트다운·메모·공유 장보기 목록·습관·팀 관리를 소개한다. ChatGPT 예시는 작업 추가, 태그 작업 이동·우선순위 변경, 완료 요약이다.",
+          "conditions": "TickTick 계정 필요. 카드에는 제품 전체도 설명하므로 작업 변경 예시가 습관·카운트다운·외부 캘린더 변경을 보장하지 않는다. 알림 설정과 기기 수신도 별개다. 일반 무료/Premium 기능과 개별 카드 요금·요금제·한도는 다르다. 지역·역할 미확인.",
+          "data": "작업명·태그·기한·공유 목록·완료 상태를 다룰 수 있다. 동기화·목록 가시성·외부 캘린더 반영·전송·보존 미확인.",
+          "aliases": "ToDo 작업 추가 태그 작업 이동 우선순위 변경 완료 작업 집계 기한 확인"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_695325bae7348191b58ae9349a963d22": {
+      "name": "TinyFish",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "TinyFish",
+      "version": "3.0.0",
+      "checked_on": "2026-12-23",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_695325bae7348191b58ae9349a963d22?search=a",
+      "provider_sources": [
+        "https://www.tinyfish.ai/pricing",
+        "https://www.tinyfish.ai/privacy-policy"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "クラウドブラウザで検索・ページ閲覧・情報抽出、価格比較、アカウント状態確認、フォーム入力・送信などのウェブ作業を案内。サインイン済みプロファイル/認証情報保管機能の利用にも言及。",
+          "conditions": "検索、ログインデータ閲覧、フォーム入力、外部送信は別、各サイトの権限・規約・承認が条件。提供元一般価格は操作種別別・エージェント処理ステップ単位。この固定IDの適用額・地域・確認画面・サイト別対応未確認。広告ポリシーは利用地域の根拠ではない。",
+          "data": "チャットにパスワードを入れない説明と認証済みセッション、情報送受信は別。一般方針ではAI経由依頼の実行に必要な情報取得、依頼内容を広告等に使わない旨、アカウント情報退会後24か月保持を説明。作業結果・ブラウザセッション保持期間とは別。実送信・保存未検証。",
+          "aliases": "Webページ情報抽出 価格比較調査 アカウント状態確認 フォーム入力支援"
+        },
+        "en": {
+          "description": "Cloud browser support for search, page browsing and extraction, price comparison, account status checks, filling and submitting forms. The card mentions use of signed-in profiles or connected credential storage.",
+          "conditions": "Search, viewing signed-in data, form entry and external submission are separate and depend on site rights, terms and approval. General provider pricing differs by operation, with agent per-step billing. Specific prices, regions, confirmation screens and site support for this ID unverified. Ad policies do not establish service regions.",
+          "data": "Not entering passwords in chat differs from using authenticated sessions and transmitting information. General policy describes receiving information needed to execute AI-mediated requests, not using request content for advertising and retaining account information 24 months after closure; this is not results/session retention. Actual transfer and storage unverified.",
+          "aliases": "extract web page information compare prices check account status help fill forms"
+        },
+        "eo": {
+          "description": "Nuba retumila subteno por serĉi, foliumi kaj eltiri informojn, kompari prezojn, kontroli kontostaton, plenigi kaj sendi formularojn. Karto mencias ensalutintajn profilojn aŭ konektitan akreditaĵstokejon.",
+          "conditions": "Serĉo, ensalutinta datumrigardo, formularplenigo kaj ekstera sendo apartaj kaj dependas de retejorajtoj, kondiĉoj kaj aprobo. Ĝenerala provizanta prezo varias laŭ ago, kun agentaj kostoj laŭ paŝoj. Specifaj prezoj, regionoj, konfirmekranoj kaj retejsubteno nekontrolitaj. Reklampolitikoj ne pruvas regionojn.",
+          "data": "Ne enigi pasvortojn en babilejo diferencas de aŭtentikigitaj seancoj kaj informtransdono. Ĝenerala politiko priskribas ricevi necesajn datumojn por AI-perataj petoj, ne uzi petenhavon por reklamado kaj konservi kontinformojn 24 monatojn post fermo; ne rezult- aŭ seancreteno. Reala transdono kaj konservado nekontrolitaj.",
+          "aliases": "eltiri retpaĝajn informojn kompari prezojn kontroli kontostaton plenigi formularojn"
+        },
+        "fr": {
+          "description": "Assistance via navigateur cloud pour recherche, consultation et extraction de pages, comparaison de prix, vérification d'état de compte, remplissage et envoi de formulaires. La fiche mentionne profils connectés ou coffre d'identifiants lié.",
+          "conditions": "Recherche, consultation authentifiée, saisie et envoi externe distincts, soumis aux droits, conditions et approbation du site. Tarification générale varie par opération et agent par étape. Prix spécifiques, régions, confirmations et sites compatibles pour cet ID non vérifiés. Politiques publicitaires ne prouvent pas les régions du service.",
+          "data": "Ne pas saisir de mots de passe dans le chat diffère d'utiliser sessions authentifiées et transmettre des données. Politique générale : réception d'informations nécessaires aux demandes via IA, contenu non utilisé pour publicité, compte conservé 24 mois après fermeture ; pas durée des résultats/sessions. Transfert et stockage réels non vérifiés.",
+          "aliases": "extraire informations page web comparer prix vérifier état compte aider remplir formulaires"
+        },
+        "es": {
+          "description": "Asistencia en navegador cloud para buscar, visitar y extraer páginas, comparar precios, revisar estado de cuentas, rellenar y enviar formularios. La ficha menciona perfiles con sesión o almacenamiento de credenciales conectado.",
+          "conditions": "Búsqueda, consulta autenticada, rellenar y envío externo distintos, sujetos a permisos, términos y aprobación del sitio. Precio general varía por operación y agente por paso. Precios específicos, regiones, confirmación y sitios compatibles sin verificar. Políticas publicitarias no prueban regiones de servicio.",
+          "data": "No introducir contraseñas en chat difiere de usar sesiones autenticadas y transmitir datos. Política general recibe información necesaria para ejecutar peticiones AI, no usa contenido de estas para publicidad y retiene cuenta 24 meses tras cierre; no plazo de resultados/sesiones. Transferencia y almacenamiento sin verificar.",
+          "aliases": "extraer información página web comparar precios consultar estado cuenta rellenar formularios"
+        },
+        "de": {
+          "description": "Cloud-Browser-Unterstützung für Suche, Seitenansicht/-extraktion, Preisvergleich, Kontostatusprüfung, Formulare ausfüllen und abschicken. Karte nennt angemeldete Profile oder verbundenen Zugangsdaten-Speicher.",
+          "conditions": "Suche, angemeldete Daten ansehen, Formulareingabe und externer Versand getrennt, abhängig von Site-Rechten, Bedingungen und Freigabe. Allgemeine Preise je Aktion, Agenten nach Schritten. Spezifische Preise, Regionen, Bestätigungsdialoge und Site-Unterstützung ungeprüft. Werberichtlinien belegen keine Nutzungsregionen.",
+          "data": "Keine Passwörter im Chat unterscheidet sich von Nutzung authentifizierter Sitzungen und Übertragung. Allgemeine Richtlinie: notwendige Informationen für KI-vermittelte Anfragen, Anfrageinhalte nicht für Werbung, Kontodaten 24 Monate nach Schließung; keine Aufbewahrungsdauer für Ergebnisse/Sitzungen. Tatsächliche Übertragung/Speicherung ungeprüft.",
+          "aliases": "Webseiteninformationen extrahieren Preise vergleichen Kontostatus prüfen Formulare ausfüllen"
+        },
+        "pt": {
+          "description": "Apoio por navegador cloud para pesquisar, consultar e extrair páginas, comparar preços, verificar conta, preencher e enviar formulários. Ficha refere perfis autenticados ou armazenamento de credenciais ligado.",
+          "conditions": "Pesquisa, consulta autenticada, preenchimento e envio externo são distintos e dependem de direitos, condições e aprovação do site. Preço geral varia por operação e agente por etapa. Preços específicos, regiões, confirmações e sites compatíveis não verificados. Políticas de anúncios não comprovam regiões de serviço.",
+          "data": "Não inserir palavras-passe no chat difere de usar sessões autenticadas e transmitir dados. Política geral recebe informação necessária para pedidos via IA, não usa conteúdo para publicidade e retém conta 24 meses após encerramento; não prazo de resultados/sessões. Transferência e armazenamento reais não verificados.",
+          "aliases": "extrair informação página web comparar preços verificar estado conta preencher formulários"
+        },
+        "zh": {
+          "description": "通过云浏览器支持搜索、页面浏览与信息提取、价格比较、账户状态查看、表单填写及提交。卡片提及已登录的浏览器配置或连接的凭据存储。",
+          "conditions": "搜索、登录数据查看、表单填写及外部提交不同，取决于各站权限、条款及批准。提供商一般价格按操作类型，代理按步骤计费。该 ID 的具体价格、地区、确认界面和站点支持未核实。广告政策不证明服务地区。",
+          "data": "不在聊天输入密码与使用登录会话、传输信息不同。一般政策称收取执行 AI 请求所需信息、不将请求内容用于广告及关闭账户后保留账户信息24个月；并非结果/会话保留期限。实际传输及存储未核实。",
+          "aliases": "网页信息提取 价格比较 查看账户状态 表单填写辅助"
+        },
+        "ko": {
+          "description": "클라우드 브라우저로 검색·페이지 조회 및 정보 추출·가격 비교·계정 상태 확인·폼 입력 및 전송을 안내한다. 로그인 프로필 또는 연결 인증 정보 보관 기능도 언급한다.",
+          "conditions": "검색·로그인 데이터 조회·폼 입력·외부 제출은 별개며 사이트 권한·약관·승인이 조건이다. 제공자 일반 가격은 작업별·에이전트 단계별 과금이다. 이 ID의 적용 가격·지역·확인 화면·사이트 지원 미확인. 광고 정책은 서비스 지역 증거가 아니다.",
+          "data": "채팅에 암호 미입력과 인증된 세션 사용·정보 전송은 별개다. 일반 정책은 AI 경유 요청 수행에 필요한 정보 수집·요청 내용을 광고에 미사용·계정 종료 후 24개월 보존을 설명하나 결과/브라우저 세션 보존 기간은 아니다. 실제 전송·저장 미확인.",
+          "aliases": "웹 페이지 정보 추출 가격 비교 계정 상태 확인 폼 입력 지원"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_6943b73823548191a9f9216c6790c453": {
+      "name": "Todoist",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Todoist",
+      "version": "2.0.3",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6943b73823548191a9f9216c6790c453?search=a",
+      "provider_sources": [
+        "https://www.todoist.com/help/todoist/todoist-and-ai/use-todoist-in-chatgpt-ZvyCjjtmj",
+        "https://www.todoist.com/help/todoist/todoist-and-ai/connect-todoist-to-an-ai-assistant-xMSzFfHng"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "Todoistタスクを検索・整理し、日次計画、プロジェクト・リマインダー・期限・進捗管理を案内。フィルター、日次計画、振り返り、テンプレートのスキルを掲載。",
+          "conditions": "Todoistアカウント接続。提供元公式案内は全アクセスと閲覧専用を区別し、後者は追加/変更/完了/削除不可。期限・リマインダーと外部カレンダーイベント作成・招待は別。通知端末・プラン・料金・地域・枠未確認。",
+          "data": "タスク・プロジェクト・期限をTodoist/ChatGPT間で扱う。認可範囲の確認手段は案内されるが、共有プロジェクトでの可視性・保持・削除未検証。",
+          "aliases": "Todoistタスク検索 日次計画 プロジェクト進捗 期限超過タスク リマインダー管理"
+        },
+        "en": {
+          "description": "Search and organize Todoist tasks, plan a day, manage projects, reminders, deadlines and progress. Skills cover filters, daily planning, reviews and templates.",
+          "conditions": "Requires Todoist account connection. Official provider guide distinguishes full access from view-only, which cannot add, change, complete or delete. Deadlines/reminders differ from external calendar event creation or invitations. Notification devices, plan prices, regions and quotas unverified.",
+          "data": "Tasks, projects and deadlines are handled between Todoist and ChatGPT. Provider describes checking authorization scopes; visibility to shared-project members, retention and deletion unverified.",
+          "aliases": "search Todoist tasks daily planning project progress overdue tasks reminder management"
+        },
+        "eo": {
+          "description": "Serĉu kaj ordigu Todoist-taskojn, planu tagon, administru projektojn, memorigilojn, limdatojn kaj progreson. Kapabloj: filtriloj, tagplanado, revizioj kaj ŝablonoj.",
+          "conditions": "Necesas Todoist-kontkonekto. Oficiala gvido distingas plenan aliron de nurvida, kiu ne povas aldoni, ŝanĝi, kompletigi aŭ forigi. Limdatoj/memorigiloj diferencas de ekstera kalendareventokreo aŭ invito. Sciigaparatoj, planprezoj, regionoj kaj kvotoj nekontrolitaj.",
+          "data": "Taskoj, projektoj kaj limdatoj traktataj inter Todoist kaj ChatGPT. Gvido priskribas kontrolon de rajtigamplekso; videbleco por komunprojektanoj, konservado kaj forigo nekontrolitaj.",
+          "aliases": "serĉi Todoist-taskojn tagplanado projektprogreso malfruaj taskoj memorigiladministrado"
+        },
+        "fr": {
+          "description": "Recherche et organise les tâches Todoist, planifie la journée, gère projets, rappels, échéances et progrès. Compétences : filtres, planification, bilans et modèles.",
+          "conditions": "Connexion au compte Todoist nécessaire. Guide distingue accès complet de lecture seule sans ajout, modification, achèvement ni suppression. Échéance/rappel distinct d'événement ou invitation sur calendrier externe. Appareils de notification, tarifs, régions et quotas non vérifiés.",
+          "data": "Tâches, projets et échéances traités entre Todoist et ChatGPT. Guide décrit contrôle des autorisations ; visibilité aux membres de projets partagés, conservation et suppression non vérifiées.",
+          "aliases": "rechercher tâches Todoist planifier journée avancement projet tâches en retard gérer rappels"
+        },
+        "es": {
+          "description": "Busca y organiza tareas Todoist, planifica el día, gestiona proyectos, recordatorios, plazos y progreso. Habilidades: filtros, planificación diaria, revisiones y plantillas.",
+          "conditions": "Requiere conectar cuenta Todoist. Guía distingue acceso completo de solo consulta, que no permite añadir, cambiar, completar o borrar. Plazos/recordatorios distintos de crear eventos o invitaciones en calendario externo. Dispositivos de notificación, tarifas, regiones y cuotas sin verificar.",
+          "data": "Tareas, proyectos y plazos tratados entre Todoist y ChatGPT. Guía explica comprobar permisos; visibilidad a miembros de proyectos compartidos, conservación y borrado sin verificar.",
+          "aliases": "buscar tareas Todoist planificación diaria progreso proyecto tareas vencidas gestionar recordatorios"
+        },
+        "de": {
+          "description": "Sucht und organisiert Todoist-Aufgaben, plant den Tag, verwaltet Projekte, Erinnerungen, Fristen und Fortschritt. Skills: Filter, Tagesplanung, Rückblicke und Vorlagen.",
+          "conditions": "Todoist-Kontoverbindung erforderlich. Offizielle Anleitung unterscheidet Vollzugriff von Nur-Ansicht ohne Hinzufügen, Ändern, Abschließen oder Löschen. Fristen/Erinnerungen getrennt von externen Kalenderterminen oder Einladungen. Benachrichtigungsgeräte, Tarife, Regionen und Kontingente ungeprüft.",
+          "data": "Aufgaben, Projekte und Fristen zwischen Todoist und ChatGPT verarbeitet. Anbieter beschreibt Prüfen von Freigaben; Sichtbarkeit für Mitglieder geteilter Projekte, Speicherung und Löschung ungeprüft.",
+          "aliases": "Todoist-Aufgabensuche Tagesplanung Projektfortschritt überfällige Aufgaben Erinnerungen verwalten"
+        },
+        "pt": {
+          "description": "Pesquisa e organiza tarefas Todoist, planeia o dia, gere projetos, lembretes, prazos e progresso. Competências: filtros, planeamento diário, revisões e modelos.",
+          "conditions": "Requer ligação à conta Todoist. Guia oficial distingue acesso total de só consulta sem adicionar, alterar, concluir ou eliminar. Prazos/lembretes distintos de criar eventos ou convites em calendário externo. Dispositivos de notificação, preços, regiões e quotas não verificados.",
+          "data": "Tarefas, projetos e prazos tratados entre Todoist e ChatGPT. Guia explica verificar autorizações; visibilidade para membros de projetos partilhados, retenção e eliminação não verificadas.",
+          "aliases": "pesquisar tarefas Todoist planeamento diário progresso projeto tarefas vencidas gerir lembretes"
+        },
+        "zh": {
+          "description": "搜索整理 Todoist 任务、规划一天、管理项目、提醒、截止日期及进度。技能包括筛选、日常计划、复盘和模板。",
+          "conditions": "需要连接 Todoist 账户。官方指南区分完全访问和只读，后者不可添加、修改、完成或删除。设定截止日期/提醒与创建外部日历事件或邀请不同。通知设备、套餐费用、地区及配额未核实。",
+          "data": "任务、项目及截止日期信息在 Todoist 与 ChatGPT 间处理。提供商介绍核实授权范围的方法；共享项目成员可见性、保留及删除未核实。",
+          "aliases": "搜索Todoist任务 每日规划 项目进度 逾期任务 提醒管理"
+        },
+        "ko": {
+          "description": "Todoist 작업 검색·정리, 일일 계획, 프로젝트·리마인더·기한·진행 관리를 안내한다. 필터·일일 계획·회고·템플릿 스킬이 있다.",
+          "conditions": "Todoist 계정 연결 필요. 공식 제공자 안내는 전체 접근과 보기 전용을 구별하며 후자는 추가·변경·완료·삭제 불가다. 기한/리마인더와 외부 캘린더 이벤트 생성·초대는 별개다. 알림 기기·요금제 가격·지역·한도 미확인.",
+          "data": "작업·프로젝트·기한 정보를 Todoist/ChatGPT 간 다룬다. 승인 범위 확인 방법이 안내되지만 공유 프로젝트 구성원 가시성·보존·삭제 미확인.",
+          "aliases": "Todoist 작업 검색 일일 계획 프로젝트 진행 기한 초과 작업 리마인더 관리"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_6a20b18a639081918c1b438f8381b27e": {
+      "name": "Trello",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Trello",
+      "version": "1.0.0",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a20b18a639081918c1b438f8381b27e?search=a",
+      "provider_sources": [
+        "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+        "https://support.atlassian.com/trello/docs/configure-board-permissions/"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "自然文からTrelloボード・カード・タスクを扱い、旅行等のボード作成、期限付きカードの参照、抜けた作業の追加を案内。",
+          "conditions": "認可された権限と管理者の読取・書込・検索制御が条件。閲覧とボード/カード作成は別。期限カードから外部カレンダーの時間枠を確保するには別権限が必要。一般MCP全機能のこの接続対応、料金・地域・枠未確認。",
+          "data": "提供元の認証・通信暗号化は保存場所・保持・共有なしを保証しない。ボードの公開範囲、カードへの閲覧権限、取得した結果の共有は別。実送信・保持未検証。",
+          "aliases": "Trelloボード作成 期限付きカード確認 タスク追加 ボード検索"
+        },
+        "en": {
+          "description": "Handle Trello boards, cards and tasks in natural language. Examples include creating a trip board, viewing due-dated cards and adding missing tasks.",
+          "conditions": "Subject to granted permissions and administrator read/write/search controls. Viewing differs from creating boards/cards. Blocking time in an external calendar from card due dates needs separate permissions. Availability of all general MCP tools, fees, regions and quotas for this connection unverified.",
+          "data": "Provider authentication and encryption do not guarantee storage location, retention or no sharing. Board visibility, card access and sharing retrieved results are distinct. Actual transfer and retention unverified.",
+          "aliases": "create Trello board inspect due date cards add tasks search boards"
+        },
+        "eo": {
+          "description": "Traktu Trello-panelojn, kartojn kaj taskojn per natura lingvo. Ekzemploj inkluzivas krei vojaĝan panelon, rigardi limdatajn kartojn kaj aldoni mankantajn taskojn.",
+          "conditions": "Dependas de rajtigitaj permesoj kaj administra legado/skribado/serĉkontrolo. Rigardo diferencas de panel/kartkreado. Rezervi tempon en ekstera kalendaro el kartlimdatoj bezonas apartajn rajtojn. Havebleco de ĉiuj ĝeneralaj MCP-iloj, kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "data": "Provizantaj aŭtentikigo kaj ĉifrado ne garantias stoklokon, konservadon aŭ neniun kundividon. Panelvidebleco, kartaliro kaj kundivido de rezultoj apartaj. Transdono kaj konservado nekontrolitaj.",
+          "aliases": "krei Trello-panelon kontroli limdatajn kartojn aldoni taskojn serĉi panelojn"
+        },
+        "fr": {
+          "description": "Gère tableaux, cartes et tâches Trello en langage naturel. Exemples : créer un tableau de voyage, consulter cartes avec échéances et ajouter les tâches manquantes.",
+          "conditions": "Dépend des droits accordés et contrôles administratifs lecture/écriture/recherche. Consultation distincte de création de tableaux/cartes. Réserver un créneau dans un calendrier externe depuis les échéances exige des droits séparés. Tous outils MCP généraux, tarifs, régions et quotas non vérifiés.",
+          "data": "Authentification et chiffrement du fournisseur ne garantissent ni lieu de stockage, ni conservation, ni absence de partage. Visibilité du tableau, accès aux cartes et partage des résultats distincts. Transfert et conservation réels non vérifiés.",
+          "aliases": "créer tableau Trello consulter cartes à échéance ajouter tâches rechercher tableaux"
+        },
+        "es": {
+          "description": "Gestiona tableros, tarjetas y tareas Trello en lenguaje natural. Ejemplos: crear tablero de viaje, consultar tarjetas con plazo y añadir tareas faltantes.",
+          "conditions": "Depende de permisos concedidos y controles administrativos de lectura/escritura/búsqueda. Consultar difiere de crear tableros/tarjetas. Reservar tiempo en calendario externo con plazos de tarjetas requiere permisos separados. Herramientas MCP generales, tarifas, regiones y cuotas sin verificar.",
+          "data": "Autenticación y cifrado del proveedor no garantizan ubicación, conservación ni ausencia de intercambio. Visibilidad del tablero, acceso a tarjetas y compartir resultados son distintos. Transferencia y conservación reales sin verificar.",
+          "aliases": "crear tablero Trello revisar tarjetas con fecha añadir tareas buscar tableros"
+        },
+        "de": {
+          "description": "Verwaltet Trello-Boards, Karten und Aufgaben in natürlicher Sprache. Beispiele: Reiseboard erstellen, Karten mit Fristen ansehen und fehlende Aufgaben ergänzen.",
+          "conditions": "Abhängig von Freigaben und administrativen Lese-/Schreib-/Suchkontrollen. Ansicht getrennt von Board-/Kartenerstellung. Zeitblock im externen Kalender anhand Kartenfristen erfordert separate Rechte. Alle allgemeinen MCP-Tools, Gebühren, Regionen und Kontingente ungeprüft.",
+          "data": "Anbieter-Authentifizierung und Verschlüsselung garantieren weder Speicherort noch Aufbewahrung noch fehlende Weitergabe. Boardsichtbarkeit, Kartenzugriff und Weitergabe abgerufener Ergebnisse getrennt. Übertragung und Speicherung ungeprüft.",
+          "aliases": "Trello-Board erstellen Kartenfristen prüfen Aufgaben hinzufügen Boards suchen"
+        },
+        "pt": {
+          "description": "Gere quadros, cartões e tarefas Trello em linguagem natural. Exemplos: criar quadro de viagem, consultar cartões com prazo e adicionar tarefas em falta.",
+          "conditions": "Depende de permissões concedidas e controlo administrativo de leitura/escrita/pesquisa. Consultar difere de criar quadros/cartões. Reservar tempo em calendário externo a partir de prazos requer direitos separados. Ferramentas MCP gerais, taxas, regiões e quotas não verificados.",
+          "data": "Autenticação e encriptação do fornecedor não garantem local de armazenamento, retenção ou ausência de partilha. Visibilidade do quadro, acesso a cartões e partilha dos resultados distintos. Transferência e retenção não verificadas.",
+          "aliases": "criar quadro Trello verificar cartões com prazo adicionar tarefas pesquisar quadros"
+        },
+        "zh": {
+          "description": "使用自然语言操作 Trello 看板、卡片及任务。示例包括创建旅行看板、查看有截止日期的卡片、添加遗漏任务。",
+          "conditions": "取决于授权权限和管理员读/写/搜索控制。查看与创建看板或卡片不同。根据卡片期限在外部日历预留时间需要单独权限。一般 MCP 所有工具在该连接可用性、费用、地区与配额未核实。",
+          "data": "提供商的认证和传输加密不保证存储位置、保留期限或无共享。看板公开范围、卡片访问和共享查询结果不同。实际传输及保留未核实。",
+          "aliases": "创建Trello看板 查看截止日期卡片 添加任务 搜索看板"
+        },
+        "ko": {
+          "description": "자연어로 Trello 보드·카드·작업을 다룬다. 여행 보드 생성, 기한 카드 조회, 빠진 작업 추가를 예시한다.",
+          "conditions": "승인 권한·관리자의 읽기/쓰기/검색 제어가 조건이다. 조회와 보드·카드 생성은 별개다. 카드 기한으로 외부 캘린더 시간을 확보하려면 별도 권한이 필요하다. 일반 MCP 모든 도구의 지원·요금·지역·한도 미확인.",
+          "data": "제공자 인증·통신 암호화는 저장 위치·보존·공유 없음 보장이 아니다. 보드 공개 범위·카드 접근·조회 결과 공유는 별개다. 실제 전송·보존 미확인.",
+          "aliases": "Trello 보드 만들기 기한 카드 확인 작업 추가 보드 검색"
         }
       },
       "live_tested": false
