@@ -1,0 +1,619 @@
+{
+  "schema_version": 1,
+  "batch": 5,
+  "created_at_jst": "2026-12-28T01:00:00+09:00",
+  "research_parent": "db201ecbeb1cf041c709005b50d527ccee1214f1",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Current fixed-ID translations for mixed-reference historical roster candidates; source staging only, never automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "SnowSureの1.0.0/2.2.1、Airfare Brainの1.0.8/1.0.9、Danuの2.0.0/3.0.0は区別。How Walkableの推定評価とバリアフリー、Simsurfの価格と購入を分離。",
+    "現行の公式名SnowSure: Ski Resort Forecastsと旧名簿名SnowSureを別フィールドで保持。旧名簿ID未確定のため画面未統合。本文再読、実動作、ネイティブ校正なし。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a32759f0a04819192e230c5b9f4a360": {
+      "observed_official_id": "plugin_asdk_app_6a32759f0a04819192e230c5b9f4a360",
+      "name": "SnowSure: Ski Resort Forecasts",
+      "provider": "Afore Travel",
+      "version": "2.2.1",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a32759f0a04819192e230c5b9f4a360",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1796_2026-12-22.json",
+          "index": 3,
+          "scope": "fixed_id_primary_current_body",
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/snowsure_2026-12-08.json",
+          "scope": "earlier_version_short_url_not_used_for_current_function_claims",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "key": "https://chatgpt.com/plugins/snowsure",
+          "provider": "Afore Travel",
+          "version": "1.0.0",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_1765_2026-12-21.json",
+          "round": 1765,
+          "name": "SnowSure"
+        },
+        {
+          "key": "https://chatgpt.com/plugins/snowsure",
+          "provider": "Afore Travel",
+          "version": "2.2.1",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_830_2026-12-15.json",
+          "round": 830,
+          "name": "SnowSure: Ski Resort Forecasts"
+        }
+      ],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p03l15",
+        "name": "SnowSure",
+        "position": 1861,
+        "state": "version_specific_primary_fixed_candidate",
+        "reference_reconciliation": {
+          "round": 2426,
+          "path": "inventory/roster_audits/roster_3941_multiple_reference_reconciliation_2426_2026-12-26.json",
+          "decision": "単一の固定ID・同じ既存詳細パス・提供元の本文根拠を優先候補にする。短URLは元の別観測として残す。旧名簿IDの確定や短URLと固定IDの完全同一性の保証ではない。 表示版が異なるので料金、機能、利用条件は版別に管理し混ぜない。 1.0.0と2.2.1の表示・予報期間の違いを区別。"
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "SnowSure: Ski Resort Forecastsの現行2.2.1は世界800以上の施設と掲載。麓・中腹・山頂の予報、積雪状況、降雪順位、施設比較、嵐追跡、ニセコ等の地域ハブ、シーズン履歴で計画を支援。",
+          "conditions": "カードの7日予報例と提供元資料のPro 14日を区別。現行連携のPro条件、料金、14日利用、観測精度未確認。公式雪崩情報、営業、券購入や安全を保証しない。旧1.0.0の500超・14日記録は別版。",
+          "data": "スキー場、地域、日程等を扱い得る。実際の入力転送、保持、共有先未確認。",
+          "aliases": "スキー場降雪予報比較 山頂中腹麓積雪 シーズン降雪履歴"
+        },
+        "en": {
+          "description": "SnowSure: Ski Resort Forecasts version 2.2.1 lists over 800 resorts worldwide. Uses forecasts at base, mid-mountain and summit, snow conditions, snowfall rankings, resort comparisons, storm tracking, regional hubs such as Niseko, and season history for planning.",
+          "conditions": "Distinguish the listing's seven-day example from the provider's Pro 14-day material. Pro connectivity, pricing, 14-day access and forecast accuracy unverified. Does not guarantee official avalanche information, opening, ticket purchase or safety. The older 1.0.0 record with 500+ resorts and 14-day forecasts is a separate version.",
+          "data": "May handle resorts, regions and dates. Actual input transfer, retention and recipients unverified.",
+          "aliases": "ski resort snowfall forecast comparison base mid summit snow season snowfall history"
+        },
+        "eo": {
+          "description": "SnowSure: Ski Resort Forecasts versio 2.2.1 listigas pli ol 800 feriejojn tutmonde. Uzas prognozojn ĉe bazo, mezmonta loko kaj pinto, neĝkondiĉojn, neĝfalrangojn, feriejojn, ŝtormspuradon, regionajn centrojn kiel Niseko kaj sezonhistorion por planado.",
+          "conditions": "Distingu la sep-tagan ekzemplon de la listigo de la 14-taga Pro-materialo de la provizanto. Pro-konekto, prezoj, 14-taga aliro kaj prognoza precizeco nekontrolitaj. Ne garantias oficialajn lavanginformojn, malfermon, biletan aĉeton aŭ sekurecon. La malnova 1.0.0-registro kun 500+ feriejoj kaj 14-taga prognozo estas aparta versio.",
+          "data": "Povas trakti feriejojn, regionojn kaj datojn. Reala eniga transdono, konservado kaj ricevantoj nekontrolitaj.",
+          "aliases": "kompari skiejan neĝprognozon neĝo ĉe bazo mezo pinto sezonhistorio"
+        },
+        "fr": {
+          "description": "SnowSure: Ski Resort Forecasts 2.2.1 annonce plus de 800 stations mondiales. Utilise prévisions en bas, mi-pente et sommet, enneigement, classement des chutes, comparaison de stations, suivi des tempêtes, pôles régionaux comme Niseko et historique saisonnier.",
+          "conditions": "Distinguer exemple de prévision à sept jours de la fiche et 14 jours Pro du fournisseur. Accès Pro, tarifs, accès 14 jours et exactitude non vérifiés. Ne garantit pas informations avalanche officielles, ouverture, achat de forfait ou sécurité. Ancienne version 1.0.0 avec plus de 500 stations et 14 jours distincte.",
+          "data": "Peut traiter stations, régions et dates. Transfert réel des entrées, conservation et destinataires non vérifiés.",
+          "aliases": "comparer prévisions neige stations ski neige base mi-pente sommet historique saisonnier"
+        },
+        "es": {
+          "description": "SnowSure: Ski Resort Forecasts 2.2.1 anuncia más de 800 estaciones mundiales. Usa previsiones de base, media montaña y cumbre, condiciones de nieve, rankings, comparación de estaciones, seguimiento de tormentas, centros regionales como Niseko e historial de temporada.",
+          "conditions": "El ejemplo de siete días de la ficha difiere de los 14 días Pro del proveedor. Conexión Pro, precio, acceso de 14 días y precisión sin verificar. No garantiza información oficial de avalanchas, apertura, compra de pases ni seguridad. Registro anterior 1.0.0 con más de 500 estaciones y 14 días es otra versión.",
+          "data": "Puede manejar estaciones, regiones y fechas. Transferencia real, retención y destinatarios sin verificar.",
+          "aliases": "comparar previsión nieve estaciones esquí nieve base media cumbre historial temporada"
+        },
+        "de": {
+          "description": "SnowSure: Ski Resort Forecasts 2.2.1 nennt über 800 Skigebiete weltweit. Nutzt Tal-, Mittelberg- und Gipfelprognosen, Schneelage, Schneefallranglisten, Gebietsvergleich, Sturmtracking, regionale Hubs wie Niseko und Saisonhistorie zur Planung.",
+          "conditions": "Sieben-Tage-Beispiel im Eintrag von 14 Tagen in Pro-Anbieterunterlagen unterscheiden. Pro-Anbindung, Preise, 14-Tage-Zugang und Genauigkeit ungeprüft. Keine Garantie amtlicher Lawineninformationen, Öffnung, Ticketkauf oder Sicherheit. Älterer 1.0.0-Eintrag mit 500+ Gebieten und 14 Tagen ist separat.",
+          "data": "Kann Gebiete, Regionen und Daten verarbeiten. Tatsächliche Eingabeübertragung, Speicherung und Empfänger ungeprüft.",
+          "aliases": "Skigebiet Schneefallprognosen vergleichen Schneelage Tal Mitte Gipfel Saisonhistorie"
+        },
+        "pt": {
+          "description": "SnowSure: Ski Resort Forecasts 2.2.1 anuncia mais de 800 estâncias mundiais. Usa previsões na base, meio e cume, condições de neve, rankings, comparação de estâncias, seguimento de tempestades, centros regionais como Niseko e histórico sazonal.",
+          "conditions": "Distinguir exemplo de sete dias da ficha de 14 dias Pro do fornecedor. Ligação Pro, preço, acesso de 14 dias e precisão não verificados. Não garante informação oficial de avalanches, abertura, compra de passes ou segurança. Registo anterior 1.0.0 com 500+ estâncias e 14 dias é distinto.",
+          "data": "Pode tratar estâncias, regiões e datas. Transferência efetiva de entradas, retenção e destinatários não verificados.",
+          "aliases": "comparar previsões neve estâncias esqui neve base meio cume histórico sazonal"
+        },
+        "zh": {
+          "description": "SnowSure: Ski Resort Forecasts 2.2.1 页面称全球800多个滑雪场。利用山脚、半山、山顶预报、积雪情况、降雪排名、滑雪场比较、风暴追踪、二世谷等区域中心及雪季历史辅助规划。",
+          "conditions": "区分页面7日预报示例和提供商 Pro 14日资料。Pro 连接、价格、14日访问及预测精度未核实。不保证官方雪崩信息、营业、购票或安全。旧1.0.0的500多个滑雪场、14日预报记录属于另一版本。",
+          "data": "可能处理滑雪场、地区和日期。实际输入传输、保留及接收方未核实。",
+          "aliases": "比较滑雪场降雪预报 山脚半山山顶积雪 雪季降雪历史"
+        },
+        "ko": {
+          "description": "SnowSure: Ski Resort Forecasts 2.2.1은 세계 800개 이상 시설이라고 명시한다. 산기슭·중턱·정상 예보, 적설 상태, 강설 순위, 시설 비교, 폭풍 추적, 니세코 등 지역 허브, 시즌 기록으로 계획을 돕는다.",
+          "conditions": "목록의 7일 예시와 제공사 Pro 14일 자료를 구분한다. Pro 연동, 가격, 14일 이용 조건, 예보 정확성 미검증. 공식 눈사태 정보, 영업, 표 구매 및 안전을 보장하지 않는다. 기존 1.0.0의 500개 이상·14일 기록은 별도 버전이다.",
+          "data": "스키장, 지역, 일정 등을 처리할 수 있다. 실제 입력 전송·보존·공유 대상 미확인.",
+          "aliases": "스키장 강설 예보 비교 산기슭 중턱 정상 적설 시즌 강설 기록"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69774b4c8e888191b409567d00e2152a": {
+      "observed_official_id": "plugin_asdk_app_69774b4c8e888191b409567d00e2152a",
+      "name": "Simsurf",
+      "provider": "Global Impact Finance SA",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-21",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69774b4c8e888191b409567d00e2152a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1665_2026-12-21.json",
+          "index": 17,
+          "scope": "fixed_id_primary_current_body",
+          "checked_on": "2026-12-21"
+        },
+        {
+          "path": "inventory/plugin_details/simsurf_2026-12-08.json",
+          "scope": "same_version_short_url_context_not_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "key": "https://chatgpt.com/plugins/simsurf",
+          "provider": "Global Impact Finance SA",
+          "version": "1.0.0",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_826_2026-12-15.json",
+          "round": 826,
+          "name": "Simsurf"
+        }
+      ],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p03r12",
+        "name": "Simsurf",
+        "position": 1903,
+        "state": "primary_fixed_with_short_reference_retained",
+        "reference_reconciliation": {
+          "round": 2426,
+          "path": "inventory/roster_audits/roster_3941_multiple_reference_reconciliation_2426_2026-12-26.json",
+          "decision": "単一の固定ID・同じ既存詳細パス・提供元の本文根拠を優先候補にする。短URLは元の別観測として残す。旧名簿IDの確定や短URLと固定IDの完全同一性の保証ではない。"
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "複数目的地、旅行日数、通信量の希望から数十社・数千の旅行eSIMデータプランを比較すると掲載。",
+          "conditions": "最安候補は本人確認、有効期間、速度制限、端末対応、付帯条件すべてを満たす保証ではない。決済・開通・購入手順、回線、対象国、返金・総額未確認。",
+          "data": "目的地、期間、希望通信量等を扱い得る。実際の取得、転送、保持、共有未確認。",
+          "aliases": "複数国旅行eSIM比較 データプラン価格比較 旅行日数データ量検索"
+        },
+        "en": {
+          "description": "Compares a stated thousands of travel eSIM data plans from dozens of providers based on multiple destinations, trip duration and data requirements.",
+          "conditions": "The cheapest match does not guarantee identity-verification, validity, speed limits, device compatibility or other terms suit the buyer. Payment, activation, purchase steps, networks, supported countries, refunds and final costs unverified.",
+          "data": "May handle destinations, duration and data preferences. Actual collection, transfer, retention and sharing unverified.",
+          "aliases": "multi country travel eSIM comparison data plan price comparison trip duration data search"
+        },
+        "eo": {
+          "description": "La listigo komparas laŭdire milojn da vojaĝaj eSIM-datumplanoj de dekoj da provizantoj laŭ pluraj celoj, vojaĝdaŭro kaj datumpostuloj.",
+          "conditions": "La plej malmultekosta eblo ne garantias taŭgajn identecajn kontrolojn, validecon, rapideclimojn, aparatan kongruon aŭ aliajn kondiĉojn. Pago, aktivigo, aĉetpaŝoj, retoj, landoj, repagoj kaj finaj kostoj nekontrolitaj.",
+          "data": "Povas trakti celojn, daŭron kaj datumpreferojn. Reala akiro, transdono, konservado kaj kundivido nekontrolitaj.",
+          "aliases": "kompari plur-landajn vojaĝajn eSIM kompari datumplanajn prezojn serĉi laŭ daŭro kaj datumkvanto"
+        },
+        "fr": {
+          "description": "Compare selon la fiche des milliers de forfaits eSIM de voyage de dizaines d'opérateurs selon destinations multiples, durée et volume souhaité.",
+          "conditions": "L'offre la moins chère ne garantit pas l'adéquation de l'identification, validité, limites de vitesse, compatibilité ou autres conditions. Paiement, activation, processus d'achat, réseaux, pays, remboursements et coûts finaux non vérifiés.",
+          "data": "Peut traiter destinations, durée et préférences de données. Collecte, transfert, conservation et partage réels non vérifiés.",
+          "aliases": "comparer eSIM voyage multi pays prix forfaits données chercher selon durée volume"
+        },
+        "es": {
+          "description": "Compara según la ficha miles de planes eSIM de viaje de decenas de operadores según destinos múltiples, duración y datos necesarios.",
+          "conditions": "La opción más barata no garantiza adecuación de verificación de identidad, vigencia, límites de velocidad, compatibilidad ni demás condiciones. Pago, activación, compra, redes, países, reembolsos y costes finales sin verificar.",
+          "data": "Puede manejar destinos, duración y preferencias de datos. Obtención, transferencia, retención e intercambio reales sin verificar.",
+          "aliases": "comparar eSIM viaje varios países precios planes datos buscar por duración volumen"
+        },
+        "de": {
+          "description": "Vergleicht laut Eintrag Tausende Reise-eSIM-Datentarife von Dutzenden Anbietern nach mehreren Reisezielen, Reisedauer und Datenbedarf.",
+          "conditions": "Günstigstes Angebot garantiert keine passende Identitätsprüfung, Gültigkeit, Geschwindigkeitsgrenzen, Gerätekompatibilität oder Zusatzbedingungen. Zahlung, Aktivierung, Kaufprozess, Netze, Länder, Erstattung und Endkosten ungeprüft.",
+          "data": "Kann Ziele, Dauer und Datenwünsche verarbeiten. Tatsächlicher Abruf, Übertragung, Speicherung und Weitergabe ungeprüft.",
+          "aliases": "Reise eSIM mehrere Länder vergleichen Datentarifpreise vergleichen Reisedauer Datenbedarf"
+        },
+        "pt": {
+          "description": "Compara segundo a ficha milhares de planos eSIM de viagem de dezenas de fornecedores conforme múltiplos destinos, duração e dados necessários.",
+          "conditions": "Opção mais barata não garante adequação de verificação de identidade, validade, limites de velocidade, compatibilidade ou outras condições. Pagamento, ativação, compra, redes, países, reembolso e custos finais não verificados.",
+          "data": "Pode tratar destinos, duração e preferências de dados. Recolha, transferência, retenção e partilha efetivas não verificadas.",
+          "aliases": "comparar eSIM viagem vários países preços planos dados procurar por duração volume"
+        },
+        "zh": {
+          "description": "页面称根据多个目的地、旅行天数及流量需求比较数十家提供商的数千种旅行 eSIM 数据套餐。",
+          "conditions": "最低价不保证适合本人认证、有效期、限速、设备兼容或其他附带条件。支付、激活、购买流程、网络、支持国家、退款和最终价格未核实。",
+          "data": "可能处理目的地、时长和流量偏好。实际获取、传输、保留及共享未核实。",
+          "aliases": "多国旅行eSIM比较 数据套餐价格比较 按旅行天数流量搜索"
+        },
+        "ko": {
+          "description": "여러 목적지, 여행 일수, 데이터 용량에 따라 수십 개 사업자의 수천 개 여행 eSIM 데이터 요금제를 비교한다고 명시한다.",
+          "conditions": "최저가 후보가 본인 확인, 유효 기간, 속도 제한, 기기 호환 및 부가 조건을 모두 충족한다고 보장하지 않는다. 결제, 개통, 구매 절차, 회선, 대상 국가, 환불, 총액 미확인.",
+          "data": "목적지, 기간, 데이터 선호 등을 처리할 수 있다. 실제 수집·전송·보존·공유 미확인.",
+          "aliases": "다국가 여행 eSIM 비교 데이터 요금제 가격 비교 여행 일수 데이터 용량 검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6accc634bcf8819189c1bcaf0e227f0f": {
+      "observed_official_id": "plugin_asdk_app_6accc634bcf8819189c1bcaf0e227f0f",
+      "name": "How Walkable",
+      "provider": "Crunchy OÜ",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-21",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6accc634bcf8819189c1bcaf0e227f0f",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1755_2026-12-21.json",
+          "index": 1,
+          "scope": "fixed_id_primary_current_body",
+          "checked_on": "2026-12-21"
+        },
+        {
+          "path": "inventory/plugin_details/how-walkable_2026-12-08.json",
+          "scope": "same_version_short_url_context_not_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "key": "https://chatgpt.com/plugins/how-walkable",
+          "provider": "Crunchy OÜ",
+          "version": "1.0.0",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_650_2026-12-14.json",
+          "round": 650,
+          "name": "How Walkable"
+        },
+        {
+          "key": "https://chatgpt.com/plugins/how-walkable",
+          "provider": "Crunchy OÜ",
+          "version": "1.0.0",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_1663_2026-12-21.json",
+          "round": 1663,
+          "name": "How Walkable"
+        }
+      ],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p05l22",
+        "name": "How Walkable",
+        "position": 2049,
+        "state": "primary_fixed_with_short_reference_retained",
+        "reference_reconciliation": {
+          "round": 2426,
+          "path": "inventory/roster_audits/roster_3941_multiple_reference_reconciliation_2426_2026-12-26.json",
+          "decision": "単一の固定ID・同じ既存詳細パス・提供元の本文根拠を優先候補にする。短URLは元の別観測として残す。旧名簿IDの確定や短URLと固定IDの完全同一性の保証ではない。"
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "住所・地区・都市の徒歩利便性を公開地図の施設近さと道路密度から0～100で推定し、店等への徒歩目安や大都市順位を表示。",
+          "conditions": "坂・歩道・安全性・公共交通を採点しない。実経路距離、段差なし、バリアフリーや駅構内移動を保証しない。中国本土は都市順位対象外、登録不要との同版短URL記録。精度・料金・地域未確認。",
+          "data": "同版資料では端末位置を使わず地名を入力と説明。実際の住所・地名照会の送信・保持・共有未確認。",
+          "aliases": "住所徒歩利便性推定 店舗近さ比較 都市歩きやすさスコア"
+        },
+        "en": {
+          "description": "Estimates walking convenience of addresses, neighborhoods and cities on a 0–100 scale using proximity of amenities and street density from public maps. Shows estimated walks to shops and big-city rankings.",
+          "conditions": "Does not score slopes, sidewalks, safety or transit. Not actual route distances, step-free access, accessibility or station navigation guarantees. Same-version short-URL record says mainland China is excluded from city rankings and no account needed. Accuracy, fees and regions unverified.",
+          "data": "Same-version source says place names are entered rather than using device location. Actual address/place query transfers, retention and sharing unverified.",
+          "aliases": "estimate address walking convenience compare proximity of shops city walkability score"
+        },
+        "eo": {
+          "description": "Taksas piediran oportunon de adresoj, kvartaloj kaj urboj per 0–100 laŭ proksimeco de instalaĵoj kaj stratdenseco en publikaj mapoj. Montras taksitajn piedirojn al butikoj kaj grandurbajn rangojn.",
+          "conditions": "Ne taksas deklivojn, trotuarojn, sekurecon aŭ publikan transporton. Ne garantias realajn itinerajn distancojn, senŝtupan aliron, alireblecon aŭ stacidoman navigadon. Samversia mallong-URL-registro diras ke kontinenta Ĉinio estas ekster urba rango kaj konto ne bezonata. Precizeco, kotizoj kaj regionoj nekontrolitaj.",
+          "data": "Samversia fonto priskribas enigon de loknomoj anstataŭ aparata loko. Reala transdono, konservado kaj kundivido de adresaj aŭ loknomaj demandoj nekontrolitaj.",
+          "aliases": "taksi piediran oportunon de adreso kompari proksimecon de butikoj urba piedirebla poentaro"
+        },
+        "fr": {
+          "description": "Estime la commodité piétonne des adresses, quartiers et villes sur 0–100 selon proximité des équipements et densité des rues de cartes publiques. Affiche estimations de marche vers commerces et classement de grandes villes.",
+          "conditions": "Ne note ni pentes, trottoirs, sécurité ni transports. Ne garantit pas distances réelles, accès sans marche, accessibilité ou guidage en gare. La fiche URL courte de même version exclut la Chine continentale du classement et indique aucun compte requis. Exactitude, frais et régions non vérifiés.",
+          "data": "La source de même version décrit la saisie de lieux plutôt que la localisation de l'appareil. Transfert réel des recherches d'adresses/lieux, conservation et partage non vérifiés.",
+          "aliases": "estimer commodité piétonne adresse comparer proximité commerces score ville piétonne"
+        },
+        "es": {
+          "description": "Estima comodidad para caminar de direcciones, barrios y ciudades en 0–100 usando cercanía de servicios y densidad vial de mapas públicos. Muestra caminatas estimadas a comercios y rankings de grandes ciudades.",
+          "conditions": "No puntúa pendientes, aceras, seguridad ni transporte. No garantiza distancias reales, acceso sin escalones, accesibilidad ni orientación en estaciones. Registro de URL corta de misma versión excluye China continental del ranking y dice que no requiere cuenta. Precisión, tarifas y regiones sin verificar.",
+          "data": "Fuente de misma versión indica introducir lugares en vez de ubicación del dispositivo. Transferencia real de consultas de direcciones/lugares, retención e intercambio sin verificar.",
+          "aliases": "estimar comodidad peatonal dirección comparar cercanía comercios puntuación caminabilidad ciudad"
+        },
+        "de": {
+          "description": "Schätzt Fußgängerkomfort von Adressen, Vierteln und Städten auf 0–100 anhand Nähe zu Einrichtungen und Straßendichte aus öffentlichen Karten. Zeigt geschätzte Fußwege zu Geschäften und Großstadtranglisten.",
+          "conditions": "Bewertet keine Steigungen, Gehwege, Sicherheit oder ÖPNV. Keine Garantie realer Strecken, stufenfreier Wege, Barrierefreiheit oder Bahnhofsführung. Kurz-URL-Eintrag derselben Version nennt Ausschluss Festlandchinas vom Städteranking und kein Konto nötig. Genauigkeit, Gebühren, Regionen ungeprüft.",
+          "data": "Quelle derselben Version nennt eingegebene Ortsnamen statt Gerätestandort. Tatsächliche Übertragung, Speicherung und Weitergabe von Adress-/Ortsabfragen ungeprüft.",
+          "aliases": "Fußgängerkomfort Adresse schätzen Geschäftenähe vergleichen Stadt Walkability Score"
+        },
+        "pt": {
+          "description": "Estima conveniência pedonal de moradas, bairros e cidades de 0–100 pela proximidade de serviços e densidade de ruas em mapas públicos. Mostra caminhadas estimadas a lojas e rankings de grandes cidades.",
+          "conditions": "Não avalia declives, passeios, segurança ou transportes. Não garante distâncias reais, acesso sem degraus, acessibilidade ou orientação em estações. Registo de URL curta da mesma versão exclui China continental do ranking e indica que não requer conta. Precisão, taxas e regiões não verificadas.",
+          "data": "Fonte da mesma versão descreve introdução de locais em vez de localização do dispositivo. Transferência efetiva de consultas de moradas/locais, retenção e partilha não verificadas.",
+          "aliases": "estimar conveniência pedonal morada comparar proximidade lojas pontuação pedonal cidade"
+        },
+        "zh": {
+          "description": "利用公开地图的设施接近程度及街道密度估算地址、社区、城市步行便利度0至100分，显示步行到商店等的估算及大城市排名。",
+          "conditions": "不评估坡度、人行道、安全、公共交通。不保证实际路线距离、无台阶、无障碍或站内导航。同版本短链接记录称中国大陆不列入城市排名且无需账户。准确性、费用、地区未核实。",
+          "data": "同版本资料称输入地名，不使用设备位置。实际地址地名查询传输、保留和共享未核实。",
+          "aliases": "估算地址步行便利度 比较商店距离 城市步行评分"
+        },
+        "ko": {
+          "description": "공개 지도의 시설 접근성과 도로 밀도를 바탕으로 주소·지역·도시의 도보 편의성을 0~100점으로 추정하고 상점까지 예상 도보와 대도시 순위를 표시한다.",
+          "conditions": "경사, 인도, 안전, 대중교통은 채점하지 않는다. 실제 경로 거리, 무단차, 접근성, 역 내부 이동을 보장하지 않는다. 동일 버전 짧은 URL 기록은 중국 본토 도시 순위 제외 및 계정 불필요를 설명한다. 정확성, 비용, 지역 미확인.",
+          "data": "동일 버전 자료는 기기 위치 대신 지명을 입력한다고 설명한다. 실제 주소·지명 조회 전송·보존·공유 미확인.",
+          "aliases": "주소 도보 편의성 추정 상점 접근성 비교 도시 도보 편의 점수"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6adfd901c7208191aec5d7e27f5112d0": {
+      "observed_official_id": "plugin_asdk_app_6adfd901c7208191aec5d7e27f5112d0",
+      "name": "Airfare Brain",
+      "provider": "Airfare Brain",
+      "version": "1.0.9",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6adfd901c7208191aec5d7e27f5112d0",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2145_2026-12-24.json",
+          "index": 4,
+          "scope": "fixed_id_primary_current_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/airfare-brain_2026-12-08.json",
+          "scope": "earlier_version_short_url_not_used_for_current_function_claims",
+          "checked_on": "2026-12-08",
+          "version": "1.0.8"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "key": "https://chatgpt.com/plugins/airfare-brain",
+          "provider": "Airfare Brain",
+          "version": "1.0.8",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_2145_2026-12-24.json",
+          "round": 2145,
+          "name": "Airfare Brain"
+        }
+      ],
+      "provider_sources": [
+        "https://airfarebrain.com/terms/",
+        "https://airfarebrain.com/privacy/",
+        "https://airfarebrain.com/ai/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p07r24",
+        "name": "Airfare Brain",
+        "position": 2261,
+        "state": "version_specific_primary_fixed_candidate",
+        "reference_reconciliation": {
+          "round": 2426,
+          "path": "inventory/roster_audits/roster_3941_multiple_reference_reconciliation_2426_2026-12-26.json",
+          "decision": "単一の固定ID・同じ既存詳細パス・提供元の本文根拠を優先候補にする。短URLは元の別観測として残す。旧名簿IDの確定や短URLと固定IDの完全同一性の保証ではない。 表示版が異なるので料金、機能、利用条件は版別に管理し混ぜない。 1.0.8短URLはライブ価格検索記載、1.0.9固定IDは提供元12/5規約と整合しライブ運賃検索・予約リンクなし。"
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "現行1.0.9は47航空会社の追加費用を航空会社出典・確認日付きで比較。利用者が持ち込んだ運賃に追加費用を足し人数・往復で集計し、オンラインと空港料金差、空港レンタカー参考費用を調べる。",
+          "conditions": "読取り専用・アカウント不要。現行版はライブ運賃検索・予約リンクなし。旧1.0.8のKiwi連携は12/5規約で12/3停止と整合。航空会社外部サイトで本人予約。見積・料金範囲・日付と確定価格は別。",
+          "data": "12/5等の提供元方針では航空会社・持込運賃・追加項目・人数・空港コードをAI入力とし、個人アカウント・会話なし、検索入力保存なし。日次ツール別数・Cloudflare技術ログ（期限同社）・Sentryエラー報告は別。外部予約処理・実際保持未確認。",
+          "aliases": "航空券持込追加料金比較 往復人数合計 手荷物座席料金比較 空港料金差"
+        },
+        "en": {
+          "description": "Current 1.0.9 compares extra charges for 47 airlines with airline sources and check dates. Adds extras to user-supplied fares, totals return and group costs, compares online versus airport charges and looks up airport car-rental reference prices.",
+          "conditions": "Read-only, no account needed. Current version has no live fare search or booking links. Older 1.0.8 Kiwi integration differs; Dec 5 terms report discontinuation Dec 3. User books on the airline site. Estimates, ranges and dates differ from final prices.",
+          "data": "Provider policy describes inputs of airline, supplied fare, extras, party size and airport codes, no user account/chat or storage of query inputs. Daily tool counts, Cloudflare technical logs (its retention) and Sentry error reporting are distinct. External booking processing and actual retention unverified.",
+          "aliases": "compare extras on supplied air fare return group total baggage seat fee comparison airport fee difference"
+        },
+        "eo": {
+          "description": "Aktuala 1.0.9 komparas kromkostojn de 47 flugkompanioj kun flugkompaniaj fontoj kaj kontroldatoj. Aldonas kostojn al uzante liverita tarifo, sumigas reveturajn kaj grupajn kostojn, komparas retajn kaj flughavenajn kotizojn kaj serĉas referencajn luaŭtprezojn ĉe flughavenoj.",
+          "conditions": "Nurlega, konto ne bezonata. Aktuala versio havas nek realtempan tarifserĉon nek rezervligilojn. Pli malnova 1.0.8 Kiwi-integriĝo diferencas; la kondiĉoj de la 5-a de decembro raportas ĉesigon la 3-an. Uzanto rezervas ĉe la flugkompanio. Taksoj, intervaloj kaj datoj diferencas de finaj prezoj.",
+          "data": "Politiko priskribas enigojn de flugkompanio, tarifo, kromaĵoj, nombro de vojaĝantoj kaj flughavenkodoj, neniun konton/babilejon aŭ konservon de serĉenigoj. Tagaj ilkalkuloj, Cloudflare-teknikaj protokoloj (ĝia konservado) kaj Sentry-erarraportoj estas apartaj. Ekstera rezervprilaborado kaj reala konservado nekontrolitaj.",
+          "aliases": "kompari kromkostojn ĉe donita tarifo revetura grupa sumo pakaĵaj sidlokaj kotizoj flughavena kotizdiferenco"
+        },
+        "fr": {
+          "description": "La version actuelle 1.0.9 compare suppléments de 47 compagnies avec sources et dates de vérification. Ajoute les frais au tarif fourni, calcule coûts aller-retour/groupe, compare frais en ligne/aéroport et recherche des prix indicatifs de location de voitures à l'aéroport.",
+          "conditions": "Lecture seule, sans compte. Pas de recherche de vols en direct ni de liens de réservation dans la version actuelle. Ancienne intégration Kiwi 1.0.8 différente; conditions du 5 décembre indiquant arrêt le 3. Réservation personnelle sur site de compagnie. Estimations, fourchettes et dates diffèrent du prix final.",
+          "data": "Politique fournisseur: compagnie, tarif fourni, suppléments, voyageurs et codes aéroport en entrée; ni compte/conversation ni sauvegarde des requêtes. Comptages quotidiens, journaux techniques Cloudflare (sa conservation) et rapports d'erreurs Sentry distincts. Traitement externe et rétention réelle non vérifiés.",
+          "aliases": "comparer suppléments tarif fourni total aller retour groupe frais bagages sièges différence tarifs aéroport"
+        },
+        "es": {
+          "description": "La versión actual 1.0.9 compara cargos extra de 47 aerolíneas con fuentes y fechas. Suma extras a la tarifa aportada, calcula ida y vuelta y grupos, compara cargos en línea y aeropuerto y busca precios orientativos de alquiler de coches en aeropuerto.",
+          "conditions": "Solo lectura, sin cuenta. La versión actual no busca tarifas en directo ni ofrece enlaces de reserva. Integración Kiwi 1.0.8 anterior distinta; condiciones del 5 de diciembre indican suspensión el día 3. El usuario reserva en sitio de aerolínea. Estimaciones, intervalos y fechas difieren del precio final.",
+          "data": "Política del proveedor: entradas de aerolínea, tarifa aportada, extras, viajeros y códigos aeropuerto; sin cuenta/conversación ni guardar consultas. Conteos diarios, registros técnicos Cloudflare (su retención) y avisos Sentry separados. Procesamiento externo y retención real sin verificar.",
+          "aliases": "comparar extras tarifa aportada total grupo ida vuelta cargos equipaje asiento diferencia aeropuerto"
+        },
+        "de": {
+          "description": "Aktuelle 1.0.9 vergleicht Zusatzgebühren von 47 Airlines mit Airlinequellen und Prüfdatum. Addiert Extras zum mitgebrachten Tarif, berechnet Rückflug-/Gruppensummen, vergleicht Online-/Flughafengebühren und recherchiert Mietwagen-Richtpreise am Flughafen.",
+          "conditions": "Nur lesend, kein Konto. Aktuell keine Live-Tarifsuche oder Buchungslinks. Ältere Kiwi-Integration 1.0.8 separat; Bedingungen vom 5. Dezember nennen Ende am 3. Dezember. Nutzer bucht selbst bei Airline. Schätzungen, Spanne und Datum unterscheiden sich vom Endpreis.",
+          "data": "Anbieterrichtlinie nennt Airline, mitgebrachten Tarif, Extras, Personenzahl und Flughafencodes als Eingaben, kein Konto/Gespräch, keine Speicherung der Suchanfragen. Tageszählung je Tool, technische Cloudflare-Logs (deren Speicherung) und Sentry-Fehlerberichte separat. Externe Buchungsverarbeitung und tatsächliche Speicherung ungeprüft.",
+          "aliases": "Zusatzgebühren mitgebrachtem Flugtarif vergleichen Rückflug Gruppensumme Gepäck Sitz Gebühren Flughafengebühr Unterschied"
+        },
+        "pt": {
+          "description": "A versão atual 1.0.9 compara encargos extra de 47 companhias com fontes e datas. Soma extras ao tarifário fornecido, calcula ida/volta e grupos, compara taxas online/aeroporto e pesquisa preços indicativos de aluguer de carros no aeroporto.",
+          "conditions": "Leitura apenas, sem conta. Versão atual sem pesquisa de tarifas em direto nem ligações de reserva. Integração Kiwi 1.0.8 antiga distinta; termos de 5 de dezembro indicam paragem a 3 de dezembro. Utilizador reserva no site da companhia. Estimativas, intervalos e datas diferem de preço final.",
+          "data": "Política descreve companhia, tarifa fornecida, extras, número de pessoas e códigos aeroportuários, sem conta/conversa nem armazenamento de pesquisas. Contagens diárias, registos técnicos Cloudflare (retenção própria) e erros Sentry separados. Processamento externo e retenção efetiva não verificados.",
+          "aliases": "comparar encargos tarifa fornecida total ida volta grupo taxas bagagem assento diferença aeroporto"
+        },
+        "zh": {
+          "description": "当前1.0.9比较47家航空公司的额外费用，附航司来源及核实日期。对用户提供的票价加计附加费，计算往返及团体总额，比较线上与机场收费，查询机场租车参考价。",
+          "conditions": "只读，无需账户。现行版本无实时票价搜索或预订链接。旧1.0.8 Kiwi集成不同，12月5日条款称12月3日停止。用户在航司外部网站自行预订。估价、区间及日期不同于最终价格。",
+          "data": "提供商政策称 AI 输入为航司、用户提供票价、附加项目、人数及机场代码，无个人账户或对话，不保存搜索输入。每日分工具次数、Cloudflare技术日志（依其保留）、Sentry错误报告另计。外部预订处理及实际保留未核实。",
+          "aliases": "比较已知机票附加费 往返多人总额 行李座位费比较 机场收费差"
+        },
+        "ko": {
+          "description": "현행 1.0.9는 47개 항공사의 추가 비용을 항공사 출처·확인일과 함께 비교한다. 사용자가 가져온 운임에 추가 비용을 합산해 인원·왕복으로 계산하고 온라인·공항 요금 차이, 공항 렌터카 참고 가격을 안내한다.",
+          "conditions": "읽기 전용, 계정 불필요. 현행 버전은 실시간 운임 검색·예약 링크가 없다. 기존 1.0.8 Kiwi 연동과 다르며 12월 5일 약관은 12월 3일 중단을 설명한다. 사용자가 항공사 사이트에서 직접 예약한다. 견적·가격 범위·일자와 확정가는 별개다.",
+          "data": "제공사 정책은 항공사, 입력 운임, 추가 항목, 인원, 공항 코드를 입력으로 하며 개인 계정·대화 없음, 검색 입력 저장 안 함을 설명한다. 일별 도구 횟수, Cloudflare 기술 로그(해당 업체 보존), Sentry 오류 보고는 별개다. 외부 예약 처리 및 실제 보존 미확인.",
+          "aliases": "입력 항공 운임 추가 비용 비교 왕복 인원 합계 수하물 좌석 요금 비교 공항 요금 차이"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ac69ef2cd608191b92a1d96e3bf1cfb": {
+      "observed_official_id": "plugin_asdk_app_6ac69ef2cd608191b92a1d96e3bf1cfb",
+      "name": "Danu",
+      "provider": "Akashic Intelligence",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac69ef2cd608191b92a1d96e3bf1cfb",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2126_2026-12-24.json",
+          "index": 6,
+          "scope": "fixed_id_primary_current_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/danu_2026-12-08.json",
+          "scope": "earlier_version_short_url_not_used_for_current_function_claims",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "key": "https://chatgpt.com/plugins/danu",
+          "provider": "Akashic Intelligence",
+          "version": "2.0.0",
+          "source": "inventory/roster_audits/official_description_full_body_recheck_2126_2026-12-24.json",
+          "round": 2126,
+          "name": "Danu"
+        }
+      ],
+      "provider_sources": [
+        "https://danuastrology.com/privacy",
+        "https://danuastrology.com/terms",
+        "https://danuastrology.com/chatgpt"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p05r28",
+        "name": "Danu",
+        "position": 2665,
+        "state": "version_specific_primary_fixed_candidate",
+        "reference_reconciliation": {
+          "round": 2426,
+          "path": "inventory/roster_audits/roster_3941_multiple_reference_reconciliation_2426_2026-12-26.json",
+          "decision": "単一の固定ID・同じ既存詳細パス・提供元の本文根拠を優先候補にする。短URLは元の別観測として残す。旧名簿IDの確定や短URLと固定IDの完全同一性の保証ではない。 表示版が異なるので料金、機能、利用条件は版別に管理し混ぜない。 2.0.0と3.0.0の用途、価格、プライバシーを別管理。"
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Danu現行3.0.0は人々との占星術、天文暦に基づく度数、全サインハウス、伝統支配星、セクト、年次プロフェクション、トランジットオーブを扱う。出生時刻不明時はASC、MC、ハウス、プロフェクションを省略。Privacy Roomのトピック除外と書込み確認を説明。",
+          "conditions": "占星術は内省用、診断・事実の保証ではない。12/1規約は18歳以上、Free Explorer枠、Core Companion月$14.99/年$119、Pro Practitioner月$29/年$239、自動更新・個別買切りを記載。外部カレンダー等の書込みは明示的な暗号的確認を求めるとの主張。3.0.0連携で旧2.0.0の機能継続、個別料金・地域・実動作未検証。",
+          "data": "12/1方針では本人入力・接続出生情報、Circle、任意カレンダー・ノート・音声文字起こし・ウェアラブルを処理。除外カテゴリは長期索引前に除き、Incognito会話は履歴保存なしと説明。Vercel AI Gateway経由の外部モデル推論（Google Gemini、Anthropic、OpenAI）、外部訓練なしとの説明。アカウント・Circle・MCP OAuth・暗号鍵の削除/出力機能、個別ログ期限・実際保持共有未確認。",
+          "aliases": "占星術出生図内省 年次プロフェクション トランジット解釈 プライバシートピック除外"
+        },
+        "en": {
+          "description": "Current Danu 3.0.0 supports astrology involving people, ephemeris-based degrees, whole-sign houses, traditional rulers, sect, annual profections and transit orbs. Omits ASC, MC, houses and profections when birth time is unknown. Describes Privacy Room topic exclusion and confirmation for writes.",
+          "conditions": "Astrology is for reflection, not diagnosis or factual guarantees. Dec 1 terms describe ages 18+, Free Explorer allowances, Core Companion $14.99/month or $119/year, Pro Practitioner $29/month or $239/year, auto-renewal and individual one-time purchases. Claims explicit cryptographic confirmation for writes to external calendars and similar services. Continuity of older 2.0.0 features, individual prices, regions and actual behavior unverified.",
+          "data": "Dec 1 policy describes user-entered/connected birth information, Circle, optional calendars, notes, voice transcription and wearables. Says excluded categories are removed before long-term indexing and Incognito conversations are not kept in history. External inference via Vercel AI Gateway (Google Gemini, Anthropic, OpenAI), no external training claimed. Account, Circle, MCP OAuth and encryption-key deletion/export functions described; individual log deadlines and actual retention/sharing unverified.",
+          "aliases": "astrology birth chart reflection annual profections transit interpretation privacy topic exclusion"
+        },
+        "eo": {
+          "description": "Aktuala Danu 3.0.0 subtenas astrologion rilate homojn, gradojn laŭ efemerido, tut-signajn domojn, tradiciajn regantojn, sekton, jarajn profekciojn kaj transitajn orbojn. Preterlasas ASC, MC, domojn kaj profekciojn se naskiĝhoro nekonata. Priskribas temekskludon en Privacy Room kaj konfirmon de skribagoj.",
+          "conditions": "Astrologio estas por memreflekto, ne diagnozo aŭ fakta garantio. Kondiĉoj de 1 decembro priskribas 18+, Free Explorer-kvotojn, Core Companion $14.99 monate/$119 jare, Pro Practitioner $29 monate/$239 jare, aŭtomatan renovigon kaj unufojajn aĉetojn. Asertas eksplicitan kriptografian konfirmon por skribi al eksteraj kalendaroj ktp. Kontinueco de pli malnovaj 2.0.0-funkcioj, individuaj prezoj, regionoj kaj reala funkciado nekontrolitaj.",
+          "data": "Politiko de 1 decembro priskribas enigitajn/konektitajn naskiĝinformojn, Circle, laŭvolajn kalendarojn, notojn, voĉtransskribojn kaj porteblajn aparatojn. Diras ke ekskluditaj kategorioj estas forigitaj antaŭ longdaŭra indeksado kaj Incognito-konversacioj ne konserviĝas en historio. Ekstera inferenco per Vercel AI Gateway (Google Gemini, Anthropic, OpenAI), asertas neniun eksteran trejnadon. Forigo/eksporto de konto, Circle, MCP OAuth kaj ĉifroŝlosiloj priskribataj; individuaj protokoldatoj kaj realaj konservado/kundivido nekontrolitaj.",
+          "aliases": "astrologia naskiĝdiagramo memreflekto jaraj profekcioj transitinterpreto privateca temekskludo"
+        },
+        "fr": {
+          "description": "Danu 3.0.0 actuel traite astrologie entre personnes, degrés selon éphémérides, maisons en signes entiers, régents traditionnels, secte, profections annuelles et orbes de transit. Omet ASC, MC, maisons et profections si heure de naissance inconnue. Décrit exclusion de sujets dans Privacy Room et confirmation des écritures.",
+          "conditions": "Astrologie pour la réflexion, pas un diagnostic ni garantie factuelle. Conditions du 1er décembre: 18+, quotas Free Explorer, Core Companion 14,99 USD/mois ou 119/an, Pro Practitioner 29/mois ou 239/an, renouvellement automatique et achats ponctuels. Affirme une confirmation cryptographique explicite pour écrire dans calendriers externes, etc. Continuité des fonctions 2.0.0, tarifs individuels, régions et fonctionnement réel non vérifiés.",
+          "data": "Politique du 1er décembre: informations de naissance saisies/connectées, Circle, calendriers, notes, transcriptions vocales et objets connectés facultatifs. Catégories exclues avant indexation longue et conversations Incognito non conservées dans l'historique selon la politique. Inférence externe via Vercel AI Gateway (Google Gemini, Anthropic, OpenAI), pas d'entraînement externe selon la politique. Suppression/export compte, Circle, MCP OAuth et clés de chiffrement décrits; délais individuels et conservation/partage réels non vérifiés.",
+          "aliases": "thème natal astrologique réflexion profections annuelles interprétation transits exclusion sujets privés"
+        },
+        "es": {
+          "description": "Danu 3.0.0 actual trata astrología entre personas, grados basados en efemérides, casas de signo entero, regentes tradicionales, secta, profecciones anuales y orbes de tránsito. Omite ASC, MC, casas y profecciones cuando se desconoce hora de nacimiento. Describe exclusión de temas en Privacy Room y confirmación de escritura.",
+          "conditions": "Astrología para reflexión, no diagnóstico ni garantía factual. Condiciones de 1 de diciembre: 18+, cuotas Free Explorer, Core Companion 14,99 USD/mes o 119/año, Pro Practitioner 29/mes o 239/año, renovación automática y compras únicas. Afirma confirmación criptográfica explícita para escritura en calendarios externos, etc. Continuidad de funciones 2.0.0, precios individuales, regiones y funcionamiento real sin verificar.",
+          "data": "Política de 1 de diciembre: datos de nacimiento introducidos/conectados, Circle, calendarios, notas, transcripciones de voz y wearables opcionales. Afirma excluir categorías antes de indexación larga y no guardar conversaciones Incognito en historial. Inferencia externa mediante Vercel AI Gateway (Google Gemini, Anthropic, OpenAI), sin entrenamiento externo según política. Describe eliminación/exportación de cuenta, Circle, MCP OAuth y claves de cifrado; plazos de registros y retención/intercambio reales sin verificar.",
+          "aliases": "carta natal astrología reflexión profecciones anuales interpretación tránsitos exclusión temas privados"
+        },
+        "de": {
+          "description": "Aktuelles Danu 3.0.0 behandelt Astrologie mit Personen, Ephemeriden-Grade, Ganzzeichenhäuser, traditionelle Herrscher, Sekte, Jahresprofectionen und Transitorben. Bei unbekannter Geburtszeit entfallen ASC, MC, Häuser und Profectionen. Beschreibt Themen-Ausschluss im Privacy Room und Schreibbestätigung.",
+          "conditions": "Astrologie dient Reflexion, nicht Diagnose oder Tatsachengarantie. Bedingungen vom 1. Dezember: ab 18, Free-Explorer-Kontingente, Core Companion 14,99 USD/Monat oder 119/Jahr, Pro Practitioner 29/Monat oder 239/Jahr, automatische Verlängerung und Einzelkäufe. Behauptet ausdrückliche kryptografische Bestätigung für Schreibaktionen an externen Kalendern usw. Fortbestand älterer 2.0.0-Funktionen, individuelle Preise, Regionen und tatsächliche Funktion ungeprüft.",
+          "data": "Richtlinie vom 1. Dezember nennt eingegebene/verbundene Geburtsdaten, Circle, optionale Kalender, Notizen, Sprachtranskripte und Wearables. Ausgeschlossene Kategorien würden vor Langzeitindexierung entfernt, Incognito-Gespräche nicht im Verlauf gespeichert. Externe Inferenz über Vercel AI Gateway (Google Gemini, Anthropic, OpenAI), kein externes Training laut Richtlinie. Löschung/Export von Konto, Circle, MCP OAuth und Verschlüsselungsschlüsseln beschrieben; individuelle Logfristen, tatsächliche Speicherung/Weitergabe ungeprüft.",
+          "aliases": "astrologisches Geburtshoroskop Reflexion Jahresprofectionen Transitdeutung private Themen ausschließen"
+        },
+        "pt": {
+          "description": "Danu 3.0.0 atual trata astrologia entre pessoas, graus por efemérides, casas de signo inteiro, regentes tradicionais, seita, profecções anuais e orbes de trânsito. Omite ASC, MC, casas e profecções quando hora de nascimento desconhecida. Descreve exclusão de tópicos no Privacy Room e confirmação de escrita.",
+          "conditions": "Astrologia para reflexão, não diagnóstico nem garantia factual. Termos de 1 de dezembro: 18+, quotas Free Explorer, Core Companion 14,99 USD/mês ou 119/ano, Pro Practitioner 29/mês ou 239/ano, renovação automática e compras únicas. Afirma confirmação criptográfica explícita para escrever em calendários externos, etc. Continuidade de funções 2.0.0, preços individuais, regiões e funcionamento efetivo não verificados.",
+          "data": "Política de 1 de dezembro: dados de nascimento introduzidos/ligados, Circle, calendários, notas, transcrições de voz e wearables opcionais. Afirma excluir categorias antes de indexação longa e não guardar conversas Incognito no histórico. Inferência externa por Vercel AI Gateway (Google Gemini, Anthropic, OpenAI), sem treino externo segundo política. Eliminação/exportação de conta, Circle, MCP OAuth e chaves de cifragem descritas; prazos de registos e retenção/partilha reais não verificados.",
+          "aliases": "mapa natal astrologia reflexão profecções anuais interpretação trânsitos excluir tópicos privados"
+        },
+        "zh": {
+          "description": "当前 Danu 3.0.0 涉及人与人占星、基于星历的度数、整宫制、传统守护星、昼夜区分、年度推运及行运容许度。出生时间未知时省略 ASC、MC、宫位及年度推运。说明 Privacy Room 话题排除及写入确认。",
+          "conditions": "占星用于内省，并非诊断或事实保证。12月1日条款列出18岁以上、Free Explorer 配额、Core Companion 月14.99美元或年119美元、Pro Practitioner 月29美元或年239美元、自动续订及单次购买。称外部日历等写入须明确加密确认。旧2.0.0功能延续、个别价格、地区及实际行为未核实。",
+          "data": "12月1日政策称处理输入或连接的出生信息、Circle、可选日历笔记、语音转录、可穿戴设备。排除类别在长期索引前去除，Incognito 对话不保存历史。经 Vercel AI Gateway 外部推理（Google Gemini、Anthropic、OpenAI），称不用于外部训练。说明账户、Circle、MCP OAuth、加密密钥删除与导出；个别日志期限及实际保留共享未核实。",
+          "aliases": "占星出生星盘内省 年度推运 行运解读 私密话题排除"
+        },
+        "ko": {
+          "description": "현행 Danu 3.0.0은 사람들과의 점성술, 천문력 기반 도수, 홀 사인 하우스, 전통 지배성, 섹트, 연간 프로펙션, 트랜짓 오브를 다룬다. 출생 시각을 모르면 ASC, MC, 하우스, 프로펙션을 생략한다. Privacy Room 주제 제외와 쓰기 확인을 설명한다.",
+          "conditions": "점성술은 성찰용으로 진단이나 사실을 보장하지 않는다. 12월 1일 약관은 18세 이상, Free Explorer 한도, Core Companion 월 $14.99/연 $119, Pro Practitioner 월 $29/연 $239, 자동 갱신 및 개별 일회 구매를 명시한다. 외부 캘린더 등 쓰기는 명시적 암호화 확인을 요구한다고 설명한다. 이전 2.0.0 기능 지속 여부, 개별 요금, 지역, 실제 동작 미확인.",
+          "data": "12월 1일 정책은 입력·연결 출생 정보, Circle, 선택 캘린더·노트·음성 녹취·웨어러블을 처리한다고 설명한다. 제외 범주는 장기 색인 전 제거하고 Incognito 대화는 기록에 저장하지 않는다고 한다. Vercel AI Gateway 경유 외부 모델 추론(Google Gemini, Anthropic, OpenAI), 외부 학습 없음이라는 설명이다. 계정·Circle·MCP OAuth·암호 키 삭제 및 내보내기 기능, 개별 로그 기간과 실제 보존·공유 미확인.",
+          "aliases": "점성술 출생 차트 성찰 연간 프로펙션 트랜짓 해석 비공개 주제 제외"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理混合候補2805行 Ace Flashcard Maker、3109行 QuizOffice。"
+}
