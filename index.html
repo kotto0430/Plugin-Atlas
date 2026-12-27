@@ -131,7 +131,8 @@ function matches(p,q){
   for(const feature of item.features)texts.push(feature.name,feature.example);
  }
  const researched=researchRecord(p);
- if(researched)for(const item of Object.values(researched.locales))texts.push(item.description,item.aliases);
+ // Index only affirmative, evidence-reviewed research aliases; descriptions retain unverified/provider-wide caveats for detail display.
+ if(researched)for(const item of Object.values(researched.locales))texts.push(item.aliases);
  if(texts.join(' ').toLocaleLowerCase().includes(q))return true;
  for(const [term,names] of Object.entries(goalIndex)){
   if((term.includes(q)&&q.length>=2||q.includes(term))&&names.includes(p.name))return true;

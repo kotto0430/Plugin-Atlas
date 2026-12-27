@@ -19,6 +19,9 @@ const lang=Array.from(a.run('Object.keys(locale)'));assert.equal(lang.length,9);
 const oldSearch={};for(const q of ['Ahrefs','漫画','メール','中古品を探したい']){const old=search(b,q),current=search(a,q);assert.deepEqual(current.filter(x=>old.includes(x)),old,q+' lost/changed prior results');oldSearch[q]={unchanged:JSON.stringify(old)===JSON.stringify(current),added:current.filter(x=>!old.includes(x))};}
 for(const k of ['comic','mail','used'])assert.deepEqual(starterSearch(a,k),starterSearch(b,k));
 const qs=[['営業地域戦略','Actively'],['リンク獲得','Ahrefs'],['ロードマップ進捗','Airtable']];for(const [q,n] of qs)assert(search(a,q).includes(n),q);
+// Negative capability searches: compare the legacy candidate list, not an assumed empty list.
+const negative={};for(const q of ['新規録画','コホート','個別メール送信','individual email sending']){const old=search(b,q),current=search(a,q);assert.deepEqual(current,old,'Unverified or broader-provider capability leaked into search: '+q);negative[q]={count:old.length,unchanged:true};}
+const positive=search(a,'営業先調査');assert(positive.includes('Actively'));assert(!search(b,'営業先調査').includes('Actively'));
 const integrated=Array.from(a.run('Object.keys(researchData.records)'));let renders=0;
 for(const id of integrated){for(const l of lang){
  a.get('lang').onchange({target:{value:l}});a.run('openDetail('+JSON.stringify(id)+')');
@@ -30,4 +33,4 @@ for(const id of integrated){for(const l of lang){
  }}
 for(const id of integrated){b.run('openDetail('+JSON.stringify(id)+')');assert(b.get('researchPanel').classList.contains('hide'));b.run('closeDetail()')}
 const unintegrated=ids.find(id=>!integrated.includes(id));if(unintegrated){a.run('openDetail('+JSON.stringify(unintegrated)+')');assert(a.get('researchPanel').classList.contains('hide'))}
-console.log(JSON.stringify({type:'mock_DOM_not_real_browser',catalog:ids.length,integrated:integrated.length,locale_detail_renders:renders,oldSearch,starter:'pass',fallback_without_data:'pass',new_search:'pass',favorite:'pass'}));
+console.log(JSON.stringify({type:'mock_DOM_not_real_browser',catalog:ids.length,integrated:integrated.length,locale_detail_renders:renders,oldSearch,starter:'pass',fallback_without_data:'pass',new_search:'pass',favorite:'pass',negative_capability_search:negative,affirmative_search:'Actively added'}));
