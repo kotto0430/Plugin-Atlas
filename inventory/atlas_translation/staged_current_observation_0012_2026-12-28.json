@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "batch": 12,
+  "created_at_jst": "2026-12-28T02:10:00+09:00",
+  "research_parent": "98b9177713d7b7d485d6f52fd42172da04d205bc",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Source staging for current official fixed-ID observations associated with local/name-based historical roster candidates, without automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "Publora・Postizの媒体別権限・公開と予約、AT&Tカートと購入、Spekoの模擬通話と実通話・録音、NoPressureの概要と別接続データ・専用規約未取得を区別。",
+    "現行ID・提供元・版は確認記録を採用、旧名簿ID未確定。辞書・画面未統合。本文再読・実動作・ネイティブ校正なし。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a7074e91c008191942479b885fb0d9b": {
+      "observed_official_id": "plugin_asdk_app_6a7074e91c008191942479b885fb0d9b",
+      "name": "Publora",
+      "provider": "CCCrafts",
+      "version": "1.1.3",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7074e91c008191942479b885fb0d9b",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2210_2026-12-25.json",
+          "index": 4,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/publora_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.1.3"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://publora.com/terms",
+        "https://publora.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-publora",
+        "name": "Publora",
+        "position": 153,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "LinkedIn、X、Instagram、Threads、TikTok、YouTube、Facebook、Bluesky、Mastodon、Telegramの投稿下書き・予約・公開、素材添付とURL素材保存、キュー管理。LinkedIn反応・コメント等、個人Bluesky/Mastodon統計、代理店向け顧客・チーム・承認・Webhook管理も掲載。",
+          "conditions": "Publoraアカウント・SNS接続必須。下書き承認後に日時とタイムゾーンを指定、即時公開は明示依頼。代理店別権限、統計は媒体次第。料金・地域・枠・実動作未確認。",
+          "data": "一般方針は認可AI・委託先提供、LinkedIn外部出力制限、個人プロフィール24時間/活動48時間等保持差、Google APIデータ売却広告利用なしと説明。投稿履歴は削除まで、接続解除と公開投稿削除は別。実際保持・共有未確認。",
+          "aliases": "SNS複数媒体投稿下書き 予約投稿キュー管理 LinkedIn反応確認 代理店SNS承認"
+        },
+        "en": {
+          "description": "Drafts, schedules and publishes posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram; attaches media, saves URL assets and manages queues. Lists LinkedIn reactions/comments, personal Bluesky/Mastodon stats and agency client/team/approval/webhook management.",
+          "conditions": "Publora account and connected channels required. Draft approval before date/time zone scheduling; immediate publication requires explicit request. Separate agency permissions and platform-dependent metrics. Fees, regions, limits and operation unverified.",
+          "data": "General policy describes access by authorized AI/vendors, LinkedIn export restrictions and retention differences such as personal profile 24h/activity 48h, and no Google API data sale/advertising use. Post history retained until deletion; disconnecting differs from deleting published posts. Actual retention/sharing unverified.",
+          "aliases": "multi platform social post drafts scheduled post queue LinkedIn reaction review agency social approvals"
+        },
+        "eo": {
+          "description": "Malnetas, planas kaj publikigas afiŝojn al LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon kaj Telegram; aldonas materialojn, konservas URL-materialojn kaj administras atendovicojn. Listigas LinkedIn-reagojn/komentojn, personajn Bluesky/Mastodon-statistikojn kaj agentejajn klientajn/teamajn/aprobajn/webhook-administradon.",
+          "conditions": "Publora-konto kaj konektitaj kanaloj bezonataj. Aprobo de malneto antaŭ dato/horzono; tuja publikigo postulas eksplicitan peton. Apartaj agentejaj permesoj kaj laŭplatformaj statistikoj. Kotizoj, regionoj, limoj kaj funkciado nekontrolitaj.",
+          "data": "Ĝenerala politiko priskribas rajtigitan AI/eksterajn prilaborantojn, LinkedIn-eksportlimojn, konservajn diferencojn kiel persona profilo 24h/agado 48h, neniun vendon aŭ reklaman uzon de Google API-datumoj. Afiŝhistorio ĝis forigo; malkonekto ne estas forigo de publikaj afiŝoj. Reala konservado/kundivido nekontrolitaj.",
+          "aliases": "multplatformaj sociretaj malnetoj atendovico de planitaj afiŝoj kontroli LinkedIn-reagojn agenteja aprobo"
+        },
+        "fr": {
+          "description": "Prépare, programme et publie vers LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon et Telegram; joint médias, sauvegarde ressources URL, gère files. Réactions/commentaires LinkedIn, statistiques personnelles Bluesky/Mastodon et gestion agence clients/équipes/approbation/webhooks.",
+          "conditions": "Compte Publora et canaux connectés requis. Approbation brouillon avant date/fuseau; publication immédiate sur demande explicite. Droits agences distincts, mesures selon plateforme. Frais, régions, limites et fonctionnement non vérifiés.",
+          "data": "Politique générale: IA/sous-traitants autorisés, restrictions export LinkedIn, conservation différenciée profil personnel 24h/activité 48h, pas de vente/publicité Google API. Historique jusqu'à suppression; déconnexion distincte de suppression des publications. Conservation/partage réels non vérifiés.",
+          "aliases": "brouillons réseaux sociaux multiplateforme file publications programmées réactions LinkedIn approbations agence"
+        },
+        "es": {
+          "description": "Prepara, programa y publica en LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon y Telegram; adjunta medios, guarda recursos URL y gestiona colas. Reacciones/comentarios LinkedIn, estadísticas personales Bluesky/Mastodon y gestión de agencias clientes/equipos/aprobaciones/webhooks.",
+          "conditions": "Cuenta Publora y canales conectados requeridos. Aprobar borrador antes de fecha/zona horaria; publicación inmediata por petición explícita. Permisos agencia distintos, métricas por plataforma. Tarifas, regiones, límites y funcionamiento sin verificar.",
+          "data": "Política general: IA/proveedores autorizados, límites exportación LinkedIn, retención diferenciada perfil personal 24h/actividad 48h, no venta/publicidad datos API Google. Historial hasta eliminar; desconectar no elimina publicación. Retención/intercambio reales sin verificar.",
+          "aliases": "borradores redes sociales multicanal cola publicaciones programadas revisar reacciones LinkedIn aprobaciones agencia"
+        },
+        "de": {
+          "description": "Entwirft, plant und veröffentlicht Beiträge für LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon und Telegram; hängt Medien an, speichert URL-Assets und verwaltet Warteschlangen. Nennt LinkedIn-Reaktionen/Kommentare, persönliche Bluesky/Mastodon-Statistiken und Agenturverwaltung für Kunden/Teams/Freigaben/Webhooks.",
+          "conditions": "Publora-Konto und verbundene Kanäle nötig. Entwurfsfreigabe vor Datum/Zeitzone; sofortige Veröffentlichung auf ausdrücklichen Wunsch. Separate Agenturrechte, Plattformstatistiken abhängig. Gebühren, Regionen, Limits und Funktion ungeprüft.",
+          "data": "Allgemeine Richtlinie: autorisierte KI/Dienstleister, LinkedIn-Exportgrenzen, unterschiedliche Speicherung z.B. persönliches Profil 24h/Aktivität 48h, kein Verkauf/Werbenutzung von Google-API-Daten. Beitragshistorie bis Löschung; Trennen ist keine Beitragslöschung. Tatsächliche Speicherung/Weitergabe ungeprüft.",
+          "aliases": "Social Media Mehrkanalentwürfe geplante Beiträge Warteschlange LinkedIn Reaktionen prüfen Agenturfreigaben"
+        },
+        "pt": {
+          "description": "Prepara, agenda e publica em LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon e Telegram; anexa multimédia, guarda recursos URL e gere filas. Reações/comentários LinkedIn, estatísticas pessoais Bluesky/Mastodon, gestão agência clientes/equipas/aprovações/webhooks.",
+          "conditions": "Conta Publora e canais ligados necessários. Aprovar rascunho antes de data/fuso horário; publicar imediatamente a pedido explícito. Permissões agência distintas, métricas por plataforma. Taxas, regiões, limites e funcionamento não verificados.",
+          "data": "Política geral: IA/prestadores autorizados, restrições exportação LinkedIn, retenção diferenciada perfil pessoal 24h/atividade 48h, sem venda/publicidade Google API. Histórico até eliminação; desligar não elimina publicação. Retenção/partilha efetivas não verificadas.",
+          "aliases": "rascunhos redes sociais multiplataforma fila publicações agendadas reações LinkedIn aprovações agência"
+        },
+        "zh": {
+          "description": "列出 LinkedIn、X、Instagram、Threads、TikTok、YouTube、Facebook、Bluesky、Mastodon、Telegram 十平台草稿定时发布，媒资附件、URL素材保存、队列管理。LinkedIn回应评论、个人 Bluesky/Mastodon 统计、代理客户团队审批 Webhook 管理。",
+          "conditions": "需 Publora 账户及连接平台。草稿审批后设日期时区，即时发布需明确请求。代理权限独立，统计取决平台。费用、地区、配额、实际行为未核实。",
+          "data": "一般政策称获授权 AI 及委托方处理、LinkedIn 外部导出限制、个人资料24小时活动48小时等差异保留、Google API 数据不出售或用于广告。发布历史保留至删除；断开与删除公开帖子不同。实际保留共享未核实。",
+          "aliases": "多平台社媒草稿 定时发布队列 LinkedIn回应查询 代理社媒审批"
+        },
+        "ko": {
+          "description": "LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon, Telegram 게시물 초안·예약·공개, 소재 첨부, URL 소재 저장, 큐 관리를 명시한다. LinkedIn 반응·댓글, 개인 Bluesky/Mastodon 통계, 대행사용 고객·팀·승인·Webhook 관리도 안내한다.",
+          "conditions": "Publora 계정·SNS 연결 필요. 초안 승인 후 날짜·시간대를 설정, 즉시 게시는 명시적 요청 필요. 대행사 권한 별도, 통계는 플랫폼 따라 다르다. 비용, 지역, 한도, 실제 동작 미확인.",
+          "data": "일반 정책은 승인 AI·위탁사 제공, LinkedIn 외부 출력 제한, 개인 프로필 24시간·활동 48시간 등 보존 차이, Google API 데이터 판매·광고 사용 없음이라고 설명한다. 게시 이력은 삭제까지 보존, 연결 해제와 공개 게시물 삭제는 다르다. 실제 보존·공유 미확인.",
+          "aliases": "다중 SNS 게시 초안 예약 게시 큐 관리 LinkedIn 반응 확인 대행사 SNS 승인"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69cd81e0f90c8191812ac45be244d9ab": {
+      "observed_official_id": "plugin_asdk_app_69cd81e0f90c8191812ac45be244d9ab",
+      "name": "AT&T",
+      "provider": "AT&T",
+      "version": "4.0.3",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69cd81e0f90c8191812ac45be244d9ab",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2210_2026-12-25.json",
+          "index": 5,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/at-t-2026-12-07.json",
+          "scope": "earlier_version_existing_detail_not_current_claims",
+          "checked_on": "2026-12-07",
+          "version": "4.0.2"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2490_2026-12-26.json",
+          "index": 13,
+          "scope": "existing_evidence_only_no_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.att.com/legal/terms.attWebsiteTermsOfUse.html",
+        "https://about.att.com/privacy/privacy-notice.html"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-at-t",
+        "name": "AT&T",
+        "position": 154,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "家庭用インターネット提供可否、回線・携帯契約案と端末比較、店舗検索、カート管理、AT&T外部決済画面への移行を案内。",
+          "conditions": "決済画面への移行は購入・契約成立と別。国・住所別提供、契約条件、価格・在庫未確認。",
+          "data": "一般方針は連絡先・請求、契約、機器・概略位置、サイト利用・カートを処理。広告共有・停止は一般サービス条件。掲載固有の住所・支払・アカウント入力と保持未確認。",
+          "aliases": "家庭回線提供エリア確認 携帯プラン端末比較 AT&T店舗検索 カート管理"
+        },
+        "en": {
+          "description": "Lists home internet availability, internet/mobile plan and device comparison, store search, cart management and transition to external AT&T checkout.",
+          "conditions": "Checkout transition is not purchase or subscription completion. Countries/address availability, contract conditions, prices and inventory unverified.",
+          "data": "General policy describes contact/billing, contracts, devices/approximate location, site usage and cart data. Advertising sharing/opt-out are general service terms. Listing-specific address/payment/account input and retention unverified.",
+          "aliases": "home internet coverage check mobile plan device comparison AT&T store search cart management"
+        },
+        "eo": {
+          "description": "Listigas haveblecon de hejma interreto, komparon de interretaj/telefonaj planoj kaj aparatoj, butikserĉon, ĉaradministradon kaj transiron al ekstera AT&T-pagpaĝo.",
+          "conditions": "Transiro al pagpaĝo ne estas plenumita aĉeto aŭ kontrakto. Lando/adresa havebleco, kontraktkondiĉoj, prezoj kaj stokoj nekontrolitaj.",
+          "data": "Ĝenerala politiko priskribas kontaktajn/fakturajn, kontraktajn, aparatajn/proksimumajn lokajn datumojn, retejuzon kaj ĉarojn. Reklama kundivido/rifuzo estas ĝeneralaj servokondiĉoj. Listigospecifa adreso/pago/konta enigo kaj konservado nekontrolitaj.",
+          "aliases": "kontroli hejman interretan kovron kompari telefonplanojn aparatojn serĉi AT&T-butikon ĉaradministrado"
+        },
+        "fr": {
+          "description": "Présente disponibilité internet résidentiel, comparaison offres internet/mobile et appareils, recherche magasins, panier et passage au paiement AT&T externe.",
+          "conditions": "Passage au paiement n'est pas achat/contrat conclu. Pays/adresses, conditions, prix et stocks non vérifiés.",
+          "data": "Politique générale: coordonnées/facturation, contrats, appareils/localisation approximative, usage du site et panier. Partage publicitaire/désactivation relèvent des conditions générales. Saisie adresse/paiement/compte et conservation propres à la fiche non vérifiées.",
+          "aliases": "vérifier couverture internet domicile comparer forfait mobile appareil chercher magasin AT&T panier"
+        },
+        "es": {
+          "description": "Incluye disponibilidad internet residencial, comparación de planes internet/móvil y dispositivos, búsqueda tiendas, carrito y paso al pago externo AT&T.",
+          "conditions": "Pasar a pagar no equivale a compra o contrato completado. Países/direcciones, condiciones, precios y existencias sin verificar.",
+          "data": "Política general: contacto/facturación, contrato, dispositivos/ubicación aproximada, uso web y carrito. Intercambio publicitario/exclusión son condiciones generales. Entrada de dirección/pago/cuenta y retención propias sin verificar.",
+          "aliases": "consultar cobertura internet hogar comparar plan móvil dispositivo buscar tienda AT&T gestionar carrito"
+        },
+        "de": {
+          "description": "Nennt Verfügbarkeit von Heim-Internet, Internet-/Mobilfunktarife und Gerätevergleich, Filialsuche, Warenkorb und Übergang zum externen AT&T-Checkout.",
+          "conditions": "Übergang zum Checkout ist kein abgeschlossener Kauf oder Vertrag. Länder-/Adressverfügbarkeit, Vertragsbedingungen, Preise und Lagerbestand ungeprüft.",
+          "data": "Allgemeine Richtlinie: Kontakt-/Abrechnungsdaten, Vertrag, Geräte/ungefähre Position, Webnutzung und Warenkorb. Werbe-Weitergabe/Widerspruch sind allgemeine Bedingungen. Eintragsspezifische Adress-/Zahlungs-/Kontoeingabe und Speicherung ungeprüft.",
+          "aliases": "Heim Internet Verfügbarkeit prüfen Mobilfunktarif Geräte vergleichen AT&T Filialsuche Warenkorb"
+        },
+        "pt": {
+          "description": "Inclui disponibilidade internet residencial, comparação de planos internet/móvel e dispositivos, pesquisa lojas, carrinho e transição pagamento externo AT&T.",
+          "conditions": "Transição para checkout não equivale a compra/contrato concluído. Países/moradas, condições, preços e stock não verificados.",
+          "data": "Política geral: contacto/faturação, contrato, dispositivos/localização aproximada, uso web e carrinho. Partilha publicitária/recusa são condições gerais. Entrada de morada/pagamento/conta e retenção próprias não verificadas.",
+          "aliases": "verificar cobertura internet casa comparar plano móvel dispositivo pesquisar loja AT&T carrinho"
+        },
+        "zh": {
+          "description": "列出家庭宽带可用性、宽带手机套餐及设备比较、门店搜索、购物车管理及转到外部 AT&T 结账。",
+          "conditions": "跳转结账不等于购买或合约成立。国家、地址可用性、合同、价格库存未核实。",
+          "data": "一般政策处理联系账单、合同、设备大致位置、网站使用购物车。广告共享和退出是一般服务条件。页面专属地址支付账户输入及保留未核实。",
+          "aliases": "查询家庭宽带覆盖 比较手机套餐设备 AT&T门店搜索 购物车管理"
+        },
+        "ko": {
+          "description": "가정 인터넷 제공 여부, 인터넷·휴대폰 계약안 및 단말 비교, 매장 검색, 장바구니 관리와 외부 AT&T 결제 페이지 이동을 명시한다.",
+          "conditions": "결제 화면 이동은 구매·계약 성립과 다르다. 국가·주소별 제공, 계약 조건, 가격·재고 미확인.",
+          "data": "일반 정책은 연락처·청구, 계약, 기기·대략적 위치, 사이트 이용·장바구니를 처리한다. 광고 공유·거부는 일반 서비스 조건. 목록 고유 주소·지불·계정 입력 범위 및 보존 미확인.",
+          "aliases": "가정 인터넷 제공 지역 확인 휴대폰 플랜 기기 비교 AT&T 매장 검색 장바구니 관리"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6aaaf1a529808191a2a15fde824bb013": {
+      "observed_official_id": "plugin_asdk_app_6aaaf1a529808191a2a15fde824bb013",
+      "name": "Postiz",
+      "provider": "Postiz",
+      "version": "2.0.19",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aaaf1a529808191a2a15fde824bb013",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2211_2026-12-25.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/postiz-2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.0.19"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://postiz.com/terms-of-service",
+        "https://postiz.com/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-postiz",
+        "name": "Postiz",
+        "position": 155,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "SNS投稿下書き・予約・即時投稿、スレッド/最初のコメント、チャンネル・顧客グループ、文字数・規則確認、素材アップロード/生成、長尺YouTubeから短尺、投稿履歴予定・未公開設定編集を掲載。対応例X、LinkedIn、Instagram、Facebook、Threads、YouTube、TikTok、Reddit、Pinterest、Bluesky、Slack、Discord等。",
+          "conditions": "Postizアカウントと1つ以上連携チャンネルが必要、サインインしたワークスペース内。各媒体機能は同一ではない。投稿・コメント・公開は別の操作。料金、具体枠、地域未確認。",
+          "data": "一般方針で香港Gitroom Limitedが管理者、米Gitroom LLCがSNSトークン・メタデータ処理。コンテンツ/OAuthは利用中保持、解除後トークン不使用。広告管理・自動化別条件、国外移転・バックアップローテーションあり。実際保持・共有未確認。",
+          "aliases": "SNS投稿案予約 スレッド最初のコメント設定 YouTube短尺編集 未公開投稿編集"
+        },
+        "en": {
+          "description": "Lists social post drafting, scheduling and immediate posting, threads/first comments, channel/client groups, length/rule checks, media upload/generation, short clips from long YouTube videos, posting history/schedule and unpublished-post settings. Examples X, LinkedIn, Instagram, Facebook, Threads, YouTube, TikTok, Reddit, Pinterest, Bluesky, Slack, Discord and others.",
+          "conditions": "Postiz account and at least one connected channel required; signed-in workspace only. Functions vary by platform. Posting, commenting and publishing distinct operations. Fees, specific quotas and regions unverified.",
+          "data": "General policy names Hong Kong Gitroom Limited as controller and US Gitroom LLC for social token/metadata processing. Content/OAuth retained during use, token not used after disconnect. Ads/automation have separate terms, overseas transfer and backup rotation. Actual retention/sharing unverified.",
+          "aliases": "social post drafts scheduling thread first comment YouTube short clips edit unpublished posts"
+        },
+        "eo": {
+          "description": "Listigas sociajn afiŝmalnetojn, planadon kaj tujan afiŝadon, fadenojn/unuan komenton, kanalojn/klientgrupojn, longecajn/regulajn kontrolojn, materialalŝuton/generadon, mallongajn eltranĉaĵojn el longaj YouTube-videoj, historion/horaron kaj malpublikajn agordojn. Ekzemploj X, LinkedIn, Instagram, Facebook, Threads, YouTube, TikTok, Reddit, Pinterest, Bluesky, Slack, Discord ktp.",
+          "conditions": "Postiz-konto kaj almenaŭ unu konektita kanalo necesaj; nur ensalutita laborspaco. Funkcioj varias laŭ platformo. Afiŝado, komentado kaj publikigo distingaj. Kotizoj, specifaj kvotoj kaj regionoj nekontrolitaj.",
+          "data": "Ĝenerala politiko nomas hongkongan Gitroom Limited administranto kaj usonan Gitroom LLC por sociaj ĵetonoj/metadatumoj. Enhavo/OAuth dum uzado konservataj, ĵetono ne uzata post malkonekto. Reklamo/aŭtomatigo havas apartajn kondiĉojn, eksterlanda transdono kaj sekurkopiaj rotacioj. Reala konservado/kundivido nekontrolitaj.",
+          "aliases": "sociaj afiŝmalnetoj planado fadena unua komento YouTube mallongaj tranĉoj redakti malpublikajn afiŝojn"
+        },
+        "fr": {
+          "description": "Inclut brouillons/programmes/publication immédiate, fils/premier commentaire, groupes de canaux/clients, règles/longueur, médias, clips courts depuis vidéos longues YouTube, historique/calendrier et modification non publiée. Exemples X, LinkedIn, Instagram, Facebook, Threads, YouTube, TikTok, Reddit, Pinterest, Bluesky, Slack, Discord.",
+          "conditions": "Compte Postiz et au moins un canal connecté requis; espace connecté uniquement. Fonctions selon plateforme. Poster, commenter, publier distincts. Tarifs, quotas précis et régions non vérifiés.",
+          "data": "Politique générale: Gitroom Limited Hong Kong responsable, Gitroom LLC USA traite jetons/métadonnées. Contenu/OAuth conservés pendant usage, jeton inutilisé après déconnexion. Publicité/automatisation conditions distinctes, transfert international et rotation sauvegardes. Conservation/partage réels non vérifiés.",
+          "aliases": "brouillons réseaux sociaux programmer fil premier commentaire clips courts YouTube modifier brouillons"
+        },
+        "es": {
+          "description": "Incluye borradores/programación/publicación inmediata, hilos/primer comentario, grupos de canales/clientes, longitud/reglas, medios, clips cortos desde YouTube largo, historial/calendario y editar no publicados. Ejemplos X, LinkedIn, Instagram, Facebook, Threads, YouTube, TikTok, Reddit, Pinterest, Bluesky, Slack, Discord.",
+          "conditions": "Cuenta Postiz y al menos un canal conectado, solo espacio autenticado. Funciones varían por plataforma. Publicar, comentar y hacer público son distintos. Tarifas, cuotas y regiones sin verificar.",
+          "data": "Política general: Gitroom Limited Hong Kong responsable, Gitroom LLC EE. UU. procesa tokens/metadatos. Contenido/OAuth durante uso, token no usado tras desvincular. Publicidad/automatización condiciones separadas, transferencia internacional y rotación de copias. Retención/intercambio reales sin verificar.",
+          "aliases": "borradores redes sociales programar hilos primer comentario clips cortos YouTube editar no publicados"
+        },
+        "de": {
+          "description": "Nennt Social-Media-Entwürfe, Planung/Sofortposting, Threads/erste Kommentare, Kanal-/Kundengruppen, Zeichen-/Regelprüfung, Medienupload/-generierung, Clips aus langen YouTube-Videos, Verlauf/Zeitplan und Änderung unveröffentlichter Beiträge. Beispiele X, LinkedIn, Instagram, Facebook, Threads, YouTube, TikTok, Reddit, Pinterest, Bluesky, Slack, Discord.",
+          "conditions": "Postiz-Konto und mindestens ein verbundener Kanal nötig; angemeldeter Arbeitsbereich. Funktionen je Plattform verschieden. Posten, Kommentieren, Veröffentlichen getrennt. Gebühren, konkrete Limits, Regionen ungeprüft.",
+          "data": "Allgemeine Richtlinie: Gitroom Limited Hongkong Verantwortlicher, Gitroom LLC USA für Social-Tokens/Metadaten. Inhalt/OAuth bei Nutzung gespeichert, Token nach Trennung nicht genutzt. Werbung/Automatisierung separat, Auslandstransfer und Backup-Rotation. Tatsächliche Speicherung/Weitergabe ungeprüft.",
+          "aliases": "Social Media Entwürfe planen Thread erster Kommentar YouTube Kurzclips unveröffentlichte Beiträge bearbeiten"
+        },
+        "pt": {
+          "description": "Inclui rascunhos/agendamento/publicação imediata, threads/primeiro comentário, grupos canais/clientes, regras/comprimento, multimédia, clips curtos a partir de YouTube longo, histórico/calendário e edição não publicada. Exemplos X, LinkedIn, Instagram, Facebook, Threads, YouTube, TikTok, Reddit, Pinterest, Bluesky, Slack, Discord.",
+          "conditions": "Conta Postiz e pelo menos um canal ligado necessários, espaço autenticado. Funções variam por plataforma. Publicar, comentar e tornar público distintos. Taxas, quotas e regiões não verificados.",
+          "data": "Política geral: Gitroom Limited Hong Kong responsável, Gitroom LLC EUA processa tokens/metadados. Conteúdo/OAuth durante uso, token não utilizado após desligar. Publicidade/automação termos separados, transferência internacional e rotação cópias. Retenção/partilha efetivas não verificadas.",
+          "aliases": "rascunhos redes sociais agendar thread primeiro comentário clips curtos YouTube editar não publicados"
+        },
+        "zh": {
+          "description": "列出社媒草稿定时即时发布、线程首条评论、频道客户分组、字数平台规则检查、媒体上传生成、长 YouTube 视频剪短、发布历史日程及未发布设置编辑。示例 X、LinkedIn、Instagram、Facebook、Threads、YouTube、TikTok、Reddit、Pinterest、Bluesky、Slack、Discord 等。",
+          "conditions": "需 Postiz 账户和至少1个连接频道，仅登录工作区。不同平台功能不同。发帖、评论、公开为不同操作。费用、具体配额、地区未核实。",
+          "data": "一般政策称香港 Gitroom Limited 为控制者，美国 Gitroom LLC 处理社媒令牌元数据，内容和 OAuth 使用期间保存，断开后不使用令牌。广告自动化另有条件，可能跨境及备份轮换。实际保留共享未核实。",
+          "aliases": "社媒草稿定时 线程首评设置 YouTube短视频编辑 未发布帖子编辑"
+        },
+        "ko": {
+          "description": "SNS 게시 초안·예약·즉시 게시, 스레드·첫 댓글, 채널·고객 그룹, 글자 수·규칙 확인, 미디어 업로드·생성, 긴 YouTube 영상에서 짧은 클립, 게시 이력·일정 및 미공개 설정 편집을 명시한다. 예시 X, LinkedIn, Instagram, Facebook, Threads, YouTube, TikTok, Reddit, Pinterest, Bluesky, Slack, Discord 등.",
+          "conditions": "Postiz 계정 및 연결 채널 1개 이상 필요, 로그인한 작업 공간 범위. 플랫폼별 기능은 다르다. 게시·댓글·공개는 별도 작업. 비용, 구체 한도, 지역 미확인.",
+          "data": "일반 정책은 홍콩 Gitroom Limited가 관리자, 미국 Gitroom LLC가 SNS 토큰·메타데이터를 처리한다고 설명한다. 콘텐츠·OAuth는 이용 중 보존, 연결 해제 후 토큰 미사용. 광고·자동화 별도 조건, 국외 전송 및 백업 로테이션. 실제 보존·공유 미확인.",
+          "aliases": "SNS 게시 초안 예약 스레드 첫 댓글 설정 YouTube 짧은 클립 미공개 게시 편집"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a88aa7070e88191b5825453492c5cf5": {
+      "observed_official_id": "plugin_asdk_app_6a88aa7070e88191b5825453492c5cf5",
+      "name": "Speko",
+      "provider": "Speko",
+      "version": "2.3.1",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a88aa7070e88191b5825453492c5cf5",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2211_2026-12-25.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/speko_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.3.1"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://speko.com/terms-of-service",
+        "https://speko.com/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-speko",
+        "name": "Speko",
+        "position": 156,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "文章からナレーション・番組イントロ・留守電等を読み上げ、100超言語・数百の声、試聴・音声ファイル保存を案内。番号を指定して電話依頼を話し録音・全文文字起こしを返す。合成人物との練習、音声URL文字起こしも掲載。",
+          "conditions": "通話冒頭でAIを告知と説明。練習と実発信は別。料金、国番号、毎回確認方式、録音法的条件は未記載。一般サービス契約と区別、声の権利・同意・発信許可を確認。",
+          "data": "一般方針は音声、指示、記録、番号、連携情報と技術ログ、委託先処理を説明。録音は通常終了後30日で削除、設定/法令例外あり。文字起こし別期間・実際送信保持未確認。",
+          "aliases": "多言語ナレーション読み上げ 音声ファイル作成 電話模擬練習 音声URL文字起こし"
+        },
+        "en": {
+          "description": "Reads text for narration, intros or voicemail, lists 100+ languages and hundreds of voices, preview and audio-file saving. Offers calls to specified numbers with instructions, recordings and full transcripts; synthetic-person rehearsal and audio URL transcription.",
+          "conditions": "Listing says calls disclose AI at start. Rehearsal and actual calls differ. Pricing, country numbers, per-call confirmation and legal recording conditions not stated. General service contract separate; ensure voice rights, consent and call permission.",
+          "data": "General policy describes audio, instructions, records, numbers, integration data, technical logs and processor routing. Recordings usually deleted 30 days after call, with settings/legal exceptions. Transcript retention and actual transfer/storage unverified.",
+          "aliases": "multilingual text narration create audio file phone rehearsal audio URL transcription"
+        },
+        "eo": {
+          "description": "Voĉlegas tekston por rakontado, enkondukoj aŭ voĉmesaĝoj; listigas pli ol 100 lingvojn kaj centojn da voĉoj, antaŭaŭskulton kaj sondosieron. Vokas specifitan numeron laŭ instrukcio, liveras registraĵojn/plenajn transskribojn; ekzercado kun sinteza persono kaj transskribo de sondosiera URL.",
+          "conditions": "Listigo diras ke voko anoncas AI ĉe komenco. Ekzerco kaj reala voko apartas. Prezo, landnumeroj, ĉiufoja konfirmo kaj leĝaj registrkondiĉoj ne priskribitaj. Ĝenerala kontrakto apartas; kontrolu voĉrajtojn, konsenton kaj vokpermeson.",
+          "data": "Ĝenerala politiko priskribas sonojn, instrukciojn, registrojn, numerojn, integriĝdatumojn, teknikajn protokolojn kaj prilaborantojn. Registraĵoj kutime forigitaj 30 tagojn post voko, agordaj/leĝaj esceptoj. Transskribkonservado kaj reala transdono/stokado nekontrolitaj.",
+          "aliases": "multlingva teksta rakontado krei sondosieron telefona ekzerco transskribi sonan URL"
+        },
+        "fr": {
+          "description": "Lit du texte pour narration, intro ou messagerie vocale; 100+ langues, centaines de voix, écoute et sauvegarde audio. Appelle un numéro selon consignes, retourne enregistrement et transcription complète; répétition avec interlocuteur synthétique et transcription d'URL audio.",
+          "conditions": "La fiche dit que l'IA s'identifie au début. Répétition distincte d'appel réel. Prix, numéros nationaux, confirmation par appel et conditions légales non précisés. Contrat général distinct; vérifier droits vocaux, consentement et autorisation de l'appel.",
+          "data": "Politique générale: audio, consignes, dossiers, numéros, intégrations, journaux et sous-traitants. Enregistrements généralement supprimés 30 jours après appel, exceptions réglages/légales. Conservation des transcriptions et transfert/stockage réels non vérifiés.",
+          "aliases": "narration texte multilingue créer fichier audio répétition téléphone transcrire URL audio"
+        },
+        "es": {
+          "description": "Lee texto para narración, introducción o buzón; más de 100 idiomas y cientos de voces, escucha y guardado de audio. Llama a número especificado según instrucciones, devuelve grabación y transcripción; ensayo con persona sintética y transcripción URL audio.",
+          "conditions": "Ficha dice que identifica IA al inicio. Ensayo distinto de llamada real. Precios, números por país, confirmación por llamada y condiciones legales no indicados. Contrato general separado; verificar derechos de voz, consentimiento y permiso de llamada.",
+          "data": "Política general: audio, instrucciones, registros, números, integración, logs y subcontratistas. Grabaciones normalmente eliminadas 30 días después, excepciones legales/configuración. Retención de transcripciones y transferencia/almacenamiento reales sin verificar.",
+          "aliases": "narración texto multilingüe crear archivo audio ensayo telefónico transcribir URL audio"
+        },
+        "de": {
+          "description": "Liest Text für Erzählung, Intro oder Mailboxansage; nennt 100+ Sprachen, hunderte Stimmen, Hörprobe und Audiodatei. Ruft angegebene Nummer nach Anweisung an, liefert Aufnahme und Volltranskript; Übung mit synthetischer Person und Audio-URL-Transkription.",
+          "conditions": "Laut Eintrag KI-Hinweis zu Anrufbeginn. Übung und echter Anruf getrennt. Preis, Ländernummern, Bestätigung je Anruf und rechtliche Aufnahmebedingungen nicht angegeben. Allgemeiner Vertrag separat; Stimmrechte, Einwilligung und Anruferlaubnis prüfen.",
+          "data": "Allgemeine Richtlinie: Audio, Anweisungen, Aufzeichnungen, Nummern, Integrationsdaten, Techniklogs und Dienstleister. Aufnahmen gewöhnlich 30 Tage nach Anruf gelöscht, Einstellungen/Rechtsausnahmen. Transkriptspeicherung und tatsächliche Übertragung ungeprüft.",
+          "aliases": "mehrsprachige Textvertonung Audiodatei erstellen Telefonübung Audio URL transkribieren"
+        },
+        "pt": {
+          "description": "Lê texto para narração, introdução ou correio de voz; mais de 100 idiomas, centenas de vozes, ouvir e guardar áudio. Liga a número indicado conforme instruções, devolve gravação/transcrição; ensaio com pessoa sintética e transcrição URL áudio.",
+          "conditions": "Ficha indica identificação da IA no início. Ensaio distinto de chamada real. Preços, números, confirmação por chamada e condições legais não indicados. Contrato geral separado; verificar direitos de voz, consentimento e permissão de chamada.",
+          "data": "Política geral: áudio, instruções, registos, números, integração, logs e prestadores. Gravações normalmente eliminadas 30 dias após chamada, exceções legais/configuração. Retenção transcrição e transferência/armazenamento efetivos não verificados.",
+          "aliases": "narração texto multilingue criar ficheiro áudio ensaio telefónico transcrever URL áudio"
+        },
+        "zh": {
+          "description": "将文本朗读为旁白、开场、留言等，列出100多种语言、数百声音、试听及音频文件保存。按指令拨打指定号码并返回录音全文转录；还列出模拟人物演练及音频 URL 转录。",
+          "conditions": "页面称通话开始告知 AI 身份。练习不同于实际拨号。价格、国家号码、每次确认方式、录音法律条件未载明。一般服务合同不同；检查声音权利同意及拨号许可。",
+          "data": "一般政策说明音频、指令、记录、号码、连接数据技术日志及委托处理。录音通常通话结束后30天删除，有设置和法律例外。转录保留及实际传输保存未核实。",
+          "aliases": "多语言文本旁白 创建音频文件 电话模拟练习 音频URL转录"
+        },
+        "ko": {
+          "description": "텍스트를 내레이션·프로그램 인트로·음성 사서함 등으로 읽고 100개 이상 언어, 수백 개 목소리, 미리 듣기·음성 파일 저장을 안내한다. 지정 번호에 전화해 지시를 말하고 녹음·전문 전사를 반환하며 합성 인물과 연습, 음성 URL 전사도 명시한다.",
+          "conditions": "통화 시작 때 AI 신분을 알린다고 설명한다. 연습과 실제 발신 다름. 가격, 국가 번호, 매번 확인 방식, 녹음 법적 조건 미기재. 일반 서비스 계약과 별개, 음성 권리·동의·발신 허용 확인 필요.",
+          "data": "일반 정책은 음성, 지시, 기록, 번호, 연동 데이터, 기술 로그, 위탁 처리를 설명한다. 녹음은 통상 종료 30일 후 삭제, 설정·법률 예외. 전사 보존 및 실제 전송·저장 미확인.",
+          "aliases": "다국어 내레이션 읽기 음성 파일 제작 전화 모의 연습 음성 URL 전사"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a844c160294819182f94c6f137ff780": {
+      "observed_official_id": "plugin_asdk_app_6a844c160294819182f94c6f137ff780",
+      "name": "NoPressure",
+      "provider": "JetBrains s.r.o.",
+      "version": "1.0.4",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a844c160294819182f94c6f137ff780",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2211_2026-12-25.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-25"
+        },
+        {
+          "path": "inventory/plugin_details/nopressure_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.4"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://nopressure.labs.jb.gg/terms-of-service",
+        "https://www.jetbrains.com/legal/docs/privacy/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-nopressure",
+        "name": "NoPressure",
+        "position": 157,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "面接、評価面談、給与交渉、顧客対応、家庭・仕事の難しい会話を音声のAI相手で練習。概要から人物・場面画像・声を作り専用Webアプリで会話。準備メモ、練習後アンケート・保存文字起こしで振返り、再挑戦・難度変更、定期練習・本人説明の実会話への助言を案内。同意で別接続カレンダー/Slack文脈を概要に利用可と説明。",
+          "conditions": "専用Webアプリで模擬練習、実相手への発信・成果保証とは別。料金、枠、音声保持、言語未確認。",
+          "data": "カードは概要のみNoPressureへ送り、カレンダー・メール・文書に直接アクセスしない、非公開ワークスペースと説明。ChatGPT別接続から概要作成とは別。JetBrains一般方針は取得、専用規約取得不可。音声・文字起こしの保持・委託・送信共有未確認。",
+          "aliases": "音声模擬面接 給与交渉練習 難しい会話リハーサル 練習文字起こし振返り"
+        },
+        "en": {
+          "description": "Practices interviews, performance reviews, salary negotiation, customer interactions and difficult home/work conversations with an AI voice partner. Builds character, scene image and voice from a brief and opens dedicated web app. Offers prep notes, post-practice questionnaire/saved transcript reflection, retries/difficulty changes, regular practice and advice on user-described real conversations. With consent, brief may use separately connected calendar/Slack context.",
+          "conditions": "Voice simulation in dedicated web app, not calls to real people or guaranteed outcomes. Fees, limits, audio retention and language coverage unverified.",
+          "data": "Listing says only brief is sent to NoPressure, no direct calendar/email/document access, private workspace. ChatGPT's separately connected context is distinct. General JetBrains policy retrieved, dedicated terms unavailable. Voice/transcript retention, processors and actual transfer/sharing unverified.",
+          "aliases": "voice mock interview salary negotiation practice difficult conversation rehearsal practice transcript reflection"
+        },
+        "eo": {
+          "description": "Ekzercas intervjuojn, taksajn kunvenojn, salajran intertraktadon, klientajn kaj malfacilajn hejmajn/laborajn konversaciojn kun AI-voĉa partnero. Kreas rolulon, scenbildon kaj voĉon el resumo kaj malfermas apartan retaplikaĵon. Proponas preparnotojn, postekzercan demandaron/reflekton el konservita transskribo, reprovojn/malfacilecon, regulan ekzercadon kaj konsilon pri reala konversacio priskribita de uzanto. Kun konsento, resumo povas uzi aparte konektitan kalendaron/Slack.",
+          "conditions": "Voĉsimulado en aparta retaplikaĵo, ne vokas realajn homojn nek garantias rezultojn. Kotizoj, limoj, sonkonservado kaj lingvoj nekontrolitaj.",
+          "data": "Listigo diras ke nur resumo estas sendata al NoPressure, neniu rekta aliro al kalendaro/retpoŝto/dokumentoj, privata laborspaco. Aparte konektita ChatGPT-kunteksto malsamas. Ĝenerala JetBrains-politiko akirita, apartaj kondiĉoj nehaveblaj. Voĉa/transskriba konservado, prilaborantoj kaj reala transdono/kundivido nekontrolitaj.",
+          "aliases": "voĉa simulita intervjuo salajra intertraktada ekzerco malfacila konversacia provo transskriba reflekto"
+        },
+        "fr": {
+          "description": "Entraîne entretiens, évaluations, négociation salariale, service client et dialogues difficiles via partenaire IA vocal. Crée personnage, image de scène et voix depuis un brief puis ouvre une app web dédiée. Notes préparatoires, questionnaire/transcription après exercice, nouvelles tentatives/difficulté, pratique régulière et conseils sur dialogues réels décrits. Avec accord, le brief peut utiliser contexte calendrier/Slack connecté séparément.",
+          "conditions": "Simulation vocale dans app dédiée, pas d'appel réel ni résultat garanti. Prix, limites, conservation audio et langues non vérifiés.",
+          "data": "La fiche indique que seul le brief est transmis à NoPressure, pas d'accès direct agenda/e-mail/documents, espace privé. Contexte connecté séparément dans ChatGPT distinct. Politique JetBrains générale obtenue; conditions dédiées indisponibles. Conservation audio/transcription, sous-traitants et transfert/partage réels non vérifiés.",
+          "aliases": "entretien vocal simulé pratiquer négociation salaire répétition conversation difficile retour transcription"
+        },
+        "es": {
+          "description": "Practica entrevistas, evaluaciones, negociación salarial, atención al cliente y conversaciones difíciles con interlocutor IA de voz. Crea personaje, imagen y voz desde resumen y abre app web propia. Notas previas, cuestionario/transcripción posterior, repetir/dificultad, práctica regular y consejos sobre conversaciones reales descritas. Con consentimiento, resumen puede usar calendario/Slack conectado por separado.",
+          "conditions": "Simulación vocal en app web, no llamadas reales ni resultado garantizado. Tarifas, límites, retención audio e idiomas sin verificar.",
+          "data": "Ficha indica solo resumen enviado a NoPressure, sin acceso directo a calendario/correo/documentos, espacio privado. Contexto conectado separadamente en ChatGPT distinto. Política general JetBrains obtenida, términos específicos no disponibles. Retención voz/transcripción, proveedores y transferencia/intercambio reales sin verificar.",
+          "aliases": "entrevista vocal simulada practicar negociación salarial ensayo conversación difícil revisar transcripción"
+        },
+        "de": {
+          "description": "Übt Interviews, Leistungsbeurteilungen, Gehaltsverhandlung, Kundenkontakt und schwierige Privat-/Arbeitsgespräche mit KI-Sprachpartner. Erstellt Figur, Szenenbild und Stimme aus Briefing und öffnet eigene Web-App. Vorbereitungsnotizen, Fragebogen/gespeichertes Transkript, Wiederholen/Schwierigkeit, regelmäßiges Üben und Hinweise zu beschriebenen realen Gesprächen. Mit Einwilligung kann Briefing separat verbundenen Kalender-/Slack-Kontext nutzen.",
+          "conditions": "Sprachsimulation in Web-App, keine realen Anrufe oder Ergebnisgarantie. Preise, Limits, Audiospeicherung, Sprachen ungeprüft.",
+          "data": "Laut Eintrag nur Briefing an NoPressure, kein direkter Kalender-/Mail-/Dokumentzugriff, privater Arbeitsbereich. Separat verbundener ChatGPT-Kontext getrennt. Allgemeine JetBrains-Richtlinie vorhanden, spezielle Bedingungen nicht abrufbar. Stimme-/Transkriptspeicherung, Dienstleister und tatsächliche Übertragung/Weitergabe ungeprüft.",
+          "aliases": "Sprach Bewerbungsgespräch simulieren Gehaltsverhandlung üben schwieriges Gespräch proben Übungstranskript auswerten"
+        },
+        "pt": {
+          "description": "Pratica entrevistas, avaliações, negociação salarial, atendimento e conversas difíceis com parceiro IA de voz. Cria personagem, imagem e voz a partir de resumo e abre app web dedicada. Notas prévias, questionário/transcrição após exercício, repetir/dificuldade, prática regular e conselhos sobre conversas reais descritas. Com consentimento resumo pode usar calendário/Slack ligado separadamente.",
+          "conditions": "Simulação vocal na app dedicada, não chamadas reais nem resultado garantido. Preços, limites, retenção áudio e idiomas não verificados.",
+          "data": "Ficha diz que só resumo vai a NoPressure, sem acesso direto calendário/e-mail/documentos, espaço privado. Contexto ligado separadamente em ChatGPT distinto. Política geral JetBrains obtida, termos próprios indisponíveis. Retenção voz/transcrição, prestadores e transferência/partilha efetivas não verificadas.",
+          "aliases": "entrevista vocal simulada praticar negociação salarial ensaiar conversa difícil rever transcrição"
+        },
+        "zh": {
+          "description": "与 AI 语音对象练习面试、绩效评估、薪资谈判、客户沟通及生活工作中的困难对话。根据简报生成角色、场景图及声音，进入专用网页应用。列出准备笔记、练后问卷及保存转录复盘、重试调整难度、定期练习和用户描述真人对话建议。经同意简报可使用另行连接的日历或 Slack 上下文。",
+          "conditions": "专用网页语音模拟，不会向真人拨号或保证结果。费用、限额、语音保留及语言支持未核实。",
+          "data": "页面称仅向 NoPressure 发送简报，不直接访问日历邮件文档，模拟在私人工作区。与 ChatGPT 另连接上下文区分。获取 JetBrains 一般政策，专属条款不可获取。语音转录保留、委托方及实际传输共享未核实。",
+          "aliases": "语音模拟面试 薪资谈判练习 困难对话演练 练习转录复盘"
+        },
+        "ko": {
+          "description": "면접, 평가 면담, 급여 협상, 고객 응대, 가족·업무에서 어려운 대화를 AI 음성 상대와 연습한다. 개요로 인물·장면 이미지·음성을 만들고 전용 웹 앱에서 대화한다. 준비 메모, 연습 후 설문·저장 전사 회고, 재도전·난이도 변경, 정기 연습과 본인 설명 실제 대화 조언을 안내한다. 동의 시 별도 연결 캘린더·Slack 맥락을 개요에 활용 가능하다고 설명한다.",
+          "conditions": "전용 웹 앱 음성 모의 연습, 실제 상대 전화나 결과 보장과 별개다. 가격, 한도, 음성 보존 및 언어 미확인.",
+          "data": "목록은 개요만 NoPressure에 보내고 캘린더·이메일·문서를 직접 접근하지 않으며 비공개 작업 공간이라고 설명한다. ChatGPT 별도 연결 맥락과 구분한다. JetBrains 일반 정책은 확인, 전용 약관 취득 불가. 음성·전사 보존·위탁 및 실제 전송·공유 미확인.",
+          "aliases": "음성 모의 면접 급여 협상 연습 어려운 대화 리허설 연습 전사 회고"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "名簿158行以降の単一現行固定ID・ローカル名簿候補。"
+}
