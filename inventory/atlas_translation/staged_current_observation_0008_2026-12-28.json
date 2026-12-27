@@ -1,0 +1,570 @@
+{
+  "schema_version": 1,
+  "batch": 8,
+  "created_at_jst": "2026-12-28T01:30:00+09:00",
+  "research_parent": "da8786886212e5b4e9222b5e6f39e88fdea6efcb",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "Source staging for current official fixed-ID observations associated with local/name-based historical roster candidates, without automatic roster mapping.",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "Daily Tarotの同slug別提供元、Binanceの公開市場と口座取引、Adobe統合と単独カード、ElevenLabsの英日保持矛盾、SonosのMCPログと音声経路を区別。",
+    "現行ID・提供元・版は確認記録を採用、旧名簿ID未確定。辞書・画面未統合。本文再読・実動作・ネイティブ校正なし。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6943a2c078b0819188de39e4fe168d9b": {
+      "observed_official_id": "plugin_asdk_app_6943a2c078b0819188de39e4fe168d9b",
+      "name": "Daily Tarot",
+      "provider": "Sider",
+      "version": "2.0.4",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6943a2c078b0819188de39e4fe168d9b",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2112_2026-12-24.json",
+          "index": 4,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/daily-tarot-sider_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.0.4"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2500_2026-12-27.json",
+          "index": 29,
+          "scope": "existing_evidence_only_no_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://toolpipe.ai/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-popular-daily-tarot",
+        "name": "Daily Tarot",
+        "position": 128,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "日常・関係・仕事・個人の選択などについてカード3枚を自分で引き、正逆位置の意味、全体解釈、内省の助言を表示。質問を変えて新しい回を始める。",
+          "conditions": "娯楽・内省用。未来予測や専門家助言ではない。料金、地域、カードの抽出方法・実動作未確認。旧同スラッグのVidline Inc.のTarotとは別。",
+          "data": "リンク先ToolPipe一般方針はサイト利用・端末ログ・連携リンククリック等を収集し、ChatGPT内プロンプトは自社サーバーで処理しないと説明。Tarot MCP固有の質問・カード・結果の処理や保持未確認。",
+          "aliases": "タロット3枚引き 正逆位置解釈 今日の内省"
+        },
+        "en": {
+          "description": "Draw three cards on everyday life, relationships, work or personal choices; displays upright/reversed meanings, overall interpretation and reflection prompts. Changing the question starts a new round.",
+          "conditions": "For entertainment and reflection, not prediction guarantees or professional advice. Prices, regions, selection method and actual behavior unverified. Distinct from older same-slug Tarot by Vidline Inc.",
+          "data": "Linked ToolPipe general policy describes site activity, device logs and integration-link clicks, and says ChatGPT prompts are not processed on its servers. Tarot MCP-specific question/card/result processing and retention unverified.",
+          "aliases": "three card tarot draw upright reversed meanings daily reflection"
+        },
+        "eo": {
+          "description": "Tiras tri kartojn pri ĉiutaga vivo, rilatoj, laboro aŭ personaj elektoj; montras rektajn/inversajn signifojn, ĝeneralan interpreton kaj memreflektajn demandojn. Ŝanĝi la demandon komencas novan rondon.",
+          "conditions": "Por distro kaj memreflekto, ne prognozgarantio aŭ profesia konsilo. Prezoj, regionoj, elektometodo kaj reala funkciado nekontrolitaj. Aparta de la pli malnova sam-slug Tarot de Vidline Inc.",
+          "data": "Ligita ĝenerala politiko de ToolPipe priskribas retejan agadon, aparatprotokolojn kaj klakojn al integriĝligiloj; diras ke ChatGPT-instrukcioj ne estas prilaborataj sur ĝiaj serviloj. Specifa prilaborado kaj konservado de demandoj/kartoj/rezultoj de Tarot MCP nekontrolitaj.",
+          "aliases": "tri-karta taroko rektaj inversaj signifoj ĉiutaga memreflekto"
+        },
+        "fr": {
+          "description": "Tire trois cartes sur le quotidien, les relations, le travail ou les choix; affiche significations à l'endroit/renversées, interprétation globale et pistes de réflexion. Changer de question lance un nouveau tirage.",
+          "conditions": "Divertissement et réflexion, sans garantie de prédiction ni conseil professionnel. Tarifs, régions, méthode de tirage et fonctionnement réel non vérifiés. Distinct de l'ancien Tarot de Vidline Inc. au même slug.",
+          "data": "La politique générale ToolPipe liée décrit activité du site, journaux d'appareil et clics; indique que ses serveurs ne traitent pas les prompts ChatGPT. Traitement et conservation des questions/cartes/résultats du MCP Tarot non vérifiés.",
+          "aliases": "tirage tarot trois cartes significations endroit envers réflexion quotidienne"
+        },
+        "es": {
+          "description": "Tira tres cartas sobre vida cotidiana, relaciones, trabajo o decisiones; muestra significados al derecho/invertidos, interpretación global y sugerencias de reflexión. Cambiar pregunta inicia otra tirada.",
+          "conditions": "Entretenimiento y reflexión, no garantía de predicción ni consejo profesional. Precios, regiones, método de extracción y funcionamiento real sin verificar. Distinto del Tarot anterior con mismo slug de Vidline Inc.",
+          "data": "Política general ToolPipe enlazada describe actividad web, registros de dispositivo y clics; afirma que no procesa prompts de ChatGPT en sus servidores. Procesamiento y retención específicos de preguntas/cartas/resultados de Tarot MCP sin verificar.",
+          "aliases": "tirada tarot tres cartas significados derecho invertido reflexión diaria"
+        },
+        "de": {
+          "description": "Zieht drei Karten zu Alltag, Beziehungen, Arbeit oder Entscheidungen; zeigt aufrechte/umgekehrte Bedeutungen, Gesamtdeutung und Reflexionsimpulse. Neue Frage startet neue Runde.",
+          "conditions": "Unterhaltung und Selbstreflexion, keine Vorhersagegarantie oder professionelle Beratung. Preise, Regionen, Ziehmethode und tatsächliche Funktion ungeprüft. Separat vom älteren Tarot desselben Slugs von Vidline Inc.",
+          "data": "Verlinkte allgemeine ToolPipe-Richtlinie nennt Webaktivität, Gerätelogs und Linkklicks; ChatGPT-Prompts würden nicht auf ihren Servern verarbeitet. Tarot-MCP-spezifische Verarbeitung und Speicherung von Fragen/Karten/Ergebnissen ungeprüft.",
+          "aliases": "Tarot drei Karten ziehen aufrecht umgekehrt Bedeutung tägliche Reflexion"
+        },
+        "pt": {
+          "description": "Tira três cartas sobre quotidiano, relações, trabalho ou escolhas; mostra significados direitos/invertidos, interpretação geral e sugestões de reflexão. Mudar a pergunta inicia outra tiragem.",
+          "conditions": "Entretenimento e reflexão, sem garantia de previsão ou aconselhamento profissional. Preços, regiões, método de seleção e funcionamento efetivo não verificados. Distinto do antigo Tarot com mesmo slug de Vidline Inc.",
+          "data": "Política geral ToolPipe ligada descreve atividade web, registos de dispositivo e cliques; afirma não processar prompts ChatGPT nos seus servidores. Processamento e retenção específicos das perguntas/cartas/resultados Tarot MCP não verificados.",
+          "aliases": "tiragem tarot três cartas significados direitos invertidos reflexão diária"
+        },
+        "zh": {
+          "description": "就日常、关系、工作、个人选择自行抽三张牌，展示正逆位含义、综合解读及内省建议。更换问题可开启新一轮。",
+          "conditions": "用于娱乐与内省，不保证预测或提供专业建议。价格、地区、抽牌方式及实际行为未核实。与旧同 slug 的 Vidline Inc. Tarot 不同。",
+          "data": "链接 ToolPipe 一般政策称收集网站活动、设备日志、链接点击，不在其服务器处理 ChatGPT 提示词。Tarot MCP 专属问题、牌和结果处理及保留未核实。",
+          "aliases": "塔罗三张牌解读 正逆位含义 每日内省"
+        },
+        "ko": {
+          "description": "일상·관계·일·개인 선택 등에 카드 3장을 직접 뽑고 정역 위치 의미, 전체 해석, 성찰 조언을 표시한다. 질문을 바꾸면 새 회차를 시작한다.",
+          "conditions": "오락·성찰용이며 예측 보장이나 전문가 조언이 아니다. 가격, 지역, 카드 추출 방식, 실제 동작 미확인. 이전 동일 슬러그의 Vidline Inc. Tarot와 별개다.",
+          "data": "연결된 ToolPipe 일반 정책은 사이트 이용, 기기 로그, 연결 링크 클릭을 수집하고 ChatGPT 프롬프트를 자체 서버에서 처리하지 않는다고 설명한다. Tarot MCP 고유 질문·카드·결과 처리와 보존 미확인.",
+          "aliases": "타로 세 장 뽑기 정역 위치 해석 오늘의 성찰"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6965faefe2b081919a998e14aa25f738": {
+      "observed_official_id": "plugin_asdk_app_6965faefe2b081919a998e14aa25f738",
+      "name": "Binance",
+      "provider": "Binance",
+      "version": "5.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6965faefe2b081919a998e14aa25f738?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_477_2026-12-12.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/binance-market-data_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "5.0.1"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.binance.com/en/terms",
+        "https://www.binance.com/en/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-popular-binance",
+        "name": "Binance",
+        "position": 134,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Binanceの現物・先物・オプション公開市場の現在・過去価格、板、直近約定、ローソク足、取引所情報を参照する。",
+          "conditions": "認証不要、読取り専用。口座アクセス・取引・送金を実行しない。別の認証付きBinance製品と区別。遅延・欠損の可能性があり投資判断向けとはされない。掲載固有料金・上限・地域不明、取引所手数料とは別。",
+          "data": "公開APIを照会する。入力条件の実転送・保持・共有未確認。提供元一般規約・プライバシーとChatGPT側共有を区別。",
+          "aliases": "暗号資産現物先物公開データ比較 公開板参照 ローソク足履歴 市場出来高調査"
+        },
+        "en": {
+          "description": "Reads current and historical public Binance spot, futures and options market prices, order books, recent trades, candlesticks and exchange information.",
+          "conditions": "No authentication, read-only. Does not access accounts, trade or transfer funds. Distinct from authenticated Binance products. Data may be delayed or incomplete and is not presented for investment decisions. Listing-specific fees, quotas and regions unknown, separate from exchange fees.",
+          "data": "Queries public APIs. Actual query transfer, retention and sharing unverified. Provider general terms/privacy differ from ChatGPT sharing.",
+          "aliases": "compare public crypto spot futures data public order book historical candlesticks market volume research"
+        },
+        "eo": {
+          "description": "Legas aktualajn kaj historiajn publikajn prezojn de Binance por spot, futuraĵoj kaj opcioj, ordolibrojn, lastatempajn komercojn, kandelingrafikojn kaj borsinformojn.",
+          "conditions": "Sen aŭtentikigo, nurlegebla. Ne aliras kontojn, ne komercas aŭ transdonas monon. Aparta de aŭtentikigitaj Binance-produktoj. Datumoj povas prokrastiĝi aŭ manki kaj ne estas prezentitaj por investdecidoj. Listigospecifaj kotizoj, kvotoj kaj regionoj nekonataj, aparte de borsaj kotizoj.",
+          "data": "Konsultas publikajn API-ojn. Reala transdono, konservado kaj kundivido de demandoj nekontrolitaj. Ĝeneralaj kondiĉoj/privateco de provizanto malsamas de ChatGPT-kundivido.",
+          "aliases": "kompari publikajn kriptajn spot kaj futurajn datumojn publika ordolibro historiaj kandelingoj merkata volumeno"
+        },
+        "fr": {
+          "description": "Consulte prix publics actuels/historiques Binance au comptant, futures et options, carnets d'ordres, transactions récentes, chandeliers et informations de marché.",
+          "conditions": "Sans authentification, lecture seule. Pas d'accès compte, négociation ni transfert. Distinct des produits Binance authentifiés. Données potentiellement retardées/incomplètes et non destinées aux décisions d'investissement. Frais, quotas et régions propres à la fiche inconnus, distincts des frais de bourse.",
+          "data": "Interroge les API publiques. Transfert, conservation et partage réels des requêtes non vérifiés. Conditions/confidentialité générales distinctes du partage ChatGPT.",
+          "aliases": "comparer données publiques crypto spot futures carnet ordres chandeliers historiques volumes marché"
+        },
+        "es": {
+          "description": "Consulta precios públicos actuales/históricos Binance de contado, futuros y opciones, libros de órdenes, transacciones recientes, velas e información de mercado.",
+          "conditions": "Sin autenticación, solo lectura. No accede cuentas, negocia ni transfiere fondos. Distinto de productos Binance autenticados. Datos potencialmente retrasados/incompletos, no destinados a decisiones de inversión. Tarifas, cuotas y regiones de la ficha desconocidas, aparte de comisiones del exchange.",
+          "data": "Consulta API públicas. Transferencia, retención e intercambio reales sin verificar. Condiciones/privacidad generales distintas del intercambio ChatGPT.",
+          "aliases": "comparar datos públicos cripto spot futuros libro órdenes velas históricas volumen mercado"
+        },
+        "de": {
+          "description": "Liest aktuelle und historische öffentliche Binance-Spot-, Futures- und Optionskurse, Orderbücher, jüngste Trades, Candlesticks und Börseninformationen.",
+          "conditions": "Ohne Authentifizierung, nur lesend. Kein Kontozugriff, Handel oder Geldtransfer. Separat von authentifizierten Binance-Produkten. Daten können verzögert/unvollständig sein und sind nicht als Anlageentscheidungsgrundlage dargestellt. Eintragsspezifische Gebühren, Kontingente und Regionen unbekannt, getrennt von Börsengebühren.",
+          "data": "Fragt öffentliche APIs ab. Tatsächliche Anfrageübertragung, Speicherung und Weitergabe ungeprüft. Allgemeine Anbieterbedingungen/Datenschutz unterscheiden sich von ChatGPT-Weitergabe.",
+          "aliases": "öffentliche Krypto Spot Futures Daten vergleichen Orderbuch historische Candlesticks Marktvolumen"
+        },
+        "pt": {
+          "description": "Consulta preços públicos atuais/históricos Binance spot, futuros e opções, livros de ordens, negócios recentes, velas e informações da bolsa.",
+          "conditions": "Sem autenticação, leitura apenas. Não acede contas, negoceia ou transfere fundos. Distinto dos produtos Binance autenticados. Dados podem atrasar/faltar e não se destinam a decisões de investimento. Taxas, quotas e regiões da ficha desconhecidas, distintas das taxas da bolsa.",
+          "data": "Consulta API públicas. Transferência, retenção e partilha efetivas não verificadas. Termos/privacidade gerais distintos da partilha ChatGPT.",
+          "aliases": "comparar dados públicos cripto spot futuros livro ordens velas históricas volume mercado"
+        },
+        "zh": {
+          "description": "查询 Binance 现货、期货、期权公开市场的当前和历史价格、订单簿、近期成交、K线及交易所信息。",
+          "conditions": "无需认证，只读。不访问账户、不交易、不转账。与其他需认证 Binance 产品不同。数据可能延迟或缺失，不作为投资决策用途。页面专属费用、配额、地区未知，与交易所手续费不同。",
+          "data": "查询公开 API。搜索条件的实际传输、保留和共享未核实。提供商一般条款隐私与 ChatGPT 共享不同。",
+          "aliases": "比较加密资产现货期货公开数据 查询公开订单簿 历史K线 市场成交量"
+        },
+        "ko": {
+          "description": "Binance 현물·선물·옵션 공개 시장의 현재·과거 가격, 호가창, 최근 체결, 캔들, 거래소 정보를 조회한다.",
+          "conditions": "인증 불필요, 읽기 전용이다. 계좌 접근, 거래, 송금을 실행하지 않는다. 인증형 Binance 제품과 별개다. 데이터 지연·누락 가능성이 있고 투자 판단 용도로 제시되지 않는다. 목록 고유 요금·한도·지역 미확인, 거래소 수수료와 다르다.",
+          "data": "공개 API를 조회한다. 입력 조건의 실제 전송·보존·공유 미확인. 제공사 일반 약관·개인정보 정책과 ChatGPT 공유를 구분한다.",
+          "aliases": "암호자산 현물 선물 공개 데이터 비교 공개 호가창 캔들 기록 시장 거래량 조사"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69312da8e4dc81919370cb86fd172b6c": {
+      "observed_official_id": "plugin_asdk_app_69312da8e4dc81919370cb86fd172b6c",
+      "name": "Adobe",
+      "provider": "Adobe Inc",
+      "version": "11.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69312da8e4dc81919370cb86fd172b6c",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2195_2026-12-24.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/adobe_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "11.0.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.adobe.com/legal/terms.html",
+        "https://www.adobe.com/privacy/policy.html"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-adobe",
+        "name": "Adobe",
+        "position": 135,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "旧Photoshop連携からCreative Cloud・Acrobatへ拡大と掲載。写真一括加工、色・光・不要物除去・背景除去、生成要素、Lightroomプリセット、ぼかし・サイズ変更、Expressテンプレ文字色編集、アニメ化、動画縦向け加工・結合、素材検索、PDF作成変換・データから整形PDF。技能欄に音声整形、Firefly boards、フォント、ストック検索/ライセンスも記載。",
+          "conditions": "ゲスト開始可能、Adobeアカウントで追加機能・保存領域・セッション間保存を案内。ゲスト範囲、料金・生成枠、素材ライセンス、地域未確認。Adobe Express単独7.0.0等とは別。",
+          "data": "一般方針で利用・登録・連携・サーバー上の文書画像動画入力と設定同意に応じた分析を説明。ゲスト保持、ライブラリアクセス、ストック料金・公開、実際の送信共有未検証。",
+          "aliases": "写真一括補正 背景除去 不要物除去 動画縦向け加工 PDFデータカタログ作成 テンプレート編集"
+        },
+        "en": {
+          "description": "Listing describes expansion from former Photoshop integration to Creative Cloud and Acrobat: batch photo adjustments, color/light, object/background removal, generated elements, Lightroom presets, blur/resize, Express template text/color editing, animation, vertical video adaptation/merging, asset search, PDF creation/conversion and formatted PDFs from data. Skills also list audio adjustment, Firefly boards, fonts and stock search/licensing.",
+          "conditions": "Guest start available; Adobe account offers additional features, storage and cross-session saving. Guest scope, pricing/credits, asset licensing and regions unverified. Separate from standalone Adobe Express 7.0.0 and other listings.",
+          "data": "General policy describes usage, registration, integrations, server-side documents/images/video/inputs and analysis according to settings/consent. Guest retention, library access, stock fees/publication and actual transfers/sharing unverified.",
+          "aliases": "batch photo adjustment remove background remove objects adapt vertical video create PDF catalog from data edit template"
+        },
+        "eo": {
+          "description": "Listigo priskribas vastigon de antaŭa Photoshop-integriĝo al Creative Cloud kaj Acrobat: grupa fotĝustigo, koloroj/lumo, forigi objektojn/fonojn, generitaj elementoj, Lightroom-agordoj, malklarigi/regrandigi, redakti tekston/kolorojn de Express-ŝablonoj, animacio, vertikala video/adaptado/kunigo, materialserĉo, PDF-kreado/konverto kaj formatitaj PDF-oj el datumoj. Kapabloj ankaŭ listigas sonĝustigon, Firefly boards, tiparojn kaj stokserĉon/licencadon.",
+          "conditions": "Gastkomenco disponebla; Adobe-konto ofertas kromajn funkciojn, stokadon kaj intersesian konservadon. Gasta amplekso, prezo/kreditoj, materiallicencoj kaj regionoj nekontrolitaj. Aparta de memstara Adobe Express 7.0.0 kaj aliaj listigoj.",
+          "data": "Ĝenerala politiko priskribas uzadon, registradon, integriĝojn, servilajn dokumentojn/bildojn/videojn/enigojn kaj analizon laŭ agordoj/konsento. Gastkonservado, biblioteka aliro, stokokotizoj/publikigo kaj realaj transdonoj/kundivido nekontrolitaj.",
+          "aliases": "grupa fotĝustigo forigi fonon forigi objektojn vertikala video krei PDF katalogon el datumoj redakti ŝablonon"
+        },
+        "fr": {
+          "description": "La fiche décrit l'extension de l'ancienne intégration Photoshop à Creative Cloud et Acrobat: retouche photo par lots, couleur/lumière, suppression d'objets/fonds, éléments générés, préréglages Lightroom, flou/redimensionnement, texte/couleur des modèles Express, animation, vidéo verticale/fusion, recherche de ressources, création/conversion PDF et PDF mis en forme depuis données. Compétences: son, Firefly boards, polices et recherche/licence stock.",
+          "conditions": "Démarrage invité possible; compte Adobe pour fonctions supplémentaires, stockage et sauvegarde intersessions. Périmètre invité, tarifs/crédits, licences et régions non vérifiés. Distinct de l'Adobe Express 7.0.0 autonome.",
+          "data": "Politique générale: usage, inscription, intégrations, documents/images/vidéos/entrées sur serveurs, analyse selon réglages et consentement. Conservation invité, accès bibliothèque, frais/publication stock et transferts/partage réels non vérifiés.",
+          "aliases": "retouche photo par lots supprimer arrière plan supprimer objets vidéo verticale créer catalogue PDF depuis données modifier modèle"
+        },
+        "es": {
+          "description": "La ficha describe expansión de Photoshop a Creative Cloud y Acrobat: edición masiva fotos, color/luz, eliminar objetos/fondos, elementos generados, ajustes Lightroom, desenfoque/tamaño, texto/color de plantillas Express, animación, vídeo vertical/unión, búsqueda de recursos, creación/conversión PDF y PDF formateados desde datos. Habilidades incluyen audio, Firefly boards, fuentes y búsqueda/licencias de stock.",
+          "conditions": "Inicio invitado; cuenta Adobe ofrece funciones, almacenamiento y guardado entre sesiones. Alcance invitado, precio/créditos, licencias y regiones sin verificar. Distinto de Adobe Express 7.0.0 independiente.",
+          "data": "Política general describe uso, registro, integraciones, documentos/imágenes/vídeos/entradas en servidor y análisis según ajustes/consentimiento. Retención invitado, acceso a biblioteca, cargos/publicación de stock y transmisión/intercambio reales sin verificar.",
+          "aliases": "editar fotos por lotes quitar fondo eliminar objetos vídeo vertical crear catálogo PDF desde datos editar plantilla"
+        },
+        "de": {
+          "description": "Eintrag beschreibt Erweiterung von Photoshop zu Creative Cloud und Acrobat: Stapelfotobearbeitung, Farbe/Licht, Objekt-/Hintergrundentfernung, generierte Elemente, Lightroom-Presets, Unschärfe/Größe, Express-Vorlagentext/-farbe, Animation, vertikale Videos/Zusammenfügen, Assetsuche, PDF-Erstellung/-Konvertierung und formatierte PDFs aus Daten. Skills nennen Tonbearbeitung, Firefly Boards, Schriften und Stocksuche/Lizenzierung.",
+          "conditions": "Gaststart möglich; Adobe-Konto bietet zusätzliche Funktionen, Speicher und sitzungsübergreifendes Speichern. Gastumfang, Preise/Credits, Assetlizenzen und Regionen ungeprüft. Separat von eigenständigem Adobe Express 7.0.0.",
+          "data": "Allgemeine Richtlinie beschreibt Nutzung, Registrierung, Integrationen, serverseitige Dokumente/Bilder/Videos/Eingaben und Analyse gemäß Einstellungen/Einwilligung. Gastspeicherung, Bibliothekszugriff, Stockkosten/Veröffentlichung und tatsächliche Übertragung/Weitergabe ungeprüft.",
+          "aliases": "Batch Fotobearbeitung Hintergrund entfernen Objekte entfernen Hochformatvideo PDF Katalog aus Daten Vorlagen bearbeiten"
+        },
+        "pt": {
+          "description": "A ficha descreve expansão de Photoshop a Creative Cloud e Acrobat: edição em lote, cor/luz, remover objetos/fundos, elementos gerados, predefinições Lightroom, desfocar/redimensionar, texto/cor de modelos Express, animação, vídeo vertical/junção, pesquisa de recursos, criar/converter PDF e PDF formatados de dados. Competências incluem áudio, Firefly boards, fontes e pesquisa/licenciamento stock.",
+          "conditions": "Início como convidado; conta Adobe oferece funções adicionais, armazenamento e gravação entre sessões. Âmbito convidado, preços/créditos, licenças e regiões não verificados. Distinto de Adobe Express 7.0.0 independente.",
+          "data": "Política geral descreve uso, registo, integrações, documentos/imagens/vídeos/entradas em servidor e análise conforme definições/consentimento. Retenção convidado, acesso biblioteca, encargos/publicação stock e transferência/partilha efetivas não verificados.",
+          "aliases": "editar fotos em lote remover fundo remover objetos vídeo vertical criar catálogo PDF de dados editar modelo"
+        },
+        "zh": {
+          "description": "页面称从旧 Photoshop 集成扩展至 Creative Cloud 与 Acrobat：照片批量调整、色彩光线、移除物体背景、生成元素、Lightroom 预设、模糊缩放、Express 模板文字颜色编辑、动画、横视频转竖版及合并、素材搜索、PDF 创建转换及数据生成排版 PDF。技能栏还列出音频调整、Firefly boards、字体、素材库搜索许可。",
+          "conditions": "可访客开始；Adobe 账户有额外功能、存储和跨会话保存。访客范围、费用积分、素材许可及地区未核实。不同于独立 Adobe Express 7.0.0。",
+          "data": "一般政策说明使用、注册、连接、服务器文档图像视频输入及依设置同意分析。访客保留、素材库访问、素材库收费发布、实际传输共享未核实。",
+          "aliases": "批量照片调整 移除背景 移除物体 视频竖版调整 数据生成PDF目录 编辑模板"
+        },
+        "ko": {
+          "description": "기존 Photoshop 연동에서 Creative Cloud·Acrobat으로 확장했다고 명시한다. 사진 일괄 보정, 색·빛, 불필요 물체·배경 제거, 요소 생성, Lightroom 프리셋, 흐림·크기 조정, Express 템플릿 글자·색 수정, 애니메이션, 세로 영상 가공·결합, 자료 검색, PDF 생성·변환 및 데이터 기반 편집 PDF를 안내한다. 기술 목록에 음성 정리, Firefly boards, 글꼴, 스톡 검색·라이선스도 있다.",
+          "conditions": "게스트 시작 가능, Adobe 계정은 추가 기능·저장소·세션 간 저장을 안내한다. 게스트 범위, 가격·크레딧, 소재 이용권, 지역 미확인. 독립 Adobe Express 7.0.0 등과 별개다.",
+          "data": "일반 정책은 이용·등록·연동·서버 문서·이미지·영상·입력과 설정·동의별 분석을 설명한다. 게스트 보존, 라이브러리 접근, 스톡 비용·공개, 실제 전송·공유 미검증.",
+          "aliases": "사진 일괄 보정 배경 제거 물체 제거 세로 영상 가공 데이터 PDF 카탈로그 제작 템플릿 편집"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a8d784b60cc81919aeafbfaeda5fbcf": {
+      "observed_official_id": "plugin_asdk_app_6a8d784b60cc81919aeafbfaeda5fbcf",
+      "name": "ElevenLabs",
+      "provider": "Eleven Labs Inc.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8d784b60cc81919aeafbfaeda5fbcf",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_unlinked_rows_recheck_2425_2026-12-26.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/plugin_details/elevenlabs_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://elevenlabs.io/privacy-policy",
+        "https://elevenlabs.io/docs/eleven-agents/customization/privacy/retention",
+        "https://elevenlabs.io/docs/ja/eleven-agents/customization/privacy/retention",
+        "https://elevenlabs.io/blog/voice-agent-capabilities",
+        "https://elevenlabs.io/docs/overview/administration/billing",
+        "https://elevenlabs.io/docs/help-center/product/eleven-agents/how-much-does-eleven-agents-cost"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-elevenlabs",
+        "name": "ElevenLabs",
+        "position": 136,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "existing local roster prior fixed current ID/provider"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "音声エージェント作成・設定、既存会話、ナレッジ・ツール管理、音声・画像・動画制作を案内。技能一覧に音声合成、文字起こし、吹替、音声分離等。エージェント構築と実通話は別。",
+          "conditions": "一般料金はプラン・モデル・Web/API・生成量のクレジット。通話費とLLM費用は別。無料カスタム音声3枠はVoice Designで音声クローン無料とは限らない。固有枠・権限・地域、日本語精度・実動作未確認。本人同意のある声のみ使用。",
+          "data": "一般方針は入力/出力・音声モデル、任意の公開ライブラリ共有、学習拒否設定、音声生成最後の利用から3年超保持しない原則と法令例外。ElevenAgents英語保持ガイドは既定無期限、日本語版と別ブログは2年で矛盾。契約ゼロ保持は別。固有転送・保持未確認。",
+          "aliases": "音声エージェント設定 音声合成 文字起こし 吹替制作 音声分離"
+        },
+        "en": {
+          "description": "Lists voice-agent creation/configuration, existing conversations, knowledge and tool management, and audio/image/video creation. Skills include speech synthesis, transcription, dubbing and audio separation. Building agents differs from actual calls.",
+          "conditions": "General pricing uses plan/model/web/API/generation credits. Call charges and LLM costs separate. Three free custom voice slots refer to Voice Design, not necessarily free cloning. Integration quotas, permissions, regions, Japanese accuracy and behavior unverified. Use voices with consent.",
+          "data": "General policy handles inputs/outputs and voice models, optional public library sharing, training opt-out, and a principle of no retention beyond three years from last voice generation, with legal exceptions. English ElevenAgents retention guide says default indefinite; Japanese guide and separate blog say two years, unresolved. Contractual zero retention differs. Actual integration transfer/retention unverified.",
+          "aliases": "voice agent configuration text to speech transcription dubbing audio separation"
+        },
+        "eo": {
+          "description": "Listigas kreadon/agordadon de voĉagentoj, ekzistantajn konversaciojn, scio- kaj iladministradon, kaj sonan/bildan/videan kreadon. Kapabloj inkluzivas voĉsintezon, transskribon, dubladon kaj sonapartigon. Agentkonstruado diferencas de realaj vokoj.",
+          "conditions": "Ĝenerala prezado uzas planojn/modelojn/reto-API/generajn kreditojn. Vokkostoj kaj LLM-kostoj apartas. Tri senpagaj kutimvoĉaj lokoj rilatas al Voice Design, ne nepre senpaga klonado. Integriĝkvotoj, permesoj, regionoj, japana precizeco kaj funkciado nekontrolitaj. Uzu voĉojn kun konsento.",
+          "data": "Ĝenerala politiko traktas enigojn/eligojn kaj voĉmodelojn, laŭvolan publikan bibliotekan kundividon, trejnrifuzon kaj principon de ne konservi pli ol tri jarojn post lasta voĉgenerado kun leĝaj esceptoj. Angla ElevenAgents-konservogvidilo diras defaŭlte senlime; japana gvidilo kaj aparta blogo du jarojn, nesolvita. Kontrakta nula konservado apartas. Reala integriĝtransdono/konservado nekontrolitaj.",
+          "aliases": "agordi voĉagenton voĉsintezo transskribo dublado sonapartigo"
+        },
+        "fr": {
+          "description": "Présente création/configuration d'agents vocaux, gestion des conversations, connaissances et outils, création audio/image/vidéo. Compétences: synthèse vocale, transcription, doublage et séparation audio. Construire un agent diffère d'appeler.",
+          "conditions": "Tarification générale par plan/modèle/web/API/volume en crédits. Coûts d'appel et LLM distincts. Trois voix personnalisées gratuites concernent Voice Design, pas nécessairement le clonage. Quotas, droits, régions, précision japonaise et fonctionnement non vérifiés. Utiliser les voix avec consentement.",
+          "data": "Politique générale: entrées/sorties, modèles vocaux, partage public facultatif, refus d'entraînement, principe de conservation maximale trois ans après dernière génération vocale, exceptions légales. Guide anglais ElevenAgents: défaut illimité; version japonaise et blog séparé: deux ans, contradiction non résolue. Zéro rétention contractuelle distinct. Transfert/conservation réels de l'intégration non vérifiés.",
+          "aliases": "configurer agent vocal synthèse vocale transcription doublage séparation audio"
+        },
+        "es": {
+          "description": "Incluye crear/configurar agentes de voz, gestionar conversaciones, conocimientos y herramientas, crear audio/imagen/vídeo. Habilidades: síntesis, transcripción, doblaje y separación de audio. Construir agentes no equivale a llamar.",
+          "conditions": "Precios generales por plan/modelo/web/API/volumen en créditos. Costes de llamadas y LLM separados. Tres voces personalizadas gratuitas corresponden a Voice Design, no necesariamente clonación gratis. Cuotas, permisos, regiones, precisión japonesa y funcionamiento sin verificar. Usar voces con consentimiento.",
+          "data": "Política general: entradas/resultados, modelos de voz, compartir biblioteca pública opcional, exclusión de entrenamiento, principio de retención no superior a tres años desde última generación vocal, excepciones legales. Guía inglesa ElevenAgents: predeterminado indefinido; guía japonesa y blog: dos años, contradicción sin resolver. Retención cero contractual distinta. Transferencia/retención reales de integración sin verificar.",
+          "aliases": "configurar agente voz síntesis voz transcripción doblaje separación audio"
+        },
+        "de": {
+          "description": "Nennt Erstellung/Konfiguration von Sprachagenten, Verwaltung vorhandener Gespräche, Wissen und Tools sowie Audio-/Bild-/Videoerstellung. Skills: Sprachsynthese, Transkription, Synchronisation, Audiotrennung. Agentenbau und tatsächliche Anrufe getrennt.",
+          "conditions": "Allgemeine Preise nach Plan/Modell/Web/API/Erstellmenge in Credits. Anruf- und LLM-Kosten separat. Drei kostenlose individuelle Stimmen beziehen sich auf Voice Design, nicht zwingend Gratis-Klonen. Integrationskontingente, Rechte, Regionen, Japanischgenauigkeit und Funktion ungeprüft. Stimmen mit Einwilligung verwenden.",
+          "data": "Allgemeine Richtlinie: Eingaben/Ausgaben, Stimmmodelle, optional öffentliche Bibliothek, Trainings-Widerspruch, Grundsatz maximal drei Jahre nach letzter Stimmerzeugung mit Rechtsausnahmen. Englischer ElevenAgents-Speicherleitfaden Standard unbegrenzt; japanische Fassung und Blog zwei Jahre, ungeklärter Widerspruch. Vertragliche Nullaufbewahrung separat. Tatsächliche Übertragung/Speicherung ungeprüft.",
+          "aliases": "Sprachagent konfigurieren Sprachsynthese Transkription Synchronisation Audio trennen"
+        },
+        "pt": {
+          "description": "Inclui criar/configurar agentes de voz, gerir conversas, conhecimento e ferramentas, criar áudio/imagem/vídeo. Competências: síntese de voz, transcrição, dobragem e separação de áudio. Criar agentes não é efetuar chamadas.",
+          "conditions": "Preços gerais por plano/modelo/web/API/volume em créditos. Custos de chamadas e LLM separados. Três vozes personalizadas gratuitas referem-se a Voice Design, não necessariamente clonagem gratuita. Quotas, permissões, regiões, precisão japonesa e funcionamento não verificados. Usar vozes com consentimento.",
+          "data": "Política geral: entradas/saídas, modelos de voz, partilha pública opcional, recusa de treino, princípio de retenção máxima três anos desde a última geração de voz, exceções legais. Guia inglês ElevenAgents: predefinição indefinida; versão japonesa e blogue: dois anos, contradição não resolvida. Retenção zero contratual distinta. Transferência/retenção efetivas da integração não verificadas.",
+          "aliases": "configurar agente voz síntese voz transcrição dobragem separação áudio"
+        },
+        "zh": {
+          "description": "列出语音代理创建配置、既有对话、知识及工具管理、音频图像视频制作。技能有语音合成、转录、配音、音频分离等。构建代理不等于实际通话。",
+          "conditions": "一般价格按套餐、模型、Web/API、生成量消耗积分。通话费与 LLM 费用不同。免费3个自定义声音槽位指 Voice Design，不代表免费克隆。集成配额、权限、地区、日语准确性及实际行为未核实。仅使用获同意的声音。",
+          "data": "一般政策说明输入输出、语音模型、可选公开库共享、拒绝训练、最后一次语音生成使用起最长不超3年原则及法律例外。ElevenAgents 英文保留指南默认无限期，日文版及另篇博客默认2年，矛盾未解决。合同零保留另计。实际集成传输保留未核实。",
+          "aliases": "语音代理配置 语音合成 语音转录 配音制作 音频分离"
+        },
+        "ko": {
+          "description": "음성 에이전트 생성·설정, 기존 대화, 지식·도구 관리, 음성·이미지·영상 제작을 안내한다. 기술 목록에 음성 합성·전사·더빙·음성 분리 등이 있다. 에이전트 구축과 실제 통화는 별개다.",
+          "conditions": "일반 요금은 플랜·모델·Web/API·생성량별 크레딧이다. 통화 비용과 LLM 비용 별도. 무료 맞춤 음성 3개는 Voice Design이며 무료 음성 복제를 의미하지 않는다. 연동 한도, 권한, 지역, 일본어 정확성, 실제 동작 미확인. 동의받은 목소리만 사용한다.",
+          "data": "일반 정책은 입력·출력·음성 모델, 선택 공개 라이브러리 공유, 학습 거부, 마지막 음성 생성 이용 후 3년 초과 보존하지 않는 원칙·법적 예외를 설명한다. ElevenAgents 영어 보존 가이드는 기본 무기한, 일본어판과 별도 블로그는 2년으로 모순 미해결. 계약상 제로 보존은 별개다. 실제 연동 전송·보존 미확인.",
+          "aliases": "음성 에이전트 설정 음성 합성 음성 전사 더빙 제작 음성 분리"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6aa1cd6835e48191b9ade73ac9fcd180": {
+      "observed_official_id": "plugin_asdk_app_6aa1cd6835e48191b9ade73ac9fcd180",
+      "name": "Sonos",
+      "provider": "Sonos",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa1cd6835e48191b9ade73ac9fcd180",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2112_2026-12-24.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/sonos_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2500_2026-12-27.json",
+          "index": 15,
+          "scope": "existing_evidence_only_no_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.sonos.com/en-us/legal/privacy",
+        "https://support.sonos.com/ja-jp/article/control-your-sonos-system-with-ai-using-sonos-27mcp"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-sonos",
+        "name": "Sonos",
+        "position": 137,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Sonosの接続済み音楽サービス、ラジオ、お気に入り・プレイリストの再生、部屋の同期・解除、音楽移動、再生状況照会、スピーカー・グループ音量やミュートを操作すると掲載。",
+          "conditions": "提供元Sonos 27mcp案内は米国英語で利用可・Sonosアカウント認可が必要。一般案内のホームシアター操作とは範囲を区別。ZoneFoundryとは別提供元。料金、日本での提供・接続実動作未確認。",
+          "data": "提供元Privacy MCP節は自然言語全文ではなく操作命令を受け、家庭・機器ID・部屋・再生メタデータを処理、実行ログ14日・認可撤回可能、結果をAIへ返すと説明。27voice音声や広告付きRadioと別経路。実際の取得・転送・共有未検証。",
+          "aliases": "Sonos複数部屋同期 音楽再生操作 スピーカー音量調整 ミュート操作"
+        },
+        "en": {
+          "description": "Listing describes controlling connected music services, radio, favorites/playlists, synchronized room grouping/ungrouping, moving playback, playback status, speaker/group volume and mute.",
+          "conditions": "Provider Sonos 27mcp guide says available in US English and requires Sonos-account authorization. General home theater controls are separate scope. Different provider from ZoneFoundry. Fees, Japan availability and actual connection unverified.",
+          "data": "Provider privacy MCP section says it receives commands rather than full natural-language text, processes household/device IDs, rooms and playback metadata, retains tool execution logs 14 days, supports authorization revocation and returns results to AI. Separate from 27voice and ad-supported Radio. Actual retrieval/transfer/sharing unverified.",
+          "aliases": "Sonos sync multiple rooms music playback control speaker volume adjustment mute"
+        },
+        "eo": {
+          "description": "Listigo priskribas regadon de konektitaj muzikservoj, radio, plej ŝatataj/listoj, sinkronigitaj ĉambrogrupigo/malgrupigo, movi reproduktadon, reproduktostaton, laŭtecon kaj silentigon de laŭtparoliloj/grupoj.",
+          "conditions": "Gvidilo Sonos 27mcp diras ke disponebla en usona angla kaj postulas Sonos-kontan rajtigon. Ĝeneralaj hejmkinejaj agoj estas aparta amplekso. Alia provizanto ol ZoneFoundry. Kotizoj, havebleco en Japanio kaj reala konekto nekontrolitaj.",
+          "data": "MCP-sekcio de privateca politiko diras ke ĝi ricevas komandojn, ne plenan naturan tekston, kaj prilaboras hejmajn/aparatajn identigilojn, ĉambrojn kaj reproduktajn metadatumojn; konservas ilrulajn protokolojn 14 tagojn, permesas revoki rajtigon kaj redonas rezultojn al AI. Aparta de 27voice kaj reklamsubtenata Radio. Reala akiro/transdono/kundivido nekontrolitaj.",
+          "aliases": "Sonos sinkronigi plurajn ĉambrojn regi muzikreproduktadon ĝustigi laŭtecon silentigi"
+        },
+        "fr": {
+          "description": "La fiche décrit contrôle des services musicaux connectés, radio, favoris/listes, groupement/dégroupement synchronisé des pièces, déplacement et statut de lecture, volume et sourdine des enceintes/groupes.",
+          "conditions": "Guide Sonos 27mcp: anglais américain, autorisation du compte Sonos requise. Contrôles home cinéma généraux distincts. Fournisseur différent de ZoneFoundry. Frais, disponibilité au Japon et connexion réelle non vérifiés.",
+          "data": "Section MCP de confidentialité: reçoit commandes plutôt que texte naturel complet, traite identifiants foyer/appareil, pièces, métadonnées de lecture, journaux d'exécution 14 jours, autorisation révocable, résultats renvoyés à l'IA. Distinct de 27voice et Radio avec publicité. Collecte/transfert/partage réels non vérifiés.",
+          "aliases": "Sonos synchroniser plusieurs pièces contrôler lecture régler volume enceinte sourdine"
+        },
+        "es": {
+          "description": "La ficha describe controlar servicios musicales conectados, radio, favoritos/listas, agrupar/desagrupar habitaciones sincronizadas, mover reproducción, estado, volumen y silencio de altavoces/grupos.",
+          "conditions": "Guía Sonos 27mcp: inglés estadounidense, requiere autorización de cuenta Sonos. Controles generales de cine doméstico tienen alcance distinto. Proveedor diferente de ZoneFoundry. Tarifas, disponibilidad en Japón y conexión real sin verificar.",
+          "data": "Sección MCP de privacidad: recibe órdenes, no texto natural completo; procesa identificadores hogar/dispositivos, habitaciones, metadatos de reproducción, registros de ejecución 14 días, revocar autorización y resultados a IA. Distinto de 27voice y Radio con publicidad. Obtención/transferencia/intercambio reales sin verificar.",
+          "aliases": "Sonos sincronizar habitaciones controlar reproducción ajustar volumen altavoz silenciar"
+        },
+        "de": {
+          "description": "Eintrag beschreibt Steuerung verbundener Musikdienste, Radio, Favoriten/Playlists, synchrones Raumgruppieren/-auflösen, Wiedergabeverschieben, Status, Lautstärke und Stummschaltung für Lautsprecher/Gruppen.",
+          "conditions": "Sonos-27mcp-Leitfaden nennt US-Englisch und Sonos-Kontoautorisierung. Allgemeine Heimkino-Steuerung separater Umfang. Anderer Anbieter als ZoneFoundry. Gebühren, Japan-Verfügbarkeit und tatsächliche Verbindung ungeprüft.",
+          "data": "MCP-Datenschutzabschnitt: Befehle statt vollständigem natürlichem Text, Haushalts-/Geräte-IDs, Räume, Wiedergabemetadaten, Toollogs 14 Tage, widerrufbare Freigabe, Ergebnisse an KI. Separat von 27voice und werbefinanziertem Radio. Tatsächlicher Abruf/Transfer/Weitergabe ungeprüft.",
+          "aliases": "Sonos mehrere Räume synchronisieren Wiedergabe steuern Lautstärke einstellen stummschalten"
+        },
+        "pt": {
+          "description": "A ficha descreve controlar serviços de música ligados, rádio, favoritos/listas, agrupar/desagrupar divisões sincronizadas, mover reprodução, estado, volume e silêncio de altifalantes/grupos.",
+          "conditions": "Guia Sonos 27mcp: inglês dos EUA, requer autorização da conta Sonos. Controlos gerais home cinema têm âmbito separado. Fornecedor distinto de ZoneFoundry. Taxas, disponibilidade no Japão e ligação efetiva não verificadas.",
+          "data": "Secção MCP de privacidade: recebe comandos, não texto natural completo, trata identificadores casa/dispositivo, divisões, metadados de reprodução, registos de execução 14 dias, autorização revogável, resultados devolvidos à IA. Distinto de 27voice e Radio publicitária. Recolha/transferência/partilha efetivas não verificadas.",
+          "aliases": "Sonos sincronizar várias divisões controlar reprodução ajustar volume altifalante silenciar"
+        },
+        "zh": {
+          "description": "页面称可控制已连接音乐服务、广播、收藏及播放列表，房间同步分组和解除、移动播放、查询播放状态、扬声器组音量和静音。",
+          "conditions": "提供商 Sonos 27mcp 指南称美国英语可用，需 Sonos 账户授权。一般家庭影院控制说明范围不同。与 ZoneFoundry 提供商不同。费用、日本可用性和实际连接未核实。",
+          "data": "提供商隐私 MCP 章节称接收操作命令而非完整自然语言，处理家庭设备标识、房间及播放元数据，工具执行日志14天、授权可撤销、结果回传 AI。与27voice音频和广告 Radio 路径不同。实际获取传输共享未核实。",
+          "aliases": "Sonos多房间同步 音乐播放控制 扬声器音量调节 静音"
+        },
+        "ko": {
+          "description": "Sonos 연결 음악 서비스·라디오·즐겨찾기·플레이리스트 재생, 방 동기화 그룹 설정·해제, 재생 이동·상태 조회, 스피커·그룹 음량·음소거를 조작한다고 명시한다.",
+          "conditions": "제공사 Sonos 27mcp 안내는 미국 영어에서 이용 가능, Sonos 계정 승인 필요를 설명한다. 일반 홈시어터 조작과 범위를 구분한다. ZoneFoundry와 다른 제공사다. 비용, 일본 제공 여부, 실제 연동 미확인.",
+          "data": "제공사 Privacy MCP 절은 자연어 전문이 아니라 명령을 받고 가정·기기 ID, 방, 재생 메타데이터를 처리하며 도구 실행 로그 14일, 승인 철회 가능, 결과 AI 반환을 설명한다. 27voice 음성 및 광고 Radio와 다른 경로다. 실제 취득·전송·공유 미검증.",
+          "aliases": "Sonos 여러 방 동기화 음악 재생 조작 스피커 음량 조절 음소거"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "名簿138行以降の単一現行固定ID・ローカル名簿候補。"
+}
