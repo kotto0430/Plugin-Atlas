@@ -19,7 +19,8 @@ globalThis.atlasResearchV1 = {
     "inventory/atlas_translation/pilot_0015_2026-12-27.json",
     "inventory/atlas_translation/pilot_0016_2026-12-27.json",
     "inventory/atlas_translation/pilot_0017_2026-12-27.json",
-    "inventory/atlas_translation/pilot_0018_2026-12-27.json"
+    "inventory/atlas_translation/pilot_0018_2026-12-27.json",
+    "inventory/atlas_translation/pilot_0019_2026-12-27.json"
   ],
   "labels": {
     "ja": [
@@ -6461,6 +6462,361 @@ globalThis.atlasResearchV1 = {
           "conditions": "Structured Cloud 계정 연결 및 승인 필요. 반복 작업은 Structured Pro 필요라는 안내다. 조회와 변경은 별개다. 외부 캘린더 직접 쓰기 미확인. ChatGPT 모델 요건·개별 쓰기·요금·지역·한도 미확인.",
           "data": "작업명·시간·알림 등을 다루며 제공자 안내상 MCP 편집은 Structured 일정에 동기화된다. 실제 전송·제3자 열람·보존 미확인.",
           "aliases": "타임라인 작업 정리 오늘 일정 일일 플래너 작업 갱신"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_69d3e5ee6a708191baa733f7b8931995": {
+      "name": "Supabase",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Supabase",
+      "version": "1.0.0",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69d3e5ee6a708191baa733f7b8931995?search=a",
+      "provider_sources": [
+        "https://supabase.com/docs/guides/ai-tools/mcp",
+        "https://supabase.com/docs/guides/platform/access-control"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "Codex向け。Supabase開発とPostgresの実践パターンを収録し、MCPでプロジェクト管理を支援。認証・保護画面設定、行レベル権限とスキーマのレビュー、クエリ・索引改善を例示。",
+          "conditions": "スキル助言、DB閲覧、構成/DB変更は別。提供元は本番接続の場合に対象プロジェクト限定、読取専用・機能グループ絞込みを案内。この掲載はCodexを明記、他の画面での同等操作未確認。掲載料金・枠と計算資源やストレージ費用は別。地域未確認。",
+          "data": "DBデータや構成情報が返却され得る。実際の取得・送信・保持、接続後の権限範囲は未検証。",
+          "aliases": "Supabase開発支援 Postgresスキーマレビュー 認証設計 行レベル権限レビュー SQL索引改善"
+        },
+        "en": {
+          "description": "For Codex: practical Supabase development and Postgres skills plus MCP project management. Examples include authentication and protected screens, row-level access and schema reviews, query and index improvements.",
+          "conditions": "Skill advice, database viewing and actual configuration or database changes differ. Provider guidance recommends limiting production connections to specific projects, read-only mode and feature-group filtering. Listing names Codex; equivalent operations on other surfaces unverified. Listing fees/quotas differ from compute/storage costs. Regions unverified.",
+          "data": "Database data and configuration may be returned. Actual retrieval, transfer, retention and post-connection permissions are unverified.",
+          "aliases": "Supabase development Postgres schema review authentication design row level access review SQL index optimization"
+        },
+        "eo": {
+          "description": "Por Codex: praktikaj kapabloj de Supabase kaj Postgres kun MCP-projektadministrado. Ekzemploj inkluzivas aŭtentikigon kaj protektitajn ekranojn, revizion de viconivelaj rajtoj kaj skemoj, plibonigon de demandoj kaj indeksoj.",
+          "conditions": "Kapablaj konsiloj, datumbazrigardo kaj realaj agordaj aŭ datumbazaj ŝanĝoj malsamas. Provizanta gvido rekomendas limigi produktadan konekton al specifaj projektoj, nurlega reĝimo kaj filtrado de funkcigrupoj. Listigo nomas Codex; aliaj surfacoj nekontrolitaj. Listigaj kotizoj/kvotoj diferencas de komputaj/stokaj kostoj. Regionoj nekontrolitaj.",
+          "data": "Datumbazdatumoj kaj agordoj povas esti redonitaj. Reala akiro, transdono, konservado kaj postkonektaj rajtoj nekontrolitaj.",
+          "aliases": "Supabase-evoluigo Postgres-skemrevizio aŭtentikigdezajno viconivelaj rajtoj SQL-indeksa plibonigo"
+        },
+        "fr": {
+          "description": "Pour Codex : compétences pratiques Supabase et Postgres, avec MCP de gestion de projet. Exemples : authentification et écrans protégés, revue des droits par ligne et schémas, optimisation de requêtes et index.",
+          "conditions": "Conseil, consultation de bases et modification réelle de configuration ou données sont distincts. Le guide recommande de limiter la connexion de production à des projets précis, mode lecture seule et filtrage de groupes. Fiche pour Codex ; opérations équivalentes sur d'autres interfaces non vérifiées. Tarifs/quotas distincts des coûts de calcul/stockage. Régions non vérifiées.",
+          "data": "Données de base et configuration peuvent être retournées. Collecte, transfert, conservation et droits après connexion non vérifiés.",
+          "aliases": "développement Supabase revue schéma Postgres conception authentification revue droits par ligne optimisation index SQL"
+        },
+        "es": {
+          "description": "Para Codex: habilidades prácticas de Supabase y Postgres con gestión de proyectos MCP. Ejemplos: autenticación y pantallas protegidas, revisión de permisos por fila y esquemas, mejora de consultas e índices.",
+          "conditions": "Orientación, consulta de bases y cambios reales de configuración o datos son distintos. Guía recomienda limitar conexión de producción a proyectos concretos, modo solo lectura y filtrado de grupos. Ficha nombra Codex; operaciones equivalentes en otras interfaces sin verificar. Tarifas/cuotas difieren de cómputo/almacenamiento. Regiones sin verificar.",
+          "data": "Pueden devolverse datos y configuración de bases. Obtención, transferencia, conservación y permisos tras conexión sin verificar.",
+          "aliases": "desarrollo Supabase revisar esquema Postgres diseñar autenticación revisar acceso por fila optimizar índices SQL"
+        },
+        "de": {
+          "description": "Für Codex: praktische Supabase- und Postgres-Skills mit MCP-Projektverwaltung. Beispiele: Authentifizierung und geschützte Ansichten, Prüfung von Zeilenrechten und Schemata, Abfrage- und Indexoptimierung.",
+          "conditions": "Beratung, Datenbankansicht und reale Konfigurations-/Datenbankänderungen getrennt. Anbieter empfiehlt bei Produktionsverbindung Beschränkung auf bestimmte Projekte, Nur-Lese-Modus und Funktionsgruppenfilter. Karte nennt Codex; andere Oberflächen ungeprüft. Gebühren/Kontingente getrennt von Rechen-/Speicherkosten. Regionen ungeprüft.",
+          "data": "Datenbankdaten und Konfiguration können zurückgegeben werden. Tatsächlicher Abruf, Übertragung, Speicherung und Rechte nach Verbindung ungeprüft.",
+          "aliases": "Supabase-Entwicklung Postgres-Schemaprüfung Authentifizierungsdesign Zeilenrechte prüfen SQL-Indexoptimierung"
+        },
+        "pt": {
+          "description": "Para Codex: competências práticas Supabase e Postgres com gestão de projetos MCP. Exemplos: autenticação e ecrãs protegidos, revisão de direitos por linha e esquemas, melhoria de consultas e índices.",
+          "conditions": "Orientação, consulta de bases e mudanças reais de configuração/dados são distintas. Guia recomenda limitar ligação de produção a projetos específicos, modo só leitura e filtro de grupos. Ficha refere Codex; operações equivalentes noutras interfaces não verificadas. Taxas/quotas distintas de custos de computação/armazenamento. Regiões não verificadas.",
+          "data": "Podem ser devolvidos dados e configuração de bases. Obtenção, transferência, retenção e permissões após ligação não verificadas.",
+          "aliases": "desenvolvimento Supabase rever esquema Postgres desenho autenticação rever acesso por linha otimizar índices SQL"
+        },
+        "zh": {
+          "description": "面向 Codex：Supabase 开发及 Postgres 实践技能和 MCP 项目管理。示例包括认证及受保护页面、行级权限与模式审查、查询和索引优化。",
+          "conditions": "技能指导、数据库查看与实际配置/数据库变更不同。提供商建议生产连接限定项目、只读模式、筛选功能组。卡片明确 Codex；其他界面同等操作未核实。卡片费用/配额与计算存储费用不同。地区未核实。",
+          "data": "可能返回数据库数据及配置信息。实际获取、传输、保留及连接后权限范围未核实。",
+          "aliases": "Supabase开发支持 Postgres模式审查 认证设计 行级权限审查 SQL索引优化"
+        },
+        "ko": {
+          "description": "Codex용 Supabase 개발·Postgres 실천 스킬과 MCP 프로젝트 관리 지원. 인증·보호 화면 설정, 행 수준 권한 및 스키마 검토, 쿼리·인덱스 개선을 예시한다.",
+          "conditions": "스킬 조언·DB 조회·실제 구성/DB 변경은 별개다. 제공자는 운영 연결 시 특정 프로젝트 제한·읽기 전용·기능 그룹 필터링을 안내한다. 카드는 Codex 명시, 다른 화면 동등 작업 미확인. 개별 요금·한도와 연산·저장 비용은 별개다. 지역 미확인.",
+          "data": "DB 데이터와 구성 정보가 반환될 수 있다. 실제 취득·전송·보존·연결 후 권한 범위 미확인.",
+          "aliases": "Supabase 개발 지원 Postgres 스키마 검토 인증 설계 행 수준 권한 검토 SQL 인덱스 개선"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_69a21e4058dc8191a6220fa911310d7b": {
+      "name": "Superhuman Mail",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Superhuman Mail",
+      "version": "2.3.0",
+      "checked_on": "2026-12-24",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69a21e4058dc8191a6220fa911310d7b",
+      "provider_sources": [
+        "https://help.superhuman.com/hc/en-us/articles/46005696690317-Superhuman-Mail-MCP-Server"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "複数Gmail/Outlookアカウント・Google Calendarを使い、受信箱・予定検索、要約、本人の文体の返信案、開封状況、会議準備、メール送信・予定追加を案内。一括下書き、商談確認、朝夕まとめ、日程調整もスキル表示。",
+          "conditions": "接続・OAuth・組織設定とアカウント権限による。提供元MCP案内はBusiness以上、読取専用モード、即時送信ツールに都度承認設定を推奨。検索・下書き・送信/予定変更は別。開封は読了証明ではない。料金・地域・アカウント別詳細枠未確認。",
+          "data": "メール本文・人・予定等をMCPが外部AIへ返すと説明。自社組込AIの委託先学習禁止と外部アシスタントへの送信は別。複数アカウントの送信者・予定表を識別。実保持・削除・再共有未検証。",
+          "aliases": "複数メールアカウント検索 受信箱要約 本人文体の返信案 会議準備 一括下書き"
+        },
+        "en": {
+          "description": "Use multiple Gmail/Outlook accounts and Google Calendar for inbox and event searches, summaries, drafts in the user's style, open status, meeting preparation, email sending and event creation. Skills include batch drafting, deal review, daily briefings and scheduling.",
+          "conditions": "Depends on connection, OAuth, organizational settings and account permissions. Provider MCP guidance describes Business or higher, read-only mode and recommends per-action approval settings for tools that may send immediately. Search, draft, sending and calendar changes are distinct. Open status does not prove reading. Fees, regions and account quotas unverified.",
+          "data": "MCP may return mail content, people and events to external AI. Restrictions on subcontractor training for built-in AI differ from transmitting data to external assistants. Distinguish sender and calendar across accounts. Actual retention, deletion and resharing unverified.",
+          "aliases": "search multiple email accounts inbox summary reply drafts in own style meeting preparation batch drafting"
+        },
+        "eo": {
+          "description": "Uzu plurajn Gmail/Outlook-kontojn kaj Google Calendar por serĉi enirkestojn kaj eventojn, resumi, malneti laŭ uzantostilo, kontroli malfermostaton, prepari kunvenojn, sendi retpoŝton kaj krei eventojn. Kapabloj inkluzivas amasmalnetojn, negocrevizion, ĉiutagajn resumojn kaj planadon.",
+          "conditions": "Dependas de konekto, OAuth, organizaj agordoj kaj kontaj rajtoj. MCP-gvido priskribas Business aŭ pli altan planon, nurlegan reĝimon kaj rekomendas konfirmon laŭ ago por iloj kun tuja sendkapablo. Serĉo, malneto, sendo kaj kalendarŝanĝoj apartaj. Malfermo ne pruvas legadon. Kotizoj, regionoj kaj kontkvotoj nekontrolitaj.",
+          "data": "MCP povas redoni retpoŝtenhavon, homojn kaj eventojn al ekstera AI. Limigo de subkontraktanta trejnado por enkonstruita AI diferencas de transdono al eksteraj asistantoj. Distingu sendinton kaj kalendaron inter kontoj. Reala konservado, forigo kaj re-kundivido nekontrolitaj.",
+          "aliases": "serĉi plurajn retpoŝtkontojn enirkesta resumo respondmalnetoj laŭ propra stilo kunvenpreparo amasmalnetoj"
+        },
+        "fr": {
+          "description": "Utilise plusieurs comptes Gmail/Outlook et Google Calendar pour rechercher boîte et événements, résumer, rédiger dans le style de l'utilisateur, consulter l'ouverture, préparer réunions, envoyer e-mails et créer événements. Compétences : brouillons en lot, revue d'affaires, synthèses quotidiennes et planification.",
+          "conditions": "Dépend de la connexion, OAuth, réglages organisationnels et droits du compte. Guide MCP : Business ou supérieur, mode lecture seule, confirmation à chaque action recommandée pour les outils d'envoi immédiat. Recherche, brouillon, envoi et modification d'agenda distincts. Ouverture ne prouve pas lecture. Tarifs, régions et quotas par compte non vérifiés.",
+          "data": "MCP peut retourner contenu, contacts et événements à l'IA externe. Interdiction d'entraînement des sous-traitants pour IA intégrée distincte de l'envoi à un assistant externe. Identifier expéditeur et calendrier par compte. Conservation, suppression et repartage réels non vérifiés.",
+          "aliases": "recherche plusieurs comptes e-mail résumé boîte brouillon dans mon style préparer réunions brouillons en lot"
+        },
+        "es": {
+          "description": "Usa varias cuentas Gmail/Outlook y Google Calendar para buscar bandeja y eventos, resumir, redactar con estilo del usuario, consultar aperturas, preparar reuniones, enviar correo y crear eventos. Habilidades: borradores en lote, revisión de negocios, resúmenes diarios y planificación.",
+          "conditions": "Depende de conexión, OAuth, ajustes organizativos y permisos. Guía MCP: Business o superior, modo solo lectura y recomienda confirmación por acción para herramientas que pueden enviar de inmediato. Buscar, redactar, enviar y modificar agenda son distintos. Apertura no prueba lectura. Tarifas, regiones y cuotas por cuenta sin verificar.",
+          "data": "MCP puede devolver correo, personas y agenda a IA externa. Restricciones de entrenamiento de proveedores para IA integrada difieren del envío a asistentes externos. Identificar remitente y calendario por cuenta. Conservación, eliminación y redistribución reales sin verificar.",
+          "aliases": "buscar varias cuentas correo resumir bandeja borradores con mi estilo preparar reuniones borradores en lote"
+        },
+        "de": {
+          "description": "Nutzt mehrere Gmail-/Outlook-Konten und Google Calendar für Postfach- und Terminsuche, Zusammenfassungen, Entwürfe im eigenen Stil, Öffnungsstatus, Besprechungsvorbereitung, Versand und Terminerstellung. Skills umfassen Sammelentwürfe, Dealprüfung, Tagesbriefings und Planung.",
+          "conditions": "Abhängig von Verbindung, OAuth, Organisationseinstellungen und Kontorechten. MCP-Leitfaden nennt Business oder höher, Nur-Lese-Modus und empfiehlt Einzelbestätigung bei Tools mit Sofortversand. Suche, Entwurf, Versand und Kalenderänderung getrennt. Öffnungsstatus beweist kein vollständiges Lesen. Gebühren, Regionen und Kontokontingente ungeprüft.",
+          "data": "MCP kann Mailinhalte, Personen und Termine an externe KI liefern. Trainingsverbot für Dienstleister der integrierten KI unterscheidet sich von Übertragung an externe Assistenten. Absender/Kalender je Konto unterscheiden. Speicherung, Löschung und Weitergabe ungeprüft.",
+          "aliases": "mehrere E-Mail-Konten suchen Posteingang zusammenfassen Antwortentwurf eigener Stil Meetingvorbereitung Sammelentwürfe"
+        },
+        "pt": {
+          "description": "Usa várias contas Gmail/Outlook e Google Calendar para pesquisa de caixa e eventos, resumos, rascunhos no estilo do utilizador, abertura, preparação de reuniões, envio e criação de eventos. Competências incluem rascunhos em lote, revisão de negócios, resumos diários e planeamento.",
+          "conditions": "Depende de ligação, OAuth, definições organizacionais e permissões. Guia MCP indica Business ou superior, modo só leitura e recomenda aprovação por ação para envio imediato. Pesquisa, rascunho, envio e alterações de agenda distintos. Abertura não prova leitura. Taxas, regiões e quotas por conta não verificadas.",
+          "data": "MCP pode devolver conteúdo, pessoas e eventos a IA externa. Restrições de treino de subcontratados da IA integrada diferem da transmissão a assistentes externos. Distinguir remetente e calendário por conta. Retenção, eliminação e nova partilha reais não verificadas.",
+          "aliases": "pesquisar várias contas e-mail resumir caixa rascunhos no meu estilo preparar reuniões rascunhos em lote"
+        },
+        "zh": {
+          "description": "使用多个 Gmail/Outlook 账户及 Google Calendar 搜索收件箱和日程、总结、按本人文风拟稿、查看打开状态、准备会议、发送邮件及创建日程。技能含批量拟稿、商谈跟进、日常汇总和日程协调。",
+          "conditions": "取决于连接、OAuth、组织设置和账户权限。提供商 MCP 指南要求 Business 或以上，提供只读模式，建议可能即时发送的工具逐次确认。搜索、拟稿、发送及日历变更不同。打开不代表读完。费用、地区及账户配额未核实。",
+          "data": "MCP 可能向外部 AI 返回邮件正文、人物和日程。内置 AI 的委托方训练限制不同于向外部助手传输。须区分各账户发件人与日历。实际保留、删除和再共享未核实。",
+          "aliases": "搜索多个邮箱 收件箱摘要 本人风格回复草稿 会议准备 批量拟稿"
+        },
+        "ko": {
+          "description": "여러 Gmail/Outlook 계정과 Google Calendar로 메일함·일정 검색, 요약, 본인 문체 답장 초안, 열람 상태, 회의 준비, 메일 발송·일정 생성을 안내한다. 일괄 초안·거래 확인·일일 요약·일정 조정 스킬도 있다.",
+          "conditions": "연결·OAuth·조직 설정·계정 권한에 따른다. 제공자 MCP 안내는 Business 이상, 읽기 전용 모드, 즉시 발송 가능한 도구는 매 작업 승인 설정 권장이다. 검색·초안·발송/일정 변경은 별개다. 열람 표시가 완독 증거는 아니다. 요금·지역·계정별 한도 미확인.",
+          "data": "MCP가 메일 본문·상대·일정을 외부 AI에 반환할 수 있다. 내장 AI 위탁사 학습 제한과 외부 어시스턴트 전송은 별개다. 계정별 발신자·일정표 식별 필요. 실제 보존·삭제·재공유 미확인.",
+          "aliases": "여러 메일 계정 검색 받은 편지함 요약 본인 문체 답장 초안 회의 준비 일괄 초안"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_asdk_app_69a1247fceb88191a0fde719fd50920d": {
+      "name": "Supermetrics Marketing Agent",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Supermetrics",
+      "version": "4.1.6",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69a1247fceb88191a0fde719fd50920d?search=a",
+      "provider_sources": [
+        "https://docs.supermetrics.com/docs/what-happens-in-your-ai-tool-and-in-supermetrics",
+        "https://supermetrics.com/blog/how-to-manage-chatgpt-ads-in-supermetrics",
+        "https://supermetrics.com/blog/supermetrics-chatgpt-for-marketing"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "広告・解析・CRM・EC等200以上のデータ源で広告費・成果・予算配分・素材・SEO・流入・イベント効果を横断分析。対応広告の入札・予算・配信状態・対象・素材変更、Instagram、LinkedIn企業ページ、Google Business Profileの投稿予約/公開/返信、Studio共有ダッシュボードを案内。",
+          "conditions": "各アカウント接続と書込有効化、承認設定が条件。新規広告キャンペーンは停止状態で作成との掲載。SNS公開確認と広告配信開始・出費は別。本文のSnapchat・ChatGPT Adsと機能要約5媒体に差があり、固定IDでの対応未確認。一般サービス説明を転用しない。料金・枠・地域未確認。",
+          "data": "依頼時に媒体APIから取得、Studio共有ダッシュボードは閲覧時に再照会との説明。閲覧者・再照会権限と元アカウント権限は別。保持・共有範囲未検証。",
+          "aliases": "広告成果横断分析 広告費比較 予算配分分析 SEO流入分析 マーケティングダッシュボード"
+        },
+        "en": {
+          "description": "Cross-analyze ad spend, outcomes, budgets, creative assets, SEO, acquisition and event impact from 200+ sources across advertising, analytics, CRM and ecommerce. The card describes supported ad bid/budget/status/audience/asset changes, Instagram, LinkedIn company page and Google Business Profile scheduling/publishing/comment replies, and shared Studio dashboards.",
+          "conditions": "Requires account connections and authorized write access with approval settings. New ad campaigns are described as created paused. Social publishing confirmation differs from starting ads and spending. Body mentions Snapchat and ChatGPT Ads not included in the five-platform capability summary; availability for this fixed ID is unverified. Broader service descriptions do not establish this listing. Fees, quotas and regions unverified.",
+          "data": "Card says data is retrieved via platform APIs at request time and Studio shared dashboards re-query on viewing. Viewer/re-query permissions differ from original account access. Retention and sharing scope unverified.",
+          "aliases": "cross-platform ad performance analysis compare ad spend budget allocation SEO traffic marketing dashboard"
+        },
+        "eo": {
+          "description": "Transanalizu reklamelspezojn, rezultojn, buĝetojn, materialojn, SEO, akirfontojn kaj eventefikojn el pli ol 200 fontoj de reklamado, analitiko, CRM kaj retkomerco. La karto priskribas subtenatajn reklamajn ofertojn/buĝeton/staton/celgrupon/materialŝanĝojn, planadon/publikigon/komentrespondon ĉe Instagram, LinkedIn-kompania paĝo kaj Google Business Profile, kaj komunajn Studio-panelojn.",
+          "conditions": "Necesas kontkonektoj kaj rajtigita skribaliro kun aprobaj agordoj. Novaj reklamkampanjoj estas kreataj paŭzitaj laŭ karto. Socia publikiga konfirmo diferencas de reklamaktivigo kaj elspezo. La teksto mencias Snapchat kaj ChatGPT Ads ne en la kvinplatforma funkciresumo; havebleco por ĉi tiu ID nekontrolita. Vastaj servopriskriboj ne konfirmas listigon. Kotizoj, kvotoj kaj regionoj nekontrolitaj.",
+          "data": "La karto diras ke datumoj estas akiritaj per platformaj API-oj laŭpete kaj Studio-paneloj redemandas dum rigardado. Rigardaj/redemandaj rajtoj malsamas al origina kontalio. Konservado kaj kundivido nekontrolitaj.",
+          "aliases": "transplatforma reklamrezulta analizo kompari reklamelspezojn buĝeta asigno SEO-trafiko merkatada panelo"
+        },
+        "fr": {
+          "description": "Analyse transversalement dépenses, résultats, budgets, créations, SEO, acquisition et impact d'événements depuis 200+ sources publicité, analytique, CRM et e-commerce. La fiche décrit changements d'enchères/budget/statut/audience/créations compatibles, programmation/publication/réponses Instagram, page entreprise LinkedIn et Google Business Profile, et tableaux Studio partagés.",
+          "conditions": "Connexions de comptes et écriture autorisée avec réglages d'approbation requises. Nouvelles campagnes créées en pause selon la fiche. Confirmation sociale distincte du lancement des annonces et des dépenses. Le texte cite Snapchat et ChatGPT Ads absents des cinq plateformes du résumé ; disponibilité pour cet ID non vérifiée. Fonctions générales ne confirment pas cette fiche. Tarifs, quotas, régions non vérifiés.",
+          "data": "Données récupérées à la demande via API des plateformes, tableaux Studio réinterrogés à l'ouverture selon fiche. Droits des lecteurs/requêtes distincts de l'accès aux comptes sources. Conservation et partage non vérifiés.",
+          "aliases": "analyse résultats publicitaires multicanal comparer dépenses allocation budget trafic SEO tableau marketing"
+        },
+        "es": {
+          "description": "Analiza de forma cruzada gasto, resultados, presupuesto, creatividades, SEO, adquisición y efectos de eventos desde 200+ fuentes de anuncios, analítica, CRM y comercio. La ficha describe cambios compatibles en pujas/presupuesto/estado/audiencia/recursos, programación/publicación/respuestas en Instagram, página de empresa LinkedIn y Google Business Profile y paneles Studio compartidos.",
+          "conditions": "Requiere conectar cuentas y escritura autorizada con ajustes de aprobación. Nuevas campañas se crean pausadas según ficha. Confirmar publicación social difiere de iniciar anuncios y gasto. Texto menciona Snapchat y ChatGPT Ads ausentes del resumen de cinco plataformas; disponibilidad para este ID sin verificar. Funciones generales no acreditan la ficha. Tarifas, cuotas, regiones sin verificar.",
+          "data": "Datos se obtienen de API de plataformas a petición y Studio vuelve a consultar al visualizar según ficha. Permisos de lector/reconsulta distintos del acceso a cuenta fuente. Conservación e intercambio sin verificar.",
+          "aliases": "análisis publicidad multicanal comparar gasto asignación presupuesto tráfico SEO panel marketing"
+        },
+        "de": {
+          "description": "Analysiert Werbeausgaben, Ergebnisse, Budget, Creatives, SEO, Akquisition und Ereigniswirkung aus 200+ Quellen für Werbung, Analytics, CRM und E-Commerce. Karte nennt unterstützte Gebots-/Budget-/Status-/Zielgruppen-/Asset-Änderungen, Planung/Veröffentlichung/Kommentarantworten für Instagram, LinkedIn-Unternehmensseiten und Google Business Profile sowie geteilte Studio-Dashboards.",
+          "conditions": "Kontoverbindungen, Schreibfreigaben und Genehmigungseinstellungen nötig. Neue Kampagnen laut Karte pausiert erstellt. Social-Publishing-Bestätigung getrennt von Anzeigenstart und Ausgaben. Text nennt Snapchat und ChatGPT Ads, die in fünf Plattformen der Funktionsübersicht fehlen; Verfügbarkeit für diese ID ungeprüft. Allgemeine Dienstbeschreibung belegt Kartenfunktionen nicht. Preise, Kontingente, Regionen ungeprüft.",
+          "data": "Daten laut Karte auf Anfrage per Plattform-API, Studio-Dashboards laden bei Ansicht erneut. Betrachter-/Abfragerechte getrennt vom Quellkontozugriff. Speicherung und Weitergabe ungeprüft.",
+          "aliases": "kanalübergreifende Werbeanalyse Werbeausgaben vergleichen Budgetverteilung SEO-Traffic Marketing-Dashboard"
+        },
+        "pt": {
+          "description": "Analisa gasto, resultados, orçamento, materiais, SEO, aquisição e impacto de eventos de 200+ fontes de publicidade, analítica, CRM e comércio eletrónico. A ficha descreve alterações compatíveis de lances/orçamento/estado/público/materiais, agendamento/publicação/respostas no Instagram, página empresarial LinkedIn e Google Business Profile e dashboards Studio partilhados.",
+          "conditions": "Requer ligação de contas e escrita autorizada com definições de aprovação. Novas campanhas criadas em pausa segundo ficha. Confirmar publicação social difere de iniciar anúncios e despesa. Texto refere Snapchat e ChatGPT Ads ausentes das cinco plataformas no resumo; disponibilidade neste ID não verificada. Funções gerais não comprovam a ficha. Taxas, quotas e regiões não verificadas.",
+          "data": "Dados obtidos via API das plataformas a pedido e dashboards Studio consultam novamente ao visualizar segundo ficha. Direitos de visualização/reconsulta distintos do acesso à conta fonte. Retenção e partilha não verificadas.",
+          "aliases": "análise publicidade multicanal comparar despesa alocação orçamento tráfego SEO dashboard marketing"
+        },
+        "zh": {
+          "description": "从广告、分析、CRM、电商等200多种数据源跨渠道分析广告支出、成果、预算分配、素材、SEO、流量和事件效果。卡片介绍受支持广告的出价/预算/投放状态/受众/素材修改、Instagram、LinkedIn 企业页面、Google Business Profile 帖子预约/发布/评论回复及 Studio 共享仪表盘。",
+          "conditions": "需连接各账户并启用写权限及审批设置。卡片称新广告活动以暂停状态创建。社交发布确认与启动广告和支出不同。正文提及 Snapchat、ChatGPT Ads，但功能摘要5个平台不包含它们；固定 ID 支持未核实。一般服务说明不等于该卡片。费用、配额、地区未核实。",
+          "data": "卡片称按请求通过媒体 API 取得数据，Studio 共享仪表盘查看时重新查询。查看者/再次查询权限与源账户权限不同。保留及共享范围未核实。",
+          "aliases": "跨渠道广告成效分析 比较广告费用 预算分配分析 SEO流量分析 营销仪表盘"
+        },
+        "ko": {
+          "description": "광고·분석·CRM·EC 등 200개 이상 데이터 소스로 광고비·성과·예산 배분·소재·SEO·유입·이벤트 효과를 종합 분석한다. 지원 광고 입찰·예산·상태·대상·소재 변경, Instagram·LinkedIn 기업 페이지·Google Business Profile 예약/게시/댓글 답변, Studio 공유 대시보드를 안내한다.",
+          "conditions": "각 계정 연결·쓰기 활성화·승인 설정이 필요하다. 카드상 신규 광고 캠페인은 정지 상태로 생성된다. SNS 공개 확인과 광고 시작·지출은 별개다. 본문의 Snapchat·ChatGPT Ads가 기능 요약 5개 매체에는 없어 이 ID 지원 미확인이다. 일반 서비스 설명을 전용하지 않는다. 요금·한도·지역 미확인.",
+          "data": "카드상 요청 시 매체 API로 가져오고 Studio 공유 대시보드는 열람 시 재조회한다. 열람자·재조회 권한과 원본 계정 접근은 별개다. 보존·공유 범위 미확인.",
+          "aliases": "광고 성과 통합 분석 광고비 비교 예산 배분 분석 SEO 유입 분석 마케팅 대시보드"
+        }
+      },
+      "live_tested": false
+    },
+    "plugins~Plugin_60aea7460bd4819199fd97a9553a5e12": {
+      "name": "Superpowers",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "Jesse Vincent",
+      "version": "7.0.1",
+      "checked_on": "2026-12-22",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugins~Plugin_60aea7460bd4819199fd97a9553a5e12?search=a",
+      "provider_sources": [
+        "https://github.com/obra/superpowers",
+        "https://chatgpt.com/plugins/superpowers"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "開発エージェント向けスキル群。アイデア整理、実装計画、テスト駆動開発、体系的デバッグ、並列作業、コードレビュー、Git作業ツリー、ブランチ仕上げ、完了前検証を支援。",
+          "conditions": "スキルとリポジトリ・端末・テスト・書込・並列実行の権限は別。ブランチの整理はpush/マージ承認ではない。完全な名前空間付きIDで掲載を取得、短縮ID/別導線と混ぜない。提供元リポジトリの対応環境・料金・枠と掲載版の挙動は未確認。",
+          "data": "アクセスできる設計・コード・テスト情報を扱い得る。個別転送先・保存・外部連携未検証。",
+          "aliases": "実装計画 テスト駆動開発 体系的デバッグ コードレビュー Git作業ツリー 完了前検証"
+        },
+        "en": {
+          "description": "Skills for development agents: brainstorming, implementation planning, test-driven development, systematic debugging, parallel work, code review, Git worktrees, branch finishing and verification before completion.",
+          "conditions": "Skills differ from permission to access repositories, terminals, tests, writes and parallel execution. Branch finishing is not approval to push or merge. Full namespaced ID is the listing; avoid confusing shortened IDs or other routes. Provider repository environment support does not establish listing behavior, pricing or quotas.",
+          "data": "May use accessible designs, source and test information. Specific transfer destinations, storage and external integration are unverified.",
+          "aliases": "implementation planning test driven development systematic debugging code review Git worktrees completion verification"
+        },
+        "eo": {
+          "description": "Kapabloj por evoluigagentoj: ideoplanado, efektivigplano, testpelata evoluigo, sistema sencimigo, paralela laboro, kodrevizio, Git-laborarboj, branĉfinado kaj antaŭfina kontrolo.",
+          "conditions": "Kapabloj diferencas de permeso aliri deponejojn, terminalojn, testojn, skribadon kaj paralelan plenumon. Branĉfinado ne estas aprobo por push aŭ merge. Plena nomspaca ID estas la listigo; ne miksu mallongajn ID-ojn aŭ aliajn vojojn. Media subteno de provizanta deponejo ne pruvas listigan konduton, prezon aŭ kvotojn.",
+          "data": "Povas uzi alireblajn dezajnojn, fontkodon kaj testinformojn. Specifaj transdonceloj, konservado kaj eksteraj integriĝoj nekontrolitaj.",
+          "aliases": "efektivigplanado testpelata evoluigo sistema sencimigo kodrevizio Git-laborarboj fina kontrolo"
+        },
+        "fr": {
+          "description": "Compétences pour agents de développement : idées, plan d'implémentation, développement piloté par les tests, débogage systématique, travail parallèle, revue de code, worktrees Git, finition de branche et vérification finale.",
+          "conditions": "Les compétences diffèrent des permissions de dépôt, terminal, tests, écriture et exécution parallèle. Finir une branche n'est pas autorisation de push ou fusion. ID complet avec espace de noms pour cette fiche, distinct des ID courts ou autres accès. Environnements du dépôt fournisseur ne prouvent pas comportement, prix ou quotas de la fiche.",
+          "data": "Peut utiliser designs, code et informations de tests accessibles. Destinations de transfert, stockage et intégrations externes non vérifiés.",
+          "aliases": "plan implémentation développement piloté tests débogage systématique revue code worktrees Git vérification finale"
+        },
+        "es": {
+          "description": "Habilidades para agentes de desarrollo: ideas, planificación de implementación, desarrollo guiado por pruebas, depuración sistemática, trabajo paralelo, revisión de código, worktrees Git, finalizar ramas y verificación previa.",
+          "conditions": "Habilidades distintas de permisos de repositorio, terminal, pruebas, escritura y ejecución paralela. Finalizar rama no autoriza push ni fusión. ID completo con namespace identifica ficha, no confundir con ID corto u otra ruta. Entornos del repositorio proveedor no acreditan comportamiento, precios o cuotas de ficha.",
+          "data": "Puede usar diseños, código e información de pruebas accesibles. Destinos, almacenamiento e integraciones externas sin verificar.",
+          "aliases": "planificación implementación desarrollo guiado pruebas depuración sistemática revisión código worktrees Git verificación final"
+        },
+        "de": {
+          "description": "Skills für Entwicklungsagenten: Ideenfindung, Implementierungsplanung, testgetriebene Entwicklung, systematisches Debugging, parallele Arbeit, Code-Review, Git-Worktrees, Branch-Abschluss und Prüfung vor Fertigstellung.",
+          "conditions": "Skills unterscheiden sich von Rechten für Repository, Terminal, Tests, Schreibzugriff und parallele Ausführung. Branch-Abschluss ist keine Push-/Merge-Freigabe. Vollständige Namensraum-ID bezeichnet die Karte, nicht Kurz-ID oder andere Zugänge. Umgebungsunterstützung des Anbieter-Repos belegt Kartenverhalten, Preise oder Kontingente nicht.",
+          "data": "Kann zugängliche Entwürfe, Quellcode und Testinformationen nutzen. Konkrete Übertragungsziele, Speicherung und externe Integrationen ungeprüft.",
+          "aliases": "Implementierungsplanung testgetriebene Entwicklung systematisches Debugging Code-Review Git-Worktrees Abschlussprüfung"
+        },
+        "pt": {
+          "description": "Competências para agentes de desenvolvimento: ideias, planeamento de implementação, desenvolvimento orientado a testes, depuração sistemática, trabalho paralelo, revisão de código, worktrees Git, finalização de ramo e verificação final.",
+          "conditions": "Competências distintas de permissões para repositório, terminal, testes, escrita e execução paralela. Finalizar ramo não autoriza push ou merge. ID completo com namespace identifica ficha, não misturar com ID curto ou outras vias. Suporte ambiental do repositório fornecedor não comprova comportamento, preços ou quotas da ficha.",
+          "data": "Pode usar designs, código fonte e informações de teste acessíveis. Destinos de transferência, armazenamento e integrações externas não verificados.",
+          "aliases": "planeamento implementação desenvolvimento orientado testes depuração sistemática revisão código worktrees Git verificação final"
+        },
+        "zh": {
+          "description": "面向开发代理的技能：创意梳理、实施规划、测试驱动开发、系统化调试、并行工作、代码审查、Git 工作树、开发分支收尾及完成前验证。",
+          "conditions": "技能与仓库、终端、测试、写入及并行执行权限不同。分支收尾不代表批准 push 或 merge。完整命名空间 ID 标识该卡片，不与短 ID 或其他路径混合。提供商仓库环境支持不证明卡片行为、价格或配额。",
+          "data": "可能使用可访问的设计、源码及测试信息。具体传输对象、存储及外部集成未核实。",
+          "aliases": "实施规划 测试驱动开发 系统化调试 代码审查 Git工作树 完成前验证"
+        },
+        "ko": {
+          "description": "개발 에이전트용 스킬 모음. 아이디어 정리·구현 계획·테스트 주도 개발·체계적 디버깅·병렬 작업·코드 검토·Git 워크트리·브랜치 마무리·완료 전 검증을 지원한다.",
+          "conditions": "스킬과 저장소·터미널·테스트·쓰기·병렬 실행 권한은 별개다. 브랜치 마무리는 push·merge 승인과 다르다. 완전한 네임스페이스 ID가 해당 카드로 단축 ID·다른 경로와 혼동하지 않는다. 제공자 저장소 지원 환경과 카드 동작·요금·한도 동일 여부 미확인.",
+          "data": "접근 가능한 설계·코드·테스트 정보를 다룰 수 있다. 개별 전송 대상·저장·외부 연동 미확인.",
+          "aliases": "구현 계획 테스트 주도 개발 체계적 디버깅 코드 검토 Git 워크트리 완료 전 검증"
+        }
+      },
+      "live_tested": false
+    },
+    "plugin_connector_1p_eba8b52fe53881918408d4b46b957644": {
+      "name": "Teams",
+      "identity_status": "exact_roster_fixed_id",
+      "provider": "OpenAI",
+      "version": "0.1.9",
+      "checked_on": "2026-12-24",
+      "source_language": "en",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "provider_sources": [
+        "https://help.openai.com/en/articles/12552368-microsoft-teams-app-and-setup-in-chatgpt",
+        "https://help.openai.com/en/articles/20001537-using-chatgpt-in-slack-and-microsoft-teams"
+      ],
+      "provider_plan_reference": null,
+      "locales": {
+        "ja": {
+          "description": "職場Teamsのメッセージ検索・会話要約、返信送信、Plannerタスク管理を案内。担当・期限・行動リスト、チャンネル概況、共有リンク整理を例示。",
+          "conditions": "Microsoft職場/学校アカウント必須、個人用非対応。Microsoft既存権限・組織設定・ChatGPT管理者許可に依存。Planner要約と変更は別。会議記録はアクセス可能な既存文字起こし、録画はメタデータで本体ではない。Teams内@ChatGPT、チャット許可と定期タスク認可も別。料金・地域・枠未確認。",
+          "data": "Teams/Microsoft 365のアクセス権を超えず、対象Enterpriseにはチームや機密ラベル制限設定があり得る。投稿・タスク変更・実取得・保持・共有未検証。",
+          "aliases": "Teamsメッセージ検索 会話要約 Plannerタスク管理 担当期限整理 共有リンク整理"
+        },
+        "en": {
+          "description": "Search workplace Teams messages, summarize conversations, send replies and manage Planner tasks. Examples include organizing owners, deadlines, action lists, channel catch-ups and shared links.",
+          "conditions": "Requires Microsoft work/school account; personal accounts unsupported. Depends on existing Microsoft permissions, organization settings and ChatGPT admin-enabled actions. Summarizing Planner differs from editing. Meeting records are existing accessible transcripts; recordings are metadata, not media. Separate from @ChatGPT in Teams and scheduled-task authorization. Fees, regions and quotas unverified.",
+          "data": "Cannot exceed Teams/Microsoft 365 access rights; supported Enterprise settings may restrict teams and sensitivity labels. Posting, task changes, actual retrieval, retention and sharing unverified.",
+          "aliases": "Teams message search thread summary Planner task management organize owners deadlines shared links"
+        },
+        "eo": {
+          "description": "Serĉu laborajn Teams-mesaĝojn, resumu konversaciojn, sendu respondojn kaj administru Planner-taskojn. Ekzemploj: ordigi respondeculojn, limdatojn, agadlistojn, kanalresumojn kaj komunajn ligilojn.",
+          "conditions": "Necesas Microsoft laborlerneja konto; personaj ne subtenataj. Dependas de ekzistantaj Microsoft-permesoj, organizaj agordoj kaj ChatGPT-administraj ebligoj. Resumi Planner diferencas de redaktado. Kunvenregistroj estas ekzistantaj alireblaj transskribaĵoj; registraĵoj estas metadatumoj, ne amaskomunikila enhavo. Aparta de @ChatGPT en Teams kaj planita-taskrajtigo. Kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "data": "Ne superas Teams/Microsoft 365-alirrajtojn; subtenataj Enterprise-agordoj povas limigi teamojn kaj sentemetikedojn. Afiŝado, taskŝanĝoj, reala akiro, konservado kaj kundivido nekontrolitaj.",
+          "aliases": "Teams-mesaĝserĉo fadenresumo Planner-taskadministrado respondeculoj limdatoj komunaj ligiloj"
+        },
+        "fr": {
+          "description": "Recherche des messages Teams professionnels, résume conversations, envoie des réponses et gère tâches Planner. Exemples : responsables, échéances, listes d'actions, rattrapage des canaux et liens partagés.",
+          "conditions": "Compte Microsoft professionnel/scolaire requis ; comptes personnels incompatibles. Dépend des droits Microsoft existants, réglages organisationnels et actions activées par admin ChatGPT. Résumer Planner distinct d'éditer. Réunions : transcriptions existantes accessibles ; enregistrements = métadonnées, non média. Distinct de @ChatGPT dans Teams et autorisation de tâches planifiées. Tarifs, régions et quotas non vérifiés.",
+          "data": "Ne dépasse pas les droits Teams/Microsoft 365 ; réglages Enterprise compatibles peuvent restreindre équipes et labels sensibles. Publication, changements de tâches, collecte, conservation et partage non vérifiés.",
+          "aliases": "recherche messages Teams résumé fil gestion tâches Planner responsables échéances liens partagés"
+        },
+        "es": {
+          "description": "Busca mensajes Teams de trabajo, resume conversaciones, envía respuestas y gestiona tareas Planner. Ejemplos: organizar responsables, plazos, acciones, resumen de canales y enlaces compartidos.",
+          "conditions": "Requiere cuenta Microsoft laboral/escolar; personales no compatibles. Depende de permisos Microsoft existentes, ajustes organizativos y acciones habilitadas por admin ChatGPT. Resumir Planner difiere de editar. Registros de reuniones: transcripciones existentes accesibles; grabaciones solo metadatos, no medios. Distinto de @ChatGPT en Teams y autorización de tareas programadas. Tarifas, regiones y cuotas sin verificar.",
+          "data": "No supera derechos Teams/Microsoft 365; ajustes Enterprise compatibles pueden restringir equipos y etiquetas sensibles. Publicar, cambiar tareas, obtener, conservar y compartir sin verificar.",
+          "aliases": "buscar mensajes Teams resumir hilos gestionar tareas Planner organizar responsables plazos enlaces compartidos"
+        },
+        "de": {
+          "description": "Sucht geschäftliche Teams-Nachrichten, fasst Gespräche zusammen, sendet Antworten und verwaltet Planner-Aufgaben. Beispiele: Verantwortliche, Fristen, Aktionslisten, Kanalüberblick und geteilte Links.",
+          "conditions": "Microsoft-Geschäfts-/Schulkonto nötig, persönliche Konten nicht unterstützt. Abhängig von bestehenden Microsoft-Rechten, Organisationseinstellungen und ChatGPT-Adminfreigaben. Planner zusammenfassen ≠ bearbeiten. Meetingunterlagen: bestehende zugängliche Transkripte; Aufzeichnungen nur Metadaten, kein Medium. Getrennt von @ChatGPT in Teams und Freigabe geplanter Aufgaben. Gebühren, Regionen, Kontingente ungeprüft.",
+          "data": "Teams-/Microsoft-365-Rechte werden nicht überschritten; unterstützte Enterprise-Einstellungen können Teams und Vertraulichkeitslabels beschränken. Posten, Aufgabenänderung, Abruf, Speicherung und Weitergabe ungeprüft.",
+          "aliases": "Teams-Nachrichten suchen Thread zusammenfassen Planner-Aufgaben Verantwortliche Fristen geteilte Links"
+        },
+        "pt": {
+          "description": "Pesquisa mensagens Teams de trabalho, resume conversas, envia respostas e gere tarefas Planner. Exemplos: organizar responsáveis, prazos, ações, resumo de canais e ligações partilhadas.",
+          "conditions": "Requer conta Microsoft profissional/escolar; pessoais não suportadas. Depende de direitos Microsoft existentes, definições organizacionais e ações ativadas por admin ChatGPT. Resumir Planner difere de editar. Reuniões: transcrições existentes acessíveis; gravações são metadados, não conteúdo. Distinto de @ChatGPT no Teams e autorização de tarefas agendadas. Taxas, regiões e quotas não verificadas.",
+          "data": "Não excede direitos Teams/Microsoft 365; definições Enterprise compatíveis podem restringir equipas e etiquetas sensíveis. Publicação, mudanças em tarefas, obtenção, retenção e partilha não verificadas.",
+          "aliases": "pesquisar mensagens Teams resumir conversas gerir tarefas Planner organizar responsáveis prazos ligações partilhadas"
+        },
+        "zh": {
+          "description": "搜索工作 Teams 消息、总结会话、发送回复、管理 Planner 任务。示例包括整理负责人、截止日期、行动清单、频道概况及共享链接。",
+          "conditions": "必须 Microsoft 工作/学校账户，不支持个人账户。依现有 Microsoft 权限、组织设置和 ChatGPT 管理员启用操作。Planner 总结与修改不同。会议记录限可访问的已有转录，录像为元数据而非媒体本体。不同于 Teams 内 @ChatGPT 和定时任务授权。费用、地区及配额未核实。",
+          "data": "不超出 Teams/Microsoft 365 访问权限；受支持 Enterprise 可设团队和敏感标签限制。发布、任务修改、实际获取、保留和共享未核实。",
+          "aliases": "Teams消息搜索 会话摘要 Planner任务管理 整理负责人截止日期 共享链接整理"
+        },
+        "ko": {
+          "description": "업무용 Teams 메시지 검색·대화 요약·답장 발송·Planner 작업 관리를 안내한다. 담당자·기한·행동 목록·채널 개요·공유 링크 정리를 예시한다.",
+          "conditions": "Microsoft 직장/학교 계정 필수, 개인 계정 미지원. 기존 Microsoft 권한·조직 설정·ChatGPT 관리 승인에 따른다. Planner 요약과 편집은 별개다. 회의 기록은 접근 가능한 기존 전사문, 녹화는 메타데이터로 본체가 아니다. Teams 내 @ChatGPT와 정기 작업 승인도 별개다. 요금·지역·한도 미확인.",
+          "data": "Teams/Microsoft 365 접근 권한을 넘지 않으며 지원 Enterprise 설정에서 팀·민감도 레이블 제한 가능. 게시·작업 변경·실제 취득·보존·공유 미확인.",
+          "aliases": "Teams 메시지 검색 대화 요약 Planner 작업 관리 담당 기한 정리 공유 링크 정리"
         }
       },
       "live_tested": false
