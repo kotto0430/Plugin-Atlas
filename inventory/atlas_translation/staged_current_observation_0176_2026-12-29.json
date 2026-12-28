@@ -1,0 +1,572 @@
+{
+  "schema_version": 1,
+  "batch": 176,
+  "created_at_jst": "2026-12-29T06:34:00+09:00",
+  "research_parent": "5cf3f6d8012a5ac1c7027459f459fb3c2f8645c8",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "外貨換算・監査ログ、航空保険、住宅ローン試算と個人情報、公開利率と確約、調査ワークフロー権限を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a385d628c2881919fbed06fe6e54850": {
+      "observed_official_id": "plugin_asdk_app_6a385d628c2881919fbed06fe6e54850",
+      "name": "Borderless Budget",
+      "provider": "Borderless Budget LLC",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a385d628c2881919fbed06fe6e54850?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_483_2026-12-12.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a385d628c2881919fbed06fe6e54850?search=a"
+        },
+        {
+          "path": "inventory/plugin_details/borderless-budget_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.1",
+          "provider": "Borderless Budget LLC"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://borderlessbudget.com/terms",
+        "https://borderlessbudget.com/privacy",
+        "https://borderlessbudget.com/connect-ai-assistant",
+        "https://borderlessbudget.com/pricing"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-borderless-budget",
+        "name": "Borderless Budget",
+        "position": 1405,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "複数通貨取引支出資金流予算定期支出純資産傾向を基準通貨換算、残高履歴取引備考も参照。",
+          "conditions": "銀行接続済み口座と明示許可、読取のみ。未換算取引除外/表示の場合。送金振替予算カテゴリ編集なし。本体30日試用最大10銀行(米加英EU)、固有料金枠銀行全件不明。",
+          "data": "質問に必要な口座取引摘要備考をAIへ送る。12/9方針ツール引数監査ログ30日、返却データ非ログ。銀行読取、内蔵AIと外部AI保持学習別。",
+          "aliases": "複数通貨 家計支出換算 外貨取引 純資産推移"
+        },
+        "en": {
+          "description": "View multi-currency transactions/spending/cash flow/budget/recurring expenses/net worth trends converted to base currency, balance history and transaction notes.",
+          "conditions": "Bank-connected account and explicit permission, read-only. Unconverted transactions may be excluded or shown. No transfer or budget/category edits. Main service 30-day trial up to10 banks US/CA/UK/EU; connector fees/limits/all banks unknown.",
+          "data": "Required account, transaction descriptions/notes sent to assistant. Dec9 policy audit logs incl tool arguments30 days, returned data not logged. Bank read-only, built-in vs external AI retention/training separate.",
+          "aliases": "multi currency budgeting spending conversion foreign currency transactions net worth"
+        },
+        "eo": {
+          "description": "Vidi multvalutajn transakciojn/elspezojn/monfluon/buĝeton/ripetajn elspezojn/netvaloron konvertitajn al bazvaluto, saldohistorion kaj transakciajn notojn.",
+          "conditions": "Bankkonektita konto kaj eksplicita permeso, nurlega. Nekonvertitaj transakcioj eble ekskluditaj aŭ montrataj. Neniu montransigo/buĝeta/kategoria redakto. Ĉefservo30-taga provo ĝis10 bankoj US/CA/UK/EU; konektila prezo/kvotoj/banklisto nekonataj.",
+          "data": "Necesaj kontaj datumoj, transakciaj priskriboj/notoj senditaj al asistanto. Politiko9 dec aŭditlogoj inkl ilargumentojn30 tagoj, redonitaj datumoj ne protokolataj. Banko nurlega; interna/ekstera AI reteno/trejnado apartaj.",
+          "aliases": "multvaluta buĝeto elspezkonverto fremdvalutaj transakcioj netvaloro"
+        },
+        "fr": {
+          "description": "Consulte transactions/dépenses/trésorerie/budget/récurrences/patrimoine multidevises convertis devise de base, historique soldes et notes.",
+          "conditions": "Compte bancaire connecté et permission explicite, lecture seule. Transactions non converties parfois exclues ou affichées. Ni virement ni édition budget/catégorie. Service essai30 jours jusqu'à10 banques US/CA/UK/UE; tarifs/quotas/liste banques inconnus.",
+          "data": "Données compte, descriptions/notes nécessaires envoyées assistant. Politique9 déc logs audit arguments outils30 jours, données renvoyées non journalisées. Banque lecture seule, rétention/entraînement IA interne/externe distincts.",
+          "aliases": "budget multidevise conversion dépenses transactions devises patrimoine"
+        },
+        "es": {
+          "description": "Consulta transacciones/gastos/flujo/presupuesto/recurrentes/patrimonio multidivisa convertidos moneda base, historial saldos y notas.",
+          "conditions": "Cuenta bancaria conectada y permiso explícito, solo lectura. Transacciones sin convertir pueden excluirse o mostrarse. No transferencia ni editar presupuesto/categoría. Servicio prueba30 días hasta10 bancos EE.UU./CA/UK/UE; costes/cupos/lista bancos desconocidos.",
+          "data": "Datos cuenta, descripciones/notas necesarios enviados asistente. Política9 dic logs auditoría argumentos herramientas30 días, datos devueltos no registrados. Banco solo lectura, retención/entrenamiento IA interna/externa separados.",
+          "aliases": "presupuesto multidivisa conversión gastos transacciones moneda extranjera patrimonio"
+        },
+        "de": {
+          "description": "Mehrwährungsbuchungen/-ausgaben/Cashflow/Budget/Dauerausgaben/Nettovermögen in Basiswährung umgerechnet, Saldenhistorie und Buchungsnotizen lesen.",
+          "conditions": "Bankverbundenes Konto und ausdrückliche Erlaubnis, nur Lesen. Nicht umgerechnete Buchungen ggf ausgeschlossen/angezeigt. Keine Überweisung/Budget-/Kategorieänderung. Hauptdienst30 Tage Test bis10 Banken US/CA/UK/EU; Connector-Gebühren/Limits/Bankliste offen.",
+          "data": "Benötigte Kontodaten, Buchungstexte/Notizen an Assistent. Richtlinie9.12. Auditlogs inkl Toolargumente30 Tage, Rückgabedaten nicht geloggt. Bank nur Leserechte, interne/externe KI-Speicherung/Training getrennt.",
+          "aliases": "Mehrwährungsbudget Ausgabenumrechnung Fremdwährungstransaktionen Nettovermögen"
+        },
+        "pt": {
+          "description": "Consulta transações/gastos/fluxo/orçamento/recorrentes/patrimônio multimoeda convertidos moeda base, histórico saldos e notas.",
+          "conditions": "Conta com banco ligado e autorização explícita, só leitura. Transações não convertidas podem excluir/exibir. Sem transferência/editar orçamento/categoria. Serviço teste30 dias até10 bancos EUA/CA/UK/UE; tarifas/quotas/lista bancos desconhecidos.",
+          "data": "Dados conta, descrições/notas necessários enviados assistente. Política9 dez logs auditoria argumentos ferramentas30 dias, retorno não registrado. Banco só leitura, retenção/treino IA interna/externa separados.",
+          "aliases": "orçamento multimoeda conversão despesas transações moeda estrangeira patrimônio"
+        },
+        "zh": {
+          "description": "多币交易支出现金流预算定期支出净资产趋势换基准币，余额历史交易备注。",
+          "conditions": "银行连接账户明确许可只读。未换算交易可能省略或显示。不转账编辑预算类别。主服务30天试用最多10银行美加英欧；专属价格额度全银行未知。",
+          "data": "所需账户交易描述备注传助手。12/9政策审计日志含工具参数30天，返回数据不记日志。银行只读，内外AI保留训练不同。",
+          "aliases": "多币种预算 支出换算 外币交易 净资产趋势"
+        },
+        "ko": {
+          "description": "복수통화 거래 지출 현금흐름 예산 반복지출 순자산추이 기준통화 환산 잔액이력 거래메모 조회.",
+          "conditions": "은행연결 계정 명시허가 읽기전용. 미환산거래 제외 표시 가능. 송금 이체 예산분류 편집 없음. 본체30일 체험 최대10은행 미국 캐나다 영국 EU, 연동요금 한도 전체은행 미상.",
+          "data": "필요 계좌 거래적요 메모 AI 전송. 12/9 정책 도구인수 감사로그30일 반환데이터 로그안함. 은행읽기 내장 외부AI 보존학습 별개.",
+          "aliases": "복수통화 가계 지출환산 외화거래 순자산추이"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_699c42263f2481918fbe4d7a80d86a78": {
+      "observed_official_id": "plugin_asdk_app_699c42263f2481918fbe4d7a80d86a78",
+      "name": "SkyWatch.ai",
+      "provider": "SkyWatch AI",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_699c42263f2481918fbe4d7a80d86a78?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_828_2026-12-15.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_699c42263f2481918fbe4d7a80d86a78?search=a&locale=id-ID"
+        },
+        {
+          "path": "inventory/plugin_details/skywatch-ai_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "SkyWatch AI"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.skywatch.ai/us/terms-and-conditions-us",
+        "https://www.skywatch.ai/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-skywatch-ai",
+        "name": "SkyWatch.ai",
+        "position": 1406,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "学生・有資格操縦者の借用航空機賠償等保険見積、日週月年期間・補償責任限度比較。",
+          "conditions": "チャット見積のみ、正式価格適格性発行は外部、州要件引受依存。契約決済なし、全地域条件未確認。",
+          "data": "経験希望補償入力を外部申込へ引継ぐ説明、一般方針の別機能飛行情報と固有入力別。保持期限未確認。",
+          "aliases": "借用航空機保険 操縦者保険 期間別見積 補償限度"
+        },
+        "en": {
+          "description": "Renter aircraft liability etc insurance quotes for student/licensed pilots; compare daily/weekly/monthly/annual terms and liability limits.",
+          "conditions": "Chat quote stage only; final price, eligibility and issuance external, state/underwriting dependent. No contract/payment; full coverage areas/terms unverified.",
+          "data": "Experience/desired coverage input passed to external application per description. General policy flight data for other features distinct; connector retention unknown.",
+          "aliases": "renter aircraft insurance pilot insurance term quotes liability limits"
+        },
+        "eo": {
+          "description": "Ofertoj de respondeca ktp asekuro por luita aviadilo al lernantaj/licencitaj pilotoj; komparu tag/semajn/monat/jarajn periodojn kaj respondeclimojn.",
+          "conditions": "Babiloferto nur; fina prezo, elektebleco, emisio ekstere laŭ ŝtato/asekurado. Neniu kontrakto/pago; plenaj regionoj/kondiĉoj nekontrolitaj.",
+          "data": "Sperto/dezirata kovro transdonitaj al ekstera peto laŭ priskribo. Ĝenerala politiko flugdatumoj por aliaj funkcioj aparta; konektila reteno nekonata.",
+          "aliases": "luitaviadila asekuro pilotasekuro periodofertoj respondeclimoj"
+        },
+        "fr": {
+          "description": "Devis assurance responsabilité avion loué élèves/pilotes licenciés; comparer jour/semaine/mois/an et limites garanties.",
+          "conditions": "Devis chat seul; prix final, éligibilité, émission externes selon État/souscription. Ni contrat ni paiement; zones/conditions complètes non vérifiées.",
+          "data": "Expérience/couverture souhaitée transmises demande externe selon description. Données vols autres fonctions politique générale distinctes; rétention connecteur inconnue.",
+          "aliases": "assurance avion loué pilote devis durée limites responsabilité"
+        },
+        "es": {
+          "description": "Cotizaciones seguro responsabilidad aeronave alquilada estudiantes/pilotos licenciados; comparar día/semana/mes/año y límites.",
+          "conditions": "Chat solo cotización; precio final elegibilidad emisión externos según estado/suscripción. No contrato/pago; regiones/condiciones completas sin verificar.",
+          "data": "Experiencia/cobertura deseada se pasa a solicitud externa según descripción. Política general datos vuelo otras funciones separados; retención conector desconocida.",
+          "aliases": "seguro aeronave alquilada piloto cotización duración límites responsabilidad"
+        },
+        "de": {
+          "description": "Haftpflicht usw für gemietete Flugzeuge, Flugschüler/lizenzierte Piloten; Tages-/Wochen-/Monats-/Jahresangebote und Deckungsgrenzen vergleichen.",
+          "conditions": "Chat nur Angebot; Endpreis Eignung Policenausgabe extern nach Bundesstaat/Annahme. Kein Vertrag/Zahlung; volle Regionen/Bedingungen ungeprüft.",
+          "data": "Erfahrung/Wunschdeckung laut Beschreibung an externen Antrag übergeben. Allgemeine Richtlinie Flugdaten anderer Funktionen separat; Connector-Aufbewahrung offen.",
+          "aliases": "Mietflugzeugversicherung Pilotenversicherung Laufzeitangebote Haftungsgrenzen"
+        },
+        "pt": {
+          "description": "Cotações seguro responsabilidade aeronave alugada estudantes/pilotos licenciados; comparar dia/semana/mês/ano e limites.",
+          "conditions": "Chat só cotação; preço final elegibilidade emissão externos conforme estado/subscrição. Sem contrato/pagamento; regiões/condições completas não verificadas.",
+          "data": "Experiência/cobertura desejada passada à solicitação externa segundo descrição. Política geral dados voo outras funções separados; retenção conector desconhecida.",
+          "aliases": "seguro aeronave alugada piloto cotação duração limites responsabilidade"
+        },
+        "zh": {
+          "description": "学生持证飞行员租借飞机责任险等报价，日周月年及责任保障限额比较。",
+          "conditions": "聊天仅报价，最终价格资格出单外部，依州承保。不签约付款，完整地区条件未核实。",
+          "data": "称经验期望保障输入传外部申请。一般政策其他功能飞行数据不同，连接保留期限未知。",
+          "aliases": "租借飞机保险 飞行员保险 期限报价 责任限额"
+        },
+        "ko": {
+          "description": "학생 면허조종사 임차항공기 배상 등 보험견적 일주월년 기간 책임한도 비교.",
+          "conditions": "채팅 견적만 최종가격 적격성 발행 외부 주별 인수조건. 계약 결제없음 전체지역조건 미확인.",
+          "data": "경험 희망보장 외부신청 인계 설명. 일반정책 다른기능 비행데이터 별개 연동보존기간 미상.",
+          "aliases": "임차항공기 보험 조종사보험 기간별 견적 책임한도"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a84227d2edc8191826953ecfcc4a742": {
+      "observed_official_id": "plugin_asdk_app_6a84227d2edc8191826953ecfcc4a742",
+      "name": "Dr. Klein",
+      "provider": "Developer",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a84227d2edc8191826953ecfcc4a742?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_545_2026-12-13.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a84227d2edc8191826953ecfcc4a742?search=a"
+        },
+        {
+          "path": "inventory/plugin_details/dr-klein_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "Developer"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.drklein.de/agb.html",
+        "https://www.drklein.de/datenschutz-ai.html"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-dr-klein",
+        "name": "Dr. Klein",
+        "position": 1407,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ドイツ住宅購入新築借換の金利月額残債利息総額試算、価格頭金元金返済率調整、600超融資先条件と説明。",
+          "conditions": "参考計算のみ信用審査申込決定なし、個別見積外部。提供元欄Developerのまま法人推定なし。料金枠認証不明、実金利別。",
+          "data": "専用方針管理者Dr. Klein Privatkunden AG、価格借入返済期間郵便番号等をEuropace AG提携先へ計算目的送信。氏名連絡先完全住所入力しない案内、保持期限未確認。",
+          "aliases": "ドイツ住宅ローン 月額利息試算 頭金比較 借り換え"
+        },
+        "en": {
+          "description": "German home purchase/build/refinance mortgage interest, monthly payment, remaining debt, total interest estimates; vary price/down payment/principal repayment rate, claims 600+ lender conditions.",
+          "conditions": "Guidance calculations only, no credit check/application/loan decision; individual quote external. Listing provider literally Developer, no inferred entity. Fees/limits/auth unknown, actual rates separate.",
+          "data": "Specific privacy controller Dr. Klein Privatkunden AG; price/loan/repayment/term/postcode etc sent to Europace AG/partners for calculation. Advises no name/contact/full address; retention unknown.",
+          "aliases": "Germany mortgage monthly interest estimate down payment comparison refinance"
+        },
+        "eo": {
+          "description": "Germanaj hejmaĉeto/konstruo/refinancado hipotekaj interezoj, monata pago, resta ŝuldo, totala interezo; variigi prezon/antaŭpagon/ĉefrepagan proporcion, asertas600+ pruntedonajn kondiĉojn.",
+          "conditions": "Nur indikaj kalkuloj, neniu kreditkontrolo/peto/pruntdecido; individua oferto ekstere. Karta provizanto laŭvorte Developer, neniu konjekta firmao. Kotizoj/kvotoj/aŭtentikigo nekonataj, realaj interezoj aparte.",
+          "data": "Specifa privateca reganto Dr. Klein Privatkunden AG; prezo/prunto/repago/periodo/poŝtkodo ktp al Europace AG/partneroj por kalkulo. Konsilas ne enigi nomon/kontakton/plenan adreson; reteno nekonata.",
+          "aliases": "Germanio hipoteko monata intereztakso antaŭpagkomparo refinancado"
+        },
+        "fr": {
+          "description": "Estime prêt immobilier Allemagne achat/construction/refinancement taux/mensualité/reste dû/intérêts totaux; varier prix/apport/taux remboursement capital, annonce600+ prêteurs.",
+          "conditions": "Calcul indicatif seul; ni vérification crédit, demande, décision; devis individuel externe. Fournisseur fiche littéral Developer, entité non déduite. Tarifs/quotas/auth inconnus, taux réels distincts.",
+          "data": "Responsable confidentialité spécifique Dr. Klein Privatkunden AG; prix/emprunt/remboursement/durée/code postal etc transmis Europace AG/partenaires pour calcul. Déconseille nom/contact/adresse complète; rétention inconnue.",
+          "aliases": "Allemagne prêt immobilier mensualité intérêts apport comparaison refinancement"
+        },
+        "es": {
+          "description": "Estima hipoteca Alemania compra/construcción/refinanciación interés/cuota/resto/interés total; ajustar precio/entrada/amortización capital, afirma600+ prestamistas.",
+          "conditions": "Solo cálculo orientativo, no consulta crédito/solicitud/decisión; cotización individual externa. Proveedor literal Developer, no inferir entidad. Tarifas/cupos/auth desconocidos, intereses reales aparte.",
+          "data": "Responsable privacidad específica Dr. Klein Privatkunden AG; precio/préstamo/amortización/plazo/código postal etc a Europace AG/socios para cálculo. Recomienda no nombre/contacto/dirección completa; retención desconocida.",
+          "aliases": "Alemania hipoteca cuota interés comparar entrada refinanciación"
+        },
+        "de": {
+          "description": "Deutsche Baufinanzierung Kauf/Neubau/Umschuldung Zins, Monatsrate, Restschuld, Gesamtzins schätzen; Preis/Eigenkapital/Tilgung variieren, laut Anbieter600+ Kreditgeberbedingungen.",
+          "conditions": "Nur Orientierung, keine Bonitätsprüfung/Antrag/Entscheidung; individuelles Angebot extern. Anbieterfeld wörtlich Developer, keine Firmenannahme. Gebühren/Limits/Auth offen, echte Zinsen separat.",
+          "data": "Spezifischer Datenschutzverantwortlicher Dr. Klein Privatkunden AG; Preis/Darlehen/Tilgung/Laufzeit/PLZ usw an Europace AG/Partner zur Berechnung. Kein Name/Kontakt/vollständige Anschrift empfohlen; Speicherung offen.",
+          "aliases": "Baufinanzierung Deutschland Monatsrate Zins Eigenkapitalvergleich Anschlussfinanzierung"
+        },
+        "pt": {
+          "description": "Estima financiamento imobiliário Alemanha compra/construção/refinanciamento juros/mensalidade/saldo/juros totais; ajustar preço/entrada/amortização capital, alega600+ financiadores.",
+          "conditions": "Só cálculo indicativo sem consulta crédito/pedido/decisão; cotação individual externa. Fornecedor literal Developer, sem inferir entidade. Tarifas/quotas/auth desconhecidas, juros reais separados.",
+          "data": "Controlador privacidade específica Dr. Klein Privatkunden AG; preço/empréstimo/amortização/prazo/código postal etc a Europace AG/parceiros para cálculo. Orienta não nome/contato/endereço completo; retenção desconhecida.",
+          "aliases": "Alemanha financiamento imobiliário mensalidade juros entrada refinanciamento"
+        },
+        "zh": {
+          "description": "德国购房新建再融资房贷利率月供剩债总利息估算，调价格首付本金偿还率，称600+贷款方条件。",
+          "conditions": "仅参考计算非信用审查申请决定，个别报价外部。提供方栏原样Developer不推断法人。费用额度认证未知，实际利率另计。",
+          "data": "专属隐私控制者Dr. Klein Privatkunden AG；价格贷款偿还期限邮编等发Europace AG及伙伴计算。建议不输姓名联系方式完整地址，保留未知。",
+          "aliases": "德国房贷 月供利息估算 首付比较 再融资"
+        },
+        "ko": {
+          "description": "독일 주택구입 신축 대환 금리 월납 잔채 이자총액 추정 가격 계약금 원금상환율 조정 600+대출처 조건 설명.",
+          "conditions": "참고계산만 신용심사 신청 결정 없음 개별견적 외부. 제공자란 Developer 그대로 법인추정 없음. 요금 한도 인증 미상 실금리 별개.",
+          "data": "전용정책 관리자 Dr. Klein Privatkunden AG 가격 대출 상환 기간 우편번호 등 Europace AG 제휴처 계산전송. 이름 연락처 전체주소 미입력 안내 보존 미상.",
+          "aliases": "독일 주택대출 월납 이자 추정 계약금 비교 대환"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a79013a1fb4819182b4358e06dba242": {
+      "observed_official_id": "plugin_asdk_app_6a79013a1fb4819182b4358e06dba242",
+      "name": "RateZip Deposit/Mortgage Rates",
+      "provider": "RateZip",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a79013a1fb4819182b4358e06dba242?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_801_2026-12-15.json",
+          "index": 7,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a79013a1fb4819182b4358e06dba242?search=a&locale=id-ID"
+        },
+        {
+          "path": "inventory/plugin_details/ratezip-deposit-mortgage-rates_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "RateZip"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.ratezip.com/rates-terms",
+        "https://www.ratezip.com/privacy-and-security"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-ratezip-deposit-mortgage-rates",
+        "name": "RateZip Deposit/Mortgage Rates",
+        "position": 1408,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "米国預金・MM・定期預金APY、固定住宅ローンHELOC等APRを出典観測時刻鮮度付き比較、残高公表階層ローン区分適用。",
+          "conditions": "鮮度外非表示との説明。公表率は個別見積確約助言でない、口座開設申込審査承認取引なし。料金網羅性未確認。",
+          "data": "残高借入額入力、一般方針の別見積フォーム広告連携収集保持と固有照会は別。送信保持未検証。",
+          "aliases": "米国預金金利 APY 定期預金 住宅ローン APR HELOC比較"
+        },
+        "en": {
+          "description": "Compare US savings/money market/CD APY, fixed mortgages/HELOC APR with sources, observation times and freshness, published balance tiers and loan classes.",
+          "conditions": "Says outside freshness window hidden. Public rates not individual quotes, guarantees or advice; no opening/application/screening/approval/transactions. Fees/coverage unverified.",
+          "data": "Balance/loan inputs; general policy quote-form advertiser connections/collection/retention distinct from connector lookup. Transfers/retention untested.",
+          "aliases": "US deposit rates APY CD mortgage APR HELOC comparison"
+        },
+        "eo": {
+          "description": "Kompari usonajn ŝpar/monmerkatajn/CD APY, fiksajn hipotekojn/HELOC APR kun fonto, observtempo/freŝeco, publikaj saldoŝtupoj kaj pruntklasoj.",
+          "conditions": "Laŭ priskribo ekster freŝecfenestro kaŝita. Publikaj tarifoj ne individuaj ofertoj, garantioj aŭ konsilo; neniu malfermo/peto/kreditkontrolo/aprobo/transakcio. Kotizoj/kovrado nekontrolitaj.",
+          "data": "Saldo/pruntenigoj; ĝenerala politiko pri ofertoformulara reklamligo/kolekto/konservado aparta de konektila konsulto. Sendo/konservado nekontrolitaj.",
+          "aliases": "usonaj deponprocentoj APY CD hipoteko APR HELOC-komparo"
+        },
+        "fr": {
+          "description": "Compare APY épargne/marché monétaire/dépôts terme US, APR hypothèques fixes/HELOC avec sources, horodatage/fraîcheur, paliers solde publics/catégories prêts.",
+          "conditions": "Hors fenêtre fraîcheur masqué selon description. Taux publics ni devis individuel, garantie ni conseil; pas ouverture/demande/examen/approbation/transaction. Tarifs/couverture non vérifiés.",
+          "data": "Entrées solde/emprunt; politique générale formulaires devis annonceurs/collecte/rétention distincte consultation connecteur. Transfert/rétention non testés.",
+          "aliases": "taux dépôts US APY dépôt terme hypothèque APR comparaison HELOC"
+        },
+        "es": {
+          "description": "Compara APY ahorro/mercado monetario/depósitos plazo EE.UU., APR hipotecas fijas/HELOC con fuentes, hora/frescura, tramos saldo publicados/categorías préstamo.",
+          "conditions": "Fuera ventana frescura ocultos según descripción. Tasas públicas no cotización individual, garantía ni asesoría; no apertura/solicitud/evaluación/aprobación/transacción. Tarifas/cobertura sin verificar.",
+          "data": "Entradas saldo/préstamo; política general formularios cotización anunciantes/recogida/retención distinta consulta conector. Transferencia/retención sin probar.",
+          "aliases": "tasas depósitos EEUU APY depósito plazo hipoteca APR comparar HELOC"
+        },
+        "de": {
+          "description": "US-Spar-/Geldmarkt-/Festgeld-APY und Festhypothek-/HELOC-APR mit Quellen, Beobachtungszeit/Aktualität, veröffentlichten Saldenstufen und Kreditklassen vergleichen.",
+          "conditions": "Außerhalb Aktualitätsfenster laut Beschreibung ausgeblendet. Öffentliche Zinsen keine Individualangebote/Garantie/Beratung; keine Eröffnung/Antrag/Prüfung/Genehmigung/Transaktion. Gebühren/Abdeckung ungeprüft.",
+          "data": "Saldo-/Krediteingaben; allgemeine Angebotsformular-Werbepartner/Erhebung/Speicherung getrennt von Connectorabfrage. Transfer/Speicherung ungetestet.",
+          "aliases": "US Einlagenzinsen APY Festgeld Hypothek APR HELOC Vergleich"
+        },
+        "pt": {
+          "description": "Compara APY poupança/mercado monetário/depósitos prazo EUA, APR hipotecas fixas/HELOC com fontes, hora/atualidade, faixas saldo publicadas/classes empréstimo.",
+          "conditions": "Fora janela atualidade ocultos segundo descrição. Taxas públicas não cotação individual, garantia ou conselho; sem abertura/pedido/análise/aprovação/transação. Tarifas/cobertura não verificadas.",
+          "data": "Entradas saldo/empréstimo; política geral formulários cotação anunciantes/coleta/retenção distinta consulta conector. Transferência/retenção não testadas.",
+          "aliases": "taxas depósitos EUA APY depósito prazo hipoteca APR comparação HELOC"
+        },
+        "zh": {
+          "description": "比较美国储蓄货币市场定存APY固定房贷HELOC APR带来源观察时间时效，按公开余额层级贷款类别。",
+          "conditions": "称过时效不显示。公开率非个人报价保证建议，不开户申请审查批准交易。费用覆盖未核实。",
+          "data": "余额贷款输入；一般政策另报价表广告商收集保留不同于连接查询。传输留存未实测。",
+          "aliases": "美国存款利率 APY 定存 房贷 APR HELOC比较"
+        },
+        "ko": {
+          "description": "미국 예금 MM 정기예금 APY 고정주택대출 HELOC APR 출처 관측시간 최신성 비교 공개잔액구간 대출구분.",
+          "conditions": "최신성 기간 밖 미표시 설명. 공표금리 개별견적 보장 조언 아님 개설 신청 심사 승인 거래 없음. 요금 포괄성 미확인.",
+          "data": "잔액 대출액 입력 일반정책 별도견적폼 광고업체 수집보존 연동조회와 별개. 전송 보존 미검증.",
+          "aliases": "미국 예금금리 APY 정기예금 주택대출 APR HELOC 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a728ad96b048191aeb96b3cfa0dd8c4": {
+      "observed_official_id": "plugin_asdk_app_6a728ad96b048191aeb96b3cfa0dd8c4",
+      "name": "ALPHAPORT.AI",
+      "provider": "GTO Holdings LLC",
+      "version": "1.2.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a728ad96b048191aeb96b3cfa0dd8c4?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_442_2026-12-12.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a728ad96b048191aeb96b3cfa0dd8c4?search=a"
+        },
+        {
+          "path": "inventory/plugin_details/alphaport-ai_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.2.0",
+          "provider": "GTO Holdings LLC"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://alphaport.ai/terms",
+        "https://alphaport.ai/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-alphaport-ai",
+        "name": "ALPHAPORT.AI",
+        "position": 1410,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "上場企業財務評価業務KPIセグメントETF保有決算テーマ検索絞込、接続口座で選択調査AIワークフロー実行後結果確認。",
+          "conditions": "ワークフロー実行にアカウント必要、全検索必須とは断定せず。規約索引18歳以上、取引執行個別推奨なし。料金実行枠地域市場更新精度不明。",
+          "data": "別ポートフォリオ機能の証券銀行連携を当カード必須としない。方針本文取得不可、ワークフロー入力結果保持共有権限未確認。",
+          "aliases": "上場企業財務比較 業績KPI ETF保有 決算調査ワークフロー"
+        },
+        "en": {
+          "description": "Public company financials/valuation, operating KPIs, segments, ETF holdings, earnings and themes, screen companies; run selected research AI workflows with connected account and revisit results.",
+          "conditions": "Account required for workflow execution, not proven for all lookup. Terms index 18+, no trade execution/personal recommendations. Fees/runs/regions/markets/refresh/accuracy unknown.",
+          "data": "Separate portfolio securities/bank connection not required by this card evidence. Privacy text unavailable; workflow inputs/results retention/sharing/permissions unverified.",
+          "aliases": "public company financial comparison operating KPIs ETF holdings earnings research workflow"
+        },
+        "eo": {
+          "description": "Publikfirmaaj financoj/valorigo, operaciaj KPI, segmentoj, ETF-posedaĵoj, rezultoj/temoj, filtri firmaojn; ruli elektitajn esplorajn AI-laborfluojn kun konektita konto, reviziti rezultojn.",
+          "conditions": "Konto necesa por laborfluo, ne pruvita por ĉiuj konsultoj. Kondiĉindekso18+, neniu komerco/personaj rekomendoj. Kotizoj/ruladoj/regionoj/merkatoj/ĝisdatigo/precizeco nekonataj.",
+          "data": "Aparta paperara valorpapera/banka konekto ne postulata laŭ ĉi-karta pruvo. Privateca teksto neakirebla; laborfluaj enigo/rezultreteno/kundivido/permesoj nekontrolitaj.",
+          "aliases": "publikfirmaa financa komparo operacia KPI ETF-posedaĵoj rezultesplora laborfluo"
+        },
+        "fr": {
+          "description": "Finances/valorisation sociétés cotées, KPI opérationnels, segments, positions ETF, résultats/thèmes, filtrer sociétés; lancer workflows IA recherche choisis compte connecté, revoir résultats.",
+          "conditions": "Compte requis exécution workflow, pas prouvé toutes consultations. Index conditions18+, pas trading/recommandations personnelles. Tarifs/exécutions/régions/marchés/actualisation/précision inconnus.",
+          "data": "Connexion titres/banque fonction portefeuille distincte non requise selon preuve fiche. Texte confidentialité indisponible; entrées/résultats rétention/partage/droits workflow non vérifiés.",
+          "aliases": "comparaison finances cotées KPI opérationnels positions ETF workflow recherche résultats"
+        },
+        "es": {
+          "description": "Finanzas/valoración cotizadas, KPI operativos, segmentos, posiciones ETF, resultados/temas, filtrar empresas; ejecutar flujos IA investigación elegidos cuenta conectada, revisar resultados.",
+          "conditions": "Cuenta necesaria ejecución flujo, no probado todas consultas. Índice términos18+, sin ejecutar operaciones/recomendaciones personales. Tarifas/ejecuciones/regiones/mercados/actualización/precisión desconocidos.",
+          "data": "Conexión valores/bancos función cartera separada no requisito según ficha. Texto privacidad inaccesible; retención/compartición/permisos entradas/resultados flujo sin verificar.",
+          "aliases": "comparar finanzas cotizadas KPI operativos posiciones ETF flujo investigación resultados"
+        },
+        "de": {
+          "description": "Börsenfirmen Finanzen/Bewertung, operative KPIs, Segmente, ETF-Bestände, Ergebnisse/Themen, Firmen filtern; ausgewählte KI-Rechercheworkflows mit verbundenem Konto ausführen, Ergebnisse später ansehen.",
+          "conditions": "Konto für Workflowausführung nötig, nicht für alle Abfragen belegt. AGB-Index18+, keine Handelsausführung/persönliche Empfehlungen. Gebühren/Läufe/Regionen/Märkte/Aktualität/Genauigkeit offen.",
+          "data": "Separate Portfolio-Wertpapier-/Bankverbindung laut Karte nicht Voraussetzung. Datenschutztext nicht abrufbar; Workflow-Eingabe/-Ergebnis Speicherung/Weitergabe/Rechte ungeprüft.",
+          "aliases": "Börsenfirmen Finanzvergleich operative KPIs ETF Bestände Ergebnisrecherche Workflow"
+        },
+        "pt": {
+          "description": "Finanças/avaliação cotadas, KPI operacionais, segmentos, posições ETF, resultados/temas, filtrar empresas; executar fluxos IA pesquisa selecionados conta ligada, rever resultados.",
+          "conditions": "Conta necessária execução fluxo, não comprovada toda consulta. Índice termos18+, sem execução negociação/recomendação pessoal. Tarifas/execuções/regiões/mercados/atualização/precisão desconhecidos.",
+          "data": "Conexão ativos/bancos função carteira separada não requisito segundo ficha. Texto privacidade indisponível; retenção/partilha/permissões entradas/resultados fluxo não verificadas.",
+          "aliases": "comparação finanças cotadas KPI operacionais posições ETF fluxo pesquisa resultados"
+        },
+        "zh": {
+          "description": "上市公司财务估值运营KPI报告分部ETF持仓业绩主题筛选；连接账号运行所选研究AI流程后查看结果。",
+          "conditions": "运行流程需账户，非所有查询已证实。条款索引18岁以上，不执行交易个别推荐。费用次数地区市场更新精度未知。",
+          "data": "另组合功能证券银行连接非本卡必需证据。隐私正文不可得，流程输入结果保留共享权限未核实。",
+          "aliases": "上市公司财务比较 运营KPI ETF持仓 业绩研究流程"
+        },
+        "ko": {
+          "description": "상장기업 재무평가 업무KPI 세그먼트 ETF보유 실적 테마 검색 필터. 연결계정 선택 조사AI 워크플로 실행 결과조회.",
+          "conditions": "워크플로 실행 계정필요 모든조회 필수 미입증. 약관색인18세 이상 거래집행 개인추천 없음. 요금 실행한도 지역 시장 갱신 정확도 미상.",
+          "data": "별도 포트폴리오 증권 은행연결 이 카드 필수근거 없음. 개인정보 본문 미확보 워크플로 입력결과 보존공유 권한 미확인.",
+          "aliases": "상장기업 재무비교 업무KPI ETF보유 실적조사 워크플로"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1412行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
