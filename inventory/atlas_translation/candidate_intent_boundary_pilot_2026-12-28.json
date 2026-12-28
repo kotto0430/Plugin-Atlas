@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "checked_at_jst": "2026-12-28T15:43:00+09:00",
+  "research_parent": "b7c3117917339e02608c74cba63d58aff844259d",
+  "scope": "候補別枠表示の承認前・研究用5件の検索意図境界テスト。実UI未変更、名簿/お気に入り/既存検索とデータ未変更。",
+  "source_file": "inventory/atlas_translation/staged_current_observation_0087_2026-12-28.json",
+  "source_matcher": "index.html:245-262",
+  "observations": [
+    {
+      "name": "LivePair",
+      "id": "plugin_asdk_app_6ac43522108881919ea475040323d6f0",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac43522108881919ea475040323d6f0?search=a",
+      "scope": "指示検索・結果比較、別Studio実行。連携内生成は未記載。"
+    },
+    {
+      "name": "Flownato",
+      "id": "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62?search=a",
+      "scope": "購入画面のUI参照。実購入ではない。"
+    }
+  ],
+  "prototype": {
+    "scope": "候補専用の限定フレーズ試作。完全一致は試験用の保守的基準で全自然文検索の完成仕様ではない。",
+    "normalization": "NFKC + lowercase + trim + whitespace collapse",
+    "phrases": {
+      "plugin_asdk_app_6ad4196fb960819189edf1264310ddf7": {
+        "name": "Print Ready",
+        "locales": {
+          "ja": [
+            "3Dプリント",
+            "部品設計",
+            "交換部品",
+            "収納具",
+            "ケース",
+            "STL",
+            "3MF"
+          ],
+          "en": [
+            "3D printing",
+            "part design",
+            "replacement parts",
+            "organizers",
+            "cases",
+            "STL",
+            "3MF"
+          ]
+        }
+      },
+      "plugin_asdk_app_6ac057b730048191bdd9101e7af9c262": {
+        "name": "PrintNexus Toolbox",
+        "locales": {
+          "ja": [
+            "3Dプリント",
+            "リソフェイン",
+            "写真を透かす",
+            "透かし模型",
+            "STL",
+            "3MF"
+          ],
+          "en": [
+            "3D printing",
+            "lithophane",
+            "backlit plate",
+            "STL",
+            "3MF"
+          ]
+        }
+      },
+      "plugin_asdk_app_6ac43522108881919ea475040323d6f0": {
+        "name": "LivePair",
+        "locales": {
+          "ja": [
+            "プロンプト検索",
+            "画像生成指示",
+            "動画生成指示",
+            "作例比較",
+            "プロンプトライブラリ"
+          ],
+          "en": [
+            "prompt search",
+            "image prompts",
+            "video prompts",
+            "compare examples",
+            "prompt library"
+          ]
+        }
+      },
+      "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62": {
+        "name": "Flownato",
+        "locales": {
+          "ja": [
+            "UIデザイン",
+            "UX調査",
+            "画面フロー",
+            "購入導線",
+            "登録画面",
+            "UI部品"
+          ],
+          "en": [
+            "UI design",
+            "UX research",
+            "screen flows",
+            "checkout UI",
+            "checkout flow",
+            "signup screens"
+          ]
+        }
+      },
+      "plugin_asdk_app_6ac2bcc82b608191baed5a77fa7c3df7": {
+        "name": "Handymade",
+        "locales": {
+          "ja": [
+            "材料検索",
+            "手作り化粧品",
+            "石けん",
+            "キャンドル",
+            "成分仕様",
+            "分析証明",
+            "IFRA",
+            "レシピ"
+          ],
+          "en": [
+            "ingredient search",
+            "handmade cosmetics",
+            "soap",
+            "candles",
+            "specifications",
+            "analysis certificates",
+            "IFRA",
+            "recipes"
+          ]
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "locale": "ja",
+      "query": "画像生成",
+      "expected_ids": [],
+      "excluded_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "prototype_exact_vetted_phrase_ids": [],
+      "prototype_pass": true
+    },
+    {
+      "locale": "ja",
+      "query": "動画生成",
+      "expected_ids": [],
+      "excluded_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "prototype_exact_vetted_phrase_ids": [],
+      "prototype_pass": true
+    },
+    {
+      "locale": "ja",
+      "query": "購入",
+      "expected_ids": [],
+      "excluded_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "prototype_exact_vetted_phrase_ids": [],
+      "prototype_pass": true
+    },
+    {
+      "locale": "ja",
+      "query": "プロンプト検索",
+      "expected_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "excluded_ids": [],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "prototype_exact_vetted_phrase_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "prototype_pass": true
+    },
+    {
+      "locale": "ja",
+      "query": "画像生成指示",
+      "expected_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "excluded_ids": [],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "prototype_exact_vetted_phrase_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "prototype_pass": true
+    },
+    {
+      "locale": "ja",
+      "query": "動画生成指示",
+      "expected_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "excluded_ids": [],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "prototype_exact_vetted_phrase_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "prototype_pass": true
+    },
+    {
+      "locale": "ja",
+      "query": "購入導線",
+      "expected_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "excluded_ids": [],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "prototype_exact_vetted_phrase_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "prototype_pass": true
+    },
+    {
+      "locale": "ja",
+      "query": "UIデザイン",
+      "expected_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "excluded_ids": [],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "prototype_exact_vetted_phrase_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "prototype_pass": true
+    },
+    {
+      "locale": "ja",
+      "query": "3Dプリント",
+      "expected_ids": [
+        "plugin_asdk_app_6ad4196fb960819189edf1264310ddf7",
+        "plugin_asdk_app_6ac057b730048191bdd9101e7af9c262"
+      ],
+      "excluded_ids": [],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ad4196fb960819189edf1264310ddf7",
+        "plugin_asdk_app_6ac057b730048191bdd9101e7af9c262"
+      ],
+      "prototype_exact_vetted_phrase_ids": [
+        "plugin_asdk_app_6ad4196fb960819189edf1264310ddf7",
+        "plugin_asdk_app_6ac057b730048191bdd9101e7af9c262"
+      ],
+      "prototype_pass": true
+    },
+    {
+      "locale": "ja",
+      "query": "材料検索",
+      "expected_ids": [
+        "plugin_asdk_app_6ac2bcc82b608191baed5a77fa7c3df7"
+      ],
+      "excluded_ids": [],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ac2bcc82b608191baed5a77fa7c3df7"
+      ],
+      "prototype_exact_vetted_phrase_ids": [
+        "plugin_asdk_app_6ac2bcc82b608191baed5a77fa7c3df7"
+      ],
+      "prototype_pass": true
+    },
+    {
+      "locale": "en",
+      "query": "generate images",
+      "expected_ids": [],
+      "excluded_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "current_substring_ids": [],
+      "prototype_exact_vetted_phrase_ids": [],
+      "prototype_pass": true
+    },
+    {
+      "locale": "en",
+      "query": "generate video",
+      "expected_ids": [],
+      "excluded_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "current_substring_ids": [],
+      "prototype_exact_vetted_phrase_ids": [],
+      "prototype_pass": true
+    },
+    {
+      "locale": "en",
+      "query": "checkout",
+      "expected_ids": [],
+      "excluded_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "prototype_exact_vetted_phrase_ids": [],
+      "prototype_pass": true
+    },
+    {
+      "locale": "en",
+      "query": "buy",
+      "expected_ids": [],
+      "excluded_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62",
+        "plugin_asdk_app_6ac2bcc82b608191baed5a77fa7c3df7"
+      ],
+      "current_substring_ids": [],
+      "prototype_exact_vetted_phrase_ids": [],
+      "prototype_pass": true
+    },
+    {
+      "locale": "en",
+      "query": "image prompts",
+      "expected_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "excluded_ids": [],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "prototype_exact_vetted_phrase_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "prototype_pass": true
+    },
+    {
+      "locale": "en",
+      "query": "video prompts",
+      "expected_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "excluded_ids": [],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "prototype_exact_vetted_phrase_ids": [
+        "plugin_asdk_app_6ac43522108881919ea475040323d6f0"
+      ],
+      "prototype_pass": true
+    },
+    {
+      "locale": "en",
+      "query": "checkout UI",
+      "expected_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "excluded_ids": [],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "prototype_exact_vetted_phrase_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "prototype_pass": true
+    },
+    {
+      "locale": "en",
+      "query": "UI design",
+      "expected_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "excluded_ids": [],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "prototype_exact_vetted_phrase_ids": [
+        "plugin_asdk_app_6ac169e93dc48191a3a1242fef8c8d62"
+      ],
+      "prototype_pass": true
+    },
+    {
+      "locale": "en",
+      "query": "3D printing",
+      "expected_ids": [
+        "plugin_asdk_app_6ad4196fb960819189edf1264310ddf7",
+        "plugin_asdk_app_6ac057b730048191bdd9101e7af9c262"
+      ],
+      "excluded_ids": [],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ad4196fb960819189edf1264310ddf7",
+        "plugin_asdk_app_6ac057b730048191bdd9101e7af9c262"
+      ],
+      "prototype_exact_vetted_phrase_ids": [
+        "plugin_asdk_app_6ad4196fb960819189edf1264310ddf7",
+        "plugin_asdk_app_6ac057b730048191bdd9101e7af9c262"
+      ],
+      "prototype_pass": true
+    },
+    {
+      "locale": "en",
+      "query": "ingredient search",
+      "expected_ids": [
+        "plugin_asdk_app_6ac2bcc82b608191baed5a77fa7c3df7"
+      ],
+      "excluded_ids": [],
+      "current_substring_ids": [
+        "plugin_asdk_app_6ac2bcc82b608191baed5a77fa7c3df7"
+      ],
+      "prototype_exact_vetted_phrase_ids": [
+        "plugin_asdk_app_6ac2bcc82b608191baed5a77fa7c3df7"
+      ],
+      "prototype_pass": true
+    }
+  ],
+  "counts": {
+    "cases": 20,
+    "pass": 20,
+    "substring_false_positive_cases": 4,
+    "staged": 432,
+    "integrated_exact": 118,
+    "root_new_body_rereads": 0
+  },
+  "next": "承認された場合のみ候補検索に用途型（実行、参照、外部実行）と修飾語境界を設ける。9言語・自然文・旧検索・お気に入り分離・検索結果ラベルを追加テスト。候補別枠表示未承認の間は本番UI・辞書を変更せず、次は名簿730行目から翻訳。"
+}
