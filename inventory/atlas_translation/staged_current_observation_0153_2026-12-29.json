@@ -1,0 +1,576 @@
+{
+  "schema_version": 1,
+  "batch": 153,
+  "created_at_jst": "2026-12-29T02:44:00+09:00",
+  "research_parent": "3f396add45fab84e0bb58977970f2b1deb54d0dc",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細（Terra S&P Global, Third Bridge, Massive含む）を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "MetricDuck構造化範囲と保存、S&P学習対象、Third Bridge専門家見解、Massiveデータ権利、Alpha Vantage旧MCP資料と掲載版を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a283782f9d48191a3422b95827b227b": {
+      "observed_official_id": "plugin_asdk_app_6a283782f9d48191a3422b95827b227b",
+      "name": "MetricDuck",
+      "provider": "Jujube Technologies Inc.",
+      "version": "1.0.6",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a283782f9d48191a3422b95827b227b?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_739_2026-12-14.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14"
+        },
+        {
+          "path": "inventory/plugin_details/metricduck_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.6",
+          "provider": "Jujube Technologies Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.metricduck.com/terms",
+        "https://www.metricduck.com/mcp/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-metricduck",
+        "name": "MetricDuck",
+        "position": 1210,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "米SEC提出文書で財務表・XBRL・リスク等原文を出典付き検索・年度銘柄比較。10-K/10-Q/8-K/DEF14A、外国20-F/40-F/6-K等。所有報告13F募集等は全文検索候補でも構造化なし。",
+          "conditions": "SEC日次更新、株価は別元終値。アカウント必要、無料日枠UTC、有料月枠、価格回数地域不明。投資助言なし。",
+          "data": "専用方針アカウントAPI利用記録、任意フィードバック以外全会話なし。12/9方針記録APIログ90日、フィードバック12か月、アカウント稼働中、集計無期限。ホスト認証委託・米国外移転可能。",
+          "aliases": "SEC EDGAR提出文書検索 XBRL財務比較 リスク要因検索 複数年財務表"
+        },
+        "en": {
+          "description": "Search US SEC filings with source citations for statements, XBRL facts, risk text etc.; compare years/tickers. 10-K, 10-Q, 8-K, DEF 14A, foreign issuers' 20-F/40-F/6-K. Ownership reports, 13F and offerings searchable full-text but not structured.",
+          "conditions": "SEC daily updates, stock closing prices from separate source. Account required; free quotas daily UTC, paid monthly; actual price, counts and region unknown. Not investment advice.",
+          "data": "Specific policy collects account/API usage, no full chats except voluntarily submitted feedback. Dec 9 policy record: API logs 90 days, feedback 12 months, account data while active, aggregates indefinite. Hosting/auth processors and possible transfers outside US.",
+          "aliases": "SEC EDGAR filings search XBRL financial comparison risk factor search multi-year statements"
+        },
+        "eo": {
+          "description": "Serĉi usonajn SEC-dokumentojn kun fontoj por financaj tabeloj, XBRL-faktoj, riskteksto ktp.; kompari jarojn/simbolojn. 10-K,10-Q,8-K,DEF14A, eksterlandaj 20-F/40-F/6-K. Posedraportoj,13F kaj ofertoj eble plentekste serĉeblaj sed ne strukturitaj.",
+          "conditions": "SEC ĉiutaga ĝisdatigo, fermaj akciprezoj el aparta fonto. Konto necesa; senpaga kvoto ĉiutage UTC, pagita monate; reala prezo, nombroj, regiono nekonataj. Ne investkonsilo.",
+          "data": "Specifa politiko kolektas konton/API-uzon, ne tutan babilon krom laŭvole sendita reago. Politika registro 9 dec: API-protokoloj 90 tagoj, reago 12 monatoj, kontdatumoj dum aktiva konto, agregoj senfine. Gastigo/aŭtentikigaj prilaborantoj kaj ebla transigo ekster Usono.",
+          "aliases": "SEC EDGAR dokumentserĉo XBRL financa komparo riskfaktora serĉo plurjaraj financaj tabeloj"
+        },
+        "fr": {
+          "description": "Recherche documents SEC US avec sources: états financiers, XBRL, texte risques etc.; compare années/titres. 10-K,10-Q,8-K,DEF14A, étrangers 20-F/40-F/6-K. Déclarations détention,13F, offres cherchables plein texte mais non structurées.",
+          "conditions": "SEC actualisation quotidienne, clôtures boursières source distincte. Compte requis; quota gratuit quotidien UTC, payant mensuel; tarifs/quantités/région inconnus. Pas conseil investissement.",
+          "data": "Politique spécifique collecte compte/usage API, pas chat entier sauf retour volontaire. Politique consignée 9 déc: logs API 90 jours, feedback 12 mois, compte actif, agrégats indéfinis. Sous-traitants hébergement/auth, transferts hors USA possibles.",
+          "aliases": "recherche dépôts SEC EDGAR comparaison finances XBRL recherche facteurs risque états pluriannuels"
+        },
+        "es": {
+          "description": "Busca documentos SEC EE.UU. con fuentes: estados financieros, XBRL, texto riesgos etc.; compara años/títulos. 10-K,10-Q,8-K,DEF14A, extranjeros 20-F/40-F/6-K. Informes propiedad,13F y ofertas buscables texto completo no estructurados.",
+          "conditions": "SEC actualización diaria, cierre acciones fuente distinta. Cuenta requerida; cuota gratis diaria UTC, pago mensual; precio/cantidad/región desconocidos. No consejo inversión.",
+          "data": "Política específica recoge cuenta/uso API, no chat entero salvo comentarios voluntarios. Política registrada 9 dic: logs API 90 días, comentarios 12 meses, cuenta activa, agregados indefinidos. Proveedores hosting/autenticación, posibles transferencias fuera EE.UU.",
+          "aliases": "búsqueda documentos SEC EDGAR comparar finanzas XBRL buscar factores riesgo estados plurianuales"
+        },
+        "de": {
+          "description": "US-SEC-Meldungen mit Quellen nach Finanzabschlüssen, XBRL-Fakten, Risikotext usw. suchen, Jahre/Ticker vergleichen. 10-K,10-Q,8-K,DEF14A, ausländische 20-F/40-F/6-K. Eigentümermeldungen,13F, Emissionen im Volltext suchbar aber nicht strukturiert.",
+          "conditions": "SEC täglich aktualisiert, Aktien-Schlusskurse separate Quelle. Konto nötig; Gratis-Tageskontingent UTC, bezahlt monatlich; Preis/Anzahl/Region offen. Keine Anlageberatung.",
+          "data": "Spezifische Richtlinie Konto/API-Nutzung, keine ganzen Chats außer freiwilligem Feedback. Richtlinienstand 9 Dez: API-Logs 90 Tage, Feedback 12 Monate, Konto aktiv, Aggregate unbegrenzt. Hosting/Auth-Dienstleister, Übermittlungen außerhalb USA möglich.",
+          "aliases": "SEC EDGAR Meldungssuche XBRL Finanzvergleich Risikofaktorsuche mehrjährige Abschlüsse"
+        },
+        "pt": {
+          "description": "Pesquisa documentos SEC EUA com fontes: demonstrações financeiras, XBRL, texto riscos etc.; compara anos/títulos. 10-K,10-Q,8-K,DEF14A, estrangeiros 20-F/40-F/6-K. Relatórios titularidade,13F e ofertas pesquisáveis texto integral não estruturados.",
+          "conditions": "SEC atualização diária, fecho ações fonte distinta. Conta necessária; quota grátis diária UTC, paga mensal; preço/quantidade/região desconhecidos. Sem aconselhamento investimento.",
+          "data": "Política específica recolhe conta/uso API, não conversa inteira salvo feedback voluntário. Política registada 9 dez: logs API 90 dias, feedback 12 meses, conta ativa, agregados indefinidos. Prestadores alojamento/autenticação, possíveis transferências fora EUA.",
+          "aliases": "pesquisa documentos SEC EDGAR comparar finanças XBRL fatores risco demonstrações plurianuais"
+        },
+        "zh": {
+          "description": "带出处搜索美国SEC申报财务表XBRL风险文字等，比较多年及代码。10-K/10-Q/8-K/DEF14A及外国20-F/40-F/6-K。所有权报告13F发行资料可全文查但不结构化。",
+          "conditions": "SEC每日更新，股收盘价另源。需账户，免费UTC日额度付费月额，价格次数地区未知。非投资建议。",
+          "data": "专门政策收账户API用量，除主动反馈外不收完整聊天。12月9日政策记录API日志90天反馈12月账户活动期聚合无限。托管认证受托及可能美国境外传输。",
+          "aliases": "SEC EDGAR申报搜索 XBRL财务对比 风险因素搜索 多年财务表"
+        },
+        "ko": {
+          "description": "미SEC 공시 재무표 XBRL 위험본문 등 출처검색 연도/종목 비교.10-K 10-Q 8-K DEF14A 외국20-F 40-F 6-K. 소유보고13F 모집문서 전문검색 가능 구조화 제외.",
+          "conditions": "SEC 일갱신 주가 별도 종가. 계정필요 무료 UTC 일한도 유료 월한도, 가격횟수지역 미상. 투자조언 아님.",
+          "data": "전용정책 계정/API 이용 기록 수집, 자발피드백 외 전체대화 없음.12/9 정책기록 API로그90일 피드백12개월 계정활성중 집계무기한. 호스팅인증 위탁/미국외 이전 가능.",
+          "aliases": "SEC EDGAR 공시검색 XBRL 재무비교 위험요인 검색 다년재무표"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6980f65d75b881918eaa6d65477d87c6": {
+      "observed_official_id": "plugin_asdk_app_6980f65d75b881918eaa6d65477d87c6",
+      "name": "S&P Global - Deterministic",
+      "provider": "Kensho Technologies",
+      "version": "8.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6980f65d75b881918eaa6d65477d87c6?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_409_2026-12-12.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/sp_global_deterministic_2026-11-14.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-14",
+          "version": "8.0.0",
+          "provider": "Kensho Technologies"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://kensho.com/terms-of-service",
+        "https://www.spglobal.com/en/privacy/privacy-policy-english",
+        "https://www.spglobal.com/en/press/press-release/sp-global-delivers-trusted-financial-data-and-insights-to-customers-through-app-for-chatgpt"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-s-p-global-deterministic",
+        "name": "S&P Global - Deterministic",
+        "position": 1211,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "S&P Global企業情報、Capital IQ財務表・書起し・過去市場データ・世界証券情報を自然文照会。金融開発製品事業調査用。",
+          "conditions": "データ照会、取引推奨別。契約データ利用権限依存あり得る。別Kensho/S&P掲載合算なし。対象プラン料金データ権限頻度地域未記載。",
+          "data": "公式発表S&Pデータセット学習提供なし、利用者入力照会ログ一律学習除外根拠ではない。一般方針から固有ログ送信先保持特定不可。",
+          "aliases": "企業財務情報検索 Capital IQ財務表 決算書き起こし 過去市場データ"
+        },
+        "en": {
+          "description": "Natural language queries for S&P Global company information, Capital IQ financial statements, transcripts, historical markets and global securities data. Financial development/product/business research.",
+          "conditions": "Data lookup distinct from trading/recommendations. Coverage/data rights may depend on contract. Other Kensho/S&P cards not combined. Eligible plans, price, dataset permissions, frequency and region unspecified.",
+          "data": "Official announcement says S&P datasets not supplied for training; not blanket exclusion of user inputs/query logs from training. General privacy policy does not establish integration logs, recipients or retention.",
+          "aliases": "company financial information search Capital IQ statements earnings transcripts historical market data"
+        },
+        "eo": {
+          "description": "Naturallingvaj konsultoj de S&P Global firma informo, Capital IQ financaj tabeloj, transskribaĵoj, historiaj merkatoj kaj tutmondaj valorpaperaj datumoj. Financa disvolva/produkta/komerca esploro.",
+          "conditions": "Datumkonsulto aparta de komerco/rekomendoj. Amplekso/datumrajtoj povas dependi de kontrakto. Aliaj Kensho/S&P-kartoj ne kunigitaj. Elekteblaj planoj, prezo, datumrajtigoj, ofteco kaj regiono nespecifitaj.",
+          "data": "Oficiala anonco diras ke S&P-datumaro ne liverata por trejnado; ne ĝenerala ekskludo de uzantenigoj/demandprotokoloj. Ĝenerala privateco ne establas integriĝajn protokolojn, ricevantojn aŭ konservadon.",
+          "aliases": "firmafinanca informserĉo Capital IQ financaj tabeloj rezulttransskribaĵoj historiaj merkatdatumoj"
+        },
+        "fr": {
+          "description": "Requêtes naturelles infos entreprises S&P Global, états Capital IQ, transcriptions, marchés historiques et titres mondiaux. Recherche développement/produit/activité financière.",
+          "conditions": "Consultation distincte transactions/recommandations. Couverture et droits peuvent dépendre contrat. Autres fiches Kensho/S&P non fusionnées. Forfaits, prix, droits jeux données, fréquence et région non précisés.",
+          "data": "Annonce officielle jeux données S&P non fournis entraînement; pas exclusion générale des entrées/logs utilisateurs. Politique générale ne détermine pas logs intégration, destinataires ou conservation.",
+          "aliases": "recherche finances entreprise états Capital IQ transcriptions résultats données marché historiques"
+        },
+        "es": {
+          "description": "Consultas naturales datos empresas S&P Global, estados Capital IQ, transcripciones, mercados históricos y valores mundiales. Investigación financiera desarrollo/producto/negocio.",
+          "conditions": "Consulta distinta operaciones/recomendaciones. Cobertura y derechos pueden depender contrato. Otras fichas Kensho/S&P no combinadas. Planes, precio, permisos dataset, frecuencia y región no indicados.",
+          "data": "Anuncio oficial datasets S&P no suministrados entrenamiento; no exclusión general entradas/logs usuario. Política general no establece logs integración, receptores o retención.",
+          "aliases": "búsqueda información financiera empresas estados Capital IQ transcripciones resultados datos históricos mercado"
+        },
+        "de": {
+          "description": "Natürlichsprachliche Abfragen von S&P-Global-Unternehmensinfos, Capital-IQ-Abschlüssen, Transkripten, historischen Markt- und globalen Wertpapierdaten. Finanzentwicklungs-/Produkt-/Geschäftsrecherche.",
+          "conditions": "Datenauskunft getrennt von Handel/Empfehlungen. Umfang/Nutzungsrechte ggf. vertragsabhängig. Andere Kensho/S&P-Karten nicht kombiniert. Tarife, Preis, Datenrechte, Frequenz und Region nicht angegeben.",
+          "data": "Offizielle Mitteilung: S&P-Datensätze nicht fürs Training bereitgestellt; kein pauschaler Ausschluss von Nutzereingaben/Anfragelogs. Allgemeiner Datenschutz klärt Integrationslogs, Empfänger, Fristen nicht.",
+          "aliases": "Unternehmensfinanzinfos suchen Capital IQ Abschlüsse Ergebnis Transkripte historische Marktdaten"
+        },
+        "pt": {
+          "description": "Consultas naturais informação empresas S&P Global, demonstrações Capital IQ, transcrições, mercados históricos e títulos mundiais. Pesquisa financeira desenvolvimento/produto/negócio.",
+          "conditions": "Consulta distinta negociação/recomendações. Cobertura e direitos podem depender contrato. Outras fichas Kensho/S&P não combinadas. Planos, preço, permissões conjuntos dados, frequência e região não indicados.",
+          "data": "Anúncio oficial conjuntos dados S&P não fornecidos treino; não exclusão geral entradas/logs utilizador. Política geral não estabelece logs integração, destinatários ou retenção.",
+          "aliases": "pesquisa informação financeira empresas demonstrações Capital IQ transcrições resultados dados históricos mercado"
+        },
+        "zh": {
+          "description": "自然语言查询S&P Global公司资料Capital IQ财务表、文字记录、历史行情全球证券数据，用于金融开发产品业务研究。",
+          "conditions": "数据查询不等于交易推荐。范围权利可能依合同。其他Kensho/S&P卡不合并。方案价格数据权限频率地区未载。",
+          "data": "官方公告S&P数据集不供训练，不代表用户输入查询日志一律不训练。一般政策无法确定集成日志接收方保留。",
+          "aliases": "企业财务信息搜索 Capital IQ财务表 财报文字记录 历史市场数据"
+        },
+        "ko": {
+          "description": "S&P Global 기업정보 Capital IQ 재무표 전사 과거시장 세계증권 데이터 자연문 조회. 금융개발 제품 사업조사.",
+          "conditions": "데이터조회 거래추천 별개. 범위사용권한 계약 의존 가능. 다른 Kensho/S&P 카드 합산 안 함. 플랜가격 데이터권리 빈도지역 미기재.",
+          "data": "공식발표 S&P 데이터셋 학습제공 없음, 사용자입력 조회로그 일괄 학습제외 근거 아님. 일반정책 연동로그 수신자 보존 특정 불가.",
+          "aliases": "기업재무 정보검색 Capital IQ 재무표 실적전사 과거시장 데이터"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6983505f8b9c8191a2e6f104325b1f20": {
+      "observed_official_id": "plugin_asdk_app_6983505f8b9c8191a2e6f104325b1f20",
+      "name": "Third Bridge",
+      "provider": "Third Bridge Group",
+      "version": "4.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6983505f8b9c8191a2e6f104325b1f20?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_411_2026-12-12.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/third_bridge_2026-11-14.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-14",
+          "version": "4.0.0",
+          "provider": "Third Bridge Group"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.thirdbridge.com/en-us/about-us/compliance/policies/authorized-user-terms-and-conditions",
+        "https://www.thirdbridge.com/en-us/about-us/compliance/policies/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-third-bridge",
+        "name": "Third Bridge",
+        "position": 1212,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "専門家インタビュー記録等の資料庫照会、企業業界調査競合比較、原典引用箇所参照例。",
+          "conditions": "認可利用者向け規約。専門家見解と提供元見解確定事実別、回答引用権利正確性未検証。取引実行記載なし。価格契約資料権限地域回数不明、自由転載としない。",
+          "data": "外部照会経路をカード説明、一般方針顧客ウェブ利用者処理。固有照会回答共有先保持学習不明。",
+          "aliases": "専門家インタビュー検索 業界競合調査 出典発言参照 企業リサーチ"
+        },
+        "en": {
+          "description": "Query library of expert interview records and other materials for company/industry research and competitor comparison; examples request original-source passages.",
+          "conditions": "Authorized-user library terms. Expert opinions not provider views or established facts; citations, rights and accuracy unverified. No trade execution stated. Price, contracts, document entitlements, region and calls unknown; publication not presumed free.",
+          "data": "Card describes external query path; general policy covers customer/web user processing. Integration query/response recipients, retention and training unknown.",
+          "aliases": "expert interview search industry competitor research sourced expert statements company research"
+        },
+        "eo": {
+          "description": "Konsulti bibliotekon de spertulintervjuaj registroj kaj aliaj materialoj por firma/industria esploro kaj konkurantkomparo; ekzemploj petas originajn fontpartojn.",
+          "conditions": "Bibliotekaj kondiĉoj por rajtigitaj uzantoj. Spertulopinioj ne provizantopinioj aŭ konfirmitaj faktoj; citaĵoj, rajtoj, precizeco nekontrolitaj. Neniu komercplenumo deklarita. Prezo, kontraktoj, dokumentrajtoj, regiono kaj vokoj nekonataj; ne supozi liberan publikigon.",
+          "data": "Karto priskribas eksteran konsultvojon; ĝenerala politiko klienta/reteja prilaboro. Integriĝaj konsult/respondaj ricevantoj, konservado kaj trejnado nekonataj.",
+          "aliases": "spertulintervjua serĉo industria konkurantesploro fontitaj spertuldiroj firmaesploro"
+        },
+        "fr": {
+          "description": "Interroge bibliothèque d'entretiens experts et autres documents pour recherche entreprises/secteurs et comparaison concurrents; exemples passages source originaux.",
+          "conditions": "Conditions bibliothèque utilisateurs autorisés. Opinions experts non avis prestataire ni faits établis; citations, droits, exactitude non vérifiés. Pas exécution transactions annoncée. Prix, contrats, droits documents, région, quotas inconnus; libre republication non présumée.",
+          "data": "Fiche décrit requête externe; politique générale traitement clients/visiteurs. Destinataires requêtes/réponses, conservation et entraînement propres intégration inconnus.",
+          "aliases": "recherche entretiens experts étude concurrence sectorielle déclarations sourcées recherche entreprise"
+        },
+        "es": {
+          "description": "Consulta biblioteca entrevistas expertos y otros materiales para investigación empresas/sectores y comparar competidores; ejemplos piden pasajes fuente original.",
+          "conditions": "Términos biblioteca usuarios autorizados. Opinión expertos no opinión proveedor ni hecho establecido; citas, derechos, exactitud sin verificar. Sin ejecución anunciada. Precio, contratos, derechos documentos, región, cuotas desconocidos; no presuponer republicación libre.",
+          "data": "Ficha describe consulta externa; política general trata clientes/usuarios web. Destinatarios consultas/respuestas, retención y entrenamiento integración desconocidos.",
+          "aliases": "buscar entrevistas expertos investigar competencia sector declaraciones con fuentes investigar empresas"
+        },
+        "de": {
+          "description": "Bibliothek mit Experteninterviewaufzeichnungen u.a. für Firmen-/Branchenrecherche und Wettbewerbsvergleich abfragen; Beispiele verlangen Originalquellenstellen.",
+          "conditions": "Bibliotheksbedingungen für autorisierte Nutzer. Expertenmeinung nicht Anbietermeinung oder feststehende Tatsache; Zitate, Rechte, Genauigkeit ungeprüft. Keine Handelsausführung genannt. Preis, Verträge, Dokumentrechte, Region, Abrufe offen; freie Weiterveröffentlichung nicht unterstellt.",
+          "data": "Karte beschreibt externe Anfrage; allgemeine Richtlinie Kunden/Webnutzerdaten. Integrations-Anfrage-/Antwortempfänger, Aufbewahrung, Training offen.",
+          "aliases": "Experteninterviews suchen Branchen Wettbewerbsrecherche belegte Expertenaussagen Unternehmensrecherche"
+        },
+        "pt": {
+          "description": "Consulta biblioteca entrevistas especialistas e outros materiais para pesquisa empresas/setores e comparar concorrentes; exemplos pedem excertos fonte original.",
+          "conditions": "Termos biblioteca utilizadores autorizados. Opiniões especialistas não opiniões prestador nem factos estabelecidos; citações, direitos, exatidão não verificados. Sem execução anunciada. Preço, contratos, direitos documentos, região, quotas desconhecidos; não presumir republicação livre.",
+          "data": "Ficha descreve consulta externa; política geral trata clientes/utilizadores web. Destinatários pesquisas/respostas, retenção e treino integração desconhecidos.",
+          "aliases": "pesquisa entrevistas especialistas concorrência setorial declarações com fontes pesquisa empresas"
+        },
+        "zh": {
+          "description": "查询专家访谈等资料库做企业行业研究竞争对比，例示索取原始出处段落。",
+          "conditions": "授权用户资料库条款。专家观点不等于提供方观点或事实，引用权利准确性未验证。无交易执行描述。费用合同资料权限地区额度未知，不推定自由转载。",
+          "data": "卡描述外部查询路径；一般政策客户网站用户处理。集成查询响应接收方保留训练未知。",
+          "aliases": "专家访谈搜索 行业竞争研究 带出处专家发言 企业研究"
+        },
+        "ko": {
+          "description": "전문가 인터뷰 기록 등 자료고 조회 기업산업조사 경쟁비교, 원전 인용부분 요청 예시.",
+          "conditions": "허가 사용자 자료고 약관. 전문가 견해 제공사 견해/확정사실 별개, 인용권리정확성 미검증. 거래실행 기재 없음. 가격계약자료권리지역횟수 미상, 자유재게시 단정 안 함.",
+          "data": "카드 외부조회경로 설명, 일반정책 고객웹이용자 처리. 고유조회응답 수신자 보존학습 미상.",
+          "aliases": "전문가 인터뷰 검색 산업경쟁 조사 출처발언 조회 기업리서치"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a4d14f6bfa48191a49bc4f42980ae38": {
+      "observed_official_id": "plugin_asdk_app_6a4d14f6bfa48191a49bc4f42980ae38",
+      "name": "Massive",
+      "provider": "Massive.com, Inc.",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a4d14f6bfa48191a49bc4f42980ae38?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_399_2026-12-12.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/massive_2026-11-14.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-14",
+          "version": "2.0.0",
+          "provider": "Massive.com, Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://massive.com/legal/terms",
+        "https://massive.com/legal/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-massive",
+        "name": "Massive",
+        "position": 1215,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "市場API自然文検索。米株ETF価格約定気配期間集計銘柄情報、米上場オプションチェーン価格取引建玉、主要先物指数為替暗号の現行履歴。企業財務配当分割ニュース市場状態移動平均等。",
+          "conditions": "検索分析データ、注文説明なし。一般規約個人業務別。表示再配布権をカードから判断しない。契約アカウント要否・商品遅延料金回数地域未確定。",
+          "data": "一般方針機能別契約端末利用情報等処理、固有質問ログ送信保持学習未確認。",
+          "aliases": "米国株価格履歴 配当株式分割情報 オプションチェーン 市場取引データ検索"
+        },
+        "en": {
+          "description": "Natural-language market API search: US stocks/ETFs prices, trades, quotes, aggregates, symbols; US listed options chains/prices/trades/open interest; major futures, indices, FX, crypto current/history. Financials, dividends, splits, news, market status and moving averages etc.",
+          "conditions": "Search/analysis data, no orders described. General terms distinguish personal/business use. Display/redistribution rights not inferred from card. Contract/account requirements, instrument delays, fees, calls and region unconfirmed.",
+          "data": "General policy processes contract, device and usage info by feature. Integration query/log transmission, retention, training unconfirmed.",
+          "aliases": "US stock price history dividends splits options chain market trade data search"
+        },
+        "eo": {
+          "description": "Naturallingva merkata API-serĉo: usonaj akcioj/ETF prezoj, komercoj, kurzoj, agregoj, simboloj; usonaj listigitaj opciĉenoj/prezoj/komercoj/malferma intereso; ĉefaj futuroj, indeksoj, valutoj, kripto aktualaj/historiaj. Financoj, dividendoj, dividoj, novaĵoj, merkatstato kaj moviĝantaj mezumoj ktp.",
+          "conditions": "Serĉ/analizdatumoj, neniuj mendoj priskribitaj. Ĝeneralaj kondiĉoj distingas personan/komercan uzon. Montraj/redistribuaj rajtoj ne konkluditaj el karto. Kontrakto/kontpostuloj, instrumentaj malfruoj, prezo, vokoj kaj regiono nekonfirmitaj.",
+          "data": "Ĝenerala politiko prilaboras kontraktajn/aparatajn/uzajn informojn laŭ funkcio. Integriĝaj demando/protokola sendo, konservado kaj trejnado nekonfirmitaj.",
+          "aliases": "usona akcipreza historio dividendoj akcifendoj opciĉeno merkatkomerca datumserĉo"
+        },
+        "fr": {
+          "description": "Recherche API marchés naturelle: actions/ETF US cours, transactions, cotations, agrégats, titres; options US chaînes, cours, transactions, positions ouvertes; principaux futures, indices, devises, crypto actuels/historiques. Finances, dividendes, splits, news, état marché et moyennes mobiles etc.",
+          "conditions": "Données recherche/analyse, ordres non décrits. Conditions générales usage individuel/professionnel distinct. Droits affichage/redistribution non déduits fiche. Contrat/compte, délais instruments, prix, quotas, région non confirmés.",
+          "data": "Politique générale traite contrat/appareil/usage selon fonction. Transmission requêtes/logs, rétention et entraînement spécifiques non confirmés.",
+          "aliases": "historique cours actions US dividendes splits chaîne options recherche données transactions marché"
+        },
+        "es": {
+          "description": "Búsqueda API mercados natural: acciones/ETF EE.UU. precios, operaciones, cotizaciones, agregados, títulos; opciones EE.UU. cadenas/precios/operaciones/interés abierto; principales futuros, índices, divisas, cripto actuales/históricos. Finanzas, dividendos, splits, noticias, estado mercado y medias móviles etc.",
+          "conditions": "Datos búsqueda/análisis, órdenes no descritas. Términos generales distinguen uso personal/empresa. Derechos visualización/redistribución no inferidos ficha. Contrato/cuenta, retrasos instrumentos, tarifas, cuotas y región sin confirmar.",
+          "data": "Política general procesa contrato/dispositivo/uso según función. Transmisión consultas/logs, retención y entrenamiento específicos sin confirmar.",
+          "aliases": "historial precios acciones EE.UU. dividendos splits cadena opciones búsqueda datos operaciones mercado"
+        },
+        "de": {
+          "description": "Natürlichsprachliche Markt-API-Suche: US-Aktien/ETFs Kurse, Abschlüsse, Quotes, Aggregate, Symbole; US-Optionsketten/-kurse/-trades/Open Interest; wichtige Futures, Indizes, Devisen, Krypto aktuell/historisch. Finanzen, Dividenden, Splits, Nachrichten, Marktstatus, gleitende Durchschnitte usw.",
+          "conditions": "Such-/Analysedaten, keine Orders beschrieben. Allgemeine Bedingungen private/geschäftliche Nutzung getrennt. Anzeige-/Weiterverteilungsrechte nicht aus Karte ableitbar. Vertrags-/Kontopflicht, Instrumentverzögerung, Kosten, Abrufe, Region unbestätigt.",
+          "data": "Allgemeine Richtlinie verarbeitet Vertrags-, Geräte- und Nutzungsdaten funktionsabhängig. Integrations-Anfragen/Logübermittlung, Speicherung und Training ungeklärt.",
+          "aliases": "US Aktienkurshistorie Dividenden Aktiensplits Optionskette Markthandelsdaten Suche"
+        },
+        "pt": {
+          "description": "Pesquisa API mercados natural: ações/ETF EUA preços, operações, cotações, agregados, títulos; opções EUA cadeias/preços/operações/posições abertas; principais futuros, índices, câmbio, cripto atuais/históricos. Finanças, dividendos, splits, notícias, estado mercado e médias móveis etc.",
+          "conditions": "Dados pesquisa/análise, ordens não descritas. Termos gerais distinguem uso pessoal/empresa. Direitos apresentação/redistribuição não inferidos ficha. Contrato/conta, atrasos instrumentos, preços, quotas e região não confirmados.",
+          "data": "Política geral trata contrato/dispositivo/uso conforme função. Transmissão pesquisas/logs, retenção e treino específicos não confirmados.",
+          "aliases": "histórico preços ações EUA dividendos splits cadeia opções pesquisa dados transações mercado"
+        },
+        "zh": {
+          "description": "自然语言查市场API：美股ETF价格成交报价区间汇总代码；美上市期权链价格交易未平仓；主要期货指数外汇加密现今历史。公司财务股息拆股新闻市场状态移动平均等。",
+          "conditions": "搜索分析数据无订单描述。一般条款个人商业区分，显示再分发权不能从卡推定。合同账户要求品种延迟费用额度地区未确认。",
+          "data": "一般政策按功能处理合同设备使用数据，集成查询日志传输保留训练未确认。",
+          "aliases": "美股价格历史 股息拆股信息 期权链 市场成交数据搜索"
+        },
+        "ko": {
+          "description": "시장API 자연문 검색. 미국주식ETF 가격체결호가 기간집계종목, 미국 상장 옵션 체인 가격거래미결제약정, 주요 선물 지수 외환 암호 현재이력. 기업재무 배당 분할 뉴스 시장상태 이동평균 등.",
+          "conditions": "검색분석 데이터, 주문 설명 없음. 일반약관 개인업무 구분. 표시재배포권 카드로 판단 안 함. 계약계정요건 상품지연 가격횟수지역 미확인.",
+          "data": "일반정책 기능따라 계약기기이용정보 처리. 연동 질의로그 전송보존학습 미확인.",
+          "aliases": "미국주가 이력 배당 주식분할 정보 옵션체인 시장거래 데이터검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a5a6774ddc08191a0750a0dc4b10b97": {
+      "observed_official_id": "plugin_asdk_app_6a5a6774ddc08191a0750a0dc4b10b97",
+      "name": "Alpha Vantage",
+      "provider": "Alpha Vantage Inc.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5a6774ddc08191a0750a0dc4b10b97",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_hold_recheck_2435_2026-12-26.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/plugin_details/alpha-vantage_2026-12-07.json",
+          "scope": "earlier_provider_only_documentation_not_card_identity_or_feature_proof",
+          "checked_on": "2026-12-07",
+          "version": null,
+          "provider": "Alpha Vantage"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/alpha-vantage_2026-12-07.json",
+          "source_url": "https://www.alphavantage.co/academy/",
+          "version": null,
+          "provider": "Alpha Vantage",
+          "checked_on": "2026-12-07",
+          "scope": "provider_documentation_only"
+        }
+      ],
+      "provider_sources": [
+        "https://openai.com/business/plugins/alpha-vantage/",
+        "https://www.alphavantage.co/academy/",
+        "https://www.alphavantage.co/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-alpha-vantage",
+        "name": "Alpha Vantage",
+        "position": 1219,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "recovered_current_body_reference"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "世界株投信ETF為替商品指数等の価格履歴、財務指標表、決算・公開保有取引開示、ニュース、オプション統計、50超技術指標経済統計の調査。",
+          "conditions": "提供元取引所ライセンス品質主張独立検証なし。掲載料金頻度地域資産別権限認証未確認、投資助言取引執行検証なし。",
+          "data": "一般方針個人情報目的法令上必要期間、利用分析米国移転等。連携独自保持共有範囲不明。",
+          "aliases": "世界株価履歴 財務指標検索 経済統計 オプション統計 チャート指標"
+        },
+        "en": {
+          "description": "Research global stocks, funds, ETFs, FX, commodities, indices prices/history, financial metrics/statements, earnings, public holdings/trade disclosures, news, options statistics, 50+ technical indicators and economic data.",
+          "conditions": "Provider exchange licensing/quality claims not independently verified. Card cost, frequency, region, asset permissions and authentication unconfirmed; not verified investment advice or trade execution.",
+          "data": "General policy retains personal info for necessary purpose/legal period, use analytics and US transfers etc. Connector-specific retention/sharing unknown.",
+          "aliases": "global stock price history financial metrics lookup economic statistics options statistics chart indicators"
+        },
+        "eo": {
+          "description": "Esplori tutmondajn akciojn, fondusojn, ETF, valutojn, varojn, indeksojn prezojn/historion, financajn indikilojn/tabelojn, rezultojn, publikajn posed/komercmalkaŝojn, novaĵojn, opciajn statistikojn, 50+ teknikajn indikilojn kaj ekonomian statistikon.",
+          "conditions": "Provizantaj borslicencaj/kvalitaj asertoj ne sendepende kontrolitaj. Karta prezo, ofteco, regiono, aktivaĵrajtoj kaj aŭtentikigo nekonfirmitaj; investkonsilo aŭ komercplenumo ne kontrolitaj.",
+          "data": "Ĝenerala politiko konservas personajn informojn por bezonata celo/leĝa periodo, uzanalizo kaj usonaj transigoj ktp. Konektospecifa konservado/kundivido nekonataj.",
+          "aliases": "tutmonda akcipreza historio financindikila konsulto ekonomia statistiko opcia statistiko diagramindikiloj"
+        },
+        "fr": {
+          "description": "Recherche cours/historiques actions, fonds, ETF, devises, matières, indices mondiaux; ratios/états financiers, résultats, divulgations positions/transactions, actualités, statistiques options, 50+ indicateurs techniques et données économiques.",
+          "conditions": "Licences boursières/qualité revendiquées non vérifiées indépendamment. Prix, fréquence, région, droits actifs et authentification fiche non confirmés; ni conseil/exécution vérifiés.",
+          "data": "Politique générale conserve données personnelles durée nécessaire finalité/légale, analyse usage/transferts USA etc. Rétention/partage spécifiques inconnus.",
+          "aliases": "historique cours actions mondiales recherche ratios financiers statistiques économiques statistiques options indicateurs graphiques"
+        },
+        "es": {
+          "description": "Investiga precios/historial acciones, fondos, ETF, divisas, materias, índices mundiales; métricas/estados financieros, resultados, divulgaciones posiciones/operaciones, noticias, estadísticas opciones, 50+ indicadores técnicos y datos económicos.",
+          "conditions": "Licencias bolsas/calidad declaradas no verificadas independientemente. Precio, frecuencia, región, permisos activos y autenticación ficha sin confirmar; asesoramiento/ejecución no verificados.",
+          "data": "Política general retiene datos personales plazo necesario finalidad/legal, análisis uso/transferencias EE.UU. etc. Retención/compartición específica desconocida.",
+          "aliases": "historial precios acciones mundiales métricas financieras estadísticas económicas estadísticas opciones indicadores gráficos"
+        },
+        "de": {
+          "description": "Globale Aktien, Fonds, ETFs, Devisen, Rohstoffe, Indizes Preise/Historie, Finanzkennzahlen/-abschlüsse, Ergebnisse, öffentliche Bestands-/Handelsmeldungen, Nachrichten, Optionsstatistik, 50+ technische Indikatoren und Konjunkturdaten recherchieren.",
+          "conditions": "Börsenlizenz-/Qualitätsbehauptungen nicht unabhängig geprüft. Kartenpreis, Frequenz, Region, Anlagerechte und Auth unbestätigt; Anlageberatung/Handelsausführung nicht geprüft.",
+          "data": "Allgemeine Richtlinie Personendaten für nötigen Zweck/Rechtsfrist, Nutzungsanalyse, US-Transfers usw. Verbinderspezifische Aufbewahrung/Weitergabe offen.",
+          "aliases": "weltweite Aktienkurshistorie Finanzkennzahlen suchen Wirtschaftsstatistik Optionsstatistik Chartindikatoren"
+        },
+        "pt": {
+          "description": "Pesquisa preços/histórico ações, fundos, ETF, câmbio, mercadorias, índices mundiais; indicadores/demonstrações financeiras, resultados, divulgações posições/transações, notícias, estatísticas opções, 50+ indicadores técnicos e dados económicos.",
+          "conditions": "Licenças bolsas/qualidade declaradas não verificadas independentemente. Preço, frequência, região, permissões ativos e autenticação ficha não confirmados; aconselhamento/execução não verificados.",
+          "data": "Política geral retém dados pessoais prazo necessário finalidade/legal, análise uso/transferências EUA etc. Retenção/partilha específica desconhecida.",
+          "aliases": "histórico preços ações mundiais indicadores financeiros estatísticas económicas estatísticas opções indicadores gráficos"
+        },
+        "zh": {
+          "description": "研究全球股票基金ETF外汇商品指数价格历史、财务指标表、财报公开持仓交易披露、新闻、期权统计50多技术指标经济统计。",
+          "conditions": "提供方交易所许可质量主张未独立核实。卡费用频率地区资产权限认证未确认，投资建议交易执行未验证。",
+          "data": "一般政策个人信息按目的法律必要期保留，使用分析美国传输等。集成专属保留共享范围未知。",
+          "aliases": "全球股价历史 财务指标搜索 经济统计 期权统计 图表指标"
+        },
+        "ko": {
+          "description": "세계주식 펀드 ETF 외환 상품 지수 가격이력, 재무지표표 실적 공개보유/거래공시 뉴스 옵션통계 50개초과 기술지표 경제통계 조사.",
+          "conditions": "제공사 거래소 라이선스·품질 주장 독립검증 없음. 카드 가격빈도지역자산별권한인증 미확인, 투자조언거래실행 검증 없음.",
+          "data": "일반정책 개인정보 목적법률상 필요기간, 이용분석 미국이전 등. 연동 고유보존공유 미상.",
+          "aliases": "세계주가 이력 재무지표 검색 경제통계 옵션통계 차트지표"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1221行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
