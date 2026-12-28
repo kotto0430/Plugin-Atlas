@@ -1,0 +1,583 @@
+{
+  "schema_version": 1,
+  "batch": 160,
+  "created_at_jst": "2026-12-29T03:54:00+09:00",
+  "research_parent": "fcf1e7c1b0dbe72c7fa45509fd1a09ea81268cc4",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細（Terra Cube含む）、品質監査を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "Elecz契約比較地域ログ、Mansa取引所数、Cube権限とクレジット、TradingNX教育と資金移動、ExpenseBot報告先と請求・旧slug記録を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a24c971acc48191bb99f2a694d24fbf": {
+      "observed_official_id": "plugin_asdk_app_6a24c971acc48191bb99f2a694d24fbf",
+      "name": "Elecz - Electricity Prices",
+      "provider": "Sakari KorkiaAho",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a24c971acc48191bb99f2a694d24fbf?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_556_2026-12-13.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13"
+        },
+        {
+          "path": "inventory/plugin_details/elecz-electricity-prices_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.1.0",
+          "provider": "Sakari KorkiaAho"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://elecz.com/terms/",
+        "https://elecz.com/privacy/",
+        "https://www.elecz.com/chatgpt/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-elecz-electricity-prices",
+        "name": "Elecz - Electricity Prices",
+        "position": 1267,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "電力スポット価格と家電EV充電等の安い時間帯、対応地域契約比較。税託送料等含む総額とは別、機器操作契約なし。",
+          "conditions": "提供元40超国100超ゾーン、契約比較はフィンランドスウェーデンノルウェーデンマークドイツ英国豪州NZ。地域用途精度未検証。案内無料認証APIキー不要、電力契約料金外部条件別、一部成果報酬リンク。",
+          "data": "比較ZIP消費量元質問保存、約90日後入力原価等除去、記録順位識別子時刻残り完全匿名でない。MCPログ固定削除期なし、疑似ID最大400日、提携網供給会社クリック追跡あり得る。",
+          "aliases": "電気スポット価格 安い電力時間帯 EV充電時間 電力契約比較"
+        },
+        "en": {
+          "description": "Look up electricity spot prices and low-cost times for appliances/EV charging, compare contracts where supported. Spot vs total tax/network charges distinct; no device control or contract.",
+          "conditions": "Provider 40+ countries, 100+ zones; contract comparison Finland, Sweden, Norway, Denmark, Germany, UK, Australia, NZ. Region/use accuracy unverified. Guide free, no auth/API key; electricity charges/external contracts separate; some affiliate links.",
+          "data": "Comparison stores postal code, usage, original query; removes input/cost details after about 90 days but records/rank/IDs/times remain, not fully anonymous. MCP logs no fixed deletion period, pseudonymous ID up to 400 days, affiliate networks/suppliers may track clicks.",
+          "aliases": "electricity spot price cheap electricity hours EV charging time electricity contract comparison"
+        },
+        "eo": {
+          "description": "Konsulti elektrospotprezojn kaj malmultekostajn horojn por aparatoj/EV-ŝargado; kompari kontraktojn kie subtenate. Spotprezo aparta de totala imposto/retkotizo; neniu aparatkontrolo aŭ kontrakto.",
+          "conditions": "Provizanto 40+ landoj, 100+ zonoj; kontraktkomparo Finnlando, Svedio, Norvegio, Danio, Germanio, Britio, Aŭstralio, NZ. Regiona/uza precizeco nekontrolita. Gvidilo senpaga, sen auth/API-ŝlosilo; elektrokostoj/eksteraj kontraktoj apartaj; iuj komisia ligiloj.",
+          "data": "Komparo konservas poŝtkodon, uzon, originan demandon; forigas enigojn/koston post ĉirkaŭ90 tagoj sed registroj/rangoj/ID-oj/tempoj restas, ne plene anonima. MCP-protokoloj sen fiksa forigperiodo, pseŭdonima ID ĝis400 tagoj, partnerretoj/provizantoj povas spuri klakojn.",
+          "aliases": "elektrospota prezo malmultekostaj elektrohoroj EV-ŝargtempo elektrokontrakta komparo"
+        },
+        "fr": {
+          "description": "Prix spot électricité et heures peu coûteuses appareils/recharge VE, contrats comparables si pris en charge. Spot distinct total taxes/réseau; pas contrôle appareil ni contrat.",
+          "conditions": "Prestataire 40+ pays,100+ zones; comparaison contrats Finlande, Suède, Norvège, Danemark, Allemagne, UK, Australie, NZ. Précision/région/usage non vérifiés. Guide gratuit sans auth/clé API; tarifs énergie/contrats externes distincts; certains liens affiliés.",
+          "data": "Comparaison conserve code postal, usage, requête originale; retire entrées/coûts vers90 jours mais registre/rangs/ID/temps restent, pas anonymat complet. Logs MCP sans délai fixe, ID pseudonyme max400 jours, partenaires/fournisseurs peuvent tracer clics.",
+          "aliases": "prix spot électricité heures électricité bon marché heure recharge VE comparaison contrats électricité"
+        },
+        "es": {
+          "description": "Precios spot electricidad y horas económicas aparatos/carga VE, comparar contratos donde disponible. Spot distinto total impuestos/red; sin controlar equipo ni contratar.",
+          "conditions": "Proveedor 40+ países,100+ zonas; comparar contratos Finlandia, Suecia, Noruega, Dinamarca, Alemania, UK, Australia, NZ. Precisión región/uso sin verificar. Guía gratis sin auth/clave API; tarifas energía/contratos externos aparte; algunos afiliados.",
+          "data": "Comparación guarda código postal, uso, consulta original; quita entradas/costes hacia90 días pero registro/rango/ID/tiempos quedan, no anonimato completo. Logs MCP sin plazo fijo, ID seudónimo hasta400 días, socios/proveedores pueden rastrear clics.",
+          "aliases": "precio spot electricidad horas baratas electricidad hora carga VE comparar contratos electricidad"
+        },
+        "de": {
+          "description": "Stromspotpreise und günstige Zeiten für Geräte/E-Auto-Laden, Vertragsvergleich wo unterstützt. Spot getrennt von Gesamtkosten mit Steuern/Netz; keine Gerätesteuerung oder Vertrag.",
+          "conditions": "Anbieter 40+ Länder,100+ Zonen; Vertragsvergleich Finnland, Schweden, Norwegen, Dänemark, Deutschland, UK, Australien, NZ. Region/Nutzungsgenauigkeit ungeprüft. Leitfaden gratis ohne Auth/API-Key; Stromtarife/externe Verträge separat, einige Affiliate-Links.",
+          "data": "Vergleich speichert PLZ, Verbrauch, Originalanfrage; entfernt Eingaben/Kosten nach ca90 Tagen, Register/Ränge/IDs/Zeiten bleiben, nicht voll anonym. MCP-Logs ohne feste Löschfrist, pseudonyme ID max400 Tage, Partner/Versorger können Klicks verfolgen.",
+          "aliases": "Stromspotpreis günstige Stromzeiten E-Auto Ladezeit Stromvertrag Vergleich"
+        },
+        "pt": {
+          "description": "Preços spot eletricidade e horas económicas aparelhos/carregamento VE, comparar contratos onde disponível. Spot distinto total impostos/rede; sem controlo equipamento nem contratar.",
+          "conditions": "Prestador 40+ países,100+ zonas; comparação contratos Finlândia, Suécia, Noruega, Dinamarca, Alemanha, UK, Austrália, NZ. Precisão região/uso não verificada. Guia grátis sem auth/chave API; tarifas energia/contratos externos separados; alguns afiliados.",
+          "data": "Comparação guarda código postal, uso, pesquisa original; retira entradas/custos após cerca90 dias mas registo/ranking/ID/tempos ficam, não anonimato completo. Logs MCP sem prazo fixo, ID pseudónimo até400 dias, parceiros/fornecedores podem rastrear cliques.",
+          "aliases": "preço spot eletricidade horas baratas eletricidade hora carregamento VE comparar contratos eletricidade"
+        },
+        "zh": {
+          "description": "查电力现货价与家电电车充电低价时段，支持地区比较合同。现货非含税网费总额，不控制设备签合同。",
+          "conditions": "提供方40多国100多区，合同比较芬兰瑞典挪威丹麦德国英国澳洲新西兰。地区用途精度未验证。指南免费无需认证API密钥，电价外部合同另计部分返佣链接。",
+          "data": "比较存邮编用量原查询，约90天删输入成本等但记录排名标识时间留存非全匿名。MCP日志无固定删除期，假名ID最长400天，伙伴供应商可能跟踪点击。",
+          "aliases": "电力现货价 低价电力时段 电动车充电时间 电力合同比较"
+        },
+        "ko": {
+          "description": "전력 스폿가격 가전EV충전 저렴시간 조회, 지원지역 계약비교. 스폿과 세금송배전 포함 총액 별개, 기기제어계약 없음.",
+          "conditions": "제공사40+국100+구역, 계약비교 핀란드 스웨덴 노르웨이 덴마크 독일 영국 호주 NZ. 지역용도정확도 미검증. 안내무료 인증API키 불필요 전력요금외부계약 별개 일부 제휴링크.",
+          "data": "비교 우편번호사용량원질의 저장 약90일 후 입력원가제거 기록순위식별자시각 남아 완전익명 아님. MCP로그 고정삭제기간 없음 가명ID 최대400일, 제휴망공급사 클릭추적 가능.",
+          "aliases": "전력 스폿가격 저렴한 전력시간 EV 충전시간 전력계약 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69cd59d0d2808191a6b0a9d7632dea67": {
+      "observed_official_id": "plugin_asdk_app_69cd59d0d2808191a6b0a9d7632dea67",
+      "name": "Mansa African Markets",
+      "provider": "Mansa Labs",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69cd59d0d2808191a6b0a9d7632dea67?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_731_2026-12-14.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14"
+        },
+        {
+          "path": "inventory/plugin_details/mansa-african-markets_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "Mansa Labs"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.mansamarkets.com/terms",
+        "https://www.mansamarkets.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-mansa-african-markets",
+        "name": "Mansa African Markets",
+        "position": 1268,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "アフリカ株価変動上位指数市場概況企業開示。NGX NASD GSE NSE JSE BRVM等13取引所、旧資料NGX Pulse・Mansa Markets出典。",
+          "conditions": "市場調査、発注判断代行未確認。略称通貨時刻更新出典確認。サイト市場ページ/フィード数と13取引所別、料金枠遅延保証地域不明。",
+          "data": "一般方針APIエンドポイント引数時刻等利用保護ログ、カード固有項目保持AI処理未確認。",
+          "aliases": "アフリカ株価 アフリカ取引所指数 企業開示参照 市場変動銘柄"
+        },
+        "en": {
+          "description": "Look up African stock prices, movers, indices, market summaries and filings; 13 exchanges including NGX, NASD, GSE, NSE, JSE, BRVM. Prior source cites NGX Pulse and Mansa Markets.",
+          "conditions": "Market research, order execution/decision delegation unconfirmed. Check exchange abbreviation, currency/time and update sources. Site pages/feed counts distinct from 13 exchanges, price, quota, latency guarantee and region unknown.",
+          "data": "General policy logs API endpoints/parameters/times for usage/security; card-specific fields, retention and AI processing unconfirmed.",
+          "aliases": "African stock quotes African exchange indices company filings market movers"
+        },
+        "eo": {
+          "description": "Konsulti afrikajn akciprezojn, moviĝantojn, indeksojn, merkatresumojn kaj dokumentojn; 13 borsoj inkluzive NGX,NASD,GSE,NSE,JSE,BRVM. Pli frua fonto NGX Pulse kaj Mansa Markets.",
+          "conditions": "Merkatesploro, mendoplenumo/deciddelego nekonfirmitaj. Kontroli borsmallongigon, valuton/tempon kaj ĝisdatigfontojn. Retejaj paĝo/flunombroj apartaj de13 borsoj; prezo, kvoto, malfrugarantio, regiono nekonataj.",
+          "data": "Ĝenerala politiko protokolas API-finpunktojn/argumentojn/tempojn por uzo/sekureco; kartaj kampoj, konservado kaj AI-prilaboro nekonfirmitaj.",
+          "aliases": "afrikaj akciprezoj afrikaj borsindeksoj firmaaj dokumentoj merkatmovantoj"
+        },
+        "fr": {
+          "description": "Consulte cours actions africaines, mouvements, indices, aperçu marché et dépôts; 13 bourses dont NGX,NASD,GSE,NSE,JSE,BRVM. Source antérieure NGX Pulse/Mansa Markets.",
+          "conditions": "Recherche marché, exécution/décisions déléguées non confirmées. Vérifier sigle bourse, devise/heure et sources actualisation. Pages/flux site distincts des13 bourses; prix, quotas, délai garanti, région inconnus.",
+          "data": "Politique générale logs endpoints/API paramètres/heures pour usage/sécurité; champs, rétention, traitement IA spécifiques non confirmés.",
+          "aliases": "cours actions Afrique indices bourses africaines dépôts entreprises mouvements marché"
+        },
+        "es": {
+          "description": "Consulta precios acciones africanas, valores con cambios, índices, resumen mercado y documentos; 13 bolsas incl NGX,NASD,GSE,NSE,JSE,BRVM. Fuente anterior NGX Pulse/Mansa Markets.",
+          "conditions": "Investigación mercado, ejecución/delegar decisiones no confirmado. Verificar sigla bolsa, moneda/hora y fuente actualización. Páginas/flujos sitio distintos 13 bolsas; precio, cuota, retraso garantizado, región desconocidos.",
+          "data": "Política general logs endpoints API/parámetros/tiempos para uso/seguridad; campos, retención y procesamiento IA específicos no confirmados.",
+          "aliases": "cotizaciones acciones África índices bolsas africanas documentos empresas movimientos mercado"
+        },
+        "de": {
+          "description": "Afrikanische Aktienkurse, Kursbewegungen, Indizes, Marktübersicht und Firmenmeldungen abrufen; 13 Börsen inkl. NGX,NASD,GSE,NSE,JSE,BRVM. Frühere Quelle NGX Pulse/Mansa Markets.",
+          "conditions": "Marktrecherche, Orderausführung/Entscheidungsdelegation unbestätigt. Börsenkürzel, Währung/Zeit und Updatequelle prüfen. Website-Seiten/Feeds getrennt von13 Börsen; Preis, Limits, Latenzgarantie, Region offen.",
+          "data": "Allgemeine Richtlinie loggt API-Endpunkte/Parameter/Zeit für Nutzung/Sicherheit; spezifische Felder, Aufbewahrung, KI-Verarbeitung ungeklärt.",
+          "aliases": "Afrika Aktienkurse afrikanische Börsenindizes Firmenmeldungen Marktbewegungen"
+        },
+        "pt": {
+          "description": "Consulta preços ações africanas, variações, índices, resumo mercado e divulgações; 13 bolsas incl NGX,NASD,GSE,NSE,JSE,BRVM. Fonte anterior NGX Pulse/Mansa Markets.",
+          "conditions": "Pesquisa mercado, execução/delegar decisões não confirmadas. Verificar sigla bolsa, moeda/hora e fonte atualização. Páginas/feeds site distintos13 bolsas; preço, quotas, atraso garantido, região desconhecidos.",
+          "data": "Política geral logs endpoints API/parâmetros/tempos para uso/segurança; campos, retenção e processamento IA específicos não confirmados.",
+          "aliases": "cotações ações África índices bolsas africanas divulgações empresas movimentos mercado"
+        },
+        "zh": {
+          "description": "查询非洲股票价异动指数市场概况公司披露，13交易所含NGX NASD GSE NSE JSE BRVM。旧源NGX Pulse/Mansa Markets。",
+          "conditions": "市场研究，下单决策代办未确认。核交易所简称币种时间更新来源。网站页面数据流数不同13所，费用额度延迟保证地区未知。",
+          "data": "一般政策API端点参数时间等使用安全日志；卡字段保留AI处理未核。",
+          "aliases": "非洲股票价格 非洲交易所指数 企业披露查询 市场异动"
+        },
+        "ko": {
+          "description": "아프리카 주가 변동상위 지수 시장개요 기업공시 조회, NGX NASD GSE NSE JSE BRVM 등13거래소. 이전출처 NGX Pulse/Mansa Markets.",
+          "conditions": "시장조사 주문판단대행 미확인. 거래소약칭통화시간갱신 출처확인. 사이트시장페이지피드수와13거래소 별개 가격한도지연보장지역 미상.",
+          "data": "일반정책 API 엔드포인트 인자 시각 등 이용보호로그, 카드고유항목보존AI처리 미확인.",
+          "aliases": "아프리카 주가 아프리카거래소 지수 기업공시 조회 시장변동종목"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69a5c0184ae48191a37b0a05ff0f76ec": {
+      "observed_official_id": "plugin_asdk_app_69a5c0184ae48191a37b0a05ff0f76ec",
+      "name": "Cube",
+      "provider": "Cube",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69a5c0184ae48191a37b0a05ff0f76ec?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_390_2026-12-12.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/cube_2026-11-14.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-14",
+          "version": "1.0.0",
+          "provider": "Cube"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.cubesoftware.com/terms-of-service",
+        "https://www.cubesoftware.com/privacy-policy",
+        "https://help.cubesoftware.com/hc/en-us/articles/54111068392724-What-AI-Tools-Can-Do-Through-the-Cube-MCP-Server",
+        "https://help.cubesoftware.com/hc/en-us/articles/45569561283092-Connect-Cube-to-AI-Apps-via-MCP-Server"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-cube",
+        "name": "Cube",
+        "position": 1270,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Cube実績予算予測差異照会、財務要約取締役会資料作成、取引明細ディメンション内訳。",
+          "conditions": "既存ロール権限適用。ガイド有効ログインAIクレジット読取権限必要。書戻しボードシナリオ変更は別書込権限、全員可でない。呼出書込組織AIクレジット消費、料金地域組織設定不明。",
+          "data": "組織権限経て財務AIクライアント返却、権限制御は端末処理のみを意味せず。固有保持ログ学習設定未検証。",
+          "aliases": "部門予算実績差異 財務要約 取締役会資料 取引明細分析"
+        },
+        "en": {
+          "description": "Query Cube actuals, budget, forecast and variance; draft financial summaries/board materials, view transaction details and dimension breakdowns.",
+          "conditions": "Existing role rights apply. Guide valid login, AI credits, read rights; writeback, board/scenario changes require separate write rights, not all users. Calls/writes use organization AI credits, price, region, org settings unknown.",
+          "data": "Finance data returned to AI client under org permissions, not necessarily device-only processing. Specific retention/log/training settings unverified.",
+          "aliases": "department budget actual variance financial summary board materials transaction detail analysis"
+        },
+        "eo": {
+          "description": "Konsulti Cube realojn, buĝeton, prognozon kaj diferencon; skizi financresumojn/estrarmaterialojn, vidi transakciajn detalojn kaj dimensiajn dispartigojn.",
+          "conditions": "Ekzistantaj rolrajtoj aplikiĝas. Gvidilo valida ensaluto, AI-kreditoj, legrajto; reskribo, estraro/scenarŝanĝoj postulas apartan skribrajton, ne ĉiuj uzantoj. Vokoj/skriboj konsumas organizajn AI-kreditojn, prezo, regiono, organizagordoj nekonataj.",
+          "data": "Financdatumoj al AI-kliento laŭ organizpermesoj, ne nepre nuraparata prilaboro. Specifaj konserv/protokol/trejnagordoj nekontrolitaj.",
+          "aliases": "departementa buĝeta reala diferenco financresumo estrarmaterialoj transakcia detalanalizo"
+        },
+        "fr": {
+          "description": "Consulte Cube réel, budget, prévision et écarts; synthèses finance/documents conseil, détails transactions et ventilations dimensions.",
+          "conditions": "Droits rôles existants. Guide login valide, crédits IA, lecture; réécriture/modifs tableaux/scénarios droits distincts, pas tous utilisateurs. Appels/écritures crédits IA organisation, prix, région, réglages inconnus.",
+          "data": "Données finance au client IA sous droits organisation, pas nécessairement traitement local. Rétention/logs/entraînement spécifiques non vérifiés.",
+          "aliases": "écarts budget réel département synthèse financière documents conseil analyse détail transactions"
+        },
+        "es": {
+          "description": "Consulta Cube reales, presupuesto, previsión y desviaciones; resúmenes finanzas/documentos junta, detalles transacciones y desglose dimensiones.",
+          "conditions": "Permisos roles existentes. Guía login válido, créditos IA, lectura; escritura/cambios panel/escenarios derechos distintos, no todos usuarios. Llamadas/escritura créditos IA organización, precio, región y ajustes desconocidos.",
+          "data": "Datos financieros cliente IA según permisos organización, no necesariamente procesado local. Retención/logs/entrenamiento específicos sin verificar.",
+          "aliases": "desviación presupuesto real departamento resumen financiero documentos junta análisis detalles transacciones"
+        },
+        "de": {
+          "description": "Cube Ist/Budget/Prognose/Abweichung abfragen, Finanzsummen/Gremienunterlagen entwerfen, Transaktionsdetails und Dimensionsaufschlüsselung.",
+          "conditions": "Bestehende Rollenrechte gelten. Leitfaden gültiger Login, KI-Credits, Leserecht; Rückschreiben, Board/Szenarioänderungen separate Schreibrechte, nicht alle Nutzer. Abrufe/Schreiben Organisations-KI-Credits, Preis, Region, Einstellungen offen.",
+          "data": "Finanzdaten unter Organisationsrechten an KI-Client, nicht zwingend nur Geräteverarbeitung. Spezifische Aufbewahrung/Logs/Training ungeprüft.",
+          "aliases": "Abteilungsbudget Ist Abweichung Finanzzusammenfassung Vorstandsunterlagen Transaktionsdetailanalyse"
+        },
+        "pt": {
+          "description": "Consulta Cube reais, orçamento, previsão e desvios; resumos finanças/documentos conselho, detalhes transações e desagregação dimensões.",
+          "conditions": "Permissões papéis existentes. Guia login válido, créditos IA, leitura; escrita/mudanças painel/cenários direitos distintos, não todos utilizadores. Chamadas/escrita créditos IA organização, preço, região e definições desconhecidos.",
+          "data": "Dados financeiros cliente IA segundo permissões organização, não necessariamente processamento local. Retenção/logs/treino específicos não verificados.",
+          "aliases": "desvio orçamento real departamento resumo financeiro documentos conselho análise detalhes transações"
+        },
+        "zh": {
+          "description": "查询Cube实际预算预测差异，财务摘要董事会资料，交易明细维度拆分。",
+          "conditions": "既有角色权适用，指南需有效登录AI积分读权限。回写看板情景修改另写权非全员。调用写入消耗组织AI积分，价格地区组织设置未知。",
+          "data": "组织权限下返财务数据给AI客户端，不等于仅设备处理。特定保留日志训练设置未验证。",
+          "aliases": "部门预算实际差 财务摘要 董事会资料 交易明细分析"
+        },
+        "ko": {
+          "description": "Cube 실적예산예측차이 조회 재무요약 이사회자료 작성 거래명세 차원별 내역.",
+          "conditions": "기존 역할권한 적용. 가이드 유효로그인 AI크레딧 읽기권한, 쓰기/보드/시나리오 변경 별도 쓰기권한 모든사용자 아님. 호출쓰기 조직AI크레딧 소모 가격지역조직설정 미상.",
+          "data": "조직권한 통해 재무자료 AI클라이언트 반환, 권한제어 기기내처리만 의미 아님. 고유보존로그학습설정 미검증.",
+          "aliases": "부서예산 실적차이 재무요약 이사회자료 거래명세 분석"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a5c94347b6081919a203ad0c1a2b635": {
+      "observed_official_id": "plugin_asdk_app_6a5c94347b6081919a203ad0c1a2b635",
+      "name": "TradingNX Risk Manager",
+      "provider": "TradingNX",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5c94347b6081919a203ad0c1a2b635",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_hold_recheck_2444_2026-12-26.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/plugin_details/tradingnx-risk-manager_current_fixed_id_2026-12-26.json",
+          "scope": "same_observation_recovered_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-26T15:00:00+09:00",
+          "version": "1.0.0",
+          "provider": "TradingNX"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2494_2026-12-26.json",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://app.tradingnx.com/legal/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-tradingnx-risk-manager",
+        "name": "TradingNX Risk Manager",
+        "position": 1271,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "recovered_current_body_reference"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "投資取引計画の教育用リスク計算損失エクスポージャールール照合スコア。",
+          "conditions": "提供元は推奨売買資金移動証券口座接続なし。一般無料Pro Elite枠、固有価格地域未確認、具体計算評価未実施。",
+          "data": "8/15方針計画資金規模入力リスクプロフィール結果履歴OAuth技術ログ処理、接続時保存機能。口座存続必要期間、削除法令例外。OpenAIホストStripeメール法的受領者等、ブローカー非共有との説明。",
+          "aliases": "取引計画リスク教育 損失エクスポージャー試算 リスクルール照合 リスク記録"
+        },
+        "en": {
+          "description": "Educational trading-plan risk calculations, loss exposure, rule checks and scores.",
+          "conditions": "Provider says no investment recommendations, trades, transfers or brokerage links. General free/Pro/Elite tiers; specific price/region unknown, concrete calculations/evaluation untested.",
+          "data": "Aug15 policy processes plans/capital size, risk profile/results/history, OAuth and technical logs; saving on connection. Retain during account/as necessary, legal deletion exceptions. OpenAI, hosting, Stripe, email/legal recipients etc.; says no broker sharing.",
+          "aliases": "trading plan risk education loss exposure estimate risk rule review risk records"
+        },
+        "eo": {
+          "description": "Eduka riska kalkulado de komercplanoj, perda ekspozicio, regulkontrolo kaj poentaroj.",
+          "conditions": "Provizanto diras neniu investrekomendo, komerco, montransigo aŭ kurtaĝkonekto. Ĝeneralaj senpaga/Pro/Elite niveloj; specifa prezo/regiono nekonataj, konkretaj kalkuloj/taksoj nekontrolitaj.",
+          "data": "15 aŭg politiko prilaboras planojn/kapitalgrandecon, riskprofilon/rezultojn/historion, OAuth kaj teknikajn protokolojn; konservfunkcio ĉe konekto. Konservi dum konto/laŭ bezono, leĝaj forigesceptoj. OpenAI, gastigo, Stripe, retpoŝtaj/leĝaj ricevantoj ktp.; diras ne kundividi kun kurtaĝistoj.",
+          "aliases": "komercplana riska edukado perdeksposicia takso riskregula kontrolo riskregistroj"
+        },
+        "fr": {
+          "description": "Calculs éducatifs risques plans trading, exposition pertes, vérification règles et scores.",
+          "conditions": "Prestataire dit pas recommandations, transactions, virements ni connexion courtage. Niveaux généraux gratuit/Pro/Elite; prix/région spécifiques inconnus, calculs/évaluations non testés.",
+          "data": "Politique 15 août plans/taille capital, profil risque/résultats/historique, OAuth et logs techniques; sauvegarde connexion. Compte/durée nécessaire, exceptions légales effacement. OpenAI, hébergement, Stripe, mail/destinataires légaux etc.; déclare pas partage courtiers.",
+          "aliases": "éducation risque plan trading estimation exposition pertes vérifier règles risque registre risques"
+        },
+        "es": {
+          "description": "Cálculos educativos riesgo planes trading, exposición pérdidas, comprobación reglas y puntuaciones.",
+          "conditions": "Proveedor dice sin recomendaciones, operaciones, transferencias ni conexión bróker. Niveles generales gratis/Pro/Elite; precio/región específicos desconocidos, cálculos/evaluaciones no probados.",
+          "data": "Política 15 ago planes/tamaño capital, perfil riesgo/resultados/historial, OAuth y logs técnicos; guardar conexión. Cuenta/tiempo necesario, excepciones legales borrado. OpenAI, hosting, Stripe, correo/destinatarios legales etc.; declara no compartir bróker.",
+          "aliases": "educación riesgo plan trading estimar exposición pérdidas revisar reglas riesgo registros riesgo"
+        },
+        "de": {
+          "description": "Bildungs-Risikoberechnungen für Handelspläne, Verlustexposition, Regelchecks und Scores.",
+          "conditions": "Anbieter: keine Anlageempfehlung, Trades, Transfers oder Brokerverbindung. Allgemeine Gratis/Pro/Elite-Stufen; Preis/Region offen, konkrete Berechnungen/Bewertung ungeprüft.",
+          "data": "Richtlinie15Aug Pläne/Kapitalgröße, Risikoprofil/Ergebnisse/Historie, OAuth, Techniklogs; Speicherfunktion bei Verbindung. Konto/nötige Dauer, rechtliche Löschausnahmen. OpenAI, Hosting, Stripe, E-Mail/rechtliche Empfänger usw.; laut Anbieter keine Brokerweitergabe.",
+          "aliases": "Handelsplan Risiko Bildung Verlustexposition schätzen Risikoregeln prüfen Risikoregister"
+        },
+        "pt": {
+          "description": "Cálculos educativos risco planos negociação, exposição perdas, verificação regras e pontuações.",
+          "conditions": "Prestador diz sem recomendações, transações, transferências nem ligação corretora. Níveis gerais grátis/Pro/Elite; preço/região específicos desconhecidos, cálculos/avaliações não testados.",
+          "data": "Política15 ago planos/dimensão capital, perfil risco/resultados/histórico, OAuth e logs técnicos; guardar conexão. Conta/tempo necessário, exceções legais eliminação. OpenAI, alojamento, Stripe, email/destinatários legais etc.; declara não partilhar corretoras.",
+          "aliases": "educação risco plano negociação estimar exposição perdas verificar regras risco registos risco"
+        },
+        "zh": {
+          "description": "交易计划教育性风险计算损失敞口规则检查评分。",
+          "conditions": "提供方称无投资推荐交易转账券商连接。一般免费Pro Elite层，具体费地区未知，计算评估未实测。",
+          "data": "8月15政策计划资金规模风险档案结果历史OAuth技术日志，连接可保存。账户存续必要期，删除法律例外。OpenAI托管Stripe邮件法律接收方等，称不向券商共享。",
+          "aliases": "交易计划风险教育 损失敞口估算 风险规则检查 风险记录"
+        },
+        "ko": {
+          "description": "투자거래계획 교육용 위험계산 손실노출 규칙대조 점수.",
+          "conditions": "제공사 투자추천 매매 자금이동 증권계좌연결 없음. 일반 무료Pro Elite 단계 개별가격지역 미상 구체계산평가 미실시.",
+          "data": "8/15정책 계획자금규모입력 위험프로필 결과이력 OAuth기술로그 처리 연결시 저장기능. 계정존속필요기간 삭제법령예외. OpenAI 호스트 Stripe 이메일법적수신자 등, 브로커 미공유 설명.",
+          "aliases": "거래계획 위험교육 손실노출 추정 위험규칙 확인 위험기록"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69fca56e8244819185cb4a9c2462def9": {
+      "observed_official_id": "plugin_asdk_app_69fca56e8244819185cb4a9c2462def9",
+      "name": "ExpenseBot",
+      "provider": "Robert E Balahura",
+      "version": "2.0.2",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69fca56e8244819185cb4a9c2462def9",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1863_2026-12-22.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-22"
+        },
+        {
+          "path": "inventory/plugin_details/expensebot_2026-12-07.json",
+          "scope": "earlier_slug_only_detail_not_fixed_id_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.0.2",
+          "provider": "Robert E Balahura"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2516_2026-12-27.json",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/expensebot_2026-12-07.json",
+          "source_url": "https://chatgpt.com/plugins/expensebot",
+          "version": "2.0.2",
+          "provider": "Robert E Balahura",
+          "checked_on": "2026-12-07",
+          "scope": "slug_only_prior_detail"
+        }
+      ],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-expensebot",
+        "name": "ExpenseBot",
+        "position": 1273,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "領収書画像PDF取込、経費検索整理収支分析、Gmail領収書スキャン監視、経費レポート管理顧客請求書準備、確認済み報告対応会計先送信。",
+          "conditions": "Gmail監視と添付別。請求前合計提示は例、会計報告送信と顧客請求決済別。旧Google Sheets出力メール条件自動継承なし、対応先認可保存日本語OCR料金地域不明。",
+          "data": "メール領収書経費データを扱う。カード一般共有注意以外固有送信項目保持不明、実送信未検証。",
+          "aliases": "領収書画像PDF整理 経費レポート Gmail領収書検出 請求書準備"
+        },
+        "en": {
+          "description": "Import receipt images/PDF, search/organize expenses and analyze income/outgo, monitor Gmail receipt scanning, manage expense reports and prepare client invoices; described sending confirmed reports to supported accounting destinations.",
+          "conditions": "Gmail monitor distinct from attachment import. Pre-invoice total is example; report submission distinct from sending customer invoices/payment. No automatic inheritance of older Google Sheets/export/email conditions. Destinations, authorization, storage, Japanese OCR, price, region unknown.",
+          "data": "Handles email/receipt/expense data. Beyond general connection notice, specific sent fields and retention unknown; transmission untested.",
+          "aliases": "receipt image PDF organization expense reports Gmail receipt detection invoice preparation"
+        },
+        "eo": {
+          "description": "Importi kvitancbildojn/PDF, serĉi/ordigi elspezojn kaj analizi enspez/elspezon, monitori Gmail-kvitancskanadon, mastrumi elspezraportojn kaj prepari klientfakturojn; priskribita sendo de konfirmitaj raportoj al subtenataj kontadaj celoj.",
+          "conditions": "Gmail-monitorado aparta de aldonaĵimporto. Antaŭfaktura sumo ekzemplo; raportsendo aparta de sendado de klientfakturoj/pago. Neniu aŭtomata heredo de pli fruaj Google Sheets/eksport/retpoŝtaj kondiĉoj. Celoj, rajtigo, konservado, japana OCR, prezo, regiono nekonataj.",
+          "data": "Traktas retpoŝt/kvitanc/elspezdatumojn. Krom ĝenerala konektaverto, specifaj sendkampoj kaj konservado nekonataj; sendo nekontrolita.",
+          "aliases": "kvitanca bildo PDF ordigo elspezraportoj Gmail kvitancdetekto fakturpreparo"
+        },
+        "fr": {
+          "description": "Import reçus images/PDF, recherche/organisation dépenses et analyse flux, surveillance scan reçus Gmail, gestion notes frais et préparation factures clients; envoi rapports confirmés aux destinations comptables prises en charge décrit.",
+          "conditions": "Surveillance Gmail distincte import pièces jointes. Total avant facture exemple; rapport comptable distinct envoi facture client/paiement. Pas héritage auto anciennes conditions Google Sheets/export/email. Destinations, droits, stockage, OCR japonais, prix, région inconnus.",
+          "data": "Traite emails/reçus/dépenses. Au-delà avis connexion général, champs transmis/rétention propres inconnus; transmission non testée.",
+          "aliases": "organiser reçus images PDF notes frais détection reçus Gmail préparer factures"
+        },
+        "es": {
+          "description": "Importa recibos imágenes/PDF, busca/organiza gastos y analiza ingresos/salidas, monitoreo escaneo recibos Gmail, gestiona informes gastos y prepara facturas clientes; describe enviar informes confirmados a destinos contables compatibles.",
+          "conditions": "Monitoreo Gmail distinto importar adjuntos. Total antes factura ejemplo; envío informe distinto enviar factura cliente/pago. No herencia automática condiciones antiguas Google Sheets/export/correo. Destinos, permisos, almacenamiento, OCR japonés, precio, región desconocidos.",
+          "data": "Trata correo/recibos/gastos. Más allá aviso conexión general, campos enviados y retención específicos desconocidos; envío sin probar.",
+          "aliases": "organizar recibos imágenes PDF informes gastos detectar recibos Gmail preparar facturas"
+        },
+        "de": {
+          "description": "Belegbilder/PDF importieren, Ausgaben suchen/ordnen und Einnahmen/Ausgaben analysieren, Gmail-Belegscan überwachen, Spesenberichte verwalten und Kundenrechnungen vorbereiten; bestätigte Berichte an unterstützte Buchhaltungsziele senden laut Beschreibung.",
+          "conditions": "Gmail-Überwachung getrennt von Anhangimport. Summe vor Rechnung Beispiel; Berichtsversand getrennt von Kundenrechnung/Zahlung. Keine automatische Übernahme alter Google-Sheets-/Export-/Mailbedingungen. Ziele, Rechte, Speicherung, japanische OCR, Preis, Region offen.",
+          "data": "Verarbeitet Mail-/Beleg-/Ausgabendaten. Außer allgemeinem Verbindungshinweis spezifische Sendefelder/Fristen offen; Versand ungeprüft.",
+          "aliases": "Belegbilder PDF ordnen Spesenberichte Gmail Belegerkennung Rechnung vorbereiten"
+        },
+        "pt": {
+          "description": "Importa recibos imagens/PDF, pesquisa/organiza despesas e analisa receitas/saídas, monitoriza scan recibos Gmail, gere relatórios despesas e prepara faturas clientes; descreve enviar relatórios confirmados destinos contabilísticos compatíveis.",
+          "conditions": "Monitorização Gmail distinta importar anexos. Total antes fatura exemplo; envio relatório distinto enviar fatura cliente/pagamento. Sem herdar automaticamente antigas condições Google Sheets/export/email. Destinos, permissões, armazenamento, OCR japonês, preço, região desconhecidos.",
+          "data": "Trata email/recibos/despesas. Além aviso ligação geral, campos enviados e retenção específicos desconhecidos; envio não testado.",
+          "aliases": "organizar recibos imagens PDF relatórios despesas detetar recibos Gmail preparar faturas"
+        },
+        "zh": {
+          "description": "导入收据图片PDF，搜索整理费用分析收支，监视Gmail收据扫描，管理费用报告准备客户发票，称确认报告可传支持会计目的地。",
+          "conditions": "Gmail监视非附件导入。发票前合计为示例，向会计报告非向客户发票付款。不自动继承旧Google Sheets导出邮件条件。目的地授权存储日语OCR费用地区未知。",
+          "data": "处理邮件收据费用数据，除一般连接提示外专属发送字段保留未知，传输未测。",
+          "aliases": "收据图片PDF整理 费用报告 Gmail收据检测 发票准备"
+        },
+        "ko": {
+          "description": "영수증 이미지PDF 가져오기 경비검색정리 수입지출분석 Gmail 영수증스캔 감시 경비보고 관리 고객청구서 준비, 확인보고 지원 회계처 송신 설명.",
+          "conditions": "Gmail 감시와 첨부별개. 청구전 합계 예시, 회계보고 송신과 고객청구발송결제 별개. 구 Google Sheets 출력메일 조건 자동승계 안 함. 지원처 권한 저장 일본어OCR 가격지역 미상.",
+          "data": "메일영수증경비자료 처리, 일반연결안내 외 고유전송항목보존 미상, 실제송신 미검증.",
+          "aliases": "영수증 이미지 PDF 정리 경비보고 Gmail 영수증 감지 청구서 준비"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1274行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
