@@ -1,0 +1,580 @@
+{
+  "schema_version": 1,
+  "batch": 154,
+  "created_at_jst": "2026-12-29T02:54:00+09:00",
+  "research_parent": "ebce27fa3e46d38f221c5b86eb2ccc2232d03dd0",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細（Terra CryptoAudit含む）、品質監査を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "Bybit公開読取、Xeroセッション間保持、Era別ベータ、TraderSpy指標と注文、CryptoAudit名称と監査機能を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a71afcb8c6081919e422e5ce3fac612": {
+      "observed_official_id": "plugin_asdk_app_6a71afcb8c6081919e422e5ce3fac612",
+      "name": "Bybit",
+      "provider": "Bybit",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a71afcb8c6081919e422e5ce3fac612",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_hold_recheck_2444_2026-12-26.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/plugin_details/bybit_current_fixed_id_2026-12-26.json",
+          "scope": "same_observation_recovered_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-26T15:00:00+09:00",
+          "version": "1.0.0",
+          "provider": "Bybit"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2494_2026-12-26.json",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://agent.bybit.com/mcp/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-bybit",
+        "name": "Bybit",
+        "position": 1221,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "recovered_current_body_reference"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "暗号資産の公開市場価格出来高チャート板商品仕様等を参照。",
+          "conditions": "公開API読取専用、口座APIキー不要。取引投資助言なし、18歳未満向けでない。地域・価格実動作未確認。",
+          "data": "8月AI連携専用方針で検索引数1要求限り、標準サーバーログIP等最大90日、公開APIとAI平台受領、広告プロファイル学習不使用との説明。",
+          "aliases": "暗号資産公開価格 暗号出来高チャート 暗号市場板 商品仕様参照"
+        },
+        "en": {
+          "description": "Look up public crypto market prices, volume, charts, order books and product specifications.",
+          "conditions": "Public API read-only, no account/API key. No trading or investment advice; not for under 18s. Region and actual pricing behavior unverified.",
+          "data": "August AI integration policy: search parameters per request only, standard server logs including IP up to 90 days, public API and AI platform receive data; stated no advertising/profiling/training use.",
+          "aliases": "public crypto prices crypto volume charts crypto market order book product specifications"
+        },
+        "eo": {
+          "description": "Konsulti publikajn kriptomerkatajn prezojn, volumon, diagramojn, mendolibrojn kaj produktospecifojn.",
+          "conditions": "Nurlega publika API, sen konto/API-ŝlosilo. Neniu komerco aŭ investkonsilo; ne por sub-18-jaruloj. Regiono kaj efektiva prezfunkciado nekontrolitaj.",
+          "data": "Aŭgusta AI-integriĝpolitiko: serĉargumentoj nur unu peto, normaj servilprotokoloj inkluzive IP ĝis 90 tagoj, publika API kaj AI-platformo ricevas; laŭ diro ne reklam/profil/trejnuzo.",
+          "aliases": "publikaj kriptoprezoj kriptovolumenaj diagramoj kriptomerkata mendolibro produktospecifoj"
+        },
+        "fr": {
+          "description": "Consulte cours publics crypto, volumes, graphiques, carnets et spécifications produits.",
+          "conditions": "API publique lecture seule, sans compte/clé API. Ni trading ni conseil investissement; pas pour moins de 18 ans. Région et fonctionnement prix non testés.",
+          "data": "Politique IA août: paramètres par requête seulement, logs serveur standards IP etc. max 90 jours; API publique et plateforme IA reçoivent, usage publicité/profilage/entraînement exclu selon déclaration.",
+          "aliases": "cours publics crypto graphiques volumes carnet crypto spécifications produits"
+        },
+        "es": {
+          "description": "Consulta precios públicos cripto, volumen, gráficos, libros y especificaciones productos.",
+          "conditions": "API pública solo lectura, sin cuenta/clave API. Sin trading ni asesoramiento inversión; no menores 18. Región y funcionamiento precios no verificados.",
+          "data": "Política IA agosto: parámetros solo una consulta, logs servidor estándar IP etc. hasta 90 días; reciben API pública y plataforma IA, declara no publicidad/perfilado/entrenamiento.",
+          "aliases": "precios públicos cripto gráficos volumen libro mercado cripto especificaciones productos"
+        },
+        "de": {
+          "description": "Öffentliche Kryptomarktkurse, Volumen, Charts, Orderbücher und Produktspezifikationen abrufen.",
+          "conditions": "Öffentliche API nur lesend, kein Konto/API-Key. Kein Handel/Anlageberatung; nicht für unter 18. Region und Preisfunktion ungeprüft.",
+          "data": "KI-Integrationsrichtlinie August: Suchparameter pro Anfrage, Standardserverlogs inkl. IP max 90 Tage, öffentliche API und KI-Plattform erhalten Daten; laut Angabe nicht Werbung/Profiling/Training.",
+          "aliases": "öffentliche Kryptokurse Krypto Volumen Charts Krypto Orderbuch Produktspezifikation"
+        },
+        "pt": {
+          "description": "Consulta preços públicos cripto, volume, gráficos, livros e especificações produtos.",
+          "conditions": "API pública só leitura, sem conta/chave API. Sem negociação nem aconselhamento investimento; não menores 18. Região e funcionamento preços não verificados.",
+          "data": "Política IA agosto: parâmetros só um pedido, logs servidor padrão IP etc. até 90 dias; recebem API pública e plataforma IA, declara não publicidade/perfilagem/treino.",
+          "aliases": "preços públicos cripto gráficos volume livro mercado cripto especificações produtos"
+        },
+        "zh": {
+          "description": "查询加密资产公开价格成交量图表盘口产品规格等。",
+          "conditions": "公开API只读无需账户密钥。无交易投资建议，非18岁以下。地区价格实际未验证。",
+          "data": "8月AI集成专门政策搜索参数仅一次请求，含IP标准服务器日志最长90天；公开API和AI平台接收，称不用于广告画像训练。",
+          "aliases": "加密公开价格 加密成交量图表 加密市场盘口 产品规格查询"
+        },
+        "ko": {
+          "description": "암호자산 공개 시장가격 거래량 차트 호가 상품사양 조회.",
+          "conditions": "공개API 읽기전용 계정/API키 불필요. 거래투자조언 없음,18세 미만 대상 아님. 지역·가격 실제 미확인.",
+          "data": "8월 AI연동 전용정책 검색인자 1요청만, 표준서버로그 IP등 최대90일. 공개API와 AI플랫폼 수신, 광고프로파일학습 미사용 설명.",
+          "aliases": "암호자산 공개가격 암호 거래량 차트 암호시장 호가 상품사양 조회"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a7ee05cee1881918dbfaba26fb555e1": {
+      "observed_official_id": "plugin_asdk_app_6a7ee05cee1881918dbfaba26fb555e1",
+      "name": "Xero",
+      "provider": "Xero",
+      "version": "1.0.3",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7ee05cee1881918dbfaba26fb555e1?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_885_2026-12-15.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15"
+        },
+        {
+          "path": "inventory/plugin_details/xero_2026-12-07.json",
+          "scope": "earlier_provider_only_documentation_not_card_identity_or_feature_proof",
+          "checked_on": "2026-12-07",
+          "version": null,
+          "provider": "Xero"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/xero_2026-12-07.json",
+          "source_url": "https://blog.xero.com/news-events/openai-integration-chatgpt-for-accounting/",
+          "version": null,
+          "provider": "Xero",
+          "checked_on": "2026-12-07",
+          "scope": "provider_documentation_only"
+        }
+      ],
+      "provider_sources": [
+        "https://www.xero.com/legal/terms/",
+        "https://www.xero.com/legal/privacy/",
+        "https://blog.xero.com/news-events/openai-integration-chatgpt-for-accounting/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-xero",
+        "name": "Xero",
+        "position": 1222,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "損益現金残高未回収請求主顧客を時期指定前年比較で参照、必要時Xeroへ戻る。帳簿更新なし。",
+          "conditions": "Xeroアカウントとアクセス可能組織必要、読取専用。旧12/7会計連携記事の広い案内と個別カード別。地域対象契約追加料不明。",
+          "data": "カード取得データは質問応答のみセッション間保存しないとの記載。Xero一般方針やAI会話出力保持まで否定しない。",
+          "aliases": "Xero損益照会 現金残高 前年比較 未回収請求確認"
+        },
+        "en": {
+          "description": "Review profit/loss, cash balances, unpaid invoices and main customers by period or prior-year comparison, return to Xero when necessary. No ledger updates.",
+          "conditions": "Xero account and accessible organization required, read-only. Broad Dec 7 accounting-integration article distinct from particular card. Region, eligible subscription and additional fee unknown.",
+          "data": "Card says retrieved data used only for answering and not stored between sessions. Does not rule out retention by general Xero policy or AI chats/outputs.",
+          "aliases": "Xero profit loss lookup cash balance prior year comparison outstanding invoices"
+        },
+        "eo": {
+          "description": "Konsulti profitperdon, kontantan saldon, nepagitajn fakturojn kaj ĉefajn klientojn laŭ periodo/aŭ antaŭjara komparo, reveni al Xero laŭbezone. Neniu ĉeflibra ĝisdatigo.",
+          "conditions": "Xero-konto kaj alirebla organizaĵo necesaj, nurlega. Vasta kontada integriĝartikolo 7 dec aparta de karto. Regiono, elektebla abono kaj aldona kosto nekonataj.",
+          "data": "Karto diras prenitaj datumoj nur por respondo kaj ne konservataj inter sesioj. Ne ekskludas konservadon laŭ ĝenerala Xero-politiko aŭ AI-babilojn/eligojn.",
+          "aliases": "Xero profitperda konsulto kontanta saldo antaŭjara komparo nepagitaj fakturoj"
+        },
+        "fr": {
+          "description": "Consulte résultat, trésorerie, factures impayées et principaux clients par période ou comparaison année précédente, retourne dans Xero si nécessaire. Pas modification comptable.",
+          "conditions": "Compte Xero et organisation accessible requis, lecture seule. Article intégration comptable général du 7 déc distinct de carte. Région, abonnement admissible et supplément inconnus.",
+          "data": "Fiche indique données récupérées utilisées seulement pour réponse, non conservées entre sessions. N'exclut pas conservation Xero générale ou chats/sorties IA.",
+          "aliases": "Xero résultat trésorerie comparaison année précédente factures impayées"
+        },
+        "es": {
+          "description": "Consulta resultados, saldo efectivo, facturas pendientes y clientes principales por periodo o comparación anual previa, vuelve a Xero si necesario. Sin actualizar libro.",
+          "conditions": "Cuenta Xero y organización accesible, solo lectura. Artículo integración contable general 7 dic distinto ficha. Región, plan y cargos extra desconocidos.",
+          "data": "Ficha dice datos recuperados solo para responder y no guardados entre sesiones. No descarta retención política general Xero ni chat/salidas IA.",
+          "aliases": "Xero consulta resultados saldo efectivo comparación año anterior facturas pendientes"
+        },
+        "de": {
+          "description": "GuV, Bargeldsaldo, offene Rechnungen und Hauptkunden nach Zeitraum/Vorjahresvergleich abrufen, bei Bedarf zurück zu Xero. Keine Buchupdates.",
+          "conditions": "Xero-Konto und zugängliche Organisation nötig, nur lesend. Allgemeiner Accounting-Artikel 7 Dez getrennt von Einzelkarte. Region, geeigneter Tarif und Zusatzkosten offen.",
+          "data": "Karte sagt Abrufdaten nur zur Antwort, keine Speicherung zwischen Sitzungen. Schließt allgemeine Xero-Aufbewahrung oder KI-Chats/Ausgaben nicht aus.",
+          "aliases": "Xero GuV Abfrage Bargeldsaldo Vorjahresvergleich offene Rechnungen"
+        },
+        "pt": {
+          "description": "Consulta resultados, saldo caixa, faturas por receber e principais clientes por período/comparação ano anterior, regressa a Xero se necessário. Sem atualizar razão.",
+          "conditions": "Conta Xero e organização acessível, só leitura. Artigo integração contabilidade geral 7 dez distinto ficha. Região, subscrição e extra desconhecidos.",
+          "data": "Ficha diz dados obtidos só para resposta, não guardados entre sessões. Não exclui retenção política geral Xero nem chat/saídas IA.",
+          "aliases": "Xero consulta resultados saldo caixa comparação ano anterior faturas pendentes"
+        },
+        "zh": {
+          "description": "按时段或同比查看损益现金余额未收发票主要客户，需要时返回Xero，不更新账簿。",
+          "conditions": "需Xero账户及可访问组织，只读。12月7日广义会计集成文章不同于个别卡。地区适用订阅额外费未知。",
+          "data": "卡称取回数据仅回答不跨会话保留，不否定Xero一般政策保留或AI聊天输出保留。",
+          "aliases": "Xero损益查询 现金余额 同比 未收发票查看"
+        },
+        "ko": {
+          "description": "손익 현금잔고 미수청구 주고객 기간/전년비교 조회, 필요시 Xero 복귀. 장부갱신 없음.",
+          "conditions": "Xero 계정 접근가능 조직 필요 읽기전용.12/7 일반회계연동 기사와 개별카드 별개. 지역 지원계약 추가료 미상.",
+          "data": "카드 조회자료 응답만 사용 세션간 미저장 설명. Xero 일반정책이나 AI대화출력 보존까지 부정하지 않음.",
+          "aliases": "Xero 손익조회 현금잔고 전년비교 미수청구 확인"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a1e0440ecc081918f60d334729eb03c": {
+      "observed_official_id": "plugin_asdk_app_6a1e0440ecc081918f60d334729eb03c",
+      "name": "Era Context",
+      "provider": "Tinwell Labs Inc.",
+      "version": "1.6.1",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a1e0440ecc081918f60d334729eb03c?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2156_2026-12-24.json",
+          "index": 5,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/era-context_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.6.1",
+          "provider": "Tinwell Labs Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://era.app/terms/",
+        "https://era.app/privacy/",
+        "https://era.app/context/mcp-server/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-era-context",
+        "name": "Era Context",
+        "position": 1224,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "銀行カード投資口座をまとめ月費目口座別支出、費目月末推計、定期請求購読重複候補節約試算、キャッシュフロー予定請求余裕から支出余力評価。",
+          "conditions": "カード1.6.1は閲覧予算。汎用Context MCPの許可分類タグ規則作成と、米国限定送金返済プライベートベータ本人承認は別。このカード実行未検証。Thesis/Agency投資機能・地域別、料金金融機関対応不明。",
+          "data": "一般方針MX残高取引、解除可削除別請求、法定保持バックアップ例外。MCP認証スコーププランクライアント制限、読書きログ、解除後アクセス停止、短期認証失効取消可。旧資料Eraエージェント共有メモリ別、カード入力保持日数不明。",
+          "aliases": "家計口座集約 月別費目支出 サブスク重複候補 支払余力確認"
+        },
+        "en": {
+          "description": "Aggregate bank/card/investment accounts, spending by month/category/account, category month-end projections, recurring charge/subscription overlap candidates and savings estimates, spending affordability from cash flow, upcoming bills and buffer.",
+          "conditions": "Card 1.6.1 primarily viewing/budgeting. Generic Context MCP permission-based category/tag/rule edits and separate US-only payment/repayment private beta requiring personal approval; actual card execution unverified. Thesis/Agency investing and regions separate; cost/institution support unknown.",
+          "data": "General policy MX balances/transactions, revoke connection; deletion separate request with legal retention/backups exceptions. MCP auth scopes/plan/client limits, read/write logs, revoke future access, short-lived credentials expire/revoke. Earlier source Era shared agent memory separate; card input retention days unknown.",
+          "aliases": "household account aggregation monthly category spending subscription overlap candidates payment affordability review"
+        },
+        "eo": {
+          "description": "Kunigi bankajn/kartajn/investkontojn, elspezon laŭ monato/kategorio/konto, kategorifinmonatajn prognozojn, eblajn ripetŝargajn/abonajn duoblaĵojn kaj ŝpartaksojn, elspezeblon laŭ monfluo, venontaj fakturoj kaj rezervo.",
+          "conditions": "Karto 1.6.1 ĉefe vidado/buĝeto. Ĝenerala Context MCP rajtigita kategori/etikedo/regulredakto kaj aparta nur-usona pago/repago privata beta bezonanta propran aprobon; efektiva karta plenumo nekontrolita. Thesis/Agency investo kaj regionoj apartaj; kosto/banka subteno nekonataj.",
+          "data": "Ĝenerala politiko MX saldoj/transakcioj, nuligebla konekto; forigo aparta peto kun leĝaj/sekurkopiaj esceptoj. MCP aŭtentikampleksoj/planoj/klientlimoj, legskriba protokolo, nuligo ĉesigas estontan aliron, mallongdaŭraj akreditaĵoj eksvalidas/nuligeblas. Pli frua fonto Era agentkundivida memoro aparta; karta eniga konservodaŭro nekonata.",
+          "aliases": "hejma kontagregado monata kategoria elspezo abonaj duoblaĵkandidatoj pagkapabla konsulto"
+        },
+        "fr": {
+          "description": "Agrège comptes banque/carte/investissement, dépenses mois/catégorie/compte, projections fin de mois, doublons potentiels abonnements/frais récurrents et économies estimées, capacité dépense selon trésorerie/factures à venir/marge.",
+          "conditions": "Fiche 1.6.1 surtout consultation/budget. MCP Context générique édition catégories/tags/règles autorisée et bêta privée US seule paiement/remboursement avec approbation personnelle séparées, exécution fiche non vérifiée. Investissement Thesis/Agency/régions distincts; prix/banques inconnus.",
+          "data": "Politique générale MX soldes/transactions, révocable; effacement demande séparée, exceptions légales/sauvegarde. MCP droits auth/forfait/client, logs lecture/écriture, révocation futur accès, identifiants courts expirables/révocables. Mémoire agents Era source antérieure distincte; conservation entrées fiche inconnue.",
+          "aliases": "agrégation comptes ménage dépenses mensuelles catégories doublons abonnements capacité paiement"
+        },
+        "es": {
+          "description": "Agrega cuentas bancarias/tarjetas/inversión, gastos mes/categoría/cuenta, proyección fin mes, posibles duplicados cargos recurrentes/suscripciones y ahorro estimado, capacidad gasto según flujo/facturas futuras/margen.",
+          "conditions": "Ficha 1.6.1 principalmente consulta/presupuesto. MCP Context genérico cambios categorías/etiquetas/reglas autorizados y beta privada solo EE.UU. pagos/reembolso con aprobación personal aparte; ejecución ficha sin verificar. Inversión Thesis/Agency y regiones distintas; precio/bancos desconocidos.",
+          "data": "Política general MX saldos/transacciones, revocar conexión; borrado solicitud aparte excepciones legales/copias. MCP ámbitos auth/plan/cliente, logs lectura/escritura, revocación acceso futuro, credenciales breves expiran/revocables. Memoria agentes Era fuente anterior distinta; retención entradas ficha desconocida.",
+          "aliases": "agregación cuentas hogar gastos mensuales categorías posibles suscripciones duplicadas capacidad pago"
+        },
+        "de": {
+          "description": "Bank-/Karten-/Anlagekonten bündeln, Ausgaben Monat/Kategorie/Konto, Monatsendprognose, mögliche doppelte Abos/regelmäßige Gebühren und Sparschätzung, Ausgabenspielraum nach Cashflow/kommenden Rechnungen/Puffer.",
+          "conditions": "Karte 1.6.1 vorwiegend Anzeige/Budget. Generisches Context-MCP genehmigte Kategorien/Tags/Regeln, separate US-only private Beta Zahlung/Rückzahlung mit persönlicher Freigabe; Kartenausführung ungeprüft. Thesis/Agency-Anlagefunktionen/Regionen getrennt; Kosten/Bankabdeckung offen.",
+          "data": "Allgemeine Richtlinie MX Salden/Transaktionen, Verbindung widerrufbar; Löschung separat mit Rechts-/Backupausnahmen. MCP Auth-Rechte/Tarif/Clientgrenzen, Lese-/Schreiblogs, Widerruf stoppt künftigen Zugriff, kurzlebige Zugangsdaten verfallen/widerrufbar. Frühere Era-Agentenspeicherquelle separat; Karteneingabeaufbewahrung offen.",
+          "aliases": "Haushaltskonten bündeln Monatsausgaben Kategorien mögliche doppelte Abos Zahlungsspielraum prüfen"
+        },
+        "pt": {
+          "description": "Agrega contas banco/cartões/investimento, gastos mês/categoria/conta, projeções fim mês, possíveis duplicados encargos recorrentes/subscrições e poupança estimada, capacidade gasto por fluxo/faturas futuras/margem.",
+          "conditions": "Ficha 1.6.1 sobretudo consulta/orçamento. MCP Context genérico alterações categorias/etiquetas/regras autorizadas e beta privado só EUA pagamento/reembolso com aprovação pessoal separados; execução ficha não verificada. Investimento Thesis/Agency/regiões distintos; preço/bancos desconhecidos.",
+          "data": "Política geral MX saldos/transações, ligação revogável; eliminação pedido separado exceções legais/backups. MCP âmbitos auth/plano/cliente, logs leitura/escrita, revogação acesso futuro, credenciais breves expiram/revogáveis. Memória agentes Era fonte anterior distinta; retenção entradas ficha desconhecida.",
+          "aliases": "agregação contas família gastos mensais categorias possíveis subscrições duplicadas capacidade pagamento"
+        },
+        "zh": {
+          "description": "汇总银行信用卡投资账户，按月类别账户支出、类别月底预计、定期扣款订阅疑似重复和节省估计，按现金流待付账单余量评估支付余力。",
+          "conditions": "卡1.6.1主要查看预算。通用Context MCP授权分类标签规则修改与另美国限定支付还款私测本人批准不同，卡实际执行未验证。Thesis/Agency投资功能及地区另计，费用银行覆盖未知。",
+          "data": "一般政策MX余额交易，可断连，删除另请求有法定保留备份例外。MCP认证范围方案客户端限制读写日志，撤销停未来访问，短效凭证过期可撤销。旧资料Era代理共享记忆不同，卡输入保留天数未知。",
+          "aliases": "家庭账户汇总 月分类支出 疑似订阅重复 支付余力查看"
+        },
+        "ko": {
+          "description": "은행 카드 투자계좌 집계 월/비목/계좌별 지출, 비목월말 추정, 정기청구/구독중복후보와 절약추정, 현금흐름 예정청구 여유로 지출여력 평가.",
+          "conditions": "카드1.6.1 조회예산 중심. 범용 Context MCP 허용 분류태그규칙 변경, 별도 미국한정 송금/상환 비공개베타 본인승인 필요, 카드 실제실행 미검증. Thesis/Agency 투자기능 지역별도 가격금융기관 지원 미상.",
+          "data": "일반정책 MX잔고거래 연결해제 가능 삭제 별도요청 법정보존/백업예외. MCP 인증범위 플랜 클라이언트 제한 읽기쓰기로그 철회 후 미래접근중지 단기인증 만료/취소 가능. 이전자료 Era 에이전트 공유메모리 별개, 카드입력 보존일수 미상.",
+          "aliases": "가계계좌 집계 월별비목 지출 구독중복 후보 지불여력 확인"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a8175e3469081918210ab85e581d827": {
+      "observed_official_id": "plugin_asdk_app_6a8175e3469081918210ab85e581d827",
+      "name": "TraderSpy",
+      "provider": "T1M LLC",
+      "version": "3.0.3",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8175e3469081918210ab85e581d827?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_861_2026-12-15.json",
+          "index": 5,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15"
+        },
+        {
+          "path": "inventory/plugin_details/traderspy_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "3.0.3",
+          "provider": "T1M LLC"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://traderspy.app/terms-of-use",
+        "https://traderspy.app/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-traderspy",
+        "name": "TraderSpy",
+        "position": 1226,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "暗号先物100の多取引ペア指標条件抽出、過去条件出現勝率リターン市場との差、銘柄19指標、資金調達率建玉取引所公開情報AIシグナル履歴。",
+          "conditions": "閲覧専用、注文作成終了変更取消、資金移動出金口座閲覧なし。本体模擬取引別、シグナル成果保証なし。利用枠料金遅延精度未確認。",
+          "data": "一般方針MCPウェブモバイル他連携対象、個別照会共有保持不明。口座非閲覧と検索非保存は別。",
+          "aliases": "暗号先物指標検索 資金調達率建玉参照 過去シグナル履歴 市場定量データ"
+        },
+        "en": {
+          "description": "Screen 100 heavily traded crypto futures pairs by indicators; historical condition occurrences, win rates, returns vs market, 19 indicators per symbol, funding/open interest, public exchange data and AI signal history.",
+          "conditions": "Read-only; no order creation/closure/modification/cancellation, transfers/withdrawals or account viewing. Separate product simulation, signals no result guarantee. Quota, price, delays and accuracy unconfirmed.",
+          "data": "General policy covers MCP/web/mobile/other integrations; specific query sharing/retention unknown. Not viewing accounts does not mean no search retention.",
+          "aliases": "crypto futures indicator screening funding open interest lookup historical signal data quantitative market data"
+        },
+        "eo": {
+          "description": "Filtri 100 multe komercatajn kriptofuturajn parojn laŭ indikiloj; historiaj kondiĉokazoj, venkproporcioj, rendimento kontraŭ merkato, 19 indikiloj laŭ simbolo, financadtarifoj/malferma intereso, publikaj borsdatenoj kaj AI-signalhistorio.",
+          "conditions": "Nurlega; neniu mendokreo/fermo/ŝanĝo/nuligo, montransigo/elpreno aŭ kontvido. Aparta produktsimulado, signaloj sen rezultgarantio. Kvoto, prezo, malfruoj kaj precizeco nekonfirmitaj.",
+          "data": "Ĝenerala politiko kovras MCP/retejon/poŝon/aliajn integriĝojn; specifaj demandkundivido kaj konservado nekonataj. Ne vidi kontojn ne signifas ne konservi serĉojn.",
+          "aliases": "kriptofutura indikilfiltrado financadtarifa malferma intereso konsulto historiaj signaloj kvantaj merkatdatumoj"
+        },
+        "fr": {
+          "description": "Filtre 100 paires futures crypto très échangées par indicateurs; occurrences historiques, taux réussite, rendement vs marché, 19 indicateurs par titre, financement/positions ouvertes, données bourses publiques et historique signaux IA.",
+          "conditions": "Lecture seule; ni création/fermeture/modification/annulation ordres, transfert/retrait ni consultation compte. Simulation produit séparée, signaux sans garantie résultat. Quotas, prix, retard et exactitude non confirmés.",
+          "data": "Politique générale MCP/web/mobile/autres intégrations; partage/rétention des requêtes spécifiques inconnus. Absence accès compte n'implique pas absence journal recherche.",
+          "aliases": "filtrage indicateurs futures crypto financement positions ouvertes historique signaux données marché quantitatives"
+        },
+        "es": {
+          "description": "Filtra 100 pares futuros cripto muy negociados por indicadores; ocurrencias históricas, tasa acierto, rendimiento vs mercado, 19 indicadores por símbolo, financiación/interés abierto, datos públicos bolsas e historial señales IA.",
+          "conditions": "Solo lectura; sin crear/cerrar/modificar/cancelar órdenes, transferir/retirar fondos ni ver cuenta. Simulación producto aparte, señales sin garantía. Cuota, precio, retraso y precisión sin confirmar.",
+          "data": "Política general MCP/web/móvil/otras integraciones; compartir/retener consultas específicas desconocido. No acceso cuenta no implica no guardar búsquedas.",
+          "aliases": "filtrar indicadores futuros cripto financiación interés abierto historial señales datos cuantitativos mercado"
+        },
+        "de": {
+          "description": "100 stark gehandelte Kryptofuturespaare nach Indikatoren filtern; historische Bedingungstreffer, Trefferquote, Rendite vs Markt, 19 Indikatoren je Symbol, Funding/Open Interest, öffentliche Börsendaten und KI-Signalhistorie.",
+          "conditions": "Nur lesend; keine Ordererstellung/-schließung/-änderung/-storno, Transfers/Auszahlungen oder Kontoansicht. Separate Produktsimulation, Signale ohne Erfolgsgarantie. Limits, Preis, Verzögerung und Genauigkeit offen.",
+          "data": "Allgemeine Richtlinie MCP/Web/Mobil/weitere Integrationen; spezifische Anfrageweitergabe/-speicherung offen. Kein Kontozugriff bedeutet nicht keine Suchspeicherung.",
+          "aliases": "Kryptofutures Indikatorfilter Funding Open Interest abrufen historische Signale quantitative Marktdaten"
+        },
+        "pt": {
+          "description": "Filtra 100 pares futuros cripto muito negociados por indicadores; ocorrências históricas, taxa acertos, retorno vs mercado, 19 indicadores por símbolo, financiamento/posições abertas, dados públicos bolsas e histórico sinais IA.",
+          "conditions": "Só leitura; sem criar/fechar/alterar/cancelar ordens, transferir/levantar fundos nem ver conta. Simulação produto separada, sinais sem garantia. Quotas, preço, atraso e precisão não confirmados.",
+          "data": "Política geral MCP/web/móvel/outras integrações; partilha/retenção pesquisas específicas desconhecidas. Não acesso conta não implica não guardar pesquisas.",
+          "aliases": "filtrar indicadores futuros cripto financiamento posições abertas histórico sinais dados quantitativos mercado"
+        },
+        "zh": {
+          "description": "按指标筛100个高交易量加密期货对，历史条件出现胜率回报与市场差、每标的19指标、资金费率未平仓、交易所公开数据AI信号历史。",
+          "conditions": "只读，不创建结束修改取消订单、转移提现或看账户。本体模拟另计，信号不保结果。额度价格延迟精度未确认。",
+          "data": "一般政策含MCP网站手机其他集成，专属查询共享保留未知。不读账户不等于不留搜索。",
+          "aliases": "加密期货指标筛选 资金费率未平仓查询 历史信号 市场量化数据"
+        },
+        "ko": {
+          "description": "암호선물 거래많은100페어 지표필터, 과거조건발생 승률 수익률 시장비교, 종목19지표 펀딩률 미결제약정 거래소 공개정보 AI신호이력.",
+          "conditions": "읽기전용 주문생성종료변경취소 자금이동출금 계좌조회 없음. 본체 모의거래 별도, 신호 성과보장 아님. 한도가격지연정확도 미확인.",
+          "data": "일반정책 MCP 웹 모바일 기타연동 포함, 개별검색 공유보존 미상. 계좌미조회와 검색미저장 별개.",
+          "aliases": "암호선물 지표 검색 펀딩률 미결제약정 조회 과거신호 이력 시장 정량자료"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69b16de19fd08191b4f6d53aff130970": {
+      "observed_official_id": "plugin_asdk_app_69b16de19fd08191b4f6d53aff130970",
+      "name": "CryptoAudit",
+      "provider": "Pyxl",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69b16de19fd08191b4f6d53aff130970?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_390_2026-12-12.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/cryptoaudit_2026-11-14.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-14",
+          "version": "1.0.0",
+          "provider": "Pyxl"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.pyxl.pro/terms",
+        "https://www.pyxl.pro/policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-cryptoaudit",
+        "name": "CryptoAudit",
+        "position": 1227,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "暗号資産相場概況チャート比較RSI MACD等、支持抵抗水準、市場心理大口取引変化AI価格見通し。",
+          "conditions": "スマートコントラクト脆弱性監査や注文執行の説明なし。更新頻度取引所予測精度未確認。一般規約製品別枠クレジット、掲載料金地域不明。",
+          "data": "Pyxl一般方針OAuthアカウント識別子ツール呼出処理ホスト返却。固有市場出典検索保持学習不明。",
+          "aliases": "暗号資産チャート比較 RSI MACD指標 支持抵抗水準 市場心理参照"
+        },
+        "en": {
+          "description": "Research crypto overview, charts/comparison, RSI/MACD and other indicators, support/resistance, sentiment, large-trade changes and AI price outlook.",
+          "conditions": "No stated smart-contract vulnerability audit or order execution. Update intervals, exchanges, forecast performance unverified. General terms quotas/credits by product; card fee/region unknown.",
+          "data": "Pyxl general policy processes OAuth account identifiers and tool requests, returns to host. Specific market sources, query retention and training unknown.",
+          "aliases": "crypto chart comparison RSI MACD indicators support resistance levels market sentiment"
+        },
+        "eo": {
+          "description": "Esplori kriptomerkatan resumon, diagramojn/komparon, RSI/MACD kaj aliajn indikilojn, subten/rezistnivelojn, senton, grandkomercajn ŝanĝojn kaj AI-prezprognozon.",
+          "conditions": "Neniu deklarita inteligenta kontrakta vundebleca aŭdito aŭ mendoplenumo. Ĝisdatigintervaloj, borsoj, prognoza rendimento nekontrolitaj. Ĝeneralaj kondiĉoj kvotoj/kreditoj laŭ produkto; karta prezo/regiono nekonataj.",
+          "data": "Pyxl ĝenerala politiko prilaboras OAuth-kontidentigilojn kaj ilpetojn, resendas al gastiganto. Specifaj merkatfontoj, serĉkonservado kaj trejnado nekonataj.",
+          "aliases": "kripta diagramkomparo RSI MACD indikiloj subten rezistniveloj merkatsenta konsulto"
+        },
+        "fr": {
+          "description": "Recherche aperçu crypto, graphiques/comparaisons, RSI/MACD etc., niveaux support/résistance, sentiment, variations grosses transactions et perspective prix IA.",
+          "conditions": "Pas d'audit vulnérabilité smart contract ni exécution annoncés. Fréquence, bourses, performance prévision non vérifiées. Conditions générales quotas/crédits par produit; prix/région fiche inconnus.",
+          "data": "Politique générale Pyxl traite identifiants compte OAuth et appels outil, renvoie hôte. Sources marché, conservation recherches et entraînement spécifiques inconnus.",
+          "aliases": "comparaison graphiques crypto indicateurs RSI MACD niveaux support résistance sentiment marché"
+        },
+        "es": {
+          "description": "Investiga panorama cripto, gráficos/comparaciones, RSI/MACD etc., soporte/resistencia, sentimiento, cambios grandes operaciones y previsión precio IA.",
+          "conditions": "Sin auditoría vulnerabilidad contrato inteligente ni ejecución anunciada. Frecuencia, bolsas, rendimiento previsiones sin verificar. Términos generales cuotas/créditos por producto; precio/región ficha desconocidos.",
+          "data": "Política general Pyxl procesa identificadores cuenta OAuth y llamadas herramientas, devuelve anfitrión. Fuentes mercado, retención consultas y entrenamiento específicos desconocidos.",
+          "aliases": "comparación gráficos cripto indicadores RSI MACD niveles soporte resistencia sentimiento mercado"
+        },
+        "de": {
+          "description": "Krypto-Marktübersicht, Chartvergleich, RSI/MACD usw., Unterstützungs-/Widerstandsniveaus, Sentiment, Großhandelsänderungen und KI-Preisausblick recherchieren.",
+          "conditions": "Kein Smart-Contract-Schwachstellenaudit oder Orderausführung beschrieben. Updateintervalle, Börsen, Prognoseleistung ungeprüft. Allgemeine Bedingungen Kontingente/Credits produktabhängig; Kartenpreis/Region offen.",
+          "data": "Pyxl-Richtlinie verarbeitet OAuth-Kontokennungen/Toolaufrufe, Rückgabe an Host. Spezifische Marktquellen, Suchaufbewahrung und Training offen.",
+          "aliases": "Kryptochart Vergleich RSI MACD Indikatoren Unterstützung Widerstand Marktstimmung"
+        },
+        "pt": {
+          "description": "Pesquisa panorama cripto, gráficos/comparações, RSI/MACD etc., suporte/resistência, sentimento, mudanças grandes transações e previsão preço IA.",
+          "conditions": "Sem auditoria vulnerabilidade contrato inteligente nem execução anunciada. Frequência, bolsas, desempenho previsões não verificados. Termos gerais quotas/créditos por produto; preço/região ficha desconhecidos.",
+          "data": "Política geral Pyxl trata identificadores conta OAuth e chamadas ferramentas, devolve anfitrião. Fontes mercado, retenção pesquisas e treino específicos desconhecidos.",
+          "aliases": "comparação gráficos cripto indicadores RSI MACD níveis suporte resistência sentimento mercado"
+        },
+        "zh": {
+          "description": "调查加密行情概况图表比较RSI MACD等指标、支撑阻力位、市场情绪大额交易变化AI价格展望。",
+          "conditions": "无智能合约漏洞审计或下单执行描述。更新频率交易所预测表现未验证。一般条款按产品额度积分，卡费用地区未知。",
+          "data": "Pyxl一般政策处理OAuth账户标识工具调用返宿主。市场来源查询保留训练专属未知。",
+          "aliases": "加密图表比较 RSI MACD指标 支撑阻力位 市场情绪查询"
+        },
+        "ko": {
+          "description": "암호자산 시세개요 차트비교 RSI MACD 등 지표 지지저항수준 시장심리 대량거래변화 AI가격전망 조사.",
+          "conditions": "스마트계약 취약점감사 주문실행 설명 없음. 갱신빈도 거래소 예측성과 미검증. 일반약관 제품별 한도크레딧, 카드 가격지역 미상.",
+          "data": "Pyxl 일반정책 OAuth계정식별자 도구호출 처리 호스트 반환. 고유 시장출처 검색보존학습 미상.",
+          "aliases": "암호자산 차트 비교 RSI MACD 지표 지지저항수준 시장심리 조회"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1228行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
