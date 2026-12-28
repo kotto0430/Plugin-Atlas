@@ -1,0 +1,572 @@
+{
+  "schema_version": 1,
+  "batch": 170,
+  "created_at_jst": "2026-12-29T05:34:00+09:00",
+  "research_parent": "c7dd06db369797a5233e2b9c734e6704d3f297a0",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "燃料費概算と外部価格、Investra顧客書込、TKYB公開情報、facturillo権限分離・日次枠、ClearCash試用課金と広告共有条件を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a510ec2e83c8191a9b6239582c7a4e0": {
+      "observed_official_id": "plugin_asdk_app_6a510ec2e83c8191a9b6239582c7a4e0",
+      "name": "Calculadora de Combustível",
+      "provider": "Emerick Consultoria",
+      "version": "1.1.0",
+      "source_language": "pt",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a510ec2e83c8191a9b6239582c7a4e0?from=gptstore.ai",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_492_2026-12-13.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13"
+        },
+        {
+          "path": "inventory/plugin_details/calculadora-de-combustivel_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.1.0",
+          "provider": "Emerick Consultoria"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://fuel-smart-math.base44.app/termos",
+        "https://fuel-smart-math.base44.app/privacidade"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-calculadora-de-combust-vel",
+        "name": "Calculadora de Combustível",
+        "position": 1365,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "エタノールとガソリンの入力価格・燃費から距離当たり費用、旅行・月間走行費の差を概算。燃費不明時は70%目安、境界は概算同等。",
+          "conditions": "登録不要と説明。外部価格取得・給油所検索・購入ではない。例R$/km/L、利用料・回数・地域通貨対応不明。",
+          "data": "規約・方針本文取得不可、価格・燃費・走行情報の保存・共有・ログ不明。",
+          "aliases": "ガソリン エタノール 燃料代比較 旅行走行費"
+        },
+        "en": {
+          "description": "Compare per-distance fuel cost and trip/monthly cost from entered ethanol/gasoline prices and mileage. If mileage unknown, use approximate 70% rule; boundary treated as roughly equal.",
+          "conditions": "No registration stated; no external price lookup, station search or purchase. Examples R$ and km/L; fees, quotas, regions/currencies unknown.",
+          "data": "Terms/privacy text unavailable; retention, sharing and logs of price/mileage/travel inputs unknown.",
+          "aliases": "gasoline ethanol fuel expense comparison trip fuel cost"
+        },
+        "eo": {
+          "description": "Komparu kostojn laŭ distanco kaj vojaĝaj/monataj diferencoj el enigitaj etanolaj/benzinaj prezoj kaj konsumo. Se konsumo nekonata, proksimuma 70%-regulo; ĉe limo proksimume egalaj.",
+          "conditions": "Registriĝo ne postulata laŭ priskribo; neniu ekstera prezserĉo, staciserĉo aŭ aĉeto. Ekzemploj R$, km/L; kotizoj, kvotoj, regionoj/valutoj nekonataj.",
+          "data": "Kondiĉoj/privateca teksto neakirebla; konservado, kundivido kaj protokoloj de prezoj, konsumo kaj veturoj nekonataj.",
+          "aliases": "benzino etanolo fuelkostkomparo vojaĝa fuelkosto"
+        },
+        "fr": {
+          "description": "Compare coûts par distance et écarts trajet/mois selon prix et consommation saisis éthanol/essence. Consommation inconnue: règle approximative 70 %, égalité approximative au seuil.",
+          "conditions": "Sans inscription selon description; pas prix externes, stations ni achat. Exemples R$, km/L; tarifs, quotas, régions/devises inconnus.",
+          "data": "Textes conditions/confidentialité indisponibles; conservation, partage, journaux des prix, consommations et trajets inconnus.",
+          "aliases": "comparaison coût essence éthanol carburant trajet"
+        },
+        "es": {
+          "description": "Compara coste por distancia y diferencia viaje/mes con precios y rendimiento introducidos de etanol/gasolina. Rendimiento desconocido: regla aproximada 70%; equivalencia aproximada en umbral.",
+          "conditions": "Sin registro según descripción; no consulta externa de precios, estaciones ni compra. Ejemplos R$, km/L; tarifas, cuotas, regiones/monedas desconocidas.",
+          "data": "Textos términos/privacidad inaccesibles; retención, compartición y registros de precios, consumo y trayectos desconocidos.",
+          "aliases": "comparar coste gasolina etanol combustible viaje"
+        },
+        "de": {
+          "description": "Vergleicht Kosten je Strecke sowie Fahrt-/Monatsdifferenz aus eingegebenen Ethanol-/Benzinpreisen und Verbrauch. Bei unbekanntem Verbrauch grobe 70%-Regel, an Grenze etwa gleich.",
+          "conditions": "Laut Beschreibung ohne Registrierung; keine externe Preis-/Tankstellensuche oder Kauf. Beispiele R$, km/L; Gebühren, Limits, Regionen/Währungen offen.",
+          "data": "AGB/Datenschutztext nicht abrufbar; Speicherung, Weitergabe und Logs der Preise, Verbrauchs-/Fahrtdaten offen.",
+          "aliases": "Benzin Ethanol Kraftstoffkosten vergleichen Fahrtkosten"
+        },
+        "pt": {
+          "description": "Compara custo por distância e diferença em viagem/mês com preços e rendimentos informados de etanol/gasolina. Se rendimento desconhecido, referência aproximada de 70%; no limite, custo similar.",
+          "conditions": "Dispensa cadastro segundo descrição; não consulta preços externos, postos ou compras. Exemplos R$, km/L; tarifas, limites, regiões/moedas desconhecidos.",
+          "data": "Textos termos/privacidade indisponíveis; retenção, compartilhamento e logs dos preços, consumo e percurso desconhecidos.",
+          "aliases": "comparar custo gasolina etanol combustível viagem"
+        },
+        "zh": {
+          "description": "输入乙醇汽油价格和油耗，估算单位距离及旅行/月度成本差。油耗未知用约70%经验值，临界视为大致相等。",
+          "conditions": "称无需注册，不查询外部油价、加油站或购买。示例R$、km/L；费用额度地区货币未知。",
+          "data": "条款隐私正文未取得，价格油耗行程数据保存共享日志未知。",
+          "aliases": "汽油乙醇燃料费用比较 旅行油费"
+        },
+        "ko": {
+          "description": "에탄올·휘발유 입력 가격과 연비로 거리당 비용과 여행·월간 차액 추정. 연비 미상이면 약70% 기준, 경계에서 대략 동일.",
+          "conditions": "등록 불필요 안내. 외부 가격·주유소 검색·구매 아님. 예 R$, km/L; 요금 한도 지역 통화 미상.",
+          "data": "약관·개인정보 본문 미확보. 가격 연비 주행정보 보존 공유 로그 미상.",
+          "aliases": "휘발유 에탄올 연료비 비교 여행 연료비"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69f30f8bfa6881919a553653ec86f9cd": {
+      "observed_official_id": "plugin_asdk_app_69f30f8bfa6881919a553653ec86f9cd",
+      "name": "Investra",
+      "provider": "Investra, Inc.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f30f8bfa6881919a553653ec86f9cd?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_676_2026-12-14.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14"
+        },
+        {
+          "path": "inventory/plugin_details/investra_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "Investra, Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.investra-ai.com/terms-of-service.html",
+        "https://www.investra-ai.com/privacy-policy.html",
+        "https://www.investra-ai.com/mcp-connector.html",
+        "https://www.investra-ai.com/faq.html",
+        "https://www.investra-ai.com/pricing.html"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-investra",
+        "name": "Investra",
+        "position": 1366,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "物件検索比較、資金収支・収益試算、投資家資料共有。提供元ガイドは顧客照会・作成、分析登録、ブランドPDF。",
+          "conditions": "Investra権限・プラン依存、顧客作成は外部書込。FAQ無料分析10件、個人Pro $19.99/月、事業Pro $49.99/月。共有送信・取引・地域未検証。",
+          "data": "同意範囲の物件・顧客情報、AI取得作成情報にAI側方針適用。パスワード・完全支払銀行情報・他者記録対象外。アカウント存続中、法務等で削除後最長1年。",
+          "aliases": "不動産物件比較 賃貸収支試算 投資家レポート"
+        },
+        "en": {
+          "description": "Search/compare property, estimate cash flow and returns, share investor reports. Provider guide includes client lookup/creation, saving analysis and branded PDFs.",
+          "conditions": "Investra permissions/plan govern; creating clients writes externally. FAQ: 10 free analyses, personal Pro $19.99/month, business Pro $49.99/month. Sharing/transmission, transactions and regions untested.",
+          "data": "Consented property/client data; AI policy applies to information retrieved/created by external AI. Excludes passwords, complete payment/bank details and others' records. Account lifetime, up to one year after deletion if legally needed.",
+          "aliases": "property comparison rental cash flow investor report"
+        },
+        "eo": {
+          "description": "Serĉi/kompari nemoveblaĵojn, taksi monfluon kaj rendimenton, kundividi raportojn por investantoj. Provizanta gvidilo inkluzivas klientserĉon/kreadon, registradon de analizoj kaj markitajn PDF.",
+          "conditions": "Permesoj/plano de Investra regas; klientkreado estas ekstera skribo. FAQ: 10 senpagaj analizoj, persona Pro $19.99/monate, komerca Pro $49.99/monate. Sendo, transakcioj kaj regionoj nekontrolitaj.",
+          "data": "Konsentitaj nemoveblaĵaj/klientaj datumoj; AI-politiko validas por informoj akiritaj/kreitaj de ekstera AI. Pasvortoj, plenaj pag/bankdetaloj kaj alies registroj ekskluditaj. Dum konto; ĝis unu jaro post forigo laŭ jura bezono.",
+          "aliases": "nemoveblaĵkomparo luada monfluo investantraporto"
+        },
+        "fr": {
+          "description": "Recherche/comparaison de biens, estimation trésorerie/rendement, partage rapports investisseurs. Guide: consultation/création clients, sauvegarde analyses, PDF de marque.",
+          "conditions": "Dépend droits/forfait Investra; création client écrit à l'extérieur. FAQ: 10 analyses gratuites, Pro individuel 19,99 $/mois, entreprise 49,99 $/mois. Envoi, transactions, régions non testés.",
+          "data": "Données biens/clients consenties; politique IA pour informations récupérées/créées par IA externe. Exclut mots de passe, coordonnées bancaires/paiement complètes, dossiers d'autrui. Durée du compte, jusqu'à un an après suppression si nécessité juridique.",
+          "aliases": "comparaison immobilier trésorerie locative rapport investisseur"
+        },
+        "es": {
+          "description": "Busca/compara inmuebles, estima flujo y rendimiento, comparte informes inversores. Guía: consultar/crear clientes, guardar análisis, PDF con marca.",
+          "conditions": "Depende permisos/plan Investra; crear clientes es escritura externa. FAQ: 10 análisis gratuitos, Pro personal $19.99/mes, empresarial $49.99/mes. Envío, transacciones y regiones sin probar.",
+          "data": "Datos inmuebles/clientes consentidos; política IA para información recuperada/creada por IA externa. Excluye contraseñas, datos bancarios/de pago completos y registros ajenos. Vida de cuenta, hasta un año tras eliminación si necesidad legal.",
+          "aliases": "comparar inmuebles flujo alquiler informe inversor"
+        },
+        "de": {
+          "description": "Immobilien suchen/vergleichen, Cashflow/Rendite schätzen, Investorenberichte teilen. Anbieterleitfaden: Kundenabfrage/-anlage, Analyse speichern, Marken-PDF.",
+          "conditions": "Investra-Rechte/Tarif; Kundenanlage schreibt extern. FAQ: 10 Gratisanalysen, Privat-Pro $19.99/Monat, Business-Pro $49.99/Monat. Versand, Transaktionen, Regionen ungetestet.",
+          "data": "Einwilligungsumfang Immobilien/Kunden; KI-Richtlinie gilt für extern KI-abgerufene/erstellte Daten. Keine Passwörter, vollständigen Zahlungs-/Bankdaten, fremden Datensätze. Kontolaufzeit, bei Rechtsbedarf bis ein Jahr nach Löschung.",
+          "aliases": "Immobilienvergleich Miet-Cashflow Investorenbericht"
+        },
+        "pt": {
+          "description": "Pesquisa/compara imóveis, estima fluxo de caixa e retorno, compartilha relatórios a investidores. Guia: consultar/criar clientes, guardar análises, PDF de marca.",
+          "conditions": "Permissões/plano Investra; criação cliente grava externamente. FAQ: 10 análises gratuitas, Pro pessoal $19.99/mês, empresarial $49.99/mês. Envio, transações e regiões não testados.",
+          "data": "Dados de imóveis/clientes consentidos; política IA aplica-se a informações obtidas/criadas por IA externa. Exclui senhas, dados completos bancários/pagamento e registros alheios. Durante conta, até um ano após exclusão se necessário legalmente.",
+          "aliases": "comparação imóveis fluxo aluguel relatório investidor"
+        },
+        "zh": {
+          "description": "搜索比较房产、估算现金流收益、分享投资人报告。提供方指南包括查询创建客户、保存分析、品牌PDF。",
+          "conditions": "依Investra权限套餐，创建客户为外部写入。FAQ免费10次分析，个人Pro每月$19.99，企业Pro每月$49.99。发送交易地区未实测。",
+          "data": "同意范围房产客户数据；外部AI获取创建信息适用AI政策。不含密码完整支付银行信息他人记录。账户存续期，法律需要时删除后最多一年。",
+          "aliases": "房产比较 租赁现金流 投资人报告"
+        },
+        "ko": {
+          "description": "부동산 검색·비교, 현금흐름 수익 추정, 투자자 보고서 공유. 제공자 가이드 고객 조회·생성 분석 저장 브랜드 PDF.",
+          "conditions": "Investra 권한·플랜 적용, 고객 생성은 외부 쓰기. FAQ 무료 분석10건 개인 Pro 월$19.99 기업 Pro 월$49.99. 전송 거래 지역 미검증.",
+          "data": "동의한 부동산 고객 데이터, 외부 AI 취득·생성 정보는 AI 정책 적용. 비밀번호 완전한 결제은행정보 타인기록 제외. 계정 존속 중, 법적 필요시 삭제 후 최대1년.",
+          "aliases": "부동산 비교 임대 현금흐름 투자자 보고서"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a8d45095be481919e982519da1f09aa": {
+      "observed_official_id": "plugin_asdk_app_6a8d45095be481919e982519da1f09aa",
+      "name": "Kalkınma Yatırım Bankası",
+      "provider": "Türkiye Kalkınma Yatırım Bankası A.Ş.",
+      "version": "1.2.4",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8d45095be481919e982519da1f09aa?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_694_2026-12-14.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14"
+        },
+        {
+          "path": "inventory/plugin_details/kalkinma-yatirim-bankasi_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.2.4",
+          "provider": "Türkiye Kalkınma Yatırım Bankası A.Ş."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://mcp.kalkinma.com.tr/terms",
+        "https://mcp.kalkinma.com.tr/privacy",
+        "https://kalkinma.com.tr/hakkimizda/basin-odasi/bizden-haberler/turkiye-kalkinma-ve-yatirim-bankasinin-aktif-buyuklugu-231-milyar-tlye-ulasti",
+        "https://kalkinma.com.tr/guvenlik-bilgilendirme-metni/guvenlik-bilgilendirme-metni/yapay-zeka-tabanli-uygulamalar"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-kalk-nma-yat-r-m-bankas",
+        "name": "Kalkınma Yatırım Bankası",
+        "position": 1368,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "トルコTKYB公開の商品、融資、APEX、持続可能性、投資家・会社情報と連絡先を公式リンク付きで検索。",
+          "conditions": "ログイン不要の一般情報。口座・既存申込・個人銀行データ・取引不可。申込み手順案内と提出・送金は別。料金・枠・利用地域不明。",
+          "data": "MCP専用規約・方針本文取得不可。銀行一般注意は機密共有回避を案内、固有ログ・保持期間不明。",
+          "aliases": "トルコ開発投資銀行 融資制度公式情報 APEX 問い合わせ"
+        },
+        "en": {
+          "description": "Find TKYB Turkey public products, financing, APEX, sustainability, investor/company information and contacts with official links.",
+          "conditions": "General info without login; no account, existing applications, personal banking data or transactions. Application guidance is not submission or transfer. Fees, quotas and availability unknown.",
+          "data": "MCP-specific terms/privacy text inaccessible. Bank's general warning advises against sharing confidential data; connector logs/retention unknown.",
+          "aliases": "Turkey development investment bank financing program APEX contact"
+        },
+        "eo": {
+          "description": "Serĉi publikajn TKYB-produktojn en Turkio, financadon, APEX, daŭripovon, investantajn/firmaajn informojn kaj kontaktojn kun oficialaj ligiloj.",
+          "conditions": "Ĝeneralaj informoj sen ensaluto; neniu konto, ekzistanta peto, persona banka datumo aŭ transakcio. Gvidado pri peto ne estas sendo aŭ montransigo. Kotizoj, kvotoj kaj havebleco nekonataj.",
+          "data": "MCP-specifaj kondiĉoj/privateco neakireblaj. Ĝenerala banka averto kontraŭ kundivido de konfidencaĵoj; konektilaj protokoloj/konservado nekonataj.",
+          "aliases": "turka disvolva investbanko financprogramo APEX kontakto"
+        },
+        "fr": {
+          "description": "Recherche informations publiques TKYB Turquie: produits, financement, APEX, durabilité, investisseurs/entreprise, contacts avec liens officiels.",
+          "conditions": "Informations générales sans connexion; ni compte, demandes existantes, données bancaires personnelles, ni transactions. Guide de demande distinct du dépôt/virement. Tarifs, quotas, disponibilité inconnus.",
+          "data": "Conditions/confidentialité MCP inaccessibles. Avertissement général banque contre partage confidentiel; journaux/rétention du connecteur inconnus.",
+          "aliases": "banque turque développement investissement financement APEX contact"
+        },
+        "es": {
+          "description": "Busca información pública TKYB Turquía: productos, financiación, APEX, sostenibilidad, inversores/empresa y contactos con enlaces oficiales.",
+          "conditions": "Información general sin iniciar sesión; no cuentas, solicitudes existentes, datos bancarios personales ni transacciones. Orientación de solicitud no implica presentación/transferencia. Tarifas, cuotas, disponibilidad desconocidas.",
+          "data": "Términos/privacidad MCP inaccesibles. Aviso general banco desaconseja compartir datos confidenciales; registros/retención del conector desconocidos.",
+          "aliases": "banco turco desarrollo inversión financiación APEX contacto"
+        },
+        "de": {
+          "description": "Öffentliche TKYB-Informationen Türkei zu Produkten, Finanzierung, APEX, Nachhaltigkeit, Investoren/Unternehmen und Kontakten mit offiziellen Links suchen.",
+          "conditions": "Allgemeine Infos ohne Login; keine Konten, bestehenden Anträge, persönlichen Bankdaten, Transaktionen. Antragsinformation keine Einreichung/Überweisung. Gebühren, Limits, Verfügbarkeit offen.",
+          "data": "MCP-AGB/Datenschutz nicht abrufbar. Allgemeiner Bankhinweis rät von vertraulicher Weitergabe ab; Connector-Logs/Speicherung offen.",
+          "aliases": "türkische Entwicklungsinvestitionsbank Finanzierung APEX Kontakt"
+        },
+        "pt": {
+          "description": "Busca informações públicas TKYB Turquia: produtos, financiamento, APEX, sustentabilidade, investidores/empresa e contatos com links oficiais.",
+          "conditions": "Informação geral sem login; não acessa contas, solicitações existentes, dados bancários pessoais ou transações. Guia de pedido não é envio/transferência. Tarifas, limites e disponibilidade desconhecidos.",
+          "data": "Termos/privacidade MCP inacessíveis. Aviso geral banco recomenda não compartilhar dados confidenciais; logs/retenção do conector desconhecidos.",
+          "aliases": "banco turco desenvolvimento investimento financiamento APEX contato"
+        },
+        "zh": {
+          "description": "查询土耳其TKYB公开产品融资APEX可持续发展投资者公司信息及联系方式，提供官方链接。",
+          "conditions": "无需登录的一般信息，不访问账户现有申请个人银行数据或交易。申请指导非提交转账。费用额度可用地区未知。",
+          "data": "MCP专用条款隐私正文未取得。银行一般提示避免分享机密，连接器日志保留未知。",
+          "aliases": "土耳其开发投资银行 融资项目 APEX 联系方式"
+        },
+        "ko": {
+          "description": "튀르키예 TKYB 공개 상품 금융지원 APEX 지속가능성 투자자·회사정보 연락처 공식 링크 검색.",
+          "conditions": "로그인 없는 일반정보, 계좌 기존신청 개인 은행데이터 거래 접근 불가. 신청 안내와 제출·송금 별개. 요금 한도 지역 미상.",
+          "data": "MCP 전용 약관·정책 본문 미확보. 은행 일반 안내는 기밀 공유 회피, 커넥터 로그 보존 미상.",
+          "aliases": "튀르키예 개발투자은행 금융지원 APEX 연락처"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a4dad07a708819191c3aeef2d73622f": {
+      "observed_official_id": "plugin_asdk_app_6a4dad07a708819191c3aeef2d73622f",
+      "name": "facturillo",
+      "provider": "facturillo Inc.",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a4dad07a708819191c3aeef2d73622f?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_566_2026-12-13.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13"
+        },
+        {
+          "path": "inventory/plugin_details/facturillo_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.1.0",
+          "provider": "facturillo Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://facturillo.com/terms",
+        "https://facturillo.com/privacy",
+        "https://facturillo.com/en/help/ia/conectar-asistente-ia/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-facturillo",
+        "name": "facturillo",
+        "position": 1369,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "パナマDGI QR領収書から品目、支払方法、店別支出、事業売上を照会。公開オンライン価格の日次取得・推移、かご・監視編集、CSV。",
+          "conditions": "アカウントと携帯承認。領収書書込は別許可、Pro対象者50件/日、自分・許可家族事業へ追加・個人から移動。CUFE・リンク・手入力・一回限り写真リンク等、削除不可。12/11ガイド接続は全口座、照会は有料/家族加入、CSV再実行も日次枠、料金・正確枠不明。",
+          "data": "要求で領収書支出を接続先へ送信。CSVリンク15分、ファイル1日で削除。共有記録は削除後も別扱い。接続日時・アシスタント・照会文脈ログ、入力一般にハッシュ化だが例外あり。Copilot版読取のみ。",
+          "aliases": "パナマ領収書 支出分析 店舗価格比較 買い物リスト"
+        },
+        "en": {
+          "description": "Query Panama DGI QR receipts for items/payment methods/store spending, business sales. Daily public online prices, histories, basket/watch edits and CSV.",
+          "conditions": "Account/mobile approval. Separate receipt write permission, eligible Pro 50/day; add to authorized own/family/business accounts, move from personal. CUFE, links, manual and one-use photo links; no deletion. Dec11 guide: all accounts may connect, receipt lookup paid/family; CSV reruns consume daily allowance, exact quota/price unknown.",
+          "data": "Sends requested receipt/spend data to connected assistant. CSV links 15 minutes, file deletion after one day. Shared records separate after account deletion. Logs connection/time/assistant/query context; inputs usually hashed with exceptions. Copilot version read-only.",
+          "aliases": "Panama receipts spending analysis store price comparison shopping list"
+        },
+        "eo": {
+          "description": "Konsulti panamajn DGI QR-kvitancojn pri varoj/pagmanieroj/elspezo laŭ vendejo, komercaj vendoj. Ĉiutagaj publikaj retprezoj, historio, redakti korbon/prezobservon, CSV.",
+          "conditions": "Konto kaj poŝtelefona aprobo. Aparta kvitanca skribpermeso, elektebla Pro 50/tage; aldoni al rajtigitaj propraj/familiaj/komercaj kontoj, movi el persona. CUFE, ligiloj, mane, unuuzaj fotoligiloj; neniu forigo. Gvidilo 11 dec: konekteblaj ĉiuj kontoj, kvitanca konsulto pagita/familia; CSV-rekreo konsumas tagan kvoton, preciza kvoto/prezo nekonata.",
+          "data": "Sendas petitajn kvitancajn/elspezajn datumojn al konektita asistanto. CSV-ligiloj 15 min, dosierforigo post tago. Kundividitaj registroj aparte post kontoforigo. Protokolas konekton/tempon/asistanton/demandkuntekston; enigoj kutime haketitaj kun esceptoj. Copilot-versio nurlega.",
+          "aliases": "panamaj kvitancoj elspezanalizo vendejprezkomparo aĉetlisto"
+        },
+        "fr": {
+          "description": "Consulte reçus DGI QR Panama: articles, paiements, dépenses par magasin, ventes entreprise. Prix publics en ligne quotidiens, historique, modifier panier/veille, CSV.",
+          "conditions": "Compte et validation mobile. Écriture reçus séparée, Pro éligible 50/jour; ajout comptes propres/famille/entreprise autorisés, transfert depuis personnel. CUFE, liens, saisie manuelle, lien photo usage unique; pas suppression. Guide 11 déc: connexion tous comptes, consultation reçus payé/famille; régénération CSV consomme quota quotidien, plafond/prix exact inconnus.",
+          "data": "Transmet reçus/dépenses demandés à assistant connecté. Liens CSV 15 min, fichier supprimé après un jour. Dossiers partagés distincts après suppression compte. Journaux connexion/date/assistant/contexte requête, entrées généralement hachées sauf exceptions. Copilot lecture seule.",
+          "aliases": "reçus Panama analyse dépenses comparaison prix magasins liste courses"
+        },
+        "es": {
+          "description": "Consulta recibos DGI QR Panamá: artículos, pagos, gasto por tienda, ventas negocio. Precios públicos en línea diarios, historial, editar cesta/vigilancia, CSV.",
+          "conditions": "Cuenta y aprobación móvil. Escritura recibos separada, Pro elegible 50/día; añadir a cuentas propias/familia/negocio autorizadas, mover desde personal. CUFE, enlaces, manual, enlace foto un uso; no borrar. Guía 11 dic: conexión todas cuentas, consulta recibos pago/familia; regenerar CSV consume cupo diario, cuota/precio exactos desconocidos.",
+          "data": "Envía recibos/gastos solicitados al asistente conectado. Enlaces CSV 15 min, archivo eliminado tras un día. Registros compartidos aparte tras eliminar cuenta. Registra conexión/fecha/asistente/contexto consulta; entradas normalmente hash con excepciones. Copilot solo lectura.",
+          "aliases": "recibos Panamá análisis gastos comparar precios tiendas lista compras"
+        },
+        "de": {
+          "description": "Panama DGI QR-Belege nach Artikeln, Zahlungsarten, Geschäftsausgaben, Firmenumsatz abfragen. Tägliche öffentliche Onlinepreise, Verlauf, Warenkorb/Preisbeobachtung bearbeiten, CSV.",
+          "conditions": "Konto/Mobilfreigabe. Belegschreiben separat, berechtigtes Pro 50/Tag; zu berechtigten eigenen/Familien/Firmenkonten hinzufügen, aus Privatkonto verschieben. CUFE, Links, manuell, Einmal-Fotolink; kein Löschen. Leitfaden 11.12.: alle Konten verbindbar, Belegabfrage bezahlt/Familie; CSV-Neuerzeugung verbraucht Tageslimit, genaues Limit/Preis offen.",
+          "data": "Sendet angeforderte Beleg-/Ausgabedaten an verbundenen Assistenten. CSV-Link 15 Min., Datei nach einem Tag gelöscht. Geteilte Daten bei Kontolöschung separat. Logs Verbindung/Zeit/Assistent/Abfragekontext; Eingaben meist gehasht mit Ausnahmen. Copilot nur lesend.",
+          "aliases": "Panama Belege Ausgabenanalyse Ladenpreisvergleich Einkaufsliste"
+        },
+        "pt": {
+          "description": "Consulta recibos DGI QR Panamá: itens, pagamentos, gastos por loja, vendas empresa. Preços públicos online diários, histórico, editar cesta/monitorização, CSV.",
+          "conditions": "Conta e aprovação móvel. Escrita recibos separada, Pro elegível 50/dia; adicionar contas próprias/família/empresa autorizadas, mover de pessoal. CUFE, links, manual, link foto único; sem apagar. Guia 11 dez: ligação todas contas, consulta recibos paga/família; regerar CSV consome quota diária, limite/preço exato desconhecidos.",
+          "data": "Envia recibos/gastos solicitados ao assistente ligado. Links CSV 15 min, ficheiro apagado após um dia. Registos partilhados separados após exclusão da conta. Logs ligação/data/assistente/contexto consulta; entradas geralmente hash com exceções. Copilot só leitura.",
+          "aliases": "recibos Panamá análise gastos comparação preços lojas lista compras"
+        },
+        "zh": {
+          "description": "查询巴拿马DGI QR收据品项支付方式各店支出及企业销售。每日公开网上价格走势、修改购物篮监控、CSV。",
+          "conditions": "需账户手机批准，写入收据另授权，合格Pro每天50条，可添加到授权本人家庭企业账户，从个人账户移动。CUFE链接手输一次性照片链接等，不可删除。12/11指南全部账户可连接，收据查询需付费或家庭成员；CSV重生成耗日额度，准确额度价格未知。",
+          "data": "按请求向连接助手发送收据支出。CSV链接15分钟，文件一天后删。共享记录账户删除后另处理。记录连接时间助手查询上下文，输入通常哈希有例外。Copilot版只读。",
+          "aliases": "巴拿马收据 支出分析 商店比价 购物清单"
+        },
+        "ko": {
+          "description": "파나마 DGI QR 영수증 품목 결제수단 매장별 지출 사업 매출 조회. 일별 공개 온라인가격 추이 장바구니·가격감시 수정 CSV.",
+          "conditions": "계정 모바일 승인. 영수증 쓰기 별도 허가, 대상 Pro 하루50건, 허가된 본인 가족 사업계정 추가 개인계정에서 이동. CUFE 링크 수동 일회용 사진링크 등 삭제 불가. 12/11 가이드 모든 계정 연결, 조회 유료/가족가입; CSV 재생성도 일한도 소비, 정확한 한도 가격 미상.",
+          "data": "요청시 연결 어시스턴트에 영수증 지출 전송. CSV 링크15분 파일 하루 후 삭제. 공유기록 계정삭제 후 별도. 연결 시간 어시스턴트 조회맥락 로그, 입력 일반 해시 예외 있음. Copilot판 읽기전용.",
+          "aliases": "파나마 영수증 지출 분석 매장 가격 비교 쇼핑 목록"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69fb41d2f5a0819193f9525570ef9617": {
+      "observed_official_id": "plugin_asdk_app_69fb41d2f5a0819193f9525570ef9617",
+      "name": "ClearCash",
+      "provider": "ClearCash",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69fb41d2f5a0819193f9525570ef9617?q=cl",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_510_2026-12-13.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13"
+        },
+        {
+          "path": "inventory/plugin_details/clearcash_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "3.0.0",
+          "provider": "ClearCash"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://clearcash.app/terms",
+        "https://clearcash.app/privacy",
+        "https://clearcash.app/pricing"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-clearcash",
+        "name": "ClearCash",
+        "position": 1371,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "接続口座の純資産・支出・家計、共有パートナー口座、異常支出や401(k)配分のスナップショット照会。",
+          "conditions": "規約18歳以上原則個人非商用。Plaid対応金融機関、地域・更新間隔不明、値の遅延誤りあり投資税務助言なし。Free手入力CSVグループ共有、Premium $8/月 $80/年 自動同期・投資口座・MCP・最大2年履歴。14日試用は支払方法必要、期限前解約なければ課金。送金売買権限未確認。",
+          "data": "Plaid口座名種別残高取引金融機関情報、MCP任意許可範囲。金融データ販売・第三者行動広告用共有なしと方針、決済基盤委託先別。必要期間保持削除後例外。ChatGPT表示・共有先権限未検証。",
+          "aliases": "家計口座 支出傾向 純資産 パートナー共有口座"
+        },
+        "en": {
+          "description": "View connected net worth, spending/budget, partner-shared accounts, anomalous spending and 401(k) allocation snapshots.",
+          "conditions": "Terms 18+, generally personal/noncommercial. Plaid-supported institutions, regions/update cadence unknown; data can lag/be wrong, no investment/tax advice. Free manual/CSV/group sharing; Premium $8/month or $80/year auto sync, eligible investment accounts, MCP, up to two years history. 14-day trial requires payment method, billed unless cancelled before expiry. Transfer/trade permissions unverified.",
+          "data": "Plaid account names/types, balances, transactions/institutions; optional MCP within permissions. Policy says no financial data sales or sharing for third-party behavioral ads; payment/infrastructure processors distinct. Retention as necessary, limited post-deletion exceptions. ChatGPT display/recipient access untested.",
+          "aliases": "household accounts spending trends net worth partner shared accounts"
+        },
+        "eo": {
+          "description": "Rigardi konektitan netvaloron, elspezojn/buĝeton, kun partnero kundividitajn kontojn, nekutimajn elspezojn kaj momentfotojn de 401(k)-distribuo.",
+          "conditions": "Kondiĉoj 18+, ĝenerale persona/nekomerca. Institucioj subtenataj de Plaid, regionoj/ĝisdatigritmo nekonataj; datumoj povas malfrui/erari, neniu investa/imposta konsilo. Free mana/CSV/grupa kundivido; Premium $8 monate aŭ $80 jare aŭtomata sinkronigo, elekteblaj investkontoj, MCP, historio ĝis du jaroj. 14-taga provo kun pagmetodo, fakturado se ne nuligita antaŭ fino. Transigo/komercpermesoj nekontrolitaj.",
+          "data": "Plaid kontnomoj/specoj, saldoj, transakcioj/institucioj; nedeviga MCP laŭ permesoj. Politiko diras neniu vendo de financdatumoj aŭ kundivido por triaparta kondutreklamado; pag/infrastrukturaj procesantoj apartaj. Konservado laŭ bezono, limigitaj esceptoj post forigo. ChatGPT montrado/ricevantaj rajtoj nekontrolitaj.",
+          "aliases": "hejmaj kontoj elspezotendencoj netvaloro partneraj kontoj"
+        },
+        "fr": {
+          "description": "Consulte patrimoine net, dépenses/budget, comptes partagés partenaire, dépenses atypiques et instantanés répartition 401(k).",
+          "conditions": "Conditions 18+, généralement personnel/non commercial. Institutions Plaid compatibles, régions/actualisation inconnues; données retardées/erronées possibles, pas conseil investissement/fiscal. Free manuel/CSV/partage groupe; Premium 8 $/mois ou 80 $/an synchro auto, comptes investissement éligibles, MCP, historique jusqu'à 2 ans. Essai 14 jours moyen paiement requis, facturé sauf annulation avant fin. Droits virement/transactions non vérifiés.",
+          "data": "Plaid noms/types, soldes, opérations/institutions; MCP optionnel selon autorisations. Politique: ni vente données financières ni partage publicité comportementale tierce; prestataires paiement/infrastructure distincts. Conservation nécessaire, exceptions limitées après suppression. Affichage ChatGPT/droits destinataires non testés.",
+          "aliases": "comptes ménage tendances dépenses patrimoine net comptes partagés couple"
+        },
+        "es": {
+          "description": "Consulta patrimonio neto, gastos/presupuesto, cuentas compartidas pareja, gastos anómalos y capturas asignación 401(k).",
+          "conditions": "Términos 18+, generalmente personal/no comercial. Entidades compatibles Plaid, regiones/frecuencia desconocidas; datos pueden tardar/errar, sin asesoría inversión/fiscal. Free manual/CSV/grupos; Premium $8/mes o $80/año sincronización automática, cuentas inversión elegibles, MCP, hasta 2 años historial. Prueba 14 días exige pago, cobra si no cancela antes de vencer. Permisos transferencia/operación no verificados.",
+          "data": "Plaid nombres/tipos cuentas, saldos, transacciones/entidades; MCP opcional según permisos. Política: no venta datos financieros ni compartir publicidad conductual terceros; procesadores pago/infraestructura aparte. Retención necesaria, excepciones limitadas tras eliminación. Visualización ChatGPT/acceso destinatarios sin probar.",
+          "aliases": "cuentas hogar tendencias gastos patrimonio neto cuentas compartidas pareja"
+        },
+        "de": {
+          "description": "Verbundenes Nettovermögen, Ausgaben/Budget, Partnerkonten, ungewöhnliche Ausgaben und 401(k)-Allokationsmomentaufnahmen ansehen.",
+          "conditions": "AGB ab18, grundsätzlich privat/nichtkommerziell. Plaid-kompatible Institute, Regionen/Aktualisierung offen; Daten können verzögert/falsch sein, keine Anlage-/Steuerberatung. Free manuell/CSV/Gruppenteilung; Premium $8/Monat oder $80/Jahr Autosync, berechtigte Anlagekonten, MCP, bis2 Jahre Historie. 14-Tage-Test mit Zahlungsmittel, Belastung ohne rechtzeitige Kündigung. Überweisung/Handelsrechte ungeprüft.",
+          "data": "Plaid Kontonamen/-typen, Salden, Umsätze/Institute; MCP optional im Berechtigungsrahmen. Laut Richtlinie kein Verkauf Finanzdaten, keine Weitergabe für Drittanbieter-Verhaltenswerbung; Zahlungs-/Infrastruktur-Dienstleister separat. Speicherung nach Bedarf, begrenzte Ausnahmen nach Löschung. ChatGPT-Anzeige/Empfängerzugriff ungetestet.",
+          "aliases": "Haushaltskonten Ausgabentrends Nettovermögen Partnerkonten"
+        },
+        "pt": {
+          "description": "Consulta patrimônio líquido, gastos/orçamento, contas partilhadas parceiro, gastos atípicos e posição alocação 401(k).",
+          "conditions": "Termos 18+, geralmente pessoal/não comercial. Instituições Plaid compatíveis, regiões/frequência desconhecidas; dados podem atrasar/errar, sem aconselhamento financeiro/fiscal. Free manual/CSV/grupo; Premium $8/mês ou $80/ano sincronização, contas investimento elegíveis, MCP, até 2 anos histórico. Teste14 dias requer pagamento, cobra se não cancelar antes do fim. Direitos transferência/negociação não verificados.",
+          "data": "Plaid nomes/tipos contas, saldos, transações/instituições; MCP opcional conforme permissões. Política: não vende dados financeiros nem partilha publicidade comportamental de terceiros; prestadores pagamento/infraestrutura separados. Retenção necessária, exceções limitadas após exclusão. Exibição ChatGPT/acesso destinatários não testados.",
+          "aliases": "contas domésticas tendências gastos patrimônio líquido contas parceiro"
+        },
+        "zh": {
+          "description": "查看连接账户净资产支出预算伴侣共享账户、异常支出及401(k)配置快照。",
+          "conditions": "条款18岁以上原则个人非商业。需Plaid支持机构，地区更新频率未知；数据可能延迟错误，无投资税务建议。Free手输CSV群组共享；Premium每月$8或每年$80自动同步、合格投资账户、MCP、最多2年历史。14天试用需支付方式，到期前不取消则收费。转账交易权限未核实。",
+          "data": "Plaid账户名类型余额交易金融机构，MCP自愿授权范围。政策称不售金融数据不为第三方行为广告共享，支付基础设施处理商另计。按必要期限保留，删除后有限例外。ChatGPT展示及共享对象权限未实测。",
+          "aliases": "家庭账户 支出趋势 净资产 伴侣共享账户"
+        },
+        "ko": {
+          "description": "연결 계좌 순자산 지출 예산 파트너 공유계좌 이상지출 401(k) 배분 스냅샷 조회.",
+          "conditions": "약관18세 이상 원칙 개인 비상업. Plaid 지원기관, 지역 갱신주기 미상; 지연 오류 가능 투자 세무 조언 없음. Free 수동 CSV 그룹공유, Premium 월$8 또는 연$80 자동동기화 대상 투자계좌 MCP 최대2년 이력. 14일 체험 결제수단 필요 만료 전 미취소시 과금. 송금 매매권한 미확인.",
+          "data": "Plaid 계좌명 종류 잔액 거래 금융기관, MCP 선택 허가범위. 정책상 금융데이터 판매·제3자 행동광고 공유 없음, 결제 인프라 위탁 별개. 필요기간 보존 삭제 후 제한 예외. ChatGPT 표시 공유상대 권한 미검증.",
+          "aliases": "가계 계좌 지출 추세 순자산 파트너 공유계좌"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1373行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
