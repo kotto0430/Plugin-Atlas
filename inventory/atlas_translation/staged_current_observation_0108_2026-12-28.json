@@ -1,0 +1,574 @@
+{
+  "schema_version": 1,
+  "batch": 108,
+  "created_at_jst": "2026-12-28T19:14:00+09:00",
+  "research_parent": "e0c4617a784264173a8308f5e5bb6ba784bd7bda",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文記録・Terra版/旧詳細・品質監査を照合。旧画像ID未確定。新規本文再確認・接続・生成なし。",
+    "ClipFabulous JPEG限定、MAP Audio Tools旧版条件と別ID、Unsora投稿・保持例外、MyBeatz目標BPM、Luw建築レンダーと施工精度を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6ac4420ed1888191b7e316f368db18b5": {
+      "observed_official_id": "plugin_asdk_app_6ac4420ed1888191b7e316f368db18b5",
+      "name": "ClipFabulous",
+      "provider": "Michael Alexander",
+      "version": "0.1.2",
+      "source_language": "en",
+      "checked_on": "2026-12-11",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac4420ed1888191b7e316f368db18b5?category=creativity",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_217_2026-12-11.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-11"
+        },
+        {
+          "path": "inventory/plugin_details/clipfabulous_2026-11-24.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-24",
+          "version": "0.1.2",
+          "provider": "Michael Alexander"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://clipfabulous.com/terms/",
+        "https://clipfabulous.com/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-clipfabulous",
+        "name": "ClipFabulous",
+        "position": 844,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "広告SNS等JPEG画像生成編集、モデル縦横比・プロフィール残高、保存作品閲覧DL、保存済み画像編集。",
+          "conditions": "ClipFabulousアカウント、生成編集承認。JPEG向け、Web動画機能別、外部直接アップロード解像度地域不明。規約クレジット確保→完了消費/失敗返却、残高確認は消費なし、単価無料枠不明。",
+          "data": "指示設定必要元画像を通常Netlify AI Gateway経由OpenAIへ。指示ジョブ保存、保存作品削除まで。編集元を独立保存しない説明と作品保持別、助手用リンク10分失効≠削除。",
+          "aliases": "JPEG画像生成 JPEG画像編集 広告画像 SNS素材 モデル選択"
+        },
+        "en": {
+          "description": "Generate/edit JPEG ad/social images, inspect models/aspect ratios/profile/balance, browse/download saved creations, edit saved images.",
+          "conditions": "ClipFabulous account, approve generate/edit. JPEG workflow, web video separate; external direct upload/resolution/region unknown. Terms reserve credits, consume on success/refund failure; balance check no consumption, unit price/free quota unknown.",
+          "data": "Prompts/settings/needed source images usually via Netlify AI Gateway to OpenAI. Prompt in job logs, saved works until deleted. Not saving edit source as separate file distinct from saved output retention; assistant link expires10min not deletion.",
+          "aliases": "JPEG image generation JPEG editing ad images social graphics model selection"
+        },
+        "eo": {
+          "description": "Generi/redakti JPEG reklamajn/sociajn bildojn, vidi modelojn/proporciojn/profilon/saldon, foliumi/elŝuti konservitaĵojn, redakti konservitajn bildojn.",
+          "conditions": "ClipFabulous-konto, aprobo por genero/redakto. JPEG-fluo, reta video aparta; ekstera rekta alŝuto/distingivo/regiono nekonataj. Kondiĉoj rezervas kreditojn, konsumas sukceson/redonas malsukceson; saldo sen konsumo, prezo/kvoto nekonataj.",
+          "data": "Instigoj/agordoj/bezonata fontbildo kutime per Netlify AI Gateway al OpenAI. Instigo en taskoprotokolo, konservitaĵoj ĝis forigo. Ne konservi redaktfonton aparte diferencas de eligo-konservo; asistanta ligilo eksvalidiĝas10min ne forigo.",
+          "aliases": "JPEG bildgenerado JPEG redakto reklambildoj sociaj grafikaĵoj modelelekto"
+        },
+        "fr": {
+          "description": "Générer/éditer JPEG pub/social, modèles/ratios/profil/solde, consulter/télécharger créations, éditer images sauvegardées.",
+          "conditions": "Compte ClipFabulous, accord génération/édition. Flux JPEG, vidéo web distincte; upload externe direct/résolution/région inconnus. Réserve crédits puis débite succès/restitue échec; solde sans consommation, prix/gratuit inconnus.",
+          "data": "Instructions/réglages/source nécessaire généralement via Netlify AI Gateway vers OpenAI. Consigne journal tâche, créations gardées jusqu'à suppression. Pas stockage source édition séparée distinct de rétention résultat; lien assistant expire10min pas suppression.",
+          "aliases": "génération JPEG édition JPEG image pub visuels sociaux choix modèle"
+        },
+        "es": {
+          "description": "Generar/editar JPEG anuncio/social, ver modelos/proporciones/perfil/saldo, consultar/descargar creaciones, editar guardadas.",
+          "conditions": "Cuenta ClipFabulous, aprobación generar/editar. Flujo JPEG, vídeo web aparte; carga externa directa/resolución/región desconocidas. Reserva créditos consume éxito/devuelve fallo; saldo sin consumo, precio/gratis desconocidos.",
+          "data": "Instrucciones/ajustes/fuente necesaria normalmente Netlify AI Gateway a OpenAI. Instrucción registro tarea, creaciones hasta borrar. No guardar fuente edición separada distinto retención resultado; enlace asistente caduca10min no borrado.",
+          "aliases": "generar JPEG editar JPEG imágenes anuncios gráficos sociales elegir modelo"
+        },
+        "de": {
+          "description": "JPEG-Werbe-/Socialbilder generieren/editieren, Modelle/Seitenverhältnis/Profil/Saldo prüfen, gespeicherte Werke ansehen/downloaden/editieren.",
+          "conditions": "ClipFabulous-Konto, Erzeugung/Edit freigeben. JPEG-Workflow, Webvideo separat; externer Direktupload/Auflösung/Region unbekannt. Credits reserviert, Erfolg abbuchen/Fehler erstatten; Saldoabfrage verbraucht nicht, Preis/Gratisquota unbekannt.",
+          "data": "Prompts/Settings/nötige Vorlagen meist via Netlify AI Gateway an OpenAI. Prompt Joblog, Werke bis Löschung. Kein separates Speichern der Editquelle ≠ Ergebnisaufbewahrung; Assistentenlink verfällt10Min, nicht Löschung.",
+          "aliases": "JPEG Bildgenerierung JPEG Bearbeitung Werbebilder Socialgrafiken Modellwahl"
+        },
+        "pt": {
+          "description": "Gerar/editar JPEG anúncio/social, ver modelos/proporções/perfil/saldo, consultar/descarregar criações, editar guardadas.",
+          "conditions": "Conta ClipFabulous, aprovação gerar/editar. Fluxo JPEG, vídeo web separado; upload externo direto/resolução/região desconhecidas. Reserva créditos consome sucesso/devolve falha; saldo sem consumo, preço/grátis desconhecidos.",
+          "data": "Instruções/definições/fonte necessária normalmente Netlify AI Gateway a OpenAI. Instrução registo tarefa, criações até eliminar. Não guardar fonte edição separada distinto retenção resultado; ligação assistente expira10min não eliminação.",
+          "aliases": "gerar JPEG editar JPEG imagens anúncios gráficos sociais escolher modelo"
+        },
+        "zh": {
+          "description": "广告社媒JPEG图片生成编辑，查看模型比例账户余额、保存作品浏览下载及编辑。",
+          "conditions": "需ClipFabulous账号批准生成编辑，JPEG流程，网页视频另计。外部直接上传分辨率地区未知。积分预留成功扣失败退，查余额不耗，单价免费额度未知。",
+          "data": "指令设置必要源图通常经Netlify AI Gateway给OpenAI，指令任务记录、作品存至删除。不单存编辑源与作品保留不同，助手链接10分钟失效非删除。",
+          "aliases": "JPEG生成 JPEG编辑 广告图片 社媒素材 模型选择"
+        },
+        "ko": {
+          "description": "광고 SNS JPEG 이미지 생성 편집 모델 화면비 프로필 잔액 저장작품 열람 다운로드 편집.",
+          "conditions": "ClipFabulous 계정 생성편집 승인 JPEG 흐름 웹 동영상 별개 외부직접업로드 해상도 지역 불명. 크레딧 확보 성공 소모 실패 반환 잔액 확인 미소모 단가 무료한도 불명.",
+          "data": "지시 설정 필요원본 대개 Netlify AI Gateway 경유 OpenAI. 지시 작업기록 작품 삭제까지. 편집원본 별도 미저장 결과보존 별개 어시스턴트 링크10분 만료 삭제 아님.",
+          "aliases": "JPEG 이미지 생성 JPEG 편집 광고 이미지 SNS 소재 모델 선택"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ae065edba748191b1685d1eb32b1037": {
+      "observed_official_id": "plugin_asdk_app_6ae065edba748191b1685d1eb32b1037",
+      "name": "MAP Audio Tools",
+      "provider": "MAP Audio",
+      "version": "0.8.0",
+      "source_language": "en",
+      "checked_on": "2026-12-11",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae065edba748191b1685d1eb32b1037?category=creativity",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_228_2026-12-11.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-11"
+        },
+        {
+          "path": "inventory/plugin_details/map-audio-tools_2026-11-24.json",
+          "scope": "earlier_version_existing_detail_not_feature_delta_or_historical_identity_proof",
+          "checked_on": "2026-11-24",
+          "version": "0.6.1",
+          "provider": "MAP Audio"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/map-audio-tools_2026-11-24.json",
+          "version": "0.6.1",
+          "provider": "MAP Audio",
+          "checked_on": "2026-11-24",
+          "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae065edba748191b1685d1eb32b1037?category=creativity",
+          "status": "earlier_version_same_fixed_id_preserved_not_feature_delta"
+        }
+      ],
+      "provider_sources": [
+        "https://audio.map.audio/terms",
+        "https://audio.map.audio/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-map-audio-tools",
+        "name": "MAP Audio Tools",
+        "position": 845,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "録音テンポ/キーCamelot/−14−16−23LUFS真ピーク/帯域/幅/区間分析、波形スペクトログラム再生ループ、原音最大3参照比較。PAMビート、MFX効果、Master Sculpt目標音量ピーク24bit、招待APIプリセット等レンダー。",
+          "conditions": "WAV AIFF FLAC MP3 32MiB、分析10分MFX5分マスター3分、44.1kHz超短い場合。分析/内蔵実演ログイン不要説明、PAM操作出力/手持ちMFX/マスター/APIアカウント。本文ライセンス不要/出力可と旧アプリ欄ライセンス要/出力不可・全アカウント差未検証。API分数使用、料金枠地域不明。文章から歌声効果音生成なし。",
+          "data": "分析のみ非永続保存、再生用Cloudflare非公開一時コピー、IDリンク所持1時間閲覧可、削除と期限別。録音を学習販売別AI生成に使わない説明。",
+          "aliases": "音声解析 LUFS 真ピーク テンポ分析 キー分析 ミックス比較 ビートシーケンサー マスタリング MFX"
+        },
+        "en": {
+          "description": "Analyze tempo/key Camelot/−14 −16 −23 LUFS/true peak/balance/width/sections, waveform/spectrogram loop and original/up to3 references. PAM beat sequencing, MFX effects, Master Sculpt target loudness/peak24bit, invited API preset rendering.",
+          "conditions": "WAV AIFF FLAC MP3 32MiB, analysis10min MFX5min mastering3min, shorter >44.1kHz. Says no login for analysis/built-in demo, account for PAM control/export, own MFX/master/API. Body says no licenses/export supported vs older app field licenses/no export/all account, unverified. API render minutes, price/quota/region unknown. No text-to-song/voice/SFX.",
+          "data": "Analysis only no persistent storage, player temporary Cloudflare private copy, ID/link holders access1h; deletion vs access expiry distinct. Says no training/sale/other AI generation with recordings.",
+          "aliases": "audio analysis LUFS true peak tempo analysis key analysis mix comparison beat sequencer mastering MFX"
+        },
+        "eo": {
+          "description": "Analizi tempon/tonalon Camelot/−14 −16 −23 LUFS/veran pinton/balancon/larĝon/sekciojn, ondformo/spektrogramo buklo kaj originalo/ĝis3 referencoj. PAM ritmsekvencilo, MFX efektoj, Master Sculpt laŭteco/pinto24bit, invitita API antaŭagordbildigo.",
+          "conditions": "WAV AIFF FLAC MP3 32MiB, analizo10min MFX5min mastrado3min, malpli >44.1kHz. Laŭdire sen ensaluto analizo/enkonstruita demo, konto PAM rego/eksporto propra MFX/mastrado/API. Korpo sen licenco/eksporto kontraŭ pli frua app-kampo licenco/sen eksporto/ĉiuj konto, nekontrolita. API bildigminutoj, prezo/kvoto/regiono nekonataj. Sen teksto al kanto/voĉo/sonefiko.",
+          "data": "Nur analizo sen daŭra stokado, ludila provizora privata Cloudflare-kopio, ID/ligposedantoj aliro1h; forigo kaj eksvalidiĝo apartaj. Deklaras ne trejni/vendi/alia AI-generado per registradoj.",
+          "aliases": "aŭdanalizo LUFS vera pinto tempanalizo tonalanalizo mikskomparo ritmsekvencilo mastrado MFX"
+        },
+        "fr": {
+          "description": "Analyser tempo/tonalité Camelot/−14 −16 −23 LUFS/pic vrai/équilibre/largeur/sections, onde/spectrogramme boucle et original/max3 références. Séquenceur PAM, effets MFX, Master Sculpt cible niveau/pic24bit, API sur invitation rendu presets.",
+          "conditions": "WAV AIFF FLAC MP3 32MiB, analyse10min MFX5min mastering3min, moins >44.1kHz. Dit sans login analyse/démo intégrée, compte PAM contrôle/export, MFX propre/master/API. Corps sans licence/export vs ancien champ app licence/pas export/tout compte, non vérifié. Minutes rendu API, prix/quota/région inconnus. Pas texte vers chanson/voix/bruitage.",
+          "data": "Analyse seule sans stockage permanent, copie privée Cloudflare temporaire lecteur, ID/lien accès1h; suppression distincte expiration. Dit pas entraînement/vente/autre génération IA des enregistrements.",
+          "aliases": "analyse audio LUFS pic vrai analyse tempo tonalité comparaison mix séquenceur beat mastering MFX"
+        },
+        "es": {
+          "description": "Analizar tempo/tono Camelot/−14 −16 −23 LUFS/pico real/balance/ancho/secciones, onda/espectrograma bucle y original/hasta3 referencias. Secuenciador PAM, efectos MFX, Master Sculpt nivel/pico24bit, API invitación render presets.",
+          "conditions": "WAV AIFF FLAC MP3 32MiB, análisis10min MFX5min master3min, menos >44.1kHz. Dice sin login análisis/demo integrada, cuenta PAM control/export, MFX propio/master/API. Texto sin licencias/export vs campo app anterior licencias/sin export/todo cuenta, no verificado. Minutos render API, precio/cupo/región desconocidos. Sin texto a canción/voz/efecto.",
+          "data": "Solo análisis sin guardado permanente, copia privada temporal Cloudflare reproductor, ID/enlace acceso1h; borrar distinto caducar. Dice no entrenar/vender/otra generación IA con grabaciones.",
+          "aliases": "análisis audio LUFS pico real análisis tempo tonalidad comparar mezcla secuenciador beat mastering MFX"
+        },
+        "de": {
+          "description": "Tempo/Tonart Camelot/−14 −16 −23 LUFS/True Peak/Balance/Breite/Abschnitte analysieren, Wellenform/Spektrogramm loopen, Original/bis3 Referenzen vergleichen. PAM Sequencer, MFX Effekte, Master Sculpt Zielpegel/Peak24bit, Einladungs-API Presets rendern.",
+          "conditions": "WAV AIFF FLAC MP3 32MiB, Analyse10min MFX5min Master3min, kürzer >44.1kHz. Analyse/integrierte Demo laut Angabe ohne Login, Konto PAM Steuerung/Export, eigene MFX/Master/API. Haupttext keine Lizenz/Export vs älteres App-Feld Lizenz/kein Export/alle Konto, ungeprüft. API Renderminuten, Preis/Quota/Region unbekannt. Kein Text zu Song/Stimme/SFX.",
+          "data": "Nur Analyse keine dauernde Speicherung, Player temporäre private Cloudflare-Kopie, ID/Link Zugriff1h; Löschung vs Ablauf separat. Aufnahme laut Angabe nicht Training/Verkauf/andere KI-Generierung.",
+          "aliases": "Audioanalyse LUFS True Peak Tempoanalyse Tonart Mixvergleich Beat Sequencer Mastering MFX"
+        },
+        "pt": {
+          "description": "Analisar tempo/tonalidade Camelot/−14 −16 −23 LUFS/pico real/equilíbrio/largura/secções, onda/espectrograma loop e original/até3 referências. Sequenciador PAM, efeitos MFX, Master Sculpt nível/pico24bit, API convite render presets.",
+          "conditions": "WAV AIFF FLAC MP3 32MiB, análise10min MFX5min master3min, menos >44.1kHz. Diz sem login análise/demo integrada, conta PAM controlo/export, MFX próprio/master/API. Texto sem licenças/export vs campo app anterior licenças/sem export/tudo conta, não verificado. Minutos render API, preço/quota/região desconhecidos. Sem texto a canção/voz/efeito.",
+          "data": "Só análise sem guardar permanente, cópia privada temporária Cloudflare leitor, ID/ligação acesso1h; eliminação distinta expirar. Diz não treinar/vender/outra geração IA com gravações.",
+          "aliases": "análise áudio LUFS pico real análise tempo tonalidade comparar mistura sequenciador beat mastering MFX"
+        },
+        "zh": {
+          "description": "录音速度调性Camelot −14−16−23LUFS真峰值频域平衡立体宽区段分析，波形频谱循环原音最多3参考比较，PAM节拍MFX效果Master Sculpt目标响度峰值24bit，邀请API预设渲染。",
+          "conditions": "WAV AIFF FLAC MP3 32MiB，分析10分MFX5分母带3分，>44.1kHz可更短。称分析内置演示无需登录，PAM操作导出自有MFX母带API需账号。正文免许可可导出与旧应用栏需许可不可导出全部需账号差未验证。API用渲染分钟，价格额度地区未知。不从文本生成歌曲声音音效。",
+          "data": "仅分析不持久化，播放器Cloudflare私有临时副本，ID链接持有人1小时访问，删除非期限。称录音不用训练出售其他AI生成。",
+          "aliases": "音频分析 LUFS 真峰值 速度分析 调性分析 混音比较 节拍序列器 母带 MFX"
+        },
+        "ko": {
+          "description": "녹음 템포 키 Camelot −14−16−23LUFS 트루피크 음역 균형 폭 구간 분석 파형 스펙트로그램 반복 원본 최대3참고 비교 PAM 비트시퀀서 MFX 효과 Master Sculpt 목표음량 피크24bit 초대 API 프리셋 렌더.",
+          "conditions": "WAV AIFF FLAC MP3 32MiB 분석10분 MFX5분 마스터3분 44.1kHz초과 짧을 수 있음. 분석 내장데모 로그인 불필요 설명 PAM 조작출력 자기녹음 MFX 마스터 API 계정필요. 본문 라이선스 불필요 출력가능 이전 앱란 라이선스 필요 출력불가 모든계정 차이 미검증. API 렌더분수 가격 한도 지역 불명 글로 곡 음성 효과음 생성 없음.",
+          "data": "분석만 영구저장 없음 플레이어 Cloudflare 비공개 임시복사 ID 링크보유1시간 접근 삭제 만료 별개. 녹음 학습 판매 다른AI 생성 미사용 설명.",
+          "aliases": "음향 분석 LUFS 트루피크 템포 분석 키 분석 믹스 비교 비트 시퀀서 마스터링 MFX"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ad0eed3f5b08191b99a872d3b0024a3": {
+      "observed_official_id": "plugin_asdk_app_6ad0eed3f5b08191b99a872d3b0024a3",
+      "name": "Unsora",
+      "provider": "Unsora",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-11",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad0eed3f5b08191b99a872d3b0024a3?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_244_2026-12-11.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-11"
+        },
+        {
+          "path": "inventory/plugin_details/unsora_2026-11-24.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-24",
+          "version": "1.0.0",
+          "provider": "Unsora"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://tryunsora.com/terms",
+        "https://tryunsora.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-unsora",
+        "name": "Unsora",
+        "position": 846,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "YouTubeリンク/動画から最大20短尺、9:16/1:1/4:5/16:9、35字幕スタイル翻訳。即時/予約/下書き、最大10宛先別文面、予約一覧公開指標。短編サムネ話す人物楽曲声生成、画像8K動画4K拡大掲載。",
+          "conditions": "Unsoraアカウント、本人接続SNSのみ、予約前文面素材宛先時刻確認、権利SNS条件。切抜生成クレジット、無料有料枠詳細価格地域画質実投稿不明。",
+          "data": "成果ライブラリ、処理用素材24h以内削除説明、保存/予約例外。投稿素材メタデータSNS送信、接続情報連携中保持。モデル先ライブラリ期限不明。",
+          "aliases": "動画切り抜き 字幕翻訳 短尺動画 SNS投稿予約 下書き サムネイル 画像拡大"
+        },
+        "en": {
+          "description": "Up to20 shorts from YouTube link/video, 9:16/1:1/4:5/16:9,35 animated caption styles/translation. Now/scheduled/draft posts, up to10 tailored account captions, queue/metrics. Short videos/thumbnails/talking avatars/music/voice, advertised image8K/video4K upscale.",
+          "conditions": "Unsora account, user-connected social only; review caption/media/destination/time before schedule, rights/platform terms. Clipping/generation credits, free/paid scope/price/region/quality/actual posting unverified.",
+          "data": "Outputs library; general says processing uploads deleted within24h except saved/scheduled. Posts send assets/metadata to selected socials, credentials retained during connection. Model processors/library expiry unknown.",
+          "aliases": "video clipping caption translation shorts social scheduling drafts thumbnails image upscale"
+        },
+        "eo": {
+          "description": "Ĝis20 kurtaj filmetoj el YouTube-ligilo/video,9:16/1:1/4:5/16:9,35 animitaj subtitolstiloj/traduko. Nun/horaro/malnetoj, ĝis10 kontoj kun apartaj tekstoj, atendovico/metrikoj. Kurtfilmoj/bildetoj/parolantaj avataroj/muziko/voĉo, anoncita bildo8K/video4K pligrandigo.",
+          "conditions": "Unsora-konto, nur uzantkonektitaj sociaj; kontroli tekston/medion/celon/tempon antaŭ horaro, rajtoj/platformkondiĉoj. Tranĉado/generado kreditoj, senpaga/pagita amplekso/prezo/regiono/kvalito/fakta afiŝado nekontrolitaj.",
+          "data": "Eligoj biblioteke; ĝenerale laŭdire prilabora alŝuto forigita ene24h krom konservita/planita. Afiŝoj sendas materialojn/metadatumojn al elektitaj sociaj, akreditaĵoj dum konekto. Modelprilaborantoj/biblioteka eksvalidiĝo nekonataj.",
+          "aliases": "videotranĉado subtitoltraduko kurtaj filmetoj socia horaro malnetoj bildetoj bildpligrandigo"
+        },
+        "fr": {
+          "description": "Jusqu'à20 shorts lien YouTube/vidéo,9:16/1:1/4:5/16:9,35 styles sous-titres animés/traduction. Maintenant/programmé/brouillon, max10 comptes textes distincts, file/métriques. Vidéos courtes/miniatures/avatars parlants/musique/voix, agrandissement annoncé image8K/vidéo4K.",
+          "conditions": "Compte Unsora, réseaux connectés par utilisateur seulement; revoir texte/média/destinataire/heure avant programmation, droits/conditions plateformes. Découpe/génération crédits, périmètre gratuit/payé/prix/région/qualité/publication réelle non vérifiés.",
+          "data": "Sorties bibliothèque; selon politique uploads traitement supprimés24h sauf sauvegardés/programmés. Publication envoie ressources/métadonnées réseaux choisis, identifiants durant connexion. Modèles/rétention bibliothèque inconnus.",
+          "aliases": "découpe vidéo traduction sous-titres shorts planification sociale brouillons miniatures agrandir image"
+        },
+        "es": {
+          "description": "Hasta20 clips enlace YouTube/vídeo,9:16/1:1/4:5/16:9,35 estilos subtítulos animados/traducción. Ahora/programar/borrador, hasta10 cuentas texto individual, cola/métricas. Vídeos cortos/miniaturas/avatares hablantes/música/voz, anuncia ampliar imagen8K/vídeo4K.",
+          "conditions": "Cuenta Unsora, solo redes conectadas por usuario; revisar texto/media/destino/hora antes programar, derechos/términos redes. Corte/generar créditos, gratis/pago/precio/región/calidad/publicación real no verificados.",
+          "data": "Resultados biblioteca; política dice uploads proceso borrados24h salvo guardados/programados. Publicar envía recursos/metadatos a redes, credenciales durante conexión. Modelos/expiración biblioteca desconocidos.",
+          "aliases": "recortes vídeo traducir subtítulos shorts programación redes borradores miniaturas ampliar imagen"
+        },
+        "de": {
+          "description": "Bis20 Shorts aus YouTube-Link/Video,9:16/1:1/4:5/16:9,35 animierte Untertitelstile/Übersetzung. Sofort/Termin/Entwurf, bis10 Konten eigene Texte, Warteschlange/Metriken. Kurzvideos/Thumbnails/Sprechavatare/Musik/Stimme, beworben Bild8K/Video4K Upscale.",
+          "conditions": "Unsora-Konto, nur selbst verbundene Socialkonten; Text/Medien/Ziel/Zeit vor Termin prüfen, Rechte/Plattformbedingungen. Clip/Generierung Credits, Gratis/Bezahlt/Preis/Region/Qualität/effektive Posts ungeprüft.",
+          "data": "Ausgaben Bibliothek; laut Richtlinie Prozessuploads binnen24h gelöscht außer gespeichert/geplant. Posts senden Assets/Metadaten an gewählte Socials, Zugangsdaten während Verbindung. Modellverarbeiter/Bibliotheksablauf unbekannt.",
+          "aliases": "Video Clips Untertitel übersetzen Shorts Social Terminierung Entwürfe Thumbnails Bild hochskalieren"
+        },
+        "pt": {
+          "description": "Até20 clips ligação YouTube/vídeo,9:16/1:1/4:5/16:9,35 estilos legendas animadas/tradução. Agora/agendar/rascunho, até10 contas texto individual, fila/métricas. Vídeos curtos/miniaturas/avatares falantes/música/voz, anuncia ampliar imagem8K/vídeo4K.",
+          "conditions": "Conta Unsora, só redes ligadas pelo utilizador; rever texto/media/destino/hora antes agendar, direitos/termos redes. Corte/gerar créditos, grátis/pago/preço/região/qualidade/publicação real não verificados.",
+          "data": "Resultados biblioteca; política diz uploads processo eliminados24h salvo guardados/agendados. Publicar envia recursos/metadados redes, credenciais durante ligação. Modelos/expiração biblioteca desconhecidos.",
+          "aliases": "clips vídeo traduzir legendas shorts agendamento redes rascunhos miniaturas ampliar imagem"
+        },
+        "zh": {
+          "description": "YouTube链接或视频最多20短片，9:16/1:1/4:5/16:9，35动态字幕样式翻译。即时预约草稿最多10账号独立文案队列指标。短片缩略图说话头像音乐旁白，列图8K视频4K放大。",
+          "conditions": "Unsora账号，仅本人连社媒。预约前确认文案素材账号时间，权利平台条款。切片生成积分，免费付费范围价格地区画质实际发布未验证。",
+          "data": "成果存库，通用政策处理上传24小时内删，保存预约例外。发帖素材元数据给指定社媒，凭证连接期间保存。模型处理方库期限未知。",
+          "aliases": "视频切片 字幕翻译 短视频 社媒预约 草稿 缩略图 图片放大"
+        },
+        "ko": {
+          "description": "YouTube 링크 영상 최대20클립 9:16/1:1/4:5/16:9 35동적자막 스타일 번역 즉시 예약 초안 최대10계정 개별문구 대기열 지표. 짧은영상 썸네일 말하는 아바타 음악 음성 이미지8K 영상4K 확대 명시.",
+          "conditions": "Unsora 계정 본인 연결SNS만 예약전 문구 소재 계정 시간 검토 권리 플랫폼조건. 클립 생성 크레딧 무료유료 범위 가격 지역 화질 실제게시 미검증.",
+          "data": "결과 라이브러리 처리용 업로드24시간내 삭제 설명 저장 예약 예외. 게시 소재 메타데이터 지정SNS 전송 연결정보 연결중 보존. 모델처리처 라이브러리 만료 불명.",
+          "aliases": "영상 클립 자막 번역 짧은영상 SNS 예약 초안 썸네일 이미지 확대"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ac29548b4f08191907a4617c9c89ac8": {
+      "observed_official_id": "plugin_asdk_app_6ac29548b4f08191907a4617c9c89ac8",
+      "name": "MyBeatz",
+      "provider": "MYBEATZAI LLC",
+      "version": "1.0.5",
+      "source_language": "en",
+      "checked_on": "2026-12-11",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac29548b4f08191907a4617c9c89ac8?category=creativity",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_232_2026-12-11.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-11"
+        },
+        {
+          "path": "inventory/plugin_details/mybeatz_2026-11-24.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-24",
+          "version": "1.0.5",
+          "provider": "MYBEATZAI LLC"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://mybeatz.ai/en/terms",
+        "https://mybeatz.ai/en/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-mybeatz",
+        "name": "MyBeatz",
+        "position": 847,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "対応スタイルBPMから確認後オリジナル歌なしビート、進捗・ライブラリ。曲歌手アルバム作曲者キー・日時付きSpotify再生観測検索。",
+          "conditions": "生成非公開庫は接続既存権限。BPM目標保証なし。声複製既存録音コピー承認表示なし。地域ランキング記録範囲欠損部分集計明示。Drumbeatz提供元音源アップロード案内でチャット抽出でない。クレジット有料契約、費用無料枠地域不明。",
+          "data": "結果ChatGPT返却ホスト生成委託。準備指示30分失効記録約30日整理、成果履歴別。パスワード支払情報連携に渡さない説明。",
+          "aliases": "オリジナルビート インスト beat制作 BPM目標 音楽メタデータ Spotify再生観測"
+        },
+        "en": {
+          "description": "Original instrumental beats from supported styles/BPM after confirmation, progress/library. Secondary track/artist/album/composer/key and dated Spotify stream-data search.",
+          "conditions": "Connected account and existing access for generation/private library. BPM target not guarantee. No voice cloning/copy recordings/artist endorsement. Territory rankings documented region only, missing/partial counts. Drumbeatz opens provider upload, not in-chat extraction. Credits/paid plans, cost/free quota/region unknown.",
+          "data": "Returns results to ChatGPT, hosting/generation processors. Prepared prompt expires30min, record cleaned ~30 days later, output/history separate. Says no password/payment info passed.",
+          "aliases": "original beat instrumental beat making target BPM music metadata Spotify stream observations"
+        },
+        "eo": {
+          "description": "Originalaj instrumentaj ritmoj el subtenataj stiloj/BPM post konfirmo, progreso/biblioteko. Duaranga serĉo de trako/artisto/albumo/komponisto/tonalo/datumitaj Spotify-aŭskultobservaĵoj.",
+          "conditions": "Konektita konto kaj rajtoj por genero/privata biblioteko. BPM celo ne garantio. Sen voĉklonado/kopi registradojn/artista aprobo. Teritoriaj rangoj nur dokumentita regiono, mankantaj/partaj nombroj. Drumbeatz malfermas provizantan alŝuton, ne en-babilejan ekstrakton. Kreditoj/pagaj planoj, kosto/kvoto/regiono nekonataj.",
+          "data": "Rezultoj al ChatGPT, gastigaj/generaj prilaborantoj. Preta instigo eksvalidiĝas30min, registro purigita ĉirkaŭ30 tagojn poste, eligo/historio apartaj. Laŭdire pasvorto/pagdatumoj ne transdonataj.",
+          "aliases": "originala ritmo instrumentaĵo ritmkreado cela BPM muzikmetadatumoj Spotify-aŭskultobservaĵoj"
+        },
+        "fr": {
+          "description": "Beats instrumentaux originaux styles/BPM pris en charge après accord, suivi/bibliothèque. Recherche secondaire titre/artiste/album/compositeur/tonalité/streams Spotify datés.",
+          "conditions": "Compte connecté/droits pour création/bibliothèque privée. BPM cible non garanti. Pas clonage voix/copie enregistrement/aval artiste. Classements région données documentées seules, manques/partiels. Drumbeatz ouvre upload fournisseur, pas extraction chat. Crédits/abonnements, coût/gratuit/région inconnus.",
+          "data": "Résultats à ChatGPT, hébergement/prestataires génération. Consigne préparée expire30min, registre nettoyé environ30j après, sorties/historique distincts. Dit pas transmettre mot de passe/paiement.",
+          "aliases": "beat original instrumental création beat BPM cible métadonnées musique observations streams Spotify"
+        },
+        "es": {
+          "description": "Beats instrumentales originales estilos/BPM compatibles tras aprobar, progreso/biblioteca. Búsqueda secundaria pista/artista/álbum/compositor/tono y streams Spotify fechados.",
+          "conditions": "Cuenta conectada/derechos generar/biblioteca privada. BPM objetivo no garantizado. Sin clonar voz/copiar grabaciones/aval artista. Ranking territorial datos documentados solos, ausentes/parciales. Drumbeatz abre subida proveedor, no extracción chat. Créditos/planes pagos, coste/gratis/región desconocidos.",
+          "data": "Resultados a ChatGPT, alojamiento/generación terceros. Instrucción preparada caduca30min, registro limpieza ~30d después, resultados/historial aparte. Dice no pasar contraseña/pago.",
+          "aliases": "beat original instrumental crear beat BPM objetivo metadatos música observaciones streams Spotify"
+        },
+        "de": {
+          "description": "Originale Instrumentalbeats aus unterstützten Stilen/BPM nach Bestätigung, Fortschritt/Bibliothek. Sekundäre Track/Künstler/Album/Komponist/Tonart/datierte Spotify-Streamdaten-Suche.",
+          "conditions": "Konto/Bestandsrechte für Generierung/private Bibliothek. BPM Ziel nicht Garantie. Kein Stimmklon/Kopieren von Aufnahmen/Künstlerendorsement. Regionalranking nur dokumentierte Region, fehlende/Teilzahlen. Drumbeatz öffnet Anbieterupload, keine Chat-Extraktion. Credits/Bezahlabos, Kosten/Gratisquota/Region unbekannt.",
+          "data": "Ergebnisse an ChatGPT, Hosting/Generierungsdienste. Vorbereiteter Prompt verfällt30Min, Protokoll etwa30Tage später bereinigt, Ausgaben/Verlauf separat. Laut Angabe keine Passwort-/Zahlungsinfo.",
+          "aliases": "Originalbeat Instrumental Beat erstellen Ziel BPM Musikmetadaten Spotify Streamdaten"
+        },
+        "pt": {
+          "description": "Beats instrumentais originais estilos/BPM compatíveis após aprovar, progresso/biblioteca. Pesquisa secundária faixa/artista/álbum/compositor/tonalidade e streams Spotify datados.",
+          "conditions": "Conta ligada/direitos gerar/biblioteca privada. BPM alvo não garantido. Sem clonar voz/copiar gravações/aval artista. Ranking territorial dados documentados apenas, ausentes/parciais. Drumbeatz abre upload fornecedor, não extração chat. Créditos/planos pagos, custo/grátis/região desconhecidos.",
+          "data": "Resultados a ChatGPT, alojamento/geração terceiros. Instrução preparada expira30min, registo limpo ~30d depois, resultados/histórico separados. Diz não passar senha/pagamento.",
+          "aliases": "beat original instrumental criar beat BPM alvo metadados música observações streams Spotify"
+        },
+        "zh": {
+          "description": "支持风格BPM确认后原创无歌声节拍，进度资料库。辅助搜索曲艺人专辑作曲调性带日期Spotify播放观察数据。",
+          "conditions": "生成私库需连账号现权限。BPM目标非保证，不克隆声音复制录音或艺人认可。区域排行仅记录地区，缺失部分统计标明。Drumbeatz打开供应商上传非聊天内提取。积分付费套餐价格免费额度地区未知。",
+          "data": "结果返ChatGPT，托管生成委托方。准备指令30分钟失效记录约30日清理，成果常规历史不同。称不传密码支付。",
+          "aliases": "原创节拍 纯音乐 节拍制作 BPM目标 音乐元数据 Spotify播放观察"
+        },
+        "ko": {
+          "description": "지원 스타일 BPM 확인후 오리지널 인스트 비트 진행 라이브러리 보조 트랙 아티스트 앨범 작곡가 키 날짜 Spotify 재생 관측 검색.",
+          "conditions": "생성 비공개 라이브러리 연결 계정 기존권한 BPM 목표 보장아님 음성복제 기존녹음 복제 아티스트 승인표현 없음 지역순위 기록지역만 결측 부분합계 구별. Drumbeatz 제공사 업로드 열기 채팅내 추출 아님. 크레딧 유료계약 비용 무료한도 지역 불명.",
+          "data": "결과 ChatGPT 반환 호스팅 생성 위탁 준비지시30분 만료 기록 약30일후 정리 결과 일반이력 별개 비밀번호 결제정보 미전달 설명.",
+          "aliases": "오리지널 비트 인스트 비트 제작 BPM 목표 음악 메타데이터 Spotify 재생 관측"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ac8d1bd0f908191a97db90c129430f6": {
+      "observed_official_id": "plugin_asdk_app_6ac8d1bd0f908191a97db90c129430f6",
+      "name": "Luw.ai",
+      "provider": "Luvi Technologies, Inc.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-11",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac8d1bd0f908191a97db90c129430f6?category=creativity",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_228_2026-12-11.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-11"
+        },
+        {
+          "path": "inventory/plugin_details/luw-ai_2026-11-24.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-24",
+          "version": "1.0.0",
+          "provider": "Luvi Technologies, Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://app.luw.ai/docs/terms",
+        "https://app.luw.ai/docs/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-luw-ai",
+        "name": "Luw.ai",
+        "position": 849,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "部屋写真模様替え空室仮想家具、スケッチCAD表示建築レンダー、自然文床材等修正、外観庭・ウォークスルー・商品写真3D・シームレステクスチャ・ArchiGPT設計相談。",
+          "conditions": "Luw.aiアカウント、写真添付リンク、動画3D数分後取得。生成毎クレジット、購入有料枠、消費無料枠形式地域3D精度施工用途未確認。",
+          "data": "一般方針素材出力アカウント中保存個別削除閉鎖で本番保管削除、規約素材学習不使用。連携固有例外委託先別未確認。",
+          "aliases": "インテリア模様替え 仮想家具配置 建築レンダー 外観 庭 ウォークスルー 商品写真3D テクスチャ"
+        },
+        "en": {
+          "description": "Redecorate room photo/virtual stage empty room, architectural render from sketch/CAD view, floor etc edits by text, exteriors/gardens/walkthroughs/product-photo 3D/seamless textures/ArchiGPT design advice.",
+          "conditions": "Luw.ai account, attached photo/link, video/3D ready after minutes. Credits each generation, paid/purchased quotas; consumption/free scope/formats/region/3D accuracy/construction applicability unverified.",
+          "data": "General policy assets/outputs stored during account, deletion/closure removes production copies, terms no training on user assets. Integration exceptions/processor-specific handling unverified.",
+          "aliases": "interior redesign virtual staging architectural rendering exterior garden walkthrough product photo 3D textures"
+        },
+        "eo": {
+          "description": "Redekoracii ĉambrofoton/virtuale mebli malplenan, arkitekturbildigo el skizo/CAD-vido, plankaj ktp ŝanĝoj per teksto, eksteroj/ĝardenoj/vizitoj/produktfota3D/senjuntaj teksturoj/ArchiGPT desegnkonsilo.",
+          "conditions": "Luw.ai-konto, aldonita foto/ligilo, video/3D pretaj post minutoj. Kreditoj ĉiu generado, pagitaj/aĉetitaj kvotoj; konsumo/senpaga amplekso/formatoj/regiono/3D precizeco/konstrua apliko nekontrolitaj.",
+          "data": "Ĝenerala politiko materialoj/eligoj dum konto, forigo/fermo forigas produktajn kopiojn, kondiĉoj ne trejnas per uzantmaterialo. Integrigaj esceptoj/prilaboranta traktado nekontrolitaj.",
+          "aliases": "interna redezajno virtuala meblado arkitekturbildigo ekstero ĝardeno virtuala vizito produktfoto3D teksturoj"
+        },
+        "fr": {
+          "description": "Redécorer photo pièce/meubler virtuellement vide, rendu architecture croquis/vue CAO, sol etc modifier texte, extérieurs/jardins/visite/3D photo produit/textures sans raccord/conseils ArchiGPT.",
+          "conditions": "Compte Luw.ai, photo jointe/lien, vidéo/3D prêts après minutes. Crédits chaque génération, quotas payés/achetés; consommation/gratuit/formats/région/précision3D/usage construction non vérifiés.",
+          "data": "Politique générale ressources/sorties gardées durée compte, suppression/fermeture retire copies production, conditions pas entraînement ressources utilisateur. Exceptions intégration/traitement prestataires non vérifiés.",
+          "aliases": "décoration intérieur home staging virtuel rendu architecture extérieur jardin visite photo produit3D textures"
+        },
+        "es": {
+          "description": "Redecorar foto habitación/amueblar vacío virtual, render arquitectura boceto/vista CAD, cambiar suelo etc texto, exteriores/jardines/recorrido/3D foto producto/texturas sin costuras/asesoría ArchiGPT.",
+          "conditions": "Cuenta Luw.ai, foto adjunta/enlace, vídeo/3D listos en minutos. Créditos cada generación, cupos pago/compra; consumo/gratis/formatos/región/precisión3D/uso construcción no verificados.",
+          "data": "Política general recursos/resultados guardados durante cuenta, borrar/cerrar elimina copias producción, términos no entrenar con recursos usuario. Excepciones integración/trato procesadores no verificados.",
+          "aliases": "rediseño interior amueblar virtual render arquitectura exterior jardín recorrido foto producto3D texturas"
+        },
+        "de": {
+          "description": "Raumfoto umgestalten/leeren Raum virtuell möblieren, Architekturrender aus Skizze/CAD-Ansicht, Boden usw per Text ändern, Außenansicht/Garten/Rundgang/Produktfotos3D/nahtlose Texturen/ArchiGPT Entwurfsberatung.",
+          "conditions": "Luw.ai-Konto, Fotoanhang/Link, Video/3D nach Minuten verfügbar. Credits je Generierung, bezahlte/gekaufte Kontingente; Verbrauch/Gratisumfang/Formate/Region/3D-Genauigkeit/Baueignung ungeprüft.",
+          "data": "Allgemeine Richtlinie Assets/Outputs während Konto gespeichert, Löschung/Schließung entfernt Produktionskopien, AGB kein Training mit Nutzermaterial. Integrationsausnahmen/Dienstleisterbehandlung ungeprüft.",
+          "aliases": "Innenraumgestaltung virtuelles Staging Architekturrender Außenansicht Garten Rundgang Produktfoto3D Texturen"
+        },
+        "pt": {
+          "description": "Redecorar foto divisão/mobilar vazio virtual, render arquitetura esboço/vista CAD, alterar piso etc texto, exteriores/jardins/passeio/3D foto produto/texturas contínuas/consultoria ArchiGPT.",
+          "conditions": "Conta Luw.ai, foto anexa/ligação, vídeo/3D prontos após minutos. Créditos cada geração, quotas pagas/compradas; consumo/grátis/formatos/região/precisão3D/uso construção não verificados.",
+          "data": "Política geral recursos/resultados guardados durante conta, eliminar/fechar remove cópias produção, termos não treinar com recursos utilizador. Exceções integração/tratamento processadores não verificados.",
+          "aliases": "redesign interior mobilar virtual render arquitetura exterior jardim passeio foto produto3D texturas"
+        },
+        "zh": {
+          "description": "室内照片重装空房虚拟家具，草图CAD视图建筑渲染，文本改地板等，外墙庭院漫游产品图3D无缝纹理ArchiGPT设计咨询。",
+          "conditions": "Luw.ai账号照片附件链接，视频3D数分钟后取。每生成积分付费购买，消耗免费额度格式地区3D精度施工用途未验证。",
+          "data": "通用政策素材成果账号期内存单删注销移除生产存储，条款用户素材不训练。联动例外各委托处理未验证。",
+          "aliases": "室内改造 虚拟布置 建筑渲染 外观 庭院 漫游 产品照片3D 纹理"
+        },
+        "ko": {
+          "description": "실내사진 인테리어 변경 빈방 가상가구 스케치 CAD뷰 건축렌더 글로 바닥재 수정 외관 정원 워크스루 상품사진3D 심리스텍스처 ArchiGPT 설계상담.",
+          "conditions": "Luw.ai 계정 사진첨부 링크 영상3D 수분후 수령 생성마다 크레딧 유료구매 소모 무료범위 형식 지역 3D정확도 시공용도 미검증.",
+          "data": "일반정책 소재 결과 계정유지 저장 개별삭제 폐쇄시 운영저장 삭제 약관 사용자소재 학습 미사용. 연동 예외 위탁처별 조건 미검증.",
+          "aliases": "인테리어 변경 가상 가구 배치 건축 렌더 외관 정원 워크스루 상품사진3D 텍스처"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿850行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
