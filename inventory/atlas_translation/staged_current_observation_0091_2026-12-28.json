@@ -1,0 +1,589 @@
+{
+  "schema_version": 1,
+  "batch": 91,
+  "created_at_jst": "2026-12-28T16:24:00+09:00",
+  "research_parent": "9c17ee90c23dccfc7a1c9dc6399aafa847eec61c",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文記録・Terra版・品質追補を照合。旧画像ID未確定、新規本文再確認・接続・生成なし。",
+    "Linepace語数と日本語未測定、refern添付/パネルの処理差、Ember国条件と静的限定、AutoSpriteサイト3D機能、Formatry無料出力/有料生成を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6acb801fe52881919f8df2f124e23f3c": {
+      "observed_official_id": "plugin_asdk_app_6acb801fe52881919f8df2f124e23f3c",
+      "name": "Linepace Teleprompter",
+      "provider": "Zovo",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-10",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6acb801fe52881919f8df2f124e23f3c?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_179_2026-12-10.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-10"
+        },
+        {
+          "path": "inventory/plugin_details/linepace-teleprompter_2026-11-23.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-23",
+          "version": "1.0.0",
+          "provider": "Zovo"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2514_2026-12-27.json",
+          "index": 20,
+          "scope": "existing_evidence_quality_triage",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://teleprompter.zovo.one/terms",
+        "https://teleprompter.zovo.one/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-linepace-teleprompter",
+        "name": "Linepace Teleprompter",
+        "position": 749,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "原稿を会話内プロンプター表示、発話と休止を別計算、区間/目標時間語数、固定読み位置、経過残り、鏡像・文字サイズ・全画面・低動作ステップ。",
+          "conditions": "整数60～300語/分、既定110/130/150/170、休止1～86400秒/指示。画面表示中のみ、カメラ録画なし、日本語計数・実話速未確認。料金枠地域不明、別Zovo製品料金と区別。",
+          "data": "方針は本文結果メモリ処理、保存ログ学習なし。利用回数記録最大3か月、会話保存別。",
+          "aliases": "テレプロンプター スピーチ原稿 発表練習 読み上げ時間 台本スクロール 休止 文字サイズ"
+        },
+        "en": {
+          "description": "In-chat teleprompter for script, speech/pause timing separately, section/target word planning, fixed read line, elapsed/remaining, mirror/text size/fullscreen/reduced-motion steps.",
+          "conditions": "Integer60–300 words/min, presets110/130/150/170, pause1–86400 seconds/cue. Only on screen, no camera/recording, Japanese counting/actual pace unverified. Price/quota/region unknown; other Zovo products separate.",
+          "data": "Policy memory-only text/results processing, no storage/logging/training thereof. Usage counts up to3 months, chat retention separate.",
+          "aliases": "teleprompter speech script presentation rehearsal reading time script scrolling pauses font size"
+        },
+        "eo": {
+          "description": "Babileja teleprompter por manuskripto, parol/paŭztempo aparte, sekcia/cela vortplanado, fiksa leglinio, pasinta/restanta tempo, spegulo/tekstgrando/plenekrano/malmovaj paŝoj.",
+          "conditions": "Entjera60–300 vortoj/min, antaŭagordoj110/130/150/170, paŭzo1–86400 sekundoj/indiko. Nur surekrane, sen kamerao/registrado, japana nombrado/efektiva rapido nekonfirmitaj. Prezo/kvoto/regiono nekonataj; aliaj Zovo-produktoj apartaj.",
+          "data": "Politiko nur memora teksto/rezultprilaboro, sen konservo/protokolo/trejnado de tiuj. Uzokvanto ĝis3 monatoj, babilreteno aparta.",
+          "aliases": "teleprompter parolmanuskripto prezentekzerco legotempo rulteksto paŭzoj tipargrando"
+        },
+        "fr": {
+          "description": "Prompteur chat pour script, temps parole/pauses distincts, mots par section/durée cible, ligne fixe, écoulé/restant, miroir/taille texte/plein écran/pas mouvement réduit.",
+          "conditions": "Entier60–300 mots/min, réglages110/130/150/170, pause1–86400s/repère. Seulement visible, ni caméra/enregistrement; comptage japonais/débit réel non vérifiés. Prix/quota/région inconnus, autres produits Zovo distincts.",
+          "data": "Politique traitement texte/résultats mémoire seule, ni stockage/log/entraînement. Comptage usage jusqu'à3mois, rétention chat distincte.",
+          "aliases": "téléprompteur script discours répétition présentation temps lecture défilement pauses taille texte"
+        },
+        "es": {
+          "description": "Teleprompter chat para guion, tiempo habla/pausas separados, palabras sección/objetivo, línea fija, transcurrido/restante, espejo/tamaño/fullscreen/pasos movimiento reducido.",
+          "conditions": "Entero60–300 palabras/min, presets110/130/150/170, pausa1–86400s/indicación. Solo visible, sin cámara/grabación, conteo japonés/ritmo real no verificados. Precio/cupo/región desconocidos; otros Zovo aparte.",
+          "data": "Política texto/resultados en memoria, sin guardar/log/entrenar. Conteo uso hasta3meses, retención chat aparte.",
+          "aliases": "teleprompter guion discurso ensayo presentación tiempo lectura desplazamiento pausas tamaño texto"
+        },
+        "de": {
+          "description": "Chat-Teleprompter für Skript, Rede-/Pausenzeit getrennt, Abschnitt/Zielwortplanung, feste Lesezeile, abgelaufen/verbleibend, Spiegel/Schriftgröße/Vollbild/bewegungsarme Schritte.",
+          "conditions": "Ganzzahl60–300 Wörter/Min, Presets110/130/150/170, Pause1–86400s/Hinweis. Nur sichtbar, keine Kamera/Aufnahme, Japanischzählung/realer Sprechrhythmus ungeprüft. Preis/Kontingent/Region unbekannt; andere Zovo-Produkte getrennt.",
+          "data": "Richtlinie Text/Ergebnisse nur Speicherverarbeitung, keine Speicherung/Logs/Training. Nutzungszählung bis3 Monate, Chatspeicherung separat.",
+          "aliases": "Teleprompter Redemanuskript Präsentation üben Lesezeit Skript scrollen Pausen Schriftgröße"
+        },
+        "pt": {
+          "description": "Teleprompter chat para guião, tempo fala/pausas separados, palavras secção/objetivo, linha fixa, decorrido/restante, espelho/tamanho/ecrã inteiro/passos movimento reduzido.",
+          "conditions": "Inteiro60–300 palavras/min, presets110/130/150/170, pausa1–86400s/indicação. Só visível, sem câmara/gravação, contagem japonês/ritmo real não verificados. Preço/quota/região desconhecidos; outros Zovo separados.",
+          "data": "Política texto/resultados em memória, sem guardar/log/treinar. Contagem uso até3meses, retenção chat separada.",
+          "aliases": "teleprompter guião discurso ensaio apresentação tempo leitura deslocamento pausas tamanho texto"
+        },
+        "zh": {
+          "description": "聊天提词器稿件显示，分开计算发言停顿，分段目标时间词数，固定读线、已过剩余、镜像字号全屏减动步进。",
+          "conditions": "整数60–300词/分，预设110/130/150/170，单停顿1–86400秒。仅屏幕显示时运行，无摄像录制，日语计词实际速度未测。价格额度地区未知，其他Zovo产品另计。",
+          "data": "政策文本结果仅内存处理不保存日志训练，使用次数最长3个月，与聊天保留不同。",
+          "aliases": "提词器 演讲稿 演示练习 朗读时间 稿件滚动 停顿 字号"
+        },
+        "ko": {
+          "description": "대화 프롬프터 대본 표시 발화 휴지 시간 별도 구간 목표 단어 계획 고정 읽기선 경과 남은 시간 거울 글자크기 전체화면 저동작 스텝.",
+          "conditions": "정수60–300단어/분 기본110/130/150/170 휴지1–86400초/지시. 화면 표시 중만 카메라 녹화 없음 일본어 계산 실속도 미확인. 가격 한도 지역 불명 다른 Zovo 별개.",
+          "data": "정책 본문 결과 메모리 처리 저장 로그 학습 없음. 이용 횟수 최대3개월 대화 저장 별개.",
+          "aliases": "텔레프롬프터 연설 대본 발표 연습 읽기 시간 대본 스크롤 휴지 글자크기"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ad7c8be93ac81919fd821bd4d650f90": {
+      "observed_official_id": "plugin_asdk_app_6ad7c8be93ac81919fd821bd4d650f90",
+      "name": "refern Notan Generator",
+      "provider": "refern",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-10",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad7c8be93ac81919fd821bd4d650f90?category=creativity",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_189_2026-12-10.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-10"
+        },
+        {
+          "path": "inventory/plugin_details/refern-notan-generator_2026-11-23.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-23",
+          "version": "1.0.0",
+          "provider": "refern"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.refern.app/terms",
+        "https://www.refern.app/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-refern-notan-generator",
+        "name": "refern Notan Generator",
+        "position": 750,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "画像の明度を2～5段階に単純化、明暗塊構図確認、自動手動しきい値、細部簡略左右反転、並列/仕切り比較、PNG保存。",
+          "conditions": "画像入力、アカウント不要。添付とパネル直接選択/貼付/ドロップ経路別、デスクトップ素材管理と別。添付長辺最大1600px縮小、出力サイズ保証でない。価格枠地域形式限界不明。",
+          "data": "添付はVercel提供元サーバーメモリ縮小、保存なしと説明、入力種類日次件数。直接パネル画像/PNGは端末、生成端末内。OpenAI一般注意やデスクトップ保存別。",
+          "aliases": "明暗構図 ノタン 明度分析 イラスト構図 写真明暗 2値化 PNG"
+        },
+        "en": {
+          "description": "Reduce image to2–5 flat values, study light/dark masses/composition, automatic/manual thresholds, simplify detail/flip, side-by-side/divider, PNG.",
+          "conditions": "Image input, no account. Chat attachment vs direct panel select/paste/drop distinct, desktop reference manager separate. Attached longest edge resized max1600px, not guaranteed output size. Price/quota/region/format limits unknown.",
+          "data": "Attachment resized in server memory via Vercel, says no storage, daily counts by input type. Direct panel image/PNG local, generation local. OpenAI general notice/desktop storage separate.",
+          "aliases": "notan value study light dark composition illustration composition photo values PNG"
+        },
+        "eo": {
+          "description": "Redukti bildon al2–5 plataj valoroj, studi lumajn/malhelajn amasojn/komponaĵon, aŭtomataj/manaj sojloj, simpligi detalojn/renversi, flank-al-flanka/dividilo, PNG.",
+          "conditions": "Bildenigo, sen konto. Babileja aldonaĵo kontraŭ rekta panela elekto/algluo/faligo apartaj, labortabla referencadministrilo aparta. Aldonaĵo longa rando ĝis1600px regrandigita, ne eligogranda garantio. Prezo/kvoto/regiono/formato nekonataj.",
+          "data": "Aldonaĵo regrandigita en servilmemoro per Vercel, laŭ diro sen konservado, ĉiutaga nombro laŭ enigotipo. Rekte panellbildo/PNG lokaj, generado loka. OpenAI-averto/labortabla konservo apartaj.",
+          "aliases": "notan valorstudo lumo mallumo komponaĵo ilustraĵkomponaĵo fotvaloroj PNG"
+        },
+        "fr": {
+          "description": "Réduire image à2–5 valeurs plates, masses clair/sombre/composition, seuils auto/manuels, simplification/miroir, côte à côte/séparateur, PNG.",
+          "conditions": "Image sans compte. Pièce jointe chat distincte de sélectionner/coller/déposer panneau, gestion références desktop distincte. Bord long pièce jointe max1600px, pas garantie taille sortie. Prix/quota/région/formats inconnus.",
+          "data": "Pièce jointe redimensionnée en mémoire serveur via Vercel, dit non stockée, comptage quotidien type entrée. Image panneau/PNG locaux, génération locale. Avis OpenAI/stockage desktop distincts.",
+          "aliases": "notan étude valeurs composition clair sombre illustration photo PNG"
+        },
+        "es": {
+          "description": "Reducir imagen a2–5 valores planos, masas claro/oscuro/composición, umbrales auto/manual, simplificar/voltear, lado a lado/divisor, PNG.",
+          "conditions": "Entrada imagen sin cuenta. Adjunto chat vs seleccionar/pegar/soltar panel distintos, gestor referencias escritorio aparte. Adjunto borde largo máx1600px, no garantía tamaño salida. Precio/cupo/región/formatos desconocidos.",
+          "data": "Adjunto redimensionado memoria servidor vía Vercel, dice no guardar, conteo diario por tipo. Imagen panel/PNG locales, generación local. Aviso OpenAI/almacenamiento escritorio aparte.",
+          "aliases": "notan estudio valores composición claro oscuro ilustración foto PNG"
+        },
+        "de": {
+          "description": "Bild auf2–5 flache Tonwerte reduzieren, Hell-Dunkel-Massen/Komposition, Auto/manuelle Schwellen, Details vereinfachen/spiegeln, Seite/Trenner, PNG.",
+          "conditions": "Bild ohne Konto. Chatanhang vs direkt Panel auswählen/einfügen/ziehen getrennt, Desktop-Referenzverwaltung separat. Anhang längste Kante max1600px, keine Ausgabegrößengarantie. Preis/Kontingent/Region/Formate unbekannt.",
+          "data": "Anhang im Serverspeicher via Vercel verkleinert, laut Angabe nicht gespeichert, tägliche Zählung Eingabetyp. Direkt Panelbild/PNG lokal, Erzeugung lokal. OpenAI-Hinweis/Desktop-Speicherung getrennt.",
+          "aliases": "Notan Tonwertstudie Hell Dunkel Komposition Illustration Foto PNG"
+        },
+        "pt": {
+          "description": "Reduzir imagem a2–5 valores planos, massas claro/escuro/composição, limiares auto/manuais, simplificar/inverter, lado a lado/divisor, PNG.",
+          "conditions": "Entrada imagem sem conta. Anexo chat vs selecionar/colar/largar painel distintos, gestor referências desktop separado. Anexo lado longo máx1600px, sem garantia tamanho saída. Preço/quota/região/formatos desconhecidos.",
+          "data": "Anexo redimensionado memória servidor via Vercel, diz não guardar, contagem diária por tipo. Imagem painel/PNG locais, geração local. Aviso OpenAI/armazenamento desktop separados.",
+          "aliases": "notan estudo valores composição claro escuro ilustração foto PNG"
+        },
+        "zh": {
+          "description": "图片简化2–5明度，查看明暗块构图，自动手动阈值，简化细节翻转，对照分隔比较，PNG。",
+          "conditions": "图片输入无需账号。聊天附件与面板直接选粘贴拖放不同，桌面参考管理另计。附件长边缩至最多1600px非输出尺寸保证，价格额度地区格式未知。",
+          "data": "附件经Vercel服务器内存缩放称不存，按输入类型日计数。面板直图PNG本地，生成本地。OpenAI一般提示桌面存储另计。",
+          "aliases": "明暗构图 诺坦 明度分析 插图构图 照片明暗 PNG"
+        },
+        "ko": {
+          "description": "이미지2–5명도 단순화 명암 덩어리 구도 자동 수동 임계값 디테일 단순화 반전 나란히 구분 비교 PNG 저장.",
+          "conditions": "이미지 계정 없음. 대화 첨부와 패널 직접 선택 붙여넣기 드롭 별개 데스크톱 자료 관리 별도. 첨부 긴변 최대1600px 축소 출력 보장 아님 가격 한도 지역 형식 불명.",
+          "data": "첨부 Vercel 서버 메모리 축소 저장 없음 설명 입력종류 일별 집계. 직접 패널 이미지 PNG 로컬 생성 로컬. OpenAI 일반 안내 데스크톱 보존 별개.",
+          "aliases": "노탄 명암 분석 명도 구도 그림 구도 사진 명암 PNG"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a6bc882ce608191baad0229e7bc6a48": {
+      "observed_official_id": "plugin_asdk_app_6a6bc882ce608191baad0229e7bc6a48",
+      "name": "Ember Websites",
+      "provider": "StableModels LLC",
+      "version": "2.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-10",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6bc882ce608191baad0229e7bc6a48?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_170_2026-12-10.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-10"
+        },
+        {
+          "path": "inventory/plugin_details/ember-websites_2026-11-23.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-23",
+          "version": "2.1.0",
+          "provider": "StableModels LLC"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2514_2026-12-27.json",
+          "index": 21,
+          "scope": "existing_evidence_quality_triage",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://embersites.com/terms/",
+        "https://embersites.com/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-ember-websites",
+        "name": "Ember Websites",
+        "position": 751,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "事業説明/既存サイト/Googleビジネスから静的サイト、デザイン文章写真ファイル、公開前検証、PCスマホ部分指定プレビュー。公開状況/独自ドメイン/フォーム、問い合わせ見積予約保存・指定メール・仕分け、下書き巻戻し。",
+          "conditions": "静的店舗/作品集/ブログ文書、ライブDB/バックグラウンド処理/独自サーバーコード非対応。11/11規約18歳以上米国カナダ(ケベック除外)豪州、旧8/6米国のみより優先。月年自動更新有料案内、実費フォームドメイン枠未確認。",
+          "data": "フォーム保管指定通知、Cloudflareサイト保管、指示関連ページ断片モデル提供元へ。公開データ検索アーカイブ可能、取消で外部コピー消えない。閉鎖後取出用30日、バックアップ/AIログ別。",
+          "aliases": "Webサイト制作 店舗サイト ポートフォリオ ブログ 静的サイト 問い合わせフォーム スマホプレビュー"
+        },
+        "en": {
+          "description": "Static site from business brief/existing website/Google Business, design/text/photos/files, prepublish validation, desktop/mobile selectable preview. Status/custom domain/forms; contact/quote/booking submissions storage/email to chosen addresses/triage, draft rollback.",
+          "conditions": "Static storefront/portfolio/blog/docs, no live DB/background jobs/custom server code. Nov11 terms18+, US/Canada except Quebec/Australia; supersedes Aug6 US only. Paid monthly/annual auto-renew; actual cost/form/domain quotas unknown.",
+          "data": "Stores forms and notifies specified recipients; Cloudflare site storage, prompts/relevant snippets to model providers. Public data can be indexed/archived, unpublish doesn't erase external copies. Account closure30d retrieval, backups/AI logs separate.",
+          "aliases": "website building business website portfolio blog static site contact forms mobile preview"
+        },
+        "eo": {
+          "description": "Statika retejo el komerca priskribo/ekzistanta retejo/Google Business, dezajno/teksto/fotoj/dosieroj, antaŭpublika kontrolo, komputila/poŝtelefona elektebla antaŭvido. Stato/domajno/formularoj; kontakto/propono/rezervo konservado/retpoŝto al elektitaj adresoj/ordigo, malneta revenigo.",
+          "conditions": "Statika vendejo/portfolio/blogo/dokumentoj, ne viva DB/fonaj taskoj/propra servilkodo. Kondiĉoj11nov18+, Usono/Kanado krom Kebekio/Aŭstralio; anstataŭigas6aŭg nur Usono. Pagaj monata/jara aŭtorego; fakta kosto/form/domajnkvoto nekonataj.",
+          "data": "Konservas formularojn kaj sciigas adresatojn; Cloudflare stokas retejon, instigoj/rilataj fragmentoj al modelprovizantoj. Publikaj datumoj indeks/arkivigeblaj, malpublikigo ne forigas eksterajn kopiojn. Kontfermo30t repreno, sekurkopioj/AI-protokoloj apartaj.",
+          "aliases": "retejkreado komerca retejo portfolio blogo statika retejo kontaktformularoj poŝtelefona antaŭvido"
+        },
+        "fr": {
+          "description": "Site statique depuis brief activité/site existant/Google Business, design/texte/photos/fichiers, validation avant publication, aperçu desktop/mobile sélection. Statut/domaine/formulaires contact/devis/réservation stockés, email destinataires choisis/tri, retour brouillon.",
+          "conditions": "Site vitrine/portfolio/blog/docs statiques, sans DB live/tâches fond/code serveur. Conditions11 nov18+, USA/Canada hors Québec/Australie remplace6 août USA seul. Payant mensuel/annuel auto; coût/quotas formulaires/domaines inconnus.",
+          "data": "Stocke formulaires et notifie destinataires; Cloudflare site, consignes/extraits aux fournisseurs modèles. Public indexable/archivable, dépublication n'efface pas copies externes. Fermeture compte30j récupération, sauvegardes/logs IA distincts.",
+          "aliases": "création site web site entreprise portfolio blog site statique formulaire contact aperçu mobile"
+        },
+        "es": {
+          "description": "Sitio estático desde negocio/web existente/Google Business, diseño/texto/fotos/archivos, validar antes publicar, vista desktop/móvil seleccionable. Estado/dominio/formularios contacto/presupuesto/reserva guardados, email destinatarios elegidos/clasificación, volver borrador.",
+          "conditions": "Vitrina/portfolio/blog/docs estáticos, no BD viva/tareas fondo/código servidor. Términos11nov18+, EE.UU./Canadá salvo Quebec/Australia reemplaza6ago solo EE.UU. Pago mensual/anual auto; coste/cupos formularios/dominio desconocidos.",
+          "data": "Guarda formularios y avisa destinatarios; Cloudflare sitio, instrucciones/fragmentos a modelos. Público indexable/archivable, retirar no borra copias externas. Cerrar cuenta30d recuperar, backups/logs IA aparte.",
+          "aliases": "crear sitio web web negocio portfolio blog sitio estático formulario contacto vista móvil"
+        },
+        "de": {
+          "description": "Statische Website aus Geschäftsbeschreibung/bestehender Website/Google Business, Design/Text/Fotos/Dateien, Prüfung vor Publikation, Desktop/Mobilvorschau auswählbar. Status/Domain/Formulare Kontakt/Angebot/Buchung speichern, Mail an gewählte Empfänger/Triage, Entwurf zurücksetzen.",
+          "conditions": "Statische Geschäftsseite/Portfolio/Blog/Doku, keine Live-DB/Hintergrundjobs/eigener Servercode. AGB11.11. ab18, USA/Kanada außer Québec/Australien ersetzt6.8. nur USA. Bezahlmonat/-jahr auto; Kosten/Form-/Domainquoten unbekannt.",
+          "data": "Formdaten gespeichert und Empfänger benachrichtigt; Cloudflare Site, Prompts/Seitenfragmente an Modellanbieter. Öffentlich indexier-/archivierbar, Depublikation löscht keine externen Kopien. Kontoschluss30T Abruf, Backups/KI-Logs getrennt.",
+          "aliases": "Website erstellen Geschäftswebsite Portfolio Blog statische Website Kontaktformular mobile Vorschau"
+        },
+        "pt": {
+          "description": "Site estático de negócio/site existente/Google Business, design/texto/fotos/ficheiros, validar antes publicar, prévia desktop/móvel selecionável. Estado/domínio/formulários contacto/orçamento/reserva guardados, email destinatários escolhidos/triagem, reverter rascunho.",
+          "conditions": "Vitrine/portfolio/blog/docs estáticos, sem BD viva/tarefas fundo/código servidor. Termos11nov18+, EUA/Canadá exceto Quebec/Austrália substitui6ago só EUA. Pago mensal/anual auto; custo/quotas formulários/domínio desconhecidos.",
+          "data": "Guarda formulários e avisa destinatários; Cloudflare site, instruções/fragmentos a modelos. Público indexável/arquivável, retirar não apaga cópias externas. Fechar conta30d recuperação, backups/logs IA separados.",
+          "aliases": "criar site web site negócios portfolio blog site estático formulário contacto prévia móvel"
+        },
+        "zh": {
+          "description": "从业务介绍旧站Google商家创建静态站设计文字图片文件，发布前验证，桌面移动局部选择预览。状态独立域名表单，联系报价预约收集通知指定邮箱分类，草稿回滚。",
+          "conditions": "静态企业站作品集博客文档，不支持实时数据库后台任务自定服务器码。11/11条款18岁以上美国加拿大除魁北克澳洲，优先于8/6仅美国。付费月年自动续，实际费用表单域名额度未知。",
+          "data": "保留表单通知收件人，Cloudflare存站，提示相关页面片段送模型方。公开可索引归档，撤发布不删除外部副本。关账号后30天取回，备份AI日志另计。",
+          "aliases": "网站创建 企业网站 作品集 博客 静态网站 联系表单 手机预览"
+        },
+        "ko": {
+          "description": "사업 설명 기존 사이트 Google Business 정적 웹 디자인 글 사진 파일 공개 전 검증 PC 모바일 부분 지정 미리보기. 상태 도메인 폼 문의 견적 예약 저장 지정 이메일 분류 초안 롤백.",
+          "conditions": "정적 사업 사이트 포트폴리오 블로그 문서 실시간 DB 백그라운드 작업 서버 코드 미지원.11/11약관18세 미국 캐나다 퀘벡 제외 호주 8/6 미국만보다 우선. 유료 월 연 자동갱신 실제 비용 폼 도메인 한도 불명.",
+          "data": "폼 저장 지정 수신자 통지 Cloudflare 사이트 저장 지시 관련 페이지 조각 모델 제공사 전송. 공개 검색 보관 가능 공개 취소 외부 복사 삭제 아님. 계정 종료 후30일 회수 백업 AI 로그 별개.",
+          "aliases": "웹사이트 제작 사업 사이트 포트폴리오 블로그 정적 사이트 문의 폼 모바일 미리보기"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ac7050d40ac81918a48cb540c3068e5": {
+      "observed_official_id": "plugin_asdk_app_6ac7050d40ac81918a48cb540c3068e5",
+      "name": "AutoSprite",
+      "provider": "AutoSprite",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-10",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac7050d40ac81918a48cb540c3068e5?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_162_2026-12-10.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-10"
+        },
+        {
+          "path": "inventory/plugin_details/autosprite_2026-11-23.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-23",
+          "version": "1.0.0",
+          "provider": "AutoSprite"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2514_2026-12-27.json",
+          "index": 22,
+          "scope": "existing_evidence_quality_triage",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.autosprite.io/terms",
+        "https://www.autosprite.io/privacypolicy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-autosprite",
+        "name": "AutoSprite",
+        "position": 752,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "文章画像から2Dゲームキャラ待機・歩行走行跳躍勝利等・指定動作・見下ろし8方向、透過PNGスプライトシート+JSON配置、会話再生ライブラリ保存。Unity/Godot/GameMaker/Phaser等対応主張。",
+          "conditions": "AutoSpriteアカウント既存クレジット消費、規約13歳以上地域により保護者同意。3Dモデル/フレーム編集サイトのみ、各エンジン読込未検証。単価解像度回数無料枠地域不明。別同名IDと統合なし。",
+          "data": "選択画像説明動作指示受領、結果リンク返却、会話全体受けないとの説明。入力成果学習不使用、必要期間保持、個別日数不明。解除と保存消去別。",
+          "aliases": "2Dゲーム スプライトシート キャラクターアニメーション ドット絵 歩行 待機 8方向 透過PNG JSON atlas"
+        },
+        "en": {
+          "description": "2D game character animations from text/image: idle, walk/run/jump/victory etc/custom/8-direction top-down; transparent PNG spritesheet+JSON atlas, chat playback/library save. Claims Unity/Godot/GameMaker/Phaser etc.",
+          "conditions": "AutoSprite account existing credits, terms13+ regional guardian consent as applicable. 3D models/frame edits website only; engine import untested. Price/resolution/quota/free/region unknown. Separate from same-name IDs.",
+          "data": "Receives selected image/description/motion requests, returns result links, says no entire chat. No training inputs/results claimed, retention as needed, exact days unknown. Disconnect not deletion.",
+          "aliases": "2D games spritesheets character animation pixel art walk idle eight directions transparent PNG JSON atlas"
+        },
+        "eo": {
+          "description": "2D-ludaj rolulanimacioj el teksto/bildo: atendado, marŝo/kuro/salto/venko ktp/propraj/8-direkta de supre; travidebla PNG-spritfolio+JSON-atlaso, babilludado/biblioteko. Asertas Unity/Godot/GameMaker/Phaser ktp.",
+          "conditions": "AutoSprite-konto ekzistantaj kreditoj, kondiĉoj13+ laŭregia gardanta konsento. 3D-modeloj/kadra redakto nur reteje; motorimporto netestita. Prezo/distingivo/kvoto/senpaga/regiono nekonataj. Aparta de samnomaj ID.",
+          "data": "Ricevas elektitan bildon/priskribon/movpetojn, redonas ligilojn, diras ne tutan babilejon. Aserte ne trejnas per enigoj/rezultoj, reteno laŭbezone, tagoj nekonataj. Malkonekto ne forigo.",
+          "aliases": "2D ludoj spritfolio rolulanimacio pikselarto marŝo atendado ok direktoj travidebla PNG JSON atlaso"
+        },
+        "fr": {
+          "description": "Animations personnage jeu2D depuis texte/image : attente, marche/course/saut/victoire etc personnalisées/8 directions vue dessus; spritesheet PNG transparent+atlas JSON, lecture chat/bibliothèque. Compatibilité Unity/Godot/GameMaker/Phaser annoncée.",
+          "conditions": "Compte AutoSprite crédits existants, conditions13+ consentement parental selon région. Modèles3D/édition image par image site seulement; import moteurs non testé. Prix/résolution/quota/gratuit/région inconnus. ID homonymes distincts.",
+          "data": "Reçoit image sélectionnée/description/mouvement, renvoie liens, dit pas chat complet. Pas d'entraînement sur entrées/résultats annoncé, rétention nécessaire, durée inconnue. Déconnexion ≠ suppression.",
+          "aliases": "jeu 2D spritesheet animation personnage pixel art marche attente huit directions PNG transparent atlas JSON"
+        },
+        "es": {
+          "description": "Animación personaje juego2D desde texto/imagen: reposo, caminar/correr/saltar/victoria etc personalizada/8 direcciones vista superior; spritesheet PNG transparente+atlas JSON, reproducir chat/biblioteca. Afirma Unity/Godot/GameMaker/Phaser.",
+          "conditions": "Cuenta AutoSprite créditos existentes, términos13+ consentimiento tutor según región. Modelos3D/edición fotograma solo web; importar motores sin probar. Precio/resolución/cupo/gratis/región desconocidos. IDs homónimos separados.",
+          "data": "Recibe imagen seleccionada/descripción/movimiento, devuelve enlaces, dice no chat entero. Afirma no entrenar entradas/resultados, retención necesaria, días desconocidos. Desconectar no borra.",
+          "aliases": "juego 2D spritesheet animación personaje pixel art caminar reposo ocho direcciones PNG transparente atlas JSON"
+        },
+        "de": {
+          "description": "2D-Spielfigurenanimation aus Text/Bild: Idle, Gehen/Laufen/Springen/Sieg usw eigene/8 Richtungen Topdown; transparentes PNG-Spritesheet+JSON-Atlas, Chatwiedergabe/Bibliothek. Unity/Godot/GameMaker/Phaser usw laut Angabe.",
+          "conditions": "AutoSprite-Konto bestehende Credits, AGB13+ ggf. regionale Zustimmung. 3D-Modelle/Framebearbeitung nur Website; Engineimport ungetestet. Preis/Auflösung/Kontingent/Gratis/Region unbekannt. Gleichnamige IDs getrennt.",
+          "data": "Erhält gewähltes Bild/Beschreibung/Bewegungswünsche, gibt Links zurück, kein ganzer Chat laut Angabe. Kein Training Eingaben/Ergebnisse, Aufbewahrung nach Bedarf, Tage unbekannt. Trennen nicht Löschen.",
+          "aliases": "2D Spiele Spritesheet Figurenanimation Pixel Art Gehen Idle acht Richtungen transparent PNG JSON Atlas"
+        },
+        "pt": {
+          "description": "Animação personagem jogo2D de texto/imagem: espera, caminhar/correr/saltar/vitória etc personalizada/8 direções vista superior; spritesheet PNG transparente+atlas JSON, reprodução chat/biblioteca. Afirma Unity/Godot/GameMaker/Phaser.",
+          "conditions": "Conta AutoSprite créditos existentes, termos13+ consentimento responsável conforme região. Modelos3D/edição fotograma só web; importar motores não testado. Preço/resolução/quota/grátis/região desconhecidos. IDs homónimos separados.",
+          "data": "Recebe imagem selecionada/descrição/movimento, devolve ligações, diz não chat inteiro. Afirma não treinar entradas/resultados, retenção necessária, dias desconhecidos. Desligar não apaga.",
+          "aliases": "jogo 2D spritesheet animação personagem pixel art caminhar espera oito direções PNG transparente atlas JSON"
+        },
+        "zh": {
+          "description": "文字图片生成2D游戏角色待机行走跑跳胜利等自定动作、俯视8方向，透明PNG精灵表及JSON图集，聊天播放账号库保存，称支持Unity/Godot/GameMaker/Phaser等。",
+          "conditions": "AutoSprite账号现有积分，条款13岁以上依地区监护同意。3D模型逐帧修改仅官网，引擎导入未测，单价分辨率次数免费量地区未知。同名ID分开。",
+          "data": "接所选图片描述动作请求返成品链接，称不收完整聊天，不训练输入成果，必要期保留天数未知，断开非删除。",
+          "aliases": "2D游戏 精灵图表 角色动画 像素画 行走 待机 八方向 透明PNG JSON图集"
+        },
+        "ko": {
+          "description": "글 이미지 2D 게임 캐릭터 대기 걷기 달리기 점프 승리 등 지정 동작 탑다운8방향 투명 PNG 스프라이트시트 JSON 아틀라스 대화 재생 라이브러리 저장 Unity Godot GameMaker Phaser 지원 설명.",
+          "conditions": "AutoSprite 계정 기존 크레딧 약관13세 이상 지역별 보호자 동의.3D 모델 프레임 편집 사이트만 엔진 로드 미검증 단가 해상도 횟수 무료량 지역 불명 동명이인 ID 별개.",
+          "data": "선택 이미지 설명 동작 지시 수신 결과 링크 반환 전체 대화 안 받음 설명 입력 결과 학습 미사용 필요 기간 보존 일수 불명 연결 해제 삭제 별개.",
+          "aliases": "2D 게임 스프라이트시트 캐릭터 애니메이션 픽셀아트 걷기 대기 8방향 투명 PNG JSON 아틀라스"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6abd053c1744819191e343d601e3601b": {
+      "observed_official_id": "plugin_asdk_app_6abd053c1744819191e343d601e3601b",
+      "name": "Formatry",
+      "provider": "Mikhail Drozdov",
+      "version": "0.4.2",
+      "source_language": "en",
+      "checked_on": "2026-12-10",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abd053c1744819191e343d601e3601b?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_172_2026-12-10.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-10"
+        },
+        {
+          "path": "inventory/plugin_details/formatry_2026-11-23.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-23",
+          "version": "0.4.2",
+          "provider": "Mikhail Drozdov"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2514_2026-12-27.json",
+          "index": 23,
+          "scope": "existing_evidence_quality_triage",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://formatry.cc/terms",
+        "https://formatry.cc/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-formatry",
+        "name": "Formatry",
+        "position": 753,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "商品写真ブランド文言から広告画像、文言色CTA調整、既存デザイン編集/Studio、投稿ストーリーバナー形式、PNG/JPG/WebP/動WebP/GIF/MP4をワークスペース保存。",
+          "conditions": "接続画面既存/新規アカウント、素材権利本人。制作保存と広告配信別、配信未確認。有料出力見積承認クレジット、一般規約所定静止画1日最大10件0:00 UTC、共有ネットで減る場合、AI生成は無料出力枠外。接続実額未確認。",
+          "data": "提出素材を提供に必要な保存処理出力。選択素材アカウント素材、編集セッション出力記録等最大90日、生成ファイル保存削除別、削除後決済法的記録残存可能。",
+          "aliases": "広告画像 商品写真 ブランド文言 バナー ストーリー リサイズ 広告制作 GIF MP4"
+        },
+        "en": {
+          "description": "Ad images from product photos/brand copy, adjust text/colors/CTA, edit saved designs/Studio, post/story/banner formats, PNG/JPG/WebP/animated WebP/GIF/MP4 in workspace.",
+          "conditions": "Existing/new account in connection window, user rights. Creation/storage vs ad delivery separate/not confirmed. Paid export approved quote/credits, general terms eligible still up to10/day reset00:00 UTC, shared network may reduce, AI generation outside free exports. Actual connector cost unknown.",
+          "data": "Submitted assets storage/process/export as needed. Selected assets account media, edit sessions/export logs etc up to90d, generated file storage/deletion separate, billing/legal records may remain after deletion.",
+          "aliases": "ad images product photos brand copy banner story resize ad creative GIF MP4"
+        },
+        "eo": {
+          "description": "Reklambildoj el produktfotoj/markteksto, ĝustigi tekston/kolorojn/CTA, redakti konservitajn dezajnojn/Studio, afiŝo/rakonto/standardo, PNG/JPG/WebP/animita WebP/GIF/MP4 en laborspaco.",
+          "conditions": "Ekzistanta/nova konto en konektfenestro, uzantrajtoj. Kreo/konservo kontraŭ reklamlivero apartaj/nekonfirmita. Paga eligo aprobita takso/kreditoj, ĝeneralaj elekteblaj senmovaj ĝis10/tage renovigo00:00 UTC, komuna reto eble malpli, AI-generado ekster senpagaj eligoj. Fakta konektila kosto nekonata.",
+          "data": "Submetitaj materialoj konservi/prilabori/eligi laŭbezone. Elektitaj konto-mediaĵoj, redaktseancoj/eligprotokoloj ktp ĝis90t, generdosiera konservo/forigo apartaj, fakturaj/leĝaj rekordoj povas resti.",
+          "aliases": "reklambildoj produktfotoj markteksto standardo rakonto regrandigi reklamkreado GIF MP4"
+        },
+        "fr": {
+          "description": "Images pub depuis photos produit/texte marque, ajuster texte/couleurs/CTA, modifier designs sauvegardés/Studio, formats publication/story/bannière, PNG/JPG/WebP/WebP animé/GIF/MP4 dans espace.",
+          "conditions": "Compte existant/nouveau connexion, droits utilisateur. Création/stockage vs diffusion pub distincte/non confirmée. Export payant devis approuvé/crédits, conditions fixes éligibles jusqu'à10/j reset00:00 UTC, réseau partagé peut réduire, génération IA hors exports gratuits. Coût réel inconnu.",
+          "data": "Ressources soumises stockage/traitement/export nécessaires. Médias sélectionnés compte, sessions édition/logs exports etc max90j, stockage/suppression fichiers générés distincts, facturation/légal peuvent rester.",
+          "aliases": "images publicité photos produit texte marque bannière story redimensionnement création pub GIF MP4"
+        },
+        "es": {
+          "description": "Imágenes anuncio desde fotos producto/texto marca, ajustar texto/colores/CTA, editar diseños guardados/Studio, formatos post/story/banner, PNG/JPG/WebP/WebP animado/GIF/MP4 espacio.",
+          "conditions": "Cuenta existente/nueva conexión, derechos usuario. Crear/guardar vs difundir anuncio distinto/no confirmado. Exportar pago presupuesto aprobado/créditos, términos imagen fija elegible hasta10/día reinicio00:00 UTC, red compartida puede reducir, generación IA fuera exportación gratis. Coste real conector desconocido.",
+          "data": "Material enviado guardar/procesar/exportar necesario. Seleccionados medios cuenta, sesiones edición/logs export etc max90d, guardar/borrar archivos generados aparte, facturación/legal puede quedar.",
+          "aliases": "imágenes anuncios fotos producto texto marca banner historia redimensionar creatividad anuncio GIF MP4"
+        },
+        "de": {
+          "description": "Werbebilder aus Produktfotos/Markentext, Text/Farben/CTA ändern, gespeicherte Designs/Studio bearbeiten, Post/Story/Banner, PNG/JPG/WebP/animiertes WebP/GIF/MP4 Workspace.",
+          "conditions": "Bestehendes/neues Konto im Verbindungsfenster, Nutzerrechte. Erstellen/Speichern vs Werbeausspielung getrennt/nicht bestätigt. Bezahl-Export Kostenzusage/Credits, AGB berechtigte Standbilder bis10/Tag Reset00:00 UTC, geteiltes Netzwerk ggf. weniger, KI-Generierung außerhalb Gratisexport. Tatsächlicher Connectorpreis unbekannt.",
+          "data": "Eingereichte Assets speichern/verarbeiten/exportieren nötig. Gewählte Kontomedien, Editsitzungen/Exportlogs etc bis90T, generierte Dateien Speicherung/Löschung getrennt, Abrechnung/Rechtsdaten können bleiben.",
+          "aliases": "Werbebilder Produktfotos Markentext Banner Story Größe anpassen Werbemittel GIF MP4"
+        },
+        "pt": {
+          "description": "Imagens anúncio de fotos produto/texto marca, ajustar texto/cores/CTA, editar designs guardados/Studio, formatos post/story/banner, PNG/JPG/WebP/WebP animado/GIF/MP4 espaço.",
+          "conditions": "Conta existente/nova ligação, direitos utilizador. Criar/guardar vs difundir anúncio distinto/não confirmado. Exportar pago orçamento aprovado/créditos, termos imagem fixa elegível até10/dia reset00:00 UTC, rede partilhada pode reduzir, geração IA fora exportação grátis. Custo real conector desconhecido.",
+          "data": "Material enviado guardar/processar/exportar necessário. Selecionados média conta, sessões edição/logs export etc máx90d, guardar/eliminar ficheiros gerados separado, faturação/legal pode permanecer.",
+          "aliases": "imagens anúncio fotos produto texto marca banner story redimensionar criatividade anúncio GIF MP4"
+        },
+        "zh": {
+          "description": "商品照品牌文案制作广告图，调文字颜色CTA，修改保存设计Studio，帖子故事横幅规格，PNG/JPG/WebP/动画WebP/GIF/MP4工作区。",
+          "conditions": "连接窗已有新账号素材权利本人。制作存储与广告投放不同未确认。有费导出报价批准积分，一般条款指定静图每天最多10，UTC0点重置，共享网络可能减少，AI生成不属免费导出。实际连接费用未知。",
+          "data": "提交素材必要保存处理导出，选取素材成为账号媒体，编辑会话导出日志等最长90天，成品存删分开，删账号后账单法定资料可能保留。",
+          "aliases": "广告图片 商品照 品牌文案 横幅 故事图 调尺寸 广告制作 GIF MP4"
+        },
+        "ko": {
+          "description": "상품 사진 브랜드 문구 광고 이미지 문구 색 CTA 조절 저장 디자인 Studio 편집 게시 스토리 배너 형태 PNG JPG WebP 애니 WebP GIF MP4 작업공간 저장.",
+          "conditions": "연결 창 기존 신규 계정 소재 권리 본인 확인. 제작 저장과 광고 집행 별개 미확인. 유료 출력 견적 승인 크레딧 일반 지정 정지이미지 하루 최대10 UTC00:00 리셋 공유 네트워크 감소 가능 AI생성 무료 출력 제외. 실제 연동 금액 불명.",
+          "data": "제출 소재 필요 저장 처리 출력 선택 소재 계정 미디어 편집 세션 출력 로그 등 최대90일 생성파일 저장 삭제 별개 계정 삭제 후 결제 법적 기록 잔존 가능.",
+          "aliases": "광고 이미지 상품 사진 브랜드 문구 배너 스토리 크기 조절 광고 제작 GIF MP4"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿755行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
