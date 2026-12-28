@@ -1,0 +1,597 @@
+{
+  "schema_version": 1,
+  "batch": 158,
+  "created_at_jst": "2026-12-29T03:34:00+09:00",
+  "research_parent": "d07ed42f580e31faa48bc8cdc8fd321268e941b5",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細（Terra Economic Mind含む）、品質監査を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "Halkbank質問ログ、GoCardless読取と資金移動、Financial Summarizer例示と実動作、Economic Mind版別件数、Alpaca実口座読取を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a8eab08955c8191957c0fa3659e7531": {
+      "observed_official_id": "plugin_asdk_app_6a8eab08955c8191957c0fa3659e7531",
+      "name": "Halkbank",
+      "provider": "Türkiye Halk Bankası A.Ş.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8eab08955c8191957c0fa3659e7531?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_625_2026-12-13.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13"
+        },
+        {
+          "path": "inventory/plugin_details/halkbank_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "Türkiye Halk Bankası A.Ş."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://aemcdn.halkbank.com.tr/content/dam/halkbank/tr/dokumanlar/chatgpt/Halkbank_ChatGPT_Uygulamasi_Kullanim_Kosullari.pdf",
+        "https://aemcdn.halkbank.com.tr/content/dam/halkbank/tr/dokumanlar/chatgpt/Halkbank_ChatGPT_Uygulamasi_Gizlilik_Politikasi.pdf"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-halkbank",
+        "name": "Halkbank",
+        "position": 1249,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "トルコHalkbank公式サイトを根拠に個人法人中小企業の銀行商品サービス一般質問、融資カードParaf旅行ParafLy Travelをトルコ語英語案内。",
+          "conditions": "口座本人情報参照なし、顧客別取引融資申請承認代行なし。商品説明と契約条件成立別。連携料金回数・商品利率手数料キャンペーン未確定。質問に個人情報を入れない。",
+          "data": "専用方針では全会話非アクセス、呼出時の質問本文言語技術情報受信、限定ログ質問含めエラー安全目的最大45日。自分で書いた情報も残り得る。口座非参照と無ログ別。",
+          "aliases": "トルコ銀行商品説明 Halkbankカード情報 融資一般条件 Paraf旅行特典"
+        },
+        "en": {
+          "description": "Uses Halkbank's official site for general personal/business/SME banking product questions, loans, cards, Paraf and ParafLy Travel in Turkish or English.",
+          "conditions": "No account/personal information access, customer-specific transactions, loan application or approval on behalf. Product info distinct from terms/contract. Integration price/calls and product rates, fees, promotions unknown. Avoid personal details in queries.",
+          "data": "Specific policy no full-chat access; receives query text, language and technical data at call. Limited logs including query text for error/security up to 45 days; user-entered info may persist. No account access does not mean no logs.",
+          "aliases": "Turkish banking product information Halkbank card info loan general terms Paraf travel benefits"
+        },
+        "eo": {
+          "description": "Uzante oficialan Halkbank-retejon respondas ĝeneralajn demandojn pri persona/firma/eta entreprena bankprodukto, pruntoj, kartoj, Paraf kaj ParafLy Travel en turka aŭ angla.",
+          "conditions": "Neniu konta/persona aliro, klient-specifa transakcio, pruntopeto aŭ aprobo nome de uzanto. Produktinformo aparta de kondiĉoj/kontrakto. Integriĝprezo/vokoj kaj produktaj tarifoj/kotizoj/promocioj nekonataj. Eviti personajn detalojn en demandoj.",
+          "data": "Specifa politiko ne aliras tutan babilon; ricevas demandotekston, lingvon kaj teknikajn datumojn je voko. Limigitaj protokoloj kun demandoteksto por eraroj/sekureco ĝis45 tagoj; uzantenigo povas resti. Neniu kontaliro ne signifas senprotokola.",
+          "aliases": "turkaj bankproduktinformoj Halkbank kartinformoj pruntaj ĝeneralaj kondiĉoj Paraf vojaĝavantaĝoj"
+        },
+        "fr": {
+          "description": "Répond selon site officiel Halkbank aux questions bancaires particuliers/entreprises/PME: prêts, cartes, Paraf, ParafLy Travel en turc ou anglais.",
+          "conditions": "Pas accès compte/données personnelles, transactions client, demande ou approbation prêt pour autrui. Info produit distincte conditions/contrat. Prix/quotas intégration et taux/frais/promotions inconnus. Éviter infos personnelles dans requête.",
+          "data": "Politique spécifique pas accès chat entier; reçoit texte requête, langue et données techniques. Logs limités dont questions pour erreurs/sécurité max45 jours; saisies personnelles peuvent rester. Pas accès compte ne signifie pas absence logs.",
+          "aliases": "information produits bancaires Turquie carte Halkbank conditions prêt générales avantages voyage Paraf"
+        },
+        "es": {
+          "description": "Responde según sitio oficial Halkbank preguntas bancarias generales personales/empresas/pymes, préstamos, tarjetas, Paraf, ParafLy Travel en turco o inglés.",
+          "conditions": "Sin acceso cuenta/datos personales, transacciones específicas, solicitudes ni aprobación préstamos por usuario. Información producto distinta condiciones/contrato. Precio/cuota integración y tasas/comisiones/promociones desconocidos. Evitar datos personales en consultas.",
+          "data": "Política específica sin acceder chat completo; recibe texto consulta, idioma y datos técnicos. Logs limitados incluyen preguntas para errores/seguridad hasta45 días; entradas personales pueden persistir. Sin acceso cuenta no significa sin logs.",
+          "aliases": "información productos bancarios Turquía tarjetas Halkbank condiciones préstamos generales beneficios viaje Paraf"
+        },
+        "de": {
+          "description": "Allgemeine Privat-/Firmen-/KMU-Bankproduktfragen anhand offizieller Halkbank-Website beantworten: Kredite, Karten, Paraf, ParafLy Travel auf Türkisch/Englisch.",
+          "conditions": "Kein Konto-/Personendatenzugriff, kundenspezifische Transaktionen, Kreditantrag/-genehmigung stellvertretend. Produktinfo getrennt von Bedingungen/Vertrag. Integrationspreis/Abrufe, Zinsen/Gebühren/Aktionen offen. Keine persönlichen Details eingeben.",
+          "data": "Spezifische Richtlinie kein ganzer Chat; erhält Anfragetext, Sprache, technische Daten. Begrenzte Logs inkl. Frage für Fehler/Sicherheit max45 Tage; Nutzereingaben können bleiben. Kein Kontozugriff nicht gleich keine Logs.",
+          "aliases": "Türkei Bankproduktinfo Halkbank Karteninfo allgemeine Kreditbedingungen Paraf Reisevorteile"
+        },
+        "pt": {
+          "description": "Responde segundo site oficial Halkbank a perguntas bancárias gerais particulares/empresas/PME, empréstimos, cartões, Paraf, ParafLy Travel em turco ou inglês.",
+          "conditions": "Sem acesso conta/dados pessoais, transações específicas, pedidos nem aprovação empréstimo por utilizador. Informação produto distinta condições/contrato. Preço/quota integração e taxas/comissões/promoções desconhecidos. Evitar dados pessoais nas pesquisas.",
+          "data": "Política específica sem acesso conversa inteira; recebe texto consulta, língua e dados técnicos. Logs limitados incluem perguntas para erros/segurança até45 dias; entradas pessoais podem permanecer. Sem acesso conta não equivale sem logs.",
+          "aliases": "informação produtos bancários Turquia cartões Halkbank condições empréstimos gerais benefícios viagem Paraf"
+        },
+        "zh": {
+          "description": "按Halkbank官网回答个人企业中小企业银行产品一般问题、贷款卡Paraf及ParafLy Travel旅行，土耳其语或英语。",
+          "conditions": "不访问账户个人资料、不代客户交易申请批准贷款。产品信息非适用条件或合同成立。集成费用次数产品利率手续费活动未确认。不要输入个人详情。",
+          "data": "专门政策不访全部聊天，调用收问题正文语言技术信息，含问题有限日志为错误安全最长45天。用户自填信息可能留存。不查账户不等于无日志。",
+          "aliases": "土耳其银行产品信息 Halkbank卡信息 贷款一般条件 Paraf旅行优惠"
+        },
+        "ko": {
+          "description": "Halkbank 공식사이트 기반 개인기업중소기업 은행상품 일반질문 대출 카드 Paraf ParafLy Travel 여행 터키어/영어 안내.",
+          "conditions": "계좌개인정보 조회 없음 고객별 거래 대출신청승인 대행 없음. 상품정보와 조건계약 구분. 연동가격횟수 상품금리수수료이벤트 미상. 질문에 개인정보 넣지 않기.",
+          "data": "전용정책 전체대화 미접근, 호출 질문본문언어기술정보 수신. 질문 포함 제한로그 오류보안 최대45일, 본인입력도 남을 수 있음. 계좌미조회 무로그 별개.",
+          "aliases": "튀르키예 은행상품 정보 Halkbank 카드정보 대출 일반조건 Paraf 여행혜택"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a7b4c3982d081918af606c106c7ce2e": {
+      "observed_official_id": "plugin_asdk_app_6a7b4c3982d081918af606c106c7ce2e",
+      "name": "GoCardless",
+      "provider": "GoCardless",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7b4c3982d081918af606c106c7ce2e?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_610_2026-12-13.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13"
+        },
+        {
+          "path": "inventory/plugin_details/gocardless_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "GoCardless"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://developer.gocardless.com/mcp-terms-and-conditions/",
+        "https://gocardless.com/privacy/merchants",
+        "https://support.gocardless.com/hc/en-us/articles/26830050176028-Use-AI-to-manage-your-account"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-gocardless",
+        "name": "GoCardless",
+        "position": 1251,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "決済顧客引落承認入金返金照会、支払作成返金引落承認取消。提供元ガイド失敗引落再試行定期支払リンク作成イベント履歴、カードAPI例Sandbox試験。",
+          "conditions": "サインイン権限、読取や操作限定選択ダッシュボード権限適用。資金移動プレビュー明示確認、本番Sandbox別。固有料金処理上限地域条件不明、MCP規約本文取得不可。",
+          "data": "顧客メール等AI送信前部分非表示口座番号非送信。一般加盟店方針本人確認取引口座接続等処理、サービス内とAI送信別、固有保持不明。",
+          "aliases": "引落失敗確認 決済履歴照会 顧客入金状況 返金記録確認"
+        },
+        "en": {
+          "description": "Query payments, customers, debit mandates, payouts and refunds; card describes payment creation/refunds/mandate revocation. Guide adds failed debit retries, subscriptions/payment links and events; card API examples and sandbox testing.",
+          "conditions": "Sign-in and permissions, read-only or limited actions, dashboard rights apply. Funds-moving actions preview and explicit confirmation; live vs sandbox separate. Specific cost, limits and region unknown; MCP terms body unavailable.",
+          "data": "Customer emails partly masked before AI, bank account numbers not shared. General merchant policy handles identity, transactions, accounts and access for payments/fraud. Service processing distinct from AI transmission; specific retention unknown.",
+          "aliases": "failed debit review payment history customer payment status refund record lookup"
+        },
+        "eo": {
+          "description": "Konsulti pagojn, klientojn, debetmandatojn, elpagojn kaj repagojn; karto priskribas pagkreadon/repagon/mandatnuligon. Gvidilo aldonas malsukcesajn debitajn reprovojn, abonojn/pagligilojn kaj eventojn; karta API-ekzemploj kaj provmedio.",
+          "conditions": "Ensaluto kaj rajtoj, nurlega aŭ limigitaj agoj, panelrajtoj aplikiĝas. Monmovaj agoj antaŭrigardo kaj eksplicita konfirmo; reala kaj provmedio apartaj. Specifa prezo, limoj, regiono nekonataj; MCP-kondiĉteksto neatingebla.",
+          "data": "Klientretpoŝtoj parte maskitaj antaŭ AI, bankkontnumeroj ne kundividataj. Ĝenerala komercista politiko identeco, transakcioj, kontoj kaj aliro por pagoj/fraŭdo. Serva prilaboro aparta de AI-sendo; specifa konservado nekonata.",
+          "aliases": "malsukcesa debetkontrolo paghistorio klienta pagostato repagregistra konsulto"
+        },
+        "fr": {
+          "description": "Consulte paiements, clients, mandats prélèvement, versements et remboursements; fiche création paiement/remboursement/révocation mandat. Guide ajoute relance prélèvement, abonnements/liens paiement et événements; exemples API/Sandbox.",
+          "conditions": "Connexion et droits, lecture seule ou actions limitées, droits tableau bord appliqués. Mouvements fonds aperçu/confirmation explicite; production/Sandbox séparés. Prix, limites, région inconnus; conditions MCP texte indisponible.",
+          "data": "Emails clients partiellement masqués avant IA, numéros compte bancaire non transmis. Politique marchands générale identité, transactions, comptes, accès pour paiements/fraude. Traitement service distinct transfert IA; rétention spécifique inconnue.",
+          "aliases": "contrôle prélèvements échoués historique paiements statut encaissement clients registre remboursements"
+        },
+        "es": {
+          "description": "Consulta pagos, clientes, mandatos débito, abonos y reembolsos; ficha creación pago/reembolso/revocación mandato. Guía añade reintento débito, suscripciones/enlaces pago y eventos; ejemplos API/Sandbox.",
+          "conditions": "Inicio y permisos, solo lectura o acciones limitadas, derechos panel aplican. Movimientos fondos vista previa/confirmación explícita; producción/Sandbox separados. Coste, límites, región desconocidos; términos MCP texto no disponible.",
+          "data": "Correos clientes parcialmente ocultos antes IA, números cuenta bancaria no compartidos. Política comerciantes general identidad, transacciones, cuentas, acceso para pagos/fraude. Procesamiento servicio distinto envío IA; retención específica desconocida.",
+          "aliases": "revisar débitos fallidos historial pagos estado cobros clientes registro reembolsos"
+        },
+        "de": {
+          "description": "Zahlungen, Kunden, Lastschriftmandate, Auszahlungen und Erstattungen abfragen; Karte beschreibt Zahlungserstellung/Erstattung/Mandatswiderruf. Leitfaden auch fehlgeschlagene Lastschrift erneut, Abos/Zahllinks und Ereignisse; API-Beispiele/Sandbox-Test.",
+          "conditions": "Anmeldung und Rechte, nur Lesen oder begrenzte Aktionen, Dashboardrechte gelten. Geldbewegungen Vorschau/ausdrückliche Bestätigung; Produktion/Sandbox separat. Kosten, Limits, Region offen; MCP-AGB-Text nicht abrufbar.",
+          "data": "Kunden-E-Mails vor KI teilweise maskiert, Bankkontonummern nicht weitergegeben. Allgemeine Händlerrichtlinie Identität, Transaktionen, Konten und Zugang für Zahlung/Betrug. Dienstverarbeitung getrennt von KI-Transfer; spezifische Aufbewahrung offen.",
+          "aliases": "fehlgeschlagene Lastschrift prüfen Zahlungshistorie Kundenzahlungsstatus Erstattungsregister"
+        },
+        "pt": {
+          "description": "Consulta pagamentos, clientes, mandatos débito, recebimentos e reembolsos; ficha criação pagamento/reembolso/revogação mandato. Guia acrescenta nova tentativa débito, subscrições/ligações pagamento e eventos; exemplos API/Sandbox.",
+          "conditions": "Login e permissões, só leitura ou ações limitadas, direitos painel aplicam. Movimentos fundos pré-visualização/confirmar explícito; produção/Sandbox separados. Preço, limites, região desconhecidos; termos MCP texto indisponível.",
+          "data": "Emails clientes parcialmente ocultados antes IA, números conta bancária não partilhados. Política comerciantes geral identidade, operações, contas, acesso para pagamentos/fraude. Processamento serviço distinto envio IA; retenção específica desconhecida.",
+          "aliases": "rever débitos falhados histórico pagamentos estado recebimentos clientes registo reembolsos"
+        },
+        "zh": {
+          "description": "查支付客户扣款授权到账退款，卡述创建支付退款撤授权；指南另失败扣款重试定期支付链接事件记录，卡示API例及沙盒。",
+          "conditions": "登录授权可选只读限操作，后台权利适用。资金移动预览明确确认，生产沙盒分开。集成费上限地区未知，MCP条款正文未取。",
+          "data": "客户邮件等给AI前部分遮蔽不传账户号。一般商家政策身份交易账户连接用于支付反欺诈。服务处理与AI传输不同，专属保留期未知。",
+          "aliases": "失败扣款查看 支付历史查询 客户到账状态 退款记录查询"
+        },
+        "ko": {
+          "description": "결제 고객 출금승인 입금 환불 조회, 카드 결제생성 환불 출금승인취소 설명. 가이드 실패출금재시도 정기지불 결제링크 이벤트이력, API예 Sandbox 시험.",
+          "conditions": "로그인 권한 읽기전용/작업제한 선택 대시보드 권한 적용. 자금이동 미리보기 명시확인, 본서비스 Sandbox 별개. 비용한도지역 미상 MCP약관 본문 미확보.",
+          "data": "고객메일 등 AI 전송 전 부분가림 계좌번호 미공유. 일반 가맹점정책 본인확인 거래 계좌 접속 등 결제부정대책 처리. 서비스내 처리 AI전송 구분, 고유보존기간 미상.",
+          "aliases": "출금실패 확인 결제이력 조회 고객입금상태 환불기록 확인"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69ddce2022b48191a4e544612c25fa8b": {
+      "observed_official_id": "plugin_asdk_app_69ddce2022b48191a4e544612c25fa8b",
+      "name": "Financial Summarizer Pro",
+      "provider": "Perceptive Analytics Private Limited",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69ddce2022b48191a4e544612c25fa8b?from=gptstore.ai&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_573_2026-12-13.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13"
+        },
+        {
+          "path": "inventory/plugin_details/financial-summarizer-pro_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "Perceptive Analytics Private Limited"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2516_2026-12-27.json",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.perceptive-analytics.com/financial-summarizer-pro/terms-of-service.html",
+        "https://www.perceptive-analytics.com/financial-summarizer-pro/privacy-policy.html",
+        "https://www.perceptive-analytics.com/terms-and-conditions/",
+        "https://www.perceptive-analytics.com/privacy-policy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-financial-summarizer-pro",
+        "name": "Financial Summarizer Pro",
+        "position": 1253,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "米国銘柄コードからSEC EDGAR最新年次四半期開示取得、主要財務を構造化要約。経営層詳報直近4四半期CF売上区分グラフ例。",
+          "conditions": "例と実生成抽出精度速度別。対象開示網羅認証権限不明。料金無料枠回数利用地域未記載、米国銘柄と地域別。一般規約固有適用未確認。",
+          "data": "アプリ規約方針リンク一般ページへ転送、質問銘柄返却データ保持委託第三者共有削除条件固有不明。",
+          "aliases": "SEC決算要約 米国企業財務整理 四半期CF分析 売上セグメントグラフ案"
+        },
+        "en": {
+          "description": "Get latest annual/quarterly SEC EDGAR filings from US ticker, structure and summarize key financials. Examples executive detail reports and last four quarters cash-flow/revenue-segment charts.",
+          "conditions": "Examples distinct from actual chart generation, extraction accuracy/updates. Filing coverage, authentication/permissions unknown. Fee, free quota, calls and user region unspecified; US ticker coverage not user region. General terms not assumed specific.",
+          "data": "App terms/privacy redirect to general provider pages; integration query/ticker/result retention, processors/third-party sharing/deletion unknown.",
+          "aliases": "SEC earnings summary US company financial organization quarterly cash flow analysis revenue segment chart example"
+        },
+        "eo": {
+          "description": "Preni plej novajn jarajn/kvaronjarajn SEC EDGAR-dokumentojn per usona simbolo, strukturi/resumi ĉefajn financojn. Ekzemploj detalaj estraraj raportoj kaj lastaj kvar kvaronjaroj de monfluo/enspezsegmentaj diagramoj.",
+          "conditions": "Ekzemploj apartaj de efektiva diagramkreado, eltirprecizeco/ĝisdatigoj. Dokumentamplekso, aŭtentikigo/rajtoj nekonataj. Prezo, senpaga kvoto, vokoj kaj uzantregiono nespecifitaj; usonaj simboloj ne uzantregiono. Ĝeneralaj kondiĉoj ne supozataj specifaj.",
+          "data": "Aplikaĵaj kondiĉo/privatecligiloj al ĝeneralaj provizantpaĝoj; integriĝa demando/simbolo/rezultkonservado, prilaborantoj/tria kundivido/forigo nekonataj.",
+          "aliases": "SEC rezultresumo usona firmafinanca ordigo kvaronjara monflua analizo enspezsegmenta diagrama ekzemplo"
+        },
+        "fr": {
+          "description": "Récupère dernières publications SEC EDGAR annuelles/trimestrielles par ticker US, structure et résume principaux chiffres. Exemples rapport direction détaillé et graphiques flux/segments revenus 4 derniers trimestres.",
+          "conditions": "Exemples distincts génération réelle, précision extraction/actualité. Couverture dépôts, auth/droits inconnus. Prix, quota gratuit, appels et région non précisés; titres US distincts région utilisateur. Conditions générales pas présumées spécifiques.",
+          "data": "Liens conditions/confidentialité app redirigent pages générales; rétention requête/ticker/résultat, sous-traitants/tiers/suppression spécifiques inconnus.",
+          "aliases": "résumé résultats SEC organisation finances entreprises US analyse flux trimestriel exemple graphique segments revenus"
+        },
+        "es": {
+          "description": "Obtiene últimos documentos SEC EDGAR anuales/trimestrales mediante ticker EE.UU., estructura y resume cifras clave. Ejemplos informe dirección detallado y gráficos flujo efectivo/segmentos ingresos últimos 4 trimestres.",
+          "conditions": "Ejemplos distintos generación real, precisión extracción/actualización. Cobertura documentos, autenticación/permisos desconocidos. Precio, cuota gratis, llamadas y región no indicados; títulos EE.UU. no región usuario. Términos generales no presumidos específicos.",
+          "data": "Enlaces términos/privacidad app redirigen páginas generales; retención consulta/ticker/resultado, encargados/terceros/borrado específicos desconocidos.",
+          "aliases": "resumen resultados SEC organizar finanzas empresas EEUU análisis flujo trimestral ejemplo gráficos segmentos ingresos"
+        },
+        "de": {
+          "description": "Neueste SEC-EDGAR-Jahres-/Quartalsberichte per US-Ticker holen, zentrale Finanzdaten strukturieren/zusammenfassen. Beispiele Managementdetailbericht und Cashflow/Umsatzsegmentcharts letzte 4 Quartale.",
+          "conditions": "Beispiele getrennt von tatsächlicher Diagrammerstellung, Extraktionsgenauigkeit/Aktualität. Meldungsabdeckung, Auth/Rechte offen. Preis, Freikontingent, Abrufe, Nutzerregion nicht genannt; US-Ticker nicht Nutzerregion. Allgemeine Bedingungen nicht automatisch spezifisch.",
+          "data": "App-AGB/Datenschutz leiten auf allgemeine Anbieterseiten; spezifische Anfrage-/Ticker-/Resultatspeicherung, Dienstleister/Dritte/Löschung offen.",
+          "aliases": "SEC Ergebniszusammenfassung US Unternehmensfinanzen ordnen Quartalscashflow Analyse Umsatzsegmentchart Beispiel"
+        },
+        "pt": {
+          "description": "Obtém últimas divulgações SEC EDGAR anuais/trimestrais por ticker EUA, estrutura e resume números chave. Exemplos relatório direção detalhado e gráficos fluxo caixa/segmentos receitas últimos 4 trimestres.",
+          "conditions": "Exemplos distintos geração real, exatidão extração/atualização. Cobertura documentos, autenticação/permissões desconhecidas. Preço, quota grátis, chamadas e região não indicados; títulos EUA não região utilizador. Termos gerais não presumidos específicos.",
+          "data": "Ligações termos/privacidade app redirecionam páginas gerais; retenção pesquisa/ticker/resultado, subcontratantes/terceiros/eliminação específicos desconhecidos.",
+          "aliases": "resumo resultados SEC organizar finanças empresas EUA análise fluxo trimestral exemplo gráfico segmentos receitas"
+        },
+        "zh": {
+          "description": "用美国股票代码取SEC EDGAR最新年季申报，结构化摘要关键财务。示例高层详报近4季度现金流收入分部图。",
+          "conditions": "示例不同于实生成抽取精度更新速度。申报覆盖认证权限未知。费用免费额次数利用地区未载，美标的非用户地区。一般条款不直接套具体。",
+          "data": "应用条款隐私跳一般页面，集成问题代码结果保留受托第三方共享删除未知。",
+          "aliases": "SEC财报摘要 美国公司财务整理 季度现金流分析 收入分部图示例"
+        },
+        "ko": {
+          "description": "미국종목코드 SEC EDGAR 최신 연간/분기 공시 조회 주요재무 구조화요약. 경영진 상세보고 최근4분기 현금흐름/매출구분 그래프 예시.",
+          "conditions": "예시와 실제 그래프생성 추출정확도 갱신속도 별개. 공시포괄 인증권한 미상. 가격무료한도횟수이용지역 미기재 미국종목과 이용지역 별개. 일반약관 개별적용 미확인.",
+          "data": "앱약관 정책 링크 일반페이지 이동, 고유질의종목결과 보존위탁제3공유삭제 조건 미상.",
+          "aliases": "SEC 실적요약 미국기업재무 정리 분기현금흐름 분석 매출구분 그래프 예시"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a391fdcb738819193cd1154c602a926": {
+      "observed_official_id": "plugin_asdk_app_6a391fdcb738819193cd1154c602a926",
+      "name": "Economic Mind",
+      "provider": "Economic Mind AS",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a391fdcb738819193cd1154c602a926?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_392_2026-12-12.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/economic_mind_2026-11-14.json",
+          "scope": "earlier_version_existing_detail_not_feature_delta_or_historical_identity_proof",
+          "checked_on": "2026-11-14",
+          "version": "1.0.0",
+          "provider": "Economic Mind AS"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/economic_mind_2026-11-14.json",
+          "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a391fdcb738819193cd1154c602a926?category=finance",
+          "version": "1.0.0",
+          "provider": "Economic Mind AS",
+          "checked_on": "2026-11-14",
+          "scope": "earlier_version_same_id_no_feature_delta_claim"
+        }
+      ],
+      "provider_sources": [
+        "https://economicmind.com/terms-and-conditions",
+        "https://economicmind.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-economic-mind",
+        "name": "Economic Mind",
+        "position": 1254,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "約1.3万市場の市場規模予測傾向競合データベース、個別データ積上げ推計の数値から出典前提を辿ると説明。",
+          "conditions": "市場調査、実取引個別投資助言推計保証なし。対象市場前提個別確認。料金契約地域不明。旧1.0.0約1万記載と3.0.0約1.3万は観測版差、機能差未確定。",
+          "data": "一般方針確認、掲載固有問い合わせ識別情報送信保持学習未確認。",
+          "aliases": "市場規模推計 市場予測と根拠 競合環境分析 新規事業市場調査"
+        },
+        "en": {
+          "description": "Database of about 13,000 markets: size, forecasts, trends and competitors. Provider describes bottom-up estimates traceable to sources and assumptions.",
+          "conditions": "Market research, not trades, personalized advice or estimate guarantee. Verify specific markets and assumptions. Price, contract and region unknown. Prior 1.0.0 about 10,000 vs 3.0.0 about 13,000 observed version difference, feature delta unverified.",
+          "data": "General policy reviewed; integration query/identifier transmission, retention and training unknown.",
+          "aliases": "market size estimate market forecasts evidence competitive landscape new business market research"
+        },
+        "eo": {
+          "description": "Datumbazo de ĉirkaŭ13,000 merkatoj: grandeco, prognozoj, tendencoj, konkurantoj. Provizanto priskribas desube-suprenajn taksojn spureblajn al fontoj kaj supozoj.",
+          "conditions": "Merkatesploro, ne komerco, individua konsilo aŭ taksogarantio. Kontroli specifajn merkatojn/supozojn. Prezo, kontrakto, regiono nekonataj. Pli frua1.0.0 ĉirkaŭ10,000 kontraŭ3.0.0 ĉirkaŭ13,000 observita versidiferenco, funkciŝanĝo nekontrolita.",
+          "data": "Ĝenerala politiko kontrolita; integriĝa demando/identigila sendo, konservado kaj trejnado nekonataj.",
+          "aliases": "merkatgrandeca takso merkatprognoza pruvo konkurenca medio novkomerca merkatesploro"
+        },
+        "fr": {
+          "description": "Base environ 13 000 marchés: taille, prévisions, tendances et concurrence. Prestataire décrit estimations ascendantes traçables aux sources/hypothèses.",
+          "conditions": "Étude marché, pas transaction, conseil individuel ou garantie estimation. Vérifier marchés/hypothèses spécifiques. Prix, contrat, région inconnus. Ancien 1.0.0 env10 000 vs 3.0.0 env13 000 différence observée, évolution fonction non vérifiée.",
+          "data": "Politique générale revue; transmission requêtes/identifiants, conservation, entraînement spécifiques inconnus.",
+          "aliases": "estimation taille marché prévisions sources environnement concurrentiel étude marché nouveau projet"
+        },
+        "es": {
+          "description": "Base unos 13.000 mercados: tamaño, previsiones, tendencias y competencia. Proveedor describe estimaciones ascendentes trazables a fuentes/supuestos.",
+          "conditions": "Investigación mercado, no operaciones, consejo individual o garantía estimación. Verificar mercados/supuestos específicos. Precio, contrato y región desconocidos. Antigua 1.0.0 unos10.000 vs 3.0.0 unos13.000 diferencia observada, cambio función sin verificar.",
+          "data": "Política general revisada; transmisión consultas/identificadores, retención y entrenamiento específicos desconocidos.",
+          "aliases": "estimación tamaño mercado previsiones fuentes entorno competencia investigación mercado negocio nuevo"
+        },
+        "de": {
+          "description": "Datenbank ca.13.000 Märkte: Größe, Prognosen, Trends, Wettbewerbsumfeld. Anbieter beschreibt Bottom-up-Schätzwerte zu Quellen/Annahmen rückverfolgbar.",
+          "conditions": "Marktrecherche, kein Handel, individuelle Beratung oder Schätzgarantie. Konkrete Märkte/Annahmen prüfen. Preis, Vertrag, Region offen. Alt1.0.0 ca10.000 vs3.0.0 ca13.000 beobachtete Versionsangabe, Funktionsänderung ungeprüft.",
+          "data": "Allgemeine Richtlinie geprüft; spezifische Anfragen-/Kennungsübermittlung, Aufbewahrung und Training offen.",
+          "aliases": "Marktgröße Schätzung Marktprognosen Quellen Wettbewerbsumfeld Marktrecherche neues Geschäft"
+        },
+        "pt": {
+          "description": "Base cerca de 13.000 mercados: dimensão, previsões, tendências e concorrência. Prestador descreve estimativas ascendentes rastreáveis a fontes/pressupostos.",
+          "conditions": "Pesquisa mercado, sem operações, aconselhamento individual ou garantia estimativa. Verificar mercados/pressupostos específicos. Preço, contrato, região desconhecidos. Antiga1.0.0 cerca10.000 vs3.0.0 cerca13.000 diferença observada, mudança função não verificada.",
+          "data": "Política geral revista; transmissão pesquisas/identificadores, retenção e treino específicos desconhecidos.",
+          "aliases": "estimativa dimensão mercado previsões fontes ambiente concorrência pesquisa mercado novo negócio"
+        },
+        "zh": {
+          "description": "约1.3万市场数据库：规模预测趋势竞争格局。提供方称自下而上估计可追溯来源前提。",
+          "conditions": "市场研究非交易个性建议或估计保证。具体市场假设需核。费用合同地区未知。旧1.0.0约1万与3.0.0约1.3万为观察版本差，功能变化未核。",
+          "data": "已查一般政策，集成问询标识传输保留训练未知。",
+          "aliases": "市场规模估计 市场预测依据 竞争格局分析 新业务市场研究"
+        },
+        "ko": {
+          "description": "약1.3만 시장 규모 예측 추이 경쟁환경 DB, 제공사 상향식 추정 숫자 출처전제 추적 설명.",
+          "conditions": "시장조사 실거래개별투자조언 추정보장 아님. 대상시장전제 개별확인. 가격계약지역 미상. 구1.0.0 약1만 vs3.0.0 약1.3만 표기차 관측 기능차 미검증.",
+          "data": "일반정책 확인, 연동 문의식별정보 전송보존학습 미확인.",
+          "aliases": "시장규모 추정 시장예측 근거 경쟁환경 분석 신규사업 시장조사"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a3cdfb4752881919706186aa2e413e1": {
+      "observed_official_id": "plugin_asdk_app_6a3cdfb4752881919706186aa2e413e1",
+      "name": "Alpaca Live",
+      "provider": "Alpaca",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a3cdfb4752881919706186aa2e413e1",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2168_2026-12-24.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "path": "inventory/plugin_details/alpaca-live_2026-12-07.json",
+          "scope": "earlier_provider_only_documentation_not_card_identity_or_feature_proof",
+          "checked_on": "2026-12-07",
+          "version": null,
+          "provider": "Alpaca"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2495_2026-12-26.json",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/alpaca-live_2026-12-07.json",
+          "source_url": "https://alpaca.markets/blog/paper-trading-and-live-portfolio-monitoring-now-available-in-chatgpt-with-alpaca/",
+          "version": null,
+          "provider": "Alpaca",
+          "checked_on": "2026-12-07",
+          "scope": "provider_documentation_only"
+        }
+      ],
+      "provider_sources": [
+        "https://alpaca.markets/blog/paper-trading-and-live-portfolio-monitoring-now-available-in-chatgpt-with-alpaca/",
+        "https://alpaca.markets/disclosures",
+        "https://s3.amazonaws.com/files.alpaca.markets/disclosures/PrivacyPolicy.pdf"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-alpaca-live",
+        "name": "Alpaca Live",
+        "position": 1255,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "実口座残高買付余力保有集中度注文状況約定履歴、市場データ変動銘柄傾向照会。",
+          "conditions": "10/12記事固定ID、口座管理表現でも提供元Live読取専用発注変更取消不可、Paper模擬別。認証データ契約地域料金不明。",
+          "data": "11/23一般方針ホストMCP実口座読取、模擬自前Broker MCPとは権限別。要求引数安全記録目的保持、要求に含まれなければ会話非受信。解除後外部既取得別。一般証券記録閉鎖後6年以上、固有MCP期限不明。",
+          "aliases": "実口座残高照会 買付余力確認 保有集中度 注文約定履歴参照"
+        },
+        "en": {
+          "description": "Look up live account balances, buying power, holdings/concentration, order status and fills, market data, movers and trends.",
+          "conditions": "Fixed ID from Oct12 provider article. Despite account-management wording, provider says Live read-only, no placing/modifying/cancelling orders; Paper simulated trading separate. Authentication/data contract, region and price unknown.",
+          "data": "Nov23 general policy hosted MCP live read-only distinct from paper, self-hosted and Broker MCP scopes. Tool requests/arguments retained for security/records, no chats unless request includes. External AI copies separate after revocation. General securities records 6+ years after closure; MCP-specific period unknown.",
+          "aliases": "live account balance lookup buying power review holdings concentration order fill history"
+        },
+        "eo": {
+          "description": "Konsulti realkontajn saldojn, aĉetpovon, posedaĵojn/koncentriĝon, mendostaton/plenumojn, merkatdatumojn, moviĝantajn simbolojn kaj tendencojn.",
+          "conditions": "Fiksa ID el 12 okt provizantartikolo. Malgraŭ kontmastruma vortumo, Live laŭ provizanto nurlega, neniu mendokreo/ŝanĝo/nuligo; Paper simulkomerco aparta. Aŭtentikigo/datumkontrakto, regiono kaj prezo nekonataj.",
+          "data": "23 nov ĝenerala politiko gastigita MCP realkonta nurlego aparta de prova, memgastiga kaj Broker MCP-ampleksoj. Ilpetoj/argumentoj konservataj por sekureco/registroj, neniu babilo krom en peto. Eksteraj AI-kopioj apartaj post nuligo. Ĝeneralaj valorpaperaj registroj 6+ jaroj post fermo; MCP-specifa periodo nekonata.",
+          "aliases": "realkonta saldokonsulto aĉetpova kontrolo posedaĵkoncentriĝo mendoplenuma historio"
+        },
+        "fr": {
+          "description": "Consulte soldes compte réel, pouvoir achat, positions/concentration, statut ordres/exécutions, données marché, titres mobiles et tendances.",
+          "conditions": "ID fixe article prestataire 12 oct. Malgré gestion compte, Live lecture seule selon prestataire sans passer/modifier/annuler ordres; Paper simulation distinct. Auth/contrat données, région, prix inconnus.",
+          "data": "Politique générale 23 nov MCP hébergé lecture réel distinct simulation/autohébergé/Broker MCP. Requêtes/arguments conservés sécurité/archives, pas chat sauf dans requête. Copies IA externes distinctes après révocation. Archives titres générales 6+ ans après clôture; période MCP inconnue.",
+          "aliases": "consultation solde compte réel pouvoir achat concentration positions historique exécutions ordres"
+        },
+        "es": {
+          "description": "Consulta saldos cuenta real, poder compra, posiciones/concentración, estado órdenes/ejecuciones, datos mercado, valores con movimiento/tendencias.",
+          "conditions": "ID fijo artículo proveedor 12 oct. Pese gestión cuenta, Live solo lectura según proveedor sin crear/modificar/cancelar órdenes; Paper simulación aparte. Autenticación/contrato datos, región, precio desconocidos.",
+          "data": "Política general 23 nov MCP alojado lectura real distinto simulación/autoalojado/Broker MCP. Peticiones/argumentos retenidos seguridad/registros, sin chat salvo en petición. Copias IA externas aparte tras revocar. Registros valores generales 6+ años tras cierre; plazo MCP desconocido.",
+          "aliases": "consulta saldo cuenta real poder compra concentración posiciones historial órdenes ejecuciones"
+        },
+        "de": {
+          "description": "Echtkontosalden, Kaufkraft, Bestände/Konzentration, Orderstatus/Ausführungen, Marktdaten, bewegte Titel und Trends abfragen.",
+          "conditions": "Feste ID Anbieterartikel 12 Okt. Trotz Kontoverwaltungswortlaut laut Anbieter Live nur lesend, kein Orderplatzieren/-ändern/-stornieren; Paper-Simulation separat. Auth/Datenvertrag, Region, Preis offen.",
+          "data": "Allgemeine Richtlinie 23 Nov gehosteter MCP Echtkonto-Lesezugriff getrennt von Simulation, selbstgehostet, Broker MCP. Toolanfragen/Argumente für Sicherheit/Nachweise behalten, kein Chat außer in Anfrage. Externe KI-Kopien nach Widerruf separat. Allgemeine Wertpapierdaten 6+ Jahre ab Schließung; MCP-Frist offen.",
+          "aliases": "Echtkonto Saldoabfrage Kaufkraft Bestandskonzentration Orderausführungsverlauf"
+        },
+        "pt": {
+          "description": "Consulta saldos conta real, poder compra, posições/concentração, estado ordens/execuções, dados mercado, títulos em movimento/tendências.",
+          "conditions": "ID fixo artigo prestador 12 out. Apesar gestão conta, Live só leitura segundo prestador sem criar/alterar/cancelar ordens; Paper simulação separada. Autenticação/contrato dados, região, preço desconhecidos.",
+          "data": "Política geral 23 nov MCP alojado leitura real distinto simulação/autoalojado/Broker MCP. Pedidos/argumentos retidos segurança/registos, sem conversa salvo no pedido. Cópias IA externas separadas após revogar. Registos títulos gerais 6+ anos após fecho; prazo MCP desconhecido.",
+          "aliases": "consulta saldo conta real poder compra concentração posições histórico ordens execuções"
+        },
+        "zh": {
+          "description": "查实账户余额购买力持仓集中度订单状态成交历史、市场数据变动标的趋势。",
+          "conditions": "10月12提供方文章固定ID，虽称账户管理但明确Live只读不下改单撤单，Paper模拟不同。认证数据合同地区价格未知。",
+          "data": "11月23一般政策托管MCP真实账户只读与模拟自托管Broker MCP权限不同。工具请求参数为安全记录保留，未含请求不收会话。撤销后外部已取副本另计。一般证券记录闭户后6年以上，MCP特定期限未知。",
+          "aliases": "实账户余额查询 购买力查看 持仓集中度 订单成交历史"
+        },
+        "ko": {
+          "description": "실계좌 잔고 구매여력 보유집중도 주문상태 체결이력 시장데이터 변동종목추이 조회.",
+          "conditions": "10/12 제공기사 고정ID, 계좌관리 표현에도 Live 읽기전용 주문생성수정취소 불가 명시 Paper 모의별개. 인증자료계약지역가격 미상.",
+          "data": "11/23 일반정책 호스팅MCP 실계좌 읽기, 모의자체호스팅Broker MCP 권한 별개. 도구요청인자 안전기록목적보관 요청미포함시 대화 미수신. 철회후 외부기취득자료 별개. 일반증권기록 폐쇄후6년이상, MCP고유기간 미상.",
+          "aliases": "실계좌 잔고조회 구매여력 확인 보유집중도 주문체결이력 조회"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1257行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
