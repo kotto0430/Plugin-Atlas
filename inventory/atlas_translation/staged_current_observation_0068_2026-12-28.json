@@ -1,0 +1,596 @@
+{
+  "schema_version": 1,
+  "batch": 68,
+  "created_at_jst": "2026-12-28T12:14:00+09:00",
+  "research_parent": "5169f62fa5dd169445c9621c048644c106662f77",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文記録・Terra版・品質追補を照合。旧画像ID未確定、新規本文再確認・接続・生成なし。Lovartは12/27同版の既存本文再確認に基づく。",
+    "ViewMax承認と決済なし、McSill助言と外部原稿書込、UGCBuilder素材と公開、VoxelDraft一時参照/非公開保存とPlusプレビュー、Lovart本体FAQと連携の対象を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6ac0512680e48191be9897aa53becdba": {
+      "observed_official_id": "plugin_asdk_app_6ac0512680e48191be9897aa53becdba",
+      "name": "ViewMax",
+      "provider": "ViewMax",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-10",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac0512680e48191be9897aa53becdba?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_153_2026-12-10.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-10"
+        },
+        {
+          "path": "inventory/plugin_details/viewmax_2026-11-22.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-22",
+          "version": "1.0.1",
+          "provider": "ViewMax"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2512_2026-12-27.json",
+          "index": 4,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://viewmax.studio/terms-of-service",
+        "https://viewmax.studio/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-viewmax",
+        "name": "ViewMax",
+        "position": 602,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "企画文から画像・動画・ナレーション・音楽・効果音を生成、設定選択と素材取得。リンク有効中ワークスペースから結果利用。",
+          "conditions": "ViewMax Studio接続・生成ごとの承認。動画はクレジット、プラグイン内決済/クレジット購入なし。料金・モデル消費・無料枠・入力/尺/地域不明。",
+          "data": "指示・参照URL・読み上げ文・歌詞・設定受領、選択機能の外部AIで処理。設定によりOpenAIへコンテンツ確認送信。履歴は削除まで保持し得る（バックアップ等別）、媒体URL失効と履歴削除別、切断は履歴削除しない。外部保持・学習別。",
+          "aliases": "画像生成 動画生成 ナレーション BGM 効果音 生成設定確認"
+        },
+        "en": {
+          "description": "Creates images, video, narration, music and sound effects from brief; select settings, retrieve assets. Workspace results accessible while links valid.",
+          "conditions": "Connect ViewMax Studio; approve each generation. Video uses credits; no plugin checkout/credit purchases. Price/model credits/free allowance/input/duration/region unknown.",
+          "data": "Receives prompt/reference URLs/narration text/lyrics/settings; external AI processes selected function. Depending on settings content may be sent to OpenAI for checks. Task history may persist until deletion (backups separate); media expiry not history deletion, disconnect doesn't delete. External retention/training separate.",
+          "aliases": "image generation video generation narration background music sound effects generation settings"
+        },
+        "eo": {
+          "description": "Kreas bildojn, videojn, rakontvoĉon, muzikon kaj sonefektojn el priskribo; elekti agordojn, akiri materialojn. Laborspacaj rezultoj alireblaj dum ligiloj validas.",
+          "conditions": "Konekti ViewMax Studio; aprobi ĉiun generadon. Video uzas kreditojn, neniu kromprograma pago/kreditaĉeto. Prezo/modelkreditoj/senpaga kvoto/enigo/daŭro/regiono nekonataj.",
+          "data": "Ricevas instrukciojn/referencajn URL-ojn/voĉtekston/ kantotekston/agordojn; ekstera AI traktas elektitan funkcion. Laŭ agordoj enhavo eble al OpenAI por kontrolo. Taskhistorio povas resti ĝis forigo (rezervkopioj aparte); URL-eksvalidiĝo ne historiforigo; malkonekto ne forigas. Ekstera konservado/trejnado apartaj.",
+          "aliases": "bildgenerado videogenerado rakontvoĉo fona muziko sonefektoj generagordoj"
+        },
+        "fr": {
+          "description": "Crée images, vidéos, narration, musique, effets sonores depuis brief ; choisir réglages, récupérer ressources. Résultats espace accessibles tant que liens valides.",
+          "conditions": "Connexion ViewMax Studio, approbation chaque génération. Vidéo à crédits, pas de paiement/achat crédits dans plugin. Prix/crédits modèles/gratuit/entrées/durée/région inconnus.",
+          "data": "Reçoit instructions/URL références/texte narration/paroles/réglages ; IA externe traite fonction. Selon réglages peut envoyer contenu à OpenAI pour contrôle. Historique peut rester jusqu'à suppression (sauvegardes à part) ; expiration URL pas suppression historique, déconnexion ne supprime pas. Rétention/entraînement externes distincts.",
+          "aliases": "génération image vidéo narration musique fond effets sonores réglages génération"
+        },
+        "es": {
+          "description": "Crea imágenes, vídeo, narración, música y efectos de un encargo; elegir ajustes, obtener recursos. Resultados espacio accesibles mientras enlaces válidos.",
+          "conditions": "Conectar ViewMax Studio, aprobar cada generación. Vídeo usa créditos, sin pago/compra créditos en plugin. Precio/créditos modelos/gratis/entradas/duración/región desconocidos.",
+          "data": "Recibe instrucciones/URL referencia/texto narración/letras/ajustes; IA externa procesa función. Según ajustes contenido puede ir a OpenAI para revisión. Historial puede persistir hasta borrar (copias aparte); caducidad URL no borrado historial, desconectar no borra. Retención/entrenamiento externos aparte.",
+          "aliases": "generar imagen vídeo narración música fondo efectos sonido ajustes generación"
+        },
+        "de": {
+          "description": "Erstellt Bilder, Video, Sprechertext, Musik, Soundeffekte aus Briefing; Einstellungen wählen, Assets abrufen. Workspace-Ergebnisse solange Links gültig.",
+          "conditions": "ViewMax Studio verbinden, jede Generierung freigeben. Video nutzt Credits, kein Checkout/Creditkauf im Plugin. Preis/Modellcredits/Freikontingent/Eingabe/Dauer/Region unbekannt.",
+          "data": "Erhält Prompts/Referenz-URLs/Sprechtext/Liedtext/Einstellungen; externe KI verarbeitet gewählte Funktion. Je Einstellung Inhalt für Prüfung an OpenAI möglich. Verlauf ggf. bis Löschung (Backups separat); URL-Ablauf nicht Verlaufslöschung, Trennung löscht nicht. Externe Speicherung/Training separat.",
+          "aliases": "Bild generieren Video Sprechertext Hintergrundmusik Soundeffekte Generierung Einstellungen"
+        },
+        "pt": {
+          "description": "Cria imagens, vídeo, narração, música e efeitos sonoros de brief; escolher configurações, obter recursos. Resultados espaço acessíveis enquanto links válidos.",
+          "conditions": "Ligar ViewMax Studio, aprovar cada geração. Vídeo usa créditos, sem pagamento/compra créditos no plugin. Preço/créditos modelos/gratuito/entradas/duração/região desconhecidos.",
+          "data": "Recebe instruções/URLs referência/texto narração/letras/configurações; IA externa processa função. Conforme ajustes conteúdo pode ir a OpenAI para verificação. Histórico pode persistir até apagar (backups separados); expiração URL não elimina histórico, desligar não apaga. Retenção/treino externos separados.",
+          "aliases": "gerar imagem vídeo narração música fundo efeitos sonoros ajustes geração"
+        },
+        "zh": {
+          "description": "企划文生成图像视频旁白音乐音效，选设置获取素材，链接有效期工作区可访问成果。",
+          "conditions": "连接ViewMax Studio，每次生成批准。视频积分，插件内无结账购积分。价格模型积分免费额度输入时长地区未知。",
+          "data": "接收提示参考URL朗读文歌词设置，外部AI处理选定功能。按设置可送OpenAI内容检查。任务历史可能保留至删除（备份另计），媒体URL过期不等删除历史，断连不删。外部保留训练另计。",
+          "aliases": "图像生成 视频生成 旁白 背景音乐 音效 生成设置"
+        },
+        "ko": {
+          "description": "기획문으로 이미지·영상·내레이션·음악·효과음 생성, 설정 선택·소재 획득. 링크 유효 시 작업공간 결과 접근.",
+          "conditions": "ViewMax Studio 연결·생성마다 승인. 영상 크레딧, 플러그인 결제/구매 없음. 가격·모델 소비·무료량·입력·길이·지역 불명.",
+          "data": "지시·참조 URL·낭독문·가사·설정 수신, 선택 기능 외부 AI 처리. 설정 따라 OpenAI 내용 검사 전송 가능. 작업 이력 삭제까지 가능(백업 별개), URL 만료 이력 삭제 아님, 연결 해제 삭제 안 함. 외부 보관·학습 별개.",
+          "aliases": "이미지 생성 영상 생성 내레이션 배경음악 효과음 생성 설정"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ab5bee11070819194c6610303a0a876": {
+      "observed_official_id": "plugin_asdk_app_6ab5bee11070819194c6610303a0a876",
+      "name": "McSill Ultra 5.0",
+      "provider": "JAMES MCSILL",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-10",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab5bee11070819194c6610303a0a876?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_148_2026-12-10.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-10"
+        },
+        {
+          "path": "inventory/plugin_details/mcsill_ultra_5_0_2026-11-22.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-22",
+          "version": "1.0.0",
+          "provider": "JAMES MCSILL"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2512_2026-12-27.json",
+          "index": 5,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://mcsill.com/Terms",
+        "https://mcsill.com/Privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-mcsill-ultra-5-0",
+        "name": "McSill Ultra 5.0",
+        "position": 603,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "James McSill手法で構想・原稿・場面・人物・会話・視点・含み・感情変化・緊張感・テンポ・読者体験を分析し構成推敲。小説・ノンフィクション・仕事の語り、作者の文体意図と最終判断を尊重。",
+          "conditions": "言語・文字数・形式・別アカウント・地域・料金/回数不明。助言と原稿外部書込/出版は別。名前5.0と掲載版1.0.0別。",
+          "data": "規約・プライバシーリンクは中継のみ、本文未取得。原稿送信先・保管・学習不明、OpenAI一般共有別。",
+          "aliases": "小説推敲 原稿講評 物語構成 人物描写 会話 視点分析 緊張感 テンポ 作者の文体"
+        },
+        "en": {
+          "description": "James McSill approach: analyze/structure/revise ideas, manuscript, scenes, characters, dialogue, viewpoint, subtext, emotional arc, tension, pace, reader experience. Fiction/nonfiction/business storytelling, preserves author voice/intent/final judgment.",
+          "conditions": "Languages, length, format, account, region, pricing/count unknown. Advice distinct from external manuscript writes/publication. Name 5.0 differs listing version 1.0.0.",
+          "data": "Terms/privacy links reached intermediary only; documents unavailable. Manuscript destination/retention/training unknown; OpenAI general sharing notice separate.",
+          "aliases": "novel revision manuscript critique story structure character portrayal dialogue viewpoint analysis tension pacing author voice"
+        },
+        "eo": {
+          "description": "Laŭ metodo James McSill analizas/strukturigas/revizias ideojn, manuskriptojn, scenojn, rolulojn, dialogon, vidpunkton, subtekston, emocian arkon, streĉon, ritmon, legantan sperton. Fikcio/nefikcio/komerca rakonto; konservas aŭtoran voĉon/intenton/finan juĝon.",
+          "conditions": "Lingvoj, longo, formato, konto, regiono, prezo/kvanto nekonataj. Konsilo aparta de ekstera manuskriptskribo/publikigo. Nomo 5.0 malsama al listversio 1.0.0.",
+          "data": "Kondiĉo/privatecaj ligiloj nur al peranto, dokumentoj ne akiritaj. Manuskripta celo/konservado/trejnado nekonataj; ĝenerala OpenAI-averto aparta.",
+          "aliases": "romana revizio manuskripta kritiko rakontstrukturo rolulo dialogo vidpunkto streĉo ritmo aŭtora voĉo"
+        },
+        "fr": {
+          "description": "Méthode James McSill : analyse/structure/révise idées, manuscrit, scènes, personnages, dialogue, point de vue, sous-texte, arc émotionnel, tension, rythme, expérience lecteur. Fiction/non-fiction/récit professionnel, respecte voix/intention/décision auteur.",
+          "conditions": "Langues, longueur, format, compte, région, prix/quantité inconnus. Conseil distinct écriture externe/publication. Nom 5.0 distinct version fiche 1.0.0.",
+          "data": "Liens conditions/confidentialité intermédiaire seulement, documents non obtenus. Destination/conservation/entraînement manuscrit inconnus ; avis OpenAI distinct.",
+          "aliases": "révision roman critique manuscrit structure récit personnages dialogue point de vue tension rythme voix auteur"
+        },
+        "es": {
+          "description": "Método James McSill: analiza/estructura/revisa ideas, manuscrito, escenas, personajes, diálogo, punto de vista, subtexto, arco emocional, tensión, ritmo, experiencia lector. Ficción/no ficción/narrativa profesional, respeta voz/intención/decisión autor.",
+          "conditions": "Idiomas, longitud, formato, cuenta, región, precio/cantidad desconocidos. Consejo distinto escritura externa/publicación. Nombre 5.0 distinto versión ficha 1.0.0.",
+          "data": "Enlaces términos/privacidad solo intermediario, documentos no obtenidos. Destino/retención/entrenamiento manuscrito desconocidos; aviso OpenAI separado.",
+          "aliases": "revisar novela crítica manuscrito estructura historia personajes diálogo punto vista tensión ritmo voz autor"
+        },
+        "de": {
+          "description": "James-McSill-Methode: Ideen, Manuskript, Szenen, Figuren, Dialog, Perspektive, Subtext, Emotionsbogen, Spannung, Tempo, Leserlebnis analysieren/strukturieren/überarbeiten. Fiktion/Sachbuch/Business Storytelling, Autorenstimme/Absicht/Endentscheidung respektiert.",
+          "conditions": "Sprachen, Länge, Format, Konto, Region, Preis/Anzahl unbekannt. Rat getrennt von externem Schreiben/Publizieren. Name 5.0 nicht Listingversion 1.0.0.",
+          "data": "Bedingungen/Datenschutzlinks nur Zwischenlink, Dokumente nicht erhalten. Manuskriptziel/Speicherung/Training unbekannt; allgemeiner OpenAI-Hinweis separat.",
+          "aliases": "Roman überarbeiten Manuskriptkritik Erzählstruktur Figuren Dialog Perspektive Spannung Tempo Autorenstimme"
+        },
+        "pt": {
+          "description": "Método James McSill: analisa/estrutura/revê ideias, manuscrito, cenas, personagens, diálogo, ponto de vista, subtexto, arco emocional, tensão, ritmo, experiência leitor. Ficção/não ficção/narrativa profissional, respeita voz/intenção/decisão autor.",
+          "conditions": "Idiomas, extensão, formato, conta, região, preço/quantidade desconhecidos. Conselho distinto escrita externa/publicação. Nome 5.0 distinto versão ficha 1.0.0.",
+          "data": "Links termos/privacidade só intermediário, documentos não obtidos. Destino/retenção/treino manuscrito desconhecidos; aviso OpenAI separado.",
+          "aliases": "rever romance crítica manuscrito estrutura história personagens diálogo ponto vista tensão ritmo voz autor"
+        },
+        "zh": {
+          "description": "以James McSill方法分析构想手稿场景人物对白视角潜台词情绪弧张力节奏读者体验并组织润色。虚构非虚构商业叙事，尊重作者风格意图最终决定。",
+          "conditions": "语言字数格式额外账号地区价格次数未知。建议不等于外部写入出版。名称5.0与页面版本1.0.0不同。",
+          "data": "条款隐私链接仅到中转，正文未取。手稿发送保留训练未知，与OpenAI一般告知分开。",
+          "aliases": "小说润色 手稿评论 故事结构 人物对白 视角分析 张力 节奏 作者风格"
+        },
+        "ko": {
+          "description": "James McSill 방식 아이디어·원고·장면·인물·대화·시점·함의·감정 변화·긴장·속도·독자 경험 분석 구성 수정. 소설·논픽션·업무 서사, 작가 문체·의도·최종 결정 존중.",
+          "conditions": "언어·분량·형식·계정·지역·가격/횟수 불명. 조언과 외부 원고 쓰기/출판 별개. 이름 5.0과 게시 버전 1.0.0 다름.",
+          "data": "약관·개인정보 링크 중계까지만, 본문 미확보. 원고 전송·보관·학습 불명, OpenAI 일반 안내 별개.",
+          "aliases": "소설 퇴고 원고 비평 이야기 구성 인물 대화 시점 분석 긴장감 속도 작가 문체"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6abc586e3534819183614ad162d0694d": {
+      "observed_official_id": "plugin_asdk_app_6abc586e3534819183614ad162d0694d",
+      "name": "UGCBuilder",
+      "provider": "Sami Builds",
+      "version": "0.1.1",
+      "source_language": "en",
+      "checked_on": "2026-12-10",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abc586e3534819183614ad162d0694d?category=creativity",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_158_2026-12-10.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-10"
+        },
+        {
+          "path": "inventory/plugin_details/ugcbuilder_2026-11-22.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-22",
+          "version": "0.1.1",
+          "provider": "Sami Builds"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2512_2026-12-27.json",
+          "index": 6,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://ugcbuilder.com/terms-of-service",
+        "https://ugcbuilder.com/privacy-notice"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-ugcbuilder",
+        "name": "UGCBuilder",
+        "position": 605,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "商品写真/指示から販売ページ各欄の画像・利用者投稿風動画、カードで形式選択、完成素材DL。サイト公開・SNS投稿記載なし。",
+          "conditions": "UGCBuilder接続、生成ごとの承認。提供元規約クレジット購入あり、連携単価・無料枠・残高確認手順不明。形式・尺・写真上限・地域不明。",
+          "data": "一般プライバシーは提供に必要な期間収集情報保持。写真/成果の個別送信先、保持期限、学習不明。一般OpenAI注意別。",
+          "aliases": "販売ページ画像 商品写真から広告 UGC風動画 商品紹介動画 完成素材ダウンロード"
+        },
+        "en": {
+          "description": "Product photo/instructions generate landing-page section images and user-post-style video; card format selection and asset download. No site publishing/social posting described.",
+          "conditions": "Connect UGCBuilder, approve each generation. Provider terms credit purchases; integration unit price/free allowance/balance check unknown. Formats/duration/photo limit/region unknown.",
+          "data": "General privacy retains collected info as needed for service. Specific photo/output destinations, retention and training unknown. OpenAI general notice separate.",
+          "aliases": "landing page images product photo ads UGC style video product intro video download assets"
+        },
+        "eo": {
+          "description": "Produktfoton/instrukciojn uzas por bildoj de alteriĝpaĝaj sekcioj kaj uzantafiŝstilaj videoj; kartformato elekto kaj elŝuto. Neniu reteja publikigo/socia afiŝado priskribita.",
+          "conditions": "Konekti UGCBuilder, aprobi ĉiun generadon. Provizantkondiĉoj kreditaĉeto; integra unuprezo/senpaga kvoto/saldokontrolo nekonataj. Formatoj/daŭro/fotolimo/regiono nekonataj.",
+          "data": "Ĝenerala privateco konservas kolektitajn informojn dum servo bezonas. Specifaj foto/eligceloj, konservado kaj trejnado nekonataj. OpenAI-averto aparta.",
+          "aliases": "alteriĝpaĝaj bildoj produktfoto reklamo UGC-stila video produkta prezento materialelŝuto"
+        },
+        "fr": {
+          "description": "Photo produit/instructions pour images sections page de vente et vidéo style contenu utilisateur ; choix format carte, téléchargement. Publication site/réseaux non décrite.",
+          "conditions": "Connecter UGCBuilder, approbation chaque génération. Conditions achat crédits ; prix unitaire/gratuit/contrôle solde intégration inconnus. Formats/durée/limite photos/région inconnus.",
+          "data": "Politique générale conserve données collectées selon besoin service. Destinations photos/résultats, conservation et entraînement spécifiques inconnus. Avis OpenAI distinct.",
+          "aliases": "images page de vente publicité photo produit vidéo style UGC vidéo présentation produit télécharger ressources"
+        },
+        "es": {
+          "description": "Foto producto/instrucciones para imágenes de secciones página venta y vídeo estilo usuario; elegir formato en tarjeta, descargar recursos. No describe publicar web/redes.",
+          "conditions": "Conectar UGCBuilder, aprobar cada generación. Términos compra créditos; precio/gratis/ver saldo integración desconocidos. Formatos/duración/límite fotos/región desconocidos.",
+          "data": "Política general retiene datos según necesidad servicio. Destinos foto/resultados, retención y entrenamiento específicos desconocidos. Aviso OpenAI separado.",
+          "aliases": "imágenes página venta anuncio foto producto vídeo estilo UGC vídeo presentación producto descargar recursos"
+        },
+        "de": {
+          "description": "Produktfotos/Anweisungen für Landingpage-Abschnittsbilder und Nutzerpost-Stil-Videos; Formatwahl in Karte, Assetdownload. Website-/Social-Publikation nicht beschrieben.",
+          "conditions": "UGCBuilder verbinden, jede Generierung freigeben. Anbieterbedingungen Creditkauf; Integrationspreis/Freikontingent/Saldoabfrage unbekannt. Formate/Dauer/Fotolimit/Region unbekannt.",
+          "data": "Allgemeiner Datenschutz bewahrt erhobene Daten dienstnotwendig auf. Spezifische Foto-/Ergebnisziele, Speicherung/Training unbekannt. OpenAI-Hinweis separat.",
+          "aliases": "Landingpage Bilder Produktfoto Werbung UGC Stil Video Produktvorstellung Assets herunterladen"
+        },
+        "pt": {
+          "description": "Foto produto/instruções para imagens secções página venda e vídeo estilo utilizador; escolher formato no cartão, descarregar recursos. Publicar site/redes não descrito.",
+          "conditions": "Ligar UGCBuilder, aprovar cada geração. Termos compra créditos; preço/gratuito/consulta saldo da integração desconhecidos. Formatos/duração/limite fotos/região desconhecidos.",
+          "data": "Política geral retém dados conforme necessidade serviço. Destinos foto/resultados, retenção/treino específicos desconhecidos. Aviso OpenAI separado.",
+          "aliases": "imagens página venda anúncio foto produto vídeo estilo UGC vídeo apresentação produto baixar recursos"
+        },
+        "zh": {
+          "description": "商品照指令生成落地页各区图片与用户投稿风视频，卡片选格式下载成果。不述网站发布社媒发帖。",
+          "conditions": "连接UGCBuilder，每次生成批准。提供方条款购积分，连接单价免费额度余额查询未知。格式时长照片上限地区未知。",
+          "data": "一般隐私按服务所需保留收集信息。照片成果具体发送保留训练未知，OpenAI一般告知另计。",
+          "aliases": "销售页图片 商品照片广告 UGC风视频 商品介绍视频 下载素材"
+        },
+        "ko": {
+          "description": "상품 사진·지시로 판매 페이지 섹션 이미지·사용자 게시물풍 영상, 카드 형식 선택·완성 소재 다운로드. 사이트 공개/SNS 게시 설명 없음.",
+          "conditions": "UGCBuilder 연결·생성마다 승인. 제공자 약관 크레딧 구매, 연동 단가·무료량·잔액 확인 불명. 형식·길이·사진 한도·지역 불명.",
+          "data": "일반 개인정보 서비스 필요한 기간 보관. 사진·출력 개별 전송처·보관·학습 불명. OpenAI 일반 안내 별개.",
+          "aliases": "판매 페이지 이미지 상품 사진 광고 UGC풍 영상 상품 소개 영상 소재 다운로드"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6aa5702d6cc481919355eb34c94fab69": {
+      "observed_official_id": "plugin_asdk_app_6aa5702d6cc481919355eb34c94fab69",
+      "name": "VoxelDraft",
+      "provider": "Y&T",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-10",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa5702d6cc481919355eb34c94fab69?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_152_2026-12-10.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-10"
+        },
+        {
+          "path": "inventory/plugin_details/voxeldraft_2026-11-22.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-22",
+          "version": "1.0.0",
+          "provider": "Y&T"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2512_2026-12-27.json",
+          "index": 7,
+          "scope": "existing_evidence_triage_not_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://voxeldraft.com/en/terms/",
+        "https://voxeldraft.com/en/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-voxeldraft",
+        "name": "VoxelDraft",
+        "position": 606,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "立方体組合せ3Dモデル作成、一時参照で調整、形状点検・会話3Dプレビュー、OBJ/MTLまたは小JSON出力、任意の非公開プロジェクト保存・再読込。",
+          "conditions": "公開作成編集点検プレビューはアカウント保存不要。非公開クラウド保存一覧読込は連携/許可、既存指定保存は上書きあり得る。無料対話プレビューURL、サーバー画像はPlusで画像クレジット/頻度/同時/サイズ枠。単価・地域・ブラウザ・実出力未確認。",
+          "data": "MCP方針は全会話でなくモデル参照/編集パラメータ等受領し結果返却。非公開クラウド明示保存同期時。Plus画像利用ログ最大90日＋技術削除猶予、生成画像キャッシュ別。非公開作品と公開ギャラリー別。",
+          "aliases": "ボクセル 3Dモデル 立方体モデリング 3Dプレビュー OBJ MTL JSON 非公開プロジェクト保存"
+        },
+        "en": {
+          "description": "Build cube-based 3D models, edit with temporary references, inspect shape, in-chat 3D preview, OBJ/MTL or small JSON export; optional private project save/reload.",
+          "conditions": "Public creation/edit/inspect/preview no account save. Private cloud save/list/load requires connection/permissions; saving named existing project may overwrite. Free interactive preview URL; server preview images Plus with credits/frequency/concurrency/size limits. Price/region/browser/output unverified.",
+          "data": "MCP privacy receives references/edit parameters etc not full conversation; returns result. Private cloud explicit save/sync. Plus image use logs up to 90 days plus technical deletion grace; image cache separate. Private work distinct public gallery.",
+          "aliases": "voxel 3D model cube modeling 3D preview OBJ MTL JSON private project save"
+        },
+        "eo": {
+          "description": "Kreas kubbazajn 3D-modelojn, redaktas per provizoraj referencoj, kontrolas formon, enbabila 3D-antaŭvido, OBJ/MTL aŭ malgranda JSON; laŭvola privata projektkonservo/reŝargo.",
+          "conditions": "Publika kreado/redaktado/kontrolo/antaŭvido sen kontkonservo. Privata nubo konservi/listigi/ŝargi postulas konekton/rajtojn; konservi nomitan ekzistantan projekton povas superskribi. Senpaga interaga antaŭvidligilo; servilaj bildoj Plus kun kreditoj/frekvenco/samtempeco/grandeco. Prezo/regiono/retumilo/eligo nekonfirmitaj.",
+          "data": "MCP-privateco ricevas referencojn/redaktparametrojn ktp ne tutan babilon; redonas rezulton. Privata nubo eksplicita konservo/sinkronigo. Plus-bilduzaj protokoloj ĝis 90 tagoj plus teknika forigprokrasto; bildkaŝmemoro aparta. Privata verko aparta publika galerio.",
+          "aliases": "vokselo 3D modelo kuba modelado 3D antaŭvido OBJ MTL JSON privata projektkonservo"
+        },
+        "fr": {
+          "description": "Crée modèles 3D cubiques, ajuste références temporaires, inspecte forme, aperçu 3D chat, export OBJ/MTL ou petit JSON ; sauvegarde/recharge projet privé facultatif.",
+          "conditions": "Création/édition/inspection/aperçu publics sans sauvegarde compte. Cloud privé sauvegarde/liste/charge avec connexion/droits ; sauvegarder projet existant nommé peut écraser. URL aperçu interactif gratuit ; images serveur Plus avec crédits/fréquence/concurrence/taille. Prix/région/navigateur/sortie non vérifiés.",
+          "data": "Confidentialité MCP reçoit références/paramètres etc pas conversation entière ; retourne résultat. Cloud privé sauvegarde/synchro explicite. Logs usage images Plus jusqu'à 90 jours + délai technique suppression ; cache images distinct. Œuvre privée et galerie publique distinctes.",
+          "aliases": "voxel modèle 3D modélisation cubes aperçu 3D OBJ MTL JSON sauvegarde projet privé"
+        },
+        "es": {
+          "description": "Crea modelos 3D de cubos, ajusta referencias temporales, inspecciona forma, vista 3D chat, exporta OBJ/MTL o JSON pequeño; guardar/recargar proyecto privado opcional.",
+          "conditions": "Crear/editar/inspeccionar/vista pública sin guardar cuenta. Nube privada guardar/listar/cargar requiere conexión/permisos; guardar proyecto existente indicado puede sobrescribir. URL vista interactiva gratis; imágenes servidor Plus con créditos/frecuencia/concurrencia/tamaño. Precio/región/navegador/salida no verificados.",
+          "data": "Privacidad MCP recibe referencias/parámetros etc no conversación completa; devuelve resultado. Nube privada guardado/sincronización explícito. Logs imágenes Plus hasta 90 días + margen borrado técnico; caché imágenes aparte. Obra privada distinta galería pública.",
+          "aliases": "voxel modelo 3D modelado cubos vista 3D OBJ MTL JSON guardar proyecto privado"
+        },
+        "de": {
+          "description": "Würfelbasierte 3D-Modelle bauen, temporäre Referenzen bearbeiten, Form prüfen, 3D-Chatvorschau, OBJ/MTL oder kleines JSON exportieren, optional privates Projekt speichern/laden.",
+          "conditions": "Öffentliches Erstellen/Editieren/Prüfen/Vorschau ohne Kontospeicherung. Private Cloud speichern/listen/laden mit Verbindung/Rechten; benanntes bestehendes Projekt kann überschrieben werden. Kostenlose interaktive Vorschau-URL, Serverbilder Plus mit Credits/Frequenz/Parallelität/Größenlimits. Preis/Region/Browser/Ausgabe ungeprüft.",
+          "data": "MCP-Datenschutz erhält Referenzen/Editparameter usw nicht Gesamtchat; Ergebnis zurück. Private Cloud explizites Speichern/Sync. Plus-Bildnutzungslogs bis 90 Tage + technische Löschfrist; Bildcache separat. Private Werke getrennt von öffentlicher Galerie.",
+          "aliases": "Voxel 3D Modell Würfel Modellierung 3D Vorschau OBJ MTL JSON privates Projekt speichern"
+        },
+        "pt": {
+          "description": "Cria modelos 3D cúbicos, ajusta referências temporárias, inspeciona forma, prévia 3D chat, exporta OBJ/MTL ou JSON pequeno; guardar/recarregar projeto privado opcional.",
+          "conditions": "Criar/editar/inspecionar/prévia pública sem guardar conta. Nuvem privada guardar/listar/carregar exige conexão/permissões; guardar projeto existente indicado pode sobrescrever. URL prévia interativa grátis; imagens servidor Plus com créditos/frequência/concorrência/tamanho. Preço/região/navegador/saída não verificados.",
+          "data": "Privacidade MCP recebe referências/parâmetros etc não conversa toda; devolve resultado. Nuvem privada guardar/sync explícito. Logs uso imagens Plus até 90 dias + prazo técnico eliminação; cache imagens separado. Obra privada e galeria pública distintas.",
+          "aliases": "voxel modelo 3D modelagem cubos prévia 3D OBJ MTL JSON guardar projeto privado"
+        },
+        "zh": {
+          "description": "立方体组合3D模型临时引用调整，检查形状聊天3D预览，导出OBJ/MTL或小JSON，可选私密项目保存重载。",
+          "conditions": "公开创建编辑检查预览无需账号保存；私密云保存列表加载需连接授权，指定已有项目保存可能覆盖。免费交互预览URL；服务器预览图属Plus积分频率并发尺寸限制。价格地区浏览器实际输出未验证。",
+          "data": "MCP隐私接模型引用编辑参数等非整段对话，返回成果。私密云仅明确保存同步。Plus图片使用日志最多90天加技术删除宽限，图片缓存另计。私密作品与公开图库分开。",
+          "aliases": "体素 3D模型 立方体建模 3D预览 OBJ MTL JSON 私密项目保存"
+        },
+        "ko": {
+          "description": "정육면체 조합 3D 모델 생성, 임시 참조 조절, 형상 점검·채팅 3D 미리보기, OBJ/MTL 또는 작은 JSON 출력, 선택 비공개 프로젝트 저장/재로드.",
+          "conditions": "공개 생성·편집·점검·미리보기 계정 저장 불필요. 비공개 클라우드 저장/목록/로드 연결 권한 필요, 기존 지정 저장 덮어쓰기 가능. 무료 대화형 미리보기 URL, 서버 이미지 Plus 크레딧·빈도·동시·크기 한도. 가격·지역·브라우저·실제 출력 미확인.",
+          "data": "MCP 개인정보 전체 대화 아닌 모델 참조·편집 파라미터 등 수신 결과 반환. 비공개 클라우드 명시 저장/동기화. Plus 이미지 사용 기록 최대 90일+기술 삭제 유예, 이미지 캐시 별개. 비공개 작품·공개 갤러리 별개.",
+          "aliases": "복셀 3D 모델 큐브 모델링 3D 미리보기 OBJ MTL JSON 비공개 프로젝트 저장"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ad1caa9f70c8191a877e4e776047d41": {
+      "observed_official_id": "plugin_asdk_app_6ad1caa9f70c8191a877e4e776047d41",
+      "name": "Lovart",
+      "provider": "Resonate International INC (dba Lovart)",
+      "version": "1.0.5",
+      "source_language": "en",
+      "checked_on": "2026-12-27",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad1caa9f70c8191a877e4e776047d41?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2512_2026-12-27.json",
+          "index": 8,
+          "scope": "current_fixed_id_body_quality_followup",
+          "checked_on": "2026-12-27"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_143_2026-12-10.json",
+          "index": 0,
+          "scope": "earlier_same_version_fixed_id_body",
+          "checked_on": "2026-12-10"
+        },
+        {
+          "path": "inventory/plugin_details/lovart_2026-11-22.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-22",
+          "version": "1.0.5",
+          "provider": "Resonate International INC (dba Lovart)"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.lovart.ai/statement/terms-of-use",
+        "https://www.lovart.ai/statement/privacy-policy",
+        "https://www.lovart.ai/pricing"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-lovart",
+        "name": "Lovart",
+        "position": 607,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "文章/参考画像で画像・動画生成、指示画像編集・背景差替・画像動画拡大、対応済み最近Lovartプロジェクト閲覧。モデル別入力設定。",
+          "conditions": "アカウント要件・地域・出力限・連携無料枠/個別消費/Relax対応不明。12/27本体FAQ：月/年契約とも月次付与繰越なし、購入枠366日有効。Fast消費型、Relaxは対象プラン/モデル/期間の遅い生成、個人用、更新で期間自動延長なし記載。金額取得不可。本体同時制限・Arti/BrandKitと連携別。",
+          "data": "一般方針指示画像・生成/アップロード素材を扱い運営改善等に使用、個人情報米国サーバー・他国委託先あり得る。連携固有保存期限・モデル送信/学習条件不明。OpenAI一般告知別。",
+          "aliases": "画像生成 動画生成 商品画像編集 背景差し替え 画像拡大 動画拡大 最近のプロジェクト参照"
+        },
+        "en": {
+          "description": "Text/reference image generation for images/video, instruction edits, background replacement, image/video upscale, supported recent Lovart projects. Model-specific inputs/settings.",
+          "conditions": "Account/region/output limits and connector free allowance/unit credits/Relax support unknown. Dec27 site FAQ: monthly/yearly plans grant monthly, no rollover; purchased credits 366 days. Fast consumes credits; Relax slower generation for eligible plan/model/time, personal use, renewal does not automatically extend period stated. Price unavailable. Website concurrency and Arti/BrandKit distinct from connector.",
+          "data": "General policy handles prompts/images/generated/uploads for operation/improvement; personal data US servers, possible subcontractors elsewhere. Connector retention and model transfer/training conditions unknown. OpenAI general notice separate.",
+          "aliases": "image generation video generation product image edit replace background image upscale video upscale recent projects"
+        },
+        "eo": {
+          "description": "Teksto/referencbildo al bildoj/videoj, instrua redaktado, fonanstataŭigo, bild-/videopligrandigo, subtenataj lastaj Lovart-projektoj. Enigo/agordo laŭ modelo.",
+          "conditions": "Konto/regiono/eliglimoj kaj konektila senpaga kvoto/unuokreditoj/Relax nekonataj. 27 dec. reteja FAQ: monata/jara planoj donas monate, sen transdono; aĉetitaj kreditoj 366 tagoj. Fast konsumas; Relax pli malrapida generado por elekteblaj plano/modelo/tempo, persona uzo, renovigo ne aŭtomate plilongigas periodon laŭ diro. Prezo ne akirita. Reteja samtempeco kaj Arti/BrandKit apartaj.",
+          "data": "Ĝenerala politiko traktas instrukciojn/bildojn/generaĵojn/alŝutojn por funkciado/plibonigo; personaj datumoj usonaj serviloj, eblaj alilandaj subkontraktantoj. Konektila konservado/modeltransdono/trejnado nekonataj. OpenAI-averto aparta.",
+          "aliases": "bildgenerado videogenerado produktbilda redaktado fonanstataŭigo bildpligrandigo videopligrandigo lastaj projektoj"
+        },
+        "fr": {
+          "description": "Texte/image référence vers images/vidéo, retouche dirigée, remplacement fond, agrandissement image/vidéo, projets Lovart récents compatibles. Entrées/réglages selon modèle.",
+          "conditions": "Compte/région/limites sortie et gratuit/crédits/Relax connecteur inconnus. FAQ site 27 déc. : plans mensuel/annuel crédités mensuellement sans report, achats valides 366 jours. Fast consomme ; Relax génération lente plan/modèle/période éligibles, usage personnel, renouvellement ne prolonge pas automatiquement la période selon texte. Prix non obtenu. Concurrence site et Arti/BrandKit distincts.",
+          "data": "Politique générale traite prompts/images/créations/uploads pour fonctionnement/amélioration ; données personnelles serveurs US, sous-traitants autres pays possibles. Rétention/transmission modèle/entraînement connecteur inconnus. Avis OpenAI distinct.",
+          "aliases": "génération image vidéo retouche produit remplacer fond agrandir image vidéo projets récents"
+        },
+        "es": {
+          "description": "Texto/referencia a imágenes/vídeos, edición por instrucciones, cambiar fondo, ampliar imagen/vídeo, proyectos Lovart recientes compatibles. Entradas/ajustes por modelo.",
+          "conditions": "Cuenta/región/límites salida y gratis/créditos/Relax conector desconocidos. FAQ web 27 dic.: planes mes/año asignan mensual sin acumular; compras válidas 366 días. Fast consume; Relax generación lenta plan/modelo/periodo elegible, uso personal, renovación no extiende automáticamente periodo según texto. Precio no obtenido. Concurrencia web y Arti/BrandKit distintos.",
+          "data": "Política general trata instrucciones/imágenes/generados/subidas para operación/mejora; datos personales servidores EEUU, posibles contratistas otros países. Retención/envío modelo/entrenamiento conector desconocidos. Aviso OpenAI aparte.",
+          "aliases": "generar imagen vídeo editar imagen producto cambiar fondo ampliar imagen vídeo proyectos recientes"
+        },
+        "de": {
+          "description": "Text/Referenzbild zu Bild/Video, Anweisungsbearbeitung, Hintergrundwechsel, Bild-/Video-Upscaling, unterstützte jüngere Lovart-Projekte. Modellabhängige Eingaben/Einstellungen.",
+          "conditions": "Konto/Region/Ausgabelimits und Connector-Freikontingent/Credits/Relax unbekannt. Website-FAQ 27.12.: Monats-/Jahrespläne monatliche Zuteilung ohne Übertrag, Kaufcredits 366 Tage. Fast verbraucht; Relax langsam für berechtigten Tarif/Modell/Zeitraum, privat, Verlängerung verlängert Zeitraum laut Angabe nicht automatisch. Preis nicht erhalten. Website-Parallelität und Arti/BrandKit getrennt.",
+          "data": "Allgemeine Richtlinie verarbeitet Prompts/Bilder/Generiertes/Uploads für Betrieb/Verbesserung; personenbezogene Daten US-Server, ggf. ausländische Auftragnehmer. Connector-Aufbewahrung/Modellübertragung/Training unbekannt. OpenAI-Hinweis separat.",
+          "aliases": "Bild generieren Video Produktbild bearbeiten Hintergrund ersetzen Bild vergrößern Video Upscale aktuelle Projekte"
+        },
+        "pt": {
+          "description": "Texto/referência a imagens/vídeos, edição por instrução, trocar fundo, ampliar imagem/vídeo, projetos Lovart recentes compatíveis. Entradas/ajustes por modelo.",
+          "conditions": "Conta/região/limites saída e gratuito/créditos/Relax conector desconhecidos. FAQ site 27 dez.: planos mês/ano atribuição mensal sem acumular, compra válida 366 dias. Fast consome; Relax geração lenta plano/modelo/período elegível, uso pessoal, renovação não prolonga automaticamente período conforme texto. Preço não obtido. Concorrência site e Arti/BrandKit distintos.",
+          "data": "Política geral trata instruções/imagens/gerados/uploads para operação/melhoria; dados pessoais servidores EUA, possíveis subcontratantes outros países. Retenção/envio modelo/treino conector desconhecidos. Aviso OpenAI separado.",
+          "aliases": "gerar imagem vídeo editar imagem produto trocar fundo ampliar imagem vídeo projetos recentes"
+        },
+        "zh": {
+          "description": "文字参考图生成图像视频，指令编辑换背景图像视频放大，查看支持的近期Lovart项目，模型输入设置不同。",
+          "conditions": "账号地区输出限制及连接免费额度单项积分Relax支持未知。12/27本体FAQ月年方案按月给不结转，购买积分366天。Fast消耗，Relax限定方案模型期间慢速生成个人用，称续订不自动延长期。金额未取。本体并发限制Arti/BrandKit与连接分开。",
+          "data": "一般政策处理提示图片生成上传素材用于运营改进，个人信息美国服务器可能他国外包。连接保留模型发送训练条件未知，OpenAI一般告知分开。",
+          "aliases": "图像生成 视频生成 商品图编辑 换背景 图像放大 视频放大 近期项目"
+        },
+        "ko": {
+          "description": "텍스트·참조 이미지 이미지/영상 생성, 지시 편집·배경 교체·이미지/영상 확대, 지원 최근 Lovart 프로젝트 조회. 모델별 입력/설정.",
+          "conditions": "계정·지역·출력 한도 및 연동 무료량·개별 크레딧·Relax 지원 불명. 12/27 본체 FAQ 월/년 플랜 월별 지급 이월 없음, 구매 크레딧 366일. Fast 소비, Relax 대상 플랜·모델·기간 느린 생성 개인용, 갱신 자동 기간 연장 안 됨 기재. 가격 미확보. 본체 동시 한도·Arti/BrandKit 연동 별개.",
+          "data": "일반 정책 지시·이미지·생성/업로드 소재 운영 개선 등에 처리, 개인정보 미국 서버 및 타국 위탁 가능. 연동 보관·모델 전송·학습 조건 불명, OpenAI 일반 안내 별개.",
+          "aliases": "이미지 생성 영상 생성 상품 이미지 편집 배경 교체 이미지 확대 영상 확대 최근 프로젝트"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿608行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
