@@ -1,0 +1,571 @@
+{
+  "schema_version": 1,
+  "batch": 138,
+  "created_at_jst": "2026-12-29T00:14:00+09:00",
+  "research_parent": "4b6bfd38cc96e18e8c39d896eb5d9fb161890c3b",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文記録・Terra版/旧詳細・品質監査を照合。旧画像ID未確定。新規本文再確認・接続・生成なし。",
+    "WODone写真とテキスト、StrengthLog予定全体置換、Oasis未測定と不検出、BodyPal推計と日誌、ARVO書込権限を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a801ee38924819188767f77d6d131ff": {
+      "observed_official_id": "plugin_asdk_app_6a801ee38924819188767f77d6d131ff",
+      "name": "WODone",
+      "provider": "SEONGBAE PARK",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a801ee38924819188767f77d6d131ff?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_883_2026-12-15.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15"
+        },
+        {
+          "path": "inventory/plugin_details/wodone_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "SEONGBAE PARK"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://wodone.seongbae.workers.dev/terms",
+        "https://wodone.seongbae.workers.dev/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-wodone",
+        "name": "WODone",
+        "position": 1045,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ジムホワイトボード写真をChatGPT読取、種目回数負荷結果元テキスト構造化記録、単位種目統一、日付種目検索比較修正削除。",
+          "conditions": "規約無料アカウント必須13歳未満対象外、読取誤りあるため確認。医療指導用でない。更新置換、削除恒久。地域不明。",
+          "data": "写真はOpenAI処理、WODoneには運動テキスト付随文保存。本人削除まで、退会30日以内運用ログ3日。SupabaseソウルCloudflareホストResend東京メール、学習販売広告なしと説明。一般共有表示別。",
+          "aliases": "ホワイトボード運動記録 画像から運動メニュー文字起こし 種目別履歴 セッション比較"
+        },
+        "en": {
+          "description": "ChatGPT reads gym whiteboard photos, structures exercise/reps/load/results/source text, normalizes units/names, date/exercise search, session comparison/correction/deletion.",
+          "conditions": "Terms free, account required, not under 13; check recognition errors. Not medical/coaching. Update replaces, deletion permanent. Region unknown.",
+          "data": "Photo processed by OpenAI, WODone stores workout text/associated text. Until user deletes, account deletion within 30d, operational logs 3d. Supabase Seoul, Cloudflare hosting, Resend Tokyo mail; says no training/sale/ads. General sharing separate.",
+          "aliases": "whiteboard workout log extract workout text from photo exercise history session comparison"
+        },
+        "eo": {
+          "description": "ChatGPT legas gimnastikejajn blanktabulfotojn, strukturas ekzercon/ripetojn/ŝarĝon/rezulton/fonttekston, normigas unuojn/nomojn, dato/ekzercserĉo, sesikomparo/korekto/forigo.",
+          "conditions": "Kondiĉoj senpagaj, konto necesa, ne sub 13; kontroli rekonerarojn. Ne medicina/trejnkonsila. Ĝisdatigo anstataŭigas, forigo konstanta. Regiono nekonata.",
+          "data": "Foto prilaborata de OpenAI, WODone konservas trejntekston/akompanan tekston. Ĝis uzantforigo, kontoforigo ene 30t, funkciaj protokoloj 3t. Supabase Seulo, Cloudflare gastigo, Resend Tokio retpoŝto; diras ne trejnado/vendo/reklamo. Ĝenerala averto aparta.",
+          "aliases": "blanktabula trejnregistro eltiri trejntekston el foto ekzerchistorio sesikomparo"
+        },
+        "fr": {
+          "description": "ChatGPT lit photos tableau salle, structure exercices/répétitions/charge/résultat/texte source, normalise unités/noms, recherche date/exercice, comparaison/correction/suppression.",
+          "conditions": "Conditions gratuites, compte requis, pas moins 13; vérifier erreurs lecture. Pas médical/coaching. Mise à jour remplace, suppression définitive. Région inconnue.",
+          "data": "Photo traitée OpenAI, WODone stocke texte sport/texte associé. Jusqu'à suppression utilisateur, compte sous 30j, logs 3j. Supabase Séoul, Cloudflare hébergement, Resend Tokyo mail; dit pas entraînement/vente/pub. Avis général séparé.",
+          "aliases": "journal sport tableau extraire texte entraînement photo historique exercice comparer séances"
+        },
+        "es": {
+          "description": "ChatGPT lee fotos pizarra gimnasio, estructura ejercicios/repeticiones/carga/resultados/texto fuente, normaliza unidades/nombres, buscar fecha/ejercicio, comparar/corregir/borrar.",
+          "conditions": "Términos gratis, cuenta necesaria, no menores 13; revisar errores lectura. No médico/coaching. Actualizar reemplaza, borrar permanente. Región desconocida.",
+          "data": "Foto procesada OpenAI, WODone guarda texto entrenamiento/asociado. Hasta borrado usuario, cuenta dentro 30d, logs 3d. Supabase Seúl, Cloudflare alojamiento, Resend Tokio correo; dice sin entrenamiento/venta/publicidad. Aviso general aparte.",
+          "aliases": "registro entrenamiento pizarra extraer texto ejercicio foto historial ejercicio comparar sesiones"
+        },
+        "de": {
+          "description": "ChatGPT liest Studio-Whiteboardfotos, strukturiert Übungen/Wiederholungen/Last/Ergebnisse/Quelltext, normiert Einheiten/Namen, Datum/Übungssuche, Sitzungsvergleich/Korrektur/Löschung.",
+          "conditions": "Bedingungen gratis, Konto nötig, nicht unter 13; Lesefehler prüfen. Nicht Medizin/Coaching. Update ersetzt, Löschung endgültig. Region unbekannt.",
+          "data": "Foto OpenAI verarbeitet, WODone speichert Workouttext/Begleittext. Bis Nutzerlöschung, Konto binnen 30 Tagen, Betriebslogs 3 Tage. Supabase Seoul, Cloudflare Hosting, Resend Tokio Mail; laut Angabe kein Training/Verkauf/Werbung. Allg Hinweis separat.",
+          "aliases": "Whiteboard Trainingslog Workouttext aus Foto Übungshistorie Sitzungsvergleich"
+        },
+        "pt": {
+          "description": "ChatGPT lê fotos quadro ginásio, estrutura exercícios/repetições/carga/resultados/texto fonte, normaliza unidades/nomes, pesquisa data/exercício, comparar/corrigir/apagar.",
+          "conditions": "Termos grátis, conta necessária, não menores 13; verificar erros leitura. Não médico/coaching. Atualização substitui, eliminação permanente. Região desconhecida.",
+          "data": "Foto processada OpenAI, WODone guarda texto treino/associado. Até eliminação utilizador, conta em 30d, logs 3d. Supabase Seul, Cloudflare alojamento, Resend Tóquio email; diz sem treino/venda/publicidade. Aviso geral separado.",
+          "aliases": "registo treino quadro extrair texto treino foto histórico exercício comparar sessões"
+        },
+        "zh": {
+          "description": "ChatGPT读健身房白板照，结构化动作次数负荷实绩原文，统一单位名称，日期动作搜索课节比较修订删除。",
+          "conditions": "条款免费需账号不面向13岁以下，识别可能错需确认。非医疗指导，更新替换删除永久。地区未知。",
+          "data": "照片OpenAI处理，WODone存训练文本附文。至用户删，销户30天内运营日志3天。Supabase首尔Cloudflare托管Resend东京邮件，称不训练销售广告。通用提示另计。",
+          "aliases": "白板训练记录 照片提取训练文字 动作历史 训练比较"
+        },
+        "ko": {
+          "description": "헬스장 화이트보드사진 ChatGPT 읽기 운동종목 반복 부하 결과 원문 구조화 기록 단위명칭 통일 날짜종목 검색 세션비교 수정삭제.",
+          "conditions": "약관 무료 계정 필요13세미만 대상외 판독오류 확인 필요 의료 지도용 아님 갱신 대체 삭제영구 지역 불명.",
+          "data": "사진 OpenAI 처리 WODone 운동텍스트 부가문 저장 사용자 삭제까지 탈퇴30일내 운영로그3일 Supabase 서울 Cloudflare 호스팅 Resend 도쿄 메일 학습판매광고 안함 설명 일반공유 별개.",
+          "aliases": "화이트보드 운동기록 사진 운동문자 추출 종목별 이력 세션비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ac4da85538c8191a665f3dc9b967ac0": {
+      "observed_official_id": "plugin_asdk_app_6ac4da85538c8191a665f3dc9b967ac0",
+      "name": "StrengthLog",
+      "provider": "Styrkelabbet AB",
+      "version": "0.1.9",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac4da85538c8191a665f3dc9b967ac0?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_843_2026-12-15.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15"
+        },
+        {
+          "path": "inventory/plugin_details/strengthlog_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "0.1.9",
+          "provider": "Styrkelabbet AB"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2515_2026-12-27.json",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "roster_id": "atlas-pdf-strengthlog",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.strengthlog.com/app-terms-privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-strengthlog",
+        "name": "StrengthLog",
+        "position": 1046,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "練習履歴自己記録身体計測予定休暇病欠等カレンダー読取。許可設定と確認後未来10日内最大10件AI予定作成・AI作成分のみ更新。",
+          "conditions": "Premium有効契約アカウント必須、既定読取、権限変更後再接続必要。手作成予定ログ更新削除不可、全体置換で手追記消失可能。料金地域未確認。",
+          "data": "同一規約方針リンク、要求時許可データAIへ全件自動送信ではない。認証情報アカウントID連携先保存。同期データとAI保管別、期限不明。一般共有表示別。",
+          "aliases": "筋トレ履歴 身体計測参照 運動予定作成 自己記録確認"
+        },
+        "en": {
+          "description": "Read workout history/records/body measurements/schedule/calendar leave or illness entries. With write setting and confirmation create up to 10 AI plans over next 10 days; update only AI-created plans.",
+          "conditions": "Active Premium/account needed, read-only default, reconnect after permission change. No update/delete manual plans/logs; entire replacement may erase manual additions. Price/region untested.",
+          "data": "Same terms/privacy link, authorized data on request not entire account automatically. Auth data stored with account ID/connector. Synced data vs external AI storage separate, retention unknown. General sharing separate.",
+          "aliases": "strength history body measurement lookup schedule workouts personal records"
+        },
+        "eo": {
+          "description": "Legi trejnhistorion/rekordojn/korpkmezurojn/horaron/feriajn aŭ malsanajn kalendarerojn. Kun skribagordo kaj konfirmo krei ĝis 10 AI-planojn en venontaj 10t; ĝisdatigi nur AI-kreitajn.",
+          "conditions": "Aktiva Premium/konto necesa, nurlege defaŭlte, rekonekti post rajtŝanĝo. Ne ĝisdatigi/forigi manajn planojn/logojn; plena anstataŭo povas forviŝi manajn aldonojn. Prezo/regiono ne provitaj.",
+          "data": "Sama kondiĉ/privateca ligilo, rajtigitaj datumoj je peto ne tuta konto aŭtomate. Aŭtentigaj datumoj konservataj kun konto-ID/konektilo. Sinkronaj datumoj vs ekstera AI-konservo apartaj, reteno nekonata. Ĝenerala averto aparta.",
+          "aliases": "forttrejna historio korpmezurserĉo horari trejnadojn personaj rekordoj"
+        },
+        "fr": {
+          "description": "Lire historique/records/mesures corporelles/planning/calendrier congés ou maladie. Avec écriture activée et confirmation créer max 10 séances IA dans 10 jours suivants; modifier seulement celles créées IA.",
+          "conditions": "Premium actif/compte requis, lecture seule défaut, reconnecter après droits modifiés. Pas modifier/supprimer séances manuelles/logs; remplacement complet peut effacer ajouts manuels. Prix/région non testés.",
+          "data": "Même lien conditions/confidentialité, données autorisées sur demande pas compte entier auto. Auth stockée avec ID compte/connecteur. Données sync et stockage IA externe distincts, rétention inconnue. Avis général séparé.",
+          "aliases": "historique musculation consulter mesures corporelles programmer entraînements records personnels"
+        },
+        "es": {
+          "description": "Leer historial/records/medidas corporales/agenda/calendario vacaciones o enfermedad. Con escritura y confirmación crear hasta 10 sesiones IA próximos 10 días; actualizar solo creadas IA.",
+          "conditions": "Premium activo/cuenta necesarios, lectura defecto, reconectar tras cambiar permiso. No actualizar/borrar planes manuales/logs; reemplazo completo puede borrar añadidos manuales. Precio/región no probados.",
+          "data": "Mismo enlace términos/privacidad, datos autorizados a petición no cuenta entera automática. Auth guardada con ID cuenta/conector. Datos sync y almacenamiento IA externa distintos, retención desconocida. Aviso general aparte.",
+          "aliases": "historial fuerza consultar medidas corporales programar ejercicios marcas personales"
+        },
+        "de": {
+          "description": "Trainingshistorie/Bestwerte/Körpermaße/Plan/Kalender Urlaub/Krankheit lesen. Mit Schreibfreigabe und Bestätigung bis 10 KI-Termine nächste 10 Tage erstellen; nur KI-erstellte aktualisieren.",
+          "conditions": "Aktives Premium/Konto nötig, Standard lesen, nach Rechteänderung neu verbinden. Keine manuellen Pläne/Logs aktualisieren/löschen; Gesamtersatz kann manuelle Zusätze löschen. Preis/Region ungetestet.",
+          "data": "Gleicher Bedingungen-/Datenschutzlink, autorisierte Daten auf Anfrage nicht automatisch ganzes Konto. Authdaten mit Konto-ID/Connector gespeichert. Syncdaten vs externe KI-Speicherung getrennt, Fristen unbekannt. Allg Hinweis separat.",
+          "aliases": "Krafttraininghistorie Körpermaße ansehen Workouttermine erstellen persönliche Bestwerte"
+        },
+        "pt": {
+          "description": "Ler histórico/recordes/medidas corporais/agenda/calendário férias ou doença. Com escrita ativada e confirmação criar até 10 sessões IA próximos 10 dias; atualizar só criadas IA.",
+          "conditions": "Premium ativo/conta necessários, leitura por defeito, reconectar após mudar permissão. Sem atualizar/apagar planos manuais/logs; substituição completa pode apagar adições manuais. Preço/região não testados.",
+          "data": "Mesmo link termos/privacidade, dados autorizados a pedido não conta inteira automática. Auth guardada com ID conta/conector. Dados sync e armazenamento IA externa distintos, retenção desconhecida. Aviso geral separado.",
+          "aliases": "histórico força consultar medidas corporais agendar exercícios recordes pessoais"
+        },
+        "zh": {
+          "description": "读训练历史纪录体测日程休假病假日历。启写确认后未来10日内最多10个AI预约，仅更新AI创建。",
+          "conditions": "需有效Premium账号，默认只读改权限后重连。手建计划日志不可更新删除；整体替换可抹手加。价格地区未测。",
+          "data": "同一条款隐私链接，授权数据按需非自动全账号。认证数据与账号ID连接保存。同步与外部AI保留区别，期限未知，通用提示另计。",
+          "aliases": "力量训练历史 身体测量查看 安排训练日程 个人纪录"
+        },
+        "ko": {
+          "description": "훈련이력 자기기록 신체측정 예정 휴가 병가 캘린더 읽기 쓰기설정 확인후 미래10일내 최대10개 AI예정 생성 AI생성만 갱신.",
+          "conditions": "Premium 유효계약 계정 필요 기본읽기 권한변경후 재연결 수동계획 로그 갱신삭제 불가 전체대체 수동추가 지워질수 있음 가격 지역 미검증.",
+          "data": "동일약관정책 링크 요청시 승인데이터 AI 전달 전체계정 자동 아님 인증정보 계정ID 연결처 저장 동기화와 AI저장 별개 기한불명 일반공유 별개.",
+          "aliases": "근력운동이력 신체측정 조회 운동일정 생성 자기기록 확인"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ac099f97cfc81918770b93d03f51ab8": {
+      "observed_official_id": "plugin_asdk_app_6ac099f97cfc81918770b93d03f51ab8",
+      "name": "Oasis Health",
+      "provider": "Oasis",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac099f97cfc81918770b93d03f51ab8",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_hold_recheck_2434_2026-12-26.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/plugin_details/oasis-health_full_body_2026-12-26_2434.json",
+          "scope": "same_observation_recovered_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-26T13:20:00+09:00",
+          "version": "1.0.1",
+          "provider": "Oasis"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.oasishealth.app/data",
+        "https://www.oasishealth.app/terms",
+        "https://www.oasishealth.app/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-oasis-health",
+        "name": "Oasis Health",
+        "position": 1049,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "recovered_current_body_reference"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "包装食品飲料サプリ日用品を名前バーコード検索、独自公表スコア説明検査根拠同分類代替。未測定と不検出区別、水道水ボトル水順位別。",
+          "conditions": "読取のみ購入アカウント変更個人診断なし。商品カタログ件数と検査公表済数別、全商品試験済でない。一般規約無料プラン試用日数空欄、連携料金地域枠不明。",
+          "data": "公開データ参照とアカウント処理別、連携保持共有不明。規約組織的再収集公開再配布制限。公開カード要約のみ、カタログ収集なし。OpenAI一般共有表示。",
+          "aliases": "商品名バーコード検索 公表検査根拠 食品飲料比較 日用品代替候補"
+        },
+        "en": {
+          "description": "Look up packaged foods/drinks/supplements/household items by name/barcode, published proprietary scores/explanations/test evidence and same-category alternatives. Missing tests distinct from not detected; tap and bottled water ranked separately.",
+          "conditions": "Read-only no buying/account changes/personal diagnosis. Catalog count distinct tested/published count, not all lab tested. General terms free plan but trial days blank; connector price/region/quota unknown.",
+          "data": "Public data lookup distinct account processing, connector retention/sharing unknown. Terms restrict systematic recollection/public redistribution. Card summary only, no catalog harvesting. General OpenAI sharing.",
+          "aliases": "product barcode lookup published test evidence compare food drinks household alternatives"
+        },
+        "eo": {
+          "description": "Serĉi pakitajn manĝojn/trinkaĵojn/suplementojn/hejmartiklojn laŭ nomo/strekokodo, publikaj propraj poentaroj/klarigoj/testpruvoj kaj samkategoriaj alternativoj. Mankanta testo aparta de nedetektita; krana kaj botela akvo aparte rangigitaj.",
+          "conditions": "Nurlege ne aĉeti/kontoŝanĝo/persondiagnozo. Kataloga nombro aparta de testitaj/publikigitaj, ne ĉiuj laboratorie testitaj. Ĝeneralaj kondiĉoj senpaga plano sed provtagoj malplenaj; prezo/regiono/kvoto nekonataj.",
+          "data": "Publika datumserĉo aparta de kontotraktado, konektila reteno/kundivido nekonataj. Kondiĉoj limigas sisteman rekolekton/publikan redistribuon. Nur karta resumo, neniu katalogkolekto. OpenAI ĝenerala averto.",
+          "aliases": "produkta strekokoda serĉo publikaj testpruvoj kompari manĝojn trinkaĵojn hejmartiklaj alternativoj"
+        },
+        "fr": {
+          "description": "Chercher aliments emballés/boissons/compléments/produits ménagers par nom/code-barres, scores propres publiés/explications/preuves test et alternatives même catégorie. Test absent distinct non détecté; eau robinet/bouteille classées séparément.",
+          "conditions": "Lecture seule pas achat/changement compte/diagnostic. Nombre catalogue distinct tests publiés, pas tous testés labo. Conditions générales gratuit mais durée essai vide; prix/région/quota inconnus.",
+          "data": "Consultation public distincte traitement compte, rétention/partage connecteur inconnus. Conditions limitent collecte systématique/redistribution publique. Résumé fiche seul, pas collecte catalogue. Avis OpenAI.",
+          "aliases": "recherche produit code barres preuves tests publiées comparer aliments boissons alternatives ménagères"
+        },
+        "es": {
+          "description": "Buscar alimentos envasados/bebidas/suplementos/hogar por nombre/código barras, puntuaciones propias publicadas/explicaciones/pruebas y alternativas categoría. Test ausente distinto no detectado; agua grifo/embotellada rankings separados.",
+          "conditions": "Solo lectura sin compra/cambios cuenta/diagnóstico. Número catálogo distinto pruebas publicadas, no todo laboratorio. Términos generales plan gratis días prueba vacíos; precio/región/cuota conector desconocidos.",
+          "data": "Consulta pública distinta cuenta, retención/compartir conector desconocidos. Términos restringen recolección sistemática/redistribución pública. Solo resumen ficha, no extracción catálogo. Aviso OpenAI.",
+          "aliases": "buscar producto código barras pruebas publicadas comparar alimentos bebidas alternativas hogar"
+        },
+        "de": {
+          "description": "Verpackte Lebensmittel/Getränke/Supplements/Haushaltswaren nach Name/Barcode suchen, publizierte eigene Scores/Erklärungen/Testbelege und gleiche Kategorie Alternativen. Fehlender Test nicht Nichtnachweis; Leitungs-/Flaschenwasser getrennte Rankings.",
+          "conditions": "Nur lesen kein Kauf/Kontoänderung/Diagnose. Kataloganzahl getrennt publizierte Tests, nicht alle labgetestet. Allg Bedingungen Gratistarif aber Probentage leer; Preis/Region/Kontingent unbekannt.",
+          "data": "Öffentliche Abfrage getrennt Kontoverarbeitung, Connectoraufbewahrung/Freigabe unbekannt. Bedingungen beschränken systematisches Sammeln/öffentliche Weitergabe. Nur Kartenzusammenfassung, keine Katalogernte. OpenAI-Hinweis.",
+          "aliases": "Produkt Barcodesuche veröffentlichte Testbelege Lebensmittel Getränke Vergleich Haushaltsalternativen"
+        },
+        "pt": {
+          "description": "Pesquisar alimentos embalados/bebidas/suplementos/lar por nome/código barras, pontuações próprias publicadas/explicações/provas testes e alternativas mesma categoria. Teste ausente distinto não detetado; água torneira/garrafa rankings separados.",
+          "conditions": "Só leitura sem compra/mudança conta/diagnóstico. Número catálogo distinto testes publicados, nem todos testados laboratório. Termos gerais plano grátis dias teste vazios; preço/região/quota conector desconhecidos.",
+          "data": "Consulta pública distinta tratamento conta, retenção/partilha conector desconhecidas. Termos restringem recolha sistemática/redistribuição pública. Só resumo ficha, sem recolha catálogo. Aviso OpenAI.",
+          "aliases": "pesquisar produto código barras provas testes publicadas comparar alimentos bebidas alternativas lar"
+        },
+        "zh": {
+          "description": "按商品名条码查包装食品饮料补充剂日用品，独有公开评分解释检测证据同类替代。未测与未检出区别，自来水瓶装水分排。",
+          "conditions": "只读不买改账号个人诊断。目录数与公布检测数不同非全品实验室测试。通用免费套餐试用天数空白，连接价格地区额度未知。",
+          "data": "公开数据查询与账号处理分开，连接保留共享未知。条款限制系统再采集公开再分发。仅卡片摘要未采集目录。OpenAI通用提示。",
+          "aliases": "商品条码搜索 公开检测证据 食品饮料比较 日用品替代"
+        },
+        "ko": {
+          "description": "포장식품 음료 보충제 생활용품 이름 바코드 검색 독자 공개점수 설명 검사근거 동일분류 대안 미측정 불검출 구별 수돗물 병물 순위 별도.",
+          "conditions": "읽기전용 구매 계정변경 개인진단 불가 카탈로그수 검사공개수 별개 전상품 실험실 시험 아님 일반약관 무료플랜 체험일수 공란 연결가격 지역 한도 불명.",
+          "data": "공개데이터 참조 계정처리 별개 연결 보존공유 불명 약관 체계 재수집 공개재배포 제한 공개카드 요약만 카탈로그 수집없음 OpenAI 일반공유.",
+          "aliases": "상품 바코드 검색 공개검사 근거 식품음료 비교 생활용품 대안"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6aba026862608191b268ef2016e94493": {
+      "observed_official_id": "plugin_asdk_app_6aba026862608191b268ef2016e94493",
+      "name": "AI Calorie Counter by BodyPal",
+      "provider": "Vancko Systems Ltd",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aba026862608191b268ef2016e94493?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_434_2026-12-12.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/ai-calorie-counter-by-bodypal_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "Vancko Systems Ltd"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://bodypalapp.com/terms.html",
+        "https://bodypalapp.com/privacy.html"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-ai-calorie-counter-by-bodypal",
+        "name": "AI Calorie Counter by BodyPal",
+        "position": 1050,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "食事説明分量写真から食品量を推定、USDA等で熱量主要栄養素繊維糖塩分、料理日単位、入力目標との差表示。",
+          "conditions": "カード無料19言語アカウント不要、地域全言語実表示回数未検証。モバイル日誌読書込不可、情報用概算、Premium別。",
+          "data": "ChatGPT写真認識し食品名量を渡す、写真自体渡さず食材分量目標非保存。匿名化ID短命回数計数アクセスログ別、表示画像Firebase取得。本体写真保管と一般OpenAI共有別。",
+          "aliases": "食事栄養量推定 食品成分参照 写真から栄養内訳 料理カロリー概算"
+        },
+        "en": {
+          "description": "Estimate foods/amounts from meal text/portion/photo; USDA etc calories/macros/fiber/sugar/salt, meal/day, compare entered goal.",
+          "conditions": "Listing free, 19 languages, no account; region/all-language rendering/quotas untested. No native diary read/write; information estimates, Premium separate.",
+          "data": "ChatGPT recognizes photo, sends food names/amounts not photo itself; food/amounts/goals not stored. Short-lived anonymized-ID counters/access logs separate, display images from Firebase. Native photo retention/general OpenAI sharing separate.",
+          "aliases": "meal nutrient estimate food composition lookup photo nutrition breakdown meal calorie estimate"
+        },
+        "eo": {
+          "description": "Taksi manĝaĵojn/kvantojn el teksto/porcio/foto; USDA ktp kalorioj/makroj/fibro/sukero/salo, manĝo/tago, kompari enigitan celon.",
+          "conditions": "Karto senpaga, 19 lingvoj, sen konto; regiono/ĉiuj lingvoj/kvotoj ne provitaj. Ne legi/skribi denaskan taglibron; informaj taksoj, Premium aparta.",
+          "data": "ChatGPT rekonas foton, sendas manĝnomojn/kvantojn ne foton; manĝoj/kvantoj/celoj ne konservataj. Mallongdaŭraj anonimigitaj ID-kalkuliloj/alirprotokoloj apartaj, montrbildoj el Firebase. Denaska foto-konservo/OpenAI averto apartaj.",
+          "aliases": "manĝnutraĵa takso manĝkonsista serĉo fota nutraĵdetalo manĝkaloria takso"
+        },
+        "fr": {
+          "description": "Estimer aliments/quantités texte/portion/photo repas; USDA etc calories/macros/fibres/sucre/sel, repas/jour, comparer objectif saisi.",
+          "conditions": "Fiche gratuit 19 langues sans compte; région/toutes langues/quotas non testés. Pas lecture/écriture journal natif, estimations informatives, Premium distinct.",
+          "data": "ChatGPT reconnaît photo, transmet noms/quantités pas photo; aliments/quantités/objectifs non stockés. Compteurs ID anonymisés courte durée/logs accès séparés, images affichées Firebase. Rétention photos app/avis OpenAI distincts.",
+          "aliases": "estimation nutrition repas consulter composition aliment détail nutrition photo estimation calories repas"
+        },
+        "es": {
+          "description": "Estimar alimentos/cantidades texto/porción/foto; USDA etc calorías/macros/fibra/azúcar/sal, comida/día, comparar objetivo ingresado.",
+          "conditions": "Ficha gratis 19 idiomas sin cuenta; región/todos idiomas/cuotas no probados. No leer/escribir diario nativo, estimación informativa, Premium aparte.",
+          "data": "ChatGPT reconoce foto, envía nombres/cantidades no foto; alimentos/cantidades/metas no guardados. Contadores ID anonimizados breves/logs acceso separados, imágenes Firebase. Retención fotos app/aviso OpenAI aparte.",
+          "aliases": "estimar nutrientes comida consultar composición alimento detalle nutrición foto estimar calorías comida"
+        },
+        "de": {
+          "description": "Essen/Mengen aus Text/Portion/Foto schätzen; USDA usw Kalorien/Makros/Ballaststoffe/Zucker/Salz, Mahlzeit/Tag, eingegebenes Ziel vergleichen.",
+          "conditions": "Karte gratis 19 Sprachen ohne Konto; Region/alle Sprachen/Kontingent ungetestet. Kein natives Tagebuch lesen/schreiben; Informationsschätzung, Premium separat.",
+          "data": "ChatGPT erkennt Foto, sendet Namen/Mengen nicht Foto; Essen/Menge/Ziele nicht gespeichert. Kurzlebige anonymisierte ID-Zähler/Zugriffslogs separat, Anzeigebilder Firebase. Native Fotospeicherung/OpenAI-Hinweis separat.",
+          "aliases": "Mahlzeit Nährwertschätzung Lebensmittelzusammensetzung Foto Nährstoffdetails Mahlzeit Kalorienschätzung"
+        },
+        "pt": {
+          "description": "Estimar alimentos/quantidades texto/porção/foto; USDA etc calorias/macros/fibra/açúcar/sal, refeição/dia, comparar objetivo inserido.",
+          "conditions": "Ficha grátis 19 idiomas sem conta; região/todos idiomas/quotas não testados. Sem ler/escrever diário nativo, estimativa informativa, Premium separado.",
+          "data": "ChatGPT reconhece foto, envia nomes/quantidades não foto; alimentos/quantidades/metas não guardados. Contadores ID anonimizados breves/logs acesso separados, imagens Firebase. Retenção fotos app/aviso OpenAI separados.",
+          "aliases": "estimar nutrientes refeição consultar composição alimento detalhe nutrição foto estimar calorias refeição"
+        },
+        "zh": {
+          "description": "餐食文字份量照片估食材量，USDA等查热量宏量营养纤维糖盐，餐日单位对输入目标。",
+          "conditions": "卡片免费19语言无需账号，地区全语言实际次数未测。不读写手机日记，信息估算，Premium另计。",
+          "data": "ChatGPT识照只发食品名量不发照片，食材量目标不保存。匿名ID短期次数计数访问日志另计，展示图Firebase。手机照片留存与OpenAI通用提示分开。",
+          "aliases": "餐食营养估算 食品成分查询 照片营养明细 餐食热量估计"
+        },
+        "ko": {
+          "description": "식사설명 분량 사진 식품량 추정 USDA 등 열량 주요영양소 섬유 당 염분 요리 일단위 입력목표 비교.",
+          "conditions": "카드 무료19언어 계정불필요 지역 전체언어 실표시 횟수 미검증 모바일일지 읽기쓰기 불가 정보용추정 Premium 별개.",
+          "data": "ChatGPT 사진인식 식품명 양 전달 사진자체 미전송 식재료 분량 목표 미저장 익명ID 단기횟수 카운터 접근로그 별개 표시이미지 Firebase 본앱 사진보관 OpenAI 일반공유 별개.",
+          "aliases": "식사 영양 추정 식품성분 조회 사진 영양내역 식사 열량 추정"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_694963868a688191bfbab654b48bce14": {
+      "observed_official_id": "plugin_asdk_app_694963868a688191bfbab654b48bce14",
+      "name": "ARVO",
+      "provider": "Aetha Inc",
+      "version": "1.0.3",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_694963868a688191bfbab654b48bce14?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_454_2026-12-12.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/arvo_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.3",
+          "provider": "Aetha Inc"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://arvo.guru/terms",
+        "https://arvo.guru/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-arvo",
+        "name": "ARVO",
+        "position": 1052,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "非公開運動計画履歴、当日運動分割メニュー最近記録自己ベスト進捗量助言。運動開始セット記録種目設定調整個別メニュー案。",
+          "conditions": "アカウント認証オプトイン、参照以外に変更可能、実際承認手順未検証。フィットネス医療助言なし。価格回数地域機器プラン不明。",
+          "data": "一般方針運動記録メモ健康データ明示同意、許可呼出結果書込に個人健康情報可。固有共有保持不明。解除後トークン残存時間、独自AI処理別。一般OpenAI共有別。",
+          "aliases": "筋トレ計画参照 セット記録 種目調整 運動進捗 自己記録"
+        },
+        "en": {
+          "description": "Private plan/history, today's workout/split/recent records/personal best/progress/volume/advice. Start workout, log sets, adjust exercises/settings, personalized routine ideas.",
+          "conditions": "Account authentication/opt-in, writes as well as reads, actual confirmation untested. Fitness not medical advice. Price/quotas/region/devices/plans unknown.",
+          "data": "General policy workout logs/notes/health data explicit consent; authorized tool results/writes may include personal/health data. Connector sharing/retention unknown. Existing tokens may remain after disconnect, native AI separate. General OpenAI sharing separate.",
+          "aliases": "strength plan lookup set logging exercise adjustments workout progress personal records"
+        },
+        "eo": {
+          "description": "Privata plano/historio, hodiaŭa trejnado/disigita rutino/lastaj registroj/rekordoj/progreso/volumeno/konsilo. Komenci trejnadon, registri seriojn, ĝustigi ekzercojn/agordojn, personigitaj rutinideoj.",
+          "conditions": "Konta aŭtentigo/aliĝo, skriboj ankaŭ legado, fakta konfirmo ne provita. Fitneso ne medicina konsilo. Prezo/kvotoj/regiono/aparatoj/planoj nekonataj.",
+          "data": "Ĝenerala politiko trejnregistroj/notoj/sandatumoj eksplicita konsento; rajtigitaj ilorezultoj/skriboj povas enhavi persona/sandatumon. Konektila kundivido/reteno nekonataj. Ekzistantaj ĵetonoj povas resti post malkonekto, denaska AI aparta. OpenAI averto aparta.",
+          "aliases": "forttrejnplana serĉo seriregistro ekzercĝustigo trejnprogreso personaj rekordoj"
+        },
+        "fr": {
+          "description": "Plan/historique privé, séance du jour/split/records récents/meilleurs/progrès/volume/conseils. Démarrer séance, journal séries, ajuster exercices/réglages, idées routine personnalisée.",
+          "conditions": "Auth compte/opt-in, écritures et lectures, confirmation réelle non testée. Fitness pas avis médical. Prix/quotas/région/appareils/forfaits inconnus.",
+          "data": "Politique générale journaux/notes/santé consentement explicite; résultats/écritures autorisés peuvent inclure données perso/santé. Partage/rétention inconnus. Jetons peuvent rester après déconnexion, IA native distincte. Avis OpenAI séparé.",
+          "aliases": "consulter plan musculation journal séries ajuster exercices progrès sport records personnels"
+        },
+        "es": {
+          "description": "Plan/historial privado, sesión hoy/división/registros recientes/mejores/progreso/volumen/consejos. Iniciar sesión, registrar series, ajustar ejercicio/configuración, ideas rutina personalizada.",
+          "conditions": "Auth cuenta/opt-in, escrituras y lecturas, confirmación real no probada. Fitness no consejo médico. Precio/cuotas/región/dispositivos/planes desconocidos.",
+          "data": "Política general registros/notas/salud consentimiento explícito; resultados/escrituras autorizados pueden incluir datos personales/salud. Compartir/retención desconocidos. Tokens pueden durar tras desconexión, IA nativa aparte. Aviso OpenAI separado.",
+          "aliases": "consultar plan fuerza registro series ajustar ejercicios progreso entrenamiento marcas personales"
+        },
+        "de": {
+          "description": "Private Pläne/Historie, heutiges Workout/Split/letzte Einträge/Bestwerte/Fortschritt/Volumen/Rat. Workout starten, Sätze erfassen, Übungen/Einstellungen anpassen, individuelle Routinenideen.",
+          "conditions": "Kontoauth/Opt-in, Schreiben und Lesen, tatsächliche Bestätigung ungetestet. Fitness kein medizinischer Rat. Preis/Kontingent/Region/Geräte/Tarife unbekannt.",
+          "data": "Allg Richtlinie Trainingslogs/Notizen/Gesundheitsdaten ausdrückliche Einwilligung; autorisierte Toolergebnisse/Schreibvorgänge ggf persönliche/Gesundheitsdaten. Connectorfreigabe/Aufbewahrung unbekannt. Tokens können nach Trennung bestehen, native KI separat. OpenAI-Hinweis separat.",
+          "aliases": "Kraftplan ansehen Sätze protokollieren Übungen anpassen Trainingsfortschritt persönliche Bestwerte"
+        },
+        "pt": {
+          "description": "Plano/histórico privado, treino hoje/divisão/registos recentes/melhores/progresso/volume/conselhos. Iniciar treino, registar séries, ajustar exercício/configuração, ideias rotina personalizada.",
+          "conditions": "Auth conta/opt-in, escritas e leituras, confirmação real não testada. Fitness não conselho médico. Preço/quotas/região/dispositivos/planos desconhecidos.",
+          "data": "Política geral registos/notas/saúde consentimento explícito; resultados/escritas autorizados podem incluir dados pessoais/saúde. Partilha/retenção desconhecidas. Tokens podem permanecer após desligar, IA nativa separada. Aviso OpenAI separado.",
+          "aliases": "consultar plano força registo séries ajustar exercícios progresso treino recordes pessoais"
+        },
+        "zh": {
+          "description": "私有训练计划历史当天分组菜单最近记录最好成绩进展量建议，开始训练组记录动作设置调整个性计划案。",
+          "conditions": "账号认证选择连接，有写有读，确认流程未测。健身非医疗建议，价格次数地区设备套餐未知。",
+          "data": "通用政策训练记录备注健康数据明确同意，授权结果写入可含个人健康数据。连接共享保留未知。断开令牌可能残留，原生AI另计，OpenAI通用提示另计。",
+          "aliases": "力量训练计划查看 训练组记录 动作调整 训练进展 个人纪录"
+        },
+        "ko": {
+          "description": "비공개 운동계획 이력 오늘운동 분할메뉴 최근기록 최고기록 진도 운동량 조언 시작 세트기록 종목설정 조정 개인메뉴안.",
+          "conditions": "계정인증 옵트인 조회 외 변경 가능 실제확인 절차 미검증 피트니스 의료조언 아님 가격 횟수 지역 기기 플랜 불명.",
+          "data": "일반정책 운동기록 메모 건강데이터 명시동의 승인호출 결과 쓰기에 개인건강정보 가능 연결공유 보존 불명 해제후 토큰 잔존시간 본앱 AI처리 별개 OpenAI 일반공유 별개.",
+          "aliases": "근력운동계획 조회 세트기록 종목조정 운동진도 자기기록"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1055行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
