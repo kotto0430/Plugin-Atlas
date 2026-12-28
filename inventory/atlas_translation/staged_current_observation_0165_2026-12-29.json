@@ -1,0 +1,567 @@
+{
+  "schema_version": 1,
+  "batch": 165,
+  "created_at_jst": "2026-12-29T04:44:00+09:00",
+  "research_parent": "2f549d06fa7fe50d07650124df597319556c910a",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "Bankrate預金試算、Mashvisor収支予測、Ekohesap原文トルコ語と本体料金、Kredit申込リンク、Fahali検出記録の保持を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_69a730a1c4448191ac0bb23d5aa9ee3f": {
+      "observed_official_id": "plugin_asdk_app_69a730a1c4448191ac0bb23d5aa9ee3f",
+      "name": "Bankrate",
+      "provider": "Bankrate",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69a730a1c4448191ac0bb23d5aa9ee3f?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_468_2026-12-12.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/bankrate_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "2.0.0",
+          "provider": "Bankrate"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.bankrate.com/terms/",
+        "https://www.bankrate.com/privacy/",
+        "https://www.bankrate.com/model-card/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-bankrate",
+        "name": "Bankrate",
+        "position": 1318,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "個人向け預金金利照会、元本APY期間から貯蓄見通し試算。米国普通預金CD例。",
+          "conditions": "情報試算で助言口座開設資金移動なし。更新銀行網羅口座条件正確性未検証。別Ask Bankrateモデル仕様非同一。利用料回数地域不明、金利利息保証なし。",
+          "data": "一般規約方針、算定入力保持送信先固有不明。",
+          "aliases": "預金金利比較 APY貯蓄試算 定期預金利息計算 貯蓄見通し"
+        },
+        "en": {
+          "description": "Look up consumer deposit rates; estimate savings growth from principal, APY and term. US savings accounts/CDs examples.",
+          "conditions": "Information/estimates, no advice, account opening or transfers. Update timing, bank coverage, account terms accuracy unverified. Separate Ask Bankrate model not assumed same. Fee, calls, region unknown; no rate/interest guarantee.",
+          "data": "General terms/privacy, specific calculation inputs, retention and recipients unknown.",
+          "aliases": "deposit rate comparison APY savings estimate CD interest calculation savings projection"
+        },
+        "eo": {
+          "description": "Konsulti konsumantajn deponinterezojn; taksi ŝparkreskon laŭ kapitalo, APY kaj periodo. Usonaj ŝparkontoj/CD ekzemploj.",
+          "conditions": "Informo/takso, neniu konsilo, kontmalfermo aŭ montransigo. Ĝisdatigtempo, bankamplekso, kontkondiĉa precizeco nekontrolitaj. Aparta Ask Bankrate-modelo ne supozata sama. Prezo, vokoj, regiono nekonataj; neniu interezgarantio.",
+          "data": "Ĝeneralaj kondiĉoj/privateco, specifaj kalkulenigoj, konservado kaj ricevantoj nekonataj.",
+          "aliases": "deponintereza komparo APY ŝpartakso CD interezkalkulo ŝparprognozo"
+        },
+        "fr": {
+          "description": "Consulte taux dépôts particuliers, estime épargne selon capital, APY et durée. Exemples épargne/CD US.",
+          "conditions": "Info/estimation, pas conseil, ouverture compte ou virement. Actualisation, couverture banques, précision conditions non vérifiées. Modèle Ask Bankrate distinct non présumé identique. Prix, quotas, région inconnus, pas garantie taux/intérêts.",
+          "data": "Conditions/confidentialité générales, entrées calcul, rétention/destinataires spécifiques inconnus.",
+          "aliases": "comparaison taux dépôts estimation épargne APY calcul intérêts CD projection épargne"
+        },
+        "es": {
+          "description": "Consulta tipos depósitos particulares, estima ahorro por capital, APY y plazo. Ejemplos ahorro/CD EE.UU.",
+          "conditions": "Información/estimación, sin consejo, abrir cuenta ni transferir. Actualización/cobertura bancos/precisión términos no verificadas. Modelo Ask Bankrate distinto no presumido igual. Precio, cuota, región desconocidos, sin garantía tipos/intereses.",
+          "data": "Términos/privacidad generales, entradas cálculo, retención y destinatarios específicos desconocidos.",
+          "aliases": "comparar tasas depósitos estimación ahorro APY calcular intereses CD proyección ahorro"
+        },
+        "de": {
+          "description": "Verbrauchereinlagenzinsen abfragen, Sparentwicklung aus Kapital, APY, Laufzeit schätzen. Beispiele US-Sparkonten/CDs.",
+          "conditions": "Information/Schätzung, keine Beratung, Kontoeröffnung oder Transfers. Updates, Bankenabdeckung, Kontokonditionsgenauigkeit ungeprüft. Separates Ask-Bankrate-Modell nicht gleichgesetzt. Preis, Abrufe, Region offen, keine Zinsgarantie.",
+          "data": "Allgemeine AGB/Datenschutz, spezifische Berechnungseingaben, Aufbewahrung, Empfänger offen.",
+          "aliases": "Einlagenzinsvergleich APY Sparschätzung Festgeldzins berechnen Sparprognose"
+        },
+        "pt": {
+          "description": "Consulta taxas depósitos particulares, estima poupança por capital, APY e prazo. Exemplos poupança/CD EUA.",
+          "conditions": "Informação/estimativa, sem conselho, abertura conta ou transferência. Atualização/cobertura bancos/exatidão condições não verificadas. Modelo Ask Bankrate distinto não presumido igual. Preço, quotas, região desconhecidos, sem garantia taxas/juros.",
+          "data": "Termos/privacidade gerais, entradas cálculo, retenção e destinatários específicos desconhecidos.",
+          "aliases": "comparar taxas depósitos estimativa poupança APY calcular juros CD projeção poupança"
+        },
+        "zh": {
+          "description": "查个人存款利率，按本金APY期限估储蓄增长。美储蓄账户CD例。",
+          "conditions": "信息估计非建议开户转账。更新银行覆盖账户条款精度未验证。另Ask Bankrate模型不视同。费用额度地区未知，不保利率利息。",
+          "data": "一般条款政策，计算输入专属保留接收方未知。",
+          "aliases": "存款利率比较 APY储蓄估算 定存利息计算 储蓄预测"
+        },
+        "ko": {
+          "description": "개인예금금리 조회 원금APY기간 저축전망 추정. 미국저축계좌 CD 예시.",
+          "conditions": "정보추정 조언계좌개설송금 없음. 갱신은행범위 계좌조건정확도 미검증. 별도 Ask Bankrate 모델 동등추정 안 함. 가격한도지역 미상 금리이자보장 없음.",
+          "data": "일반약관정책 계산입력 고유보존수신자 미상.",
+          "aliases": "예금금리 비교 APY 저축추정 정기예금 이자계산 저축전망"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6951161601308191a04fe4c3fa871b0b": {
+      "observed_official_id": "plugin_asdk_app_6951161601308191a04fe4c3fa871b0b",
+      "name": "Mashvisor",
+      "provider": "Mashvisor Inc.",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6951161601308191a04fe4c3fa871b0b?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_732_2026-12-14.json",
+          "index": 6,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14"
+        },
+        {
+          "path": "inventory/plugin_details/mashvisor_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "2.0.0",
+          "provider": "Mashvisor Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://mash-gpt.com/terms-of-service/",
+        "https://mash-gpt.com/privacy-policy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-mashvisor",
+        "name": "Mashvisor",
+        "position": 1321,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "投資不動産一覧写真検索、長期賃貸とAirbnb短期宿泊キャッシュフロー予測比較。米マイアミ2寝室例。",
+          "conditions": "市場データ推計収益保証なし、購入送金予約税法判断未確認。料金検索枠国別範囲アカウント不明、例都市網羅保証なし。",
+          "data": "Mash GPTウェブ向け規約方針、AI入力ログ処理の一般説明とカード固有検索ログ保持共有先別、未確認。",
+          "aliases": "投資不動産検索 長期賃貸短期宿泊収支比較 物件写真閲覧 物件キャッシュフロー予測"
+        },
+        "en": {
+          "description": "Search investment property listings/photos and compare projected long-term rental vs Airbnb short stays cash flow. Example Miami US two-bedroom.",
+          "conditions": "Market-data projections not guaranteed returns; purchase, transfer, booking, tax/legal judgments unconfirmed. Price, search quota, country coverage, account unknown; example city not coverage guarantee.",
+          "data": "Mash GPT web terms/privacy general AI input/log processing distinct from specific card search log retention/recipients, unknown.",
+          "aliases": "investment property search long term short stay rental cashflow comparison property photos property cash flow projection"
+        },
+        "eo": {
+          "description": "Serĉi investnemoveblaĵajn listojn/fotojn kaj kompari projekciitan longluan kontraŭ Airbnb mallongrestan monfluon. Ekzemplo Miami Usono du dormĉambroj.",
+          "conditions": "Merkatdatumaj prognozoj ne garantiitaj rendimentoj; aĉeto, transigo, rezervado, imposta/leĝa juĝo nekonfirmitaj. Prezo, serĉkvoto, landamplekso, konto nekonataj; ekzempla urbo ne ampleksgarantio.",
+          "data": "Mash GPT reteja kondiĉo/privateco ĝenerala AI-enigo/protokolprilaboro aparta de karta serĉprotokola konservado/ricevantoj, nekonataj.",
+          "aliases": "investnemoveblaĵa serĉo longlua mallongresta monflua komparo posedaĵfotoj nemoveblaĵmonflua prognozo"
+        },
+        "fr": {
+          "description": "Recherche annonces/photos investissement immobilier et compare flux prévus location longue vs courts séjours Airbnb. Exemple Miami US deux chambres.",
+          "conditions": "Projections marché pas rentabilité garantie; achat, transfert, réservation, jugement fiscal/juridique non confirmés. Prix, quotas recherche, pays, compte inconnus; ville exemple pas garantie couverture.",
+          "data": "Conditions/confidentialité web Mash GPT traitement général entrées IA/logs distinct rétention logs/ destinataires fiche, inconnus.",
+          "aliases": "recherche immobilier investissement comparaison flux location longue courte photos biens prévision trésorerie immobilier"
+        },
+        "es": {
+          "description": "Busca anuncios/fotos inmuebles inversión y compara flujo previsto alquiler largo vs estancias Airbnb. Ejemplo Miami EEUU dos dormitorios.",
+          "conditions": "Proyecciones mercado no retorno garantizado; compra, transferencias, reserva, juicio fiscal/legal no confirmados. Precio, cuota, cobertura países, cuenta desconocidos; ciudad ejemplo no garantía cobertura.",
+          "data": "Términos/privacidad web Mash GPT procesamiento general entradas IA/logs distinto retención logs/destinatarios ficha, desconocidos.",
+          "aliases": "buscar inmuebles inversión comparar flujo alquiler largo corto fotos inmuebles proyección flujo inmueble"
+        },
+        "de": {
+          "description": "Anlageimmobilien-Angebote/Fotos suchen, prognostizierten Cashflow Langzeitmiete vs Airbnb-Kurzaufenthalt vergleichen. Beispiel Miami USA zwei Schlafzimmer.",
+          "conditions": "Marktdatenprognose keine Renditegarantie; Kauf, Transfer, Buchung, Steuer-/Rechtsbeurteilung unbestätigt. Preis, Suchlimit, Länderumfang, Konto offen; Beispielstadt keine Abdeckungsgarantie.",
+          "data": "Mash-GPT-Web-AGB/Datenschutz allgemeine KI-Eingabe-/Logverarbeitung getrennt von spezifischer Suchlog-Aufbewahrung/Empfängern, offen.",
+          "aliases": "Anlageimmobilien suchen Langzeit Kurzzeitmiete Cashflow Vergleich Immobilienfotos Immobiliencashflow Prognose"
+        },
+        "pt": {
+          "description": "Pesquisa anúncios/fotos imóveis investimento e compara fluxo previsto arrendamento longo vs estadias Airbnb. Exemplo Miami EUA dois quartos.",
+          "conditions": "Projeções mercado não retorno garantido; compra, transferências, reserva, juízo fiscal/legal não confirmados. Preço, quotas, cobertura países, conta desconhecidos; cidade exemplo não garante cobertura.",
+          "data": "Termos/privacidade web Mash GPT processamento geral entradas IA/logs distinto retenção logs/destinatários ficha, desconhecidos.",
+          "aliases": "pesquisar imóveis investimento comparar fluxo arrendamento longo curto fotos imóveis projeção fluxo imóvel"
+        },
+        "zh": {
+          "description": "搜索投资地产列表照片，比较长租与Airbnb短租预期现金流。美迈阿密两卧示例。",
+          "conditions": "市场推算非收益保证，买房汇款预订税法判断未确认。费用搜索额度国家覆盖账户未知，例城不保覆盖。",
+          "data": "Mash GPT网站条款政策一般AI输入日志处理不同于卡搜索日志保留接收者，未知。",
+          "aliases": "投资地产搜索 长短租现金流比较 物业照片查看 房产现金流预测"
+        },
+        "ko": {
+          "description": "투자부동산 목록사진 검색 장기임대 Airbnb 단기숙박 현금흐름 예측 비교. 미국마이애미 침실2 예시.",
+          "conditions": "시장자료 추정 수익보장 아님 구매송금예약세무법무판단 미확인. 가격검색한도국가범위계정 미상 예시도시 포괄보장 아님.",
+          "data": "Mash GPT 웹약관정책 일반AI입력로그 처리와 카드검색로그 보존수신자 별개 미상.",
+          "aliases": "투자부동산 검색 장기단기임대 현금흐름 비교 매물사진 조회 부동산 현금흐름 예측"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a26b177cf2481919a101a3f6f01e8f8": {
+      "observed_official_id": "plugin_asdk_app_6a26b177cf2481919a101a3f6f01e8f8",
+      "name": "Ekohesap",
+      "provider": "Ekohesap",
+      "version": "1.0.0",
+      "source_language": "tr",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a26b177cf2481919a101a3f6f01e8f8?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_555_2026-12-13.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13"
+        },
+        {
+          "path": "inventory/plugin_details/ekohesap_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "Ekohesap"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://ekohesap.com/kullanici-sozlesmesi/",
+        "https://ekohesap.com/gizlilik-sozlesmesi/",
+        "https://ekohesap.com/on-muhasebe-programi-fiyatlari/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-ekohesap",
+        "name": "Ekohesap",
+        "position": 1324,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "トルコ小規模事業経理製品を紹介、売買入出金現金銀行小切手借入従業員顧客仕入先管理。",
+          "conditions": "メール設定開始、本体メールPW、18歳以上企業権限必要。チャット記録変更支払範囲接続地域未確認。無料電話支援と本体別、一般14日試用月換算₺375/600（年₺4500/7200＋VAT）、月取引保存制限あり得る。連携固有料金枠不明。",
+          "data": "一般規約内容利用者所有、業務保存バックアップ第三者処理国内外保管、法令依頼請求書送信等共有可能。従業員取引先含む固有入力保持承認不明、安全主張未検証。",
+          "aliases": "トルコ小規模事業経理 会計製品情報 顧客仕入先管理製品 売掛入金管理案内"
+        },
+        "en": {
+          "description": "Introduces Turkish small-business bookkeeping product: sales/purchases, receipts/payments, cash/bank/checks/loans, employees/customers/suppliers.",
+          "conditions": "Setup by email; product email/password login, 18+ and corporate authority. Chat record change/payment scope, connection/region unconfirmed. Free phone support distinct from product, general14-day trial monthly equivalent ₺375/600 (annual ₺4500/7200 plus VAT), possible monthly transaction/storage limits. Connector fee/quota unknown.",
+          "data": "General terms customer owns content, business retention/backups, third-party processing/domestic/international storage, legal or requested invoice-sending sharing possible. Specific employee/vendor inputs, retention/approval unknown; safety claims unverified.",
+          "aliases": "Turkey small business bookkeeping product information accounting product customer supplier management receivables payment product info"
+        },
+        "eo": {
+          "description": "Prezentas turkan malgrandfirman librotenan produkton: vendoj/aĉetoj, ricevoj/pagoj, kontantaĵoj/bankoj/ĉekoj/pruntoj, dungitoj/klientoj/provizantoj.",
+          "conditions": "Agorda komenco per retpoŝto; produkta ensaluto retpoŝto/pasvorto,18+ kaj firma rajto. Babilaj registroŝanĝoj/pagoj, konekto/regiono nekonfirmitaj. Senpaga telefona helpo aparta, ĝenerala14-taga provo monata ekvivalento ₺375/600 (jara ₺4500/7200 plus AVI), eblaj monataj transakcio/konservlimoj. Konektila prezo/kvoto nekonataj.",
+          "data": "Ĝeneralaj kondiĉoj enhavo posedata de uzanto, komerca konservado/sekurkopioj, tria prilaboro/enlanda-eksterlanda konservado, leĝa aŭ petita faktursenda kundivido ebla. Specifaj dungit/provizantenigoj, konservado/aprobo nekonataj; sekurecasertoj nekontrolitaj.",
+          "aliases": "turka malgrandfirma librotenado kontada produktinformo klienta provizanta mastrumprodukto ricevendaĵa paginformo"
+        },
+        "fr": {
+          "description": "Présente produit comptabilité PME Turquie: ventes/achats, recettes/paiements, caisse/banque/chèques/emprunts, salariés/clients/fournisseurs.",
+          "conditions": "Configuration par email; login produit email/mot passe,18+ et autorité entreprise. Modifications/paiements chat, connexion/région non confirmés. Support téléphone gratuit distinct, essai général14 jours équivalent mensuel ₺375/600 (annuel ₺4500/7200+TVA), limites mensuelles transactions/stockage possibles. Prix/quotas connecteur inconnus.",
+          "data": "Conditions générales contenu utilisateur, conservation métier/sauvegardes, tiers/hébergement national/international, partage légal ou envoi facture demandé possible. Entrées salariés/fournisseurs, rétention/approbation spécifiques inconnues; sécurité non vérifiée.",
+          "aliases": "comptabilité PME Turquie information produit comptable gestion clients fournisseurs produit informations créances encaissements"
+        },
+        "es": {
+          "description": "Presenta producto contabilidad pyme Turquía: compras/ventas, recibos/pagos, caja/banco/cheques/préstamos, empleados/clientes/proveedores.",
+          "conditions": "Configurar email; login producto correo/contraseña,18+ y autoridad empresa. Cambios/pagos chat, conexión/región no confirmados. Soporte teléfono gratis distinto, prueba general14 días equivalente mensual ₺375/600 (anual ₺4500/7200+IVA), posibles límites mensuales transacciones/almacenamiento. Precio/cuota conector desconocidos.",
+          "data": "Términos generales contenido usuario, retención negocio/copias, terceros/almacenamiento nacional/internacional, compartir legal o envío factura pedido posible. Entradas empleados/proveedores, retención/aprobación específicos desconocidos; seguridad sin verificar.",
+          "aliases": "contabilidad pyme Turquía información producto contable producto gestión clientes proveedores información cobros"
+        },
+        "de": {
+          "description": "Türkisches Kleinunternehmens-Buchhaltungsprodukt vorgestellt: Verkauf/Einkauf, Ein-/Auszahlungen, Kasse/Bank/Schecks/Kredite, Mitarbeiter/Kunden/Lieferanten.",
+          "conditions": "Einrichtung per E-Mail; Produktlogin Mail/Passwort,18+ und Firmenberechtigung. Chatänderung/Zahlung, Verbindung/Region unbestätigt. Gratis Telefonsupport separat, allgemein14 Tage Probe Monatsäquivalent ₺375/600 (jährlich ₺4500/7200+MwSt), mögliche Monatslimits Transaktionen/Speicher. Connectorpreis/Quote offen.",
+          "data": "AGB Inhalte Nutzereigentum, Geschäftsspeicherung/Backups, Drittabwicklung/national/international speichern, Rechts-/angeforderte Rechnungsweitergabe möglich. Mitarbeiter/Lieferant-Eingaben, spezifische Aufbewahrung/Freigaben offen; Sicherheit ungeprüft.",
+          "aliases": "Türkei Kleinunternehmensbuchhaltung Buchhaltungsprodukt Info Kunden Lieferanten Produkt Forderungsmanagement Info"
+        },
+        "pt": {
+          "description": "Apresenta produto contabilidade pequena empresa Turquia: compras/vendas, recebimentos/pagamentos, caixa/banco/cheques/empréstimos, colaboradores/clientes/fornecedores.",
+          "conditions": "Configurar email; login produto email/palavra-passe,18+ e autoridade empresa. Alterações/pagamentos chat, ligação/região não confirmados. Apoio telefone grátis distinto, teste geral14 dias equivalente mensal ₺375/600 (anual ₺4500/7200+IVA), limites mensais transações/armazenamento possíveis. Preço/quotas conector desconhecidos.",
+          "data": "Termos gerais conteúdo utilizador, retenção negócio/backups, terceiros/armazenamento nacional/internacional, partilha legal ou envio fatura pedido possível. Entradas funcionários/fornecedores, retenção/aprovação específicas desconhecidas; segurança não verificada.",
+          "aliases": "contabilidade pequena empresa Turquia informação produto contabilístico gestão clientes fornecedores produto informação recebíveis"
+        },
+        "zh": {
+          "description": "介绍土耳其小企业会计产品买卖收付现金银行支票借款员工客户供应商管理。",
+          "conditions": "邮件开始设置，本体邮箱密码登录18岁以上企业授权。聊天改记录支付范围连接地区未确认。免费电话支持非本体免费，一般14天试用月折算375/600里拉（年4500/7200另VAT），可能月交易储存限。集成费额未知。",
+          "data": "一般条款内容归用户，业务保留备份第三方国内外存储，法律或请求发票可共享。员工供应商字段保留审批专属未知，安全主张未验证。",
+          "aliases": "土耳其小企业会计 会计产品信息 客户供应商管理产品 应收到账管理信息"
+        },
+        "ko": {
+          "description": "튀르키예 소기업회계 제품 소개 매입매출 입출금 현금은행수표차입 직원고객공급처 관리.",
+          "conditions": "메일 설정시작 본체 메일암호 로그인18+ 회사권한. 채팅 기록변경지불범위연결지역 미확인. 무료전화지원 본체 별개 일반14일체험 월환산₺375/600(연₺4500/7200+VAT), 월거래저장한도 가능. 연동가격한도 미상.",
+          "data": "일반약관 내용이용자소유 업무보관백업 제3처리 국내외저장 법령요청청구발송 공유가능. 직원거래처 입력 고유보존승인 미상 안전주장 미검증.",
+          "aliases": "튀르키예 소기업 회계 회계제품정보 고객공급처 관리제품 매출채권 입금관리 안내"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6962131222a8819195dca0051e22ff9c": {
+      "observed_official_id": "plugin_asdk_app_6962131222a8819195dca0051e22ff9c",
+      "name": "Kredit",
+      "provider": "SMART SPEND FZCO",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6962131222a8819195dca0051e22ff9c?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_707_2026-12-14.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14"
+        },
+        {
+          "path": "inventory/plugin_details/kredit_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "SMART SPEND FZCO"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://kredit.ae/media/terms-of-service.pdf",
+        "https://kredit.ae/media/privacy-policy.pdf"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-kredit",
+        "name": "Kredit",
+        "position": 1326,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "UAE銀行カードを還元ポイント入会特典年会費申込資格旅行ラウンジ飲食等で比較、食費燃料旅行重視で絞る。",
+          "conditions": "情報比較、申込提出承認本人確認発行未確認。旧提供元案内最大3候補銀行申込リンク、完了別。料金比較上限網羅性不明、各銀行条件申込時確認。Kreditano別。",
+          "data": "希望条件扱う一般方針、旧資料カード番号銀行ログイン非保存。カード固有入力保持転送未確定。",
+          "aliases": "UAEカード還元比較 年会費特典比較 ラウンジ特典 UAEカード候補"
+        },
+        "en": {
+          "description": "Compare UAE bank credit cards by cashback, points, signup bonuses, annual fee, eligibility, travel/lounge/dining perks, filter grocery/fuel/travel priorities.",
+          "conditions": "Information comparison; application submission, approval, identity checks and issuance unconfirmed. Earlier provider guide up to3 candidates and bank application links, distinct from completion. Fee/limits/coverage unknown; verify issuer terms at application. Separate from Kreditano.",
+          "data": "General policy handles preferences; earlier source no card-number/bank-login storage. Card-specific input retention/transfer unknown.",
+          "aliases": "UAE card cashback comparison annual fee benefits comparison lounge benefits UAE card candidates"
+        },
+        "eo": {
+          "description": "Kompari UAE-bankkartojn laŭ repago, poentoj, aliĝbonifikoj, jarkotizo, kvalifiko, vojaĝ/salono/manĝavantaĝoj; filtri nutraĵ/fuelo/vojaĝprioritatojn.",
+          "conditions": "Informkomparo; petsendo, aprobo, identecokontrolo kaj eldono nekonfirmitaj. Pli frua provizantgvidilo ĝis3 kandidatoj/bankpetligiloj, aparta de kompletigo. Prezo/limigoj/amplekso nekonataj; kontroli eldonantkondiĉojn je peto. Aparta de Kreditano.",
+          "data": "Ĝenerala politiko traktas preferojn; pli frua fonto ne konservas kartnumerojn/bankensalutojn. Kartspecifa eniga konservado/sendo nekonata.",
+          "aliases": "UAE kartrepaga komparo jarkotizaj avantaĝoj salonaj avantaĝoj UAE kartkandidatoj"
+        },
+        "fr": {
+          "description": "Compare cartes banques EAU cashback, points, bonus inscription, cotisation annuelle, éligibilité, voyages/salons/restauration; filtre courses/carburant/voyage.",
+          "conditions": "Comparaison info, soumission demande/approbation/identité/émission non confirmées. Ancien guide max3 candidats liens banque, distinct finalisation. Prix/limites/couverture inconnus; vérifier conditions émetteur à demande. Distinct Kreditano.",
+          "data": "Politique générale préférences; source antérieure pas stockage numéro carte/login banque. Rétention/transfert entrées spécifiques inconnus.",
+          "aliases": "comparaison cashback cartes EAU cotisation avantages salons candidats cartes EAU"
+        },
+        "es": {
+          "description": "Compara tarjetas bancos EAU cashback, puntos, bonos bienvenida, cuota anual, elegibilidad, viajes/salones/comida; filtra alimentación/combustible/viaje.",
+          "conditions": "Comparación info, envío solicitud/aprobación/identidad/emisión no confirmados. Guía anterior hasta3 candidatos/enlaces banco, distinto finalización. Precio/límites/cobertura desconocidos; verificar condiciones emisor al solicitar. Distinto Kreditano.",
+          "data": "Política general preferencias; fuente anterior no guardar número tarjeta/login banco. Retención/transferencia entrada específica desconocida.",
+          "aliases": "comparar cashback tarjetas EAU cuota anual beneficios salas tarjetas candidatas EAU"
+        },
+        "de": {
+          "description": "VAE-Bankkarten nach Cashback, Punkten, Willkommensbonus, Jahresgebühr, Eignung, Reise/Lounge/Gastronomie vergleichen; Einkauf/Tanken/Reise filtern.",
+          "conditions": "Infovergleich, Antragseinreichung/Genehmigung/Identitätsprüfung/Ausgabe unbestätigt. Älterer Leitfaden bis3 Kandidaten/Bankantragslinks, getrennt vom Abschluss. Preis/Limits/Abdeckung offen; Emittentenbedingungen bei Antrag prüfen. Getrennt von Kreditano.",
+          "data": "Allgemeine Richtlinie Präferenzen; frühere Quelle keine Kartennummer/Banklogin-Speicherung. Spezifische Eingabeaufbewahrung/Transfer offen.",
+          "aliases": "VAE Kreditkarten Cashback Vergleich Jahresgebühr Vorteile Lounge Vorteile VAE Kartenkandidaten"
+        },
+        "pt": {
+          "description": "Compara cartões bancos EAU cashback, pontos, bónus adesão, anuidade, elegibilidade, viagens/salas/refeições; filtra compras/combustível/viagem.",
+          "conditions": "Comparação info, envio pedido/aprovação/identidade/emissão não confirmados. Guia anterior até3 candidatos/ligações banco, distinto conclusão. Preço/limites/cobertura desconhecidos; verificar condições emissor ao pedir. Distinto Kreditano.",
+          "data": "Política geral preferências; fonte anterior não guarda número cartão/login banco. Retenção/transferência entrada específica desconhecida.",
+          "aliases": "comparar cashback cartões EAU anuidade benefícios salas cartões candidatos EAU"
+        },
+        "zh": {
+          "description": "比较阿联酋银行卡返现积分开卡奖励年费资格旅行休息室餐饮，按食品燃料旅行重点筛。",
+          "conditions": "信息比较，提交申请审批身份核发卡未确认。旧指南最多3候选银行申请链接非完成。费用额度覆盖未知，申请核发卡条件。与Kreditano不同。",
+          "data": "一般政策偏好，旧材料不存卡号银行登录。卡专属输入保留传输未知。",
+          "aliases": "阿联酋信用卡返现比较 年费权益比较 休息室权益 阿联酋卡候选"
+        },
+        "ko": {
+          "description": "UAE 은행카드 캐시백포인트가입혜택연회비신청자격 여행라운지식사 비교 식료연료여행 우선필터.",
+          "conditions": "정보비교 신청제출승인본인확인발급 미확인. 이전가이드 최대3후보은행신청링크 완료별개. 가격한도범위 미상 신청시 발급사조건 확인. Kreditano 별개.",
+          "data": "일반정책 희망조건, 이전자료 카드번호은행로그인 미저장. 카드고유입력보존전송 미상.",
+          "aliases": "UAE 카드 캐시백 비교 연회비혜택 비교 라운지혜택 UAE 카드후보"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a41090b0e948191928c2efb7491897c": {
+      "observed_official_id": "plugin_asdk_app_6a41090b0e948191928c2efb7491897c",
+      "name": "Fahali",
+      "provider": "Future Legends Inc",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a41090b0e948191928c2efb7491897c?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_567_2026-12-13.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13"
+        },
+        {
+          "path": "inventory/plugin_details/fahali_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "Future Legends Inc"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://app.fahaliai.com/terms",
+        "https://app.fahaliai.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-fahali",
+        "name": "Fahali",
+        "position": 1328,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "暗号株ETFの異常資金フロー局面ダークプール大口波及急落前兆等18検出系。実価格照合追記型記録、結果不足時調整中表示。",
+          "conditions": "22ツール読取のみ注文資金移動なし、注意喚起将来保証投資助言なし、18歳未満対象外。一般Stripe月契約14日以内個別返金審査、掲載追加料上限市場条件不明。",
+          "data": "12/13一般方針任意証券取引所読取認証暗号化ポジション分析。検出履歴結果照合90日精度スナップ30日、追記型無期限でない。個人情報販売学習利用なしとの説明、固有保持共有未確定。",
+          "aliases": "市場異常観測 資金フロー参照 検出履歴比較 市場局面確認"
+        },
+        "en": {
+          "description": "18 detection systems for crypto/equity/ETF anomalies, flows, regimes, dark pools, large trades, spillovers and crash precursors. Append-style records compared with actual prices, calibration-in-progress when insufficient results.",
+          "conditions": "22 tools read-only, no orders/transfers; alerts not future guarantees or advice, not under18. General Stripe monthly subscription and case review of refunds within14 days; listing extras, limits and market coverage unknown.",
+          "data": "Dec13 general policy optional brokerage/exchange read credentials encrypted, positions analyzed. Detection/matching history90 days, accuracy snapshots30 days, append-only not indefinite. Says no personal data sale/training; specific retention/sharing unknown.",
+          "aliases": "market anomaly observation capital flows detection history comparison market regime review"
+        },
+        "eo": {
+          "description": "18 detektsistemoj pri kripto/akcioj/ETF anomalioj, monfluoj, reĝimoj, malhelaj komercpoloj, grandkomercoj, disvastiĝo kaj kraŝantaŭsignoj. Aldonstilaj registroj komparitaj kun realprezoj, kalibrado en progreso se nesufiĉaj rezultoj.",
+          "conditions": "22 iloj nurlegaj, neniu mendo/transigo; atentigoj ne estontgarantioj aŭ konsilo, ne sub18. Ĝenerala Stripe monata abono kaj individua repagrevizio ene14 tagoj; kartspecifaj kostoj, limoj kaj merkata amplekso nekonataj.",
+          "data": "13 dec ĝenerala politiko laŭvolaj kurtaĝ/borsaj legakreditaĵoj ĉifritaj, pozicioj analizataj. Detekt/kongruighistorio90 tagoj, precizecbildoj30 tagoj, aldonnura ne senfina. Diras ne vendi/trejni per persondatumoj; specifa konservado/kundivido nekonataj.",
+          "aliases": "merkatanomalia observado monfluoj detekthistoria komparo merkatreĝima kontrolo"
+        },
+        "fr": {
+          "description": "18 systèmes détection anomalies crypto/actions/ETF, flux, régimes, dark pools, grosses opérations, propagation et signes chute. Registre ajout comparé aux prix réels, calibration si résultats insuffisants.",
+          "conditions": "22 outils lecture seule, pas ordres/transfert; alertes pas garantie avenir ni conseil, pas moins18. Stripe abonnement mensuel général et examen remboursement individuel sous14 jours; frais fiche, quotas, couverture inconnus.",
+          "data": "Politique13 déc identifiants lecture courtage/bourse facultatifs chiffrés, positions analysées. Historique détection/rapprochement90 jours, instantanés précision30 jours, ajout ne signifie pas indéfini. Déclare pas vente/entraînement données personnelles; rétention/partage spécifiques inconnus.",
+          "aliases": "observation anomalies marché flux capitaux comparer historique détection revue régimes marché"
+        },
+        "es": {
+          "description": "18 sistemas detectar anomalías cripto/acciones/ETF, flujos, regímenes, dark pools, grandes operaciones, contagio y precursores caídas. Registro anexado compara precios reales, calibración si resultados insuficientes.",
+          "conditions": "22 herramientas solo lectura, sin órdenes/transferencias; alertas no garantía futura ni consejo, no menores18. Stripe mensual general y revisión reembolso individual dentro14 días; cargos ficha, límites, cobertura desconocidos.",
+          "data": "Política13 dic credenciales lectura bróker/bolsa opcionales cifradas, posiciones analizadas. Historial detección/cotejo90 días, instantáneas precisión30 días, anexar no indefinido. Declara no vender/entrenar datos personales; retención/compartición específica desconocida.",
+          "aliases": "observar anomalías mercado flujo capital comparar historial detección revisión regímenes mercado"
+        },
+        "de": {
+          "description": "18 Detektionssysteme für Krypto/Aktien/ETF-Anomalien, Geldflüsse, Regime, Dark Pools, Großtrades, Ausbreitung und Crash-Vorzeichen. Append-Register mit realen Kursen verglichen, Kalibrierung bei zu wenigen Ergebnissen.",
+          "conditions": "22 Tools nur lesend, keine Orders/Transfers; Hinweise keine Zukunftsgarantie/Beratung, nicht unter18. Allgemeines Stripe-Monatsabo und individuelle Erstattungsprüfung binnen14 Tagen; Kartenkosten, Limits, Marktabdeckung offen.",
+          "data": "Richtlinie13Dez optionale Broker-/Börsen-Lesedaten verschlüsselt, Positionen analysiert. Detektions-/Abgleichhistorie90 Tage, Genauigkeitssnapshots30 Tage, Append nicht unbegrenzt. Laut Anbieter kein Verkauf/Training personenbezogener Daten; spezifische Speicherung/Weitergabe offen.",
+          "aliases": "Marktanomalien beobachten Kapitalflüsse Detektionshistorie Vergleich Marktregime prüfen"
+        },
+        "pt": {
+          "description": "18 sistemas deteção anomalias cripto/ações/ETF, fluxos, regimes, dark pools, grandes operações, contágio e precursores quedas. Registo de adições compara preços reais, calibração se resultados insuficientes.",
+          "conditions": "22 ferramentas só leitura, sem ordens/transferências; alertas não garantia futura nem conselho, não menores18. Stripe mensal geral e revisão reembolso individual em14 dias; custos ficha, limites, cobertura desconhecidos.",
+          "data": "Política13 dez credenciais leitura corretora/bolsa opcionais cifradas, posições analisadas. Histórico deteção/confronto90 dias, instantâneos precisão30 dias, adições não indefinido. Declara não vender/treinar dados pessoais; retenção/partilha específica desconhecida.",
+          "aliases": "observar anomalias mercado fluxos capital comparar histórico deteção revisão regimes mercado"
+        },
+        "zh": {
+          "description": "加密股票ETF异常资金流阶段暗池大单传导暴跌先兆等18检测系统。追加记录与真实价匹配，结果不足校准中。",
+          "conditions": "22工具只读无订单转账；警示不保未来非投资建议，非18岁以下。一般Stripe月订14天内个别退款审核，卡额外费限市场条件未知。",
+          "data": "12月13一般政策可选券商交易所只读凭证加密分析仓位。检测对照历史90天准确快照30天，追加非无限。称不售个人信息不用训练；集成保留共享未知。",
+          "aliases": "市场异常观察 资金流查看 检测历史对比 市场阶段查看"
+        },
+        "ko": {
+          "description": "암호주식ETF 이상 자금흐름 국면 다크풀 대량거래 파급 급락전조 등18탐지계열. 실제가격 대조 추가형 기록 결과부족시 조정중.",
+          "conditions": "22도구 읽기만 주문자금이동 없음 주의환기 미래보장투자조언 아님18세미만 대상외. 일반Stripe 월구독14일내 개별환불심사 카드추가료한도시장범위 미상.",
+          "data": "12/13 일반정책 선택증권거래소 읽기인증 암호화 포지션분석. 탐지대조이력90일 정확도스냅샷30일, 추가형 무기한 아님. 개인정보판매학습사용 없음 설명, 고유보존공유 미확인.",
+          "aliases": "시장이상 관측 자금흐름 조회 탐지이력 비교 시장국면 확인"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1331行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
