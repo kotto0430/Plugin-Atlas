@@ -11,7 +11,7 @@ function init({override,language='ja',fileMode=false}={}){
  const get=id=>{if(!els.has(id))els.set(id,new E);return els.get(id)},starter=['comic','mail','used'].map(k=>{const e=new E;e.dataset.starter=k;return e});
  const requests=[],opened=[],stored=new Map([['pluginAtlasLang_v1',language]]);
  doc={getElementById:get,createElement:()=>new E,querySelector:x=>starter.find(e=>x.includes(e.dataset.starter)),querySelectorAll:()=>starter,documentElement:{},body:new E,head:{append(script){requests.push(script.src);setImmediate(()=>{vm.runInContext(canonicalSrc,ctx);script.onload()})}},activeElement:null,addEventListener(){}};
- ctx=vm.createContext({location:{protocol:fileMode?'file:':'https:'},window:{open:(...args)=>opened.push(args)},document:doc,localStorage:{getItem:k=>stored.get(k)||null,setItem:(k,v)=>stored.set(k,v)},navigator:{languages:[language]},URL,TextEncoder,TextDecoder,crypto:webcrypto,fetch:async(file,opt)=>{requests.push(file);const response=await override?.(file,opt);return response??new Response(read(file))},console});
+ ctx=vm.createContext({location:{protocol:fileMode?'file:':'https:'},window:{open:(...args)=>opened.push(args)},document:doc,localStorage:{getItem:k=>stored.get(k)||null,setItem:(k,v)=>stored.set(k,v)},navigator:{languages:[language]},URL,TextEncoder,TextDecoder,crypto:webcrypto,setTimeout,clearTimeout,fetch:async(file,opt)=>{requests.push(file);const response=await override?.(file,opt);return response??new Response(read(file))},console});
  vm.runInContext(loaderSrc,ctx);vm.runInContext(source,ctx);return {get,requests,opened,stored,active:()=>doc.activeElement,run:s=>vm.runInContext(s,ctx)};
 }
 const wait=async(predicate,message)=>{for(let n=0;n<200;n++){if(predicate())return;await new Promise(r=>setTimeout(r,5))}throw Error(message||'not settled')};
@@ -84,5 +84,22 @@ const gate=new Promise(r=>{release=r});
  assert.equal(e.run('capture'),null);assert(e.get('researchExportMessage').textContent.includes('失敗'));assert.equal(e.get('download').disabled,false);
  exportFail=false;await e.get('download').onclick();assert.equal(e.run('JSON.stringify(capture.data.researchDetails)'),JSON.stringify(canonical));
  const d=init({fileMode:true});await wait(()=>settled(d));assert.deepEqual(d.requests,['data/atlas-research-localized.js']);assert(query(d,'リンク獲得').includes('Ahrefs'));open(d,first);assert(detailText(d).includes(canonical.records[first].locales.ja.description));
+
+ // Persistent result announcement: delayed fallback, stale results, true zero, IME, and partial failure.
+ assert(/id="searchCompletionStatus"[^>]*role="status"[^>]*aria-live="polite"[^>]*aria-atomic="true"/.test(html));
+ const spoken=x=>x.get('searchCompletionStatus').textContent||'';
+ let releaseJa;const delayedJa=new Promise(r=>{releaseJa=r});
+ const ann=init({language:'en',override:file=>file===dir+manifest.refs.ja.index.file?delayedJa:null});
+ await wait(()=>settled(ann));ann.get('search').focus();const initial=spoken(ann);
+ query(ann,'リンク獲得');await new Promise(r=>setTimeout(r,350));assert.equal(spoken(ann),initial);assert(!names(ann).includes('Ahrefs'));
+ releaseJa();await wait(()=>settled(ann)&&names(ann).includes('Ahrefs'));await wait(()=>spoken(ann)==='リンク獲得: 1 Results');assert.equal(ann.active(),ann.get('search'));
+ query(ann,'zzyyqxxnoresult');await wait(()=>spoken(ann)==='zzyyqxxnoresult: 0 Results');
+ ann.get('search').oncompositionstart();ann.get('search').value='営業';ann.get('search').oninput({isComposing:true});await new Promise(r=>setTimeout(r,350));assert.equal(spoken(ann),'zzyyqxxnoresult: 0 Results');
+ ann.get('search').value='営業先調査';ann.get('search').oncompositionend();await wait(()=>spoken(ann).startsWith('営業先調査: ')&&names(ann).includes('Actively')&&names(ann).includes('Meticulate'));assert.equal(ann.active(),ann.get('search'));
+ let failJa=true;const part=init({language:'en',override:file=>file===dir+manifest.refs.ja.index.file&&failJa?new Response('failed',{status:503}):null});
+ await wait(()=>settled(part));query(part,'リンク獲得');await wait(()=>spoken(part).includes('results may be incomplete'));assert(spoken(part).startsWith('リンク獲得: 0 Results'));failJa=false;part.get('researchSearchRetry').onclick();await wait(()=>spoken(part)==='リンク獲得: 1 Results');
+ let staleRelease;const stale=init({language:'en',override:file=>file===dir+manifest.refs.ja.index.file?new Promise(r=>{staleRelease=r}):null});await wait(()=>settled(stale));query(stale,'リンク獲得');await wait(()=>staleRelease);query(stale,'Airtable');await wait(()=>spoken(stale).startsWith('Airtable: '));const latest=spoken(stale);staleRelease();await new Promise(r=>setTimeout(r,350));assert.equal(spoken(stale),latest);
+ for(const l of manifest.languages){setLang(ann,l);query(ann,'zzyyqxxnoresult');await wait(()=>settled(ann));await wait(()=>spoken(ann)==='zzyyqxxnoresult: '+ann.get('resultCount').textContent)}
+ console.log(JSON.stringify({searchCompletionStatus:true,delayedJapaneseFallback:true,zero:true,IMEIntermediateSuppressed:true,partialErrorAndRetry:true,staleQueryAnnouncementIgnored:true,nineLocaleCountLabels:true,realScreenReader:false}));
  console.log(JSON.stringify({type:'mock_DOM_fetch_not_browser',roster:3941,startupRequests:2,japaneseFallback:true,queryAndFocusPreserved:true,staleQueryIgnored:true,staleDetailLanguageIgnored:true,detailsOnDemand:true,detailRetry:true,selectedLocaleFailureRetry:true,canonicalExport:true,exportFailureRetry:true,nineLocaleUI:true,nineLocaleLegacy:true,offlineFileFallback:true,hostedMonolithRequests:0}));
 })().catch(e=>{console.error(e);process.exitCode=1});

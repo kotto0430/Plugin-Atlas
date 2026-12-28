@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "checked_at_jst": "2026-12-28T12:54:00+09:00",
+  "base_commit": "056b71b2e16c198965dfc6351c1d0589d44fe173",
+  "scope": "branch-only search result announcements; source and mock DOM/fetch checks, no real screen reader or browser",
+  "source_changes": [
+    "persistent role=status aria-live=polite aria-atomic=true, visually hidden, outside result list",
+    "settled visible result count with query and partial warning; 250 ms debounce, current query/language/epoch guard",
+    "compositionstart invalidates stale epoch, suppresses IME intermediate render/notification; compositionend applies final query",
+    "no focus movement, no additional research requests; old catalog and favorites unchanged"
+  ],
+  "mock_checks": {
+    "searchCompletionStatus": true,
+    "delayedJapaneseFallback": true,
+    "zero": true,
+    "IMEIntermediateSuppressed": true,
+    "partialErrorAndRetry": true,
+    "staleQueryAnnouncementIgnored": true,
+    "nineLocaleCountLabels": true,
+    "roster": 3941,
+    "startupRequests": 2,
+    "japaneseFallback": true,
+    "queryAndFocusPreserved": true,
+    "staleQueryIgnored": true,
+    "staleDetailLanguageIgnored": true,
+    "detailsOnDemand": true,
+    "detailRetry": true,
+    "selectedLocaleFailureRetry": true,
+    "canonicalExport": true,
+    "exportFailureRetry": true,
+    "nineLocaleUI": true,
+    "nineLocaleLegacy": true,
+    "offlineFileFallback": true,
+    "hostedMonolithRequests": 0
+  },
+  "unverified": [
+    "real browser accessibility tree",
+    "screen reader announcement",
+    "IME actual browser behavior",
+    "zoom/mobile layout",
+    "timing and latency measurements"
+  ],
+  "next": "actual browser and reader when available; no candidate cards or publication"
+}
