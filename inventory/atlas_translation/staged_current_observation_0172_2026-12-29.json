@@ -1,0 +1,577 @@
+{
+  "schema_version": 1,
+  "batch": 172,
+  "created_at_jst": "2026-12-29T05:54:00+09:00",
+  "research_parent": "14eb2d7447f7ff58c1db5ac53e26bfcb360d6272",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細・品質監査を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "LedgerLens原本と抽出テキスト経路、Moody’s CRM用途と書込、Halan注文案、Lassie見積、InsurConnect紹介同意・ログを区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_69e675d1cd788191ae1bfa94e44dc7c1": {
+      "observed_official_id": "plugin_asdk_app_69e675d1cd788191ae1bfa94e44dc7c1",
+      "name": "LedgerLens",
+      "provider": "Edukas Solutions LLC",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69e675d1cd788191ae1bfa94e44dc7c1?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_714_2026-12-14.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14"
+        },
+        {
+          "path": "inventory/plugin_details/ledgerlens_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "2.0.0",
+          "provider": "Edukas Solutions LLC"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://ledgerlens.com/terms",
+        "https://ledgerlens.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-ledgerlens",
+        "name": "LedgerLens",
+        "position": 1382,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "登録済み取引検索・費目集計・文書メタデータ/処理状況・期間・予算進捗・日付付き家計を7読取ツールで照会。仮収支1件を反映可。",
+          "conditions": "OAuth項目別読取、アップロード編集削除書出不可。データ鮮度表示、財務助言なし。無料Starter含む全プラン、連携枠地域不明。",
+          "data": "原本バイトをChatGPTへ送らない。抽出取引・文書メタデータ参照は別。12/9方針Web側抽出困難時は明細テキストをOpenAIへ送る可能性（口座番号含み得る）、原本カード番号認証情報は送らないと説明。設定で接続・最終使用・権限確認、取消即トークン失効。保持削除は一般方針。",
+          "aliases": "家計簿取引検索 予算残額 仮支出 食費集計"
+        },
+        "en": {
+          "description": "Seven read tools for recorded transactions, category totals, document metadata/status, period, budget progress and dated financial snapshot with optional one hypothetical expense/income.",
+          "conditions": "OAuth scoped reading, no upload/edit/delete/export. Data freshness shown, no financial advice. All plans incl free Starter; integration quotas/regions unknown.",
+          "data": "No original file bytes to ChatGPT; extracted transactions/metadata separate. Dec9 policy: web extraction fallback may send statement text to OpenAI incl account number; says no raw file/card number/credentials in that process. Settings show connection/last use/permissions, revocation immediately invalidates token. General retention/deletion policy.",
+          "aliases": "budget transaction search remaining budget hypothetical expense food spending"
+        },
+        "eo": {
+          "description": "Sep legiloj por registritaj transakcioj, kategoriaj sumoj, dokumentaj metadatumoj/stato, periodo, buĝeta progreso kaj datita mona bildo kun unu laŭvola hipoteza elspezo/enspezo.",
+          "conditions": "OAuth laŭkampaj legpermesoj, neniu alŝuto/redakto/forigo/eksporto. Datumfreŝeco montrata, neniu financa konsilo. Ĉiuj planoj inkluzive senpaga Starter; kvotoj/regionoj nekonataj.",
+          "data": "Neniuj originaj dosierbajtoj al ChatGPT; eltiritaj transakcioj/metadatumoj aparte. Politiko 9 dec: reta eltira rezervo povas sendi konteltiro-tekston al OpenAI inkluzive kontonumero; diras ne originan dosieron/kartnumeron/aŭtentigilojn. Agordoj montras konekton/lastuzon/permesojn, revoko tuj nuligas ĵetonon. Ĝenerala reteno/forigo.",
+          "aliases": "buĝeta transakcioserĉo restbuĝeto hipoteza elspezo manĝelspezoj"
+        },
+        "fr": {
+          "description": "Sept outils lecture transactions enregistrées, totaux catégories, métadonnées/état documents, période, budget et situation datée avec une dépense/recette hypothétique facultative.",
+          "conditions": "Lecture OAuth par permission; ni import, modification, suppression, export. Fraîcheur affichée, pas conseil financier. Tous forfaits dont Starter gratuit; quotas/régions inconnus.",
+          "data": "Pas octets fichier original à ChatGPT; données extraites/métadonnées distinctes. Politique 9 déc: extraction web de secours peut envoyer texte relevé à OpenAI dont numéro compte, sans fichier original/numéro carte/identifiants selon description. Paramètres connexion/dernier usage/droits; révocation invalide jeton immédiatement. Rétention/suppression générale.",
+          "aliases": "recherche transactions budget budget restant dépense hypothétique alimentation"
+        },
+        "es": {
+          "description": "Siete herramientas lectura transacciones registradas, totales categorías, metadatos/estado documentos, periodo, progreso presupuesto y situación fechada con gasto/ingreso hipotético opcional.",
+          "conditions": "Lectura OAuth por permisos; no subir/editar/borrar/exportar. Frescura mostrada, sin asesoría financiera. Todos planes incluido Starter gratis; cupos/regiones desconocidos.",
+          "data": "Sin bytes archivo original a ChatGPT; datos extraídos/metadatos aparte. Política 9 dic: extracción web de respaldo puede enviar texto extracto a OpenAI con número cuenta, no archivo original/número tarjeta/credenciales según descripción. Ajustes conexión/último uso/permisos; revocación invalida token enseguida. Retención/borrado general.",
+          "aliases": "buscar transacciones presupuesto presupuesto restante gasto hipotético alimentación"
+        },
+        "de": {
+          "description": "Sieben Lesetools für erfasste Buchungen, Kategoriesummen, Dokumentmetadaten/-status, Zeitraum, Budgetfortschritt und datierten Finanzstand mit optional einer hypothetischen Ausgabe/Einnahme.",
+          "conditions": "OAuth-Leserechte je Bereich; kein Upload/Ändern/Löschen/Export. Datenaktualität angezeigt, keine Finanzberatung. Alle Tarife inkl gratis Starter; Limits/Regionen offen.",
+          "data": "Keine Originaldateibytes an ChatGPT; extrahierte Buchungen/Metadaten separat. Richtlinie 9.12.: Web-Extraktionsfallback kann Auszugstext an OpenAI inkl Kontonummer senden, laut Beschreibung ohne Originaldatei/Kartennummer/Zugangsdaten. Einstellungen Verbindung/letzte Nutzung/Rechte; Widerruf macht Token sofort ungültig. Allgemeine Speicherung/Löschung.",
+          "aliases": "Haushaltsbuch Buchungssuche Restbudget hypothetische Ausgabe Lebensmittelkosten"
+        },
+        "pt": {
+          "description": "Sete ferramentas leitura transações registradas, totais categorias, metadados/estado documentos, período, progresso orçamento e quadro datado com uma despesa/receita hipotética opcional.",
+          "conditions": "Leitura OAuth por permissões; sem upload/editar/excluir/exportar. Atualidade mostrada, sem conselho financeiro. Todos planos incl Starter grátis; quotas/regiões desconhecidos.",
+          "data": "Sem bytes ficheiro original ao ChatGPT; transações extraídas/metadados separados. Política 9 dez: extração web de reserva pode enviar texto extrato à OpenAI incluindo número conta, não ficheiro original/número cartão/credenciais segundo descrição. Configurações ligação/último uso/permissões; revogação invalida token imediato. Retenção/exclusão geral.",
+          "aliases": "pesquisa lançamentos orçamento restante despesa hipotética alimentação"
+        },
+        "zh": {
+          "description": "7种只读工具查已登记交易类别汇总文档元数据状态期间预算进度及带日期财务概况，可计1笔假设支出收入。",
+          "conditions": "OAuth分项读取，不上传编辑删除导出；显示数据时效，非财务建议。含免费Starter所有套餐，额度地区未知。",
+          "data": "不向ChatGPT传原文件字节，提取交易元数据另计。12/9政策Web提取困难时可能传账单文本给OpenAI含账号，称不传原文件卡号凭证。设置显示连接末次使用权限，撤销令牌立即失效。一般保存删除政策。",
+          "aliases": "家计账交易查询 剩余预算 假设支出 食品支出"
+        },
+        "ko": {
+          "description": "등록 거래 검색 항목별합계 문서 메타데이터 상태 기간 예산진행 날짜별 가계 7개 읽기 도구. 가상수입지출1건 반영 가능.",
+          "conditions": "OAuth 항목별 읽기 업로드 편집 삭제 내보내기 불가. 최신성 표시 재무조언 아님. 무료 Starter 포함 전체 플랜 한도 지역 미상.",
+          "data": "원본바이트 ChatGPT 미전송, 추출 거래 메타데이터 별개. 12/9 정책 웹 추출 곤란시 계좌번호 포함 가능 명세텍스트 OpenAI 전송, 원본 카드번호 인증정보 미전송 설명. 설정 연결 최근사용 권한 표시 취소 즉시 토큰무효. 일반 보존삭제정책.",
+          "aliases": "가계부 거래검색 남은예산 가상지출 식비합계"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a60b3a5a5888191b3d51cb6bc768db6": {
+      "observed_official_id": "plugin_asdk_app_6a60b3a5a5888191b3d51cb6bc768db6",
+      "name": "Moody's Growth and Strategy",
+      "provider": "Moody's",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a60b3a5a5888191b3d51cb6bc768db6?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_747_2026-12-14.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14"
+        },
+        {
+          "path": "inventory/plugin_details/moodys-growth-and-strategy_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "2.0.0",
+          "provider": "Moody's"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.moodys.com/web/en/us/legal/terms-of-use.html",
+        "https://www.moodys.com/web/en/us/legal/privacy-policy.html",
+        "https://www.moodys.com/web/en/us/genai/model-context-protocol.html"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-moody-s-growth-and-strategy",
+        "name": "Moody's Growth and Strategy",
+        "position": 1384,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "企業所有業種規模財務、経済調査ニュース市場イベント早期リスクから市場規模・対象顧客・営業地域、案件優先、別提案、CRM補足、マーケ分類を調査。",
+          "conditions": "GTM専用別掲載、CRM自動書込・連絡未確認。一般OAuth資料あり、固有料金上限契約データ範囲未確定。",
+          "data": "一般方針のみ、固有送信項目ログ日数学習利用不明。企業見込客CRMデータの利用権限契約別確認。",
+          "aliases": "市場規模 営業戦略 顧客セグメント 見込客優先順位"
+        },
+        "en": {
+          "description": "Combine company ownership/sector/size/financials, economic research, news, market events and early risk for market sizing, target customers/sales territories, deal prioritization, cross-sell, CRM enrichment and marketing segmentation research.",
+          "conditions": "Separate GTM listing; CRM auto-write/outreach unverified. General OAuth guide, connector fees/limits/entitlements/data scope unknown.",
+          "data": "General privacy policy; specific transferred fields, log duration/training use unknown. Company/prospect/CRM data usage subject to contract and entitlements.",
+          "aliases": "market sizing sales strategy customer segmentation prospect prioritization"
+        },
+        "eo": {
+          "description": "Kombini firmaajn posedon/sektoron/grandon/financojn, ekonomian esploron, novaĵojn, merkatajn eventojn kaj fruan riskon por merkata grandeco, celklientoj/vendregionoj, negocprioritatoj, krucvendo, CRM-riĉigo kaj segmentado.",
+          "conditions": "Aparta GTM-karto; CRM aŭtomata skribo/kontakto nekontrolitaj. Ĝenerala OAuth-gvidilo, konektila prezo/kvotoj/rajtoj/datumamplekso nekonataj.",
+          "data": "Ĝenerala privateco; specifaj senditaj kampoj, logdaŭro/trejnado nekonataj. Uzo de firmaaj/prospektaj/CRM-datumoj laŭ kontrakto kaj rajtoj.",
+          "aliases": "merkata grandeco vendstrategio klientsegmentado prospektprioritato"
+        },
+        "fr": {
+          "description": "Combine propriété/secteur/taille/finances entreprises, recherche économique, actualités, événements marché, risque précoce pour taille marché, cibles/territoires, priorisation affaires, ventes croisées, enrichissement CRM, segmentation marketing.",
+          "conditions": "Fiche GTM distincte; écriture CRM automatique/contact non vérifiés. Guide OAuth général, tarifs/quotas/droits/données spécifiques inconnus.",
+          "data": "Politique générale; champs transmis, durée logs, entraînement inconnus. Usage données entreprise/prospect/CRM selon contrat et droits.",
+          "aliases": "taille marché stratégie commerciale segmentation clients priorisation prospects"
+        },
+        "es": {
+          "description": "Combina propiedad/sector/tamaño/finanzas empresas, investigación económica, noticias, eventos mercado, riesgo temprano para tamaño mercado, clientes/territorios, priorizar oportunidades, venta cruzada, enriquecer CRM y segmentación.",
+          "conditions": "Ficha GTM separada; escritura CRM automática/contacto sin verificar. Guía OAuth general, tarifas/cupos/derechos/datos específicos desconocidos.",
+          "data": "Política general; campos enviados, duración registros/entrenamiento desconocidos. Uso datos empresa/prospecto/CRM según contrato y permisos.",
+          "aliases": "tamaño mercado estrategia ventas segmentación clientes priorizar prospectos"
+        },
+        "de": {
+          "description": "Firmeneigentum/Branche/Größe/Finanzen, Wirtschaftsrecherche, Nachrichten/Marktereignisse/Frührisiken kombinieren für Marktgröße, Zielkunden/Vertriebsgebiete, Dealpriorisierung, Cross-Selling, CRM-Anreicherung, Marketingsegmentierung.",
+          "conditions": "Separates GTM-Listing; automatisches CRM-Schreiben/Kontakt ungeprüft. Allgemeiner OAuth-Leitfaden, konkrete Gebühren/Limits/Rechte/Datenumfang offen.",
+          "data": "Allgemeiner Datenschutz; übertragene Felder, Logdauer/Training offen. Firmendaten/Prospects/CRM-Nutzung nach Vertrag und Berechtigung.",
+          "aliases": "Marktgröße Vertriebsstrategie Kundensegmentierung Interessentenpriorisierung"
+        },
+        "pt": {
+          "description": "Combina propriedade/setor/tamanho/finanças empresas, pesquisa econômica, notícias/eventos mercado/risco inicial para tamanho mercado, clientes/territórios, priorizar negócios, venda cruzada, enriquecer CRM e segmentação.",
+          "conditions": "Ficha GTM separada; escrita CRM automática/contato não verificados. Guia OAuth geral, preços/quotas/direitos/dados específicos desconhecidos.",
+          "data": "Política geral; campos enviados, duração logs/treino desconhecidos. Uso dados empresa/prospecto/CRM conforme contrato e direitos.",
+          "aliases": "tamanho mercado estratégia vendas segmentação clientes priorizar prospectos"
+        },
+        "zh": {
+          "description": "组合企业所有权行业规模财务经济研究新闻市场事件早期风险，用于市场规模目标客户销售区域商机排序交叉销售CRM补充营销分群。",
+          "conditions": "独立GTM卡片，CRM自动写入联系未核实。一般OAuth指南，专属价格额度合同数据范围未知。",
+          "data": "一般政策，具体传输字段日志期限训练用途未知。企业潜客CRM数据使用依合同权限。",
+          "aliases": "市场规模 销售策略 客户分群 潜客优先级"
+        },
+        "ko": {
+          "description": "기업 소유 업종 규모 재무 경제조사 뉴스 시장이벤트 초기위험 결합 시장규모 대상고객 판매지역 기회우선 교차판매 CRM보강 마케팅분류 조사.",
+          "conditions": "GTM 별도등록, CRM 자동쓰기·연락 미확인. 일반 OAuth 가이드, 고유 요금 한도 계약 데이터범위 미상.",
+          "data": "일반정책, 고유전송항목 로그기간 학습사용 미상. 기업 잠재고객 CRM 데이터 권한계약 별도.",
+          "aliases": "시장규모 영업전략 고객분류 잠재고객 우선순위"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a8aef1e122c8191891dbc5c74ffadaf": {
+      "observed_official_id": "plugin_asdk_app_6a8aef1e122c8191891dbc5c74ffadaf",
+      "name": "Halan Borsa",
+      "provider": "MNT-Halan",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8aef1e122c8191891dbc5c74ffadaf?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_624_2026-12-13.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13"
+        },
+        {
+          "path": "inventory/plugin_details/halan-borsa_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "MNT-Halan"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://halansb.com/terms",
+        "https://www.halansb.com/Privacy.aspx"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-halan-borsa",
+        "name": "Halan Borsa",
+        "position": 1385,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "エジプト証取銘柄・現在過去市況、保有残高、ニュース企業発表、評価集中を参照。アプリ側確認用指値注文案。",
+          "conditions": "市況と口座許可別、注文案は送信約定でない。規約リンクはログイン転送、認可確認手順未取得。手数料最低額遅延地域口座区分不明。",
+          "data": "アラビア語一般方針はモバイル取引本人確認、口座・注文約定決済履歴。連携固有転送・ログ保持共有未確認。",
+          "aliases": "エジプト株 市況 過去株価 企業ニュース 保有状況"
+        },
+        "en": {
+          "description": "Egyptian Exchange securities, current/historical market data, holdings, news/announcements, valuation/concentration lookup; draft limit order for confirmation in app.",
+          "conditions": "Market and account permissions separate; draft not submission/fill. Terms redirect to login, authorization/confirmation steps unknown. Fees, minimums, latency, regions/account types unknown.",
+          "data": "Arabic general mobile trading policy describes identity checks, accounts, orders/fills/settlement history. Connector-specific transmission/log retention/sharing unverified.",
+          "aliases": "Egypt stocks market historical prices corporate news holdings"
+        },
+        "eo": {
+          "description": "Egipta borso valorpaperoj, nuna/historia merkato, posedaĵoj, novaĵoj/anoncoj, takso/koncentriĝo; skizo de limigita mendo por konfirmo en programo.",
+          "conditions": "Merkataj kaj kontaj permesoj aparte; skizo ne sendo/plenumo. Kondiĉoj redirektas ensaluton, rajtigo/konfirmo nekonataj. Kotizoj, minimumoj, prokrasto, regionoj/kontospecoj nekonataj.",
+          "data": "Araba ĝenerala politiko pri poŝtelefona komerco priskribas identigon, kontojn, mendojn/plenumojn/likvidhistorion. Konektila sendo/logreteno/kundivido nekontrolitaj.",
+          "aliases": "egiptaj akcioj merkato historiaj prezoj firmaaj novaĵoj posedaĵoj"
+        },
+        "fr": {
+          "description": "Bourse Égypte titres, marché actuel/historique, avoirs, actualités/annonces, valorisation/concentration; brouillon ordre limite à confirmer dans app.",
+          "conditions": "Permissions marché/compte distinctes; brouillon ni envoi ni exécution. Conditions redirigent connexion; autorisation/confirmation inconnues. Frais, minimums, délai, régions/types comptes inconnus.",
+          "data": "Politique arabe mobile générale identité, comptes, ordres/exécution/règlements. Transmission/rétention logs/partage connecteur non vérifiés.",
+          "aliases": "actions Égypte marché cours historiques actualités sociétés avoirs"
+        },
+        "es": {
+          "description": "Bolsa Egipto valores, mercado actual/histórico, tenencias, noticias/anuncios, valoración/concentración; borrador orden límite para confirmar en app.",
+          "conditions": "Permisos mercado/cuenta separados; borrador no envío/ejecución. Términos redirigen login, autorización/confirmación desconocidas. Comisiones, mínimos, retraso, regiones/tipos cuenta desconocidos.",
+          "data": "Política árabe móvil general identidad, cuentas, órdenes/ejecución/liquidación. Transmisión/retención logs/compartición conector sin verificar.",
+          "aliases": "acciones Egipto mercado precios históricos noticias empresas tenencias"
+        },
+        "de": {
+          "description": "Ägyptische Börse Wertpapiere, aktuelle/historische Marktdaten, Bestände, Nachrichten/Meldungen, Bewertung/Konzentration; Limitorder-Entwurf für Bestätigung in App.",
+          "conditions": "Markt-/Kontorechte getrennt; Entwurf keine Übermittlung/Ausführung. AGB leiten zum Login, Autorisierung/Bestätigung offen. Gebühren, Mindestbeträge, Verzögerung, Regionen/Kontotypen offen.",
+          "data": "Arabische allgemeine Mobilhandelsrichtlinie Identität, Konten, Orders/Ausführungen/Abrechnungshistorie. Connector-Transfer/Logaufbewahrung/Weitergabe ungeprüft.",
+          "aliases": "ägyptische Aktien Markt historische Kurse Unternehmensnachrichten Bestände"
+        },
+        "pt": {
+          "description": "Bolsa Egito ativos, mercado atual/histórico, posições, notícias/anúncios, avaliação/concentração; rascunho ordem limite para confirmação no app.",
+          "conditions": "Permissões mercado/conta separadas; rascunho não envio/execução. Termos redirecionam login, autorização/confirmação desconhecidas. Custos, mínimos, atraso, regiões/tipos conta desconhecidos.",
+          "data": "Política árabe geral móvel identidade, contas, ordens/execuções/liquidação. Transferência/retenção logs/partilha conector não verificadas.",
+          "aliases": "ações Egito mercado cotações históricas notícias empresas posições"
+        },
+        "zh": {
+          "description": "埃及交易所证券当前历史行情持仓新闻公告估值集中度查询；应用内确认用限价单草案。",
+          "conditions": "行情账户权限分开，草案非提交成交。条款跳登录，授权确认步骤未知。费用最低额延迟地区账户类型未知。",
+          "data": "阿语一般移动交易政策含身份核验账户订单成交结算历史；连接器传输日志保留共享未知。",
+          "aliases": "埃及股票 行情 历史价格 企业新闻 持仓"
+        },
+        "ko": {
+          "description": "이집트증권거래소 종목 현재과거 시황 보유잔액 뉴스 기업발표 평가 집중 조회, 앱 확인용 지정가 주문초안.",
+          "conditions": "시황 계좌권한 별개 초안 전송 체결 아님. 약관 로그인 전환 승인 확인절차 미상. 수수료 최소액 지연 지역 계좌유형 미상.",
+          "data": "아랍어 일반 모바일 거래정책 본인확인 계좌 주문 체결 결제이력. 커넥터 전송 로그보존 공유 미확인.",
+          "aliases": "이집트 주식 시황 과거가격 기업뉴스 보유상황"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a34e478dc388191a81772d12ef02776": {
+      "observed_official_id": "plugin_asdk_app_6a34e478dc388191a81772d12ef02776",
+      "name": "Lassie",
+      "provider": "Lassie",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a34e478dc388191a81772d12ef02776?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_710_2026-12-14.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14"
+        },
+        {
+          "path": "inventory/plugin_details/lassie_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "3.0.0",
+          "provider": "Lassie"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2516_2026-12-27.json",
+          "roster_id": "atlas-pdf-lassie",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.lassie.co/en/accessibility",
+        "https://www.lassie.co/en/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-lassie",
+        "name": "Lassie",
+        "position": 1386,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "対応国の犬猫保険見積、取得ペット情報確認、補償条件比較と見積オプション調整。",
+          "conditions": "見積比較で購入引受成立未確認。仏・スウェーデン・独語例は対応国の完全証拠でない。保険料特約個別、カード料金枠全地域不明。規約リンクはアクセシビリティ説明で約款でない。",
+          "data": "一般方針は見積居住地等、契約請求サイト利用データ。連携固有入力送信保持第三者提供未確認。",
+          "aliases": "犬猫保険 見積比較 補償条件 自己負担比較"
+        },
+        "en": {
+          "description": "Pet dog/cat insurance quotes in eligible countries, check gathered pet info, compare coverage/terms and adjust quote options.",
+          "conditions": "Quote comparison; purchase/underwriting unconfirmed. French/Swedish/German examples not complete proof of countries served. Individual premiums/riders; app fees/quotas/all regions unknown. Terms link lands on accessibility page, not policy contract.",
+          "data": "General policy covers residence etc for quotes, contract/claims/site data. Integration-specific inputs/transfers/retention/third parties unverified.",
+          "aliases": "dog cat pet insurance quote coverage comparison deductible"
+        },
+        "eo": {
+          "description": "Hundaj/kataj asekurproponoj en elekteblaj landoj, kontroli kolektitajn bestinformojn, kompari kovradon/kondiĉojn, ĝustigi ofertopciojn.",
+          "conditions": "Ofertkomparo; aĉeto/asekurakcepto nekonfirmitaj. Francaj/svedaj/germanaj ekzemploj ne plena pruvo de landoj. Individuaj premioj/aldonaĵoj; kotizoj/kvotoj/regionoj nekonataj. Kondiĉligilo al alirebleca paĝo, ne kontrakto.",
+          "data": "Ĝenerala politiko loĝloko ktp por ofertoj, kontraktaj/postulaj/retejaj datumoj. Konektilaj enigoj/sendo/konservado/triapartoj nekontrolitaj.",
+          "aliases": "hundkata asekuro ofertkomparo kovrado propra kontribuo"
+        },
+        "fr": {
+          "description": "Devis assurance chiens/chats pays éligibles, vérifier infos animaux recueillies, comparer garanties/conditions et ajuster options.",
+          "conditions": "Comparaison devis; achat/acceptation non confirmés. Exemples français/suédois/allemand ne prouvent pas tous pays. Primes/options individuelles; frais/quotas/régions inconnus. Lien conditions mène à accessibilité, pas contrat.",
+          "data": "Politique générale domicile etc devis, données contrat/sinistres/site. Entrées/transferts/rétention/tiers spécifiques non vérifiés.",
+          "aliases": "assurance chien chat comparer devis garanties franchise"
+        },
+        "es": {
+          "description": "Cotizaciones seguro perro/gato países elegibles, revisar datos mascota recogidos, comparar coberturas/condiciones y ajustar opciones.",
+          "conditions": "Comparar cotizaciones; compra/aceptación sin confirmar. Ejemplos francés/sueco/alemán no prueban todos países. Primas/extras individuales; costes/cupos/regiones desconocidos. Enlace términos llega accesibilidad, no póliza.",
+          "data": "Política general residencia etc cotización, datos contratos/reclamaciones/web. Entradas/transferencias/retención/terceros específicos sin verificar.",
+          "aliases": "seguro perro gato comparar cotizaciones cobertura franquicia"
+        },
+        "de": {
+          "description": "Hunde-/Katzenversicherungsangebote in geeigneten Ländern, erfasste Tierdaten prüfen, Deckung/Bedingungen vergleichen, Angebotsoptionen ändern.",
+          "conditions": "Angebotsvergleich; Kauf/Annahme unbestätigt. Französische/schwedische/deutsche Beispiele kein vollständiger Ländernachweis. Individuelle Prämien/Zusätze; Gebühren/Limits/Regionen offen. AGB-Link zu Barrierefreiheit, nicht Vertrag.",
+          "data": "Allgemeine Richtlinie Wohnort usw für Angebote, Vertrags-/Schaden-/Webdaten. Connector-Eingaben/Transfer/Speicherung/Dritte ungeprüft.",
+          "aliases": "Hunde Katzen Versicherung Angebote Deckung Selbstbeteiligung vergleichen"
+        },
+        "pt": {
+          "description": "Cotações seguro cão/gato países elegíveis, verificar dados animal recolhidos, comparar coberturas/condições e ajustar opções.",
+          "conditions": "Comparação cotações; compra/aceitação não confirmadas. Exemplos francês/sueco/alemão não provam todos países. Prêmios/extras individuais; tarifas/quotas/regiões desconhecidos. Link termos leva acessibilidade, não apólice.",
+          "data": "Política geral residência etc para cotação, contrato/sinistros/site. Entradas/transferência/retenção/terceiros específicos não verificados.",
+          "aliases": "seguro cão gato comparar cotações cobertura franquia"
+        },
+        "zh": {
+          "description": "符合国家的犬猫保险报价、查看已收集宠物信息、比较保障条款调整报价选项。",
+          "conditions": "报价比较，购买承保未确认。法瑞典德语示例非完整国家证明。保费附加项因人而异，费用额度地区未知。条款链接至无障碍页非保单。",
+          "data": "一般政策含报价居住地等合同理赔网站数据；专属输入传输保留第三方未核实。",
+          "aliases": "犬猫保险 报价比较 保障范围 自付额"
+        },
+        "ko": {
+          "description": "대상국 개 고양이 보험견적 수집 반려동물정보 확인 보장조건 비교 견적옵션 조정.",
+          "conditions": "견적비교 구매 인수성립 미확인. 프랑스 스웨덴 독일어 예시 전체국가 증거 아님. 보험료 특약 개별, 이용료 한도 지역 미상. 약관링크 접근성 페이지 보험약관 아님.",
+          "data": "일반정책 견적 거주지 등 계약 청구 사이트 데이터. 연동 고유입력 전송 보존 제3자 미확인.",
+          "aliases": "개 고양이 보험 견적비교 보장조건 자기부담"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a45356288848191b37d050335cd839d": {
+      "observed_official_id": "plugin_asdk_app_6a45356288848191b37d050335cd839d",
+      "name": "InsurConnect",
+      "provider": "ACE Agents Inc.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a45356288848191b37d050335cd839d?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1656_2026-12-21.json",
+          "index": 9,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-21"
+        },
+        {
+          "path": "inventory/plugin_details/insurconnect_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "ACE Agents Inc."
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority2_quality_recheck_2480_2026-12-26.json",
+          "roster_id": "atlas-pdf-insurconnect",
+          "scope": "quality_recheck_same_version_current_body_and_provider_conditions",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.insurconnect.ai/legal/mcp-privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-insurconnect",
+        "name": "InsurConnect",
+        "position": 1387,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "テキサス認可損害保険代理店を地域種別取扱会社言語評価で検索、公開情報表示、連絡依頼案、明示同意後紹介、停止要望記録。",
+          "conditions": "成人テキサス試行、契約交渉販売は代理店。紹介は明示TCPA同意、連絡経路承認別。料金・確定見積条件不明、12/9一部有料掲載。",
+          "data": "検索のみ本人連絡先を保存しない。紹介時氏名電話メール地域希望同意を代理店/仲介SuperJへ共有、電話SMS・AI音声あり得る。任意見積免許番号VINを代理店へ送信自社非保持と説明。紹介同意記録最低7年、停止ハッシュ継続、決済金融口座処理なし。",
+          "aliases": "テキサス 損害保険代理店検索 保険種類 対応言語"
+        },
+        "en": {
+          "description": "Find Texas licensed property/casualty insurance agents by location/type/carriers/language/rating; public profiles, contact request draft, referral after explicit consent, opt-out recording.",
+          "conditions": "Adult Texas pilot; agents handle negotiation/sales/contracts. Referral requires explicit TCPA consent and separate contact-channel approval. Fees/final quote terms unknown; Dec9 record notes some paid listings.",
+          "data": "Search alone no contact retention. Referral shares name/phone/email/location/preferences/consent with agents/intermediary SuperJ; calls/SMS/AI voice possible. Optional quote license number/VIN sent to agents, says provider does not retain. Referral/consent record at least 7 years, opt-out hash ongoing; no payment/financial account processing.",
+          "aliases": "Texas property casualty insurance agent search insurance type language"
+        },
+        "eo": {
+          "description": "Serĉi teksasajn rajtigitajn posedaĵajn/respondecasekurajn agentojn laŭ loko/speco/asekuristoj/lingvo/takso; publikaj profiloj, kontaktopeta skizo, plusendo post eksplicita konsento, ĉesopeta registro.",
+          "conditions": "Plenkreskula Teksasa piloto; agentoj traktas negocadon/vendon/kontraktojn. Plusendo bezonas eksplicitan TCPA-konsenton kaj apartan kontaktkanalan aprobon. Kotizoj/finaj ofertkondiĉoj nekonataj; 9 dec kelkaj pagitaj listoj.",
+          "data": "Nur serĉo ne konservas kontaktdatumojn. Plusendo kundividas nomon/telefonon/retpoŝton/lokon/preferojn/konsenton kun agentoj/peranto SuperJ; vokoj/SMS/AI-voĉo eblaj. Laŭvola ofertpermesilnumero/VIN al agentoj, laŭ provizanto ne konservata. Plusendo/konsento almenaŭ7 jaroj, ĉesohaketo daŭre; neniu pago/banka konto.",
+          "aliases": "Teksaso posedaĵa respondecasekura agentserĉo asekurkategorio lingvo"
+        },
+        "fr": {
+          "description": "Recherche agents agréés dommages Texas par lieu/type/assureurs/langue/note; profils publics, brouillon demande contact, mise en relation après consentement explicite, enregistrement opposition.",
+          "conditions": "Pilote Texas adultes; agents négocient/vendent/concluent. Mise en relation consentement TCPA explicite et approbation canal distincte. Tarifs/conditions devis final inconnus; 9 déc certaines annonces payantes.",
+          "data": "Recherche seule pas conservation coordonnées. Mise en relation partage nom/téléphone/email/lieu/préférences/consentement agents/intermédiaire SuperJ; appels/SMS/voix IA possibles. Devis facultatif permis/VIN envoyés agents, non conservés selon fournisseur. Trace consentement/relation min7 ans, hash opposition continu; pas traitement paiement/compte financier.",
+          "aliases": "Texas agents assurance dommages recherche type assurance langue"
+        },
+        "es": {
+          "description": "Busca agentes autorizados seguros daños Texas por lugar/tipo/aseguradoras/idioma/valoración; perfiles públicos, borrador contacto, referencia tras consentimiento explícito, registro exclusión.",
+          "conditions": "Piloto Texas adultos; agentes negocian/venden/contratan. Referencia requiere consentimiento TCPA explícito y aprobación canal separado. Tarifas/condiciones cotización final desconocidas; 9 dic algunas fichas pagadas.",
+          "data": "Solo búsqueda no guarda contacto. Referencia comparte nombre/teléfono/email/lugar/preferencias/consentimiento con agentes/intermediario SuperJ; llamadas/SMS/voz IA posibles. Cotización opcional licencia/VIN a agentes, no retiene proveedor según política. Registro referencia/consentimiento mínimo7 años, hash exclusión continuo; sin procesar pagos/cuenta financiera.",
+          "aliases": "Texas buscar agentes seguros daños tipo seguro idioma"
+        },
+        "de": {
+          "description": "Zugelassene texanische Schaden-/Unfallversicherungsagenten nach Ort/Typ/Versicherern/Sprache/Bewertung suchen; öffentliche Profile, Kontaktanfrageentwurf, Vermittlung nach ausdrücklicher Einwilligung, Widerspruch speichern.",
+          "conditions": "Texas-Pilot Erwachsene; Agenten verhandeln/verkaufen/schließen Verträge. Vermittlung ausdrückliche TCPA-Einwilligung und separate Kontaktkanalfreigabe. Gebühren/Endangebotsbedingungen offen; 9.12. einige bezahlte Einträge.",
+          "data": "Suche allein keine Kontaktdatenretention. Vermittlung teilt Name/Telefon/Email/Ort/Wünsche/Einwilligung mit Agenten/Vermittler SuperJ; Anrufe/SMS/KI-Stimme möglich. Optional Führerscheinnummer/VIN an Agenten, Anbieter speichert laut Beschreibung nicht. Vermittlung/Einwilligung mind.7 Jahre, Opt-out-Hash dauerhaft; keine Zahlungs-/Finanzkontodatenverarbeitung.",
+          "aliases": "Texas Schaden Unfall Versicherung Agentensuche Versicherungstyp Sprache"
+        },
+        "pt": {
+          "description": "Pesquisa agentes licenciados seguros patrimoniais/responsabilidade Texas por local/tipo/seguradoras/idioma/avaliação; perfis públicos, rascunho contato, encaminhamento após consentimento explícito, registro exclusão.",
+          "conditions": "Piloto Texas adultos; agentes negociam/vendem/contratam. Encaminhamento exige consentimento TCPA explícito e aprovação canal separada. Tarifas/condições cotação final desconhecidas; 9 dez algumas listagens pagas.",
+          "data": "Pesquisa só não guarda contato. Encaminhamento partilha nome/telefone/email/local/preferências/consentimento agentes/intermediário SuperJ; chamadas/SMS/voz IA possíveis. Cotação opcional licença/VIN enviada agentes, provedor diz não reter. Registro encaminhamento/consentimento mínimo7 anos, hash exclusão contínuo; sem processamento pagamento/contas financeiras.",
+          "aliases": "Texas busca agentes seguro patrimonial responsabilidade tipo seguro idioma"
+        },
+        "zh": {
+          "description": "按地点类型承保公司语言评分搜索得州持牌财产意外险代理，公开资料、联系请求草案、明确同意后转介、停联记录。",
+          "conditions": "得州成人试点，议价销售签约在代理处。转介需明确TCPA同意，联系渠道另批准。费用最终报价条件未知；12/9部分付费刊登。",
+          "data": "仅查询不留联系方式。转介共享姓名电话邮箱地点需求同意给代理/中介SuperJ，可能电话短信AI语音。可选报价驾照号VIN传代理，称自己不留存。转介同意记录至少7年，停联哈希持续保留；不处理支付金融账户。",
+          "aliases": "得州财产意外险代理查询 保险类型 服务语言"
+        },
+        "ko": {
+          "description": "텍사스 인가 손해보험 대리점 지역 유형 취급사 언어 평가 검색 공개프로필 연락요청 초안 명시동의 후 소개 중지요청 기록.",
+          "conditions": "성인 텍사스 시범, 협상 판매 계약 대리점. 소개 명시 TCPA 동의 연락경로 별도 승인. 요금 최종견적 조건 미상, 12/9 일부 유료게재.",
+          "data": "검색만 연락처 미보존. 소개 이름 전화 이메일 지역 희망 동의 대리점/중개 SuperJ 공유, 전화 SMS AI음성 가능. 선택 견적 면허번호 VIN 대리점 전송 자체 미보존 설명. 소개동의 최소7년 중지해시 지속보존; 결제 금융계좌 처리 없음.",
+          "aliases": "텍사스 손해보험 대리점 검색 보험종류 대응언어"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1388行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
