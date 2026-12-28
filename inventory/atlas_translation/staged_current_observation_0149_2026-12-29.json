@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "batch": 149,
+  "created_at_jst": "2026-12-29T02:04:00+09:00",
+  "research_parent": "0d1ab947123c8349b0978236fbb55f11dfee1981",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細（Terra Parqet, TradingCursor, Unusual Whales含む）、品質監査を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "Parqet管理記録と取引、TradingCursor画像と市場データ、QBO権限、Unusual Whales公開APIと無料、FMP公式接続と手動MCPを区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_69b68652f0308191a27d7c7096cab4f6": {
+      "observed_official_id": "plugin_asdk_app_69b68652f0308191a27d7c7096cab4f6",
+      "name": "Parqet",
+      "provider": "Parqet Fintech GmbH",
+      "version": "5.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69b68652f0308191a27d7c7096cab4f6?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_402_2026-12-12.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/parqet_2026-11-14.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-14",
+          "version": "5.0.1",
+          "provider": "Parqet Fintech GmbH"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://parqet.com/en/terms",
+        "https://parqet.com/en/data-protection",
+        "https://parqet.com/en/ai"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-parqet",
+        "name": "Parqet",
+        "position": 1178,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "連携資産評価・保有・成績・配当・配分・取引履歴の閲覧、管理用ポートフォリオ・保有明細作成、確定済み取引の活動記録追加。",
+          "conditions": "Parqetアカウント接続必要、一般規約成人登録。管理記録更新のみ、証券注文売買実行資産移管送金なし。単独リアルタイム相場や投資推奨なし。本体料金と連携条件別、個別料金回数地域履歴完全性不明。",
+          "data": "一般方針は保存データ・取引PDF取込項目を説明、外部AIに投資情報が送られない保証ではない。連携可視範囲と送信先保持学習未検証。",
+          "aliases": "保有資産確認 配当内訳 ポートフォリオ配分 取引台帳記録"
+        },
+        "en": {
+          "description": "View linked portfolio valuation, holdings, performance, dividends, allocation and transaction history; create tracking portfolios/holdings and log completed transactions.",
+          "conditions": "Parqet account link required; general terms adult registration. Tracking data updates only, no securities orders/trade execution, asset transfer or money transfer. No standalone real-time prices or investment recommendations. Product costs separate from integration; specific fees, calls, region and complete history unknown.",
+          "data": "General policy describes stored data and transaction PDF imports; not a guarantee investment information never reaches external AI. Integration visibility and recipient retention/training unverified.",
+          "aliases": "holdings review dividend breakdown portfolio allocation completed transaction log"
+        },
+        "eo": {
+          "description": "Vidi ligitajn valoradon, posedaĵojn, rendimenton, dividendojn, distribuon kaj transakcihistorion; krei spurajn biletujojn/posedaĵojn kaj registri finitajn transakciojn.",
+          "conditions": "Parqet-konta konekto necesa; ĝeneralaj kondiĉoj plenkreska registriĝo. Nur spurdatumaj ĝisdatigoj, neniu valorpapera mendo/komerca plenumo, aktivaĵtransigo aŭ monsendado. Neniu memstara realtempa kurzo aŭ investrekomendo. Produktaj kostoj apartaj; specifaj prezoj, vokoj, regiono kaj historia kompleteco nekonataj.",
+          "data": "Ĝenerala politiko priskribas konservitajn datumojn kaj transakciajn PDF-importojn; ne garantias ke investinformoj neniam atingas eksteran AI. Integriĝa videblo kaj ricevanta konservado/trejnado nekontrolitaj.",
+          "aliases": "posedaja konsulto dividenda detalo biletuja distribuo finita transakcia registro"
+        },
+        "fr": {
+          "description": "Consulte valorisation, positions, performance, dividendes, allocation et historique liés; crée portefeuilles/positions de suivi et consigne transactions terminées.",
+          "conditions": "Connexion compte Parqet requise; conditions générales inscription adulte. Mise à jour suivi seulement, ni ordres/exécution, transfert d'actifs ou d'argent. Pas cours temps réel autonome ni recommandations. Tarifs produit distincts; frais, quotas, région et historique complet inconnus.",
+          "data": "Politique générale décrit données stockées et imports PDF de transactions; ne garantit pas absence de transmission à IA externe. Visibilité intégration et conservation/entraînement destinataire non vérifiés.",
+          "aliases": "consulter positions détail dividendes allocation portefeuille journal transactions terminées"
+        },
+        "es": {
+          "description": "Consulta valoración, posiciones, rendimiento, dividendos, distribución e historial vinculados; crea carteras/posiciones de seguimiento y registra transacciones finalizadas.",
+          "conditions": "Vincular cuenta Parqet; términos generales registro adulto. Solo actualización seguimiento, sin órdenes/ejecución, transferencia activos o dinero. Sin cotizaciones autónomas en tiempo real ni recomendaciones inversión. Precio producto aparte; tarifas, cuota, región e historial completo desconocidos.",
+          "data": "Política general describe datos guardados e importación PDF transacciones; no garantiza ausencia de envío a IA externa. Visibilidad integración y retención/entrenamiento receptor sin verificar.",
+          "aliases": "consulta posiciones desglose dividendos distribución cartera registro transacciones completadas"
+        },
+        "de": {
+          "description": "Verknüpfte Bewertung, Bestände, Performance, Dividenden, Allokation und Transaktionshistorie ansehen; Trackingportfolios/-bestände erstellen und abgeschlossene Transaktionen erfassen.",
+          "conditions": "Parqet-Kontoverbindung nötig; allgemeine Bedingungen Erwachsenenregistrierung. Nur Trackingdatenänderung, keine Wertpapierorders/-ausführung, Vermögens-/Geldtransfers. Keine eigenständigen Echtzeitkurse/Anlageempfehlungen. Produktpreise separat; Gebühren, Abrufe, Region, vollständige Historie offen.",
+          "data": "Allgemeine Richtlinie beschreibt gespeicherte Daten und PDF-Transaktionsimporte; keine Garantie gegen Weitergabe von Investmentdaten an externe KI. Integrationssichtbarkeit und Empfängeraufbewahrung/-training ungeprüft.",
+          "aliases": "Depotbestände ansehen Dividendenübersicht Portfolioallokation abgeschlossene Transaktionen erfassen"
+        },
+        "pt": {
+          "description": "Consulta avaliação, posições, desempenho, dividendos, alocação e histórico ligados; cria carteiras/posições de acompanhamento e regista transações concluídas.",
+          "conditions": "Ligação conta Parqet; termos gerais registo adulto. Só atualização acompanhamento, sem ordens/execução, transferência ativos ou dinheiro. Sem cotações autónomas em tempo real nem recomendações investimento. Preço produto separado; tarifas, quotas, região e histórico completo desconhecidos.",
+          "data": "Política geral descreve dados guardados/importação PDF transações; não garante ausência de envio a IA externa. Visibilidade integração e retenção/treino destinatário não verificados.",
+          "aliases": "consulta posições detalhe dividendos alocação carteira registo transações concluídas"
+        },
+        "zh": {
+          "description": "查看关联组合估值持仓表现股息配置交易历史；建立跟踪组合持仓、登记已完成交易。",
+          "conditions": "需连接Parqet账户，一般条款成人注册。仅更新跟踪记录，不下单执行交易资产划转汇款。不单独实时行情或投资推荐。本体价格与集成不同，具体费用额度地区历史完整性未知。",
+          "data": "一般政策说明存储及交易PDF导入字段，不保证投资信息不传外部AI。集成可见范围和接收方保留训练未验证。",
+          "aliases": "持仓查看 股息明细 投资组合配置 已完成交易台账"
+        },
+        "ko": {
+          "description": "연결 자산평가·보유·성과·배당·배분·거래내역 조회, 관리 포트폴리오/보유내역 생성, 완료 거래 기록 추가.",
+          "conditions": "Parqet 계정 연결 필요 일반 약관 성인등록. 추적자료 갱신만, 증권주문/체결·자산이전·송금 없음. 독립 실시간 시세·투자추천 없음. 본체가격 별도, 연동 가격·횟수·지역·이력 완전성 미상.",
+          "data": "일반 정책 저장자료 및 거래PDF 가져오기 설명, 외부AI 투자정보 미전송 보장 아님. 연동 가시범위·수신자 보관/학습 미검증.",
+          "aliases": "보유자산 확인 배당내역 포트폴리오 배분 완료거래 장부기록"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a0d835ff1dc8191972eeabd14967446": {
+      "observed_official_id": "plugin_asdk_app_6a0d835ff1dc8191972eeabd14967446",
+      "name": "TradingCursor",
+      "provider": "Edwin",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a0d835ff1dc8191972eeabd14967446?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_413_2026-12-12.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/tradingcursor_2026-11-14.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-14",
+          "version": "2.0.0",
+          "provider": "Edwin"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.tradingcursor.com/legal/terms-of-service/",
+        "https://www.tradingcursor.com/legal/privacy-policy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-tradingcursor",
+        "name": "TradingCursor",
+        "position": 1179,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "株式暗号資産FX ETFの複数指標分析。銘柄・1時間日週足例。規約でチャート画像解析とTradingView直接供給埋込チャートを区別。",
+          "conditions": "分析教育用、取引注文個別投資助言とはしない。元データ再配信なし、市場網羅性精度未確認。一般規約月年払い7日試用、掲載対象プラン単価回数地域不明。",
+          "data": "一般方針では埋込チャートは端末からTradingViewに直接接続、利用状況銘柄等を処理し得る。個人情報目的法的要件で保持。連携固有ログ学習送信未検証。",
+          "aliases": "チャート画像分析 日足週足分析 複数指標整理 株式ETF分析資料"
+        },
+        "en": {
+          "description": "Multi-indicator analysis of equities, crypto, FX and ETFs; examples specify symbol and hourly/daily/weekly periods. Terms distinguish interpreting chart images from embedded charts supplied directly by TradingView.",
+          "conditions": "Analysis/education, not order execution or individualized investment advice. No redistribution of raw data; market coverage and accuracy unverified. General terms monthly/annual billing and 7-day trial, specific eligible plan, price, calls and region unknown.",
+          "data": "General policy: embedded charts connect device directly to TradingView, which may process usage/symbols. Personal data retained according to purpose/legal requirements. Integration-specific logs, training and transmission unverified.",
+          "aliases": "chart image analysis daily weekly chart analysis indicator overview equity ETF research"
+        },
+        "eo": {
+          "description": "Plurindikila analizo de akcioj, kripto, valutoj kaj ETF; ekzemploj laŭ simbolo kaj hora/taga/semajna periodo. Kondiĉoj apartigas diagraman bildinterpreton de enkonstruitaj diagramoj rekte liverataj de TradingView.",
+          "conditions": "Analizo/edukado, ne mendoplenumo aŭ individua investkonsilo. Neniu redistribuo de krudaj datumoj; merkata amplekso kaj precizeco nekontrolitaj. Ĝeneralaj kondiĉoj monata/jara pago kaj 7-taga provo; karta plano, prezo, vokoj kaj regiono nekonataj.",
+          "data": "Ĝenerala politiko: enkonstruitaj diagramoj rekte konektas aparaton al TradingView, kiu povas prilabori uzon/simbolojn. Personaj datumoj laŭ celo/leĝaj postuloj konservataj. Integriĝaj protokoloj, trejnado kaj sendo nekontrolitaj.",
+          "aliases": "diagrama bildanalizo taga semajna diagramanalizo indikila superrigardo akcia ETF esploro"
+        },
+        "fr": {
+          "description": "Analyse multi-indicateurs actions, crypto, devises et ETF; exemples par symbole et données horaires/journalières/hebdomadaires. Conditions distinguent analyse d'image et graphiques intégrés directement fournis par TradingView.",
+          "conditions": "Analyse/éducation, pas ordre ni conseil investissement individualisé. Pas redistribution données brutes; couverture/ précision non vérifiées. Conditions générales facturation mois/an et essai 7 jours; forfait, prix, quotas et région de la fiche inconnus.",
+          "data": "Politique générale: graphiques intégrés relient directement appareil à TradingView qui peut traiter usage/symboles. Données personnelles conservées selon finalité/exigences légales. Logs, entraînement et transmissions spécifiques non vérifiés.",
+          "aliases": "analyse image graphique analyse graphique jour semaine synthèse indicateurs recherche actions ETF"
+        },
+        "es": {
+          "description": "Análisis multiindicador acciones, cripto, divisas y ETF; ejemplos por símbolo y periodo horario/diario/semanal. Términos distinguen interpretación imagen gráfica de gráficos integrados servidos directamente por TradingView.",
+          "conditions": "Análisis/educación, no órdenes ni asesoramiento individual inversión. Sin redistribución datos brutos; cobertura/precisión sin verificar. Términos generales mensual/anual y prueba 7 días; plan, precio, cuota y región de ficha desconocidos.",
+          "data": "Política general: gráficos integrados conectan dispositivo directamente a TradingView, que puede procesar uso/símbolos. Datos personales retenidos según finalidad/requisitos legales. Logs, entrenamiento y transmisión específicos sin verificar.",
+          "aliases": "análisis imagen gráfico análisis gráfico diario semanal resumen indicadores investigación acciones ETF"
+        },
+        "de": {
+          "description": "Multiindikatoranalyse für Aktien, Krypto, Devisen und ETFs; Beispiele nach Symbol und Stunden-/Tages-/Wochenintervall. Bedingungen unterscheiden Chartbildanalyse von direkt durch TradingView gelieferten eingebetteten Charts.",
+          "conditions": "Analyse/Bildung, keine Orderausführung oder individuelle Anlageberatung. Keine Rohdatenweiterverteilung; Marktabdeckung/Genauigkeit ungeprüft. Allgemeine Bedingungen Monats-/Jahreszahlung und 7 Tage Probe; Kartentarif, Preis, Abrufe, Region offen.",
+          "data": "Allgemeine Richtlinie: eingebettete Charts verbinden Gerät direkt mit TradingView, das Nutzung/Symbole verarbeiten kann. Personendaten nach Zweck/Rechtsanforderungen gespeichert. Integrationslogs, Training und Übertragung ungeprüft.",
+          "aliases": "Chartbild Analyse Tages Wochenchart Indikatoren Übersicht Aktien ETF Recherche"
+        },
+        "pt": {
+          "description": "Análise multi-indicador ações, cripto, câmbio e ETF; exemplos por símbolo e período horário/diário/semanal. Termos distinguem interpretação imagem gráfico de gráficos integrados fornecidos diretamente TradingView.",
+          "conditions": "Análise/educação, sem ordens nem aconselhamento individual investimento. Sem redistribuir dados brutos; cobertura/precisão não verificadas. Termos gerais mensal/anual e teste 7 dias; plano, preço, quotas e região ficha desconhecidos.",
+          "data": "Política geral: gráficos integrados ligam dispositivo diretamente a TradingView que pode tratar uso/símbolos. Dados pessoais retidos conforme finalidade/requisitos legais. Logs, treino e transmissão específicos não verificados.",
+          "aliases": "análise imagem gráfico análise gráfico diário semanal resumo indicadores pesquisa ações ETF"
+        },
+        "zh": {
+          "description": "股票加密资产外汇ETF多指标分析，示例指定代码小时日周周期。条款区分图表图片解读与TradingView直接供给的嵌入图。",
+          "conditions": "分析教育非订单执行或个性投资建议，不再分发原始数据，覆盖精度未确认。一般条款月年付7天试用，卡片方案单价额度地区未知。",
+          "data": "一般政策嵌入图由设备直连TradingView，可能处理用量代码等。个人信息按目的法律要求保留。集成专属日志训练传输未验证。",
+          "aliases": "图表图片分析 日周图分析 多指标整理 股票ETF研究"
+        },
+        "ko": {
+          "description": "주식·암호자산·외환·ETF 복수 지표 분석, 종목/시간·일·주봉 예시. 약관 차트 이미지 해석과 TradingView 직접 제공 임베드 차트 구분.",
+          "conditions": "분석교육용, 주문실행·개별 투자조언 아님. 원자료 재배포 없음, 시장범위 정확도 미확인. 일반 약관 월/연결제 7일 체험, 카드 요금제·가격·횟수·지역 미상.",
+          "data": "일반 정책 임베드 차트 기기에서 TradingView 직접 연결, 사용량/종목 처리 가능. 개인정보 목적/법적 요건에 따른 보존. 연동 로그·학습·전송 미검증.",
+          "aliases": "차트 이미지 분석 일봉 주봉 분석 복수지표 정리 주식ETF 연구"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a59480048788191838477826d4ee97a": {
+      "observed_official_id": "plugin_asdk_app_6a59480048788191838477826d4ee97a",
+      "name": "QBO Connector by Meridian",
+      "provider": "Pilot.com, Inc.",
+      "version": "1.0.8",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a59480048788191838477826d4ee97a?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_798_2026-12-15.json",
+          "index": 9,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15"
+        },
+        {
+          "path": "inventory/plugin_details/qbo-connector-by-meridian_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.8",
+          "provider": "Pilot.com, Inc."
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2516_2026-12-27.json",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://qbo-connector.meridian.pilot.com/terms",
+        "https://qbo-connector.meridian.pilot.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-qbo-connector-by-meridian",
+        "name": "QBO Connector by Meridian",
+        "position": 1180,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "会計事務所向け月次締め・帳簿確認・新規顧客導入・買掛日程等の再利用チェックリスト。経過と顧客別指示を次回へ保持、人が結果例外確認。",
+          "conditions": "認可済QuickBooks Online顧客別読取/書込選択。規約のXeroは別掲載。買掛処理・返信案は送金外部メール送信の根拠でない。現行1.0.8、旧言語キャッシュ1.0.5別。料金地域実書込未検証。",
+          "data": "専用方針は帳簿複製をPilot保存しない、暗号化認証・会社ID・運用セキュリティ記録保持。認証情報AIへ共有しない。AIと会計サービス側保持設定別。",
+          "aliases": "月次決算チェックリスト QuickBooks帳簿確認 会計顧客導入 買掛日程整理"
+        },
+        "en": {
+          "description": "Reusable accounting checklists for monthly close, ledger review, onboarding clients and accounts-payable scheduling. Preserve progress and client instructions for next run, humans review results/exceptions.",
+          "conditions": "Choose read-only/read-write per authorized QuickBooks Online client. Xero in terms separate listing. Payables workflow/reply drafts not evidence of payments or external email sending. Current 1.0.8 vs cached language 1.0.5; pricing, region and actual write behavior unverified.",
+          "data": "Specific policy: Pilot does not retain fetched ledger copies; retains encrypted credentials, company ID and operations/security records. Credentials not shared with AI. AI and accounting service retention separate.",
+          "aliases": "monthly close checklist QuickBooks ledger review accounting client onboarding accounts payable scheduling"
+        },
+        "eo": {
+          "description": "Reuzeblaj kontadaj kontrollistoj por monata fermo, ĉeflibra kontrolo, novklienta enkonduko kaj pagendaĵa planado. Konservi progreson kaj klientajn instrukciojn por sekva uzo, homa revizio de rezultoj/esceptoj.",
+          "conditions": "Elekti nurlegan aŭ legskriban rajton por rajtigita QuickBooks Online kliento. Xero en kondiĉoj aparta karto. Pagendaĵa laborfluo/respondskizo ne pruvas monsendon aŭ eksteran retpoŝton. Aktuala 1.0.8 kontraŭ lingva kaŝmemoro 1.0.5; prezo, regiono kaj reala skribo nekontrolitaj.",
+          "data": "Specifa politiko: Pilot ne konservas prenitajn ĉeflibrajn kopiojn; konservas ĉifritajn akreditaĵojn, firma-ID kaj operaciajn/sekurecajn registrojn. Akreditaĵoj ne kundividataj kun AI. AI kaj kontada serva konservado apartaj.",
+          "aliases": "monata ferma kontrollisto QuickBooks ĉeflibra kontrolo kontada klientenkonduko pagendaĵa planado"
+        },
+        "fr": {
+          "description": "Listes réutilisables cabinet comptable pour clôture mensuelle, revue grand livre, nouveau client et échéancier fournisseurs. Conserve progrès et consignes client, revue humaine résultats/exceptions.",
+          "conditions": "Lecture seule ou écriture par client QuickBooks Online autorisé. Xero dans conditions fiche distincte. Fournisseurs/brouillon réponse ne prouvent pas virement ni courriel externe. Version 1.0.8 vs cache langue 1.0.5; prix, région, écritures réelles non vérifiés.",
+          "data": "Politique spécifique: Pilot ne garde pas copie grand livre récupérée; conserve identifiants chiffrés, ID société et logs opération/sécurité. Identifiants non partagés IA. Conservation IA/comptable distincte.",
+          "aliases": "checklist clôture mensuelle revue grand livre QuickBooks intégration client comptable échéancier fournisseurs"
+        },
+        "es": {
+          "description": "Listas reutilizables contables para cierre mensual, revisión libro, incorporación clientes y calendario cuentas por pagar. Guarda progreso e instrucciones cliente, revisión humana resultados/excepciones.",
+          "conditions": "Lectura o lectura/escritura por cliente autorizado QuickBooks Online. Xero en términos ficha distinta. Flujo cuentas por pagar/borrador respuesta no prueban pago ni correo externo. Versión 1.0.8 vs caché idioma 1.0.5; precio, región y escritura real sin verificar.",
+          "data": "Política específica: Pilot no guarda copia libro recuperada; conserva credenciales cifradas, ID empresa y registros operación/seguridad. Credenciales no compartidas IA. Retención IA/servicio contable aparte.",
+          "aliases": "lista cierre mensual revisión libro QuickBooks incorporación cliente contable calendario cuentas pagar"
+        },
+        "de": {
+          "description": "Wiederverwendbare Buchhaltungschecklisten für Monatsabschluss, Hauptbuchprüfung, Neukunden und Kreditorentermine. Fortschritt und Kundenanweisungen speichern, Menschen prüfen Resultate/Ausnahmen.",
+          "conditions": "Nur-Lesen oder Lesen/Schreiben je autorisiertem QuickBooks-Online-Kunden. Xero in AGB separate Karte. Kreditorenworkflow/Antwortentwurf kein Beleg für Zahlung oder externe E-Mail. Aktuell 1.0.8 vs Sprachcache 1.0.5; Preis, Region, tatsächliches Schreiben ungeprüft.",
+          "data": "Spezifische Richtlinie: Pilot speichert abgerufene Buchkopien nicht; verschlüsselte Zugangsdaten, Firmen-ID und Betriebs-/Sicherheitslogs bleiben. Zugangsdaten nicht an KI. KI- und Buchhaltungsdienstaufbewahrung getrennt.",
+          "aliases": "Monatsabschluss Checkliste QuickBooks Hauptbuchprüfung Buchhaltung Kundenonboarding Kreditorentermine"
+        },
+        "pt": {
+          "description": "Listas reutilizáveis contabilidade para fecho mensal, revisão razão, integração clientes e calendário contas a pagar. Guarda progresso e instruções cliente, revisão humana resultados/exceções.",
+          "conditions": "Leitura ou leitura/escrita por cliente autorizado QuickBooks Online. Xero nos termos ficha distinta. Fluxo contas a pagar/rascunho resposta não provam pagamento nem email externo. Versão 1.0.8 vs cache idioma 1.0.5; preço, região e escrita real não verificados.",
+          "data": "Política específica: Pilot não guarda cópia razão obtida; conserva credenciais cifradas, ID empresa e registos operação/segurança. Credenciais não partilhadas IA. Retenção IA/serviço contabilístico separada.",
+          "aliases": "lista fecho mensal revisão razão QuickBooks integração cliente contabilidade calendário contas pagar"
+        },
+        "zh": {
+          "description": "会计事务所可复用月结账簿审查新客户导入应付款排期清单，保留进度客户指示供下次，人审结果异常。",
+          "conditions": "按授权QuickBooks Online客户选只读或读写。条款Xero独立卡片。应付流程回复草稿不证明汇款外发邮件。当前1.0.8与旧语言缓存1.0.5区分，费用地区实际写入未验证。",
+          "data": "专门政策Pilot不存取回账簿副本，保留加密认证公司ID运营安全记录。认证信息不共享AI。AI和会计服务保留另计。",
+          "aliases": "月结清单 QuickBooks账簿审查 会计客户导入 应付款排期"
+        },
+        "ko": {
+          "description": "회계사무 월마감·장부검토·신규고객·매입채무 일정 재사용 체크리스트. 경과·고객별 지시 다음용 보관, 사람이 결과예외 확인.",
+          "conditions": "허가 QuickBooks Online 고객별 읽기/쓰기 선택. 약관 Xero 별도 카드. 매입채무 작업·회신안은 송금·외부메일 근거 아님. 현행1.0.8과 언어캐시1.0.5 별개, 가격·지역·실제쓰기 미검증.",
+          "data": "전용정책 Pilot 조회 장부복제본 미보관, 암호화 인증·기업ID·운영보안기록 보존. 인증정보 AI 공유 없음. AI 및 회계서비스 보존 별개.",
+          "aliases": "월마감 체크리스트 QuickBooks 장부검토 회계고객 도입 매입채무 일정"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6978ec2d58fc8191b41100b978036969": {
+      "observed_official_id": "plugin_asdk_app_6978ec2d58fc8191b41100b978036969",
+      "name": "Unusual Whales",
+      "provider": "Unusual Whales Inc",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6978ec2d58fc8191b41100b978036969?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_413_2026-12-12.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/unusual_whales_2026-11-14.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-14",
+          "version": "3.0.0",
+          "provider": "Unusual Whales Inc"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://unusualwhales.com/terms",
+        "https://unusualwhales.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-unusual-whales",
+        "name": "Unusual Whales",
+        "position": 1181,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "オプション約定動向、ガンマエクスポージャー可視化、条件抽出、市場全体ネットプレミアム推移を図表サイドバーで調査。銘柄当日データ・出来高建玉比較例、公開API情報源。",
+          "conditions": "提供元アカウントログイン。対話表示読取市場分析、投資助言なし。リアルタイム精度遅延発注未確認。公開APIと無料は別、掲載料金回数地域不明。",
+          "data": "一般方針アカウント情報利用記録処理。連携固有検索語結果保持学習未確認。",
+          "aliases": "オプション出来高建玉比較 ガンマエクスポージャー可視化 市場プレミアム推移 オプション約定情報"
+        },
+        "en": {
+          "description": "Research options trade flow, gamma exposure visualizations, filters and market-wide net premium trends in charts/sidebar. Examples ticker intraday and volume vs open interest; public API described as source.",
+          "conditions": "Provider account sign-in. Interactive display/read market analytics, not investment advice. Real-time accuracy, delay and order capabilities unverified. Public API not synonymous with free use; listing cost, calls, region unknown.",
+          "data": "General privacy policy handles account/usage records. Integration-specific queries, results, retention and training unconfirmed.",
+          "aliases": "options volume open interest comparison gamma exposure visualization market net premium trends options flow information"
+        },
+        "eo": {
+          "description": "Esplori opciajn komercfluojn, gama-ekspoziciajn bildigojn, filtrilojn kaj merkatvastajn netpremiajn tendencojn per diagramoj/flankpanelo. Ekzemploj simbolaj intratagaj datumoj, volumeno kontraŭ malferma intereso; publika API kiel fonto.",
+          "conditions": "Provizanta kontensaluto. Interaga montrado/nurlega merkatanalizo, ne investkonsilo. Realtempa precizeco, malfruo kaj mendkapablo nekontrolitaj. Publika API ne signifas senpagan uzon; karta prezo, vokoj, regiono nekonataj.",
+          "data": "Ĝenerala privatecpolitiko traktas konto/uzoregistrojn. Integriĝaj demandoj, rezultoj, konservado kaj trejnado nekonfirmitaj.",
+          "aliases": "opcia volumeno malferma intereso komparo gama ekspozicia bildigo merkatpremiaj tendencoj opcia fluo"
+        },
+        "fr": {
+          "description": "Explore flux transactions options, visualisation exposition gamma, filtres et évolution prime nette du marché via graphiques/panneau. Exemples intrajournalier par symbole, volume vs positions ouvertes; API publique source annoncée.",
+          "conditions": "Connexion compte fournisseur. Lecture/affichage interactif analyse marché, pas conseil investissement. Précision temps réel, retard et ordres non vérifiés. API publique ne signifie pas gratuit; tarif, quotas, région fiche inconnus.",
+          "data": "Politique générale traite compte et usage. Requêtes, résultats, conservation et entraînement spécifiques non confirmés.",
+          "aliases": "comparaison volume options intérêt ouvert visualisation exposition gamma évolution prime nette flux options"
+        },
+        "es": {
+          "description": "Explora flujos operaciones opciones, visualización exposición gamma, filtros y tendencia primas netas mercado en gráficos/panel. Ejemplos intradía por símbolo, volumen vs interés abierto; API pública como fuente.",
+          "conditions": "Inicio cuenta proveedor. Lectura/visualización interactiva análisis mercado, no consejo inversión. Precisión tiempo real, retraso y órdenes sin verificar. API pública no equivale gratis; precio, cuota, región ficha desconocidos.",
+          "data": "Política general procesa cuenta y uso. Consultas, resultados, retención y entrenamiento específicos no confirmados.",
+          "aliases": "comparación volumen opciones interés abierto visualización exposición gamma tendencias primas netas flujo opciones"
+        },
+        "de": {
+          "description": "Optionshandelsfluss, Gamma-Exposure-Visualisierung, Filter und marktweite Nettoprämientrends in Charts/Seitenleiste untersuchen. Beispiele Intraday je Symbol, Volumen vs Open Interest; öffentliche API als Quelle.",
+          "conditions": "Anbieterkonto anmelden. Interaktive Leseanzeige/Marktanalyse, keine Anlageberatung. Echtzeitgenauigkeit, Verzögerung, Orderfunktion ungeprüft. Öffentliche API nicht gleich kostenlos; Kartenpreis, Abrufe und Region offen.",
+          "data": "Allgemeiner Datenschutz verarbeitet Konto-/Nutzungsdaten. Integrationsspezifische Suchfragen, Ergebnisse, Aufbewahrung, Training ungeklärt.",
+          "aliases": "Optionsvolumen Open Interest Vergleich Gamma Exposure Visualisierung Nettoprämien Marktverlauf Optionsfluss"
+        },
+        "pt": {
+          "description": "Explora fluxos operações opções, visualização exposição gama, filtros e evolução prémios líquidos mercado por gráficos/painel. Exemplos intradiários por símbolo, volume vs posições abertas; API pública como fonte.",
+          "conditions": "Login conta prestador. Leitura/visualização interativa análise mercado, sem aconselhamento investimento. Precisão tempo real, atraso e ordens não verificados. API pública não equivale grátis; preço, quotas, região ficha desconhecidos.",
+          "data": "Política geral trata conta e uso. Pesquisas, resultados, retenção e treino específicos não confirmados.",
+          "aliases": "comparação volume opções posições abertas visualização exposição gama evolução prémios líquidos fluxo opções"
+        },
+        "zh": {
+          "description": "图表侧栏研究期权成交流、Gamma敞口可视化、条件筛选及全市场净权利金趋势。示例单标的日内数据成交量与未平仓量对比，称公开API为来源。",
+          "conditions": "需提供方账号登录，互动显示只读市场分析非投资建议。实时精度延迟下单功能未确认。公开API不等于免费，卡片费用额度地区未知。",
+          "data": "一般隐私政策处理账户及使用记录。集成专属查询结果保留训练未知。",
+          "aliases": "期权成交量持仓量对比 Gamma敞口可视化 市场净权利金趋势 期权成交信息"
+        },
+        "ko": {
+          "description": "옵션 체결흐름·감마노출 시각화·조건필터·시장 전체 순프리미엄 추이 차트/사이드바 조사. 종목 당일자료 거래량/미결제약정 비교 예시, 공개API 정보원.",
+          "conditions": "제공사 계정 로그인. 대화형 조회 시장분석 투자조언 아님. 실시간 정확도·지연·주문 미확인. 공개API 무료 의미 아님, 카드 가격·횟수·지역 미상.",
+          "data": "일반 개인정보정책 계정/이용기록 처리. 연동 검색어·결과·보존·학습 미확인.",
+          "aliases": "옵션 거래량 미결제약정 비교 감마노출 시각화 시장 순프리미엄 추이 옵션체결 정보"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69aa0adb8df081918832f2a84cb57adf": {
+      "observed_official_id": "plugin_asdk_app_69aa0adb8df081918832f2a84cb57adf",
+      "name": "FMP",
+      "provider": "Financial Modeling Prep",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69aa0adb8df081918832f2a84cb57adf",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_hold_recheck_2435_2026-12-26.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/plugin_details/fmp_2026-12-07.json",
+          "scope": "earlier_provider_only_documentation_not_card_identity_or_feature_proof",
+          "checked_on": "2026-12-07",
+          "version": null,
+          "provider": "Financial Modeling Prep"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2504_2026-12-27.json",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/fmp_2026-12-07.json",
+          "source_url": "https://site.financialmodelingprep.com/developer/docs/mcp-server",
+          "version": null,
+          "provider": "Financial Modeling Prep",
+          "checked_on": "2026-12-07",
+          "scope": "provider_documentation_only"
+        }
+      ],
+      "provider_sources": [
+        "https://site.financialmodelingprep.com/developer/docs/mcp-server",
+        "https://site.financialmodelingprep.com/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-fmp",
+        "name": "FMP",
+        "position": 1182,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "recovered_current_body_reference"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "世界相場価格履歴・企業財務・決算資料・公的提出書類・経済統計、銘柄条件検索・公開取引開示資料参照の金融調査。",
+          "conditions": "提供元MCP資料では既存API枠消費、公式ChatGPT接続はFMPアカウント認証、手動汎用MCPと別。リアルタイム権限価格地域未確認。",
+          "data": "一般方針と個別コネクタのアカウント識別・質問ログ保持、再配布権は区別し個別未確認。",
+          "aliases": "世界市場データ検索 企業財務資料参照 銘柄条件検索 公開取引開示書類"
+        },
+        "en": {
+          "description": "Financial research: global market prices/history, company financials, earnings materials, public filings, economic statistics, symbol screening and public transaction disclosures.",
+          "conditions": "Provider MCP documentation says consumes existing API quota; official ChatGPT connection authenticates with FMP account, separate from manual generic MCP. Individual real-time entitlement, cost and region unconfirmed.",
+          "data": "General policy distinct from connector-specific account identifiers/question log retention and redistribution rights, which remain unconfirmed.",
+          "aliases": "global market data search company financial reports symbol screening public transaction disclosures"
+        },
+        "eo": {
+          "description": "Financa esploro: tutmondaj merkatprezoj/historio, firmafinancoj, rezultmaterialoj, publikaj dokumentoj, ekonomia statistiko, simbolfiltrado kaj publikaj komercmalkaŝoj.",
+          "conditions": "Provizanta MCP-dokumentaro diras ke uzas ekzistantan API-kvoton; oficiala ChatGPT-konekto aŭtentikigas per FMP-konto, aparta de mana ĝenerala MCP. Individuaj realtempaj rajtoj, prezo kaj regiono nekonfirmitaj.",
+          "data": "Ĝenerala politiko aparta de konektilspecifaj kontidentigiloj/demandprotokola konservado kaj redistribuaj rajtoj, kiuj restas nekonfirmitaj.",
+          "aliases": "tutmonda merkatdatuma serĉo firmafinancaj raportoj simbolfiltrado publikaj transakciaj malkaŝoj"
+        },
+        "fr": {
+          "description": "Recherche financière: prix/historique marchés mondiaux, finances entreprises, documents résultats, dépôts publics, statistiques économiques, filtrage titres et déclarations transactions publiques.",
+          "conditions": "Doc MCP prestataire indique consommation quota API existant; connexion ChatGPT officielle authentifie compte FMP, distincte MCP manuel générique. Droits temps réel, tarif et région non confirmés.",
+          "data": "Politique générale distincte des identifiants compte, rétention requêtes et droits redistribution spécifiques connecteur, non confirmés.",
+          "aliases": "recherche données marchés mondiaux rapports financiers entreprises filtrage titres déclarations transactions publiques"
+        },
+        "es": {
+          "description": "Investigación financiera: precios/historial mercados mundiales, finanzas empresas, materiales resultados, documentos públicos, estadísticas económicas, filtros valores y declaraciones transacciones públicas.",
+          "conditions": "Doc MCP proveedor dice consume cuota API existente; conexión ChatGPT oficial autentica cuenta FMP, distinta MCP manual genérico. Derechos tiempo real, precio y región no confirmados.",
+          "data": "Política general distinta de identificadores cuenta, retención consultas y derechos redistribución específicos conector, no confirmados.",
+          "aliases": "búsqueda datos mercados mundiales informes financieros empresas filtros valores divulgaciones transacciones públicas"
+        },
+        "de": {
+          "description": "Finanzrecherche: globale Marktpreise/-historie, Unternehmensfinanzen, Ergebnisunterlagen, öffentliche Meldungen, Wirtschaftsstatistik, Wertpapierfilter und öffentliche Handelsmeldungen.",
+          "conditions": "Anbieter-MCP-Doku: verbraucht vorhandenes API-Kontingent; offizieller ChatGPT-Anschluss authentifiziert FMP-Konto, getrennt vom manuellen generischen MCP. Echtzeitberechtigung, Preis und Region unbestätigt.",
+          "data": "Allgemeiner Datenschutz getrennt von verbinderspezifischen Kontokennungen, Anfragelog-Aufbewahrung und Weiterverteilungsrechten, die ungeklärt bleiben.",
+          "aliases": "globale Marktdatensuche Unternehmensfinanzberichte Wertpapierfilter öffentliche Transaktionsmeldungen"
+        },
+        "pt": {
+          "description": "Pesquisa financeira: preços/histórico mercados mundiais, finanças empresas, materiais resultados, documentos públicos, estatísticas económicas, filtros títulos e divulgações transações públicas.",
+          "conditions": "Doc MCP prestador indica consumo quota API existente; ligação ChatGPT oficial autentica conta FMP, distinta MCP manual genérico. Direitos tempo real, preço e região não confirmados.",
+          "data": "Política geral distinta de identificadores conta, retenção pesquisas e direitos redistribuição específicos conector, não confirmados.",
+          "aliases": "pesquisa dados mercados mundiais relatórios financeiros empresas filtros títulos divulgações transações públicas"
+        },
+        "zh": {
+          "description": "金融研究全球市场价格历史、公司财务财报资料公开申报经济统计、标的筛选及公开交易披露查询。",
+          "conditions": "提供方MCP文件称消耗既有API额度，官方ChatGPT连接用FMP账户认证，与手动通用MCP不同。实时权限费用地区未确认。",
+          "data": "一般政策有别于连接器专属账户标识查询日志保留及再分发权，后者未确认。",
+          "aliases": "全球市场数据搜索 企业财务报告查询 标的筛选 公开交易披露"
+        },
+        "ko": {
+          "description": "금융조사 세계 시장가격/이력·기업재무·실적자료·공개공시·경제통계·종목조건검색·공개거래 공시 조회.",
+          "conditions": "제공사 MCP 문서 기존 API 한도 소비, 공식 ChatGPT 연결 FMP 계정인증, 수동 범용 MCP와 별개. 실시간 권한·가격·지역 미확인.",
+          "data": "일반 정책과 커넥터 계정식별·질의로그 보존·재배포 권리 별개, 개별 미확인.",
+          "aliases": "세계시장 데이터 검색 기업재무보고서 조회 종목조건검색 공개거래 공시"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1185行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
