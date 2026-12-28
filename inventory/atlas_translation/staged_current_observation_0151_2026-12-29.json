@@ -1,0 +1,581 @@
+{
+  "schema_version": 1,
+  "batch": 151,
+  "created_at_jst": "2026-12-29T02:24:00+09:00",
+  "research_parent": "3f0f66e71d15e33455ea006acc05651ba9b9a070",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細（Terra Kubera/VODER含む）、品質監査を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "Kubera記録更新、VODER Actions権限と版差、Pocket Ledger候補/削除、FinancialFilings枠・保管、Finhay読取と取引用別接続を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_699835ec8b9c8191b2c6cda1f78076ee": {
+      "observed_official_id": "plugin_asdk_app_699835ec8b9c8191b2c6cda1f78076ee",
+      "name": "Kubera",
+      "provider": "Kubera Apps, Inc.",
+      "version": "2.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_699835ec8b9c8191b2c6cda1f78076ee?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_397_2026-12-12.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/kubera_2026-11-14.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-14",
+          "version": "2.1.0",
+          "provider": "Kubera Apps, Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.kubera.com/legal"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-kubera",
+        "name": "Kubera",
+        "position": 1194,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "登録純資産・資産負債・配分・保有主体を質問で集計し集中や推移確認。保有株数記録更新例。",
+          "conditions": "Kubera接続必要、連携取消可。記録更新と証券取引別、読取専用と断定しない。投資税務個別助言なし、書込権限承認未検証。一般規約試用購読、掲載対象プラン価格地域上限不明。",
+          "data": "API/AI方針で認可外部ツールに資産閲覧新規記録価値更新。AI事業者による顧客データ学習を認めないとの説明、接続先独自規約・実送信保持未確認。",
+          "aliases": "純資産集計 資産負債一覧 ポートフォリオ偏り 保有記録更新"
+        },
+        "en": {
+          "description": "Query registered net worth, assets/liabilities, allocation and ownership, check concentration and trends; example updates recorded share count.",
+          "conditions": "Kubera connection required, revocable. Record editing distinct from securities trading, not read-only; no personalized investment/tax advice. Write permissions/approval unverified. General subscription/trial terms, listing eligible plan, price, region and limits unknown.",
+          "data": "API/AI policy allows authorized tools to view/create asset records and update valuations. Provider says AI vendors not authorized to train on customer data; recipient terms, actual transfers and retention unverified.",
+          "aliases": "net worth overview assets liabilities list portfolio concentration holdings record update"
+        },
+        "eo": {
+          "description": "Demandi pri registrita netvaloro, aktivoj/pasivoj, distribuoj kaj posedantoj, kontroli koncentriĝon/tendencojn; ekzemplo ĝisdatigas registritan akcinombron.",
+          "conditions": "Kubera-konekto necesa, nuligebla. Registra redakto aparta de valorpapera komerco, ne nurlega; neniu individua invest/impostkonsilo. Skribrajtoj/aprobo nekontrolitaj. Ĝeneralaj abon/provokondiĉoj, karta plano, prezo, regiono kaj limoj nekonataj.",
+          "data": "API/AI-politiko permesas rajtigitajn ilojn vidi/krei aktivaĵregistrojn kaj ĝisdatigi valorojn. Provizanto diras ke AI-vendistoj ne rajtas trejni per klientdatumoj; ricevintaj kondiĉoj, reala transigo kaj konservado nekontrolitaj.",
+          "aliases": "netvalora resumo aktivaĵ pasivaĵ listo biletuja koncentriĝo posedregistra ĝisdatigo"
+        },
+        "fr": {
+          "description": "Interroge patrimoine net, actifs/passifs, allocation et propriétaires enregistrés, concentration/tendances; exemple mise à jour nombre d'actions consigné.",
+          "conditions": "Connexion Kubera requise, révocable. Modification registre distincte du négoce, pas lecture seule; pas conseil investissement/fiscal individuel. Droits écriture/validation non vérifiés. Conditions générales abonnement/essai, forfait, prix, région et limites fiche inconnus.",
+          "data": "Politique API/IA autorise outils approuvés à voir/créer actifs et actualiser valeurs. Prestataire dit ne pas autoriser entraînement IA sur données clients; conditions destinataire, transfert/rétention réels non vérifiés.",
+          "aliases": "bilan patrimoine net liste actifs passifs concentration portefeuille modifier positions enregistrées"
+        },
+        "es": {
+          "description": "Consulta patrimonio neto, activos/pasivos, distribución y propietarios registrados, concentración/tendencias; ejemplo actualiza número acciones registrado.",
+          "conditions": "Conexión Kubera requerida, revocable. Editar registro distinto negociar valores, no solo lectura; sin consejo inversión/fiscal individual. Permisos escritura/aprobación sin verificar. Términos generales suscripción/prueba, plan, precio, región y límites ficha desconocidos.",
+          "data": "Política API/IA autoriza herramientas a ver/crear activos y actualizar valoraciones. Proveedor dice no autorizar entrenamiento IA con datos clientes; términos receptor, transmisión/retención real sin verificar.",
+          "aliases": "resumen patrimonio neto lista activos pasivos concentración cartera actualizar registro posiciones"
+        },
+        "de": {
+          "description": "Registriertes Nettovermögen, Aktiva/Passiva, Allokation und Eigentümer abfragen, Konzentration/Trends prüfen; Beispiel aktualisiert erfasste Stückzahl.",
+          "conditions": "Kubera-Verbindung nötig, widerrufbar. Registeränderung getrennt vom Wertpapierhandel, nicht nur Lesen; keine individuelle Anlage-/Steuerberatung. Schreibrechte/Freigabe ungeprüft. Allgemeine Abo-/Testbedingungen, Kartentarif, Preis, Region und Limits offen.",
+          "data": "API/KI-Richtlinie erlaubt autorisierten Tools Anlagen anzusehen/neu zu erfassen und Werte zu aktualisieren. Anbieter sagt KI-Anbietern kein Training auf Kundendaten zu erlauben; Empfängerbedingungen, tatsächliche Übermittlung/Aufbewahrung ungeprüft.",
+          "aliases": "Nettovermögen Übersicht Aktiva Passiva Liste Portfoliokonzentration Bestandsregister aktualisieren"
+        },
+        "pt": {
+          "description": "Consulta património líquido, ativos/passivos, alocação e proprietários registados, concentração/tendências; exemplo atualiza número ações registado.",
+          "conditions": "Ligação Kubera necessária, revogável. Editar registo distinto negociação títulos, não só leitura; sem aconselhamento investimento/fiscal individual. Permissões escrita/aprovação não verificadas. Termos gerais subscrição/teste, plano, preço, região e limites ficha desconhecidos.",
+          "data": "Política API/IA permite ferramentas autorizadas ver/criar ativos e atualizar valorizações. Prestador diz não autorizar treino IA com dados clientes; termos destinatário, transferência/retenção real não verificados.",
+          "aliases": "resumo património líquido lista ativos passivos concentração carteira atualizar registo posições"
+        },
+        "zh": {
+          "description": "查询已登记净资产资产负债配置所有主体，查看集中度趋势，例示更新已记股数。",
+          "conditions": "需Kubera连接可撤销。记录编辑不同于证券交易，非仅只读，无个别投资税务建议。写权限审批未验证。一般订阅试用，卡片适用方案价格地区上限未知。",
+          "data": "API/AI政策授权工具查新建资产记录更新估值。提供方称不准AI供应商用客户数据训练；接收方条款实际传输保留未确认。",
+          "aliases": "净资产汇总 资产负债清单 组合集中度 更新持仓记录"
+        },
+        "ko": {
+          "description": "등록 순자산·자산부채·배분·소유주 질문 집계, 집중/추이 확인, 기록 주식수 갱신 예시.",
+          "conditions": "Kubera 연결 필요 취소 가능. 기록갱신 증권거래 별개, 읽기전용 단정 안 함. 개별 투자세무 조언 없음. 쓰기권한 승인 미검증. 일반 구독체험 약관, 카드 플랜가격지역한도 미상.",
+          "data": "API/AI정책 허가 외부도구 자산조회신규기록가치갱신. 제공사 AI사업자 고객자료 학습 불허 설명, 연결처 조건 실제전송보존 미확인.",
+          "aliases": "순자산 집계 자산부채 목록 포트폴리오 집중도 보유기록 갱신"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a1e356769c08191b9fcfa76e35ef142": {
+      "observed_official_id": "plugin_asdk_app_6a1e356769c08191b9fcfa76e35ef142",
+      "name": "VODER",
+      "provider": "Windy Road Technology",
+      "version": "2.2.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a1e356769c08191b9fcfa76e35ef142?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_415_2026-12-12.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/voder_2026-11-14.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-14",
+          "version": "2.2.0",
+          "provider": "Windy Road Technology"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a1e356769c08191b9fcfa76e35ef142?category=finance",
+          "version": "2.1.0",
+          "provider": "Windy Road Technology",
+          "checked_on": "2026-12-12",
+          "scope": "older_cached_xero_only_description_not_current_body"
+        }
+      ],
+      "provider_sources": [
+        "https://voder.ai/terms/",
+        "https://voder.ai/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-voder",
+        "name": "VODER",
+        "position": 1195,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Xero FreshBooks MYOB QuickBooks Online接続で現金残高請求書入金財務報告を自然文照会。",
+          "conditions": "通常照会報告読取。Xeroのみ組織所有者有効化の別Actionsベータで連絡先請求書変更メール送付、下書き新規は入力権限確認後書込、他対象操作は確認要求。QBO認可広くても提供元読取制限。旧2.1.0 Xeroのみと2.2.0別。FreshBooks無料読取ベータ・Xero Actions追加料なし、全無料ではない。掲載料金上限地域不明。送金と照会別。",
+          "data": "接続情報暗号化保持、読取は必要引数処理し値保存せず結果AIへ。Actions一部重複防止記録は自動失効せず退会後も残る例外。MYOB固有条件不明。",
+          "aliases": "会計残高照会 請求書入金状況 財務レポート確認 売掛金確認"
+        },
+        "en": {
+          "description": "Connect Xero, FreshBooks, MYOB or QuickBooks Online to ask about cash, invoices, receipts and financial reports in natural language.",
+          "conditions": "Ordinary queries/reports read-only. Separate Xero-only Actions beta enabled by organization owner supports contact/invoice edits and email; new drafts write after input/permission checks, other supported actions require confirmation. Broad QBO authorization distinct from provider read-only constraint. Old 2.1.0 Xero-only vs 2.2.0. FreshBooks free read beta, no extra Xero Actions fee, not all free. Listing price, limits and region unknown. Inquiry not money transfer.",
+          "data": "Encrypted connection info retained; read queries process necessary arguments without saving values, return results to AI. Some Actions idempotency records never expire automatically and may survive account deletion. MYOB-specific processing unknown.",
+          "aliases": "accounting balance lookup invoice payment status financial report review receivables review"
+        },
+        "eo": {
+          "description": "Konekti Xero, FreshBooks, MYOB aŭ QuickBooks Online por naturallingve demandi pri kontantaĵoj, fakturoj, ricevoj kaj financaj raportoj.",
+          "conditions": "Ordinaraj demandoj/raportoj nurlegaj. Aparta nur-Xero Actions beta aktivigita de organiza posedanto subtenas kontakto/fakturo-redakton kaj retpoŝton; novaj skizoj skribataj post enigo/rajtokontrolo, aliaj subtenataj agoj postulas konfirmon. Vasta QBO-rajtigo aparta de provizanta nurlegolimo. Malnova 2.1.0 nur Xero kontraŭ 2.2.0. FreshBooks senpaga legobeta, neniu aldona Xero Actions-kosto, ne ĉio senpaga. Karta prezo, limoj, regiono nekonataj. Demando ne monsendado.",
+          "data": "Ĉifritaj konektinformoj konservataj; legodemandoj prilaboras necesajn argumentojn sen konservi valorojn, rezultoj al AI. Iuj Actions kontraŭduobligaj registroj ne aŭtomate eksvalidiĝas kaj povas resti post kontoforigo. MYOB-specifa prilaboro nekonata.",
+          "aliases": "kontada saldokonsulto faktura pagostato financa raportkontrolo ricevendaĵa kontrolo"
+        },
+        "fr": {
+          "description": "Connecte Xero, FreshBooks, MYOB ou QuickBooks Online pour consulter caisse, factures, encaissements et rapports financiers en langage naturel.",
+          "conditions": "Requêtes/rapports ordinaires lecture seule. Bêta Actions Xero seule activée par propriétaire organisation: édition contacts/factures et courriel; nouveaux brouillons écrits après contrôles saisie/droits, autres actions prévues confirmation. Autorisation QBO large distincte de restriction lecture fournisseur. Ancienne 2.1.0 Xero seule vs 2.2.0. Bêta lecture FreshBooks gratuite, pas supplément Xero Actions, pas tout gratuit. Prix/limites/région fiche inconnus. Consultation pas virement.",
+          "data": "Données connexion chiffrées conservées; requêtes lecture traitent arguments nécessaires sans garder valeurs, résultats IA. Certains registres anti-doublon Actions sans expiration automatique subsistent après suppression compte. Traitement MYOB spécifique inconnu.",
+          "aliases": "consultation soldes comptables statut encaissements factures revue rapports financiers créances"
+        },
+        "es": {
+          "description": "Conecta Xero, FreshBooks, MYOB o QuickBooks Online para consultar efectivo, facturas, cobros e informes financieros en lenguaje natural.",
+          "conditions": "Consultas/informes normales solo lectura. Beta Actions solo Xero activada dueño organización modifica contactos/facturas y envía correo; nuevos borradores tras comprobar entrada/permisos, otras acciones requieren confirmación. Autorización QBO amplia distinta restricción lectura proveedor. Antigua 2.1.0 solo Xero vs 2.2.0. Beta lectura FreshBooks gratis, sin extra Xero Actions, no todo gratis. Precio/límites/región ficha desconocidos. Consulta no transferencia.",
+          "data": "Conserva conexión cifrada; lectura procesa argumentos necesarios sin almacenar valores, devuelve resultados IA. Algunos registros antiduplícado Actions sin expiración automática pueden quedar tras borrar cuenta. Procesamiento MYOB específico desconocido.",
+          "aliases": "consulta saldo contable estado cobro facturas revisar informes financieros cuentas por cobrar"
+        },
+        "de": {
+          "description": "Xero, FreshBooks, MYOB oder QuickBooks Online verbinden, Kasse, Rechnungen, Zahlungseingänge und Finanzberichte natürlichsprachlich abfragen.",
+          "conditions": "Normale Abfragen/Berichte nur lesend. Separate Xero-only Actions-Beta vom Organisationseigner aktiviert: Kontakte/Rechnungen ändern und E-Mail; neue Entwürfe nach Eingabe-/Rechteprüfung schreiben, weitere unterstützte Aktionen bestätigen. Breite QBO-Autorisierung getrennt von Anbieter-Leselimit. Alt 2.1.0 nur Xero vs 2.2.0. FreshBooks Lese-Beta gratis, keine Xero-Actions-Zusatzgebühr, nicht alles gratis. Kartenpreis, Limits, Region offen. Abfrage keine Überweisung.",
+          "data": "Verbindungsdaten verschlüsselt behalten; Leseabfragen verarbeiten nötige Parameter ohne Werte zu speichern, Ergebnisse an KI. Manche Actions-Duplikatschutzdaten laufen nicht automatisch ab und können nach Kontolöschung bleiben. MYOB-spezifische Verarbeitung offen.",
+          "aliases": "Buchhaltung Saldoabfrage Rechnung Zahlungseingang Finanzbericht prüfen Forderungen prüfen"
+        },
+        "pt": {
+          "description": "Liga Xero, FreshBooks, MYOB ou QuickBooks Online para consultar dinheiro, faturas, recebimentos e relatórios financeiros em linguagem natural.",
+          "conditions": "Consultas/relatórios normais só leitura. Beta Actions só Xero ativada proprietário organização altera contactos/faturas e envia email; novos rascunhos escritos após verificação entrada/permissões, outras ações previstas exigem confirmação. Autorização QBO ampla distinta restrição leitura prestador. Antiga 2.1.0 só Xero vs 2.2.0. Beta leitura FreshBooks grátis, sem extra Xero Actions, não tudo grátis. Preço/limites/região ficha desconhecidos. Consulta não transferência.",
+          "data": "Conserva ligação cifrada; leitura trata argumentos necessários sem guardar valores, devolve resultados IA. Alguns registos antiduplificação Actions sem expiração automática podem ficar após eliminação conta. Processamento MYOB específico desconhecido.",
+          "aliases": "consulta saldo contabilidade estado recebimento faturas rever relatórios financeiros contas receber"
+        },
+        "zh": {
+          "description": "连接Xero FreshBooks MYOB QuickBooks Online自然语言查询现金余额发票入账财务报告。",
+          "conditions": "通常查询报告只读。仅Xero组织所有者可启用独立Actions测试，改联系人发票发邮件；新草稿核输入权限后写入，其他支持动作需确认。QBO广授权不等于提供方非只读。旧2.1.0仅Xero与2.2.0不同。FreshBooks免费只读测试、Xero Actions无额外费非全免费。卡费用额度地区未知。查询非汇款。",
+          "data": "加密保存连接信息；读查询处理必要参数不存值、结果返AI。部分Actions防重复记录不自动过期销户后可存。MYOB专属处理未知。",
+          "aliases": "会计余额查询 发票到账状态 财务报告审查 应收账款查看"
+        },
+        "ko": {
+          "description": "Xero FreshBooks MYOB QuickBooks Online 연결 현금·청구서·입금·재무보고 자연문 조회.",
+          "conditions": "일반 조회/리포트 읽기전용. 별도 Xero 전용 Actions 베타 조직소유자 활성화 시 연락처/청구서 수정·메일, 신규초안 입력권한확인 후 쓰기, 기타 대상작업 확인 요구. QBO 광범위 인증과 제공사 읽기제한 별개. 구2.1.0 Xero만 vs2.2.0. FreshBooks 무료 읽기베타 Xero Actions 추가료 없음, 전부 무료 아님. 카드 가격한도지역 미상. 조회 송금 별개.",
+          "data": "암호화 연결정보 보관, 읽기는 필요 인자 처리 후 값 미저장 결과 AI 반환. 일부 Actions 중복방지 기록 자동만료 없고 탈퇴 후 남을 수 있음. MYOB 고유처리 미상.",
+          "aliases": "회계잔고 조회 청구서 입금상태 재무보고 확인 매출채권 확인"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a16b3665ba481919032ba787b5f3644": {
+      "observed_official_id": "plugin_asdk_app_6a16b3665ba481919032ba787b5f3644",
+      "name": "Pocket Ledger Expense Tracker",
+      "provider": "Alireza Saligheh",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a16b3665ba481919032ba787b5f3644?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1863_2026-12-22.json",
+          "index": 3,
+          "scope": "current_body_at_slug_with_fixed_id_in_record",
+          "checked_on": "2026-12-22",
+          "source_url": "https://chatgpt.com/plugins/pocket-ledger-expense-tracker?search=a"
+        },
+        {
+          "path": "inventory/plugin_details/pocket-ledger-expense-tracker_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "3.0.0",
+          "provider": "Alireza Saligheh"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2492_2026-12-26.json",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://pocketledger.baronsa.dev/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-pocket-ledger-expense-tracker",
+        "name": "Pocket Ledger Expense Tracker",
+        "position": 1196,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "会話から個人支出記録、履歴検索分類集計月予算概要、重複疑い取引候補。",
+          "conditions": "実二重請求返金確定ではない。12/9旧詳細ではアカウント連携許可必要、読取/書込分離、登録更新削除復元含み得る。銀行自動同期法人精算料金地域未確認。",
+          "data": "旧提供元方針は金額通貨取引先費目日付メモ操作履歴権限保存、個人財務データ非販売。原則退会30日後完全削除予定、セキュリティ監査例外。実送信保持未検証。",
+          "aliases": "家計支出記録 月予算集計 費目別支出 重複支出候補"
+        },
+        "en": {
+          "description": "Log personal expenses in chat, search history, category totals, monthly budget overview and possible duplicate transactions.",
+          "conditions": "Not confirmed duplicate charges or refunds. Dec 9 detail: account link permission, read/write separated, writes may add/update/delete/restore. Bank autosync, corporate reimbursement, fee and region unconfirmed.",
+          "data": "Earlier provider policy retains amount, currency, merchant, category, date, notes, action history and grants; says no sale of personal financial data. Full deletion generally planned 30 days after account deletion, security/audit exceptions. Actual transfer/retention unverified.",
+          "aliases": "personal expense logging monthly budget summary category spending possible duplicate expenses"
+        },
+        "eo": {
+          "description": "Registri personajn elspezojn en babilejo, serĉi historion, kategorisumojn, monatan buĝetresumon kaj eblajn duoblaĵojn.",
+          "conditions": "Ne konfirmita duobla ŝargo aŭ repago. Detalo 9 dec: kontliga permeso, lega/skriba apartigo, skribo povas aldoni/ŝanĝi/forigi/restarigi. Banka aŭtosinkronigo, firma elspezrepago, prezo, regiono nekonfirmitaj.",
+          "data": "Pli frua provizanta politiko konservas sumon, valuton, komerciston, kategorion, daton, notojn, aghistorion kaj rajtigojn; diras ne vendas personajn financdatumojn. Ĝenerale plena forigo planita 30 tagojn post kontoforigo, sekurec/aŭditaj esceptoj. Reala sendo kaj konservado nekontrolitaj.",
+          "aliases": "persona elspezregistro monata buĝetresumo kategoria elspezo eblaj duoblaĵoj"
+        },
+        "fr": {
+          "description": "Consigne dépenses personnelles en chat, recherche historique, totaux catégories, budget mensuel et doublons possibles.",
+          "conditions": "Pas double débit/remboursement confirmé. Détail 9 déc: connexion compte autorisée, lecture/écriture distinctes, écritures ajout/modification/suppression/restauration possibles. Synchronisation bancaire automatique, frais entreprise, prix/région non confirmés.",
+          "data": "Ancienne politique conserve montant, devise, commerçant, catégorie, date, notes, historique actions et droits; déclare ne pas vendre données financières personnelles. Effacement complet généralement prévu 30 jours après suppression compte, exceptions sécurité/audit. Transfert/rétention réels non vérifiés.",
+          "aliases": "journal dépenses personnelles budget mensuel dépenses catégories doublons possibles"
+        },
+        "es": {
+          "description": "Registra gastos personales en chat, busca historial, totales categorías, presupuesto mensual y posibles duplicados.",
+          "conditions": "No cargo doble/reembolso confirmado. Detalle 9 dic: permiso vincular cuenta, lectura/escritura separadas, escritura puede crear/actualizar/borrar/restaurar. Sincronización bancaria automática, reembolso empresa, tarifa/región sin confirmar.",
+          "data": "Política anterior conserva importe, divisa, comercio, categoría, fecha, notas, historial acciones y permisos; declara no vender datos financieros personales. Borrado completo previsto generalmente 30 días tras eliminar cuenta, excepciones seguridad/auditoría. Transferencia/retención real sin verificar.",
+          "aliases": "registro gastos personales resumen presupuesto mensual gastos categorías posibles duplicados"
+        },
+        "de": {
+          "description": "Persönliche Ausgaben im Chat erfassen, Historie suchen, Kategoriensummen, Monatsbudget und mögliche doppelte Transaktionen anzeigen.",
+          "conditions": "Keine bestätigte Doppelbelastung/Erstattung. Detail 9 Dez: Kontofreigabe, Lese-/Schreibrechte getrennt, Schreiben ggf. erstellen/ändern/löschen/wiederherstellen. Bank-Autosync, Firmenabrechnung, Preis/Region ungeklärt.",
+          "data": "Frühere Richtlinie speichert Betrag, Währung, Händler, Kategorie, Datum, Notizen, Aktionshistorie und Rechte; kein Verkauf persönlicher Finanzdaten laut Anbieter. Vollständige Löschung i.d.R. 30 Tage nach Kontolöschung geplant, Sicherheits-/Audit-Ausnahmen. Tatsächliche Übertragung/Aufbewahrung ungeprüft.",
+          "aliases": "persönliche Ausgaben erfassen Monatsbudget Kategorienausgaben mögliche doppelte Ausgaben"
+        },
+        "pt": {
+          "description": "Regista despesas pessoais no chat, pesquisa histórico, totais categorias, orçamento mensal e possíveis duplicados.",
+          "conditions": "Não cobrança dupla/reembolso confirmado. Detalhe 9 dez: permissão ligar conta, leitura/escrita separadas, escrita pode criar/atualizar/apagar/restaurar. Sincronização bancária automática, reembolso empresa, tarifa/região não confirmados.",
+          "data": "Política anterior conserva montante, moeda, comerciante, categoria, data, notas, histórico ações e permissões; declara não vender dados financeiros pessoais. Eliminação completa prevista geralmente 30 dias após apagar conta, exceções segurança/auditoria. Transferência/retenção real não verificadas.",
+          "aliases": "registo despesas pessoais resumo orçamento mensal despesas categorias possíveis duplicados"
+        },
+        "zh": {
+          "description": "聊天登记个人支出，历史搜索类别合计月预算概况，疑似重复交易候选。",
+          "conditions": "非确认双扣退款。12月9日详情需账户连接许可，读写分开，写可含新增更新删除恢复。银行自动同步企业报销费用地区未确认。",
+          "data": "旧政策存金额币种商家类别日期备注操作历史授权，称不出售个人财务数据。通常销户30天后完全删除计划，安全审计例外。实际传输保留未验证。",
+          "aliases": "个人支出记录 月预算汇总 分类支出 疑似重复支出"
+        },
+        "ko": {
+          "description": "대화 개인지출 기록 이전검색 분류합계 월예산 개요 중복의심 거래후보.",
+          "conditions": "실제 이중청구 환불 확정 아님.12/9 상세 계정연결허가 필요 읽기쓰기 분리, 등록수정삭제복원 포함 가능. 은행자동동기화 법인정산 가격지역 미확인.",
+          "data": "이전 정책 금액통화거래처비목날짜메모작업이력권한 보관, 개인재무자료 판매 안 한다고 설명. 원칙 탈퇴30일 후 완전삭제 예정, 보안감사 예외. 실제전송보존 미검증.",
+          "aliases": "개인지출 기록 월예산 합계 비목별 지출 중복지출 후보"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a310f6f81e08191b27429735ce3060c": {
+      "observed_official_id": "plugin_asdk_app_6a310f6f81e08191b27429735ce3060c",
+      "name": "FinancialFilings",
+      "provider": "FINANCIALREPORTS PTE. LTD.",
+      "version": "4.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a310f6f81e08191b27429735ce3060c?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_573_2026-12-13.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13"
+        },
+        {
+          "path": "inventory/plugin_details/financialfilings_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "4.0.0",
+          "provider": "FINANCIALREPORTS PTE. LTD."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://financialfilings.com/terms/",
+        "https://financialfilings.com/data-privacy/",
+        "https://financialfilings.com/mcp/",
+        "https://financialfilings.com/pricing/",
+        "https://financialfilings.com/products/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-financialfilings",
+        "name": "FinancialFilings",
+        "position": 1197,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "世界上場上場廃止企業の規制開示・電話会議書起し・標準財務、年報全文検索、通貨会計期付き科目・同業比較。カード3500万開示超8.5万ティッカー超20年超、別製品集計と区別。",
+          "conditions": "無料アカウントOAuth APIキー不要。提供元MCP公開情報読取のみAI側変更なし。MCP FAQ月500無料クレジット、開示検索1全文6/12財務40、カード明記なし。超過課金一般表と別、実消費地域網羅性未検証。",
+          "data": "方針§8 MCPイベント180日、検索最長12か月、IP端末含むAPI要求ログ30日、バックアップ14日。公開開示個人情報はアーカイブ運営・削除判断で固定期間なし。MCPログと会話別。",
+          "aliases": "企業年報全文検索 上場廃止企業開示 財務科目同業比較 決算会議書き起こし"
+        },
+        "en": {
+          "description": "Research global listed/delisted regulatory filings, call transcripts, standardized financials; annual reports/full-text search, line items with currency/fiscal period, peer comparisons. Card 35M+ filings, 85k+ tickers, 20+ years, distinct from product-page totals.",
+          "conditions": "Free account OAuth, no API key. Provider MCP says read-only public data, no changes to AI client. MCP FAQ 500 free credits/month, filing search 1, full text 6/12, financials 40; not on card. Overage distinct from general usage prices; actual charges, region and coverage unverified.",
+          "data": "Policy §8 MCP events 180 days, in-service searches up to 12 months, API request logs including IP/device 30 days, backups 14 days. Personal info in public filings retained by archive operation/deletion decisions, no fixed period. MCP logs and chat retention separate.",
+          "aliases": "annual report full text search delisted company filings financial line peer comparison earnings call transcript"
+        },
+        "eo": {
+          "description": "Esplori tutmondajn listigitajn/forlistigitajn reguligajn dokumentojn, konferenctekstojn, normigitajn financojn; jarraportoj/plenteksta serĉo, eroj kun valuto/fiska periodo, samindustria komparo. Karto 35M+ dokumentoj, 85k+ simboloj, 20+ jaroj, apartaj de produktpaĝaj totaloj.",
+          "conditions": "Senpaga konto OAuth, sen API-ŝlosilo. Provizanta MCP diras nurlega publika datumo, neniu AI-klienta ŝanĝo. MCP FAQ 500 senpagaj kreditoj/monato, dokumentserĉo 1, plena teksto 6/12, financoj 40; ne sur karto. Troa uzo aparta de ĝeneralaj tarifoj; realaj kostoj, regiono, amplekso nekontrolitaj.",
+          "data": "Politiko §8 MCP-eventoj 180 tagoj, servaj serĉoj ĝis 12 monatoj, API-petprotokoloj kun IP/aparato 30 tagoj, sekurkopioj 14 tagoj. Personaj informoj en publikaj dokumentoj laŭ arkiva funkciado/forigdecido, sen fiksa periodo. MCP-protokoloj kaj babilkonservado apartaj.",
+          "aliases": "jarraporta plenteksta serĉo forlistigita firma dokumentoj financera samindustria komparo rezultkonferenca teksto"
+        },
+        "fr": {
+          "description": "Recherche dépôts réglementaires entreprises cotées/radiées mondiales, transcriptions conférences, données financières normalisées; rapports annuels/recherche plein texte, postes avec devise/période, comparaison pairs. Fiche 35M+ dépôts, 85k+ tickers, 20+ ans, distinct totaux produit.",
+          "conditions": "Compte gratuit OAuth sans clé API. MCP prestataire données publiques lecture seule, pas modification client IA. FAQ MCP 500 crédits gratuits/mois, recherche dépôt 1, texte 6/12, finances 40; pas fiche. Dépassement distinct tarifs généraux; coûts réels, région et couverture non vérifiés.",
+          "data": "Politique §8 événements MCP 180 jours, recherches service max 12 mois, logs requêtes API IP/appareil 30 jours, sauvegardes 14 jours. Données personnelles dépôts publics selon archive/décisions suppression sans période fixe. Logs MCP et chats distincts.",
+          "aliases": "recherche plein texte rapport annuel dépôts société radiée comparer postes financiers pairs transcription conférence résultats"
+        },
+        "es": {
+          "description": "Investiga documentos regulatorios empresas cotizadas/excluidas mundiales, transcripciones llamadas y finanzas normalizadas; informes anuales/texto completo, partidas con moneda/periodo, comparar pares. Ficha 35M+ documentos, 85k+ tickers, 20+ años, distinto totales producto.",
+          "conditions": "Cuenta gratis OAuth sin clave API. MCP proveedor datos públicos solo lectura sin cambiar cliente IA. FAQ MCP 500 créditos gratis/mes, búsqueda 1, texto 6/12, finanzas 40; no ficha. Exceso distinto tarifas generales; cobros reales, región y cobertura sin verificar.",
+          "data": "Política §8 eventos MCP 180 días, búsquedas servicio hasta 12 meses, logs solicitudes API IP/dispositivo 30 días, copias 14 días. Datos personales documentos públicos según operación archivo/decisiones borrado sin plazo fijo. Logs MCP y chat separados.",
+          "aliases": "buscar texto informe anual documentos empresa excluida comparar partidas financieras pares transcripción resultados"
+        },
+        "de": {
+          "description": "Globale börsennotierte/delistete Firmenmeldungen, Call-Transkripte, standardisierte Finanzdaten recherchieren; Jahresbericht/Volltextsuche, Einzelposten mit Währung/Geschäftsperiode, Branchenvergleich. Karte 35 Mio.+ Meldungen, 85.000+ Ticker, 20+ Jahre, getrennt von Produktsummen.",
+          "conditions": "Gratis-Konto OAuth ohne API-Key. Anbieter-MCP öffentliche Daten nur lesen, keine KI-Client-Änderung. MCP-FAQ 500 Gratiskredite/Monat, Meldungssuche 1, Volltext 6/12, Finanzen 40; nicht auf Karte. Überschreitung separat von allgemeinen Tarifen; Kosten, Region, Abdeckung ungeprüft.",
+          "data": "Richtlinie §8 MCP-Ereignisse 180 Tage, interne Suche bis 12 Monate, API-Logs inkl. IP/Gerät 30 Tage, Backups 14 Tage. Personendaten öffentlicher Meldungen nach Archivbetrieb/Löschentscheidung ohne feste Frist. MCP-Logs und Chat getrennt.",
+          "aliases": "Jahresbericht Volltextsuche delistete Firmenmeldungen Finanzposten Branchenvergleich Earnings Call Transkript"
+        },
+        "pt": {
+          "description": "Pesquisa divulgações regulatórias empresas cotadas/excluídas mundiais, transcrições chamadas e finanças normalizadas; relatórios anuais/texto integral, rubricas com moeda/período, comparação pares. Ficha 35M+ divulgações, 85k+ tickers, 20+ anos, distinto totais produto.",
+          "conditions": "Conta grátis OAuth sem chave API. MCP prestador dados públicos só leitura sem alterar cliente IA. FAQ MCP 500 créditos grátis/mês, pesquisa 1, texto integral 6/12, finanças 40; não ficha. Excesso distinto tarifas gerais; custos reais, região e cobertura não verificados.",
+          "data": "Política §8 eventos MCP 180 dias, pesquisas serviço até 12 meses, logs pedidos API IP/dispositivo 30 dias, backups 14 dias. Dados pessoais divulgações públicas conforme arquivo/decisões eliminação sem prazo fixo. Logs MCP e chat separados.",
+          "aliases": "pesquisa texto integral relatório anual divulgações empresa excluída comparar rubricas financeiras pares transcrição resultados"
+        },
+        "zh": {
+          "description": "研究全球上市退市公司监管披露电话会文字标准财务、年报全文搜索、含币种财期科目及同行比较。卡3500万以上披露8.5万以上代码20年以上，与产品页总数区分。",
+          "conditions": "免费账户OAuth无需API密钥。提供方MCP只读公开数据不改AI客户端。MCP FAQ每月免费500积分，披露搜索1全文6/12公司财务40，非卡注明。超额与一般价表分开，实际收费地区覆盖未核实。",
+          "data": "政策§8 MCP事件180天，服务搜索最长12月，含IP设备API请求日志30天，备份14天。公开披露个人信息按档案运营删除决策无固定期。MCP日志和聊天保留不同。",
+          "aliases": "年报全文检索 退市企业披露 财务科目同行对比 财报电话会文字"
+        },
+        "ko": {
+          "description": "세계 상장/상폐기업 규제공시·회의 전사·표준재무, 연보 전문검색·통화회계기간 항목·동종비교. 카드3500만+공시 8.5만+티커 20년+ 제품페이지 집계 별개.",
+          "conditions": "무료계정 OAuth API키 불필요. 제공사 MCP 공개자료 읽기만 AI클라이언트 변경 없음. MCP FAQ 월500무료크레딧 공시검색1 전문6/12 재무40 카드 명시 아님. 초과 과금 일반표 별개, 실제비용지역범위 미검증.",
+          "data": "정책§8 MCP이벤트180일 검색 최대12개월 IP기기 포함 API요청로그30일 백업14일. 공개공시 개인정보 아카이브운영/삭제판단 고정기간 없음. MCP로그와 대화 보존 별개.",
+          "aliases": "연보 전문검색 상폐기업 공시 재무항목 동종비교 실적회의 전사"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a46090f77a081918284e319f625069f": {
+      "observed_official_id": "plugin_asdk_app_6a46090f77a081918284e319f625069f",
+      "name": "Finhay",
+      "provider": "Finhay Securities Joint Stock Company",
+      "version": "2.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a46090f77a081918284e319f625069f?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_577_2026-12-13.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13"
+        },
+        {
+          "path": "inventory/plugin_details/finhay_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "2.1.0",
+          "provider": "Finhay Securities Joint Stock Company"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://fhsc.com.vn/dieu-khoan-finhay-mcp",
+        "https://fhsc.com.vn/chinh-sach-bao-mat-va-su-dung-thong-tin-finhay-securities",
+        "https://fhsc.com.vn/finhay-mcp?installationTab=mcp"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-finhay",
+        "name": "Finhay",
+        "position": 1200,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "HOSE HNX UPCOM株価・損益貸借対照CF・経済指標為替金商品、保有構成資産クラス業種成績注文履歴。",
+          "conditions": "FHSCストア接続は無料読取専用発注なし。一般MCPの認証注文中継は別カスタム取引用。遅延上限居住地・取引手数料未検証、カード無料説明と別。",
+          "data": "規約§5許可範囲FHSCデータをAIへ、第三者LLM国外処理保存あり得る。権限取消可、渡った後保持学習はFHSC管理外。一般証券方針と個別照会保管期間別。",
+          "aliases": "ベトナム株価参照 HOSE HNX UPCOM 保有構成確認 注文履歴照会"
+        },
+        "en": {
+          "description": "Look up HOSE, HNX, UPCOM prices, income statements, balance sheets, cash flow, economic data, FX, gold and commodities, holdings by asset/sector, performance and order history.",
+          "conditions": "FHSC store connection described as free read-only, no orders. General MCP authenticated order routing belongs to separate custom trading connection. Delay, limits, residence and trading commissions unverified, distinct from free listing.",
+          "data": "Terms §5 authorized FHSC data sent to AI client; third-party LLM may process/store abroad. Revoke permission, post-transfer retention/training outside FHSC control. General brokerage policy distinct from specific query retention.",
+          "aliases": "Vietnam stock quotes HOSE HNX UPCOM holdings allocation order history lookup"
+        },
+        "eo": {
+          "description": "Konsulti HOSE, HNX, UPCOM-kurzojn, profitperdon, bilancojn, monfluon, ekonomiajn datumojn, valutojn, oron kaj varojn, posedaĵdistribuon laŭ aktivo/sektoro, rendimenton kaj mendohistorion.",
+          "conditions": "FHSC-vendeja konekto priskribita senpaga nurlega, neniu mendo. Ĝenerala MCP-rajtigita mendperado apartenas al aparta laŭmenda komerckonekto. Malfruo, limoj, loĝregiono kaj komerckotizoj nekontrolitaj, apartaj de senpaga karto.",
+          "data": "Kondiĉoj §5 rajtigitaj FHSC-datumoj al AI-kliento, tria LLM povas prilabori/konservi eksterlande. Rajto nuligebla, posttransiga konservado/trejnado ekster FHSC-kontrolo. Ĝenerala kurtaĝpolitiko aparta de specifa demandokonservado.",
+          "aliases": "vjetnamaj akciaj kurzoj HOSE HNX UPCOM posedaĵdistribuo mendohistoria konsulto"
+        },
+        "fr": {
+          "description": "Consulte cours HOSE, HNX, UPCOM, résultats/bilan/flux, indicateurs économiques, devises, or/matières, positions par classe/secteur, performance/historique ordres.",
+          "conditions": "Connexion store FHSC gratuite lecture seule, sans ordres. Routage ordres authentifiés MCP général concerne connexion trading personnalisée distincte. Retard, quotas, résidence, frais transactions non vérifiés, distincts gratuité fiche.",
+          "data": "Conditions §5 données FHSC autorisées vers client IA; LLM tiers peut traiter/stocker à l'étranger. Révocation possible, conservation/entraînement après transfert hors contrôle FHSC. Politique courtage générale distincte rétention requêtes.",
+          "aliases": "cours actions Vietnam HOSE HNX UPCOM allocation positions consultation historique ordres"
+        },
+        "es": {
+          "description": "Consulta precios HOSE, HNX, UPCOM, resultados/balance/flujos, indicadores economía, divisas, oro/materias, posiciones por activo/sector, rendimiento e historial órdenes.",
+          "conditions": "Conexión tienda FHSC descrita gratis solo lectura, sin órdenes. Enrutamiento órdenes autenticadas MCP general corresponde conexión personalizada de trading separada. Retraso, cuotas, residencia y comisiones no verificados, distintos gratuidad ficha.",
+          "data": "Términos §5 datos FHSC autorizados al cliente IA; LLM tercero puede procesar/guardar fuera país. Revocación posible, retención/entrenamiento posterior fuera control FHSC. Política corretaje general distinta retención consultas.",
+          "aliases": "cotizaciones acciones Vietnam HOSE HNX UPCOM distribución posiciones consulta historial órdenes"
+        },
+        "de": {
+          "description": "HOSE-, HNX-, UPCOM-Kurse, GuV/Bilanz/Cashflow, Wirtschaftsindikatoren, Devisen, Gold/Rohstoffe, Bestände nach Klasse/Sektor, Performance und Orderhistorie abrufen.",
+          "conditions": "FHSC-Store-Anschluss als gratis nur lesend beschrieben, keine Orders. Allgemeine MCP-Weiterleitung authentifizierter Orders gehört zu separater Custom-Handelsverbindung. Verzögerung, Limits, Wohnsitz und Handelsgebühren ungeprüft, getrennt vom Gratisangebot.",
+          "data": "AGB §5 freigegebene FHSC-Daten an KI-Client, Dritt-LLM kann im Ausland verarbeiten/speichern. Widerruf möglich, Aufbewahrung/Training nach Übermittlung außerhalb FHSC-Kontrolle. Allgemeiner Brokerdatenschutz getrennt von konkreter Anfragespeicherung.",
+          "aliases": "Vietnam Aktienkurse HOSE HNX UPCOM Depotallokation Orderhistorie abfragen"
+        },
+        "pt": {
+          "description": "Consulta preços HOSE, HNX, UPCOM, resultados/balanço/fluxo caixa, indicadores económicos, câmbio, ouro/mercadorias, posições por ativo/setor, desempenho e histórico ordens.",
+          "conditions": "Ligação loja FHSC descrita grátis só leitura, sem ordens. Encaminhamento ordens autenticadas MCP geral pertence ligação personalizada negociação separada. Atraso, quotas, residência e comissões não verificados, distintos gratuitidade ficha.",
+          "data": "Termos §5 dados FHSC autorizados ao cliente IA; LLM terceiro pode processar/guardar no estrangeiro. Revogação possível, retenção/treino após transferência fora controlo FHSC. Política corretora geral distinta retenção pesquisas.",
+          "aliases": "cotações ações Vietname HOSE HNX UPCOM alocação posições consulta histórico ordens"
+        },
+        "zh": {
+          "description": "查询HOSE HNX UPCOM股价损益资产负债现金流经济指标外汇黄金商品，持仓资产类别行业分配表现订单历史。",
+          "conditions": "FHSC称商店连接免费只读无下单。通用MCP认证订单转发属独立自定义交易连接。延迟上限居住地交易费未验证，与卡免费不同。",
+          "data": "条款§5授权FHSC数据传AI客户端，第三方LLM可境外处理保存。可撤销，传后保留训练不受FHSC控制。一般证券政策与个别查询保留期分开。",
+          "aliases": "越南股票行情 HOSE HNX UPCOM 持仓结构查询 订单历史查看"
+        },
+        "ko": {
+          "description": "HOSE HNX UPCOM 주가 손익/재무상태/현금흐름 경제지표 환율 금 상품, 자산/업종별 보유구성 성과 주문이력.",
+          "conditions": "FHSC 스토어 연결 무료 읽기전용 주문 없음 설명. 일반 MCP 인증주문 중계는 별도 커스텀 거래연결. 지연 한도 거주지 수수료 미검증, 카드무료 별개.",
+          "data": "약관§5 허용 FHSC자료 AI클라이언트 전달, 제3 LLM 국외처리저장 가능. 권한취소 가능, 전달후보존학습 FHSC 관리외. 일반 증권정책과 조회별 보관기간 별개.",
+          "aliases": "베트남 주가 조회 HOSE HNX UPCOM 보유구성 확인 주문이력 조회"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1202行以降（part07）から選択。候補表示承認待ちのため独立保存のみ。"
+}
