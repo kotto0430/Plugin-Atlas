@@ -1,0 +1,582 @@
+{
+  "schema_version": 1,
+  "batch": 173,
+  "created_at_jst": "2026-12-29T06:04:00+09:00",
+  "research_parent": "b778d008b5646f2bfcad89ba9745e0abc3da5ada",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細・品質監査を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "価格提示と約定、給与概算、Bitpanda読取、Vings銀行同期とAI保持、Balanços.AIの90日と口座存続中ログの矛盾を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a8dbe324a8c8191b4bf7cf1bac4993b": {
+      "observed_official_id": "plugin_asdk_app_6a8dbe324a8c8191b4bf7cf1bac4993b",
+      "name": "StackerScan",
+      "provider": "StackerScan",
+      "version": "1.4.2",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8dbe324a8c8191b4bf7cf1bac4993b?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_839_2026-12-15.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15"
+        },
+        {
+          "path": "inventory/plugin_details/stackerscan_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.4.2",
+          "provider": "StackerScan"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.stackerscan.com/terms",
+        "https://www.stackerscan.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-stackerscan",
+        "name": "StackerScan",
+        "position": 1388,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "金銀白金パラジウム銅ニッケルの現物現在/前セッション価格、出品提示額の上乗せ、日次履歴、Goldback換算・通貨一覧、g/トロイオンス。",
+          "conditions": "読取のみ、登録口座APIキー不要。プレミアムは提示価格由来で約定でない、地金販売なし。料金枠不明。",
+          "data": "本体の保有・写真領収書・認証方針と相場照会別。価格連携でのこれらの受領、ログ期間未確認。",
+          "aliases": "貴金属相場 金銀価格 地金プレミアム Goldback"
+        },
+        "en": {
+          "description": "Spot prices current/prior session for gold, silver, platinum, palladium, copper, nickel; premiums from listing asks, daily histories, Goldback conversion, currency list; grams/troy ounces.",
+          "conditions": "Read-only, no account/registration/API key. Ask premiums not executed prices, no bullion sales. Fees/quotas unknown.",
+          "data": "Main service portfolio/photo/receipt/authentication policy distinct from price connector; receipt of those data and log retention unverified.",
+          "aliases": "precious metal prices gold silver bullion premiums Goldback"
+        },
+        "eo": {
+          "description": "Spotprezoj nunaj/antaŭa sesio oro arĝento plateno paladio kupro nikelo; kromprezoj de ofertitaj prezoj, taghistorio, Goldback-konverto, valutlisto; gramoj/trojuncoj.",
+          "conditions": "Nurlegado, neniu konto/registriĝo/API-ŝlosilo. Ofertkromprezoj ne plenumitaj prezoj, neniu metalvendo. Kotizoj/kvotoj nekonataj.",
+          "data": "Ĉefserva politiko portfolio/foto/kvitanco/aŭtentikigo aparta de prezkonektilo; ricevo de tiuj datumoj kaj logreteno nekontrolitaj.",
+          "aliases": "valoraj metalprezoj oro arĝento kromprezo Goldback"
+        },
+        "fr": {
+          "description": "Cours spot actuel/session précédente or argent platine palladium cuivre nickel; primes d'annonces, historique quotidien, conversion Goldback, devises; grammes/onces troy.",
+          "conditions": "Lecture seule, sans compte/inscription/clé API. Primes prix demandés pas transactions, pas vente lingots. Tarifs/quotas inconnus.",
+          "data": "Politique service principal portefeuille/photos/reçus/authentification distincte du connecteur prix. Réception de ces données et rétention logs non vérifiées.",
+          "aliases": "cours métaux précieux or argent primes lingots Goldback"
+        },
+        "es": {
+          "description": "Precios spot actuales/sesión previa oro plata platino paladio cobre níquel; primas de ofertas, historial diario, conversión Goldback, divisas; gramos/onzas troy.",
+          "conditions": "Solo lectura, sin cuenta/registro/clave API. Primas precios pedidos no ejecutados, no venta metal. Tarifas/cupos desconocidos.",
+          "data": "Política servicio principal cartera/fotos/recibos/autenticación separada conector precios. Recepción de esos datos y retención logs sin verificar.",
+          "aliases": "precios metales preciosos oro plata primas lingotes Goldback"
+        },
+        "de": {
+          "description": "Spotpreise aktuell/Vorsitzung Gold Silber Platin Palladium Kupfer Nickel; Aufschläge aus Angebotspreisen, Tageshistorie, Goldback-Umrechnung, Währungsliste; Gramm/Feinunzen.",
+          "conditions": "Nur Lesen, kein Konto/Registrierung/API-Schlüssel. Angebotsaufschläge keine Ausführungspreise, kein Metallverkauf. Gebühren/Limits offen.",
+          "data": "Hauptdienst-Portfolio/Foto/Beleg/Auth-Richtlinie getrennt vom Preisconnector; Empfang solcher Daten und Logaufbewahrung ungeprüft.",
+          "aliases": "Edelmetallpreise Gold Silber Barrenaufgeld Goldback"
+        },
+        "pt": {
+          "description": "Preços à vista atuais/sessão anterior ouro prata platina paládio cobre níquel; prêmios de ofertas, histórico diário, conversão Goldback, moedas; gramas/onças troy.",
+          "conditions": "Só leitura, sem conta/cadastro/chave API. Prêmios preços pedidos não realizados, não vende metal. Tarifas/quotas desconhecidos.",
+          "data": "Política serviço principal carteira/fotos/recibos/autenticação separada conector preços; recebimento desses dados e retenção logs não verificados.",
+          "aliases": "preços metais preciosos ouro prata prêmios lingotes Goldback"
+        },
+        "zh": {
+          "description": "金银铂钯铜镍当前前一交易时段现货价，挂牌要价溢价日历史Goldback换算货币列表；克或金衡盎司。",
+          "conditions": "只读无需账户注册API密钥。要价溢价非成交，不售金属。费用额度未知。",
+          "data": "主服务持仓照片收据认证政策与价格连接不同，是否接收这些数据及日志保留未核实。",
+          "aliases": "贵金属行情 金银价格 金条溢价 Goldback"
+        },
+        "ko": {
+          "description": "금 은 백금 팔라듐 구리 니켈 현재 이전세션 현물가, 호가 기반 프리미엄 일별이력 Goldback 환산 통화목록 g/트로이온스.",
+          "conditions": "읽기전용 계정 등록 API키 불필요. 호가 프리미엄 체결가 아님 금속판매 없음. 요금 한도 미상.",
+          "data": "본체 보유 사진 영수증 인증정책 가격연동 별개. 해당데이터 수신 로그보존 미확인.",
+          "aliases": "귀금속 시세 금은가격 금괴 프리미엄 Goldback"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69e2134f5d088191b9de2030e2796979": {
+      "observed_official_id": "plugin_asdk_app_69e2134f5d088191b9de2030e2796979",
+      "name": "Obolus",
+      "provider": "Obolus Finance Apps",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69e2134f5d088191b9de2030e2796979?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_767_2026-12-14.json",
+          "index": 4,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14"
+        },
+        {
+          "path": "inventory/plugin_details/obolus_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "Obolus Finance Apps"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.obolusfinanz.de/en/impressum",
+        "https://www.obolusfinanz.de/en/datenschutz"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-obolus",
+        "name": "Obolus",
+        "position": 1389,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "対応国の額面給与から手取り税社会負担を1人/2人で試算、転居採用給与設計の国間比較。",
+          "conditions": "国税年度細目精度料金枠未検証。雇用手続申告送金ではない。規約リンクは法的表示。",
+          "data": "方針はMCP/ChatGPT計算給与税入力アクセスログ処理、キー原文はログに残さず安全等必要期間保持。疑似ID不正対策。保存クラウド口座別、実保持共有未検証。",
+          "aliases": "給与手取り計算 税社会保険 国別給与比較 転居試算"
+        },
+        "en": {
+          "description": "Estimate net salary, taxes/social contributions from gross pay in supported countries, one/two people; compare countries for relocation, recruitment or compensation planning.",
+          "conditions": "Country list, tax years, details, accuracy, price/quotas unverified. Not employment procedures, filing or transfer. Terms link leads to legal notice.",
+          "data": "Policy processes salary/tax inputs and access logs for MCP/ChatGPT, no raw keys in logs, kept as needed for security etc; pseudonymous anti-abuse IDs. Account/explicit cloud saves separate; actual retention/sharing untested.",
+          "aliases": "net salary calculator tax social contributions country salary comparison relocation"
+        },
+        "eo": {
+          "description": "Taksi netan salajron, impostojn/sociajn kontribuojn el malneta pago en subtenataj landoj, unu/du homoj; kompari por translokiĝo, dungado, kompensplanado.",
+          "conditions": "Landlisto, impostjaroj, detaloj, precizeco, prezo/kvotoj nekontrolitaj. Ne dungprocedo, deklaro aŭ montransigo. Kondiĉligilo al jura informo.",
+          "data": "Politiko traktas salajro/impost-enigojn kaj alirlogojn por MCP/ChatGPT, neniuj krudaj ŝlosiloj en logoj, laŭ bezono sekureca ktp; pseŭdonimaj kontraŭmisuzaj ID. Konto/eksplicita nuba konservado aparte; efektiva reteno/kundivido nekontrolitaj.",
+          "aliases": "neta salajrokalkulo imposto socia kontribuo landa salajrokomparo translokiĝo"
+        },
+        "fr": {
+          "description": "Estime salaire net, impôts/cotisations depuis brut dans pays couverts, une/deux personnes; compare pays déménagement/recrutement/rémunération.",
+          "conditions": "Liste pays, années fiscales, détails, précision, tarifs/quotas non vérifiés. Ni démarche emploi, déclaration, virement. Lien conditions vers mentions légales.",
+          "data": "Politique traite salaire/impôts saisis et logs accès MCP/ChatGPT, pas clés brutes dans logs, conservation nécessaire sécurité etc; ID pseudonymes anti-abus. Compte/sauvegarde cloud explicite distincts; rétention/partage réels non testés.",
+          "aliases": "calcul salaire net impôts cotisations comparer salaires pays déménagement"
+        },
+        "es": {
+          "description": "Estima sueldo neto, impuestos/cotizaciones desde bruto países compatibles, una/dos personas; compara países mudanza/contratación/retribución.",
+          "conditions": "Lista países, años fiscales, detalle, precisión, precios/cupos sin verificar. No trámite laboral, declaración ni transferencia. Enlace términos aviso legal.",
+          "data": "Política procesa entradas salario/impuestos y logs acceso MCP/ChatGPT, no claves crudas en logs, conservación necesaria seguridad etc; ID seudónimos antiabuso. Cuenta/guardado nube explícito aparte; retención/compartición real sin probar.",
+          "aliases": "calcular salario neto impuestos cotizaciones comparar salarios países mudanza"
+        },
+        "de": {
+          "description": "Nettogehalt, Steuern/Sozialabgaben aus Brutto in unterstützten Ländern für eine/zwei Personen schätzen; Ländervergleich Umzug/Recruiting/Vergütung.",
+          "conditions": "Länderliste, Steuerjahre, Details, Genauigkeit, Preis/Limits ungeprüft. Keine Beschäftigungsformalitäten, Erklärung oder Überweisung. AGB-Link Impressum.",
+          "data": "Richtlinie verarbeitet Gehalts-/Steuereingaben und Zugriffslogs MCP/ChatGPT, keine Rohschlüssel im Log, Speicherung nach Sicherheitsbedarf usw.; pseudonyme Missbrauchsschutz-IDs. Konto/explizites Cloudspeichern getrennt; tatsächliche Speicherung/Weitergabe ungetestet.",
+          "aliases": "Nettogehaltsrechner Steuern Sozialabgaben Ländergehaltsvergleich Umzug"
+        },
+        "pt": {
+          "description": "Estima salário líquido, impostos/contribuições do bruto em países suportados, uma/duas pessoas; compara países mudança/recrutamento/remuneração.",
+          "conditions": "Lista países, anos fiscais, detalhe, precisão, preços/quotas não verificados. Não procedimentos emprego, declaração ou transferência. Link termos aviso legal.",
+          "data": "Política processa entradas salário/impostos e logs acesso MCP/ChatGPT, sem chaves brutas nos logs, retenção necessária segurança etc; IDs pseudônimos antiabuso. Conta/salvamento nuvem explícito separados; retenção/partilha real não testadas.",
+          "aliases": "calcular salário líquido impostos contribuições comparar salários países mudança"
+        },
+        "zh": {
+          "description": "支持国家税前工资估算税后收入税社保负担1或2人，搬迁招聘薪资设计跨国比较。",
+          "conditions": "国家列表税年细项精度费用额度未核实。非就业手续申报转账。条款链接法定声明。",
+          "data": "政策MCP/ChatGPT处理工资税输入访问日志，日志不留密钥原文，安全等必要期限；防滥用假名ID。账户显式云保存另计，实际保留共享未实测。",
+          "aliases": "税后工资计算 税社保 跨国薪资比较 搬迁"
+        },
+        "ko": {
+          "description": "지원국 세전급여 실수령 세금 사회부담1~2인 추정 이주 채용 급여설계 국가비교.",
+          "conditions": "국가 세무연도 세부 정확도 요금 한도 미검증. 고용절차 신고 송금 아님. 약관링크 법적고지.",
+          "data": "정책 MCP ChatGPT 급여세금입력 접근로그 처리 원키 로그 미보존 안전 등 필요기간 보존, 가명ID 남용방지. 계정 명시 클라우드저장 별도 실제 보존공유 미확인.",
+          "aliases": "실수령액 계산 세금 사회보험 국가급여비교 이주"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6accd220cc4c8191b68fe65b0d4418cc": {
+      "observed_official_id": "plugin_asdk_app_6accd220cc4c8191b68fe65b0d4418cc",
+      "name": "Bitpanda",
+      "provider": "Bitpanda",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6accd220cc4c8191b68fe65b0d4418cc?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_478_2026-12-12.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12"
+        },
+        {
+          "path": "inventory/plugin_details/bitpanda_2026-12-07.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Bitpanda"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://cdn.bitpanda.com/terms-and-conditions/api-terms-bitpanda-bitpanda-gmbh-en-1.1.0.pdf",
+        "https://www.bitpanda.com/en/legal/bitpanda-group-privacy-notice",
+        "https://www.bitpanda.com/en/ai-investing-assistant",
+        "https://docs.bitpanda.com/ai-assistants-374719m0"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-bitpanda",
+        "name": "Bitpanda",
+        "position": 1390,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "接続Bitpanda口座の対応資産の保有配分、直近取引・期間運用実績を参照分析。旧記録は入出金等の記録、相場・資産手数料情報も記載。",
+          "conditions": "Read権限、口座認証承認。注文売買資金移動・助言、他APIは別。カード照会料金枠・地域資産対応未検証、本体手数料別。",
+          "data": "口座保有履歴を扱う、公開相場のみと別。API規約グループ方針、転送範囲・保持未検証。",
+          "aliases": "資産配分確認 ポートフォリオ実績 取引履歴 Bitpanda"
+        },
+        "en": {
+          "description": "Read/analyze connected Bitpanda account holdings/allocation, recent transactions and period performance for supported assets. Earlier record also mentions deposit/withdrawal records, quotes/asset/fee data.",
+          "conditions": "Read capability, account authentication/approval. Trading/orders/fund transfers/advice and other APIs distinct. Listing lookup fees/limits/regions/assets unverified; platform trading fees separate.",
+          "data": "Account holdings/history distinct from public quotes. API terms/group privacy; transmitted scope and retention untested.",
+          "aliases": "asset allocation portfolio performance transaction history Bitpanda"
+        },
+        "eo": {
+          "description": "Legi/analizi konektitan Bitpanda-konton posedaĵojn/distribuon, lastajn transakciojn kaj periodan rendimenton de subtenataj aktivoj. Pli frua registro ankaŭ mencias en/elpagojn, kurzojn/aktivojn/kotizojn.",
+          "conditions": "Legkapablo, konta aŭtentikigo/aprobo. Komerco/mendo/montransigo/konsilo kaj aliaj API apartaj. Konsultkotizoj/kvotoj/regionoj/aktivoj nekontrolitaj; platformaj komercaj kotizoj aparte.",
+          "data": "Kontposedaĵoj/historio apartaj de publikaj kurzoj. API-kondiĉoj/grupa privateco; sendamplekso/konservado nekontrolitaj.",
+          "aliases": "aktivdistribuo paperara rendimento transakcia historio Bitpanda"
+        },
+        "fr": {
+          "description": "Consulte/analyse compte Bitpanda connecté: avoirs/allocation, transactions récentes et performance période actifs couverts. Ancien relevé mentionne dépôts/retraits, cours/actifs/frais.",
+          "conditions": "Capacité lecture, authentification/approbation compte. Ordres/transactions/transferts/conseils et autres API distincts. Frais consultation/quotas/régions/actifs non vérifiés; frais trading plateforme à part.",
+          "data": "Avoirs/historique compte distincts des cours publics. Conditions API/confidentialité groupe; périmètre transfert/rétention non testés.",
+          "aliases": "allocation actifs performance portefeuille historique transactions Bitpanda"
+        },
+        "es": {
+          "description": "Consulta/analiza cuenta Bitpanda conectada: tenencias/asignación, transacciones recientes y rendimiento periodo activos compatibles. Registro anterior también depósitos/retiros, cotizaciones/activos/comisiones.",
+          "conditions": "Capacidad lectura, autenticación/aprobación cuenta. Órdenes/operaciones/transferencias/asesoría y otras API aparte. Costes consulta/cupos/regiones/activos sin verificar; comisiones trading aparte.",
+          "data": "Tenencias/historial cuenta distintos precios públicos. Términos API/privacidad grupo; alcance transferencia/retención sin probar.",
+          "aliases": "asignación activos rendimiento cartera historial transacciones Bitpanda"
+        },
+        "de": {
+          "description": "Verbundenes Bitpanda-Konto Bestände/Allokation, letzte Transaktionen und Periodenperformance unterstützter Anlagen lesen/analysieren. Früherer Eintrag auch Ein-/Auszahlungen, Kurse/Anlage-/Gebührendaten.",
+          "conditions": "Read-Fähigkeit, Kontoauthentifizierung/Freigabe. Orders/Handel/Geldtransfer/Beratung und andere APIs separat. Abrufgebühren/Limits/Regionen/Anlagen ungeprüft; Plattformhandelsgebühren separat.",
+          "data": "Kontobestände/-historie statt öffentlicher Kurse. API-AGB/Gruppendatenschutz; Transferumfang/Speicherung ungetestet.",
+          "aliases": "Assetallokation Portfolioleistung Transaktionshistorie Bitpanda"
+        },
+        "pt": {
+          "description": "Consulta/analisa conta Bitpanda ligada: posições/alocação, transações recentes, desempenho período ativos suportados. Registro anterior também depósitos/saques, cotações/ativos/taxas.",
+          "conditions": "Capacidade leitura, autenticação/aprovação conta. Ordens/negociação/transferência/conselho e outras APIs separados. Custos consulta/quotas/regiões/ativos não verificados; taxas trading à parte.",
+          "data": "Posições/histórico conta distintos preços públicos. Termos API/privacidade grupo; âmbito transferência/retenção não testados.",
+          "aliases": "alocação ativos desempenho carteira histórico transações Bitpanda"
+        },
+        "zh": {
+          "description": "查询分析连接Bitpanda账户支持资产持仓配置近期交易期间业绩。旧记录也提入出金记录行情资产费用信息。",
+          "conditions": "Read能力账户认证授权。下单买卖转账建议及其他API另计。查询费用额度地区资产覆盖未核实；平台交易费不同。",
+          "data": "账户持仓历史非仅公开行情。API条款集团隐私；传输范围保留未实测。",
+          "aliases": "资产配置 投资组合业绩 交易历史 Bitpanda"
+        },
+        "ko": {
+          "description": "연결 Bitpanda 계좌 지원자산 보유배분 최근거래 기간성과 조회 분석. 이전 기록 입출금 시세 자산 수수료 정보도 기재.",
+          "conditions": "Read 권한 계좌인증 승인. 주문 매매 자금이동 조언 다른 API 별개. 조회요금 한도 지역 자산 미검증 본체거래수수료 별도.",
+          "data": "계좌 보유이력 공개시세와 별개. API약관 그룹정책 전송범위 보존 미확인.",
+          "aliases": "자산배분 포트폴리오 성과 거래내역 Bitpanda"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a4f90150bb08191a72eae10c5b44b91": {
+      "observed_official_id": "plugin_asdk_app_6a4f90150bb08191a72eae10c5b44b91",
+      "name": "Vings",
+      "provider": "Vings Financial Ltd.",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a4f90150bb08191a72eae10c5b44b91?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_02_2026-12-09.json",
+          "index": 7,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-09"
+        },
+        {
+          "path": "inventory/plugin_details/vings_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.1.0",
+          "provider": "Vings Financial Ltd."
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority1_quality_recheck_2473_2026-12-26.json",
+          "roster_id": "atlas-pdf-vings",
+          "scope": "quality_recheck_same_version_current_body_and_provider_conditions",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.vin.gs/terms-and-conditions",
+        "https://www.vin.gs/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-vings",
+        "name": "Vings",
+        "position": 1391,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "認証済み自身の取引・収支・分類・加盟店・定期支出・予算・銀行連携・資産履歴・設定を参照。取引詳細修正、未紐付け内部振替印、予算目標作成変更削除。",
+          "conditions": "紐付け済み内部振替は本体のみ。送金売買取引削除銀行新規接続は不可。料金枠地域金融機関不明。",
+          "data": "本体は口座取引予算認証端末利用情報、許諾AI/APIへ権限内共有、文書取込AWS Bedrock、銀行Plaid等。目的達成まで保持。解除は将来アクセス停止、AI受領済み記録別。カードVings Financial Ltd.と方針管理者Christopher Kroghを区別、固有保持未検証。",
+          "aliases": "家計取引修正 定期支出 予算目標 資産履歴"
+        },
+        "en": {
+          "description": "Read authenticated personal transactions, cash flow, categories, merchants, recurring spend, budgets, bank status, asset history/settings. Edit transaction details, unlinked internal transfer flags, create/change/delete budget goals.",
+          "conditions": "Linked internal transfers main app only. No money movement, trading, transaction deletion or new bank connection. Fees/limits/regions/institutions unknown.",
+          "data": "Main service collects account/transaction/budget/auth/device/usage data, shares within authorization to AI/API; document import AWS Bedrock, banks Plaid etc. Retains until purpose fulfilled. Disconnect stops future access, AI-held records separate. Listing Vings Financial Ltd. versus policy controller Christopher Krogh; connector retention unverified.",
+          "aliases": "budget transaction edit recurring spend budget goals asset history"
+        },
+        "eo": {
+          "description": "Legi aŭtentikigitajn personajn transakciojn, monfluon, kategoriojn, vendistojn, ripetajn elspezojn, buĝetojn, bankstaton, aktivhistorion/agordojn. Redakti detalojn, neligitajn internajn transigflagojn, krei/ŝanĝi/forigi buĝetcelojn.",
+          "conditions": "Ligitaj internaj transigoj nur ĉefprogramo. Neniu monmovo, komerco, transakcia forigo aŭ nova bankkonekto. Kotizoj/kvotoj/regionoj/institucioj nekonataj.",
+          "data": "Ĉefservo kolektas kontajn/transakciajn/buĝetajn/aŭtentikigajn/aparatajn/uzajn datumojn, kundividas laŭ rajtigo al AI/API; dokumentimporto AWS Bedrock, bankoj Plaid ktp. Konservado ĝis celo plenumita. Malkonekto haltigas estontan aliron, AI-heldaj registroj aparte. Karto Vings Financial Ltd., politika reganto Christopher Krogh; konektila reteno nekontrolita.",
+          "aliases": "buĝeta transakcia redakto ripetaj elspezoj buĝetceloj aktivhistorio"
+        },
+        "fr": {
+          "description": "Consulte transactions personnelles authentifiées, trésorerie, catégories, commerçants, dépenses récurrentes, budgets, banques, historique actifs/paramètres. Modifie détails, marques virements internes non liés, crée/modifie/supprime objectifs budget.",
+          "conditions": "Virements internes liés app principale uniquement. Ni transfert argent, trading, suppression transactions, nouvelle connexion bancaire. Tarifs/quotas/régions/établissements inconnus.",
+          "data": "Service traite compte/transactions/budget/auth/appareil/usage, partage autorisé IA/API; import documents AWS Bedrock, banques Plaid etc. Conservation jusqu'à finalité. Déconnexion bloque accès futur, données déjà IA distinctes. Carte Vings Financial Ltd., responsable politique Christopher Krogh; rétention connecteur non vérifiée.",
+          "aliases": "modifier transactions budget dépenses récurrentes objectifs budget historique actifs"
+        },
+        "es": {
+          "description": "Consulta transacciones personales autenticadas, flujo, categorías, comercios, gastos recurrentes, presupuestos, bancos, historial activos/ajustes. Edita detalles, marcas transferencias internas no vinculadas, crea/modifica/borra metas presupuesto.",
+          "conditions": "Transferencias internas vinculadas solo app principal. No mover dinero, operar, borrar transacciones, conectar bancos nuevos. Tarifas/cupos/regiones/entidades desconocidas.",
+          "data": "Servicio recoge cuentas/transacciones/presupuesto/auth/dispositivo/uso, comparte autorizado IA/API; importación documentos AWS Bedrock, bancos Plaid etc. Retiene hasta finalidad. Desconexión corta acceso futuro, datos previos IA aparte. Ficha Vings Financial Ltd., responsable política Christopher Krogh; retención conector sin verificar.",
+          "aliases": "editar transacciones presupuesto gastos recurrentes metas presupuesto historial activos"
+        },
+        "de": {
+          "description": "Authentifizierte eigene Buchungen, Cashflow, Kategorien, Händler, wiederkehrende Ausgaben, Budget, Bankstatus, Anlagehistorie/Einstellungen lesen. Buchungsdetails, unverknüpfte interne Transfermarken ändern, Budgetziele erstellen/ändern/löschen.",
+          "conditions": "Verknüpfte interne Transfers nur Hauptapp. Keine Geldbewegung, Handel, Buchungslöschung, neue Bankverbindung. Gebühren/Limits/Regionen/Institute offen.",
+          "data": "Hauptdienst erfasst Konto/Buchung/Budget/Auth/Gerät/Nutzung, teilt Berechtigtes an KI/API; Dokumentimport AWS Bedrock, Banken Plaid usw. Speicherung bis Zweck erfüllt. Trennung stoppt künftigen Zugriff, KI-Daten separat. Karte Vings Financial Ltd., Verantwortlicher Christopher Krogh; Connector-Aufbewahrung ungeprüft.",
+          "aliases": "Haushaltsbuch Buchungen ändern laufende Ausgaben Budgetziele Anlagehistorie"
+        },
+        "pt": {
+          "description": "Consulta transações pessoais autenticadas, fluxo, categorias, comerciantes, gastos recorrentes, orçamento, bancos, histórico ativos/configurações. Edita detalhes, marcas transferências internas não vinculadas, cria/altera/exclui metas orçamento.",
+          "conditions": "Transferências internas vinculadas só app principal. Sem mover dinheiro, negociar, excluir transações, nova conexão bancária. Tarifas/quotas/regiões/instituições desconhecidas.",
+          "data": "Serviço coleta conta/transação/orçamento/auth/dispositivo/uso, compartilha autorizado IA/API; importação documentos AWS Bedrock, bancos Plaid etc. Retenção até finalidade. Desconectar corta acesso futuro, dados já IA separados. Ficha Vings Financial Ltd., controlador Christopher Krogh; retenção conector não verificada.",
+          "aliases": "editar transações orçamento gastos recorrentes metas orçamento histórico ativos"
+        },
+        "zh": {
+          "description": "查看认证个人交易收支分类商户定期支出预算银行状态资产历史设置。修改交易细节未关联内部转账标记，创建修改删除预算目标。",
+          "conditions": "已关联内部转账仅主应用。不可转钱交易删除交易连接新银行。价格额度地区机构未知。",
+          "data": "主服务收账户交易预算认证设备使用数据，授权AI/API共享；文档导入AWS Bedrock，银行Plaid等。保留至目的完成。断开停未来访问，AI已接收数据另计。卡片Vings Financial Ltd.、政策控制人Christopher Krogh；连接保留未核实。",
+          "aliases": "家计交易修改 定期支出 预算目标 资产历史"
+        },
+        "ko": {
+          "description": "인증 본인 거래 현금흐름 분류 가맹점 반복지출 예산 은행상태 자산이력 설정 조회. 거래세부 수정 미연결 내부이체 표시 예산목표 생성변경삭제.",
+          "conditions": "연결된 내부이체 본체만. 송금 매매 거래삭제 신규은행연결 불가. 요금 한도 지역 금융기관 미상.",
+          "data": "본체 계좌 거래 예산 인증 기기 사용정보 수집 허가 AI/API 공유, 문서가져오기 AWS Bedrock 은행 Plaid 등. 목적달성까지 보존. 해제 미래접근 중단 이미 AI 받은 기록 별도. 카드 Vings Financial Ltd. 정책관리자 Christopher Krogh 구분, 연동 보존 미검증.",
+          "aliases": "가계 거래수정 반복지출 예산목표 자산이력"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a9df3499f3c81919afa02188ec34f69": {
+      "observed_official_id": "plugin_asdk_app_6a9df3499f3c81919afa02188ec34f69",
+      "name": "Balanços.AI",
+      "provider": "NATAN LOCATELLI GORIN",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9df3499f3c81919afa02188ec34f69",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_hold_recheck_2435_2026-12-26.json",
+          "index": 4,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/plugin_details/balan-os-ai_2026-12-07.json",
+          "scope": "earlier_provider_only_source_not_fixed_id_or_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": null,
+          "provider": "Balanços.AI"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/balan-os-ai_2026-12-07.json",
+          "provider": "Balanços.AI",
+          "version": null,
+          "source_url": "https://balancos.ai/blog/balancos-no-chatgpt-e-no-claude",
+          "checked_on": "2026-12-07",
+          "scope": "provider_guide_only_not_same_fixed_id"
+        }
+      ],
+      "provider_sources": [
+        "https://balancos.ai/blog/balancos-no-chatgpt-e-no-claude",
+        "https://balancos.ai/privacidade"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-balan-os-ai",
+        "name": "Balanços.AI",
+        "position": 1392,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "recovered_current_body_reference"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ブラジル企業公表決算を社名/CNPJで検索、概要・貸借対照表・損益・ランキング資料、BRL・期間更新日原資料リンク。欠年度未掲載あり。",
+          "conditions": "アカウント必須、対象ブラジル。料金枠未確認。旧提供元案内は抽出のルール確認を説明、原資料検証必要。",
+          "data": "カード検索利用履歴90日。提供元方針の接続アプリ節は照会内容・アプリ・時刻IP等アカウント紐付けログを存続中保持、IP除く照会内容をPostHogへ。保持期間の相違、ログ種別と適用期間要確認。AI側別。",
+          "aliases": "ブラジル企業決算 CNPJ 財務諸表 貸借対照表 損益計算書"
+        },
+        "en": {
+          "description": "Search Brazilian public financial statements by company/CNPJ, overview, balance sheet, income statement, rankings and documents; BRL, periods/update dates/original links, missing years/documents possible.",
+          "conditions": "Account required, Brazilian companies. Fees/limits unverified. Earlier provider guide describes rule-based extraction checks; verify original material.",
+          "data": "Listing search usage history 90 days. Provider connected-app policy account-linked logs of query/app/time/IP etc held while account exists; query data excluding IP sent to PostHog. Retention discrepancy, log types/applicable period need clarification. AI-side policy separate.",
+          "aliases": "Brazilian company financial reports CNPJ balance sheet income statement"
+        },
+        "eo": {
+          "description": "Serĉi brazilajn publikajn financdeklarojn laŭ firmao/CNPJ, superrigardo, bilanco, enspezdeklaro, rangigoj/dokumentoj; BRL, periodoj/ĝisdatigdatoj/originaj ligiloj, mankantaj jaroj/dokumentoj eblaj.",
+          "conditions": "Konto necesa, brazilaj firmaoj. Kotizoj/kvotoj nekontrolitaj. Pli frua provizanta gvidilo priskribas regulbazajn eltirajn kontrolojn; kontroli originajn dokumentojn.",
+          "data": "Karto serĉhistorio 90 tagoj. Politiko konektitaj programoj konto-ligitaj logoj demando/programo/tempo/IP ktp dum konto; demanddatumoj krom IP al PostHog. Malsama reteno, logtipoj/valida periodo klarigendaj. AI-politiko aparte.",
+          "aliases": "brazilaj firmaaj financdeklaroj CNPJ bilanco enspezdeklaro"
+        },
+        "fr": {
+          "description": "Recherche états financiers publics Brésil société/CNPJ, aperçu, bilan, compte résultat, classements/documents; BRL, périodes/dates MAJ/liens originaux, années/documents manquants possibles.",
+          "conditions": "Compte requis, entreprises brésiliennes. Tarifs/quotas non vérifiés. Ancien guide fournisseur décrit contrôles extraction par règles; vérifier sources originales.",
+          "data": "Carte historique recherche 90 jours. Politique apps connectées logs liés compte requête/app/date/IP etc conservés durée compte; requête hors IP envoyée PostHog. Divergence rétention, types logs/période applicable à clarifier. Politique IA distincte.",
+          "aliases": "états financiers entreprises Brésil CNPJ bilan compte résultat"
+        },
+        "es": {
+          "description": "Busca estados financieros públicos Brasil empresa/CNPJ, resumen, balance, resultados, clasificaciones/documentos; BRL, periodos/fecha actualización/enlaces originales, posibles años/documentos faltantes.",
+          "conditions": "Cuenta necesaria, empresas brasileñas. Tarifas/cupos sin verificar. Guía anterior proveedor describe controles extracción por reglas; comprobar fuentes originales.",
+          "data": "Ficha historial búsqueda 90 días. Política apps conectadas logs ligados cuenta consulta/app/fecha/IP etc mientras cuenta; consulta sin IP a PostHog. Discrepancia retención, tipos logs/plazo aplicable por aclarar. Política IA aparte.",
+          "aliases": "estados financieros empresas Brasil CNPJ balance cuenta resultados"
+        },
+        "de": {
+          "description": "Brasilianische veröffentlichte Finanzberichte nach Firma/CNPJ suchen, Übersicht, Bilanz, GuV, Rankings/Dokumente; BRL, Perioden/Aktualisierung/Originallinks, fehlende Jahre/Dokumente möglich.",
+          "conditions": "Konto nötig, brasilianische Firmen. Gebühren/Limits ungeprüft. Früherer Anbieterleitfaden regelbasierte Extraktionskontrolle; Originalquellen prüfen.",
+          "data": "Karte Suchnutzungshistorie 90 Tage. Connected-App-Richtlinie kontogebundene Logs Anfrage/App/Zeit/IP usw. während Kontolaufzeit; Anfragedaten ohne IP an PostHog. Abweichende Speicherfristen, Logtypen/gültige Dauer klären. KI-Richtlinie separat.",
+          "aliases": "brasilianische Unternehmensfinanzberichte CNPJ Bilanz Gewinn Verlust Rechnung"
+        },
+        "pt": {
+          "description": "Pesquisa demonstrações financeiras públicas Brasil empresa/CNPJ, visão geral, balanço patrimonial, DRE, rankings/documentos; BRL, períodos/datas atualização/links originais, possíveis anos/documentos ausentes.",
+          "conditions": "Conta necessária, empresas brasileiras. Tarifas/quotas não verificadas. Guia anterior fornecedor descreve checagens extração por regras; verificar fontes originais.",
+          "data": "Ficha histórico pesquisa 90 dias. Política apps conectadas logs vinculados conta consulta/app/tempo/IP etc durante conta; consulta sem IP enviada PostHog. Divergência retenção, tipos logs/prazo aplicável precisam esclarecimento. Política IA separada.",
+          "aliases": "demonstrações financeiras empresas Brasil CNPJ balanço patrimonial DRE"
+        },
+        "zh": {
+          "description": "按企业名CNPJ查巴西公开财报概况资产负债表利润表排名资料，BRL期间更新日原文链接，可能缺年度文档。",
+          "conditions": "需账户，巴西企业。费用额度未核实。旧提供方指南称规则检查提取，需查原始资料。",
+          "data": "卡片查询使用历史90天；连接应用政策账户绑定查询应用时间IP等日志账户存续期，除IP查询内容传PostHog。保留差异，日志类型适用期限待澄清。AI端政策另计。",
+          "aliases": "巴西企业财报 CNPJ 资产负债表 利润表"
+        },
+        "ko": {
+          "description": "브라질 기업 공개재무제표 회사명 CNPJ 검색 개요 재무상태표 손익계산서 순위 자료 BRL 기간 갱신일 원자료링크, 누락연도 자료 가능.",
+          "conditions": "계정 필요 브라질 기업 대상. 요금 한도 미확인. 이전 제공자 안내 규칙기반 추출확인 원자료 검증 필요.",
+          "data": "카드 검색이력90일, 연결앱 정책 계정연결 조회 앱 시간 IP 등 로그 계정존속기간, IP 제외 조회내용 PostHog 전송. 보존기간 차이 로그종류 적용기간 확인필요. AI측 정책 별도.",
+          "aliases": "브라질 기업 재무제표 CNPJ 재무상태표 손익계산서"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1393行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
