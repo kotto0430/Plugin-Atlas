@@ -1,0 +1,590 @@
+{
+  "schema_version": 1,
+  "batch": 237,
+  "created_at_jst": "2026-12-29T16:44:00+09:00",
+  "research_parent": "09a4974920511e5515eec232893351fefdf29abe",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細・品質選別を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "Flightcatの10候補と30日保持、Teemeupの外部予約、ReturnOSの宿直販、trip1の版別決済説明、eSIMradarの比較順位とWeb提携を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a792f0087f88191b0c51be32b4b37f1": {
+      "observed_official_id": "plugin_asdk_app_6a792f0087f88191b0c51be32b4b37f1",
+      "name": "Flightcat",
+      "provider": "flightcat.io",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a792f0087f88191b0c51be32b4b37f1?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_583_2026-12-13.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a792f0087f88191b0c51be32b4b37f1?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/flightcat_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "flightcat.io"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://flightcat.io/terms",
+        "https://flightcat.io/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p04r07",
+        "name": "Flightcat",
+        "position": 1988,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "片道・往復・周遊航空券を曖昧な地名、日付幅、人数、乗継条件で検索し、価格・時刻・経由・予約リンクを最大10件表示。",
+          "conditions": "13歳以上かつ地域の年齢下限、未成年は保護者許可。予約・発券・支払・変更・取消は外部。手荷物等別料金の可能性。10件は表示枠、料金・回数・地域・価格空席保証は未確認。",
+          "data": "方針：ChatGPT検索条件を改善目的で最長30日保持、氏名やメールとは意図的に結び付けない。Cloudflare運用、検索にOpenAI使用。Web側のIP概略位置のブラウザ保存は別。関連会話・メモリ共有可能、実送信未検証。",
+          "aliases": "日付幅で航空券検索、周遊航空券比較、乗継回数指定、航空券予約リンク"
+        },
+        "en": {
+          "description": "Searches one-way, return and multi-city flights using approximate places, date ranges, party size and connections; shows up to ten options with prices, times, routes and booking links.",
+          "conditions": "Age 13+ subject to local minimum; minors need guardian permission. Booking, ticketing, payment, changes and cancellation external. Bags/seats may cost extra. Ten is a result cap; fees, usage, regions, price and seat availability unverified.",
+          "data": "Policy: ChatGPT search parameters retained up to 30 days for improvement, not intentionally linked to name/email. Cloudflare hosting, OpenAI for search; website IP-derived approximate location stored in browser separately. Relevant chat/memory may be shared; actual transfer untested.",
+          "aliases": "flexible-date flight search, multi-city flights, limit connections, flight booking links"
+        },
+        "eo": {
+          "description": "Serĉas unudirektajn, revenajn kaj plururbajn flugojn laŭ proksimumaj lokoj, datintervaloj, grupgrandeco kaj konektoj; montras ĝis dek prezojn, horojn, itinerojn kaj rezervligilojn.",
+          "conditions": "Aĝo almenaŭ 13 kaj laŭ loka minimumo; neplenaĝuloj bezonas gardantan permeson. Rezervo, bileto, pago, ŝanĝo kaj nuligo eksteraj. Bagaĝo/sidlokoj povas kosti aparte. Dek estas rezultlimo; kotizoj, uzo, regionoj, prezo kaj haveblo nekonfirmitaj.",
+          "data": "Politiko: ChatGPT-serĉkondiĉoj konservataj ĝis 30 tagoj por plibonigo, ne intence ligitaj al nomo/retpoŝto. Cloudflare-gastigo, OpenAI por serĉo; reteja proksimuma IP-loko aparte en retumilo. Rilataj babiloj/memoro povas esti kunhavigataj; transsendo ne testita.",
+          "aliases": "flugserĉo kun flekseblaj datoj, plururbaj flugoj, limigi konektojn, flugrezervligiloj"
+        },
+        "fr": {
+          "description": "Recherche vols aller simple, aller-retour et multi-destinations avec lieux approximatifs, plages de dates, nombre de voyageurs et escales; jusqu'à dix prix, horaires, trajets et liens de réservation.",
+          "conditions": "13 ans ou plus selon minimum local; mineurs avec autorisation parentale. Réservation, émission, paiement, modification et annulation externes. Bagages/sièges parfois en supplément. Dix résultats maximum; frais, quotas, régions, prix et places non vérifiés.",
+          "data": "Politique: paramètres ChatGPT conservés jusqu'à 30 jours pour amélioration, sans association intentionnelle au nom/courriel. Hébergement Cloudflare, recherche OpenAI; géolocalisation IP approximative du site en navigateur séparée. Chats/mémoire pertinents partageables; transfert non testé.",
+          "aliases": "vols dates flexibles, vols multi-destinations, limiter escales, liens de réservation aérienne"
+        },
+        "es": {
+          "description": "Busca vuelos de ida, ida y vuelta y multidestino con ubicaciones aproximadas, intervalos de fechas, viajeros y escalas; hasta diez precios, horarios, rutas y enlaces de reserva.",
+          "conditions": "Edad mínima 13 según mínimo local; menores con permiso del tutor. Reserva, emisión, pago, cambios y cancelación externos. Equipaje/asientos pueden costar aparte. Diez resultados máximo; tarifas, cuotas, regiones, precios y plazas sin verificar.",
+          "data": "Política: parámetros ChatGPT guardados hasta 30 días para mejora, sin vincular intencionalmente a nombre/correo. Cloudflare, OpenAI para búsquedas; geolocalización IP aproximada del sitio guardada en navegador por separado. Chats/memoria pertinentes pueden compartirse; transferencia no probada.",
+          "aliases": "buscar vuelos con fechas flexibles, vuelos multidestino, limitar escalas, enlaces de reserva aérea"
+        },
+        "de": {
+          "description": "Sucht einfache, Hin-/Rück- und Multi-City-Flüge mit ungefähren Orten, Datumsspannen, Personenzahl und Umstiegen; bis zu zehn Preise, Zeiten, Routen und Buchungslinks.",
+          "conditions": "Ab 13 und nach örtlichem Mindestalter; Minderjährige mit Erziehungsberechtigtenzustimmung. Buchung, Ticket, Zahlung, Änderung und Storno extern. Gepäck/Sitze ggf. extra. Zehn ist Ergebnislimit; Gebühren, Nutzung, Regionen, Preise und Plätze ungeprüft.",
+          "data": "Richtlinie: ChatGPT-Suchparameter bis 30 Tage zur Verbesserung gespeichert, nicht absichtlich mit Name/E-Mail verknüpft. Cloudflare, OpenAI für Suche; ungefähre IP-Ortung der Website separat im Browser. Relevante Chats/Erinnerungen teilbar; Übermittlung ungetestet.",
+          "aliases": "Flugsuche flexible Daten, Gabelflug und Multi-City, Umstiege begrenzen, Flugbuchungslinks"
+        },
+        "pt": {
+          "description": "Pesquisa voos só de ida, ida e volta e multicidades com locais aproximados, intervalos de datas, passageiros e escalas; até dez preços, horários, rotas e links de reserva.",
+          "conditions": "Idade mínima 13 conforme limite local; menores com autorização do responsável. Reserva, emissão, pagamento, alteração e cancelamento externos. Bagagem/assentos podem custar extra. Dez resultados no máximo; taxas, quotas, regiões, preço e lugares não verificados.",
+          "data": "Política: parâmetros ChatGPT retidos até 30 dias para melhoria, sem ligação intencional ao nome/e-mail. Cloudflare, OpenAI para pesquisa; localização aproximada por IP do site guardada no navegador separadamente. Conversas/memória relevantes podem ser partilhadas; transferência não testada.",
+          "aliases": "pesquisa de voos com datas flexíveis, voos multicidades, limitar escalas, links de reserva aérea"
+        },
+        "zh": {
+          "description": "按模糊地点、日期范围、人数和中转条件搜索单程、往返及多城市机票，最多展示10个价格、时间、路线及预订链接。",
+          "conditions": "至少13岁且符合当地年龄下限，未成年人须监护人同意。预订、出票、付款、改签及取消均在外部；行李座位可能另收费。10为结果上限；费用、次数、地区、价格及座位未核实。",
+          "data": "政策称ChatGPT搜索参数用于改进保留最长30天，不主动关联姓名邮件。Cloudflare托管，OpenAI搜索处理；网站IP粗略位置另存于浏览器。可能共享相关聊天和记忆，实际传输未测试。",
+          "aliases": "灵活日期机票搜索、多城市机票、中转次数限制、机票预订链接"
+        },
+        "ko": {
+          "description": "대략적 장소, 날짜 범위, 인원, 환승 조건으로 편도·왕복·다구간 항공권을 검색하고 가격·시각·경로·예약 링크를 최대 10건 표시한다.",
+          "conditions": "13세 이상 및 지역별 최소 연령, 미성년자는 보호자 허가 필요. 예약·발권·결제·변경·취소 외부 처리. 수하물과 좌석 추가 비용 가능. 10건은 결과 한도이며 요금·횟수·지역·가격·좌석은 미확인이다.",
+          "data": "정책상 ChatGPT 검색 조건은 개선 목적으로 최대 30일 보관, 이름·이메일과 의도적으로 연결하지 않는다. Cloudflare 운영, 검색에 OpenAI 사용. 웹 IP 기반 대략 위치의 브라우저 보관은 별도다. 관련 채팅·메모리 공유 가능, 실제 전송 미검증.",
+          "aliases": "날짜 범위 항공권 검색, 다구간 항공권, 환승 횟수 제한, 항공권 예약 링크"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a607c12cf5c819197fcfe81eefd8ea4": {
+      "observed_official_id": "plugin_asdk_app_6a607c12cf5c819197fcfe81eefd8ea4",
+      "name": "Teemeup",
+      "provider": "Teemeup",
+      "version": "2.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a607c12cf5c819197fcfe81eefd8ea4?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_852_2026-12-15.json",
+          "index": 6,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a607c12cf5c819197fcfe81eefd8ea4?search=a&locale=id-ID",
+          "version": "2.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/teemeup_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.1",
+          "provider": "Teemeup"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2518_2026-12-27.json",
+          "roster_id": "atlas-pdf-travel-p04r08",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.teemeup.ai/terms",
+        "https://www.teemeup.ai/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p04r08",
+        "name": "Teemeup",
+        "position": 1989,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "名称・住所・都市・州でゴルフ場を探し、営業時間、口コミ、天気、ニュース、開始枠の空き・料金を比較。",
+          "conditions": "掲載検索は認証不要。予約完了・既存予約閲覧は外部Teemeupアプリへログイン。一般宣伝のチャット予約とは区別。対象コース、支払・追加費用、取消未確認。",
+          "data": "提供元一般のアカウント・予約データと掲載検索固有の保持は別。関連会話・メモリ共有可能。実処理未検証。",
+          "aliases": "ゴルフ場検索、ティータイム比較、グリーンフィー、ゴルフ場の天気"
+        },
+        "en": {
+          "description": "Finds golf courses by name, address, city or state; compares hours, reviews, weather, news, tee-time availability and green fees.",
+          "conditions": "Listing search needs no sign-in. Completing or viewing bookings requires signing into the external Teemeup app; separate from general claims of booking in chat. Courses covered, payment, extra fees and cancellation unverified.",
+          "data": "General provider account and booking data are separate from app-search retention. Relevant chat and memory may be shared; actual processing untested.",
+          "aliases": "golf course search, compare tee times, green fees, golf course weather"
+        },
+        "eo": {
+          "description": "Trovas golfejojn laŭ nomo, adreso, urbo aŭ ŝtato; komparas horojn, recenzojn, veteron, novaĵojn, disponeblajn starttempojn kaj ludkotizojn.",
+          "conditions": "Listserĉo sen ensaluto. Por fini aŭ vidi rezervojn necesas ensaluti en ekstera Teemeup; aparta de ĝenerala reklamo pri enbabila rezervo. Golfejoj, pago, kromkotizoj kaj nuligo nekonfirmitaj.",
+          "data": "Ĝeneralaj kontaj kaj rezervaj datumoj apartaj de serĉa reteno. Rilataj babiloj kaj memoro povas esti kunhavigataj; fakta prilaborado ne testita.",
+          "aliases": "serĉi golfejon, kompari starttempojn, golfaj ludkotizoj, golfeja vetero"
+        },
+        "fr": {
+          "description": "Cherche des golfs par nom, adresse, ville ou État; compare horaires, avis, météo, actualités, départs disponibles et green fees.",
+          "conditions": "Recherche sans connexion. Finaliser ou consulter une réservation nécessite connexion à l'application externe Teemeup; distinct de la publicité générale de réservation en chat. Parcours, paiement, frais et annulation non vérifiés.",
+          "data": "Données générales de compte/réservation distinctes de la conservation des recherches. Chats et mémoire pertinents partageables; traitement non testé.",
+          "aliases": "recherche parcours golf, comparer départs, green fees, météo du golf"
+        },
+        "es": {
+          "description": "Busca campos de golf por nombre, dirección, ciudad o estado; compara horarios, reseñas, clima, noticias, salidas disponibles y green fees.",
+          "conditions": "Búsqueda sin iniciar sesión. Completar o ver reservas requiere entrar en la app externa Teemeup; distinto de la promoción general de reserva en chat. Campos, pago, extras y cancelación sin verificar.",
+          "data": "Datos generales de cuenta y reserva separados de la retención de búsqueda. Chats y memoria pertinentes pueden compartirse; tratamiento no probado.",
+          "aliases": "buscar campo de golf, comparar horas de salida, green fees, clima del campo"
+        },
+        "de": {
+          "description": "Sucht Golfplätze nach Name, Adresse, Ort oder Bundesstaat; vergleicht Öffnungszeiten, Bewertungen, Wetter, Nachrichten, freie Abschlagszeiten und Greenfees.",
+          "conditions": "Suche ohne Anmeldung. Buchung abschließen/ansehen erfordert Anmeldung in externer Teemeup-App; getrennt von allgemeiner Chat-Buchungswerbung. Plätze, Zahlung, Zusatzkosten und Storno ungeprüft.",
+          "data": "Allgemeine Konto-/Buchungsdaten getrennt von Speicherung der Suchdaten. Relevante Chats und Erinnerungen teilbar; Verarbeitung ungetestet.",
+          "aliases": "Golfplatzsuche, Abschlagszeiten vergleichen, Greenfees, Golfplatzwetter"
+        },
+        "pt": {
+          "description": "Procura campos de golfe por nome, morada, cidade ou estado; compara horários, avaliações, clima, notícias, horários de saída e green fees.",
+          "conditions": "Pesquisa sem login. Concluir ou consultar reservas exige login na app externa Teemeup; separado da publicidade geral de reserva no chat. Campos, pagamentos, extras e cancelamento não verificados.",
+          "data": "Dados gerais de conta e reserva distintos da retenção de pesquisa. Conversas e memória relevantes podem ser partilhadas; processamento não testado.",
+          "aliases": "procurar campo de golfe, comparar horários de saída, green fees, tempo no campo"
+        },
+        "zh": {
+          "description": "按名称、地址、城市或州查找高尔夫球场，比较营业时间、评价、天气、新闻、开球空档及果岭费。",
+          "conditions": "搜索无需登录；完成或查看预订需登录外部Teemeup应用，不等同一般宣传的聊天内预订。覆盖球场、付款、附加费和取消未核实。",
+          "data": "提供商一般账号及预订数据与本应用搜索保留不同。可能共享相关聊天及记忆，实际处理未测试。",
+          "aliases": "高尔夫球场查询、比较开球时段、果岭费、球场天气"
+        },
+        "ko": {
+          "description": "이름·주소·도시·주로 골프장을 찾고 영업시간, 리뷰, 날씨, 뉴스, 티타임 빈자리와 그린피를 비교한다.",
+          "conditions": "검색은 로그인 불필요. 예약 완료·기존 예약 조회는 외부 Teemeup 앱 로그인 필요로 일반 채팅 예약 홍보와 별개다. 대상 코스, 결제, 추가비, 취소는 미확인이다.",
+          "data": "제공사의 일반 계정·예약 데이터와 검색 데이터 보관은 별개다. 관련 채팅·메모리 공유 가능, 실제 처리 미검증.",
+          "aliases": "골프장 검색, 티타임 비교, 그린피, 골프장 날씨"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a9d8147d5788191b592aab023141579": {
+      "observed_official_id": "plugin_asdk_app_6a9d8147d5788191b592aab023141579",
+      "name": "ReturnOS Hospitality Commerce",
+      "provider": "CHRISTIAN PERGER",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9d8147d5788191b592aab023141579?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_808_2026-12-15.json",
+          "index": 9,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9d8147d5788191b592aab023141579?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/returnos-hospitality-commerce_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "CHRISTIAN PERGER"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://returnos.my4u.travel/plugin-terms",
+        "https://returnos.my4u.travel/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p04r10",
+        "name": "ReturnOS Hospitality Commerce",
+        "position": 1991,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ReturnOSの宿の直接販売在庫、現在の価格と空きを検索し、宿の直接予約先へ案内。",
+          "conditions": "比較と予約導線。予約・支払いは宿泊者自身が管理。最終総額、税・手数料、取消、対象地域と在庫の実際は未検証。",
+          "data": "法務リンク確認済みだが、旅程・宿泊者データの保持、委託範囲、リンク追跡は不明。関連会話・メモリ共有の可能性。",
+          "aliases": "ホテル直接予約先検索、宿の空き検索、宿泊価格比較"
+        },
+        "en": {
+          "description": "Searches ReturnOS direct hotel inventory, current prices and availability, and links to the property's direct booking route.",
+          "conditions": "Comparison and referral only; guests control booking and payment. Final price, tax/fees, cancellation, regions and actual availability unverified.",
+          "data": "Legal links recorded; itinerary/guest data retention, processors and link tracking unknown. Relevant chat and memory may be shared.",
+          "aliases": "find hotel direct booking site, search hotel availability, compare lodging prices"
+        },
+        "eo": {
+          "description": "Serĉas rektan hotelinventaron de ReturnOS, aktualajn prezojn kaj disponeblon, kaj ligas al la rekta rezervvojo de la hotelo.",
+          "conditions": "Komparo kaj ligilo; gasto kontrolas rezervon kaj pagon. Fina kosto, impostoj/kotizoj, nuligo, regionoj kaj fakta haveblo nekonfirmitaj.",
+          "data": "Juraj ligiloj registritaj; reteno de itinero/gastdatumoj, prilaborantoj kaj ligilspurado nekonataj. Rilataj babiloj kaj memoro povas esti kunhavigataj.",
+          "aliases": "trovi rektan hotelrezervon, serĉi hotelhaveblon, kompari loĝprezojn"
+        },
+        "fr": {
+          "description": "Recherche stocks de vente directe ReturnOS, prix actuels et disponibilités, et dirige vers la réservation directe de l'hébergement.",
+          "conditions": "Comparaison et lien; le client garde la maîtrise de la réservation et du paiement. Total, taxes/frais, annulation, régions et disponibilité réelle non vérifiés.",
+          "data": "Liens juridiques relevés; conservation itinéraire/client, sous-traitants et suivi des liens inconnus. Chats et mémoire pertinents partageables.",
+          "aliases": "trouver réservation directe hôtel, chercher disponibilité hôtel, comparer prix hébergement"
+        },
+        "es": {
+          "description": "Consulta inventario de venta directa de ReturnOS, precios actuales y disponibilidad, y dirige a la reserva directa del alojamiento.",
+          "conditions": "Comparación y enlace; el huésped controla la reserva y el pago. Total, impuestos/tasas, cancelación, regiones y disponibilidad real sin verificar.",
+          "data": "Enlaces legales registrados; retención de itinerario/huésped, procesadores y rastreo de enlaces desconocidos. Chats y memoria pertinentes pueden compartirse.",
+          "aliases": "buscar reserva directa hotel, disponibilidad de hoteles, comparar precios alojamiento"
+        },
+        "de": {
+          "description": "Sucht ReturnOS-Direktbuchungsbestand, aktuelle Preise und Verfügbarkeit und verweist auf den Direktbuchungsweg des Hotels.",
+          "conditions": "Vergleich und Weiterleitung; Gast kontrolliert Buchung und Zahlung. Endpreis, Steuern/Gebühren, Storno, Regionen und echte Verfügbarkeit ungeprüft.",
+          "data": "Rechtslinks erfasst; Speicherung von Reise-/Gastdaten, Auftragsverarbeitung und Linktracking ungeklärt. Relevante Chats und Erinnerungen teilbar.",
+          "aliases": "Hoteldirektbuchung finden, Hotelverfügbarkeit suchen, Unterkunftspreise vergleichen"
+        },
+        "pt": {
+          "description": "Pesquisa inventário de venda direta ReturnOS, preços atuais e disponibilidade, encaminhando para reserva direta do alojamento.",
+          "conditions": "Comparação e link; hóspede controla reserva e pagamento. Total, impostos/taxas, cancelamento, regiões e disponibilidade real não verificados.",
+          "data": "Links legais registados; retenção de itinerário/hóspede, operadores e rastreio de links desconhecidos. Conversas e memória relevantes podem ser partilhadas.",
+          "aliases": "encontrar reserva direta hotel, procurar disponibilidade hotel, comparar preços alojamento"
+        },
+        "zh": {
+          "description": "查询ReturnOS的酒店直销库存、当前价格和可订情况，并引导至住宿方直接预订途径。",
+          "conditions": "用于比较与引导，预订及付款由住客自行掌控。最终总价、税费、取消、地区及实际库存未核实。",
+          "data": "已记录法律链接，行程和住客信息保留、委托处理范围、链接跟踪未知。可能共享相关聊天及记忆。",
+          "aliases": "酒店直接预订入口、查住宿空房、住宿价格比较"
+        },
+        "ko": {
+          "description": "ReturnOS의 숙소 직접 판매 재고, 현재 가격과 빈방을 검색하고 숙소의 직접 예약 경로로 안내한다.",
+          "conditions": "비교 및 링크 안내이며 예약과 결제는 투숙객이 관리한다. 최종 금액·세금·수수료·취소·지역·실제 빈방은 미검증이다.",
+          "data": "법적 문서 링크 확인. 일정 및 투숙객 정보 보관, 위탁 범위, 링크 추적은 불명확하다. 관련 채팅·메모리 공유 가능.",
+          "aliases": "호텔 직접 예약 경로 검색, 숙소 빈방 조회, 숙박 가격 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a96bffa8b908191b3ec9a38e6c2167f": {
+      "observed_official_id": "plugin_asdk_app_6a96bffa8b908191b3ec9a38e6c2167f",
+      "name": "trip1",
+      "provider": "trip1",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a96bffa8b908191b3ec9a38e6c2167f?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_864_2026-12-15.json",
+          "index": 9,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a96bffa8b908191b3ec9a38e6c2167f?locale=id-ID&search=a",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/trip1_2026-12-08.json",
+          "scope": "earlier_version_same_fixed_id_not_feature_delta",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "trip1"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/trip1_2026-12-08.json",
+          "provider": "trip1",
+          "version": "1.0.0",
+          "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a96bffa8b908191b3ec9a38e6c2167f?search=a",
+          "checked_on": "2026-12-08",
+          "scope": "earlier_version_same_fixed_id_not_feature_delta"
+        }
+      ],
+      "provider_sources": [
+        "https://trip1.com/terms-and-conditions",
+        "https://trip1.com/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p04r11",
+        "name": "trip1",
+        "position": 1992,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "掲載は約300万施設・200超の国地域のホテル、客室、料金、取消条件の検索比較。チャット内フォームと外部暗号資産決済を掲げ、決済成立後に予約確定と説明。",
+          "conditions": "現行確認版1.0.1、旧1.0.0ではUSDCにも言及。機能差・利用可能な決済方式、返金・手数料・地域・人数の制約は未確認。実予約・支払いなし。",
+          "data": "予約と決済は検索のみと異なる処理。一般方針から掲載版・決済事業者の具体的送信項目、保持は未確認。関連会話・メモリ共有可能。",
+          "aliases": "ホテル客室比較、ホテル取消条件比較、宿予約フォーム、暗号資産決済の宿予約"
+        },
+        "en": {
+          "description": "Advertises roughly three million properties in over 200 countries/regions; searches hotels, rooms, prices and cancellation terms, with in-chat forms and external crypto payment; says booking confirms after settlement.",
+          "conditions": "Observed version 1.0.1; earlier 1.0.0 mentioned USDC. Feature differences, available payment methods, refunds, fees, geographic and party-size limits unverified. No booking/payment performed.",
+          "data": "Booking and payment involve different processing from search. General policy does not establish exact app/payment processor disclosures or retention. Relevant chat and memory may be shared.",
+          "aliases": "compare hotel rooms, hotel cancellation terms, hotel reservation form, hotel booking with crypto payment"
+        },
+        "eo": {
+          "description": "Reklamas ĉirkaŭ tri milionojn da loĝejoj en pli ol 200 landoj/regionoj; serĉas hotelojn, ĉambrojn, prezojn kaj nuligkondiĉojn, kun enbabilaj formularoj kaj ekstera kriptovaluta pago; laŭ ĝi rezervo konfirmiĝas post paglikvido.",
+          "conditions": "Observita versio 1.0.1; pli frua 1.0.0 menciis USDC. Funkcidiferencoj, disponeblaj pagmetodoj, repagoj, kotizoj, regionaj kaj grupgrandecaj limoj nekonfirmitaj. Neniu rezervo/pago farita.",
+          "data": "Rezervo kaj pago malsamas ol nur serĉo. Ĝenerala politiko ne precizigas datumtransdonon aŭ retenon de aplikaĵo/pagprocesoro. Rilataj babiloj kaj memoro povas esti kunhavigataj.",
+          "aliases": "kompari hotelĉambrojn, hotelaj nuligkondiĉoj, hotelrezerva formularo, hotelrezervo kun kriptovaluta pago"
+        },
+        "fr": {
+          "description": "Annonce environ trois millions d'établissements dans plus de 200 pays/régions; recherche hôtels, chambres, prix et annulation, formulaires dans le chat et paiement crypto externe; réservation annoncée confirmée après règlement.",
+          "conditions": "Version observée 1.0.1; ancienne 1.0.0 mentionnait USDC. Différences, moyens disponibles, remboursements, frais, limites géographiques et nombre de voyageurs non vérifiés. Aucune réservation ni paiement réalisé.",
+          "data": "Réservation et paiement impliquent un traitement différent de la recherche. La politique générale n'établit pas les transmissions ni la conservation spécifiques à l'app/prestataire de paiement. Chats et mémoire pertinents partageables.",
+          "aliases": "comparer chambres hôtel, conditions annulation hôtel, formulaire réservation hôtel, réservation hôtel paiement crypto"
+        },
+        "es": {
+          "description": "Anuncia unos tres millones de alojamientos en más de 200 países/regiones; busca hoteles, habitaciones, precios y cancelación, formularios en chat y pago cripto externo; indica que la reserva se confirma al liquidarse el pago.",
+          "conditions": "Versión observada 1.0.1; la anterior 1.0.0 mencionaba USDC. Diferencias funcionales, métodos disponibles, devoluciones, tasas, restricciones regionales y de viajeros sin verificar. No se reservó ni pagó.",
+          "data": "Reserva y pago implican tratamiento distinto de la búsqueda. La política general no determina transmisiones ni retención específicas de app/procesador de pago. Chats y memoria pertinentes pueden compartirse.",
+          "aliases": "comparar habitaciones hotel, condiciones cancelación hotel, formulario reserva hotel, reserva hotel con criptomonedas"
+        },
+        "de": {
+          "description": "Bewirbt rund drei Millionen Unterkünfte in über 200 Ländern/Regionen; sucht Hotels, Zimmer, Preise und Storno, mit Chat-Formularen und externer Kryptozahlung; laut Eintrag Buchungsbestätigung nach Zahlungsabwicklung.",
+          "conditions": "Beobachtete Version 1.0.1; frühere 1.0.0 nannte USDC. Funktionsunterschied, verfügbare Zahlungsarten, Erstattung, Gebühren, Länder-/Personenlimits ungeprüft. Keine Buchung/Zahlung durchgeführt.",
+          "data": "Buchung/Zahlung verarbeitet andere Daten als Suche. Allgemeine Richtlinie belegt nicht konkrete Weitergabe oder Speicherung durch App/Zahlungsdienst. Relevante Chats und Erinnerungen teilbar.",
+          "aliases": "Hotelzimmer vergleichen, Hotelstornobedingungen, Hotelbuchungsformular, Hotelbuchung mit Kryptozahlung"
+        },
+        "pt": {
+          "description": "Anuncia cerca de três milhões de alojamentos em mais de 200 países/regiões; pesquisa hotéis, quartos, preços e cancelamento, formulários no chat e pagamento cripto externo; afirma confirmar reserva após liquidação.",
+          "conditions": "Versão observada 1.0.1; anterior 1.0.0 mencionava USDC. Diferenças, métodos disponíveis, reembolso, taxas e limites geográficos/de hóspedes não verificados. Nenhuma reserva/pagamento efetuado.",
+          "data": "Reserva e pagamento envolvem tratamento diferente da pesquisa. Política geral não determina partilha e retenção específicas da app/processador de pagamento. Conversas e memória relevantes podem ser partilhadas.",
+          "aliases": "comparar quartos de hotel, condições cancelamento hotel, formulário reserva hotel, reserva hotel com pagamento cripto"
+        },
+        "zh": {
+          "description": "页面宣称覆盖200多个国家地区约300万家住宿，查询比较酒店、客房、价格和取消条件，提供聊天内表单及外部加密货币支付选项，称支付结算后确认预订。",
+          "conditions": "观察版本1.0.1，旧1.0.0提到USDC。功能差异、可用支付方式、退款、费用、地区及人数限制未核实。没有实际预订或付款。",
+          "data": "预订及付款的数据处理不同于单纯搜索；通用政策不能确定应用及支付商具体传输与保留。可能共享相关聊天及记忆。",
+          "aliases": "酒店客房比较、酒店取消条件、酒店预订表单、加密货币支付订酒店"
+        },
+        "ko": {
+          "description": "200개 이상 국가·지역 약 300만 숙소를 홍보하며 호텔, 객실, 가격, 취소 조건을 검색·비교한다. 채팅 내 양식 및 외부 암호화폐 결제 옵션을 제시하고 결제 정산 후 예약 확정된다고 설명한다.",
+          "conditions": "확인 버전 1.0.1, 이전 1.0.0은 USDC 언급. 기능 차이, 이용 가능 결제 방식, 환불·수수료·지역·인원 제한 미확인. 실제 예약·결제 미실시.",
+          "data": "예약·결제는 검색만 할 때와 처리 범위가 다르다. 일반 정책만으로 앱·결제 사업자의 구체적 전송 및 보관 미확인. 관련 채팅·메모리 공유 가능.",
+          "aliases": "호텔 객실 비교, 호텔 취소 조건, 호텔 예약 양식, 암호화폐 결제 숙소 예약"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a965d41427c81918a48d808efde635e": {
+      "observed_official_id": "plugin_asdk_app_6a965d41427c81918a48d808efde635e",
+      "name": "eSIMradar",
+      "provider": "eSIMradar",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a965d41427c81918a48d808efde635e?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_561_2026-12-13.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a965d41427c81918a48d808efde635e?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/esimradar_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "eSIMradar"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://esimradar.com/terms",
+        "https://esimradar.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p04r12",
+        "name": "eSIMradar",
+        "position": 1993,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "60社超・210超の行先のデータeSIMを容量、期間、USD総額、GB単価、候補数で比較。日数、予算、5G、テザリング、追加容量で絞り、速度制限、日次枠、開通、本人確認、回線・国、レビューを確認。",
+          "conditions": "掲載の順位は行先カタログ全体から、Webの推奨は提携条件、広告枠は順位外と説明。成果報酬あり。購入・開通・返金は外部販売元。価格更新、実価格・税、現地通信や端末対応保証、利用料・回数未確認。",
+          "data": "専用方針：行先・容量・日数等のみ、4つの読取ツールにアカウント・端末ID欄なし。アプリ側DB記録・ブラウザ解析なしとの説明。ホスティング運用ログ、Web広告・外部リンク追跡、AI会話処理は別。関連会話・メモリ共有可能。",
+          "aliases": "旅行eSIM比較、複数国eSIM、テザリング対応eSIM、GB単価比較、速度制限確認"
+        },
+        "en": {
+          "description": "Compares data eSIMs from 60+ providers for 210+ destinations by allowance, validity, USD total, cost per GB and pool size; filters days, budget, 5G, tethering, top-ups; details throttling, daily allowance, activation, identity checks, networks/countries and reviews.",
+          "conditions": "Claims ranking across destination catalog, while web recommendations depend on partnerships and ads are outside ranking; affiliate revenue. Purchase, activation and refunds external. Update timing, actual price/tax, local service/device eligibility guarantees, app fees and usage limits unverified.",
+          "data": "Dedicated policy: destination, allowance, days and filters only; four read-only tools lack account/device ID fields. Claims no app DB records or browser analytics; hosting logs, web ads/external link tracking and AI chat processing separate. Relevant chat and memory may be shared.",
+          "aliases": "travel eSIM comparison, multi-country eSIM, tethering eSIM, compare cost per GB, check throttling"
+        },
+        "eo": {
+          "description": "Komparas datum-eSIM de pli ol 60 provizantoj por pli ol 210 cellokoj laŭ kvanto, valideco, USD-totalo, kosto po GB kaj nombro de kandidatoj; filtras tagojn, buĝeton, 5G, retdividadon, aldonajn datumojn; detaligas rapidlimigon, ĉiutagan kvanton, aktivigon, identigkontrolon, retojn/landojn kaj recenzojn.",
+          "conditions": "Laŭ priskribo rangigo uzas tutan cellokan katalogon; retaj rekomendoj dependas de partnerecoj, reklamoj ekster rangigo; komisionoj. Aĉeto, aktivigo, repago eksteraj. Ĝisdatigo, reala prezo/imposto, lokaj konekto/aparata kongruo, kotizoj kaj uzlimoj nekonfirmitaj.",
+          "data": "Speciala politiko: nur celloko, kvanto, tagoj kaj filtriloj; kvar nurlegaj iloj sen kontaj/aparataj ID-kampoj. Deklaras neniun aplikaĵan DB-registradon aŭ retumilan analizon; gastigaj protokoloj, retreklamoj/ligilspurado kaj AI-babila prilaborado apartaj. Rilataj babiloj kaj memoro povas esti kunhavigataj.",
+          "aliases": "kompari vojaĝajn eSIM, plurlanda eSIM, eSIM kun retdividado, kosto po GB, rapidlimo"
+        },
+        "fr": {
+          "description": "Compare eSIM data de plus de 60 fournisseurs pour plus de 210 destinations, volume, durée, total USD, prix/Go et taille du catalogue; filtres jours, budget, 5G, partage, recharge; détails débit réduit, forfait quotidien, activation, identité, réseaux/pays et avis.",
+          "conditions": "Classement annoncé sur catalogue destination complet; recommandations web selon partenariats, publicités hors classement; commissions d'affiliation. Achat, activation, remboursement externes. Actualisation, prix/taxes réels, couverture locale/appareil, frais et quotas non vérifiés.",
+          "data": "Politique dédiée : destination, volume, jours et filtres seulement; quatre outils en lecture seule sans identifiant compte/appareil. Annonce ni enregistrement DB app ni analyse navigateur; logs hébergeur, pubs web/suivi liens et traitement chat IA distincts. Chats et mémoire pertinents partageables.",
+          "aliases": "comparer eSIM voyage, eSIM multi-pays, eSIM partage connexion, prix par Go, limitation de débit"
+        },
+        "es": {
+          "description": "Compara eSIM de datos de más de 60 proveedores para más de 210 destinos por capacidad, vigencia, total USD, precio/GB y tamaño del catálogo; filtros días, presupuesto, 5G, compartir conexión, recargas; detalles de velocidad reducida, cuota diaria, activación, identidad, redes/países y reseñas.",
+          "conditions": "Dice ordenar todo el catálogo del destino; recomendaciones web dependen de alianzas y anuncios fuera del ranking; comisiones de afiliación. Compra, activación y reembolso externos. Actualización, precio/impuestos reales, cobertura local/dispositivo, tarifas y límites sin verificar.",
+          "data": "Política dedicada: solo destino, capacidad, días y filtros; cuatro herramientas de lectura sin campos de cuenta/ID de dispositivo. Afirma sin registros DB de app ni análisis del navegador; logs de alojamiento, anuncios web/rastreo enlaces y tratamiento chat IA separados. Chats y memoria pertinentes pueden compartirse.",
+          "aliases": "comparar eSIM de viaje, eSIM multidestino, eSIM compartir conexión, precio por GB, limitación de velocidad"
+        },
+        "de": {
+          "description": "Vergleicht Daten-eSIMs von über 60 Anbietern für über 210 Ziele nach Volumen, Gültigkeit, USD-Gesamtpreis, Preis/GB und Kandidatenzahl; filtert Tage, Budget, 5G, Tethering, Nachladen; Details zu Drosselung, Tagesvolumen, Aktivierung, Identitätsprüfung, Netzen/Ländern und Bewertungen.",
+          "conditions": "Rangfolge laut Eintrag aus Gesamtkatalog je Ziel; Web-Empfehlungen nach Partnerschaften, Werbung außerhalb Ranking; Affiliate-Provisionen. Kauf, Aktivierung und Erstattung extern. Aktualisierung, reale Preise/Steuern, Netz-/Gerätekompatibilität, Gebühren und Limits ungeprüft.",
+          "data": "Spezielle Richtlinie: nur Ziel, Volumen, Tage und Filter; vier Lesetools ohne Konto-/Geräte-ID-Feld. Angeblich keine App-DB-Aufzeichnung oder Browseranalyse; Hostinglogs, Webwerbung/Linktracking und KI-Chat-Verarbeitung separat. Relevante Chats und Erinnerungen teilbar.",
+          "aliases": "Reise-eSIM vergleichen, Mehrländer-eSIM, Tethering-eSIM, Preis pro GB, Drosselung prüfen"
+        },
+        "pt": {
+          "description": "Compara eSIM de dados de mais de 60 fornecedores para mais de 210 destinos por volume, validade, total USD, custo/GB e dimensão do catálogo; filtros dias, orçamento, 5G, partilha de ligação, recargas; detalhes de velocidade reduzida, quota diária, ativação, identidade, redes/países e avaliações.",
+          "conditions": "Afirma ordenar todo o catálogo do destino; recomendações web dependem de parcerias e anúncios fora do ranking; comissões afiliadas. Compra, ativação e reembolso externos. Atualização, preço/impostos reais, rede/dispositivo, taxas e quotas não verificados.",
+          "data": "Política dedicada: apenas destino, volume, dias e filtros; quatro ferramentas de leitura sem campos de conta/ID do dispositivo. Afirma sem registos DB da app ou análise do navegador; logs de alojamento, publicidade web/rastreio e tratamento chat IA separados. Conversas e memória relevantes podem ser partilhadas.",
+          "aliases": "comparar eSIM viagem, eSIM vários países, eSIM partilha de internet, preço por GB, limite de velocidade"
+        },
+        "zh": {
+          "description": "比较60多家提供商、210多个目的地的数据eSIM，按流量、有效期、美元总价、每GB单价及候选规模筛选；可按天数、预算、5G、热点共享、充值筛选，查看限速、每日额度、激活、身份验证、网络国家及评价。",
+          "conditions": "页面称按目的地整个目录排序；网站推荐受合作关系影响，广告在排名之外，有联盟佣金。购买、激活、退款由外部卖家处理。更新、实际价格税费、当地网络及设备适用保证、使用费及额度未核实。",
+          "data": "专用政策称只接收目的地、流量、天数等筛选项，四种只读工具无账号或设备ID字段；称无应用数据库记录或浏览器分析。托管日志、网页广告及外链跟踪、AI聊天处理另计。可能共享相关聊天及记忆。",
+          "aliases": "旅行eSIM比较、多国eSIM、可开热点eSIM、每GB价格比较、限速确认"
+        },
+        "ko": {
+          "description": "60개 이상 사업자·210개 이상 목적지의 데이터 eSIM을 용량, 기간, USD 총액, GB당 비용, 후보 규모로 비교한다. 일수·예산·5G·테더링·추가 충전 필터 및 속도제한·일일량·개통·본인확인·망/국가·리뷰를 제공한다.",
+          "conditions": "목적지 전체 카탈로그로 순위를 매긴다고 설명하며 웹 추천은 제휴 조건, 광고는 순위 밖, 제휴 수익 있음. 구매·개통·환불 외부. 갱신, 실제 가격·세금, 현지 통신·단말 호환 보장, 이용료·한도 미확인.",
+          "data": "전용 정책: 목적지·용량·일수 등 필터만 수신, 읽기 전용 도구 4종에 계정·기기 ID 필드 없음. 앱 DB 기록·브라우저 분석 없다고 설명. 호스팅 로그, 웹 광고·외부 링크 추적, AI 대화 처리는 별도. 관련 채팅·메모리 공유 가능.",
+          "aliases": "여행 eSIM 비교, 여러 국가 eSIM, 테더링 eSIM, GB당 가격 비교, 속도제한 확인"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1994行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
