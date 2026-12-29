@@ -1,0 +1,600 @@
+{
+  "schema_version": 1,
+  "batch": 225,
+  "created_at_jst": "2026-12-29T14:44:00+09:00",
+  "research_parent": "c5be1ac80bee46b917de7f588f78559b34b2882b",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細・品質選別を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "Tineo旅程変更と航空予約、Radisson外部決済、Kingston THNの30日、Shqiponja提供元表示差と公開読取、Mitsis施設案内を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a1f5aa83f888191845b774bd2957f6c": {
+      "observed_official_id": "plugin_asdk_app_6a1f5aa83f888191845b774bd2957f6c",
+      "name": "Tineo",
+      "provider": "Tineo",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a1f5aa83f888191845b774bd2957f6c?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_858_2026-12-15.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a1f5aa83f888191845b774bd2957f6c?locale=id-ID&search=a",
+          "version": "1.1.0"
+        },
+        {
+          "path": "inventory/plugin_details/tineo_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.1.0",
+          "provider": "Tineo"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2517_2026-12-27.json",
+          "roster_id": "atlas-pdf-travel-p03r16",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://tineo.ai/terms/",
+        "https://tineo.ai/privacy/",
+        "https://tineo.ai/blog/tineo-chatgpt-plugin-directory/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p03r16",
+        "name": "Tineo",
+        "position": 1907,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Tineo旅程の参照・航空・宿泊・交通・活動追加更新、貼り付けた予約確認文の保存前プレビュー、保存便の当日情報、表示単位・日付・監視・メール設定を案内。",
+          "conditions": "Tineoアカウント必要。旅程記録を実変更するが航空会社・ホテルの予約は変更しない。料金・枠・地域・監視配信未確認。",
+          "data": "旅程はアカウントへ保存。一般方針の確認メール転送は必要抽出項目のみを口座有効期間・提供に必要な間保持。貼付確認文・チャット履歴とは別。関連会話・メモリ共有注意、実書込・送信未検証。",
+          "aliases": "旅行予約確認文から旅程登録、保存便情報、旅程フライト監視設定"
+        },
+        "en": {
+          "description": "View and update Tineo itineraries with flights, hotels, transport and activities, preview pasted booking confirmations before saving, check saved flights, and manage units, dates, monitoring and email settings.",
+          "conditions": "Tineo account required. Changes actual itinerary records, not airline or hotel reservations. Fees, limits, regions and alert delivery unconfirmed.",
+          "data": "Itineraries stored in account. General confirmation-email forwarding policy retains required extracted fields while account active or as needed for service; distinct from pasted confirmations and chat history. Relevant chat/memory notice; writes and transfers untested.",
+          "aliases": "add itinerary from booking confirmation, saved flight information, itinerary flight monitoring settings"
+        },
+        "eo": {
+          "description": "Konsultu kaj ĝisdatigu Tineo-itinerojn kun flugoj, hoteloj, transporto kaj aktivecoj, antaŭrigardu algluitajn konfirmojn antaŭ konservado, kontrolu konservitajn flugojn kaj mastrumu unuojn, datojn, monitoradon kaj retpoŝtajn agordojn.",
+          "conditions": "Necesas Tineo-konto. Ŝanĝas realajn itinerregistrojn, ne rezervojn de flugkompanioj aŭ hoteloj. Kotizoj, limoj, regionoj kaj atentiglivero nekonfirmitaj.",
+          "data": "Itineroj konservataj en konto. Ĝenerala politiko pri plusendo de konfirma retpoŝto konservas bezonatajn eltiritajn kampojn dum konto aktiva aŭ laŭ servobezono; aparte de algluitaj konfirmoj kaj konversacia historio. Ĝenerala konversacia/memora avizo; skribado kaj transsendo ne testitaj.",
+          "aliases": "aldoni itineron el rezervkonfirmo, konservitaj fluginformoj, flugmonitoraj agordoj"
+        },
+        "fr": {
+          "description": "Consulter et modifier itinéraires Tineo avec vols, hôtels, transports et activités, prévisualiser confirmations collées avant enregistrement, vérifier vols enregistrés et gérer unités, dates, surveillance et e-mails.",
+          "conditions": "Compte Tineo requis. Modifie les itinéraires réels, pas les réservations aériennes/hôtelières. Frais, limites, régions et envoi d'alertes non confirmés.",
+          "data": "Itinéraires enregistrés sur le compte. Politique générale de transfert d'e-mails de confirmation : champs extraits nécessaires conservés pendant activité du compte ou selon besoin ; distinct des confirmations collées et historique chat. Avis général chats/souvenirs ; écriture et transfert non testés.",
+          "aliases": "ajouter itinéraire depuis confirmation, informations vols enregistrés, réglages surveillance vols"
+        },
+        "es": {
+          "description": "Consulta y actualiza itinerarios Tineo con vuelos, hoteles, transporte y actividades, previsualiza confirmaciones pegadas antes de guardar, revisa vuelos guardados y gestiona unidades, fechas, seguimiento y correos.",
+          "conditions": "Cuenta Tineo necesaria. Cambia registros reales del itinerario, no reservas de aerolínea u hotel. Tarifas, límites, regiones y envío de alertas sin confirmar.",
+          "data": "Itinerarios guardados en cuenta. Política general de reenvío de correos de confirmación conserva campos extraídos necesarios mientras cuenta activa o servicio lo necesite; distinto de confirmaciones pegadas e historial chat. Aviso chats/recuerdos; escritura y transferencias no probadas.",
+          "aliases": "añadir itinerario desde confirmación, consultar vuelos guardados, ajustes seguimiento vuelos"
+        },
+        "de": {
+          "description": "Ruft Tineo-Reisepläne ab und ändert Flüge, Hotels, Verkehr und Aktivitäten, zeigt eingefügte Buchungsbestätigung vor Speicherung, prüft gespeicherte Flüge und verwaltet Einheiten, Daten, Überwachung und E-Mail-Einstellungen.",
+          "conditions": "Tineo-Konto nötig. Ändert reale Reiseplanaufzeichnungen, nicht Airline-/Hotelbuchungen. Gebühren, Limits, Regionen und Meldungszustellung unbestätigt.",
+          "data": "Reisepläne im Konto gespeichert. Allgemeine Weiterleitungsrichtlinie für Bestätigungsmails speichert nötige extrahierte Felder solange Konto aktiv oder dienstlich nötig; getrennt von eingefügten Bestätigungen und Chatverlauf. Allgemeiner Chat-/Erinnerungshinweis; Schreibvorgänge und Übertragung nicht getestet.",
+          "aliases": "Reiseplan aus Buchungsbestätigung ergänzen, gespeicherte Flüge prüfen, Flugüberwachung einstellen"
+        },
+        "pt": {
+          "description": "Consulte e atualize roteiros Tineo com voos, hotéis, transporte e atividades, visualize confirmações coladas antes de salvar, confira voos salvos e gerencie unidades, datas, monitoramento e e-mail.",
+          "conditions": "Conta Tineo necessária. Altera registros reais do roteiro, não reservas aéreas/hoteleiras. Taxas, limites, regiões e envio de alertas não confirmados.",
+          "data": "Roteiros salvos na conta. Política geral de encaminhar e-mails de confirmação retém campos necessários extraídos enquanto conta ativa ou serviço precisar; distinta de confirmações coladas e histórico de chat. Aviso conversas/memórias; gravação e transferência não testadas.",
+          "aliases": "adicionar roteiro de confirmação, consultar voos salvos, configurar monitoramento de voos"
+        },
+        "zh": {
+          "description": "查询更新Tineo行程的航班、住宿、交通、活动，粘贴预订确认文本保存前预览，查看已保存航班当日信息，并管理单位、日期、航班监测及邮件设置。",
+          "conditions": "需Tineo账户。修改真实行程记录而不修改航司或酒店预订。费用、上限、地区及通知发送未确认。",
+          "data": "行程保存到账户。一般确认邮件转发政策称仅提取必要字段并在账户有效或服务所需期间保留，与粘贴确认文及聊天历史不同。相关对话记忆一般提示，实际写入传输未测试。",
+          "aliases": "预订确认文添加行程，已保存航班信息，行程航班监测设置"
+        },
+        "ko": {
+          "description": "Tineo 일정 조회·항공·숙박·교통·활동 추가 갱신, 붙여 넣은 예약 확인문 저장 전 미리보기, 저장 항공편 당일 정보, 단위·날짜·모니터링·메일 설정을 안내한다.",
+          "conditions": "Tineo 계정 필요. 실제 일정 기록을 바꾸지만 항공사·호텔 예약은 변경하지 않는다. 요금, 한도, 지역, 알림 전달 미확인.",
+          "data": "일정은 계정에 저장. 일반 확인 메일 전달 방침은 추출한 필요 항목만 계정 유효 기간 또는 서비스 필요 기간 보관하며 붙여 넣은 확인문·채팅 기록과 별개다. 일반 대화·메모리 공유 안내, 실제 쓰기·전송 미검증.",
+          "aliases": "예약 확인문에서 일정 등록, 저장 항공편 정보, 일정 항공편 모니터링 설정"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a9a8d3450b88191835993047364a53b": {
+      "observed_official_id": "plugin_asdk_app_6a9a8d3450b88191835993047364a53b",
+      "name": "Radisson Hotels",
+      "provider": "Radisson Hotel Group",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9a8d3450b88191835993047364a53b?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_800_2026-12-15.json",
+          "index": 10,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9a8d3450b88191835993047364a53b?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/radisson-hotels_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Radisson Hotel Group"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.radissonhotels.com/en-us/terms-and-conditions",
+        "https://www.radissonhotels.com/en-us/privacy/printable",
+        "https://openai.com/index/radisson/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p03r17",
+        "name": "Radisson Hotels",
+        "position": 1908,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Radisson系列のホテルを地域・日程・予算・設備・目的地との近さで絞り、地図上で価格・施設詳細を比較して外部予約リンクへ案内。",
+          "conditions": "予約確定・支払いは外部。価格・空室・会員特典・取消は予約先で確認。地域・参加施設・ログイン・連携料金未確認。",
+          "data": "規約リンクはRewards向け。検索の日程・予算と外部予約・会員データ処理は別。関連会話・メモリ共有注意、具体保持・共有未確認。",
+          "aliases": "Radissonホテル地図検索、宿泊予算施設比較、目的地に近いホテル"
+        },
+        "en": {
+          "description": "Filter Radisson properties by region, dates, budget, amenities and proximity; compare prices and property details on a map with external booking links.",
+          "conditions": "Booking confirmation and payment external. Verify rates, availability, member benefits and cancellation with booking provider. Regions, participating properties, sign-in and connector fees unconfirmed.",
+          "data": "Terms link is Rewards-related. Search dates/budget differ from external booking and membership data processing. Relevant chat/memory notice; specific retention and sharing unconfirmed.",
+          "aliases": "Radisson hotel map search, compare hotel budgets and amenities, hotels near destination"
+        },
+        "eo": {
+          "description": "Filtru Radisson-hotelojn laŭ regiono, datoj, buĝeto, instalaĵoj kaj proksimeco; komparu prezojn kaj detalojn sur mapo kun eksteraj rezervligiloj.",
+          "conditions": "Rezervkonfirmo kaj pago eksteraj. Kontrolu tarifojn, haveblon, membroavantaĝojn kaj nuligon ĉe rezervanto. Regionoj, partoprenantaj hoteloj, ensaluto kaj konektilkostoj nekonfirmitaj.",
+          "data": "Kondiĉligilo rilatas Rewards. Serĉdatoj/buĝeto apartas de ekstera rezerva kaj membra traktado. Konversacia/memora avizo; specifa konservado kaj dividado nekonfirmitaj.",
+          "aliases": "Radisson-hotela maposerĉo, kompari hotelbuĝeton kaj instalaĵojn, hoteloj proksime al celloko"
+        },
+        "fr": {
+          "description": "Filtrer hôtels Radisson par région, dates, budget, équipements et proximité ; comparer tarifs et détails sur carte avec liens externes.",
+          "conditions": "Confirmation et paiement externes. Vérifier tarifs, disponibilités, avantages membres et annulation auprès du prestataire. Régions, hôtels participants, connexion et frais non confirmés.",
+          "data": "Lien conditions concerne Rewards. Dates/budget de recherche distincts des données de réservation et adhésion externes. Avis chats/souvenirs ; conservation et partage spécifiques non confirmés.",
+          "aliases": "recherche hôtels Radisson sur carte, comparer budget et équipements, hôtels proches destination"
+        },
+        "es": {
+          "description": "Filtra hoteles Radisson por región, fechas, presupuesto, servicios y cercanía; compara precios y detalles en mapa con enlaces externos.",
+          "conditions": "Confirmación y pago externos. Verifica precios, disponibilidad, beneficios y cancelación con el proveedor. Regiones, hoteles participantes, acceso y coste del conector sin confirmar.",
+          "data": "Enlace de términos se refiere a Rewards. Fechas/presupuesto de búsqueda distintos de datos externos de reserva y membresía. Aviso chats/recuerdos; retención y cesión específicas sin confirmar.",
+          "aliases": "buscar hoteles Radisson en mapa, comparar presupuesto e instalaciones, hoteles cerca de destino"
+        },
+        "de": {
+          "description": "Filtert Radisson-Hotels nach Region, Datum, Budget, Ausstattung und Nähe; vergleicht Preise und Details auf Karte mit externen Buchungslinks.",
+          "conditions": "Buchungsbestätigung und Zahlung extern. Preise, Verfügbarkeit, Vorteile und Storno beim Buchungsanbieter prüfen. Regionen, teilnehmende Häuser, Anmeldung und Connectorkosten unbestätigt.",
+          "data": "AGB-Link betrifft Rewards. Suchdatum/Budget getrennt von externer Buchungs- und Mitgliedsdatenverarbeitung. Chat-/Erinnerungshinweis; konkrete Speicherung/Weitergabe unbestätigt.",
+          "aliases": "Radisson Hotels auf Karte suchen, Hotelbudget und Ausstattung vergleichen, Hotels nahe Reiseziel"
+        },
+        "pt": {
+          "description": "Filtre hotéis Radisson por região, datas, orçamento, comodidades e proximidade; compare preços e detalhes no mapa com links externos.",
+          "conditions": "Confirmação e pagamento externos. Confira preços, disponibilidade, benefícios e cancelamento com provedor da reserva. Regiões, hotéis participantes, login e taxas não confirmados.",
+          "data": "Link de termos refere-se a Rewards. Datas/orçamento da busca distintos dos dados externos de reserva e associação. Aviso conversas/memórias; retenção e compartilhamento específicos não confirmados.",
+          "aliases": "buscar hotéis Radisson no mapa, comparar orçamento e comodidades, hotéis perto do destino"
+        },
+        "zh": {
+          "description": "按地区、日期、预算、设施及距目的地远近筛选Radisson酒店，在地图比较价格及详情并转到外部预订链接。",
+          "conditions": "确认预订付款在外部。价格、库存、会员权益、取消须向预订方确认。地区、参与酒店、登录及连接器费用未确认。",
+          "data": "条款链接针对Rewards。搜索日期预算与外部预订会员数据处理不同。相关对话记忆共享提示，具体保存共享未确认。",
+          "aliases": "Radisson酒店地图搜索，住宿预算设施比较，目的地附近酒店"
+        },
+        "ko": {
+          "description": "Radisson 호텔을 지역·날짜·예산·시설·목적지와 거리로 필터링해 지도에서 가격과 상세 정보를 비교하고 외부 예약 링크를 안내한다.",
+          "conditions": "예약 확정·결제 외부. 가격·재고·회원 혜택·취소는 예약처 확인. 지역·참여 시설·로그인·연동 요금 미확인.",
+          "data": "약관 링크는 Rewards 대상. 검색 날짜·예산과 외부 예약·회원 자료 처리는 별개다. 대화·메모리 공유 안내, 구체적 보관·공유 미확인.",
+          "aliases": "Radisson 호텔 지도 검색, 숙박 예산 시설 비교, 목적지 가까운 호텔"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a5f824d0e9c8191a317dd7f8673a95d": {
+      "observed_official_id": "plugin_asdk_app_6a5f824d0e9c8191a317dd7f8673a95d",
+      "name": "Kingston Hotels",
+      "provider": "The Hotels Network",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5f824d0e9c8191a317dd7f8673a95d?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_701_2026-12-14.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5f824d0e9c8191a317dd7f8673a95d?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/kingston-hotels_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "The Hotels Network"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.mylighthouse.com/terms-and-conditions",
+        "https://info.thehotelsnetwork.com/hubfs/THN/Connect%20AI%20app%20launch/Privacy%20Policy%20Connect%20AI%20%28ENG%29.pdf",
+        "https://www.kingstonhotelsgroup.com/contact-us",
+        "https://www.kingstonhotelsgroup.com/privacy-policy1",
+        "https://www.kingstonhotelsgroup.com/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p03r18",
+        "name": "Kingston Hotels",
+        "position": 1909,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "バンコクのKingston系ホテル・施設情報、直接予約の朝食・特別オファー、早期チェックイン・延長チェックアウトを調べる。",
+          "conditions": "早着遅出は空室等条件次第。対象施設・プラン、決済・予約確定・取消、室料・税・連携料未確認。THN専用方針では別アカウント発行なし、Lighthouse法人購読と宿泊条件は別。",
+          "data": "THN専用方針は問合せ・技術情報を処理し、個人識別可能な永続チャットを保存しないと説明。IP・API時刻等最大30日、匿名/集約情報はホテル共有の場合あり。ホテル独自予約フォームとは別。関連会話・メモリ共有注意、実処理未検証。",
+          "aliases": "バンコクKingstonホテル朝食、早期チェックイン条件、直接予約特典比較"
+        },
+        "en": {
+          "description": "Find Bangkok Kingston hotels and property information, direct-booking breakfast and special offers, early check-in and late checkout.",
+          "conditions": "Early/late access depends on availability. Properties/plans, payment, booking confirmation, cancellation, room rates, taxes and integration fees unconfirmed. THN dedicated policy says no separate account issued; Lighthouse company subscriptions differ from accommodation.",
+          "data": "THN dedicated policy describes processing inquiries and technical information without storing persistent personally identifiable chats. IP/API timestamps etc. up to 30 days; anonymous/aggregated data may be shared with hotels. Hotel booking forms separate. General chat/memory notice; actual processing untested.",
+          "aliases": "Bangkok Kingston hotel breakfast, early check-in conditions, direct booking benefits"
+        },
+        "eo": {
+          "description": "Serĉu Bangkokajn Kingston-hotelojn kaj detalojn, rektrezervajn matenmanĝojn kaj specialajn ofertojn, fruan enregistron kaj malfruan elregistron.",
+          "conditions": "Frua/malfrua aliro dependas de haveblo. Hoteloj/planoj, pago, rezervkonfirmo, nuligo, ĉambrotarifoj, impostoj kaj integrokostoj nekonfirmitaj. THN-politiko diras neniu aparta konto; Lighthouse-kompaniaj abonoj apartas de loĝado.",
+          "data": "THN-politiko priskribas traktadon de demandoj kaj teknikaj informoj sen daŭra konservado de persone identigeblaj konversacioj. IP/API-tempoj ktp. ĝis 30 tagoj; anonimaj/agregitaj datumoj povas esti dividitaj kun hoteloj. Hotelaj rezervformularoj apartas. Konversacia/memora avizo; fakta traktado ne testita.",
+          "aliases": "Bangkok Kingston-hotela matenmanĝo, frua enregistra kondiĉo, rektrezervaj avantaĝoj"
+        },
+        "fr": {
+          "description": "Trouver hôtels Kingston à Bangkok, établissements, petit-déjeuner et offres directes, arrivée anticipée et départ tardif.",
+          "conditions": "Arrivée/départ selon disponibilité. Établissements/offres, paiement, confirmation, annulation, tarifs, taxes et frais non confirmés. Politique THN dédiée indique aucun compte distinct ; abonnements professionnels Lighthouse distincts de l'hôtel.",
+          "data": "THN décrit traiter requêtes et données techniques sans stocker durablement de chats identifiables. IP/horodatages API etc. jusqu'à 30 jours ; données anonymes/agrégées parfois partagées avec hôtels. Formulaires hôteliers distincts. Avis chats/souvenirs ; traitement réel non testé.",
+          "aliases": "petit-déjeuner Kingston Bangkok, conditions arrivée anticipée, avantages réservation directe"
+        },
+        "es": {
+          "description": "Busca hoteles Kingston en Bangkok, instalaciones, desayuno y ofertas directas, entrada temprana y salida tardía.",
+          "conditions": "Entrada/salida según disponibilidad. Hoteles/planes, pago, confirmación, cancelación, tarifas, impuestos y coste de integración sin confirmar. Política THN dice sin cuenta aparte; suscripciones empresariales Lighthouse distintas de alojamiento.",
+          "data": "THN describe tratar consultas e información técnica sin guardar chats identificables de forma persistente. IP/horas API etc. hasta 30 días; datos anónimos/agregados pueden compartirse con hoteles. Formularios hoteleros aparte. Aviso chats/recuerdos; tratamiento real no probado.",
+          "aliases": "desayuno Kingston Bangkok, condiciones entrada temprana, ventajas reserva directa"
+        },
+        "de": {
+          "description": "Sucht Kingston-Hotels in Bangkok, Hotelinfos, Frühstück und Sonderangebote bei Direktbuchung, frühen Check-in und späten Check-out.",
+          "conditions": "Früh/spät abhängig von Verfügbarkeit. Betriebe/Tarife, Zahlung, Bestätigung, Storno, Zimmerpreise, Steuern und Integrationskosten unbestätigt. THN-Richtlinie: kein separates Konto; Lighthouse-Unternehmensabos getrennt von Unterkunft.",
+          "data": "THN beschreibt Verarbeitung von Anfragen und Technikdaten ohne dauerhafte Speicherung personenbezogen identifizierbarer Chats. IP/API-Zeitstempel etc. bis 30 Tage; anonymisierte/aggregierte Daten ggf. an Hotels. Hotel-Buchungsformulare separat. Chat-/Erinnerungshinweis; reale Verarbeitung nicht getestet.",
+          "aliases": "Kingston Hotel Bangkok Frühstück, früher Check-in Bedingungen, Direktbuchungsvorteile"
+        },
+        "pt": {
+          "description": "Busque hotéis Kingston em Bangkok, informações, café da manhã e ofertas diretas, entrada antecipada e saída tardia.",
+          "conditions": "Entrada/saída conforme disponibilidade. Hotéis/planos, pagamento, confirmação, cancelamento, tarifas, impostos e taxas não confirmados. Política THN diz sem conta separada; assinaturas empresariais Lighthouse distintas da hospedagem.",
+          "data": "THN descreve tratar consultas e dados técnicos sem guardar conversas identificáveis de forma persistente. IP/horários API etc. até 30 dias; dados anônimos/agregados podem ser compartilhados com hotéis. Formulários hoteleiros distintos. Aviso conversas/memórias; tratamento real não testado.",
+          "aliases": "café da manhã Kingston Bangkok, condições check-in antecipado, benefícios reserva direta"
+        },
+        "zh": {
+          "description": "查找曼谷Kingston酒店及设施信息、直订早餐和特别优惠、提前入住及延迟退房。",
+          "conditions": "提前延迟取决于库存。适用酒店套餐、付款确认、取消、房价税费及集成费用未确认。THN专用政策称不另开账户；Lighthouse企业订阅与住宿条件不同。",
+          "data": "THN称处理查询技术资料，不持久保存可识别个人聊天。IP/API时间等最长30天，匿名汇总资料可能共享给酒店。酒店自有预订表单另计。相关对话记忆提示，实际处理未测试。",
+          "aliases": "曼谷Kingston酒店早餐，提前入住条件，直订权益比较"
+        },
+        "ko": {
+          "description": "방콕 Kingston 계열 호텔, 시설, 직예약 조식·특별 오퍼, 조기 체크인·늦은 체크아웃을 조회한다.",
+          "conditions": "조기·늦은 이용은 재고 조건에 따른다. 시설·요금제, 결제·확정·취소, 객실 요금·세금·연동 요금 미확인. THN 전용 방침은 별도 계정 발행 없음, Lighthouse 기업 구독과 숙박 조건은 별개다.",
+          "data": "THN은 문의·기술 자료 처리, 개인 식별 가능한 대화의 영구 저장 없음이라 설명한다. IP·API 시각 등 최대 30일, 익명·집계 자료는 호텔에 공유될 수 있다. 호텔 자체 예약 폼 별도. 대화·메모리 공유 안내, 실제 처리 미검증.",
+          "aliases": "방콕 Kingston 호텔 조식, 조기 체크인 조건, 직예약 혜택 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a6b14984cd08191aa17bfeca01a94bc": {
+      "observed_official_id": "plugin_asdk_app_6a6b14984cd08191aa17bfeca01a94bc",
+      "name": "Shqiponja eSIM",
+      "provider": "BESMIR GERMIZI",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6b14984cd08191aa17bfeca01a94bc",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_hold_recheck_2440_2026-12-26.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6b14984cd08191aa17bfeca01a94bc",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/shqiponja-esim_2026-12-08.json",
+          "scope": "earlier_provider_only_source_not_fixed_id_or_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": null,
+          "provider": "VALA TECH 2026 LLC"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2495_2026-12-26.json",
+          "roster_id": "atlas-pdf-travel-p03r19",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/shqiponja-esim_2026-12-08.json",
+          "provider": "VALA TECH 2026 LLC",
+          "version": null,
+          "source_url": "https://shqiponjaesim.com/privacy",
+          "checked_on": "2026-12-08",
+          "scope": "provider_guide_only_not_same_fixed_id"
+        }
+      ],
+      "provider_sources": [
+        "https://shqiponjaesim.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p03r19",
+        "name": "Shqiponja eSIM",
+        "position": 1910,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "recovered_current_body_reference"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "世界のeSIM通信プランを旅行先・容量・日数・価格上限で公開カタログから比較。",
+          "conditions": "読み取り専用。注文・決済・有効化・購入リンク・アカウント作成なし。カード提供元BESMIR GERMIZIと一般販売VALA TECH 2026 LLCを区別。価格、対応地域・連携料・枠未確認。",
+          "data": "11/22方針は検索条件のみ送信、MCP本体は入出力をDB/ファイル保存しないと説明。OpenAIも受領、ホストログ別で保持不明。一般サイト決済・連絡先・SMS・広告データと区別、実送信未検証。",
+          "aliases": "旅行eSIM通信容量比較、国別eSIMカタログ、eSIM日数価格検索"
+        },
+        "en": {
+          "description": "Compare worldwide eSIM plans in a public catalogue by destination, data allowance, days and maximum price.",
+          "conditions": "Read-only; no order, payment, activation, purchase link or account creation. Listing provider BESMIR GERMIZI distinct from general sales company VALA TECH 2026 LLC. Prices, coverage, connector fees and limits unconfirmed.",
+          "data": "Nov 22 policy says only search criteria sent; MCP itself does not store inputs/outputs in database/files. OpenAI also receives data; hosting logs separate with unknown retention. General site payment, contact, SMS and advertising data separate. Actual transfer untested.",
+          "aliases": "travel eSIM data comparison, eSIM catalogue by country, eSIM duration and price search"
+        },
+        "eo": {
+          "description": "Komparu tutmondajn eSIM-planojn en publika katalogo laŭ celloko, datumkvanto, tagoj kaj maksimuma prezo.",
+          "conditions": "Nurlegado; neniu mendo, pago, aktivigo, aĉetligilo aŭ kontkreado. Karta provizanto BESMIR GERMIZI aparta de ĝenerala vendfirmao VALA TECH 2026 LLC. Prezoj, kovrado, konektilkostoj kaj limoj nekonfirmitaj.",
+          "data": "Politiko de la 22-a de novembro diras nur serĉkriterioj sendataj; MCP mem ne konservas enigojn/eligojn en datumbazo/dosieroj. OpenAI ankaŭ ricevas datumojn; gastigprotokoloj apartaj kun nekonata konservado. Ĝeneralaj pagaj, kontaktaj, SMS-aj kaj reklamaj datumoj apartas. Fakta transsendo ne testita.",
+          "aliases": "kompari vojaĝajn eSIM-datumkvantojn, eSIM-katalogo laŭ lando, eSIM-daŭro kaj prezo"
+        },
+        "fr": {
+          "description": "Comparer forfaits eSIM mondiaux du catalogue public selon destination, volume, jours et prix maximal.",
+          "conditions": "Lecture seule ; pas de commande, paiement, activation, lien d'achat ni création de compte. Fournisseur de fiche BESMIR GERMIZI distinct du vendeur général VALA TECH 2026 LLC. Prix, couverture, frais et limites non confirmés.",
+          "data": "Politique du 22 novembre : seuls critères de recherche transmis ; MCP ne stocke pas entrées/sorties en base/fichiers. OpenAI reçoit aussi des données ; logs hébergeur distincts, conservation inconnue. Paiements, contacts, SMS et publicité du site général distincts. Transfert réel non testé.",
+          "aliases": "comparer volumes eSIM voyage, catalogue eSIM par pays, recherche eSIM durée et prix"
+        },
+        "es": {
+          "description": "Compara planes eSIM mundiales del catálogo público por destino, datos, días y precio máximo.",
+          "conditions": "Solo lectura; sin pedido, pago, activación, enlace de compra ni creación de cuenta. Proveedor de ficha BESMIR GERMIZI distinto del vendedor general VALA TECH 2026 LLC. Precios, cobertura, tarifas y límites sin confirmar.",
+          "data": "Política 22 noviembre: solo criterios de búsqueda enviados; MCP no almacena entradas/salidas en base o archivos. OpenAI también recibe datos; logs del alojamiento aparte con retención desconocida. Datos de pago, contacto, SMS y publicidad general distintos. Transferencia real no probada.",
+          "aliases": "comparar datos eSIM viaje, catálogo eSIM por país, buscar eSIM por duración y precio"
+        },
+        "de": {
+          "description": "Vergleicht weltweite eSIM-Tarife aus öffentlichem Katalog nach Ziel, Datenmenge, Tagen und Maximalpreis.",
+          "conditions": "Nur lesend; keine Bestellung, Zahlung, Aktivierung, Kauflinks oder Kontoerstellung. Eintragsanbieter BESMIR GERMIZI getrennt vom Verkäufer VALA TECH 2026 LLC. Preise, Abdeckung, Connectorkosten und Limits unbestätigt.",
+          "data": "Richtlinie 22. November: nur Suchkriterien übertragen; MCP selbst speichert Ein-/Ausgaben nicht in Datenbank/Dateien. OpenAI erhält ebenfalls Daten; Hostinglogs separat mit unbekannter Frist. Allgemeine Zahlungs-, Kontakt-, SMS- und Werbedaten getrennt. Übertragung nicht getestet.",
+          "aliases": "Reise-eSIM Datenmengen vergleichen, eSIM-Katalog nach Land, eSIM Laufzeit und Preis suchen"
+        },
+        "pt": {
+          "description": "Compare planos eSIM mundiais do catálogo público por destino, franquia, dias e preço máximo.",
+          "conditions": "Somente leitura; sem pedido, pagamento, ativação, link de compra ou criação de conta. Provedor BESMIR GERMIZI distinto do vendedor geral VALA TECH 2026 LLC. Preços, cobertura, taxas e limites não confirmados.",
+          "data": "Política de 22 de novembro: apenas critérios de busca enviados; MCP não guarda entradas/saídas em banco/arquivos. OpenAI também recebe dados; logs da hospedagem separados com retenção desconhecida. Dados de pagamento, contato, SMS e anúncios do site geral distintos. Transferência real não testada.",
+          "aliases": "comparar franquias eSIM viagem, catálogo eSIM por país, buscar eSIM por duração e preço"
+        },
+        "zh": {
+          "description": "按目的地、流量、天数及最高价格比较全球公开目录中的eSIM套餐。",
+          "conditions": "只读，无下单、付款、激活、购买链接及账户创建。列出提供商BESMIR GERMIZI与一般销售公司VALA TECH 2026 LLC不同。价格、覆盖、连接器费用及上限未确认。",
+          "data": "11月22日政策称仅传搜索条件，MCP本体不将输入输出保存到数据库文件。OpenAI也接收；托管日志另计、期限未知。一般网站付款、联系资料、短信及广告数据不同，实际传输未测试。",
+          "aliases": "旅行eSIM流量比较，按国家查eSIM目录，eSIM天数价格搜索"
+        },
+        "ko": {
+          "description": "전 세계 공개 eSIM 카탈로그를 목적지·데이터 용량·일수·최대 가격으로 비교한다.",
+          "conditions": "읽기 전용으로 주문·결제·활성화·구매 링크·계정 생성 없음. 카드 제공사 BESMIR GERMIZI와 일반 판매사 VALA TECH 2026 LLC 구별. 가격, 범위, 연동 요금·한도 미확인.",
+          "data": "11월 22일 방침은 검색 조건만 전송, MCP 본체는 입력·출력을 DB/파일에 저장하지 않는다고 설명한다. OpenAI도 수신하며 호스팅 로그 별도·기간 불명. 일반 사이트 결제·연락처·SMS·광고 자료와 별개. 실제 전송 미검증.",
+          "aliases": "여행 eSIM 용량 비교, 국가별 eSIM 카탈로그, eSIM 일수 가격 검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a7373c41e6c81919bdbafd2cf9aae36": {
+      "observed_official_id": "plugin_asdk_app_6a7373c41e6c81919bdbafd2cf9aae36",
+      "name": "Mitsis Hotels",
+      "provider": "The Hotels Network",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7373c41e6c81919bdbafd2cf9aae36?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_744_2026-12-14.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7373c41e6c81919bdbafd2cf9aae36?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/mitsis-hotels_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "The Hotels Network"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.mitsis.com/en/terms-of-use",
+        "https://www.mitsis.com/en/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p03r20",
+        "name": "Mitsis Hotels",
+        "position": 1911,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ギリシャのクレタ、コルフ、コス、サントリーニ、ロドス、アテネ、ピレウスでMitsis、Mitsis Selection、Canvas by Mitsis、Mitsis N’Uのホテル・リゾートを用途・滞在先で比較。",
+          "conditions": "目的地・施設案内。実空室・料金、予約・決済、連携料金・認証・枠未確認。カード提供元The Hotels Networkとリンク先Mitsis本体を区別。",
+          "data": "ホテル一般方針は目的・法的要件に必要な期間保持と契約下委託を説明するが、カードの権限・処理とは別。連携固有送信先、履歴・保持未確認、関連会話・メモリ共有注意。",
+          "aliases": "ギリシャ島リゾート比較、Mitsisホテル検索、ギリシャ4ブランド宿泊比較"
+        },
+        "en": {
+          "description": "Compare Mitsis, Mitsis Selection, Canvas by Mitsis and Mitsis N’U hotels/resorts in Crete, Corfu, Kos, Santorini, Rhodes, Athens and Piraeus by trip purpose and destination.",
+          "conditions": "Destination and property guidance. Actual availability, rates, booking, payment, connector fees, authentication and limits unconfirmed. Listing provider The Hotels Network distinct from linked Mitsis main site.",
+          "data": "Hotel general policy describes retention as needed for purpose/legal requirements and contractual processors, not connector-specific permissions or processing. Recipients, history and retention unconfirmed; relevant chat or memory may be shared.",
+          "aliases": "Greek island resort comparison, Mitsis hotel search, compare four Greek hotel brands"
+        },
+        "eo": {
+          "description": "Komparu hotelojn kaj feriejojn Mitsis, Mitsis Selection, Canvas by Mitsis kaj Mitsis N’U en Kreto, Korfuo, Kos, Santorino, Rodiso, Ateno kaj Pireo laŭ vojaĝcelo kaj loko.",
+          "conditions": "Celloka kaj hotela gvido. Fakta haveblo, tarifoj, rezervo, pago, konektilkostoj, aŭtentikigo kaj limoj nekonfirmitaj. Karta provizanto The Hotels Network aparta de ligita Mitsis-retejo.",
+          "data": "Ĝenerala hotela politiko priskribas konservadon laŭ celo/juraj bezonoj kaj kontraktajn traktantojn, ne konektilajn permesojn aŭ traktadon. Ricevantoj, historio kaj konservado nekonfirmitaj; rilataj konversacioj aŭ memoroj povas esti dividitaj.",
+          "aliases": "kompari grekajn insulferiejojn, serĉi Mitsis-hotelojn, kompari kvar grekajn hotelmarkojn"
+        },
+        "fr": {
+          "description": "Comparer hôtels et resorts Mitsis, Mitsis Selection, Canvas by Mitsis et Mitsis N’U en Crète, Corfou, Kos, Santorin, Rhodes, Athènes et Le Pirée selon motif et lieu de séjour.",
+          "conditions": "Guide destinations et établissements. Disponibilité réelle, tarifs, réservation, paiement, frais, authentification et limites non confirmés. Fournisseur The Hotels Network distinct du site Mitsis lié.",
+          "data": "Politique hôtelière générale décrit conservation selon finalité/obligations légales et sous-traitants contractuels, pas les droits ou traitements du connecteur. Destinataires, historique et conservation non confirmés ; conversations ou souvenirs pertinents peuvent être partagés.",
+          "aliases": "comparer resorts des îles grecques, recherche hôtels Mitsis, comparer quatre marques hôtelières grecques"
+        },
+        "es": {
+          "description": "Compara hoteles y resorts Mitsis, Mitsis Selection, Canvas by Mitsis y Mitsis N’U en Creta, Corfú, Kos, Santorini, Rodas, Atenas y El Pireo según finalidad y destino.",
+          "conditions": "Guía de destinos e instalaciones. Disponibilidad real, tarifas, reserva, pago, coste, autenticación y límites sin confirmar. Proveedor The Hotels Network distinto de web Mitsis enlazada.",
+          "data": "Política hotelera general describe retención según finalidad/obligaciones legales y encargados contractuales, no permisos o tratamiento del conector. Destinatarios, historial y retención sin confirmar; pueden compartirse conversaciones o recuerdos pertinentes.",
+          "aliases": "comparar resorts islas griegas, buscar hoteles Mitsis, comparar cuatro marcas hoteleras griegas"
+        },
+        "de": {
+          "description": "Vergleicht Mitsis, Mitsis Selection, Canvas by Mitsis und Mitsis N’U Hotels/Resorts auf Kreta, Korfu, Kos, Santorin, Rhodos, Athen und Piräus nach Reisezweck und Ort.",
+          "conditions": "Ziel- und Hotelinformationen. Reale Verfügbarkeit, Tarife, Buchung, Zahlung, Connectorkosten, Authentifizierung und Limits unbestätigt. Anbieter The Hotels Network getrennt von verlinkter Mitsis-Hauptseite.",
+          "data": "Allgemeine Hotelrichtlinie beschreibt Speicherung nach Zweck/Rechtspflichten und vertragliche Verarbeiter, nicht Connectorrechte oder -verarbeitung. Empfänger, Verlauf und Speicherung unbestätigt; relevante Chats oder Erinnerungen können geteilt werden.",
+          "aliases": "griechische Inselresorts vergleichen, Mitsis Hotels suchen, vier griechische Hotelmarken vergleichen"
+        },
+        "pt": {
+          "description": "Compare hotéis e resorts Mitsis, Mitsis Selection, Canvas by Mitsis e Mitsis N’U em Creta, Corfu, Kos, Santorini, Rodes, Atenas e Pireu por objetivo e destino.",
+          "conditions": "Guia de destinos e propriedades. Disponibilidade real, tarifas, reserva, pagamento, taxas, autenticação e limites não confirmados. Provedor The Hotels Network distinto do site Mitsis vinculado.",
+          "data": "Política hoteleira geral descreve retenção conforme finalidade/exigências legais e processadores contratados, não permissões ou tratamento do conector. Destinatários, histórico e retenção não confirmados; conversas ou memórias relevantes podem ser compartilhadas.",
+          "aliases": "comparar resorts nas ilhas gregas, buscar hotéis Mitsis, comparar quatro marcas hoteleiras gregas"
+        },
+        "zh": {
+          "description": "按用途及住宿地比较克里特、科孚、科斯、圣托里尼、罗得、雅典、比雷埃夫斯的Mitsis、Mitsis Selection、Canvas by Mitsis及Mitsis N’U酒店度假村。",
+          "conditions": "目的地及设施指南。实际库存价格、预订付款、连接器费用认证上限未确认。列出提供商The Hotels Network与链接Mitsis主站不同。",
+          "data": "酒店一般政策称按目的法律需要保存并可能合同委托，并非连接器权限处理。接收方、历史及保存未确认；可能共享相关对话或记忆。",
+          "aliases": "希腊岛屿度假村比较，Mitsis酒店搜索，希腊四品牌酒店比较"
+        },
+        "ko": {
+          "description": "그리스 크레타, 코르푸, 코스, 산토리니, 로도스, 아테네, 피레우스의 Mitsis, Mitsis Selection, Canvas by Mitsis, Mitsis N’U 호텔·리조트를 목적·숙박지로 비교한다.",
+          "conditions": "여행지·시설 안내. 실제 재고·가격, 예약·결제, 연동 요금·인증·한도 미확인. 카드 제공사 The Hotels Network와 링크된 Mitsis 본체 구별.",
+          "data": "호텔 일반 방침은 목적·법적 요건에 필요한 보관과 계약 위탁을 설명하나 연동 권한·처리와 별개다. 수신처·기록·보관 미확인, 관련 대화·메모리가 공유될 수 있다.",
+          "aliases": "그리스 섬 리조트 비교, Mitsis 호텔 검색, 그리스 4개 브랜드 숙박 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1912行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
