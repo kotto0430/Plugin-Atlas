@@ -1,0 +1,603 @@
+{
+  "schema_version": 1,
+  "batch": 214,
+  "created_at_jst": "2026-12-29T12:54:00+09:00",
+  "research_parent": "8e86c814f08f5e651484ab664b258acf1aa38cf4",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細・品質選別を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "AutoRentalsの総額の範囲、航空券検索と予約・発券、ForeFlight個人契約とChatGPT契約、Hiltonのポイント条件と予約確定を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a4c03e91a808191a13baf01a3c58f36": {
+      "observed_official_id": "plugin_asdk_app_6a4c03e91a808191a13baf01a3c58f36",
+      "name": "AutoRentals",
+      "provider": "AutoRentals",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a4c03e91a808191a13baf01a3c58f36?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1800_2026-12-22.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-22",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a4c03e91a808191a13baf01a3c58f36?locale=id-ID",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/autorentals_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.1",
+          "provider": "AutoRentals"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l42",
+        "name": "AutoRentals",
+        "position": 1711,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "米国内の100以上のレンタカーブランドを横断して空車・料金・貸出条件を比較。片道利用や若年運転者の条件も調べられる。",
+          "conditions": "予約はAutoRentals.comで行う。基本料金・税・手数料が通常の表示範囲で、保険や現地追加料金・保証金・取消条件・年齢制限は個別確認。",
+          "data": "検索条件と関連会話・メモリが接続時に共有され得る。実送信・保持・予約は未検証。",
+          "aliases": "アメリカのレンタカー比較、片道レンタカー、若年運転者料金"
+        },
+        "en": {
+          "description": "Compare available rental cars, rates and rental policies across over 100 brands in the US, including one-way and young-driver options.",
+          "conditions": "Book on AutoRentals.com. Base rates, taxes and fees are normally included; check insurance, counter charges, deposits, age and cancellation rules separately.",
+          "data": "Search criteria and relevant chat or memory may be shared on connection. Actual transfers, retention and bookings are untested.",
+          "aliases": "US rental car comparison, one-way car rental, young-driver fees"
+        },
+        "eo": {
+          "description": "Komparu haveblajn luaŭtojn, tarifojn kaj lukondiĉojn de pli ol 100 markoj en Usono, ankaŭ por unudirekta luo kaj junaj ŝoforoj.",
+          "conditions": "Rezervu ĉe AutoRentals.com. Baztarifoj, impostoj kaj kotizoj kutime estas inkluzivitaj; aparte kontrolu asekuron, surlokajn kostojn, deponojn, aĝon kaj nuligon.",
+          "data": "Serĉkondiĉoj kaj rilataj konversacioj aŭ memoroj povas esti dividitaj ĉe konekto. Faktaj transsendo, konservado kaj rezervoj ne estas testitaj.",
+          "aliases": "kompari luaŭtojn en Usono, unudirekta aŭtoluado, kotizoj por junaj ŝoforoj"
+        },
+        "fr": {
+          "description": "Comparer les voitures de location disponibles, les tarifs et les conditions de plus de 100 marques aux États-Unis, y compris les allers simples et les jeunes conducteurs.",
+          "conditions": "Réservation sur AutoRentals.com. Le prix de base, les taxes et frais sont généralement inclus ; vérifier séparément assurance, suppléments sur place, dépôt, âge et annulation.",
+          "data": "Les critères de recherche et les conversations ou souvenirs pertinents peuvent être partagés à la connexion. Transfert, conservation et réservation non testés.",
+          "aliases": "comparateur de location de voitures aux États-Unis, location aller simple, frais jeune conducteur"
+        },
+        "es": {
+          "description": "Compara coches de alquiler disponibles, tarifas y condiciones de más de 100 marcas en EE. UU., incluidas opciones de solo ida y conductores jóvenes.",
+          "conditions": "Reserva en AutoRentals.com. Normalmente incluye tarifa base, impuestos y cargos; verifica por separado seguro, extras en destino, depósito, edad y cancelación.",
+          "data": "Al conectar pueden compartirse criterios de búsqueda, conversaciones y recuerdos pertinentes. Envío, conservación y reservas no probados.",
+          "aliases": "comparar alquiler de coches en EE. UU., alquiler solo ida, recargo conductor joven"
+        },
+        "de": {
+          "description": "Vergleicht verfügbare Mietwagen, Preise und Mietbedingungen von über 100 Marken in den USA, auch Einwegmieten und Angebote für junge Fahrer.",
+          "conditions": "Buchung auf AutoRentals.com. Grundpreis, Steuern und Gebühren sind üblicherweise enthalten; Versicherung, Zusatzkosten vor Ort, Kaution, Alters- und Stornoregeln separat prüfen.",
+          "data": "Suchkriterien sowie relevante Chats und Erinnerungen können bei Verbindung geteilt werden. Übertragung, Speicherung und Buchung nicht getestet.",
+          "aliases": "Mietwagenvergleich USA, Einwegmiete, Jungfahrergebühren"
+        },
+        "pt": {
+          "description": "Compare carros disponíveis, tarifas e condições de locação de mais de 100 marcas nos EUA, inclusive viagens só de ida e opções para jovens condutores.",
+          "conditions": "Reserve em AutoRentals.com. Tarifa base, impostos e taxas normalmente estão incluídos; confira seguro, extras locais, caução, idade e cancelamento separadamente.",
+          "data": "Os critérios de busca e conversas ou memórias relevantes podem ser compartilhados ao conectar. Envio, retenção e reservas não testados.",
+          "aliases": "comparar aluguel de carros nos EUA, aluguel só de ida, taxa de jovem condutor"
+        },
+        "zh": {
+          "description": "比较美国100多个租车品牌的可用车辆、价格和租赁条件，包括异地还车及年轻驾驶员选项。",
+          "conditions": "在AutoRentals.com预订。通常显示基本租金、税费和手续费；保险、现场附加费、押金、年龄及取消规则需另行核实。",
+          "data": "连接时可能共享搜索条件及相关对话和记忆。实际传输、保存及预订未测试。",
+          "aliases": "美国租车比价，异地还车租赁，年轻驾驶员费用"
+        },
+        "ko": {
+          "description": "미국 내 100개 이상 렌터카 브랜드의 차량 재고, 요금, 대여 조건을 비교하며 편도 대여와 젊은 운전자 옵션도 살펴본다.",
+          "conditions": "AutoRentals.com에서 예약한다. 기본 요금, 세금 및 수수료가 일반적인 표시 범위이며 보험, 현장 추가금, 보증금, 연령 및 취소 규정은 별도 확인한다.",
+          "data": "연결 시 검색 조건과 관련 대화 및 메모리가 공유될 수 있다. 실제 전송, 보관, 예약은 미검증.",
+          "aliases": "미국 렌터카 비교, 편도 렌터카, 젊은 운전자 추가 요금"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_694546cd042881919bb746a8dc300f38": {
+      "observed_official_id": "plugin_asdk_app_694546cd042881919bb746a8dc300f38",
+      "name": "Skyscanner",
+      "provider": "Skyscanner Limited",
+      "version": "4.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-09",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_694546cd042881919bb746a8dc300f38?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_44_2026-12-09.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-09",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_694546cd042881919bb746a8dc300f38?locale=id-ID",
+          "version": "4.1.0"
+        },
+        {
+          "path": "inventory/plugin_details/skyscanner_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "4.1.0",
+          "provider": "Skyscanner Limited"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.skyscanner.net/terms-of-service",
+        "https://www.skyscanner.net/media/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r01",
+        "name": "Skyscanner",
+        "position": 1713,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "航空会社・旅行事業者の航空券をルートや往復日程、安い日で比較する。",
+          "conditions": "選んだ事業者へ直接予約。対象会社・空港、最終運賃、手数料、取消、利用地域や連携料金は未確認。",
+          "data": "経路・日程と接続時の関連会話・メモリが共有され得る。個別の送信先・保持、予約・決済は未検証。",
+          "aliases": "航空券比較、往復航空券、安い出発日"
+        },
+        "en": {
+          "description": "Compare flights across airlines and travel providers by route, return dates and cheaper travel days.",
+          "conditions": "Book directly with the selected provider. Coverage, final fare, fees, cancellation terms, regions and integration charges are unconfirmed.",
+          "data": "Route and date criteria and relevant chat or memory may be shared on connection. Recipients, retention, bookings and payments are untested.",
+          "aliases": "flight comparison, return flights, cheapest departure dates"
+        },
+        "eo": {
+          "description": "Komparu flugojn de flugkompanioj kaj vojaĝprovizantoj laŭ itinero, reirdatoj kaj pli malmultekostaj vojaĝtagoj.",
+          "conditions": "Rezervu rekte ĉe la elektita provizanto. Kovrado, fina prezo, kotizoj, nuligkondiĉoj, regionoj kaj integrokostoj estas nekonfirmitaj.",
+          "data": "Itineroj kaj datoj kaj rilataj konversacioj aŭ memoroj povas esti dividitaj ĉe konekto. Ricevantoj, konservado, rezervoj kaj pagoj ne testitaj.",
+          "aliases": "kompari flugojn, revenflugoj, malmultekostaj forirdatoj"
+        },
+        "fr": {
+          "description": "Comparer les vols de compagnies aériennes et d'agences selon les itinéraires, dates aller-retour et jours moins chers.",
+          "conditions": "Réserver directement auprès du prestataire choisi. Couverture, prix final, frais, annulation, régions et coût de l'intégration non confirmés.",
+          "data": "Itinéraires, dates et conversations ou souvenirs pertinents peuvent être partagés à la connexion. Destinataires, conservation, réservation et paiement non testés.",
+          "aliases": "comparateur de vols, billets aller-retour, jours de départ moins chers"
+        },
+        "es": {
+          "description": "Compara vuelos de aerolíneas y proveedores de viajes según rutas, fechas de ida y vuelta y días más baratos.",
+          "conditions": "Reserva directamente con el proveedor elegido. Cobertura, precio final, cargos, cancelación, regiones y coste de integración sin confirmar.",
+          "data": "Pueden compartirse rutas, fechas, conversaciones y recuerdos pertinentes al conectar. Destinatarios, retención, reservas y pagos no probados.",
+          "aliases": "comparar vuelos, vuelos de ida y vuelta, fechas de salida baratas"
+        },
+        "de": {
+          "description": "Vergleicht Flüge von Fluggesellschaften und Reiseanbietern nach Strecke, Hin- und Rückreisedaten sowie günstigeren Reisetagen.",
+          "conditions": "Direkt beim gewählten Anbieter buchen. Abdeckung, Endpreis, Gebühren, Stornierung, Regionen und Integrationskosten unbestätigt.",
+          "data": "Strecken, Termine sowie relevante Chats oder Erinnerungen können bei Verbindung geteilt werden. Empfänger, Speicherung, Buchung und Zahlung nicht getestet.",
+          "aliases": "Flugvergleich, Hin- und Rückflug, günstige Abflugtage"
+        },
+        "pt": {
+          "description": "Compare voos de companhias aéreas e provedores de viagens por rota, datas de ida e volta e dias mais baratos.",
+          "conditions": "Reserve diretamente com o provedor escolhido. Cobertura, preço final, taxas, cancelamento, região e custo da integração não confirmados.",
+          "data": "Rotas, datas e conversas ou memórias relevantes podem ser compartilhadas ao conectar. Destinatários, retenção, reservas e pagamentos não testados.",
+          "aliases": "comparar passagens aéreas, voos de ida e volta, datas de partida baratas"
+        },
+        "zh": {
+          "description": "按航线、往返日期及较低价格的出行日比较航空公司和旅行服务商的航班。",
+          "conditions": "直接向选定的服务商预订。覆盖范围、最终票价、费用、取消规则、地区及集成费用尚未确认。",
+          "data": "连接时可能共享航线、日期条件及相关对话或记忆。具体接收方、保存、预订及付款未测试。",
+          "aliases": "机票比价，往返机票，低价出发日期"
+        },
+        "ko": {
+          "description": "항공사와 여행 서비스 업체의 항공편을 경로, 왕복 날짜, 저렴한 여행 날짜로 비교한다.",
+          "conditions": "선택한 업체에 직접 예약한다. 지원 범위, 최종 운임, 수수료, 취소, 지역 및 연동 요금은 미확인.",
+          "data": "연결 시 경로와 날짜 조건 및 관련 대화·메모리가 공유될 수 있다. 구체적 수신자, 보관, 예약, 결제는 미검증.",
+          "aliases": "항공권 비교, 왕복 항공편, 저렴한 출발일"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69848e517d0c819191695bf9b23f0208": {
+      "observed_official_id": "plugin_asdk_app_69848e517d0c819191695bf9b23f0208",
+      "name": "Flight Network",
+      "provider": "Etraveli Group",
+      "version": "4.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69848e517d0c819191695bf9b23f0208",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1668_2026-12-21.json",
+          "index": 4,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69848e517d0c819191695bf9b23f0208",
+          "version": "4.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/flight-network_2026-12-08.json",
+          "scope": "earlier_slug_only_not_fixed_id_or_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "4.0.0",
+          "provider": "Etraveli Group"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority2_quality_recheck_2481_2026-12-26.json",
+          "roster_id": "atlas-pdf-travel-p01r02",
+          "scope": "quality_recheck_same_version_current_body_and_provider_conditions",
+          "checked_on": "2026-12-26",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69848e517d0c819191695bf9b23f0208",
+          "version": "4.0.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/flight-network_2026-12-08.json",
+          "provider": "Etraveli Group",
+          "version": "4.0.0",
+          "source_url": "https://chatgpt.com/plugins/flight-network?locale=id-ID",
+          "checked_on": "2026-12-08",
+          "scope": "earlier_slug_only_not_fixed_id"
+        }
+      ],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r02",
+        "name": "Flight Network",
+        "position": 1714,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "出発地・目的地と日程を指定して多数航空会社の空席・運賃をリアルタイム比較するという公式説明。",
+          "conditions": "本文は検索比較中心でタグには予約もある。決済・発券、変更、払戻、追加手荷物、最終運賃・在庫保証は未確認。",
+          "data": "旅程希望、接続時の関連会話・メモリが共有され得る。保持・共有先・予約情報処理は未確認。",
+          "aliases": "航空便の空席比較、航空券運賃比較、往復フライト検索"
+        },
+        "en": {
+          "description": "The listing describes comparing live fares and availability from many airlines by origin, destination and travel dates.",
+          "conditions": "The description focuses on search and comparison; a booking tag is also present. Payment, ticketing, changes, refunds, extra baggage and final fare or availability guarantees are unconfirmed.",
+          "data": "Trip preferences and relevant chat or memory may be shared on connection. Retention, recipients and booking data handling are unconfirmed.",
+          "aliases": "flight availability comparison, air fare comparison, round-trip flight search"
+        },
+        "eo": {
+          "description": "La oficiala priskribo prezentas komparon de aktualaj tarifoj kaj haveblo ĉe multaj flugkompanioj laŭ deirpunkto, celloko kaj datoj.",
+          "conditions": "La priskribo fokusiĝas al serĉo kaj komparo; ekzistas ankaŭ rezerva etikedo. Pago, biletemisio, ŝanĝoj, repagoj, ekstra bagaĝo kaj garantioj de prezo aŭ haveblo estas nekonfirmitaj.",
+          "data": "Vojaĝpreferoj kaj rilataj konversacioj aŭ memoroj povas esti dividitaj ĉe konekto. Konservado, ricevantoj kaj traktado de rezervdatumoj ne estas konfirmitaj.",
+          "aliases": "kompari flughaveblon, kompari flugtarifojn, serĉi revenflugojn"
+        },
+        "fr": {
+          "description": "La fiche indique une comparaison en temps réel des tarifs et places disponibles de nombreuses compagnies selon le départ, la destination et les dates.",
+          "conditions": "La description privilégie la recherche et la comparaison ; une étiquette de réservation existe aussi. Paiement, émission, modification, remboursement, bagages supplémentaires et garanties de prix ou disponibilité non confirmés.",
+          "data": "Préférences de voyage et conversations ou souvenirs pertinents peuvent être partagés à la connexion. Conservation, destinataires et traitement des données de réservation non confirmés.",
+          "aliases": "comparaison des places disponibles, comparateur de tarifs aériens, recherche de vols aller-retour"
+        },
+        "es": {
+          "description": "La ficha describe comparar tarifas y plazas disponibles en tiempo real de numerosas aerolíneas según origen, destino y fechas.",
+          "conditions": "El texto se centra en buscar y comparar; también incluye una etiqueta de reserva. Pago, emisión, cambios, reembolsos, equipaje extra y garantías de precio o disponibilidad sin confirmar.",
+          "data": "Preferencias de viaje, conversaciones y recuerdos pertinentes pueden compartirse al conectar. Retención, destinatarios y tratamiento de datos de reserva sin confirmar.",
+          "aliases": "comparar disponibilidad de vuelos, comparar tarifas aéreas, buscar vuelos de ida y vuelta"
+        },
+        "de": {
+          "description": "Die Beschreibung nennt den Echtzeitvergleich von Tarifen und Verfügbarkeit vieler Fluggesellschaften anhand von Start, Ziel und Daten.",
+          "conditions": "Der Text konzentriert sich auf Suche und Vergleich; ein Buchungstag ist ebenfalls vorhanden. Zahlung, Ticketausstellung, Änderungen, Erstattung, Zusatzgepäck und Garantie von Endpreis oder Verfügbarkeit unbestätigt.",
+          "data": "Reisewünsche und relevante Chats oder Erinnerungen können bei Verbindung geteilt werden. Speicherung, Empfänger und Buchungsdatenverarbeitung unbestätigt.",
+          "aliases": "Flugverfügbarkeit vergleichen, Flugpreise vergleichen, Hin- und Rückflug suchen"
+        },
+        "pt": {
+          "description": "A página descreve a comparação em tempo real de tarifas e lugares disponíveis de várias companhias aéreas por origem, destino e datas.",
+          "conditions": "A descrição prioriza busca e comparação; há também uma etiqueta de reserva. Pagamento, emissão, alterações, reembolso, bagagem extra e garantias de preço ou disponibilidade não confirmados.",
+          "data": "Preferências de viagem e conversas ou memórias relevantes podem ser compartilhadas ao conectar. Retenção, destinatários e tratamento dos dados de reserva não confirmados.",
+          "aliases": "comparar disponibilidade de voos, comparar tarifas aéreas, buscar voos de ida e volta"
+        },
+        "zh": {
+          "description": "官方说明称可按出发地、目的地及日期实时比较多家航司的票价和余位。",
+          "conditions": "正文侧重搜索比较，功能标签也列有预订。付款、出票、改签、退款、额外行李及最终价格或库存保证未确认。",
+          "data": "连接时可能共享行程偏好及相关对话或记忆。保存、接收方及预订数据处理未确认。",
+          "aliases": "航班余位比较，机票价格比较，往返航班搜索"
+        },
+        "ko": {
+          "description": "공식 설명은 출발지, 목적지와 날짜에 따라 여러 항공사의 실시간 운임과 좌석을 비교한다고 안내한다.",
+          "conditions": "본문은 검색·비교 중심이며 예약 태그도 있다. 결제, 발권, 변경, 환불, 추가 수하물, 최종 운임 및 좌석 보장은 미확인.",
+          "data": "연결 시 여행 조건과 관련 대화·메모리가 공유될 수 있다. 보관, 수신자 및 예약 데이터 처리는 미확인.",
+          "aliases": "항공편 좌석 비교, 항공권 운임 비교, 왕복 항공편 검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a21c822e22c819194e65ec16411cb29": {
+      "observed_official_id": "plugin_asdk_app_6a21c822e22c819194e65ec16411cb29",
+      "name": "ForeFlight Mobile",
+      "provider": "ForeFlight",
+      "version": "4.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a21c822e22c819194e65ec16411cb29",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1655_2026-12-21.json",
+          "index": 5,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a21c822e22c819194e65ec16411cb29",
+          "version": "4.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/foreflight-mobile_2026-12-08.json",
+          "scope": "earlier_slug_only_not_fixed_id_or_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "4.0.0",
+          "provider": "ForeFlight"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority2_quality_recheck_2481_2026-12-26.json",
+          "roster_id": "atlas-pdf-travel-p01r05",
+          "scope": "quality_recheck_same_version_current_body_and_provider_conditions",
+          "checked_on": "2026-12-26",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a21c822e22c819194e65ec16411cb29",
+          "version": "4.0.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/foreflight-mobile_2026-12-08.json",
+          "provider": "ForeFlight",
+          "version": "4.0.0",
+          "source_url": "https://chatgpt.com/plugins/foreflight-mobile?locale=id-ID",
+          "checked_on": "2026-12-08",
+          "scope": "earlier_slug_only_not_fixed_id"
+        }
+      ],
+      "provider_sources": [
+        "https://support.foreflight.com/hc/en-us/articles/41094351051671-How-is-an-MCP-connection-established-between-ChatGPT-and-ForeFlight-Mobile",
+        "https://support.foreflight.com/hc/en-us/articles/41093825294103-What-can-ForeFlight-AI-Connector-do"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r05",
+        "name": "ForeFlight Mobile",
+        "position": 1717,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ForeFlightの認可済み個人アカウントの飛行計画、ログブック、航空気象・NOTAM、機体情報を参照し記録を支援する。",
+          "conditions": "提供元資料では研究プレビュー、ForeFlight個人Starter/Essential/Premium対象、Business/MFB非対応（ChatGPTの契約ではない）。運航前は公式情報とForeFlight本体で再確認。書込・実飛行は未検証。",
+          "data": "認可された機体、飛行計画、ログ、気象・性能資料と接続時の関連会話・メモリが共有され得る。保持・共有詳細未確認。",
+          "aliases": "フライトログ確認、航空気象参照、飛行計画参照"
+        },
+        "en": {
+          "description": "Access flight plans, logbooks, aviation weather and NOTAMs, and aircraft information from an authorized personal ForeFlight account, with logging assistance.",
+          "conditions": "Provider documentation calls this a research preview for ForeFlight personal Starter/Essential/Premium, not Business/MFB (these are not ChatGPT plans). Verify official sources and ForeFlight itself before flying. Writes and actual flights untested.",
+          "data": "Authorized aircraft, flight plans, logs, weather and performance data plus relevant chat or memory may be shared on connection. Retention and sharing details unconfirmed.",
+          "aliases": "flight log review, aviation weather reference, flight plan review"
+        },
+        "eo": {
+          "description": "Referencu flugplanojn, flugregistrojn, aviadan veteron kaj NOTAM-ojn, kaj aviadilajn informojn el rajtigita persona ForeFlight-konto, kun helpego pri registrado.",
+          "conditions": "La dokumentaro de provizanto nomas ĝin esplora antaŭvido por personaj ForeFlight Starter/Essential/Premium, ne Business/MFB (ne ChatGPT-planoj). Antaŭ flugo kontrolu oficialajn fontojn kaj ForeFlight mem. Skribado kaj realaj flugoj ne testitaj.",
+          "data": "Rajtigitaj aviadiloj, flugplanoj, registroj, veteraj kaj rendimentaj datumoj plus rilataj konversacioj aŭ memoroj povas esti dividitaj ĉe konekto. Konservado kaj detaloj pri dividado nekonfirmitaj.",
+          "aliases": "kontroli flugregistron, konsulti aviadan veteron, konsulti flugplanon"
+        },
+        "fr": {
+          "description": "Consulter plans de vol, carnets de vol, météo aéronautique, NOTAM et données d'aéronefs d'un compte ForeFlight personnel autorisé, avec aide à la saisie du carnet.",
+          "conditions": "La documentation du fournisseur parle d'un aperçu de recherche pour les offres personnelles ForeFlight Starter/Essential/Premium, hors Business/MFB (pas des forfaits ChatGPT). Vérifier les sources officielles et ForeFlight avant le vol. Écritures et vols réels non testés.",
+          "data": "Données autorisées sur les aéronefs, plans, carnets, météo et performances, ainsi que conversations ou souvenirs pertinents, peuvent être partagées à la connexion. Conservation et partage non confirmés.",
+          "aliases": "consulter le carnet de vol, météo aéronautique, consulter un plan de vol"
+        },
+        "es": {
+          "description": "Consulta planes de vuelo, bitácoras, meteorología aeronáutica, NOTAM y datos de aeronaves de una cuenta personal ForeFlight autorizada y ayuda a registrar vuelos.",
+          "conditions": "La documentación del proveedor indica una vista previa de investigación para ForeFlight personal Starter/Essential/Premium, no Business/MFB (no son planes ChatGPT). Comprueba las fuentes oficiales y ForeFlight antes de volar. Escritura y vuelos reales no probados.",
+          "data": "Datos autorizados de aeronaves, planes, bitácoras, meteorología y rendimiento, junto con conversaciones o recuerdos pertinentes, pueden compartirse al conectar. Retención y cesión sin confirmar.",
+          "aliases": "consultar bitácora de vuelo, meteorología aeronáutica, consultar plan de vuelo"
+        },
+        "de": {
+          "description": "Ruft Flugpläne, Flugbücher, Flugwetter und NOTAMs sowie Flugzeugdaten eines autorisierten persönlichen ForeFlight-Kontos ab und unterstützt Einträge.",
+          "conditions": "Laut Anbieter eine Forschungsvorschau für persönliche ForeFlight-Tarife Starter/Essential/Premium, nicht Business/MFB (keine ChatGPT-Tarife). Vor dem Flug offizielle Quellen und ForeFlight selbst prüfen. Schreibzugriffe und reale Flüge nicht getestet.",
+          "data": "Autorisierte Flugzeug-, Flugplan-, Flugbuch-, Wetter- und Leistungsdaten sowie relevante Chats oder Erinnerungen können bei Verbindung geteilt werden. Speicherung und Weitergabe unbestätigt.",
+          "aliases": "Flugbuch prüfen, Flugwetter nachschlagen, Flugplan einsehen"
+        },
+        "pt": {
+          "description": "Consulte planos de voo, diário de bordo, meteorologia aeronáutica, NOTAMs e dados das aeronaves de uma conta pessoal ForeFlight autorizada, com auxílio no registro.",
+          "conditions": "A documentação do provedor descreve prévia de pesquisa para ForeFlight pessoal Starter/Essential/Premium, não Business/MFB (não são planos ChatGPT). Confira fontes oficiais e o próprio ForeFlight antes do voo. Gravação e voos reais não testados.",
+          "data": "Dados autorizados de aeronaves, planos, registros, meteorologia e desempenho, além de conversas ou memórias relevantes, podem ser compartilhados ao conectar. Retenção e detalhes de compartilhamento não confirmados.",
+          "aliases": "consultar diário de voo, meteorologia aeronáutica, consultar plano de voo"
+        },
+        "zh": {
+          "description": "读取获授权的ForeFlight个人账户中的飞行计划、飞行日志、航空气象、NOTAM及航空器资料，并提供日志记录辅助。",
+          "conditions": "提供商资料称为研究预览，仅适用于ForeFlight个人Starter/Essential/Premium，不支持Business/MFB（并非ChatGPT套餐）。飞行前须用官方来源及ForeFlight本身核实。写入和实际飞行未测试。",
+          "data": "连接时可能共享获授权的航空器、计划、日志、气象及性能资料以及相关对话或记忆。保存及共享细节未确认。",
+          "aliases": "查看飞行日志，查阅航空气象，查看飞行计划"
+        },
+        "ko": {
+          "description": "인가된 ForeFlight 개인 계정의 비행 계획, 비행일지, 항공 기상·NOTAM, 항공기 정보를 조회하고 기록을 돕는다.",
+          "conditions": "제공사 자료상 연구 프리뷰로 ForeFlight 개인 Starter/Essential/Premium 대상이며 Business/MFB는 미지원(ChatGPT 요금제 아님). 비행 전에 공식 자료와 ForeFlight 본체로 확인해야 한다. 쓰기·실제 비행은 미검증.",
+          "data": "인가된 항공기, 계획, 일지, 기상·성능 자료와 연결 시 관련 대화·메모리가 공유될 수 있다. 보관·공유 세부사항 미확인.",
+          "aliases": "비행일지 확인, 항공 기상 조회, 비행 계획 조회"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_69efa581fa3481919d8813a90e91c03e": {
+      "observed_official_id": "plugin_asdk_app_69efa581fa3481919d8813a90e91c03e",
+      "name": "Hilton Hotel Search",
+      "provider": "Hilton Worldwide Holdings Inc.",
+      "version": "4.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-09",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69efa581fa3481919d8813a90e91c03e?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_44_2026-12-09.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-09",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69efa581fa3481919d8813a90e91c03e?locale=id-ID",
+          "version": "4.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/hilton-hotel-search_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "4.0.0",
+          "provider": "Hilton Worldwide Holdings Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.hilton.com/en/p/site-usage-agreement/",
+        "https://www.hilton.com/en/p/global-privacy-statement/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r11",
+        "name": "Hilton Hotel Search",
+        "position": 1723,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "場所・日程やポイント上限からHilton系列のホテルを検索し、料金・施設情報を比較する。",
+          "conditions": "Hiltonの予約画面に進むが、予約確定・決済は別。会員ログイン、対象客室、ポイントと現金併用、在庫、税・手数料、最終価格、連携料金・地域は未確認。",
+          "data": "宿泊地・日程・ポイント条件や接続時の関連会話・メモリが共有され得る。検索時と予約時の共有・保持・実予約は未確認。",
+          "aliases": "ヒルトンホテル検索、宿泊料金比較、ポイント条件でホテルを探す"
+        },
+        "en": {
+          "description": "Search Hilton hotels by location, dates or points budget, and compare rates and property details.",
+          "conditions": "Continues to Hilton's booking flow; confirmation and payment are separate. Member sign-in, room eligibility, points-plus-cash, availability, taxes, fees, final price, integration charges and regions are unconfirmed.",
+          "data": "Stay location, dates and points criteria plus relevant chat or memory may be shared on connection. Search versus booking data sharing, retention and actual bookings unconfirmed.",
+          "aliases": "Hilton hotel search, hotel rate comparison, hotels by points budget"
+        },
+        "eo": {
+          "description": "Serĉu hotelojn de Hilton laŭ loko, datoj aŭ poentbuĝeto kaj komparu tarifojn kaj informojn pri hoteloj.",
+          "conditions": "Daŭrigu al la rezerva fluo de Hilton; konfirmo kaj pago estas apartaj. Membra ensaluto, elekteblaj ĉambroj, poentoj kun mono, haveblo, impostoj, kotizoj, fina prezo, integrokostoj kaj regionoj nekonfirmitaj.",
+          "data": "Loko, datoj kaj poentkondiĉoj plus rilataj konversacioj aŭ memoroj povas esti dividitaj ĉe konekto. Dividado dum serĉo kontraŭ rezervo, konservado kaj realaj rezervoj nekonfirmitaj.",
+          "aliases": "serĉi hotelojn Hilton, kompari hotelprezojn, hoteloj laŭ poentbuĝeto"
+        },
+        "fr": {
+          "description": "Rechercher les hôtels Hilton selon le lieu, les dates ou le budget de points, puis comparer tarifs et détails des établissements.",
+          "conditions": "Renvoie au parcours de réservation Hilton ; confirmation et paiement sont distincts. Connexion membre, chambres éligibles, points et argent, disponibilité, taxes, frais, prix final, coût d'intégration et régions non confirmés.",
+          "data": "Lieu, dates, critères de points et conversations ou souvenirs pertinents peuvent être partagés à la connexion. Partage des données de recherche ou réservation, conservation et réservations réelles non confirmés.",
+          "aliases": "recherche d'hôtels Hilton, comparer les tarifs hôteliers, hôtels selon un budget de points"
+        },
+        "es": {
+          "description": "Busca hoteles Hilton por ubicación, fechas o presupuesto de puntos y compara tarifas e información del alojamiento.",
+          "conditions": "Continúa al proceso de reserva Hilton; confirmación y pago son distintos. Inicio de sesión de socio, habitaciones elegibles, puntos más dinero, disponibilidad, impuestos, cargos, precio final, coste de integración y regiones sin confirmar.",
+          "data": "Pueden compartirse ubicación, fechas, criterios de puntos y conversaciones o recuerdos pertinentes al conectar. Intercambio de datos en búsqueda y reserva, retención y reservas reales sin confirmar.",
+          "aliases": "buscar hoteles Hilton, comparar tarifas de hotel, hoteles según presupuesto de puntos"
+        },
+        "de": {
+          "description": "Sucht Hilton-Hotels nach Ort, Reisedaten oder Punktebudget und vergleicht Preise und Hoteldetails.",
+          "conditions": "Leitet zum Hilton-Buchungsablauf weiter; Bestätigung und Zahlung sind getrennt. Mitgliedsanmeldung, berechtigte Zimmer, Punkte plus Geld, Verfügbarkeit, Steuern, Gebühren, Endpreis, Integrationskosten und Regionen unbestätigt.",
+          "data": "Aufenthaltsort, Termine, Punktekriterien und relevante Chats oder Erinnerungen können bei Verbindung geteilt werden. Datenteilung bei Suche vs. Buchung, Speicherung und reale Buchungen unbestätigt.",
+          "aliases": "Hilton-Hotels suchen, Hotelpreise vergleichen, Hotels nach Punktebudget"
+        },
+        "pt": {
+          "description": "Busque hotéis Hilton por local, datas ou limite de pontos e compare tarifas e detalhes das propriedades.",
+          "conditions": "Segue para o processo de reserva da Hilton; confirmação e pagamento são separados. Login de associado, quartos elegíveis, pontos mais dinheiro, disponibilidade, impostos, taxas, preço final, custo de integração e regiões não confirmados.",
+          "data": "Local, datas, critérios de pontos e conversas ou memórias relevantes podem ser compartilhados ao conectar. Compartilhamento na busca e reserva, retenção e reservas reais não confirmados.",
+          "aliases": "buscar hotéis Hilton, comparar tarifas de hotéis, hotéis por limite de pontos"
+        },
+        "zh": {
+          "description": "按地点、日期或积分预算搜索希尔顿旗下酒店，比较房价及住宿设施详情。",
+          "conditions": "转入希尔顿预订流程；订单确认与付款是另一步骤。会员登录、适用客房、积分与现金组合、库存、税费、最终价格、集成费用及地区尚未确认。",
+          "data": "连接时可能共享住宿地点、日期、积分条件及相关对话或记忆。搜索与预订的数据共享、保存及实际预订未确认。",
+          "aliases": "希尔顿酒店搜索，酒店房价比较，按积分预算找酒店"
+        },
+        "ko": {
+          "description": "장소, 날짜, 포인트 한도에 맞춰 Hilton 계열 호텔을 검색하고 요금과 시설 정보를 비교한다.",
+          "conditions": "Hilton 예약 절차로 이동하나 예약 확정과 결제는 별도다. 회원 로그인, 대상 객실, 포인트와 현금 병용, 재고, 세금·수수료, 최종 가격, 연동 요금·지역은 미확인.",
+          "data": "연결 시 숙박 장소, 날짜, 포인트 조건 및 관련 대화·메모리가 공유될 수 있다. 검색과 예약 단계의 공유, 보관, 실제 예약은 미확인.",
+          "aliases": "힐튼 호텔 검색, 숙박 요금 비교, 포인트 한도 호텔 찾기"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1726行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
