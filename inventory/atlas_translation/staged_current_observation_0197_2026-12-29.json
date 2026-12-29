@@ -1,0 +1,584 @@
+{
+  "schema_version": 1,
+  "batch": 197,
+  "created_at_jst": "2026-12-29T10:04:00+09:00",
+  "research_parent": "a71ba095e8f1987c5083e3a0ccbe0ea99eb64f33",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細・品質選別を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "finerdの台帳振替と銀行送金、CaixaBankの公開商品案内、The Coin Daily試用条件、Mizan利用者情報と照会30日保持の差を記録。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6ab3c92aa6c88191a11af64b6a40bb62": {
+      "observed_official_id": "plugin_asdk_app_6ab3c92aa6c88191a11af64b6a40bb62",
+      "name": "SiftingIO",
+      "provider": "SaltingIO LLC",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab3c92aa6c88191a11af64b6a40bb62?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_823_2026-12-15.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab3c92aa6c88191a11af64b6a40bb62?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/siftingio_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "SaltingIO LLC"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://sifting.io/legal/terms-of-use",
+        "https://sifting.io/legal/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-siftingio",
+        "name": "SiftingIO",
+        "position": 1548,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "外国為替・暗号資産・米株の対応銘柄の価格、OHLCV履歴、取引時間・営業日・休場日を照会。",
+          "conditions": "SiftingIOアカウントを読み取り認可、APIキー貼付不要。要求時取得で連続配信なし。市場・履歴深度・上限は契約依存。売買・送金・設定変更なし。料金未確認。",
+          "data": "一般方針は照会銘柄、応答状態、頻度・遅延等を契約・認証情報と関連付ける場合を記載。連携固有保持期間未確認。",
+          "aliases": "外国為替相場の照会,米株価格履歴,OHLCV,市場休場日"
+        },
+        "en": {
+          "description": "Looks up supported FX, crypto and US equity prices, OHLCV history, trading hours, business days and holidays.",
+          "conditions": "Read-only SiftingIO account authorization, no API key pasting. On-demand, not streaming. Markets, history depth and limits depend on contract. No trading, transfers or settings changes; fees unverified.",
+          "data": "General policy describes possible association of symbols, response status, frequency and latency logs with contract/authentication information. Connector-specific retention unverified.",
+          "aliases": "FX quote lookup, US stock price history, OHLCV, market holidays"
+        },
+        "eo": {
+          "description": "Konsultas prezojn de subtenataj valutparoj, kriptaktivoj kaj usonaj akcioj, OHLCV-historion, komerchorojn, labortagojn kaj feriojn.",
+          "conditions": "Nurlega rajtigo de SiftingIO-konto sen alglui API-ŝlosilon. Laŭpeta, ne kontinua fluo. Merkatoj, historia profundo kaj limoj laŭ kontrakto. Neniu komerco, transdono aŭ agordoŝanĝo; kotizoj nekontrolitaj.",
+          "data": "Ĝenerala politiko priskribas eblan ligon de simboloj, respondstato, ofteco kaj prokrastaj protokoloj kun kontrakto/aŭtentigo. Konektila reteno nekontrolita.",
+          "aliases": "valutkurza konsulto, usona akcipreza historio, OHLCV, merkataj ferioj"
+        },
+        "fr": {
+          "description": "Consulte cours forex, crypto et actions américaines couverts, historiques OHLCV, horaires de marché, jours ouvrés et fériés.",
+          "conditions": "Autorisation SiftingIO en lecture seule sans coller de clé API. À la demande, pas en continu. Marchés, profondeur historique et limites selon contrat. Ni transaction, ni transfert, ni changement de paramètres; tarifs non vérifiés.",
+          "data": "Politique générale : journaux symboles, état de réponse, fréquence et latence peuvent être associés au contrat/authentification. Rétention propre au connecteur non vérifiée.",
+          "aliases": "consulter cours forex, historique actions américaines, OHLCV, jours de fermeture"
+        },
+        "es": {
+          "description": "Consulta precios de divisas, cripto y acciones estadounidenses cubiertas, historial OHLCV, horarios, días hábiles y festivos.",
+          "conditions": "Autorización SiftingIO de solo lectura, sin pegar clave API. Bajo demanda, no continuo. Mercados, profundidad histórica y límites según contrato. Sin operaciones, transferencias ni cambios de ajustes; tarifas sin verificar.",
+          "data": "Política general contempla asociar símbolos, estado de respuesta, frecuencia y latencia con contrato/autenticación. Retención específica sin verificar.",
+          "aliases": "consultar cotizaciones forex, histórico acciones estadounidenses, OHLCV, festivos bursátiles"
+        },
+        "de": {
+          "description": "Fragt unterstützte Devisen-, Krypto- und US-Aktienkurse, OHLCV-Historie, Handelszeiten, Geschäftstage und Feiertage ab.",
+          "conditions": "SiftingIO-Konto lesend autorisieren, kein API-Key-Einfügen. Abruf auf Anfrage, kein Streaming. Märkte, Historientiefe und Limits vertragsabhängig. Kein Handel, Transfer oder Einstellungswechsel; Preise ungeprüft.",
+          "data": "Allgemeine Richtlinie nennt mögliche Verknüpfung von Symbol-, Antwortstatus-, Frequenz- und Latenzlogs mit Vertrags-/Anmeldedaten. Connector-Aufbewahrung ungeprüft.",
+          "aliases": "Devisenkurse abfragen, US-Aktienkurshistorie, OHLCV, Börsenfeiertage"
+        },
+        "pt": {
+          "description": "Consulta preços de câmbio, cripto e ações dos EUA abrangidos, histórico OHLCV, horários, dias úteis e feriados.",
+          "conditions": "Autorização SiftingIO de leitura sem colar chave API. Sob pedido, não contínuo. Mercados, histórico e limites conforme contrato. Sem negociação, transferências ou alterações; preços não verificados.",
+          "data": "Política geral admite associar símbolos, estado de resposta, frequência e latência a contrato/autenticação. Retenção específica não verificada.",
+          "aliases": "consultar cotações de câmbio, histórico de ações dos EUA, OHLCV, feriados de mercado"
+        },
+        "zh": {
+          "description": "查询支持的外汇、加密资产、美股价格、OHLCV历史、交易时段、营业日和休市日。",
+          "conditions": "SiftingIO账户只读授权，无需粘贴API密钥。按需获取非连续推送。市场、历史深度、限额依合同。不交易、不转账、不改设置；费用未验证。",
+          "data": "通用政策描述可能将证券代码、响应状态、频率、延迟日志关联至合同及认证信息。连接器具体保留未验证。",
+          "aliases": "查询外汇价格,美股价格历史,OHLCV,市场休市日"
+        },
+        "ko": {
+          "description": "지원 외환·암호자산·미국 주식 가격, OHLCV 이력, 거래시간·영업일·휴장일을 조회한다.",
+          "conditions": "SiftingIO 계정 읽기 권한, API 키 붙여넣기 불필요. 요청 시 조회이며 연속 스트리밍 아님. 시장·이력 깊이·한도는 계약에 따름. 거래·송금·설정 변경 없음, 요금 미검증.",
+          "data": "일반 정책은 종목·응답 상태·빈도·지연 로그가 계약/인증 정보와 연결될 수 있다고 설명한다. 연결 고유 보관 기간 미검증.",
+          "aliases": "외환 시세 조회,미국 주식 가격 이력,OHLCV,시장 휴장일"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a3cf95646208191bbbe827d9b44d0f2": {
+      "observed_official_id": "plugin_asdk_app_6a3cf95646208191bbbe827d9b44d0f2",
+      "name": "finerd",
+      "provider": "finerd.ai",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a3cf95646208191bbbe827d9b44d0f2?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_576_2026-12-13.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a3cf95646208191bbbe827d9b44d0f2?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/finerd_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "finerd.ai"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2516_2026-12-27.json",
+          "roster_id": "atlas-pdf-finerd",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://finerd.ai/terms-of-use",
+        "https://finerd.ai/privacy-policy",
+        "https://finerd.ai/mcp/chatgpt",
+        "https://finerd.ai/pricing",
+        "https://finerd.ai/data-and-ai"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-finerd",
+        "name": "finerd",
+        "position": 1550,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "支出内訳、カード比較、重複取引検索、タグ・費目整理、休職・転居・住宅購入時の仮想収支・純資産比較。提供元ガイドは取引・口座・費目・請求・残高参照と書込権限時の取引・振替・タグ変更を説明。",
+          "conditions": "アカウントで読取/読書き認可。振替は台帳記録で銀行送金・銀行書込なし。重複検出は返金・取消ではない。12/13料金案内は無料プラン照会、Pro月$14.99、新規34日無料と表示。権限別無料範囲・枠・地域・最終請求未確認。",
+          "data": "認可トークン30日（対応クライアントの更新別）。許可台帳の明細・残高・請求を参照し得る。別のレシート・音声・CSV機能の送信と、この連携の保持・受領者は別、後者未確認。",
+          "aliases": "食費を集計,重複取引を探す,旅行支出タグ,転居時の仮想家計比較"
+        },
+        "en": {
+          "description": "Analyzes spending, card choices, duplicate transactions, tags/categories and hypothetical cash flow/net worth for leave, moving or home purchase. Provider guide describes transaction/account/category/bill/balance reads and, with write access, transactions, ledger transfers and tags.",
+          "conditions": "Account grants read or read/write access. Ledger transfers are records, not bank transfers or writes; duplicate detection is not refund/reversal. Dec 13 pricing lists free queries, Pro $14.99/month and new users' first 34 days free. Permission-specific free scope, limits, regions and final billing unverified.",
+          "data": "Authorization token 30 days (client refresh separate). Authorized ledger entries, balances and bills may be read. Separate receipt/audio/CSV features' transfers do not establish this connector's retention or recipients, which are unverified.",
+          "aliases": "total food spending, find duplicate transactions, tag travel expenses, compare moving budget scenarios"
+        },
+        "eo": {
+          "description": "Analizas elspezojn, kartelektojn, duoblajn transakciojn, etikedojn/kategoriojn kaj hipotezajn monfluon/netan havaĵon por forpermeso, translokiĝo aŭ domaĉeto. Gvidilo priskribas legadon de transakcioj, kontoj, kategorioj, fakturoj kaj saldoj; kun skribrajto ankaŭ transakciojn, kontlibrajn transdonojn kaj etikedojn.",
+          "conditions": "Konto rajtigas legadon aŭ leg/skribadon. Kontlibraj transdonoj estas registroj, ne banktransdonoj aŭ bankaj skriboj; duobla detekto ne estas repago/nuligo. Prezoj de la 13-a de decembro: senpagaj konsultoj, Pro $14.99 monate, unuaj 34 tagoj senpagaj por novuloj. Senpaga rajtamplekso, limoj, regionoj kaj fina pago nekontrolitaj.",
+          "data": "Rajtigĵetono 30 tagoj (klienta renovigo aparta). Povas legi rajtigitajn kontlibrajn erojn, saldojn kaj fakturojn. Transdonoj de apartaj kvitancaj/aŭdaj/CSV-funkcioj ne pruvas ĉi tie retenon aŭ ricevantojn; tiuj nekontrolitaj.",
+          "aliases": "sumigi manĝelspezojn, trovi duoblajn transakciojn, etikedi vojaĝelspezojn, kompari translokiĝan buĝeton"
+        },
+        "fr": {
+          "description": "Analyse dépenses, choix de cartes, doublons, étiquettes/catégories et trésorerie/patrimoine hypothétiques (congé, déménagement, achat immobilier). Guide : lecture opérations/comptes/catégories/factures/soldes, et avec écriture opérations, virements comptables et étiquettes.",
+          "conditions": "Compte en lecture ou lecture/écriture. Virement comptable n’est pas transfert bancaire ni écriture bancaire; doublon détecté n’est pas remboursement/annulation. Tarifs du 13 décembre : requêtes gratuites, Pro 14,99 $/mois, 34 premiers jours offerts aux nouveaux. Gratuité par droit, limites, zones et facture finale non vérifiées.",
+          "data": "Jeton d’autorisation 30 jours (renouvellement client distinct). Écritures, soldes et factures autorisés consultables. Transferts des fonctions reçus/audio/CSV séparées ne prouvent pas rétention/destinataires du connecteur, non vérifiés.",
+          "aliases": "totaliser les dépenses alimentaires, trouver doublons, étiqueter frais de voyage, comparer un budget de déménagement"
+        },
+        "es": {
+          "description": "Analiza gastos, elección de tarjetas, duplicados, etiquetas/categorías y flujo de caja/patrimonio hipotéticos por permiso laboral, mudanza o compra de vivienda. Guía: lectura de transacciones/cuentas/categorías/facturas/saldos y con escritura transacciones, transferencias contables y etiquetas.",
+          "conditions": "Cuenta autoriza lectura o lectura/escritura. Transferencia contable no es bancaria ni escritura en banco; detectar duplicado no reembolsa ni cancela. Precios del 13 de diciembre: consultas gratis, Pro $14,99/mes, primeros 34 días gratis para nuevos. Alcance gratuito por permiso, límites, regiones y cobro final sin verificar.",
+          "data": "Token 30 días (renovación cliente aparte). Puede consultar entradas, saldos y facturas autorizadas. Envíos de funciones separadas recibos/audio/CSV no prueban retención/destinatarios de este conector, sin verificar.",
+          "aliases": "sumar gastos de comida, encontrar duplicados, etiquetar gastos de viaje, comparar presupuesto de mudanza"
+        },
+        "de": {
+          "description": "Analysiert Ausgaben, Kartenwahl, doppelte Transaktionen, Tags/Kategorien und hypothetischen Cashflow/Vermögen bei Auszeit, Umzug oder Hauskauf. Leitfaden nennt Lesen von Transaktionen/Konten/Kategorien/Rechnungen/Salden sowie mit Schreibrecht Transaktionen, Buchumbuchungen und Tags.",
+          "conditions": "Konto mit Lese- oder Lese-/Schreibrecht. Umbuchung ist Buchdatensatz, keine Banküberweisung oder Bankschreibung; Duplikatfund keine Erstattung/Storno. Preise vom 13. Dezember: Gratisabfragen, Pro 14,99 $/Monat, erste 34 Tage für Neukunden gratis. Gratisumfang je Recht, Limits, Regionen und Endabrechnung ungeprüft.",
+          "data": "Token 30 Tage (Client-Erneuerung separat). Freigegebene Buchungen, Salden, Rechnungen lesbar. Übertragungen separater Beleg-/Audio-/CSV-Funktionen belegen nicht Connector-Aufbewahrung/Empfänger, ungeprüft.",
+          "aliases": "Lebensmittelausgaben summieren, doppelte Transaktionen suchen, Reisekosten taggen, Umzugsbudget vergleichen"
+        },
+        "pt": {
+          "description": "Analisa despesas, escolha de cartões, duplicados, etiquetas/categorias e fluxo de caixa/património hipotéticos em licença, mudança ou compra de casa. Guia descreve leitura de transações/contas/categorias/faturas/saldos e, com escrita, transações, transferências contabilísticas e etiquetas.",
+          "conditions": "Conta autoriza leitura ou leitura/escrita. Transferência contabilística não é bancária nem escrita no banco; detetar duplicado não reembolsa/cancela. Preços de 13 de dezembro: consultas grátis, Pro $14,99/mês, primeiros 34 dias grátis para novos. Âmbito gratuito por direito, limites, regiões e cobrança final não verificados.",
+          "data": "Token 30 dias (renovação cliente separada). Consulta lançamentos, saldos e faturas consentidos. Envios de funções separadas de recibos/áudio/CSV não comprovam retenção/destinatários deste conector, não verificados.",
+          "aliases": "somar gastos alimentares, encontrar duplicados, etiquetar despesas de viagem, comparar orçamento de mudança"
+        },
+        "zh": {
+          "description": "分析支出、卡片比较、重复交易、标签及分类，并比较休假、搬家、购房假设下现金流及净资产。指南说明读取交易、账户、分类、账单、余额，获写权限可改交易、账本转账记录及标签。",
+          "conditions": "账户授予只读或读写权限。转账是账本记录，不是银行转账或银行写入；检出重复不是退款或撤销。12月13日价格页显示免费查询、Pro每月$14.99、新用户首34天免费。各权限免费范围、额度、地区与最终账单未验证。",
+          "data": "授权令牌30天（客户端刷新另计）。可读取获准账本明细、余额与账单。独立收据、音频、CSV功能的数据传输不证明本连接器的保留及接收方，后者未验证。",
+          "aliases": "汇总餐费,查找重复交易,标记旅行支出,比较搬家预算情景"
+        },
+        "ko": {
+          "description": "지출·카드 선택·중복 거래·태그/분류, 휴직·이사·주택 구입 가상 수지와 순자산을 비교한다. 안내는 거래·계좌·분류·청구·잔액 조회 및 쓰기 권한 시 거래·장부 이체·태그 변경을 설명한다.",
+          "conditions": "계정 읽기/읽기쓰기 승인. 장부 이체는 기록이며 은행 송금·쓰기 아님. 중복 검출은 환불·취소 아님. 12월 13일 가격 안내 무료 조회, Pro 월 $14.99, 신규 첫 34일 무료. 권한별 무료 범위·한도·지역·최종 청구 미검증.",
+          "data": "인증 토큰 30일(클라이언트 갱신 별도). 허용 명세·잔액·청구 조회 가능. 별도 영수증·음성·CSV 기능 전송과 연결 고유 보관·수신처는 다르며 후자 미검증.",
+          "aliases": "식비 합산,중복 거래 검색,여행 지출 태그,이사 예산 시나리오 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a9005c17db081919e6c9360a2e230c6": {
+      "observed_official_id": "plugin_asdk_app_6a9005c17db081919e6c9360a2e230c6",
+      "name": "CaixaBank",
+      "provider": "CaixaBank",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9005c17db081919e6c9360a2e230c6?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_491_2026-12-13.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9005c17db081919e6c9360a2e230c6?search=a",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/caixabank_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "CaixaBank"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.caixabank.es/particular/caixamovil/condicionesapp/avisolegal_es.html",
+        "https://www.caixabank.es/particular/general/politica-privacidad.html"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-caixabank",
+        "name": "CaixaBank",
+        "position": 1553,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "口座・カード等の公開銀行商品を対話で比較。旅行用カード、オンライン口座、住宅ローン条件を例示。",
+          "conditions": "銀行ログイン・個人情報入力不要という説明。ChatGPT接続とは別。残高、送金、開設、申込み・審査の実行は未確認。手数料なし口座は例で全取引無料を意味しない。商品条件・料金・地域・枠未検証。",
+          "data": "銀行一般方針と公開商品照会は別。接続時の関連会話・メモリ共有の一般注意があるため、ChatGPT固有送信項目・保持・外部共有は未確認。",
+          "aliases": "旅行用銀行カード比較,口座手数料条件,住宅ローン公開条件"
+        },
+        "en": {
+          "description": "Compares public bank products such as accounts and cards; examples are travel cards, online accounts and mortgage terms.",
+          "conditions": "Describes no bank login or personal data entry, distinct from ChatGPT connection. Balance lookup, transfer, account opening, application and underwriting unverified. Fee-free account example does not imply all transactions free. Product terms, fees, regions and limits unverified.",
+          "data": "General bank policies distinct from public product lookup. General connection notice permits possible conversation/memory sharing; specific ChatGPT fields, retention and third-party sharing unverified.",
+          "aliases": "compare travel bank cards, account fee conditions, public mortgage terms"
+        },
+        "eo": {
+          "description": "Komparas publikajn bankproduktojn kiel kontojn kaj kartojn; ekzemploj vojaĝkartoj, retaj kontoj kaj hipotekaj kondiĉoj.",
+          "conditions": "Priskribas neniun bankan ensaluton aŭ personan enigon, aparte de ChatGPT-konekto. Saldokonsulto, transdono, kontmalfermo, peto kaj kreditaprobo nekontrolitaj. Senpaga konta ekzemplo ne signifas ĉiujn senpagajn transakciojn. Produktkondiĉoj, kotizoj, regionoj kaj limoj nekontrolitaj.",
+          "data": "Ĝenerala banka politiko aparta de publika produktkonsulto. Ĝenerala konektavizo permesas eblan konversacian/memoran kunhavigon; specifaj ChatGPT-kampoj, reteno kaj triaparta kunhavigo nekontrolitaj.",
+          "aliases": "kompari vojaĝajn bankkartojn, kontkotizaj kondiĉoj, publikaj hipotekaj kondiĉoj"
+        },
+        "fr": {
+          "description": "Compare produits bancaires publics, comptes et cartes; exemples cartes de voyage, comptes en ligne et conditions hypothécaires.",
+          "conditions": "Connexion bancaire et saisie personnelle non nécessaires selon fiche, distinctes de connexion ChatGPT. Solde, transfert, ouverture, demande et approbation non vérifiés. Exemple de compte sans frais ne rend pas toutes opérations gratuites. Conditions, tarifs, zones et limites non vérifiés.",
+          "data": "Politique bancaire générale distincte de consultation publique. Avis général de possible partage conversations/mémoire; champs ChatGPT, rétention et partage tiers non vérifiés.",
+          "aliases": "comparer cartes de voyage, conditions de frais de compte, conditions hypothécaires publiques"
+        },
+        "es": {
+          "description": "Compara productos bancarios públicos como cuentas y tarjetas; ejemplos tarjetas de viaje, cuentas en línea y condiciones hipotecarias.",
+          "conditions": "Sin iniciar sesión bancaria ni ingresar datos personales según ficha, distinto de conectar ChatGPT. Saldo, transferencia, apertura, solicitud y aprobación sin verificar. Cuenta sin comisiones de ejemplo no hace todas las operaciones gratis. Condiciones, tarifas, regiones y límites sin verificar.",
+          "data": "Política bancaria general distinta de consulta pública. Aviso general de posible compartir conversación/memoria; campos ChatGPT, retención y cesión a terceros sin verificar.",
+          "aliases": "comparar tarjetas de viaje, condiciones de comisiones de cuenta, condiciones hipotecarias públicas"
+        },
+        "de": {
+          "description": "Vergleicht öffentliche Bankprodukte wie Konten und Karten; Beispiele Reisekarten, Onlinekonten und Hypothekenkonditionen.",
+          "conditions": "Laut Karte kein Banklogin oder persönliche Eingabe, getrennt von ChatGPT-Verbindung. Saldoabruf, Überweisung, Eröffnung, Antrag und Prüfung ungeprüft. Gebührenfreies Beispielkonto bedeutet nicht alle Transaktionen gratis. Produktbedingungen, Preise, Regionen und Limits ungeprüft.",
+          "data": "Allgemeine Bankrichtlinie getrennt von öffentlicher Produktabfrage. Allgemeiner Hinweis auf möglichen Gesprächs-/Gedächtnisaustausch; ChatGPT-Felder, Aufbewahrung und Drittweitergabe ungeprüft.",
+          "aliases": "Reisebankkarten vergleichen, Kontogebührenbedingungen, öffentliche Hypothekenkonditionen"
+        },
+        "pt": {
+          "description": "Compara produtos bancários públicos como contas e cartões; exemplos cartões de viagem, contas online e condições hipotecárias.",
+          "conditions": "Sem login bancário ou dados pessoais segundo ficha, distinto de conectar ChatGPT. Saldo, transferência, abertura, pedido e aprovação não verificados. Exemplo de conta sem taxas não torna todas as transações gratuitas. Condições, preços, regiões e limites não verificados.",
+          "data": "Política bancária geral distinta de consulta pública. Aviso geral de possível partilha de conversa/memória; campos ChatGPT, retenção e partilha externa não verificados.",
+          "aliases": "comparar cartões de viagem, condições de comissões de conta, condições hipotecárias públicas"
+        },
+        "zh": {
+          "description": "比较公开银行产品，如账户、银行卡，举例旅行卡、网上账户及房贷条件。",
+          "conditions": "据说明无需银行登录或输入个人资料，与ChatGPT连接不同。余额查询、转账、开户、申请及审批执行未验证。免手续费账户只是示例，不代表全部交易免费。产品条件、收费、地区、额度未验证。",
+          "data": "银行通用政策与公开产品查询不同。通用告知可能共享对话及记忆；ChatGPT具体传输字段、保存与第三方共享未验证。",
+          "aliases": "比较旅行银行卡,查询账户手续费条件,查询公开房贷条件"
+        },
+        "ko": {
+          "description": "계좌·카드 등 공개 은행 상품을 비교하며 여행 카드·온라인 계좌·주택담보대출 조건을 예시한다.",
+          "conditions": "은행 로그인·개인정보 입력 불필요라는 설명으로 ChatGPT 연결과 별개다. 잔액·송금·개설·신청·심사 실행 미검증. 수수료 없는 계좌 예시는 모든 거래 무료를 뜻하지 않는다. 상품 조건·요금·지역·한도 미검증.",
+          "data": "은행 일반 정책과 공개 상품 조회는 별개다. 일반 연결 고지는 대화·메모리 공유 가능성을 안내하며 ChatGPT 고유 전송 항목·보관·외부 공유 미검증.",
+          "aliases": "여행용 은행 카드 비교,계좌 수수료 조건,공개 주택담보대출 조건"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6abb749d2fa08191bac9bffe87b83215": {
+      "observed_official_id": "plugin_asdk_app_6abb749d2fa08191bac9bffe87b83215",
+      "name": "The Coin Daily",
+      "provider": "Novaframe AI Limited",
+      "version": "1.0.2",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abb749d2fa08191bac9bffe87b83215?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_854_2026-12-15.json",
+          "index": 7,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abb749d2fa08191bac9bffe87b83215?search=a&locale=id-ID",
+          "version": "1.0.2"
+        },
+        {
+          "path": "inventory/plugin_details/the-coin-daily_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.2",
+          "provider": "Novaframe AI Limited"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://thecoindaily.co/terms",
+        "https://thecoindaily.co/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-the-coin-daily",
+        "name": "The Coin Daily",
+        "position": 1554,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "暗号資産の対話チャート・期間比較、資金調達率、建玉、清算、板深度、時間別・セクター比較、ニュース・動画・市場解説の出典を閲覧。欠測は空白。",
+          "conditions": "OAuth、有効購読等が必要。対象者はカード不要7日試用、明示同意開始、自動課金なしとの説明。取引・ウォレット・決済なし、助言ではない。料金・地域・実データ範囲未検証。",
+          "data": "銘柄・期間等の引数を受け、全会話にアクセスしないとの方針。専用使用ログに引数・本文なし、ホスト・保護ログと公開サイト分析は別。",
+          "aliases": "暗号資産相場チャート,建玉と資金調達率比較,暗号資産ニュース出典"
+        },
+        "en": {
+          "description": "Views interactive crypto charts, period comparisons, funding rates, open interest, liquidations, order-book depth, hourly/sector trends and sources for news, video and commentary. Missing values stay blank.",
+          "conditions": "OAuth and active subscription or other entitlement. Eligible seven-day card-free trial starts by explicit consent without automatic billing per provider. No trading, wallet or payment; commentary isn't advice. Fees, regions and actual data range unverified.",
+          "data": "Policy says it receives symbols/periods, not whole conversations. Dedicated usage logs omit arguments and text; host/security logs and public-site analytics separate.",
+          "aliases": "crypto market chart, compare open interest and funding rates, crypto news sources"
+        },
+        "eo": {
+          "description": "Montras interagajn kriptaktivaĵajn grafikaĵojn, periodkomparojn, financadkotizojn, malfermajn poziciojn, likvidojn, ordlibroprofundon, horajn/sektorajn tendencojn kaj fontojn de novaĵoj, videoj kaj komentoj. Mankantaj valoroj restas malplenaj.",
+          "conditions": "OAuth kaj aktiva abono aŭ alia rajto. Taŭga seps-taga provo sen karto komenciĝas per eksplicita konsento sen aŭtomata ŝarĝo laŭ provizanto. Neniu komerco, monujo aŭ pago; komentoj ne konsilas. Kotizoj, regionoj kaj datuma amplekso nekontrolitaj.",
+          "data": "Politiko diras ricevi simbolojn/periodojn, ne tutajn konversaciojn. Specifaj uzprotokoloj sen argumentoj kaj teksto; gastigantaj/sekurecaj protokoloj kaj reteja analitiko apartaj.",
+          "aliases": "kriptmerkata grafikaĵo, kompari malfermajn poziciojn kaj financadkotizojn, kriptonovaĵaj fontoj"
+        },
+        "fr": {
+          "description": "Consulte graphiques crypto interactifs, comparaisons de périodes, taux de financement, positions ouvertes, liquidations, profondeur du carnet, tendances horaires/sectorielles et sources d’actualités, vidéos et commentaires. Valeurs manquantes laissées vides.",
+          "conditions": "OAuth, abonnement actif ou autre droit requis. Essai admissible de sept jours sans carte, démarré par accord explicite sans facturation automatique selon fournisseur. Ni trading, ni portefeuille, ni paiement; commentaires non conseils. Tarifs, zones et données réelles non vérifiés.",
+          "data": "Politique : symboles/périodes reçus, pas conversations entières. Journaux dédiés sans arguments ni texte; journaux hôte/sécurité et analytique du site distincts.",
+          "aliases": "graphique marché crypto, comparer positions ouvertes et taux de financement, sources actualités crypto"
+        },
+        "es": {
+          "description": "Consulta gráficos cripto interactivos, comparaciones por período, tasas de financiación, interés abierto, liquidaciones, profundidad del libro, tendencias horarias/sectoriales y fuentes de noticias, vídeos y comentarios. Los valores ausentes quedan vacíos.",
+          "conditions": "OAuth y suscripción activa u otro derecho. Prueba elegible de siete días sin tarjeta, por consentimiento expreso y sin cobro automático según proveedor. Sin negociación, monedero ni pagos; comentarios no son asesoramiento. Tarifas, regiones y datos reales sin verificar.",
+          "data": "Política dice recibir símbolos/períodos, no conversaciones completas. Registros de uso dedicados sin argumentos ni texto; registros de anfitrión/seguridad y analítica web aparte.",
+          "aliases": "gráfico mercado cripto, comparar interés abierto y tasas de financiación, fuentes noticias cripto"
+        },
+        "de": {
+          "description": "Zeigt interaktive Kryptocharts, Zeitraumvergleiche, Funding-Raten, Open Interest, Liquidationen, Orderbuchtiefe, Stunden-/Sektortrends und Quellen von Nachrichten, Videos und Kommentaren. Fehlwerte bleiben leer.",
+          "conditions": "OAuth und aktives Abo oder sonstige Berechtigung. Berechtigter siebentägiger Test ohne Karte per ausdrücklicher Zustimmung, keine automatische Abbuchung laut Anbieter. Kein Handel, Wallet oder Zahlung; Kommentare keine Beratung. Preise, Regionen und Datenumfang ungeprüft.",
+          "data": "Richtlinie: erhält Symbole/Zeiträume, keine ganzen Gespräche. Eigene Nutzungslogs ohne Argumente/Text; Host-/Schutzlogs und Website-Analyse getrennt.",
+          "aliases": "Kryptomarktchart, Open Interest und Funding-Raten vergleichen, Kryptonachrichtenquellen"
+        },
+        "pt": {
+          "description": "Consulta gráficos cripto interativos, comparações por período, taxas de financiamento, posições abertas, liquidações, profundidade do livro, tendências horárias/setoriais e fontes de notícias, vídeos e comentários. Valores ausentes ficam vazios.",
+          "conditions": "OAuth e assinatura ativa ou outro direito. Teste elegível de sete dias sem cartão, consentimento expresso sem cobrança automática segundo fornecedor. Sem negociação, carteira ou pagamentos; comentários não são aconselhamento. Preços, regiões e dados reais não verificados.",
+          "data": "Política diz receber símbolos/períodos, não conversas completas. Registos dedicados sem argumentos/texto; registos anfitrião/segurança e análise web separados.",
+          "aliases": "gráfico mercado cripto, comparar posições abertas e taxas de financiamento, fontes notícias cripto"
+        },
+        "zh": {
+          "description": "查看交互加密资产图表、期间比较、资金费率、未平仓量、清算、订单簿深度、小时及板块趋势、新闻视频和市场评论出处。缺失值保持空白。",
+          "conditions": "OAuth及有效订阅或其他权限。符合资格者7天无卡试用，经明确同意开始且据称不自动扣费。无交易、钱包或支付，评论非建议。费用、地区、实际数据范围未验证。",
+          "data": "政策称接收代码及期间，不获取完整对话。专属使用日志不含参数正文；宿主或安全日志及公开网站分析另计。",
+          "aliases": "加密资产行情图表,比较未平仓量和资金费率,加密资产新闻出处"
+        },
+        "ko": {
+          "description": "암호자산 대화형 차트·기간 비교, 펀딩비, 미결제약정, 청산, 호가 깊이, 시간별·섹터 추세, 뉴스·영상·시장 해설 출처를 열람한다. 결측은 빈칸이다.",
+          "conditions": "OAuth 및 유효 구독 등 필요. 대상자 카드 없이 7일 체험, 명시 동의 시작·자동 청구 없음이라는 설명이다. 거래·지갑·결제 없음, 해설은 조언 아님. 요금·지역·실제 데이터 범위 미검증.",
+          "data": "정책은 종목·기간을 받고 전체 대화는 접근하지 않는다고 설명한다. 전용 사용 로그에는 인수·본문 없음, 호스트/보호 로그와 공개 사이트 분석 별도.",
+          "aliases": "암호자산 시장 차트,미결제약정과 펀딩비 비교,암호자산 뉴스 출처"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6abad97d264c8191a499833a128d5f60": {
+      "observed_official_id": "plugin_asdk_app_6abad97d264c8191a499833a128d5f60",
+      "name": "Mizan",
+      "provider": "Sandeep Singh Rai",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abad97d264c8191a499833a128d5f60?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_744_2026-12-14.json",
+          "index": 5,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6abad97d264c8191a499833a128d5f60?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/mizan_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "Sandeep Singh Rai"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://askmizan.com/terms",
+        "https://askmizan.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-mizan",
+        "name": "Mizan",
+        "position": 1555,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "米国上場株をAAOIFI、Dow Jones Islamic Market、S&P Shariah、MSCI Islamicの公開基準で事業・負債から参考評価。市場・SEC資料使用との説明。ポートフォリオ、代替候補、配当浄化額・ザカート試算、読み上げ短文。",
+          "conditions": "登録不要、読取専用、広告・有償掲載なし。正式宗教判断・投資助言・法令適合保証、売買・寄付・送金実行ではない。対象証券は米国上場、利用地域・料金・枠未確認。",
+          "data": "カードは利用者について保存しないとする一方、方針は氏名・証券ログイン不要だが銘柄・保有リスト等照会を最長30日保持と記載。識別情報不要と入力非保存は別。第三者販売共有なしとの方針、Cloudflare等Web処理は別。",
+          "aliases": "イスラム金融基準の米株照合,配当浄化額試算,ザカート参考計算"
+        },
+        "en": {
+          "description": "Screens US-listed equities against AAOIFI, Dow Jones Islamic Market, S&P Shariah and MSCI Islamic public business/debt criteria, using market and SEC data per description. Portfolio views, alternatives, dividend purification and zakat estimates, and short read-aloud text.",
+          "conditions": "No registration, read-only, no ads or paid listings. Not a formal religious determination, investment advice, legal compliance guarantee, trading, donation or transfer. US-listed is security scope; access regions, fees and limits unverified.",
+          "data": "Card says no storage about users; policy says no name or brokerage login but queries such as tickers/holdings kept up to 30 days. No identifying input is not no retention. Policy says no sale or third-party sharing of queries; Cloudflare/web handling separate.",
+          "aliases": "screen US equities against Islamic finance criteria, estimate dividend purification, calculate zakat reference amount"
+        },
+        "eo": {
+          "description": "Referenctaksas usonlistigitajn akciojn laŭ publikaj komerc-/ŝuldokriterioj de AAOIFI, Dow Jones Islamic Market, S&P Shariah kaj MSCI Islamic, laŭ priskribo uzante merkatajn kaj SEC-datumojn. Biletujo, alternativoj, dividendpuriga kaj zakata taksoj, mallonga laŭtlega teksto.",
+          "conditions": "Neniu registriĝo, nurlega, sen reklamoj aŭ pagitaj listigoj. Ne oficiala religia decido, investkonsilo, leĝkonformeca garantio, komerco, donaco aŭ montransdono. Usonlistigo estas celvalorpapera amplekso; alirregionoj, kotizoj kaj limoj nekontrolitaj.",
+          "data": "Karto diras neniun konservon pri uzantoj; politiko diras neniun nomon aŭ makleristan ensaluton sed demandojn kiel simboloj/tenaĵoj ĝis 30 tagoj. Sen identigilo ne signifas sen reteno. Politiko diras neniun vendon aŭ triapartan kunhavigon de demandoj; Cloudflare/retprilaborado aparta.",
+          "aliases": "kontroli usonajn akciojn laŭ islamaj financaj kriterioj, taksi dividendpurigon, kalkuli referencan zakaton"
+        },
+        "fr": {
+          "description": "Évalue à titre indicatif les actions cotées aux États-Unis selon critères publics activité/dette AAOIFI, Dow Jones Islamic Market, S&P Shariah et MSCI Islamic, avec données de marché et SEC selon fiche. Portefeuille, alternatives, estimations de purification de dividendes et zakat, texte court à lire.",
+          "conditions": "Sans inscription, lecture seule, ni publicité ni référencement payant. Ni décision religieuse formelle, conseil, garantie juridique, transaction, don ou transfert. Cotation US = périmètre titres; zones d’accès, tarifs et limites non vérifiés.",
+          "data": "Fiche : aucun stockage sur utilisateurs; politique : pas de nom ni identifiants courtier, mais requêtes symboles/positions jusqu’à 30 jours. Absence d’identifiants ≠ absence de rétention. Politique indique pas de vente ou partage tiers des requêtes; Cloudflare/web distincts.",
+          "aliases": "filtrer actions américaines selon finance islamique, estimer purification dividendes, calcul indicatif zakat"
+        },
+        "es": {
+          "description": "Evalúa acciones cotizadas en EE. UU. con criterios públicos de actividad/deuda AAOIFI, Dow Jones Islamic Market, S&P Shariah y MSCI Islamic; datos de mercado y SEC según ficha. Cartera, alternativas, estimación de purificación de dividendos y zakat, texto breve para lectura.",
+          "conditions": "Sin registro, solo lectura, sin anuncios ni listados pagados. No dictamen religioso formal, asesoramiento, garantía legal, negociación, donación ni transferencia. Cotización EE. UU. es alcance de valores; regiones de acceso, tarifas y límites sin verificar.",
+          "data": "Ficha dice no guardar datos sobre usuarios; política no pide nombre ni acceso bróker, pero conserva consultas de símbolos/posiciones hasta 30 días. Sin identificación no significa sin retención. Política dice no vender ni compartir consultas con terceros; Cloudflare/web aparte.",
+          "aliases": "evaluar acciones estadounidenses con criterios de finanzas islámicas, estimar purificación dividendos, cálculo orientativo zakat"
+        },
+        "de": {
+          "description": "Prüft US-gelistete Aktien indikativ nach öffentlichen Geschäfts-/Schuldenkriterien von AAOIFI, Dow Jones Islamic Market, S&P Shariah und MSCI Islamic; Markt- und SEC-Daten laut Karte. Portfolio, Alternativen, Dividendenbereinigung und Zakat-Schätzung, kurzer Vorlesetext.",
+          "conditions": "Keine Registrierung, nur lesend, keine Werbung oder bezahlte Listung. Keine formelle Religionsentscheidung, Anlageberatung, Rechtskonformitätsgarantie, Handelsausführung, Spende oder Überweisung. US-Listing ist Wertpapierumfang; Zugangsregionen, Preise und Limits ungeprüft.",
+          "data": "Karte nennt keine Speicherung über Nutzer; Richtlinie verlangt weder Name noch Brokerlogin, speichert aber Symbol-/Bestandsabfragen bis 30 Tage. Keine Identifikation ≠ keine Speicherung. Laut Richtlinie kein Verkauf/Drittteilen von Abfragen; Cloudflare/Web-Verarbeitung separat.",
+          "aliases": "US-Aktien nach islamischen Finanzkriterien prüfen, Dividendenbereinigung schätzen, Zakat-Richtwert berechnen"
+        },
+        "pt": {
+          "description": "Avalia ações cotadas nos EUA segundo critérios públicos de atividade/dívida AAOIFI, Dow Jones Islamic Market, S&P Shariah e MSCI Islamic; dados de mercado e SEC segundo ficha. Carteira, alternativas, estimativas de purificação de dividendos e zakat, texto curto para leitura.",
+          "conditions": "Sem registo, só leitura, sem publicidade ou listagens pagas. Não decisão religiosa formal, aconselhamento, garantia legal, negociação, doação ou transferência. Cotação EUA é âmbito dos títulos; regiões de acesso, preços e limites não verificados.",
+          "data": "Ficha diz não guardar dados sobre utilizadores; política não pede nome/acesso corretora, mas guarda consultas de símbolos/posições até 30 dias. Sem identificação não significa sem retenção. Política indica não vender nem partilhar consultas com terceiros; Cloudflare/web separado.",
+          "aliases": "avaliar ações dos EUA com critérios de finanças islâmicas, estimar purificação de dividendos, cálculo indicativo de zakat"
+        },
+        "zh": {
+          "description": "按AAOIFI、Dow Jones Islamic Market、S&P Shariah及MSCI Islamic公开业务和债务标准参考筛查美国上市股，据说明使用市场及SEC资料。提供组合、替代候选、股息净化额及天课估算、朗读短文。",
+          "conditions": "无需注册，只读，无广告或付费上榜。非正式宗教裁定、投资建议、法规符合保证、交易、捐赠或转账。美国上市为证券范围；访问地区、费用及额度未验证。",
+          "data": "卡片称不保存用户相关信息，政策称不索取姓名或券商登录但代码及持仓查询最多保留30天。无需身份信息不等于不存输入。政策称不出售或向第三方共享查询；Cloudflare等网页处理另计。",
+          "aliases": "按伊斯兰金融标准筛查美股,估算股息净化额,天课参考计算"
+        },
+        "ko": {
+          "description": "미국 상장주를 AAOIFI, Dow Jones Islamic Market, S&P Shariah, MSCI Islamic 공개 사업·부채 기준으로 참고 평가하며 시장 및 SEC 자료를 사용한다는 설명이다. 포트폴리오·대안·배당 정화액·자카트 추산, 짧은 읽기용 문장.",
+          "conditions": "등록 불필요, 읽기 전용, 광고·유료 등재 없음. 공식 종교 판단·투자 조언·법령 적합 보장·거래·기부·송금 실행 아님. 미국 상장은 종목 범위이며 이용 지역·요금·한도 미검증.",
+          "data": "카드는 이용자 정보 저장 없음이라 하나 정책은 이름·증권 로그인 불필요 및 종목·보유 목록 조회 최대 30일 보관을 명시한다. 식별자 불필요와 입력 미저장은 다르다. 조회 판매·제삼자 공유 없음이라는 정책, Cloudflare/웹 처리 별도.",
+          "aliases": "이슬람 금융 기준 미국 주식 조회,배당 정화액 추산,자카트 참고 계산"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1556行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
