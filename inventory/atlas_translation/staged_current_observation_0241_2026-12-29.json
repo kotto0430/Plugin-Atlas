@@ -1,0 +1,582 @@
+{
+  "schema_version": 1,
+  "batch": 241,
+  "created_at_jst": "2026-12-29T17:24:00+09:00",
+  "research_parent": "ac5640a8146c52f7b4ffc1ed668b92d1a7913b51",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細・品質選別を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "宿チェックアウト、鉄道の外部予約とスペイン版条件、フェリーの旅券情報、DRAIVの保証金例外を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a94266c70308191826919130a8982a2": {
+      "observed_official_id": "plugin_asdk_app_6a94266c70308191826919130a8982a2",
+      "name": "StayFritz",
+      "provider": "stayFritz",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a94266c70308191826919130a8982a2?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_840_2026-12-15.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a94266c70308191826919130a8982a2?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/stayfritz_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "stayFritz"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://stayfritz.com/terms",
+        "https://stayfritz.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p04r28",
+        "name": "StayFritz",
+        "position": 2009,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "行き先・日程・人数・希望でホテル・貸別荘の空き、設備、料金を検索し外部予約へ。ドイツのシュリールゼー等の例。",
+          "conditions": "最終空室・決済はStayFritzチェックアウトで確認。検索は予約確定ではない。取消、見積期限、対象施設・地域、アカウント、利用料未確認。",
+          "data": "一般宿泊契約・方針と掲載検索入力・保持は別。予約者情報の処理未確認。関連会話・メモリ共有可能。",
+          "aliases": "貸別荘検索、ホテル設備比較、人数別宿料金、シュリールゼー宿探し"
+        },
+        "en": {
+          "description": "Searches hotel and vacation-rental availability, amenities and rates by destination, dates, guests and preferences; links to external booking, e.g. Schliersee in Germany.",
+          "conditions": "Final availability and payment confirmed at StayFritz checkout; search is not a booking. Cancellation, quote validity, properties/regions, account and app fees unverified.",
+          "data": "General lodging contract/policy separate from app search-input retention. Guest data handling unverified. Relevant chat and memory may be shared.",
+          "aliases": "vacation rental search, compare hotel amenities, lodging rates by guest count, Schliersee accommodation"
+        },
+        "eo": {
+          "description": "Serĉas haveblon, instalaĵojn kaj prezojn de hoteloj/feriaj luejoj laŭ celloko, datoj, gastoj kaj preferoj; ekstera rezervligilo, ekz. Schliersee en Germanio.",
+          "conditions": "Fina haveblo kaj pago ĉe StayFritz-kaso; serĉo ne estas rezervo. Nuligo, ofertvalideco, lokoj/regionoj, konto kaj kotizoj nekonfirmitaj.",
+          "data": "Ĝenerala loĝkontrakto/politiko apartaj de aplikaĵa serĉreteno. Gastdatuma traktado nekonfirmita. Rilataj babiloj kaj memoro kunhaveblaj.",
+          "aliases": "serĉi ferian luejon, kompari hotelinstalaĵojn, loĝprezo laŭ gastoj, loĝejo Schliersee"
+        },
+        "fr": {
+          "description": "Recherche disponibilités, équipements et tarifs d'hôtels/locations selon destination, dates, voyageurs et préférences; réservation externe, exemple Schliersee Allemagne.",
+          "conditions": "Disponibilité finale et paiement à l'étape StayFritz; recherche non réservation. Annulation, validité devis, logements/zones, compte et frais app non vérifiés.",
+          "data": "Contrat et politique générale distincts de la rétention des recherches app. Traitement données voyageurs non vérifié. Chats et mémoire pertinents partageables.",
+          "aliases": "recherche location vacances, comparer équipements hôtel, tarifs selon voyageurs, hébergement Schliersee"
+        },
+        "es": {
+          "description": "Busca disponibilidad, servicios y precios de hoteles/alquiler vacacional por destino, fechas, huéspedes y preferencias; reserva externa, ejemplo Schliersee Alemania.",
+          "conditions": "Disponibilidad final y pago en el checkout StayFritz; búsqueda no es reserva. Cancelación, vigencia, propiedades/regiones, cuenta y tarifas app sin verificar.",
+          "data": "Contrato/política general separados de retención de búsqueda app. Tratamiento de datos huéspedes sin verificar. Chats y memoria pertinentes compartibles.",
+          "aliases": "buscar alquiler vacacional, comparar servicios hoteles, precios según huéspedes, alojamiento Schliersee"
+        },
+        "de": {
+          "description": "Sucht Verfügbarkeit, Ausstattung und Preise von Hotels/Ferienwohnungen nach Ziel, Datum, Gästen und Vorlieben; externe Buchung, z.B. Schliersee.",
+          "conditions": "Endgültige Verfügbarkeit und Zahlung im StayFritz-Checkout; Suche keine Buchung. Storno, Angebotsgültigkeit, Unterkünfte/Regionen, Konto und App-Gebühren ungeprüft.",
+          "data": "Allgemeiner Beherbergungsvertrag/Richtlinie getrennt von App-Suchdatenspeicherung. Gastdatenverarbeitung ungeprüft. Relevante Chats und Erinnerungen teilbar.",
+          "aliases": "Ferienwohnung suchen, Hotelausstattung vergleichen, Unterkunftspreise nach Gästen, Schliersee Unterkunft"
+        },
+        "pt": {
+          "description": "Pesquisa disponibilidade, instalações e tarifas de hotéis/alojamentos de férias por destino, datas, hóspedes e preferências; reserva externa, exemplo Schliersee Alemanha.",
+          "conditions": "Disponibilidade final e pagamento no checkout StayFritz; pesquisa não é reserva. Cancelamento, validade, alojamentos/regiões, conta e taxas não verificados.",
+          "data": "Contrato/política geral distintos da retenção de pesquisas app. Tratamento de dados de hóspedes não verificado. Conversas e memória relevantes partilháveis.",
+          "aliases": "procurar alojamento férias, comparar instalações hotel, preços por hóspedes, alojamento Schliersee"
+        },
+        "zh": {
+          "description": "按目的地、日期、人数及偏好搜索酒店和度假短租可用情况、设施及价格，引导外部预订，如德国施利尔塞。",
+          "conditions": "最终空房和付款在StayFritz结账确认；搜索不等于预订。取消、报价有效期、房源地区、账号及应用费未核实。",
+          "data": "一般住宿合同政策与应用搜索输入保留不同。住客信息处理未核实，可能共享相关聊天及记忆。",
+          "aliases": "度假短租搜索、酒店设施比较、按人数查住宿价格、施利尔塞住宿"
+        },
+        "ko": {
+          "description": "목적지·날짜·인원·선호로 호텔·휴가 숙소 빈방, 시설, 요금을 검색하고 외부 예약으로 이동한다. 독일 슐리에르제 예시.",
+          "conditions": "최종 빈방·결제는 StayFritz 체크아웃 확인. 검색은 예약 아님. 취소·견적 유효기간·시설/지역·계정·이용료 미확인.",
+          "data": "일반 숙박 계약·정책과 앱 검색 입력 보관 별개. 투숙객 데이터 처리 미확인. 관련 채팅·메모리 공유 가능.",
+          "aliases": "휴가 숙소 검색, 호텔 시설 비교, 인원별 숙박 가격, 슐리에르제 숙소"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a9a8402ad0c8191ae3b0c39e7561562": {
+      "observed_official_id": "plugin_asdk_app_6a9a8402ad0c8191ae3b0c39e7561562",
+      "name": "Westbahn",
+      "provider": "Westbahn",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9a8402ad0c8191ae3b0c39e7561562?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_880_2026-12-15.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9a8402ad0c8191ae3b0c39e7561562?locale=id-ID&search=a",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/westbahn_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Westbahn"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2518_2026-12-27.json",
+          "roster_id": "atlas-pdf-travel-p04r29",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://westbahn.at/agb/",
+        "https://westbahn.at/datenschutzerklaerung"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p04r29",
+        "name": "Westbahn",
+        "position": 2010,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ウィーン、リンツ、ザルツブルク、ミュンヘン等のWestbahn鉄道の発着・空き、人数全体の運賃・座席等級を比較。",
+          "conditions": "路線、日付、人数、等級入力済みリンクでWestbahnへ進み利用者が確認・支払い。チャット内確定ではない。割引資格、税、払戻・変更、認証・利用料・枠未確認。規約本文未取得。",
+          "data": "検索条件は外部予約先へ引継ぎ。予約・個人情報は提供元方針、カード検索ログ保持・実送信未確認。関連会話・メモリ共有可能。",
+          "aliases": "Westbahn列車検索、ウィーン鉄道運賃、ザルツブルク列車比較、グループ鉄道料金"
+        },
+        "en": {
+          "description": "Compares Westbahn departures, arrivals, availability, total group fares and classes between Vienna, Linz, Salzburg, Munich and others.",
+          "conditions": "Prefilled route/date/party/class link to Westbahn for user confirmation and payment, not in-chat confirmation. Discount eligibility, tax, refunds/changes, authentication, fees and limits unverified. Terms text unavailable.",
+          "data": "Search criteria passed to external booking; provider policy covers booking/personal data, app search-log retention and actual transfer unknown. Relevant chat/memory may be shared.",
+          "aliases": "Westbahn train search, Vienna rail fares, Salzburg train comparison, group rail prices"
+        },
+        "eo": {
+          "description": "Komparas Westbahn-forirojn, alvenojn, haveblon, grupajn totalprezojn kaj klasojn inter Vieno, Linz, Salzburg, Munkeno ktp.",
+          "conditions": "Antaŭplenigita ligilo kun itinero/dato/grupo/klaso al Westbahn por uzanta konfirmo kaj pago, ne enbabila konfirmo. Rabatkvalifiko, imposto, repago/ŝanĝo, aŭtentikigo, kotizoj kaj limoj nekonfirmitaj. Kondiĉteksto neatingita.",
+          "data": "Serĉkondiĉoj al ekstera rezervado; provizanta politiko pri rezervaj/personaj datumoj, aplikaĵa serĉreteno kaj fakta transsendo nekonataj. Rilataj babiloj/memoro kunhaveblaj.",
+          "aliases": "Westbahn-trajnserĉo, vienaj fervojprezoj, Salzburg-trajnoj, grupaj trajnbiletoj"
+        },
+        "fr": {
+          "description": "Compare départs, arrivées, disponibilités, prix total groupe et classes Westbahn entre Vienne, Linz, Salzbourg, Munich etc.",
+          "conditions": "Lien prérempli trajet/date/groupe/classe vers Westbahn pour confirmation et paiement par l'utilisateur, pas dans le chat. Réductions, taxes, remboursement/modification, auth., frais et quotas non vérifiés. Texte conditions indisponible.",
+          "data": "Critères transmis au site externe; politique fournisseur pour réservation/données personnelles, durée logs app et transfert réel inconnus. Chats/mémoire pertinents partageables.",
+          "aliases": "recherche train Westbahn, tarifs train Vienne, comparer trains Salzbourg, tarifs groupe train"
+        },
+        "es": {
+          "description": "Compara salidas, llegadas, disponibilidad, tarifa total del grupo y clases Westbahn entre Viena, Linz, Salzburgo, Múnich etc.",
+          "conditions": "Enlace prellenado ruta/fecha/grupo/clase a Westbahn para confirmar y pagar, no confirmación en chat. Descuentos, impuestos, reembolso/cambios, autenticación, tarifas y límites sin verificar. Texto términos no disponible.",
+          "data": "Criterios al sitio externo; política proveedor cubre reserva/datos personales, retención búsquedas app y transferencia real desconocidas. Chats/memoria pertinentes compartibles.",
+          "aliases": "buscar tren Westbahn, tarifas tren Viena, comparar trenes Salzburgo, precio tren grupos"
+        },
+        "de": {
+          "description": "Vergleicht Abfahrt, Ankunft, Verfügbarkeit, Gruppengesamtpreis und Klassen der Westbahn zwischen Wien, Linz, Salzburg, München u.a.",
+          "conditions": "Vorausgefüllter Link Strecke/Datum/Personen/Klasse zu Westbahn für Bestätigung und Zahlung durch Nutzer, nicht im Chat. Rabattrecht, Steuern, Erstattung/Änderung, Authentifizierung, Gebühren und Limits ungeprüft. AGB-Text nicht abrufbar.",
+          "data": "Suchparameter an externe Buchung; Anbieterpolitik für Buchungs-/Personendaten, App-Suchlog-Aufbewahrung und Transfer unbekannt. Relevante Chats/Erinnerungen teilbar.",
+          "aliases": "Westbahn Zug suchen, Wien Bahnpreise, Salzburg Züge vergleichen, Bahn Gruppenpreis"
+        },
+        "pt": {
+          "description": "Compara partidas, chegadas, disponibilidade, tarifa total do grupo e classes Westbahn entre Viena, Linz, Salzburgo, Munique etc.",
+          "conditions": "Link pré-preenchido rota/data/grupo/classe para Westbahn, utilizador confirma e paga; não confirma no chat. Descontos, impostos, reembolso/alteração, autenticação, taxas e limites não verificados. Texto termos indisponível.",
+          "data": "Critérios enviados para reserva externa; política fornecedor para reservas/dados pessoais, retenção de logs app e transferência real desconhecidas. Conversas/memória relevantes partilháveis.",
+          "aliases": "pesquisar comboio Westbahn, tarifas comboio Viena, comparar comboios Salzburgo, preço grupo comboio"
+        },
+        "zh": {
+          "description": "比较维也纳、林茨、萨尔茨堡、慕尼黑等Westbahn列车发到时刻、可用情况、团体总票价和等级。",
+          "conditions": "预填路线日期人数等级的链接跳转Westbahn，由用户确认支付，不在聊天内确认。折扣资格、税费、退改、认证、应用费及额度未核实。条款正文未取得。",
+          "data": "搜索条件传外部预订站；提供商政策处理预订及个人资料，应用日志保留及实际传输未知。可能共享相关聊天及记忆。",
+          "aliases": "Westbahn列车查询、维也纳铁路票价、萨尔茨堡列车比较、团体铁路价格"
+        },
+        "ko": {
+          "description": "빈·린츠·잘츠부르크·뮌헨 등 Westbahn 철도 출도착, 빈자리, 그룹 총운임·좌석 등급을 비교한다.",
+          "conditions": "경로·날짜·인원·등급 입력 링크로 Westbahn에서 이용자가 확인·결제한다. 채팅 내 확정 아님. 할인 자격·세금·환불/변경·인증·요금·한도 미확인. 약관 본문 미확보.",
+          "data": "검색 조건 외부 예약처 전달. 제공사 정책은 예약·개인정보 대상이며 앱 검색 로그 보관·실전송 불명. 관련 채팅·메모리 공유 가능.",
+          "aliases": "Westbahn 열차 검색, 빈 철도 요금, 잘츠부르크 열차 비교, 철도 그룹 요금"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a9a7acb988c8191b0ff581a3479faad": {
+      "observed_official_id": "plugin_asdk_app_6a9a7acb988c8191b0ff581a3479faad",
+      "name": "OUIGO España",
+      "provider": "SQUIREL",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9a7acb988c8191b0ff581a3479faad?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_773_2026-12-14.json",
+          "index": 5,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9a7acb988c8191b0ff581a3479faad?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/ouigo-espana_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "SQUIREL"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.ouigo.com/es/condiciones-generales-de-venta",
+        "https://www.ouigo.com/es/politica-de-privacidad"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p04r31",
+        "name": "OUIGO España",
+        "position": 2012,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "スペイン高速鉄道15目的地への時刻・運賃を駅・日付で検索。掲載9ユーロから、Esencial追加条件、Plus座席・大型荷物・OUIFUN、Fullの交換柔軟性を案内。",
+          "conditions": "最低価格・空き・追加料・交換運賃差を保証しない。外部OUIGO Españaサイト/アプリで予約完了。フランス版条件は別。取消・変更の詳細未確認。",
+          "data": "スペイン版一般運送・個人情報規約とカード検索条件、購入時乗客情報は別。カード固有保持未確認、関連会話・メモリ共有可能。",
+          "aliases": "スペイン高速鉄道検索、OUIGO España運賃比較、鉄道荷物オプション、列車交換条件"
+        },
+        "en": {
+          "description": "Searches Spanish high-speed trains to 15 advertised destinations by stations/date; fares from EUR 9 advertised, Esencial extras, Plus seats/large luggage/OUIFUN and Full exchange flexibility.",
+          "conditions": "Minimum price, availability, extras and fare differences on exchange not guaranteed. Complete booking on OUIGO España website/app; French product separate. Cancellation/exchange details unverified.",
+          "data": "Spain general carriage/privacy terms distinct from app search inputs and purchase passenger data. App retention unknown; relevant chat/memory may be shared.",
+          "aliases": "Spain high-speed train search, OUIGO España fares, train luggage options, ticket exchange conditions"
+        },
+        "eo": {
+          "description": "Serĉas hispanajn rapidtrajnojn al 15 reklamitaj cellokoj laŭ stacioj/dato; reklamita prezo ekde 9 EUR, Esencial-kromoj, Plus-sidlokoj/granda bagaĝo/OUIFUN kaj Full-interŝanĝa flekseblo.",
+          "conditions": "Minimumprezo, haveblo, kromoj kaj prezdiferenco ĉe interŝanĝo ne garantiitaj. Fina rezervo ĉe OUIGO España retejo/aplikaĵo; franca produkto aparta. Nuligo/interŝanĝo nekonfirmitaj.",
+          "data": "Hispanaj ĝeneralaj transport-/privatecaj kondiĉoj apartaj de aplikaĵaj serĉenigoj kaj aĉetaj pasaĝerdatumoj. Reteno nekonata; rilataj babiloj/memoro kunhaveblaj.",
+          "aliases": "hispanaj rapidtrajnoj, OUIGO España-prezoj, trajnaj bagaĝopcioj, biletinterŝanĝaj kondiĉoj"
+        },
+        "fr": {
+          "description": "Recherche trains à grande vitesse espagnols vers 15 destinations annoncées par gares/date; tarifs annoncés dès 9 €, options Esencial, sièges/grands bagages/OUIFUN Plus, souplesse d'échange Full.",
+          "conditions": "Prix minimum, disponibilité, suppléments et différence tarifaire en échange non garantis. Réservation sur site/app OUIGO España; offre française distincte. Annulation/échange non vérifiés.",
+          "data": "Conditions transport/confidentialité Espagne distinctes des recherches app et données voyageurs à l'achat. Conservation app inconnue; chats/mémoire pertinents partageables.",
+          "aliases": "train grande vitesse Espagne, tarifs OUIGO España, options bagages train, conditions échange billet"
+        },
+        "es": {
+          "description": "Busca trenes de alta velocidad españoles a 15 destinos anunciados por estaciones/fecha; desde 9 €, extras Esencial, asiento/equipaje grande/OUIFUN Plus y flexibilidad cambio Full.",
+          "conditions": "Precio mínimo, disponibilidad, extras y diferencia de tarifa al cambiar no garantizados. Reserva en web/app OUIGO España; producto francés aparte. Detalles de cancelación/cambio sin verificar.",
+          "data": "Condiciones generales transporte/privacidad España separadas de búsquedas de la app y datos del pasajero al comprar. Retención app desconocida; chats/memoria pertinentes compartibles.",
+          "aliases": "buscar alta velocidad España, tarifas OUIGO España, opciones equipaje tren, condiciones cambio billete"
+        },
+        "de": {
+          "description": "Sucht spanische Hochgeschwindigkeitszüge zu 15 beworbenen Zielen nach Bahnhöfen/Datum; beworben ab 9 EUR, Esencial-Extras, Plus-Sitze/Großgepäck/OUIFUN, Full-Umbuchungsflexibilität.",
+          "conditions": "Mindestpreis, Verfügbarkeit, Extras und Tarifdifferenz bei Wechsel nicht garantiert. Buchung auf OUIGO España Website/App abschließen; Frankreichprodukt separat. Storno/Wechsel ungeprüft.",
+          "data": "Spanische Beförderungs-/Datenschutzbedingungen getrennt von App-Suchen und Passagierdaten beim Kauf. App-Speicherung unbekannt; relevante Chats/Erinnerungen teilbar.",
+          "aliases": "Spanien Schnellzug suchen, OUIGO España Tarife, Zug Gepäckoptionen, Ticketwechsel Bedingungen"
+        },
+        "pt": {
+          "description": "Pesquisa comboios de alta velocidade espanhóis para 15 destinos anunciados por estações/data; desde 9 €, extras Esencial, assentos/bagagem grande/OUIFUN Plus, flexibilidade troca Full.",
+          "conditions": "Preço mínimo, disponibilidade, extras e diferença tarifária na troca sem garantia. Reserva no site/app OUIGO España; produto francês separado. Cancelamento/troca não verificados.",
+          "data": "Termos gerais transporte/privacidade Espanha distintos da pesquisa app e dados passageiros na compra. Retenção app desconhecida; conversas/memória relevantes partilháveis.",
+          "aliases": "comboios alta velocidade Espanha, tarifas OUIGO España, opções bagagem comboio, condições troca bilhete"
+        },
+        "zh": {
+          "description": "按车站日期查询西班牙高速铁路宣称15个目的地，宣传9欧元起，介绍Esencial附加条件、Plus座位大件行李OUIFUN、Full换票灵活性。",
+          "conditions": "不保证最低价、余票、附加费和换票差价。外部OUIGO España网站或应用完成预订，法国版另计。取消退改细节未核实。",
+          "data": "西班牙一般运输及隐私条款与应用搜索、购买乘客信息不同。应用保留未知，可能共享相关聊天及记忆。",
+          "aliases": "西班牙高铁查询、OUIGO España票价比较、铁路行李选项、车票改签条件"
+        },
+        "ko": {
+          "description": "스페인 고속철 홍보 15개 목적지를 역·날짜로 검색한다. 9유로부터, Esencial 추가 조건, Plus 좌석·대형 짐·OUIFUN, Full 교환 유연성 안내.",
+          "conditions": "최저가·빈자리·추가비·교환 차액 보장 없음. 외부 OUIGO España 사이트/앱에서 예약 완료, 프랑스판 조건 별개. 취소·변경 상세 미확인.",
+          "data": "스페인 일반 운송·개인정보 약관과 검색 입력·구매 승객 정보 별개. 앱 보관 불명, 관련 채팅·메모리 공유 가능.",
+          "aliases": "스페인 고속철 검색, OUIGO España 운임 비교, 열차 짐 옵션, 표 교환 조건"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6aa9021224b88191afadd9926a907739": {
+      "observed_official_id": "plugin_asdk_app_6aa9021224b88191afadd9926a907739",
+      "name": "AFerry",
+      "provider": "Aferry LTD",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa9021224b88191afadd9926a907739?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_430_2026-12-12.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6aa9021224b88191afadd9926a907739?search=a",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/aferry_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Aferry LTD"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.aferry.com/terms-of-use/",
+        "https://www.aferry.com/privacy-policy/",
+        "https://www.aferry.com/en-gb/ferry-deals/ufl64y/find-ferries-with-aferry-in-chatgpt/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p04r32",
+        "name": "AFerry",
+        "position": 2013,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "100超の運航会社・4,000超航路を掲げるフェリー検索比較。車、徒歩、ペット同伴等の利用例、予約先を案内。",
+          "conditions": "一般サイト利用無料、料金や日付の誤り・変更あり得る。提供元ガイドは外部公式サイトで予約完了。チャット内決済、実空き、車両・ペット可否、運賃・手数料・取消・地域未確認。",
+          "data": "一般方針：予約時の乗客・旅券等の情報を運航会社、必要時港・税関等へ共有。保持は種類別、通常最長6年。掲載アプリ固有の検索・予約送信と保持未検証。関連会話・メモリ共有可能。",
+          "aliases": "フェリー検索比較、車で乗れるフェリー候補、ペット同伴フェリー候補、徒歩乗船フェリー"
+        },
+        "en": {
+          "description": "Searches and compares ferries across advertised 100+ operators and 4,000+ routes, with car, foot and pet travel examples and booking routes.",
+          "conditions": "General website free to use; price/date errors or changes possible. Provider guide completes bookings on external website. In-chat payments, actual availability, vehicle/pet eligibility, fares/fees, cancellation and regions unverified.",
+          "data": "General policy: booking passenger/passport data shared with operators and ports/customs when necessary; retention by type, generally up to 6 years. App-specific search/booking transmission and retention untested. Relevant chat/memory may be shared.",
+          "aliases": "compare ferries, ferry options with car, pet-friendly ferry candidates, foot passenger ferry"
+        },
+        "eo": {
+          "description": "Serĉas kaj komparas pramojn de reklamitaj pli ol 100 operatoroj kaj 4000 itineroj, kun aŭto, piediranto, dorlotbesto kaj rezervvojoj.",
+          "conditions": "Ĝenerala retejo senpaga; prezo/dato povas erari aŭ ŝanĝiĝi. Provizanta gvido finas rezervon ekstere. Enbabila pago, fakta haveblo, aŭto/bestokondiĉoj, tarifoj/kotizoj, nuligo kaj regionoj nekonfirmitaj.",
+          "data": "Ĝenerala politiko: rezervaj pasaĝer/pasportdatumoj al operatoroj kaj laŭbezone havenoj/dogano; reteno laŭ tipo, ĝenerale ĝis 6 jaroj. Aplikaĵa serĉ/rezervtranssendo kaj reteno ne testitaj. Rilataj babiloj/memoro kunhaveblaj.",
+          "aliases": "kompari pramojn, pramoj kun aŭto, pramaj kandidatoj kun dorlotbesto, piedira pasaĝera pramo"
+        },
+        "fr": {
+          "description": "Recherche et compare ferries, plus de 100 opérateurs et 4 000 lignes annoncés, exemples voiture, piéton, animal et liens de réservation.",
+          "conditions": "Site général gratuit; erreurs ou changements prix/dates possibles. Guide fournisseur finalise sur site externe. Paiement chat, disponibilité, admissibilité véhicule/animal, tarifs/frais, annulation et zones non vérifiés.",
+          "data": "Politique générale : réservation avec données passagers/passeports partagées aux opérateurs et si nécessaire ports/douanes; conservation par type, généralement jusqu'à 6 ans. Transfert/rétention app non testés. Chats/mémoire pertinents partageables.",
+          "aliases": "comparer ferries, options ferry avec voiture, ferries candidats animaux, ferry passager piéton"
+        },
+        "es": {
+          "description": "Busca y compara ferris de más de 100 operadores y 4.000 rutas anunciadas; ejemplos coche, peatón, mascota y enlaces de reserva.",
+          "conditions": "Web general gratuita; posibles errores/cambios de precios/fechas. Guía proveedor finaliza reserva en web externa. Pago chat, disponibilidad, admisión coche/mascota, tarifas/extras, cancelación y regiones sin verificar.",
+          "data": "Política general: datos pasajeros/pasaporte de reserva compartidos con operadores y si procede puertos/aduanas; retención por tipo normalmente hasta 6 años. Transferencia/retención app no probadas. Chats/memoria pertinentes compartibles.",
+          "aliases": "comparar ferris, opciones ferry con coche, ferris candidatos mascotas, ferry pasajero a pie"
+        },
+        "de": {
+          "description": "Sucht/vergleicht Fähren von beworbenen über 100 Reedereien und 4.000 Routen; Beispiele Auto, Fußgänger, Haustier und Buchungslinks.",
+          "conditions": "Allgemeine Website kostenlos; Preis-/Datumsfehler und Änderungen möglich. Leitfaden schließt Buchung extern ab. Chat-Zahlung, Verfügbarkeit, Auto-/Haustierzulassung, Preise/Gebühren, Storno und Regionen ungeprüft.",
+          "data": "Allgemeine Richtlinie: Passagier-/Passdaten bei Buchung an Reedereien und nötigenfalls Häfen/Zoll; Speicherung nach Typ i.d.R. bis 6 Jahre. App-Übermittlung/Speicherung ungetestet. Relevante Chats/Erinnerungen teilbar.",
+          "aliases": "Fähren vergleichen, Fähroptionen mit Auto, Fähroptionen Haustiere, Fähre Fußpassagier"
+        },
+        "pt": {
+          "description": "Pesquisa e compara ferries de mais de 100 operadores e 4.000 rotas anunciadas; exemplos carro, peão, animal e links de reserva.",
+          "conditions": "Site geral grátis; erros/alterações de preço/data possíveis. Guia fornecedor conclui reserva no site externo. Pagamento chat, disponibilidade, admissão carro/animal, tarifas/extras, cancelamento e regiões não verificados.",
+          "data": "Política geral: dados passageiros/passaporte na reserva partilhados com operadores e se necessário portos/alfândega; retenção por tipo normalmente até 6 anos. Transferência/retenção app não testadas. Conversas/memória relevantes partilháveis.",
+          "aliases": "comparar ferries, opções ferry com carro, ferries candidatos animais, ferry passageiro a pé"
+        },
+        "zh": {
+          "description": "搜索比较渡轮，宣称100多家运营商、4000多条航线，可按车辆、步行旅客、宠物等查候选及预订入口。",
+          "conditions": "一般网站免费使用，价格日期可能有误或变化。提供方指南在外部官方站完成预订。聊天内支付、实际空位、车辆宠物资格、船费手续费、取消及地区未核实。",
+          "data": "通用政策：预订乘客及护照信息共享运营商，必要时港口海关等；按类型保留通常最长6年。应用具体搜索预订传输及保留未测试。可能共享相关聊天及记忆。",
+          "aliases": "渡轮搜索比较、汽车搭乘渡轮候选、携宠渡轮候选、步行乘客渡轮"
+        },
+        "ko": {
+          "description": "100개 이상 운항사·4,000개 이상 항로를 홍보하는 페리 검색·비교로 차량, 도보, 반려동물 동반 예시와 예약 경로를 안내한다.",
+          "conditions": "일반 웹 이용 무료, 가격·날짜 오류 및 변경 가능. 제공사 가이드는 외부 공식 사이트에서 예약 완료. 채팅 결제, 실제 빈자리, 차량·반려동물 조건, 운임·수수료·취소·지역 미확인.",
+          "data": "일반 정책: 예약 승객·여권 정보 운항사 및 필요시 항구·세관 공유, 종류별 보관 보통 최대 6년. 앱 검색·예약 고유 전송·보관 미검증. 관련 채팅·메모리 공유 가능.",
+          "aliases": "페리 검색 비교, 차량 탑승 페리 후보, 반려동물 동반 페리 후보, 도보 승객 페리"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a9652bd634081918bf0661133df74f7": {
+      "observed_official_id": "plugin_asdk_app_6a9652bd634081918bf0661133df74f7",
+      "name": "DRAIV",
+      "provider": "Steininger AG",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9652bd634081918bf0661133df74f7?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_545_2026-12-13.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9652bd634081918bf0661133df74f7?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/draiv_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Steininger AG"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://draiv.ch/terms-of-service/",
+        "https://draiv.ch/privacy-policy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p04r33",
+        "name": "DRAIV",
+        "position": 2014,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "チューリヒ市内・空港のレンタカーを車種・条件・在庫・CHF価格で検索し予約URLを表示。固定拠点受取・スマホ解錠、空港ターミナルは掲載上2日以上。専用アプリ不要との説明。",
+          "conditions": "外部draiv.chで予約。規約原則21歳以上、車種別上限側条件、有効免許・身元住所確認等。カードは保証金のカード枠確保なしと案内するが規約は高リスク・プリペイド・個別予約・超過距離等に例外。保険・サービス料・取消・端末・資格確定未検証。",
+          "data": "外部予約で身元、免許、連絡先、支払等を扱う。照会時の転送・保持範囲未確認、関連会話・メモリ共有可能。",
+          "aliases": "チューリヒレンタカー検索、空港レンタカー2日以上、スマホ解錠レンタカー、CHFレンタカー比較"
+        },
+        "en": {
+          "description": "Searches Zurich city/airport rentals by vehicle, conditions, stock and CHF price, with booking URL. Fixed pickup points and phone unlocking; airport terminal rentals advertised for at least two days. Claims no dedicated app.",
+          "conditions": "Booking external at draiv.ch. Terms generally age 21+, some vehicles upper age conditions, valid licence, identity/address checks. Card claims no deposit card hold, but terms exceptions for high-risk, prepaid, individual bookings, excess mileage etc. Insurance, service fee, cancellation, device conditions and eligibility unverified.",
+          "data": "External booking handles identity, licence, contact and payment details. Search-only transfer and retention unverified; relevant chat/memory may be shared.",
+          "aliases": "Zurich rental car search, Zurich airport car rental 2+ days, phone-unlock car rental, compare CHF rental rates"
+        },
+        "eo": {
+          "description": "Serĉas zurikajn urbajn/flughavenajn luaŭtojn laŭ veturilo, kondiĉoj, haveblo kaj CHF-prezo, kun rezervURL. Fiksaj reprenlokoj kaj telefona malŝlosado; flughavena terminalo reklamas almenaŭ du tagojn. Deklaras sen aparta aplikaĵo.",
+          "conditions": "Rezervo ekstere ĉe draiv.ch. Kondiĉoj ĝenerale 21+, kelkaj modeloj supra aĝlimo, valida permesilo, identeco/adrskontrolo. Karto diras sen kartbloka deponaĵo, sed kondiĉoj esceptas altriskajn, antaŭpagitajn, individuajn rezervojn, troan distancon ktp. Asekuro, servokotizo, nuligo, aparato kaj kvalifiko nekonfirmitaj.",
+          "data": "Ekstera rezervo traktas identecon, permesilon, kontakton kaj pagon. Nurserĉa transsendo/reteno nekonfirmitaj; rilataj babiloj/memoro kunhaveblaj.",
+          "aliases": "zurika luaŭto, flughavena luaŭto 2+ tagoj, telefone malŝlosebla luaŭto, kompari CHF-luprezojn"
+        },
+        "fr": {
+          "description": "Recherche locations à Zurich ville/aéroport par véhicule, conditions, stock et prix CHF, lien de réservation. Points fixes et déverrouillage téléphone; terminal aéroport annoncé pour au moins 2 jours. Sans app dédiée selon fiche.",
+          "conditions": "Réservation externe draiv.ch. Conditions généralement 21+, limite supérieure selon véhicule, permis valide, identité/adresse. Fiche sans blocage caution sur carte, mais exceptions conditions (risque, prépayé, réservations individuelles, kilométrage excédentaire). Assurance, frais, annulation, appareil et éligibilité non vérifiés.",
+          "data": "Réservation externe traite identité, permis, coordonnées, paiement. Transferts/rétention de recherche non vérifiés; chats/mémoire pertinents partageables.",
+          "aliases": "location voiture Zurich, location aéroport Zurich 2+ jours, location déverrouillage téléphone, comparer prix CHF"
+        },
+        "es": {
+          "description": "Busca alquiler de coche en Zúrich ciudad/aeropuerto por vehículo, condiciones, stock y precio CHF; enlace de reserva. Recogida fija y desbloqueo móvil; terminal aeropuerto anunciado mínimo dos días. Afirma sin app dedicada.",
+          "conditions": "Reserva externa draiv.ch. Términos en general 21+, condiciones de edad máxima según vehículo, permiso válido, identidad/dirección. Ficha sin bloqueo depósito en tarjeta, condiciones con excepciones riesgo, prepago, reserva individual, exceso km etc. Seguro, cargo servicio, cancelación, dispositivo y elegibilidad sin verificar.",
+          "data": "Reserva externa trata identidad, permiso, contacto, pago. Transferencia/retención solo búsqueda sin verificar; chats/memoria pertinentes compartibles.",
+          "aliases": "alquiler coche Zúrich, alquiler aeropuerto Zúrich 2+ días, coche desbloqueo móvil, comparar precios CHF"
+        },
+        "de": {
+          "description": "Sucht Mietwagen Zürich Stadt/Flughafen nach Fahrzeug, Bedingungen, Bestand und CHF-Preis mit Buchungslink. Feste Stationen, Smartphone-Entriegelung; Flughafenterminal laut Eintrag ab 2 Tagen. Keine eigene App laut Eintrag.",
+          "conditions": "Extern auf draiv.ch buchen. AGB meist 21+, fahrzeugabhängige Höchstaltersbedingungen, gültiger Führerschein, Identitäts-/Adressprüfung. Eintrag ohne Karten-Kautionsblock, aber AGB-Ausnahmen bei hohem Risiko, Prepaid, Einzelbuchungen, Mehrkilometern usw. Versicherung, Servicegebühr, Storno, Gerät und Berechtigung ungeprüft.",
+          "data": "Externe Buchung verarbeitet Identität, Führerschein, Kontakt und Zahlung. Übertragung/Speicherung bei reiner Suche ungeprüft. Relevante Chats/Erinnerungen teilbar.",
+          "aliases": "Mietwagen Zürich suchen, Flughafen Zürich Mietwagen ab 2 Tagen, Auto per Smartphone öffnen, CHF Mietpreise vergleichen"
+        },
+        "pt": {
+          "description": "Pesquisa aluguer em Zurique cidade/aeroporto por veículo, condições, stock e preço CHF; link reserva. Recolha fixa e desbloqueio móvel; terminal aeroporto anunciado mínimo 2 dias. Afirma sem app própria.",
+          "conditions": "Reserva externa draiv.ch. Termos em geral 21+, idade máxima conforme veículo, carta válida, identidade/morada. Ficha sem bloqueio caução no cartão, mas termos exceções risco elevado, pré-pago, reserva individual, km extra etc. Seguro, taxa serviço, cancelamento, dispositivo e elegibilidade não verificados.",
+          "data": "Reserva externa trata identidade, carta, contactos e pagamento. Transferência/retenção só pesquisa não verificadas; conversas/memória relevantes partilháveis.",
+          "aliases": "aluguer carro Zurique, aluguer aeroporto Zurique 2+ dias, carro desbloqueio telemóvel, comparar preços CHF"
+        },
+        "zh": {
+          "description": "按车型、条件、库存及瑞郎价格查苏黎世市区和机场租车，提供预订链接；固定点取车、手机解锁，机场航站楼页面称至少租两天，无需专用应用。",
+          "conditions": "外部draiv.ch预订。条款一般21岁以上，车型可能有年龄上限、有效驾照和身份地址核验等。页面称无信用卡押金预授权，但条款有高风险、预付、个别预订、超里程等例外。保险、服务费、取消、设备及资格未核实。",
+          "data": "外部预订处理身份、驾照、联系及支付信息。仅查询传输保留未核实，可能共享相关聊天及记忆。",
+          "aliases": "苏黎世租车查询、苏黎世机场两天以上租车、手机解锁租车、瑞郎租车价格比较"
+        },
+        "ko": {
+          "description": "취리히 시내·공항 렌터카를 차종·조건·재고·CHF 가격으로 검색해 예약 URL 제공. 고정 지점 인수·휴대폰 잠금 해제, 공항 터미널은 설명상 2일 이상 대여. 전용 앱 불필요라고 안내.",
+          "conditions": "외부 draiv.ch 예약. 약관 원칙 21세 이상, 차종별 상한 조건, 유효 면허·신원/주소 확인. 카드는 보증금 카드 한도 확보 없음이라 하나 약관은 고위험·선불·개별 예약·초과 거리 등 예외. 보험·서비스료·취소·기기·자격 미검증.",
+          "data": "외부 예약에서 신원·면허·연락처·결제 처리. 조회만의 전송·보관 미확인, 관련 채팅·메모리 공유 가능.",
+          "aliases": "취리히 렌터카 검색, 취리히 공항 2일 이상 렌터카, 휴대폰 잠금 해제 렌터카, CHF 렌터카 요금 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿2015行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
