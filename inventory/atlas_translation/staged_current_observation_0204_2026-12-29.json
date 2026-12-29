@@ -1,0 +1,600 @@
+{
+  "schema_version": 1,
+  "batch": 204,
+  "created_at_jst": "2026-12-29T11:14:00+09:00",
+  "research_parent": "9412f10cc5881e74ce37f734c8983e0da97b7d9b",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細・品質選別を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "Mollieの実装SkillとMCP、Ultralayer提供元固定ID候補の版・プラン差、SPACInsiderのDB制約、Rilletの契約データ条件を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a906843cab08191875b1054ea7b609a": {
+      "observed_official_id": "plugin_asdk_app_6a906843cab08191875b1054ea7b609a",
+      "name": "Mollie",
+      "provider": "Mollie",
+      "version": "1.7.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a906843cab08191875b1054ea7b609a?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_745_2026-12-14.json",
+          "index": 4,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a906843cab08191875b1054ea7b609a?search=a&locale=id-ID",
+          "version": "1.7.0"
+        },
+        {
+          "path": "inventory/plugin_details/mollie_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.7.0",
+          "provider": "Mollie"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.mollie.com/legal/user-agreement",
+        "https://www.mollie.com/legal/privacy",
+        "https://docs.mollie.com/docs/mollie-mcp-server",
+        "https://docs.mollie.com/docs/mollie-agent-skills"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-mollie",
+        "name": "Mollie",
+        "position": 1601,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Mollie決済画面・定期支払・プラットフォーム連携・SDK、返金・売上確定等の実装Skillと、既存口座の決済・請求・返金等を扱うMCP。Codex実装とChatGPT口座利用の案内は区別。",
+          "conditions": "Mollie画面認証、既存ロール・許可範囲内。書込もあり得る。資金移動時の確認はSkill設計推奨で実画面未検証。料金・枠・国・具体操作未確認。",
+          "data": "一般決済処理とMCPが外部AIへ返す許可口座・決済データは別。資格情報をAI直接入力しない。固有ログ保持未確認。",
+          "aliases": "Mollie決済導入設計,定期支払実装,決済口座データ照会"
+        },
+        "en": {
+          "description": "Mollie implementation Skills for checkout, subscriptions, platform integration, SDKs, refunds/capture etc., and MCP for existing account payments, invoices and refunds. Distinguish Codex implementation help from ChatGPT account use.",
+          "conditions": "Authenticate at Mollie, within existing role and allowed scope; writes may exist. Human confirmation for money movement is Skill design guidance, not tested prompt. Fees, limits, countries and specific operations unverified.",
+          "data": "General payment processing distinct from authorized account/payment data returned to external AI by MCP. Credentials not entered directly into AI. Connector-specific log retention unverified.",
+          "aliases": "Mollie payment integration design, subscription implementation, payment account data lookup"
+        },
+        "eo": {
+          "description": "Mollie efektivigaj Skills por kaso, abonoj, platformintegriĝo, SDK-oj, repagoj/kaptado ktp. kaj MCP por ekzistantaj kontpagoj, fakturoj kaj repagoj. Distingu Codex-efektivigon de ChatGPT-kontuzo.",
+          "conditions": "Aŭtentikigo ĉe Mollie, ene de ekzistanta rolo kaj rajtoj; skriboj eblaj. Homa konfirmo por monmovo estas Skill-dezajna rekomendo, ne testita ekrano. Kotizoj, limoj, landoj kaj precizaj agoj nekontrolitaj.",
+          "data": "Ĝenerala pagprilaboro aparta de rajtigitaj konto-/pagdatumoj redonataj al ekstera AI per MCP. Akreditaĵojn ne rekte enigi al AI. Konektila protokolreteno nekontrolita.",
+          "aliases": "dezajni Mollie-pagintegriĝon, efektivigi abonojn, konsulti pagkontdatumojn"
+        },
+        "fr": {
+          "description": "Skills d’intégration Mollie : paiement, abonnements, plateformes, SDK, remboursements/capture etc.; MCP pour paiements, factures, remboursements du compte existant. Distinguer implémentation Codex et usage du compte ChatGPT.",
+          "conditions": "Authentification chez Mollie, rôle/droits existants; écritures possibles. Confirmation humaine de mouvement de fonds recommandée par Skill, écran non testé. Tarifs, limites, pays et opérations précises non vérifiés.",
+          "data": "Traitement général des paiements distinct des données autorisées compte/paiement retournées à IA externe via MCP. Identifiants non saisis directement dans IA. Rétention des journaux spécifique non vérifiée.",
+          "aliases": "concevoir intégration paiement Mollie, implémenter abonnements, consulter données du compte paiement"
+        },
+        "es": {
+          "description": "Skills de integración Mollie para checkout, suscripciones, plataformas, SDK, reembolsos/captura etc., y MCP para pagos, facturas y reembolsos de cuenta existente. Distinguir implementación Codex y uso cuenta ChatGPT.",
+          "conditions": "Autenticar en Mollie, rol y permisos existentes; posibles escrituras. Confirmación humana de fondos es recomendación de diseño Skill, pantalla no probada. Tarifas, límites, países y operaciones sin verificar.",
+          "data": "Procesamiento general de pagos distinto de datos autorizados de cuenta/pago devueltos a IA externa por MCP. Credenciales no ingresadas directamente a IA. Retención de registros específica sin verificar.",
+          "aliases": "diseñar integración de pagos Mollie, implementar suscripciones, consultar datos de cuenta de pagos"
+        },
+        "de": {
+          "description": "Mollie-Implementierungs-Skills für Checkout, Abos, Plattformintegration, SDKs, Erstattung/Capture usw.; MCP für Zahlungen, Rechnungen und Erstattungen bestehender Konten. Codex-Implementierung von ChatGPT-Kontonutzung unterscheiden.",
+          "conditions": "Anmeldung bei Mollie, bestehende Rolle/Rechte; Schreiben möglich. Menschliche Bestätigung bei Geldbewegung ist Skill-Designempfehlung, kein getesteter Dialog. Preise, Limits, Länder und konkrete Vorgänge ungeprüft.",
+          "data": "Allgemeine Zahlungsabwicklung getrennt von erlaubten Konto-/Zahlungsdaten an externe KI durch MCP. Zugangsdaten nicht direkt in KI eingeben. Connector-Logaufbewahrung ungeprüft.",
+          "aliases": "Mollie-Zahlungsintegration entwerfen, Abos implementieren, Zahlungskontodaten abfragen"
+        },
+        "pt": {
+          "description": "Skills de integração Mollie para checkout, assinaturas, plataformas, SDK, reembolsos/captura etc., e MCP para pagamentos, faturas e reembolsos de conta existente. Distinguir implementação Codex e uso conta ChatGPT.",
+          "conditions": "Autenticar na Mollie, função e direitos existentes; possíveis escritas. Confirmação humana de fundos é recomendação de design Skill, ecrã não testado. Preços, limites, países e operações não verificados.",
+          "data": "Processamento geral de pagamentos distinto de dados autorizados de conta/pagamento devolvidos à IA externa por MCP. Credenciais não inseridas diretamente na IA. Retenção de registos específica não verificada.",
+          "aliases": "desenhar integração pagamentos Mollie, implementar assinaturas, consultar dados conta pagamentos"
+        },
+        "zh": {
+          "description": "Mollie结账、订阅支付、平台集成、SDK、退款或收款确认等实现Skill，以及处理已有账户支付、发票、退款的MCP。区分Codex实现支持和ChatGPT账户使用。",
+          "conditions": "在Mollie认证并限现有角色权限，可能写入。资金移动的人确认是Skill设计建议，非实测。费用、限额、国家及具体操作未验证。",
+          "data": "通用支付处理与MCP向外部AI返回授权账户支付数据不同。凭据不直接输入AI，连接器日志保留未验证。",
+          "aliases": "设计Mollie支付集成,实现订阅支付,查询支付账户数据"
+        },
+        "ko": {
+          "description": "Mollie 결제 화면·정기 결제·플랫폼 통합·SDK·환불/매출 확정 구현 Skill과 기존 계정 결제·청구·환불 MCP를 안내한다. Codex 구현과 ChatGPT 계정 사용 구분.",
+          "conditions": "Mollie 인증·기존 역할 권한 내, 쓰기 가능성 있음. 자금 이동 확인은 Skill 설계 권고이며 화면 실측 아님. 요금·한도·국가·구체 작업 미검증.",
+          "data": "일반 결제 처리와 MCP 외부 AI 반환 허용 계정·결제 데이터는 별개. 인증정보 AI 직접 입력 안 함. 연결 고유 로그 보관 미검증.",
+          "aliases": "Mollie 결제 통합 설계,정기 결제 구현,결제 계정 데이터 조회"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ab0f141929c8191a46d8a6f2dcaee7d": {
+      "observed_official_id": "plugin_asdk_app_6ab0f141929c8191a46d8a6f2dcaee7d",
+      "name": "ABG Market Data",
+      "provider": "AHMED ABDULLAH ALRASHED",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab0f141929c8191a46d8a6f2dcaee7d?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_421_2026-12-12.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab0f141929c8191a46d8a6f2dcaee7d?search=a",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/abg-market-data_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "2.0.0",
+          "provider": "AHMED ABDULLAH ALRASHED"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://abgsystem.site/terms",
+        "https://abgsystem.site/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-abg-market-data",
+        "name": "ABG Market Data",
+        "position": 1602,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "複数暗号資産取引所のランキング、銘柄・取引所比較、約定、流動性、派生商品。正規化観測データの独立スキャン・限定履歴・公開ABGID判定参照の場合あり。",
+          "conditions": "OAuth読取、取引執行なし。欠落・遅延・中断あり得て全市場網羅保証なし。承認済み口座/有効契約が必要な場合、外部AI依存。料金・範囲・地域未確認。",
+          "data": "ログイン・セッション・ウォッチリスト等を運営/安全必要期間保持。認可トークン利用、ABGパスワードをChatGPTへ渡さないと説明。検索値固有保持・学習未確認。",
+          "aliases": "暗号資産取引所流動性比較,市場ランキング,複数取引所の約定動向"
+        },
+        "en": {
+          "description": "Multi-exchange crypto rankings, symbol/venue comparisons, trades, liquidity and derivatives; independent scans, limited history and published ABGID assessment may be available from normalized observations.",
+          "conditions": "OAuth read-only, no execution. Gaps, delays and outages possible; no full-market guarantee. Approved account/active contract may be required; external AI also affects access. Pricing, coverage and regions unverified.",
+          "data": "Login/session/watchlist data retained as service/security needs. Authorization token used; provider says ABG password not given to ChatGPT. Connector query retention/training unverified.",
+          "aliases": "compare crypto exchange liquidity, market rankings, multi-exchange trade activity"
+        },
+        "eo": {
+          "description": "Plurborzaj kriptaj rangoj, simbol-/borzkomparoj, transakcioj, likvideco kaj derivaĵoj; sendependaj skanadoj, limigita historio kaj publika ABGID-takso povas havebli el normaligitaj observoj.",
+          "conditions": "OAuth nurlega, neniu plenumo. Mankoj, prokrastoj kaj interrompoj eblaj; neniu tutmerkata garantio. Aprobita konto/aktiva kontrakto eble bezonata; ekstera AI ankaŭ influas. Prezoj, kovro kaj regionoj nekontrolitaj.",
+          "data": "Ensalut-/sesiaj/observlistaj datumoj retenataj laŭ servaj/sekurecaj bezonoj. Rajtiga ĵetono; provizanto diras ABG-pasvorton ne doni al ChatGPT. Konektila demandreteno/trejnado nekontrolitaj.",
+          "aliases": "kompari kriptoborzan likvidecon, merkataj rangoj, plurborza transakcia aktiveco"
+        },
+        "fr": {
+          "description": "Classements crypto multi-places, comparaisons titres/places, transactions, liquidité et dérivés; scans indépendants, historique limité et évaluations ABGID publiées possibles via observations normalisées.",
+          "conditions": "OAuth lecture seule, sans exécution. Lacunes, retards, interruptions possibles, couverture totale non garantie. Compte approuvé/contrat actif parfois requis; IA externe aussi déterminante. Tarifs, périmètre et régions non vérifiés.",
+          "data": "Données connexion/session/liste de suivi retenues selon service/sécurité. Jeton d’autorisation; mot de passe ABG non transmis à ChatGPT selon fournisseur. Rétention/entraînement des requêtes non vérifiés.",
+          "aliases": "comparer liquidité des places crypto, classements marché, activité multi-places"
+        },
+        "es": {
+          "description": "Rankings cripto multiintercambio, comparaciones símbolos/mercados, operaciones, liquidez y derivados; escaneos independientes, histórico limitado y evaluación ABGID publicada posibles desde observaciones normalizadas.",
+          "conditions": "OAuth solo lectura, sin ejecución. Posibles carencias, retrasos e interrupciones; no cobertura total garantizada. Puede exigir cuenta aprobada/contrato activo; depende también de IA externa. Tarifas, cobertura y regiones sin verificar.",
+          "data": "Datos acceso/sesión/lista retenidos según servicio/seguridad. Token autorización; proveedor dice no entregar contraseña ABG a ChatGPT. Retención/entrenamiento de consultas sin verificar.",
+          "aliases": "comparar liquidez de exchanges cripto, rankings mercado, actividad multiintercambio"
+        },
+        "de": {
+          "description": "Krypto-Rankings mehrerer Börsen, Symbol-/Börsenvergleich, Trades, Liquidität und Derivate; unabhängige Scans, begrenzte Historie und publizierte ABGID-Bewertung ggf. aus normalisierten Beobachtungen.",
+          "conditions": "OAuth nur lesend, keine Ausführung. Lücken, Verzögerungen, Ausfälle möglich; keine Vollabdeckung garantiert. Genehmigtes Konto/aktiver Vertrag ggf. nötig; externe KI ebenfalls relevant. Preise, Abdeckung und Regionen ungeprüft.",
+          "data": "Login-/Sitzungs-/Watchlistdaten nach Dienst-/Sicherheitsbedarf gespeichert. Autorisierungstoken; laut Anbieter kein ABG-Passwort an ChatGPT. Connector-Abfrageaufbewahrung/Training ungeprüft.",
+          "aliases": "Kryptobörsenliquidität vergleichen, Marktranking, börsenübergreifende Handelsaktivität"
+        },
+        "pt": {
+          "description": "Rankings cripto multibolsa, comparações símbolos/mercados, transações, liquidez e derivados; análises independentes, histórico limitado e avaliação ABGID publicada possíveis via observações normalizadas.",
+          "conditions": "OAuth só leitura, sem execução. Possíveis lacunas, atrasos e interrupções; sem cobertura total garantida. Pode exigir conta aprovada/contrato ativo; depende de IA externa também. Preços, cobertura e regiões não verificados.",
+          "data": "Dados login/sessão/lista retidos conforme serviço/segurança. Token autorização; fornecedor diz não entregar senha ABG ao ChatGPT. Retenção/treino das consultas não verificados.",
+          "aliases": "comparar liquidez de bolsas cripto, rankings mercado, atividade multibolsa"
+        },
+        "zh": {
+          "description": "多加密资产交易所排行、代码及交易所比较、成交、流动性及衍生品，可能基于标准化观察数据提供独立扫描、有限历史及发布ABGID判断。",
+          "conditions": "OAuth只读、不执行交易。可能缺失、延迟、中断，不保证全市场覆盖。可能需批准账户及有效合同，外部AI也影响可用性。收费、范围、地区未验证。",
+          "data": "登录会话观察名单等按运营安全所需保留。使用授权令牌，据称不向ChatGPT传ABG密码。查询特定保留训练未验证。",
+          "aliases": "比较加密交易所流动性,市场排行,多交易所成交活动"
+        },
+        "ko": {
+          "description": "복수 암호자산 거래소 순위·종목/거래소 비교·체결·유동성·파생상품, 정규화 관측 자료의 독립 스캔·제한 이력·공개 ABGID 판단 조회 가능성.",
+          "conditions": "OAuth 읽기 전용, 거래 실행 없음. 누락·지연·중단 가능, 전 시장 보장 없음. 승인 계정/유효 계약 필요 가능, 외부 AI에도 의존. 요금·범위·지역 미검증.",
+          "data": "로그인·세션·관심 목록을 운영/보안 필요 기간 보관. 승인 토큰 사용, ABG 비밀번호 ChatGPT 미전달 설명. 검색값 고유 보관·학습 미검증.",
+          "aliases": "암호자산 거래소 유동성 비교,시장 순위,여러 거래소 체결 동향"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a9d533d1bd08191af522be547ae1e97": {
+      "observed_official_id": "plugin_asdk_app_6a9d533d1bd08191af522be547ae1e97",
+      "name": "Ultralayer: Stock Analysis",
+      "provider": "Ultralayer Limited",
+      "version": "4.4.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9d533d1bd08191af522be547ae1e97",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2177_2026-12-24.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9d533d1bd08191af522be547ae1e97",
+          "version": "4.4.0"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2491_2026-12-26.json",
+          "roster_id": "atlas-pdf-ultralayer",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_name_variant_review_2449_2026-12-26.json",
+          "roster_id": "atlas-pdf-ultralayer",
+          "scope": "provider_fixed_id_candidate_variant_review_not_historical_identity_proof",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://ultralayer.ai/",
+        "https://docs.ultralayer.ai/integrations/chatgpt",
+        "https://docs.ultralayer.ai/quickstart",
+        "https://ultralayer.ai/privacy",
+        "https://ultralayer.ai/terms"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-ultralayer",
+        "name": "Ultralayer",
+        "position": 1603,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": {
+          "round": 2449,
+          "path": "inventory/roster_audits/roster_3941_name_variant_review_2449_2026-12-26.json",
+          "status": "provider_link_fixed_id_candidate",
+          "note_ja": "提供元ガイドから公式固定IDを発見した旧監査#2177。Ultralayer: Stock Analysis 4.4.0、アカウント・クレジット枠、監視機能と各契約差。旧ID不明。",
+          "keys": [
+            "plugin_asdk_app_6a9d533d1bd08191af522be547ae1e97"
+          ],
+          "automatic_dictionary_eligible": false,
+          "historical_id_confirmed": false
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "市場ニュース・出来事、企業見通し・提出書類変更、センチメント・シグナル、テーマ銘柄検索、通知。出典独自データ、時点整合過去検証向け。",
+          "conditions": "認証・初回$1無料クレジット。Wire等全プラン、シグナル/通知Standard・Pro、見通し/書類変更Pro。別販売面・商用権限別、旧Ultralayer ID未確定。実料金・枠未検証。",
+          "data": "12/10方針は入力設定通知先利用ログ・委託処理、Telegram通知指定先送信、顧客内容学習なし、広告ピクセル・Web操作記録あり、必要期間保持で具体日数不明。",
+          "aliases": "市場ニュースと企業イベント,企業見通し変更,テーマ別銘柄調査,市場通知"
+        },
+        "en": {
+          "description": "Market news/events, changes in corporate guidance and filings, sentiment/signals, thematic stock searches and alerts; sourced proprietary data for point-in-time backtesting.",
+          "conditions": "Account authentication, initial $1 free credit. Wire etc. all plans; signals/alerts Standard/Pro, guidance/filing changes Pro. Separate storefront/commercial rights distinct; old Ultralayer ID unresolved. Actual fees/limits unverified.",
+          "data": "Dec 10 policy covers inputs, settings, destinations, logs, processors; Telegram notifications sent to specified destination. No training on customer content, ad pixels and web session recording described, retention as needed with no exact days.",
+          "aliases": "market news and corporate events, corporate guidance changes, thematic stock research, market alerts"
+        },
+        "eo": {
+          "description": "Merkatnovaĵoj/eventoj, ŝanĝoj de firmaaj perspektivoj kaj dokumentoj, sento/signaloj, temaj akcioserĉoj kaj atentigoj; fontitaj propraj datumoj por laŭtempaj retrotestoj.",
+          "conditions": "Konta aŭtentigo, komenca $1 senpaga kredito. Wire ktp ĉiuj planoj; signaloj/atentigoj Standard/Pro, perspektiv-/dokumentŝanĝoj Pro. Aparta vendejo/komercaj rajtoj distingitaj; malnova Ultralayer-ID nekonfirmita. Realaj kotizoj/limoj nekontrolitaj.",
+          "data": "Politiko 10 decembro: enigoj, agordoj, celoj, protokoloj kaj prilaborantoj; Telegram-atentigoj al specifita celo. Neniu trejnado per klientenhavo, reklampikseloj kaj retseanca registrado priskribitaj, reteno laŭbezone sen precizaj tagoj.",
+          "aliases": "merkatnovaĵoj kaj firmaeventoj, firmaaj perspektivŝanĝoj, tema akciesploro, merkataj atentigoj"
+        },
+        "fr": {
+          "description": "Actualités/événements marché, changements de perspectives/documents, sentiment/signaux, recherches thématiques et alertes; données propriétaires sourcées pour backtest à date.",
+          "conditions": "Authentification, crédit initial gratuit 1 $. Wire etc. tous forfaits; signaux/alertes Standard/Pro, perspectives/documents Pro. Boutique/droits commerciaux distincts; ancien ID Ultralayer non résolu. Tarifs/limites réels non vérifiés.",
+          "data": "Politique 10 décembre : entrées, réglages, destinations, journaux et prestataires; alertes Telegram au destinataire choisi. Pas d’entraînement sur contenu client, pixels publicitaires et enregistrement web décrits; rétention nécessaire sans durée précise.",
+          "aliases": "actualités marché et événements sociétés, changements de perspectives, recherche thématique titres, alertes marché"
+        },
+        "es": {
+          "description": "Noticias/eventos, cambios de previsiones y documentos, sentimiento/señales, búsquedas temáticas y alertas; datos propios con fuente para backtest puntual.",
+          "conditions": "Autenticación, crédito inicial gratis $1. Wire etc. todos planes; señales/alertas Standard/Pro, previsiones/documentos Pro. Tienda/derechos comerciales aparte; ID antiguo Ultralayer sin resolver. Tarifas/límites reales sin verificar.",
+          "data": "Política 10 diciembre: entradas, ajustes, destinos, registros y procesadores; avisos Telegram al destino elegido. Sin entrenamiento con contenido clientes, píxeles anuncios y registro web descritos; retención necesaria sin plazo.",
+          "aliases": "noticias y eventos mercado, cambios previsiones empresariales, investigación temática acciones, alertas mercado"
+        },
+        "de": {
+          "description": "Marktnachrichten/-ereignisse, Änderungen von Unternehmensausblicken/Einreichungen, Stimmung/Signale, thematische Aktiensuche und Alarme; belegte proprietäre Daten für stichtagsgerechte Backtests.",
+          "conditions": "Kontoauthentifizierung, anfänglich $1 Gratisguthaben. Wire usw. alle Pläne; Signale/Alarme Standard/Pro, Ausblick-/Einreichungsänderungen Pro. Separater Store/gewerbliche Rechte getrennt; alte Ultralayer-ID offen. Preise/Limits ungeprüft.",
+          "data": "Richtlinie 10. Dezember: Eingaben, Einstellungen, Ziele, Logs, Verarbeiter; Telegram-Alarme ans gewählte Ziel. Kein Training mit Kundeninhalten, Werbepixel und Websitzungsaufzeichnung beschrieben; Speicherung nach Bedarf ohne konkrete Tage.",
+          "aliases": "Marktnachrichten und Firmenereignisse, Unternehmensausblicksänderungen, thematische Aktienrecherche, Marktalarme"
+        },
+        "pt": {
+          "description": "Notícias/eventos, alterações previsões/documentos, sentimento/sinais, pesquisa temática e alertas; dados próprios com fontes para backtest pontual.",
+          "conditions": "Autenticação, crédito inicial grátis $1. Wire etc. todos planos; sinais/alertas Standard/Pro, previsões/documentos Pro. Loja/direitos comerciais separados; ID antigo Ultralayer não resolvido. Preços/limites reais não verificados.",
+          "data": "Política 10 dezembro: entradas, definições, destinos, registos e processadores; alertas Telegram ao destino escolhido. Sem treino conteúdo cliente, píxeis publicidade e registo web descritos; retenção necessária sem prazo.",
+          "aliases": "notícias e eventos mercado, mudanças previsões empresariais, pesquisa temática de ações, alertas mercado"
+        },
+        "zh": {
+          "description": "市场新闻事件、企业指引及申报变化、情绪信号、主题股票搜索及通知，带来源专有数据用于时点一致回测。",
+          "conditions": "账户认证，初次$1免费额度。Wire等全套餐，信号通知Standard/Pro，指引及申报变化Pro。另销售渠道、商业权限不同，旧Ultralayer ID未确定。实际费用上限未验证。",
+          "data": "12月10日政策含输入、设置、通知目标、使用日志、委托处理；Telegram通知发送指定目标。客户内容不训练，有广告像素及网页操作记录，按需保留无具体天数。",
+          "aliases": "市场新闻企业事件,企业指引变化,主题股票研究,市场通知"
+        },
+        "ko": {
+          "description": "시장 뉴스·이벤트, 기업 전망·제출 자료 변화, 센티먼트·신호, 테마 종목 검색·알림. 출처 독자 데이터, 시점 정합 백테스트용.",
+          "conditions": "계정 인증, 초기 $1 무료 크레딧. Wire 등 전 플랜, 신호/알림 Standard·Pro, 전망/제출 변경 Pro. 별 판매·상용 권한 별도, 옛 Ultralayer ID 미확정. 실제 요금·한도 미검증.",
+          "data": "12월 10일 정책 입력·설정·알림 대상·이용 로그·위탁 처리, Telegram 지정처 발송, 고객 콘텐츠 학습 없음, 광고 픽셀·웹 세션 기록, 필요 기간 보관 구체 일수 불명.",
+          "aliases": "시장 뉴스 기업 이벤트,기업 전망 변경,테마 종목 조사,시장 알림"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6ab3ca7ccf4481918ae50ceccc889e56": {
+      "observed_official_id": "plugin_asdk_app_6ab3ca7ccf4481918ae50ceccc889e56",
+      "name": "SPACInsider",
+      "provider": "SPACInsider LLC",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab3ca7ccf4481918ae50ceccc889e56?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_835_2026-12-15.json",
+          "index": 4,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ab3ca7ccf4481918ae50ceccc889e56?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/spacinsider_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "SPACInsider LLC"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2517_2026-12-27.json",
+          "roster_id": "atlas-pdf-spacinsider",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.spacinsider.com/disclosures"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-spacinsider",
+        "name": "SPACInsider",
+        "position": 1605,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "SPAC IPO・期限・信託金・償還・関係者・案件・SEC13F等と過去時点比較を提供元DBから参照。",
+          "conditions": "MCP利用資格付きアカウント必須、読取のみで書込・対外送信・公開ウェブ追加取得なし。金融取引ではない。転載・一括取得制限、料金・枠・地域未確認。",
+          "data": "規約・方針リンクが同じ開示ページ、MCPの照会ログ・契約・保持固有条件未確認。",
+          "aliases": "SPAC IPO条件調査,SPAC償還と信託金,SPAC案件過去比較"
+        },
+        "en": {
+          "description": "Looks up SPAC IPOs, deadlines, trust amounts, redemptions, participants, deals, SEC 13F and historical snapshots in provider database.",
+          "conditions": "MCP-entitled account required, read-only without writes, outbound sending or public web fetching. Not financial transactions. Redistribution/bulk retrieval restrictions; pricing, limits and regions unverified.",
+          "data": "Terms/privacy links share disclosure page; MCP-specific query logs, contracts and retention unverified.",
+          "aliases": "SPAC IPO terms research, SPAC redemptions and trust amounts, historical SPAC deal comparison"
+        },
+        "eo": {
+          "description": "Konsultas SPAC-IPO-ojn, limdatojn, fidusajn sumojn, elaĉetojn, partoprenantojn, interkonsentojn, SEC 13F kaj historiajn momentfotojn en provizanta datumbazo.",
+          "conditions": "MCP-rajtigita konto necesas, nurlega sen skriboj, ekstera sendo aŭ publika retakiraĵo. Ne financaj transakcioj. Redistribuaj/amaskaptaj limigoj; prezoj, limoj kaj regionoj nekontrolitaj.",
+          "data": "Kondiĉ-/privatecligiloj al sama malkaŝpaĝo; MCP-specifaj demandprotokoloj, kontraktoj kaj reteno nekontrolitaj.",
+          "aliases": "esplori SPAC-IPO-kondiĉojn, SPAC-elaĉetoj kaj fidusaj sumoj, historia SPAC-interkonsenta komparo"
+        },
+        "fr": {
+          "description": "Consulte IPO SPAC, échéances, montants en fiducie, rachats, acteurs, opérations, SEC 13F et instantanés historiques dans la base fournisseur.",
+          "conditions": "Compte avec droit MCP, lecture seule sans écriture, envoi externe ni recherche web publique. Pas de transactions financières. Restrictions redistribution/extraction en masse; tarifs, limites et régions non vérifiés.",
+          "data": "Liens conditions/confidentialité vers même page d’informations; journaux, contrats et rétention propres au MCP non vérifiés.",
+          "aliases": "étudier conditions IPO SPAC, rachats et fonds fiduciaires SPAC, comparer opérations SPAC historiques"
+        },
+        "es": {
+          "description": "Consulta IPO SPAC, plazos, fondos fiduciarios, reembolsos, participantes, operaciones, SEC 13F e instantáneas históricas en base proveedor.",
+          "conditions": "Cuenta con derecho MCP, solo lectura sin escritura, envío externo ni búsqueda web pública. No transacciones financieras. Restricciones redistribución/extracción masiva; tarifas, límites y regiones sin verificar.",
+          "data": "Enlaces términos/privacidad a misma página de divulgación; registros, contratos y retención MCP sin verificar.",
+          "aliases": "investigar condiciones IPO SPAC, reembolsos y fondos fiduciarios SPAC, comparar operaciones SPAC históricas"
+        },
+        "de": {
+          "description": "Fragt SPAC-IPOs, Fristen, Treuhandbeträge, Rücknahmen, Beteiligte, Deals, SEC 13F und historische Snapshots in Anbieter-DB ab.",
+          "conditions": "MCP-berechtigtes Konto, nur lesend ohne Schreiben, externen Versand oder öffentliches Webabrufen. Keine Finanztransaktionen. Weitergabe-/Massenabrufbeschränkungen; Preise, Limits, Regionen ungeprüft.",
+          "data": "Bedingungs-/Datenschutzlinks auf gleiche Offenlegungsseite; MCP-spezifische Abfragelogs, Verträge und Aufbewahrung ungeprüft.",
+          "aliases": "SPAC-IPO-Konditionen recherchieren, SPAC-Rücknahmen und Treuhandbeträge, historische SPAC-Deals vergleichen"
+        },
+        "pt": {
+          "description": "Consulta IPO SPAC, prazos, fundos fiduciários, resgates, participantes, operações, SEC 13F e instantâneos históricos na base fornecedor.",
+          "conditions": "Conta com direito MCP, só leitura sem escrita, envio externo ou pesquisa web pública. Não transações financeiras. Restrições redistribuição/extração em massa; preços, limites e regiões não verificados.",
+          "data": "Links termos/privacidade para mesma divulgação; registos, contratos e retenção MCP não verificados.",
+          "aliases": "pesquisar condições IPO SPAC, resgates e fundos fiduciários SPAC, comparar operações SPAC históricas"
+        },
+        "zh": {
+          "description": "从提供方数据库查SPAC IPO、期限、信托金额、赎回、参与方、项目、SEC 13F及历史快照。",
+          "conditions": "需MCP资格账户，只读无写入、外发或公共互联网额外获取；非金融交易。再分发及批量获取限制；收费限额地区未验证。",
+          "data": "条款和隐私链接同一披露页，MCP具体查询日志、合同和保留未验证。",
+          "aliases": "研究SPAC IPO条件,SPAC赎回信托金额,比较历史SPAC项目"
+        },
+        "ko": {
+          "description": "SPAC IPO·기한·신탁금·환매·관계자·거래·SEC 13F 및 과거 시점 비교를 제공자 DB로 조회한다.",
+          "conditions": "MCP 이용 자격 계정, 읽기 전용·쓰기/외부 발송/공개 웹 추가 조회 없음. 금융 거래 아님. 재배포·대량 취득 제한, 요금·한도·지역 미검증.",
+          "data": "약관·개인정보 링크 동일 공개 페이지, MCP 고유 조회 로그·계약·보관 미검증.",
+          "aliases": "SPAC IPO 조건 조사,SPAC 환매·신탁금,과거 SPAC 거래 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a95f1295f7c819193d4e0f73131ae7b": {
+      "observed_official_id": "plugin_asdk_app_6a95f1295f7c819193d4e0f73131ae7b",
+      "name": "Rillet",
+      "provider": "Rillet",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a95f1295f7c819193d4e0f73131ae7b?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_810_2026-12-15.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a95f1295f7c819193d4e0f73131ae7b?search=a&locale=id-ID",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/rillet_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.1",
+          "provider": "Rillet"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.rillet.com/terms-and-conditions",
+        "https://www.rillet.com/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-rillet",
+        "name": "Rillet",
+        "position": 1606,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "企業の請求書・仕入請求・顧客業者・仕訳・銀行動向・契約・財務報告等の照会と会計管理。別掲載AgentDeskと区別。",
+          "conditions": "Rillet接続。管理という説明だけで送金・支払・仕訳確定を断定しない。読み書き権限・個別承認・料金・地域未確認。",
+          "data": "提供元一般方針は法人顧客のために処理するプラットフォーム情報を対象外とし契約適用の場合。連携固有送信範囲・保持・共有未確認。",
+          "aliases": "企業の財務報告照会,請求書と銀行取引検索,会計仕訳を調べる"
+        },
+        "en": {
+          "description": "Looks up business invoices, bills, customers/vendors, journal entries, bank movements, contracts and financial reports and describes accounting management. Separate from AgentDesk listing.",
+          "conditions": "Rillet connection. Management wording does not establish payments, transfers or specific journal posting. Read/write rights, individual approvals, fees and regions unverified.",
+          "data": "General policy excludes platform information processed for corporate clients, potentially governed by customer contracts. Specific connector transfer scope, retention and sharing unverified.",
+          "aliases": "business financial report lookup, search invoices and bank transactions, review journal entries"
+        },
+        "eo": {
+          "description": "Konsultas entreprenajn fakturojn, pagendaĵojn, klientojn/provizantojn, kontregistraĵojn, bankmovojn, kontraktojn kaj financajn raportojn, priskribas kontadministradon. Aparta de AgentDesk-listigo.",
+          "conditions": "Rillet-konekto. Administrada vorto ne pruvas pagojn, transdonojn aŭ specifan kontregistraĵan enigon. Leg/skribrajtoj, individuaj aproboj, kotizoj kaj regionoj nekontrolitaj.",
+          "data": "Ĝenerala politiko ekskludas platforminformojn prilaboratajn por kompaniaj klientoj, eble regatajn de klientkontrakto. Konektila transdonamplekso, reteno kaj kunhavigo nekontrolitaj.",
+          "aliases": "konsulti entreprenajn financajn raportojn, serĉi fakturojn kaj banktransakciojn, kontroli kontregistraĵojn"
+        },
+        "fr": {
+          "description": "Consulte factures clients/fournisseurs, clients/prestataires, écritures, mouvements bancaires, contrats et rapports financiers, décrit gestion comptable. Fiche distincte d’AgentDesk.",
+          "conditions": "Connexion Rillet. Le mot gestion n’établit pas paiement, transfert ni validation d’écriture. Droits lecture/écriture, approbations, tarifs et régions non vérifiés.",
+          "data": "Politique générale exclut données plateforme traitées pour entreprises clientes, possiblement sous contrat client. Portée de transmission, rétention et partage du connecteur non vérifiés.",
+          "aliases": "consulter rapports financiers entreprise, rechercher factures et mouvements bancaires, vérifier écritures"
+        },
+        "es": {
+          "description": "Consulta facturas clientes/proveedores, clientes, asientos, movimientos bancarios, contratos e informes financieros, describe gestión contable. Ficha distinta de AgentDesk.",
+          "conditions": "Conexión Rillet. Gestión no acredita pagos, transferencias ni contabilización concreta. Permisos lectura/escritura, aprobaciones, tarifas y regiones sin verificar.",
+          "data": "Política general excluye información plataforma procesada para clientes corporativos, posiblemente regida por contrato. Alcance de envío, retención y cesión del conector sin verificar.",
+          "aliases": "consultar informes financieros empresa, buscar facturas y banco, revisar asientos"
+        },
+        "de": {
+          "description": "Fragt Firmenrechnungen, Eingangsrechnungen, Kunden/Lieferanten, Buchungen, Bankbewegungen, Verträge und Finanzberichte ab, beschreibt Buchhaltungsverwaltung. Getrennt von AgentDesk-Listung.",
+          "conditions": "Rillet-Verbindung. Verwaltungswort belegt keine Zahlung, Überweisung oder konkrete Buchung. Lese-/Schreibrechte, Einzelbestätigungen, Preise und Regionen ungeprüft.",
+          "data": "Allgemeine Richtlinie schließt für Firmenkunden verarbeitete Plattformdaten aus, ggf. Kundenvertrag. Connector-Übertragungsumfang, Aufbewahrung und Weitergabe ungeprüft.",
+          "aliases": "Unternehmensfinanzberichte abfragen, Rechnungen und Bankbewegungen suchen, Buchungen prüfen"
+        },
+        "pt": {
+          "description": "Consulta faturas clientes/fornecedores, clientes, lançamentos, movimentos bancários, contratos e relatórios financeiros, descreve gestão contabilística. Ficha distinta de AgentDesk.",
+          "conditions": "Conexão Rillet. Gestão não comprova pagamentos, transferências ou lançamento concreto. Permissões leitura/escrita, aprovações, preços e regiões não verificados.",
+          "data": "Política geral exclui informação plataforma processada para clientes empresariais, possivelmente regida por contrato. Âmbito de envio, retenção e partilha do conector não verificados.",
+          "aliases": "consultar relatórios financeiros empresa, pesquisar faturas e banco, rever lançamentos"
+        },
+        "zh": {
+          "description": "查询企业发票、应付账单、客户供应商、分录、银行变动、合同及财报，说明会计管理。与AgentDesk另条目区分。",
+          "conditions": "需Rillet连接。管理字样不证明支付转账或具体分录过账。读写权限、个别确认、费用及地区未验证。",
+          "data": "通用政策排除为企业客户处理的平台信息，可能适用客户合同。连接器具体传输范围、保留及共享未验证。",
+          "aliases": "查询企业财报,搜索发票银行交易,查询会计分录"
+        },
+        "ko": {
+          "description": "기업 청구서·매입 청구·고객/공급업체·분개·은행 동향·계약·재무 보고 조회 및 회계 관리를 설명한다. AgentDesk 별도 등록과 구분.",
+          "conditions": "Rillet 연결. 관리라는 설명만으로 결제·송금·분개 확정 단정하지 않는다. 읽기/쓰기 권한·개별 승인·요금·지역 미검증.",
+          "data": "일반 정책은 기업 고객을 위해 처리하는 플랫폼 정보를 제외하고 계약 적용 가능성을 설명한다. 연결 고유 전송 범위·보관·공유 미검증.",
+          "aliases": "기업 재무 보고 조회,청구서 은행 거래 검색,회계 분개 확인"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿1609行以降から選択。候補表示承認待ちのため独立保存のみ。"
+}
