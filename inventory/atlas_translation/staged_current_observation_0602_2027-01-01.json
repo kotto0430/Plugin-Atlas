@@ -1,0 +1,658 @@
+{
+  "schema_version": 1,
+  "batch": 602,
+  "created_at_jst": "2027-01-01T05:43:00+09:00",
+  "research_parent": "de7b35b00bcfcd7a5cc96cc75967b380ad99e0b5",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Morningstar旧紹介とカード本文/権限、Expensify全プラン読取、CloFin短文と一般契約/QA2488、AJ Bell教育と英国制度例・方針未取得、MSCI契約権限・技能名のみ・学習不使用を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/morningstar": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/morningstar",
+      "observation_type": "source_url_observation",
+      "name": "Morningstar",
+      "provider": "Morningstar Inc.",
+      "version": "6.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/morningstar?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_748_2026-12-14.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/morningstar?search=a&locale=id-ID",
+          "version": "6.0.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/morningstar_2026-12-07.json",
+          "scope": "prior_business_announcement_not_directory_identity_confirmation",
+          "checked_on": "2026-12-07",
+          "version": null,
+          "provider": "Morningstar Inc.（OpenAI公式紹介）",
+          "source_url": "https://openai.com/business/plugins/morningstar/"
+        }
+      ],
+      "provider_sources": [
+        "https://newsroom.morningstar.com/news/news-details/2025/Morningstar-and-PitchBook-Bring-Trusted-Investing-Intelligence-to-Apps-in-ChatGPT/default.aspx",
+        "https://www.morningstar.com/company/privacy-center/privacy-policy",
+        "https://openai.com/business/plugins/morningstar/"
+      ],
+      "unretrieved_provider_candidates": [
+        {
+          "url": "https://www.morningstar.com/user-agreement",
+          "scope": "カード利用契約本文未取得"
+        }
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-morningstar",
+        "name": "Morningstar",
+        "position": 1246,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "投資信託・株式など複数資産のMorningstarデータ、独立リサーチ・アナリスト見通しを調べ、精査・ポートフォリオ戦略を補助。",
+          "conditions": "提供元発表は契約/権限のある利用者向け。権限・料金・地域・枠未確認、売買や助言の保証なし。別Credit Analyticsとは別。",
+          "data": "一般方針で連携固有の入力/照会保持・学習・共有未確認。カード利用契約本文未取得、ホスト共有注意別。旧企業向け紹介から現行6.0.0本文を確認した記録。",
+          "aliases": "投信調査、株式研究、資産分析、アナリスト資料"
+        },
+        "en": {
+          "description": "Researches Morningstar data across funds, equities and other assets, independent research and analyst outlooks for diligence and portfolio strategy support.",
+          "conditions": "Provider announcement for entitled/licensed users. Permissions, price, region and quota unverified; no guarantee of trading or advice. Separate Credit Analytics listing.",
+          "data": "General policy does not establish connector-specific input/query retention, training or sharing. Card agreement text not retrieved; host sharing notice separate. Current6.0.0 body observed after older business introduction.",
+          "aliases": "fund research, equity research, asset analysis, analyst reports"
+        },
+        "eo": {
+          "description": "Esploras Morningstar-datumojn trans fondusoj, akcioj kaj aliaj aktivaĵoj, sendependan esploron kaj analizistajn perspektivojn por diligento/paperuja strategio.",
+          "conditions": "Provizanta anonco por rajtigitaj/licencitaj uzantoj. Rajtoj, prezo, regiono kaj kvoto nekonfirmitaj; neniu garantio de komerco/konsilo. Creditanalitika listo aparta.",
+          "data": "Ĝenerala politiko ne konfirmas konektilan enigo/petretenon, trejnadon aŭ kunhavigon. Karta kontraktoteksto ne retrovita; gastiganta avizo aparta. Nuna6.0.0 korpo post malnova komerca prezento.",
+          "aliases": "fondusesploro, akcistudo, aktivaĵanalizo, analizistaj raportoj"
+        },
+        "fr": {
+          "description": "Recherche données Morningstar fonds, actions et autres actifs, recherche indépendante et perspectives analystes pour diligence et stratégie portefeuille.",
+          "conditions": "Annonce fournisseur pour utilisateurs ayant droits/licence. Droits, prix, région et quota non vérifiés, pas garantie de trading/conseil. Credit Analytics distinct.",
+          "data": "Politique générale ne confirme pas conservation entrées/requêtes, entraînement ou partage propres. Texte contrat fiche non récupéré ; partage hôte distinct. Corps actuel6.0.0 après ancienne présentation entreprise.",
+          "aliases": "recherche fonds, actions, analyse actifs, rapports analystes"
+        },
+        "es": {
+          "description": "Investiga datos Morningstar fondos, acciones y otros activos, investigación independiente y perspectivas analistas para diligencia/estrategia cartera.",
+          "conditions": "Anuncio para usuarios con derechos/licencia. Permisos, precio, región y cupo sin verificar, no garantía negociación/consejo. Credit Analytics aparte.",
+          "data": "Política general no confirma retención entradas/consultas, entrenamiento o compartir específicos. Texto contrato ficha no recuperado; host aparte. Cuerpo actual6.0.0 tras antigua presentación empresarial.",
+          "aliases": "investigar fondos, acciones, activos, informes analistas"
+        },
+        "de": {
+          "description": "Recherchiert Morningstar-Daten zu Fonds, Aktien und anderen Anlagen, unabhängige Research-/Analystenaussichten zur Prüfung und Portfoliostrategie.",
+          "conditions": "Anbieterankündigung für berechtigte/lizenzierte Nutzer. Rechte, Preis, Region, Quote ungeprüft, keine Handels-/Beratungsgarantie. Credit Analytics separat.",
+          "data": "Allgemeine Richtlinie bestätigt keine spezielle Eingabe-/Abfrageaufbewahrung, Training oder Freigabe. Kartenvertragstext nicht abgerufen; Host separat. Aktueller Text6.0.0 nach alter Unternehmensvorstellung.",
+          "aliases": "Fondsrecherche, Aktienrecherche, Anlageanalyse, Analystenberichte"
+        },
+        "pt": {
+          "description": "Pesquisa dados Morningstar fundos, ações e outros ativos, pesquisa independente e perspectivas analistas para diligência/estratégia carteira.",
+          "conditions": "Anúncio para usuários com direitos/licença. Permissões, preço, região e cota não verificados, sem garantia negociação/conselho. Credit Analytics separado.",
+          "data": "Política geral não confirma retenção entradas/consultas, treino ou compartilhamento próprios. Texto contrato ficha não recuperado; host separado. Corpo atual6.0.0 após antiga apresentação empresarial.",
+          "aliases": "pesquisa fundos, ações, análise ativos, relatórios analistas"
+        },
+        "zh": {
+          "description": "研究Morningstar基金股票等多资产数据、独立研究及分析师展望，辅助尽调和组合策略。",
+          "conditions": "提供方公告面向获授权/合同用户。权限价格地区额度未核实，不保证交易或建议。Credit Analytics另计。",
+          "data": "通用政策未确认连接专属输入查询保留、训练共享。卡片合同正文未取得，宿主共享另计。旧企业介绍后观察现行6.0.0正文。",
+          "aliases": "基金研究、股票研究、资产分析、分析师资料"
+        },
+        "ko": {
+          "description": "펀드·주식 등 여러 자산 Morningstar 데이터·독립 연구·애널리스트 전망 조사, 실사/포트폴리오 전략 지원.",
+          "conditions": "제공자 발표 계약/권한 보유 사용자 대상. 권한·가격·지역·한도 미확인, 매매/조언 보장 없음. Credit Analytics 별도.",
+          "data": "일반 정책 연결 전용 입력/조회 보관·학습·공유 미확인. 카드 계약 본문 미확보, 호스트 공유 별도. 구 기업 소개 뒤 현6.0.0 본문 관측.",
+          "aliases": "펀드 조사, 주식 연구, 자산 분석, 애널리스트 자료"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/expensify": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/expensify",
+      "observation_type": "source_url_observation",
+      "name": "Expensify",
+      "provider": "Expensify, Inc.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/expensify?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1866_2026-12-22.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-22",
+          "observed_source_url": "https://chatgpt.com/plugins/expensify?search=a",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/expensify_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Expensify, Inc."
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2493_2026-12-26.json",
+          "roster_id": "atlas-pdf-expensify",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://use.expensify.com/all-integrations/chatgpt"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-expensify",
+        "name": "Expensify",
+        "position": 1250,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "既存アカウントの経費・領収書・未提出報告・承認済み未精算・期間/分類別支出を照会。",
+          "conditions": "OAuthで既存アカウント・職務権限に限定。検索閲覧のみ、経費変更・承認・精算実行・ワークスペース設定変更なし。提供元全プラン案内、個別料金・枠・地域未確認。",
+          "data": "経費・チーム情報等を扱い得る。固有保持/共有範囲未確認、ホスト関連チャット・メモリ共有注意別。",
+          "aliases": "経費照会、領収書、未精算、支出集計"
+        },
+        "en": {
+          "description": "Looks up existing account expenses, receipts, unsubmitted reports, approved unreimbursed items and spending by period/category.",
+          "conditions": "OAuth limited to existing account/job permissions. Search/read only, no edits, approvals, reimbursement execution or workspace settings. Provider says all plans; price/quota/region unverified.",
+          "data": "May handle expense/team information. Specific retention/sharing unverified; host chat/memory sharing notice separate.",
+          "aliases": "expense lookup, receipts, unreimbursed, spending totals"
+        },
+        "eo": {
+          "description": "Serĉas ekzistantajn kontelspezojn, kvitancojn, nesenditajn raportojn, aprobitajn nerepagitajn erojn kaj elspezojn laŭ periodo/kategorio.",
+          "conditions": "OAuth limigita al ekzistanta konto/laborrajtoj. Nur serĉo/lego, ne ŝanĝo, aprobo, repagplenumo aŭ laborspacaj agordoj. Provizanto diras ĉiuj planoj; prezo/kvoto/regiono nekonfirmitaj.",
+          "data": "Povas trakti elspezajn/teamajn informojn. Specifa reteno/kunhavigo nekonfirmita; gastiganta babil/memoravizo aparta.",
+          "aliases": "elspezserĉo, kvitancoj, nerepagita, elspezsumoj"
+        },
+        "fr": {
+          "description": "Consulte dépenses, reçus, rapports non soumis, dépenses approuvées non remboursées et dépenses par période/catégorie du compte existant.",
+          "conditions": "OAuth limité au compte/droits de rôle. Recherche/lecture seule, pas modification, approbation, remboursement exécuté ni réglages espace. Fournisseur tous plans ; prix/quota/région non vérifiés.",
+          "data": "Peut traiter dépenses/équipe. Conservation/partage propres non vérifiés ; partage chat/mémoire hôte distinct.",
+          "aliases": "consulter dépenses, reçus, non remboursé, bilans dépenses"
+        },
+        "es": {
+          "description": "Consulta gastos, recibos, informes no enviados, aprobados sin reembolso y gastos por período/categoría de cuenta existente.",
+          "conditions": "OAuth limitado a cuenta y permisos rol. Buscar/leer solamente, no cambios, aprobación, reembolso ejecutado ni ajustes espacio. Proveedor todos planes; precio/cupo/región sin verificar.",
+          "data": "Puede tratar gastos/equipo. Retención/compartir propios sin verificar; chat/memoria host aparte.",
+          "aliases": "consultar gastos, recibos, sin reembolso, totales"
+        },
+        "de": {
+          "description": "Ruft Ausgaben, Belege, nicht eingereichte Berichte, genehmigte nicht erstattete Posten und Ausgaben nach Zeitraum/Kategorie ab.",
+          "conditions": "OAuth begrenzt auf Konto/Rollenrechte. Suche/Lesen, keine Änderung, Genehmigung, Erstattungsausführung oder Workspace-Einstellungen. Anbieter alle Tarife; Preis/Quote/Region ungeprüft.",
+          "data": "Kann Ausgaben-/Teaminfos behandeln. Spezifische Aufbewahrung/Freigabe ungeprüft; Host Chat/Gedächtnis separat.",
+          "aliases": "Ausgabenabruf, Belege, nicht erstattet, Ausgabensummen"
+        },
+        "pt": {
+          "description": "Consulta despesas, recibos, relatórios não enviados, aprovados não reembolsados e gastos por período/categoria da conta existente.",
+          "conditions": "OAuth limitado à conta/direitos função. Busca/leitura só, sem alterações, aprovação, execução reembolso ou configurações espaço. Provedor todos planos; preço/cota/região não verificados.",
+          "data": "Pode tratar despesas/equipe. Retenção/compartilhamento próprios não verificados; aviso chat/memória host separado.",
+          "aliases": "consultar despesas, recibos, não reembolsado, totais gastos"
+        },
+        "zh": {
+          "description": "查询现有账户费用收据未提交报告、已批准未报销费用及期间类别支出。",
+          "conditions": "OAuth限现有账户和角色权限。仅搜索查看，不改费用批准报告执行报销或改工作区设置。提供方称全计划，价格额度地区未核实。",
+          "data": "可处理费用及团队信息，专属保留共享未核实，宿主聊天记忆共享提示另计。",
+          "aliases": "费用查询、收据、未报销、支出汇总"
+        },
+        "ko": {
+          "description": "기존 계정 경비·영수증·미제출 보고·승인 미정산 경비·기간/분류 지출 조회.",
+          "conditions": "OAuth 기존 계정/직무 권한 한정. 검색 읽기만, 경비 변경·승인·정산 실행·작업공간 설정 변경 없음. 제공자 전 플랜 안내, 가격·한도·지역 미확인.",
+          "data": "경비·팀 정보 처리 가능. 전용 보관/공유 미확인, 호스트 대화/메모리 안내 별도.",
+          "aliases": "경비 조회, 영수증, 미정산, 지출 집계"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/clofin": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/clofin",
+      "observation_type": "source_url_observation",
+      "name": "CloFin",
+      "provider": "CloFin Tecnologia e Soluções Digitais LTDA",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/clofin",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2157_2026-12-24.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/clofin",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/clofin_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "CloFin Tecnologia e Soluções Digitais LTDA"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_short_summary_sample_2488_2026-12-26.json",
+          "roster_id": "atlas-pdf-clofin",
+          "scope": "prior_quality_body_reread_same_slug_version_provider",
+          "checked_on": "2026-12-26",
+          "source_url": "https://chatgpt.com/plugins/clofin",
+          "version": "1.0.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.clofin.com.br/en/privacy-and-terms/terms-of-use",
+        "https://www.clofin.com.br/en/privacy-and-terms/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-clofin",
+        "name": "CloFin",
+        "position": 1252,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "自然言語で支出記録、予算追跡、残高確認、費目整理。",
+          "conditions": "一般規約は登録、収支・ウォレット・予算/目標、無料/有料月年更新。カード料金・銀行認証・資金移動・正確性・地域未確認。財務/税務/投資助言ではない。",
+          "data": "一般方針は任意金融情報、氏名メール、利用/端末/ログ、改善・広告連絡・事業分析に利用、個人情報売却なしと説明。削除・同意撤回申請可。MCP固有入力/保持未確認。",
+          "aliases": "支出記録、予算、残高、費目整理"
+        },
+        "en": {
+          "description": "Natural-language expense logging, budget tracking, balance lookup and categorization.",
+          "conditions": "General terms account registration, income/expenses/wallets/budgets/goals, free/paid monthly/yearly renewal. Card fees, bank auth, fund transfer, accuracy and region unverified. Not financial/tax/investment advice.",
+          "data": "General policy optional financial info, name/email, usage/device/logs; improvement, promotional contact and business analytics; says no personal-data sale. Deletion/withdrawal requests possible. MCP inputs/retention unverified.",
+          "aliases": "expense log, budget, balances, categories"
+        },
+        "eo": {
+          "description": "Naturalingva elspezregistro, buĝetspurado, saldoj kaj kategoriigo.",
+          "conditions": "Ĝeneralaj kondiĉoj: kontoregistro, enspezo/elspezo/monujoj/buĝetoj/celoj, senpaga/pagata monata/jara renovigo. Kartaj kotizoj, banka aŭtentikigo, montransigo, precizeco kaj regiono nekonfirmitaj. Ne financa/imposta/investkonsilo.",
+          "data": "Ĝenerala politiko laŭvolaj financaj informoj, nomo/retpoŝto, uzo/aparato/protokoloj; plibonigo, reklama kontakto kaj komerca analitiko; deklaras ne vendi persondatumojn. Forig/revokpetoj eblas. MCP-enigo/reteno nekonfirmitaj.",
+          "aliases": "elspezregistro, buĝeto, saldoj, kategorioj"
+        },
+        "fr": {
+          "description": "Journal dépenses en langage naturel, suivi budget, consultation soldes et catégorisation.",
+          "conditions": "Conditions générales compte, revenus/dépenses/portefeuilles/budgets/objectifs, gratuit/payants renouvellement mensuel/annuel. Prix fiche, auth banque, transferts, précision/région non vérifiés. Pas conseil financier/fiscal/investissement.",
+          "data": "Politique générale : finances facultatives, nom/email, usage/appareil/logs ; amélioration, communications promotionnelles, analyse activité ; déclare aucune vente données personnelles. Demandes suppression/retrait possibles. Entrées/conservation MCP non vérifiées.",
+          "aliases": "journal dépenses, budget, soldes, catégories"
+        },
+        "es": {
+          "description": "Registro gastos lenguaje natural, seguimiento presupuesto, consulta saldos y categorías.",
+          "conditions": "Términos generales registro cuenta, ingresos/gastos/billeteras/presupuesto/metas, gratis/pago renovación mensual/anual. Precio ficha, auth bancaria, transferencias, precisión/región sin verificar. No consejo financiero/fiscal/inversión.",
+          "data": "Política general datos financieros opcionales, nombre/email, uso/dispositivo/logs; mejora, contacto promocional y análisis negocio; dice no vender datos personales. Solicitud borrado/revocación posible. Entradas/retención MCP sin verificar.",
+          "aliases": "diario gastos, presupuesto, saldos, categorías"
+        },
+        "de": {
+          "description": "Natürlichsprachliche Ausgabenprotokolle, Budgetverfolgung, Saldoabruf und Kategorisierung.",
+          "conditions": "Allgemeine Bedingungen Kontoregistrierung, Einnahmen/Ausgaben/Wallets/Budgets/Ziele, gratis/bezahlt Monats-/Jahresverlängerung. Kartenpreis, Bankauth, Geldtransfer, Genauigkeit/Region ungeprüft. Keine Finanz-/Steuer-/Anlageberatung.",
+          "data": "Allgemeine Richtlinie freiwillige Finanzinfos, Name/E-Mail, Nutzung/Gerät/Logs; Verbesserung, Werbekontakt und Geschäftsanalyse, laut Angabe kein Verkauf personenbezogener Daten. Löschung/Widerruf beantragbar. MCP-Eingaben/Aufbewahrung ungeprüft.",
+          "aliases": "Ausgabenprotokoll, Budget, Salden, Kategorien"
+        },
+        "pt": {
+          "description": "Registro despesas por linguagem natural, acompanhamento orçamento, consulta saldos e categorias.",
+          "conditions": "Termos gerais cadastro conta, receitas/despesas/carteiras/orçamento/metas, grátis/pago renovação mensal/anual. Preço ficha, auth bancária, transferência, precisão/região não verificados. Sem conselho financeiro/fiscal/investimento.",
+          "data": "Política geral finanças opcionais, nome/e-mail, uso/dispositivo/logs; melhoria, contato promocional e análise negócios; declara não vender dados pessoais. Pedidos exclusão/revogação possíveis. Entradas/retenção MCP não verificadas.",
+          "aliases": "diário despesas, orçamento, saldos, categorias"
+        },
+        "zh": {
+          "description": "自然语言记录支出、跟踪预算、查看余额及类别整理。",
+          "conditions": "通用条款注册账户、收支钱包预算目标、免费付费月年续订。卡片费用银行认证资金转移准确性地区未核实。非财务税务投资建议。",
+          "data": "通用政策可选金融信息姓名邮箱使用设备日志，用于改善宣传联系商业分析，称不出售个人信息。可申请删除撤销同意，MCP输入保留未核实。",
+          "aliases": "支出记录、预算、余额、分类"
+        },
+        "ko": {
+          "description": "자연어 지출 기록, 예산 추적, 잔액 확인, 항목 정리.",
+          "conditions": "일반 약관 가입·수입/지출/지갑/예산 목표, 무료/유료 월년 갱신. 카드 요금·은행 인증·자금이동·정확도·지역 미확인. 재무/세무/투자 조언 아님.",
+          "data": "일반 정책 선택 금융정보·이름 이메일·이용/기기/로그, 개선·광고 연락·사업 분석 사용, 개인정보 판매 안 함 설명. 삭제·동의 철회 요청 가능. MCP 입력/보관 미확인.",
+          "aliases": "지출 기록, 예산, 잔액, 항목 정리"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/learn-to-invest-with-aj-bell": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/learn-to-invest-with-aj-bell",
+      "observation_type": "source_url_observation",
+      "name": "Learn to invest with AJ Bell",
+      "provider": "AJ Bell Business Solutions Ltd",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/learn-to-invest-with-aj-bell?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_713_2026-12-14.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/learn-to-invest-with-aj-bell?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/learn-to-invest-with-aj-bell_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "AJ Bell Business Solutions Ltd"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.ajbell.co.uk/terms-use-website"
+      ],
+      "unretrieved_provider_candidates": [
+        {
+          "url": "https://www.ajbell.co.uk/privacy-policy",
+          "scope": "掲載方針本文未取得"
+        }
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-learn-to-invest-with-aj-bell",
+        "name": "Learn to invest with AJ Bell",
+        "position": 1256,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "AJ Bell投資入門・記事・Shares Magazine・用語解説を参照。英国ISA/SIPP等の学習例。",
+          "conditions": "教育情報、個別推奨/助言なし。取引・口座開設・注文可否未確認。英国制度例≠資格・地域。料金・利用枠未確認。",
+          "data": "一般サイト規約を取得、掲載プライバシー本文未取得。連携検索語・保存期限不明、ホスト共有注意別。",
+          "aliases": "投資学習、投資用語、英国ISA、SIPP"
+        },
+        "en": {
+          "description": "Consults AJ Bell beginner investment material, articles, Shares Magazine and glossary; UK ISA/SIPP learning examples.",
+          "conditions": "Educational information, no individualized recommendation/advice. Trading, opening accounts and orders unverified. UK examples not eligibility/region proof. Price/quota unverified.",
+          "data": "General website terms retrieved; linked privacy body not retrieved. Connector query retention unknown; host sharing separate.",
+          "aliases": "investment education, investing glossary, UK ISA, SIPP"
+        },
+        "eo": {
+          "description": "Konsultas AJ Bell komencantajn investmaterialojn, artikolojn, Shares Magazine kaj terminaron; britaj ISA/SIPP-lernekzemploj.",
+          "conditions": "Eduka informo, ne individua rekomendo/konsilo. Komercado, kontomalfermo kaj ordoj nekonfirmitaj. Britaj ekzemploj ne elekteblo/regionpruvo. Prezo/kvoto nekonfirmitaj.",
+          "data": "Ĝeneralaj retkondiĉoj retrovitaj, ligita privateca korpo ne. Konektila petreteno nekonata; gastiganta kunhavigo aparta.",
+          "aliases": "investedukado, investterminaro, brita ISA, SIPP"
+        },
+        "fr": {
+          "description": "Consulte ressources débutants AJ Bell, articles, Shares Magazine et glossaire ; exemples UK ISA/SIPP.",
+          "conditions": "Information éducative, pas recommandation/conseil personnalisé. Trading, ouverture compte et ordres non vérifiés. Exemples UK ne prouvent pas éligibilité/région. Prix/quota non vérifiés.",
+          "data": "Conditions site général récupérées, texte confidentialité lié non récupéré. Conservation requêtes inconnue, partage hôte distinct.",
+          "aliases": "éducation investissement, glossaire, ISA britannique, SIPP"
+        },
+        "es": {
+          "description": "Consulta material inicial AJ Bell, artículos, Shares Magazine y glosario; ejemplos ISA/SIPP Reino Unido.",
+          "conditions": "Educación, no recomendaciones/consejo individual. Operaciones, abrir cuenta y órdenes sin verificar. Ejemplos UK no prueban elegibilidad/región. Precio/cupo sin verificar.",
+          "data": "Términos sitio general recuperados, texto privacidad enlazado no. Retención consultas desconocida; host aparte.",
+          "aliases": "educación inversión, glosario, ISA británica, SIPP"
+        },
+        "de": {
+          "description": "Liest AJ-Bell-Einstiegsmaterial, Artikel, Shares Magazine, Glossar; britische ISA/SIPP-Lernbeispiele.",
+          "conditions": "Bildung, keine individuellen Empfehlungen/Beratung. Handel, Kontoeröffnung, Orders ungeprüft. UK-Beispiele kein Berechtigungs-/Regionsbeleg. Preis/Quote ungeprüft.",
+          "data": "Allgemeine Webbedingungen abgerufen, verlinkter Datenschutztext nicht. Abfrageaufbewahrung unbekannt, Host separat.",
+          "aliases": "Anlagebildung, Anlageglossar, britische ISA, SIPP"
+        },
+        "pt": {
+          "description": "Consulta material iniciante AJ Bell, artigos, Shares Magazine e glossário; exemplos ISA/SIPP Reino Unido.",
+          "conditions": "Educação, sem recomendação individual/conselho. Negociação, abrir conta e ordens não verificados. Exemplos UK não provam elegibilidade/região. Preço/cota não verificados.",
+          "data": "Termos site geral recuperados, texto privacidade ligado não. Retenção consultas desconhecida; host separado.",
+          "aliases": "educação investimento, glossário, ISA britânica, SIPP"
+        },
+        "zh": {
+          "description": "查看AJ Bell投资入门文章、Shares Magazine和术语解释，英国ISA/SIPP学习示例。",
+          "conditions": "教育信息非个别推荐建议。交易开户下单未核实。英国示例不证实资格地区。价格额度未核实。",
+          "data": "取得通用网站条款，链接隐私正文未取得。连接查询词保留未知，宿主共享另计。",
+          "aliases": "投资学习、投资术语、英国ISA、SIPP"
+        },
+        "ko": {
+          "description": "AJ Bell 투자 입문·기사·Shares Magazine·용어 설명, 영국 ISA/SIPP 학습 예시.",
+          "conditions": "교육 정보, 개별 추천/조언 아님. 거래·계좌 개설·주문 미확인. 영국 예시는 자격/지역 증거 아님. 가격·한도 미확인.",
+          "data": "일반 사이트 약관 확보, 연결 개인정보 본문 미확보. 연결 검색어·보관 기한 불명, 호스트 공유 별도.",
+          "aliases": "투자 학습, 투자 용어, 영국 ISA, SIPP"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/msci": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/msci",
+      "observation_type": "source_url_observation",
+      "name": "MSCI Connector",
+      "provider": "MSCI Inc.",
+      "version": "8.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/msci?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2157_2026-12-24.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/msci?search=a",
+          "version": "8.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/msci-connector_2026-12-09.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "8.0.0",
+          "provider": "MSCI Inc."
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2516_2026-12-27.json",
+          "roster_id": "atlas-pdf-msci-connector",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.msci.com/legal/terms-of-use",
+        "https://www.msci.com/legal/privacy-notice",
+        "https://www.msci.com/discover-msci/artificial-intelligence/msci-connector"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-msci-connector",
+        "name": "MSCI Connector",
+        "position": 1258,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "認可ユーザーがMSCI指数、プライベート資産、ポートフォリオ、不動産等の実績・基準・構成・保有・エクスポージャー・手法を自然文検索。指数/気候/組成/方法/ESG等のスキルは名称のみ確認。",
+          "conditions": "既存権限範囲、原データ遡及可能と案内。契約・費用・各AI対象データ・地域未確認。取引実行/再配布許可未確認。",
+          "data": "コネクタ案内は利用データをモデル学習に用いないと説明。11月一般方針顧客組織・連絡先・業務データ等。MCP入力/保持期間不明、AI側処理別。",
+          "aliases": "MSCI指数、資産データ、ポートフォリオ調査、不動産、エクスポージャー"
+        },
+        "en": {
+          "description": "Authorized users query MSCI index, private capital, portfolio and real-asset performance/benchmarks/constituents/holdings/exposures/methodologies in natural language. Index/climate/composition/method/ESG skill names only confirmed.",
+          "conditions": "Existing entitlements, provider says outputs trace to source data. Contracts, fees, per-AI data scope and regions unverified. Trade execution/redistribution authorization unverified.",
+          "data": "Connector description says usage data not for model training. November general policy client organizations/contact/business data etc.; MCP inputs/retention unknown, AI handling separate.",
+          "aliases": "MSCI indices, asset data, portfolio research, real assets, exposure"
+        },
+        "eo": {
+          "description": "Rajtigitaj uzantoj serĉas MSCI-indeksojn, privatan kapitalon, paperujon kaj realaktivaĵajn rendimentojn/referencojn/konsistojn/posedaĵojn/ekspoziciojn/metodojn naturlingve. Nur nomoj de indeksaj/klimataj/konsistaj/metodaj/ESG-kapabloj konfirmitaj.",
+          "conditions": "Ekzistantaj rajtoj, provizanto diras spurebla al fontdatumoj. Kontraktoj, kotizoj, AI-specifa kovro kaj regionoj nekonfirmitaj. Komerca efektivigo/redistriburajto nekonfirmitaj.",
+          "data": "Konektila priskribo deklaras uzdatumojn ne por modeltrejnado. Novembra ĝenerala politiko klientorganizoj/kontaktoj/komercdatumoj ktp.; MCP-enigo/reteno nekonataj, AI-procesado aparta.",
+          "aliases": "MSCI-indeksoj, aktivaĵdatumoj, paperujesploro, realaktivaĵoj, ekspozicio"
+        },
+        "fr": {
+          "description": "Utilisateurs autorisés interrogent MSCI indices, capital privé, portefeuilles, actifs réels, performance/références/composition/détentions/expositions/méthodes en langage naturel. Skills indices/climat/composition/méthode/ESG : noms seuls confirmés.",
+          "conditions": "Droits existants, fournisseur dit traçable aux données sources. Contrats, frais, portée par IA et régions non vérifiés. Exécution/redistribution non vérifiées.",
+          "data": "Présentation connecteur : données d'usage non utilisées pour entraînement. Politique générale novembre organisations clientes/contacts/données métier ; entrées/rétention MCP inconnues, IA distincte.",
+          "aliases": "indices MSCI, données actifs, recherche portefeuille, actifs réels, exposition"
+        },
+        "es": {
+          "description": "Usuarios autorizados consultan índices MSCI, capital privado, carteras, activos reales, rendimiento/referencias/composición/tenencias/exposición/metodologías en lenguaje natural. Skills índices/clima/composición/método/ESG solo nombres confirmados.",
+          "conditions": "Derechos existentes, proveedor dice trazable a datos fuente. Contratos, tarifas, datos por IA y regiones sin verificar. Ejecución/redistribución sin verificar.",
+          "data": "Descripción conector dice datos uso no para entrenamiento modelos. Política general noviembre organizaciones clientes/contactos/datos negocio; entradas/retención MCP desconocidas, IA aparte.",
+          "aliases": "índices MSCI, datos activos, investigación cartera, activos reales, exposición"
+        },
+        "de": {
+          "description": "Berechtigte fragen MSCI-Indizes, Privatkapital, Portfolios, Real Assets, Performance/Benchmarks/Zusammensetzung/Bestände/Exposition/Methodik natürlichsprachig ab. Index/Klima/Zusammensetzung/Methodik/ESG-Skills nur Namen bestätigt.",
+          "conditions": "Bestehende Rechte, laut Anbieter Rückverfolgung zu Quelldaten. Verträge, Gebühren, KI-spezifische Datenabdeckung/Regionen ungeprüft. Handelsausführung/Weitergaberecht ungeprüft.",
+          "data": "Connectorbeschreibung laut Angabe keine Nutzungsdaten fürs Modelltraining. Allgemeine November-Richtlinie Kundenorganisationen/Kontakte/Geschäftsdaten; MCP-Eingaben/Aufbewahrung unbekannt, KI separat.",
+          "aliases": "MSCI-Indizes, Anlagedaten, Portfoliorecherche, Real Assets, Exposition"
+        },
+        "pt": {
+          "description": "Usuários autorizados consultam índices MSCI, capital privado, carteiras, ativos reais, desempenho/referências/composição/posições/exposição/metodologias em linguagem natural. Skills índices/clima/composição/método/ESG só nomes confirmados.",
+          "conditions": "Direitos existentes, provedor diz rastreável aos dados fonte. Contratos, taxas, dados por IA e regiões não verificados. Execução/redistribuição não verificadas.",
+          "data": "Descrição conector diz dados uso não para treinamento modelos. Política geral novembro organizações clientes/contatos/dados negócio; entradas/retenção MCP incertas, IA separada.",
+          "aliases": "índices MSCI, dados ativos, pesquisa carteira, ativos reais, exposição"
+        },
+        "zh": {
+          "description": "授权用户自然语言查MSCI指数私募资本组合实物资产的业绩基准构成持仓敞口及方法。指数气候构成方法ESG技能仅确认名称。",
+          "conditions": "限现有权限，提供方称可追溯源数据。合同费用各AI数据范围地区未核实。交易执行再分发授权未核实。",
+          "data": "连接器说明使用数据不作模型训练。11月通用政策客户组织联系业务数据等，MCP输入保留期不明，AI处理另计。",
+          "aliases": "MSCI指数、资产数据、组合研究、实物资产、敞口"
+        },
+        "ko": {
+          "description": "승인 사용자 MSCI 지수·비공개 자산·포트폴리오·실물자산 성과/기준/구성/보유/노출/방법 자연어 검색. 지수/기후/구성/방법/ESG 스킬은 이름만 확인.",
+          "conditions": "기존 권한 범위, 제공자 원데이터 추적 가능 설명. 계약·비용·AI별 데이터·지역 미확인. 거래 실행/재배포 허용 미확인.",
+          "data": "커넥터 안내 이용 데이터 모델 학습 미사용 설명. 11월 일반 정책 고객 조직·연락처·업무 데이터 등, MCP 입력/보관 기한 불명, AI 처리 별도.",
+          "aliases": "MSCI 지수, 자산 데이터, 포트폴리오 조사, 실물자산, 노출"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1259行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
