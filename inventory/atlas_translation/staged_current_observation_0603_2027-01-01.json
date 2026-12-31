@@ -1,0 +1,631 @@
+{
+  "schema_version": 1,
+  "batch": 603,
+  "created_at_jst": "2027-01-01T05:53:00+09:00",
+  "research_parent": "fd1ac587f101b7abc75f0b611c42480430c00ac4",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Kick.co会計と同名配信別、Doubleのタスク書戻しと実仕訳/Slack、Freeway概算と正式契約・QA2479、RealEstateIQ試算と年齢条件差、Tuio概算と引受確約の区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/kick": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/kick",
+      "observation_type": "source_url_observation",
+      "name": "Kick",
+      "provider": "Kick.co",
+      "version": "2.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/kick?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_698_2026-12-14.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/kick?search=a&locale=id-ID",
+          "version": "2.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/kick_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.0.1",
+          "provider": "Kick.co"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.kick.co/changelog/kick-mcp",
+        "https://www.kick.co/legal"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-kick",
+        "name": "Kick",
+        "position": 1259,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "複数事業/顧客の帳簿・財務参照、未分類取引の分類、仕訳案/反映、締め作業、損益差分説明。確認承認前の下書き。",
+          "conditions": "付与権限内の法人/顧客のみ。候補作成と記帳を分け、送金・税申告・締め自動承認を確認していない。提供元MCP発表は有料プラン、固有価格・枠・地域未確認。同名配信サービス別。",
+          "data": "業務権限内帳簿を扱う。法的文書一覧へリンク、連携ログ保持・AI側保持未確認。ホスト共有注意別。",
+          "aliases": "会計帳簿、仕訳案、取引分類、決算、損益"
+        },
+        "en": {
+          "description": "Reads multi-business/client books and financials, categorizes uncategorized transactions, drafts/posts entries, supports close and explains P&L variance. Drafts for review/approval.",
+          "conditions": "Only authorized entities/clients. Candidate preparation distinct from posting; transfers, tax filing and auto-close approval unverified. MCP announcement paid plans; specific price/quota/region unverified. Unrelated streaming service separate.",
+          "data": "Handles books within business permissions. Links legal document index; connector log and AI retention unverified. Host sharing separate.",
+          "aliases": "accounting books, journal draft, transaction classification, close, P&L"
+        },
+        "eo": {
+          "description": "Legas librojn/financojn de pluraj entreprenoj/klientoj, kategoriigas nekategoriitajn transakciojn, malnetas/registras enigojn, subtenas fermon kaj klarigas profit/perdan diferencon. Malnetoj por revizio/aprobo.",
+          "conditions": "Nur rajtigitaj entoj/klientoj. Kandidatpreparo aparta de registrado; transigoj, impostdeklaro kaj aŭtomata fermaprobo nekonfirmitaj. MCP-anonco pagataj planoj; prezo/kvoto/regiono nekonfirmitaj. Samnoma elsendservo aparta.",
+          "data": "Traktas librojn ene de laborrajtoj. Ligita jura dokumentlisto; konektila kaj AI-reteno nekonfirmitaj. Gastiganta kunhavigo aparta.",
+          "aliases": "kontlibroj, ĵurnala malneto, transakcia kategoriigo, fermo, profito perdo"
+        },
+        "fr": {
+          "description": "Consulte comptes/finances multi-entreprises/clients, classe transactions, prépare/comptabilise écritures, aide clôture et explique écarts résultat. Brouillons pour revue/accord.",
+          "conditions": "Entités/clients autorisés seulement. Proposition distincte de comptabilisation ; virements, fiscalité et approbation automatique clôture non vérifiés. Annonce MCP offres payantes ; prix/quota/région non vérifiés. Service streaming homonyme distinct.",
+          "data": "Traite livres selon droits métier. Lien index juridique ; conservation logs connecteur/IA non vérifiée. Partage hôte distinct.",
+          "aliases": "comptabilité, brouillon écriture, catégorisation, clôture, résultat"
+        },
+        "es": {
+          "description": "Consulta libros/finanzas multiempresa/cliente, categoriza transacciones, prepara/registra asientos, apoya cierre y explica diferencias P&L. Borradores para revisión/aprobación.",
+          "conditions": "Solo entidades/clientes autorizados. Candidato distinto de asiento registrado; transferencias, impuestos y aprobación automática cierre sin verificar. Anuncio MCP planes pagos; precio/cupo/región sin verificar. Streaming homónimo aparte.",
+          "data": "Trata libros según permisos laborales. Enlace índice legal; retención logs conector/IA sin verificar. Host aparte.",
+          "aliases": "libros contables, borrador asiento, clasificar transacciones, cierre, resultados"
+        },
+        "de": {
+          "description": "Liest Bücher/Finanzen mehrerer Firmen/Kunden, kategorisiert Transaktionen, entwirft/bucht Einträge, unterstützt Abschluss und erklärt GuV-Abweichung. Entwürfe zur Prüfung/Freigabe.",
+          "conditions": "Nur berechtigte Firmen/Kunden. Vorschlag getrennt von Buchung; Überweisungen, Steuererklärung und automatische Abschlussfreigabe ungeprüft. MCP-Ankündigung Bezahltarife; Preis/Quote/Region ungeprüft. Gleichnamiger Streamingdienst separat.",
+          "data": "Bücher im Geschäftsrechteumfang. Link Rechtsdokumente; Connectorlog-/KI-Aufbewahrung ungeprüft. Host-Freigabe separat.",
+          "aliases": "Buchführung, Buchungsentwurf, Transaktionskategorie, Abschluss, GuV"
+        },
+        "pt": {
+          "description": "Consulta livros/finanças multiempresa/cliente, categoriza transações, prepara/lança registros, apoia fechamento e explica diferenças P&L. Rascunhos para revisão/aprovação.",
+          "conditions": "Só entidades/clientes autorizados. Proposta distinta de lançamento; transferências, imposto e aprovação automática fechamento não verificados. Anúncio MCP planos pagos; preço/cota/região não verificados. Streaming homônimo separado.",
+          "data": "Trata livros dentro direitos profissionais. Link índice jurídico; retenção logs conector/IA não verificada. Host separado.",
+          "aliases": "livros contábeis, rascunho lançamento, classificar transações, fechamento, resultado"
+        },
+        "zh": {
+          "description": "查看多企业客户账簿财务，分类未分类交易、分录草案入账、结账辅助及损益差异说明。人工审核批准前草案。",
+          "conditions": "限授权企业客户。候选准备非入账，转账税报自动结账批准未核实。MCP公告付费计划，专属价格额度地区未核实。同名直播服务另计。",
+          "data": "按业务权限处理账簿，链接法律文件列表，连接日志AI保留未核实。宿主共享另计。",
+          "aliases": "会计账簿、分录草案、交易分类、结账、损益"
+        },
+        "ko": {
+          "description": "여러 사업/고객 장부·재무 조회, 미분류 거래 분류, 분개안/반영, 결산 지원 및 손익 차이 설명. 검토 승인용 초안.",
+          "conditions": "권한 기업/고객만. 후보 작성과 기장 별도, 송금·세무 신고·결산 자동 승인 미확인. MCP 발표 유료 플랜, 가격·한도·지역 미확인. 동명 방송 별도.",
+          "data": "업무 권한 장부 처리. 법 문서 목록 링크, 연결 로그/AI 보관 미확인. 호스트 공유 별도.",
+          "aliases": "회계 장부, 분개 초안, 거래 분류, 결산, 손익"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/double": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/double",
+      "observation_type": "source_url_observation",
+      "name": "Double",
+      "provider": "Double",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/double",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2157_2026-12-24.json",
+          "index": 5,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/double",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/double_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.0.0",
+          "provider": "Double"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://doublehq.com/terms-conditions/",
+        "https://doublehq.com/privacy-policy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-double",
+        "name": "Double",
+        "position": 1260,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "GL/ERP連携で月次締めタスク・担当・進捗管理、作成/担当変更、会議メモの項目化、社内/顧客向け進捗案。QuickBooks/Xero/NetSuite/Sage Intacct掲載。",
+          "conditions": "読取/更新は利用者管理、書戻し可。下書き≠実送付、タスク更新≠仕訳確定/給与申告。料金・個別権限・地域未確認。",
+          "data": "8/4一般方針米国ホスト、取引関係中＋合理的期間、法定保持、消去不能バックアップ隔離。別Ask Double SlackはSlack権限/必要時送信承認、会話削除又は口座閉鎖まで保持、解除トークン消去。ChatGPT固有保持とは別。",
+          "aliases": "月次締め、タスク管理、担当割当、進捗下書き"
+        },
+        "en": {
+          "description": "GL/ERP-linked monthly close tasks, assignees, progress; create/reassign tasks, convert meeting notes, draft internal/client updates. QuickBooks/Xero/NetSuite/Sage Intacct listed.",
+          "conditions": "User manages read/update and writeback. Draft not sent, task update not posting/payroll filing. Price, per-feature permissions and region unverified.",
+          "data": "Aug4 general policy US hosting, relationship plus reasonable period, statutory retention, isolated uneraseable backups. Separate Ask Double Slack uses Slack permissions/approval for sending when needed, retains until chat deletion/account closure, revocation clears token. Not ChatGPT-specific retention.",
+          "aliases": "monthly close, task management, assignment, progress draft"
+        },
+        "eo": {
+          "description": "GL/ERP-ligitaj monataj fermtaskoj, asignitoj, progreso; kreas/reasignas taskojn, konvertas kunvennotojn, malnetas internajn/klientajn ĝisdatigojn. QuickBooks/Xero/NetSuite/Sage Intacct listigitaj.",
+          "conditions": "Uzanto regas lego/ŝanĝo kaj reskribado. Malneto ne sendita, taskŝanĝo ne kontregistro/salajrodeklaro. Prezo, funkciaj rajtoj kaj regiono nekonfirmitaj.",
+          "data": "Ĝenerala politiko4 aŭg. usona gastigado, rilato plus prudenta tempo, leĝa reteno, izolitaj neforigeblaj sekurkopioj. Aparta Ask Double Slack kun Slack-rajtoj/aprobo por sendo laŭbezone, retenas ĝis babilforigo/kontofermo, revoko forigas signeton. Ne ChatGPT-specifa reteno.",
+          "aliases": "monata fermo, taskadministrado, asigno, progresmalneto"
+        },
+        "fr": {
+          "description": "Tâches de clôture mensuelle liées GL/ERP, responsables et progression ; création/réaffectation, notes réunion transformées, brouillons de suivi interne/client. QuickBooks/Xero/NetSuite/Sage Intacct listés.",
+          "conditions": "Lecture/mise à jour et réécriture sous contrôle utilisateur. Brouillon ≠ envoi, tâche ≠ écriture/paie. Prix, droits par fonction et région non vérifiés.",
+          "data": "Politique générale4/8 hébergement US, relation puis délai raisonnable, obligations légales, sauvegardes ineffaçables isolées. Ask Double Slack distinct : droits Slack/approbation envoi au besoin, conserve jusqu'à suppression chat/fermeture compte, révocation efface jeton. Pas rétention ChatGPT propre.",
+          "aliases": "clôture mensuelle, tâches, affectation, brouillon suivi"
+        },
+        "es": {
+          "description": "Tareas cierre mensual GL/ERP, responsables y avance; crear/reasignar, convertir notas reunión, borradores seguimiento interno/cliente. QuickBooks/Xero/NetSuite/Sage Intacct listados.",
+          "conditions": "Lectura/actualización y escritura bajo control usuario. Borrador no envío, tarea no asiento/nómina. Precio, permisos función y región sin verificar.",
+          "data": "Política general4/8 alojamiento EEUU, relación más plazo razonable, retención legal, backups imborrables aislados. Ask Double Slack aparte usa permisos Slack/aprobación envío si procede, guarda hasta borrar chat/cerrar cuenta, revocación borra token. No retención específica ChatGPT.",
+          "aliases": "cierre mensual, tareas, asignar, borrador progreso"
+        },
+        "de": {
+          "description": "GL/ERP-verbundene Monatsabschlussaufgaben, Zuständige, Fortschritt; erstellen/neu zuweisen, Meetingnotizen umwandeln, interne/Kundenstatusentwürfe. QuickBooks/Xero/NetSuite/Sage Intacct gelistet.",
+          "conditions": "Nutzer steuert Lesen/Ändern/Rückschreiben. Entwurf nicht Versand, Aufgabenänderung nicht Buchung/Lohnmeldung. Preis, Funktionsrechte und Region ungeprüft.",
+          "data": "Allgemeine Richtlinie4.8. US-Hosting, Beziehung plus angemessene Zeit, gesetzliche Aufbewahrung, isolierte nicht löschbare Backups. Separates Ask Double Slack mit Slack-Rechten/Versandfreigabe bei Bedarf, bis Chatlöschung/Kontoschließung, Widerruf löscht Token. Kein ChatGPT-spezifischer Zeitraum.",
+          "aliases": "Monatsabschluss, Aufgaben, Zuweisung, Statusentwurf"
+        },
+        "pt": {
+          "description": "Tarefas fechamento mensal GL/ERP, responsáveis e progresso; criar/reatribuir, converter notas reunião, rascunhos internos/cliente. QuickBooks/Xero/NetSuite/Sage Intacct listados.",
+          "conditions": "Leitura/alteração e regravação sob controle usuário. Rascunho não envio, tarefa não lançamento/folha. Preço, direitos função e região não verificados.",
+          "data": "Política geral4/8 hospedagem EUA, relação mais período razoável, retenção legal, backups não apagáveis isolados. Ask Double Slack separado usa direitos Slack/aprovação envio quando necessário, retém até apagar chat/encerrar conta, revogação apaga token. Não retenção própria ChatGPT.",
+          "aliases": "fechamento mensal, tarefas, atribuição, rascunho progresso"
+        },
+        "zh": {
+          "description": "GL/ERP连接月结任务负责人进度，创建改派、会议笔记转任务、内外客户进度草案。列QuickBooks/Xero/NetSuite/Sage Intacct。",
+          "conditions": "用户控制读写及回写。草案非实发，任务更新非分录确定工资申报。价格各功能权限地区未核实。",
+          "data": "8/4通用政策美国托管，业务关系及后合理期、法定保留、不可删备份隔离。独立Ask Double Slack按Slack权限/必要发送批准，保留至删聊天或关账户，解除删令牌。非ChatGPT专属保留。",
+          "aliases": "月结、任务管理、负责人分配、进度草案"
+        },
+        "ko": {
+          "description": "GL/ERP 연계 월 결산 업무·담당·진행 관리, 생성/담당 변경, 회의 메모 항목화, 내부/고객 진행 초안. QuickBooks/Xero/NetSuite/Sage Intacct 표시.",
+          "conditions": "읽기/업데이트·쓰기 반영 사용자 관리. 초안≠실제 전송, 업무 변경≠분개 확정/급여 신고. 가격·개별 권한·지역 미확인.",
+          "data": "8/4 일반 정책 미국 호스트, 거래 관계+합리적 기간, 법정 보관, 삭제 불가 백업 격리. 별도 Ask Double Slack은 Slack 권한/필요 시 전송 승인, 대화 삭제/계정 종료까지 보관, 해제 토큰 삭제. ChatGPT 전용 보관 별도.",
+          "aliases": "월 결산, 업무 관리, 담당 배정, 진행 초안"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/freeway-insurance": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/freeway-insurance",
+      "observation_type": "source_url_observation",
+      "name": "Freeway Insurance",
+      "provider": "Freeway Insurance Services America, LLC.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/freeway-insurance",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1656_2026-12-21.json",
+          "index": 5,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/freeway-insurance",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/freeway-insurance_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Freeway Insurance Services America, LLC."
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority2_quality_recheck_2479_2026-12-26.json",
+          "roster_id": "atlas-pdf-freeway-insurance",
+          "scope": "prior_quality_body_reread_same_slug_version_provider",
+          "checked_on": "2026-12-26",
+          "source_url": "https://chatgpt.com/plugins/freeway-insurance",
+          "version": "1.0.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.freeway.com/privacy-notice/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-freeway-insurance",
+        "name": "Freeway Insurance",
+        "position": 1261,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "本人・運転者・車両の質問回答から自動車保険料概算、詳細見積はFreeway側へ。",
+          "conditions": "概算≠最終契約・補償・支払確約。地域・対象条件・料金・比較会社・正式見積必要情報未確認。",
+          "data": "本人/運転者/車両入力を扱い得る。Confie米国消費者通知は商品別金融/信用/支払/保険請求情報等、業務・販促・関連外部会社共有と一部制限手段を説明。全項目がこの見積に必要とは限らない。固有保持未確認。",
+          "aliases": "自動車保険概算、車両、見積、補償条件"
+        },
+        "en": {
+          "description": "Estimates auto insurance rate from answers about yourself, drivers and vehicles; detailed quote continues with Freeway.",
+          "conditions": "Estimate not final contract, coverage or payment guarantee. Region, eligibility, fees, comparison companies and final quote requirements unverified.",
+          "data": "May handle person/driver/vehicle inputs. Confie US consumer notice covers product-dependent financial/credit/payment/claim data, business/marketing/affiliate and nonaffiliate sharing with some limits. Not proof all required for chat quote. Specific retention unverified.",
+          "aliases": "auto insurance estimate, vehicle, quote, coverage"
+        },
+        "eo": {
+          "description": "Taksas aŭtoasekuran tarifon el respondoj pri vi, ŝoforoj kaj veturiloj; detala oferto plu ĉe Freeway.",
+          "conditions": "Takso ne fina kontrakto, kovro aŭ pagmendo. Regiono, elekteblo, kotizoj, komparataj firmaoj kaj finaj ofertpostuloj nekonfirmitaj.",
+          "data": "Povas trakti person/ŝofor/veturilajn enigojn. Confie-usona konsumavizo kovras produktdependajn financajn/kreditajn/pagajn/reklamaciajn datumojn, komerca/reklama/filia kaj nefilia kunhavigo kun iuj limoj. Ne pruvo ke ĉiuj necesas por babila oferto. Specifa reteno nekonfirmita.",
+          "aliases": "aŭtoasekura takso, veturilo, oferto, kovro"
+        },
+        "fr": {
+          "description": "Estime assurance auto selon réponses personne/conducteurs/véhicules ; devis détaillé chez Freeway.",
+          "conditions": "Estimation ≠ contrat final, couverture ni garantie de paiement. Région, éligibilité, frais, assureurs comparés et exigences devis non vérifiés.",
+          "data": "Peut traiter entrées personne/conducteur/véhicule. Avis consommateur US Confie couvre données financières/crédit/paiement/sinistres selon produit, partage opération/marketing/affiliés et tiers avec certaines limites. Pas preuve que toutes nécessaires au devis chat. Conservation propre non vérifiée.",
+          "aliases": "estimation assurance auto, véhicule, devis, couverture"
+        },
+        "es": {
+          "description": "Estima tarifa seguro auto según respuestas persona/conductores/vehículos; cotización detallada en Freeway.",
+          "conditions": "Estimación no contrato final, cobertura ni garantía de pago. Región, elegibilidad, tarifas, aseguradoras comparadas y requisitos finales sin verificar.",
+          "data": "Puede tratar persona/conductor/vehículo. Aviso consumidor EEUU Confie cubre datos financieros/crédito/pagos/reclamos según producto, compartir negocio/marketing/afiliadas/no afiliadas con algunos límites. No prueba que todos sean necesarios en chat. Retención específica sin verificar.",
+          "aliases": "estimación seguro auto, vehículo, cotización, cobertura"
+        },
+        "de": {
+          "description": "Schätzt Kfz-Versicherungsprämie aus Angaben zu Person/Fahrern/Fahrzeugen; Detailangebot bei Freeway.",
+          "conditions": "Schätzung kein Endvertrag, Deckungs- oder Zahlungsversprechen. Region, Berechtigung, Gebühren, Vergleichsanbieter, Angebotsanforderungen ungeprüft.",
+          "data": "Kann Personen-/Fahrer-/Fahrzeugeingaben behandeln. Confie-US-Verbraucherhinweis zu produktabhängigen Finanz-/Kredit-/Zahlungs-/Schadendaten, Geschäfts-/Marketing-/verbundenen und externen Weitergaben mit teils Grenzen. Nicht alles für Chatangebot erforderlich belegt. Spezifische Aufbewahrung ungeprüft.",
+          "aliases": "Kfz-Versicherungsschätzung, Fahrzeug, Angebot, Deckung"
+        },
+        "pt": {
+          "description": "Estima preço seguro auto com respostas pessoa/motoristas/veículos; cotação detalhada no Freeway.",
+          "conditions": "Estimativa não contrato final, cobertura ou garantia de pagamento. Região, elegibilidade, taxas, seguradoras comparadas e requisitos finais não verificados.",
+          "data": "Pode tratar pessoa/motorista/veículo. Aviso consumidor EUA Confie cobre dados financeiros/crédito/pagamento/sinistro conforme produto, compartilhamento negócio/marketing/afiliadas/não afiliadas com limites parciais. Não prova todos necessários no chat. Retenção própria não verificada.",
+          "aliases": "estimativa seguro auto, veículo, cotação, cobertura"
+        },
+        "zh": {
+          "description": "按本人驾驶员车辆回答估算汽车保险费，详细报价转Freeway。",
+          "conditions": "估算非最终合同保障或支付承诺。地区资格费用比较公司正式报价所需信息未核实。",
+          "data": "可处理本人驾驶员车辆输入。Confie美国消费者通知按产品含金融信用支付理赔等信息及业务营销关联非关联共享部分限制。非全部聊天报价必需证明。专属保留未核实。",
+          "aliases": "汽车保险估算、车辆、报价、保障"
+        },
+        "ko": {
+          "description": "본인·운전자·차량 답변으로 자동차 보험료 추정, 상세 견적 Freeway에서 진행.",
+          "conditions": "추정은 최종 계약·보장·지급 확약 아님. 지역·대상·요금·비교사·정식 견적 필요정보 미확인.",
+          "data": "본인/운전자/차량 입력 처리 가능. Confie 미국 소비자 고지 상품별 금융·신용·지급·보험 청구, 업무/마케팅/관계·외부사 공유와 일부 제한 설명. 전 정보 채팅 견적 필요 증거 아님. 전용 보관 미확인.",
+          "aliases": "자동차 보험 추정, 차량, 견적, 보장"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/realestateiq": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/realestateiq",
+      "observation_type": "source_url_observation",
+      "name": "RealEstateIQ",
+      "provider": "Layer3Labs",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/realestateiq?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_803_2026-12-15.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/realestateiq?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/realestateiq_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Layer3Labs"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.layer3labs.io/terms",
+        "https://www.layer3labs.io/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-realestateiq",
+        "name": "RealEstateIQ",
+        "position": 1265,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "賃貸・投資物件の入力数値から純営業収益、利回り、自己資金収益率、IRR、20年の試算。",
+          "conditions": "試算、購入/売却・収益保証・適合性判断ではない。計算根拠・税制・地域・料金・枠未確認。カード全年齢と一般方針13歳未満対象外の適用関係不明。",
+          "data": "一般方針は必要期間保有、保存コンテンツ学習に許可条件。カード入力具体保持未確認、ホスト共有別。",
+          "aliases": "不動産収支試算、賃貸、純営業収益、IRR"
+        },
+        "en": {
+          "description": "Calculates net operating income, yield, cash-on-cash return, IRR and 20-year projections from rental/investment property inputs.",
+          "conditions": "Simulation, not purchase/sale, return guarantee or suitability judgment. Method, taxes, region, price and quota unverified. Card all ages vs general under13 exclusion applicability unresolved.",
+          "data": "General policy retains as needed, permission conditions for training on stored content. Card input retention unverified; host sharing separate.",
+          "aliases": "property cash flow simulation, rental, net operating income, IRR"
+        },
+        "eo": {
+          "description": "Kalkulas netan operacian enspezon, rendimenton, proprakapitalan rentabilon, IRR kaj20-jarajn prognozojn el lu/investbienaj enigoj.",
+          "conditions": "Simulado, ne aĉeto/vendo, rendimentgarantio aŭ taŭgecjuĝo. Metodo, impostoj, regiono, prezo kaj kvoto nekonfirmitaj. Karto ĉiuj aĝoj kontraŭ ĝenerala sub13-ekskludo aplikeblo nesolvita.",
+          "data": "Ĝenerala politiko retenas laŭ bezono, permeskondiĉoj por trejnado per stokita enhavo. Karta enigreteno nekonfirmita; gastiganta kunhavigo aparta.",
+          "aliases": "bienflua simulado, luo, neta operacia enspezo, IRR"
+        },
+        "fr": {
+          "description": "Calcule revenu net d'exploitation, rendement, cash-on-cash, TRI et projection20 ans à partir de données locatives/investissement.",
+          "conditions": "Simulation, pas achat/vente, garantie rendement ou adéquation. Méthode, impôts, région, prix, quota non vérifiés. Fiche tous âges vs exclusion générale moins13 ans : applicabilité inconnue.",
+          "data": "Politique générale conservation nécessaire, conditions d'autorisation entraînement sur contenu stocké. Rétention entrées fiche non vérifiée, partage hôte distinct.",
+          "aliases": "simulation flux immobilier, location, revenu net exploitation, TRI"
+        },
+        "es": {
+          "description": "Calcula ingreso operativo neto, rendimiento, retorno sobre efectivo, TIR y proyección20 años desde datos inmueble alquiler/inversión.",
+          "conditions": "Simulación, no compra/venta, garantía rendimiento ni idoneidad. Método, impuestos, región, precio y cupo sin verificar. Ficha todas edades vs exclusión general <13 aplicación desconocida.",
+          "data": "Política general retiene según necesidad, permisos para entrenamiento con contenido guardado. Retención entradas ficha sin verificar; host aparte.",
+          "aliases": "simulación flujo inmueble, alquiler, ingreso operativo neto, TIR"
+        },
+        "de": {
+          "description": "Berechnet Netto-Betriebsertrag, Rendite, Cash-on-Cash-Rendite, IRR und20-Jahres-Projektion aus Miet-/Investmentobjekteingaben.",
+          "conditions": "Simulation, kein Kauf/Verkauf, Renditegarantie oder Eignungsurteil. Methode, Steuern, Region, Preis, Quote ungeprüft. Karte alle Altersgruppen vs allgemeiner Ausschluss unter13, Anwendung unklar.",
+          "data": "Allgemeine Richtlinie notwendige Aufbewahrung, Genehmigungsbedingungen für Training auf gespeicherten Inhalten. Karteneingabeaufbewahrung ungeprüft; Host separat.",
+          "aliases": "Immobilien-Cashflow-Simulation, Vermietung, Netto-Betriebsertrag, IRR"
+        },
+        "pt": {
+          "description": "Calcula resultado operacional líquido, rendimento, retorno sobre caixa, TIR e projeção20 anos de dados imóvel aluguel/investimento.",
+          "conditions": "Simulação, não compra/venda, garantia rendimento ou adequação. Método, impostos, região, preço e cota não verificados. Ficha todas idades vs exclusão geral <13 aplicação incerta.",
+          "data": "Política geral retém conforme necessidade, permissões para treino em conteúdo guardado. Retenção entradas ficha não verificada; host separado.",
+          "aliases": "simulação fluxo imóvel, aluguel, resultado operacional líquido, TIR"
+        },
+        "zh": {
+          "description": "输入租赁投资房产数值计算净营业收入、收益率、自有现金回报率、IRR及20年预测。",
+          "conditions": "模拟非买卖收益保证或适合性判断。方法税制地区价格额度未核实。卡片全年龄与通用13岁以下排除适用关系不明。",
+          "data": "通用政策按需保留，存储内容用于训练有许可条件。卡片输入保留未核实，宿主共享另计。",
+          "aliases": "房产收支模拟、租赁、净营业收入、IRR"
+        },
+        "ko": {
+          "description": "임대/투자 부동산 입력으로 순영업소득·수익률·자기자금 수익률·IRR·20년 시뮬레이션.",
+          "conditions": "시뮬레이션, 매수/매도·수익 보장·적합 판정 아님. 계산근거·세제·지역·가격·한도 미확인. 카드 전연령 vs 일반 정책13세 미만 제외 적용 불명.",
+          "data": "일반 정책 필요 기간 보관, 저장 콘텐츠 학습 허용 조건. 카드 입력 구체 보관 미확인, 호스트 공유 별도.",
+          "aliases": "부동산 수지 시뮬레이션, 임대, 순영업소득, IRR"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/tuio": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/tuio",
+      "observation_type": "source_url_observation",
+      "name": "Tuio",
+      "provider": "Waniwani",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/tuio?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_867_2026-12-15.json",
+          "index": 7,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/tuio?locale=id-ID&search=a",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/tuio_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.0.0",
+          "provider": "Waniwani"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://tuio.com/terms",
+        "https://tuio.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-tuio",
+        "name": "Tuio",
+        "position": 1269,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "スペイン住宅保険の価格目安・補償、規約/FAQ検索、見積の続きをTuioへ案内。",
+          "conditions": "概算≠契約成立・引受確約。申請・購入・請求実行、カード費用・枠・対象地域条件未確認。",
+          "data": "一般方針とチャット見積の住所/面積等保持・契約者情報は別。固有保持・共有未確認、ホスト共有注意別。",
+          "aliases": "スペイン住宅保険、概算、補償、FAQ"
+        },
+        "en": {
+          "description": "Spanish home insurance price estimates and coverage, terms/FAQ search, continuation of quote on Tuio.",
+          "conditions": "Estimate not contract or underwriting commitment. Application/purchase/claim execution, card price/quota and regional conditions unverified.",
+          "data": "General policy distinct from storage of chat quote address/area etc. and policyholder data. Specific retention/sharing unverified; host sharing separate.",
+          "aliases": "Spain home insurance, estimate, coverage, FAQ"
+        },
+        "eo": {
+          "description": "Hispanaj hejmaasekuraj preztaksoj kaj kovro, kondiĉ/FAQ-serĉo, daŭrigo de oferto ĉe Tuio.",
+          "conditions": "Takso ne kontrakto aŭ akceptgarantio. Peto/aĉeto/reklamacia efektivigo, karta prezo/kvoto/regionkondiĉoj nekonfirmitaj.",
+          "data": "Ĝenerala politiko aparta de stokado de babila ofertadreso/areo ktp. kaj asekuritaj datumoj. Specifa reteno/kunhavigo nekonfirmita; gastiganta kunhavigo aparta.",
+          "aliases": "hispana hejma asekuro, takso, kovro, FAQ"
+        },
+        "fr": {
+          "description": "Estimations assurance habitation Espagne, couverture, recherche conditions/FAQ, poursuite devis chez Tuio.",
+          "conditions": "Estimation ≠ contrat ou engagement assureur. Demande/achat/sinistre exécutés, prix/quota fiche et conditions régionales non vérifiés.",
+          "data": "Politique générale distincte de conservation adresse/surface du devis chat et données assurés. Conservation/partage propres non vérifiés ; partage hôte distinct.",
+          "aliases": "assurance habitation Espagne, estimation, couverture, FAQ"
+        },
+        "es": {
+          "description": "Estimaciones seguro hogar España, cobertura, búsqueda condiciones/FAQ, continuar cotización en Tuio.",
+          "conditions": "Estimación no contrato ni aceptación aseguradora. Ejecución solicitud/compra/reclamo, precio/cupo ficha y condiciones regionales sin verificar.",
+          "data": "Política general distinta de retención dirección/superficie cotización chat y datos asegurados. Retención/compartir específicos sin verificar; host aparte.",
+          "aliases": "seguro hogar España, estimación, cobertura, FAQ"
+        },
+        "de": {
+          "description": "Spanische Hausversicherungspreisschätzung, Deckung, Bedingungen/FAQ-Suche, Angebot bei Tuio fortsetzen.",
+          "conditions": "Schätzung kein Vertrag/Übernahmeversprechen. Antrag/Kauf/Schadenmeldung, Kartenpreis/Quote/regionale Bedingungen ungeprüft.",
+          "data": "Allgemeine Richtlinie getrennt von Aufbewahrung Adresse/Fläche des Chatangebots und Versicherungsnehmerdaten. Spezifische Aufbewahrung/Freigabe ungeprüft; Host separat.",
+          "aliases": "Hausversicherung Spanien, Schätzung, Deckung, FAQ"
+        },
+        "pt": {
+          "description": "Estimativas seguro residencial Espanha, cobertura, busca termos/FAQ, continuar cotação no Tuio.",
+          "conditions": "Estimativa não contrato ou garantia de aceitação. Execução pedido/compra/sinistro, preço/cota ficha e condições regionais não verificados.",
+          "data": "Política geral distinta de retenção endereço/área da cotação chat e dados segurados. Retenção/compartilhamento próprios não verificados; host separado.",
+          "aliases": "seguro residencial Espanha, estimativa, cobertura, FAQ"
+        },
+        "zh": {
+          "description": "西班牙住宅保险估价保障、条款FAQ搜索，在Tuio继续报价。",
+          "conditions": "估算非合同成立或承保承诺。申请购买理赔执行、卡片费用额度地区条件未核实。",
+          "data": "通用政策与聊天报价地址面积等保留及投保人数据不同。专属保留共享未核实，宿主共享另计。",
+          "aliases": "西班牙住宅保险、估算、保障、FAQ"
+        },
+        "ko": {
+          "description": "스페인 주택 보험 가격 추정·보장, 약관/FAQ 검색, Tuio에서 견적 계속.",
+          "conditions": "추정은 계약 성립/인수 확약 아님. 신청·구매·청구 실행, 카드 비용·한도·지역 조건 미확인.",
+          "data": "일반 정책과 채팅 견적 주소/면적 등 보관 및 계약자 정보 별도. 전용 보관/공유 미확인, 호스트 공유 안내 별도.",
+          "aliases": "스페인 주택 보험, 추정, 보장, FAQ"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1272行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
