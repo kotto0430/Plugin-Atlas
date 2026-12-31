@@ -1,0 +1,662 @@
+{
+  "schema_version": 1,
+  "batch": 618,
+  "created_at_jst": "2027-01-01T08:22:00.945+09:00",
+  "research_parent": "59f671b6bdc37ab875039291721238c93fb0706b",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Trader.AIの旧公開戦略照会と現行バックテスト、IFGの別名・再読・自社チャット、Findashの旧ガイドと現行カード、Primaryの下流AI処理、Trataの匿名討論と利用者を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/trader-ai": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/trader-ai",
+      "observation_type": "source_url_observation",
+      "name": "Trader.AI",
+      "provider": "Trader.AI",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/trader-ai?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_861_2026-12-15.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/trader-ai?locale=id-ID&search=a",
+          "version": "2.0.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/trader-ai_2026-12-08.json",
+          "scope": "prior_same_slug_provider_different_version_not_current_or_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.1.0",
+          "provider": "Trader.AI",
+          "source_url": "https://chatgpt.com/plugins/trader-ai"
+        }
+      ],
+      "provider_sources": [
+        "https://trader.ai/legal/terms-of-service",
+        "https://trader.ai/legal/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-trader-ai",
+        "name": "Trader.AI",
+        "position": 1484,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "取引案やMT5 EAソースをルール化し、9銘柄群の過去データで検証、履歴・損益・ドローダウン・レポート表示、版保存比較、公開例や提供元ライブ成績、.mq5出力。",
+          "conditions": "Trader.AIログイン必要。検証は仮想で将来保証なし、本人の口座に注文しない。1.1.0→2.0.0の実装差、プラン・料金・データ前提未確認。",
+          "data": "検証各版を保存との説明。入力コード・戦略、公開/非公開版の扱いを区別、削除・保持期間未確認。",
+          "aliases": "取引戦略バックテスト、MT5 EA、損益ドローダウン、戦略版比較、仮想取引検証"
+        },
+        "en": {
+          "description": "Convert trade ideas or MT5 EA source into rules, backtest nine asset groups, inspect trades, profit/loss, drawdowns and reports; save/compare versions, view public examples/provider live results, export .mq5.",
+          "conditions": "Trader.AI login required. Backtest hypothetical, no future guarantee, no orders on user's account. Implementation changes 1.1.0→2.0.0, plans, price and data assumptions unverified.",
+          "data": "Claims to save each test version. Distinguish code/strategy inputs and public/private versions; deletion and retention unknown.",
+          "aliases": "strategy backtesting, MT5 EA, profit drawdown, version comparison, simulated trading test"
+        },
+        "eo": {
+          "description": "Transformi komercideojn aŭ MT5 EA-fonton al reguloj, retrospektive testi naŭ aktivaĵgrupojn, vidi transakciojn, profiton/perdon, malaltiĝon kaj raportojn; konservi/kompari versiojn, vidi publikajn ekzemplojn/vivajn provizantajn rezultojn kaj eksporti .mq5.",
+          "conditions": "Trader.AI-ensaluto necesa. Testo hipoteza, neniu estonta garantio aŭ mendo en uzanta konto. Efektivigaj ŝanĝoj 1.1.0→2.0.0, planoj, prezo kaj datumaj supozoj nekonfirmitaj.",
+          "data": "Asertas konservi ĉiun testversion. Distingu kodon/strategion kaj publikajn/privatajn versiojn; forigo kaj konservodaŭro nekonataj.",
+          "aliases": "strategia retrotesto, MT5 EA, profito maksimuma malaltiĝo, versiokomparo, simula komerctesto"
+        },
+        "fr": {
+          "description": "Transformer idées de trading ou code EA MT5 en règles, backtester neuf groupes d'actifs, consulter transactions, gains/pertes, drawdowns et rapports; sauvegarder/comparer versions, exemples publics/résultats réels fournisseur, export .mq5.",
+          "conditions": "Connexion Trader.AI requise. Test hypothétique sans garantie future ni ordre sur compte utilisateur. Changements 1.1.0→2.0.0, offres, prix et hypothèses données non vérifiés.",
+          "data": "Chaque version de test annoncée sauvegardée. Distinguer code/stratégie et versions publiques/privées; suppression/rétention inconnues.",
+          "aliases": "backtest stratégie, EA MT5, gains drawdown, comparaison versions, simulation trading"
+        },
+        "es": {
+          "description": "Convierte ideas de trading o código EA MT5 en reglas, prueba retrospectiva nueve grupos de activos, consulta operaciones, ganancias/pérdidas, drawdowns e informes; guarda/compara versiones, ejemplos públicos/resultados reales del proveedor, exporta .mq5.",
+          "conditions": "Requiere acceso Trader.AI. Prueba hipotética sin garantía futura ni órdenes en cuenta del usuario. Cambios 1.1.0→2.0.0, planes, precio y supuestos datos sin verificar.",
+          "data": "Declara guardar cada versión. Diferenciar entradas de código/estrategia y versiones públicas/privadas; borrado y conservación desconocidos.",
+          "aliases": "backtest estrategia, EA MT5, ganancias drawdown, comparación versiones, simulación trading"
+        },
+        "de": {
+          "description": "Handelsideen oder MT5-EA-Quellcode in Regeln umwandeln, neun Assetgruppen rücktesten, Trades, Gewinn/Verlust, Drawdowns und Berichte prüfen; Versionen speichern/vergleichen, öffentliche Beispiele/Live-Ergebnisse des Anbieters ansehen, .mq5 exportieren.",
+          "conditions": "Trader.AI-Login nötig. Rücktest hypothetisch, keine Zukunftsgarantie oder Orders auf Nutzerkonto. Implementierungsänderungen 1.1.0→2.0.0, Tarife, Preis und Datenannahmen ungeprüft.",
+          "data": "Jede Testversion laut Angabe gespeichert. Code/Strategie-Eingaben und öffentliche/private Versionen trennen; Löschung/Speicherfrist unbekannt.",
+          "aliases": "Strategie-Backtest, MT5 EA, Gewinn Drawdown, Versionsvergleich, Handelssimulation"
+        },
+        "pt": {
+          "description": "Converte ideias de negociação ou código EA MT5 em regras, retrotesta nove grupos de ativos, consulta operações, lucro/perda, drawdowns e relatórios; salva/compara versões, exemplos públicos/resultados reais do fornecedor, exporta .mq5.",
+          "conditions": "Login Trader.AI necessário. Teste hipotético, sem garantia futura nem ordens na conta do usuário. Mudanças 1.1.0→2.0.0, planos, preço e premissas não verificados.",
+          "data": "Alega salvar cada versão. Separar entradas código/estratégia e versões públicas/privadas; exclusão e retenção desconhecidas.",
+          "aliases": "backtest estratégia, EA MT5, lucro drawdown, comparação versões, simulação negociação"
+        },
+        "zh": {
+          "description": "将交易想法或MT5 EA源代码转成规则，对9组资产历史数据回测，查看交易、盈亏、回撤和报告，保存比较版本、公开示例及提供方实盘成绩、导出.mq5。",
+          "conditions": "需Trader.AI登录。回测为模拟，不保证未来，不在用户账户下单。1.1.0→2.0.0实现差异、套餐费用和数据假设未验证。",
+          "data": "称保存各测试版本。区分代码策略输入和公开/私有版本；删除及保留期限未知。",
+          "aliases": "交易策略回测，MT5 EA，盈亏回撤，版本比较，模拟交易验证"
+        },
+        "ko": {
+          "description": "거래 아이디어·MT5 EA 소스를 규칙화해 9개 자산 그룹 과거 데이터 검증, 거래 이력·손익·낙폭·보고서, 버전 저장·비교, 공개 예시·제공사 실적 조회, .mq5 출력.",
+          "conditions": "Trader.AI 로그인 필요. 가상 검증으로 미래 보장·본인 계좌 주문 없음. 1.1.0→2.0.0 구현 차이, 요금제·가격·데이터 전제 미확인.",
+          "data": "검증 버전별 저장 설명. 코드·전략 입력과 공개/비공개 버전 구분, 삭제·보관 기간 불명.",
+          "aliases": "거래 전략 백테스트, MT5 EA, 손익 낙폭, 버전 비교, 가상 거래 검증"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/ifg": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/ifg",
+      "observation_type": "source_url_observation",
+      "name": "IFG European Tax Law",
+      "provider": "IFG",
+      "version": "2.0.7",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/ifg?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_659_2026-12-14.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/ifg?search=a&locale=id-ID",
+          "version": "2.0.7"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_name_variant_review_2449_2026-12-26.json",
+          "scope": "prior_identity_variant_body_reread_same_slug_version_provider_app_section_name_match_no_fixed_id",
+          "checked_on": "2026-12-26",
+          "source_url": "https://chatgpt.com/plugins/ifg?locale=id-ID",
+          "version": "2.0.7"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/ifg_2026-12-08.json",
+          "scope": "prior_same_slug_provider_different_version_not_current_or_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.4",
+          "provider": "IFG",
+          "source_url": "https://chatgpt.com/plugins/ifg"
+        }
+      ],
+      "provider_sources": [
+        "https://ifg.tax/mcp",
+        "https://ifg.tax/politique-confidentialite",
+        "https://ifg.tax/cgv?lang=en",
+        "https://ifg.tax/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-ifg",
+        "name": "IFG",
+        "position": 1487,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": {
+          "round": 2449,
+          "path": "inventory/roster_audits/roster_3941_name_variant_review_2449_2026-12-26.json",
+          "status": "current_app_section_exact_name",
+          "note_ja": "現行IFG European Tax Law 2.0.7、App欄IFG一致。欧州税関法令等の原典の適用時点確認、資料カバーに差、アカウント必要。短URLなので固定IDは不明。",
+          "keys": [
+            "https://chatgpt.com/plugins/ifg"
+          ],
+          "automatic_dictionary_eligible": false,
+          "historical_id_confirmed": false
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "欧州税・関税法を事実発生日の条文で調べ、現行/過去/発表済み将来版、国内法・EU・租税条約・MLIを横断、出典・引用照合・不足を提示。法人税、VAT、源泉税、移転価格、相続税、関税分類等。",
+          "conditions": "IFGアカウント必須。EU・スイス等、法域別資料・履歴に差。読み取り調査で法律判断・申告代行・会計処理ではない。提供元販売規約は標準MCP税別€99/月又は€990/年/人、カード不要7日試用。自社チャット付プランとは別。",
+          "data": "仏語方針ではMCP検索条件・照合箇所を一時処理、チャット全文・顧客ファイル・検索結果非保持。技術ログ・一部照合済み公的出典参照は最長12か月。IFG自社チャットは別で履歴保存。",
+          "aliases": "取引日時点税法、欧州税関法、租税条約、VAT、条文改正履歴"
+        },
+        "en": {
+          "description": "Research European tax/customs law as of the relevant event, current, historical and published future wording, domestic/EU law, treaties and MLI; sources, citation checks and gaps. Corporate tax, VAT, withholding, transfer pricing, inheritance and tariff classification.",
+          "conditions": "IFG account required; EU/Switzerland and others, coverage/history varies by jurisdiction. Read-only research, not legal judgment, filing or accounting. Provider sale terms list standard MCP €99/month or €990/year per person excluding tax, 7-day cardless trial; separate own-chat plan.",
+          "data": "French policy says MCP temporarily processes search criteria and verification passages, no full chat, customer files or results retained. Technical logs and some verified public-source references up to 12 months. IFG's own chat separately retains history.",
+          "aliases": "tax law as of transaction date, European customs law, tax treaties, VAT, historical statute wording"
+        },
+        "eo": {
+          "description": "Esplori eŭropan impostan/doganan juron je koncerna dato, nunaj, historiaj kaj publikigitaj estontaj tekstoj, enlanda/EU-juro, traktatoj kaj MLI; fontoj, citaĵkontrolo kaj mankoj. Kompania imposto, AVI, retenimposto, transigprezoj, heredo kaj dogana klasifiko.",
+          "conditions": "IFG-konto necesa; EU/Svislando kaj aliaj, amplekso/historio varias laŭ jurisdikcio. Nurlega esploro, ne jura juĝo, deklaro aŭ kontado. Vendokondiĉoj: norma MCP €99 monate aŭ €990 jare/persono sen imposto, 7-taga senkarta provo; propra babileja plano aparta.",
+          "data": "Franca politiko: MCP provizore traktas serĉkriteriojn kaj kontrolatajn partojn, ne konservas plenan babilejon, klientdosierojn aŭ rezultojn. Teknikaj protokoloj kaj kelkaj kontrolitaj publikfontaj referencoj ĝis 12 monatoj. Propra IFG-babilejo aparte konservas historion.",
+          "aliases": "impostjuro je transakcia dato, eŭropa doganjuro, imposttraktatoj, AVI, historiaj leĝtekstoj"
+        },
+        "fr": {
+          "description": "Rechercher droit fiscal/douanier européen à la date des faits, textes actuels, historiques et futurs publiés, droit national/UE, conventions et MLI; sources, contrôle des citations et lacunes. IS, TVA, retenues, prix de transfert, succession et classement douanier.",
+          "conditions": "Compte IFG requis, UE/Suisse et autres, couverture/historique selon juridiction. Recherche en lecture seule, ni jugement juridique, ni déclaration, ni comptabilité. CGV: MCP standard 99€/mois ou 990€/an/personne HT, essai 7 jours sans carte; offre avec chat maison distincte.",
+          "data": "Politique française: MCP traite temporairement critères et passages vérifiés, ne conserve ni chat complet, ni fichiers clients, ni résultats. Logs techniques et certaines références publiques vérifiées jusqu'à 12 mois. Chat IFG propre conserve séparément l'historique.",
+          "aliases": "droit fiscal à date de transaction, droit douanier européen, conventions fiscales, TVA, historique textes"
+        },
+        "es": {
+          "description": "Investiga derecho fiscal/aduanero europeo a fecha del hecho, textos actuales, históricos y futuros publicados, derecho nacional/UE, tratados y MLI; fuentes, verificación de citas y lagunas. Sociedades, IVA, retenciones, precios de transferencia, sucesiones y clasificación arancelaria.",
+          "conditions": "Cuenta IFG necesaria; UE/Suiza y otros, cobertura/historial según jurisdicción. Solo lectura, no dictamen legal, declaración ni contabilidad. Términos venta MCP estándar 99€/mes o 990€/año/persona sin impuestos, prueba 7 días sin tarjeta; plan chat propio aparte.",
+          "data": "Política francesa: MCP procesa temporalmente criterios y pasajes verificados, no guarda chat completo, archivos cliente ni resultados. Logs técnicos y ciertas referencias públicas verificadas hasta 12 meses. Chat IFG propio guarda historial aparte.",
+          "aliases": "ley fiscal fecha operación, derecho aduanero europeo, tratados fiscales, IVA, historial normas"
+        },
+        "de": {
+          "description": "Europäisches Steuer-/Zollrecht zum Sachverhaltsdatum recherchieren, aktuelle, historische und veröffentlichte künftige Fassungen, nationales/EU-Recht, Abkommen/MLI; Quellen, Zitatprüfung und Lücken. Körperschaftsteuer, MwSt, Quellensteuer, Verrechnungspreise, Erbschaft und Zolltarifierung.",
+          "conditions": "IFG-Konto nötig; EU/Schweiz u.a., Umfang/Historie je Rechtsraum. Nur-Lese-Recherche, keine Rechtsentscheidung, Steuererklärung oder Buchhaltung. Verkaufsbedingungen Standard-MCP 99€/Monat oder 990€/Jahr/Person zzgl. Steuer, 7 Tage ohne Karte; eigener Chat-Tarif separat.",
+          "data": "Französische Richtlinie: MCP verarbeitet Suchkriterien und Prüfstellen vorübergehend, speichert keine ganzen Chats, Kundendateien oder Ergebnisse. Techniklogs und einige geprüfte öffentliche Quellenreferenzen bis 12 Monate. IFG-eigener Chat speichert Verlauf separat.",
+          "aliases": "Steuerrecht zum Transaktionsdatum, europäisches Zollrecht, Steuerabkommen, MwSt, Gesetzeshistorie"
+        },
+        "pt": {
+          "description": "Pesquisa direito fiscal/aduaneiro europeu na data do fato, textos atuais, históricos e futuros publicados, direito nacional/UE, tratados e MLI; fontes, verificação de citações e lacunas. Imposto corporativo, IVA, retenção, preços de transferência, herança e classificação aduaneira.",
+          "conditions": "Conta IFG necessária; UE/Suíça e outros, cobertura/histórico varia por jurisdição. Pesquisa somente leitura, não decisão jurídica, declaração ou contabilidade. Termos de venda MCP padrão €99/mês ou €990/ano/pessoa sem impostos, teste 7 dias sem cartão; plano chat próprio separado.",
+          "data": "Política francesa: MCP processa temporariamente critérios e trechos verificados, não guarda conversa integral, arquivos cliente ou resultados. Logs técnicos e algumas referências públicas verificadas até 12 meses. Chat próprio IFG guarda histórico separadamente.",
+          "aliases": "lei fiscal na data da transação, direito aduaneiro europeu, tratados fiscais, IVA, histórico legislação"
+        },
+        "zh": {
+          "description": "按事实发生日查询欧洲税法和海关法条文，跨现行、历史及已发布未来版本、国内法/EU法、税收协定及MLI，提供出处、引用核对和缺漏。企业税、VAT、预扣税、转让定价、继承税和关税分类。",
+          "conditions": "需IFG账户，EU、瑞士等法域覆盖历史各异。只读研究，不是法律判断、申报或会计处理。销售条款标准MCP税前€99/月或€990/年/人，7天免卡试用，自有聊天套餐另计。",
+          "data": "法语政策称MCP临时处理搜索条件及核对片段，不保留完整聊天、客户文件或结果。技术日志及部分核对的公开来源引用最长12个月。IFG自有聊天另存历史。",
+          "aliases": "交易日税法，欧洲海关法，税收协定，VAT，法条历史"
+        },
+        "ko": {
+          "description": "사실 발생일 기준 유럽 세무·관세 법령 조사, 현행·과거·발표 미래판, 국내법/EU·조세조약·MLI, 출처·인용 대조·누락 표시. 법인세·VAT·원천세·이전가격·상속세·관세 분류.",
+          "conditions": "IFG 계정 필요, EU·스위스 등 법역별 자료·역사 차이. 읽기 조사로 법률 판단·신고·회계 처리 아님. 판매 약관 표준 MCP 세전 월 €99 또는 연 €990/인, 카드 없는 7일 체험; 자체 채팅 플랜 별도.",
+          "data": "프랑스어 정책은 MCP 검색 조건·검증 구절 임시 처리, 전체 채팅·고객 파일·결과 보관 안 함. 기술 로그와 일부 확인된 공적 출처 참조 최대 12개월. IFG 자체 채팅은 별도 기록 저장.",
+          "aliases": "거래일 세법, 유럽 관세법, 조세조약, VAT, 법문 개정 이력"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/findash": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/findash",
+      "observation_type": "source_url_observation",
+      "name": "Findash",
+      "provider": "FinDash, Inc",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/findash",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2169_2026-12-24.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/findash",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2501_2026-12-27.json",
+          "roster_id": "atlas-pdf-findash",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/findash_2026-12-08.json",
+          "scope": "prior_provider_guide_not_directory_body_or_version_confirmation",
+          "checked_on": "2026-12-08",
+          "version": null,
+          "provider": "FinDash",
+          "source_url": "https://findash.ai/documentation/integrations/mcp-connector"
+        }
+      ],
+      "provider_sources": [
+        "https://findash.ai/documentation/integrations/mcp-connector",
+        "https://findash.ai/terms-of-service",
+        "https://findash.ai/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-findash",
+        "name": "Findash",
+        "position": 1489,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "認可済み金融アドバイザー企業の担当/共有顧客・連絡先検索、概要文書準備、タスク、作業フロー、会議文字起こしと承認済み私的記録変更。",
+          "conditions": "管理者権限・OAuth read/write・担当範囲で制限。多くの変更プレビュー可、確認UIはクライアント依存、解除後も発行済みトークン約1h有効の場合。正式PDF/PPT生成とは別。一般規約12/22は18+、地域/プラン差、自動更新、人間監督、価格未確認。",
+          "data": "専用方針5/26: 指定顧客・文書・タスク・メール・会議等必要データ、許可変更・監査イベント、企業ごと分離。内蔵AI契約で識別顧客データ学習なし、対応時ゼロ保持、必要な一時保持あり。外部ホスト別契約、MCP固定期限不明。",
+          "aliases": "金融顧客検索、アドバイザー面談準備、顧客タスク、会議文字起こし、私的記録更新"
+        },
+        "en": {
+          "description": "For authorized financial-advisor firms, search assigned/shared clients and contacts, prepare summaries, handle tasks/workflows and meeting transcripts, update private records through approved tools.",
+          "conditions": "Admin permissions, OAuth read/write and client scope restrict access. Many changes previewable; confirmation UI varies by client, issued tokens may remain valid ~1h after revocation. Separate from formal PDF/PPT output. General Dec22 terms: 18+, regional/plan variation, auto-renewal, professional/human oversight; pricing unknown.",
+          "data": "May26 dedicated policy: necessary selected client/document/task/email/meeting data, authorized changes and audit events, segregation by firm. Internal AI contracts no identifiable customer data training, zero retention where supported, necessary temporary storage possible. External host contracts separate; MCP fixed period unknown.",
+          "aliases": "advisor client search, advisor meeting prep, client tasks, meeting transcripts, private record updates"
+        },
+        "eo": {
+          "description": "Por rajtigitaj financaj konsilistaj firmaoj: serĉi asignitajn/kunhavigitajn klientojn kaj kontaktojn, prepari resumojn, taskojn/laborfluojn kaj kunventekstojn, ŝanĝi privatajn registrojn per aprobitaj iloj.",
+          "conditions": "Administraj rajtoj, OAuth read/write kaj klientamplekso limigas. Multaj ŝanĝoj antaŭvideblaj; konfirminterfaco laŭ kliento, eldonitaj ĵetonoj povas resti validaj ĉ. 1h post revoko. Aparta de formala PDF/PPT. Dec22 ĝeneralaj kondiĉoj: 18+, regiono/plano, aŭtomata renovigo, profesia/homa kontrolo; prezo nekonata.",
+          "data": "Maj26 aparta politiko: necesaj elektitaj klientaj/dokumentaj/taskaj/retpoŝtaj/kunvenaj datumoj, rajtigitaj ŝanĝoj kaj reviziaj eventoj, firmaapartigo. Internaj AI-kontraktoj sen trejnado per identigeblaj klientdatumoj, nula konservado kie subtenata, necesa provizora konservado ebla. Ekstera gastiganto aparta; MCP-daŭro nekonata.",
+          "aliases": "konsilista klientserĉo, kunvenpreparo, klienttaskoj, kunventekstoj, privataj registroŝanĝoj"
+        },
+        "fr": {
+          "description": "Pour cabinets de conseil financier autorisés: chercher clients attribués/partagés et contacts, préparer synthèses, gérer tâches/processus/transcriptions, modifier dossiers privés via outils approuvés.",
+          "conditions": "Droits admin, OAuth lecture/écriture et périmètre clients. Nombreuses modifications prévisualisables, confirmation selon client; jetons émis parfois valides ~1h après révocation. Distinct de PDF/PPT officiels. Conditions générales 22/12: 18+, régions/offres, renouvellement auto, supervision professionnelle/humaine; prix inconnu.",
+          "data": "Politique dédiée 26/05: données nécessaires des clients/documents/tâches/e-mails/réunions sélectionnés, changements autorisés et audit, cloisonnement entreprise. Contrats IA interne sans entraînement sur données client identifiables, rétention nulle si supportée, stockage temporaire nécessaire possible. Hôte externe séparé; durée MCP inconnue.",
+          "aliases": "recherche clients conseiller, préparation rendez-vous, tâches clients, transcription réunion, mise à jour dossier privé"
+        },
+        "es": {
+          "description": "Para firmas de asesores financieros autorizadas: busca clientes asignados/compartidos y contactos, prepara resúmenes, tareas/flujos/transcripciones y actualiza registros privados mediante herramientas aprobadas.",
+          "conditions": "Permisos admin, OAuth lectura/escritura y alcance de clientes. Muchas modificaciones previsualizables; confirmación depende del cliente y tokens emitidos pueden durar ~1h tras revocar. Distinto de PDF/PPT formal. Términos generales 22/12: 18+, región/plan, renovación auto, supervisión profesional/humana; precio desconocido.",
+          "data": "Política dedicada 26/05: datos necesarios de clientes/documentos/tareas/correos/reuniones elegidos, cambios autorizados y auditoría, separación por firma. Contratos IA interna sin entrenar con datos identificables, retención cero si compatible, almacenamiento temporal necesario posible. Host externo aparte; plazo MCP desconocido.",
+          "aliases": "búsqueda clientes asesor, preparar reunión, tareas clientes, transcripción reunión, actualizar registro privado"
+        },
+        "de": {
+          "description": "Für autorisierte Finanzberaterfirmen: zugewiesene/geteilte Kunden und Kontakte suchen, Zusammenfassungen, Aufgaben, Workflows und Transkripte vorbereiten, private Datensätze über genehmigte Tools ändern.",
+          "conditions": "Adminrechte, OAuth Lese-/Schreibrechte und Kundenbereich begrenzen. Viele Änderungen als Vorschau; Bestätigung clientabhängig, ausgegebene Tokens ggf. ~1h nach Widerruf gültig. Separat von formaler PDF/PPT-Erzeugung. Allgemeine Bedingungen 22.12.: 18+, Region/Tarif, Auto-Verlängerung, fachliche/menschliche Aufsicht; Preis unbekannt.",
+          "data": "Sonderrichtlinie 26.05.: nötige ausgewählte Kunden-/Dokument-/Aufgaben-/Mail-/Meetingdaten, genehmigte Änderungen und Audit, Trennung je Firma. Interne KI-Verträge kein Training mit identifizierbaren Kundendaten, Zero Retention soweit unterstützt, notwendige temporäre Speicherung möglich. Externer Host separat, MCP-Frist unbekannt.",
+          "aliases": "Berater-Kundensuche, Kundengespräch vorbereiten, Kundenaufgaben, Meetingtranskript, private Datensatzänderung"
+        },
+        "pt": {
+          "description": "Para firmas autorizadas de assessores financeiros: busca clientes atribuídos/compartilhados e contatos, prepara resumos, tarefas/fluxos/transcrições, atualiza registros privados por ferramentas aprovadas.",
+          "conditions": "Permissões admin, OAuth leitura/escrita e escopo de clientes. Muitas alterações têm prévia, confirmação depende do cliente; tokens emitidos podem valer ~1h após revogação. Distinto de PDF/PPT formal. Termos gerais 22/12: 18+, região/plano, renovação automática, supervisão profissional/humana; preço desconhecido.",
+          "data": "Política dedicada 26/05: dados necessários de clientes/documentos/tarefas/e-mails/reuniões selecionados, mudanças autorizadas e auditoria, separação por empresa. Contratos IA interna sem treino com dados identificáveis de cliente, retenção zero quando suportada, armazenamento temporário necessário possível. Host externo separado; prazo MCP desconhecido.",
+          "aliases": "busca clientes assessor, preparar reunião, tarefas clientes, transcrição reunião, atualizar registro privado"
+        },
+        "zh": {
+          "description": "授权金融顾问企业查询所属/共享客户及联系人、准备概要、任务工作流及会议转录、经批准工具修改私有记录。",
+          "conditions": "受管理员权限、OAuth读写及客户范围限制。许多修改可预览，确认界面依客户端，撤销后已发令牌可能约1小时有效。区别于正式PDF/PPT生成。12/22一般条款18+、地区/套餐差异、自动续订、专业人员人工监督；价格未知。",
+          "data": "5/26专用政策：选定客户文件任务邮件会议的必要数据、授权修改和审计事件、企业隔离。内置AI合同不以可识别客户数据训练，支持时零保留，可能必要临时保存。外部宿主另约；MCP固定期限未知。",
+          "aliases": "顾问客户查询，会面准备，客户任务，会议转录，私有记录更新"
+        },
+        "ko": {
+          "description": "승인된 금융 자문사 담당/공유 고객·연락처 검색, 요약 준비, 작업·워크플로·회의 기록, 승인 도구로 비공개 기록 변경.",
+          "conditions": "관리자 권한·OAuth 읽기/쓰기·고객 범위 제한. 많은 변경 미리보기 가능, 확인 UI는 클라이언트 의존, 철회 후 발급 토큰 약 1시간 유효할 수 있음. 정식 PDF/PPT 생성과 별도. 12/22 일반 약관 18+, 지역/플랜 차이, 자동갱신, 전문가·사람 감독; 가격 불명.",
+          "data": "5/26 전용 정책: 지정 고객·문서·작업·메일·회의 필요 데이터, 승인 변경·감사 이벤트, 기업별 분리. 내부 AI 계약 식별 고객 데이터 학습 없음, 지원 시 제로 보관, 필요한 임시 저장 가능. 외부 호스트 별도 계약, MCP 고정 기간 불명.",
+          "aliases": "자문 고객 검색, 면담 준비, 고객 작업, 회의 전사, 비공개 기록 변경"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/primary": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/primary",
+      "observation_type": "source_url_observation",
+      "name": "Primary",
+      "provider": "Primary Technology",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/primary?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_795_2026-12-15.json",
+          "index": 7,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/primary?search=a&locale=id-ID",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/primary_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "Primary Technology"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://primary.tech/terms-of-service",
+        "https://primary.tech/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-primary",
+        "name": "Primary",
+        "position": 1502,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "企業資金管理の残高、取引履歴、為替、口座、財務レポートを照会・要約。",
+          "conditions": "読み取り専用、書込・送金開始・状態変更なし。口座、権限、豪州CDR等の法域、料金は契約に従い個別未確認。",
+          "data": "専用方針はMCP入力出力を連携AI事業者に渡すが学習目的では渡さないと説明。下流処理は当該事業者規約。取引データを広告に使わないとの説明。保持期限不明。",
+          "aliases": "企業資金管理、残高照会、口座取引履歴、為替、財務報告"
+        },
+        "en": {
+          "description": "Inspect and summarize business treasury balances, transactions, exchange rates, accounts and financial reports.",
+          "conditions": "Read-only; no write, transfer initiation or state changes. Account, rights, jurisdiction including Australian CDR and price depend on contract, unverified individually.",
+          "data": "Dedicated policy says MCP inputs/outputs passed to connected AI providers not for training; downstream processing governed by their terms. Claims no transaction-data use for ads. Retention unknown.",
+          "aliases": "business treasury, balance lookup, account history, FX rates, financial reporting"
+        },
+        "eo": {
+          "description": "Konsulti kaj resumi firmaajn trezorajn saldojn, transakciojn, kurzojn, kontojn kaj financajn raportojn.",
+          "conditions": "Nurlege; neniu skribo, transig-inico aŭ ŝtatŝanĝo. Konto, rajtoj, jurisdikcio inkluzive aŭstralian CDR kaj prezo laŭ kontrakto, aparte nekonfirmitaj.",
+          "data": "Aparta politiko diras MCP-enigojn/eligojn transdonitaj al konektitaj AI-provizantoj ne por trejnado; posta traktado laŭ iliaj kondiĉoj. Asertas ne uzi transakciajn datumojn por reklamoj. Konservodaŭro nekonata.",
+          "aliases": "firmaa trezoradministrado, saldo, kontohistorio, kurzoj, financraportoj"
+        },
+        "fr": {
+          "description": "Consulter/résumer soldes de trésorerie d'entreprise, transactions, changes, comptes et rapports financiers.",
+          "conditions": "Lecture seule, aucune écriture, initiation de virement ni changement d'état. Compte, droits, juridiction dont CDR australien et prix dépendent du contrat, non vérifiés individuellement.",
+          "data": "Politique dédiée: entrées/sorties MCP transmises aux fournisseurs IA connectés, pas pour entraînement; traitement aval selon leurs conditions. Affirme ne pas utiliser données de transaction pour publicité. Rétention inconnue.",
+          "aliases": "trésorerie entreprise, solde, historique compte, change, rapports financiers"
+        },
+        "es": {
+          "description": "Consulta/resume saldos de tesorería empresarial, transacciones, cambio, cuentas e informes financieros.",
+          "conditions": "Solo lectura, sin escritura, iniciar transferencias ni cambiar estado. Cuenta, derechos, jurisdicción incluido CDR australiano y precio según contrato, sin verificar individualmente.",
+          "data": "Política específica: entradas/salidas MCP a proveedores IA conectados, no para entrenar; procesamiento posterior según sus términos. Declara no usar datos de transacciones para anuncios. Retención desconocida.",
+          "aliases": "tesorería empresa, saldo, historial cuenta, cambio, informes financieros"
+        },
+        "de": {
+          "description": "Unternehmenstreasury-Salden, Transaktionen, Wechselkurse, Konten und Finanzberichte abrufen/zusammenfassen.",
+          "conditions": "Nur Lesen, kein Schreiben, Transferstart oder Zustandsänderung. Konto, Rechte, Rechtsraum inkl. australischem CDR und Preis vertragsabhängig, einzeln ungeprüft.",
+          "data": "Sonderrichtlinie: MCP-Ein-/Ausgaben an verbundene KI-Anbieter, nicht für Training; nachgelagerte Verarbeitung nach deren Bedingungen. Keine Transaktionsdaten für Werbung laut Angabe. Frist unbekannt.",
+          "aliases": "Unternehmenstreasury, Saldenabfrage, Kontoverlauf, Wechselkurs, Finanzberichte"
+        },
+        "pt": {
+          "description": "Consulta/resume saldos de tesouraria empresarial, transações, câmbio, contas e relatórios financeiros.",
+          "conditions": "Somente leitura, sem escrita, início de transferência ou mudança de estado. Conta, direitos, jurisdição incluindo CDR australiano e preço por contrato, não verificados individualmente.",
+          "data": "Política dedicada: entradas/saídas MCP transmitidas a IA conectada, não para treino; processamento posterior segundo seus termos. Alega não usar transações para anúncios. Retenção desconhecida.",
+          "aliases": "tesouraria empresarial, saldo, histórico conta, câmbio, relatórios financeiros"
+        },
+        "zh": {
+          "description": "查询汇总企业资金管理余额、交易历史、汇率、账户及财务报告。",
+          "conditions": "只读，不写入、不发起转账或改变状态。账户、权限、含澳洲CDR的法域、费用依合同，未逐项验证。",
+          "data": "专用政策称MCP输入输出传给连接AI提供方但非训练用途，下游处理按其条款。称不将交易数据用于广告，保存期限未知。",
+          "aliases": "企业资金管理，余额查询，账户交易历史，汇率，财务报告"
+        },
+        "ko": {
+          "description": "기업 자금관리 잔액·거래 내역·환율·계좌·재무 보고 조회 및 요약.",
+          "conditions": "읽기 전용, 쓰기·송금 시작·상태 변경 없음. 계좌·권한·호주 CDR 등 법역·가격 계약별로 개별 미확인.",
+          "data": "전용 정책상 MCP 입출력 연결 AI 업체 전달하나 학습 목적 전달 아님, 하위 처리 업체 약관 적용. 거래 데이터 광고 이용 안 한다고 설명, 보관 기한 불명.",
+          "aliases": "기업 자금관리, 잔액 조회, 계좌 거래 이력, 환율, 재무 보고"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/trata": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/trata",
+      "observation_type": "source_url_observation",
+      "name": "Trata",
+      "provider": "Trata",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/trata?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_862_2026-12-15.json",
+          "index": 10,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/trata?locale=id-ID&search=a",
+          "version": "1.1.0"
+        },
+        {
+          "path": "inventory/plugin_details/trata_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.1.0",
+          "provider": "Trata"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2516_2026-12-27.json",
+          "roster_id": "atlas-pdf-trata",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.trata.com/terms-of-use",
+        "https://www.trata.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-trata",
+        "name": "Trata",
+        "position": 1514,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "匿名ヘッジファンド関係者の討論・コールを中心に銘柄/テーマの文字起こし検索、強気・弱気の根拠と時系列の見方を比較。",
+          "conditions": "投資調査で注文記載なし。匿名討論は一次証券資料・確認済み事実・推奨・成績保証ではない。契約、料金、地域、収録/鮮度未確認。",
+          "data": "匿名なのは討論参加者で、検索ユーザーの匿名性ではない。カード固有の入力・保持・共有未確認。",
+          "aliases": "ヘッジファンド討論検索、強気弱気比較、銘柄論点、投資見解の変化、文字起こし検索"
+        },
+        "en": {
+          "description": "Search stock/theme transcripts of anonymous hedge-fund discussions and calls; compare bullish/bearish arguments and changing views over time.",
+          "conditions": "Investment research; no order feature stated. Anonymous discussion is not primary securities documentation, verified fact, recommendation or performance guarantee. Contract, price, region, coverage/freshness unverified.",
+          "data": "Anonymity refers to discussion participants, not search users. Card-specific input, retention and sharing unknown.",
+          "aliases": "hedge fund discussion search, bull bear comparison, stock thesis, changing investor views, transcript search"
+        },
+        "eo": {
+          "description": "Serĉi akciajn/temajn tekstojn de anonimaj heĝfondusaj diskutoj kaj vokoj; kompari optimismajn/pesimismajn argumentojn kaj ŝanĝiĝantajn opiniojn tra tempo.",
+          "conditions": "Investa esploro; neniu menda funkcio deklarita. Anonima diskuto ne estas primara valorpapera dokumento, konfirmita fakto, rekomendo aŭ rendimentgarantio. Kontrakto, prezo, regiono, kovrado/freŝeco nekonfirmitaj.",
+          "data": "Anonimeco rilatas al diskutpartoprenantoj, ne serĉuzantoj. Kartaj enigoj, konservado kaj kunhavigo nekonataj.",
+          "aliases": "heĝfondusaj diskutoj, optimisma/pesimisma komparo, akcia tezo, investopiniaj ŝanĝoj, tekstserĉo"
+        },
+        "fr": {
+          "description": "Chercher transcriptions de discussions/appels anonymes de hedge funds par titre/thème; comparer arguments haussiers/baissiers et évolution des avis.",
+          "conditions": "Recherche d'investissement, aucun ordre indiqué. Discussion anonyme ≠ source primaire sur titres, fait vérifié, recommandation ou garantie. Contrat, prix, région, couverture/fraîcheur non vérifiés.",
+          "data": "Anonymat des participants aux discussions, pas des utilisateurs de recherche. Données, rétention et partage de la fiche inconnus.",
+          "aliases": "recherche discussion hedge fund, arguments haussiers baissiers, thèse titre, évolution des avis, transcriptions"
+        },
+        "es": {
+          "description": "Busca transcripciones de discusiones/llamadas anónimas de hedge funds por activo/tema; compara argumentos alcistas/bajistas y evolución de opiniones.",
+          "conditions": "Investigación inversora, sin órdenes indicadas. Discusión anónima no es fuente primaria de valores, hecho verificado, recomendación ni garantía. Contrato, precio, región, cobertura/actualidad sin verificar.",
+          "data": "Anonimato de participantes, no de usuarios de búsqueda. Entradas, retención y compartición de ficha desconocidas.",
+          "aliases": "búsqueda debates hedge fund, comparación alcista bajista, tesis acción, evolución opinión, transcripciones"
+        },
+        "de": {
+          "description": "Transkripte anonymer Hedgefonds-Diskussionen/Calls nach Aktie/Thema suchen; bullische/bärische Argumente und zeitliche Meinungsänderungen vergleichen.",
+          "conditions": "Anlagerecherche, keine Orderfunktion genannt. Anonyme Diskussion ist kein primäres Wertpapierdokument, geprüfter Fakt, Empfehlung oder Leistungsgarantie. Vertrag, Preis, Region, Abdeckung/Aktualität ungeprüft.",
+          "data": "Anonymität gilt Diskussionsteilnehmern, nicht Suchnutzern. Karteneingaben, Speicherung und Weitergabe unbekannt.",
+          "aliases": "Hedgefonds-Diskussionssuche, Bullen Bären Vergleich, Investmentthese, Meinungsentwicklung, Transkriptsuche"
+        },
+        "pt": {
+          "description": "Busca transcrições de discussões/chamadas anônimas de hedge funds por ativo/tema; compara argumentos de alta/baixa e evolução de opiniões.",
+          "conditions": "Pesquisa de investimento, sem ordens declaradas. Discussão anônima não é fonte primária de valores, fato verificado, recomendação ou garantia. Contrato, preço, região, cobertura/atualidade não verificados.",
+          "data": "Anonimato dos participantes, não dos usuários de busca. Entradas, retenção e compartilhamento da ficha desconhecidos.",
+          "aliases": "busca debates hedge fund, comparação alta baixa, tese ação, evolução opinião, transcrições"
+        },
+        "zh": {
+          "description": "按股票或主题查找匿名对冲基金讨论和电话录音转录，比较多空论点及观点随时间变化。",
+          "conditions": "投资研究，未描述下单。匿名讨论不是证券一手资料、核实事实、投资建议或业绩保证。合同、价格、地区、覆盖和时效未验证。",
+          "data": "匿名指讨论参与者，不代表搜索用户匿名。卡片输入、保存和共享未知。",
+          "aliases": "对冲基金讨论搜索，多空比较，股票论点，观点变化，转录搜索"
+        },
+        "ko": {
+          "description": "익명 헤지펀드 관계자 토론·콜에서 종목/주제 전사 검색, 강세·약세 논거와 시간별 견해 변화 비교.",
+          "conditions": "투자 조사, 주문 명시 없음. 익명 토론은 1차 증권 자료·확인 사실·권고·성과 보장 아님. 계약·가격·지역·수록 범위/최신성 미검증.",
+          "data": "익명은 토론 참가자이며 검색 사용자 익명성 아님. 카드 입력·보관·공유 불명.",
+          "aliases": "헤지펀드 토론 검색, 강세 약세 비교, 종목 논점, 견해 변화, 전사 검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1521行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
