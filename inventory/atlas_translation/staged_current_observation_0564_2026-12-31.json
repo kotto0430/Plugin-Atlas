@@ -1,0 +1,649 @@
+{
+  "schema_version": 1,
+  "batch": 564,
+  "created_at_jst": "2026-12-31T23:23:00+09:00",
+  "research_parent": "713aa55f411b3f5d2c53aba53b826b2ba9d96f1a",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、同URL・提供元・版の旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "GigaMail31/一般47ツール、Artil Work/DotとSMS制約、Missive送信許可時通常確認なし・Rules権限（12/26 QA）、Kadenzo有料試用と即時不可、Rep承認・紹介・Discoverと外部AIを保持。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/gigamail": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/gigamail",
+      "observation_type": "source_url_observation",
+      "name": "GigaMail",
+      "provider": "Adecubed",
+      "version": "0.6.8",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/gigamail?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_603_2026-12-13.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-13",
+          "observed_source_url": "https://chatgpt.com/plugins/gigamail?search=a&locale=id-ID",
+          "version": "0.6.8"
+        },
+        {
+          "path": "inventory/plugin_details/gigamail_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "0.6.8",
+          "provider": "Adecubed"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://gigamail.ai/mcp-map.html",
+        "https://gigamail.ai/faq.html",
+        "https://gigamail.ai/terms.html",
+        "https://gigamail.ai/privacy.html"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-gigamail",
+        "name": "GigaMail",
+        "position": 207,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Microsoft365(Graph)/IMAPメール・予定表の読取検索・未読整理・送信者履歴、PDF/DOCX/XLSX添付テキスト抽出、知識ファイル下書き、空き時間検索。",
+          "conditions": "カード0.6.8は31ツール。読取草案と送信返信削除予定書込は別、後者は内容固定し別経路で人が承認まで実行なし。一般47ツール表を流用せず。デスクトップ/CLI/ChatGPT要件未検証。FAQデスクトップ/MCP無料専用会員不要、既存メール・ホスト費/枠/地域別。",
+          "data": "ローカル製品方針は提供元本体がメール予定ファイルを収集せず端末処理、外部AIに必要メール添付テキスト予定が渡り得る。バイナリ直接渡さない説明、メールはデータ扱い。ローカルとAI保持・カード固有転送未検証を区別。",
+          "aliases": "メール横断検索、添付テキスト、メール下書き、予定空き時間、別承認送信"
+        },
+        "en": {
+          "description": "Reads/searches Microsoft365(Graph)/IMAP mail and calendars, unread organization, sender history, PDF/DOCX/XLSX attachment text, knowledge-file drafting and free-time search.",
+          "conditions": "Card v0.6.8 lists 31 tools. Reads/drafts distinct from send/reply/delete/calendar writes; latter freezes content and waits for separate human approval. Do not import general 47-tool map. Desktop/CLI/ChatGPT requirements unverified. FAQ says desktop/MCP free without own account; existing mail/host fees, quotas, regions separate.",
+          "data": "Local product policy says provider does not collect mail/calendar/files, processed on device; required mail, attachment text and events may reach selected external AI. Claims no direct binary transfer, treats mail as data. Local processing distinct from AI retention; card flow unverified.",
+          "aliases": "mail cross-search, attachment text, email drafts, calendar availability, separate send approval"
+        },
+        "eo": {
+          "description": "Legas/serĉas Microsoft365(Graph)/IMAP poŝton kaj kalendarojn, nelegita ordigo, sendanthistorio, PDF/DOCX/XLSX aldonaĵteksto, sci-dosiera skizado kaj liberatempa serĉo.",
+          "conditions": "Karto v0.6.8 listigas 31 ilojn. Lego/skizoj apartaj de sendo/respondo/forigo/kalendaraj skriboj; tiuj fiksas enhavon kaj atendas apartan homan aprobon. Ne importi ĝeneralan 47-ilan mapon. Desktop/CLI/ChatGPT-kondiĉoj nekontrolitaj. FAQ diras desktop/MCP senpagaj sen propra konto; ekzistanta poŝto/gastkostoj, kvotoj, regionoj apartaj.",
+          "data": "Loka produktpolitiko diras provizanto ne kolektas poŝton/kalendarojn/dosierojn, prilaboro ĉe aparato; necesaj poŝto, aldonaĵteksto kaj eventoj povas atingi elektitan eksteran AI. Deklaras neniun rektan binaran transdonon, traktas poŝton kiel datumojn. Loka prilaboro aparta de AI-reteno; karta fluo nekontrolita.",
+          "aliases": "transpoŝta serĉo, aldonaĵteksto, retpoŝtskizoj, kalendara libereco, aparta sendaprobo"
+        },
+        "fr": {
+          "description": "Lecture/recherche mail et agenda Microsoft365(Graph)/IMAP, non lus, historique expéditeurs, texte pièces PDF/DOCX/XLSX, brouillons avec fichiers savoir et disponibilités.",
+          "conditions": "Carte 0.6.8 31 outils. Lecture/brouillon distincts envoi/réponse/suppression/écriture agenda : contenu figé et approbation humaine séparée avant action. Ne pas extrapoler carte générale 47 outils. Prérequis desktop/CLI/ChatGPT non vérifiés. FAQ desktop/MCP gratuits sans compte dédié ; mail/hôte, quotas/régions distincts.",
+          "data": "Politique produit local : fournisseur ne collecte pas mails/agendas/fichiers, traitement appareil ; contenu nécessaire peut parvenir IA externe choisie. Annonce sans transfert binaire direct, mail = données. Local distinct rétention IA ; flux carte non vérifié.",
+          "aliases": "recherche e-mails croisée, texte pièces, brouillons, disponibilités agenda, approbation envoi séparée"
+        },
+        "es": {
+          "description": "Lee/busca correo/calendario Microsoft365(Graph)/IMAP, no leídos, historial remitentes, texto adjuntos PDF/DOCX/XLSX, borradores con archivos conocimiento y huecos agenda.",
+          "conditions": "Ficha 0.6.8 31 herramientas. Lectura/borrador distinto enviar/responder/borrar/escribir agenda: fijar contenido y esperar aprobación humana separada. No extrapolar mapa general47. Desktop/CLI/ChatGPT requisitos sin verificar. FAQ desktop/MCP gratis sin cuenta propia; correo/hospedaje, cupos/regiones aparte.",
+          "data": "Política local dice proveedor no recopila correo/calendario/archivos, proceso dispositivo; contenido necesario puede pasar IA externa elegida. Declara sin binario directo, correo como datos. Local distinto retención IA; flujo ficha sin verificar.",
+          "aliases": "búsqueda correo cruzada, texto adjuntos, borradores correo, huecos calendario, aprobación envío separada"
+        },
+        "de": {
+          "description": "Microsoft365(Graph)/IMAP-Mail/Kalender lesen/suchen, Ungelesene, Absenderhistorie, PDF/DOCX/XLSX-Anhangtext, Entwürfe mit Wissensdateien und Freizeitsuche.",
+          "conditions": "Karte 0.6.8 31 Tools. Lesen/Entwurf getrennt von Senden/Antwort/Löschen/Kalenderschreiben: Inhalt fixiert, separate menschliche Freigabe vor Ausführung. Allgemeine 47-Tool-Karte nicht übertragen. Desktop/CLI/ChatGPT-Anforderungen ungeprüft. FAQ Desktop/MCP kostenlos ohne eigenes Konto; Mail/Hostkosten, Limits/Regionen separat.",
+          "data": "Lokale Produktrichtlinie Anbieter sammelt Mail/Kalender/Dateien nicht, Geräteverarbeitung; nötige Mail/Anhangtexte/Termine können externe KI erreichen. Kein direkter Binärtransfer laut Beschreibung, Mail als Daten. Lokal ≠ KI-Aufbewahrung; Kartenfluss ungeprüft.",
+          "aliases": "Mail übergreifend suchen, Anhangtext, Mailentwürfe, Kalenderverfügbarkeit, separate Versandfreigabe"
+        },
+        "pt": {
+          "description": "Lê/busca email/calendário Microsoft365(Graph)/IMAP, não lidos, histórico remetente, texto anexos PDF/DOCX/XLSX, rascunhos com arquivos conhecimento e horários livres.",
+          "conditions": "Ficha 0.6.8 31 ferramentas. Leitura/rascunho distintos enviar/responder/excluir/escrever agenda: fixa conteúdo e espera aprovação humana separada. Não extrapola mapa geral47. Desktop/CLI/ChatGPT requisitos não verificados. FAQ desktop/MCP grátis sem conta própria; email/hospedeiro, limites/regiões separados.",
+          "data": "Política local provedor não coleta email/agenda/arquivos, processamento dispositivo; conteúdo necessário pode ir IA externa escolhida. Declara sem binário direto, email como dados. Local distinto retenção IA; fluxo não verificado.",
+          "aliases": "busca email cruzada, texto anexos, rascunhos email, horários livres agenda, aprovação envio separada"
+        },
+        "zh": {
+          "description": "Microsoft365 Graph IMAP邮件日历读取检索未读整理发件人历史PDF DOCX XLSX附件文本提取知识文件草稿及空闲时间。",
+          "conditions": "卡片0.6.8列31工具。读取草稿与发送回复删除日历写入不同，后者固定内容等人通过独立渠道批准。勿套一般47工具表。桌面CLI ChatGPT条件未核实。FAQ桌面MCP免费无需专属账户，现有邮箱宿主费用额度地区另计。",
+          "data": "本地产品政策称提供方不收邮件日历文件，设备处理；必要邮件附件文本日程可传选定外部AI。称不直接传二进制邮件当数据。本地与AI保留不同，卡片流向未核实。",
+          "aliases": "邮件跨查、附件文本、邮件草稿、日程空闲查询、独立发送批准"
+        },
+        "ko": {
+          "description": "Microsoft365(Graph)/IMAP 메일/캘린더 읽기·검색·미읽음 정리·발신자 기록·PDF/DOCX/XLSX 첨부 텍스트·지식 파일 초안·빈 시간 검색.",
+          "conditions": "카드0.6.8 도구31. 읽기/초안과 전송/답장/삭제/일정 쓰기 별개, 후자는 내용 고정 후 별도 경로 사람 승인까지 실행 없음. 일반47 도구표 유추 안 함. 데스크톱/CLI/ChatGPT 요건 미검증. FAQ 데스크톱/MCP 무료 전용 계정 없음, 기존 메일/호스트 비용·한도·지역 별도.",
+          "data": "로컬 제품 정책 제공자 메일/일정/파일 미수집·기기 처리, 필요한 메일/첨부 텍스트/일정 외부 AI 전달 가능. 바이너리 직접 전송 없음·메일 데이터 취급 설명. 로컬과 AI 보관 구분, 카드 고유 흐름 미검증.",
+          "aliases": "메일 통합 검색, 첨부 텍스트, 메일 초안, 일정 빈 시간, 별도 전송 승인"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/artil": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/artil",
+      "observation_type": "source_url_observation",
+      "name": "Artil",
+      "provider": "Artil",
+      "version": "1.1.4",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/artil",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2218_2026-12-25.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/artil",
+          "version": "1.1.4"
+        },
+        {
+          "path": "inventory/plugin_details/artil_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.1.4",
+          "provider": "Artil"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2491_2026-12-26.json",
+          "roster_id": "atlas-pdf-artil",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://artil.ai/terms/",
+        "https://artil.ai/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-artil",
+        "name": "Artil",
+        "position": 212,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "個人仕事受信箱と別のAI専用メール/SMS番号、送受信・添付転送、業務整理/フォロー、受信処理更新、共有連絡先、他AI連絡、Telegram等。",
+          "conditions": "Work/Dot受信時自動化と通常チャット依頼時確認別。SMSは先に番号へ送信した同国内相手への返信。Slack非公開ベータ。一般有料機能/従量課金・開示条件自動更新、価格/国不明。",
+          "data": "一般方針では認可依頼/継続処理に必要な連絡等を接続先へ。解除で既送取消不可。会員維持中・エージェント内容削除まで、技術ログ通常90日、バックアップ30日内削除、法等例外。米欧処理。",
+          "aliases": "AI専用メール、SMS返信、メール添付転送、受信自動化、共有連絡先"
+        },
+        "en": {
+          "description": "AI-dedicated email inbox/SMS number separate from personal/work inbox; sending/receiving and attachment forwarding, follow-up organization, incoming processing/updates, shared contacts, other AI communication, Telegram etc.",
+          "conditions": "Work/Dot incoming automation distinct from on-request checks in ordinary Chat. SMS replies only to same-country contacts who first texted number. Slack private beta. General paid/usage features with disclosed auto-renew; actual price/countries unknown.",
+          "data": "General policy sends communication data needed for authorized requests/ongoing workflows to connected services. Disconnect cannot undo prior sends. Account lifetime/until agent content deleted, technical logs usually 90d, backup deletion within 30d, legal etc. exceptions. US/EU processing.",
+          "aliases": "AI dedicated email, SMS replies, forward attachments, incoming automation, shared contacts"
+        },
+        "eo": {
+          "description": "AI-dediĉita retpoŝtkesto/SMS-numero aparta de persona/labora enirkesto; sendo/ricevo kaj aldonaĵplusendo, sekvmastrumado, envena prilaborado/ĝisdatigoj, komunaj kontaktoj, aliaj AI-komunikoj, Telegram ktp.",
+          "conditions": "Work/Dot envena aŭtomatigo aparta de laŭpeta kontrolo en ordinara Chat. SMS-respondoj nur samlandaj kontaktoj kiuj unue tekstis numeron. Slack privata beta. Ĝeneralaj pag-/uzfunkcioj kun deklarita aŭtorenovigo; prezo/landoj nekonataj.",
+          "data": "Ĝenerala politiko sendas komunikdatumojn necesajn por rajtigitaj petoj/daŭraj fluoj al konektitaj servoj. Malkonekto ne malfaras antaŭajn sendojn. Kontdaŭro/ĝis agentenhavforigo, teknikaj protokoloj kutime 90t, sekurkopioj forigitaj ene 30t, juraj ktp. esceptoj. Usono/EU-prilaborado.",
+          "aliases": "AI-dediĉita retpoŝto, SMS-respondoj, plusendi aldonaĵojn, envena aŭtomatigo, komunaj kontaktoj"
+        },
+        "fr": {
+          "description": "Boîte e-mail/numéro SMS dédiés IA distincts personnel/pro ; envoi/réception et transfert pièces, suivi, traitement entrant/mises à jour, contacts partagés, échanges IA, Telegram etc.",
+          "conditions": "Automatisation réception Work/Dot distincte contrôle sur demande Chat normal. SMS réponses seulement même pays à ceux ayant écrit d'abord. Slack bêta privée. Fonctions payantes/usage et reconduction annoncée ; prix/pays inconnus.",
+          "data": "Politique générale transmet communications nécessaires aux demandes autorisées/flux continus aux services connectés. Déconnexion n'annule pas envois passés. Durée compte/jusqu'à suppression contenu agent, logs techniques généralement90j, sauvegardes supprimées sous30j, exceptions légales etc. Traitement US/UE.",
+          "aliases": "e-mail dédié IA, réponses SMS, transférer pièces, automatiser réception, contacts partagés"
+        },
+        "es": {
+          "description": "Buzón/numero SMS dedicado IA separado personal/trabajo; envío/recepción y reenviar adjuntos, seguimiento, procesamiento entradas/actualizaciones, contactos compartidos, comunicación otras IA, Telegram etc.",
+          "conditions": "Automatización recepción Work/Dot distinta revisar a petición Chat normal. SMS respuestas solo mismo país a quien escribió primero. Slack beta privada. Funciones pago/uso y renovación anunciada; precio/países desconocidos.",
+          "data": "Política general envía comunicaciones necesarias solicitudes autorizadas/flujos continuos a servicios conectados. Desconectar no revierte envíos previos. Vida cuenta/hasta borrar contenido agente, logs técnicos normalmente90d, backups borrados dentro30d, excepciones legales etc. Procesa EEUU/UE.",
+          "aliases": "correo dedicado IA, respuestas SMS, reenviar adjuntos, automatizar recepción, contactos compartidos"
+        },
+        "de": {
+          "description": "KI-eigenes Mailpostfach/SMS-Nummer getrennt von privat/beruflich; Senden/Empfangen/Anhangweiterleitung, Follow-up, Eingangsbearbeitung/Updates, gemeinsame Kontakte, KI-Austausch, Telegram usw.",
+          "conditions": "Work/Dot Eingangautomatisierung getrennt von Abruf auf Wunsch im normalen Chat. SMS-Antwort nur im gleichen Land an vorherige Absender. Slack private Beta. Allgemeine Bezahl-/Nutzungsfunktionen mit offengelegter Autoverlängerung; Preis/Länder unbekannt.",
+          "data": "Allgemeine Richtlinie sendet nötige Kommunikationsdaten autorisierter Anfragen/laufender Abläufe an verbundene Dienste. Trennung macht Versand nicht rückgängig. Kontodauer/bis Agentinhaltslöschung, technische Logs meist90T, Backup-Löschung binnen30T, Rechtsausnahmen usw. US/EU Verarbeitung.",
+          "aliases": "KI eigenes Postfach, SMS Antworten, Anhänge weiterleiten, Eingangsautomatisierung, gemeinsame Kontakte"
+        },
+        "pt": {
+          "description": "Caixa email/número SMS dedicado IA separado pessoal/trabalho; envio/recepção e encaminhar anexos, acompanhamento, processamento entradas/atualizações, contatos compartilhados, comunicação outras IA, Telegram etc.",
+          "conditions": "Automação recebimento Work/Dot distinta checar a pedido Chat normal. SMS respostas só mesmo país a quem escreveu primeiro. Slack beta privada. Funções pagas/uso e renovação divulgada; preço/países desconhecidos.",
+          "data": "Política geral envia comunicações necessárias pedidos autorizados/fluxos contínuos a serviços conectados. Desconectar não desfaz envios prévios. Vida conta/até excluir conteúdo agente, logs técnicos geralmente90d, backups excluídos até30d, exceções legais etc. Processamento EUA/UE.",
+          "aliases": "email dedicado IA, respostas SMS, encaminhar anexos, automatizar recebimento, contatos compartilhados"
+        },
+        "zh": {
+          "description": "与个人工作邮箱分开的AI专属收件箱SMS号，收发转寄附件业务整理跟进接收处理更新共享联系人其他AI沟通Telegram等。",
+          "conditions": "Work/Dot收件自动化与普通Chat按需检查不同。SMS仅回复先发至号码且同国内联系人。Slack私测。一般付费按量及披露条件自动续订，具体费用国家未知。",
+          "data": "一般政策发送授权请求持续流程所需通信至连接方。断开不能撤销已发送。账户存续至代理内容删除，技术日志通常90天备份30天内删除法律等例外。美欧处理。",
+          "aliases": "AI专属邮箱、SMS回复、转发附件、接收自动化、共享联系人"
+        },
+        "ko": {
+          "description": "개인/업무 수신함 별도 AI 전용 메일/SMS 번호·송수신/첨부 전달·업무 정리/후속·수신 처리/업데이트·공유 연락처·다른 AI 연락·Telegram 등.",
+          "conditions": "Work/Dot 수신 자동화와 일반 Chat 요청 시 확인 별개. SMS는 번호에 먼저 보낸 동일국 상대 답장. Slack 비공개 베타. 일반 유료/사용량 과금·공개 조건 자동 갱신, 가격/국가 불명.",
+          "data": "일반 정책 허가 요청/지속 흐름 필요 연락 등 연결처 전송. 해제 후 이미 전송 취소 불가. 계정 유지/에이전트 내용 삭제까지, 기술 로그 통상90일, 백업30일 내 삭제, 법적 등 예외. 미국/EU 처리.",
+          "aliases": "AI 전용 메일, SMS 답장, 첨부 전달, 수신 자동화, 공유 연락처"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/missive": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/missive",
+      "observation_type": "source_url_observation",
+      "name": "Missive",
+      "provider": "Missive App",
+      "version": "1.0.3",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/missive?locale=en-US",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1846_2026-12-22.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-22",
+          "observed_source_url": "https://chatgpt.com/plugins/missive?locale=en-US",
+          "version": "1.0.3"
+        },
+        {
+          "path": "inventory/plugin_details/missive_b005_official_card_scope_2026-12-22.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-22",
+          "version": "1.0.3",
+          "provider": "Missive App"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2492_2026-12-26.json",
+          "roster_id": "atlas-pdf-missive",
+          "scope": "prior_quality_body_reread_same_slug_version_provider_send_permission_and_rules",
+          "checked_on": "2026-12-26",
+          "version": "1.0.3",
+          "observed_source_url": "https://chatgpt.com/plugins/missive?locale=en-US"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://missiveapp.com/ai-assistant",
+        "https://missiveapp.com/changelog?rl_entry=c1e1fd32f48e",
+        "https://missiveapp.com/changelog?36d1ed31_page=1",
+        "https://missiveapp.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-missive",
+        "name": "Missive",
+        "position": 215,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "共有受信箱メール/SMS/WhatsApp/内部コメント検索・未返信、返信草案/送信、担当ラベルタスク内部メモ保留終了予定、管理者自動ルール。",
+          "conditions": "管理者MCP有効化、更新履歴は最大組織Productive以上/試用、権限別許可。FAQ読取草案のみ可、送信許可時Missive通常確認は適用なし（ChatGPT等別承認別）。Rulesは再接続明示許可。ルールは将来処理変更、料金地域不明。",
+          "data": "役割チーム設定認可範囲と外部AI保持。一般方針広告共有ハッシュメール（オプトイン既定オフ）、顧客本文ファイル広告先非共有、エラー報告先30日。会話固有保持不明。",
+          "aliases": "共有受信箱検索、チーム返信草案、担当割当、内部メモ、メールルール管理"
+        },
+        "en": {
+          "description": "Shared inbox search across email/SMS/WhatsApp/internal comments and unanswered items; draft/send replies, assignees, labels, tasks, internal notes, snooze/close/calendar and admin automation rules.",
+          "conditions": "Admin enables MCP; changelog says largest organization Productive+ or trial, permission-by-permission. FAQ allows read/draft-only; if send permitted normal Missive confirmation does not apply (ChatGPT/other host approval separate). Rules require explicit reconnect permission; changes future processing. Price/regions unknown.",
+          "data": "Role/team settings and authorized access, external AI retention. General privacy ad sharing hashed emails opt-in off by default; customer message bodies/files not shared with ad partners; error reporting vendor 30d. Conversation-specific retention unknown.",
+          "aliases": "shared inbox search, team reply drafts, assign owner, internal notes, mail rules"
+        },
+        "eo": {
+          "description": "Komuna enirkesta serĉo tra poŝto/SMS/WhatsApp/internaj komentoj kaj neresponditaj eroj; respondskizoj/sendo, asignoj, etikedoj, taskoj, internaj notoj, prokrasto/fermo/kalendaro kaj administraj aŭtomataj reguloj.",
+          "conditions": "Administranto ebligas MCP; ŝanĝprotokolo diras plej granda organizo Productive+ aŭ provo, popermesa rajtigo. FAQ permesas nur legon/skizojn; se sendo permesita normala Missive-konfirmo ne aplikiĝas (ChatGPT/alia gasta aprobo aparta). Rules bezonas eksplicitan rekonektan permeson; ŝanĝas estontan prilaboron. Prezo/regionoj nekonataj.",
+          "data": "Rolo/teamagordoj kaj rajtigita aliro, ekstera AI-reteno. Ĝenerala privateco reklamkundivido haŝitaj retpoŝtoj laŭvola defaŭlte malŝaltita; klienta mesaĝteksto/dosieroj ne al reklampartneroj; erarraporta provizanto30t. Konversacia reteno nekonata.",
+          "aliases": "komuna enirkesta serĉo, teamaj respondskizoj, asigni respondeculon, internaj notoj, poŝtreguloj"
+        },
+        "fr": {
+          "description": "Recherche boîte partagée e-mail/SMS/WhatsApp/commentaires internes et sans réponse ; brouillons/envoi, affectations, étiquettes, tâches, notes, report/clôture/agenda et règles admin.",
+          "conditions": "Admin active MCP ; historique plus grande organisation Productive+ ou essai, autorisations distinctes. FAQ lecture/brouillon seuls ; envoi permis sans confirmation Missive habituelle (approbation ChatGPT/autre hôte distincte). Rules reconnexion autorisée explicitement ; change traitement futur. Prix/régions inconnus.",
+          "data": "Rôle/réglages équipe, accès autorisé, rétention IA externe. Politique générale publicité e-mails hachés opt-in off défaut ; corps/fichiers clients non partagés pub ; prestataire erreurs30j. Rétention conversation spécifique inconnue.",
+          "aliases": "recherche boîte partagée, brouillons équipe, affecter responsable, notes internes, règles e-mail"
+        },
+        "es": {
+          "description": "Busca buzón compartido correo/SMS/WhatsApp/comentarios internos y sin respuesta; borradores/envío, asignación, etiquetas, tareas, notas, posponer/cerrar/calendario y reglas admin.",
+          "conditions": "Admin activa MCP; historial mayor organización Productive+ o prueba, permisos individuales. FAQ lectura/borrador solo; si envío permitido no confirmación normal Missive (ChatGPT/otro anfitrión aparte). Rules reconexión permiso explícito; cambia procesamiento futuro. Precio/regiones desconocidos.",
+          "data": "Rol/config equipo, acceso autorizado, retención IA externa. Política general publicidad emails hash opt-in apagado defecto; cuerpos/archivos cliente no a publicidad; proveedor errores30d. Retención conversación específica desconocida.",
+          "aliases": "buscar buzón compartido, borradores equipo, asignar responsable, notas internas, reglas correo"
+        },
+        "de": {
+          "description": "Gemeinsame Inbox-Suche Mail/SMS/WhatsApp/interne Kommentare und unbeantwortete Einträge; Entwurf/Antwortversand, Zuweisung, Labels, Aufgaben, interne Notizen, Schlummern/Schließen/Kalender, Admin-Automationsregeln.",
+          "conditions": "Admin aktiviert MCP; Changelog größte Organisation Productive+ oder Test, einzelne Berechtigungen. FAQ Lesen/Entwurf allein möglich; bei Versandrecht entfällt normale Missive-Bestätigung (ChatGPT/anderer Host getrennt). Rules explizite Neuverbindungsfreigabe, ändert künftige Verarbeitung. Preis/Regionen unbekannt.",
+          "data": "Rolle/Teameinstellungen, autorisierter Zugriff, externe KI-Aufbewahrung. Allgemeine Richtlinie Werbeteilen gehashte E-Mails Opt-in standardmäßig aus; Kundentext/Dateien nicht an Werbung; Fehlerberichtsdienst30T. Gesprächsspezifische Aufbewahrung unbekannt.",
+          "aliases": "gemeinsames Postfach suchen, Team Antwortentwürfe, Zuständige zuweisen, interne Notizen, Mailregeln"
+        },
+        "pt": {
+          "description": "Busca caixa compartilhada email/SMS/WhatsApp/comentários internos e sem resposta; rascunhos/envio, atribuições, etiquetas, tarefas, notas, adiar/fechar/agenda e regras admin.",
+          "conditions": "Admin ativa MCP; histórico maior organização Productive+ ou teste, permissões individuais. FAQ leitura/rascunho só; envio permitido sem confirmação normal Missive (ChatGPT/outro hospedeiro separado). Rules reconexão permissão explícita; altera processamento futuro. Preço/regiões desconhecidos.",
+          "data": "Função/config equipe, acesso autorizado, retenção IA externa. Política geral publicidade emails hash opt-in desligado padrão; texto/arquivos cliente não à publicidade; operador erros30d. Retenção conversa específica desconhecida.",
+          "aliases": "buscar caixa compartilhada, rascunhos equipe, atribuir responsável, notas internas, regras email"
+        },
+        "zh": {
+          "description": "共享收件箱邮件SMS WhatsApp内部评论搜索待回复，草稿发送分配标签任务内部备注暂缓关闭日历及管理员自动规则。",
+          "conditions": "管理员启用MCP，更新记录最大组织Productive以上或试用，逐权限授权。FAQ可只读草稿；授权发送则Missive常规确认不适用（ChatGPT等宿主批准另计）。Rules须明示重连授权会改变后续处理。价格地区未知。",
+          "data": "角色团队设置授权访问外部AI保留。一般隐私广告共享哈希邮箱需同意默认关，客户正文文件不共享广告方，错误报告方30天。会话专属保留未知。",
+          "aliases": "共享收件箱搜索、团队回复草稿、分配负责人、内部备注、邮件规则"
+        },
+        "ko": {
+          "description": "공유 수신함 메일/SMS/WhatsApp/내부 댓글 검색·미응답, 답장 초안/전송·담당·라벨·작업·내부 메모·보류/종료/일정·관리자 자동 규칙.",
+          "conditions": "관리자 MCP 활성, 변경 이력 최대 조직 Productive 이상 또는 체험, 권한별 허가. FAQ 읽기/초안만 가능, 전송 허가 시 Missive 보통 확인 미적용(ChatGPT/다른 호스트 승인 별개). Rules 명시 재연결 허가, 이후 처리 변경. 가격/지역 불명.",
+          "data": "역할/팀 설정·허가 접근·외부 AI 보관. 일반 정책 광고 공유 해시 이메일 옵트인 기본 꺼짐, 고객 본문/파일 광고 제공 없음, 오류 보고 업체30일. 대화 고유 보관 불명.",
+          "aliases": "공유 수신함 검색, 팀 답장 초안, 담당 배정, 내부 메모, 메일 규칙"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/kadenzo": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/kadenzo",
+      "observation_type": "source_url_observation",
+      "name": "Kadenzo",
+      "provider": "Jan Oršula",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/kadenzo",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2218_2026-12-25.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/kadenzo",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/kadenzo_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Jan Oršula"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://kadenzo.app/terms",
+        "https://kadenzo.app/privacy",
+        "https://kadenzo.app/features/api"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-kadenzo",
+        "name": "Kadenzo",
+        "position": 218,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Instagram/Facebook/TikTok/LinkedIn/X/Threads/Bluesky/Pinterest/YouTube/Mastodon/Telegram計画予約、媒体別文面・連投・メディア、制限、変更取消、分析・適時刻・ブランド言及。",
+          "conditions": "会員/SNS最低1接続、即時公開不可、予約変更取消前確認。一般7日試用$1無料でない、終了前取消なし月年自動課金、初回本料金14日返金条件、試用$1非返金、16歳未満不可。具体プラン価格不明。",
+          "data": "MCP方針投稿文日時等依頼分受領、接続先・投稿分析・言及・DM自動化規則等AI返却可能（DM実行カード未明記）。接続情報とハッシュ、APIログ90日、アクセストークン1時間、90日未使用失効。米国等移転。",
+          "aliases": "SNS予約投稿、媒体別文面、適時刻分析、ブランド言及、投稿予約変更"
+        },
+        "en": {
+          "description": "Plans/schedules Instagram/Facebook/TikTok/LinkedIn/X/Threads/Bluesky/Pinterest/YouTube/Mastodon/Telegram, tailored copy/threads/media, constraints, reschedule/cancel, analytics, timing and brand mentions.",
+          "conditions": "Account and at least one connected network. No instant posting; confirm scheduling/change/cancel. General 7-day trial $1 not free, auto monthly/annual charge unless canceled beforehand, first full payment 14-day refund conditions, $1 trial nonrefundable, under16 excluded. Plan prices unknown.",
+          "data": "MCP policy receives requested post/text/time etc.; may return connections, posts/analytics, mentions and DM automation rules to AI (DM execution not specified by card). Connection info/hash, API logs90d, access token1h, expires after90d inactivity. Transfers US etc.",
+          "aliases": "scheduled social posts, platform-specific copy, timing analysis, brand mentions, reschedule posts"
+        },
+        "eo": {
+          "description": "Planas Instagram/Facebook/TikTok/LinkedIn/X/Threads/Bluesky/Pinterest/YouTube/Mastodon/Telegram, laŭplatformaj tekstoj/fadenoj/aŭdvidaĵoj, limoj, replanado/nuligo, analizo, ĝustatempa elekto kaj markmencioj.",
+          "conditions": "Konto kaj almenaŭ unu konektita reto. Neniu tuja afiŝo; konfirmu planadon/ŝanĝon/nuligon. Ĝenerala 7-taga provo $1 ne senpaga, aŭtomata monata/jara ŝargo se ne nuligita antaŭ fino, unua plena pago 14-taga repagkondiĉo, $1 nerepagebla, sub16 ekskluditaj. Planprezoj nekonataj.",
+          "data": "MCP-politiko ricevas petitajn afiŝtekstojn/tempojn ktp.; povas redoni konektojn, afiŝojn/analizon, menciojn kaj DM-aŭtomatregulojn al AI (DM-plenumo nemenciita de karto). Konektinformoj/haŝo, API-protokoloj90t, alirĵetono1h, eksvalidiĝo post90t neuzo. Usono ktp. transdonoj.",
+          "aliases": "planitaj sociret-afiŝoj, platformspecifaj tekstoj, tempanalizo, markmencioj, replani afiŝojn"
+        },
+        "fr": {
+          "description": "Planification Instagram/Facebook/TikTok/LinkedIn/X/Threads/Bluesky/Pinterest/YouTube/Mastodon/Telegram, texte/fils/médias par réseau, contraintes, replanifier/annuler, analyse, horaires et mentions marque.",
+          "conditions": "Compte et ≥1 réseau connecté. Pas publication instantanée ; confirmer planification/changement/annulation. Essai général 7j $1 non gratuit, débit mois/an auto si non annulé avant fin, conditions remboursement premier plein paiement14j, $1 non remboursable, <16 exclu. Prix plans inconnus.",
+          "data": "Politique MCP reçoit texte/date demandés etc. ; peut retourner connexions/posts/analyses/mentions/règles auto DM à IA (exécution DM non précisée carte). Infos connexion/hash, logs API90j, jeton1h, expire après90j inactivité. Transferts US etc.",
+          "aliases": "posts programmés réseaux, texte par plateforme, choix horaires, mentions marque, reprogrammer posts"
+        },
+        "es": {
+          "description": "Planifica/programa Instagram/Facebook/TikTok/LinkedIn/X/Threads/Bluesky/Pinterest/YouTube/Mastodon/Telegram, copy/hilos/medios por red, restricciones, reprogramar/cancelar, análisis, horarios y menciones marca.",
+          "conditions": "Cuenta y ≥1 red conectada. Sin publicación inmediata; confirmar programar/cambiar/cancelar. Prueba general7d $1 no gratis, cobro mes/año automático si no cancela antes, condiciones reembolso primer pago completo14d, $1 no reembolsable, <16 excluido. Precios desconocidos.",
+          "data": "Política MCP recibe texto/fecha solicitados etc.; puede devolver conexiones/posts/análisis/menciones/reglas auto DM a IA (ejecutar DM no indicado ficha). Info conexión/hash, logs API90d, token1h, caduca tras90d inactivo. Transferencias EEUU etc.",
+          "aliases": "posts programados redes, copy por plataforma, analizar horarios, menciones marca, reprogramar posts"
+        },
+        "de": {
+          "description": "Plant Instagram/Facebook/TikTok/LinkedIn/X/Threads/Bluesky/Pinterest/YouTube/Mastodon/Telegram, plattformspezifischen Text/Threads/Medien, Grenzen, Umplanen/Storno, Analyse, Zeitwahl und Markenerwähnungen.",
+          "conditions": "Konto und ≥1 verbundenes Netz. Keine Sofortposts; Planen/Ändern/Storno bestätigen. Allgemein7T Test $1 nicht gratis, Monats-/Jahresabbuchung ohne rechtzeitige Kündigung, erste Vollzahlung14T Erstattungsbedingungen, $1 nicht erstattbar, unter16 ausgeschlossen. Planpreise unbekannt.",
+          "data": "MCP-Richtlinie erhält angeforderte Posttexte/Zeit usw.; kann Verbindungen, Posts/Analyse, Erwähnungen und DM-Automationsregeln an KI liefern (DM-Ausführung nicht in Karte genannt). Verbindungsinfos/Hash, API-Logs90T, Token1h, Verfall nach90T Inaktivität. US usw. Transfer.",
+          "aliases": "Social Posts planen, plattformspezifischer Text, optimale Zeit analysieren, Markenerwähnungen, Posts umplanen"
+        },
+        "pt": {
+          "description": "Planeja Instagram/Facebook/TikTok/LinkedIn/X/Threads/Bluesky/Pinterest/YouTube/Mastodon/Telegram, texto/threads/mídia por rede, restrições, reprogramar/cancelar, análise, horário e menções marca.",
+          "conditions": "Conta e ≥1 rede conectada. Sem publicação instantânea; confirmar agendar/alterar/cancelar. Teste geral7d $1 não grátis, cobrança mês/ano automática se não cancelar antes, condições reembolso primeiro pagamento integral14d, $1 não reembolsável, <16 excluído. Preços desconhecidos.",
+          "data": "Política MCP recebe texto/horário solicitado etc.; pode retornar conexões/posts/análises/menções/regras auto DM à IA (executar DM não especificado ficha). Info conexão/hash, logs API90d, token1h, expira após90d inativo. Transferências EUA etc.",
+          "aliases": "posts programados redes, texto por plataforma, analisar horários, menções marca, reprogramar posts"
+        },
+        "zh": {
+          "description": "Instagram Facebook TikTok LinkedIn X Threads Bluesky Pinterest YouTube Mastodon Telegram规划定时，平台文案连发媒体限制改期取消分析合适时间品牌提及。",
+          "conditions": "需账户至少一社媒连接。不即时发布，安排修改取消前确认。一般7天试用1美元非免费，结束前未取消月年自动扣款，首次全额付款14天退款条件，1美元不退，16岁以下不适用。具体价格未知。",
+          "data": "MCP政策接收请求帖子文字日期等，可返回连接帖子分析提及DM自动规则给AI（卡片未说明DM执行）。连接信息哈希API日志90天访问令牌1小时90天未用失效。美等跨境。",
+          "aliases": "社媒定时发布、平台文案、发布时间分析、品牌提及、改期"
+        },
+        "ko": {
+          "description": "Instagram/Facebook/TikTok/LinkedIn/X/Threads/Bluesky/Pinterest/YouTube/Mastodon/Telegram 계획/예약·매체별 문안/연속글/미디어·제약·변경/취소·분석·적시각·브랜드 언급.",
+          "conditions": "계정/SNS 최소1 연결, 즉시 게시 불가, 예약/변경/취소 전 확인. 일반7일 체험 $1 무료 아님, 종료 전 미취소 월/연 자동과금, 첫 정가14일 환불 조건, $1 미환불, 16세 미만 제외. 가격 불명.",
+          "data": "MCP 정책 요청 글/일시 등 수신, 연결처·게시/분석·언급·DM 자동화 규칙 AI 반환 가능(DM 실행 카드 미기재). 연결정보/해시·API 로그90일·토큰1h·90일 미사용 만료. 미국 등 이전.",
+          "aliases": "SNS 예약 게시, 매체별 문안, 게시 시각 분석, 브랜드 언급, 예약 변경"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/rep": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/rep",
+      "observation_type": "source_url_observation",
+      "name": "Rep",
+      "provider": "GARO Inc.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/rep",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2218_2026-12-25.json",
+          "index": 5,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/rep",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/rep_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "GARO Inc."
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "roster_id": "atlas-pdf-rep",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://rep-app.jp/terms",
+        "https://rep-app.jp/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-rep",
+        "name": "Rep",
+        "position": 219,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "日本審査済み企業経営者向け招待制SNS。ボード/タイムライン/匿名スレ・プロフィール閲覧、採用営業提携資金調達助言相手候補、投稿コメント・承認待ち草案・紹介依頼。",
+          "conditions": "Rep会員と閲覧権限。投稿は会員可視、承認待ち草案Repアプリ承認まで非公開。紹介は相手承諾で成立。会費条件詳細不明。",
+          "data": "日本語方針4.5本人指示で閲覧可の他会員投稿/公開プロフィールも外部AIへ、先方規約別。Rep取得は利用時投稿文検索条件等、AI会話全文非取得。Discover資料取得予約等本人操作で出稿者へ氏名等、単なる閲覧でない別機能。固有保持不明。",
+          "aliases": "経営者SNS、提携候補探し、紹介依頼、採用資金調達相手、承認待ち投稿"
+        },
+        "en": {
+          "description": "Invitation-only network for vetted Japanese business executives: boards/timeline/anonymous threads, member profiles, candidates for hiring/sales/partnership/fundraising/advice, posts/comments, approval-pending drafts and introductions.",
+          "conditions": "Rep membership and viewing permission. Posts visible to members; pending drafts unpublished until Rep app approval. Introduction only established after recipient accepts. Membership fees/conditions unknown.",
+          "data": "Japanese policy §4.5: user-directed transfer of accessible other members' posts/public profiles to external AI, separate destination terms. Rep receives submitted post/search criteria etc., not full AI conversation. Discover supplies name etc. to advertiser upon user action such as material request/booking, not mere view; separate feature. Specific retention unknown.",
+          "aliases": "executive social network, find partners, request introduction, hiring fundraising contacts, approval-pending posts"
+        },
+        "eo": {
+          "description": "Invitnur-reto por kontrolitaj japanaj firmaestroj: tabuloj/tempolinioj/anonimaj fadenoj, membraj profiloj, kandidatoj por dungado/vendo/partnereco/monkolektado/konsilo, afiŝoj/komentoj, aprob-atendantaj skizoj kaj prezentpetoj.",
+          "conditions": "Rep-membreco kaj rigardpermeso. Afiŝoj videblaj al membroj; atendantaj skizoj nepublikaj ĝis Rep-apa aprobo. Prezento nur post ricevanta akcepto. Membrokotizoj/kondiĉoj nekonataj.",
+          "data": "Japana politiko §4.5: laŭ uzantinstrukcio transdono de alireblaj aliaj membraj afiŝoj/publikaj profiloj al ekstera AI, apartaj celkondiĉoj. Rep ricevas senditajn afiŝtekstojn/serĉkriteriojn ktp., ne plenan AI-konversacion. Discover donas nomon ktp. al reklamanto ĉe uzantago kiel materialpeto/rezervo, ne nura rigardo; aparta funkcio. Specifa reteno nekonata.",
+          "aliases": "firmaestra socireto, trovi partnerojn, peti prezenton, dungaj monkolektaj kontaktoj, aprob-atendantaj afiŝoj"
+        },
+        "fr": {
+          "description": "Réseau invitation dirigeants japonais vérifiés : tableaux/fil/forums anonymes, profils, contacts recrutement/vente/partenariat/financement/conseil, posts/commentaires, brouillons à approuver et introductions.",
+          "conditions": "Adhésion Rep et droits lecture. Posts visibles membres ; brouillons non publiés avant approbation app Rep. Introduction établie à acceptation destinataire. Cotisations/conditions inconnues.",
+          "data": "Politique japonaise §4.5 : sur instruction utilisateur posts d'autres membres accessibles/profils publics transférés IA externe, conditions destination distinctes. Rep reçoit texte post/recherche etc., pas conversation IA complète. Discover transmet nom etc. annonceur sur demande matériel/réservation, pas simple vue ; fonction distincte. Rétention spécifique inconnue.",
+          "aliases": "réseau dirigeants, trouver partenaires, demander introduction, contacts recrutement financement, posts à approuver"
+        },
+        "es": {
+          "description": "Red invitación directivos japoneses verificados: tablones/cronología/hilos anónimos, perfiles, candidatos contratación/ventas/alianzas/financiación/consejo, posts/comentarios, borradores pendientes e introducciones.",
+          "conditions": "Membresía Rep y permiso lectura. Posts visibles miembros; borradores no publicados hasta aprobación app Rep. Introducción solo tras aceptar receptor. Cuotas/condiciones desconocidas.",
+          "data": "Política japonesa §4.5: por instrucción usuario, posts accesibles de otros/perfiles públicos a IA externa, términos destino aparte. Rep recibe texto post/criterios búsqueda etc., no conversación IA completa. Discover entrega nombre etc. anunciante cuando usuario solicita material/reserva, no mera vista; función distinta. Retención específica desconocida.",
+          "aliases": "red directivos, buscar socios, pedir presentación, contactos contratación financiación, posts pendientes aprobación"
+        },
+        "de": {
+          "description": "Einladungsnetzwerk geprüfter japanischer Führungskräfte: Boards/Timeline/anonyme Threads, Profile, Kontakte für Einstellung/Vertrieb/Partnerschaft/Finanzierung/Rat, Posts/Kommentare, freigabepflichtige Entwürfe und Vorstellungen.",
+          "conditions": "Rep-Mitgliedschaft und Leserechte. Posts für Mitglieder sichtbar; wartende Entwürfe erst nach Rep-App-Freigabe veröffentlicht. Vorstellung erst bei Empfängerannahme. Mitgliedsbeiträge/Bedingungen unbekannt.",
+          "data": "Japanische Richtlinie §4.5: auf Nutzerwunsch sichtbare fremde Mitgliedsposts/öffentliche Profile an externe KI, Zielbedingungen separat. Rep erhält eingereichte Posttexte/Suchkriterien usw., nicht ganze KI-Konversation. Discover übermittelt Namen usw. an Werber bei Materialanfrage/Buchung durch Nutzer, nicht bloßer Ansicht; separate Funktion. Spezifische Aufbewahrung unbekannt.",
+          "aliases": "Führungskräftenetzwerk, Partner suchen, Vorstellung anfragen, Recruiting Finanzierung Kontakte, Freigabeentwürfe"
+        },
+        "pt": {
+          "description": "Rede convite executivos japoneses verificados: quadros/linha tempo/threads anônimos, perfis, candidatos contratação/vendas/parcerias/captação/conselho, posts/comentários, rascunhos pendentes e apresentações.",
+          "conditions": "Membro Rep e permissão leitura. Posts visíveis membros; rascunhos não publicados até aprovação app Rep. Apresentação só após aceite destinatário. Mensalidades/condições desconhecidas.",
+          "data": "Política japonesa §4.5: por instrução usuário posts acessíveis outros/perfis públicos à IA externa, termos destino separados. Rep recebe texto post/critério busca etc., não conversa IA completa. Discover fornece nome etc. anunciante quando usuário pede material/reserva, não mera vista; função distinta. Retenção específica desconhecida.",
+          "aliases": "rede executivos, buscar parceiros, pedir apresentação, contatos recrutamento captação, posts pendentes aprovação"
+        },
+        "zh": {
+          "description": "日本经审查企业经营者邀请制SNS：板块时间线匿名讨论会员资料，招聘销售合作融资建议联系人，帖子评论待批草稿介绍请求。",
+          "conditions": "需Rep会员读取权限。帖子会员可见，待批草稿Rep应用批准前不公开。介绍须对方接受才成立。会费条件未知。",
+          "data": "日语政策4.5按本人指示可将可读其他会员帖子公开资料传外部AI，适用对方条款。Rep获取提交帖子搜索条件等不取AI全对话。Discover本人索资料预约等操作才向广告方提供姓名等，非单纯浏览，另功能。专属保留未知。",
+          "aliases": "经营者SNS、寻找合作方、请求介绍、招聘融资联系人、待批帖子"
+        },
+        "ko": {
+          "description": "일본 심사된 기업 경영자 초대 SNS: 보드/타임라인/익명 스레드·회원 프로필·채용/영업/제휴/자금조달/조언 상대·게시/댓글·승인 대기 초안·소개 요청.",
+          "conditions": "Rep 회원/열람 권한. 게시물 회원 가시, 대기 초안 Rep 앱 승인 전 비공개. 소개 상대 수락 시 성립. 회비/조건 불명.",
+          "data": "일본어 정책4.5 본인 지시로 열람 가능한 타 회원 게시물/공개 프로필 외부 AI 전송, 상대 약관 별도. Rep 이용 시 게시문/검색 조건 등 취득, AI 대화 전문 미취득. Discover 자료 요청/예약 등 본인 조작 시 광고주 성명 등 제공, 단순 열람과 별도 기능. 고유 보관 불명.",
+          "aliases": "경영자 SNS, 제휴 후보 찾기, 소개 요청, 채용 자금조달 연락, 승인 대기 게시"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を220行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
