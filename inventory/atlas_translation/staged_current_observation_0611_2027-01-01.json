@@ -1,0 +1,635 @@
+{
+  "schema_version": 1,
+  "batch": 611,
+  "created_at_jst": "2027-01-01T07:13:00+09:00",
+  "research_parent": "152c7a57dc0ea4f70cc2c838bdaf715876a3f46f",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細（存在時）と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Xflow為替表示と決済不可、Akaunting送付と記帳・CC4.0範囲、GrantLink旧版と現行管理者費用照合のみ、Aleph外部操作例と掲載権限、Fintoc別MCP承認差/方針未取得を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/xflow": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/xflow",
+      "observation_type": "source_url_observation",
+      "name": "Xflow",
+      "provider": "Xflow Payments India Pvt. Ltd.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/xflow?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_885_2026-12-15.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/xflow?locale=id-ID&search=a",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/xflow_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Xflow Payments India Pvt. Ltd."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://docs.xflowpay.com/user-agreement",
+        "https://docs.xflowpay.com/mcp-privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-xflow",
+        "name": "Xflow",
+        "position": 1337,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "為替換算レート・予測・過去推移をウィジェット表示。3日分のAI推定予測。",
+          "conditions": "外部認証不要だが接続必要。専用方針読取のみ、金融取引・口座変更不可。一般決済契約別。料金・枠・地域・リアルタイム性/予測精度未確認、助言なし。",
+          "data": "任意USD額・通貨コードを一時処理し応答後履歴/入力/結果非保持、会話原文・個人情報・IP非収集と説明。AI側と法定開示別。",
+          "aliases": "為替換算、過去レート、3日予測、通貨チャート"
+        },
+        "en": {
+          "description": "Widget for exchange rates, historical trends and three-day AI-estimated forecasts.",
+          "conditions": "No external authentication, connection needed. Dedicated policy read-only, no transactions/account changes. General payments contract separate. Price/quota/region/realtime/forecast accuracy unverified, not advice.",
+          "data": "Temporarily processes optional USD amount and currency codes; says no retention of history/input/result after response, no raw chat/personal info/IP collection. AI handling and legal disclosure separate.",
+          "aliases": "currency conversion, historical rates, three-day forecast, FX chart"
+        },
+        "eo": {
+          "description": "Fenestra valutkurzoj, historiaj tendencoj kaj tritagaj AI-taksprognozoj.",
+          "conditions": "Sen ekstera aŭtentikigo, konekto necesa. Dediĉita politiko nurlegebla, ne transakcioj/kontoŝanĝoj. Ĝenerala pagkontrakto aparta. Prezo/kvoto/regiono/realtempeco/prognozprecizeco nekonfirmitaj, ne konsilo.",
+          "data": "Provizore procesas laŭvolan USD-sumon kaj valutkodojn; deklaras neniun retenon de historio/enigo/rezulto post respondo, nek kruda babilo/persondatumoj/IP. AI-procesado kaj leĝa malkaŝo apartaj.",
+          "aliases": "valutkonverto, historiaj kurzoj, tritaga prognozo, valutdiagramo"
+        },
+        "fr": {
+          "description": "Widget taux de change, historique et prévisions IA trois jours.",
+          "conditions": "Sans authentification externe, connexion requise. Politique dédiée lecture seule, pas transactions/changement compte. Contrat paiements général distinct. Prix/quota/région/temps réel/précision non vérifiés, pas conseil.",
+          "data": "Traite temporairement montant USD facultatif et codes ; dit ne pas conserver historique/entrée/résultat après réponse, ni collecter chat brut/données perso/IP. IA et divulgation légale distinctes.",
+          "aliases": "conversion devise, historique taux, prévision trois jours, graphique"
+        },
+        "es": {
+          "description": "Widget tipos cambio, historial y pronósticos IA tres días.",
+          "conditions": "Sin auth externa, requiere conexión. Política específica solo lectura, sin transacciones/cambio cuenta. Contrato pagos general aparte. Precio/cupo/región/tiempo real/precisión sin verificar, no consejo.",
+          "data": "Procesa temporal monto USD opcional y códigos; dice no retener historial/entrada/resultado tras respuesta ni recoger chat bruto/datos personales/IP. IA y divulgación legal aparte.",
+          "aliases": "convertir moneda, tasas históricas, pronóstico tres días, gráfico"
+        },
+        "de": {
+          "description": "Widget Wechselkurse, Historie und dreitägige KI-Schätzprognosen.",
+          "conditions": "Keine externe Auth, Verbindung nötig. Spezifische Richtlinie nur lesen, keine Transaktionen/Kontoänderung. Allgemeiner Zahlungsvertrag separat. Preis/Quote/Region/Echtzeit/Prognosegenauigkeit ungeprüft, keine Beratung.",
+          "data": "Verarbeitet optionalen USD-Betrag/Währungscodes vorübergehend; laut Angabe keine Historie/Eingabe/Ergebnis nach Antwort, kein Rohchat/Personendaten/IP. KI und gesetzliche Offenlegung separat.",
+          "aliases": "Währungsumrechnung, historische Kurse, Dreitagesprognose, Chart"
+        },
+        "pt": {
+          "description": "Widget câmbio, histórico e previsão IA três dias.",
+          "conditions": "Sem auth externa, conexão necessária. Política específica só leitura, sem transações/alteração conta. Contrato pagamentos geral separado. Preço/cota/região/tempo real/precisão não verificados, sem conselho.",
+          "data": "Processa temporário valor USD opcional e códigos; diz não reter histórico/entrada/resultado após resposta nem coletar chat bruto/dados pessoais/IP. IA e divulgação legal separadas.",
+          "aliases": "converter moeda, histórico câmbio, previsão três dias, gráfico"
+        },
+        "zh": {
+          "description": "组件显示汇率历史及AI估算3日预测。",
+          "conditions": "无需外部认证但需连接。专属政策只读，无金融交易账户修改。通用支付合同另计。价格额度地区实时性预测精度未核实，非建议。",
+          "data": "临时处理可选美元金额币种代码，称回复后不保留历史输入结果，不收原始聊天个人信息IP。AI处理法定披露另计。",
+          "aliases": "汇率换算、历史汇率、三日预测、图表"
+        },
+        "ko": {
+          "description": "위젯 환율·과거 추이·3일 AI 추정 예측 표시.",
+          "conditions": "외부 인증 불필요, 연결 필요. 전용 정책 읽기 전용, 금융 거래/계정 변경 불가. 일반 결제 계약 별도. 가격·한도·지역·실시간/예측 정확도 미확인, 조언 아님.",
+          "data": "선택 USD 금액/통화 코드 임시 처리, 응답 뒤 이력/입력/결과 미보관, 대화 원문·개인정보·IP 미수집 설명. AI 처리/법정 공개 별도.",
+          "aliases": "환율 환산, 과거 환율, 3일 예측, 통화 차트"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/akaunting": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/akaunting",
+      "observation_type": "source_url_observation",
+      "name": "Akaunting",
+      "provider": "Akaunting",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/akaunting",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2160_2026-12-24.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/akaunting",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/akaunting_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Akaunting"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2500_2026-12-27.json",
+          "roster_id": "atlas-pdf-akaunting",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://akaunting.com/terms",
+        "https://akaunting.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-akaunting",
+        "name": "Akaunting",
+        "position": 1339,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "小規模事業者/個人の帳簿、請求書作成/送付、入出金記録・支払状態、経費分類/タグ、銀行連携照合、損益/資金繰り。",
+          "conditions": "閲覧・作成・送付を区別、記録≠支払実行。一般規約13歳以上、個人ログイン共有不可、購読自動更新。クラウド/自己ホスト別、連携追加費/権限/地域/枠未確認。",
+          "data": "AI節OAuth2.1明示認証、取引先連絡先/税ID、請求・経費・商品在庫・報告・ID等HTTPS外部AI、以後その方針。解除は将来停止。アプリ購入請求書7年保持≠帳簿保持。規約方針CC4.0は文書のみ、カード転載許可でない。",
+          "aliases": "小規模事業会計、請求書、入出金記録、銀行照合、損益"
+        },
+        "en": {
+          "description": "Small business/sole trader books, invoice creation/sending, income/expense records/payment status, expense categories/tags, bank connection/reconciliation, P&L/cash flow.",
+          "conditions": "Distinguish viewing/creating/sending; record not payment execution. General terms13+, no individual login sharing, subscription auto-renews. Cloud/self-host separate; connector extra cost/rights/region/quota unverified.",
+          "data": "AI section explicit OAuth2.1, contacts/tax IDs, invoice/expense/inventory/reports/IDs to external AI via HTTPS then its policy. Revocation future only. Purchase-invoice7y retention not ledger retention. CC4.0 on terms/policy documents only, not card republication permission.",
+          "aliases": "small business accounting, invoices, income expense records, bank reconciliation, P&L"
+        },
+        "eo": {
+          "description": "Malgrandentreprenaj/solkomercistaj libroj, fakturkreo/sendo, enspez/elspezregistroj/pagstato, kategorioj/etikedoj, bankkonekto/kongruigo, P&L/monfluo.",
+          "conditions": "Distingi legadon/kreon/sendon; registro ne pago. Ĝeneralaj kondiĉoj13+, ne kunhavigi individuan ensaluton, aŭtorenovigo. Nubo/memgastigo apartaj; konektila kosto/rajtoj/regiono/kvoto nekonfirmitaj.",
+          "data": "AI-sekcio eksplicita OAuth2.1, kontaktoj/impost-ID, fakturoj/elspezoj/stoko/raportoj/ID al ekstera AI per HTTPS poste ties politiko. Revoko nur estonte. Aĉetfaktura7-jara reteno ne libroreteno. CC4.0 nur kondiĉ/politikdokumentoj, ne karta republikigpermeso.",
+          "aliases": "malgrandentreprena kontado, fakturoj, enspez elspezregistroj, bankkongruigo, P&L"
+        },
+        "fr": {
+          "description": "Comptabilité petites entreprises/indépendants, création/envoi factures, recettes/dépenses/statut, catégories/tags, banque/rapprochement, résultat/trésorerie.",
+          "conditions": "Distingue lecture/création/envoi, écriture pas paiement. Conditions générales13+, pas partage identifiants individuels, renouvellement auto. Cloud/auto-hébergement distincts ; supplément/droits/région/quota non vérifiés.",
+          "data": "Section IA OAuth2.1 explicite, contacts/ID fiscaux, factures/dépenses/stocks/rapports/ID via HTTPS à IA externe puis sa politique. Révocation future seulement. Factures achat app7 ans ≠ grand livre. CC4.0 documents conditions/politique seulement, pas autorisation republier fiche.",
+          "aliases": "comptabilité petite entreprise, factures, recettes dépenses, rapprochement banque, résultat"
+        },
+        "es": {
+          "description": "Contabilidad pymes/autónomos, crear/enviar facturas, ingresos/gastos/estado, categorías/tags, banco/conciliación, resultados/flujo caja.",
+          "conditions": "Distingue leer/crear/enviar, registro no ejecutar pago. Términos generales13+, no compartir login individual, renovación automática. Nube/autoalojado distintos; extra/permisos/región/cupo sin verificar.",
+          "data": "Sección IA OAuth2.1 explícito, contactos/ID fiscal, facturas/gastos/inventario/informes/ID por HTTPS a IA externa luego su política. Revocar solo futuro. Facturas compra app7 años no libro contable. CC4.0 solo documentos términos/política, no permiso republicar ficha.",
+          "aliases": "contabilidad pymes, facturas, ingresos gastos, conciliación bancaria, resultados"
+        },
+        "de": {
+          "description": "Kleinbetriebsbuchhaltung, Rechnungen erstellen/senden, Einnahmen/Ausgaben/Zahlstatus, Kategorien/Tags, Bankabgleich, GuV/Cashflow.",
+          "conditions": "Lesen/Erstellen/Senden getrennt, Buchung keine Zahlung. Allgemeine Bedingungen ab13, individuelle Logins nicht teilen, Autoverlängerung. Cloud/Selbsthosting separat; Zusatzkosten/Rechte/Region/Quote ungeprüft.",
+          "data": "KI-Abschnitt ausdrückliches OAuth2.1, Kontakte/Steuer-ID, Rechnungen/Ausgaben/Lager/Berichte/IDs per HTTPS an externe KI, dann deren Richtlinie. Widerruf nur künftig. App-Kaufrechnungen7J nicht Buchhaltung. CC4.0 nur Rechtsdokumente, keine Kartenrepublikation.",
+          "aliases": "Kleinbetriebsbuchhaltung, Rechnungen, Einnahmen Ausgaben, Bankabgleich, GuV"
+        },
+        "pt": {
+          "description": "Contabilidade pequenas empresas/autônomos, criar/enviar faturas, receitas/despesas/estado, categorias/tags, banco/conciliação, resultado/fluxo caixa.",
+          "conditions": "Distingue ler/criar/enviar, registro não executar pagamento. Termos gerais13+, não compartilhar login individual, renovação automática. Nuvem/auto-hospedado distintos; extra/direitos/região/cota não verificados.",
+          "data": "Seção IA OAuth2.1 explícito, contatos/ID fiscal, faturas/despesas/estoque/relatórios/ID via HTTPS a IA externa depois sua política. Revogar só futuro. Faturas compra app7 anos não livro contábil. CC4.0 só documentos termos/política, não permissão republicar ficha.",
+          "aliases": "contabilidade pequenas empresas, faturas, receitas despesas, conciliação bancária, resultado"
+        },
+        "zh": {
+          "description": "小企业个体账簿、创建发送发票、收支记录付款状态费用类别标签、银行连接对账损益现金流。",
+          "conditions": "查看创建发送区分，记账非执行支付。通用条款13岁以上、不可共享个人登录、订阅自动续。云/自托管不同，连接额外费权限地区额度未核实。",
+          "data": "AI节OAuth2.1明确认证，联系人税ID发票费用库存报告ID等HTTPS传外部AI后按其政策，解除仅停未来。应用购买发票保留7年非用户账簿。CC4.0仅条款政策文档非卡片转载许可。",
+          "aliases": "小企业会计、发票、收支记录、银行对账、损益"
+        },
+        "ko": {
+          "description": "소규모 사업/개인 장부, 청구서 생성/전송, 수입·지출 기록/지급 상태, 경비 분류/태그, 은행 연결 대사, 손익/현금흐름.",
+          "conditions": "조회·생성·전송 구분, 기록≠지급 실행. 일반 약관13세 이상, 개인 로그인 공유 불가, 구독 자동 갱신. 클라우드/자체 호스트 별도, 추가비·권한·지역·한도 미확인.",
+          "data": "AI절 OAuth2.1 명시 인증, 거래처 연락처/세금ID·청구/경비/재고/보고/ID 등 HTTPS 외부 AI 이후 해당 정책. 해제 미래만. 앱 구매 청구서7년 보관≠장부. CC4.0 약관/정책 문서만, 카드 전재 허가 아님.",
+          "aliases": "소규모 회계, 청구서, 수입 지출 기록, 은행 대사, 손익"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/grantlink": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/grantlink",
+      "observation_type": "source_url_observation",
+      "name": "GrantLink",
+      "provider": "GrantLink",
+      "version": "0.1.1",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/grantlink?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_616_2026-12-13.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-13",
+          "observed_source_url": "https://chatgpt.com/plugins/grantlink?search=a&locale=id-ID",
+          "version": "0.1.1"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/grantlink_2026-12-07.json",
+          "scope": "prior_same_slug_provider_different_version_not_current_or_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.1.0",
+          "provider": "GrantLink",
+          "source_url": "https://chatgpt.com/plugins/grantlink"
+        }
+      ],
+      "provider_sources": [
+        "https://grantlink.app/terms",
+        "https://grantlink.app/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-grantlink",
+        "name": "GrantLink",
+        "position": 1342,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "助成予算・同期支出・更新状況/例外・報告期限を確認、資金提供者報告下書き（送信/提出なし）。構造化返却。",
+          "conditions": "認可非営利スタッフ。レビュー読取、管理者は既存助成と同期QuickBooks分類紐付け確認適用、GrantLink費用照合のみ変更、QuickBooks書込なし。予算編集・支払・給与・提出外。一般月年前払、固有費/枠/地域未確認。旧1.1.0→0.1.1実装差不明。",
+          "data": "OAuth利用者/選択組織、必要助成記録OpenAI送信可能。QuickBooksデータの本体保管とAI会話別、トークン/パスワード非返却と説明、保持期限未確認。",
+          "aliases": "助成予算、実績支出、報告期限、報告下書き、費用照合"
+        },
+        "en": {
+          "description": "Checks grant budgets, synced spending, freshness/exceptions and deadlines; drafts funder reports without submission/send, structured response.",
+          "conditions": "Authorized nonprofit staff. Review read-only; admins may confirm/apply existing grant-to-synced QuickBooks category mapping, only GrantLink expense matching changes, no QuickBooks write. No budget edit/payment/payroll/submission. General monthly/yearly prepaid, specific fee/quota/region unknown. Old1.1.0→0.1.1 implementation difference unknown.",
+          "data": "OAuth user/selected organization, necessary grant records may go to OpenAI. QuickBooks data in main service distinct from AI chats; says tokens/passwords not returned, retention unverified.",
+          "aliases": "grant budget, actual spending, deadlines, report draft, expense matching"
+        },
+        "eo": {
+          "description": "Kontrolas subvenciajn buĝetojn, sinkronigitajn elspezojn, freŝecon/esceptojn kaj limdatojn; malnetas financantajn raportojn sen sendo, strukturita respondo.",
+          "conditions": "Rajtigitaj senprofitaj dungitoj. Revizio nurlega; administrantoj povas konfirmi/apliki kongruigon de ekzistanta subvencio al sinkronigita QuickBooks-kategorio, nur GrantLink-elspezkongruigo ŝanĝiĝas, ne QuickBooks. Ne buĝetredakto/pago/salajro/sendo. Ĝenerala monata/jara antaŭpago, kosto/kvoto/regiono nekonataj. Malnova1.1.0→0.1.1 efektiviga diferenco nekonata.",
+          "data": "OAuth uzanto/elektita organizo, necesaj subvenciregistroj povas iri al OpenAI. QuickBooks-datumoj en ĉefa servo apartaj de AI-babiloj; signetoj/pasvortoj ne liverataj laŭ deklaro, reteno nekonfirmita.",
+          "aliases": "subvencia buĝeto, realaj elspezoj, limdatoj, raportmalneto, elspezkongruigo"
+        },
+        "fr": {
+          "description": "Consulte budgets subventions, dépenses synchronisées, fraîcheur/exceptions, échéances ; brouillon rapport financeur sans envoi/dépôt, réponse structurée.",
+          "conditions": "Personnel non lucratif autorisé. Revue lecture seule ; admin confirme/applique lien subvention existante/catégorie QuickBooks synchronisée, modifie seulement rapprochement GrantLink, pas QuickBooks. Pas budget/paiement/paie/dépôt. Prépayé mensuel/annuel général, frais/quota/région inconnus. Ancien1.1.0→0.1.1 écart fonctionnel inconnu.",
+          "data": "OAuth utilisateur/organisation choisie, données subvention nécessaires peuvent aller à OpenAI. Stockage QuickBooks service distinct chats IA ; jetons/mots de passe non retournés, rétention non vérifiée.",
+          "aliases": "budget subvention, dépenses réelles, échéances, brouillon rapport, rapprochement"
+        },
+        "es": {
+          "description": "Consulta presupuestos subvenciones, gastos sincronizados, actualización/excepciones y plazos; borrador informe financiador sin enviar/presentar, respuesta estructurada.",
+          "conditions": "Personal ONG autorizado. Revisión solo lectura; admin confirma/aplica vínculo subvención existente/categoría QuickBooks sincronizada, solo cambia conciliación GrantLink, no QuickBooks. No editar presupuesto/pagar/nómina/presentar. Prepago mensual/anual general, coste/cupo/región desconocidos. Anterior1.1.0→0.1.1 diferencia implementación desconocida.",
+          "data": "OAuth usuario/organización elegida, datos subvención necesarios pueden ir OpenAI. Datos QuickBooks servicio distintos chat IA; dice no retornar tokens/claves, retención sin verificar.",
+          "aliases": "presupuesto subvención, gastos reales, plazos, borrador informe, conciliación"
+        },
+        "de": {
+          "description": "Prüft Förderbudgets, synchronisierte Ausgaben, Aktualität/Ausnahmen und Fristen; Fördergeberberichtsentwurf ohne Versand/Einreichung, strukturierte Antwort.",
+          "conditions": "Berechtigte Nonprofit-Mitarbeiter. Review nur Lesen; Admin bestätigt/nutzt existierende Förderzuordnung zu synchronisierter QuickBooks-Kategorie, nur GrantLink-Ausgabenabgleich geändert, kein QuickBooks-Schreiben. Kein Budgetedit/Zahlung/Lohn/Einreichen. Allgemein monatlich/jährlich vorausbezahlt, Kosten/Quote/Region unbekannt. Alt1.1.0→0.1.1 Funktionsunterschied offen.",
+          "data": "OAuth Nutzer/gewählte Organisation, notwendige Förderrecords ggf. an OpenAI. QuickBooks-Daten Hauptdienst getrennt von KI-Chats; laut Angabe keine Token/Passwörter zurück, Aufbewahrung ungeprüft.",
+          "aliases": "Förderbudget, Ist-Ausgaben, Fristen, Berichtsentwurf, Abgleich"
+        },
+        "pt": {
+          "description": "Consulta orçamento subsídios, gastos sincronizados, atualização/exceções e prazos; rascunho relatório financiador sem envio/submissão, resposta estruturada.",
+          "conditions": "Pessoal ONG autorizado. Revisão só leitura; admin confirma/aplica vínculo subsídio existente/categoria QuickBooks sincronizada, muda só conciliação GrantLink, não QuickBooks. Sem alterar orçamento/pagar/folha/submeter. Pré-pago mensal/anual geral, custo/cota/região desconhecidos. Antigo1.1.0→0.1.1 diferença implementação incerta.",
+          "data": "OAuth usuário/organização escolhida, registros subsídio necessários podem ir OpenAI. Dados QuickBooks serviço distintos chat IA; diz não retornar tokens/senhas, retenção não verificada.",
+          "aliases": "orçamento subsídio, gastos reais, prazos, rascunho relatório, conciliação"
+        },
+        "zh": {
+          "description": "查拨款预算同步实际支出更新异常报告期限，起草资助方报告不提交发送，结构化返回。",
+          "conditions": "授权非营利员工，审阅只读；管理员可确认应用既有资助与同步QuickBooks类别映射，仅改GrantLink费用匹配不写QuickBooks。不可改预算支付工资提交。通用月年预付，专属费额度地区未知。旧1.1.0→0.1.1实现差未知。",
+          "data": "OAuth用户所选组织，必要资助记录可发OpenAI。QuickBooks本体保存与AI聊天不同，称不返令牌密码，保留未核实。",
+          "aliases": "资助预算、实际支出、报告期限、报告草稿、费用匹配"
+        },
+        "ko": {
+          "description": "보조금 예산·동기화 지출·갱신/예외·보고 기한 조회, 자금 제공자 보고 초안(전송/제출 없음), 구조화 반환.",
+          "conditions": "승인 비영리 직원. 검토 읽기, 관리자는 기존 보조금과 동기화 QuickBooks 분류 매핑 확인/적용 가능, GrantLink 비용 매칭만 변경, QuickBooks 쓰기 없음. 예산 편집·지불·급여·제출 제외. 일반 월년 선불, 비용·한도·지역 미확인. 구1.1.0→0.1.1 구현 차이 불명.",
+          "data": "OAuth 사용자/선택 조직, 필요 보조금 기록 OpenAI 전달 가능. QuickBooks 본체 보관과 AI 대화 별도, 토큰/비밀번호 미반환 설명, 보관 미확인.",
+          "aliases": "보조금 예산, 실제 지출, 보고 기한, 보고 초안, 비용 매칭"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/aleph": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/aleph",
+      "observation_type": "source_url_observation",
+      "name": "Aleph",
+      "provider": "Aleph",
+      "version": "4.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/aleph",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2173_2026-12-24.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/aleph",
+          "version": "4.0.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.getaleph.com/blog/introducing-aleph-mcp",
+        "https://www.getaleph.com/privacy-policy",
+        "https://www.getaleph.com/terms-of-service"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-aleph",
+        "name": "Aleph",
+        "position": 1343,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ERP/CRM/HRIS/表計算/倉庫等200超接続とされる組織管理データ、自然文分析・報告、Slack/Linear等自動化の説明。",
+          "conditions": "提供元MCPガイド財務実績/予測/マッピング/権限。表計算更新・外部投稿/タスク作成例はカードの送信権限を保証しない。価格・枠・地域未確認、同名別サービス別。",
+          "data": "2024/7/18一般方針ログ・取引データ/ファイル等、Google API Limited Use。MCP保持/AI学習未確認。2021一般規約の一時個人コピー条件、公開本文転載しない。",
+          "aliases": "組織財務分析、統合データ、報告、予測"
+        },
+        "en": {
+          "description": "Organizational data from claimed 200+ ERP/CRM/HRIS/spreadsheet/warehouse connections, natural-language analysis/reports, automation described with Slack/Linear etc.",
+          "conditions": "Provider MCP guide financial actuals/forecasts/mappings/permissions. Spreadsheet edits/external posting/task examples not proof of card send rights. Price/quota/region unverified; other same-name services separate.",
+          "data": "July18 2024 general policy logs, transaction data/files etc., Google API Limited Use. MCP retention/AI training unverified. 2021 general terms temporary personal copy conditions; no public full-text republication.",
+          "aliases": "organizational finance analysis, integrated data, reports, forecasts"
+        },
+        "eo": {
+          "description": "Organizaj datumoj el laŭdire200+ ERP/CRM/HRIS/kalkultabelaj/stokejaj konektoj, naturlingva analizo/raportoj, Slack/Linear aŭtomatigo priskribita.",
+          "conditions": "Provizanta MCP-gvidilo financaj realoj/prognozoj/mapoj/rajtoj. Tabelŝanĝoj/eksteraj afiŝoj/taskekzemploj ne pruvo de karta sendrajto. Prezo/kvoto/regiono nekonfirmitaj; samnomaj servoj apartaj.",
+          "data": "Ĝenerala politiko18 jul.2024 protokoloj, transakciaj datumoj/dosieroj ktp., Google API Limited Use. MCP-reteno/AI-trejnado nekonfirmitaj. Ĝeneralaj kondiĉoj2021 provizoraj personaj kopioj; ne publika plena republikigo.",
+          "aliases": "organiza financanalizo, integritaj datumoj, raportoj, prognozoj"
+        },
+        "fr": {
+          "description": "Données organisationnelles de 200+ connexions ERP/CRM/HRIS/tableurs/entrepôts annoncées, analyse/rapports en langage naturel, automatisation Slack/Linear décrite.",
+          "conditions": "Guide MCP résultats/prévisions/mappings/droits. Exemples tableurs/publication/tâches ne prouvent pas droit envoi fiche. Prix/quota/région non vérifiés, homonymes distincts.",
+          "data": "Politique18/7/2024 logs, transactions/fichiers etc., Google API Limited Use. Conservation MCP/entraînement IA non vérifiés. Conditions2021 copie personnelle temporaire ; pas republication publique intégrale.",
+          "aliases": "analyse financière organisation, données intégrées, rapports, prévisions"
+        },
+        "es": {
+          "description": "Datos organizacionales de 200+ conexiones ERP/CRM/HRIS/hojas/almacenes anunciadas, análisis/informes naturales, automatización Slack/Linear descrita.",
+          "conditions": "Guía MCP resultados/previsiones/mapeo/permisos. Ejemplos editar hojas/publicar/tareas no prueban derecho envío ficha. Precio/cupo/región sin verificar, homónimos aparte.",
+          "data": "Política18/7/2024 logs, transacciones/archivos etc., Google API Limited Use. Retención MCP/entrenamiento IA sin verificar. Términos2021 copia personal temporal, sin republicación pública íntegra.",
+          "aliases": "análisis finanzas organización, datos integrados, informes, previsiones"
+        },
+        "de": {
+          "description": "Organisationsdaten aus angegebenen200+ ERP/CRM/HRIS/Tabellen/Warehouse-Verbindungen, natürlichsprachige Analysen/Berichte, Slack/Linear-Automation beschrieben.",
+          "conditions": "MCP-Anleitung Istwerte/Prognosen/Mappings/Rechte. Tabellenänderung/Posts/Tasks als Beispiele kein Karten-Versandrecht. Preis/Quote/Region ungeprüft, Namensvetter separat.",
+          "data": "Richtlinie18.7.2024 Logs, Transaktionsdaten/Dateien usw., Google API Limited Use. MCP-Aufbewahrung/KI-Training ungeprüft. Bedingungen2021 temporäre Privatkopie; keine öffentliche Volltextrepublikation.",
+          "aliases": "Organisationsfinanzanalyse, integrierte Daten, Berichte, Prognosen"
+        },
+        "pt": {
+          "description": "Dados organização de 200+ conexões ERP/CRM/HRIS/planilhas/warehouse anunciadas, análise/relatórios naturais, automação Slack/Linear descrita.",
+          "conditions": "Guia MCP resultados/previsões/mapeamentos/permissões. Exemplos editar planilha/postar/tarefas não provam direito envio ficha. Preço/cota/região não verificados, homônimos separados.",
+          "data": "Política18/7/2024 logs, transações/arquivos etc., Google API Limited Use. Retenção MCP/treino IA não verificados. Termos2021 cópia pessoal temporária, sem republicação pública integral.",
+          "aliases": "análise finanças organização, dados integrados, relatórios, previsões"
+        },
+        "zh": {
+          "description": "称200多个ERP/CRM/HRIS表格仓库等连接的组织管理数据，语言分析报告，描述Slack/Linear自动化。",
+          "conditions": "MCP指南财务实绩预测映射权限。表格改外部发帖任务示例不证实卡片外发权。价格额度地区未核实，同名服务另计。",
+          "data": "2024/7/18通用政策日志交易数据文件等，Google API Limited Use。MCP保留AI训练未核实。2021条款临时个人复制条件，不公开全文转载。",
+          "aliases": "组织财务分析、整合数据、报告、预测"
+        },
+        "ko": {
+          "description": "200개 초과 ERP/CRM/HRIS/표/웨어하우스 연결 조직 관리 데이터 안내, 자연어 분석/보고, Slack/Linear 자동화 설명.",
+          "conditions": "MCP 가이드 재무 실적/예측/매핑/권한. 표 수정/외부 게시/업무 예시 카드 전송 권한 보장 아님. 가격·한도·지역 미확인, 동명 별도.",
+          "data": "2024/7/18 일반 정책 로그·거래 데이터/파일 등, Google API Limited Use. MCP 보관/AI 학습 미확인. 2021 일반 약관 임시 개인 복사 조건, 공개 전문 전재 안 함.",
+          "aliases": "조직 재무 분석, 통합 데이터, 보고, 예측"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "prior_detail_status": "previous_directory_version_unavailable_in_saved_evidence"
+    },
+    "https://chatgpt.com/plugins/fintoc": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/fintoc",
+      "observation_type": "source_url_observation",
+      "name": "Fintoc",
+      "provider": "Fintoc SpA",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/fintoc",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2160_2026-12-24.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/fintoc",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/fintoc_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.0.0",
+          "provider": "Fintoc SpA"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.fintoc.com/cl/legal/terminos",
+        "https://docs.fintoc.com/guides/resources/building-with-ai/model-context-protocol-mcp"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-fintoc",
+        "name": "Fintoc",
+        "position": 1346,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "認証組織の金融リソース・API操作/項目の照会、承認済み変更の説明。",
+          "conditions": "別MCPガイドは組織製品/権限、読取/変更分離、本番データで一部変更が資金に影響。フォーム承認対応/非対応クライアント差あり、全ホストで毎回確認とは限らない。カード固有実装・料金・地域・枠未確認。",
+          "data": "カード両リンクはチリ一般法務へ、取得本文2024/11/20決済条件、プライバシータブ本文未取得、MCP保持未確認。別MCP権限をカードと同一視しない。",
+          "aliases": "金融リソース照会、API項目、組織権限"
+        },
+        "en": {
+          "description": "Describes authenticated organization financial-resource/API operation and field lookup, approved changes.",
+          "conditions": "Separate MCP guide follows organization's products/rights, read/write split, live data and some changes affect funds. Form approval support differs by client; no universal per-action confirmation guarantee. Card implementation/price/region/quota unverified.",
+          "data": "Both card links redirect to Chile legal page; retrieved Nov20 2024 payment terms, privacy tab text unavailable, MCP retention unknown. Separate MCP permissions not proof of same card implementation.",
+          "aliases": "financial resource lookup, API fields, organization permissions"
+        },
+        "eo": {
+          "description": "Priskribas aŭtentikigitan organizan financresurs/API-operaci/kampserĉon, aprobitajn ŝanĝojn.",
+          "conditions": "Aparta MCP-gvidilo laŭ organizaj produktoj/rajtoj, leg/skribdistingo, realaj datumoj kaj iuj ŝanĝoj influas monon. Formularaproba subteno varias laŭ kliento, neniu universala poaga konfirmgarantio. Karta efektivigo/prezo/regiono/kvoto nekonfirmitaj.",
+          "data": "Ambaŭ kartligiloj al ĉilia jura paĝo; retrovitaj pagokondiĉoj20 nov.2024, privateca langeto ne retrovita, MCP-reteno nekonata. Apartaj MCP-rajtoj ne pruvo de sama karta efektivigo.",
+          "aliases": "financresurserĉo, API-kampoj, organizrajtoj"
+        },
+        "fr": {
+          "description": "Décrit consultation ressources financières/opérations/champs API organisation authentifiée, modifications approuvées.",
+          "conditions": "Guide MCP distinct selon produits/droits organisation, lecture/écriture séparée, données réelles et certaines modifications affectent fonds. Approbation formulaire selon client, pas garantie confirmation chaque action. Implémentation/prix/région/quota fiche non vérifiés.",
+          "data": "Deux liens vers page juridique Chili ; conditions paiements20/11/2024 récupérées, onglet confidentialité non récupéré, conservation MCP inconnue. Droits autre MCP ne prouvent pas même implémentation.",
+          "aliases": "consulter ressources financières, champs API, droits organisation"
+        },
+        "es": {
+          "description": "Describe consulta recursos financieros/operaciones/campos API organización autenticada, cambios aprobados.",
+          "conditions": "Guía MCP aparte según productos/permisos, lectura/escritura separadas, datos reales y algunos cambios afectan fondos. Aprobación formulario varía cliente, no garantía confirmar cada acción. Implementación/precio/región/cupo ficha sin verificar.",
+          "data": "Ambos enlaces redirigen legal Chile; términos pagos20/11/2024 recuperados, pestaña privacidad no recuperada, retención MCP desconocida. Permisos otro MCP no prueba misma implementación.",
+          "aliases": "consultar recursos financieros, campos API, permisos organización"
+        },
+        "de": {
+          "description": "Beschreibt authentifizierte Organisations-Finanzressourcen/API-Operationen/Felder, genehmigte Änderungen.",
+          "conditions": "Separater MCP-Guide nach Produkten/Rechten, Lesen/Schreiben getrennt, Echtdaten und manche Änderungen beeinflussen Geld. Formularfreigabe je Client verschieden, keine Garantie jeder Bestätigung. Kartenimplementierung/Preis/Region/Quote ungeprüft.",
+          "data": "Beide Links zum Chile-Rechtsportal; Zahlungsbedingungen20.11.2024 abgerufen, Datenschutztab nicht, MCP-Aufbewahrung unbekannt. Andere MCP-Rechte kein Nachweis gleicher Implementierung.",
+          "aliases": "Finanzressourcenabruf, API-Felder, Organisationsrechte"
+        },
+        "pt": {
+          "description": "Descreve consulta recursos financeiros/operações/campos API organização autenticada, alterações aprovadas.",
+          "conditions": "Guia MCP separado por produtos/direitos, leitura/escrita distintas, dados reais e algumas alterações afetam fundos. Aprovação formulário varia cliente, sem garantia confirmar cada ação. Implementação/preço/região/cota ficha não verificados.",
+          "data": "Dois links redirecionam jurídico Chile; termos pagamentos20/11/2024 recuperados, aba privacidade não recuperada, retenção MCP desconhecida. Direitos outro MCP não provam mesma implementação.",
+          "aliases": "consultar recursos financeiros, campos API, permissões organização"
+        },
+        "zh": {
+          "description": "描述认证组织金融资源API操作字段查询及批准变更。",
+          "conditions": "独立MCP指南依组织产品权限分读写、真实数据且部分变更影响资金。客户端表单批准支持不同，不能保证每次确认。卡片实现价格地区额度未核实。",
+          "data": "两链接跳智利法律页，取得2024/11/20支付条件，隐私标签正文未取得，MCP保留未知。另MCP权限不证实卡片同实现。",
+          "aliases": "金融资源查询、API字段、组织权限"
+        },
+        "ko": {
+          "description": "인증 조직 금융 리소스/API 조작·항목 조회, 승인 변경 설명.",
+          "conditions": "별도 MCP 가이드 조직 제품/권한 따라 읽기/변경 분리, 실제 데이터 일부 변경 자금 영향. 양식 승인 클라이언트별 차이, 매번 확인 보장 아님. 카드 구현·가격·지역·한도 미확인.",
+          "data": "카드 양 링크 칠레 법무 페이지, 확보2024/11/20 결제 조건, 개인정보 탭 본문 미확보, MCP 보관 불명. 별도 MCP 권한과 카드 동일 구현 아님.",
+          "aliases": "금융 리소스 조회, API 항목, 조직 권한"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "カード承認済変更と別MCPのフォーム対応差。毎回承認と同じ実装は未確認、プライバシータブ本文未取得。",
+        "evidence_refs": [
+          "https://chatgpt.com/plugins/fintoc",
+          "https://www.fintoc.com/cl/legal/terminos",
+          "https://docs.fintoc.com/guides/resources/building-with-ai/model-context-protocol-mcp"
+        ]
+      }
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1352行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
