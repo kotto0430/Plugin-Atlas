@@ -1,0 +1,656 @@
+{
+  "schema_version": 1,
+  "batch": 572,
+  "created_at_jst": "2027-01-01T00:43:00+09:00",
+  "research_parent": "6f8cbd627cb9977915475d576eabc8e237347db6",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、同URL・提供元・版の旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "OpenMail削除経路別期限、Index Network候補受諾と紹介、Skysay模擬通話と実送信・録音、Go Agent Telegram規約方針未取得（既存12/26再読）、Atomic Mail人用とエージェント用方針・アルファと無料層を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/openmail": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/openmail",
+      "observation_type": "source_url_observation",
+      "name": "OpenMail",
+      "provider": "OpenMail",
+      "version": "1.2.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/openmail",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2226_2026-12-25.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/openmail",
+          "version": "1.2.0"
+        },
+        {
+          "path": "inventory/plugin_details/openmail_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.2.0",
+          "provider": "OpenMail"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2491_2026-12-26.json",
+          "roster_id": "atlas-pdf-openmail",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://openmail.sh/privacy",
+        "https://openmail.sh/blog/openmail-in-the-chatgpt-plugin-directory"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-openmail",
+        "name": "OpenMail",
+        "position": 273,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "AI用専用メールアドレス、受信・検索・スレッド返信、下書き保存編集確認、承認済み下書き/新規メール送信、独自ドメイン設定。個人Gmail/Outlook連携ではない。",
+          "conditions": "OpenMailサインイン・組織/権限選択、送信/設定/ドメイン許可は選択制。保存と送信別。新規メールの同一承認経路未確認。ChatGPT無料プランから利用案内、OpenMail料金/枠/設定条件未確認。",
+          "data": "方針メール自動失効なし。会話削除ゴミ箱最大30日、次の30日以内完全消去。API個別削除即アクセス不可30日以内消去、受信箱削除即消去。EU処理基本、迷惑メール検査/分類等AWS・代替Anthropic。",
+          "aliases": "AI専用メール、受信箱検索、返信下書き、独自ドメイン"
+        },
+        "en": {
+          "description": "Dedicated AI email address, inbox/search/thread replies, save/edit/review drafts, send approved drafts/new emails, custom domains. Not personal Gmail/Outlook access.",
+          "conditions": "OpenMail sign-in, select organization/permissions; optional send/settings/domain rights. Saving and sending separate. Same approval path for new mail unverified. Provider mentions ChatGPT free plan; OpenMail price/quota/setup unknown.",
+          "data": "Policy: no automatic mail expiry. Deleted conversations stay in trash up to30d, then inaccessible and purged within another30d. API item deletion immediately inaccessible/purged within30d; inbox deletion immediate purge. EU processing primarily, AWS and fallback Anthropic for spam/classification etc.",
+          "aliases": "AI email inbox, search inbox, reply drafts, custom domain"
+        },
+        "eo": {
+          "description": "Dediĉita AI-retpoŝtadreso, enirkesto/serĉo/fadenrespondoj, konservi/redakti/kontroli skizojn, sendi aprobitajn skizojn/novajn mesaĝojn, propraj domajnoj. Ne persona Gmail/Outlook-aliro.",
+          "conditions": "OpenMail-ensaluto, elekti organizon/rajtojn; sendaj/agordaj/domajnaj rajtoj laŭvolaj. Konservo kaj sendo apartaj. Sama aprobvojo por nova poŝto nekontrolita. Provizanto mencias senpagan ChatGPT-planon; OpenMail-prezo/kvoto/agordokondiĉoj nekonataj.",
+          "data": "Politiko: neniu aŭtomata poŝteksvalidiĝo. Forigitaj konversacioj en rubujo ĝis30t, poste nealireblaj kaj definitive forigitaj ene de pliaj30t. API-era forigo tuj nealirebla/forigita ene30t; enirkestforigo tuj definitiva. Ĉefe EU-prilaboro, AWS kaj rezerva Anthropic por spamo/klasifiko ktp.",
+          "aliases": "AI-retpoŝtenirkesto, serĉi poŝton, respondskizoj, propra domajno"
+        },
+        "fr": {
+          "description": "Adresse mail dédiée IA, réception/recherche/réponses fil, sauvegarde/édition/revue brouillons, envoi brouillons approuvés/nouveaux mails, domaines propres. Pas accès Gmail/Outlook personnel.",
+          "conditions": "Connexion OpenMail, organisation/droits ; droits envoi/réglages/domaine optionnels. Sauvegarde et envoi distincts. Même approbation pour nouveau mail non vérifiée. Offre ChatGPT gratuite mentionnée ; prix/quota/config OpenMail inconnus.",
+          "data": "Politique : pas expiration auto mail. Conversations supprimées corbeille max30j puis inaccessibles, purge sous 30j supplémentaires. Suppression API élément inaccessible immédiatement/purge sous30j ; suppression boîte purge immédiate. Traitement surtout UE, AWS et Anthropic de secours pour spam/classement etc.",
+          "aliases": "boîte mail IA, rechercher mails, brouillons réponse, domaine propre"
+        },
+        "es": {
+          "description": "Dirección de correo dedicada IA, recepción/búsqueda/respuesta en hilo, guardar/editar/revisar borradores, enviar borradores aprobados/nuevo correo, dominios propios. No acceso Gmail/Outlook personal.",
+          "conditions": "Inicio OpenMail, elegir organización/permisos; envío/ajustes/dominio opcionales. Guardar separado de enviar. Misma aprobación para nuevo correo sin verificar. Menciona ChatGPT gratis; precio/cuota/config OpenMail desconocidos.",
+          "data": "Política: correo sin caducidad automática. Conversaciones borradas papelera hasta30d, luego inaccesibles y purga en otros30d. Borrado API elemento inaccesible inmediato/purga en30d; borrar buzón purga inmediata. Procesamiento principalmente UE, AWS y Anthropic alternativo para spam/clasificación etc.",
+          "aliases": "buzón IA, buscar correo, borradores respuesta, dominio propio"
+        },
+        "de": {
+          "description": "Eigene KI-Mailadresse, Eingang/Suche/Threadantworten, Entwürfe speichern/bearbeiten/prüfen, genehmigte Entwürfe/neue Mails senden, eigene Domains. Kein persönlicher Gmail-/Outlook-Zugriff.",
+          "conditions": "OpenMail-Anmeldung, Organisation/Rechte wählen; Versand/Einstellungen/Domain optional. Speichern und Senden getrennt. Gleicher Freigabeweg bei neuer Mail ungeprüft. Anbieter nennt Gratis-ChatGPT; OpenMail-Preis/Kontingent/Setup unbekannt.",
+          "data": "Richtlinie: keine automatische Mailablauffrist. Gelöschte Konversationen Papierkorb max30T, dann unzugänglich und binnen weiterer30T gelöscht. API-Einzelobjekt sofort unzugänglich/ binnen30T gelöscht; Postfach sofort endgültig gelöscht. Primär EU, AWS und Ersatz-Anthropic für Spam/Klassifikation usw.",
+          "aliases": "KI-Mailpostfach, Mails suchen, Antwortentwürfe, eigene Domain"
+        },
+        "pt": {
+          "description": "Endereço email dedicado IA, caixa/pesquisa/respostas em thread, guardar/editar/revisar rascunhos, enviar aprovados/novos emails, domínios próprios. Não acesso Gmail/Outlook pessoal.",
+          "conditions": "Login OpenMail, escolher organização/permissões; envio/configuração/domínio opcionais. Guardar separado de enviar. Mesma aprovação para novos emails não verificada. Menciona ChatGPT grátis; preço/quota/config OpenMail desconhecidos.",
+          "data": "Política: email sem expiração automática. Conversas excluídas lixeira até30d, depois inacessíveis e purga em mais30d. Exclusão API item inacessível imediata/purga em30d; excluir caixa purga imediata. Processamento sobretudo UE, AWS e Anthropic alternativo para spam/classificação etc.",
+          "aliases": "caixa email IA, pesquisar email, rascunhos resposta, domínio próprio"
+        },
+        "zh": {
+          "description": "AI专用邮箱地址，收信搜索线程回复保存编辑审核草稿，发送批准草稿或新邮件，自定义域名。非个人Gmail/Outlook接入。",
+          "conditions": "OpenMail登录选择组织权限，发送设置域名权限可选。保存与发送分开。新邮件相同批准路径未核实。称ChatGPT免费计划可用，OpenMail价格配额设置条件未知。",
+          "data": "政策邮件不自动过期。删除会话垃圾箱最多30天，后不可访问再30天内彻底删。API单项删除立即不可访问30天内清除，邮箱删除立即清除。主要欧盟处理，垃圾检测分类等AWS及备用Anthropic。",
+          "aliases": "AI专用邮箱、邮件搜索、回复草稿、自定义域名"
+        },
+        "ko": {
+          "description": "AI 전용 메일 주소·수신/검색/스레드 답장·초안 저장/수정/검토·승인 초안/새 메일 전송·자체 도메인. 개인 Gmail/Outlook 접근 아님.",
+          "conditions": "OpenMail 로그인 조직/권한 선택, 전송/설정/도메인 권한 선택적. 저장과 전송 별개. 새 메일 동일 승인 경로 미확인. ChatGPT 무료 플랜 지원 안내, OpenMail 가격/한도/설정 조건 불명.",
+          "data": "정책 메일 자동 만료 없음. 삭제 대화 휴지통 최대30일, 이후 접근 불가 추가30일 이내 완전 삭제. API 개별 삭제 즉시 접근 불가30일 내 소거, 수신함 삭제 즉시 소거. EU 처리 기본, 스팸/분류 등 AWS 및 대체 Anthropic.",
+          "aliases": "AI 전용 메일, 메일 검색, 답장 초안, 자체 도메인"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/index-network": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/index-network",
+      "observation_type": "source_url_observation",
+      "name": "Index Network",
+      "provider": "Index Network",
+      "version": "1.2.3",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/index-network",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2227_2026-12-25.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/index-network",
+          "version": "1.2.3"
+        },
+        {
+          "path": "inventory/plugin_details/index-network_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.2.3",
+          "provider": "Index Network"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2490_2026-12-26.json",
+          "roster_id": "atlas-pdf-index-network",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://index.network/pages/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-index-network",
+        "name": "Index Network",
+        "position": 278,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "共同創業者・採用候補・投資家など探したい人物の条件登録、本人ネットワークで照合し候補確認・受諾・見送り。",
+          "conditions": "本人アカウント内のみ、受諾/見送り要確認。料金・枠・成立保証・外部紹介開始条件未記載。",
+          "data": "方針登録意図をOpenRouter照合へ送信、共有プロフィール/意図は参加ネットワーク会員閲覧可。口座存続中意図・候補・交渉等保持、停止とアーカイブ/削除別。IntroduceのGoogle連絡先/会合回数処理は本カード保証外。紹介開始まで相手に連絡しないと説明。",
+          "aliases": "共同創業者探し、採用候補、投資家探し、ネットワーク照合"
+        },
+        "en": {
+          "description": "Register natural-language criteria for cofounders, hires, investors etc.; match within own network, review, accept or pass candidates.",
+          "conditions": "Own account scope only; confirm accept/pass. Price, quota, match guarantee and introduction initiation conditions unstated.",
+          "data": "Policy sends registered intent to OpenRouter for matching; shared profiles/intents visible to network members. Intents/matches/negotiations retained while account exists; pause differs from archive/delete. Introduce's Google contacts/meeting counts not guaranteed in card. Says no contact to counterpart until introduction initiated.",
+          "aliases": "find cofounders, hiring candidates, find investors, network matching"
+        },
+        "eo": {
+          "description": "Registri naturlingvajn kriteriojn por kunfondintoj, dungotoj, investantoj ktp.; kongruigi ene de propra reto, kontroli, akcepti aŭ preterlasi kandidatojn.",
+          "conditions": "Nur propra konto; konfirmi akcepton/preterlason. Prezo, kvoto, kongrua garantio kaj kondiĉoj komenci prezenton ne menciitaj.",
+          "data": "Politiko sendas registritan intencon al OpenRouter por kongruigo; kundividitaj profiloj/intencoj videblaj al retmembroj. Intencoj/kongruoj/intertraktado retenataj dum konto ekzistas; paŭzo malsamas al arkivo/forigo. Google-kontaktoj/renkontnombrado de Introduce ne garantiitaj en karto. Deklaras neniun kontakton ĝis enkonduko iniciatita.",
+          "aliases": "trovi kunfondintojn, dungokandidatoj, trovi investantojn, retkongruigo"
+        },
+        "fr": {
+          "description": "Enregistrer critères en langage naturel pour cofondateurs, recrues, investisseurs, etc. ; correspondances réseau personnel, examiner/accepter/passer candidats.",
+          "conditions": "Périmètre propre compte ; confirmer acceptation/refus. Prix, quotas, garantie de correspondance et conditions d'introduction non indiqués.",
+          "data": "Politique envoie intention à OpenRouter pour correspondance ; profils/intentions partagés visibles aux membres réseau. Intentions/candidats/négociations conservés tant que compte existe ; pause distincte d'archivage/suppression. Contacts Google/nombre réunions d'Introduce non garantis dans fiche. Dit pas contacter l'autre avant introduction initiée.",
+          "aliases": "trouver cofondateurs, candidats recrutement, trouver investisseurs, matching réseau"
+        },
+        "es": {
+          "description": "Registrar criterios en lenguaje natural para cofundadores, contrataciones, inversores etc.; coincidencias en red propia, revisar/aceptar/pasar candidatos.",
+          "conditions": "Solo cuenta propia; confirmar aceptar/pasar. Precio, cuotas, garantía y condiciones inicio presentación no indicados.",
+          "data": "Política envía intención a OpenRouter para coincidencias; perfiles/intenciones compartidos visibles a miembros red. Retiene intenciones/coincidencias/negociaciones mientras cuenta exista; pausa distinta de archivo/borrado. Contactos Google/recuento reuniones de Introduce no garantizados en ficha. Dice no contactar hasta iniciar presentación.",
+          "aliases": "buscar cofundadores, candidatos contratación, buscar inversores, matching red"
+        },
+        "de": {
+          "description": "Freitextkriterien für Mitgründer, Bewerber, Investoren usw. registrieren; im eigenen Netzwerk abgleichen, Kandidaten prüfen/annehmen/überspringen.",
+          "conditions": "Nur eigenes Konto; Bestätigung für Annahme/Ablehnung. Preis, Kontingent, Erfolgsgarantie und Bedingungen zur Einführung nicht genannt.",
+          "data": "Richtlinie sendet registrierte Absicht zum Matching an OpenRouter; geteilte Profile/Absichten für Netzwerkmitglieder sichtbar. Absichten/Treffer/Verhandlungen solange Konto besteht; Pause ≠ Archiv/Löschung. Google-Kontakte/Meetingzahlen von Introduce nicht für Karte garantiert. Kein Kontakt bis Einführung gestartet laut Richtlinie.",
+          "aliases": "Mitgründer finden, Bewerber, Investoren finden, Netzwerk-Matching"
+        },
+        "pt": {
+          "description": "Registrar critérios naturais para cofundadores, candidatos, investidores etc.; encontrar na própria rede, revisar/aceitar/pular candidatos.",
+          "conditions": "Só escopo conta própria; confirmar aceitar/pular. Preço, quotas, garantia e condições início apresentação não indicados.",
+          "data": "Política envia intenção a OpenRouter para correspondência; perfis/intenções partilhados visíveis a membros rede. Retém intenções/candidatos/negociações enquanto conta existir; pausa distinta de arquivo/exclusão. Contatos Google/contagem reuniões Introduce não garantidos na ficha. Diz não contatar até iniciar apresentação.",
+          "aliases": "encontrar cofundadores, candidatos contratação, investidores, correspondência rede"
+        },
+        "zh": {
+          "description": "自然语言登记联合创始人招聘候选投资人等条件，在自身网络匹配查看接受跳过候选。",
+          "conditions": "仅本人账户，接受跳过需确认。价格配额匹配保证外部介绍启动条件未说明。",
+          "data": "政策登记意图送OpenRouter匹配，共享资料意图网络成员可看。账户存续保留意图候选协商等，暂停不等同归档删除。Introduce Google联系人会议次数处理不保证本条目支持。称开始介绍前不联系对方。",
+          "aliases": "找联合创始人、招聘候选、找投资人、人脉匹配"
+        },
+        "ko": {
+          "description": "공동 창업자·채용 후보·투자자 등 조건 자연어 등록, 본인 네트워크 매칭·후보 확인/수락/넘기기.",
+          "conditions": "본인 계정 범위, 수락/넘기기 확인 필요. 가격/한도/성공 보장/외부 소개 시작 조건 미기재.",
+          "data": "정책 등록 의도 OpenRouter 매칭 전송, 공유 프로필/의도 네트워크 회원 열람. 계정 존속 중 의도/후보/협상 보관, 중지와 보관/삭제 별개. Introduce Google 연락처/회의 횟수 처리는 카드 보장 아님. 소개 시작 전 상대 연락 안 한다고 설명.",
+          "aliases": "공동 창업자 찾기, 채용 후보, 투자자 찾기, 네트워크 매칭"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/skysay": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/skysay",
+      "observation_type": "source_url_observation",
+      "name": "Skysay",
+      "provider": "Skysay",
+      "version": "0.1.10",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/skysay",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2228_2026-12-25.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/skysay",
+          "version": "0.1.10"
+        },
+        {
+          "path": "inventory/plugin_details/skysay_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "0.1.10",
+          "provider": "Skysay"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://skysay.ai/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-skysay",
+        "name": "Skysay",
+        "position": 281,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "電話番号手配管理、音声/指示/言語設定AI受付、発着信/SMS、連絡先/キャンペーン、録音/書起こし/要約/翻訳、接続業務ツール/カレンダー応対、模擬通話、転送/バックアップ/PBX。",
+          "conditions": "提供元/利用者側エージェント対応。番号100か国超は全番号・料金・登録条件保証ではない。設定/模擬と実通話送信別。価格等未確認。",
+          "data": "12/14方針：通話SMS内容・録音転写要約指示・登録確認情報、既定要約オンでGeminiへ転写等、判定OpenAI/代替Gemini。録音転写等自動期限なし、削除後記録/バックアップ残存可。エージェント削除≠過去通話削除、模擬別期限。Google Calendar依頼予約用・一般モデル学習なし。",
+          "aliases": "AI電話受付、電話番号管理、通話文字起こし、通話シミュレーション"
+        },
+        "en": {
+          "description": "Provision/manage numbers, AI reception with voice/instructions/language, inbound/outbound calls/SMS, contacts/campaigns, recordings/transcripts/summaries/translation, connected business tools/calendar, simulations, forwarding/backup/PBX.",
+          "conditions": "Provider-hosted and user-side agents supported. Number coverage 100+ countries not universal number types/rates/registration. Configuration/simulation separate from real calls/sends. Prices etc. unverified.",
+          "data": "Dec14 policy processes call/SMS content, recording/transcript/summary/instructions and registration checks. Default summary on sends transcripts etc. to Gemini; workflow judgment OpenAI/fallback Gemini. No automatic expiry recordings/transcripts; call logs/backups may remain after deletion. Agent deletion differs from past calls, simulations have separate expiry. Google Calendar requested booking only, no general-model training.",
+          "aliases": "AI phone reception, number management, call transcription, call simulation"
+        },
+        "eo": {
+          "description": "Havigi/mastrumi numerojn, AI-ricevisto kun voĉo/instrukcioj/lingvo, alvenaj/eliraj vokoj/SMS, kontaktoj/kampanjoj, registrado/transskribo/resumo/traduko, konektitaj iloj/kalendaro, simulado, plusendo/sekurkopio/PBX.",
+          "conditions": "Provizantaj kaj uzantflankaj agentoj subtenataj. Numeroj en 100+ landoj ne garantias ĉiujn tipojn/tarifojn/registradon. Agordoj/simulado apartaj de realaj vokoj/sendoj. Prezoj ktp nekontrolitaj.",
+          "data": "Politiko 14dec: voka/SMS-enhavo, registrado/transskribo/resumo/instrukcioj kaj registrkontroloj. Defaŭlta resumo sendas transskribojn ktp al Gemini; laborflua juĝo OpenAI/rezerva Gemini. Neniu aŭtomata eksvalidiĝo de registraĵoj/transskriboj; vokprotokoloj/sekurkopioj povas resti post forigo. Agentforigo malsamas al antaŭaj vokoj, simulado aparta limdato. Google Calendar nur petita rezervado, neniu ĝeneralmodela trejnado.",
+          "aliases": "AI-telefonricevisto, numeradministrado, voktransskribo, voksimulado"
+        },
+        "fr": {
+          "description": "Obtenir/gérer numéros, accueil IA voix/instructions/langue, appels entrants/sortants/SMS, contacts/campagnes, enregistrement/transcription/résumé/traduction, outils métier/calendrier liés, simulation, transfert/sauvegarde/PBX.",
+          "conditions": "Agents hébergés fournisseur ou côté utilisateur. Numéros 100+ pays ne garantissent pas tous types/tarifs/inscription. Configuration/simulation distinctes d'appels/envois réels. Prix etc. non vérifiés.",
+          "data": "Politique 14 déc. : contenu appels/SMS, enregistrements/transcriptions/résumés/instructions et vérification inscription. Résumé actif par défaut transmet transcription etc. à Gemini ; décision workflow OpenAI/Gemini secours. Pas expiration auto des enregistrements/transcriptions ; logs/sauvegardes peuvent rester. Suppression agent ≠ anciens appels, simulation expiration distincte. Google Calendar réservation demandée seulement, pas entraînement général.",
+          "aliases": "accueil téléphonique IA, gérer numéros, transcription appels, simulation appels"
+        },
+        "es": {
+          "description": "Obtener/gestionar números, recepción IA voz/instrucciones/idioma, llamadas entrantes/salientes/SMS, contactos/campañas, grabación/transcripción/resumen/traducción, herramientas/calendario conectados, simulación, desvío/respaldo/PBX.",
+          "conditions": "Agentes proveedor y lado usuario. Números 100+ países no garantizan todos tipos/tarifas/registro. Configuración/simulación separadas de llamadas/envíos reales. Precios etc. sin verificar.",
+          "data": "Política 14 dic.: contenido llamada/SMS, grabaciones/transcripciones/resúmenes/instrucciones y registro. Resumen activo por defecto envía transcripción etc. a Gemini; decisión flujo OpenAI/Gemini alternativo. Sin caducidad auto grabación/transcripción; logs/copias pueden quedar. Borrar agente ≠ llamadas anteriores, simulación caducidad distinta. Google Calendar solo reserva solicitada, no entrenamiento general.",
+          "aliases": "recepción telefónica IA, gestionar números, transcribir llamadas, simular llamadas"
+        },
+        "de": {
+          "description": "Telefonnummern bereitstellen/verwalten, KI-Empfang Stimme/Anweisungen/Sprache, ein-/ausgehende Anrufe/SMS, Kontakte/Kampagnen, Aufnahme/Transkript/Zusammenfassung/Übersetzung, verbundene Geschäftstools/Kalender, Simulation, Weiterleitung/Backup/PBX.",
+          "conditions": "Anbieter-/nutzerseitige Agenten unterstützt. Nummern in 100+ Ländern keine Garantie aller Typen/Tarife/Registrierung. Konfiguration/Simulation getrennt von echten Anrufen/Versand. Preise usw. ungeprüft.",
+          "data": "Richtlinie 14.12.: Anruf-/SMS-Inhalte, Aufnahmen/Transkripte/Zusammenfassungen/Anweisungen und Registrierungsprüfung. Zusammenfassung standardmäßig an, Transkript usw. an Gemini; Workflowentscheid OpenAI/Ersatz Gemini. Keine automatische Frist für Aufnahmen/Transkripte; Logs/Backups können nach Löschung bleiben. Agentlöschung ≠ frühere Anrufe, Simulation eigene Frist. Google Calendar nur gewünschte Buchung, kein allgemeines Modelltraining.",
+          "aliases": "KI-Telefonempfang, Rufnummernverwaltung, Anruftranskription, Anrufsimulation"
+        },
+        "pt": {
+          "description": "Obter/gerir números, recepção IA voz/instruções/idioma, chamadas entrada/saída/SMS, contatos/campanhas, gravação/transcrição/resumo/tradução, ferramentas/calendário conectados, simulação, encaminhamento/backup/PBX.",
+          "conditions": "Agentes do fornecedor e do usuário. Números 100+ países não garantem todos tipos/tarifas/cadastro. Configuração/simulação separadas de chamadas/envios reais. Preços etc. não verificados.",
+          "data": "Política 14 dez.: conteúdo chamadas/SMS, gravações/transcrições/resumos/instruções e cadastro. Resumo padrão envia transcrição etc. a Gemini; decisão fluxo OpenAI/Gemini alternativo. Sem expiração automática gravação/transcrição; logs/backups podem ficar após exclusão. Excluir agente ≠ chamadas anteriores, simulação prazo separado. Google Calendar só reserva solicitada, sem treino geral.",
+          "aliases": "recepção telefônica IA, gerir números, transcrever chamadas, simular chamadas"
+        },
+        "zh": {
+          "description": "电话号码配置管理，声音指示语言AI接待，呼入呼出短信联系人活动，录音转写摘要翻译，连接业务工具日历，模拟通话转接备用PBX。",
+          "conditions": "支持供应方及用户侧代理。100多个国家号码覆盖非各类型费用登记保证。设置模拟与实际通话发送分开。价格等未核实。",
+          "data": "12月14日政策处理通话短信内容录音转写摘要指示登记核验。默认摘要启用转写等送Gemini，流程判断OpenAI备用Gemini。录音转写无自动到期，删除后通话记录备份可留。删除代理不等于删历史通话，模拟另期限。Google Calendar仅请求预约用途不做通用模型训练。",
+          "aliases": "AI电话接待、号码管理、通话转写、模拟通话"
+        },
+        "ko": {
+          "description": "전화번호 개설/관리, 음성/지시/언어 AI 접수, 발착신/SMS, 연락처/캠페인, 녹음/전사/요약/번역, 연결 업무도구/캘린더, 모의 통화, 전달/백업/PBX.",
+          "conditions": "업체/사용자 측 에이전트 지원. 번호 100개국 이상은 모든 유형/가격/등록 보장 아님. 설정/모의와 실제 통화/전송 별개. 가격 등 미확인.",
+          "data": "12/14 정책 통화/SMS 내용·녹음/전사/요약/지시·등록 확인 처리. 기본 요약 켜짐 전사 등 Gemini, 흐름 판단 OpenAI/대체 Gemini. 녹음/전사 자동 만료 없음, 삭제 후 기록/백업 남을 수 있음. 에이전트 삭제≠과거 통화 삭제, 모의 별도 기한. Google Calendar 요청 예약용 일반 모델 학습 없음.",
+          "aliases": "AI 전화 접수, 번호 관리, 통화 전사, 모의 통화"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/go-agent-telegram": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/go-agent-telegram",
+      "observation_type": "source_url_observation",
+      "name": "Go Agent - Telegram",
+      "provider": "WodoPress",
+      "version": "1.2.2",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/go-agent-telegram",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2228_2026-12-25.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/go-agent-telegram",
+          "version": "1.2.2"
+        },
+        {
+          "path": "inventory/plugin_details/go-agent-telegram_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.2.2",
+          "provider": "WodoPress"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2491_2026-12-26.json",
+          "roster_id": "atlas-pdf-go-agent-telegram",
+          "scope": "prior_quality_body_reread_same_slug_version_provider",
+          "checked_on": "2026-12-26",
+          "source_url": "https://chatgpt.com/plugins/go-agent-telegram",
+          "version": "1.2.2"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "unretrieved_provider_candidates": [
+        {
+          "url": "https://www.intaraf.com/business/go-agentbot/privacy",
+          "scope": "12/26規約・方針本文取得不可",
+          "language": "und"
+        },
+        {
+          "url": "https://www.intaraf.com/business/go-agentbot/terms",
+          "scope": "12/26規約・方針本文取得不可",
+          "language": "und"
+        }
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-go-agent-telegram",
+        "name": "Go Agent - Telegram",
+        "position": 282,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "管理Telegramグループ/チャンネルへMini App認可済み投稿先・設定を使い文案プレビュー、即時/予約公開。",
+          "conditions": "投稿権限Bot・投稿プロフィール・認証Mini Appで一度接続承認、公開前アクセス再確認とChatGPT承認。テキスト＋任意HTTPSボタン1個、素材/アルバム/投票/ストーリー/有料内容/チャンネルDM不可。料金/枠不明、無料断定不可。",
+          "data": "12/26再読でも規約/方針リンク取得不可。承認済み宛先・投稿内容・予約設定を扱う、保持/共有/実送信未検証。",
+          "aliases": "Telegram投稿予約、チャンネル投稿、テキストプレビュー"
+        },
+        "en": {
+          "description": "Preview text, publish immediately/schedule to administered Telegram groups/channels using approved Mini App destinations/settings.",
+          "conditions": "Posting-authorized bot, posting profile and one-time connection approval in authenticated Mini App; recheck access and ChatGPT approval before publication. Text plus one optional HTTPS button only; no media/albums/polls/stories/paid content/channel DM. Price/quota unknown, not confirmed free.",
+          "data": "Dec26 reread still could not retrieve terms/privacy links. Handles approved destinations, text and schedule; retention/sharing/actual sending unverified.",
+          "aliases": "schedule Telegram posts, channel posting, text preview"
+        },
+        "eo": {
+          "description": "Antaŭrigardi tekston, tuj publikigi/plani al administrataj Telegram-grupoj/kanaloj per aprobitaj Mini App-celoj/agordoj.",
+          "conditions": "Afiŝrajtigita roboto, afiŝprofilo kaj unufoja konekta aprobo en aŭtentikigita Mini App; rekontroli aliron kaj ChatGPT-aprobon antaŭ publikigo. Nur teksto kaj laŭvola HTTPS-butono1; neniuj aŭdvidaĵoj/albumoj/voĉdonoj/rakontoj/paga enhavo/kanala DM. Prezo/kvoto nekonataj, ne konfirmita senpaga.",
+          "data": "Reregado 26dec ankoraŭ ne ricevis kondiĉojn/privatecpolitikon. Traktas aprobitajn celojn/tekston/planon; reteno/kundivido/efektiva sendo nekontrolitaj.",
+          "aliases": "plani Telegram-afiŝojn, kanala afiŝado, teksta antaŭrigardo"
+        },
+        "fr": {
+          "description": "Aperçu texte, publication immédiate/programmée aux groupes/canaux Telegram administrés via destinations/réglages Mini App approuvés.",
+          "conditions": "Bot habilité, profil de publication et approbation connexion unique dans Mini App authentifiée ; revérification accès et approbation ChatGPT avant publier. Texte + 1 bouton HTTPS optionnel seulement ; pas médias/albums/sondages/stories/contenu payant/DM canal. Prix/quotas inconnus, gratuit non confirmé.",
+          "data": "Relecture 26 déc. : conditions/confidentialité toujours inaccessibles. Traite destinations approuvées, texte et programmation ; rétention/partage/envoi réel non vérifiés.",
+          "aliases": "programmer posts Telegram, publier canal, aperçu texte"
+        },
+        "es": {
+          "description": "Vista previa texto, publicar inmediato/programado en grupos/canales Telegram administrados con destinos/ajustes Mini App aprobados.",
+          "conditions": "Bot autorizado a publicar, perfil de publicación y aprobación conexión única en Mini App autenticada; revisar acceso y aprobación ChatGPT antes publicar. Solo texto + 1 botón HTTPS opcional; no medios/álbumes/encuestas/historias/contenido pago/DM canal. Precio/cuota desconocidos, gratis no confirmado.",
+          "data": "Relectura 26 dic.: términos/privacidad inaccesibles. Trata destinos aprobados, texto y programación; retención/compartición/envío real sin verificar.",
+          "aliases": "programar posts Telegram, publicar canal, vista previa texto"
+        },
+        "de": {
+          "description": "Textvorschau, Sofort-/Terminpublikation in verwaltete Telegram-Gruppen/-Kanäle über genehmigte Mini-App-Ziele/Einstellungen.",
+          "conditions": "Bot mit Postrecht, Postprofil und einmalige Verbindungsfreigabe in authentifizierter Mini App; Zugriff erneut prüfen und ChatGPT-Freigabe vor Publikation. Nur Text + optional 1 HTTPS-Button; keine Medien/Alben/Umfragen/Stories/Bezahlinhalte/Kanal-DM. Preis/Kontingent unbekannt, gratis unbestätigt.",
+          "data": "Nachprüfung 26.12.: Bedingungen/Datenschutz weiterhin nicht abrufbar. Verarbeitet genehmigte Ziele, Text und Termin; Aufbewahrung/Weitergabe/realer Versand ungeprüft.",
+          "aliases": "Telegram-Posts planen, Kanalpost, Textvorschau"
+        },
+        "pt": {
+          "description": "Prévia texto, publicar imediato/agendado em grupos/canais Telegram administrados via destinos/configurações Mini App aprovados.",
+          "conditions": "Bot autorizado a publicar, perfil de publicação e aprovação conexão única na Mini App autenticada; rever acesso e aprovação ChatGPT antes publicar. Só texto + 1 botão HTTPS opcional; sem mídia/álbuns/enquetes/stories/conteúdo pago/DM canal. Preço/quotas desconhecidos, grátis não confirmado.",
+          "data": "Releitura 26 dez.: termos/privacidade inacessíveis. Trata destinos aprovados, texto e agendamento; retenção/partilha/envio real não verificados.",
+          "aliases": "agendar posts Telegram, publicar canal, prévia texto"
+        },
+        "zh": {
+          "description": "使用Mini App批准目标及设置，管理的Telegram群组频道文字预览即时定时发布。",
+          "conditions": "需有发帖权Bot、发布资料、认证Mini App一次连接授权，发布前重查权限及ChatGPT批准。仅文字加可选1个HTTPS按钮，无媒体相册投票故事付费内容频道私信。价格配额未知，非确认免费。",
+          "data": "12月26日复查条款隐私仍无法获取。处理批准目标文字预约，留存共享实际发送未核实。",
+          "aliases": "Telegram发帖预约、频道发帖、文字预览"
+        },
+        "ko": {
+          "description": "관리 Telegram 그룹/채널에 Mini App 승인 대상/설정 사용 문안 미리보기, 즉시/예약 게시.",
+          "conditions": "게시 권한 Bot·게시 프로필·인증 Mini App 1회 연결 승인, 게시 전 접근 재확인/ChatGPT 승인. 텍스트와 선택 HTTPS 버튼1개만, 미디어/앨범/투표/스토리/유료 콘텐츠/채널 DM 불가. 가격/한도 불명, 무료 미확인.",
+          "data": "12/26 재확인도 약관/개인정보 링크 미확보. 승인 대상·내용·예약 설정 처리, 보관/공유/실제 전송 미확인.",
+          "aliases": "Telegram 예약 게시, 채널 게시, 텍스트 미리보기"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/atomic-mail-agentic": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/atomic-mail-agentic",
+      "observation_type": "source_url_observation",
+      "name": "Atomic Mail Agentic",
+      "provider": "Atomic Mail",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/atomic-mail-agentic",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2228_2026-12-25.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/atomic-mail-agentic",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/atomic-mail-agentic_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.1",
+          "provider": "Atomic Mail"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2491_2026-12-26.json",
+          "roster_id": "atlas-pdf-atomic-mail-agentic",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://atomicmail.ai/privacy-policy-for-agents"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-atomic-mail-agentic",
+        "name": "Atomic Mail Agentic",
+        "position": 283,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "AIエージェントに公開到達可能な固有受信箱、メール送受信、サポートメール整理、メール業務自動化、エージェント間通信。",
+          "conditions": "エージェント専用方針は公開アルファ、終了後有料サービス無料枠へ移行予定。送信枠/配信可否は評判スコア等で変動。承認・価格・枠具体条件未確認。",
+          "data": "移転先エージェント専用方針（取得表示は再構成文、人用と別）：本文/ヘッダー/添付暗号化保持、配送保存迷惑メール対策等処理。受信箱存続中、削除後バックアップ最大3日、API/Webログ7日。操作者/提供元の管理処理責任区別。",
+          "aliases": "AI受信箱、メール業務自動化、サポートメール整理、エージェント通信"
+        },
+        "en": {
+          "description": "Publicly reachable dedicated inboxes for AI agents, send/receive email, organize support mail, automate email work and agent-to-agent communication.",
+          "conditions": "Agent policy says public alpha, planned transition to free tier of paid service afterward. Sending quotas/deliverability vary by reputation etc. Exact approval/price/quota conditions unverified.",
+          "data": "Redirected agent-specific policy (retrieved display reconstructed, separate from human mail): encrypted body/headers/attachments, delivery/storage/spam processing. Retained while inbox exists, backups up to3d after deletion, API/web logs7d. Distinguishes operator and provider controller/processor duties.",
+          "aliases": "AI agent inbox, email automation, organize support mail, agent communication"
+        },
+        "eo": {
+          "description": "Publike atingeblaj dediĉitaj enirkestoj por AI-agentoj, sendi/ricevi retpoŝton, ordigi subtenpoŝton, aŭtomatigi poŝtlaboron kaj interagentan komunikadon.",
+          "conditions": "Agenta politiko diras publika alfao, planita transiro al senpaga nivelo de paga servo poste. Sendkvoto/livereblo varias laŭ reputacio ktp. Precizaj aprobo/prezo/kvoto nekontrolitaj.",
+          "data": "Alidirektita agentspecifa politiko (ricevita ekrano rekonstruita, aparta de hompoŝto): ĉifritaj teksto/kapoj/aldonaĵoj, livera/stoka/spama prilaboro. Reteno dum enirkesto ekzistas, sekurkopioj ĝis3t post forigo, API/reteja protokolo7t. Distingas datumregajn/prilaborajn respondecojn de operatoro/provizanto.",
+          "aliases": "AI-agenta enirkesto, retpoŝta aŭtomatigo, ordigi subtenpoŝton, interagenta komunikado"
+        },
+        "fr": {
+          "description": "Boîtes dédiées accessibles publiquement pour agents IA, envoi/réception, organisation mails support, automatisation et communication inter-agents.",
+          "conditions": "Politique agents : alpha publique, transition prévue vers palier gratuit du service payant ensuite. Quotas/délivrabilité varient selon réputation etc. Approbations/prix/quotas exacts non vérifiés.",
+          "data": "Politique agents redirigée (affichage obtenu reconstruit, distinct du mail humain) : texte/en-têtes/pièces jointes chiffrés, livraison/stockage/anti-spam. Pendant existence boîte, sauvegardes max3j après suppression, logs API/web7j. Distingue responsabilités opérateur/fournisseur responsable/sous-traitant.",
+          "aliases": "boîte agent IA, automatisation mail, trier mails support, communication agents"
+        },
+        "es": {
+          "description": "Buzones dedicados públicamente alcanzables para agentes IA, enviar/recibir correo, organizar soporte, automatizar trabajo y comunicación entre agentes.",
+          "conditions": "Política agentes: alfa pública, transición prevista a nivel gratuito de servicio pago después. Cuotas/entrega varían por reputación etc. Aprobación/precio/cuotas exactos sin verificar.",
+          "data": "Política agente redirigida (visualización obtenida reconstruida, distinta de correo humano): texto/cabeceras/adjuntos cifrados, entrega/almacenamiento/antispam. Mientras buzón exista, copias hasta3d tras borrado, logs API/web7d. Distingue deberes operador/proveedor responsable/encargado.",
+          "aliases": "buzón agente IA, automatizar correo, organizar soporte, comunicación agentes"
+        },
+        "de": {
+          "description": "Öffentlich erreichbare eigene KI-Agentenpostfächer, Mail senden/empfangen, Supportmails sortieren, Mailarbeit automatisieren und Agentenkommunikation.",
+          "conditions": "Agentenrichtlinie: öffentliche Alpha, danach geplanter Wechsel in Gratisstufe des Bezahldienstes. Versandkontingente/Zustellbarkeit variieren nach Reputation usw. Freigabe/Preis/genaue Limits ungeprüft.",
+          "data": "Weitergeleitete Agentenrichtlinie (abgerufene Anzeige rekonstruiert, getrennt von Menschenmail): Inhalt/Header/Anhänge verschlüsselt, Zustellung/Speicherung/Spamprüfung. Solange Postfach besteht, Backups bis3T nach Löschung, API/Weblogs7T. Betreiber/Anbieter-Controller-/Verarbeiterpflichten unterschieden.",
+          "aliases": "KI-Agentenpostfach, Mailautomatisierung, Supportmails sortieren, Agentenkommunikation"
+        },
+        "pt": {
+          "description": "Caixas dedicadas publicamente alcançáveis para agentes IA, enviar/receber emails, organizar suporte, automatizar trabalho e comunicação entre agentes.",
+          "conditions": "Política agentes: alfa pública, transição prevista para nível grátis de serviço pago depois. Quotas/entrega variam por reputação etc. Aprovação/preço/limites exatos não verificados.",
+          "data": "Política agente redirecionada (exibição obtida reconstruída, distinta de email humano): texto/cabeçalhos/anexos criptografados, entrega/armazenamento/antispam. Enquanto caixa existir, backups até3d após exclusão, logs API/web7d. Distingue responsabilidades operador/fornecedor controlador/processador.",
+          "aliases": "caixa agente IA, automatizar email, organizar suporte, comunicação agentes"
+        },
+        "zh": {
+          "description": "AI代理独立可公开收信邮箱，收发邮件整理客服邮件自动化邮件工作及代理间通信。",
+          "conditions": "代理政策称公开alpha，结束后计划进入付费服务免费层。发送配额送达随信誉等变化。具体审批费用配额未核实。",
+          "data": "跳转代理专用政策（获取显示为重构文本，与人用邮件分开）：正文头部附件加密保存、配送存储反垃圾处理。邮箱存续保留，删除后备份最多3天，API网页日志7天。区分操作者供应方个人数据控制处理责任。",
+          "aliases": "AI代理邮箱、邮件自动化、客服邮件整理、代理通信"
+        },
+        "ko": {
+          "description": "AI 에이전트 외부 도달 가능한 독립 수신함·메일 송수신·지원 메일 분류·메일 업무 자동화·에이전트 간 소통.",
+          "conditions": "에이전트 정책 공개 알파, 이후 유료 서비스 무료층 전환 예정. 전송 한도/송달 평판 점수 등 따라 변동. 구체 승인/가격/한도 미확인.",
+          "data": "이동된 에이전트 전용 정책(확보 표시 재구성 문장, 사람 메일과 별개): 본문/헤더/첨부 암호화 보관, 송달/저장/스팸 처리. 수신함 존속 중 보관, 삭제 후 백업 최대3일, API/웹 로그7일. 운영자/업체 개인정보 관리·처리 책임 구분.",
+          "aliases": "AI 에이전트 수신함, 메일 자동화, 지원 메일 정리, 에이전트 소통"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を285行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
