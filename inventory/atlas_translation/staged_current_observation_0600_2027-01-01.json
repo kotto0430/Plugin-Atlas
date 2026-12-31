@@ -1,0 +1,639 @@
+{
+  "schema_version": 1,
+  "batch": 600,
+  "created_at_jst": "2027-01-01T05:23:00+09:00",
+  "research_parent": "a3e7171208c62785fa6b46baa3a2200bff8e49e5",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "CoinMarketCapの一般AI方針とMCP音声能力、CoinGeckoの閲覧と別Webスワップ、Webullの市場情報と認証注文範囲、Stocktwitsのコミュニティ発言と公的事実、TipRanks旧版と現行版・ログ例外を分離。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/coinmarketcap": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/coinmarketcap",
+      "observation_type": "source_url_observation",
+      "name": "CoinMarketCap",
+      "provider": "CoinMarketCap Mgmt Ltd",
+      "version": "2.0.10",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/coinmarketcap",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2156_2026-12-24.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/coinmarketcap",
+          "version": "2.0.10"
+        },
+        {
+          "path": "inventory/plugin_details/coinmarketcap_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.0.10",
+          "provider": "CoinMarketCap Mgmt Ltd"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://coinmarketcap.com/legal/terms/",
+        "https://coinmarketcap.com/legal/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-coinmarketcap",
+        "name": "CoinMarketCap",
+        "position": 1216,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "暗号資産価格（出来高加重平均）、24時間/7日変動、時価総額・希薄化後評価・出来高、指数・構成比、先物関連・保有集中・市場テーマ、日報、プロジェクト資料、ニュース/イベントを参照。",
+          "conditions": "読取専用調査、取引実行なし。範囲・期間・鮮度はツール別、個別料金/API契約/地域未確認。",
+          "data": "12/1一般方針AI節は入力・フィードバック・任意音声文字起こしを処理、録音自体非保存/非共有。一般ログに検索・端末/IP等。MCP固有音声能力・保持の確認ではなく、別Webウォレット追跡・プロフィールとも別。",
+          "aliases": "暗号資産相場、時価総額、指数、プロジェクト情報"
+        },
+        "en": {
+          "description": "Reads crypto volume-weighted prices, 24h/7d changes, market cap/diluted valuation/volume, indices/dominance, futures-related and concentration/theme metrics, daily reports, project materials/news/events.",
+          "conditions": "Read-only research, no trade execution. Coverage, periods and freshness vary by tool; specific price/API contract/region unverified.",
+          "data": "Dec1 general AI policy covers inputs/feedback/optional voice transcription, says recording itself not stored/shared. General logs may include search/device/IP. Not evidence of MCP voice capability/retention; separate web wallet tracking/profile.",
+          "aliases": "crypto markets, market cap, indices, project information"
+        },
+        "eo": {
+          "description": "Legas kriptajn laŭvolumajn pezaverĝajn prezojn, 24h/7t ŝanĝojn, merkatvaloron/diluitan takson/volumon, indeksojn/dominadon, futuraĵajn kaj koncentriĝajn/temajn mezurojn, tagraportojn, projektmaterialojn/novaĵojn/eventojn.",
+          "conditions": "Nurlega esploro, neniu komerca efektivigo. Kovro, periodoj kaj freŝeco varias laŭ ilo; specifa prezo/API-kontrakto/regiono nekonfirmitaj.",
+          "data": "Ĝenerala AI-politiko1 dec. kovras enigojn/reagon/laŭvolan voĉtransskribon, deklaras ne stoki/kunhavigi registraĵon mem. Ĝeneralaj protokoloj povas havi serĉon/aparaton/IP. Ne pruvo de MCP-voĉo/reteno; apartaj reta monujspurado/profilo.",
+          "aliases": "kriptomerkatoj, merkatvaloro, indeksoj, projektinformoj"
+        },
+        "fr": {
+          "description": "Consulte prix crypto pondérés volume, variations24h/7j, capitalisation/valorisation diluée/volume, indices/dominance, indicateurs dérivés/concentration/thèmes, rapports quotidiens, projets/news/événements.",
+          "conditions": "Recherche lecture seule, aucune exécution. Couverture, périodes et fraîcheur selon outil ; prix/contrat API/région non vérifiés.",
+          "data": "Politique IA générale1/12 entrées/retours/transcription vocale facultative, dit ne pas stocker/partager enregistrement lui-même. Logs généraux peuvent inclure recherche/appareil/IP. Ne prouve pas voix/rétention MCP ; suivi portefeuille web/profil distincts.",
+          "aliases": "marchés crypto, capitalisation, indices, projets"
+        },
+        "es": {
+          "description": "Consulta precios cripto ponderados volumen, cambios24h/7d, capitalización/valor diluido/volumen, índices/dominancia, métricas futuros/concentración/temas, reportes diarios, proyectos/noticias/eventos.",
+          "conditions": "Investigación solo lectura, sin ejecución. Cobertura, períodos y frescura por herramienta; precio/contrato API/región sin verificar.",
+          "data": "Política IA general1/12 entradas/feedback/transcripción opcional, dice no guardar/compartir grabación. Logs generales pueden incluir búsquedas/dispositivo/IP. No demuestra voz/retención MCP; seguimiento billetera web/perfil aparte.",
+          "aliases": "mercados cripto, capitalización, índices, proyectos"
+        },
+        "de": {
+          "description": "Liest volumenbasierte Krypto-Preise, 24h/7T-Änderung, Marktkapitalisierung/verwässerte Bewertung/Volumen, Indizes/Dominanz, Futures-/Konzentrations-/Themenwerte, Tagesberichte, Projektmaterial/News/Ereignisse.",
+          "conditions": "Recherche nur lesend, keine Ausführung. Abdeckung, Zeitraum und Aktualität je Tool; Preis/API-Vertrag/Region ungeprüft.",
+          "data": "Allgemeine KI-Richtlinie1.12.: Eingaben/Feedback/optionale Sprachtranskription, Aufnahme selbst nicht gespeichert/geteilt laut Angabe. Logs ggf. Suche/Gerät/IP. Kein Nachweis von MCP-Sprache/Aufbewahrung; Web-Wallettracking/Profil separat.",
+          "aliases": "Kryptomärkte, Marktkapitalisierung, Indizes, Projektinfo"
+        },
+        "pt": {
+          "description": "Consulta preços cripto ponderados por volume, mudanças24h/7d, capitalização/valor diluído/volume, índices/dominância, métricas futuros/concentração/temas, relatórios diários, projetos/notícias/eventos.",
+          "conditions": "Pesquisa só leitura, sem execução. Cobertura, períodos e atualidade por ferramenta; preço/contrato API/região não verificados.",
+          "data": "Política IA geral1/12 entradas/feedback/transcrição opcional; diz não guardar/compartilhar gravação. Logs gerais podem incluir busca/aparelho/IP. Não comprova voz/retenção MCP; rastreio carteira web/perfil separados.",
+          "aliases": "mercados cripto, capitalização, índices, projetos"
+        },
+        "zh": {
+          "description": "读取加密资产成交量加权价格、24小时/7日变化、市值/稀释估值/成交量、指数占比、期货相关/持仓集中/主题指标、日报、项目资料新闻事件。",
+          "conditions": "只读研究不执行交易。范围期间时效按工具，专属价格/API合同/地区未核实。",
+          "data": "12/1通用AI政策处理输入反馈可选语音转录，称录音本身不存不共享。通用日志可含搜索设备/IP。非MCP语音能力保留的证据，独立Web钱包追踪/资料另计。",
+          "aliases": "加密资产行情、市值、指数、项目信息"
+        },
+        "ko": {
+          "description": "암호자산 거래량 가중 평균 가격, 24시간/7일 변화, 시총·희석 평가·거래량, 지수/비중, 선물 관련/보유 집중/시장 테마, 일보·프로젝트 자료·뉴스/이벤트 조회.",
+          "conditions": "읽기 전용 조사, 거래 실행 없음. 범위·기간·신선도 도구별, 가격/API 계약/지역 미확인.",
+          "data": "12/1 일반 AI 정책 입력/피드백/선택 음성 전사 처리, 녹음 자체 미저장/미공유 설명. 일반 로그 검색/기기/IP 포함 가능. MCP 음성 기능/보관 증거 아님, 별도 웹 지갑 추적/프로필과 구분.",
+          "aliases": "암호자산 시세, 시가총액, 지수, 프로젝트 정보"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/coingecko": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/coingecko",
+      "observation_type": "source_url_observation",
+      "name": "Coingecko",
+      "provider": "Gecko Labs PTE LTD",
+      "version": "2.1.1",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/coingecko",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2156_2026-12-24.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/coingecko",
+          "version": "2.1.1"
+        },
+        {
+          "path": "inventory/plugin_details/coingecko_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.1.1",
+          "provider": "Gecko Labs PTE LTD"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2503_2026-12-27.json",
+          "roster_id": "atlas-pdf-coingecko",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.coingecko.com/en/terms",
+        "https://www.coingecko.com/en/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-coingecko",
+        "name": "CoinGecko",
+        "position": 1217,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "暗号資産の価格・対話チャート・時価総額/出来高・ニュース・プロジェクト情報。最大4銘柄比較、注目・上昇下落、セクター・市場概況。",
+          "conditions": "閲覧説明のみ、売買/スワップ実行未記載。別Webスワップリンクとは別。一般方針21歳未満制限のMCP適用未確認。価格鮮度・料金・権限・地域未確認。",
+          "data": "一般方針はアカウント/利用ログ、解除・同意撤回、事業/法的必要期間保持と削除/匿名化。MCP固有入力・保持未確認、Webスワップ経路の公開ウォレットアドレス処理とは別。",
+          "aliases": "暗号資産比較、4銘柄、チャート、市場概況"
+        },
+        "en": {
+          "description": "Crypto prices, interactive charts, market cap/volume, news and project info; compares up to four coins, trending/gainers/losers, sector and market overview.",
+          "conditions": "Reading described only; trade/swap execution not stated. Separate web swap links. General policy under21 restriction applicability to MCP unverified. Freshness, fees, permissions and region unverified.",
+          "data": "General policy accounts/usage logs, withdrawal, retention for business/legal need then deletion/anonymization. MCP-specific inputs/retention unknown; public wallet addresses on optional web swap route separate.",
+          "aliases": "crypto comparison, four coins, charts, market overview"
+        },
+        "eo": {
+          "description": "Kriptaj prezoj, interagaj diagramoj, merkatvaloro/volumo, novaĵoj kaj projektoj; komparas ĝis kvar monerojn, tendencojn/gajnantojn/perdantojn, sektorojn kaj merkatresumon.",
+          "conditions": "Nur legado priskribita; komerco/interŝanĝo ne priskribita. Retaj swap-ligiloj apartaj. Aplikeblo de ĝenerala sub21-limo al MCP nekonfirmita. Freŝeco, kotizoj, rajtoj kaj regiono nekonfirmitaj.",
+          "data": "Ĝenerala politiko kontoj/uzprotokoloj, revoko, reteno laŭ komerca/jura bezono poste forigo/anonimigo. MCP-enigo/reteno nekonfirmita; publikaj monujadresoj en reta interŝanĝvojo apartaj.",
+          "aliases": "kriptokomparo, kvar moneroj, diagramoj, merkatresumo"
+        },
+        "fr": {
+          "description": "Prix crypto, graphiques interactifs, capitalisation/volume, nouvelles et projets ; compare jusqu'à quatre monnaies, tendances/hausses/baisses, secteurs et marché.",
+          "conditions": "Lecture décrite seulement ; exécution de transaction/swap non indiquée. Liens swap web distincts. Applicabilité MCP de restriction générale moins de21 ans non vérifiée. Fraîcheur, prix, droits et régions non vérifiés.",
+          "data": "Politique générale compte/logs d'usage, retrait, conservation nécessaire entreprise/loi puis suppression/anonymisation. Entrées/rétention MCP inconnues ; adresses publiques portefeuille sur parcours swap web distinctes.",
+          "aliases": "comparaison crypto, quatre monnaies, graphiques, marché"
+        },
+        "es": {
+          "description": "Precios cripto, gráficos interactivos, capitalización/volumen, noticias y proyectos; compara hasta cuatro monedas, tendencias/subidas/bajadas, sectores y mercado.",
+          "conditions": "Solo lectura descrita; no ejecución de compraventa/swap indicada. Enlaces swap web aparte. Aplicación MCP de restricción general menores de21 sin verificar. Frescura, precio, permisos y región sin verificar.",
+          "data": "Política general cuentas/logs uso, revocación, retención necesidad comercial/legal y borrado/anonimización. Entradas/retención MCP desconocidas; direcciones públicas billetera de ruta swap web aparte.",
+          "aliases": "comparar cripto, cuatro monedas, gráficos, mercado"
+        },
+        "de": {
+          "description": "Kryptopreise, interaktive Charts, Marktkapitalisierung/Volumen, News/Projektinfo; Vergleich bis vier Coins, Trends/Gewinner/Verlierer, Sektor-/Marktübersicht.",
+          "conditions": "Nur Lesen beschrieben; Handel/Swap-Ausführung nicht angegeben. Web-Swaplinks separat. Allgemeine Unter21-Beschränkung für MCP ungeprüft. Aktualität, Preis, Rechte, Region ungeprüft.",
+          "data": "Allgemeine Richtlinie Konten/Nutzungslogs, Widerruf, Aufbewahrung nach Geschäfts-/Rechtsbedarf, dann Löschung/Anonymisierung. MCP-Eingaben/Aufbewahrung unbekannt; öffentliche Walletadressen im Web-Swappfad separat.",
+          "aliases": "Kryptovergleich, vier Coins, Charts, Marktübersicht"
+        },
+        "pt": {
+          "description": "Preços cripto, gráficos interativos, capitalização/volume, notícias e projetos; compara até quatro moedas, tendências/altas/baixas, setores e mercado.",
+          "conditions": "Só leitura descrita; execução de negociação/swap não indicada. Links swap web separados. Aplicação MCP da restrição geral menores de21 não verificada. Atualidade, preço, permissões e região não verificados.",
+          "data": "Política geral contas/logs uso, revogação, retenção conforme necessidade comercial/legal depois exclusão/anonimização. Entradas/retenção MCP incertas; endereços públicos carteira na rota swap web separados.",
+          "aliases": "comparar cripto, quatro moedas, gráficos, mercado"
+        },
+        "zh": {
+          "description": "加密资产报价、交互图表、市值成交量、新闻项目信息，最多4币比较、热门/涨跌、行业市场概览。",
+          "conditions": "仅描述查看，未描述买卖/兑换执行。Web兑换链接另计。通用政策21岁以下限制是否适用MCP未核实。时效价格权限地区未核实。",
+          "data": "通用政策账户使用日志、撤销同意、商业法律必要期间保留后删/匿名化。MCP输入保留未核实，Web可选兑换公开钱包地址另计。",
+          "aliases": "加密资产比较、四币、图表、市场概览"
+        },
+        "ko": {
+          "description": "암호자산 가격·대화형 차트·시총/거래량·뉴스/프로젝트 정보. 최대4코인 비교, 인기/상승 하락, 섹터·시장 개요.",
+          "conditions": "조회만 설명, 매매/스왑 실행 미기재. 웹 스왑 링크 별도. 일반 21세 미만 제한 MCP 적용 미확인. 시세 신선도·가격·권한·지역 미확인.",
+          "data": "일반 정책 계정/이용 로그, 철회, 사업/법적 필요 기간 보관 후 삭제/익명화. MCP 입력/보관 미확인, 웹 선택 스왑 경로 공개 지갑 주소 별도.",
+          "aliases": "암호자산 비교, 4코인, 차트, 시장 개요"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "display_name_note_ja": "保存済み前回説明では見出しCoingecko、App欄CoinGecko。表記を勝手に統一せず同一URLの観測と旧名簿候補を区別。"
+    },
+    "https://chatgpt.com/plugins/webull": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/webull",
+      "observation_type": "source_url_observation",
+      "name": "Webull",
+      "provider": "Webull",
+      "version": "1.2.3",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/webull?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_879_2026-12-15.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/webull?locale=id-ID&search=a",
+          "version": "1.2.3"
+        },
+        {
+          "path": "inventory/plugin_details/webull_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.2.3",
+          "provider": "Webull"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2516_2026-12-27.json",
+          "roster_id": "atlas-pdf-webull",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://u1sweb.webullfinance.com/agreement/621d3e715c5544a69dd31c1a6e37f514.pdf",
+        "https://u1sweb.webullfinance.com/agreement/1854ab94bcda4accbaf16bfe545e31a3.pdf"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-webull",
+        "name": "Webull",
+        "position": 1218,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "銘柄・市場情報調査、連携口座残高/保有・対応注文関連操作を扱う掲載。",
+          "conditions": "OAuthが必要な口座・注文関連と市場調査を分離。地域・口座権限に依存、重要操作確認との説明。チャットで可能な注文段階、実売買/入出金、価格・枠未検証。",
+          "data": "提供元規約/方針PDF。口座情報、注文内容、照会のカード固有保持・第三者共有未確定。ホスト共有注意別。",
+          "aliases": "銘柄調査、市場情報、口座残高参照、保有情報"
+        },
+        "en": {
+          "description": "Listing covers symbol/market research, connected account balances/holdings and supported order-related operations.",
+          "conditions": "Separate market research from OAuth-required account/order operations. Region and permissions vary, significant actions require confirmation per listing. Exact order stages, real trading/deposits/withdrawals, price and quota unverified.",
+          "data": "Provider terms/privacy PDFs. Card-specific retention/third-party sharing of account/order/query data unconfirmed. Host sharing notice separate.",
+          "aliases": "ticker research, market info, account balance view, holdings"
+        },
+        "eo": {
+          "description": "Listo kovras simbol/merkatan esploron, ligitajn kontosaldojn/posedaĵojn kaj subtenatajn ord-rilatajn operaciojn.",
+          "conditions": "Apartigi merkatesploron de OAuth-bezonaj konto/ordoperacioj. Regiono kaj rajtoj varias, gravaj agoj bezonas konfirmon laŭ listo. Precizaj ordstadioj, reala komercado/deponoj/elprenoj, prezo/kvoto nekonfirmitaj.",
+          "data": "Provizantaj kondiĉaj/privatecaj PDF-oj. Karta reteno/tria kunhavigo de konto/ord/petaj datumoj nekonfirmita. Gastiganta avizo aparta.",
+          "aliases": "simbolesploro, merkata informo, kontosaldo, posedaĵoj"
+        },
+        "fr": {
+          "description": "Fiche : recherche titres/marchés, soldes/positions du compte lié et opérations liées aux ordres prises en charge.",
+          "conditions": "Recherche marché distincte des opérations compte/ordre nécessitant OAuth. Régions/droits varient, actions importantes avec confirmation selon fiche. Étapes d'ordre exactes, transactions/dépôts/retraits réels, prix/quota non vérifiés.",
+          "data": "PDF conditions/confidentialité. Conservation/partage tiers propres des données comptes/ordres/requêtes non confirmés. Avis hôte distinct.",
+          "aliases": "recherche titres, marché, consulter solde, positions"
+        },
+        "es": {
+          "description": "Ficha: investigación símbolos/mercado, saldos/posiciones de cuenta vinculada y operaciones relacionadas con órdenes compatibles.",
+          "conditions": "Separa investigación de operaciones cuenta/orden con OAuth. Región/permisos variables, acciones importantes requieren confirmación según ficha. Etapas exactas, operaciones/depósitos/retiros reales, precio/cupo sin verificar.",
+          "data": "PDF términos/privacidad. Retención/compartir terceros propios de cuenta/orden/consulta sin confirmar. Aviso host aparte.",
+          "aliases": "investigar símbolos, mercado, ver saldo, posiciones"
+        },
+        "de": {
+          "description": "Karte: Ticker-/Marktrecherche, verbundene Kontosalden/Bestände und unterstützte orderbezogene Vorgänge.",
+          "conditions": "Marktrecherche getrennt von OAuth-pflichtigen Konto-/Ordervorgängen. Region/Rechte variieren, bedeutende Aktionen laut Karte mit Bestätigung. Genaue Orderstufen, realer Handel/Ein-/Auszahlung, Preis/Quote ungeprüft.",
+          "data": "Anbieter-Bedingungs-/Datenschutz-PDFs. Kartenspezifische Aufbewahrung/Drittfreigabe von Konto-, Order- und Abfragedaten ungeklärt. Host-Hinweis separat.",
+          "aliases": "Tickersuche, Marktinfo, Kontostand ansehen, Bestände"
+        },
+        "pt": {
+          "description": "Ficha: pesquisa códigos/mercado, saldos/posições da conta vinculada e operações relacionadas a ordens suportadas.",
+          "conditions": "Pesquisa separada de operações conta/ordem com OAuth. Região/permissões variam, ações importantes exigem confirmação segundo ficha. Etapas exatas, negociação/depósito/saque reais, preço/cota não verificados.",
+          "data": "PDF termos/privacidade. Retenção/compartilhamento terceiros próprios de conta/ordem/consulta não confirmados. Aviso host separado.",
+          "aliases": "pesquisa códigos, mercado, ver saldo, posições"
+        },
+        "zh": {
+          "description": "卡片描述代码市场研究、关联账户余额持仓及支持的订单相关操作。",
+          "conditions": "市场研究与需OAuth的账户/订单操作区分。依地区及权限，卡片称重要操作需确认。确切订单阶段、实际交易出入金、价格额度未核实。",
+          "data": "提供方条款隐私PDF。账户订单查询数据专属保留第三方共享未确认。宿主提示另计。",
+          "aliases": "代码研究、市场信息、余额查看、持仓信息"
+        },
+        "ko": {
+          "description": "종목·시장 조사, 연결 계좌 잔액/보유·지원 주문 관련 조작을 설명한 카드.",
+          "conditions": "OAuth 필요 계좌/주문과 시장 조사 구분. 지역·계좌 권한 따라 다름, 중요 조작 확인 설명. 정확한 주문 단계, 실제 매매/입출금, 가격·한도 미확인.",
+          "data": "제공자 약관/정책 PDF. 계좌/주문/조회 데이터 카드 전용 보관·제3자 공유 미확정. 호스트 안내 별도.",
+          "aliases": "종목 조사, 시장 정보, 잔액 조회, 보유 정보"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/stocktwits": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/stocktwits",
+      "observation_type": "source_url_observation",
+      "name": "Stocktwits",
+      "provider": "Stocktwits",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/stocktwits?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_842_2026-12-15.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/stocktwits?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/stocktwits_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Stocktwits"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://stocktwits.com/about/legal/terms/",
+        "https://stocktwits.com/about/legal/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-stocktwits",
+        "name": "Stocktwits",
+        "position": 1220,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "株・ETF・暗号資産・先物等の市場コミュニティを自然文検索。個人投資家反応、話題銘柄、Watcher活動、決算反応・速報の文脈。",
+          "conditions": "コミュニティ会話≠公式開示/取引データ。事実性保証なし、投稿・売買・通知・料金・アカウント・地域未確認。",
+          "data": "一般方針はサイト/アプリ/API対象、会員投稿と検索コネクター入力保持は別。カード固有保持未確認、ホスト共有注意別。",
+          "aliases": "市場コミュニティ、投資家心理、話題銘柄、決算反応"
+        },
+        "en": {
+          "description": "Natural-language search of market communities for stocks, ETFs, crypto, futures etc.; retail sentiment, trending symbols, Watcher activity, earnings reactions and breaking-news context.",
+          "conditions": "Community conversation not official disclosures/trade data, no factual guarantee. Posting/trading/alerts, price/account/region unverified.",
+          "data": "General policy covers site/app/API; member posts distinct from search connector input retention. Specific retention unverified, host sharing separate.",
+          "aliases": "market community, investor sentiment, trending symbols, earnings reactions"
+        },
+        "eo": {
+          "description": "Naturalingva serĉo de merkatkomunumoj pri akcioj, ETF, kripto, futuraĵoj ktp.; podetalaj reagoj, tendencaj simboloj, Watcher-agado, rezultreagoj kaj novaĵkunteksto.",
+          "conditions": "Komunuma babilo ne oficialaj dokumentoj/komercdatumoj, neniu fakta garantio. Afiŝado/komerco/atentigoj, prezo/konto/regiono nekonfirmitaj.",
+          "data": "Ĝenerala politiko retejo/apo/API; membraj afiŝoj apartaj de serĉkonektila eniga reteno. Specifa reteno nekonfirmita, gastiganta kunhavigo aparta.",
+          "aliases": "merkatkomunumo, investsentimento, tendencaj simboloj, rezultreagoj"
+        },
+        "fr": {
+          "description": "Recherche naturelle communautés marché actions, ETF, crypto, futures etc. ; sentiment particuliers, titres tendance, activité Watcher, réactions résultats et contexte actualités.",
+          "conditions": "Conversation communautaire ≠ données officielles/transactions, aucune garantie factuelle. Publication/trading/alertes, prix/compte/région non vérifiés.",
+          "data": "Politique générale site/appli/API ; posts membres distincts de conservation requêtes connecteur. Conservation propre non vérifiée, partage hôte distinct.",
+          "aliases": "communauté marché, sentiment investisseurs, titres tendance, réactions résultats"
+        },
+        "es": {
+          "description": "Busca en lenguaje natural comunidades mercado acciones, ETF, cripto, futuros etc.; sentimiento minorista, símbolos tendencia, actividad Watcher, reacciones resultados y contexto noticias.",
+          "conditions": "Conversación comunitaria no documentos oficiales/datos transacciones, sin garantía factual. Publicar/operar/alertas, precio/cuenta/región sin verificar.",
+          "data": "Política general sitio/app/API; publicaciones miembros distintas de retención entradas conector. Retención específica sin verificar, compartir host aparte.",
+          "aliases": "comunidad mercado, sentimiento inversores, tendencias símbolos, reacciones resultados"
+        },
+        "de": {
+          "description": "Natürlichsprachige Suche in Marktcommunities zu Aktien, ETF, Krypto, Futures usw.; Privatanlegersentiment, Trendticker, Watcher-Aktivität, Ergebnisreaktionen und Nachrichtenkontext.",
+          "conditions": "Community-Gespräche keine amtlichen Meldungen/Handelsdaten, keine Faktengarantie. Posten/Handel/Alarme, Preis/Konto/Region ungeprüft.",
+          "data": "Allgemeine Richtlinie Website/App/API; Mitgliederbeiträge getrennt von Suchconnector-Eingabeaufbewahrung. Spezifische Aufbewahrung ungeprüft, Host separat.",
+          "aliases": "Marktcommunity, Anlegersentiment, Trendticker, Ergebnisreaktionen"
+        },
+        "pt": {
+          "description": "Busca linguagem natural comunidades mercado ações, ETF, cripto, futuros etc.; sentimento varejo, códigos em alta, atividade Watcher, reações resultados e contexto notícias.",
+          "conditions": "Conversas comunidade não documentos oficiais/dados transações, sem garantia factual. Publicar/negociar/alertas, preço/conta/região não verificados.",
+          "data": "Política geral site/app/API; posts membros distintos retenção entradas conector. Retenção específica não verificada, host separado.",
+          "aliases": "comunidade mercado, sentimento investidores, tendências códigos, reações resultados"
+        },
+        "zh": {
+          "description": "自然语言搜索股票ETF加密资产期货等市场社区；散户情绪、热门代码、Watcher动态、财报反应和快讯背景。",
+          "conditions": "社区对话非官方披露/交易数据，不保证事实。发帖交易提醒、价格账户地区未核实。",
+          "data": "通用政策适用网站应用API，会员发帖不同于搜索连接输入保留。专属保留未核实，宿主共享另计。",
+          "aliases": "市场社区、投资者情绪、热门代码、财报反应"
+        },
+        "ko": {
+          "description": "주식·ETF·암호자산·선물 시장 커뮤니티 자연어 검색, 개인 투자자 반응·화제 종목·Watcher 활동·실적 반응/속보 맥락.",
+          "conditions": "커뮤니티 대화는 공식 공시/거래 데이터 아님, 사실 보장 없음. 게시·매매·알림·가격·계정·지역 미확인.",
+          "data": "일반 정책 사이트/앱/API 적용, 회원 게시와 검색 연결 입력 보관 별도. 전용 보관 미확인, 호스트 공유 별도.",
+          "aliases": "시장 커뮤니티, 투자자 심리, 화제 종목, 실적 반응"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/tipranks": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/tipranks",
+      "observation_type": "source_url_observation",
+      "name": "TipRanks",
+      "provider": "TipRanks Ltd.",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/tipranks?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_858_2026-12-15.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/tipranks?locale=id-ID&search=a",
+          "version": "2.0.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/tipranks_2026-12-07.json",
+          "scope": "prior_same_slug_provider_different_version_not_current_or_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "TipRanks Ltd.",
+          "source_url": "https://chatgpt.com/plugins/tipranks"
+        }
+      ],
+      "provider_sources": [
+        "https://mcp.tipranks.com/terms",
+        "https://mcp.tipranks.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-tipranks",
+        "name": "TipRanks",
+        "position": 1223,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "株価、アナリスト合意・目標価格、Smart Score、財務/決算、ニュース、内部者/議員活動、ETF/オプション、為替・商品・暗号資産、日程表、許可保有銘柄を参照。",
+          "conditions": "情報用途、相場遅延あり。規約は速度・月枠・Stripe有料枠。最低プラン・価格・地域・取引機能未確認。旧1.0.0→2.0.0の機能差未確認。",
+          "data": "専用方針は引数原則非保存、エラー不正値引用例外。利用ログ120日、認証等90日、更新トークン標準30日。外部相場照会を利用者IDと結び付けないと説明。ホスト共有別。",
+          "aliases": "株式調査、アナリスト評価、決算、ETF、経済日程"
+        },
+        "en": {
+          "description": "Reads quotes, analyst consensus/targets, Smart Score, financials/earnings, news, insider/lawmaker activity, ETFs/options, FX/commodities/crypto, calendars and authorized holdings.",
+          "conditions": "Information only, quotes may lag. Terms describe speed/monthly limits and Stripe paid tiers. Minimum plan, price, region and trading unverified. Feature changes from1.0.0 to2.0.0 unverified.",
+          "data": "Dedicated policy generally no argument storage except invalid value quoted in errors. Usage logs120d, auth etc90d, refresh tokens standard30d. External market requests not linked to user ID per policy. Host sharing separate.",
+          "aliases": "stock research, analyst ratings, earnings, ETF, economic calendar"
+        },
+        "eo": {
+          "description": "Legas kurzojn, analizistan konsenton/celojn, Smart Score, financojn/rezultojn, novaĵojn, internulajn/leĝdonantajn agadojn, ETF/opciojn, valutojn/varojn/kripton, kalendarojn kaj rajtigitajn posedaĵojn.",
+          "conditions": "Nur informo, kurzoj povas prokrasti. Kondiĉoj rapideco/monataj limoj kaj Stripe pagaj niveloj. Minimuma plano, prezo, regiono kaj komercado nekonfirmitaj. Funkciaj diferencoj1.0.0 ĝis2.0.0 nekonfirmitaj.",
+          "data": "Dediĉita politiko ĝenerale ne stokas argumentojn krom erara nevalida valoro citita. Uzprotokoloj120t, aŭtentikigo ktp90t, refreŝsignoj ordinare30t. Ekstermerkataj petoj ne ligitaj al uzant-ID laŭ politiko. Gastiganta kunhavigo aparta.",
+          "aliases": "akcia esploro, analizistaj taksoj, rezultoj, ETF, ekonomia kalendaro"
+        },
+        "fr": {
+          "description": "Consulte cours, consensus/objectifs analystes, Smart Score, finances/résultats, news, activités initiés/élus, ETF/options, devises/matières/crypto, calendriers et détentions autorisées.",
+          "conditions": "Information seule, cours potentiellement retardés. Conditions vitesse/quotas mensuels et offres Stripe. Offre minimale, prix, région, trading non vérifiés. Différences fonctionnelles1.0.0→2.0.0 non vérifiées.",
+          "data": "Politique dédiée : arguments généralement non gardés, exceptions valeurs invalides citées en erreur. Logs usage120j, auth etc90j, jetons renouvellement standard30j. Requêtes marché externes non liées ID utilisateur selon politique. Partage hôte distinct.",
+          "aliases": "recherche actions, avis analystes, résultats, ETF, calendrier économique"
+        },
+        "es": {
+          "description": "Consulta cotizaciones, consenso/objetivos analistas, Smart Score, finanzas/resultados, noticias, actividad internos/legisladores, ETF/opciones, divisas/materias/cripto, calendarios y posiciones autorizadas.",
+          "conditions": "Solo información, cotizaciones pueden retrasarse. Términos velocidad/límites mensuales y planes Stripe. Plan mínimo, precio, región y compraventa sin verificar. Diferencias funciones1.0.0→2.0.0 sin verificar.",
+          "data": "Política específica argumentos generalmente no almacenados salvo valor inválido citado en error. Logs uso120d, auth etc90d, tokens renovación30d estándar. Consultas mercado externas no ligadas ID según política. Host aparte.",
+          "aliases": "investigación acciones, ratings analistas, resultados, ETF, calendario económico"
+        },
+        "de": {
+          "description": "Liest Kurse, Analystenkonsens/Kursziele, Smart Score, Finanzen/Ergebnisse, News, Insider-/Abgeordnetenaktivität, ETF/Optionen, Devisen/Rohstoffe/Krypto, Kalender und autorisierte Bestände.",
+          "conditions": "Nur Information, Kurse ggf. verzögert. Bedingungen Geschwindigkeit/Monatslimits und Stripe-Tarife. Mindesttarif, Preis, Region, Handel ungeprüft. Funktionsunterschiede1.0.0→2.0.0 ungeprüft.",
+          "data": "Spezifische Richtlinie Argumente meist nicht gespeichert außer ungültige Werte in Fehlern. Nutzungslogs120T, Auth usw90T, Refresh-Tokens standard30T. Externe Marktabfragen laut Richtlinie nicht mit Nutzer-ID verknüpft. Host separat.",
+          "aliases": "Aktienrecherche, Analystenratings, Ergebnisse, ETF, Wirtschaftskalender"
+        },
+        "pt": {
+          "description": "Lê cotações, consenso/metas analistas, Smart Score, finanças/resultados, notícias, atividade internos/legisladores, ETF/opções, câmbio/commodities/cripto, calendários e posições autorizadas.",
+          "conditions": "Só informação, cotações podem atrasar. Termos velocidade/limites mensais e planos Stripe. Plano mínimo, preço, região e negociação não verificados. Diferenças funções1.0.0→2.0.0 não verificadas.",
+          "data": "Política específica argumentos geralmente não salvos salvo valor inválido citado em erro. Logs uso120d, auth etc90d, tokens renovação padrão30d. Consultas externas mercado não ligadas ao ID segundo política. Host separado.",
+          "aliases": "pesquisa ações, ratings analistas, resultados, ETF, calendário econômico"
+        },
+        "zh": {
+          "description": "查股价、分析师共识目标价、Smart Score、财务财报、新闻、内部人/议员活动、ETF期权、外汇商品加密资产、日历及授权持仓。",
+          "conditions": "仅信息，报价可延迟。条款速度月额度与Stripe付费层。最低计划价格地区交易功能未核实，旧1.0.0到2.0.0功能差未核实。",
+          "data": "专属政策参数原则不存，错误引用无效值例外。使用日志120天、认证等90天、刷新令牌标准30天。称外部行情查询不关联用户ID。宿主共享另计。",
+          "aliases": "股票研究、分析师评级、财报、ETF、经济日历"
+        },
+        "ko": {
+          "description": "주가·애널리스트 합의/목표가·Smart Score·재무/실적·뉴스·내부자/의원 활동·ETF/옵션·외환/상품/암호자산·일정·허용 보유 조회.",
+          "conditions": "정보용, 시세 지연 가능. 약관 속도/월 한도/Stripe 유료 등급. 최저 플랜·가격·지역·거래 미확인. 1.0.0→2.0.0 기능 차이 미확인.",
+          "data": "전용 정책 인수 원칙 미저장, 오류 무효 값 인용 예외. 사용 로그120일, 인증 등90일, 갱신 토큰 기본30일. 외부 시세 조회 사용자 ID 미연결 설명. 호스트 공유 별도.",
+          "aliases": "주식 조사, 애널리스트 평가, 실적, ETF, 경제 일정"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1235行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
