@@ -1,0 +1,621 @@
+{
+  "schema_version": 1,
+  "batch": 595,
+  "created_at_jst": "2027-01-01T04:33:00+09:00",
+  "research_parent": "e9d398139d410bcaaa461ad365812af432d0012b",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、同URL・提供元表示・版の旧詳細（存在時）と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "CalorieGoalsの削除・目標変更範囲の矛盾を保留、Axisの永続記録、Know My Mealsの読取連携と本体音声処理、Healthcare Public Dataの公共資料と個人記録、Torevoの食事案と本体承認を分離。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/caloriegoals": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/caloriegoals",
+      "observation_type": "source_url_observation",
+      "name": "CalorieGoals",
+      "provider": "Rebrand Software, LLC",
+      "version": "1.8.4",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/caloriegoals?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2185_2026-12-24.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/caloriegoals?locale=id-ID&search=a",
+          "version": "1.8.4"
+        },
+        {
+          "path": "inventory/plugin_details/caloriegoals_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.8.4",
+          "provider": "Rebrand Software, LLC"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.caloriegoals.app/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-caloriegoals",
+        "name": "CalorieGoals",
+        "position": 1157,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "食事・水分・運動の記録と目標比較、USDA FDC/保存食品の栄養値、食品グループ/レシピ、日付・曜日反復献立と買物リスト。過去日記録可。",
+          "conditions": "アカウント連携。カードは目標含む読書き、当日/未来の記録を1件ずつ（本体作成分も）削除可とするが、方針は目標変更不可、AIが15分以内に追加した入力の取消のみ。実装差保留。一般Premiumあり、13歳未満対象外、連携料金/枠/地域未確認。",
+          "data": "方針ではログ・目標等を共有、氏名/メール/請求/身体詳細対象外、消費量から体重推測可能。監査ログと追加記録参照90日、解除は将来のみ。削除後バックアップ最大120日、試用重複防止仮名化指紋無期限。健康プラットフォーム由来データの外部AI送信否定は別処理。ホスト共有別。",
+          "aliases": "食事記録、水分、運動、献立、買物リスト"
+        },
+        "en": {
+          "description": "Logs food, water and exercise, compares goals, uses USDA FDC/saved food nutrients, reusable groups/recipes, repeating dated/weekday meals and shopping lists. Past-date entry supported.",
+          "conditions": "Linked account. Card describes read/write including goals and deleting one current/future entry including app-created; policy says no goal changes and undo only AI-added entries within 15 min. Implementation difference unresolved. General Premium, excludes under 13; connector price/quota/region unverified.",
+          "data": "Policy shares logs/goals, excludes name/email/billing/body profile; weight may be inferred from expenditure. Audit metadata and added-entry references 90d; revocation future only. Deleted account backups up to 120d, pseudonymous trial-dedup fingerprint indefinite. General denial of sending health-platform data to external AI is separate. Host sharing separate.",
+          "aliases": "food log, water, exercise, meal planning, shopping list"
+        },
+        "eo": {
+          "description": "Registras manĝon, akvon kaj ekzercadon, komparas celojn, uzas USDA FDC/konservitajn manĝvalorojn, reuzeblajn grupojn/receptojn, datitajn/semajnajn ripetajn menuojn kaj aĉetlistojn. Pasintdata enigo eblas.",
+          "conditions": "Ligita konto. Karto priskribas legadon/skribadon inkluzive celojn kaj forigon de unu nuna/estonta enigo inkluzive apo-kreitan; politiko malpermesas celŝanĝon kaj nur malfaras AI-aldonon ene de 15 min. Efektiva diferenco nesolvita. Ĝenerala Premium, ne sub 13; prezo/kvoto/regiono de konektilo nekonfirmitaj.",
+          "data": "Politiko kunhavigas registrojn/celojn, ne nomon/retpoŝton/fakturadon/korpajn profilojn; pezo eble deduktebla el elspezo. Reviziaj metadatumoj kaj referencoj de aldonoj 90t; revoko nur estonte. Sekurkopioj post kontoforigo ĝis120t, pseŭdonima provduobliga fingrospuro senlime. Ĝenerala neo de sanplatformaj datumoj al ekstera AI aparta. Gastiganta kunhavigo aparta.",
+          "aliases": "manĝoregistro, akvo, ekzercado, menuplano, aĉetlisto"
+        },
+        "fr": {
+          "description": "Consigne repas, eau, exercice, compare objectifs, USDA FDC/aliments sauvegardés, groupes/recettes, menus récurrents par date/jour et listes d'achats. Saisie passée possible.",
+          "conditions": "Compte lié. Fiche : lecture/écriture y compris objectifs, suppression unitaire actuelle/future même créée dans l'appli ; politique : pas de changement d'objectif, annulation seulement ajout IA sous 15 min. Divergence non résolue. Premium général, pas moins de 13 ans ; prix/quota/région du connecteur non vérifiés.",
+          "data": "Politique partage journaux/objectifs, exclut nom/email/facturation/profil corporel ; poids déductible des dépenses. Audit métadonnées/références des ajouts 90j ; révocation future seulement. Sauvegardes compte supprimé jusqu'à120j, empreinte pseudonyme anti-essais multiples indéfinie. Non-envoi général des données plateforme santé à IA externe distinct. Partage hôte distinct.",
+          "aliases": "journal repas, eau, exercice, menus, liste courses"
+        },
+        "es": {
+          "description": "Registra comida, agua, ejercicio, compara metas, USDA FDC/alimentos guardados, grupos/recetas reutilizables, menús repetidos por fecha/día y listas de compras. Entradas pasadas posibles.",
+          "conditions": "Cuenta vinculada. Ficha: lectura/escritura incluidas metas y borrar una entrada actual/futura incluso de app; política: sin cambiar metas y deshacer solo entrada IA de últimos 15 min. Diferencia pendiente. Premium general, no menores de 13; precio/cupo/región del conector sin verificar.",
+          "data": "Política comparte registros/metas, excluye nombre/email/facturación/perfil corporal; peso inferible de gasto. Auditoría y referencias de adiciones 90d; revocación solo futura. Backups tras eliminar cuenta hasta120d, huella seudónima antirrepetición de prueba indefinida. Negación general de envío de datos plataforma salud a IA externa aparte. Compartir host aparte.",
+          "aliases": "diario comida, agua, ejercicio, menús, lista compra"
+        },
+        "de": {
+          "description": "Protokolliert Essen, Wasser und Sport, Zielvergleich, USDA FDC/gespeicherte Lebensmittel, Gruppen/Rezepte, wiederkehrende Mahlzeiten nach Datum/Wochentag und Einkaufslisten. Vergangene Einträge möglich.",
+          "conditions": "Verknüpftes Konto. Karte: Lesen/Schreiben inkl. Ziele und einzelnes Löschen heutiger/künftiger auch App-Einträge; Richtlinie: keine Zieländerung, nur KI-Eingabe binnen 15 Min rückgängig. Unterschied offen. Allgemeines Premium, nicht unter 13; Connectorpreis/Quote/Region ungeprüft.",
+          "data": "Richtlinie teilt Logs/Ziele, keine Namen/E-Mail/Abrechnung/Körperprofile; Gewicht aus Verbrauch ableitbar. Auditmetadaten/Referenzen von Zusätzen 90T; Widerruf nur künftig. Backups nach Kontolöschung bis120T, pseudonymer Test-Deduplizierungsfingerabdruck unbegrenzt. Allgemeine Nichtweitergabe von Gesundheitsplattformdaten an externe KI separat. Host-Freigabe separat.",
+          "aliases": "Ernährungsprotokoll, Wasser, Sport, Speiseplan, Einkaufsliste"
+        },
+        "pt": {
+          "description": "Registra alimentação, água, exercício, compara metas, USDA FDC/alimentos salvos, grupos/receitas, menus recorrentes por data/dia e listas de compras. Entradas passadas possíveis.",
+          "conditions": "Conta vinculada. Ficha: leitura/escrita inclusive metas e excluir uma entrada atual/futura até criada no app; política: não altera metas, desfaz só entrada IA em 15 min. Divergência pendente. Premium geral, não menores de 13; preço/cota/região do conector não verificados.",
+          "data": "Política compartilha registros/metas, exclui nome/e-mail/faturamento/perfil corporal; peso inferível do gasto. Auditoria e referências de adições 90d; revogação só futura. Backups após excluir conta até120d, impressão pseudônima antirrepetição de teste indefinida. Negativa geral de envio dados plataforma saúde a IA externa separada. Compartilhamento host separado.",
+          "aliases": "diário alimentar, água, exercício, menus, lista compras"
+        },
+        "zh": {
+          "description": "记录饮食、饮水和运动，与目标比较；USDA FDC/已存食品营养值、复用组/食谱、按日期/星期重复菜单及购物清单。可补录过去日期。",
+          "conditions": "需关联账户。卡片称可读写含目标及逐条删除当天/未来记录（含本体创建），政策称不可改目标，仅撤销15分钟内AI新增记录。实现差异待核。通用Premium，不面向13岁以下；连接价格额度地区未核实。",
+          "data": "政策共享日志/目标，排除姓名邮箱账单身体资料；可由消耗推测体重。审计元数据及新增记录引用90天，撤销只停未来。删账户备份最长120天，防重复试用假名指纹无限期。通用否认向外部AI发送健康平台数据属另项处理。宿主共享另计。",
+          "aliases": "饮食记录、饮水、运动、菜单、购物清单"
+        },
+        "ko": {
+          "description": "식사·수분·운동 기록, 목표 비교, USDA FDC/저장 음식 영양값, 재사용 그룹/레시피, 날짜/요일 반복 식단, 쇼핑 목록. 과거 날짜 입력 가능.",
+          "conditions": "계정 연결. 카드는 목표 포함 읽기/쓰기와 당일/미래 기록(본체 생성 포함) 개별 삭제를 설명하나 정책은 목표 변경 불가, AI가 15분 내 추가한 입력만 취소. 실제 차이 보류. 일반 Premium, 13세 미만 제외; 연결 가격·한도·지역 미확인.",
+          "data": "정책은 로그/목표 공유, 이름·이메일·결제·신체 프로필 제외, 소비량으로 체중 추측 가능. 감사 로그/추가 기록 참조90일, 해제는 미래만. 계정 삭제 백업 최대120일, 중복 체험 방지 가명 지문 무기한. 건강 플랫폼 데이터 외부 AI 미전송 일반 설명은 별도. 호스트 공유 별도.",
+          "aliases": "식사 기록, 수분, 운동, 식단, 장보기"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "公式カードは目標を含む読書き・当日未来の本体記録含む個別削除可、提供元方針は目標変更不可・AIの15分以内の追加のみ取消。現行版の実装能力を確定しない。",
+        "evidence_refs": [
+          "https://chatgpt.com/plugins/caloriegoals?locale=id-ID&search=a",
+          "https://www.caloriegoals.app/privacy"
+        ]
+      }
+    },
+    "https://chatgpt.com/plugins/axis": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/axis",
+      "observation_type": "source_url_observation",
+      "name": "Axis",
+      "provider": "Unboxed LLC",
+      "version": "1.0.4",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/axis?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_895_2026-12-15.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/axis?locale=id-ID&search=a",
+          "version": "1.0.4"
+        },
+        {
+          "path": "inventory/plugin_details/axis-2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.4",
+          "provider": "Unboxed LLC"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://app.axisfitness.app/account/terms",
+        "https://app.axisfitness.app/account/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-axis",
+        "name": "Axis",
+        "position": 1158,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "筋トレ・走行・自転車等のセット、回数、重量、時間、メモを保存/修正。目標・日程・器具に沿った計画、既存計画テキスト取込、ノートで計画/履歴/プロフィール再参照。",
+          "conditions": "18歳以上、医療診断・治療ではない。継続記録を扱い、一時要約とは別。価格・枠・地域・更新前確認未確認。",
+          "data": "選択した運動・目標等を保存、将来の会話で再参照可能。カード固有の保持・削除・共有範囲は未確認。ホスト共有注意別。",
+          "aliases": "筋トレ記録、ランニング、自転車、計画取込、運動ノート"
+        },
+        "en": {
+          "description": "Saves/edits strength, running, cycling etc. sets, reps, weight, time and notes. Plans around goals, schedule and equipment, imports existing plans from text; reopens plans/history/profile in notes.",
+          "conditions": "18+, not medical diagnosis/treatment. Persistent records rather than temporary summaries. Price, quota, region and pre-update confirmation unverified.",
+          "data": "Stores selected workouts/goals for later chats. Listing-specific retention, deletion and sharing scope unverified. Host sharing notice separate.",
+          "aliases": "strength log, running, cycling, import plan, workout notes"
+        },
+        "eo": {
+          "description": "Konservas/redaktas fortotrejnajn, kurajn, biciklajn ktp. seriojn, ripetojn, pezon, tempon kaj notojn. Planoj laŭ celoj, horaro kaj ekipaĵo, importo de tekstaj planoj; relegas planojn/historion/profilon en notoj.",
+          "conditions": "18+, ne medicina diagnozo/kuracado. Daŭraj registroj, ne nur provizora resumo. Prezo, kvoto, regiono kaj antaŭŝanĝa aprobo nekonfirmitaj.",
+          "data": "Konservas elektitajn trejnojn/celojn por postaj babiloj. Listiga reteno, forigo kaj kunhavigo nekonfirmitaj. Gastiganta avizo aparta.",
+          "aliases": "fortotrejna registro, kurado, biciklado, planimporto, trejnnotoj"
+        },
+        "fr": {
+          "description": "Sauve/modifie musculation, course, vélo, séries/répétitions/charges/durée/notes. Plans selon objectifs, agenda et matériel, import de plans texte ; consulte plans/historique/profil dans notes.",
+          "conditions": "18+, pas diagnostic ni traitement. Enregistrements persistants plutôt que résumé temporaire. Prix, quota, région et confirmation avant modification non vérifiés.",
+          "data": "Stocke entraînements/objectifs choisis pour conversations futures. Conservation, suppression et partage propres à la fiche non vérifiés. Avis hôte distinct.",
+          "aliases": "journal musculation, course, vélo, import plan, notes sport"
+        },
+        "es": {
+          "description": "Guarda/edita fuerza, carrera, ciclismo, series/repeticiones/peso/tiempo/notas. Planes según metas, agenda y equipo, importa planes de texto; consulta planes/historial/perfil en notas.",
+          "conditions": "18+, no diagnóstico ni tratamiento. Registros persistentes, no solo resumen temporal. Precio, cupo, región y confirmación antes de actualizar sin verificar.",
+          "data": "Guarda entrenamientos/metas elegidos para futuros chats. Retención, borrado y alcance de compartir específicos sin verificar. Aviso host aparte.",
+          "aliases": "registro fuerza, carrera, ciclismo, importar plan, notas"
+        },
+        "de": {
+          "description": "Speichert/ändert Krafttraining, Laufen, Radfahren usw., Sätze/Wiederholungen/Gewicht/Zeit/Notizen. Pläne nach Zielen, Zeitplan, Geräten, Textplanimport; Pläne/Verlauf/Profil in Notizen abrufbar.",
+          "conditions": "Ab 18, keine Diagnose/Behandlung. Dauerhafte Einträge statt temporärer Zusammenfassung. Preis, Quote, Region und Änderungsbestätigung ungeprüft.",
+          "data": "Speichert ausgewählte Trainings/Ziele für spätere Chats. Listing-spezifische Aufbewahrung/Löschung/Freigabe ungeprüft. Host-Hinweis separat.",
+          "aliases": "Kraftprotokoll, Laufen, Radfahren, Planimport, Trainingsnotizen"
+        },
+        "pt": {
+          "description": "Salva/edita musculação, corrida, ciclismo etc., séries/repetições/carga/tempo/notas. Planos por metas, agenda e equipamento, importa planos de texto; consulta planos/histórico/perfil em notas.",
+          "conditions": "18+, sem diagnóstico/tratamento. Registros persistentes, não só resumo temporário. Preço, cota, região e aprovação antes de atualizar não verificados.",
+          "data": "Guarda treinos/metas escolhidos para chats futuros. Retenção, exclusão e compartilhamento específicos não verificados. Aviso host separado.",
+          "aliases": "registro musculação, corrida, ciclismo, importar plano, notas"
+        },
+        "zh": {
+          "description": "保存/修改力量训练、跑步、骑行等组次、重量、时间和备注。按目标、日程、器材规划，导入文字训练计划；笔记中重查计划/历史/资料。",
+          "conditions": "18岁以上，非诊断治疗。持久记录非临时摘要。价格额度地区及更新前确认未核实。",
+          "data": "保存选定训练和目标供未来聊天查看。专属保留、删除、共享范围未核实。宿主共享提示另计。",
+          "aliases": "训练记录、跑步、骑行、导入计划、训练笔记"
+        },
+        "ko": {
+          "description": "근력·달리기·자전거 등 세트·반복·중량·시간·메모 저장/수정. 목표·일정·장비 기반 계획, 텍스트 기존 계획 가져오기, 노트에서 계획/이력/프로필 재조회.",
+          "conditions": "18세 이상, 진단/치료 아님. 일시 요약 아닌 지속 기록. 가격·한도·지역·변경 전 확인 미확인.",
+          "data": "선택 운동/목표를 저장하여 이후 대화에서 조회. 연결 전용 보관·삭제·공유 범위 미확인. 호스트 안내 별도.",
+          "aliases": "근력 기록, 달리기, 자전거, 계획 가져오기, 운동 노트"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/know-my-meals": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/know-my-meals",
+      "observation_type": "source_url_observation",
+      "name": "Know My Meals",
+      "provider": "Know My Meals",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/know-my-meals?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_704_2026-12-14.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/know-my-meals?search=a&locale=id-ID",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/know-my-meals_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.1",
+          "provider": "Know My Meals"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://knowmymeals.com/terms",
+        "https://knowmymeals.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-know-my-meals",
+        "name": "Know My Meals",
+        "position": 1160,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "本人食事記録の週目標差、週末/深夜傾向、主なカロリー・たんぱく質源、当日目標残りを参照。食事一覧を表/グラフ用に取得。",
+          "conditions": "本人認証、読取専用、食事・材料・日次目標・プラン詳細のみ。変更、コーチ会話、音声原本、決済情報アクセスなし。確認済みAI推定値、医療助言なし。価格・枠・地域未確認。",
+          "data": "一般アプリは同意のもと音声/写真/食事内容を外部AIで推定・文字起こし。自社は音声/写真非保存、文字・栄養情報保持と説明、外部AI一時保持あり得る。連携の読取範囲とは別。ホスト共有別。",
+          "aliases": "食事傾向、週次目標、たんぱく質源、食事集計グラフ"
+        },
+        "en": {
+          "description": "Reads own meal logs for weekly goal gaps, weekend/late-night patterns, main calorie/protein sources and today's remaining target; extracts meal lists for tables/charts.",
+          "conditions": "Own account authentication, read-only for meals, ingredients, daily goals and plan details. No editing, coach chat, original audio or payment details. User-confirmed AI estimates, not medical advice. Price/quota/region unverified.",
+          "data": "General app with consent sends audio/photos/meal content to external AI for estimates/transcription. Says it stores text/nutrition, not audio/photos; temporary external AI retention possible. Separate from connector read scope. Host sharing separate.",
+          "aliases": "meal trends, weekly goals, protein sources, meal charts"
+        },
+        "eo": {
+          "description": "Legas proprajn manĝregistrojn por semajnaj celdiferencoj, semajnfinaj/malfrunoktaj tendencoj, ĉefaj kalori-/proteinfontoj kaj hodiaŭa celrestaĵo; ekstraktas manĝlistojn por tabeloj/grafikoj.",
+          "conditions": "Propra konta aŭtentikigo, nurlegebla por manĝoj, ingrediencoj, tagaj celoj kaj planeroj. Ne redakti, trejnista babilo, origina aŭdio aŭ pagdetaloj. AI-taksoj konfirmitaj de uzanto, ne medicina konsilo. Prezo/kvoto/regiono nekonfirmitaj.",
+          "data": "Ĝenerala apo kun konsento sendas aŭdion/fotojn/manĝenhavon al ekstera AI por takso/transskribo. Deklaras stoki tekston/nutraĵojn, ne aŭdion/fotojn; provizora ekstera AI-reteno eblas. Aparta de konektila legamplekso. Gastiganta kunhavigo aparta.",
+          "aliases": "manĝtendencoj, semajnaj celoj, proteinfontoj, manĝgrafikaĵoj"
+        },
+        "fr": {
+          "description": "Consulte journal personnel : écarts hebdomadaires, tendances week-end/tard le soir, sources de calories/protéines, reste quotidien ; listes pour tableaux/graphiques.",
+          "conditions": "Authentification personnelle, lecture seule repas, ingrédients, objectifs quotidiens et détails de plan. Pas de modification, chat coach, audio original ni paiement. Estimations IA validées par l'utilisateur, pas de conseil médical. Prix/quota/région non vérifiés.",
+          "data": "Appli générale avec accord envoie audio/photos/contenu repas à IA externe pour estimation/transcription. Dit garder texte/nutrition, pas audio/photos ; rétention IA externe temporaire possible. Distinct de lecture du connecteur. Partage hôte distinct.",
+          "aliases": "tendances repas, objectifs hebdomadaires, sources protéines, graphiques alimentaires"
+        },
+        "es": {
+          "description": "Consulta diario propio: diferencias semanales, patrones fin de semana/noche, fuentes calorías/proteínas, objetivo diario restante; listas para tablas/gráficos.",
+          "conditions": "Autenticación propia, solo lectura de comidas, ingredientes, metas diarias y detalles plan. Sin edición, chat entrenador, audio original o pagos. Estimaciones IA confirmadas por usuario, no consejo médico. Precio/cupo/región sin verificar.",
+          "data": "App general con consentimiento envía audio/fotos/comidas a IA externa para estimar/transcribir. Dice guardar texto/nutrición, no audio/fotos; posible retención temporal IA externa. Distinto de lectura del conector. Compartir host aparte.",
+          "aliases": "tendencias comida, metas semanales, fuentes proteína, gráficos"
+        },
+        "de": {
+          "description": "Liest eigenes Ernährungsprotokoll: Wochenzielabweichung, Wochenende/spätabendliche Muster, Kalorien-/Protein-Hauptquellen, Tageszielrest; Mahlzeitenliste für Tabellen/Charts.",
+          "conditions": "Eigenes Konto, nur Lesen von Mahlzeiten, Zutaten, Tageszielen und Plandetails. Kein Ändern, Coachchat, Originalaudio oder Zahlungsdaten. Nutzerbestätigte KI-Schätzungen, keine medizinische Beratung. Preis/Quote/Region ungeprüft.",
+          "data": "Allgemeine App sendet mit Einwilligung Audio/Fotos/Mahlzeiteninhalt an externe KI zur Schätzung/Transkription. Speichert laut Angabe Text/Nährwerte, nicht Audio/Fotos; externe temporäre KI-Aufbewahrung möglich. Connector-Leseumfang separat. Host-Freigabe separat.",
+          "aliases": "Ernährungstrends, Wochenziele, Proteinquellen, Mahlzeitendiagramme"
+        },
+        "pt": {
+          "description": "Consulta diário próprio: diferença semanal, padrões fim de semana/noite, fontes calorias/proteínas, saldo meta diária; listas para tabelas/gráficos.",
+          "conditions": "Autenticação própria, só leitura de refeições, ingredientes, metas diárias e detalhes plano. Sem edição, chat coach, áudio original ou pagamentos. Estimativas IA confirmadas, sem orientação médica. Preço/cota/região não verificados.",
+          "data": "App geral com consentimento envia áudio/fotos/refeições a IA externa para estimar/transcrever. Diz guardar texto/nutrição, não áudio/fotos; possível retenção temporária externa. Distinto da leitura conector. Compartilhamento host separado.",
+          "aliases": "tendências refeições, metas semanais, fontes proteína, gráficos"
+        },
+        "zh": {
+          "description": "查看本人饮食记录的每周目标差、周末/深夜趋势、主要热量蛋白来源及当日目标剩余；提取餐食列表供表格图表。",
+          "conditions": "本人认证，只读餐食、食材、每日目标及计划详情。不可修改、读教练聊天、原始音频或付款信息。用户确认AI估值，非医疗建议。价格额度地区未核实。",
+          "data": "通用应用经同意发送音频/照片/餐食内容至外部AI估算转录。称自家不存音频照片，保留文字营养信息，外部AI可临时保留。与连接只读范围不同。宿主共享另计。",
+          "aliases": "饮食趋势、每周目标、蛋白来源、饮食图表"
+        },
+        "ko": {
+          "description": "본인 식사 기록의 주간 목표 차이, 주말/심야 추세, 주요 열량·단백질원, 당일 목표 남은 양 조회, 표/그래프용 식사 목록 추출.",
+          "conditions": "본인 인증, 식사·재료·일일 목표·플랜 상세 읽기 전용. 변경, 코치 대화, 원음, 결제 접근 없음. 사용자 확인 AI 추정값, 의료 조언 아님. 가격·한도·지역 미확인.",
+          "data": "일반 앱은 동의 후 음성/사진/식사 내용을 외부 AI에 추정·전사 전달. 자체 음성/사진 미보관, 문자·영양 정보 보관 설명, 외부 AI 임시 보관 가능. 연결 읽기 범위와 별도. 호스트 공유 별도.",
+          "aliases": "식사 추세, 주간 목표, 단백질원, 식사 그래프"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/healthcare-public-data": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/healthcare-public-data",
+      "observation_type": "source_url_observation",
+      "name": "Healthcare Public Data",
+      "provider": "OpenAI",
+      "version": "0.1.5",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/healthcare-public-data?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_895_2026-12-15.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/healthcare-public-data?locale=id-ID&search=a",
+          "version": "0.1.5"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-healthcare-public-data",
+        "name": "Healthcare Public Data",
+        "position": 1162,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "米国政府の公開医療資料を横断調査。論文、臨床研究登録、公的医薬品/機器情報、医療機関・資格、Medicare資料。出典・日付、報告事実と解釈を分ける。",
+          "conditions": "個人診療記録アクセスなし、診断治療代替なし。CMS Open Dataの範囲外（公開支払い、Medicaid、ホスピス、透析等）は別公式資料が必要。料金・枠・地域未確認。",
+          "data": "各アプリ規約・方針との表示、概要では一律入力保持や個別データ結合を確認できず。個別規約URL未記録、ホスト共有注意別。",
+          "aliases": "米国公開医療資料、臨床研究、医薬品情報、公的出典"
+        },
+        "en": {
+          "description": "Researches US government public healthcare sources: papers, clinical trial registrations, public drug/device information, providers/credentials and Medicare data. Separates source/date, reported facts and interpretation.",
+          "conditions": "No personal medical record access or substitute for diagnosis/treatment. CMS Open Data excludes some areas (public payments, Medicaid, hospice, dialysis etc.); separate official sources needed. Price/quota/regions unverified.",
+          "data": "Listing indicates each app has terms/policy; summary does not establish uniform input retention or individual data linking. No specific terms URLs recorded. Host sharing notice separate.",
+          "aliases": "US public healthcare data, clinical research, drug information, official sources"
+        },
+        "eo": {
+          "description": "Esploras usonajn registarajn publikajn sanfontojn: artikoloj, klinikaj studregistroj, publikaj drog/aparataj informoj, provizantoj/kvalifikoj kaj Medicare. Apartigas fonton/daton, raportitajn faktojn kaj interpreton.",
+          "conditions": "Ne persona medicinregistroaliro nek anstataŭigo de diagnozo/kuracado. CMS Open Data ekskludas iujn kampojn (publikaj pagoj, Medicaid, hospico, dializo ktp.); apartaj oficialaj fontoj necesas. Prezo/kvoto/regionoj nekonfirmitaj.",
+          "data": "Listo indikas proprajn kondiĉojn/politikon por ĉiu apo; resumo ne konfirmas unuforman retenon aŭ individuan datumligadon. Neniu specifa kondiĉa URL registrita. Gastiganta avizo aparta.",
+          "aliases": "usonaj publikaj saninformoj, klinika esploro, medikamentinformo, oficialaj fontoj"
+        },
+        "fr": {
+          "description": "Recherche sources publiques de santé du gouvernement US : publications, registres d'études, infos médicaments/dispositifs, établissements/qualifications et Medicare. Distingue source/date, faits rapportés et interprétation.",
+          "conditions": "Pas d'accès dossier médical personnel ni substitut diagnostic/traitement. CMS Open Data exclut certains domaines (paiements publics, Medicaid, hospice, dialyse etc.), autres sources officielles nécessaires. Prix/quota/régions non vérifiés.",
+          "data": "Fiche indique conditions/politique par appli ; résumé n'établit pas rétention uniforme ou rapprochement individuel. Pas d'URL spécifique enregistrée. Avis hôte distinct.",
+          "aliases": "données santé publiques US, recherche clinique, médicaments, sources officielles"
+        },
+        "es": {
+          "description": "Investiga fuentes públicas de salud del gobierno EE.UU.: artículos, registros ensayos, info pública fármacos/dispositivos, centros/credenciales y Medicare. Separa fuente/fecha, hechos e interpretación.",
+          "conditions": "Sin acceso a historia médica personal ni sustitución diagnóstico/tratamiento. CMS Open Data excluye ciertas áreas (pagos públicos, Medicaid, hospicio, diálisis etc.); otras fuentes oficiales necesarias. Precio/cupo/región sin verificar.",
+          "data": "Ficha indica términos/política por app; resumen no confirma retención uniforme ni vinculación individual. Sin URL específica registrada. Aviso host aparte.",
+          "aliases": "datos públicos salud EEUU, investigación clínica, fármacos, fuentes oficiales"
+        },
+        "de": {
+          "description": "Recherchiert öffentliche US-Regierungs-Gesundheitsquellen: Artikel, Studienregister, Arznei-/Geräteinfos, Einrichtungen/Qualifikationen und Medicare. Trennt Quelle/Datum, berichtete Fakten und Interpretation.",
+          "conditions": "Kein Zugriff auf persönliche Krankenakte, kein Ersatz für Diagnose/Behandlung. CMS Open Data schließt bestimmte Bereiche aus (öffentliche Zahlungen, Medicaid, Hospiz, Dialyse usw.); andere offizielle Quellen nötig. Preis/Quote/Region ungeprüft.",
+          "data": "Karte nennt Bedingungen/Richtlinie je App; Zusammenfassung belegt keine einheitliche Eingabeaufbewahrung oder individuelle Datenverknüpfung. Keine spezifische URL erfasst. Host-Hinweis separat.",
+          "aliases": "öffentliche US-Gesundheitsdaten, klinische Forschung, Arzneiinfos, offizielle Quellen"
+        },
+        "pt": {
+          "description": "Pesquisa fontes públicas de saúde do governo EUA: artigos, registros estudos, info pública medicamentos/dispositivos, prestadores/credenciais e Medicare. Separa fonte/data, fatos e interpretação.",
+          "conditions": "Sem acesso prontuário pessoal nem substituto diagnóstico/tratamento. CMS Open Data exclui certas áreas (pagamentos públicos, Medicaid, hospice, diálise etc.); outras fontes oficiais necessárias. Preço/cota/região não verificados.",
+          "data": "Ficha indica termos/política por app; resumo não confirma retenção uniforme ou vínculo individual. Sem URL específica registrada. Aviso host separado.",
+          "aliases": "dados públicos saúde EUA, pesquisa clínica, medicamentos, fontes oficiais"
+        },
+        "zh": {
+          "description": "横向研究美国政府公开医疗资料：论文、临床研究注册、公开药品/器械信息、机构资质及Medicare。区分来源日期、报道事实和解释。",
+          "conditions": "不访问个人病历，不替代诊断治疗。CMS Open Data有范围外项目（公开支付、Medicaid、临终关怀、透析等），需另查官方来源。价格额度地区未核实。",
+          "data": "卡片提示各应用条款政策；概要未确认统一输入保留或个人数据关联。未记录专属条款URL。宿主共享提示另计。",
+          "aliases": "美国公开医疗资料、临床研究、药品信息、官方来源"
+        },
+        "ko": {
+          "description": "미국 정부 공개 의료 자료 교차 조사: 논문, 임상연구 등록, 공공 의약품/기기 정보, 의료기관·자격, Medicare. 출처/날짜·보고 사실·해석 구분.",
+          "conditions": "개인 진료 기록 접근 없고 진단/치료 대체 아님. CMS Open Data 범위 밖(공개 지급, Medicaid, 호스피스, 투석 등)은 별도 공식 출처 필요. 가격·한도·지역 미확인.",
+          "data": "카드상 앱별 약관/정책 표시, 개요로 일률 입력 보관·개별 데이터 결합 확인 못함. 전용 약관 URL 기록 없음. 호스트 공유 안내 별도.",
+          "aliases": "미국 공개 의료 자료, 임상 연구, 의약품 정보, 공식 출처"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "prior_detail_status": "previous_directory_version_unavailable_in_saved_evidence"
+    },
+    "https://chatgpt.com/plugins/torevo": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/torevo",
+      "observation_type": "source_url_observation",
+      "name": "Torevo",
+      "provider": "Naoya Ishikawa",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/torevo?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_860_2026-12-15.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/torevo?locale=id-ID&search=a",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/torevo_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.1",
+          "provider": "Naoya Ishikawa"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://torevo.net/terms/",
+        "https://torevo.net/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-torevo",
+        "name": "Torevo",
+        "position": 1163,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "iPhone/Android筋トレ記録（セット・重量・回数）、身体測定、食事・栄養の履歴を読み、運動案・食事記録候補を提示。",
+          "conditions": "連携必要。食事案はTorevo本体で本人確認まで反映されず、直接保存しない。価格・枠・地域・医療判断能力未確認。",
+          "data": "カードは数値・名称のみ、写真非共有。提供元連携説明はハッシュ化接続情報、アプリから即時解除、AI側処理は各助手方針と記載。ホスト共有注意別。",
+          "aliases": "筋トレ履歴、身体測定、食事記録候補、運動案"
+        },
+        "en": {
+          "description": "Reads iPhone/Android strength logs (sets, weight, reps), body measurements, food and nutrition history; proposes workouts and meal entries.",
+          "conditions": "Connection required. Meal proposal not saved directly or applied until user confirms in Torevo app. Price/quota/region and medical judgment capability unverified.",
+          "data": "Card says numbers/names only, no photos. Provider AI connection guide: hashed connection information, immediate in-app revocation, AI handling follows each assistant's policy. Host sharing notice separate.",
+          "aliases": "strength history, body measurements, proposed meal entry, workout ideas"
+        },
+        "eo": {
+          "description": "Legas iPhone/Android-fortotrejnregistrojn (serioj, pezo, ripetoj), korpmezurojn, manĝajn/nutrajn historiojn; proponas trejnojn kaj manĝenigojn.",
+          "conditions": "Konekto necesa. Manĝpropono ne rekte konservita aŭ aplikita ĝis propra konfirmo en Torevo-apo. Prezo/kvoto/regiono kaj klinika kapablo nekonfirmitaj.",
+          "data": "Karto diras nur nombrojn/nomojn, ne fotojn. AI-konektgvidilo: haketitaj konektinformoj, tuja revoko en apo, AI-flanka politiko de ĉiu asistanto. Gastiganta avizo aparta.",
+          "aliases": "fortotrejna historio, korpmezuroj, manĝpropono, trejnideoj"
+        },
+        "fr": {
+          "description": "Lit journaux musculation iPhone/Android (séries, charges, répétitions), mesures corporelles, historique repas/nutrition ; propose séances et entrées repas.",
+          "conditions": "Connexion requise. Proposition repas non enregistrée directement, application après confirmation dans Torevo. Prix/quota/régions et jugement médical non vérifiés.",
+          "data": "Fiche : chiffres/noms seulement, pas photos. Guide IA : données connexion hachées, révocation immédiate dans app, traitement IA selon chaque assistant. Avis hôte distinct.",
+          "aliases": "historique musculation, mesures corporelles, proposition repas, idées entraînement"
+        },
+        "es": {
+          "description": "Lee registros fuerza iPhone/Android (series, peso, repeticiones), medidas corporales, historial comidas/nutrición; propone sesiones y entradas de comidas.",
+          "conditions": "Conexión necesaria. Propuesta comida no guarda directamente ni aplica hasta confirmar en Torevo. Precio/cupo/región y juicio médico sin verificar.",
+          "data": "Ficha: solo números/nombres, sin fotos. Guía IA: datos conexión hash, revocación inmediata en app, tratamiento IA según cada asistente. Aviso host aparte.",
+          "aliases": "historial fuerza, medidas, propuesta comida, ideas entrenamiento"
+        },
+        "de": {
+          "description": "Liest iPhone/Android-Kraftprotokolle (Sätze, Gewicht, Wiederholungen), Körpermessungen, Ernährungsdaten; schlägt Trainings/Mahlzeiteneinträge vor.",
+          "conditions": "Verbindung nötig. Mahlzeitenvorschlag nicht direkt gespeichert/übernommen bis Nutzerbestätigung in Torevo. Preis/Quote/Region und medizinische Beurteilung ungeprüft.",
+          "data": "Karte: nur Zahlen/Namen, keine Fotos. KI-Verbindungsanleitung: gehashte Verbindungsdaten, sofortiger Widerruf in App, KI-Verarbeitung je Assistentenrichtlinie. Host-Hinweis separat.",
+          "aliases": "Kraftverlauf, Körpermessungen, Mahlzeiteneintragvorschlag, Trainingsideen"
+        },
+        "pt": {
+          "description": "Lê registros musculação iPhone/Android (séries, carga, repetições), medidas corporais, histórico refeições/nutrição; propõe treinos e entradas de refeição.",
+          "conditions": "Conexão necessária. Proposta refeição não salva diretamente nem aplica até confirmação no Torevo. Preço/cota/região e julgamento médico não verificados.",
+          "data": "Ficha: só números/nomes, sem fotos. Guia IA: informações conexão com hash, revogação imediata no app, processamento IA pela política de cada assistente. Aviso host separado.",
+          "aliases": "histórico musculação, medidas, proposta refeição, ideias treino"
+        },
+        "zh": {
+          "description": "读取iPhone/Android力量训练组次重量、身体测量、饮食营养历史；提出运动和餐食记录建议。",
+          "conditions": "需连接。餐食建议不会直接保存，须本人在Torevo应用确认才应用。价格额度地区及医学判断能力未核实。",
+          "data": "卡片称仅数值名称、无照片。AI连接指南称哈希连接信息、应用内即时解除，AI处理按各助手政策。宿主共享提示另计。",
+          "aliases": "力量训练历史、身体测量、餐食记录建议、运动方案"
+        },
+        "ko": {
+          "description": "iPhone/Android 근력 운동 기록(세트·중량·반복), 신체 측정, 식사·영양 이력 읽고 운동안·식사 기록 후보 제시.",
+          "conditions": "연결 필요. 식사안 직접 저장하지 않으며 Torevo 앱 본인 확인 전 미반영. 가격·한도·지역·의학 판단 미확인.",
+          "data": "카드는 숫자·명칭만, 사진 미공유. AI 연결 안내는 해시 연결 정보, 앱에서 즉시 해제, AI 처리 각 도우미 정책. 호스트 공유 안내 별도.",
+          "aliases": "근력 이력, 신체 측정, 식사 기록 후보, 운동안"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1165行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
