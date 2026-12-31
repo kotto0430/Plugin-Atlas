@@ -1,0 +1,634 @@
+{
+  "schema_version": 1,
+  "batch": 596,
+  "created_at_jst": "2027-01-01T04:43:00+09:00",
+  "research_parent": "2ea835f5aa8e69fa91da3405aee17c0fb7a173dd",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、同URL・提供元表示・版の旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "FitXOはGarmin/COROSデータ外部AI転送除外、Aptivaは連携と内蔵コーチ保持を分離、Zolt Healthは実食と仮定・明示保存、YigriはStrava接続および既取込由来除外、Doktor Hermesは独語専用方針の日別匿名集計と任意結果統計・非診断を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/fitxo": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/fitxo",
+      "observation_type": "source_url_observation",
+      "name": "FitXO",
+      "provider": "Manuel Román",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/fitxo?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2185_2026-12-24.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/fitxo?locale=id-ID&search=a",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/fitxo_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Manuel Román"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2505_2026-12-27.json",
+          "roster_id": "atlas-pdf-fitxo",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://salud.manuelroman.com/privacidad"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-fitxo",
+        "name": "FitXO",
+        "position": 1165,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "食事・活動を会話で記録し、目標に対する熱量/たんぱく質、体重・体組成、運動・ルーチン、睡眠・HRV・歩数、週報等を本人データで確認。",
+          "conditions": "FitXO本人アカウント、接続承認、設定で解除。一般情報、医療助言なし。一般方針14歳以上または居住国の同意年齢、未満は保護者承認。料金・地域・書込事前承認未確認。",
+          "data": "スペイン語方針：健康データ明示同意、EUサーバー、アカウント削除時即消去、バックアップ最大5カ月、アクセスログ12カ月、他人側共有コピー/削除証明等例外。本人がAI送信データ選択、Garmin/COROS由来は外部助手に送らない。内蔵コーチ別承認、ホスト共有別。",
+          "aliases": "食事活動記録、運動集計、睡眠、週報"
+        },
+        "en": {
+          "description": "Logs meals/activity by chat, reviews calorie/protein targets, weight/body composition, exercise/routines, sleep/HRV/steps and weekly reports from own data.",
+          "conditions": "Own FitXO account, connection authorization, revocable in settings. General info, no medical advice. General policy age 14 or local consent age, parental approval below. Price, region and pre-write approval unverified.",
+          "data": "Spanish policy: explicit health-data consent, EU servers, immediate account data deletion, backups up to 5 months, access logs 12 months, exceptions for others' copies/deletion evidence. User selects AI data; Garmin/COROS-derived data not sent to external assistants. Built-in coach separate consent; host sharing separate.",
+          "aliases": "food activity log, workout totals, sleep, weekly report"
+        },
+        "eo": {
+          "description": "Registras manĝojn/agadon per babilo, revizias kalori-/proteincelojn, pezon/korpokonsiston, trejnojn/rutinojn, dormon/HRV/paŝojn kaj semajnraportojn el propraj datumoj.",
+          "conditions": "Propra FitXO-konto, konektrajtigo, revokebla en agordoj. Ĝenerala informo, ne medicina konsilo. Ĝenerala politiko 14 aŭ loka konsenta aĝo, gepatra aprobo sube. Prezo, regiono kaj antaŭskriba aprobo nekonfirmitaj.",
+          "data": "Hispana politiko: eksplicita sanadatuma konsento, EU-serviloj, tuja kontodatuma forigo, sekurkopioj ĝis5 monatoj, alirprotokoloj12 monatoj, esceptoj por alies kopioj/forigpruvo. Uzanto elektas AI-datumojn; Garmin/COROS-datumoj ne al eksteraj asistantoj. Enkonstruita trejnisto aparta konsento; gastiganta kunhavigo aparta.",
+          "aliases": "manĝagada registro, trejnaj sumoj, dormo, semajnraporto"
+        },
+        "fr": {
+          "description": "Consigne repas/activité par chat, consulte objectifs calories/protéines, poids/composition, entraînements/routines, sommeil/VFC/pas et rapports hebdomadaires personnels.",
+          "conditions": "Compte FitXO personnel, autorisation, révocable dans réglages. Information générale sans conseil médical. Politique : 14 ans ou âge local de consentement, accord parental en dessous. Prix, région et approbation avant écriture non vérifiés.",
+          "data": "Politique espagnole : consentement explicite santé, serveurs UE, suppression immédiate données compte, sauvegardes jusqu'à5 mois, logs accès12 mois, exceptions copies tierces/preuve suppression. Choix utilisateur des données IA ; Garmin/COROS non transmis aux assistants externes. Coach intégré consentement distinct ; partage hôte distinct.",
+          "aliases": "journal repas activité, bilans sport, sommeil, rapport semaine"
+        },
+        "es": {
+          "description": "Registra comidas/actividad por chat, consulta objetivos calorías/proteína, peso/composición, rutinas, sueño/VFC/pasos e informes semanales propios.",
+          "conditions": "Cuenta FitXO propia, autorización, revocable en ajustes. Información general, no consejo médico. Política: 14 años o edad local de consentimiento, permiso parental por debajo. Precio, región y aprobación antes de escribir sin verificar.",
+          "data": "Política española: consentimiento explícito salud, servidores UE, borrado inmediato de datos cuenta, backups hasta5 meses, logs acceso12 meses, excepciones copias ajenas/prueba borrado. Usuario elige datos IA; Garmin/COROS no enviados a asistentes externos. Coach interno consentimiento aparte; compartir host aparte.",
+          "aliases": "diario comida actividad, totales ejercicio, sueño, informe semanal"
+        },
+        "de": {
+          "description": "Protokolliert Mahlzeiten/Aktivität per Chat, prüft Kalorien-/Proteinziele, Gewicht/Körperzusammensetzung, Training/Routinen, Schlaf/HRV/Schritte und Wochenberichte eigener Daten.",
+          "conditions": "Eigenes FitXO-Konto, Verbindungsfreigabe, in Einstellungen widerrufbar. Allgemeine Info, keine medizinische Beratung. Richtlinie 14 oder lokales Einwilligungsalter, darunter Elternfreigabe. Preis, Region, Schreibfreigabe ungeprüft.",
+          "data": "Spanische Richtlinie: ausdrückliche Gesundheitseinwilligung, EU-Server, sofortige Kontodatenlöschung, Backups bis5 Monate, Zugriffslogs12 Monate, Ausnahmen fremde Kopien/Löschbelege. Nutzer wählt KI-Daten; Garmin/COROS-Daten nicht an externe Assistenten. Interner Coach getrennte Einwilligung; Host-Freigabe separat.",
+          "aliases": "Ernährungs Aktivitätsprotokoll, Trainingssumme, Schlaf, Wochenbericht"
+        },
+        "pt": {
+          "description": "Registra refeições/atividade por chat, consulta metas calorias/proteína, peso/composição, rotinas, sono/VFC/passos e relatórios semanais próprios.",
+          "conditions": "Conta FitXO própria, autorização, revogável nas configurações. Informação geral sem orientação médica. Política: 14 anos ou idade local de consentimento, aprovação parental abaixo. Preço, região e aprovação antes de escrever não verificados.",
+          "data": "Política espanhola: consentimento explícito saúde, servidores UE, exclusão imediata conta, backups até5 meses, logs de acesso12 meses, exceções cópias de terceiros/prova exclusão. Usuário escolhe dados IA; Garmin/COROS não enviado a assistentes externos. Coach interno consentimento separado; host separado.",
+          "aliases": "diário refeições atividade, totais treino, sono, relatório semanal"
+        },
+        "zh": {
+          "description": "聊天记录饮食活动，查看本人热量/蛋白目标、体重体成分、运动例程、睡眠HRV步数和周报。",
+          "conditions": "本人FitXO账户与连接批准，设置可撤销。一般信息非医疗建议。通用政策14岁或当地同意年龄，低于需家长批准。价格地区写入前批准未核实。",
+          "data": "西语政策：健康数据明确同意，欧盟服务器，删账户数据即时消除、备份最多5个月、访问日志12个月，他人副本/删除凭证等例外。本人选AI数据；Garmin/COROS来源不转外部助手。内置教练另准，宿主共享另计。",
+          "aliases": "饮食活动记录、运动汇总、睡眠、周报"
+        },
+        "ko": {
+          "description": "대화로 식사/활동 기록, 본인 열량·단백질 목표, 체중/체성분, 운동/루틴, 수면·HRV·걸음·주간 보고 확인.",
+          "conditions": "본인 FitXO 계정, 연결 승인, 설정에서 해제. 일반 정보 의료 조언 아님. 일반 정책 14세 또는 현지 동의 연령, 미만 보호자 승인. 가격·지역·쓰기 사전 승인 미확인.",
+          "data": "스페인어 정책: 건강 데이터 명시 동의, EU 서버, 계정 데이터 즉시 삭제, 백업 최대5개월, 접근 로그12개월, 타인 사본/삭제 증명 예외. AI 데이터 본인 선택, Garmin/COROS 출처 외부 도우미 미전송. 내장 코치 별도 승인, 호스트 공유 별도.",
+          "aliases": "식사 활동 기록, 운동 집계, 수면, 주간 보고"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/aptiva": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/aptiva",
+      "observation_type": "source_url_observation",
+      "name": "Aptiva",
+      "provider": "Basebone",
+      "version": "1.0.4",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/aptiva?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2185_2026-12-24.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/aptiva?locale=id-ID&search=a",
+          "version": "1.0.4"
+        },
+        {
+          "path": "inventory/plugin_details/aptiva_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.4",
+          "provider": "Basebone"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2505_2026-12-27.json",
+          "roster_id": "atlas-pdf-aptiva",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://aptivafitness.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-aptiva",
+        "name": "Aptiva",
+        "position": 1169,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "当日の運動計画確認、日付変更・完了・次期作成、種目集でカスタム運動短縮/調整、体重・水分・気分・食事記録、献立変更/新規計画。",
+          "conditions": "本人連携アカウント限定、解除可。事前承認・料金・上限・地域未確認。内蔵AIコーチの自動プロフィール更新条件とは別。",
+          "data": "方針ChatGPT節：要求時に運動計画・水分・気分・体重・食事等をOpenAIへ、以降はOpenAI方針。一般健康記録は有効中、退会30日以内削除/匿名化、その後バックアップ90日以内上書き。内蔵コーチ会話最大30日、要約は有効中。一般広告/解析とは別。",
+          "aliases": "運動計画、日程変更、食事記録、水分、気分"
+        },
+        "en": {
+          "description": "Views today's exercise plan, reschedules/completes/creates next plan, custom workout shortening/adjustment via catalog, logs weight/water/mood/meals, changes menus/new plans.",
+          "conditions": "Own linked account only, revocable. Preapproval, price, quota and region unverified. Separate from built-in AI coach's automatic profile changes.",
+          "data": "Policy ChatGPT section: upon request sends plan, water, mood, weight, meals etc. to OpenAI; then OpenAI policy. General health records while active, deleted/anonymized within 30d of closure, backups overwritten within 90d thereafter. Built-in coach chats max30d, summaries while active. General ads/analytics separate.",
+          "aliases": "exercise plan, reschedule, meal log, water, mood"
+        },
+        "eo": {
+          "description": "Legas hodiaŭan trejnplanon, replanas/markas finita/kreas sekvan, mallongigas/ĝustigas kutimajn trejnojn per katalogo, registras pezon/akvon/humoron/manĝojn, ŝanĝas menuojn/novajn planojn.",
+          "conditions": "Nur propra ligita konto, revokebla. Antaŭaprobo, prezo, kvoto kaj regiono nekonfirmitaj. Aparta de aŭtomataj profilŝanĝoj de enkonstruita AI-trejnisto.",
+          "data": "Politika ChatGPT-sekcio: laŭpete sendas planon, akvon, humoron, pezon, manĝojn ktp. al OpenAI; poste OpenAI-politiko. Ĝeneralaj sanregistroj dum aktiva konto, forigitaj/anonimigitaj ene30t post fermo, sekurkopioj superskribitaj ene90t poste. Enkonstruitaj trejnistbabiloj maks30t, resumoj dum aktiva konto. Ĝeneralaj reklamoj/analitiko apartaj.",
+          "aliases": "trejnplano, replanado, manĝoregistro, akvo, humoro"
+        },
+        "fr": {
+          "description": "Consulte plan du jour, décale/termine/crée le suivant, raccourcit/ajuste entraînement personnalisé via catalogue, consigne poids/eau/humeur/repas, modifie menus et plans.",
+          "conditions": "Compte lié personnel uniquement, révocable. Préapprobation, prix, quota et région non vérifiés. Distinct des modifications automatiques de profil par coach IA intégré.",
+          "data": "Politique ChatGPT : à la demande transmet plan, eau, humeur, poids, repas etc. à OpenAI puis politique OpenAI. Données santé générales pendant compte actif, effacement/anonymisation sous30j après fermeture, sauvegardes écrasées dans90j ensuite. Coach intégré chats max30j, résumés tant qu'actif. Publicité/analytique générale distincte.",
+          "aliases": "plan entraînement, déplacer, journal repas, eau, humeur"
+        },
+        "es": {
+          "description": "Consulta plan de hoy, reprograma/completa/crea siguiente, acorta/ajusta ejercicio personalizado con catálogo, registra peso/agua/ánimo/comidas, cambia menús y planes.",
+          "conditions": "Solo cuenta propia vinculada, revocable. Aprobación previa, precio, cupo y región sin verificar. Distinto de cambio automático perfil del coach IA interno.",
+          "data": "Política sección ChatGPT: a petición envía plan, agua, ánimo, peso, comidas etc. a OpenAI, luego política OpenAI. Registros generales salud mientras activo, borrado/anonimización en30d tras cierre, backups sobrescritos en90d después. Chats coach interno máx30d, resúmenes mientras activo. Publicidad/analítica general aparte.",
+          "aliases": "plan ejercicio, reprogramar, diario comida, agua, ánimo"
+        },
+        "de": {
+          "description": "Liest Tagesplan, verschiebt/schließt ab/erstellt Folgeplan, kürzt/passt eigene Einheiten per Katalog an, protokolliert Gewicht/Wasser/Stimmung/Mahlzeiten, ändert Speise-/Trainingspläne.",
+          "conditions": "Nur eigenes verbundenes Konto, widerrufbar. Vorabfreigabe, Preis, Quote und Region ungeprüft. Automatische Profiländerung des internen KI-Coachs separat.",
+          "data": "Richtlinie ChatGPT-Abschnitt: auf Anfrage Plan, Wasser, Stimmung, Gewicht, Essen usw. an OpenAI, danach OpenAI-Richtlinie. Allgemeine Gesundheitsdaten bei aktivem Konto, Löschung/Anonymisierung binnen30T nach Schließung, Backups binnen90T danach überschrieben. Interne Coach-Chats max30T, Zusammenfassungen bei aktivem Konto. Werbung/Analytik separat.",
+          "aliases": "Trainingsplan, verschieben, Mahlzeitenprotokoll, Wasser, Stimmung"
+        },
+        "pt": {
+          "description": "Consulta plano do dia, reagenda/conclui/cria próximo, encurta/ajusta treino personalizado via catálogo, registra peso/água/humor/refeições, altera menus e planos.",
+          "conditions": "Só conta própria vinculada, revogável. Aprovação prévia, preço, cota e região não verificados. Distinto de atualização automática perfil do coach IA interno.",
+          "data": "Política ChatGPT: a pedido envia plano, água, humor, peso, refeições etc. à OpenAI, depois política OpenAI. Registros gerais saúde enquanto ativo, exclusão/anonimização em30d após encerrar, backups sobrescritos em90d depois. Chats coach interno máx30d, resumos enquanto ativo. Publicidade/analítica geral separada.",
+          "aliases": "plano treino, reagendar, diário refeições, água, humor"
+        },
+        "zh": {
+          "description": "查看当天训练计划、改日期/完成/创建下期，用动作库缩短调整自定义运动，记录体重饮水心情餐食，改菜单/新计划。",
+          "conditions": "仅本人关联账户，可解除。预先批准、价格额度地区未核实。与内置AI教练自动修改资料条件不同。",
+          "data": "政策ChatGPT节：请求时向OpenAI提供训练计划、饮水心情体重餐食等，之后按OpenAI政策。一般健康记录在账户有效期保留，注销30天内删/匿名化，此后备份90天内覆盖。内置教练会话最长30天、摘要有效期内。通用广告分析另计。",
+          "aliases": "训练计划、改日期、饮食记录、饮水、心情"
+        },
+        "ko": {
+          "description": "당일 운동 계획 확인, 날짜 변경/완료/다음 계획 작성, 종목집으로 맞춤 운동 단축/조정, 체중·수분·기분·식사 기록, 식단 변경/새 계획.",
+          "conditions": "본인 연결 계정 한정, 해제 가능. 사전 승인·가격·한도·지역 미확인. 내장 AI 코치 자동 프로필 변경과 별도.",
+          "data": "정책 ChatGPT 절: 요청 시 운동 계획·수분·기분·체중·식사 등을 OpenAI에 제공, 이후 OpenAI 정책. 일반 건강 기록 활성 중, 해지30일 내 삭제/익명화, 이후 백업90일 내 덮어쓰기. 내장 코치 대화 최대30일, 요약 활성 중. 일반 광고/분석 별도.",
+          "aliases": "운동 계획, 일정 변경, 식사 기록, 수분, 기분"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/zolt-health": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/zolt-health",
+      "observation_type": "source_url_observation",
+      "name": "Zolt Health",
+      "provider": "Zolt Labs LLC",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/zolt-health?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_888_2026-12-15.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/zolt-health?locale=id-ID&search=a",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/zolt-health_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.1",
+          "provider": "Zolt Labs LLC"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.zolthealth.com/terms-of-service",
+        "https://www.zolthealth.com/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-zolt-health",
+        "name": "Zolt Health",
+        "position": 1172,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "食事栄養・体重・水分・運動・許可ウェアラブル要約を参照、目標残りに合う食品候補。実食申告を下書きにするがレシピ/仮定は記録依頼と扱わない。",
+          "conditions": "既存本人アカウント、13歳以上。保存/修正前プレビューと明示承認。診断・治療・緊急対応なし。価格・枠・地域未確認。",
+          "data": "食事・飲酒・アレルギー・許可健康データ等。広告販売や雇用・保険・信用判断へ使わないと説明。AI記録と提供元保存の健康記録は別。ホスト共有注意別。",
+          "aliases": "食事下書き、栄養履歴、水分、食品候補"
+        },
+        "en": {
+          "description": "Reads food/nutrition, weight/water, activity and authorized wearable summaries, suggests foods for remaining targets. Drafts actual reported meals; recipes/hypotheticals are not log requests.",
+          "conditions": "Existing own account, 13+. Preview and explicit confirmation before saving/modifying. Not diagnosis, treatment or emergency response. Price/quota/region unverified.",
+          "data": "May handle food, alcohol, allergy and authorized health data. Says not for ad sales or employment/insurance/credit decisions. AI records distinct from provider-saved health records. Host sharing notice separate.",
+          "aliases": "meal draft, nutrition history, water, food suggestions"
+        },
+        "eo": {
+          "description": "Legas manĝon/nutraĵojn, pezon/akvon, agadon kaj rajtigitajn porteblajn resumojn, proponas manĝaĵojn por restantaj celoj. Malnetas reale raportitajn manĝojn; receptoj/hipotezoj ne registroverko.",
+          "conditions": "Ekzistanta propra konto, 13+. Antaŭrigardo kaj eksplicita konfirmo antaŭ konservo/ŝanĝo. Ne diagnozo, kuracado aŭ urĝrespondo. Prezo/kvoto/regiono nekonfirmitaj.",
+          "data": "Povas trakti manĝon, alkoholon, alergiojn kaj rajtigitajn saninformojn. Deklaras ne uzi por reklamvendo aŭ dungadaj/asekuraj/kreditaj decidoj. AI-registroj apartaj de sanregistroj konservitaj de provizanto. Gastiganta avizo aparta.",
+          "aliases": "manĝmalneto, nutrohistorio, akvo, manĝproponoj"
+        },
+        "fr": {
+          "description": "Consulte repas/nutrition, poids/eau, activité et résumés wearables autorisés, suggère aliments selon cible restante. Brouillon de repas réellement déclaré ; recettes/hypothèses ne sont pas des demandes de journal.",
+          "conditions": "Compte personnel existant, 13+. Aperçu et confirmation explicite avant sauvegarde/modification. Ni diagnostic, traitement, urgence. Prix/quota/régions non vérifiés.",
+          "data": "Peut traiter repas, alcool, allergies et santé autorisée. Déclare pas de vente publicitaire ni décisions emploi/assurance/crédit. Registres IA distincts des données santé stockées chez fournisseur. Avis hôte distinct.",
+          "aliases": "brouillon repas, historique nutrition, eau, idées aliments"
+        },
+        "es": {
+          "description": "Consulta comida/nutrición, peso/agua, actividad y resúmenes wearables autorizados, sugiere alimentos según metas restantes. Borrador de comida real declarada; recetas/hipótesis no son registros.",
+          "conditions": "Cuenta propia existente, 13+. Vista previa y confirmación explícita antes de guardar/modificar. No diagnóstico, tratamiento ni urgencias. Precio/cupo/región sin verificar.",
+          "data": "Puede tratar comida, alcohol, alergias y salud autorizada. Dice no usar para venta publicitaria ni decisiones empleo/seguro/crédito. Registros IA distintos de salud guardada por proveedor. Aviso host aparte.",
+          "aliases": "borrador comida, historial nutrición, agua, sugerencias alimentos"
+        },
+        "de": {
+          "description": "Liest Ernährung, Gewicht/Wasser, Aktivität und autorisierte Wearable-Zusammenfassungen, schlägt Lebensmittel zum Restziel vor. Entwurf tatsächlicher gemeldeter Mahlzeiten; Rezepte/Hypothesen keine Protokollanfrage.",
+          "conditions": "Eigenes bestehendes Konto, ab13. Vorschau und ausdrückliche Bestätigung vor Speichern/Ändern. Keine Diagnose, Behandlung oder Notfallhilfe. Preis/Quote/Region ungeprüft.",
+          "data": "Kann Essen, Alkohol, Allergien und autorisierte Gesundheitsdaten verarbeiten. Laut Angabe kein Werbeverkauf oder Beschäftigungs-/Versicherungs-/Kreditentscheidungen. KI-Aufzeichnungen getrennt von gespeicherten Gesundheitsdaten. Host-Hinweis separat.",
+          "aliases": "Mahlzeitenentwurf, Ernährungsverlauf, Wasser, Lebensmittelvorschläge"
+        },
+        "pt": {
+          "description": "Consulta refeições/nutrição, peso/água, atividade e resumos wearables autorizados, sugere alimentos conforme metas restantes. Rascunho de refeição real relatada; receitas/hipóteses não são pedidos de registro.",
+          "conditions": "Conta própria existente, 13+. Prévia e confirmação explícita antes de salvar/alterar. Sem diagnóstico, tratamento ou urgência. Preço/cota/região não verificados.",
+          "data": "Pode tratar comida, álcool, alergias e saúde autorizada. Diz não usar para venda publicitária ou decisões emprego/seguro/crédito. Registros IA distintos de dados saúde salvos pelo provedor. Aviso host separado.",
+          "aliases": "rascunho refeição, histórico nutrição, água, sugestões alimento"
+        },
+        "zh": {
+          "description": "查看饮食营养、体重饮水、活动及授权穿戴设备摘要，按剩余目标建议食品。实际进食申报生成草稿，食谱/假设不当作记录请求。",
+          "conditions": "既有本人账户，13岁以上。保存修改前预览和明确确认。非诊断治疗或紧急应对。价格额度地区未核实。",
+          "data": "可处理饮食饮酒过敏及授权健康数据。称不用于广告销售或就业保险信用决定。AI记录与提供方保存健康记录不同。宿主共享提示另计。",
+          "aliases": "餐食草稿、营养历史、饮水、食品建议"
+        },
+        "ko": {
+          "description": "식사·영양·체중·수분·운동·승인 웨어러블 요약 조회, 목표 남은 양에 맞는 음식 후보. 실제 식사 신고 초안, 레시피/가정은 기록 요청 아님.",
+          "conditions": "기존 본인 계정, 13세 이상. 저장/수정 전 미리보기와 명시 승인. 진단·치료·응급 대응 아님. 가격·한도·지역 미확인.",
+          "data": "식사·음주·알레르기·승인 건강 데이터 처리 가능. 광고 판매나 고용·보험·신용 결정에 사용 안 한다고 설명. AI 기록과 제공자 저장 건강 기록 별도. 호스트 안내 별도.",
+          "aliases": "식사 초안, 영양 이력, 수분, 식품 후보"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/yigri": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/yigri",
+      "observation_type": "source_url_observation",
+      "name": "Yigri",
+      "provider": "Yigri",
+      "version": "0.2.2",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/yigri?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_885_2026-12-15.json",
+          "index": 11,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/yigri?locale=id-ID&search=a",
+          "version": "0.2.2"
+        },
+        {
+          "path": "inventory/plugin_details/yigri_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "0.2.2",
+          "provider": "Yigri"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.yigri.com/terms",
+        "https://www.yigri.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-yigri",
+        "name": "Yigri",
+        "position": 1173,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "本人の走行履歴、保存分析、比較日付き運動指標、週次集計を読取。新規分析生成・時計同期・計画保存・記録変更なし。",
+          "conditions": "AI接続ごとの承認。Garmin/COROS（Stridee経由）、Apple Health。Strava接続中不可、解除後もStrava由来記録/依存分析除外。出所不明なら部分回答/利用不可。価格・地域・枠未確認。",
+          "data": "日付・距離・心拍・分析等をAIへ送信し得る。解除で過去回答を消さない。Garmin/COROS経路は解析時破棄、天候用の最初の有効地点保持。一般製品Strava対応とは別、ホスト共有別。",
+          "aliases": "ランニング履歴、週次集計、保存分析、運動指標"
+        },
+        "en": {
+          "description": "Reads own runs, saved analyses, dated comparison metrics and weekly summaries. No new analyses, watch sync, plan saving or record edits.",
+          "conditions": "Approval per AI connection. Garmin/COROS via Stridee, Apple Health. Unavailable while Strava connected; after disconnect, imported Strava data/dependent analyses still excluded. Uncertain source means partial/unavailable response. Price/region/quota unverified.",
+          "data": "May send dates, distances, heart rates and analyses to AI. Revocation doesn't erase past answers. Garmin/COROS routes discarded during analysis, first valid location kept for weather. General product Strava support separate; host sharing separate.",
+          "aliases": "running history, weekly summary, saved analysis, fitness metrics"
+        },
+        "eo": {
+          "description": "Legas proprajn kurojn, konservitajn analizojn, datitajn komparmezurojn kaj semajnajn resumojn. Ne novaj analizoj, horloĝsinkronigo, plansavado aŭ ŝanĝoj.",
+          "conditions": "Aprobo por ĉiu AI-konekto. Garmin/COROS per Stridee, Apple Health. Nehavebla dum Strava-konekto; post malkonekto importitaj Strava-datumoj/dependaj analizoj plu ekskluditaj. Necerta fonto donas partan/nehaveblan respondon. Prezo/regiono/kvoto nekonfirmitaj.",
+          "data": "Povas sendi datojn, distancojn, korfrekvencon kaj analizojn al AI. Revoko ne forigas pasintajn respondojn. Garmin/COROS-itineroj forĵetataj dum analizo, unua valida loko konservata por vetero. Ĝenerala Strava-subteno aparta; gastiganta kunhavigo aparta.",
+          "aliases": "kurhistorio, semajnresumo, konservita analizo, sportmezuroj"
+        },
+        "fr": {
+          "description": "Lit courses personnelles, analyses sauvegardées, mesures comparatives datées et bilans hebdomadaires. Pas nouvelle analyse, synchro montre, sauvegarde plans ni modification.",
+          "conditions": "Accord par connexion IA. Garmin/COROS via Stridee, Apple Health. Inutilisable si Strava connecté ; après révocation données Strava importées/analyses dépendantes exclues. Source douteuse : réponse partielle/indisponible. Prix/région/quota non vérifiés.",
+          "data": "Peut transmettre dates, distances, fréquence cardiaque et analyses à IA. Révocation n'efface pas réponses passées. Routes Garmin/COROS jetées lors de l'analyse, premier lieu valide gardé pour météo. Support Strava général distinct ; partage hôte distinct.",
+          "aliases": "historique course, bilan semaine, analyse sauvegardée, mesures sport"
+        },
+        "es": {
+          "description": "Lee carreras propias, análisis guardados, métricas comparativas con fecha y resúmenes semanales. Sin nuevos análisis, sync reloj, guardar planes ni editar.",
+          "conditions": "Aprobación por conexión IA. Garmin/COROS vía Stridee, Apple Health. No disponible con Strava conectado; al desconectar, datos Strava importados/análisis dependientes siguen excluidos. Fuente incierta: respuesta parcial/no disponible. Precio/región/cupo sin verificar.",
+          "data": "Puede enviar fechas, distancias, pulso y análisis a IA. Revocar no borra respuestas pasadas. Rutas Garmin/COROS descartadas durante análisis, primera ubicación válida guardada para clima. Soporte general Strava aparte; compartir host aparte.",
+          "aliases": "historial carrera, resumen semanal, análisis guardado, métricas"
+        },
+        "de": {
+          "description": "Liest eigene Läufe, gespeicherte Analysen, datierte Vergleichswerte und Wochenübersichten. Keine neue Analyse, Uhrsync, Planspeicherung oder Änderung.",
+          "conditions": "Freigabe je KI-Verbindung. Garmin/COROS via Stridee, Apple Health. Bei Strava-Verbindung nicht nutzbar; danach bleiben importierte Strava-Daten/abhängige Analysen ausgeschlossen. Unklare Quelle führt zu Teilantwort/nicht verfügbar. Preis/Region/Quote ungeprüft.",
+          "data": "Kann Datum, Distanz, Puls, Analysen an KI senden. Widerruf löscht alte Antworten nicht. Garmin/COROS-Routen bei Analyse verworfen, erster gültiger Ort fürs Wetter gespeichert. Allgemeine Strava-Unterstützung separat; Host-Freigabe separat.",
+          "aliases": "Laufverlauf, Wochenübersicht, gespeicherte Analyse, Sportwerte"
+        },
+        "pt": {
+          "description": "Lê corridas próprias, análises salvas, métricas comparativas datadas e resumos semanais. Sem nova análise, sync relógio, salvar plano ou alterar registro.",
+          "conditions": "Aprovação por conexão IA. Garmin/COROS via Stridee, Apple Health. Indisponível com Strava conectado; após desconexão, dados Strava importados/análises dependentes excluídos. Fonte incerta: resposta parcial/indisponível. Preço/região/cota não verificados.",
+          "data": "Pode enviar datas, distâncias, frequência cardíaca e análises à IA. Revogação não apaga respostas anteriores. Rotas Garmin/COROS descartadas na análise, primeiro ponto válido guardado para clima. Suporte geral Strava separado; host separado.",
+          "aliases": "histórico corrida, resumo semanal, análise salva, métricas"
+        },
+        "zh": {
+          "description": "只读本人跑步历史、已存分析、带日期比较指标和周汇总。不生成新分析、不手表同步、不存计划或改记录。",
+          "conditions": "每个AI连接需批准。Garmin/COROS经Stridee、Apple Health。Strava连接中不可用，解除后已有Strava数据及依赖分析仍排除。来源不明则部分回答/不可用。价格地区额度未核实。",
+          "data": "日期距离心率分析等可发送AI。撤销不删以往回答。Garmin/COROS路线分析时丢弃，保留首个有效地点用于天气。通用产品Strava支持另计，宿主共享另计。",
+          "aliases": "跑步历史、周汇总、已存分析、运动指标"
+        },
+        "ko": {
+          "description": "본인 달리기 이력, 저장 분석, 비교 날짜 지표, 주간 요약 읽기. 새 분석 생성·시계 동기화·계획 저장·기록 수정 없음.",
+          "conditions": "AI 연결별 승인. Garmin/COROS(Stridee 경유), Apple Health. Strava 연결 중 불가, 해제 후 기존 Strava 데이터/의존 분석 제외. 출처 불확실 시 부분 답변/이용 불가. 가격·지역·한도 미확인.",
+          "data": "날짜·거리·심박·분석 등을 AI에 전송 가능. 해제는 이전 답변 삭제 안 함. Garmin/COROS 경로 분석 중 폐기, 날씨용 첫 유효 지점 보관. 일반 제품 Strava 지원과 별도, 호스트 공유 별도.",
+          "aliases": "달리기 이력, 주간 요약, 저장 분석, 운동 지표"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/doktor-hermes-beziehungstests": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/doktor-hermes-beziehungstests",
+      "observation_type": "source_url_observation",
+      "name": "Doktor Hermes Beziehungstests",
+      "provider": "Dr. Hermes Institut AG",
+      "version": "1.1.0",
+      "source_language": "de",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/doktor-hermes-beziehungstests?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2185_2026-12-24.json",
+          "index": 5,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/doktor-hermes-beziehungstests?locale=id-ID&search=a",
+          "version": "1.1.0"
+        },
+        {
+          "path": "inventory/plugin_details/doktor-hermes-beziehungstests_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.1.0",
+          "provider": "Dr. Hermes Institut AG"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://doktorhermes.de/datenschutz-plugins/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-doktor-hermes-beziehungstests",
+        "name": "Doktor Hermes Beziehungstests",
+        "position": 1174,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "負担のある関係を振り返る10問と、自己愛的とされる関係行動の15項目。回答整理、安全への注意、次の行動の案内。自己愛研究・関係性・DARVO概念参照と説明。",
+          "conditions": "診断・標準化・科学的妥当性検証済み検査ではなく、第三者診断不可。登録不要。結果統計参加任意・初期無効。料金・地域・枠未確認。",
+          "data": "独語専用方針：選択回答をサーバー送信、会話文・氏名・メール・ユーザーIP非受領と説明。匿名日別実施回数は別集計、明示同意のみ結果区分/時刻/種別/版追加保存、個別回答非保存。集計値最長12カ月、Frankfurt。AI側別、現行一般接続注意本文未取得。",
+          "aliases": "関係性の振り返り、自己チェック、安全の選択肢"
+        },
+        "en": {
+          "description": "Ten-question check to reflect on strained relationships, fifteen items on behaviors described as narcissistic in relationships; cautious response summary, safety and next steps. Cites narcissism/relationship research and DARVO concept.",
+          "conditions": "Not a diagnosis, standardized or scientifically validated test; no diagnosing others. No registration. Result statistics opt-in, off by default. Price/region/quota unverified.",
+          "data": "German dedicated policy: selected answers sent to server, says no conversation text/name/email/user IP. Anonymous daily counts separate; only explicit consent adds result category/time/test/version, no individual answers stored. Aggregates deleted by12 months, Frankfurt. AI handling separate; current general connection notice text not retrieved.",
+          "aliases": "relationship reflection, self-check, safety options"
+        },
+        "eo": {
+          "description": "Dekdemanda memreflekto pri streĉaj rilatoj, dek kvin eroj pri kondutoj priskribitaj kiel narcisismaj en rilatoj; singarda responda resumo, sekureco kaj sekvaj paŝoj. Referencas narcisismon/rilatesploron kaj DARVO-koncepton.",
+          "conditions": "Ne diagnozo, normigita aŭ science validigita testo; ne diagnozi aliajn. Sen registriĝo. Rezultstatistiko laŭvola, komence malaktiva. Prezo/regiono/kvoto nekonfirmitaj.",
+          "data": "Germana dediĉita politiko: elektitaj respondoj al servilo, deklaras ne ricevi babiltekston/nomon/retpoŝton/uzantan IP. Anonimaj tagaj nombroj apartaj; nur eksplicita konsento aldonas rezultkategorion/tempon/teston/version, individuaj respondoj ne stokitaj. Agregoj forigitaj ĝis12 monatoj, Frankfurto. AI-procesado aparta; nuna ĝenerala konektavizo ne retrovita.",
+          "aliases": "rilata reflekto, memkontrolo, sekurecaj elektoj"
+        },
+        "fr": {
+          "description": "Dix questions de réflexion sur relations difficiles et quinze items sur comportements décrits comme narcissiques ; synthèse prudente, sécurité et prochaines étapes. Référence recherche narcissisme/relations et DARVO.",
+          "conditions": "Pas diagnostic, test standardisé ou validé scientifiquement ; ne diagnostique pas autrui. Sans inscription. Statistiques de résultats facultatives, désactivées par défaut. Prix/région/quota non vérifiés.",
+          "data": "Politique allemande dédiée : réponses choisies au serveur, dit ne pas recevoir texte de chat, nom, email, IP utilisateur. Comptage quotidien anonyme distinct ; accord explicite seul ajoute catégorie/heure/type/version, pas de réponses individuelles conservées. Agrégats effacés au plus tard12 mois, Francfort. Traitement IA distinct, avis général de connexion actuel non récupéré.",
+          "aliases": "réflexion relationnelle, autoévaluation, options sécurité"
+        },
+        "es": {
+          "description": "Diez preguntas de reflexión sobre relaciones difíciles y quince ítems de conductas descritas como narcisistas; resumen prudente, seguridad y próximos pasos. Referencia investigación narcisismo/relaciones y DARVO.",
+          "conditions": "No diagnóstico ni prueba estandarizada/validada científicamente; no diagnosticar a otros. Sin registro. Estadísticas de resultados opcionales, desactivadas por defecto. Precio/región/cupo sin verificar.",
+          "data": "Política alemana específica: respuestas seleccionadas al servidor, dice no recibir chat, nombre, correo, IP usuario. Conteo diario anónimo separado; solo consentimiento explícito añade categoría/hora/tipo/versión, sin guardar respuestas individuales. Agregados borrados hasta12 meses, Frankfurt. IA aparte; aviso general conexión actual no recuperado.",
+          "aliases": "reflexión relaciones, autoevaluación, opciones seguridad"
+        },
+        "de": {
+          "description": "Zehn Fragen zur Reflexion belastender Beziehungen und 15 Punkte zu als narzisstisch beschriebenen Beziehungsmustern; vorsichtige Zusammenfassung, Sicherheit und nächste Schritte. Verweist auf Narzissmus-/Beziehungsforschung und DARVO.",
+          "conditions": "Keine Diagnose, kein standardisierter oder wissenschaftlich validierter Test; keine Fremddiagnose. Ohne Registrierung. Ergebnisstatistik freiwillig, standardmäßig aus. Preis/Region/Quote ungeprüft.",
+          "data": "Deutsche Plugin-Richtlinie: ausgewählte Antworten an Server, laut Angabe kein Chattext/Name/E-Mail/Nutzer-IP. Anonyme Tageszählung separat; nur ausdrückliche Einwilligung speichert Ergebniskategorie/Zeit/Test/Version, keine Einzelantworten. Aggregate spätestens12 Monate gelöscht, Frankfurt. KI-Verarbeitung getrennt; aktueller allgemeiner Verbindungshinweis nicht abgerufen.",
+          "aliases": "Beziehungsreflexion, Selbstcheck, Sicherheitsoptionen"
+        },
+        "pt": {
+          "description": "Dez perguntas de reflexão sobre relações difíceis e quinze itens de comportamentos descritos como narcisistas; resumo cauteloso, segurança e próximos passos. Refere pesquisa narcisismo/relações e DARVO.",
+          "conditions": "Não diagnóstico, teste padronizado ou validado cientificamente; não diagnostica terceiros. Sem cadastro. Estatísticas de resultados opcionais, desativadas por padrão. Preço/região/cota não verificados.",
+          "data": "Política alemã específica: respostas escolhidas ao servidor, diz não receber chat, nome, email, IP usuário. Contagem diária anônima separada; só consentimento explícito acrescenta categoria/hora/tipo/versão, sem guardar respostas individuais. Agregados apagados até12 meses, Frankfurt. IA separada; aviso geral conexão atual não recuperado.",
+          "aliases": "reflexão relações, autoavaliação, opções segurança"
+        },
+        "zh": {
+          "description": "10题反思有负担的关系，15项关于被描述为自恋的关系行为；谨慎整理回答、安全提示和下一步。称参考自恋/关系研究及DARVO概念。",
+          "conditions": "非诊断、标准化或科学验证测试，不诊断第三方。无需注册。结果统计自愿、默认关闭。价格地区额度未核实。",
+          "data": "德语专属政策：选择回答送服务器，称不收聊天正文、姓名邮箱用户IP。匿名每日次数另统计；仅明确同意追加结果类别/时间/测试种类/版本，不存单项回答。汇总最迟12个月删，法兰克福。AI处理另计，当前通用连接提示正文未取得。",
+          "aliases": "关系反思、自我检查、安全选项"
+        },
+        "ko": {
+          "description": "부담 관계 성찰 10문항, 자기애적이라고 설명되는 관계 행동 15항목 점검. 응답 신중 정리, 안전 주의·다음 행동 안내. 자기애/관계 연구 및 DARVO 개념 참고 설명.",
+          "conditions": "진단·표준화·과학적 타당성 검증 검사 아님, 타인 진단 불가. 가입 불필요. 결과 통계 선택, 기본 비활성. 가격·지역·한도 미확인.",
+          "data": "독일어 전용 정책: 선택 답변 서버 전송, 대화 본문·이름·이메일·사용자 IP 미수신 설명. 익명 일별 횟수 별도 집계, 명시 동의만 결과 분류/시간/검사 종류/버전 추가 저장, 개별 응답 미보관. 집계 최장12개월 삭제, Frankfurt. AI 처리 별도, 현 일반 연결 안내 본문 미확보.",
+          "aliases": "관계 성찰, 자기 점검, 안전 선택지"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "platform_notice_scope": "current_extraction_no_normal_connection_notice; general_platform_notice_is_background_only"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1176行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
