@@ -1,0 +1,638 @@
+{
+  "schema_version": 1,
+  "batch": 571,
+  "created_at_jst": "2027-01-01T00:33:00+09:00",
+  "research_parent": "ccd3724d74def5066b47680c1b0d690e011087e5",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、同URL・提供元・版の旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "JuzPost公開済削除不可、Infobip送信/調査/集計別、Publer既定下書きとBusiness以上（既存12/26本文再読を使用、新規本文確認なし）、PostAxis素材削除表現の差、ExTweets本文非保持と宛先ログの違いを保持。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/juzpost": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/juzpost",
+      "observation_type": "source_url_observation",
+      "name": "JuzPost",
+      "provider": "InLads LLC",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/juzpost",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2225_2026-12-25.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/juzpost",
+          "version": "1.1.0"
+        },
+        {
+          "path": "inventory/plugin_details/juzpost_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.1.0",
+          "provider": "InLads LLC"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.juzpost.com/terms-of-service",
+        "https://www.juzpost.com/privacy-policy",
+        "https://www.juzpost.com/agents/chatgpt"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-juzpost",
+        "name": "JuzPost",
+        "position": 266,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "YouTube/Shorts、Instagram、Facebook、TikTok、X、LinkedIn、Pinterest、Bluesky、Threads、Tumblr、WordPressの原稿・編集、素材取込、即時/予約投稿、要件・キュー・失敗理由・ワークスペース管理。",
+          "conditions": "認可済み組織・アカウントのみ、接続は提供元画面。予約/公開/削除前承認、既公開投稿の削除不可。一般無料開始表示、価格/媒体別制約未確認。",
+          "data": "一般YouTube方針は連携中保持、解除でOAuth・チャネル情報削除、退会時接続先削除。一般サイトのMastodon/Google Business等はカード機能と別。MCP保持不明。",
+          "aliases": "SNS投稿予約、素材取込、配信エラー確認、ワークスペース"
+        },
+        "en": {
+          "description": "Draft/edit, import media, immediate/scheduled posts, requirements, queue, failure reasons and workspace switching for YouTube/Shorts, Instagram, Facebook, TikTok, X, LinkedIn, Pinterest, Bluesky, Threads, Tumblr and WordPress.",
+          "conditions": "Authorized accounts/organizations only; connect on provider dashboard. Approval before scheduling/publishing/deleting; cannot remove live posts. General free-start claim, prices/channel limits unknown.",
+          "data": "General YouTube policy retains data during connection, deletes OAuth/channel info upon disconnect and connections upon account deletion. General website Mastodon/Google Business etc. separate from card scope. MCP retention unknown.",
+          "aliases": "social post scheduling, media import, delivery errors, workspace management"
+        },
+        "eo": {
+          "description": "Skizi/redakti, importi aŭdvidaĵojn, tujaj/planitaj afiŝoj, postuloj, atendovico, fiaskokialoj kaj laborspacŝanĝo por YouTube/Shorts, Instagram, Facebook, TikTok, X, LinkedIn, Pinterest, Bluesky, Threads, Tumblr kaj WordPress.",
+          "conditions": "Nur rajtigitaj kontoj/organizoj; konekti en provizanta panelo. Aprobo antaŭ planado/publikigo/forigo; ne forigas jam publikajn afiŝojn. Ĝenerala senpaga komenco, prezoj/retlimoj nekonataj.",
+          "data": "Ĝenerala YouTube-politiko retenas datumojn dum konekto, forigas OAuth/kanalinformojn ĉe malkonekto kaj konektojn ĉe kontforigo. Ĝenerala retejo Mastodon/Google Business ktp aparte de karta amplekso. MCP-reteno nekonata.",
+          "aliases": "plani sociretajn afiŝojn, importi aŭdvidaĵojn, livereraroj, laborspacmastrumado"
+        },
+        "fr": {
+          "description": "Brouillons/édition, import médias, posts immédiats/programmés, exigences, file, erreurs et espaces de travail sur YouTube/Shorts, Instagram, Facebook, TikTok, X, LinkedIn, Pinterest, Bluesky, Threads, Tumblr et WordPress.",
+          "conditions": "Comptes/organisations autorisés seulement ; connexion tableau fournisseur. Approbation avant programmer/publier/supprimer ; pas de retrait des posts publics. Démarrage gratuit annoncé, prix/limites par réseau inconnus.",
+          "data": "Politique YouTube générale : conservation pendant connexion, suppression OAuth/infos chaîne à déconnexion et connexions à suppression compte. Mastodon/Google Business du site général distincts de la fiche. Rétention MCP inconnue.",
+          "aliases": "programmer posts, importer médias, erreurs livraison, gérer espaces"
+        },
+        "es": {
+          "description": "Borradores/edición, importar medios, posts inmediatos/programados, requisitos, cola, fallos y espacios de trabajo para YouTube/Shorts, Instagram, Facebook, TikTok, X, LinkedIn, Pinterest, Bluesky, Threads, Tumblr y WordPress.",
+          "conditions": "Solo cuentas/organizaciones autorizadas; conectar en panel proveedor. Aprobación antes de programar/publicar/borrar; no retira posts publicados. Inicio gratis anunciado, precios/límites por red desconocidos.",
+          "data": "Política YouTube general: retención durante conexión, borra OAuth/info canal al desconectar y conexiones al borrar cuenta. Mastodon/Google Business del sitio general aparte de ficha. Retención MCP desconocida.",
+          "aliases": "programar posts, importar medios, errores entrega, gestionar espacios"
+        },
+        "de": {
+          "description": "Entwürfe/Bearbeitung, Medienimport, Sofort-/Terminposts, Anforderungen, Warteschlange, Fehlergrund, Workspacewechsel für YouTube/Shorts, Instagram, Facebook, TikTok, X, LinkedIn, Pinterest, Bluesky, Threads, Tumblr und WordPress.",
+          "conditions": "Nur autorisierte Konten/Organisationen; Verbindung im Anbieter-Dashboard. Zustimmung vor Planen/Publizieren/Löschen; veröffentlichte Posts nicht löschbar. Allgemeiner Gratisstart, Preise/Netzlimits unbekannt.",
+          "data": "Allgemeine YouTube-Richtlinie: Daten während Verbindung, OAuth/Kanalinfos bei Trennung gelöscht, Verbindungen bei Kontolöschung. Mastodon/Google Business der Website getrennt vom Eintrag. MCP-Aufbewahrung unbekannt.",
+          "aliases": "Social Posts planen, Medienimport, Zustellfehler, Workspaces"
+        },
+        "pt": {
+          "description": "Rascunhos/edição, importação mídia, posts imediatos/agendados, requisitos, fila, falhas e espaços de trabalho para YouTube/Shorts, Instagram, Facebook, TikTok, X, LinkedIn, Pinterest, Bluesky, Threads, Tumblr e WordPress.",
+          "conditions": "Só contas/organizações autorizadas; conexão no painel fornecedor. Aprovação antes de agendar/publicar/excluir; não retira posts publicados. Início grátis anunciado, preços/limites por rede desconhecidos.",
+          "data": "Política YouTube geral: retenção durante conexão, exclui OAuth/info canal ao desconectar e conexões ao excluir conta. Mastodon/Google Business do site geral separados da ficha. Retenção MCP desconhecida.",
+          "aliases": "agendar posts, importar mídia, erros de entrega, gerir espaços"
+        },
+        "zh": {
+          "description": "YouTube/Shorts Instagram Facebook TikTok X LinkedIn Pinterest Bluesky Threads Tumblr WordPress草稿编辑素材导入即时定时发帖要求队列失败原因工作区切换。",
+          "conditions": "仅授权账户组织，供应方仪表板连接。预约发布删除前批准，不能删除已发布帖子。一般免费起步，价格平台限制未知。",
+          "data": "一般YouTube政策连接期间留存，断开删除OAuth及频道信息，注销删除连接。一般网站Mastodon Google Business等不等同条目功能。MCP留存未知。",
+          "aliases": "社交发帖预约、素材导入、投递错误、工作区管理"
+        },
+        "ko": {
+          "description": "YouTube/Shorts Instagram Facebook TikTok X LinkedIn Pinterest Bluesky Threads Tumblr WordPress 초안/편집·미디어 가져오기·즉시/예약 게시·요건·대기열·실패 원인·워크스페이스 전환.",
+          "conditions": "인가 계정/조직만, 업체 대시보드 연결. 예약/공개/삭제 전 승인, 이미 공개된 게시물 삭제 불가. 일반 무료 시작 안내, 가격/매체별 제한 불명.",
+          "data": "일반 YouTube 정책 연결 중 보관, 해제 시 OAuth/채널 정보 삭제, 탈퇴 시 연결 삭제. 일반 사이트 Mastodon/Google Business 등은 카드 기능과 별개. MCP 보관 불명.",
+          "aliases": "SNS 예약 게시, 소재 가져오기, 송출 오류 확인, 워크스페이스"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/infobip": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/infobip",
+      "observation_type": "source_url_observation",
+      "name": "Infobip",
+      "provider": "Infobip",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/infobip",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2226_2026-12-25.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/infobip",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/infobip_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Infobip"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2490_2026-12-26.json",
+          "roster_id": "atlas-pdf-infobip",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.infobip.com/policies/privacy-notice"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-infobip",
+        "name": "Infobip",
+        "position": 269,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "顧客向け通信の国・チャネル別の要件調査、配信、件数・到達・費用・エラー・反応比較。",
+          "conditions": "Read/Write表示、調査・送信・集計は別機能。デスクトップアプリ導線あり、送信権限・個別国/チャネル規則、契約・料金・枠未確認。",
+          "data": "一般方針は顧客企業の指示による処理者と自社目的の管理者を区別、通信業者等を通じ配送。宛先・本文・配信結果を扱い得る。MCP固有保持未確認。",
+          "aliases": "顧客メッセージ配信、国別通信要件、到達率・費用分析"
+        },
+        "en": {
+          "description": "Research country/channel requirements for customer communications, send messages and compare volume, delivery, cost, errors and engagement.",
+          "conditions": "Read/Write listing; research, sending and reporting separate. Desktop app path shown; sending permissions, country/channel rules, contracts, rates and quotas unverified.",
+          "data": "General policy distinguishes processor under business customers' instructions from controller for own purposes; delivery via carriers etc. Recipient, content and delivery results may be processed. MCP-specific retention unverified.",
+          "aliases": "customer messaging, country communication requirements, delivery and cost analysis"
+        },
+        "eo": {
+          "description": "Esplori landajn/kanalajn postulojn por klientkomunikado, sendi kaj kompari kvanton, liveron, koston, erarojn kaj engaĝiĝon.",
+          "conditions": "Read/Write-listo; esploro, sendo kaj raportado apartaj. Labortabla aplika vojo montrata; sendpermesoj, landaj/kanalaj reguloj, kontraktoj, tarifoj kaj kvotoj nekontrolitaj.",
+          "data": "Ĝenerala politiko distingas prilaboranton laŭ klientfirmaaj instrukcioj de datumreganto por propraj celoj; livero per komunikhelpantoj ktp. Ricevanto, enhavo kaj liverrezultoj eble prilaborataj. MCP-reteno nekontrolita.",
+          "aliases": "klientmesaĝado, landaj komunikpostuloj, livera kaj kosta analizo"
+        },
+        "fr": {
+          "description": "Rechercher exigences pays/canal de communication client, envoyer et comparer volumes, livraison, coûts, erreurs et engagement.",
+          "conditions": "Fiche Read/Write ; recherche, envoi et rapports distincts. Accès application bureau affiché ; droits d'envoi, règles pays/canal, contrats, tarifs et quotas non vérifiés.",
+          "data": "Politique générale distingue sous-traitant selon instructions clients entreprises et responsable pour ses fins ; livraison via opérateurs etc. Destinataires, contenu et résultats potentiellement traités. Rétention MCP non vérifiée.",
+          "aliases": "messagerie client, exigences communication par pays, analyse livraison/coût"
+        },
+        "es": {
+          "description": "Investigar requisitos país/canal de comunicación con clientes, enviar y comparar volumen, entrega, coste, errores e interacción.",
+          "conditions": "Ficha Read/Write; investigación, envío e informes separados. Ruta app escritorio; permisos de envío, reglas país/canal, contratos, tarifas y cuotas sin verificar.",
+          "data": "Política general distingue encargado bajo instrucciones de clientes empresa de responsable para fines propios; entrega vía operadores etc. Puede tratar destinatario, contenido y resultados. Retención MCP sin verificar.",
+          "aliases": "mensajería cliente, requisitos por país, análisis entrega y costes"
+        },
+        "de": {
+          "description": "Länder-/Kanalanforderungen für Kundenkommunikation recherchieren, versenden und Menge, Zustellung, Kosten, Fehler und Resonanz vergleichen.",
+          "conditions": "Read/Write-Eintrag; Recherche, Versand und Berichte separat. Desktop-App-Pfad; Versandrechte, Länder-/Kanalregeln, Verträge, Preise und Kontingente ungeprüft.",
+          "data": "Allgemeine Richtlinie unterscheidet Auftragsverarbeiter nach Kundenweisung von Verantwortlichem für eigene Zwecke; Zustellung über Netzbetreiber u.a. Empfänger, Inhalt und Zustellergebnis ggf. verarbeitet. MCP-Aufbewahrung ungeprüft.",
+          "aliases": "Kundennachrichten, Kommunikationsanforderungen nach Land, Zustell-/Kostenanalyse"
+        },
+        "pt": {
+          "description": "Pesquisar requisitos país/canal de comunicação com clientes, enviar e comparar volume, entrega, custo, erros e interação.",
+          "conditions": "Ficha Read/Write; pesquisa, envio e relatórios separados. Caminho app desktop; permissões de envio, regras país/canal, contratos, tarifas e quotas não verificados.",
+          "data": "Política geral distingue operador sob instruções de clientes empresa de controlador para fins próprios; entrega via operadoras etc. Destinatários, conteúdo e resultados podem ser processados. Retenção MCP não verificada.",
+          "aliases": "mensagens a clientes, requisitos por país, análise entrega e custo"
+        },
+        "zh": {
+          "description": "查询客户通信国家渠道要求、发送、比较发送量到达成本错误互动。",
+          "conditions": "Read/Write条目，查询发送统计独立功能。桌面应用入口，发送权限国家渠道规则合同价格配额未核实。",
+          "data": "一般政策区分按企业客户指示的处理者与自身目的控制者，经通信运营商等配送。可能处理收件人正文配送结果。MCP专门留存未核实。",
+          "aliases": "客户消息配送、各国通信要求、送达及成本分析"
+        },
+        "ko": {
+          "description": "고객 통신 국가/채널 요건 조사, 전송, 건수·도달·비용·오류·반응 비교.",
+          "conditions": "Read/Write 표시, 조사·전송·집계 별개. 데스크톱 앱 경로, 전송 권한·국가/채널 규칙·계약·가격·한도 미확인.",
+          "data": "일반 정책 기업 고객 지시에 따른 처리자와 자체 목적 관리자 구분, 통신사 등 통해 송달. 수신자·본문·송달 결과 처리 가능. MCP 전용 보관 미확인.",
+          "aliases": "고객 메시지 송달, 국가별 통신 요건, 도달/비용 분석"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/publer": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/publer",
+      "observation_type": "source_url_observation",
+      "name": "Publer",
+      "provider": "Kalemi",
+      "version": "1.0.4",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/publer?locale=en-US",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1846_2026-12-22.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-22",
+          "observed_source_url": "https://chatgpt.com/plugins/publer?locale=en-US",
+          "version": "1.0.4"
+        },
+        {
+          "path": "inventory/plugin_details/publer_b005_official_card_scope_2026-12-22.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-22",
+          "version": "1.0.4",
+          "provider": "Kalemi"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2492_2026-12-26.json",
+          "roster_id": "atlas-pdf-publer",
+          "scope": "prior_quality_body_reread_same_slug_version_provider",
+          "checked_on": "2026-12-26",
+          "source_url": "https://chatgpt.com/plugins/publer?locale=en-US",
+          "version": "1.0.4"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://publer.com/help/en/article/how-to-connect-chatgpt-with-publers-mcp-2pw2bc/",
+        "https://publer.com/help/en/article/what-are-publers-plans-and-pricing-15h4yqh",
+        "https://publer.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-publer",
+        "name": "Publer",
+        "position": 270,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "既存SNSワークスペースで下書き、予約・公開、分析とレポート出力、競合調査、媒体/ラベル管理、カレンダー。12媒体記載。",
+          "conditions": "提供元12/23相当ヘルプではBusiness/Enterprise必須、本人権限・媒体対応機能。料金SNS/メンバー数、Enterprise見積。既定下書き、明示予約/公開、削除確認。下書き≠公開成功。",
+          "data": "7/8一般方針：登録・認可SNS情報・投稿内容・利用ログ、公開先別方針、関連製品との共有と販促停止、独Frankfurtサーバー/他地域委託、削除後7日回復猶予。連携固有保持/学習未確認。",
+          "aliases": "SNS下書き、投稿カレンダー、競合分析、レポート出力"
+        },
+        "en": {
+          "description": "Manage drafts, scheduling/publishing, analytics and report exports, competitor research, media/labels and calendar in existing social workspace. 12 networks listed.",
+          "conditions": "Provider help around Dec23 requires Business/Enterprise; user permissions and supported network features. Cost depends on social accounts/members; Enterprise quote. Draft by default, explicit scheduling/publishing, deletion confirmation. Saved draft is not successful publication.",
+          "data": "July8 general policy: registration, authorized social accounts, content and logs; published data subject to destination policies, related-product sharing/marketing opt-out, Frankfurt servers/other-region processors, 7-day recovery after deletion. Integration retention/training unverified.",
+          "aliases": "social drafts, post calendar, competitor analysis, export reports"
+        },
+        "eo": {
+          "description": "Mastrumi skizojn, planadon/publikigon, analizon kaj raportelporton, konkurantesploron, aŭdvidaĵojn/etikedojn kaj kalendaron en ekzistanta socireta laborspaco. 12 retoj listigitaj.",
+          "conditions": "Provizanta helpo ĉirkaŭ 23dec postulas Business/Enterprise; uzantorajtoj kaj subtenataj retfunkcioj. Kosto laŭ kontoj/membroj; Enterprise laŭ oferto. Defaŭlte skizo, eksplicita planado/publikigo, konfirmo de forigo. Konservita skizo ne sukcesa publikigo.",
+          "data": "Ĝenerala politiko 8jul: registrado, rajtigitaj sociretkontoj, enhavo kaj protokoloj; publikaj datumoj laŭ celaj politikoj, kundivido kun rilataj produktoj/reklamrifuzo, Frankfurt-serviloj/aliaregionaj prilaborantoj, 7-taga reakiro post forigo. Integriĝreteno/trejnado nekontrolitaj.",
+          "aliases": "sociretaj skizoj, afiŝkalendaro, konkurantanalizo, elporti raportojn"
+        },
+        "fr": {
+          "description": "Gérer brouillons, programmation/publication, analyse et export rapports, concurrents, médias/étiquettes et calendrier dans espace social existant. 12 réseaux listés.",
+          "conditions": "Aide fournisseur vers 23 déc. : Business/Enterprise requis ; droits et fonctions réseau. Coût selon comptes/membres ; Enterprise sur devis. Brouillon par défaut, programmation/publication explicite, confirmation suppression. Brouillon enregistré ≠ publication réussie.",
+          "data": "Politique générale 8 juillet : inscription, comptes autorisés, contenu/logs ; données publiées selon politiques destination, partage produits liés/désinscription marketing, serveurs Francfort/sous-traitants autres régions, récupération 7j après suppression. Rétention/entraînement intégration non vérifiés.",
+          "aliases": "brouillons sociaux, calendrier posts, analyse concurrents, exporter rapports"
+        },
+        "es": {
+          "description": "Gestionar borradores, programación/publicación, análisis y exportación informes, competidores, medios/etiquetas y calendario en espacio social existente. 12 redes listadas.",
+          "conditions": "Ayuda proveedor hacia 23 dic. requiere Business/Enterprise; permisos y funciones por red. Coste según cuentas/miembros; Enterprise presupuesto. Borrador por defecto, programar/publicar explícito, confirmar borrado. Borrador guardado no publicación exitosa.",
+          "data": "Política general 8 julio: registro, cuentas autorizadas, contenido/logs; publicado según políticas destino, compartir productos relacionados/baja marketing, servidores Frankfurt/procesadores otras regiones, recuperación 7 días tras borrado. Retención/entrenamiento integración sin verificar.",
+          "aliases": "borradores sociales, calendario posts, análisis competidores, exportar informes"
+        },
+        "de": {
+          "description": "Entwürfe, Terminierung/Publikation, Analyse/Reportexport, Wettbewerbsrecherche, Medien/Labels und Kalender im bestehenden Social-Workspace. 12 Netzwerke genannt.",
+          "conditions": "Anbieterhilfe etwa 23.12.: Business/Enterprise erforderlich; Benutzerrechte/Netzfunktionen. Kosten nach Konten/Mitgliedern, Enterprise Angebot. Standard Entwurf, ausdrückliche Planung/Publikation, Löschbestätigung. Gespeicherter Entwurf ≠ erfolgreiche Publikation.",
+          "data": "Allgemeine Richtlinie 8.7.: Registrierung, autorisierte Social-Konten, Inhalte/Logs; veröffentlichte Daten nach Zielrichtlinien, Teilen mit verwandten Produkten/Marketingabmeldung, Frankfurt-Server/andere Regionen, 7 Tage Wiederherstellung nach Löschung. Integrationsaufbewahrung/Training ungeprüft.",
+          "aliases": "Social-Entwürfe, Postkalender, Wettbewerbsanalyse, Reportexport"
+        },
+        "pt": {
+          "description": "Gerir rascunhos, agendamento/publicação, análise/exportar relatórios, pesquisa concorrentes, mídia/rótulos e calendário em espaço social existente. 12 redes listadas.",
+          "conditions": "Ajuda fornecedor por volta 23 dez. exige Business/Enterprise; permissões e funções por rede. Custo por contas/membros; Enterprise orçamento. Rascunho padrão, agendar/publicar explícito, confirmar exclusão. Rascunho salvo não é publicação bem-sucedida.",
+          "data": "Política geral 8 julho: cadastro, contas autorizadas, conteúdo/logs; publicado segue política destino, partilha produtos relacionados/opt-out marketing, servidores Frankfurt/processadores outras regiões, recuperação 7 dias após exclusão. Retenção/treino integração não verificados.",
+          "aliases": "rascunhos sociais, calendário posts, análise concorrentes, exportar relatórios"
+        },
+        "zh": {
+          "description": "现有社媒工作区管理草稿预约发布分析报表导出竞争对手研究媒体标签日历。列12平台。",
+          "conditions": "约12月23日供应方帮助要求Business/Enterprise，按本人权限平台功能。价格按账户成员数Enterprise报价。默认草稿，明确要求才预约发布，删除确认。保存草稿不等于发布成功。",
+          "data": "7月8日一般政策：注册授权社媒账户内容日志，已发布数据遵循目标平台政策，关联产品共享及营销退出，法兰克福服务器其他地区受托，删除后7天恢复期。集成留存训练未核实。",
+          "aliases": "社媒草稿、发帖日历、竞争分析、报表导出"
+        },
+        "ko": {
+          "description": "기존 SNS 워크스페이스 초안·예약/공개·분석/보고서 내보내기·경쟁사 조사·미디어/라벨·캘린더 관리. 12매체 기재.",
+          "conditions": "12/23 무렵 제공사 도움말 Business/Enterprise 필요, 본인 권한/매체 지원 기능. 비용 SNS/회원 수, Enterprise 견적. 기본 초안, 명시 예약/공개, 삭제 확인. 초안 저장≠공개 성공.",
+          "data": "7/8 일반 정책 등록·인가 SNS 계정 정보·콘텐츠·로그, 공개 자료는 대상 정책, 관련 제품 공유/판촉 해제, Frankfurt 서버/타지역 위탁, 삭제 후 7일 복구 유예. 연동 보관/학습 미확인.",
+          "aliases": "SNS 초안, 게시 캘린더, 경쟁 분석, 보고서 내보내기"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/postaxis": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/postaxis",
+      "observation_type": "source_url_observation",
+      "name": "PostAxis",
+      "provider": "PostAxis",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/postaxis",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2226_2026-12-25.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/postaxis",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/postaxis_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "PostAxis"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://postaxis.io/privacy",
+        "https://www.postaxis.io/ai-agents/chatgpt"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-postaxis",
+        "name": "PostAxis",
+        "position": 271,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "X、Threads、LinkedIn、Telegram、Facebookページ、Instagram、TikTok、YouTube Shorts投稿管理。ワークスペース/アカウント、媒体要件、カルーセル/カード画像化、素材取込、即時/予約/下書き、状態と未公開編集削除。",
+          "conditions": "会員と1件以上SNS接続。接続承認≠公開。公開済み削除は本文未記載、価格/上限不明。旧提供元案内では掲載予定、確認時カードあり。",
+          "data": "方針はMCP送信要求のみ受領、本人権限内、MCPデータAI学習なし。アップロードリンク1時間、全対象公開後素材削除の説明と一般節の削除され得る記載を区別。退会30日以内削除（法定保持除く）。",
+          "aliases": "SNS投稿予約、カルーセル画像、未公開稿編集、媒体要件"
+        },
+        "en": {
+          "description": "Manage posts for X, Threads, LinkedIn, Telegram, Facebook Pages, Instagram, TikTok and YouTube Shorts. Workspace/accounts, network rules, carousel/card images, uploads, instant/scheduled/drafts, status and unpublished edits/deletion.",
+          "conditions": "Account and ≥1 connected network. Connection approval is not publication. Live-post deletion not stated; price/quotas unknown. Older provider guide described future listing; public card observed.",
+          "data": "Policy receives MCP requests only, within user rights, no MCP-data AI training. Upload link expires in 1h; distinguishes media deletion after publication to all destinations from general wording that deletion may occur. Account deletion within 30d except legal retention.",
+          "aliases": "schedule social posts, carousel images, edit unpublished drafts, network requirements"
+        },
+        "eo": {
+          "description": "Mastrumi afiŝojn por X, Threads, LinkedIn, Telegram, Facebook-paĝoj, Instagram, TikTok kaj YouTube Shorts. Laborspaco/kontoj, retreguloj, karuselaj/kartaj bildoj, alŝutoj, tujaj/planitaj/skizoj, stato kaj nepublikaj redaktoj/forigoj.",
+          "conditions": "Konto kaj ≥1 konektita reto. Konekta aprobo ne publikigo. Forigo de publikaj afiŝoj ne menciita; prezo/kvotoj nekonataj. Pli frua gvidilo menciis estontan listigon; publika karto observita.",
+          "data": "Politiko ricevas nur MCP-petojn, ene de uzantrajtoj; neniu MCP-datuma AI-trejnado. Alŝuta ligilo eksvalidiĝas post 1h; distingas forigon post publikigo al ĉiuj celoj de ĝenerala ebla forigo. Konto forigita en 30t krom laŭleĝa reteno.",
+          "aliases": "plani sociajn afiŝojn, karuselaj bildoj, redakti nepublikajn skizojn, retpostuloj"
+        },
+        "fr": {
+          "description": "Gérer posts X, Threads, LinkedIn, Telegram, pages Facebook, Instagram, TikTok, YouTube Shorts. Espaces/comptes, règles réseau, images carrousels/cartes, upload, immédiat/programmé/brouillons, statut/édition-suppression non publiés.",
+          "conditions": "Compte et ≥1 réseau lié. Autoriser connexion ≠ publier. Suppression de posts publics non indiquée ; prix/quotas inconnus. Ancien guide annonçait fiche future ; fiche publique observée.",
+          "data": "Politique : reçoit seulement demandes MCP selon droits, pas entraînement IA sur données MCP. Lien upload expire 1h ; suppression médias après publication toutes destinations distincte du terme général « peut être supprimé ». Suppression compte sous 30j sauf conservation légale.",
+          "aliases": "programmer posts, images carrousels, éditer brouillons non publiés, règles réseau"
+        },
+        "es": {
+          "description": "Gestionar posts X, Threads, LinkedIn, Telegram, páginas Facebook, Instagram, TikTok y YouTube Shorts. Espacios/cuentas, reglas, imágenes carrusel/tarjeta, subida, instantáneo/programado/borrador, estado/edición y borrado no publicados.",
+          "conditions": "Cuenta y ≥1 red conectada. Autorizar conexión no publica. Borrado de posts publicados no indicado; precio/cuotas desconocidos. Guía antigua anunciaba ficha futura; ficha pública observada.",
+          "data": "Política recibe solo peticiones MCP según derechos, no entrenamiento IA con datos MCP. Enlace subida caduca 1h; distingue borrar medios tras publicar en todos los destinos de posible borrado general. Eliminación cuenta en 30d salvo retención legal.",
+          "aliases": "programar posts, imágenes carrusel, editar borradores no publicados, requisitos red"
+        },
+        "de": {
+          "description": "Posts für X, Threads, LinkedIn, Telegram, Facebook-Seiten, Instagram, TikTok, YouTube Shorts. Workspaces/Konten, Netzregeln, Karussell-/Kartenbilder, Upload, Sofort-/Terminposts/Entwürfe, Status/unveröffentlichte Änderungen/Löschung.",
+          "conditions": "Konto und ≥1 verbundenes Netz. Verbindungsfreigabe ist keine Veröffentlichung. Live-Post-Löschung nicht angegeben; Preise/Kontingente unbekannt. Ältere Anleitung kündigte Eintrag an, öffentliche Karte beobachtet.",
+          "data": "Richtlinie: nur MCP-Anfragen innerhalb Nutzerrechten, kein KI-Training mit MCP-Daten. Uploadlink verfällt 1h; Medienlöschung nach Publikation an alle Ziele getrennt von allgemeiner Kann-Löschung. Kontolöschung binnen 30T außer gesetzlicher Aufbewahrung.",
+          "aliases": "Social Posts planen, Karussellbilder, unveröffentlichte Entwürfe bearbeiten, Netzanforderungen"
+        },
+        "pt": {
+          "description": "Gerir posts X, Threads, LinkedIn, Telegram, páginas Facebook, Instagram, TikTok e YouTube Shorts. Espaços/contas, regras, imagens carrossel/cartão, upload, instantâneo/agendado/rascunho, status/edição e exclusão não publicados.",
+          "conditions": "Conta e ≥1 rede conectada. Autorizar conexão não publica. Exclusão posts publicados não indicada; preço/quotas desconhecidos. Guia antigo previa ficha futura; ficha pública observada.",
+          "data": "Política recebe apenas pedidos MCP segundo direitos, sem treino IA com dados MCP. Link upload expira 1h; distingue exclusão mídia após publicar todos destinos de possível exclusão geral. Exclusão conta em 30d salvo retenção legal.",
+          "aliases": "agendar posts, imagens carrossel, editar rascunhos não publicados, requisitos rede"
+        },
+        "zh": {
+          "description": "管理X Threads LinkedIn Telegram Facebook页面 Instagram TikTok YouTube Shorts帖子。工作区账户平台规则轮播卡片图片上传即时预约草稿状态未发布编辑删除。",
+          "conditions": "需账户至少1社媒连接。连接授权不等于发布。已公开删除未描述，价格配额未知。旧供应方指南称未来上线，已观察公开条目。",
+          "data": "政策仅接收MCP发送请求且在用户权限内，MCP数据不用于AI训练。上传链接1小时过期，所有目标发布后素材删除与一般可能删除表述区分。注销后30天内删除，法定留存除外。",
+          "aliases": "社媒发帖预约、轮播图片、编辑未发布草稿、平台规则"
+        },
+        "ko": {
+          "description": "X Threads LinkedIn Telegram Facebook 페이지 Instagram TikTok YouTube Shorts 게시 관리. 워크스페이스/계정·매체 규칙·캐러셀/카드 이미지·첨부·즉시/예약/초안·상태·미공개 편집 삭제.",
+          "conditions": "계정과 SNS 1개 이상 연결. 연결 승인≠공개. 공개 게시물 삭제 미기재, 가격/한도 불명. 이전 제공사 안내 향후 등록 예정, 공개 카드 확인.",
+          "data": "정책 MCP 전송 요청만 수신, 본인 권한 내, MCP 데이터 AI 학습 없음. 업로드 링크 1시간 만료, 모든 대상 공개 후 소재 삭제 설명과 일반 삭제 가능 문구 구분. 탈퇴 후 30일 이내 삭제(법정 보관 제외).",
+          "aliases": "SNS 예약 게시, 캐러셀 이미지, 미공개 초안 편집, 매체 요건"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/extweets": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/extweets",
+      "observation_type": "source_url_observation",
+      "name": "ExTweets",
+      "provider": "Anouar Mansour",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/extweets",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2226_2026-12-25.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/extweets",
+          "version": "1.1.0"
+        },
+        {
+          "path": "inventory/plugin_details/extweets_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.1.0",
+          "provider": "Anouar Mansour"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://extweets.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-extweets",
+        "name": "ExTweets",
+        "position": 272,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "個人/ブランド/顧客の複数Xアカウント管理、AI別権限・対象・時間限度、操作ログ・停止・個別解除。許可内検索/フィード/DM閲覧、投稿/反応/リスト管理、出典付き調査。",
+          "conditions": "X接続1件以上、DM/削除は権限依存。通常検索7日（日付指定例外）、投稿最大3200、メンション800、DM30日。書込は即公開/送信、非公式独立、料金不明。",
+          "data": "方針DMはアカウントとクライアント二重許可。投稿/DM本文・画像/Grok内容は呼出後保持なし、重複防止指紋10分、操作ログに対象ID/宛先名/課金額等。xAI使用時プロンプト共有、接続AI方針も適用。",
+          "aliases": "複数Xアカウント、投稿・DM権限、操作履歴、X調査"
+        },
+        "en": {
+          "description": "Manage multiple personal/brand/client X accounts with per-AI permission/scope/hourly limits, activity logs, stop and individual revoke. Authorized search/feed/DM reading, posts/reactions/lists and cited research.",
+          "conditions": "≥1 connected X account; DM/deletion permission-dependent. Default search 7 days (date-range exception), up to 3200 posts, 800 mentions, DM30 days. Writes publish/send immediately, independent unofficial service, price unknown.",
+          "data": "Policy requires account and client DM permission. Post/DM content, images and Grok content not retained after call; dedup fingerprint 10min; logs retain target IDs/recipient names/billing etc. xAI use shares prompt; connected AI policies apply.",
+          "aliases": "multiple X accounts, posting/DM permissions, activity logs, X research"
+        },
+        "eo": {
+          "description": "Mastrumi plurajn personajn/markajn/klientajn X-kontojn kun AI-specifaj rajtoj/celoj/horaj limoj, operaciaj protokoloj, haltigo kaj individua revoko. Rajtigitaj serĉo/fluo/DM-legado, afiŝoj/reagoj/listoj kaj fontita esploro.",
+          "conditions": "≥1 konektita X-konto; DM/forigo laŭpermesaj. Defaŭlta serĉo 7 tagoj (dato-intervala escepto), ĝis 3200 afiŝoj, 800 mencioj, DM30 tagoj. Skribo tuj publikigas/sendas, sendependa neoficiala servo, prezo nekonata.",
+          "data": "Politiko postulas DM-permeson de konto kaj kliento. Afiŝ/DM-enhavo, bildoj kaj Grok-enhavo ne retenataj post voko; kontraŭduobla fingrospuro 10min; protokoloj retenas cel-ID/nomojn de ricevantoj/kostojn ktp. Uzo de xAI kundividas prompton; politikoj de konektita AI validas.",
+          "aliases": "pluraj X-kontoj, afiŝ/DM-permesoj, operacia protokolo, X-esploro"
+        },
+        "fr": {
+          "description": "Gérer plusieurs comptes X personnels/marque/client, droits/périmètre/limites horaires par IA, logs, arrêt et révocation individuelle. Recherche/fil/DM autorisés, posts/réactions/listes et recherche sourcée.",
+          "conditions": "≥1 compte X connecté ; DM/suppression selon droits. Recherche 7j par défaut (exception dates), max 3200 posts, 800 mentions, DM30j. Écriture publie/envoie immédiatement, service indépendant non officiel, prix inconnu.",
+          "data": "Politique : double autorisation DM compte/client. Contenu posts/DM, images/Grok non retenus après appel ; empreinte anti-doublon 10min ; logs ID cible/nom destinataire/facturation etc. xAI reçoit prompt si utilisé ; politiques IA connectée applicables.",
+          "aliases": "plusieurs comptes X, permissions posts/DM, logs, recherche X"
+        },
+        "es": {
+          "description": "Gestionar varias cuentas X personales/marca/cliente, permisos/alcance/límites horarios por IA, logs, parada y revocación individual. Búsqueda/feed/DM autorizados, posts/reacciones/listas e investigación con fuentes.",
+          "conditions": "≥1 cuenta X conectada; DM/borrado según permisos. Búsqueda 7d por defecto (excepción fechas), hasta 3200 posts, 800 menciones, DM30d. Escritura publica/envía inmediatamente, servicio independiente no oficial, precio desconocido.",
+          "data": "Política requiere doble permiso DM cuenta/cliente. Contenido posts/DM, imágenes/Grok no retenido tras llamada; huella antidupl 10min; logs ID objetivo/nombre destinatario/cobros etc. Uso xAI comparte prompt; políticas IA conectada aplicables.",
+          "aliases": "varias cuentas X, permisos posts/DM, logs, investigación X"
+        },
+        "de": {
+          "description": "Mehrere private/Marken-/Kunden-X-Konten, KI-spezifische Rechte/Umfang/Stundenlimits, Logs, Stopp und Einzelwiderruf. Berechtigte Suche/Feed/DM-Lesen, Posts/Reaktionen/Listen und belegte Recherche.",
+          "conditions": "≥1 verbundenes X-Konto; DM/Löschung abhängig von Rechten. Standardsuche 7T (Datumsausnahme), max. 3200 Posts, 800 Erwähnungen, DM30T. Schreiben publiziert/sendet sofort, unabhängiger inoffizieller Dienst, Preis unbekannt.",
+          "data": "Richtlinie: DM-Rechte auf Konto- und Clientebene. Post-/DM-Inhalte, Bilder/Grok-Inhalte nach Aufruf nicht gespeichert; Duplikatfingerabdruck 10min; Logs Ziel-ID/Empfängername/Abrechnung etc. xAI-Nutzung teilt Prompt; verbundene KI-Richtlinien gelten.",
+          "aliases": "mehrere X-Konten, Post-/DM-Rechte, Aktionslogs, X-Recherche"
+        },
+        "pt": {
+          "description": "Gerir várias contas X pessoais/marca/cliente, permissões/escopo/limites horários por IA, logs, parada e revogação individual. Pesquisa/feed/DM autorizados, posts/reações/listas e pesquisa com fontes.",
+          "conditions": "≥1 conta X conectada; DM/exclusão dependem permissões. Pesquisa 7d padrão (exceção datas), até 3200 posts, 800 menções, DM30d. Escrita publica/envia imediato, serviço independente não oficial, preço desconhecido.",
+          "data": "Política requer dupla permissão DM conta/cliente. Conteúdo posts/DM, imagens/Grok não retido após chamada; impressão antidupl 10min; logs ID alvo/nome destinatário/cobrança etc. Uso xAI compartilha prompt; políticas IA conectada aplicáveis.",
+          "aliases": "várias contas X, permissões posts/DM, logs, pesquisa X"
+        },
+        "zh": {
+          "description": "管理个人品牌客户多个X账号，按AI设权限范围小时限额操作日志停止单独撤权。授权内搜索信息流私信查看、发帖互动列表及带来源研究。",
+          "conditions": "至少连1个X账户，DM删除依权限。默认搜索7天（日期范围例外），最多3200帖800提及DM30天。写操作立即发布发送，非官方独立服务，价格未知。",
+          "data": "政策DM需账户和客户端双重权限。发帖私信正文图像Grok内容调用后不留存，防重复指纹10分钟，日志留目标ID收件人名费用等。使用xAI共享提示，连接AI政策适用。",
+          "aliases": "多个X账户、帖子私信权限、操作日志、X研究"
+        },
+        "ko": {
+          "description": "개인/브랜드/고객 다중 X 계정 관리, AI별 권한/범위/시간 한도·작업 로그·중지·개별 철회. 허가 내 검색/피드/DM 조회, 게시/반응/리스트 관리, 출처 조사.",
+          "conditions": "X 계정 1개 이상 연결, DM/삭제 권한 의존. 기본 검색 7일(날짜 지정 예외), 최대 3200게시·800언급·DM30일. 쓰기 즉시 공개/전송, 비공식 독립 서비스, 가격 불명.",
+          "data": "정책 DM 계정/클라이언트 이중 허가. 게시/DM 본문·이미지/Grok 내용 호출 후 보관 안 함, 중복 방지 지문10분, 작업 로그 대상 ID/수신자명/과금액 등 보관. xAI 사용 시 프롬프트 공유, 연결 AI 정책 적용.",
+          "aliases": "다중 X 계정, 게시/DM 권한, 작업 이력, X 조사"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を273行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
