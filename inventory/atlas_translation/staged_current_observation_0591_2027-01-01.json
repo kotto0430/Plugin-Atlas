@@ -1,0 +1,632 @@
+{
+  "schema_version": 1,
+  "batch": 591,
+  "created_at_jst": "2027-01-01T03:53:00+09:00",
+  "research_parent": "6fabc3310abdf0c23a9dc899f78faf7818625875",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、同URL・提供元表示・版の旧詳細を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "IZeatの料理案≠実食記録、Not So DumbbellのAI複製とApple全履歴バックアップ、Kiboraの記録追加≠外部測定同期、VitalstatのカードとiOS方針の項目範囲差、Food diaryの2旧位置・1本文観測を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/izeat": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/izeat",
+      "observation_type": "source_url_observation",
+      "name": "IZeat",
+      "provider": "S0ltea (Pty) Ltd",
+      "version": "1.0.5",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/izeat?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_682_2026-12-14.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/izeat?search=a&locale=id-ID",
+          "version": "1.0.5"
+        },
+        {
+          "path": "inventory/plugin_details/izeat_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.5",
+          "provider": "S0ltea (Pty) Ltd"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://izeat.app/terms",
+        "https://izeat.app/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-izeat",
+        "name": "IZeat",
+        "position": 1124,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "成人向け食事日誌。食品表示・入力・参照値・推計を区別して栄養量を記録し、日別目標、期間集計、訂正、確認付き削除、直近の取消・復元を扱う。レシピ材料の分量調整もできるが手順は元のまま。",
+          "conditions": "18歳以上、本人アカウント。料理案の閲覧と実食の記録は別。一般規約はカード不要7日試用と有料プラン。専用価格・枠・地域は未確認。医療助言なし。",
+          "data": "方針ではツール依頼と必要な結果、許可時の認証メール、ロンドンのVercel/Supabase、レシピ利用計測。削除30日猶予後に本人性・接続を外すがひも付けのない食事・目標は残る。接続時の会話・メモリ共有可能性は別。",
+          "aliases": "食事日誌、栄養記録、献立、分量調整、取り消し"
+        },
+        "en": {
+          "description": "Adult food diary distinguishing label, entered, reference and estimated nutrients; daily goals, period totals, corrections, confirmed deletion and recent undo/restore. Scales recipe ingredients but not instructions.",
+          "conditions": "18+, own account. Viewing recipes does not log meals. General terms: seven-day card-free trial then paid plans; listing price, limits and regions unverified. No medical advice.",
+          "data": "Policy describes tool requests and necessary results, authorized verified email, London Vercel/Supabase storage and recipe usage metrics. After a 30-day deletion grace period identity and connections are removed, but unlinked meals/goals remain. Host chat/memory sharing is separate.",
+          "aliases": "food diary, nutrient logging, meal ideas, ingredient scaling, undo"
+        },
+        "eo": {
+          "description": "Manĝotaglibro por plenkreskuloj: apartigas etikedajn, enigitajn, referencajn kaj taksitajn nutraĵvalorojn; ĉiutagaj celoj, periodaj sumoj, korektoj, konfirmita forigo kaj lastatempa malfaro/restarigo. Skaligas ingrediencojn sed ne instrukciojn.",
+          "conditions": "18+, propra konto. Vidado de recepto ne registras manĝon. Ĝeneralaj kondiĉoj: 7-taga provo sen karto kaj pagataj planoj; specifaj prezo, limoj kaj regionoj nekonfirmitaj. Ne medicina konsilo.",
+          "data": "Politiko priskribas ilajn petojn kaj necesajn rezultojn, rajtigitan kontrolitan retpoŝton, stokadon ĉe Vercel/Supabase en Londono kaj receptuzajn mezurojn. Post 30-taga forigprokrasto identeco kaj konektoj malaperas, sed malligitaj manĝoj/celoj restas. Kunhavigo de gastiganta babilo/memoro estas aparta.",
+          "aliases": "manĝotaglibro, nutraĵregistro, menuideoj, ingredienca skalo, malfaro"
+        },
+        "fr": {
+          "description": "Journal alimentaire adulte distinguant étiquettes, saisies, références et estimations ; objectifs quotidiens, bilans, corrections, suppression confirmée et annulation/restauration récente. Ajuste les ingrédients, pas les instructions.",
+          "conditions": "18 ans et plus, compte personnel. Consulter une recette ne consigne pas un repas. Conditions générales : essai de 7 jours sans carte et offres payantes ; tarif, limites et régions propres non vérifiés. Pas de conseil médical.",
+          "data": "Politique : requêtes d'outils, résultats nécessaires, e-mail vérifié autorisé, stockage Vercel/Supabase à Londres et mesures d'usage des recettes. Après 30 jours de grâce de suppression, identité et connexions sont retirées mais repas/objectifs dissociés subsistent. Partage conversation/mémoire de l'hôte distinct.",
+          "aliases": "journal alimentaire, nutriments, idées repas, portions, annuler"
+        },
+        "es": {
+          "description": "Diario alimentario adulto que distingue etiquetas, datos introducidos, referencias y estimaciones; metas diarias, totales, correcciones, borrado confirmado y deshacer/restaurar reciente. Ajusta ingredientes, no instrucciones.",
+          "conditions": "18+, cuenta propia. Consultar recetas no registra comidas. Condiciones generales: prueba de 7 días sin tarjeta y planes de pago; precio, límites y región específicos sin verificar. No consejo médico.",
+          "data": "Política: solicitudes de herramientas, resultados necesarios, correo verificado autorizado, almacenamiento Vercel/Supabase en Londres y métricas de recetas. Tras 30 días de gracia de borrado se desvinculan identidad y conexiones; comidas/metas desvinculadas permanecen. Compartir chat/memoria del anfitrión es aparte.",
+          "aliases": "diario alimentario, nutrientes, ideas de comidas, porciones, deshacer"
+        },
+        "de": {
+          "description": "Ernährungstagebuch für Erwachsene mit getrennten Etikett-, Eingabe-, Referenz- und Schätzwerten; Tagesziele, Zeitraumsummen, Korrekturen, bestätigtes Löschen und jüngstes Rückgängigmachen/Wiederherstellen. Skaliert Zutaten, nicht Kochanweisungen.",
+          "conditions": "Ab 18, eigenes Konto. Rezepte ansehen protokolliert keine Mahlzeit. Allgemeine Bedingungen: 7 Tage ohne Karte testen, danach Bezahltarife; konkreter Preis, Grenzen und Regionen ungeprüft. Keine medizinische Beratung.",
+          "data": "Richtlinie: Toolanfragen, nötige Ergebnisse, autorisierte verifizierte E-Mail, Vercel/Supabase in London und Rezeptnutzungsmetriken. Nach 30 Tagen Löschfrist werden Identität und Verbindungen getrennt, entkoppelte Mahlzeiten/Ziele bleiben. Chat-/Gedächtnisfreigabe des Hosts separat.",
+          "aliases": "Ernährungstagebuch, Nährstoffe, Essensideen, Portionsgrößen, rückgängig"
+        },
+        "pt": {
+          "description": "Diário alimentar adulto que distingue rótulos, entradas, referências e estimativas; metas diárias, totais por período, correção, exclusão confirmada e desfazer/restaurar recente. Redimensiona ingredientes, não instruções.",
+          "conditions": "18+, conta própria. Ver receitas não registra refeições. Termos gerais: teste de 7 dias sem cartão e planos pagos; preço, limites e regiões específicos não verificados. Sem orientação médica.",
+          "data": "Política: solicitações de ferramentas, resultados necessários, e-mail verificado autorizado, Vercel/Supabase em Londres e métricas de receitas. Após 30 dias de carência de exclusão, identidade e conexões são removidas, mas refeições/metas desvinculadas permanecem. Compartilhamento de chat/memória do host é separado.",
+          "aliases": "diário alimentar, nutrientes, ideias de refeições, porções, desfazer"
+        },
+        "zh": {
+          "description": "成人饮食日记，区分标签、输入、参考与估算营养值；每日目标、期间汇总、纠正、确认删除及近期撤销/恢复。可调整食材数量，烹饪步骤不变。",
+          "conditions": "18岁以上，个人账户。查看食谱不等于记录进食。通用条款称免银行卡7天试用及付费计划；专属价格、限额、地区未核实。不提供医疗建议。",
+          "data": "政策说明工具请求与所需结果、授权的已验证邮箱、伦敦Vercel/Supabase存储及食谱使用指标。删除宽限30天后解除身份及连接，已脱离关联的饮食和目标仍保留。宿主聊天/记忆共享另计。",
+          "aliases": "饮食日记、营养记录、食谱、份量调整、撤销"
+        },
+        "ko": {
+          "description": "성인 식사 일지. 영양표시·입력값·참고값·추정치를 구분하며 일일 목표, 기간 집계, 수정, 확인 후 삭제, 최근 취소/복원을 지원. 재료 양은 조절하지만 조리법은 그대로다.",
+          "conditions": "18세 이상, 본인 계정. 레시피 열람은 식사 기록이 아니다. 일반 약관은 카드 없는 7일 체험과 유료 요금제; 전용 가격·한도·지역 미확인. 의료 조언 아님.",
+          "data": "정책은 도구 요청과 필요한 결과, 허용된 인증 이메일, 런던 Vercel/Supabase 저장 및 레시피 이용 측정을 설명. 삭제 유예 30일 후 신원과 연결을 제거하나 연결 해제된 식사/목표는 남는다. 호스트 대화/메모리 공유는 별도.",
+          "aliases": "식사 일지, 영양 기록, 식단 아이디어, 분량 조절, 취소"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/not-so-dumbbell": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/not-so-dumbbell",
+      "observation_type": "source_url_observation",
+      "name": "Not So Dumbbell",
+      "provider": "Not So Dumbbell",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/not-so-dumbbell?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_764_2026-12-14.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/not-so-dumbbell?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/not-so-dumbbell_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Not So Dumbbell"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://notsodumbbell.com/terms",
+        "https://notsodumbbell.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-not-so-dumbbell",
+        "name": "Not So Dumbbell",
+        "position": 1125,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "884種目とされる筋トレ集からセット・回数・重量・休憩付き計画を作成し、iPhone/Watchで実施。連携後プロフィール、計画、最近の記録で次週を調整。",
+          "conditions": "iPhoneで許可が必要。医療助言ではない。料金、国別枠、実動作未確認。",
+          "data": "許可によりプロフィールと8週間の運動・平均/最大心拍・活動エネルギーのサーバー複製を作成し許可AIのみ読取。未ログインは最後のAI解除時削除、ログイン済みは更新停止後最終更新30日で削除。Appleログインの全履歴バックアップは別。任意共有リンクは所持者が7日閲覧可。ホスト共有注意は別。",
+          "aliases": "筋トレ計画、Apple Watch、運動履歴、セット管理"
+        },
+        "en": {
+          "description": "Builds resistance plans from a claimed 884 exercises with sets, repetitions, weights and rests, used on iPhone/Watch. Linked profile, current plan and recent workouts inform next week.",
+          "conditions": "Authorize on iPhone; not medical advice. Pricing, regional limits and live behavior unverified.",
+          "data": "Authorized server copy of profile and eight weeks of workouts, mean/max heart rate and active energy, readable by approved AI only. Signed-out copy deleted on last AI revocation; signed-in updates stop and copy is deleted 30 days after last update. Apple sign-in full-history backup separate. Optional bearer link lasts seven days. Host sharing notice separate.",
+          "aliases": "strength plan, Apple Watch, workout history, sets"
+        },
+        "eo": {
+          "description": "Kreas fortotrejnajn planojn el laŭdire 884 ekzercoj kun serioj, ripetoj, pezoj kaj paŭzoj por iPhone/Watch. Post konekto profilo, plano kaj lastaj trejnoj helpas adapti la sekvan semajnon.",
+          "conditions": "Rajtigo per iPhone; ne medicina konsilo. Prezoj, regionaj limoj kaj reala funkciado nekonfirmitaj.",
+          "data": "Rajtigita servila kopio de profilo kaj ok semajnoj da trejnado, averaĝa/maksimuma korfrekvenco kaj aktiva energio; nur rajtigita AI legu. Sen ensaluto forigo ĉe lasta AI-malkonekto; kun ensaluto ĝisdatigo haltas kaj kopio foriĝas 30 tagojn post lasta ĝisdatigo. Plena Apple-sekurkopio aparta. Laŭvola ligilo por posedanto validas 7 tagojn. Gastiganta kunhavigo aparta.",
+          "aliases": "fortotrejna plano, Apple Watch, trejnhistorio, serioj"
+        },
+        "fr": {
+          "description": "Crée des plans de musculation parmi 884 exercices annoncés, séries, répétitions, charges et repos, pour iPhone/Watch. Profil, plan et historique récent connectés guident la semaine suivante.",
+          "conditions": "Autorisation sur iPhone ; pas de conseil médical. Prix, limites régionales et usage réel non vérifiés.",
+          "data": "Copie serveur autorisée du profil et de 8 semaines d'entraînement, fréquence cardiaque moyenne/max et énergie active, lisible par les seules IA autorisées. Sans connexion au compte : suppression après la dernière révocation ; connecté : arrêt des mises à jour et suppression 30 jours après la dernière. Sauvegarde Apple complète distincte. Lien facultatif accessible au détenteur 7 jours. Avis de partage hôte distinct.",
+          "aliases": "musculation, Apple Watch, historique sportif, séries"
+        },
+        "es": {
+          "description": "Crea planes de fuerza a partir de 884 ejercicios anunciados con series, repeticiones, cargas y descansos para iPhone/Watch. Perfil, plan y entrenamientos recientes vinculados ayudan a ajustar la semana siguiente.",
+          "conditions": "Autorizar en iPhone; no consejo médico. Precio, límites regionales y funcionamiento real sin verificar.",
+          "data": "Copia autorizada en servidor de perfil y 8 semanas de ejercicios, pulso medio/máximo y energía activa, legible solo por IA autorizada. Sin sesión se borra al revocar la última IA; con sesión se detiene la actualización y se borra 30 días tras la última. Copia completa de Apple aparte. Enlace opcional para su portador válido 7 días. Aviso del anfitrión separado.",
+          "aliases": "plan de fuerza, Apple Watch, historial, series"
+        },
+        "de": {
+          "description": "Erstellt Krafttrainingspläne aus angegebenen 884 Übungen mit Sätzen, Wiederholungen, Gewicht und Pausen für iPhone/Watch. Verbundenes Profil, Plan und letzte Trainings helfen bei der Folgewoche.",
+          "conditions": "Freigabe auf iPhone; keine medizinische Beratung. Preise, regionale Grenzen und Praxis ungeprüft.",
+          "data": "Autorisierte Serverkopie von Profil und 8 Wochen Training, Durchschnitts-/Maximalpuls und aktiver Energie, nur für freigegebene KI lesbar. Abgemeldet Löschung beim letzten KI-Widerruf, angemeldet Update-Stopp und Löschung 30 Tage nach letztem Update. Apple-Vollbackup separat. Optionaler Inhaberlink 7 Tage. Host-Hinweis separat.",
+          "aliases": "Krafttraining, Apple Watch, Trainingsverlauf, Sätze"
+        },
+        "pt": {
+          "description": "Cria planos de musculação com 884 exercícios anunciados, séries, repetições, cargas e pausas no iPhone/Watch. Perfil, plano e histórico recente vinculados orientam a semana seguinte.",
+          "conditions": "Autorizar no iPhone; não é orientação médica. Preços, limites regionais e uso real não verificados.",
+          "data": "Cópia autorizada no servidor do perfil e 8 semanas de treino, frequência cardíaca média/máxima e energia ativa, só para IA autorizada. Sem login, exclui ao revogar a última IA; com login, para atualizações e exclui 30 dias após a última. Backup completo Apple separado. Link opcional para portador por 7 dias. Aviso do host separado.",
+          "aliases": "musculação, Apple Watch, histórico de treinos, séries"
+        },
+        "zh": {
+          "description": "从声称的884种动作创建力量训练计划，含组数、次数、重量和休息，在iPhone/Watch执行。连接后用个人资料、现行计划和近期训练调整下一周。",
+          "conditions": "需在iPhone授权；非医疗建议。价格、地区限制及实际运行未核实。",
+          "data": "授权建立资料和8周训练、平均/最高心率、活动能量的服务器副本，仅授权AI可读。未登录时最后一个AI解除即删除；已登录则停止更新，末次更新30天后删除。Apple登录全历史备份另计。可选分享链接持有人可读7天。宿主共享提示另计。",
+          "aliases": "力量训练计划、Apple Watch、运动记录、组数"
+        },
+        "ko": {
+          "description": "884종으로 안내된 운동에서 세트·반복·중량·휴식 계획을 만들어 iPhone/Watch로 실행. 연동한 프로필, 계획, 최근 운동으로 다음 주를 조정.",
+          "conditions": "iPhone에서 허용 필요. 의료 조언 아님. 가격·지역 한도·실제 작동 미확인.",
+          "data": "승인으로 프로필과 8주 운동, 평균/최대 심박, 활동 에너지 서버 복제본을 만들어 승인 AI만 읽는다. 미로그인 시 마지막 AI 해제 후 삭제, 로그인 시 갱신 중단 후 마지막 갱신 30일에 삭제. Apple 로그인 전체 이력 백업은 별도. 선택 공유 링크 소지자는 7일 열람. 호스트 공유 안내 별도.",
+          "aliases": "근력 운동 계획, Apple Watch, 운동 이력, 세트"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/kibora": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/kibora",
+      "observation_type": "source_url_observation",
+      "name": "Kibora",
+      "provider": "ZIGA BERCE",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/kibora?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_698_2026-12-14.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/kibora?search=a&locale=id-ID",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/kibora_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.1",
+          "provider": "ZIGA BERCE"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://kibora.app/tos",
+        "https://kibora.app/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-kibora",
+        "name": "Kibora",
+        "position": 1126,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Kiboraの食事・傾向・目標・断食・計測値を確認し、当日の履歴に合う献立案を考え、準備できたら食事を追加・再記録する。",
+          "conditions": "本人のKibora履歴が対象。ChatGPT/Codex向け。記録追加と身体データの自動同期は別。価格・回数・地域・連携条件未確認。医療判断ではない。",
+          "data": "一般方針はドイツDB想定、委託先による国外処理あり。稼働中は内容保持、削除後合理的期間内に削除/匿名化、暗号化バックアップ最大60日。コネクターのログに同期限が適用されるか未確認。ホスト共有注意別。",
+          "aliases": "食事傾向、献立案、食事記録、履歴"
+        },
+        "en": {
+          "description": "Reviews Kibora meals, trends, targets, fasting and measurements, suggests meals fitting today's log, and adds or repeats meals when ready.",
+          "conditions": "Own Kibora history; listed for ChatGPT/Codex. Adding records is not automatic external measurement sync. Price, quotas, region and connection requirements unverified. Not clinical judgment.",
+          "data": "General policy anticipates German database and overseas subprocessors. Keeps content while active, deletes/anonymizes within reasonable time after deletion, encrypted backups up to 60 days. Connector log deadline unverified. Host sharing notice separate.",
+          "aliases": "meal trends, meal ideas, food log, history"
+        },
+        "eo": {
+          "description": "Revizias manĝojn, tendencojn, celojn, fastadon kaj mezurojn de Kibora, proponas manĝojn laŭ la hodiaŭa registro kaj aldonas aŭ ripetas manĝojn kiam preta.",
+          "conditions": "Propra Kibora-historio; listita por ChatGPT/Codex. Aldono ne estas aŭtomata sinkronigo de eksteraj mezuroj. Prezo, kvotoj, regiono kaj konektkondiĉoj nekonfirmitaj. Ne klinika juĝo.",
+          "data": "Ĝenerala politiko antaŭvidas germanan datumbazon kaj eksterlandajn subprocesantojn. Enhavo restas dum aktiva konto; post forigo forigo/anonimigo en prudenta tempo, ĉifritaj sekurkopioj ĝis 60 tagoj. Limdato de konektilaj protokoloj nekonfirmita. Gastiganta kunhavigo aparta.",
+          "aliases": "manĝotendencoj, menuideoj, manĝoregistro, historio"
+        },
+        "fr": {
+          "description": "Consulte repas, tendances, objectifs, jeûne et mesures Kibora, propose des repas adaptés au journal du jour puis ajoute ou répète un repas quand prêt.",
+          "conditions": "Historique Kibora personnel, annoncé pour ChatGPT/Codex. Ajouter une entrée ne synchronise pas automatiquement des mesures externes. Prix, quotas, régions et connexion non vérifiés. Pas de jugement clinique.",
+          "data": "Politique générale : base prévue en Allemagne, sous-traitants à l'étranger. Contenu gardé pendant l'activité, suppression/anonymisation dans un délai raisonnable après effacement, sauvegardes chiffrées jusqu'à 60 jours. Durée des journaux du connecteur inconnue. Partage hôte distinct.",
+          "aliases": "tendances alimentaires, idées repas, journal, historique"
+        },
+        "es": {
+          "description": "Revisa comidas, tendencias, metas, ayuno y medidas de Kibora, propone comidas acordes al registro de hoy y añade o repite comidas al estar listo.",
+          "conditions": "Historial propio de Kibora; anunciado para ChatGPT/Codex. Agregar registros no sincroniza automáticamente medidas externas. Precio, cuotas, región y conexión sin verificar. No juicio clínico.",
+          "data": "Política general: base prevista en Alemania y subprocesadores extranjeros. Conserva contenido durante actividad, borra/anonimiza en plazo razonable tras borrado; copias cifradas hasta 60 días. Plazo de logs del conector desconocido. Aviso del anfitrión aparte.",
+          "aliases": "tendencias alimentarias, ideas de comidas, diario, historial"
+        },
+        "de": {
+          "description": "Prüft Kibora-Mahlzeiten, Trends, Ziele, Fasten und Messwerte, schlägt zum Tagesprotokoll passende Gerichte vor und fügt Mahlzeiten bei Bereitschaft hinzu oder wiederholt sie.",
+          "conditions": "Eigener Kibora-Verlauf; für ChatGPT/Codex gelistet. Einträge hinzufügen ist keine automatische externe Messwertsynchronisation. Preis, Quoten, Region und Verbindung ungeprüft. Keine klinische Beurteilung.",
+          "data": "Allgemeine Richtlinie: geplante Datenbank in Deutschland, Unterauftragsverarbeitung auch im Ausland. Inhalte bei aktivem Konto, Löschung/Anonymisierung in angemessener Zeit, verschlüsselte Backups bis 60 Tage. Connector-Logfrist unbekannt. Host-Freigabe separat.",
+          "aliases": "Ernährungstrends, Essensideen, Tagebuch, Verlauf"
+        },
+        "pt": {
+          "description": "Consulta refeições, tendências, metas, jejum e medidas do Kibora, sugere refeições compatíveis com o diário de hoje e adiciona ou repete refeições quando pronto.",
+          "conditions": "Histórico próprio Kibora; listado para ChatGPT/Codex. Adicionar registros não é sincronizar medidas externas automaticamente. Preço, cotas, região e conexão não verificados. Não é julgamento clínico.",
+          "data": "Política geral prevê banco alemão e subprocessadores no exterior. Conteúdo guardado enquanto ativo, excluído/anonimizado em prazo razoável após exclusão, backups cifrados até 60 dias. Prazo de logs do conector não confirmado. Aviso do host separado.",
+          "aliases": "tendências alimentares, ideias de refeições, diário, histórico"
+        },
+        "zh": {
+          "description": "查看Kibora饮食、趋势、目标、禁食和测量信息，按当日记录提出餐食建议，准备好后添加或重复餐食记录。",
+          "conditions": "本人Kibora历史，列为ChatGPT/Codex可用。添加记录不等于自动同步外部测量。价格、限额、地区、连接条件未核实。非临床判断。",
+          "data": "通用政策预计德国数据库，海外分包商可处理。活动账户期间保留内容，删除后合理期限内删除/匿名化，加密备份最长60天。连接器日志期限未确认。宿主共享提示另计。",
+          "aliases": "饮食趋势、餐食建议、饮食记录、历史"
+        },
+        "ko": {
+          "description": "Kibora 식사·추세·목표·단식·측정값을 검토하고 당일 기록에 맞는 식사 아이디어를 제시하며 준비되면 식사를 추가하거나 반복 기록.",
+          "conditions": "본인 Kibora 이력 대상, ChatGPT/Codex용 안내. 기록 추가는 외부 측정 자동 동기화와 다름. 가격·횟수·지역·연결 조건 미확인. 임상 판단 아님.",
+          "data": "일반 정책은 독일 DB와 해외 처리업체를 설명. 계정 활성 중 보관, 삭제 후 합리적 기간 내 삭제/익명화, 암호화 백업 최대 60일. 커넥터 로그 기한 미확인. 호스트 공유 안내 별도.",
+          "aliases": "식사 추세, 식단 아이디어, 식사 기록, 이력"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/vitalstat": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/vitalstat",
+      "observation_type": "source_url_observation",
+      "name": "Vitalstat",
+      "provider": "Vitalstat",
+      "version": "1.1.2",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/vitalstat?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_875_2026-12-15.json",
+          "index": 7,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/vitalstat?locale=id-ID&search=a",
+          "version": "1.1.2"
+        },
+        {
+          "path": "inventory/plugin_details/vitalstat_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.1.2",
+          "provider": "Vitalstat"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.vital-stat.com/terms",
+        "https://www.vital-stat.com/privacy/ios"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-vitalstat",
+        "name": "Vitalstat",
+        "position": 1128,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Apple Healthや複数ウェアラブル等の取込スナップショットから睡眠・回復・HRV・心拍・運動負荷・栄養集計・体重/体脂肪を期間・日別比較。",
+          "conditions": "掲載版は選択カテゴリと最新アップロードの読取専用。別のカスタム接続の計画送信と区別。診断・処方なし。価格・アカウント・機種差未確認。",
+          "data": "カードは日誌・食事本文等を除外、iOS方針§8は食事・食品や日誌チェックインを選択可能項目に含む。本文と限定フィールドは別、実際の範囲は保留。解除は将来の読取を止めるがAI側コピーは別。ホスト共有注意別。",
+          "aliases": "睡眠比較、心拍、運動負荷、健康データ集計"
+        },
+        "en": {
+          "description": "Compares sleep, recovery, HRV, heart rate, load, nutrition totals, weight/body fat by period/date using imported snapshots from Apple Health and wearables.",
+          "conditions": "Listing is read-only for selected categories and latest uploaded snapshot; custom connection workout-plan sending separate. No diagnosis/prescribing. Price, account and device differences unverified.",
+          "data": "Card excludes journal and meal text etc.; iOS policy §8 includes selectable meals/foods and journal check-ins. Full text and limited fields differ; implementation scope unresolved. Revocation stops future reads, not existing AI copies. Host sharing notice separate.",
+          "aliases": "sleep comparison, heart rate, training load, health aggregates"
+        },
+        "eo": {
+          "description": "Komparas dormon, resaniĝon, HRV, korfrekvencon, trejnŝarĝon, nutraĵsumojn, pezon/korpgrason laŭ tago aŭ periodo el importitaj statkopioj de Apple Health kaj porteblaj aparatoj.",
+          "conditions": "Listigita versio nur legas elektitajn kategoriojn kaj plej novan alŝutitan statkopion; sendo de plano per alia kutima konekto aparta. Neniu diagnozo/preskribo. Prezo, konto kaj aparatoj nekontrolitaj.",
+          "data": "Karto ekskludas taglibrajn kaj manĝajn tekstojn; iOS-politiko §8 listigas elekteblajn manĝojn/manĝaĵojn kaj taglibrajn enskribojn. Plena teksto kaj limigitaj kampoj malsamas; reala amplekso nesolvita. Revoko haltigas estontajn legojn, ne ekzistantajn AI-kopiojn. Gastiganta kunhavigo aparta.",
+          "aliases": "dormkomparo, korfrekvenco, trejnŝarĝo, sanstatistikoj"
+        },
+        "fr": {
+          "description": "Compare sommeil, récupération, VFC, fréquence cardiaque, charge, nutrition agrégée, poids/graisse par date/période depuis les instantanés Apple Health et appareils portés.",
+          "conditions": "Version listée en lecture seule : catégories sélectionnées et dernier instantané importé. Envoi de plan par connexion personnalisée distinct. Pas de diagnostic ni prescription. Prix, comptes et appareils non vérifiés.",
+          "data": "La fiche exclut journal et texte des repas ; la politique iOS §8 inclut repas/aliments et entrées de journal sélectionnables. Texte intégral et champs limités diffèrent ; périmètre réel en suspens. Révocation arrête les lectures futures, pas les copies IA existantes. Avis hôte distinct.",
+          "aliases": "comparaison sommeil, fréquence cardiaque, charge, agrégats santé"
+        },
+        "es": {
+          "description": "Compara sueño, recuperación, VFC, pulso, carga, nutrición agregada, peso/grasa por fecha o período a partir de instantáneas importadas de Apple Health y wearables.",
+          "conditions": "Versión listada de solo lectura: categorías seleccionadas y última instantánea subida; envío de planes por conexión personalizada aparte. Sin diagnóstico ni prescripción. Precio, cuentas y dispositivos sin verificar.",
+          "data": "Ficha excluye diario y texto de comidas; política iOS §8 incluye comidas/alimentos y registros de diario seleccionables. Texto completo y campos limitados difieren; alcance real pendiente. Revocar detiene futuras lecturas, no copias existentes de IA. Aviso del anfitrión aparte.",
+          "aliases": "comparar sueño, pulso, carga de entrenamiento, datos agregados"
+        },
+        "de": {
+          "description": "Vergleicht Schlaf, Erholung, HRV, Puls, Trainingslast, Nährstoffsummen, Gewicht/Körperfett nach Tag/Zeitraum aus importierten Apple-Health- und Wearable-Snapshots.",
+          "conditions": "Gelistete Version nur lesend für gewählte Kategorien und neuesten Upload. Planversand über andere benutzerdefinierte Verbindung separat. Keine Diagnose/Verordnung. Preis, Konten, Geräte ungeprüft.",
+          "data": "Karte schließt Tagebuch und Mahlzeitentext aus; iOS-Richtlinie §8 nennt auswählbare Mahlzeiten/Lebensmittel und Tagebucheinträge. Volltext und begrenzte Felder unterscheiden sich; tatsächlicher Umfang offen. Widerruf stoppt künftiges Lesen, nicht bestehende KI-Kopien. Host-Hinweis separat.",
+          "aliases": "Schlafvergleich, Puls, Trainingslast, Gesundheitsaggregate"
+        },
+        "pt": {
+          "description": "Compara sono, recuperação, VFC, frequência cardíaca, carga, totais nutricionais, peso/gordura por data/período usando instantâneos importados do Apple Health e wearables.",
+          "conditions": "Versão listada só leitura de categorias escolhidas e último instantâneo enviado; envio de planos em conexão personalizada separado. Sem diagnóstico/prescrição. Preços, contas e dispositivos não verificados.",
+          "data": "Ficha exclui diário e texto de refeições; política iOS §8 inclui refeições/alimentos e entradas de diário selecionáveis. Texto completo e campos limitados diferem; escopo real pendente. Revogação impede leituras futuras, não cópias existentes na IA. Aviso do host separado.",
+          "aliases": "comparação de sono, frequência cardíaca, carga de treino, agregados de saúde"
+        },
+        "zh": {
+          "description": "以Apple Health和多种穿戴设备导入快照，按日期/期间对比睡眠、恢复、HRV、心率、负荷、营养汇总、体重/体脂。",
+          "conditions": "上架版只读所选类别和最新上传快照；自定义连接发送计划另计。无诊断/处方。价格、账户、设备差异未核实。",
+          "data": "卡片排除日记和餐食正文等；iOS政策§8把餐食、食品及日记签到列为可选字段。全文与有限字段不同，实际范围待核。撤销停止未来读取，不能删除AI已有副本。宿主共享提示另计。",
+          "aliases": "睡眠对比、心率、训练负荷、健康汇总"
+        },
+        "ko": {
+          "description": "Apple Health 및 여러 웨어러블의 가져온 스냅샷으로 수면·회복·HRV·심박·운동 부하·영양 집계·체중/체지방을 날짜/기간별 비교.",
+          "conditions": "등록판은 선택 범주와 최신 업로드 스냅샷 읽기 전용. 별도 사용자 연결의 계획 전송과 구분. 진단/처방 없음. 가격·계정·기기 차이 미확인.",
+          "data": "카드는 일지와 식사 본문 등을 제외하나 iOS 정책 §8은 식사/식품 및 일지 체크인을 선택 항목으로 표시. 본문과 제한 필드는 다르며 실제 범위 보류. 해제는 향후 읽기만 중단하고 AI 기존 사본은 별도. 호스트 공유 안내 별도.",
+          "aliases": "수면 비교, 심박, 운동 부하, 건강 데이터 집계"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "公式カードは日誌・食事本文等を除外し、iOS方針§8は食事・食品や日誌チェックインを選択可能と記す。限定フィールドと本文は異なるため、実装範囲を断定しない。",
+        "evidence_refs": [
+          "https://chatgpt.com/plugins/vitalstat?locale=id-ID&search=a",
+          "https://www.vital-stat.com/privacy/ios"
+        ]
+      }
+    },
+    "https://chatgpt.com/plugins/food-diary": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/food-diary",
+      "observation_type": "source_url_observation",
+      "name": "Food diary",
+      "provider": "Andrii Hrynchuk",
+      "version": "2.3.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/food-diary?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2184_2026-12-24.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/food-diary?locale=id-ID&search=a",
+          "version": "2.3.0"
+        },
+        {
+          "path": "inventory/plugin_details/food-diary_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.3.0",
+          "provider": "Andrii Hrynchuk"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://gryyny.duckdns.org/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-food-diary",
+        "name": "Food Diary",
+        "position": 1129,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link",
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "食事の分量・栄養値と出典・メモ・任意の体重等を記録。再利用食品/レシピを自動保存し新チャットと専用サイトで参照。欠測はゼロにせず、指定記録の訂正・再送重複防止。Ciqual/BLS/USDA/Open Food Facts参照。",
+          "conditions": "18歳以上。ChatGPTは認識・計算、アプリは保存/取得。複数人は各自アカウントと一回限りリンクで承認、独立プロフィール。医療助言なし、価格・地域・上限未確認。",
+          "data": "10/22版4方針：記録・アカウント・同意/接続情報を保持、会話全体は受領せず。承認で閲覧・変更、他人の連携では当該チャットにも自分の記録を共有。解除は今後のアクセスのみ停止。削除で個人記録消去、共通食品事実は他資料で使われれば残る、Firebase認証残存最大180日。アンインストールだけでは消えず、バックアップなし。ホスト共有注意別。",
+          "aliases": "食事日誌、栄養の出典、レシピ保存、複数人記録"
+        },
+        "en": {
+          "description": "Logs portions, nutrients, sources, notes and optional weight etc. Saves reusable foods/recipes for new chats and site; missing values not zero, targeted corrections and resend deduplication. References Ciqual/BLS/USDA/Open Food Facts.",
+          "conditions": "18+. ChatGPT recognizes/calculates; app stores/retrieves. Multiple people need separate accounts and one-time consent links, independent profiles. No medical advice; price, region and limits unverified.",
+          "data": "Oct22 v4 policy retains records/account/consent/connection, not full chats. Approved read/write; joining another's link shares own records with that chat. Revocation stops future access only. Deletion removes personal DB records; shared food facts remain if elsewhere used; Firebase auth residual up to 180 days. Uninstall insufficient, no backups stated. Host sharing notice separate.",
+          "aliases": "food diary, nutrition sources, saved recipes, multi-person logs"
+        },
+        "eo": {
+          "description": "Registras porciojn, nutraĵvalorojn, fontojn, notojn kaj laŭvolan pezon ktp. Konservas reuzeblajn manĝaĵojn/receptojn por novaj babiloj kaj retejo; nekonataj valoroj ne estas nul, celitaj korektoj kaj evito de resenda duobligo. Ciqual/BLS/USDA/Open Food Facts.",
+          "conditions": "18+. ChatGPT rekonas/kalkulas, apo konservas/retrovas. Pluraj homoj bezonas apartajn kontojn kaj unufojajn konsentligilojn, apartaj profiloj. Ne medicina konsilo; prezo, regiono kaj limoj nekonfirmitaj.",
+          "data": "Politiko 22 okt. v4 konservas registrojn/konton/konsenton/konekton, ne plenan babilon. Rajtigita legado/ŝanĝo; aliĝo al alia ligilo kunhavigas proprajn registrojn al ties babilo. Revoko haltigas nur estontan aliron. Forigo de personaj DB-registroj; komunaj manĝfaktoj restas se alie uzataj; resta Firebase-aŭtentikigo ĝis 180 tagoj. Malinstalo nesufiĉa, deklaras neniujn sekurkopiojn. Gastiganta kunhavigo aparta.",
+          "aliases": "manĝotaglibro, nutraĵfontoj, konservitaj receptoj, plurpersonaj registroj"
+        },
+        "fr": {
+          "description": "Consigne portions, nutriments, sources, notes et poids facultatif. Sauve aliments/recettes réutilisables pour nouvelles conversations et site ; inconnu ≠ zéro, corrections ciblées et dédoublonnage des renvois. Ciqual/BLS/USDA/Open Food Facts.",
+          "conditions": "18+. ChatGPT reconnaît/calcule, l'appli stocke/récupère. Plusieurs personnes : comptes distincts, liens de consentement uniques, profils indépendants. Pas de conseil médical ; prix, régions et limites non vérifiés.",
+          "data": "Politique v4 du 22 oct. : conserve données, compte, consentement et connexion, pas la conversation entière. Lecture/édition autorisées ; participer au lien d'autrui partage ses données avec ce chat. Révocation ne bloque que l'accès futur. Suppression des données personnelles de la base ; faits alimentaires communs conservés si utilisés ailleurs ; résidus Firebase auth jusqu'à 180 jours. Désinstallation insuffisante, aucune sauvegarde annoncée. Partage hôte distinct.",
+          "aliases": "journal alimentaire, sources nutritionnelles, recettes sauvegardées, suivi multipersonne"
+        },
+        "es": {
+          "description": "Registra porciones, nutrientes, fuentes, notas y peso opcional. Guarda alimentos/recetas reutilizables para nuevos chats y sitio; desconocido no es cero, corrige registros específicos y evita duplicados de reenvío. Ciqual/BLS/USDA/Open Food Facts.",
+          "conditions": "18+. ChatGPT reconoce/calcula, la app guarda/recupera. Varias personas: cuentas separadas y enlaces de consentimiento de un uso, perfiles independientes. No consejo médico; precio, regiones y límites no verificados.",
+          "data": "Política v4 del 22 oct.: conserva registros, cuenta, consentimiento y conexión, no chats completos. Lectura/cambio autorizado; unirse al enlace ajeno comparte registros propios con ese chat. Revocar solo detiene accesos futuros. Borra datos personales de la BD; hechos alimentarios comunes permanecen si usados en otro sitio; residuos Firebase auth hasta 180 días. Desinstalar no basta; declara sin copias. Aviso del anfitrión aparte.",
+          "aliases": "diario alimentario, fuentes nutricionales, recetas guardadas, registros multipersona"
+        },
+        "de": {
+          "description": "Protokolliert Portionen, Nährwerte, Quellen, Notizen und optional Gewicht. Speichert wiederverwendbare Lebensmittel/Rezepte für neue Chats und Website; unbekannt ist nicht null, gezielte Korrektur und Wiederholungsdeduplizierung. Ciqual/BLS/USDA/Open Food Facts.",
+          "conditions": "Ab 18. ChatGPT erkennt/rechnet, App speichert/ruft ab. Mehrere Personen benötigen eigene Konten und einmalige Einwilligungslinks, unabhängige Profile. Keine medizinische Beratung; Preis, Region, Grenzen ungeprüft.",
+          "data": "Richtlinie v4 vom 22.10.: speichert Einträge/Konto/Einwilligung/Verbindung, keine ganzen Chats. Autorisiertes Lesen/Ändern; Teilnahme am fremden Link teilt eigene Einträge mit dessen Chat. Widerruf stoppt nur künftigen Zugriff. Persönliche DB-Einträge gelöscht, gemeinsame Lebensmittelfakten bei Weiterverwendung erhalten, Firebase-Auth-Reste bis 180 Tage. Deinstallation reicht nicht, keine Backups angegeben. Host-Hinweis separat.",
+          "aliases": "Ernährungstagebuch, Nährstoffquellen, Rezeptablage, mehrere Personen"
+        },
+        "pt": {
+          "description": "Registra porções, nutrientes, fontes, notas e peso opcional. Salva alimentos/receitas reutilizáveis para novos chats e site; desconhecido não é zero, correções específicas e deduplicação de reenvio. Ciqual/BLS/USDA/Open Food Facts.",
+          "conditions": "18+. ChatGPT reconhece/calcula; app salva/busca. Várias pessoas: contas separadas e links de consentimento de uso único, perfis independentes. Sem orientação médica; preço, região e limites não verificados.",
+          "data": "Política v4 de 22/10: retém registros, conta, consentimento e conexão, não chats completos. Leitura/alteração autorizadas; entrar no link de outro compartilha registros próprios com aquele chat. Revogação só impede acesso futuro. Apaga registros pessoais do banco; fatos alimentares comuns permanecem se usados em outros materiais; resíduo Firebase auth até 180 dias. Desinstalação insuficiente, declara sem backups. Aviso do host separado.",
+          "aliases": "diário alimentar, fontes nutricionais, receitas salvas, registros multipessoa"
+        },
+        "zh": {
+          "description": "记录餐食份量、营养值及来源、备注和可选体重等。自动保存可复用食品/食谱供新聊天和网站查看；未知值非零，针对指定记录纠正，防止重发重复。参考Ciqual/BLS/USDA/Open Food Facts。",
+          "conditions": "18岁以上。ChatGPT识别/计算，应用保存/读取。多人需各自账户及一次性同意链接，独立档案。非医疗建议；价格、地区、限额未核实。",
+          "data": "10月22日v4政策：保留记录、账户、同意与连接，不收完整聊天。批准后可读/改；加入他人链接也向该聊天共享本人记录。撤销只停止未来访问。删除个人数据库记录，共用食品事实如被其他资料使用则保留；Firebase认证残留最长180天。仅卸载不足，声明无备份。宿主共享提示另计。",
+          "aliases": "饮食日记、营养来源、食谱保存、多人记录"
+        },
+        "ko": {
+          "description": "식사 분량·영양값·출처·메모·선택 체중 등을 기록. 재사용 식품/레시피를 저장해 새 대화와 사이트에서 확인. 미상은 0이 아니며 특정 기록 수정, 재전송 중복 방지. Ciqual/BLS/USDA/Open Food Facts 참고.",
+          "conditions": "18세 이상. ChatGPT는 인식/계산, 앱은 저장/조회. 여러 사람은 각자 계정과 일회용 동의 링크, 독립 프로필 필요. 의료 조언 아님. 가격·지역·한도 미확인.",
+          "data": "10월22일 v4 정책: 기록·계정·동의/연결 정보를 보유하되 전체 대화는 받지 않음. 승인된 읽기/수정, 타인의 연결에 참여하면 본인 기록도 해당 대화에 공유. 해제는 향후 접근만 중단. 개인 DB 기록 삭제, 다른 자료에서 이용 중인 공통 식품 사실은 남고 Firebase 인증 잔존 최대 180일. 앱 제거만으로 부족, 백업 없음 명시. 호스트 공유 안내 별도.",
+          "aliases": "식사 일지, 영양 출처, 레시피 저장, 다인 기록"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "historical_candidate_note_ja": "旧画像p02R43/p03R04は同一現行名称URLを参照する。2旧位置の同一性は未確定で、URL観測は1件のみ。"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1130行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
