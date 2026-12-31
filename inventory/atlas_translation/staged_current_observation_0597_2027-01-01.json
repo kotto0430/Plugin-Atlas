@@ -1,0 +1,639 @@
+{
+  "schema_version": 1,
+  "batch": 597,
+  "created_at_jst": "2027-01-01T04:53:00+09:00",
+  "research_parent": "eaba478e50f739e250f75e97891ccb427d162033",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、同URL・提供元表示・版の旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "金融カテゴリへ移行。Financial Datasetsの利用単位・再配布制限、MyInvestorの公開カタログと発注不可、Quartrの調査資産書込、Investment Bankingの個別アプリ権限、Fugleの到値通知と売買未確認・規約方針本文未取得を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/financial-datasets": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/financial-datasets",
+      "observation_type": "source_url_observation",
+      "name": "Financial Datasets",
+      "provider": "Financial Datasets, Inc.",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/financial-datasets",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2156_2026-12-24.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/financial-datasets",
+          "version": "3.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/financial-datasets_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "3.0.0",
+          "provider": "Financial Datasets, Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.financialdatasets.ai/terms-of-use",
+        "https://www.financialdatasets.ai/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-financial-datasets",
+        "name": "Financial Datasets",
+        "position": 1176,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "米国上場/上場廃止27,000超銘柄とされるデータ。現行・過去価格、SEC一次資料、財務/決算、KPI、ニュース、インサイダー/機関/指数ファンド保有、金利、銘柄絞り込み。",
+          "conditions": "情報参照で投資助言・発注ではない。12/23一般規約18歳以上、API/MCP各呼出しが利用単位、前払い残高12カ月、Personal個人利用・再配布不可。業務/再配布は適切な契約と条件。ChatGPT固有料金・枠・地域未確認。",
+          "data": "8/20方針：AI入力・返答・認証運用情報をログ化最大3年、口座契約関係終了後最大7年、バックアップ90日、非識別集計無期限。入力/クエリをモデル学習に使わないと説明。解除は将来停止のみ、米国ホスト。",
+          "aliases": "米国株データ、SEC資料、企業財務、金利、スクリーニング"
+        },
+        "en": {
+          "description": "Structured data on claimed 27,000+ active/delisted US tickers: current/historical price, SEC filings, financials/earnings, KPIs, news, insider/institutional/index-fund holdings, rates and screening.",
+          "conditions": "Information, not investment advice/orders. General Dec23 terms: 18+, each API/MCP call usage unit, prepaid balance 12 months, Personal personal use/no redistribution. Business/redistribution need appropriate contract and conditions. ChatGPT-specific price/quota/region unverified.",
+          "data": "Aug20 policy logs AI inputs/responses/auth/operations up to3 years, account contractual records up to7 years after end, backups90d, deidentified aggregates indefinitely. Says no model training on inputs/queries. Revocation future only, US hosting.",
+          "aliases": "US stock data, SEC filings, corporate financials, interest rates, screening"
+        },
+        "eo": {
+          "description": "Strukturitaj datumoj pri laŭdire pli ol 27 000 aktivaj/ekslistigitaj usonaj akciosimboloj: nunaj/pasintaj prezoj, SEC-dokumentoj, financoj/rezultoj, KPI, novaĵoj, internulaj/instituciaj/indeksfondusaj posedaĵoj, interezoj kaj filtrado.",
+          "conditions": "Informo, ne investkonsilo/ordigo. Ĝeneralaj kondiĉoj 23 dec.: 18+, ĉiu API/MCP-alvoko uzunuo, antaŭpagita saldo12 monatoj, Personal por persona uzo/sen redistribuo. Komerca uzo/redistribuo bezonas taŭgan kontrakton. ChatGPT-prezo/kvoto/regiono nekonfirmitaj.",
+          "data": "Politiko 20 aŭg. protokolas AI-enigojn/respondojn/aŭtentikigon/operaciojn ĝis3 jaroj, kontraktajn kontoregistrojn ĝis7 jaroj post fino, sekurkopiojn90t, senidentigajn agregojn senlime. Deklaras neniun modeltrejnadon per enigoj/demandoj. Revoko nur estonte, usona gastigado.",
+          "aliases": "usonaj akciaj datumoj, SEC-dokumentoj, firmaaj financoj, interezoj, filtrado"
+        },
+        "fr": {
+          "description": "Données structurées sur plus de 27 000 titres US actifs/radiés annoncés : prix actuels/historiques, documents SEC, finances/résultats, KPI, nouvelles, détentions initiés/institutions/fonds indiciels, taux et filtrage.",
+          "conditions": "Information, pas conseil d'investissement ni ordre. Conditions générales 23/12 : 18+, chaque appel API/MCP unité d'usage, solde prépayé12 mois, Personal personnel/sans redistribution. Usage pro/redistribution contrat adapté. Prix/quota/région ChatGPT non vérifiés.",
+          "data": "Politique 20/8 : entrées/réponses IA/auth/opérations journalisées jusqu'à3 ans, relations contractuelles compte jusqu'à7 ans après fin, sauvegardes90j, agrégats désidentifiés indéfinis. Déclare pas d'entraînement sur entrées/requêtes. Révocation future seulement, hébergement US.",
+          "aliases": "données actions US, documents SEC, finances sociétés, taux, filtrage"
+        },
+        "es": {
+          "description": "Datos estructurados de más de 27 000 símbolos estadounidenses activos/excluidos anunciados: precios actuales/históricos, documentos SEC, finanzas/resultados, KPI, noticias, tenencias internos/instituciones/fondos índice, tasas y filtros.",
+          "conditions": "Información, no consejo de inversión ni órdenes. Términos generales 23/12: 18+, cada llamada API/MCP unidad, saldo prepago12 meses, Personal uso personal/sin redistribución. Uso comercial/redistribución contrato adecuado. Precio/cupo/región ChatGPT sin verificar.",
+          "data": "Política 20/8 registra entradas/respuestas IA/auth/operación hasta3 años, relación contractual cuenta hasta7 años tras fin, copias90d, agregados desidentificados indefinidos. Declara no entrenar modelos con entradas/consultas. Revocación futura solamente, alojamiento EE.UU.",
+          "aliases": "datos acciones EEUU, documentos SEC, finanzas empresas, tasas, filtrado"
+        },
+        "de": {
+          "description": "Strukturierte Daten zu angegebenen über 27.000 aktiven/delisteten US-Tickern: aktuelle/historische Kurse, SEC-Unterlagen, Finanzen/Ergebnisse, KPI, Nachrichten, Insider-/Institutions-/Indexfondsbestände, Zinsen, Screening.",
+          "conditions": "Information, keine Anlageberatung/Order. Allgemeine Bedingungen 23.12.: ab18, je API/MCP-Aufruf Nutzungseinheit, Guthaben12 Monate, Personal privat/keine Weiterverteilung. Geschäft/Weitergabe passender Vertrag. ChatGPT-Preis/Quote/Region ungeprüft.",
+          "data": "Richtlinie 20.8.: KI-Eingaben/Antworten/Auth/Betrieb bis3 Jahre, Vertragskontodaten bis7 Jahre nach Ende, Backups90T, deidentifizierte Aggregate unbefristet. Laut Angabe kein Modelltraining mit Eingaben/Abfragen. Widerruf nur künftig, US-Hosting.",
+          "aliases": "US-Aktiendaten, SEC-Berichte, Unternehmensfinanzen, Zinsen, Screening"
+        },
+        "pt": {
+          "description": "Dados estruturados de mais de 27 mil códigos US ativos/deslistados anunciados: preços atuais/históricos, documentos SEC, finanças/resultados, KPI, notícias, posições internos/instituições/fundos índice, juros e filtros.",
+          "conditions": "Informação, não orientação de investimento nem ordens. Termos gerais 23/12: 18+, cada chamada API/MCP unidade, saldo pré-pago12 meses, Personal pessoal/sem redistribuição. Uso comercial/redistribuição contrato adequado. Preço/cota/região ChatGPT não verificados.",
+          "data": "Política 20/8 registra entradas/respostas IA/auth/operação até3 anos, relação contratual conta até7 anos após fim, backups90d, agregados desidentificados indefinidos. Declara não treinar modelos com entradas/consultas. Revogação futura apenas, hospedagem EUA.",
+          "aliases": "dados ações EUA, documentos SEC, finanças empresas, juros, filtros"
+        },
+        "zh": {
+          "description": "声称覆盖27,000多个美国上市/退市股票代码的结构化数据：现价历史价、SEC文件、财务财报、KPI、新闻、内部人/机构/指数基金持仓、利率及筛选。",
+          "conditions": "信息查询非投资建议或下单。12/23通用条款18岁以上，每次API/MCP调用计单位，预付余额12个月，Personal仅个人用不可再分发，商业/再分发需适当合同条件。ChatGPT专属价格额度地区未核实。",
+          "data": "8/20政策：AI输入回复认证运营日志最长3年、账户合同关系结束后最长7年、备份90天、去标识汇总无限期。称不以输入查询训练模型。解除仅停未来调用，美国托管。",
+          "aliases": "美股数据、SEC文件、企业财务、利率、筛选"
+        },
+        "ko": {
+          "description": "미국 상장/상장폐지 27,000개 초과 종목으로 안내된 구조 데이터: 현재/과거 가격, SEC 자료, 재무/실적, KPI, 뉴스, 내부자/기관/인덱스펀드 보유, 금리, 종목 필터.",
+          "conditions": "정보 조회, 투자 조언/주문 아님. 12/23 일반 약관 18세 이상, API/MCP 호출당 사용 단위, 선불 잔액12개월, Personal 개인용/재배포 불가. 업무/재배포 적절 계약 필요. ChatGPT 전용 가격·한도·지역 미확인.",
+          "data": "8/20 정책 AI 입력·응답·인증/운영 로그 최대3년, 계정 계약관계 종료 후 최대7년, 백업90일, 비식별 집계 무기한. 입력/쿼리 모델 학습 미사용 설명. 해제 미래 호출만 중단, 미국 호스팅.",
+          "aliases": "미국 주식 데이터, SEC 자료, 기업 재무, 금리, 필터"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/myinvestor": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/myinvestor",
+      "observation_type": "source_url_observation",
+      "name": "MyInvestor",
+      "provider": "MyInvestor Banco, S.A.",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/myinvestor?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_754_2026-12-14.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/myinvestor?search=a&locale=id-ID",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/myinvestor_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.0.0",
+          "provider": "MyInvestor Banco, S.A."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://mcp.myinvestor.es/en/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-myinvestor",
+        "name": "MyInvestor",
+        "position": 1183,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "公開カタログの投信・ETF・株式の検索比較、名称照合、運用済みポートフォリオ候補、任意構成の過去相場試算。",
+          "conditions": "読取専用。顧客口座、発注、申込、決済不可。外部サイト申込別。過去試算は将来保証なし、価格・地域・枠未確認。",
+          "data": "専用方針：検索/フィルタ/商品ID、結果ID・技術メタデータ、短縮IPを日次ログ最大約90日。MCP画面Cookieなし、別公開サイト測定あり。外部画像先への直接ブラウザ要求は別。ホスト共有注意別。",
+          "aliases": "投信比較、ETF、株式カタログ、過去試算"
+        },
+        "en": {
+          "description": "Searches/compares public fund, ETF and stock catalog, matches names, views managed portfolio candidates and backtests custom allocations.",
+          "conditions": "Read-only, no customer accounts/orders/subscriptions/payments. External site application separate. Historical simulation not future guarantee; price/region/quota unverified.",
+          "data": "Dedicated policy: searches/filters/product IDs, result IDs/technical metadata and truncated IP in daily logs up to about90d. No MCP-screen cookies; separate public site measurement. Direct browser requests to external image hosts separate. Host sharing notice separate.",
+          "aliases": "fund comparison, ETF, stock catalog, backtesting"
+        },
+        "eo": {
+          "description": "Serĉas/komparas publikan katalogon de fondusoj, ETF kaj akcioj, kongruigas nomojn, vidas administratajn paperujkandidatojn kaj retrospekte simulas elektitan konsiston.",
+          "conditions": "Nurlegebla, ne klientkontoj/ordoj/aliĝoj/pagoj. Ekstera reta aliĝo aparta. Historia simulado ne estonta garantio; prezo/regiono/kvoto nekonfirmitaj.",
+          "data": "Dediĉita politiko: serĉoj/filtriloj/produkt-ID, rezult-ID/teknikaj metadatumoj kaj mallongigita IP en tagaj protokoloj ĝis ĉ90t. Neniu MCP-ekrana kuketo; aparta publika reteja mezurado. Rektaj retumilpetoj al ekstera bildgastigilo apartaj. Gastiganta avizo aparta.",
+          "aliases": "fonduskomparo, ETF, akciokatalogo, retrosimulaĵo"
+        },
+        "fr": {
+          "description": "Recherche/compare catalogue public fonds, ETF, actions, rapproche noms, portefeuilles gérés candidats et simulations historiques de compositions choisies.",
+          "conditions": "Lecture seule, pas comptes clients, ordres, souscriptions ni paiements. Souscription externe distincte. Simulation passée sans garantie future ; prix/région/quota non vérifiés.",
+          "data": "Politique dédiée : recherches/filtres/ID produits, ID résultats/métadonnées et IP tronquée en logs quotidiens jusqu'à env.90j. Pas de cookies écran MCP, mesure du site public distincte. Requêtes navigateur directes vers images externes distinctes. Avis hôte distinct.",
+          "aliases": "comparatif fonds, ETF, catalogue actions, simulation historique"
+        },
+        "es": {
+          "description": "Busca/compara catálogo público fondos, ETF y acciones, coincidencia de nombres, carteras gestionadas candidatas y simulación histórica de composición elegida.",
+          "conditions": "Solo lectura, sin cuentas clientes, órdenes, suscripciones ni pagos. Solicitud externa aparte. Simulación pasada no garantiza futuro; precio/región/cupo sin verificar.",
+          "data": "Política específica: búsquedas/filtros/ID producto, ID resultado/metadatos e IP truncada en logs diarios hasta unos90d. Sin cookies pantalla MCP, medición sitio público aparte. Solicitudes directas navegador a imágenes externas separadas. Aviso host aparte.",
+          "aliases": "comparar fondos, ETF, catálogo acciones, simulación histórica"
+        },
+        "de": {
+          "description": "Sucht/vergleicht öffentlichen Fonds-/ETF-/Aktienkatalog, Namensabgleich, verwaltete Portfoliokandidaten und Rückrechnung eigener Zusammensetzung.",
+          "conditions": "Nur lesen, keine Kundenkonten, Orders, Anträge oder Zahlungen. Externer Antrag separat. Historische Simulation keine Zukunftsgarantie; Preis/Region/Quote ungeprüft.",
+          "data": "Spezifische Richtlinie: Suchen/Filter/Produkt-IDs, Ergebnis-IDs/technische Metadaten und gekürzte IP in Tageslogs bis ca.90T. Keine MCP-Bildschirmcookies, öffentliche Webmessung separat. Direkte Browseranfragen an externe Bildhoster separat. Host-Hinweis separat.",
+          "aliases": "Fondsvergleich, ETF, Aktienkatalog, Rückrechnung"
+        },
+        "pt": {
+          "description": "Busca/compara catálogo público de fundos, ETF e ações, correspondência nomes, carteiras geridas candidatas e simulação histórica de composição escolhida.",
+          "conditions": "Só leitura, sem contas clientes, ordens, adesões ou pagamentos. Solicitação externa separada. Simulação passada não garante futuro; preço/região/cota não verificados.",
+          "data": "Política específica: buscas/filtros/ID produto, ID resultado/metadados e IP truncado em logs diários até cerca90d. Sem cookies tela MCP, medição site público separada. Pedidos diretos navegador a imagens externas separados. Aviso host separado.",
+          "aliases": "comparar fundos, ETF, catálogo ações, simulação histórica"
+        },
+        "zh": {
+          "description": "搜索比较公开基金、ETF、股票目录，名称匹配、管理型投资组合候选及自选构成历史回测。",
+          "conditions": "只读，无客户账户、下单、申购、支付。外部网站申请另计。历史模拟不保证未来，价格地区额度未核实。",
+          "data": "专属政策：搜索/筛选/产品ID、结果ID/技术元数据及截断IP按日日志最长约90天。MCP界面无Cookie，公开网站测量另计。浏览器直接请求外部图片方另计。宿主共享提示另计。",
+          "aliases": "基金比较、ETF、股票目录、历史回测"
+        },
+        "ko": {
+          "description": "공개 펀드·ETF·주식 목록 검색 비교, 이름 매칭, 운용 포트폴리오 후보와 임의 구성 과거 시뮬레이션.",
+          "conditions": "읽기 전용, 고객 계좌·주문·신청·결제 불가. 외부 사이트 신청 별도. 과거 시험은 미래 보장 아님, 가격·지역·한도 미확인.",
+          "data": "전용 정책 검색/필터/상품 ID, 결과 ID·기술 메타데이터, 축약 IP 일별 로그 최대 약90일. MCP 화면 쿠키 없음, 공개 사이트 측정 별도. 외부 이미지 제공처 직접 브라우저 요청 별도. 호스트 안내 별도.",
+          "aliases": "펀드 비교, ETF, 주식 목록, 과거 시뮬레이션"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/quartr": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/quartr",
+      "observation_type": "source_url_observation",
+      "name": "Quartr",
+      "provider": "Quartr",
+      "version": "5.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/quartr?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_799_2026-12-15.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/quartr?search=a&locale=id-ID",
+          "version": "5.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/quartr_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "5.0.1",
+          "provider": "Quartr"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://quartr.com/terms-of-service",
+        "https://quartr.com/terms-of-service/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-quartr",
+        "name": "Quartr",
+        "position": 1184,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "上場企業・決算等イベント・文書・文字起こし・財務を検索。監視リスト、キーワード通知、クリップ、ワークスペース、保存検索条件を管理。",
+          "conditions": "公開資料閲覧と調査資産書込は別。売買機能未確認。必要階層・課金・対象市場・データ遅延未検証。",
+          "data": "一般方針確認済み。照会履歴・監視語、組織ワークスペースの可視性や連携固有の保持/共有は未確認。ホスト共有注意別。",
+          "aliases": "決算資料、企業調査、文字起こし、ウォッチリスト"
+        },
+        "en": {
+          "description": "Searches listed companies, earnings/events, documents, transcripts and financials; manages watchlists, keyword alerts, clips, workspaces and saved searches.",
+          "conditions": "Public research reading distinct from research-asset writes. Trading capability unverified. Required tier, fees, markets and data delay unverified.",
+          "data": "General policy reviewed; query history, monitored terms, workspace visibility and connector-specific retention/sharing unverified. Host sharing notice separate.",
+          "aliases": "earnings materials, company research, transcripts, watchlist"
+        },
+        "eo": {
+          "description": "Serĉas listigitajn firmaojn, rezultojn/eventojn, dokumentojn, transskribaĵojn kaj financojn; administras observlistojn, ŝlosilvortajn atentigojn, klipojn, laborspacojn kaj konservitajn serĉojn.",
+          "conditions": "Publika esplorlegado aparta de skribado de esploraktivaĵoj. Komercaĉetvendo nekonfirmita. Bezonata nivelo, kotizoj, merkatoj kaj prokrasto nekonfirmitaj.",
+          "data": "Ĝenerala politiko reviziita; serĉhistorio, observitaj vortoj, laborspaca videbleco kaj konektila reteno/kunhavigo nekonfirmitaj. Gastiganta avizo aparta.",
+          "aliases": "rezultdokumentoj, firmaesploro, transskribaĵoj, observlisto"
+        },
+        "fr": {
+          "description": "Recherche sociétés cotées, résultats/événements, documents, transcriptions et finances ; gère listes de suivi, alertes mots-clés, extraits, espaces et recherches sauvegardées.",
+          "conditions": "Lecture publique distincte des modifications d'actifs de recherche. Trading non vérifié. Offre, frais, marchés et retard des données non vérifiés.",
+          "data": "Politique générale consultée ; historique recherches, mots surveillés, visibilité espace et conservation/partage propres au connecteur non vérifiés. Avis hôte distinct.",
+          "aliases": "documents résultats, recherche entreprise, transcriptions, suivi"
+        },
+        "es": {
+          "description": "Busca cotizadas, resultados/eventos, documentos, transcripciones y finanzas; gestiona listas seguimiento, alertas palabras clave, clips, espacios y búsquedas guardadas.",
+          "conditions": "Lectura pública distinta de escritura de activos de investigación. Compras/ventas sin verificar. Nivel, tarifas, mercados y retrasos sin verificar.",
+          "data": "Política general revisada; historial consulta, términos vigilados, visibilidad espacio y retención/compartir propios de conector sin verificar. Aviso host aparte.",
+          "aliases": "resultados, investigación empresas, transcripciones, seguimiento"
+        },
+        "de": {
+          "description": "Sucht börsennotierte Firmen, Ergebnisse/Ereignisse, Dokumente, Transkripte und Finanzen; verwaltet Watchlists, Stichwortalarme, Clips, Arbeitsbereiche und gespeicherte Suchen.",
+          "conditions": "Öffentliches Lesen getrennt von Änderungen an Recherchematerial. Handel ungeprüft. Tarif, Gebühren, Märkte und Datenverzögerung ungeprüft.",
+          "data": "Allgemeine Richtlinie geprüft; Abfrageverlauf, überwachte Begriffe, Workspace-Sichtbarkeit und spezielle Aufbewahrung/Freigabe ungeprüft. Host-Hinweis separat.",
+          "aliases": "Ergebnisunterlagen, Firmenrecherche, Transkripte, Watchlist"
+        },
+        "pt": {
+          "description": "Busca empresas listadas, resultados/eventos, documentos, transcrições e finanças; gerencia listas, alertas palavras-chave, clipes, espaços e buscas salvas.",
+          "conditions": "Leitura pública distinta de alterações em ativos de pesquisa. Compra/venda não verificada. Nível, taxas, mercados e atraso não verificados.",
+          "data": "Política geral revisada; histórico consultas, termos monitorados, visibilidade espaço e retenção/compartilhamento próprios conector não verificados. Aviso host separado.",
+          "aliases": "resultados, pesquisa empresas, transcrições, lista acompanhamento"
+        },
+        "zh": {
+          "description": "搜索上市公司、财报事件、文档转录和财务；管理关注列表、关键词提醒、剪辑、工作区和保存搜索。",
+          "conditions": "公开研究读取与研究资料写入不同。交易功能未核实。所需层级费用市场数据延迟未核实。",
+          "data": "已看通用政策，查询历史、监测词、组织工作区可见性及连接专属保留共享未核实。宿主共享提示另计。",
+          "aliases": "财报资料、企业研究、转录、关注列表"
+        },
+        "ko": {
+          "description": "상장사·실적 등 이벤트·문서·전사·재무 검색. 관심목록·키워드 알림·클립·작업공간·저장 조건 관리.",
+          "conditions": "공개 자료 조회와 연구 자산 쓰기는 별도. 매매 기능 미확인. 필요 등급·요금·시장·데이터 지연 미확인.",
+          "data": "일반 정책 확인, 조회 이력·감시어·조직 공간 가시성·연결 전용 보관/공유 미확인. 호스트 안내 별도.",
+          "aliases": "실적 자료, 기업 조사, 전사, 관심 목록"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/investment-banking": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/investment-banking",
+      "observation_type": "source_url_observation",
+      "name": "Investment Banking",
+      "provider": "OpenAI",
+      "version": "0.1.29",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/investment-banking?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_676_2026-12-14.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/investment-banking?search=a&locale=id-ID",
+          "version": "0.1.29"
+        },
+        {
+          "path": "inventory/plugin_details/investment-banking_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "0.1.29",
+          "provider": "OpenAI"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://openai.com/business/plugins/investment-banking/",
+        "https://help.openai.com/en/articles/20001517-chatgpt-for-financial-services",
+        "https://openai.com/policies/financial-services-terms/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-investment-banking",
+        "name": "Investment Banking",
+        "position": 1186,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "M&A、スポンサー、株式/債券資本市場、レバレッジ融資、再編・資金調達、評価、買手候補、調査、提案資料・案件管理を支援。展開SkillsにDCF/LBO、合併モデル、資料点検、工程。",
+          "conditions": "掲載構成Slack、FactSet、LSEG、S&P Global、PitchBook、Moody’s、Third Bridge、Daloopa、Quartr、Datasite、Google Drive。各社契約/権限、人の資料・仮定レビュー。執行未確認。単体価格・地域・枠未記載、金融製品全体は組織/管理者/データ提供者制約。",
+          "data": "個別接続先規約/方針と第三者データ条件。全アプリ同時転送・一律書込/外部送信を意味せず、統一保持期限なし。ホスト共有注意別。",
+          "aliases": "M&A調査、企業評価、資金調達資料、案件工程"
+        },
+        "en": {
+          "description": "Supports M&A, sponsors, equity/debt capital markets, leveraged finance, restructuring/funding, valuation, buyer research, diligence, pitch materials and deal workflows. Expanded Skills include DCF/LBO, merger models, review and process.",
+          "conditions": "Components listed: Slack, FactSet, LSEG, S&P Global, PitchBook, Moody’s, Third Bridge, Daloopa, Quartr, Datasite, Google Drive. Separate permissions/contracts, human review of assumptions/materials. Execution unverified. No standalone price/region/quota listed; financial product overall subject to organization/admin/data-provider restrictions.",
+          "data": "Individual connected app terms/policies and third-party data conditions; not simultaneous transfer to all or uniform writing/external send rights. No unified retention stated. Host sharing notice separate.",
+          "aliases": "M&A research, valuation, funding memo, deal workflow"
+        },
+        "eo": {
+          "description": "Subtenas M&A, sponsorojn, akciajn/ŝuldajn kapitalmerkatojn, levilfinancon, restrukturadon/financadon, taksadon, aĉetantesploron, diligenton, prezentmaterialojn kaj interkonsentajn laborfluojn. Vastigitaj Skills: DCF/LBO, kunfandiĝmodeloj, kontrolo kaj procezo.",
+          "conditions": "Listigitaj komponantoj: Slack, FactSet, LSEG, S&P Global, PitchBook, Moody’s, Third Bridge, Daloopa, Quartr, Datasite, Google Drive. Apartaj rajtoj/kontraktoj, homa revizio de supozoj/materialoj. Efektivigo nekonfirmita. Neniu specifa prezo/regiono/kvoto, ĝenerala financa produkto laŭ organizaj/administraj/datumpovizaj limoj.",
+          "data": "Propraj kondiĉoj/politikoj de konektitaj apoj kaj triaj datumkondiĉoj; ne samtempa sendo al ĉiuj aŭ unuecaj skrib/ekstersendaj rajtoj. Neniu unuforma reteno. Gastiganta avizo aparta.",
+          "aliases": "M&A-esploro, taksado, financmaterialoj, interkonsenta laborfluo"
+        },
+        "fr": {
+          "description": "Aide fusions-acquisitions, sponsors, marchés actions/dette, financement à levier, restructuration/financement, valorisation, acheteurs, diligence, présentations et processus. Skills déployés : DCF/LBO, modèles fusion, contrôle et étapes.",
+          "conditions": "Composants Slack, FactSet, LSEG, S&P Global, PitchBook, Moody’s, Third Bridge, Daloopa, Quartr, Datasite, Google Drive. Contrats/droits distincts, revue humaine hypothèses/documents. Exécution non vérifiée. Pas prix/région/quota propre ; produit financier soumis aux limites organisation/admin/fournisseurs données.",
+          "data": "Conditions/politiques par appli et données tierces ; pas transfert simultané à tous ni droits écriture/envoi uniformes. Pas conservation unifiée. Avis hôte distinct.",
+          "aliases": "recherche M&A, valorisation, dossier financement, processus transaction"
+        },
+        "es": {
+          "description": "Apoya M&A, patrocinadores, mercados capital acciones/deuda, financiación apalancada, reestructuración, valoración, búsqueda compradores, diligencia, presentaciones y procesos. Skills desplegadas DCF/LBO, modelos fusión, revisión y etapas.",
+          "conditions": "Componentes Slack, FactSet, LSEG, S&P Global, PitchBook, Moody’s, Third Bridge, Daloopa, Quartr, Datasite, Google Drive. Contratos/permisos separados, revisión humana supuestos/materiales. Ejecución sin verificar. Sin precio/región/cupo propio; producto financiero sujeto organización/admin/proveedores datos.",
+          "data": "Términos/políticas por app y condiciones datos terceros; no transferencia simultánea a todos ni permisos uniformes escritura/envío externo. Sin retención unificada. Aviso host aparte.",
+          "aliases": "investigación M&A, valoración, material financiación, proceso operación"
+        },
+        "de": {
+          "description": "Unterstützt M&A, Sponsoren, Aktien-/Fremdkapitalmärkte, Leveraged Finance, Restrukturierung/Finanzierung, Bewertung, Käufersuche, Due Diligence, Präsentationen und Dealabläufe. Ausgeklappte Skills: DCF/LBO, Fusionsmodelle, Prüfung und Ablauf.",
+          "conditions": "Komponenten Slack, FactSet, LSEG, S&P Global, PitchBook, Moody’s, Third Bridge, Daloopa, Quartr, Datasite, Google Drive. Separate Rechte/Verträge, menschliche Prüfung der Annahmen/Unterlagen. Ausführung ungeprüft. Kein eigener Preis/Region/Quote; Finanzprodukt unter Organisations-/Admin-/Datenanbietergrenzen.",
+          "data": "Einzelapp-Bedingungen/Richtlinien und Drittanbieterdatenbedingungen; kein gleichzeitiger Transfer an alle oder einheitliche Schreib-/Versandrechte. Keine einheitliche Aufbewahrung. Host-Hinweis separat.",
+          "aliases": "M&A-Recherche, Bewertung, Finanzierungsunterlagen, Dealablauf"
+        },
+        "pt": {
+          "description": "Apoia M&A, patrocinadores, mercados ações/dívida, financiamento alavancado, reestruturação, avaliação, busca compradores, diligência, apresentações e fluxo. Skills expandidas DCF/LBO, modelos fusão, revisão e etapas.",
+          "conditions": "Componentes Slack, FactSet, LSEG, S&P Global, PitchBook, Moody’s, Third Bridge, Daloopa, Quartr, Datasite, Google Drive. Direitos/contratos separados, revisão humana premissas/documentos. Execução não verificada. Sem preço/região/cota própria; produto financeiro sujeito organização/admin/provedores dados.",
+          "data": "Termos/políticas por app e condições dados terceiros; não transferência simultânea a todos nem direitos uniformes escrever/enviar. Sem retenção unificada. Aviso host separado.",
+          "aliases": "pesquisa M&A, avaliação, materiais financiamento, fluxo negócio"
+        },
+        "zh": {
+          "description": "支持并购、赞助方、股债资本市场、杠杆融资、重组融资、估值、买方研究、尽调、提案资料及项目流程。展开Skills含DCF/LBO、合并模型、资料核查和流程。",
+          "conditions": "列组成Slack、FactSet、LSEG、S&P Global、PitchBook、Moody’s、Third Bridge、Daloopa、Quartr、Datasite、Google Drive。各方权限合同独立，人审假设资料。执行未核实。无单体价格地区额度，金融整体产品受组织管理员数据方限制。",
+          "data": "各连接应用条款及第三方数据条件；非同时转所有或统一写入/外发权限。无统一保留期限。宿主共享提示另计。",
+          "aliases": "并购研究、企业估值、融资资料、项目流程"
+        },
+        "ko": {
+          "description": "M&A, 스폰서, 주식/채권 자본시장, 레버리지 금융, 구조조정/자금조달, 평가, 매수자 조사, 실사, 제안 자료·업무 흐름 지원. 펼친 Skills에 DCF/LBO, 합병 모형, 점검·절차.",
+          "conditions": "구성 Slack, FactSet, LSEG, S&P Global, PitchBook, Moody’s, Third Bridge, Daloopa, Quartr, Datasite, Google Drive. 각 권한/계약, 가정 자료 사람 검토. 집행 미확인. 단독 가격·지역·한도 미기재, 금융 제품 조직/관리자/데이터 제공자 제한.",
+          "data": "개별 연결 앱 약관·정책, 제3자 데이터 조건. 전 앱 동시 전송 또는 동일 쓰기/외부 전송 권한 아님. 통일 보관 기한 없음. 호스트 안내 별도.",
+          "aliases": "M&A 조사, 기업 평가, 자금조달 자료, 거래 흐름"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/fugle-stock": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/fugle-stock",
+      "observation_type": "source_url_observation",
+      "name": "Fugle-Stock",
+      "provider": "Fortuna Intelligence Co., LTD.",
+      "version": "1.0.0",
+      "source_language": "zh-Hant",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/fugle-stock",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2156_2026-12-24.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/fugle-stock",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/fugle-stock_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Fortuna Intelligence Co., LTD."
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2497_2026-12-27.json",
+          "roster_id": "atlas-pdf-fugle-stock",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "unretrieved_provider_candidates": [
+        {
+          "url": "https://www.fugle.tw/service",
+          "language": "zh-Hant",
+          "scope": "規約本文未取得"
+        },
+        {
+          "url": "https://www.fugle.tw/privacy",
+          "language": "zh-Hant",
+          "scope": "方針本文未取得"
+        }
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-fugle-stock",
+        "name": "Fugle-Stock",
+        "position": 1187,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "富果Fugle連携で株式ウォッチリスト、投資メモ、到値通知を管理し、市場分析・調査報告を参照。",
+          "conditions": "一覧作成・銘柄追加・通知設定を例示。実売買/発注は本文未記載、情報参考のみ。料金・地域・アカウント権限・枠未確認。",
+          "data": "利用条件/方針は1行のみで条項本文未取得。カード一般注意の会話・メモリ共有可能性以外、保持/削除/外部共有未確認。",
+          "aliases": "株式ウォッチリスト、投資メモ、株価通知、市場分析"
+        },
+        "en": {
+          "description": "Connects Fugle to manage stock watchlists, investment notes and price alerts; reads market analysis and research reports.",
+          "conditions": "Examples create lists, add symbols and set alerts. Actual trading/orders not described; reference information only. Price/region/account permissions/quota unverified.",
+          "data": "Terms/privacy returned only one line; clause text not retrieved. Retention, deletion and external sharing unverified beyond general card chat/memory notice.",
+          "aliases": "stock watchlist, investment notes, price alerts, market analysis"
+        },
+        "eo": {
+          "description": "Konektas Fugle por administri akciajn observlistojn, investnotojn kaj prezatentigojn; legas merkatan analizon kaj esplorraportojn.",
+          "conditions": "Ekzemploj kreas listojn, aldonas simbolojn kaj agordas atentigojn. Reala komercado/ordoj nepriskribitaj; nur referenca informo. Prezo/regiono/kontorajtoj/kvoto nekonfirmitaj.",
+          "data": "Kondiĉoj/privateco liveris nur unu linion; klaŭzteksto ne retrovita. Reteno, forigo kaj ekstera kunhavigo nekonfirmitaj krom ĝenerala karta babil/memoravizo.",
+          "aliases": "akcia observlisto, investnotoj, prezatentigoj, merkatanalizo"
+        },
+        "fr": {
+          "description": "Connecte Fugle pour listes de suivi actions, notes d'investissement et alertes de prix ; consulte analyses et rapports marché.",
+          "conditions": "Exemples création listes, ajout titres et alertes. Trading/ordres réels non décrits, référence seulement. Prix/région/droits compte/quota non vérifiés.",
+          "data": "Conditions/confidentialité : une seule ligne, clauses non récupérées. Conservation/suppression/partage externe non vérifiés au-delà de l'avis général chat/mémoire.",
+          "aliases": "suivi actions, notes investissement, alertes cours, analyse marché"
+        },
+        "es": {
+          "description": "Conecta Fugle para listas de acciones, notas de inversión y alertas de precio; consulta análisis e informes de mercado.",
+          "conditions": "Ejemplos crear listas, añadir símbolos y configurar alertas. Operaciones/órdenes reales no descritas, solo referencia. Precio/región/permisos cuenta/cupo sin verificar.",
+          "data": "Términos/privacidad solo una línea, cláusulas no recuperadas. Retención/borrado/compartir externo sin verificar salvo aviso general chat/memoria.",
+          "aliases": "lista acciones, notas inversión, alertas precio, análisis mercado"
+        },
+        "de": {
+          "description": "Verbindet Fugle zur Verwaltung von Aktien-Watchlists, Anlagennotizen und Kursalarmen; liest Marktanalysen und Researchberichte.",
+          "conditions": "Beispiele Listen erstellen, Ticker hinzufügen, Alarme setzen. Tatsächlicher Handel/Orders nicht beschrieben, nur Referenzinfo. Preis/Region/Kontorechte/Quote ungeprüft.",
+          "data": "Bedingungen/Datenschutz nur eine Zeile, Klauseln nicht abgerufen. Aufbewahrung/Löschung/externe Freigabe ungeprüft außer allgemeinem Chat-/Gedächtnishinweis.",
+          "aliases": "Aktien-Watchlist, Anlagennotizen, Kursalarme, Marktanalyse"
+        },
+        "pt": {
+          "description": "Conecta Fugle para listas ações, notas de investimento e alertas de preços; consulta análises e relatórios mercado.",
+          "conditions": "Exemplos criar listas, adicionar códigos e alertas. Negociações/ordens reais não descritas, só referência. Preço/região/permissões conta/cota não verificados.",
+          "data": "Termos/privacidade só uma linha, cláusulas não recuperadas. Retenção/exclusão/compartilhamento externo não verificados além aviso geral chat/memória.",
+          "aliases": "lista ações, notas investimento, alertas preços, análise mercado"
+        },
+        "zh": {
+          "description": "連接富果Fugle管理股票追蹤清單、投資筆記、到價通知，查閱市場分析及研究報告。",
+          "conditions": "舉例建立清單、加入股票及通知設定。未描述實際交易或下單，僅供資訊參考。價格、地區、帳戶權限、額度未確認。",
+          "data": "條款/隱私頁僅取得一行，未取得條文。除卡片一般對話/記憶共享提示外，保留、刪除及外部共享未確認。",
+          "aliases": "股票追蹤清單、投資筆記、到價通知、市場分析"
+        },
+        "ko": {
+          "description": "Fugle 연결로 주식 관심 목록·투자 메모·가격 알림 관리, 시장 분석·조사 보고서 조회.",
+          "conditions": "목록 작성·종목 추가·알림 설정 예시. 실제 매매/주문 본문 미기재, 참고 정보만. 가격·지역·계정 권한·한도 미확인.",
+          "data": "약관/개인정보 한 줄만 확보, 조항 본문 미확보. 카드 일반 대화/메모리 공유 안내 외 보관·삭제·외부 공유 미확인.",
+          "aliases": "주식 관심 목록, 투자 메모, 가격 알림, 시장 분석"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1191行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
