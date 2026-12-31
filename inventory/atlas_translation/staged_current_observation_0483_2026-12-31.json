@@ -1,0 +1,619 @@
+{
+  "schema_version": 1,
+  "batch": 483,
+  "created_at_jst": "2026-12-31T09:53:00+09:00",
+  "research_parent": "1906854cf3862b80bbdb0edea858f8e18e438124",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "船荷番号照会と書類処理、SNS確認要求と実行、社内目標更新、契約文書比較とAI側保持を区別。Aivieカードと提供元の現行接続説明矛盾は統合保留。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a9d4f410b908191a43c5d180b02af12": {
+      "observed_official_id": "plugin_asdk_app_6a9d4f410b908191a43c5d180b02af12",
+      "name": "Nowlun Tracking",
+      "provider": "Nowlun",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9d4f410b908191a43c5d180b02af12?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_765_2026-12-14.json",
+          "index": 4,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9d4f410b908191a43c5d180b02af12?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/nowlun-tracking_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Nowlun"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://nowlun.com/en/our-story",
+        "https://nowlun.com/privacy?locale=en"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-business-p07l15",
+        "name": "Nowlun Tracking",
+        "position": 3847,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "船荷証券・予約・コンテナ番号で輸送状態、履歴、船・航海・船社、出発・到着予定、複数コンテナ内訳と地図。証券アップロードの荷送人・荷受人・貨物・商業条件読取も掲載。",
+          "conditions": "ゲスト追跡アカウント不要。方針では7日3件・総上限、証券/価格/顧客口座アクセス不可。文書読取と番号照会同経路か不明。規約リンク会社紹介へ。精度・料金・動作未確認。",
+          "data": "ゲスト番号・必要時船社を船社/追跡業者に送る。提供期間保持、削除請求30日以内。一般書類はAI委託・輸送記録保管、未紐付ゲスト書類自動削除別。会話・メモリ共有別。",
+          "aliases": "船荷追跡、コンテナ追跡、船荷証券読取、到着予定確認、輸送履歴"
+        },
+        "en": {
+          "description": "Tracks by bill of lading, booking or container number: status/history, vessel/voyage/carrier, departure/ETA, container breakdown and map; listed document upload reading of consignor/consignee, cargo and commercial terms.",
+          "conditions": "Guest tracking no account. Policy: 3 per seven days plus overall cap, no bill/pricing/customer account access. Whether document reading and number lookup share route unknown. Terms link goes to company story. Accuracy, fees and operation unverified.",
+          "data": "Guest numbers and carrier if needed sent to carrier/tracker; retained during service, deletion request within 30 days. General documents: AI processors, shipment record retention, automatic deletion of unlinked guest documents separate. Chat/memory sharing separate.",
+          "aliases": "ocean freight tracking, container tracking, bill of lading reading, ETA review, shipment history"
+        },
+        "eo": {
+          "description": "Spuras laŭ ŝarĝdokumenta, rezerv- aŭ kontenernumero: stato/historio, ŝipo/vojaĝo/transportisto, foriro/alvenprognozo, kontenerdetaloj kaj mapo; listigita dokumentlegado de sendinto/ricevanto, varoj kaj komercaj kondiĉoj.",
+          "conditions": "Gasta spurado sen konto. Politiko: 3 en sep tagoj plus suma limo, neniu dokumento/prezo/klientkonto. Ĉu dokumentlegado kaj numerdemando samvojas nekonate. Kondiĉligilo al firmahistorio. Precizeco, kotizoj kaj funkciado nekontrolitaj.",
+          "data": "Gastaj numeroj kaj bezona transportisto senditaj al transportisto/spuristo; reteno dum servo, forigpeto ene de 30 tagoj. Ĝeneralaj dokumentoj: AI-prilaborantoj, sendregistrreteno, aŭtomata forigo de neligitaj gastdokumentoj apartaj. Platforma kunhavigo aparta.",
+          "aliases": "marfrajtspurado, kontenerspurado, ŝarĝdokumentlegado, alvenprognozo, sendhistorio"
+        },
+        "fr": {
+          "description": "Suit via connaissement, réservation ou conteneur : état/historique, navire/voyage/transporteur, départ/arrivée prévue, détail conteneurs et carte ; lecture document expéditeur/destinataire, fret et conditions commerciales annoncée.",
+          "conditions": "Suivi invité sans compte. Politique : 3 par sept jours et plafond total, pas accès documents/prix/compte client. Même flux pour lecture document et numéro inconnu. Lien conditions vers présentation entreprise. Précision, tarifs et fonctionnement non vérifiés.",
+          "data": "Numéros invités et transporteur si besoin envoyés transporteur/suiveur ; conservés pendant service, suppression sur demande sous 30 jours. Documents généraux : sous-traitants IA, rétention dossier transport, suppression auto documents invités non liés distinctes. Partage chats/mémoire distinct.",
+          "aliases": "suivi fret maritime, suivi conteneurs, lecture connaissement, arrivée prévue, historique expédition"
+        },
+        "es": {
+          "description": "Rastrea por conocimiento embarque, reserva o contenedor: estado/historial, buque/viaje/naviera, salida/ETA, detalle contenedores y mapa; anuncia leer documento cargado remitente/destinatario, carga y condiciones comerciales.",
+          "conditions": "Seguimiento invitado sin cuenta. Política: 3 cada siete días más límite total, sin acceso documentos/precios/cuenta cliente. Misma ruta para lectura documento y número incierta. Enlace términos a historia empresa. Precisión, tarifas y operación sin verificar.",
+          "data": "Números invitados y naviera si necesario enviados transportista/rastreador; retención durante servicio, borrado por solicitud en 30 días. Documentos generales: procesadores IA, retención ficha envío, borrado automático documentos invitados no vinculados aparte. Chats/memoria aparte.",
+          "aliases": "seguimiento carga marítima, seguimiento contenedores, leer conocimiento embarque, llegada prevista, historial envío"
+        },
+        "de": {
+          "description": "Tracking per Konnossement-, Buchungs- oder Containernummer: Status/Historie, Schiff/Reise/Reederei, Abfahrt/ETA, Containerdetails und Karte; Dokumentupload-Lesen von Absender/Empfänger, Fracht und Handelskonditionen beschrieben.",
+          "conditions": "Gasttracking ohne Konto. Richtlinie: 3 pro sieben Tage plus Gesamtlimit, kein Zugriff Dokumente/Preise/Kundenkonto. Gemeinsamer Pfad Dokumentlesen/Nummerabfrage unklar. AGB-Link zur Firmengeschichte. Genauigkeit, Kosten und Betrieb ungeprüft.",
+          "data": "Gastnummern und ggf. Reederei an Reederei/Tracker; Aufbewahrung während Dienst, Löschanfrage binnen 30 Tagen. Allgemeine Dokumente: KI-Dienstleister, Versandaktenaufbewahrung, automatische Löschung unverbundener Gastdokumente getrennt. Chat-/Memory-Freigabe separat.",
+          "aliases": "Seefrachttracking, Containertracking, Konnossement lesen, ETA prüfen, Versandhistorie"
+        },
+        "pt": {
+          "description": "Rastreia por conhecimento embarque, reserva ou contêiner: estado/histórico, navio/viagem/transportadora, partida/ETA, detalhe contêineres e mapa; anuncia leitura documento remetente/destinatário, carga e condições comerciais.",
+          "conditions": "Rastreio convidado sem conta. Política: 3 a cada sete dias e limite total, sem acesso documentos/preços/conta cliente. Mesmo fluxo leitura documento/número incerto. Link termos para história empresa. Precisão, preços e operação não verificados.",
+          "data": "Números convidados e transportadora se necessário enviados transportadora/rastreador; retidos durante serviço, exclusão a pedido em 30 dias. Documentos gerais: processadores IA, retenção registro remessa, exclusão automática documentos convidados não vinculados separados. Chats/memória separados.",
+          "aliases": "rastreio frete marítimo, rastreio contêiner, leitura conhecimento embarque, chegada prevista, histórico remessa"
+        },
+        "zh": {
+          "description": "按提单订舱或集装箱号追踪状态历史、船舶航次船公司、出发到达预估、箱明细及地图；页面还列上传提单读取发货人收货人货物及商业条款。",
+          "conditions": "访客追踪无需账户。政策每7日3次及总上限，不访问提单价格客户账户。文档读取与号码查询是否同流程不明。条款链接转公司介绍。准确性费用运行未验证。",
+          "data": "访客号码及需要时船公司传至船公司或追踪商，服务期间保留，删除请求30日内。一般文档AI处理方及运输记录保留、未关联访客文档自动删除另计。聊天及记忆共享另计。",
+          "aliases": "海运追踪，集装箱追踪，提单读取，到达预估，运输历史"
+        },
+        "ko": {
+          "description": "선하증권·예약·컨테이너 번호 기반 상태/이력·선박/항차/선사·출발/도착 예정·컨테이너 상세·지도. 증권 업로드 송하인/수하인·화물·상업조건 읽기 안내.",
+          "conditions": "게스트 추적 계정 불필요. 정책 7일 3건+총 한도, 증권/가격/고객 계정 접근 불가. 문서 읽기와 번호 조회 같은 경로인지 불명. 약관 링크 회사 소개. 정확도·요금·동작 미확인.",
+          "data": "게스트 번호 및 필요 선사를 선사/추적업체 전달, 서비스 기간 보존·삭제 요청 30일 이내. 일반 문서 AI 위탁·운송 기록 보존·미연결 게스트 문서 자동 삭제 별개. 대화·메모리 공유 별개.",
+          "aliases": "해상 화물 추적, 컨테이너 추적, 선하증권 읽기, 도착 예정 확인, 운송 이력"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a7ae2565a148191802be85a9bf06ab2": {
+      "observed_official_id": "plugin_asdk_app_6a7ae2565a148191802be85a9bf06ab2",
+      "name": "Postify",
+      "provider": "14930398 Canada Inc.",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7ae2565a148191802be85a9bf06ab2?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_793_2026-12-15.json",
+          "index": 9,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7ae2565a148191802be85a9bf06ab2?search=a&locale=id-ID",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/postify_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.1",
+          "provider": "14930398 Canada Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://usepostify.com/terms",
+        "https://usepostify.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-business-p07l16",
+        "name": "Postify",
+        "position": 3848,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "チームSNS投稿・連携先・素材・分析を照会、下書き・日時変更・即公開・削除を扱う。",
+          "conditions": "付与OAuth範囲。公開/削除は人による組織設定有効化と対象引数に紐づく短寿命確認段階。確認要求≠実行。無料/有料プランあり、必要階層・料金・枠・動作未確認。",
+          "data": "呼出し監査ログ。SNS切断で認可情報削除、投稿履歴残る。別AI機能の入力上流保持不明。ログ内容/日数・転送範囲未確定。公開先処理、会話・メモリ共有別。",
+          "aliases": "SNS投稿管理、投稿下書き、投稿日時変更、投稿分析、監査ログ"
+        },
+        "en": {
+          "description": "Queries team social posts, destinations, media and analytics; handles drafts, rescheduling, immediate publishing and deletion.",
+          "conditions": "Granted OAuth scope. Publishing/deletion require human-enabled organization setting and short-lived confirmation bound to operation arguments. Confirmation request ≠ execution. Free/paid plans exist; required tier, fees, limits and operation unverified.",
+          "data": "Calls audited. Disconnecting social removes credentials but keeps post history. Upstream retention for other AI features unknown; log contents/days and transfers uncertain. Destination processing and chat/memory sharing separate.",
+          "aliases": "social post management, post drafts, rescheduling, post analytics, audit log"
+        },
+        "eo": {
+          "description": "Demandas teamajn sociretajn afiŝojn, celojn, amaskomunikilojn kaj statistikojn; malnetoj, replanado, tuja publikigo kaj forigo.",
+          "conditions": "Donita OAuth-amplekso. Publikigo/forigo bezonas home aktivigitan organizagordon kaj mallongdaŭran konfirmon ligitan al operaciargumentoj. Konfirmpeto ne plenumo. Senpagaj/pagataj planoj; bezonata nivelo, kotizoj, limoj kaj funkciado nekontrolitaj.",
+          "data": "Vokoj reviziataj. Socireta malkonekto forigas rajtigilojn sed konservas afiŝhistorion. Konservado ĉe aliaj AI-funkcioj nekonata; protokolaj enhavo/tagoj kaj transdonoj neklaraj. Celprilaboro kaj platforma kunhavigo apartaj.",
+          "aliases": "socireta afiŝadministrado, afiŝmalnetoj, replanado, afiŝanalizo, revizprotokolo"
+        },
+        "fr": {
+          "description": "Consulte publications sociales équipe, destinations, médias, analyses ; brouillons, reprogrammation, publication immédiate, suppression.",
+          "conditions": "Portée OAuth accordée. Publication/suppression exigent réglage organisation activé par humain et confirmation brève liée aux paramètres. Demande confirmation ≠ exécution. Forfaits gratuits/payants ; niveau requis, tarifs, limites et fonctionnement non vérifiés.",
+          "data": "Appels audités. Déconnexion social supprime autorisation, garde historique publications. Rétention amont autres fonctions IA inconnue ; contenu/durée journal et transferts incertains. Destination et partage chats/mémoire distincts.",
+          "aliases": "gestion publications sociales, brouillons publications, reprogrammation, analyse publications, journal audit"
+        },
+        "es": {
+          "description": "Consulta publicaciones sociales equipo, destinos, medios, análisis; borradores, reprogramar, publicar inmediato y eliminar.",
+          "conditions": "Alcance OAuth otorgado. Publicar/eliminar requieren ajuste organización habilitado humano y confirmación breve ligada argumentos. Solicitud confirmación ≠ ejecución. Planes gratuitos/pagos; nivel requerido, tarifas, límites y operación sin verificar.",
+          "data": "Llamadas auditadas. Desconectar red elimina autorización pero mantiene historial publicaciones. Retención upstream otras funciones IA desconocida; contenido/días registro y transferencias inciertos. Destino y chats/memoria aparte.",
+          "aliases": "gestión publicaciones sociales, borradores, reprogramación, análisis publicaciones, registro auditoría"
+        },
+        "de": {
+          "description": "Fragt Team-Socialposts, Ziele, Medien und Analysen ab; Entwürfe, Umplanung, Sofortveröffentlichung und Löschung.",
+          "conditions": "Erteilter OAuth-Umfang. Veröffentlichung/Löschung benötigen menschlich aktivierte Organisationseinstellung und kurzlebige an Vorgangsargumente gebundene Bestätigung. Bestätigungsanfrage ≠ Ausführung. Gratis-/Bezahlpläne; nötige Stufe, Kosten, Limits, Betrieb ungeprüft.",
+          "data": "Aufrufe protokolliert. Social-Trennung entfernt Autorisierungsdaten, behält Posthistorie. Upstream-Aufbewahrung anderer KI-Funktionen unklar; Loginhalt/-dauer und Übertragung unklar. Zielverarbeitung und Chat-/Memory-Freigabe separat.",
+          "aliases": "Socialpost-Verwaltung, Postentwürfe, Umplanung, Postanalyse, Auditprotokoll"
+        },
+        "pt": {
+          "description": "Consulta publicações sociais equipe, destinos, mídias, análises; rascunhos, reagendamento, publicação imediata e exclusão.",
+          "conditions": "Escopo OAuth concedido. Publicar/excluir exigem configuração organização habilitada humano e confirmação breve vinculada argumentos. Solicitação confirmação ≠ execução. Planos grátis/pagos; nível exigido, preços, limites e operação não verificados.",
+          "data": "Chamadas auditadas. Desconectar rede remove autorização mas mantém histórico. Retenção upstream outras funções IA desconhecida; conteúdo/dias registro e transferências incertos. Destino e chats/memória separados.",
+          "aliases": "gestão publicações sociais, rascunhos, reagendamento, análise publicações, registro auditoria"
+        },
+        "zh": {
+          "description": "查看团队社交帖子、连接目标、素材及分析；处理草稿、改期、即时发布与删除。",
+          "conditions": "授权OAuth范围。发布删除需人启用组织设置及绑定操作参数的短期确认。确认请求不等于执行。有免费付费套餐，所需层级费用额度运行未验证。",
+          "data": "调用审计记录。断开社交平台删除授权信息但保留发布历史。其他AI输入上游保留未知；日志内容天数及传输范围不明。发布目标处理及聊天记忆共享另计。",
+          "aliases": "社交帖子管理，帖子草稿，改期，帖子分析，审计日志"
+        },
+        "ko": {
+          "description": "팀 SNS 게시물·연결 대상·소재·분석 조회, 초안·일정 변경·즉시 게시·삭제.",
+          "conditions": "부여 OAuth 범위. 게시/삭제는 사람의 조직 설정 활성화와 작업 인수에 연결된 단기 확인 필요. 확인 요청≠실행. 무료/유료 플랜, 필요 등급·요금·한도·동작 미확인.",
+          "data": "호출 감사 로그. SNS 해제 시 인증 정보 삭제, 게시 이력 유지. 다른 AI 기능 입력 상류 보존 불명, 로그 내용/기간·전송 범위 미확정. 게시 대상 처리와 대화·메모리 공유 별개.",
+          "aliases": "SNS 게시물 관리, 게시 초안, 일정 변경, 게시 분석, 감사 로그"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a5e5256e6088191af09d4672c7964ee": {
+      "observed_official_id": "plugin_asdk_app_6a5e5256e6088191af09d4672c7964ee",
+      "name": "Rhythm Systems",
+      "provider": "Rhythm Systems",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5e5256e6088191af09d4672c7964ee?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_809_2026-12-15.json",
+          "index": 7,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a5e5256e6088191af09d4672c7964ee?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/rhythm-systems_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Rhythm Systems"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.rhythmsystems.com/terms-of-service",
+        "https://www.rhythmsystems.com/privacy-policy",
+        "https://www.rhythmsystems.com/knowledge/configuring-the-rhythm-ai-connector"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-business-p07l17",
+        "name": "Rhythm Systems",
+        "position": 3849,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "企業戦略・年間/四半期目標・KPI・会議・タスク・週次メモを照会し、優先事項やメモを更新。",
+          "conditions": "管理者有効化・既存アカウント・本人OAuth権限。照会と更新別。Rhythms等同名類似サービスと別。変更確認・料金・枠・動作未検証。",
+          "data": "一般方針確認済み。社内KPI・会議本文の転送・保持期限不明。会話・メモリ共有別。",
+          "aliases": "企業戦略参照、四半期目標、KPI確認、会議メモ、優先事項更新"
+        },
+        "en": {
+          "description": "Queries company strategy, annual/quarterly goals, KPIs, meetings, tasks and weekly notes; updates priorities and notes.",
+          "conditions": "Admin enablement, existing account and individual OAuth rights. Query and update distinct. Separate from Rhythms and similar names. Update confirmation, fees, limits and operation unverified.",
+          "data": "General policy reviewed. Internal KPI/meeting text transfers and retention unknown. Chat/memory sharing separate.",
+          "aliases": "strategy review, quarterly goals, KPI review, meeting notes, priority update"
+        },
+        "eo": {
+          "description": "Demandas kompanian strategion, jarajn/kvaronjarajn celojn, KPI-ojn, kunvenojn, taskojn kaj semajnajn notojn; ĝisdatigas prioritatojn kaj notojn.",
+          "conditions": "Adminaktivigo, ekzistanta konto kaj individua OAuth-rajto. Demando/ĝisdatigo apartaj. Aparta de Rhythms kaj similnomaj servoj. Ĝisdatigkonfirmo, kotizoj, limoj kaj funkciado nekontrolitaj.",
+          "data": "Ĝenerala politiko vidita. Internaj KPI/kunventekstaj transdonoj kaj reteno nekonataj. Platforma kunhavigo aparta.",
+          "aliases": "strategirevizio, kvaronjaraj celoj, KPI-revizio, kunvennotoj, prioritatĝisdatigo"
+        },
+        "fr": {
+          "description": "Consulte stratégie, objectifs annuels/trimestriels, KPI, réunions, tâches, notes hebdomadaires ; met à jour priorités et notes.",
+          "conditions": "Activation admin, compte existant et droits OAuth individuels. Consultation et mise à jour distinctes. Différent de Rhythms et noms proches. Confirmation modifications, tarifs, limites et fonctionnement non vérifiés.",
+          "data": "Politique générale consultée. Transferts KPI internes/texte réunions et rétention inconnus. Partage chats/mémoire distinct.",
+          "aliases": "stratégie entreprise, objectifs trimestriels, consulter KPI, notes réunion, mise à jour priorités"
+        },
+        "es": {
+          "description": "Consulta estrategia, objetivos anuales/trimestrales, KPI, reuniones, tareas y notas semanales; actualiza prioridades y notas.",
+          "conditions": "Activación admin, cuenta existente y permisos OAuth individuales. Consulta y actualización distintos. Distinto de Rhythms y similares. Confirmación cambios, precios, límites y operación sin verificar.",
+          "data": "Política general consultada. Transferencia KPI internos/textos reuniones y retención inciertas. Chats/memoria aparte.",
+          "aliases": "estrategia empresa, objetivos trimestrales, consultar KPI, notas reuniones, actualizar prioridades"
+        },
+        "de": {
+          "description": "Fragt Strategie, Jahres-/Quartalsziele, KPIs, Meetings, Aufgaben und Wochennotizen ab; ändert Prioritäten und Notizen.",
+          "conditions": "Admin-Aktivierung, Bestandskonto und individuelle OAuth-Rechte. Abfrage/Update getrennt. Anders als Rhythms und ähnliche Namen. Änderungsbestätigung, Kosten, Limits, Betrieb ungeprüft.",
+          "data": "Allgemeine Richtlinie geprüft. Interne KPI-/Meetingtextübertragung und Aufbewahrung unklar. Chat-/Memory-Freigabe separat.",
+          "aliases": "Strategieübersicht, Quartalsziele, KPI-Übersicht, Meetingnotizen, Prioritätsupdate"
+        },
+        "pt": {
+          "description": "Consulta estratégia, metas anuais/trimestrais, KPIs, reuniões, tarefas e notas semanais; atualiza prioridades e notas.",
+          "conditions": "Ativação admin, conta existente e permissões OAuth individuais. Consulta e atualização distintas. Diferente de Rhythms e similares. Confirmação mudanças, preços, limites e operação não verificados.",
+          "data": "Política geral consultada. Transferência KPI internos/textos reuniões e retenção incertas. Chats/memória separados.",
+          "aliases": "estratégia empresa, metas trimestrais, consultar KPI, notas reunião, atualizar prioridades"
+        },
+        "zh": {
+          "description": "查询公司战略、年度季度目标、KPI、会议、任务及周记，更新优先事项及备注。",
+          "conditions": "管理员启用、已有账户及个人OAuth权限。查询及更新不同。与Rhythms等相似名称服务不同。变更确认、费用额度运行未验证。",
+          "data": "已参考一般政策，内部KPI及会议文本传输保留期限未知。聊天及记忆共享另计。",
+          "aliases": "企业战略查看，季度目标，KPI查看，会议备注，优先事项更新"
+        },
+        "ko": {
+          "description": "기업 전략·연간/분기 목표·KPI·회의·작업·주간 메모 조회, 우선순위·메모 갱신.",
+          "conditions": "관리자 활성화·기존 계정·본인 OAuth 권한. 조회와 갱신 별개. Rhythms 등 유사 이름 서비스와 별개. 변경 확인·요금·한도·동작 미확인.",
+          "data": "일반 정책 확인, 사내 KPI/회의 본문 전송 및 보존 기한 불명. 대화·메모리 공유 별개.",
+          "aliases": "기업 전략 조회, 분기 목표, KPI 확인, 회의 메모, 우선순위 갱신"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a8db0425790819187dd2fb0702b26ed": {
+      "observed_official_id": "plugin_asdk_app_6a8db0425790819187dd2fb0702b26ed",
+      "name": "Litera",
+      "provider": "Litera",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8db0425790819187dd2fb0702b26ed?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_723_2026-12-14.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a8db0425790819187dd2fb0702b26ed?search=a&locale=id-ID",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/litera_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "Litera"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://support.litera.com/terms-of-service",
+        "https://www.litera.com/privacy-notice",
+        "https://www.litera.com/terms/mcp-connector-terms",
+        "https://www.litera.com/newslinks/litera-brings-foundation-into-chatgpt"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-business-p07l19",
+        "name": "Litera",
+        "position": 3851,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "規則ベース二版比較でHTML/Word/変更履歴付きWord、差分一覧・ビューアリンク。Foundationで顧客・案件・人・パケット・資料検索、理由・元記録表示。",
+          "conditions": "既存顧客、Litera Platform認証、対象ライセンス・事前設定。倫理的情報遮断・事務所権限に従う。MCP規約は直接契約AIクライアント経由社内利用限定。比較/検索と外部送信別。料金・枠・地域・動作未確認。",
+          "data": "比較文書と検索結果をAIクライアントで処理。MCP規約はクライアント側保持・学習条件の確認必要とする。保存先/期限未確定。会話・メモリ共有別。",
+          "aliases": "文書版比較、Word赤入れ、変更履歴付きWord、契約差分、案件資料検索"
+        },
+        "en": {
+          "description": "Rule-based two-version comparison with HTML/Word/track-changes Word redlines, difference list and viewer link. Foundation searches clients, matters, people, packets and content with reasons/source records.",
+          "conditions": "Existing customers, Litera Platform auth, product licenses and setup. Firm permissions and ethical walls. MCP terms limit to internal use through directly contracted AI client. Comparison/search distinct from external sending. Fees, limits, regions and operation unverified.",
+          "data": "Comparison documents and search results processed in AI client. MCP terms require checking client retention/training terms. Storage location and retention unknown. Chat/memory sharing separate.",
+          "aliases": "document version comparison, Word redline, tracked changes Word, contract differences, matter content search"
+        },
+        "eo": {
+          "description": "Regulbazita duversia komparo kun HTML/Word/Word kun spuritaj ŝanĝoj, diferencolisto kaj rigardligilo. Foundation serĉas klientojn, aferojn, homojn, pakaĵojn kaj enhavon kun kialoj/fontregistroj.",
+          "conditions": "Ekzistantaj klientoj, Litera Platform-aŭtentikigo, produktlicencoj kaj agordo. Firmaaj rajtoj kaj etikaj baroj. MCP-kondiĉoj limigas al interna uzo tra rekte kontraktita AI-kliento. Komparo/serĉo apartaj de ekstera sendo. Kotizoj, limoj, regionoj kaj funkciado nekontrolitaj.",
+          "data": "Komparaj dokumentoj kaj serĉrezultoj prilaborataj en AI-kliento. MCP-kondiĉoj postulas kontroli klientajn retenajn/trejnajn kondiĉojn. Konservloko/reteno nekonataj. Platforma kunhavigo aparta.",
+          "aliases": "dokumentversia komparo, Word-ruĝlinioj, Word spuritaj ŝanĝoj, kontraktdiferencoj, aferenhavserĉo"
+        },
+        "fr": {
+          "description": "Comparaison deux versions par règles, annotations HTML/Word/Word suivi modifications, liste écarts et lien visionneuse. Foundation recherche clients, dossiers, personnes, paquets et contenus avec motifs/sources.",
+          "conditions": "Clients existants, auth Litera Platform, licences et configuration. Droits cabinet et cloisons éthiques. Conditions MCP limitent à usage interne via client IA sous contrat direct. Comparaison/recherche distinctes d'envoi externe. Tarifs, limites, régions et fonctionnement non vérifiés.",
+          "data": "Documents comparés et résultats traités par client IA. Conditions MCP demandent vérifier rétention/entraînement client. Lieu et durée stockage inconnus. Partage chats/mémoire distinct.",
+          "aliases": "comparaison versions documents, annotations Word, Word suivi modifications, écarts contrat, recherche dossier"
+        },
+        "es": {
+          "description": "Comparación dos versiones por reglas con marcas HTML/Word/Word control cambios, lista diferencias y enlace visor. Foundation busca clientes, asuntos, personas, paquetes y contenidos con razones/fuentes.",
+          "conditions": "Clientes existentes, auth Litera Platform, licencias y configuración. Permisos firma y barreras éticas. Términos MCP limitan uso interno mediante cliente IA contratado directamente. Comparar/buscar distinto de envío externo. Tarifas, límites, regiones y operación sin verificar.",
+          "data": "Documentos comparados y resultados procesados en cliente IA. Términos MCP piden revisar retención/entrenamiento cliente. Ubicación y retención desconocidas. Chats/memoria aparte.",
+          "aliases": "comparar versiones documentos, marcas Word, Word control cambios, diferencias contrato, buscar asuntos"
+        },
+        "de": {
+          "description": "Regelbasierter Zwei-Versionen-Vergleich mit HTML/Word/Word Änderungsverfolgung, Differenzliste und Viewerlink. Foundation sucht Mandanten, Fälle, Personen, Pakete, Inhalte mit Gründen/Quellen.",
+          "conditions": "Bestandskunden, Litera Platform-Anmeldung, Produktlizenz und Einrichtung. Kanzleirechte und ethische Informationsbarrieren. MCP-Bedingungen nur interne Nutzung über direkt vertraglichen KI-Client. Vergleich/Suche getrennt von externem Versand. Kosten, Limits, Regionen und Betrieb ungeprüft.",
+          "data": "Vergleichsdokumente und Suchresultate im KI-Client verarbeitet. MCP-Bedingungen verlangen Prüfung der Client-Speicher-/Trainingsbedingungen. Speicherort/Aufbewahrung unklar. Chat-/Memory-Freigabe separat.",
+          "aliases": "Dokumentversionsvergleich, Word-Änderungsmarkierung, Word Änderungsverfolgung, Vertragsdifferenzen, Akteninhaltssuche"
+        },
+        "pt": {
+          "description": "Comparação duas versões por regras com marcações HTML/Word/Word controlar alterações, lista diferenças e link visualizador. Foundation busca clientes, casos, pessoas, pacotes e conteúdos com razões/fontes.",
+          "conditions": "Clientes existentes, auth Litera Platform, licenças e configuração. Permissões escritório e barreiras éticas. Termos MCP limitam uso interno por cliente IA contratado diretamente. Comparar/buscar distinto de envio externo. Preços, limites, regiões e operação não verificados.",
+          "data": "Documentos comparados e resultados processados no cliente IA. Termos MCP pedem conferir retenção/treinamento cliente. Local e retenção desconhecidos. Chats/memória separados.",
+          "aliases": "comparar versões documentos, marcações Word, controle alterações Word, diferenças contrato, buscar casos"
+        },
+        "zh": {
+          "description": "规则式两版本比较，返回HTML/Word/带修订Word红线、差异列表及查看链接。Foundation搜索客户案件人员资料包内容，显示理由及来源记录。",
+          "conditions": "已有客户、Litera Platform认证、产品许可及配置。遵守事务所权限及伦理信息隔离。MCP条款限直接签约AI客户端内部使用。比较搜索与外部发送不同。费用额度地区及运行未验证。",
+          "data": "比较文档及搜索结果在AI客户端处理。MCP条款要求核对客户端保留训练条件。存储位置期限不明。聊天及记忆共享另计。",
+          "aliases": "文档版本比较，Word红线，Word修订追踪，合同差异，案件资料搜索"
+        },
+        "ko": {
+          "description": "규칙 기반 두 버전 비교, HTML/Word/변경 추적 Word 레드라인·차이 목록·뷰어 링크. Foundation 고객·사건·사람·패킷·자료 검색, 이유·원본 표시.",
+          "conditions": "기존 고객·Litera Platform 인증·제품 라이선스·사전 설정. 사무소 권한·윤리적 정보 차단 준수. MCP 약관 직접 계약 AI 클라이언트의 내부 사용 한정. 비교/검색과 외부 전송 별개. 요금·한도·지역·동작 미확인.",
+          "data": "비교 문서·검색 결과 AI 클라이언트 처리. MCP 약관 클라이언트 보존/학습 조건 확인 요구. 저장처·기간 불명. 대화·메모리 공유 별개.",
+          "aliases": "문서 버전 비교, Word 레드라인, Word 변경 추적, 계약 차이, 사건 자료 검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a21425b116881918fd7a0095ecc3092": {
+      "observed_official_id": "plugin_asdk_app_6a21425b116881918fd7a0095ecc3092",
+      "name": "Aivie",
+      "provider": "Aivie",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-12",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a21425b116881918fd7a0095ecc3092?search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_438_2026-12-12.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a21425b116881918fd7a0095ecc3092?search=a",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/aivie_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Aivie"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://aivie.ch/en/faq/how-can-i-connect-aivie-with-chatgpt/",
+        "https://aivie.ch/en/terms-and-conditions/",
+        "https://aivie.ch/en/privacy-policy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-business-p07l20",
+        "name": "Aivie",
+        "position": 3852,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "CRM連絡先・販促・レポート・セグメント・テーマ・MJMLメールを検索し、非公開メール素材を作成/編集すると掲載。",
+          "conditions": "提供元FAQは旧共通ChatGPTプラグインを現行接続に使わず顧客別カスタム連携と説明。公開1.0.0の利用可否は保留。編集と配信/送信別。権限・料金・枠・地域・動作未確認。",
+          "data": "一般MCPは管理者有効化・利用者指示で認証アカウントデータ。顧客別連携のみ一部連絡項目既定仮名化・権限依存。旧カード共有/保持不明。会話・メモリ共有別。",
+          "aliases": "CRM検索、キャンペーン参照、非公開メール素材編集、MJMLメール下書き"
+        },
+        "en": {
+          "description": "Listing describes CRM contacts, campaigns, reports, segments, themes and MJML email search; creating/editing private email content.",
+          "conditions": "Provider FAQ says old shared ChatGPT plugin not used for current connection, instead customer-specific custom integration. Public 1.0.0 availability on hold. Editing separate from delivery/sending. Rights, fees, limits, regions and operation unverified.",
+          "data": "General MCP: admin enablement, user instruction, authenticated account data. Customer-specific guide only describes default pseudonymization of some contact fields and permissions. Old card sharing/retention unknown. Chat/memory sharing separate.",
+          "aliases": "CRM search, campaign review, private email content edit, MJML draft"
+        },
+        "eo": {
+          "description": "Listigo priskribas CRM-kontaktojn, kampanjojn, raportojn, segmentojn, temojn kaj MJML-retpoŝtserĉon; kreadon/redakton de privata retpoŝtenhavo.",
+          "conditions": "Provizanta FAQ diras malnova komuna ChatGPT-kromprogramo ne uzata por nuna konekto, anstataŭe klient-specifa integrigo. Publika 1.0.0 haveblo suspendita. Redakto aparta de distribuo/sendo. Rajtoj, kotizoj, limoj, regionoj kaj funkciado nekontrolitaj.",
+          "data": "Ĝenerala MCP: adminaktivigo, uzantinstrukcio, aŭtentikigitaj kontdatumoj. Nur klient-specifa gvidilo priskribas defaŭltan pseŭdonimigon de iuj kontaktkampoj kaj rajtojn. Malnova karta kunhavigo/reteno nekonata. Platforma kunhavigo aparta.",
+          "aliases": "CRM-serĉo, kampanjrevizio, privata retpoŝtredakto, MJML-malneto"
+        },
+        "fr": {
+          "description": "Fiche décrit recherche contacts CRM, campagnes, rapports, segments, thèmes et emails MJML ; création/édition contenus email privés.",
+          "conditions": "FAQ fournisseur : ancien plugin ChatGPT commun plus utilisé pour connexion actuelle, intégration personnalisée par client. Disponibilité 1.0.0 publique en attente. Édition distincte de diffusion/envoi. Droits, tarifs, limites, régions et fonctionnement non vérifiés.",
+          "data": "MCP général : activation admin, instruction utilisateur et données compte authentifié. Guide client spécifique seul décrit pseudonymisation par défaut de certains champs contact et droits. Partage/rétention ancienne fiche inconnus. Partage chats/mémoire distinct.",
+          "aliases": "recherche CRM, consulter campagnes, éditer contenu email privé, brouillon MJML"
+        },
+        "es": {
+          "description": "Ficha describe buscar contactos CRM, campañas, informes, segmentos, temas y correo MJML; crear/editar contenido correo privado.",
+          "conditions": "FAQ proveedor: antiguo plugin ChatGPT común no usado conexión actual, integración personalizada por cliente. Disponibilidad 1.0.0 pública en espera. Editar distinto de distribuir/enviar. Permisos, precios, límites, regiones y operación sin verificar.",
+          "data": "MCP general: activar admin, instrucción usuario y datos cuenta autenticada. Solo guía cliente específico describe seudonimización predeterminada de algunos campos contacto y permisos. Compartir/retención ficha antigua inciertos. Chats/memoria aparte.",
+          "aliases": "buscar CRM, revisar campañas, editar correo privado, borrador MJML"
+        },
+        "de": {
+          "description": "Eintrag beschreibt Suche in CRM-Kontakten, Kampagnen, Berichten, Segmenten, Themes und MJML-Mails; private Mailinhalte erstellen/bearbeiten.",
+          "conditions": "Anbieter-FAQ: altes gemeinsames ChatGPT-Plugin nicht für aktuelle Verbindung genutzt, stattdessen kundenspezifische Integration. Öffentliche 1.0.0-Verfügbarkeit offen. Bearbeiten getrennt von Auslieferung/Versand. Rechte, Kosten, Limits, Regionen und Betrieb ungeprüft.",
+          "data": "Allgemeine MCP: Admin-Aktivierung, Nutzeranweisung, authentifizierte Kontodaten. Nur kundenspezifischer Guide beschreibt Standard-Pseudonymisierung mancher Kontaktfelder und Rechte. Alte App-Freigabe/Aufbewahrung unklar. Chat-/Memory-Freigabe separat.",
+          "aliases": "CRM-Suche, Kampagnenübersicht, private Mailinhalte bearbeiten, MJML-Entwurf"
+        },
+        "pt": {
+          "description": "Ficha descreve busca contatos CRM, campanhas, relatórios, segmentos, temas e email MJML; criar/editar conteúdo email privado.",
+          "conditions": "FAQ provedor: antigo plugin ChatGPT comum não usado conexão atual, integração personalizada por cliente. Disponibilidade 1.0.0 pública em espera. Editar distinto de veicular/enviar. Permissões, preços, limites, regiões e operação não verificados.",
+          "data": "MCP geral: ativação admin, instrução usuário e dados conta autenticada. Só guia cliente específico descreve pseudonimização padrão de alguns campos contato e permissões. Compartilhamento/retenção ficha antiga incertos. Chats/memória separados.",
+          "aliases": "busca CRM, consultar campanhas, editar email privado, rascunho MJML"
+        },
+        "zh": {
+          "description": "页面介绍查询CRM联系人活动报告分群主题及MJML邮件，创建编辑非公开邮件内容。",
+          "conditions": "提供方FAQ说旧共享ChatGPT插件不用于现行连接，改为各客户定制集成。公开1.0.0可用性保留。编辑不同于投放发送。权限费用额度地区及运行未验证。",
+          "data": "通用MCP管理员启用及用户指示，认证账户数据。仅客户定制指南描述部分联系字段默认假名化及权限限制。旧应用共享保留未知。聊天及记忆共享另计。",
+          "aliases": "CRM搜索，活动查询，非公开邮件编辑，MJML草稿"
+        },
+        "ko": {
+          "description": "CRM 연락처·캠페인·보고서·세그먼트·테마·MJML 메일 검색, 비공개 메일 콘텐츠 생성/편집을 카드에 안내.",
+          "conditions": "제공자 FAQ는 기존 공통 ChatGPT 플러그인을 현행 연결에 쓰지 않고 고객별 커스텀 연결 사용 명시. 공개 1.0.0 가용성 보류. 편집과 배포/전송 별개. 권한·요금·한도·지역·동작 미확인.",
+          "data": "일반 MCP 관리자 활성화·사용자 지시·인증 계정 데이터. 고객별 가이드만 일부 연락 필드 기본 가명화·권한 의존 설명. 기존 카드 공유/보존 불명. 대화·메모리 공유 별개.",
+          "aliases": "CRM 검색, 캠페인 조회, 비공개 메일 편집, MJML 초안"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": true,
+      "integration_hold_reason_ja": "公開カード1.0.0は残るが提供元FAQは旧共通プラグインを現行接続に使わず顧客別カスタム連携と説明。掲載閲覧と接続可否は別。根拠を保存し表示統合しない。"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿3853行以降から選択。2677,2714は固定ID本文再照合待ち。候補表示承認待ちのため独立保存のみ。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
