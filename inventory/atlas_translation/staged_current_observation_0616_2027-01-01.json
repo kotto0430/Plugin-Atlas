@@ -1,0 +1,636 @@
+{
+  "schema_version": 1,
+  "batch": 616,
+  "created_at_jst": "2027-01-01T08:03:06.575+09:00",
+  "research_parent": "76fdf3058e72f4c0509b6ad9c549787af74e4c47",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Dakota PlatformとMarketplace、ACE送金照会と実行、Juspay旧発表と現行カード、Cryptoworthの読取専用、airpay旧版と現行QR・VPA・返金状態を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/dakota-platform": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/dakota-platform",
+      "observation_type": "source_url_observation",
+      "name": "Dakota Platform",
+      "provider": "Dakota Inc",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/dakota-platform",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2162_2026-12-24.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/dakota-platform",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/dakota-platform_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Dakota Inc"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://dakota.xyz/terms",
+        "https://dakota.xyz/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-dakota-platform",
+        "name": "Dakota Platform",
+        "position": 1429,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "認証済み法人向けDakota PlatformでKYB状態・種別・名前から顧客検索。法定通貨/暗号資産の入出金・交換用口座、手数料、為替、チェーン取引履歴の閲覧。",
+          "conditions": "読み取り専用。一般規約2026-07-23は法人・商用向け、地域・禁止業種・契約/注文書の制約。一般平台の送金・カード機能や別掲載Dakota Marketplaceとは別。料金・権限の実装未検証。",
+          "data": "一般方針は識別・金融・業務・端末情報を必要期間と法定期間保持し、不要分は削除/匿名化。コネクタ固有期限・認証実動作未確認。",
+          "aliases": "法人決済口座照会、KYB、暗号資産取引履歴、手数料、為替"
+        },
+        "en": {
+          "description": "Search customers by KYB status, type or name in authenticated business Dakota Platform; inspect fiat/crypto deposit, withdrawal and exchange accounts, fees, rates and blockchain transaction history.",
+          "conditions": "Read-only. General terms dated 2026-07-23 restrict commercial/entity use, regions, prohibited industries and contract/order terms. Platform transfers/cards and separate Dakota Marketplace are not this listing. Pricing and access implementation unverified.",
+          "data": "General policy retains identity, financial, business and device data as needed plus statutory periods, deletes/anonymizes unnecessary data. Connector-specific retention and authentication untested.",
+          "aliases": "business payment account lookup, KYB, crypto transaction history, fees, exchange rates"
+        },
+        "eo": {
+          "description": "Serĉi klientojn laŭ KYB-stato, tipo aŭ nomo en aŭtentikigita komerca Dakota Platform; vidi fiat-/kriptovalutajn deponajn, elprenajn kaj interŝanĝajn kontojn, kotizojn, kurzojn kaj blokĉenajn transakciojn.",
+          "conditions": "Nurlege. Ĝeneralaj kondiĉoj de 2026-07-23 limigas komercan/entecan uzon, regionojn, malpermesitajn sektorojn kaj kontraktajn/mendilajn kondiĉojn. Platformaj transigoj/kartoj kaj aparta Dakota Marketplace ne estas ĉi tiu listigo. Prezo kaj permeseffektiviĝo nekonfirmitaj.",
+          "data": "Ĝenerala politiko konservas identigajn, financajn, komercajn kaj aparatajn datumojn laŭ bezono kaj leĝo, forigas/anonimigas nenecesajn. Konektila daŭro kaj aŭtentikigo ne testitaj.",
+          "aliases": "komerca pagokonto, KYB, kriptotransakcia historio, kotizoj, kurzoj"
+        },
+        "fr": {
+          "description": "Rechercher les clients par statut KYB, type ou nom dans Dakota Platform professionnel authentifié; consulter comptes de dépôt/retrait/change fiat et crypto, frais, taux et historique blockchain.",
+          "conditions": "Lecture seule. Conditions générales du 2026-07-23: usage professionnel/entités, régions, secteurs interdits et contrat/bon de commande. Virements/cartes de la plateforme et Dakota Marketplace distinct ne sont pas cette fiche. Prix et droits réels non vérifiés.",
+          "data": "Politique générale: données d'identité, financières, professionnelles et appareil conservées selon nécessité et délais légaux, suppression/anonymisation du superflu. Rétention et authentification du connecteur non testées.",
+          "aliases": "consultation compte professionnel, KYB, historique crypto, frais, change"
+        },
+        "es": {
+          "description": "Busca clientes por estado KYB, tipo o nombre en Dakota Platform empresarial autenticado; consulta cuentas fiat/cripto de depósito, retiro y cambio, comisiones, tasas e historial blockchain.",
+          "conditions": "Solo lectura. Términos generales del 2026-07-23 restringen uso empresarial/comercial, regiones, sectores prohibidos y contrato/pedido. Transferencias/tarjetas de la plataforma y Dakota Marketplace separado no son esta ficha. Precio y permisos reales sin verificar.",
+          "data": "Política general conserva datos identificativos, financieros, empresariales y del dispositivo según necesidad y ley; elimina/anonimiza lo innecesario. Retención del conector y autenticación sin probar.",
+          "aliases": "consulta cuenta empresarial, KYB, historial cripto, comisiones, cambio"
+        },
+        "de": {
+          "description": "Kunden nach KYB-Status, Typ oder Name in authentifizierter Dakota Platform suchen; Fiat-/Krypto-Einzahlungs-, Auszahlungs- und Wechselkonten, Gebühren, Kurse und Blockchain-Transaktionen ansehen.",
+          "conditions": "Nur Lesen. Allgemeine Bedingungen vom 2026-07-23 beschränken gewerbliche Nutzung, Regionen, verbotene Branchen und Vertrags-/Bestellbedingungen. Überweisungen/Karten der Plattform und separater Dakota Marketplace nicht dieser Eintrag. Preis und Rechte ungeprüft.",
+          "data": "Allgemeine Richtlinie speichert Identitäts-, Finanz-, Geschäfts- und Gerätedaten nach Bedarf und Recht, löscht/anonymisiert Überflüssiges. Connector-Frist und Authentifizierung ungetestet.",
+          "aliases": "Geschäftszahlkonto abfragen, KYB, Kryptotransaktionsverlauf, Gebühren, Wechselkurs"
+        },
+        "pt": {
+          "description": "Busca clientes por estado KYB, tipo ou nome na Dakota Platform empresarial autenticada; consulta contas fiat/cripto de depósito, saque e câmbio, tarifas, taxas e histórico blockchain.",
+          "conditions": "Somente leitura. Termos gerais de 2026-07-23 restringem uso empresarial/comercial, regiões, setores proibidos e contrato/pedido. Transferências/cartões da plataforma e Dakota Marketplace separado não são esta ficha. Preço e permissões não verificados.",
+          "data": "Política geral retém dados de identidade, financeiros, comerciais e de dispositivo conforme necessidade e lei; apaga/anonimiza desnecessários. Retenção do conector e autenticação não testadas.",
+          "aliases": "consulta conta empresarial, KYB, histórico cripto, tarifas, câmbio"
+        },
+        "zh": {
+          "description": "在已认证的企业Dakota Platform按KYB状态、类型或名称查客户，并查看法币/加密资产存取与兑换账户、费用、汇率和链上交易记录。",
+          "conditions": "只读。2026-07-23一般条款限制企业商用、地区、禁止行业及合同/订单条件。平台汇款与卡片功能及另一个Dakota Marketplace并非此应用。费用、权限实现未验证。",
+          "data": "一般政策按需要及法定期限保留身份、金融、业务和设备数据，删除或匿名化非必要数据。连接器独立期限及认证未测试。",
+          "aliases": "企业支付账户查询，KYB，加密资产交易历史，手续费，汇率"
+        },
+        "ko": {
+          "description": "인증된 기업용 Dakota Platform에서 KYB 상태·유형·이름으로 고객 검색, 법정화폐/암호자산 입출금·교환 계좌, 수수료·환율·체인 거래 내역 조회.",
+          "conditions": "읽기 전용. 2026-07-23 일반 약관은 법인·상업용, 지역·금지 업종·계약/주문서 조건 제한. 플랫폼 송금·카드와 별도 Dakota Marketplace는 이 카드와 다르다. 비용·권한 구현 미검증.",
+          "data": "일반 정책은 식별·금융·업무·기기 정보를 필요 및 법정 기간 보관, 불필요 정보 삭제/익명화. 커넥터 기간과 인증 미확인.",
+          "aliases": "기업 결제계좌 조회, KYB, 암호자산 거래 내역, 수수료, 환율"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/ace-money-transfer": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/ace-money-transfer",
+      "observation_type": "source_url_observation",
+      "name": "ACE Money Transfer",
+      "provider": "ACE",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/ace-money-transfer",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2174_2026-12-24.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/ace-money-transfer",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2489_2026-12-26.json",
+          "roster_id": "atlas-pdf-ace-money-transfer",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://acemoneytransfer.com/terms-and-conditions",
+        "https://acemoneytransfer.com/privacy-policy"
+      ],
+      "provider_source_scope": "regional_policy_selector_only_not_specific_policy_confirmed",
+      "prior_detail_status": "no_existing_detail_pointer_in_body_record",
+      "roster_candidate": {
+        "id": "atlas-pdf-ace-money-transfer",
+        "name": "ACE Money Transfer",
+        "position": 1431,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "国際送金の対応国間ルート、為替レート、受取額・方法、手数料、キャンペーンの照会。",
+          "conditions": "送金実行の記載なし。規約・方針は豪州、スイス、EU、英国、カナダの地域選択入口。カードの対応地域、口座条件、具体的手数料は未確認。",
+          "data": "地域別一般方針の入口を確認済み。カード固有の入力、保持、共有条件未確認。",
+          "aliases": "海外送金ルート、受取額、為替確認、送金手数料、受取方法"
+        },
+        "en": {
+          "description": "Check supported international transfer routes, exchange rates, recipient amounts and methods, fees and promotions.",
+          "conditions": "No transfer execution stated. Terms/privacy links are regional selectors for Australia, Switzerland, EU, UK and Canada. Card regions, account conditions and specific fees unverified.",
+          "data": "Regional general policy entry points confirmed; card-specific inputs, retention and sharing unknown.",
+          "aliases": "international transfer routes, recipient amount, exchange rates, transfer fees, receipt method"
+        },
+        "eo": {
+          "description": "Kontroli subtenatajn internaciajn monsendajn vojojn, kurzojn, ricevantajn sumojn kaj metodojn, kotizojn kaj ofertojn.",
+          "conditions": "Neniu deklarita efektivigo de transigo. Kondiĉaj/privatecaj ligiloj estas regionaj elektiloj por Aŭstralio, Svislando, EU, Britio kaj Kanado. Kartaj regionoj, kontkondiĉoj kaj specifaj kotizoj nekonfirmitaj.",
+          "data": "Enirejoj al regionaj ĝeneralaj politikoj konfirmitaj; kartaj enigoj, konservado kaj kunhavigo nekonataj.",
+          "aliases": "internaciaj monsendaj vojoj, ricevota sumo, kurzoj, transigkotizoj, riceva metodo"
+        },
+        "fr": {
+          "description": "Consulter corridors de transfert international, taux, montants et modes de réception, frais et promotions.",
+          "conditions": "Aucune exécution de transfert indiquée. Liens des conditions/confidentialité vers sélecteurs Australie, Suisse, UE, Royaume-Uni, Canada. Régions de la fiche, compte et frais précis non vérifiés.",
+          "data": "Entrées des politiques générales régionales confirmées; données, rétention et partage de la fiche inconnus.",
+          "aliases": "corridors de transfert, montant reçu, taux de change, frais, mode de réception"
+        },
+        "es": {
+          "description": "Consulta rutas de transferencias internacionales, cambio, importes y métodos de recepción, comisiones y promociones.",
+          "conditions": "No indica ejecución de transferencias. Enlaces de términos/privacidad son selectores de Australia, Suiza, UE, Reino Unido y Canadá. Regiones de ficha, cuenta y tarifas concretas sin confirmar.",
+          "data": "Entradas de políticas generales regionales confirmadas; entradas, retención y compartición de la ficha desconocidas.",
+          "aliases": "rutas remesas, importe recibido, cambio, comisiones, método recepción"
+        },
+        "de": {
+          "description": "Unterstützte internationale Transferkorridore, Kurse, Empfangsbeträge und -methoden, Gebühren und Aktionen abfragen.",
+          "conditions": "Keine Transferausführung angegeben. Bedingungen/Datenschutz verweisen auf Auswahl Australien, Schweiz, EU, Großbritannien, Kanada. Kartenregionen, Kontobedingungen und konkrete Gebühren ungeprüft.",
+          "data": "Regionale allgemeine Richtlinieneinstiege bestätigt; kartenspezifische Eingaben, Aufbewahrung und Weitergabe unbekannt.",
+          "aliases": "Auslandsüberweisung Länderroute, Empfangsbetrag, Wechselkurs, Gebühren, Empfangsmethode"
+        },
+        "pt": {
+          "description": "Consulta rotas de transferências internacionais, câmbio, valores e métodos de recebimento, tarifas e promoções.",
+          "conditions": "Não declara execução da transferência. Links de termos/privacidade selecionam Austrália, Suíça, UE, Reino Unido e Canadá. Regiões da ficha, condições de conta e tarifas específicas não confirmadas.",
+          "data": "Entradas das políticas gerais regionais confirmadas; dados, retenção e compartilhamento da ficha desconhecidos.",
+          "aliases": "rotas remessas, valor recebido, câmbio, tarifas, método recebimento"
+        },
+        "zh": {
+          "description": "查询国际汇款支持路线、汇率、收款金额和方式、手续费和优惠。",
+          "conditions": "未描述执行汇款。条款/隐私链接为澳大利亚、瑞士、欧盟、英国、加拿大地区选择入口。卡片覆盖地区、账户要求及具体费用未验证。",
+          "data": "已确认地区一般政策入口；卡片专属输入、保存及共享条件未知。",
+          "aliases": "国际汇款路线，收款金额，汇率，手续费，收款方式"
+        },
+        "ko": {
+          "description": "국제 송금 지원 국가 경로, 환율, 수령액·수령 방식, 수수료와 프로모션 조회.",
+          "conditions": "송금 실행 명시 없음. 약관/개인정보 링크는 호주·스위스·EU·영국·캐나다 지역 선택 입구. 카드 지원 지역, 계정 조건, 구체 수수료 미확인.",
+          "data": "지역별 일반 정책 입구 확인, 카드 입력·보관·공유 조건 미확인.",
+          "aliases": "해외송금 경로, 수령액, 환율, 수수료, 수령 방식"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/juspay-genius": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/juspay-genius",
+      "observation_type": "source_url_observation",
+      "name": "Juspay Genius",
+      "provider": "Juspay Technologies Pvt. Ltd.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/juspay-genius?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_690_2026-12-14.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/juspay-genius?search=a&locale=id-ID",
+          "version": "1.0.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/juspay-genius_2026-12-07.json",
+          "scope": "prior_provider_announcement_not_directory_body_or_version_confirmation",
+          "checked_on": "2026-12-07",
+          "version": null,
+          "provider": "JUSPAY",
+          "source_url": "https://www.linkedin.com/posts/juspay-juspaygenius-chatgpt-ugcPost-7473283482379665409-RsZ_"
+        }
+      ],
+      "provider_sources": [
+        "https://www.linkedin.com/posts/juspay-juspaygenius-chatgpt-ugcPost-7473283482379665409-RsZ_",
+        "https://juspay.io/terms",
+        "https://juspay.io/privacy-policy",
+        "https://juspay.io/blog/building-a-payment-intelligence-agent-enterprises-can-actually-trust"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-juspay-genius",
+        "name": "Juspay Genius",
+        "position": 1435,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Juspay Dashboardの注文・取引分析、個別注文、最近の障害、ゲートウェイ設定を自然な英語で照会。日別成功件数など。",
+          "conditions": "自社Dashboardが対象。企業向け発表では加盟店アクセス範囲内。必要ロール・契約・送金/返金/設定変更可否、料金・回数・地域未確認。開発者文書検索や決済基盤の書込機能とは別。",
+          "data": "加盟店別権限の発表とOpenAIの共通接続注意は別。規約・方針は一般資料でコネクタの会話ログ、学習、再共有条件不明。",
+          "aliases": "加盟店決済分析、成功注文数、障害照会、決済ゲートウェイ設定、Juspay"
+        },
+        "en": {
+          "description": "Query Juspay Dashboard orders and transactions, individual orders, recent outages and gateway settings in natural English, e.g. daily successful order counts.",
+          "conditions": "Own dashboard; business announcement says within merchant access rights. Roles, contracts, transfer/refund/settings changes, pricing, limits and regions unverified. Distinct from developer documentation search and payment platform write features.",
+          "data": "Merchant access announcement separate from OpenAI connection notice. Linked general terms/privacy do not establish connector conversation retention, training or onward sharing.",
+          "aliases": "merchant payment analysis, successful orders, outage lookup, gateway settings, Juspay"
+        },
+        "eo": {
+          "description": "Konsulti mendojn kaj transakciojn, unuopajn mendojn, lastatempajn paneojn kaj agordojn de pagpordego en Juspay Dashboard per natura angla, ekzemple ĉiutagaj sukcesaj mendoj.",
+          "conditions": "Propra panelo; komerca anonco diras ene de komercistaj alirrajtoj. Roloj, kontraktoj, transigo/repago/agordŝanĝoj, prezo, limoj kaj regionoj nekonfirmitaj. Aparta de programista dokumentserĉo kaj platformaj skribfunkcioj.",
+          "data": "Anonco pri alirrajtoj estas aparta de OpenAI-konekta atentigo. Ĝeneralaj kondiĉoj/privateco ne konfirmas konektilan babilkonservadon, trejnadon aŭ pluan kunhavigon.",
+          "aliases": "komercista paganalizo, sukcesaj mendoj, paneoj, pagpordegaj agordoj, Juspay"
+        },
+        "fr": {
+          "description": "Interroger commandes et transactions Juspay Dashboard, commandes individuelles, incidents récents et réglages de passerelle en anglais naturel, par exemple succès quotidiens.",
+          "conditions": "Son propre tableau; annonce entreprise indique les droits marchand existants. Rôles, contrats, virement/remboursement/modification, prix, limites, régions non vérifiés. Distinct de la recherche documentaire développeur et des écritures de la plateforme.",
+          "data": "Annonce des droits marchand distincte de l'avis de connexion OpenAI. Conditions/confidentialité générales ne précisent ni rétention conversation, ni entraînement, ni partage ultérieur du connecteur.",
+          "aliases": "analyse paiements marchand, commandes réussies, incidents, réglages passerelle, Juspay"
+        },
+        "es": {
+          "description": "Consulta en inglés natural pedidos/transacciones de Juspay Dashboard, pedidos individuales, incidencias recientes y ajustes de pasarela, por ejemplo pedidos exitosos por día.",
+          "conditions": "Panel propio; anuncio empresarial indica derechos de acceso del comercio. Roles, contratos, transferir/reembolsar/cambiar ajustes, precio, límites y regiones sin verificar. Distinto de búsqueda documental de desarrolladores y escritura de la plataforma.",
+          "data": "Anuncio de permisos del comercio separado del aviso OpenAI. Términos/privacidad generales no establecen retención de conversaciones, entrenamiento ni compartición posterior del conector.",
+          "aliases": "análisis pagos comercio, pedidos exitosos, incidencias, ajustes pasarela, Juspay"
+        },
+        "de": {
+          "description": "Bestellungen/Transaktionen, einzelne Bestellungen, aktuelle Ausfälle und Gateway-Einstellungen im Juspay Dashboard in natürlichem Englisch abfragen, etwa erfolgreiche Bestellungen pro Tag.",
+          "conditions": "Eigenes Dashboard; Unternehmensankündigung nennt bestehende Händlerrechte. Rollen, Verträge, Überweisung/Erstattung/Einstellungsänderung, Preis, Limits, Regionen ungeprüft. Separat von Entwicklerdokumentensuche und Schreibfunktionen der Zahlungsplattform.",
+          "data": "Händlerrechte-Ankündigung getrennt vom OpenAI-Verbindungshinweis. Allgemeine Bedingungen/Datenschutz klären weder Chat-Aufbewahrung noch Training/Weitergabe des Connectors.",
+          "aliases": "Händlerzahlungsanalyse, erfolgreiche Bestellungen, Ausfälle, Gateway-Einstellungen, Juspay"
+        },
+        "pt": {
+          "description": "Consulta em inglês natural pedidos/transações do Juspay Dashboard, pedidos individuais, falhas recentes e ajustes do gateway, por exemplo pedidos bem-sucedidos por dia.",
+          "conditions": "Painel próprio; anúncio empresarial indica acesso do comerciante. Papéis, contratos, transferir/reembolsar/alterar ajustes, preço, limites e regiões não verificados. Distinto da busca de documentação e escrita da plataforma.",
+          "data": "Anúncio de acesso separado do aviso OpenAI. Termos/privacidade gerais não esclarecem retenção de conversas, treino nem compartilhamento posterior do conector.",
+          "aliases": "análise pagamentos comerciante, pedidos bem-sucedidos, falhas, ajustes gateway, Juspay"
+        },
+        "zh": {
+          "description": "以自然英语查询Juspay Dashboard订单交易、单笔订单、近期故障及支付网关设置，例如每日成功订单数。",
+          "conditions": "仅自身Dashboard。企业公告称在商户权限内。角色、合同、汇款/退款/修改设置、费用、上限和地区未验证。区别于开发者文档检索及支付平台写入功能。",
+          "data": "商户权限公告与OpenAI连接提示分开。一般条款/隐私未明确连接器会话保存、训练或再共享条件。",
+          "aliases": "商户支付分析，成功订单数，故障查询，网关设置，Juspay"
+        },
+        "ko": {
+          "description": "Juspay Dashboard 주문·거래 분석, 개별 주문, 최근 장애, 게이트웨이 설정을 자연 영어로 조회한다. 예: 일별 성공 주문 수.",
+          "conditions": "자사 대시보드 대상. 기업 발표는 가맹점 권한 범위 내라고 설명. 역할·계약·송금/환불/설정 변경·비용·횟수·지역 미확인. 개발자 문서 검색과 결제 플랫폼 쓰기 기능은 별도.",
+          "data": "가맹점 권한 발표와 OpenAI 연결 안내는 별도. 일반 약관/정책은 커넥터 대화 보관·학습·재공유 조건 불명.",
+          "aliases": "가맹점 결제 분석, 성공 주문 수, 장애 조회, 게이트웨이 설정, Juspay"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/cryptoworth": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/cryptoworth",
+      "observation_type": "source_url_observation",
+      "name": "Cryptoworth",
+      "provider": "Cryptoworth Inc.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/cryptoworth",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2162_2026-12-24.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/cryptoworth",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/cryptoworth_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Cryptoworth Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.cryptoworth.com/legal"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-cryptoworth",
+        "name": "Cryptoworth",
+        "position": 1444,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "認可済み暗号資産会計ポートフォリオを20の読み取り専用機能で照会。台帳、ウォレット/連携、残高スナップショット、DeFi、NFT、取引ラベル、請求書・買掛、資産参照。",
+          "conditions": "作成・編集・削除、同期・再計算、売買・送金・署名・支払開始は不可と明記。一般規約は月/年払い自動更新、最低12か月、試用から有料化の場合。MCP対象プラン・価格未確認。",
+          "data": "同一法務頁に規約・方針。必要期間保持、使用データは比較的短期（安全/法令等例外）、カナダ処理、委託・法令上共有。MCP個別日数・権限取消未確認。",
+          "aliases": "暗号資産会計照会、ウォレット残高、DeFi履歴、NFT保有、買掛照会"
+        },
+        "en": {
+          "description": "Inspect authorized crypto accounting portfolios using 20 stated read-only tools: ledger, wallets/connections, balance snapshots, DeFi, NFT holdings/activity, labels, invoices/payables and asset references.",
+          "conditions": "Explicitly no create/edit/delete, sync/recalculation, trading, transfers, signing or payment initiation. General service terms: monthly/annual auto-renewal, 12-month minimum, trial may convert. MCP plans and pricing unverified.",
+          "data": "Both links lead to legal page. General policy retains as needed, usage data relatively shorter with security/legal exceptions, processing in Canada, sharing with processors and legally. MCP retention period and revocation unverified.",
+          "aliases": "crypto accounting lookup, wallet balance, DeFi history, NFT holdings, payables lookup"
+        },
+        "eo": {
+          "description": "Konsulti rajtigitajn kriptovalutajn kontadajn portfoliojn per 20 deklaritaj nurlegaj iloj: ĉeflibro, monujoj/konektoj, saldoj, DeFi, NFT-havaĵoj/agado, etikedoj, fakturoj/pagendaj ŝuldoj kaj aktivaĵreferencoj.",
+          "conditions": "Eksplicite neniu kreo/redakto/forigo, sinkronigo/rekalkulo, komercado, transigo, subskribo aŭ pago-inico. Ĝeneralaj kondiĉoj: monata/jara aŭtomata renovigo, minimumo 12 monatoj, provo povas iĝi paga. MCP-planoj kaj prezo nekonfirmitaj.",
+          "data": "Ambaŭ ligiloj kondukas al jura paĝo. Ĝenerala politiko konservas laŭ bezono, uzdatumojn pli mallonge kun sekurecaj/leĝaj esceptoj, traktado en Kanado, kunhavigo kun traktantoj kaj laŭleĝe. MCP-daŭro kaj revoko nekonfirmitaj.",
+          "aliases": "kriptokontado, monuja saldo, DeFi-historio, NFT-havaĵoj, pagendaj ŝuldoj"
+        },
+        "fr": {
+          "description": "Consulter portefeuilles de comptabilité crypto autorisés avec 20 outils annoncés en lecture seule: grand livre, wallets/connexions, soldes, DeFi, NFT, étiquettes, factures/dettes et références d'actifs.",
+          "conditions": "Création/modification/suppression, synchronisation/recalcul, trading, transfert, signature et paiement explicitement exclus. Conditions générales: renouvellement mensuel/annuel, minimum 12 mois, essai éventuellement payant ensuite. Offres/prix MCP non vérifiés.",
+          "data": "Deux liens vers page juridique. Conservation selon nécessité, données d'usage moins longtemps sauf sécurité/loi, traitement Canada, partage sous-traitants/obligations légales. Rétention et révocation MCP inconnues.",
+          "aliases": "comptabilité crypto, solde wallet, historique DeFi, NFT détenus, dettes fournisseurs"
+        },
+        "es": {
+          "description": "Consulta carteras de contabilidad cripto autorizadas mediante 20 herramientas declaradas de solo lectura: libro, billeteras/conexiones, saldos, DeFi, NFT, etiquetas, facturas/pasivos y referencias de activos.",
+          "conditions": "Excluye crear/editar/borrar, sincronizar/recalcular, operar, transferir, firmar e iniciar pagos. Términos generales: renovación mensual/anual, mínimo 12 meses, prueba puede pasar a pago. Planes/precios MCP sin verificar.",
+          "data": "Ambos enlaces a página legal. Retención general según necesidad, uso relativamente menor salvo seguridad/ley, procesamiento Canadá, compartición con encargados y por ley. Plazo y revocación MCP desconocidos.",
+          "aliases": "contabilidad cripto, saldo billetera, historial DeFi, NFT, cuentas por pagar"
+        },
+        "de": {
+          "description": "Autorisierte Krypto-Buchhaltungsportfolios mit 20 genannten Nur-Lese-Tools abfragen: Hauptbuch, Wallets/Verbindungen, Salden, DeFi, NFT-Bestand/Aktivität, Labels, Rechnungen/Verbindlichkeiten, Asset-Referenzen.",
+          "conditions": "Explizit kein Erstellen/Ändern/Löschen, Synchronisieren/Neuberechnen, Handel, Transfer, Signatur oder Zahlungsstart. Allgemeine Bedingungen: monatliche/jährliche automatische Verlängerung, mindestens 12 Monate, Test ggf. kostenpflichtig danach. MCP-Tarife/Preise ungeprüft.",
+          "data": "Beide Links zur Rechtsseite. Allgemeine Speicherung nach Bedarf, Nutzungsdaten kürzer außer Sicherheit/Recht, Verarbeitung Kanada, Weitergabe Auftragsverarbeiter/gesetzlich. MCP-Frist und Widerruf ungeklärt.",
+          "aliases": "Krypto-Buchhaltung, Wallet-Saldo, DeFi-Verlauf, NFT-Bestand, Verbindlichkeiten"
+        },
+        "pt": {
+          "description": "Consulta portfólios autorizados de contabilidade cripto com 20 ferramentas declaradas somente leitura: razão, carteiras/conexões, saldos, DeFi, NFT, etiquetas, faturas/contas a pagar e referências de ativos.",
+          "conditions": "Exclui criar/editar/apagar, sincronizar/recalcular, negociar, transferir, assinar e iniciar pagamento. Termos gerais: renovação mensal/anual automática, mínimo 12 meses, teste pode virar pago. Planos/preços MCP não verificados.",
+          "data": "Ambos links à página legal. Retenção geral conforme necessidade, dados de uso por menos tempo salvo segurança/lei, processamento Canadá, compartilhamento com operadores e por lei. Prazo/revogação MCP desconhecidos.",
+          "aliases": "contabilidade cripto, saldo carteira, histórico DeFi, NFTs, contas a pagar"
+        },
+        "zh": {
+          "description": "通过声称的20项只读工具查询授权加密资产会计组合：总账、钱包/连接、余额快照、DeFi、NFT持有及活动、标签、发票应付账款和资产参考。",
+          "conditions": "明确不可创建编辑删除、同步重算、交易、转账、签名或发起付款。一般服务条款为月/年自动续订、最低12个月，试用可能转收费。MCP套餐及价格未验证。",
+          "data": "两链接同一法务页。一般按需保存，使用数据较短（安全/法律例外），加拿大处理，依委托及法律共享。MCP具体期限和撤销未确认。",
+          "aliases": "加密资产会计查询，钱包余额，DeFi历史，NFT持有，应付账款"
+        },
+        "ko": {
+          "description": "승인된 암호자산 회계 포트폴리오를 명시된 20개 읽기 도구로 조회: 원장, 지갑/연결, 잔액 스냅샷, DeFi, NFT 보유·활동, 라벨, 청구서·미지급금, 자산 참조.",
+          "conditions": "생성/편집/삭제, 동기화/재계산, 거래·송금·서명·결제 시작 명시적 불가. 일반 약관 월/연 자동갱신, 최소 12개월, 체험 유료 전환 가능. MCP 요금제·가격 미확인.",
+          "data": "두 링크 동일 법무 페이지. 필요 기간 보관, 이용 데이터 비교적 짧음(보안·법률 예외), 캐나다 처리, 처리업체 및 법률상 공유. MCP 기간·권한 철회 미확인.",
+          "aliases": "암호자산 회계 조회, 지갑 잔액, DeFi 이력, NFT 보유, 미지급금"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/airpay": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/airpay",
+      "observation_type": "source_url_observation",
+      "name": "airpay",
+      "provider": "Airpay Payment Services Pvt Ltd",
+      "version": "1.0.4",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/airpay",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2162_2026-12-24.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/airpay",
+          "version": "1.0.4"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2501_2026-12-27.json",
+          "roster_id": "atlas-pdf-airpay",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/airpay_2026-12-07.json",
+          "scope": "prior_same_slug_provider_different_version_not_current_or_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Airpay Payment Services Pvt Ltd",
+          "source_url": "https://chatgpt.com/plugins/airpay"
+        }
+      ],
+      "provider_sources": [
+        "https://www.airpay.co.in/terms-and-conditions",
+        "https://www.airpay.co.in/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-airpay",
+        "name": "airpay",
+        "position": 1446,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "認証済みairpayアカウントの注文・取引、入金/返金状況、対応銀行・支払選択肢、集約/取引別精算報告を照会。UPI QR生成とVPA検証も明記。",
+          "conditions": "1.0.4はRead/Write表記。返金照会は実行でなく、QR生成も決済成立でない。一般規約は18歳以上又は権限ある法人等、加盟店契約・インド内外法令の条件。実際の書込範囲・価格未確認。",
+          "data": "一般方針は取引完了・許可・法令等に応じ共有し必要期間保持、法的/契約上例外。MCP固有期限未確認。",
+          "aliases": "加盟店決済照会、返金状況、精算報告、UPI QR生成、VPA検証"
+        },
+        "en": {
+          "description": "Inspect authenticated airpay account orders, transactions, settlement/refund status, supported banks/payment options and aggregate or per-transaction settlement reports. UPI QR generation and VPA validation also stated.",
+          "conditions": "Version 1.0.4 lists Read/Write. Refund status is not refund execution; QR creation is not completed payment. General terms require age 18+ or authorized entity, merchant agreement and applicable Indian/other laws. Actual write scope and price unverified.",
+          "data": "General policy shares for transaction completion, authorization or legal reasons, retains as needed with legal/contract exceptions. MCP-specific retention unknown.",
+          "aliases": "merchant payment lookup, refund status, settlement report, UPI QR generation, VPA validation"
+        },
+        "eo": {
+          "description": "Konsulti mendojn, transakciojn, kontofinan/repagan staton, subtenatajn bankojn/pagmetodojn kaj agregitajn aŭ transakciajn raportojn de aŭtentikigita airpay-konto. Ankaŭ deklaritaj UPI QR-generado kaj VPA-validigo.",
+          "conditions": "Versio 1.0.4 indikas Read/Write. Repagstato ne estas repagigo; QR-kreo ne estas finita pago. Ĝeneralaj kondiĉoj: 18+ aŭ rajtigita ento, komercista kontrakto kaj aplikeblaj hindiaj/aliaj leĝoj. Efektiva skribamplekso kaj prezo nekonfirmitaj.",
+          "data": "Ĝenerala politiko kunhavigas por transakcia fino, rajtigo aŭ leĝaj kialoj, konservas laŭ bezono kun leĝaj/kontraktaj esceptoj. MCP-daŭro nekonata.",
+          "aliases": "komercista pagokonsulto, repagstato, kontofina raporto, UPI QR, VPA-validigo"
+        },
+        "fr": {
+          "description": "Consulter commandes, transactions, règlements/remboursements, banques/moyens et rapports agrégés ou par transaction d'un compte airpay authentifié. Génération QR UPI et validation VPA également indiquées.",
+          "conditions": "Version 1.0.4 indique Read/Write. Statut remboursement ≠ remboursement; QR ≠ paiement effectué. Conditions générales: 18+ ou entité habilitée, contrat marchand et lois indiennes/autres applicables. Écriture réelle et prix non vérifiés.",
+          "data": "Politique générale partage pour finaliser transaction, autorisation ou loi, conserve selon besoin avec exceptions légales/contractuelles. Rétention MCP inconnue.",
+          "aliases": "consultation paiements, statut remboursement, rapport règlement, QR UPI, validation VPA"
+        },
+        "es": {
+          "description": "Consulta pedidos, transacciones, estado de liquidación/reembolso, bancos/opciones y reportes agregados o por transacción de airpay autenticado. También indica generar QR UPI y validar VPA.",
+          "conditions": "Versión 1.0.4 indica Read/Write. Estado de reembolso no es ejecutar reembolso; crear QR no completa pago. Términos generales: 18+ o entidad autorizada, contrato comercial y leyes indias/otras aplicables. Escritura real y precio sin verificar.",
+          "data": "Política general comparte por finalizar transacción, permiso o ley; retiene según necesidad con excepciones legales/contractuales. Retención MCP desconocida.",
+          "aliases": "consulta pagos comercio, estado reembolso, informe liquidación, QR UPI, validación VPA"
+        },
+        "de": {
+          "description": "Bestellungen, Transaktionen, Abrechnungs-/Erstattungsstatus, unterstützte Banken/Zahlmethoden und aggregierte/einzelne Abrechnungsberichte eines authentifizierten airpay-Kontos abfragen. UPI-QR-Erzeugung und VPA-Prüfung genannt.",
+          "conditions": "1.0.4 nennt Read/Write. Erstattungsstatus ist keine Erstattung; QR-Erzeugung keine abgeschlossene Zahlung. Allgemeine Bedingungen: 18+ oder befugte Entität, Händlervertrag und geltendes indisches/anderes Recht. Schreibumfang und Preis ungeprüft.",
+          "data": "Allgemeine Richtlinie teilt zur Transaktionsabwicklung, Erlaubnis oder gesetzlich, speichert nach Bedarf mit gesetzlichen/vertraglichen Ausnahmen. MCP-Frist unbekannt.",
+          "aliases": "Händlerzahlungen abfragen, Erstattungsstatus, Abrechnungsbericht, UPI QR, VPA-Prüfung"
+        },
+        "pt": {
+          "description": "Consulta pedidos, transações, status de liquidação/reembolso, bancos/opções e relatórios agregados ou por transação da conta airpay autenticada. Também declara geração QR UPI e validação VPA.",
+          "conditions": "Versão 1.0.4 indica Read/Write. Status de reembolso não é executá-lo; gerar QR não conclui pagamento. Termos gerais: 18+ ou entidade autorizada, contrato do comerciante e leis indianas/outras aplicáveis. Escrita real e preço não verificados.",
+          "data": "Política geral compartilha para concluir transação, por autorização ou lei; retém conforme necessidade com exceções legais/contratuais. Retenção MCP desconhecida.",
+          "aliases": "consulta pagamentos comerciante, status reembolso, relatório liquidação, QR UPI, validação VPA"
+        },
+        "zh": {
+          "description": "查询已认证airpay账户订单、交易、结算/退款状态、支持银行及支付方式和汇总或逐笔结算报告。另注明生成UPI二维码及验证VPA。",
+          "conditions": "1.0.4标注Read/Write。退款状态查询不是执行退款，生成二维码不是完成付款。一般条款要求18岁以上或授权实体、商户合同及印度等适用法规。实际写入范围和费用未验证。",
+          "data": "一般政策按交易完成、许可或法律要求共享，按需保存并有法律/合同例外。MCP专属期限未知。",
+          "aliases": "商户支付查询，退款状态，结算报告，UPI二维码生成，VPA验证"
+        },
+        "ko": {
+          "description": "인증된 airpay 계정 주문·거래, 정산/환불 상태, 지원 은행·결제 수단, 집계/거래별 정산 보고 조회. UPI QR 생성 및 VPA 검증도 명시.",
+          "conditions": "1.0.4 Read/Write 표기. 환불 상태 조회는 환불 실행이 아니며 QR 생성도 결제 완료가 아니다. 일반 약관 18세 이상 또는 권한 있는 법인 등, 가맹점 계약·인도 내외 적용 법률 조건. 실제 쓰기·가격 미확인.",
+          "data": "일반 정책은 거래 완료·허가·법률에 따른 공유, 필요 기간 보관 및 법적/계약 예외. MCP 독자 기간 미확인.",
+          "aliases": "가맹점 결제 조회, 환불 상태, 정산 보고서, UPI QR 생성, VPA 검증"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1449行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
