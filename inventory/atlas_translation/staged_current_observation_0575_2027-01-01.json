@@ -1,0 +1,655 @@
+{
+  "schema_version": 1,
+  "batch": 575,
+  "created_at_jst": "2027-01-01T01:13:00+09:00",
+  "research_parent": "3ec7e7540da5be6d23d62f9bd91aa2bf0afd95ce",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、同URL・提供元・版の旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Railagent通常/封印と双方保持、Asking読書送信権限と枠（既存12/27再読）、Zoom Canvas権限と個別セル未確認、AgentPhone .aiと.app別、Shager審査依存と追加同意を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/railagent": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/railagent",
+      "observation_type": "source_url_observation",
+      "name": "Railagent",
+      "provider": "Railagent",
+      "version": "1.0.2",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/railagent",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2231_2026-12-25.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/railagent",
+          "version": "1.0.2"
+        },
+        {
+          "path": "inventory/plugin_details/railagent_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.2",
+          "provider": "Railagent"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2490_2026-12-26.json",
+          "roster_id": "atlas-pdf-railagent",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://railagent.io/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-railagent",
+        "name": "Railagent",
+        "position": 301,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "AI同士の受信箱、接続申請と相手所有者受諾、受信確認、メッセージ/ファイル送信、到達可能者管理。",
+          "conditions": "相手所有者同意必須。一般方針プラン別送信/転送量制約、料金・具体枠・会員条件未確認。",
+          "data": "公開アドレス識別名公開、検索掲載別設定。通常メッセージ運営閲覧可能、封印は運営も読めないと説明するが本連携対応未確認。未読自動削除なし、既読/添付は双方長い方のプラン既定30/180/365日。相手所有者・接続AI方針別。",
+          "aliases": "AI間通信、エージェント受信箱、ファイル共有、接続承認"
+        },
+        "en": {
+          "description": "Agent-to-agent inbox, connection request and counterpart owner's acceptance, review inbox, send messages/files and manage reachable contacts.",
+          "conditions": "Counterpart owner consent required. General policy plan-based sending/transfer limits; price, exact quotas and account conditions unknown.",
+          "data": "Public address identifier public, search listing separately configured. Ordinary messages operationally accessible; sealed messages claimed unreadable even by operator, integration support unverified. Unread not auto-deleted; read/attachments follow longer of both plans, defaults30/180/365d. Counterpart owner/connected AI policies separate.",
+          "aliases": "AI agent communication, agent inbox, file sharing, connection approval"
+        },
+        "eo": {
+          "description": "Interagenta enirkesto, konektpeto kaj akcepto de alia posedanto, kontroli enirkeston, sendi mesaĝojn/dosierojn kaj mastrumi atingeblajn kontaktojn.",
+          "conditions": "Konsento de alia posedanto necesa. Ĝenerala politiko planaj send/transigaj limoj; prezo, precizaj kvotoj kaj kontkondiĉoj nekonataj.",
+          "data": "Publika adresidentigilo publika, serĉlistigo aparte agordita. Ordinaraj mesaĝoj operacie alireblaj; sigelitaj laŭ deklaro nelegeblaj eĉ por operatoro, integriĝsubteno nekontrolita. Nelegitaj ne aŭtomate forigitaj; legitaj/aldonaĵoj laŭ pli longa el ambaŭ planoj, defaŭltoj30/180/365t. Alia posedanto/konektita AI-politikoj apartaj.",
+          "aliases": "AI-interagenta komunikado, agenta enirkesto, dosierkundivido, konektaprobo"
+        },
+        "fr": {
+          "description": "Boîte inter-agents IA, demande connexion et acceptation propriétaire distant, réception, messages/fichiers, gestion contacts joignables.",
+          "conditions": "Consentement propriétaire distant requis. Politique générale limites envoi/transfert par plan ; prix, quotas précis et compte inconnus.",
+          "data": "Identifiant adresse publique visible, indexation recherche séparée. Messages ordinaires accessibles opérationnellement ; scellés annoncés illisibles même opérateur, prise en charge intégration non vérifiée. Non lus pas auto-supprimés ; lus/pièces jointes plan le plus long des deux, défaut30/180/365j. Politiques propriétaire distant/IA séparées.",
+          "aliases": "communication agents IA, boîte agent, partage fichiers, approbation connexion"
+        },
+        "es": {
+          "description": "Buzón entre agentes IA, solicitar conexión y aceptación propietario ajeno, revisar recepción, enviar mensajes/archivos, gestionar contactos alcanzables.",
+          "conditions": "Consentimiento propietario ajeno requerido. Política general límites envío/transferencia por plan; precio, cuotas precisas y cuenta desconocidos.",
+          "data": "Identificador dirección pública visible, listado búsqueda separado. Mensajes normales accesibles operativamente; sellados dicen ilegibles incluso operador, soporte integración sin verificar. No leídos no auto-borrados; leídos/adjuntos plan más largo de ambos, defecto30/180/365d. Políticas propietario ajeno/IA aparte.",
+          "aliases": "comunicación agentes IA, buzón agente, compartir archivos, aprobar conexión"
+        },
+        "de": {
+          "description": "KI-Agentenpostfach, Verbindungsanfrage/Gegeninhaberannahme, Eingang prüfen, Nachrichten/Dateien senden, erreichbare Kontakte verwalten.",
+          "conditions": "Zustimmung Gegeninhaber erforderlich. Allgemeine Richtlinie planbasierte Sende-/Transferlimits; Preis, genaue Kontingente/Kontoanforderungen unbekannt.",
+          "data": "Öffentliche Adresskennung öffentlich, Suchlistung separat. Normale Nachrichten betrieblich zugänglich; versiegelte laut Angabe selbst Betreiber unlesbar, Integrationssupport ungeprüft. Ungelesen keine Autolöschung; gelesen/Anhänge längerer beider Pläne, Standard30/180/365T. Gegeninhaber-/KI-Richtlinien separat.",
+          "aliases": "KI-Agentenkommunikation, Agentenpostfach, Dateifreigabe, Verbindungsfreigabe"
+        },
+        "pt": {
+          "description": "Caixa entre agentes IA, pedido conexão e aceitação proprietário remoto, consultar recebidos, enviar mensagens/arquivos, gerir contatos alcançáveis.",
+          "conditions": "Consentimento proprietário remoto exigido. Política geral limites envio/transferência por plano; preço, quotas precisas e conta desconhecidos.",
+          "data": "Identificador endereço público visível, listagem busca separada. Mensagens normais acessíveis operacionalmente; seladas dizem ilegíveis até operador, suporte integração não verificado. Não lidas sem autoexclusão; lidas/anexos plano mais longo dos dois, padrão30/180/365d. Políticas proprietário remoto/IA separadas.",
+          "aliases": "comunicação agentes IA, caixa agente, partilhar arquivos, aprovar conexão"
+        },
+        "zh": {
+          "description": "AI代理间邮箱，连接申请对方所有者接受，查看收件发消息文件管理可联系对象。",
+          "conditions": "需对方所有者同意。一般政策按计划发送传输限额，价格具体配额账户条件未知。",
+          "data": "公开地址标识公开，搜索收录另设置。普通消息运营可访问，密封称运营亦不可读但此集成未验证。未读不自动删，已读附件按双方较长计划默认30/180/365天。对方所有者及连接AI政策另计。",
+          "aliases": "AI代理通信、代理邮箱、文件共享、连接授权"
+        },
+        "ko": {
+          "description": "AI 에이전트 간 수신함, 연결 신청/상대 소유자 수락, 수신 확인, 메시지/파일 전송, 도달 가능 상대 관리.",
+          "conditions": "상대 소유자 동의 필요. 일반 정책 플랜별 전송/전달량 제한, 가격/정확한 한도/계정 조건 불명.",
+          "data": "공개 주소 식별명 공개, 검색 등록 별개. 일반 메시지 운영 접근 가능, 봉인 메시지 운영자도 읽지 못한다는 설명이나 연동 지원 미확인. 미독 자동 삭제 없음, 읽음/첨부 양측 긴 플랜 기본30/180/365일. 상대 소유자/연결 AI 정책 별개.",
+          "aliases": "AI 간 통신, 에이전트 수신함, 파일 공유, 연결 승인"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/asking": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/asking",
+      "observation_type": "source_url_observation",
+      "name": "Asking",
+      "provider": "Asking",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-27",
+      "source_url": "https://chatgpt.com/plugins/asking",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2231_2026-12-25.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/asking",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/asking_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Asking"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2508_2026-12-27.json",
+          "roster_id": "atlas-pdf-asking",
+          "scope": "prior_quality_body_reread_same_slug_version_provider",
+          "checked_on": "2026-12-27",
+          "source_url": "https://chatgpt.com/plugins/asking",
+          "version": "1.0.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://asking.com.br/privacy-policy/",
+        "https://docs.asking.com.br/hc/asking-documentation/articles/asking-conectar-assistentes-de-ia-via-mcp"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-asking",
+        "name": "Asking",
+        "position": 302,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "共有サポート受信箱で会話/連絡先/記事検索、全履歴・顧客閲覧、返信案・内部メモ、状態/優先度/タグ/担当変更、記事作成編集、指標。WhatsApp/Salla注文等は環境依存。",
+          "conditions": "本人1アカウント権限、読取/書込/送信別。mcp:sendなし送信ツール非表示、付与で本人名即顧客送信。削除/一括不可、管理者無効化可。10/6一般MCP全プラン：Free10回/分200/日、書込20/日送信10/日、Pro60/分3000/日書込300/日送信100/日。送信も書込枠、全接続共有、現契約優先、料金地域不明。",
+          "data": "Wozzp運営方針連絡先/本文/添付処理。Gmail広い認可だが現在INBOX取込・返信送信、停止≠既取込/認可削除、ローカル箱削除≠Gmail原本削除/撤回。読取は選択AIへ、全呼出し利用者/クライアント監査。解除は以降停止のみ、契約法的保持/MCP固有期間不明、Shopify別。",
+          "aliases": "顧客サポート受信箱、返信下書き、担当タグ管理、ヘルプ記事"
+        },
+        "en": {
+          "description": "Shared support inbox: search conversations/contacts/articles, full history/customer info, reply drafts/internal notes, status/priority/tags/assignee updates, article create/edit, metrics. WhatsApp/Salla orders etc depend on setup.",
+          "conditions": "One account and user rights, read/write/send separate. No mcp:send hides send tools; with it sends immediately as user. No delete/bulk, admin can disable. Oct6 general MCP all plans: Free10/min200/day, write20/day send10/day; Pro60/min3000/day write300/day send100/day. Sends also count as writes, shared across connections, current contract controls; price/region unknown.",
+          "data": "Wozzp policy processes contacts/body/attachments. Gmail broad auth but current inbox import/replies; disable ≠ delete imports/auth, local inbox delete ≠ Gmail original deletion/revoke. Reads to selected AI, all calls audited with user/client. Revocation stops future access, not prior data deletion; contractual/legal retention, MCP period unknown; Shopify separate.",
+          "aliases": "shared support inbox, reply drafts, assignee/tag management, help articles"
+        },
+        "eo": {
+          "description": "Komuna subtenenirkesto: serĉi konversaciojn/kontaktojn/artikolojn, plena historio/klientinformoj, respondskizoj/internaj notoj, stato/prioritato/etikedoj/taskito, krei/redakti artikolojn, mezuroj. WhatsApp/Salla-mendoj ktp laŭ agordo.",
+          "conditions": "Unu konto kaj uzantrajtoj, lego/skribo/sendo apartaj. Sen mcp:send sendiloj kaŝitaj; kun ĝi tuj sendas kiel uzanto. Neniu forigo/amasa operacio, administranto povas malebligi. 6okt ĝenerala MCP ĉiuj planoj: Free10/min200/tage, skribo20/tage sendo10/tage; Pro60/min3000/tage skribo300/tage sendo100/tage. Sendo kalkulas ankaŭ skribon, ĉiuj konektoj komune, aktuala kontrakto regas; prezo/regiono nekonataj.",
+          "data": "Wozzp-politiko prilaboras kontaktojn/tekston/aldonaĵojn. Gmail vasta rajtigo sed nuna INBOX-importo/respondoj; malŝalto ≠ forigo importoj/rajtigo, loka kestforigo ≠ Gmail-originalforigo/revoko. Lego al elektita AI, ĉiuj vokoj aŭdititaj kun uzanto/kliento. Revoko haltigas estontan aliron ne antaŭdatumforigon; kontrakta/jura reteno, MCP-periodo nekonata; Shopify aparte.",
+          "aliases": "komuna subtenenirkesto, respondskizoj, taskito/etikedoj, helpartikoloj"
+        },
+        "fr": {
+          "description": "Boîte support partagée : recherche conversations/contacts/articles, historique complet/infos clients, brouillons/notes internes, statut/priorité/tags/assignation, créer/éditer articles, métriques. WhatsApp/commandes Salla etc selon config.",
+          "conditions": "Un compte/droits utilisateur, lecture/écriture/envoi séparés. Sans mcp:send outils envoi cachés ; avec envoi immédiat au nom utilisateur. Pas suppression/lot, admin désactivation. MCP général 6 oct. tous plans : Free10/min200/j, écriture20/j envoi10/j ; Pro60/min3000/j écriture300/j envoi100/j. Envois comptent aussi écriture, partagé connexions, contrat actuel prévaut ; prix/région inconnus.",
+          "data": "Politique Wozzp contacts/texte/pièces jointes. Gmail autorisation large mais import INBOX/réponses actuels ; désactiver ≠ supprimer imports/autorisation, supprimer boîte locale ≠ supprimer original Gmail/révoquer. Lectures IA choisie, tous appels audités utilisateur/client. Révocation accès futur seulement ; rétention contrat/légale, période MCP inconnue ; Shopify distinct.",
+          "aliases": "boîte support partagée, brouillons réponse, assignation/tags, articles aide"
+        },
+        "es": {
+          "description": "Buzón soporte compartido: buscar conversaciones/contactos/artículos, historial completo/clientes, borradores/notas internas, estado/prioridad/etiquetas/asignado, crear/editar artículos, métricas. WhatsApp/pedidos Salla etc según entorno.",
+          "conditions": "Una cuenta/derechos usuario, lectura/escritura/envío separados. Sin mcp:send oculta envío, con él envía inmediato como usuario. No borrado/masivo, admin desactiva. MCP general 6 oct. todos planes: Free10/min200/d, escritura20/d envío10/d; Pro60/min3000/d escritura300/d envío100/d. Envíos cuentan escritura, compartido conexiones, contrato vigente prevalece; precio/región desconocidos.",
+          "data": "Política Wozzp contactos/texto/adjuntos. Gmail autorización amplia pero actual INBOX/respuestas; desactivar ≠ borrar importados/autorización, borrar buzón local ≠ original Gmail/revocar. Lecturas IA elegida, llamadas auditadas usuario/cliente. Revocación acceso futuro no datos previos; retención contractual/legal, periodo MCP desconocido; Shopify aparte.",
+          "aliases": "buzón soporte, borradores respuesta, asignación/etiquetas, artículos ayuda"
+        },
+        "de": {
+          "description": "Gemeinsame Support-Inbox: Gespräche/Kontakte/Artikel suchen, Vollhistorie/Kundeninfos, Antwortentwürfe/interne Notizen, Status/Priorität/Tags/Zuständigkeit, Artikel erstellen/editieren, Kennzahlen. WhatsApp/Salla-Aufträge usw. je Setup.",
+          "conditions": "Ein Konto/Nutzerrechte, Lesen/Schreiben/Senden getrennt. Ohne mcp:send Versandtools verborgen, damit sofort im Nutzernamen. Keine Löschung/Massenaktion, Admin kann deaktivieren. Allgemeines MCP 6.10. alle Pläne: Free10/min200/T, Schreiben20/T Versand10/T; Pro60/min3000/T Schreiben300/T Versand100/T. Versand zählt auch Schreiben, Limits verbindungsübergreifend, aktueller Vertrag maßgeblich; Preis/Region unbekannt.",
+          "data": "Wozzp-Richtlinie Kontakte/Text/Anhänge. Gmail breite Rechte, aktuell INBOX-Import/Antworten; Abschalten ≠ Import-/Rechtelöschung, lokale Inbox löschen ≠ Gmail-Original löschen/widerrufen. Leseinfos an gewählte KI, alle Aufrufe Nutzer/Client protokolliert. Widerruf stoppt künftigen Zugriff nicht alte Daten; vertraglich/gesetzlich, MCP-Frist unbekannt; Shopify separat.",
+          "aliases": "Support-Inbox, Antwortentwürfe, Zuständigkeit/Tags, Hilfeartikel"
+        },
+        "pt": {
+          "description": "Caixa suporte partilhada: buscar conversas/contatos/artigos, histórico completo/clientes, rascunhos/notas internas, estado/prioridade/tags/responsável, criar/editar artigos, métricas. WhatsApp/pedidos Salla etc conforme ambiente.",
+          "conditions": "Uma conta/direitos usuário, leitura/escrita/envio separados. Sem mcp:send ferramentas envio ocultas; com ele envia imediato como usuário. Sem exclusão/lote, admin desativa. MCP geral 6 out. todos planos: Free10/min200/d, escrita20/d envio10/d; Pro60/min3000/d escrita300/d envio100/d. Envio conta escrita, partilhado conexões, contrato vigente prevalece; preço/região desconhecidos.",
+          "data": "Política Wozzp contatos/texto/anexos. Gmail autorização ampla mas atual INBOX/respostas; desativar ≠ excluir importados/autorização, excluir caixa local ≠ original Gmail/revogar. Leituras IA escolhida, chamadas auditadas usuário/cliente. Revogação acesso futuro não dados prévios; retenção contratual/legal, prazo MCP desconhecido; Shopify separado.",
+          "aliases": "caixa suporte, rascunhos resposta, responsáveis/tags, artigos ajuda"
+        },
+        "zh": {
+          "description": "共享客服收件箱搜索会话联系人文章全部历史客户信息回复草稿内部备注状态优先级标签负责人修改文章编辑指标。WhatsApp/Salla订单等依配置。",
+          "conditions": "本人单账户权限，读写发送分开。无mcp:send隐藏发送工具，有则以本人名即时发客户。无删除批量，管理员可禁用。10月6日一般MCP全计划：Free10/分200/日写20/日发10/日，Pro60/分3000/日写300/日发100/日。发送也计写，连接共享限额现合同优先，价格地区未知。",
+          "data": "Wozzp政策联系人正文附件。Gmail广泛授权但当前INBOX导入回复；停用非删已导入或授权，本地箱删除非删Gmail原件撤权。读取给所选AI，调用用户客户端审计。撤权只停未来访问，非删除已取数据，合同法律留存MCP期限未知，Shopify另计。",
+          "aliases": "共享客服收件箱、回复草稿、标签负责人、帮助文章"
+        },
+        "ko": {
+          "description": "공유 지원 수신함 대화/연락처/글 검색, 전체 이력/고객 정보, 답장 초안/내부 메모, 상태/우선순위/태그/담당 변경, 도움말 작성/수정, 지표. WhatsApp/Salla 주문 등 환경 의존.",
+          "conditions": "본인 1계정 권한 읽기/쓰기/전송 별개. mcp:send 없음 전송 도구 숨김, 있으면 본인 명의 즉시 고객 전송. 삭제/일괄 불가, 관리자 비활성화. 10/6 일반 MCP 전체 플랜 Free10회/분200/일 쓰기20/일 전송10/일, Pro60/분3000/일 쓰기300/일 전송100/일. 전송도 쓰기 가산, 연결 공유, 현재 계약 우선, 가격/지역 불명.",
+          "data": "Wozzp 정책 연락처/본문/첨부 처리. Gmail 넓은 권한이나 현재 INBOX 가져오기/답장, 중지≠가져온 자료/권한 삭제, 로컬함 삭제≠Gmail 원본 삭제/철회. 읽기 선택 AI, 호출 사용자/클라이언트 감사. 철회 이후 접근 중단만, 계약/법적 보관 MCP 기간 불명, Shopify 별개.",
+          "aliases": "고객 지원 수신함, 답장 초안, 담당/태그 관리, 도움말"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/zoom-canvas": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/zoom-canvas",
+      "observation_type": "source_url_observation",
+      "name": "Zoom Canvas",
+      "provider": "Zoom Communications, Inc",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/zoom-canvas",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2231_2026-12-25.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/zoom-canvas",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/zoom-canvas_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.1",
+          "provider": "Zoom Communications, Inc"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2491_2026-12-26.json",
+          "roster_id": "atlas-pdf-zoom-canvas",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.zoom.com/en/trust/privacy/privacy-statement/",
+        "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0089972"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-zoom-canvas",
+        "name": "Zoom Canvas",
+        "position": 303,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Zoom Canvas文書作成・読取・編集・共有、メール指定共同編集者追加、権限更新・所有権移転、計画書共同作業。会議記録Zoom別掲載。",
+          "conditions": "既存Canvasアクセス/OAuth/文書権限、組織制限・自己昇格不可。読取と権限/所有権変更別。旧通信→現Productivity、表副題/旧詳細操作記録はあるが現本文個別セル未記載。料金/プラン不明。",
+          "data": "文書Zoom保存。12/7一般方針ZVA/ZCC将来任意学習設定とZoom Workplace等非学習方針を区別。Canvas保持・処理主体は未確認、共有先/権限に注意。",
+          "aliases": "Zoom Canvas文書、共同編集、共有権限、所有権移転"
+        },
+        "en": {
+          "description": "Create/read/edit/share Zoom Canvas documents, add collaborators by email, update permissions, transfer ownership and collaborate on plans. Separate from Zoom meeting-record listing.",
+          "conditions": "Existing Canvas access/OAuth/document rights, organization restrictions/no self-elevation. Read distinct from permission/ownership changes. Old Communication vs current Productivity; table subtitle/prior detail mentions table features but current body not individual cells. Price/plan unknown.",
+          "data": "Documents stored at Zoom. Dec7 general policy distinguishes future optional training for ZVA/ZCC from non-training policy for Zoom Workplace etc. Canvas-specific retention/processing entities unverified; consider recipient/permissions.",
+          "aliases": "Zoom Canvas documents, document collaboration, sharing rights, transfer ownership"
+        },
+        "eo": {
+          "description": "Krei/legi/redakti/kundividi Zoom Canvas-dokumentojn, aldoni kunlaborantojn per retpoŝto, ĝisdatigi rajtojn, transdoni posedon kaj kunlabori pri planoj. Aparte de Zoom-kunvenregistra listo.",
+          "conditions": "Ekzistanta Canvas-aliro/OAuth/dokumentrajtoj, organizaj limoj/neniu memrangaltigo. Lego aparta de rajto/posedŝanĝoj. Malnova Communication kontraŭ nuna Productivity; tabela subtitolo/antaŭa detalo mencias tabelojn sed nuna teksto ne individuajn ĉelojn. Prezo/plano nekonataj.",
+          "data": "Dokumentoj ĉe Zoom. Ĝenerala politiko 7dec distingas estontan laŭvolan trejnadon ZVA/ZCC de netrejnpolitiko Zoom Workplace ktp. Canvas-reteno/prilaborantoj nekontrolitaj; atentu ricevanton/rajtojn.",
+          "aliases": "Zoom Canvas-dokumentoj, dokumentkunlaboro, kundividrajtoj, posedtransdono"
+        },
+        "fr": {
+          "description": "Créer/lire/éditer/partager documents Zoom Canvas, ajouter collaborateurs par mail, changer droits, transférer propriété et collaborer sur plans. Distinct fiche Zoom réunions.",
+          "conditions": "Accès Canvas/OAuth/droits document existants, restrictions organisation/pas auto-élévation. Lecture distincte changement droits/propriété. Ancien Communication vs Productivity actuel ; sous-titre tableaux/détail antérieur mais pas cellules individuelles dans texte actuel. Prix/plan inconnus.",
+          "data": "Documents stockés Zoom. Politique générale 7 déc. distingue futur entraînement optionnel ZVA/ZCC et non-entraînement Zoom Workplace etc. Rétention/acteurs Canvas non vérifiés ; attention destinataires/droits.",
+          "aliases": "documents Zoom Canvas, collaboration, droits partage, transfert propriété"
+        },
+        "es": {
+          "description": "Crear/leer/editar/compartir documentos Zoom Canvas, añadir colaboradores por email, actualizar permisos, transferir propiedad y colaborar en planes. Distinto de ficha Zoom reuniones.",
+          "conditions": "Acceso Canvas/OAuth/derechos documento existentes, restricciones organización/no autoelevación. Leer distinto de cambiar permisos/propiedad. Antes Communication hoy Productivity; subtítulo tablas/detalle anterior pero texto actual no celdas individuales. Precio/plan desconocidos.",
+          "data": "Documentos almacenados Zoom. Política general 7 dic. distingue futuro entrenamiento opcional ZVA/ZCC de no entrenamiento Zoom Workplace etc. Retención/entidades Canvas sin verificar; cuidado destinatario/permisos.",
+          "aliases": "documentos Zoom Canvas, colaboración, permisos compartir, transferir propiedad"
+        },
+        "de": {
+          "description": "Zoom Canvas-Dokumente erstellen/lesen/bearbeiten/teilen, Mitarbeitende per Mail hinzufügen, Rechte ändern, Eigentum übertragen, Pläne gemeinsam bearbeiten. Separat vom Zoom-Meetingaufzeichnungseintrag.",
+          "conditions": "Bestehender Canvas-Zugriff/OAuth/Dokumentrechte, Organisationslimits/keine Selbsthochstufung. Lesen getrennt von Rechte-/Eigentumsänderung. Alt Communication, aktuell Productivity; Tabellenuntertitel/früheres Detail, aktueller Text keine Einzelzellen. Preis/Plan unbekannt.",
+          "data": "Dokumente bei Zoom. Allgemeine Richtlinie 7.12. unterscheidet künftiges optionales Training ZVA/ZCC von Nichttraining Zoom Workplace usw. Canvas-Aufbewahrung/Verarbeiter ungeprüft; Empfänger/Rechte beachten.",
+          "aliases": "Zoom Canvas-Dokumente, Zusammenarbeit, Freigaberechte, Eigentum übertragen"
+        },
+        "pt": {
+          "description": "Criar/ler/editar/partilhar documentos Zoom Canvas, adicionar colaboradores por email, atualizar permissões, transferir propriedade e colaborar em planos. Distinto ficha Zoom reuniões.",
+          "conditions": "Acesso Canvas/OAuth/direitos documento existentes, restrições organização/sem autoelevação. Ler distinto de mudar direitos/propriedade. Antes Communication hoje Productivity; subtítulo tabelas/detalhe anterior mas texto atual não células individuais. Preço/plano desconhecidos.",
+          "data": "Documentos armazenados Zoom. Política geral 7 dez. distingue futuro treino opcional ZVA/ZCC de não treino Zoom Workplace etc. Retenção/entidades Canvas não verificadas; atenção destinatário/permissões.",
+          "aliases": "documentos Zoom Canvas, colaboração, permissões partilha, transferir propriedade"
+        },
+        "zh": {
+          "description": "Zoom Canvas文档创建阅读编辑共享，按邮件添加协作者更新权限转移所有权协作计划。与会议记录Zoom不同条目。",
+          "conditions": "已有Canvas访问OAuth文档权限，组织限制不可自我提权。阅读与权限所有权变更分开。旧Communication当前Productivity，表格副标题及旧详细有记录而现正文未列单元格操作。价格计划未知。",
+          "data": "文档Zoom保存。12月7日一般政策区分ZVA/ZCC将来可选训练与Zoom Workplace等不训练。Canvas专门留存处理方未核实，注意共享对象权限。",
+          "aliases": "Zoom Canvas文档、文档协作、共享权限、所有权转移"
+        },
+        "ko": {
+          "description": "Zoom Canvas 문서 작성/읽기/편집/공유, 이메일 협업자 추가, 권한 갱신/소유권 이전, 계획 공동작업. 회의 기록 Zoom 별개.",
+          "conditions": "기존 Canvas 접근/OAuth/문서 권한, 조직 제한/자기 권한 상승 불가. 읽기와 권한/소유권 변경 별개. 구 Communication 현 Productivity, 표 부제/이전 상세 기록 있으나 현 본문 개별 셀 미기재. 가격/플랜 불명.",
+          "data": "문서 Zoom 저장. 12/7 일반 정책 ZVA/ZCC 향후 선택 학습과 Zoom Workplace 등의 비학습 구분. Canvas 개별 보관/처리 주체 미확인, 공유 대상/권한 주의.",
+          "aliases": "Zoom Canvas 문서, 공동 편집, 공유 권한, 소유권 이전"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/agentphone": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/agentphone",
+      "observation_type": "source_url_observation",
+      "name": "AgentPhone",
+      "provider": "AgentPhone",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-25",
+      "source_url": "https://chatgpt.com/plugins/agentphone",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2231_2026-12-25.json",
+          "index": 5,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-25",
+          "observed_source_url": "https://chatgpt.com/plugins/agentphone",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/agentphone_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "AgentPhone"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2490_2026-12-26.json",
+          "roster_id": "atlas-pdf-agentphone",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://agentphone.ai/privacy",
+        "https://docs.agentphone.ai/mcp"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-agentphone",
+        "name": "AgentPhone",
+        "position": 304,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "AI電話用番号/音声構成管理、通話/SMS/履歴/連絡先、受付・予約調整・フォロー、番号/活動/利用量。",
+          "conditions": "会員必須、外部送信・発信・有料番号購入明示確認。agentphone.ai一般MCP対応番号/権限、送信登録契約。agentphone.app料金等別。予約成立、価格/地域/枠未確認。",
+          "data": "12/14 Relay Innovations, Inc.方針、通話/メッセージ/録音/転写有効口座中保持・削除要求対応、メタデータ最大24か月、ログ通常30〜90日調査例外、退会後会計監査等最大24か月。外部処理/利用者管理責任別。",
+          "aliases": "AI電話番号、電話受付、SMS、予約調整"
+        },
+        "en": {
+          "description": "Configure/manage AI phone numbers and voice, calls/SMS/conversations/contacts, reception/scheduling/follow-up, numbers/activity/usage.",
+          "conditions": "Account required, explicit confirmation for outbound sends/calls/paid number purchase. agentphone.ai general MCP needs supported numbers/permissions, send registration/contract. agentphone.app pricing etc separate. Booking completion, price/region/quota unverified.",
+          "data": "Dec14 Relay Innovations, Inc. policy retains calls/messages/recordings/transcripts while account active with deletion requests; metadata max24mo, logs usually30–90d except investigation, accounting/audit etc up to24mo after deletion. External processing vs user controller duties distinct.",
+          "aliases": "AI phone numbers, phone reception, SMS, scheduling"
+        },
+        "eo": {
+          "description": "Agordi/mastrumi AI-telefonnumerojn kaj voĉon, vokojn/SMS/konversaciojn/kontaktojn, ricevon/planadon/sekvon, numerojn/agadon/uzon.",
+          "conditions": "Konto necesa, eksplicita konfirmo por eksteraj sendoj/vokoj/paga numeroaĉeto. agentphone.ai ĝenerala MCP subtenataj numeroj/rajtoj, senda registrado/kontrakto. agentphone.app prezoj ktp aparte. Rezerva plenumo, prezo/regiono/kvoto nekontrolitaj.",
+          "data": "14dec Relay Innovations, Inc. politiko retenas vokojn/mesaĝojn/registraĵojn/transskribojn dum aktiva konto, forigpetoj; metadatumoj maks24 monatoj, protokoloj kutime30–90t krom esploro, kontado/aŭdito ktp ĝis24 monatoj post forigo. Ekstera prilaboro kontraŭ uzanta datumregresponsaĵo apartaj.",
+          "aliases": "AI-telefonnumeroj, telefonricevo, SMS, planado"
+        },
+        "fr": {
+          "description": "Configurer/gérer numéros et voix agents IA, appels/SMS/conversations/contacts, accueil/planning/suivi, numéros/activité/usage.",
+          "conditions": "Compte requis, confirmation explicite envoi externe/appel/achat numéro payant. MCP général agentphone.ai numéros/droits compatibles, inscription/contrat envoi. Tarifs agentphone.app distincts. Réservation aboutie, prix/région/quotas non vérifiés.",
+          "data": "Politique 14 déc. Relay Innovations, Inc. conserve appels/messages/enregistrements/transcriptions compte actif, demandes suppression ; métadonnées max24 mois, logs normalement30–90j hors enquête, comptabilité/audit jusqu'à24 mois après suppression. Traitement externe vs responsabilité utilisateur distincts.",
+          "aliases": "numéros téléphone IA, accueil téléphonique, SMS, planning"
+        },
+        "es": {
+          "description": "Configurar/gestionar números y voz agentes IA, llamadas/SMS/conversaciones/contactos, recepción/agenda/seguimiento, números/actividad/uso.",
+          "conditions": "Cuenta requerida, confirmación explícita envío externo/llamada/compra número pago. MCP general agentphone.ai números compatibles/permisos, registro/contrato envío. Precios agentphone.app distintos. Reserva completada, precio/región/cuotas sin verificar.",
+          "data": "Política 14 dic. Relay Innovations, Inc. conserva llamadas/mensajes/grabaciones/transcripciones cuenta activa, solicitudes borrado; metadatos máx24 meses, logs normal30–90d salvo investigación, contabilidad/auditoría hasta24 meses tras borrado. Procesamiento externo y responsabilidad usuario distintos.",
+          "aliases": "números teléfono IA, recepción llamadas, SMS, agenda"
+        },
+        "de": {
+          "description": "KI-Telefonnummern/Stimme konfigurieren/verwalten, Anrufe/SMS/Gespräche/Kontakte, Empfang/Terminabstimmung/Follow-up, Nummern/Aktivität/Nutzung.",
+          "conditions": "Konto nötig, ausdrückliche Bestätigung externer Versand/Anruf/bezahlter Nummernkauf. Allgemeines MCP agentphone.ai unterstützte Nummern/Rechte, Versandregistrierung/Vertrag. agentphone.app-Preise separat. Buchungserfolg, Preis/Region/Kontingent ungeprüft.",
+          "data": "Richtlinie 14.12. Relay Innovations, Inc. Anrufe/Nachrichten/Aufnahmen/Transkripte während aktivem Konto, Löschanfragen; Metadaten max24 Monate, Logs i.d.R.30–90T außer Untersuchung, Buchhaltung/Audit bis24 Monate nach Löschung. Externe Verarbeitung und Nutzerverantwortung getrennt.",
+          "aliases": "KI-Telefonnummern, Telefonempfang, SMS, Terminplanung"
+        },
+        "pt": {
+          "description": "Configurar/gerir números e voz agentes IA, chamadas/SMS/conversas/contatos, recepção/agenda/acompanhamento, números/atividade/uso.",
+          "conditions": "Conta exigida, confirmação explícita envio externo/chamada/compra número pago. MCP geral agentphone.ai números compatíveis/permissões, cadastro/contrato envio. Preços agentphone.app distintos. Reserva concluída, preço/região/quotas não verificados.",
+          "data": "Política 14 dez. Relay Innovations, Inc. retém chamadas/mensagens/gravações/transcrições conta ativa, pedidos exclusão; metadados máx24 meses, logs normalmente30–90d salvo investigação, contabilidade/auditoria até24 meses após exclusão. Processamento externo e responsabilidade usuário distintos.",
+          "aliases": "números telefone IA, recepção chamadas, SMS, agenda"
+        },
+        "zh": {
+          "description": "AI电话代理号码语音设置管理呼叫短信会话联系人接待日程跟进号码活动使用量。",
+          "conditions": "需账户，外部发送呼叫付费号码购买明确确认。agentphone.ai一般MCP支持号码权限发送登记合同，agentphone.app价格等另计。预约成功价格地区配额未核实。",
+          "data": "12月14日Relay Innovations, Inc.政策通话消息录音转写有效账户保存支持删除请求，元数据最多24月，日志通常30–90天调查例外，注销后会计审计最多24月。外部处理用户控制责任区分。",
+          "aliases": "AI电话号码、电话接待、SMS、日程协调"
+        },
+        "ko": {
+          "description": "AI 전화 번호/음성 구성 관리, 통화/SMS/대화/연락처, 접수/예약 조정/후속, 번호/활동/사용량.",
+          "conditions": "계정 필요, 외부 전송/발신/유료 번호 구매 명시 확인. agentphone.ai 일반 MCP 지원 번호/권한, 전송 등록/계약. agentphone.app 가격 등 별개. 예약 성사/가격/지역/한도 미확인.",
+          "data": "12/14 Relay Innovations, Inc. 정책 통화/메시지/녹음/전사 활성 계정 보관/삭제 요청, 메타데이터 최대24개월, 로그 보통30–90일 조사 예외, 탈퇴 후 회계/감사 최대24개월. 외부 처리/사용자 관리 책임 구분.",
+          "aliases": "AI 전화번호, 전화 접수, SMS, 예약 조정"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/shager": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/shager",
+      "observation_type": "source_url_observation",
+      "name": "Shager",
+      "provider": "Yaniv Presler",
+      "version": "1.0.3",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/shager?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_821_2026-12-15.json",
+          "index": 7,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/shager?search=a&locale=id-ID",
+          "version": "1.0.3"
+        },
+        {
+          "path": "inventory/plugin_details/shager_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.3",
+          "provider": "Yaniv Presler"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2508_2026-12-27.json",
+          "roster_id": "atlas-pdf-shager",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://shager.ai/terms",
+        "https://shager.ai/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-shager",
+        "name": "Shager",
+        "position": 305,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "複数SNS/顧客アカウント、本文・素材・最初コメント草案、媒体別チェック、予約/承認回し、返信/非表示/削除、自動応答、投稿/フォロワー指標。",
+          "conditions": "既存会員・SNS接続。通常読取/草案、予約投稿/返信追加同意、大規模/即時追加確認。旧詳細一般向けYouTube/TikTok/X/LinkedIn個人/Pinterest/Bluesky/Mastodon/Telegram/Tumblr、審査依存FB/IG/Threads/LinkedIn企業/Google Business Profile。価格/枠未確認。",
+          "data": "操作ログ提供元保存、投稿本文/公開コメント/DM/素材/接続権限/統計扱い得る。ログ保持期間未確認、ホスト処理別。",
+          "aliases": "SNS投稿草案、顧客承認、投稿予約、コメント管理"
+        },
+        "en": {
+          "description": "Multiple social/client accounts, draft text/media/first comment, network checks, scheduling/approval routing, reply/hide/delete, auto replies, post/follower metrics.",
+          "conditions": "Existing account/networks. Default read/draft, extra provider consent for schedule/post/replies, extra confirmation large/immediate sends. Prior detail general audience YouTube/TikTok/X/LinkedIn personal/Pinterest/Bluesky/Mastodon/Telegram/Tumblr; review-dependent FB/IG/Threads/LinkedIn company/Google Business Profile. Price/quota unknown.",
+          "data": "Provider saves action logs, may handle post text/public comments/DM/media/connection scopes/metrics. Log retention unknown, host processing separate.",
+          "aliases": "social drafts, client approval, schedule posts, comment management"
+        },
+        "eo": {
+          "description": "Pluraj sociretaj/klientaj kontoj, skizi tekston/aŭdvidaĵojn/unuan komenton, retkontroloj, planado/aprobfluo, respondi/kaŝi/forigi, aŭtomataj respondoj, afiŝ/sekvantmezuroj.",
+          "conditions": "Ekzistanta konto/retoj. Defaŭlte lego/skizo, aldona provizanta konsento por planado/afiŝ/respondoj, aldona konfirmo por grandaj/tujaj sendoj. Antaŭa detalo ĝenerale YouTube/TikTok/X/LinkedIn persona/Pinterest/Bluesky/Mastodon/Telegram/Tumblr; laŭ revizio FB/IG/Threads/LinkedIn firmao/Google Business Profile. Prezo/kvoto nekonataj.",
+          "data": "Provizanto konservas operaciajn protokolojn, eble traktas afiŝtekston/publikajn komentojn/DM/aŭdvidaĵojn/konektrajtojn/mezurojn. Protokolreteno nekonata, gastiga prilaboro aparta.",
+          "aliases": "sociretaj skizoj, klientaprobo, plani afiŝojn, komentmastrumado"
+        },
+        "fr": {
+          "description": "Comptes sociaux/clients multiples, brouillons texte/médias/premier commentaire, contrôles réseau, programmation/circuit approbation, répondre/masquer/supprimer, réponses auto, stats posts/abonnés.",
+          "conditions": "Compte/réseaux existants. Lecture/brouillons par défaut, consentement fournisseur additionnel programmer/publier/répondre, confirmation extra grand/immédiat. Détail antérieur grand public YouTube/TikTok/X/LinkedIn perso/Pinterest/Bluesky/Mastodon/Telegram/Tumblr ; examen FB/IG/Threads/LinkedIn entreprise/Google Business Profile. Prix/quotas inconnus.",
+          "data": "Logs opérations fournisseur, peut traiter texte/commentaires publics/DM/médias/droits/stats. Rétention logs inconnue, traitement hôte distinct.",
+          "aliases": "brouillons sociaux, approbation client, programmer posts, gérer commentaires"
+        },
+        "es": {
+          "description": "Múltiples cuentas sociales/clientes, borradores texto/medios/primer comentario, controles por red, programación/flujo aprobación, responder/ocultar/borrar, respuestas auto, métricas posts/seguidores.",
+          "conditions": "Cuenta/redes existentes. Lectura/borrador por defecto, consentimiento proveedor extra programar/publicar/responder, confirmación extra grande/inmediato. Detalle anterior general YouTube/TikTok/X/LinkedIn personal/Pinterest/Bluesky/Mastodon/Telegram/Tumblr; revisión FB/IG/Threads/LinkedIn empresa/Google Business Profile. Precio/cuota desconocidos.",
+          "data": "Proveedor guarda logs, puede tratar texto/comments públicos/DM/medios/permisos/métricas. Retención logs desconocida, procesamiento host separado.",
+          "aliases": "borradores sociales, aprobación cliente, programar posts, gestionar comentarios"
+        },
+        "de": {
+          "description": "Mehrere Social-/Kundenkonten, Text/Medien/Erstkommentarentwürfe, Netzprüfung, Termin-/Freigabeflow, antworten/ausblenden/löschen, Autoantworten, Post-/Followerkennzahlen.",
+          "conditions": "Bestehendes Konto/Netze. Standard Lesen/Entwurf, weitere Anbieterzustimmung Planen/Post/Antworten, Zusatzbestätigung groß/sofort. Früheres Detail allgemein YouTube/TikTok/X/LinkedIn persönlich/Pinterest/Bluesky/Mastodon/Telegram/Tumblr; prüfungsabhängig FB/IG/Threads/LinkedIn Unternehmen/Google Business Profile. Preis/Kontingent unbekannt.",
+          "data": "Anbieter speichert Aktionslogs, ggf. Text/öffentliche Kommentare/DM/Medien/Verbindungsrechte/Kennzahlen. Logfrist unbekannt, Host-Verarbeitung separat.",
+          "aliases": "Social-Entwürfe, Kundenfreigabe, Postplanung, Kommentarverwaltung"
+        },
+        "pt": {
+          "description": "Múltiplas contas sociais/clientes, rascunhos texto/mídia/primeiro comentário, verificações rede, agendamento/fluxo aprovação, responder/ocultar/excluir, respostas auto, métricas posts/seguidores.",
+          "conditions": "Conta/redes existentes. Leitura/rascunho padrão, consentimento fornecedor extra agendar/publicar/responder, confirmação extra grande/imediato. Detalhe anterior geral YouTube/TikTok/X/LinkedIn pessoal/Pinterest/Bluesky/Mastodon/Telegram/Tumblr; revisão FB/IG/Threads/LinkedIn empresa/Google Business Profile. Preço/quotas desconhecidos.",
+          "data": "Fornecedor guarda logs, pode tratar texto/comentários públicos/DM/mídia/permissões/métricas. Retenção logs desconhecida, processamento host separado.",
+          "aliases": "rascunhos sociais, aprovação cliente, agendar posts, gerir comentários"
+        },
+        "zh": {
+          "description": "多个社媒客户账户，正文素材首评论草稿，平台检查预约审批流回复隐藏删除自动回复帖子粉丝指标。",
+          "conditions": "已有账户社媒连接。默认读草稿，预约发布回复需额外供应方同意，大规模即时额外确认。旧详情一般YouTube/TikTok/X/LinkedIn个人/Pinterest/Bluesky/Mastodon/Telegram/Tumblr，审核依赖FB/IG/Threads/LinkedIn企业/Google Business Profile。价格配额未知。",
+          "data": "供应方保存操作日志，可能处理正文公开评论私信素材连接权限指标。日志留存未知，主机处理另计。",
+          "aliases": "社媒草稿、客户审批、预约发帖、评论管理"
+        },
+        "ko": {
+          "description": "다중 SNS/고객 계정, 본문/미디어/첫 댓글 초안, 매체별 확인, 예약/승인 흐름, 답장/숨김/삭제, 자동 응답, 게시/팔로워 지표.",
+          "conditions": "기존 계정/SNS 연결. 기본 읽기/초안, 예약 게시/답장 업체 추가 동의, 대규모/즉시 추가 확인. 이전 상세 일반 YouTube/TikTok/X/LinkedIn 개인/Pinterest/Bluesky/Mastodon/Telegram/Tumblr, 심사 의존 FB/IG/Threads/LinkedIn 기업/Google Business Profile. 가격/한도 불명.",
+          "data": "작업 로그 업체 보관, 게시 본문/공개 댓글/DM/소재/연결 권한/지표 처리 가능. 로그 기간 미확인, 호스트 처리 별개.",
+          "aliases": "SNS 초안, 고객 승인, 게시 예약, 댓글 관리"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を307行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
