@@ -1,0 +1,655 @@
+{
+  "schema_version": 1,
+  "batch": 605,
+  "created_at_jst": "2027-01-01T06:13:00+09:00",
+  "research_parent": "631a8947d40bfb2070b15f1b73d73c2682e79ae6",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Mortgage IQの金利主張と試算、Ethosの全保険/一部保険付帯差保留、VUHL民間貸し手と政府承認なし、Leocareフランス登録車条件、Deal Analyzer案件保存と実売買を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/mortgage-iq": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/mortgage-iq",
+      "observation_type": "source_url_observation",
+      "name": "Mortgage IQ",
+      "provider": "Layer 3 Labs",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/mortgage-iq?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_748_2026-12-14.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/mortgage-iq?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/mortgage-iq_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Layer 3 Labs"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.layer3labs.io/terms",
+        "https://www.layer3labs.io/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-mortgage-iq",
+        "name": "Mortgage IQ",
+        "position": 1283,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "住宅ローン月額・内訳、元金利息推移、購入価格比較、返済表。Federal Reserve由来の相場参照と説明。",
+          "conditions": "リアルタイム/精度の主張は金利系列・更新頻度・個別融資で実証なし。試算≠金融機関提示・審査・申込。価格・認証・上限・地域未確認。",
+          "data": "一般方針フォーム入力・利用情報・端末ログ等。掲載固有計算入力の送信/保存/学習未確認、ホスト共有別。",
+          "aliases": "住宅ローン試算、返済表、元利内訳、購入価格比較"
+        },
+        "en": {
+          "description": "Mortgage monthly payment/breakdown, principal-interest progression, purchase-price comparison and amortization schedule. Claims Federal Reserve-derived rates.",
+          "conditions": "Real-time/accuracy claims not verified for rate series, update interval or individual loan. Estimate not lender offer, underwriting or application. Price/auth/quota/region unverified.",
+          "data": "General policy form input, usage and device logs; listing-specific calculation input transmission/retention/training unverified, host sharing separate.",
+          "aliases": "mortgage estimate, amortization schedule, principal interest, price comparison"
+        },
+        "eo": {
+          "description": "Monata hipoteka pago/detaligo, ĉefsumo/interezoprogreso, aĉetprezkomparo kaj amortizhoraro. Deklaras kurzojn el Federal Reserve.",
+          "conditions": "Realtempeco/precizeco nekonfirmitaj por kurza serio, ĝisdatigo aŭ individua prunto. Takso ne pruntdona oferto, aprobo aŭ peto. Prezo/aŭtentikigo/kvoto/regiono nekonfirmitaj.",
+          "data": "Ĝenerala politiko formularaj enigoj, uzaj/aparataj protokoloj; karta kalkuleniga sendo/reteno/trejnado nekonfirmita, gastiganta kunhavigo aparta.",
+          "aliases": "hipoteka takso, amortizhoraro, ĉefsumo interezo, prezkomparo"
+        },
+        "fr": {
+          "description": "Mensualité crédit immobilier/détail, évolution capital/intérêts, comparaison prix d'achat, tableau amortissement. Taux annoncés issus Federal Reserve.",
+          "conditions": "Temps réel/précision non vérifiés pour série taux, actualisation ou prêt individuel. Estimation ≠ offre prêteur, examen ou demande. Prix/auth/quota/région non vérifiés.",
+          "data": "Politique générale formulaires, usage et logs appareil ; transmission/conservation/entraînement propres aux calculs non vérifiés, partage hôte distinct.",
+          "aliases": "simulation prêt immobilier, amortissement, capital intérêts, comparaison prix"
+        },
+        "es": {
+          "description": "Cuota hipotecaria/detalle, evolución capital/interés, comparar precios compra, amortización. Afirma tasas derivadas Federal Reserve.",
+          "conditions": "Tiempo real/precisión no verificados para serie tasas, frecuencia o préstamo individual. Estimación no oferta prestamista, evaluación ni solicitud. Precio/auth/cupo/región sin verificar.",
+          "data": "Política general formularios, uso/logs dispositivo; transmisión/retención/entrenamiento específicos cálculo sin verificar, host aparte.",
+          "aliases": "simulación hipoteca, amortización, capital interés, comparar precios"
+        },
+        "de": {
+          "description": "Hypothekenmonatsrate/Aufschlüsselung, Tilgung/Zinsverlauf, Kaufpreisvergleich, Tilgungsplan. Laut Angabe Federal-Reserve-Zinsdaten.",
+          "conditions": "Echtzeit/Genauigkeit für Zinsreihe, Aktualisierung und Einzelkredit ungeprüft. Schätzung kein Kreditangebot, Prüfung oder Antrag. Preis/Auth/Quote/Region ungeprüft.",
+          "data": "Allgemeine Richtlinie Formulareingaben, Nutzung/Gerätelogs; spezielle Berechnungseingabeübermittlung/Aufbewahrung/Training ungeprüft, Host separat.",
+          "aliases": "Hypothekenschätzung, Tilgungsplan, Kapital Zins, Kaufpreisvergleich"
+        },
+        "pt": {
+          "description": "Parcela hipotecária/detalhe, evolução principal/juros, comparação preços compra, amortização. Afirma taxas da Federal Reserve.",
+          "conditions": "Tempo real/precisão não verificados para série taxas, atualização ou empréstimo individual. Estimativa não oferta credor, análise ou pedido. Preço/auth/cota/região não verificados.",
+          "data": "Política geral formulários, uso/logs aparelho; transmissão/retenção/treino específicos cálculo não verificados, host separado.",
+          "aliases": "simulação hipoteca, amortização, principal juros, comparar preços"
+        },
+        "zh": {
+          "description": "房贷月供明细、本金利息进程、购房价比较及摊还表。称参考美联储利率。",
+          "conditions": "实时准确主张未验证利率系列更新时间具体贷款。估算非贷款机构报价审查或申请。价格认证额度地区未核实。",
+          "data": "通用政策表单输入使用设备日志，卡片计算输入传输保留训练未核实，宿主共享另计。",
+          "aliases": "房贷估算、摊还表、本息明细、购房价比较"
+        },
+        "ko": {
+          "description": "주택담보 월 상환·내역, 원금/이자 추이, 구매가 비교, 상환표. Federal Reserve 금리 참조 설명.",
+          "conditions": "실시간/정확도 주장 금리 계열·갱신·개별 대출 미입증. 추정≠금융기관 제시·심사·신청. 가격·인증·한도·지역 미확인.",
+          "data": "일반 정책 양식 입력·이용·기기 로그, 카드 계산 입력 전송/저장/학습 미확인, 호스트 공유 별도.",
+          "aliases": "주택담보 대출 추정, 상환표, 원리금, 구매가 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/ethos": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/ethos",
+      "observation_type": "source_url_observation",
+      "name": "Ethos",
+      "provider": "Ethos",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/ethos",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2158_2026-12-24.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/ethos",
+          "version": "3.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/ethos_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "3.0.0",
+          "provider": "Ethos"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2516_2026-12-27.json",
+          "roster_id": "atlas-pdf-ethos",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://investors.ethos.com/news-releases/news-release-details/ethos-launches-chatgpt-app-bring-instant-life-insurance",
+        "https://www.ethos.com/"
+      ],
+      "unretrieved_provider_candidates": [
+        {
+          "url": "https://www.ethos.com/terms/",
+          "language": "en",
+          "scope": "一般規約索引、カードリンク本文未取得"
+        },
+        {
+          "url": "https://privacy.ethoslife.com/policies",
+          "language": "en",
+          "scope": "方針リンク本文未取得"
+        }
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-ethos",
+        "name": "Ethos",
+        "position": 1284,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "5問で定期生命保険月額概算、期間10〜30年・最大300万USD補償変更、外部Ethos手続。複数社、診察なし健康質問、最短10分、対象州の遺言/信託特典を紹介。",
+          "conditions": "見積≠審査結果/契約、州・条件・審査依存。カード全保険特典と一般サイト一部保険付帯の表現差、個別確認必要。価格/地域条件未確認。",
+          "data": "健康情報が見積に関わる。方針リンク一行のみ、カード規約本文未取得、具体入力保持/共有不明。提供元発表も見積と外部申込案内。",
+          "aliases": "定期生命保険、保険料概算、補償期間、見積"
+        },
+        "en": {
+          "description": "Five-question term life monthly estimate, adjust 10–30 years and up to USD3m coverage, external Ethos process. Multiple insurers, health questions without exam, as little as10 minutes and eligible-state will/trust benefits advertised.",
+          "conditions": "Estimate not underwriting outcome/contract; depends on state, terms and underwriting. Card all-policy benefit wording vs general site some-policy benefits, verify individual terms. Fees/region conditions unverified.",
+          "data": "Health info involved in quote. Privacy link one line, card terms text unavailable, specific input retention/sharing unknown. Provider announcement similarly describes estimate and external application.",
+          "aliases": "term life insurance, premium estimate, coverage term, quote"
+        },
+        "eo": {
+          "description": "Kvindemanda monata takso de tempa vivasekuro, ĝustigas10–30 jarojn kaj ĝis3 milionoj USD, ekstera Ethos-procezo. Multaj asekuristoj, sandemandoj sen ekzameno, eĉ10 minutoj kaj testament/trustaj avantaĝoj en elekteblaj ŝtatoj reklamitaj.",
+          "conditions": "Takso ne akceptrezulto/kontrakto; dependas de ŝtato/kondiĉoj/akcepto. Karta ĉiuj-polisa avantaĝo kontraŭ ĝenerala retejo kelkaj polisoj, bezonas individuan kontrolon. Kotizoj/regionkondiĉoj nekonfirmitaj.",
+          "data": "Saninformoj en takso. Privatecligilo unu linio, kartkondiĉteksto ne retrovita, enigreteno/kunhavigo nekonataj. Provizanta anonco simile takso kaj ekstera peto.",
+          "aliases": "tempa vivasekuro, premiotakso, kovroperiodo, oferto"
+        },
+        "fr": {
+          "description": "Estimation mensuelle assurance vie temporaire en5 questions, durée10–30 ans et couverture jusqu'à3M USD ajustables, démarche externe Ethos. Plusieurs assureurs, questions santé sans examen, dès10 min, avantages testament/trust États éligibles annoncés.",
+          "conditions": "Estimation ≠ souscription/contrat, dépend État/conditions/examen. Fiche avantages tous contrats vs site général certains contrats, vérifier individuellement. Frais/conditions région non vérifiés.",
+          "data": "Santé intervient dans devis. Confidentialité une ligne, texte conditions fiche non récupéré, conservation/partage inconnus. Annonce fournisseur confirme parcours estimation/demande externe.",
+          "aliases": "assurance vie temporaire, estimation prime, durée couverture, devis"
+        },
+        "es": {
+          "description": "Estima mensual seguro vida temporal en5 preguntas, modifica10–30 años y hasta USD3 millones, trámite externo Ethos. Varias aseguradoras, preguntas salud sin examen, desde10 min y testamento/fideicomiso en estados elegibles anunciados.",
+          "conditions": "Estimación no resultado suscripción/contrato, depende estado/condiciones/evaluación. Ficha beneficios todas pólizas vs sitio algunas, confirmar términos individuales. Tarifas/condiciones región sin verificar.",
+          "data": "Salud interviene cotización. Privacidad una línea, texto términos ficha no recuperado, retención/compartir desconocidos. Anuncio proveedor también estimación y solicitud externa.",
+          "aliases": "seguro vida temporal, estimación prima, plazo cobertura, cotización"
+        },
+        "de": {
+          "description": "Fünf Fragen zur Risikolebens-Monatsprämie, 10–30 Jahre und bis3 Mio USD Deckung variierbar, externer Ethos-Prozess. Mehrere Versicherer, Gesundheitsfragen ohne Untersuchung, ab10 Min und Testament/Trust-Vorteile in berechtigten Staaten beworben.",
+          "conditions": "Schätzung kein Annahmeergebnis/Vertrag, abhängig Bundesstaat/Bedingungen/Prüfung. Karte alle Policen vs Website einige Policen bei Zusatzvorteilen, einzeln prüfen. Gebühren/Region ungeprüft.",
+          "data": "Gesundheitsdaten für Angebot. Datenschutzlink eine Zeile, Kartenbedingungen nicht abgerufen, Aufbewahrung/Freigabe unbekannt. Anbieterankündigung ebenfalls Schätzung/externer Antrag.",
+          "aliases": "Risikolebensversicherung, Prämienschätzung, Deckungsdauer, Angebot"
+        },
+        "pt": {
+          "description": "Estimativa mensal seguro vida temporário em5 perguntas, ajusta10–30 anos e até USD3 milhões, processo externo Ethos. Várias seguradoras, perguntas saúde sem exame, desde10 min e testamento/trust em estados elegíveis anunciados.",
+          "conditions": "Estimativa não aceitação/contrato, depende estado/condições/análise. Ficha benefício todas apólices vs site algumas, verificar individual. Taxas/condições região não verificadas.",
+          "data": "Saúde envolve cotação. Privacidade uma linha, termos ficha não recuperados, retenção/compartilhamento desconhecidos. Anúncio provedor igualmente estimativa/pedido externo.",
+          "aliases": "seguro vida temporário, estimativa prêmio, prazo cobertura, cotação"
+        },
+        "zh": {
+          "description": "5问定期寿险月费估算、10–30年及最高300万美元保障可调，外部Ethos手续。称多保险公司、无需体检健康问题、最快10分钟，适用州遗嘱信托权益。",
+          "conditions": "估算非核保结果合同，取决州条件核保。卡片所有保单权益与通用网站部分保单表述不同，需个别核对。费用地区条件未核实。",
+          "data": "健康信息涉及报价。隐私链接仅一行，卡片条款正文未取得，输入保留共享未知。提供方公告同样描述估算外部申请。",
+          "aliases": "定期寿险、保费估算、保障期限、报价"
+        },
+        "ko": {
+          "description": "5문항 정기 생명보험 월액 추정, 10~30년·최대300만USD 보장 조정, 외부 Ethos 절차. 여러 보험사, 진찰 없는 건강 질문, 최단10분, 대상 주 유언/신탁 혜택 소개.",
+          "conditions": "추정≠인수 결과/계약, 주·조건·심사 의존. 카드 전 보험 혜택 vs 일반 사이트 일부 보험 표현 차이, 개별 확인. 요금/지역 조건 미확인.",
+          "data": "건강 정보 견적 관련. 개인정보 링크 한 줄, 카드 약관 본문 미확보, 입력 보관/공유 불명. 제공자 발표도 견적/외부 신청 안내.",
+          "aliases": "정기 생명보험, 보험료 추정, 보장 기간, 견적"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "カードの全保険付帯特典表現と一般サイトの一部保険の付帯との差。対象州/保険個別条件まで未確定。",
+        "evidence_refs": [
+          "https://chatgpt.com/plugins/ethos",
+          "https://www.ethos.com/"
+        ]
+      }
+    },
+    "https://chatgpt.com/plugins/vuhl-va-loan-calculator": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/vuhl-va-loan-calculator",
+      "observation_type": "source_url_observation",
+      "name": "VUHL VA Loan Calculator",
+      "provider": "Veterans United Home Loans",
+      "version": "4.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/vuhl-va-loan-calculator?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_877_2026-12-15.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/vuhl-va-loan-calculator?locale=id-ID&search=a",
+          "version": "4.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/vuhl-va-loan-calculator_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "4.0.0",
+          "provider": "Veterans United Home Loans"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.veteransunited.com/terms/",
+        "https://www.veteransunited.com/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-vuhl-va-loan-calculator",
+        "name": "VUHL VA Loan Calculator",
+        "position": 1285,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "米国退役軍人・軍務従事者向けVAローン月額を価格・頭金・利率・期間・軍務属性等で試算。元利・VA手数料・税保険を考慮。",
+          "conditions": "例示金利/税保険は概算、審査・申請・適格性・確定金利ではない。民間貸し手、政府承認/協賛なしと説明。価格・枠未確認。",
+          "data": "一般方針あり、入力値・軍務情報の転送/保持・貸付手続共有未確認。ホスト共有別。",
+          "aliases": "VA住宅ローン、月額試算、退役軍人、頭金"
+        },
+        "en": {
+          "description": "Estimates US veteran/service-member VA mortgage monthly payment from price, down payment, rate, term and service attributes; principal/interest, VA fee, tax and insurance.",
+          "conditions": "Illustrative rate/tax/insurance, not underwriting, application, eligibility or final rate. Private lender, says no government endorsement/sponsorship. Price/quota unverified.",
+          "data": "General policy exists; transmission/retention of inputs and military service data, sharing with lending process unverified. Host sharing separate.",
+          "aliases": "VA mortgage, monthly estimate, veterans, down payment"
+        },
+        "eo": {
+          "description": "Taksas usonan veteran/militservantan VA-hipotekan monatan pagon laŭ prezo, antaŭpago, kurzo, periodo kaj servatributoj; ĉefsumo/interezo, VA-kotizo, imposto kaj asekuro.",
+          "conditions": "Ilustriaj kurzo/imposto/asekuro, ne pruntakcepto, peto, elekteblo aŭ fina kurzo. Privata pruntdonanto, deklaras neniun registaran aprobon/sponsoradon. Prezo/kvoto nekonfirmitaj.",
+          "data": "Ĝenerala politiko ekzistas; enigo/militserva datumsendo/reteno kaj pruntproceza kunhavigo nekonfirmitaj. Gastiganta kunhavigo aparta.",
+          "aliases": "VA-hipoteko, monata takso, veteranoj, antaŭpago"
+        },
+        "fr": {
+          "description": "Estime mensualité prêt VA US vétérans/militaires via prix, apport, taux, durée et attributs service ; capital/intérêt, frais VA, taxes et assurance.",
+          "conditions": "Taux/taxes/assurance illustratifs, pas examen, demande, éligibilité ou taux final. Prêteur privé, sans aval/sponsoring gouvernemental annoncé. Prix/quota non vérifiés.",
+          "data": "Politique générale ; transmission/conservation données entrées/service militaire et partage prêt non vérifiés. Partage hôte distinct.",
+          "aliases": "prêt VA, estimation mensuelle, vétérans, apport"
+        },
+        "es": {
+          "description": "Estima cuota mensual VA EEUU veteranos/militares por precio, entrada, tasa, plazo y servicio; capital/interés, tarifa VA, impuestos y seguro.",
+          "conditions": "Tasa/impuestos/seguro ilustrativos, no evaluación, solicitud, elegibilidad ni tasa final. Prestamista privado, declara sin aval/patrocinio gobierno. Precio/cupo sin verificar.",
+          "data": "Política general; transferencia/retención entradas/servicio militar y compartir proceso préstamo sin verificar. Host aparte.",
+          "aliases": "hipoteca VA, estimación mensual, veteranos, entrada"
+        },
+        "de": {
+          "description": "Schätzt monatliche US-VA-Hypothekenrate für Veteranen/Militärangehörige nach Preis, Anzahlung, Zins, Laufzeit und Dienstmerkmalen; Tilgung/Zins, VA-Gebühr, Steuern, Versicherung.",
+          "conditions": "Beispielzins/Steuern/Versicherung, keine Prüfung, Antrag, Berechtigung oder Endzins. Privater Kreditgeber, laut Angabe keine Regierungsbilligung/Sponsoring. Preis/Quote ungeprüft.",
+          "data": "Allgemeine Richtlinie; Eingabe-/Militärdienstdatenübermittlung/Aufbewahrung und Kreditprozessfreigabe ungeprüft. Host separat.",
+          "aliases": "VA-Hypothek, Monatsschätzung, Veteranen, Anzahlung"
+        },
+        "pt": {
+          "description": "Estima parcela VA EUA veteranos/militares por preço, entrada, taxa, prazo e serviço; principal/juros, taxa VA, imposto e seguro.",
+          "conditions": "Taxa/imposto/seguro ilustrativos, não análise, pedido, elegibilidade ou taxa final. Credor privado, declara sem endosso/patrocínio governo. Preço/cota não verificados.",
+          "data": "Política geral; transmissão/retenção entradas/serviço militar e compartilhamento processo empréstimo não verificados. Host separado.",
+          "aliases": "hipoteca VA, estimativa mensal, veteranos, entrada"
+        },
+        "zh": {
+          "description": "美国退役军人军务人员VA房贷月供估算，按房价首付利率期限军务属性，考虑本息VA费税保险。",
+          "conditions": "示例利率税险非审查申请资格或最终利率。私人贷方称无政府认可赞助。价格额度未核实。",
+          "data": "有通用政策，输入军务信息传输保留及贷款流程共享未核实，宿主共享另计。",
+          "aliases": "VA房贷、月供估算、退役军人、首付"
+        },
+        "ko": {
+          "description": "미국 퇴역/군 복무자 VA 주택대출 월액을 가격·선납·금리·기간·복무 특성으로 추정, 원리금·VA 수수료·세금 보험 고려.",
+          "conditions": "예시 금리/세금/보험 추정, 심사·신청·자격·확정 금리 아님. 민간 대출기관, 정부 승인/후원 없다고 설명. 가격·한도 미확인.",
+          "data": "일반 정책 있음. 입력/복무 정보 전송·보관·대출 절차 공유 미확인. 호스트 공유 별도.",
+          "aliases": "VA 주택대출, 월액 추정, 퇴역 군인, 선납금"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/leocare": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/leocare",
+      "observation_type": "source_url_observation",
+      "name": "Leocare",
+      "provider": "Leocare",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/leocare?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_715_2026-12-14.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/leocare?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/leocare_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Leocare"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://leocare.eu/fr/conditions-generales-dutilisation/",
+        "https://leocare.eu/fr/politique-de-confidentialite/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-leocare",
+        "name": "Leocare",
+        "position": 1287,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "フランス登録車のナンバー・車両詳細・運転者質問から自動車保険月/年概算。",
+          "conditions": "概算≠契約・有効化・支払い。フランス登録条件、他国別。保険料は車両/運転者条件、カード価格・枠・実際加入条件未確認。",
+          "data": "ナンバープレート/運転者情報を扱う。一般保険データ処理とチャット固有保持別、実際の保持/共有未確認。ホスト共有別。",
+          "aliases": "フランス自動車保険、月年概算、車両登録、見積"
+        },
+        "en": {
+          "description": "Monthly/yearly auto insurance estimate for France-registered vehicles using plate, vehicle details and driver questions.",
+          "conditions": "Estimate not contract, activation or payment. France registration condition, not other countries. Premium varies by car/driver; card price/quota and final eligibility unverified.",
+          "data": "Handles plate/driver info. General insurance processing distinct from chat retention; actual retention/sharing unverified. Host sharing separate.",
+          "aliases": "France car insurance, monthly yearly estimate, vehicle registration, quote"
+        },
+        "eo": {
+          "description": "Monata/jara aŭtoasekura takso por France registritaj veturiloj el plato, veturildetaloj kaj ŝofordemandoj.",
+          "conditions": "Takso ne kontrakto, aktivigo aŭ pago. Franca registro, ne aliaj landoj. Premio laŭ veturilo/ŝoforo; prezo/kvoto/fina elekteblo nekonfirmitaj.",
+          "data": "Traktas plato/ŝoforinformojn. Ĝenerala asekura procesado aparta de babila reteno; vera reteno/kunhavigo nekonfirmita. Gastiganta kunhavigo aparta.",
+          "aliases": "franca aŭtoasekuro, monata jara takso, veturilregistro, oferto"
+        },
+        "fr": {
+          "description": "Estimation mensuelle/annuelle assurance auto véhicules immatriculés France via plaque, véhicule et questions conducteur.",
+          "conditions": "Estimation ≠ contrat, activation ou paiement. Immatriculation France, pas autres pays. Prime selon véhicule/conducteur ; prix/quota/éligibilité réelle non vérifiés.",
+          "data": "Traite plaque/conducteur. Traitement assurance général distinct de conservation chat ; rétention/partage réels non vérifiés. Partage hôte distinct.",
+          "aliases": "assurance auto France, estimation mensuelle annuelle, immatriculation, devis"
+        },
+        "es": {
+          "description": "Estimación mensual/anual seguro auto vehículos matriculados Francia por matrícula, datos vehículo y preguntas conductor.",
+          "conditions": "Estimación no contrato, activación ni pago. Matrícula Francia, no otros países. Prima según vehículo/conductor; precio/cupo/elegibilidad final sin verificar.",
+          "data": "Trata matrícula/conductor. Procesamiento seguro general distinto retención chat; retención/compartir real sin verificar. Host aparte.",
+          "aliases": "seguro auto Francia, estimación mensual anual, matrícula, cotización"
+        },
+        "de": {
+          "description": "Monats-/Jahresschätzung Kfz-Versicherung für in Frankreich zugelassene Wagen anhand Kennzeichen/Fahrzeugdetails/Fahrerfragen.",
+          "conditions": "Schätzung kein Vertrag, Aktivierung oder Zahlung. Frankreich-Zulassung, andere Länder separat. Prämie nach Wagen/Fahrer; Preis/Quote/Endberechtigung ungeprüft.",
+          "data": "Verarbeitet Kennzeichen/Fahrerinfos. Allgemeine Versicherungsverarbeitung getrennt von Chat-Aufbewahrung; tatsächliche Aufbewahrung/Freigabe ungeprüft. Host separat.",
+          "aliases": "Kfz-Versicherung Frankreich, Monats Jahresschätzung, Zulassung, Angebot"
+        },
+        "pt": {
+          "description": "Estimativa mensal/anual seguro auto veículos registrados França por placa, detalhes veículo e perguntas motorista.",
+          "conditions": "Estimativa não contrato, ativação ou pagamento. Registro França, outros países separados. Prêmio depende carro/motorista; preço/cota/elegibilidade final não verificados.",
+          "data": "Trata placa/motorista. Processamento seguro geral distinto retenção chat; retenção/compartilhamento reais não verificados. Host separado.",
+          "aliases": "seguro auto França, estimativa mensal anual, registro veículo, cotação"
+        },
+        "zh": {
+          "description": "按法国注册车车牌车辆详情驾驶员问题估算汽车险月费年费。",
+          "conditions": "估算非合同激活付款。法国注册条件非其他国家。保费依车/驾驶员，卡片价格额度最终资格未核实。",
+          "data": "处理车牌驾驶员信息，通用保险处理与聊天保留不同，实际保留共享未核实。宿主共享另计。",
+          "aliases": "法国汽车保险、月年估算、车辆注册、报价"
+        },
+        "ko": {
+          "description": "프랑스 등록 차량 번호판·차량 상세·운전자 질문으로 월/년 자동차 보험 추정.",
+          "conditions": "추정≠계약·활성화·결제. 프랑스 등록 조건, 타국 별도. 보험료 차량/운전자 따라 다름, 카드 가격·한도·최종 가입 조건 미확인.",
+          "data": "번호판/운전자 정보 처리. 일반 보험 처리와 채팅 보관 별도, 실제 보관/공유 미확인. 호스트 공유 별도.",
+          "aliases": "프랑스 자동차 보험, 월년 추정, 차량 등록, 견적"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/deal-analyzer-mcp": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/deal-analyzer-mcp",
+      "observation_type": "source_url_observation",
+      "name": "Deal Analyzer MCP",
+      "provider": "Oleg Polyakov",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/deal-analyzer-mcp",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2158_2026-12-24.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/deal-analyzer-mcp",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/deal-analyzer-mcp_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Oleg Polyakov"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2498_2026-12-27.json",
+          "roster_id": "atlas-pdf-deal-analyzer-mcp",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://deal-analyzer-mcp-production.up.railway.app/terms",
+        "https://deal-analyzer-mcp-production.up.railway.app/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-deal-analyzer-mcp",
+        "name": "Deal Analyzer MCP",
+        "position": 1288,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "米国賃貸投資物件採算分析、Zillow/Redfin掲載取込、複数候補比較、認証アカウント保存/再参照。",
+          "conditions": "試算で融資承認・物件購入/売買実行・査定保証ではない。米国対象、データ網羅性/正確性・料金・枠未確認。",
+          "data": "4/18専用方針：OAuth氏名メール画像URL、物件住所/数値/分析・技術ログ。Railway SQLiteに有効中保存、個別案件削除可、アカウント削除申請30日処理。案件データ学習なし、Google他サービス閲覧なし。",
+          "aliases": "米国賃貸物件、採算分析、物件比較、案件保存"
+        },
+        "en": {
+          "description": "US rental investment profitability analysis, imports Zillow/Redfin listings, compares candidates, saves/reopens in authenticated account.",
+          "conditions": "Simulation not loan approval, property purchase/sale execution or appraisal guarantee. US scope; coverage/accuracy, price and quota unverified.",
+          "data": "Apr18 dedicated policy: OAuth name/email/avatar URL, property address/values/analysis and technical logs. Railway SQLite during active account, delete individual deals, account deletion request processed30d. No deal-data training or other Google service access.",
+          "aliases": "US rental property, profitability analysis, compare listings, save deals"
+        },
+        "eo": {
+          "description": "Usona lubiena investprofita analizo, importas Zillow/Redfin-listojn, komparas kandidatojn, konservas/relegas en aŭtentikigita konto.",
+          "conditions": "Simulado ne pruntaprobo, bienaĉet/vendefektivigo aŭ taksgarantio. Usona amplekso; kovro/precizeco, prezo kaj kvoto nekonfirmitaj.",
+          "data": "Dediĉita politiko18 apr.: OAuth nomo/retpoŝto/bildURL, bienadreso/valoroj/analizo kaj teknikaj protokoloj. Railway SQLite dum aktiva konto, forigi unuopajn aferojn, kontoforigpeto procesata30t. Neniu aferdatumtrejnado aŭ alia Google-serva aliro.",
+          "aliases": "usona lubieno, profitanalizo, listkomparo, konservi aferojn"
+        },
+        "fr": {
+          "description": "Analyse rentabilité locative US, importe annonces Zillow/Redfin, compare candidats, sauvegarde/retrouve via compte authentifié.",
+          "conditions": "Simulation pas approbation prêt, achat/vente exécuté ou garantie expertise. US ; couverture/précision, prix/quota non vérifiés.",
+          "data": "Politique dédiée18/4 : OAuth nom/email/URL avatar, adresse/valeurs/analyse bien et logs techniques. Railway SQLite durant compte actif, suppression dossier, demande suppression compte traitée30j. Pas entraînement données dossiers ni accès autres services Google.",
+          "aliases": "bien locatif US, rentabilité, comparer annonces, sauvegarder dossiers"
+        },
+        "es": {
+          "description": "Analiza rentabilidad alquiler inversión EEUU, importa anuncios Zillow/Redfin, compara candidatos, guarda/consulta en cuenta autenticada.",
+          "conditions": "Simulación no aprobación préstamo, compra/venta ejecutada ni garantía tasación. EEUU; cobertura/precisión, precio/cupo sin verificar.",
+          "data": "Política específica18/4: OAuth nombre/email/URL foto, dirección/valores/análisis inmueble y logs técnicos. Railway SQLite cuenta activa, borrar caso individual, solicitud eliminar cuenta procesada30d. Sin entrenamiento datos casos ni acceso otros Google.",
+          "aliases": "inmueble alquiler EEUU, rentabilidad, comparar anuncios, guardar casos"
+        },
+        "de": {
+          "description": "US-Mietinvestment-Rentabilität, importiert Zillow/Redfin-Angebote, vergleicht, speichert/ruft im authentifizierten Konto ab.",
+          "conditions": "Simulation keine Kreditzusage, Kauf-/Verkaufsausführung oder Bewertungsgarantie. US; Abdeckung/Genauigkeit, Preis/Quote ungeprüft.",
+          "data": "Spezifische Richtlinie18.4.: OAuth Name/E-Mail/Avatar-URL, Objektadresse/Werte/Analyse und Techniklogs. Railway SQLite bei aktivem Konto, einzelne Deals löschbar, Kontolöschantrag30T bearbeitet. Kein Training mit Dealdaten oder anderer Google-Dienstzugriff.",
+          "aliases": "US-Mietobjekt, Rentabilität, Angebote vergleichen, Deals speichern"
+        },
+        "pt": {
+          "description": "Analisa rentabilidade aluguel investimento EUA, importa anúncios Zillow/Redfin, compara candidatos, salva/consulta conta autenticada.",
+          "conditions": "Simulação não aprovação crédito, compra/venda executada ou garantia avaliação. EUA; cobertura/precisão, preço/cota não verificados.",
+          "data": "Política específica18/4: OAuth nome/email/URL avatar, endereço/valores/análise imóvel e logs técnicos. Railway SQLite conta ativa, apagar caso individual, pedido excluir conta processado30d. Sem treino dados casos nem acesso outros Google.",
+          "aliases": "imóvel aluguel EUA, rentabilidade, comparar anúncios, salvar casos"
+        },
+        "zh": {
+          "description": "美国出租投资房产盈利分析，导入Zillow/Redfin挂牌、比较候选并认证账户保存再查。",
+          "conditions": "模拟非贷款批准买卖执行或估价保证。美国范围，覆盖准确性价格额度未核实。",
+          "data": "4/18专属政策OAuth姓名邮箱头像URL、房产地址数值分析技术日志。Railway SQLite账户有效期保存，可删单项目，删账户请求30天处理。不用项目数据训练，不访问Google其他服务。",
+          "aliases": "美国租赁房产、盈利分析、房源比较、项目保存"
+        },
+        "ko": {
+          "description": "미국 임대 투자 물건 수익 분석, Zillow/Redfin 매물 가져오기, 후보 비교, 인증 계정 저장/재조회.",
+          "conditions": "시뮬레이션 대출 승인·매수/매도 실행·감정 보장 아님. 미국 대상, 범위/정확도·가격·한도 미확인.",
+          "data": "4/18 전용 정책 OAuth 이름/이메일/이미지 URL, 주소·수치·분석·기술 로그. Railway SQLite 계정 유효 중 저장, 개별 건 삭제, 계정 삭제 요청30일 처리. 거래 후보 데이터 학습 없음, Google 타 서비스 접근 없음.",
+          "aliases": "미국 임대 부동산, 수익 분석, 매물 비교, 후보 저장"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1289行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
