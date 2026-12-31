@@ -1,0 +1,627 @@
+{
+  "schema_version": 1,
+  "batch": 492,
+  "created_at_jst": "2026-12-31T11:23:00+09:00",
+  "research_parent": "59745821610242974be3684d6e9d3de0c938d033",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した現行固定ID観測の9言語翻訳・用途語。旧名簿の本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "既存本文・旧詳細・品質記録を照合。旧画像ID未確定。新規本文再確認・接続なし。",
+    "GEMBA読取と一般API、イベント候補と申込、SNS計画と公開、採用シグナルと本人意思、Mextic外部読取と内蔵管理を区別。個人追跡・探索手順なし。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "plugin_asdk_app_6a2ab57980b48191aaae2de40f06dcba": {
+      "observed_official_id": "plugin_asdk_app_6a2ab57980b48191aaae2de40f06dcba",
+      "name": "Gemba",
+      "provider": "Gemba Commerce",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a2ab57980b48191aaae2de40f06dcba?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_599_2026-12-13.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a2ab57980b48191aaae2de40f06dcba?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/gemba_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Gemba Commerce"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2521_2026-12-27.json",
+          "roster_id": "atlas-pdf-business-p07r24",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://docs.gembacommerce.com/terms",
+        "https://docs.gembacommerce.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-business-p07r24",
+        "name": "Gemba",
+        "position": 3899,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "認証GEMBAの法人営業売上・利益率・顧客・注文・商品・売掛残高・目標を参照。",
+          "conditions": "OAuth明示認可、組織/役割別読取専用。営業/管理者と顧客本人の閲覧範囲別。販売決済なし、一般API注文作成更新は別。料金・枠・地域・動作未確認。",
+          "data": "役割により顧客連絡・住所・税ID・請求/残高/信用枠・担当者等を選択AIへ提供可能。認証情報非返却、通常運用/安全ログ以外追加照会保存なしと説明。ログ期限/AI保持不明。会話メモリ共有別。",
+          "aliases": "法人営業売上、利益率分析、注文参照、売掛残高、営業目標"
+        },
+        "en": {
+          "description": "Reads sales, margins, customers, orders, products, receivables and goals in authenticated GEMBA B2B workspace.",
+          "conditions": "Explicit OAuth, organization/role read-only; sales/admin vs customer own view distinct. No selling/payment; general API order creation/update separate. Fees, limits, regions and operation unverified.",
+          "data": "Role may expose customer contact/address/tax ID, billing/balance/credit limit/staff to chosen AI. No credentials returned. Says no additional query storage beyond operations/security logs; log term/AI retention unknown. Chat/memory sharing separate.",
+          "aliases": "B2B sales review, margin analysis, order review, receivables, sales goals"
+        },
+        "eo": {
+          "description": "Legas vendojn, marĝenojn, klientojn, mendojn, varojn, ricevendajn saldojn kaj celojn en aŭtentikigita GEMBA B2B-laborspaco.",
+          "conditions": "Eksplicita OAuth, organiza/rola nurlegado; vendo/admin kontraŭ propra klientvido apartaj. Neniu vendado/pago; ĝenerala API-mendkreado/ĝisdatigo aparte. Kotizoj, limoj, regionoj kaj funkciado nekontrolitaj.",
+          "data": "Rolo povas malkaŝi klientkontakt/adres/impost-ID, faktur/saldo/kreditlimo/personaro al elektita AI. Rajtigiloj ne redonataj. Laŭ priskribo neniu plia demando-konservado krom operaciaj/sekurecprotokoloj; protokoltempo/AI-reteno nekonataj. Platforma kunhavigo aparta.",
+          "aliases": "B2B-vendrevizio, marĝenanalizo, mendrevizio, ricevendaj saldoj, vendoceloj"
+        },
+        "fr": {
+          "description": "Lit ventes, marges, clients, commandes, produits, créances et objectifs espace GEMBA B2B authentifié.",
+          "conditions": "OAuth explicite, lecture seule organisation/rôle ; vue vente/admin vs client propre distincte. Ni vente ni paiement ; création/mise à jour commande API générale distincte. Tarifs, limites, régions et fonctionnement non vérifiés.",
+          "data": "Selon rôle contact/adresse/ID fiscal, factures/solde/crédit/responsable vers IA choisie. Identifiants non retournés. Dit pas stockage supplémentaire requêtes hors logs opération/sécurité ; durée logs/rétention IA inconnues. Partage chats/mémoire distinct.",
+          "aliases": "ventes B2B, analyse marge, consulter commandes, créances, objectifs vente"
+        },
+        "es": {
+          "description": "Lee ventas, márgenes, clientes, pedidos, productos, cuentas cobrar y metas workspace GEMBA B2B autenticado.",
+          "conditions": "OAuth explícito, solo lectura organización/rol; ventas/admin vs vista propia cliente distintas. Sin ventas/pagos; crear/actualizar pedidos API general aparte. Precios, límites, regiones y operación sin verificar.",
+          "data": "Según rol contacto/dirección/ID fiscal, facturas/saldo/crédito/personal a IA elegida. Credenciales no retornadas. Dice sin almacenar consultas adicional a logs operación/seguridad; plazo logs/retención IA inciertos. Chats/memoria aparte.",
+          "aliases": "ventas B2B, análisis margen, consultar pedidos, cuentas cobrar, metas ventas"
+        },
+        "de": {
+          "description": "Liest Verkäufe, Margen, Kunden, Bestellungen, Produkte, Forderungen und Ziele im authentifizierten GEMBA-B2B-Workspace.",
+          "conditions": "Explizites OAuth, Organisation/Rolle nur Lesen; Vertriebs-/Adminsicht ≠ eigene Kundensicht. Kein Verkauf/Zahlung; allgemeine API-Bestellanlage/-änderung separat. Kosten, Limits, Regionen, Betrieb ungeprüft.",
+          "data": "Je Rolle Kontakt/Adresse/Steuer-ID, Abrechnung/Saldo/Kreditlimit/Personal an gewählte KI möglich. Anmeldedaten nicht ausgegeben. Laut Anbieter keine zusätzliche Abfragespeicherung außer Betriebs-/Sicherheitslogs; Dauer/KI-Aufbewahrung unklar. Chat-/Memory-Freigabe separat.",
+          "aliases": "B2B-Verkaufsübersicht, Margenanalyse, Bestellübersicht, Forderungen, Vertriebsziele"
+        },
+        "pt": {
+          "description": "Lê vendas, margens, clientes, pedidos, produtos, contas receber e metas workspace GEMBA B2B autenticado.",
+          "conditions": "OAuth explícito, só leitura organização/papel; vendas/admin versus visão própria cliente distintos. Sem vendas/pagamentos; criar/atualizar pedidos API geral separado. Preços, limites, regiões e operação não verificados.",
+          "data": "Conforme papel contato/endereço/ID fiscal, faturamento/saldo/crédito/pessoal para IA escolhida. Credenciais não retornadas. Diz sem armazenamento extra consultas além logs operação/segurança; prazo logs/retenção IA incertos. Chats/memória separados.",
+          "aliases": "vendas B2B, análise margem, consultar pedidos, contas receber, metas vendas"
+        },
+        "zh": {
+          "description": "读取认证GEMBA B2B工作区销售利润率客户订单商品应收余额目标。",
+          "conditions": "明确OAuth，组织角色只读，销售管理员与客户本人视图不同。不销售支付，通用API创建更新订单另计。费用额度地区运行未验证。",
+          "data": "按角色可能向选定AI提供客户联系地址税号计费余额信用额员工等。不返回凭据，称除运营安全日志不额外存查询，日志期限AI保留未知。聊天记忆共享另计。",
+          "aliases": "B2B销售查看，利润率分析，订单查看，应收余额，销售目标"
+        },
+        "ko": {
+          "description": "인증 GEMBA B2B 워크스페이스 판매·마진·고객·주문·상품·미수 잔액·목표 조회.",
+          "conditions": "명시 OAuth, 조직/역할별 읽기 전용, 영업/관리자와 고객 본인 범위 별개. 판매/결제 없음, 일반 API 주문 생성/갱신 별개. 요금·한도·지역·동작 미확인.",
+          "data": "역할별 고객 연락/주소/세금ID·청구/잔액/신용한도·담당자 선택 AI 제공 가능. 인증 정보 미반환, 운영/보안 로그 외 추가 조회 저장 없음 설명. 로그 기간/AI 보존 불명. 대화·메모리 공유 별개.",
+          "aliases": "B2B 판매 조회, 마진 분석, 주문 조회, 미수 잔액, 영업 목표"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a7b24cde5c88191a9b34f7e9d845e2e": {
+      "observed_official_id": "plugin_asdk_app_6a7b24cde5c88191a9b34f7e9d845e2e",
+      "name": "Events Match",
+      "provider": "ANDALINE ESTHER THEANACHO",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7b24cde5c88191a9b34f7e9d845e2e?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_563_2026-12-13.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-13",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a7b24cde5c88191a9b34f7e9d845e2e?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/events-match_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "ANDALINE ESTHER THEANACHO"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://events-match.vercel.app/terms",
+        "https://events-match.vercel.app/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-business-p07r25",
+        "name": "Events Match",
+        "position": 3900,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "起業家・制作者・営業/販促・投資家向けイベント候補を役割/業界/地域/段階/予算/目的から選び理由・公式リンク・準備案。",
+          "conditions": "適合度目安、開催/入場/資金調達/商談成立保証なし。主催者が費用条件最新情報管理。登録/チケット手配明記なし。固有料金・枠・地域・動作未確認。",
+          "data": "推薦に役割等使用、MCP入力意図的保存なしと説明。Web口座/計画保存時はプロフィール・計画・節目保持、削除管理。意見送信・AI会話保持別。",
+          "aliases": "業界イベント検索、起業家イベント、イベント準備、商談イベント、公式イベントリンク"
+        },
+        "en": {
+          "description": "Recommends events for founders, creators, sales/marketing and investors by role, industry, region, stage, budget and objective, with reasons, official links and prep plans.",
+          "conditions": "Fit indicative, no guarantee of event, admission, funding or deal. Organizers control fees/terms/latest info. Registration/ticketing not listed. Connector fees, limits, regions and operation unverified.",
+          "data": "Uses role etc.; says no intentional MCP input storage. Web account/saved plans retain profiles, plans, milestones with deletion controls. Feedback and AI chat retention separate.",
+          "aliases": "industry event search, founder events, event preparation, networking events, official event links"
+        },
+        "eo": {
+          "description": "Rekomendas eventojn por fondintoj, kreantoj, vendo/merkatado kaj investantoj laŭ rolo, sektoro, regiono, stadio, buĝeto kaj celo, kun kialoj, oficialaj ligiloj kaj preparplanoj.",
+          "conditions": "Taŭgeco indika; neniu garantio de evento, eniro, financado aŭ interkonsento. Organizantoj regas kotizojn/kondiĉojn/aktualajn informojn. Registriĝo/biletoj ne listigitaj. Konektilkotizoj, limoj, regionoj kaj funkciado nekontrolitaj.",
+          "data": "Uzas rolon ktp.; laŭ priskribo ne intence konservas MCP-enigon. Reta konto/konservitaj planoj retenas profilojn, planojn, mejloŝtonojn kun forigregiloj. Retrosciigo kaj AI-babilreteno apartaj.",
+          "aliases": "sektora eventserĉo, fondinteventoj, eventpreparo, interkonektaj eventoj, oficialaj eventligiloj"
+        },
+        "fr": {
+          "description": "Recommande événements fondateurs, créateurs, vente/marketing, investisseurs selon rôle, secteur, région, stade, budget, objectif ; raisons, liens officiels, préparation.",
+          "conditions": "Adéquation indicative, sans garantie tenue, admission, financement ou affaire. Organisateurs gèrent prix/conditions/actualité. Inscription/billetterie non listées. Tarifs connecteur, limites, régions, fonctionnement non vérifiés.",
+          "data": "Utilise rôle etc.; dit ne pas conserver intentionnellement entrées MCP. Compte Web/plans sauvegardés conservent profil, plans, jalons avec suppression. Feedback et rétention chat IA distincts.",
+          "aliases": "recherche événements secteur, événements entrepreneurs, préparation événement, réseautage, liens officiels"
+        },
+        "es": {
+          "description": "Recomienda eventos fundadores, creadores, ventas/marketing e inversores por rol, sector, región, etapa, presupuesto, objetivo; motivos, enlaces oficiales y preparación.",
+          "conditions": "Ajuste orientativo, sin garantía evento, entrada, financiación o negocio. Organizadores controlan precios/condiciones/actualidad. Registro/entradas no listados. Tarifas conector, límites, regiones y operación sin verificar.",
+          "data": "Usa rol etc.; declara no guardar entradas MCP intencionalmente. Cuenta web/planes guardados retienen perfil, planes, hitos con eliminación. Feedback y retención chat IA aparte.",
+          "aliases": "buscar eventos sector, eventos emprendedores, preparar evento, networking, enlaces oficiales"
+        },
+        "de": {
+          "description": "Empfiehlt Events für Gründer, Creator, Vertrieb/Marketing und Investoren nach Rolle, Branche, Region, Phase, Budget, Ziel samt Gründen, offiziellen Links und Vorbereitung.",
+          "conditions": "Passung nur Hinweis, keine Garantie für Event/Zutritt/Finanzierung/Deal. Veranstalter bestimmen Kosten/Bedingungen/Aktualität. Anmeldung/Tickets nicht genannt. Connector-Kosten, Limits, Regionen, Betrieb ungeprüft.",
+          "data": "Nutzt Rolle usw.; laut Anbieter keine absichtliche MCP-Eingabespeicherung. Webkonto/gespeicherte Pläne behalten Profil, Pläne, Meilensteine mit Löschoption. Feedback und KI-Chat-Aufbewahrung separat.",
+          "aliases": "Brancheneventsuche, Gründerevents, Eventvorbereitung, Networkingevents, offizielle Eventlinks"
+        },
+        "pt": {
+          "description": "Recomenda eventos fundadores, criadores, vendas/marketing e investidores por papel, setor, região, estágio, orçamento, objetivo; motivos, links oficiais e preparação.",
+          "conditions": "Adequação indicativa, sem garantia evento, entrada, financiamento ou negócio. Organizadores controlam preços/condições/atualidade. Registro/ingresso não listados. Tarifas conector, limites, regiões e operação não verificados.",
+          "data": "Usa papel etc.; declara não guardar entradas MCP intencionalmente. Conta web/planos salvos retêm perfil, planos, marcos com exclusão. Feedback e retenção chat IA separados.",
+          "aliases": "buscar eventos setor, eventos empreendedores, preparar evento, networking, links oficiais"
+        },
+        "zh": {
+          "description": "按角色行业地区阶段预算目的推荐创业者创作者销售营销投资者活动，理由官方链接准备计划。",
+          "conditions": "匹配仅参考，不保证举办入场融资交易。主办方管理费用条件最新信息。未列报名票务。连接器费用额度地区运行未验证。",
+          "data": "使用角色等，称不故意保存MCP输入。网页账户保存计划保留档案计划里程碑可删除。反馈及AI聊天保留另计。",
+          "aliases": "行业活动搜索，创业活动，活动准备，交流活动，官方活动链接"
+        },
+        "ko": {
+          "description": "창업자·크리에이터·영업/마케팅·투자자 이벤트를 역할/업종/지역/단계/예산/목표별 추천, 이유·공식 링크·준비 계획.",
+          "conditions": "적합 참고, 개최/입장/자금조달/거래 보장 없음. 주최자 비용/조건/최신 정보 관리. 등록/티켓 명시 없음. 연결 요금·한도·지역·동작 미확인.",
+          "data": "역할 등 이용, MCP 입력 의도적 저장 없음 설명. 웹 계정/계획 저장 시 프로필·계획·단계 보존·삭제 관리. 의견 전송·AI 대화 보존 별개.",
+          "aliases": "업계 이벤트 검색, 창업 이벤트, 행사 준비, 네트워킹 행사, 공식 링크"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a760fb673f481918fe419964ecf7085": {
+      "observed_official_id": "plugin_asdk_app_6a760fb673f481918fe419964ecf7085",
+      "name": "Socializioz",
+      "provider": "socializioz",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a760fb673f481918fe419964ecf7085?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_831_2026-12-15.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a760fb673f481918fe419964ecf7085?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/socializioz_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "socializioz"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2521_2026-12-27.json",
+          "roster_id": "atlas-pdf-business-p07r26",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://socializioz.com/termsofservice",
+        "https://socializioz.com/privacypolicy",
+        "https://socializioz.com/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-business-p07r26",
+        "name": "Socializioz",
+        "position": 3901,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "SNSキャンペーン計画・投稿草案・承認・素材、予約/再予約/公開を扱う。",
+          "conditions": "既存接続先OAuth範囲、草案・承認と実予約/公開別。媒体別権限・強制確認・料金/契約・枠・動作未確認。",
+          "data": "媒体投稿/承認記録と提供元処理別、固有保持不明。会話メモリ共有別。",
+          "aliases": "SNS投稿計画、投稿下書き、投稿予約、再予約、承認管理"
+        },
+        "en": {
+          "description": "Social campaign planning, post drafts, approvals, media, scheduling/rescheduling and publishing.",
+          "conditions": "Existing linked accounts and OAuth scope; drafts/approvals distinct from actual scheduling/publishing. Platform rights, mandatory confirmations, fees/contract, limits and operation unverified.",
+          "data": "Platform posts/approval records separate from provider handling; specific retention unknown. Chat/memory sharing separate.",
+          "aliases": "social post planning, post drafts, scheduling, rescheduling, approval management"
+        },
+        "eo": {
+          "description": "Socireta kampanjplanado, afiŝmalnetoj, aproboj, materialoj, planado/replanado kaj publikigo.",
+          "conditions": "Ekzistantaj konektitaj kontoj/OAuth; malneto/aprobo apartaj de reala planado/publikigo. Platformaj rajtoj, devigaj konfirmoj, kotizoj/kontrakto, limoj kaj funkciado nekontrolitaj.",
+          "data": "Platformaj afiŝoj/aprobregistroj apartaj de provizanta traktado; specifa reteno nekonata. Platforma kunhavigo aparta.",
+          "aliases": "socireta afiŝplanado, afiŝmalnetoj, planado, replanado, aprobadministrado"
+        },
+        "fr": {
+          "description": "Planification campagnes sociales, brouillons, approbations, médias, programmation/reprogrammation/publication.",
+          "conditions": "Comptes connectés et portée OAuth ; brouillons/approbations distincts de programmation/publication réelles. Droits plateformes, confirmations obligatoires, tarifs/contrat, limites et fonctionnement non vérifiés.",
+          "data": "Posts/approbations plateformes distincts traitement fournisseur ; rétention spécifique inconnue. Partage chats/mémoire distinct.",
+          "aliases": "planification posts sociaux, brouillons, programmation, reprogrammation, gestion approbations"
+        },
+        "es": {
+          "description": "Planificación campañas sociales, borradores, aprobación, medios, programar/reprogramar/publicar.",
+          "conditions": "Cuentas conectadas y alcance OAuth; borrador/aprobación distintos de programación/publicación real. Permisos plataforma, confirmación obligatoria, tarifas/contrato, límites y operación sin verificar.",
+          "data": "Publicaciones/aprobaciones plataforma distintas tratamiento proveedor; retención específica incierta. Chats/memoria aparte.",
+          "aliases": "planificación publicaciones sociales, borradores, programación, reprogramación, gestión aprobaciones"
+        },
+        "de": {
+          "description": "Social-Kampagnenplanung, Postentwürfe, Freigaben, Medien, Planung/Umplanung/Veröffentlichung.",
+          "conditions": "Verbundene Konten/OAuth-Umfang; Entwürfe/Freigaben getrennt von realer Planung/Publikation. Plattformrechte, Pflichtbestätigungen, Kosten/Vertrag, Limits, Betrieb ungeprüft.",
+          "data": "Plattformposts/Freigabedaten getrennt von Anbieterverarbeitung; spezifische Aufbewahrung unklar. Chat-/Memory-Freigabe separat.",
+          "aliases": "Socialpost-Planung, Postentwürfe, Terminplanung, Umplanung, Freigabeverwaltung"
+        },
+        "pt": {
+          "description": "Planejamento campanhas sociais, rascunhos, aprovações, mídia, agendar/reagendar/publicar.",
+          "conditions": "Contas conectadas e escopo OAuth; rascunho/aprovação distintos de agendamento/publicação real. Permissões plataforma, confirmações obrigatórias, tarifas/contrato, limites e operação não verificados.",
+          "data": "Publicações/aprovações plataforma distintas tratamento provedor; retenção específica incerta. Chats/memória separados.",
+          "aliases": "planejamento publicações sociais, rascunhos, agendamento, reagendamento, gestão aprovações"
+        },
+        "zh": {
+          "description": "社交活动计划帖子草稿审批素材、预约改期及发布。",
+          "conditions": "已有连接账户OAuth范围；草稿审批不同于实际预约发布。平台权限强制确认费用合同额度运行未验证。",
+          "data": "平台帖子审批记录与提供方处理不同，具体保留未知。聊天记忆共享另计。",
+          "aliases": "社交帖子计划，帖子草稿，预约发布，改期，审批管理"
+        },
+        "ko": {
+          "description": "SNS 캠페인 계획·게시 초안·승인·소재·예약/재예약/게시.",
+          "conditions": "기존 연결 계정 OAuth 범위, 초안/승인과 실제 예약/게시 별개. 매체 권한·강제 확인·요금/계약·한도·동작 미확인.",
+          "data": "매체 게시/승인 기록과 제공자 처리 별개, 구체 보존 불명. 대화·메모리 공유 별개.",
+          "aliases": "SNS 게시 계획, 게시 초안, 게시 예약, 재예약, 승인 관리"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a9d5cb3e3f48191bf7824a9d15801f9": {
+      "observed_official_id": "plugin_asdk_app_6a9d5cb3e3f48191bf7824a9d15801f9",
+      "name": "Lusha Talent Sourcing",
+      "provider": "Lusha",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9d5cb3e3f48191bf7824a9d15801f9?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_727_2026-12-14.json",
+          "index": 0,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a9d5cb3e3f48191bf7824a9d15801f9?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/lusha-talent-sourcing_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Lusha"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.lusha.com/legal/terms_and_conditions-2/",
+        "https://www.lusha.com/legal/privacy-notice/",
+        "https://www.lusha.com/blog/lusha-talent-sourcing/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-business-p07r27",
+        "name": "Lusha Talent Sourcing",
+        "position": 3902,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "採用向けの候補情報・職業上の動向参照、候補リスト保存/追跡、選択候補の業務連絡先情報表示を案内。",
+          "conditions": "有効Lusha口座、B2B版別掲載。推定シグナル≠本人転職意思/連絡同意/採否。表示と送信別。一般プラン枠を当該版に一般化せず、料金・枠・地域・動作未確認。",
+          "data": "一般規約の社内採用条件・方針確認。職業/連絡情報の個別保持・共有期限不明。会話メモリ共有別。",
+          "aliases": "採用情報参照、候補リスト管理、採用資料整理"
+        },
+        "en": {
+          "description": "Describes recruiting candidate information and professional signals, list saving/tracking and display of selected business contact information.",
+          "conditions": "Active Lusha account, distinct B2B listing. Inferred signals ≠ job-change intent, contact consent or hiring outcome. Display distinct from sending. General plan limits not assumed; fees, limits, regions and operation unverified.",
+          "data": "General internal recruiting terms and privacy reviewed; specific professional/contact data retention and sharing unknown. Chat/memory sharing separate.",
+          "aliases": "recruitment information review, candidate list management, recruiting materials organization"
+        },
+        "eo": {
+          "description": "Priskribas dungajn kandidatinformojn kaj profesiajn signalojn, listkonservon/spuradon kaj montradon de elektitaj komercaj kontaktinformoj.",
+          "conditions": "Aktiva Lusha-konto, aparta B2B-listigo. Inferitaj signaloj ne ŝanĝdeziro, kontaktkonsento aŭ dungorezulto. Montrado aparta de sendo. Ĝeneralaj planlimoj ne supozataj; kotizoj, limoj, regionoj kaj funkciado nekontrolitaj.",
+          "data": "Ĝeneralaj internaj dungkondiĉoj/privateco viditaj; specifa profesia/kontakta reteno kaj kunhavigo nekonataj. Platforma kunhavigo aparta.",
+          "aliases": "dunginformrevizio, kandidatlistadministrado, dungmaterialorganizado"
+        },
+        "fr": {
+          "description": "Décrit informations candidats et signaux professionnels, sauvegarde/suivi listes, affichage contacts professionnels sélectionnés.",
+          "conditions": "Compte Lusha actif, fiche B2B distincte. Signaux déduits ≠ intention de changer emploi, consentement contact ou décision embauche. Affichage distinct envoi. Limites générales non présumées ; tarifs, limites, régions, fonctionnement non vérifiés.",
+          "data": "Conditions recrutement interne et confidentialité générales consultées ; rétention/partage données professionnelles/contacts spécifiques inconnus. Partage chats/mémoire distinct.",
+          "aliases": "consultation informations recrutement, gestion liste candidats, organiser dossiers recrutement"
+        },
+        "es": {
+          "description": "Describe información candidatos y señales profesionales, guardar/seguir listas y mostrar contacto profesional seleccionado.",
+          "conditions": "Cuenta Lusha activa, ficha B2B distinta. Señales inferidas ≠ intención cambio empleo, consentimiento contacto o contratación. Mostrar distinto enviar. No asumir límites generales; precios, límites, regiones y operación sin verificar.",
+          "data": "Términos generales contratación interna y privacidad consultados; retención/compartir datos profesionales/contactos específicos inciertos. Chats/memoria aparte.",
+          "aliases": "consultar información contratación, gestión lista candidatos, organizar documentos contratación"
+        },
+        "de": {
+          "description": "Beschreibt Bewerberinformationen und berufliche Signale, Listen speichern/verfolgen, ausgewählte Geschäftskontaktdaten anzeigen.",
+          "conditions": "Aktives Lusha-Konto, separater B2B-Eintrag. Abgeleitete Signale ≠ Wechselwille, Kontaktzustimmung oder Einstellungsentscheidung. Anzeige getrennt von Versand. Allgemeine Tariflimits nicht vorausgesetzt; Kosten, Limits, Regionen, Betrieb ungeprüft.",
+          "data": "Allgemeine interne Recruitingbedingungen/Datenschutz geprüft; spezifische Berufs-/Kontaktdatenaufbewahrung und Freigabe unklar. Chat-/Memory-Freigabe separat.",
+          "aliases": "Recruitinginformationen, Kandidatenlistenverwaltung, Recruitingunterlagen organisieren"
+        },
+        "pt": {
+          "description": "Descreve informação candidatos e sinais profissionais, salvar/acompanhar listas e exibir contato profissional selecionado.",
+          "conditions": "Conta Lusha ativa, ficha B2B distinta. Sinais inferidos ≠ intenção mudar emprego, consentimento contato ou contratação. Exibir distinto enviar. Não assumir limites gerais; preços, limites, regiões e operação não verificados.",
+          "data": "Termos gerais recrutamento interno e privacidade consultados; retenção/compartilhamento dados profissionais/contatos específicos incertos. Chats/memória separados.",
+          "aliases": "consultar informação recrutamento, gestão lista candidatos, organizar documentos recrutamento"
+        },
+        "zh": {
+          "description": "介绍招聘候选信息及职业信号、保存追踪名单、显示选定业务联系信息。",
+          "conditions": "有效Lusha账户，与B2B版不同。推断信号非本人跳槽意愿联系同意录用结果。显示非发送。不假定通用套餐额度，费用额度地区运行未验证。",
+          "data": "参考一般内部招聘条款隐私，具体职业联系数据保留共享未知。聊天记忆共享另计。",
+          "aliases": "招聘信息查看，候选名单管理，招聘材料整理"
+        },
+        "ko": {
+          "description": "채용 후보 정보·직업상 신호 조회, 후보 목록 저장/추적, 선택 업무 연락 정보 표시 안내.",
+          "conditions": "유효 Lusha 계정, B2B판 별개. 추정 신호≠이직 의사/연락 동의/채용 결과. 표시/전송 별개. 일반 플랜 한도 가정 금지, 요금·한도·지역·동작 미확인.",
+          "data": "일반 사내 채용 약관/개인정보 정책 확인, 구체 직업/연락 정보 보존·공유 불명. 대화·메모리 공유 별개.",
+          "aliases": "채용 정보 조회, 후보 목록 관리, 채용 자료 정리"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "plugin_asdk_app_6a6b9ba227408191a9b71ea02651d532": {
+      "observed_official_id": "plugin_asdk_app_6a6b9ba227408191a9b71ea02651d532",
+      "name": "Mextic IoT",
+      "provider": "Mextic",
+      "version": "1.0.2",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6b9ba227408191a9b71ea02651d532",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/business_B013_body_recheck_2418_2026-12-26.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a6b9ba227408191a9b71ea02651d532",
+          "version": "1.0.2"
+        },
+        {
+          "path": "inventory/plugin_details/mextic-iot_full_body_2026-12-26_2418.json",
+          "scope": "same_observation_recovered_detail_not_additional_body_check",
+          "checked_on": "2026-12-26",
+          "version": "1.0.2",
+          "provider": "Mextic"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://mextic.app/politicas-servicio",
+        "https://mextic.app/aviso-de-privacidad"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-business-p07r28",
+        "name": "Mextic IoT",
+        "position": 3903,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "自社車両フリート運用・燃料効率・整備予定、低温物流の冷蔵設備/車両の温度・警報・集計参照。",
+          "conditions": "契約・既存車両割当権限内、外部AI作成/変更/削除不可、内蔵Mextor管理別。一般月額モジュール/稼働台数、年12月対11月分前払原則返金なし、未払停止。固有料金/地域/動作未確認。",
+          "data": "問い合わせと必要フリート情報OpenAI/Anthropicへ、認証情報なし。外部AI読取・技術ログ保持・応答本文非保存は内蔵会話履歴別。テレメトリ通常2年、顧客契約中+5年、法例外、米国等移転/委託。位置情報機微注意。",
+          "aliases": "フリート運用集計、燃料効率、整備予定参照、低温物流温度、温度警報"
+        },
+        "en": {
+          "description": "Own fleet operations, fuel efficiency, maintenance schedules and cold-chain facility/vehicle temperature alerts and aggregates.",
+          "conditions": "Contract/assigned vehicle rights. External AI read-only no create/update/delete, built-in Mextor management separate. General monthly modules/active units; annual12 months prepaid for11, generally nonrefundable, suspension for nonpayment. Connector fees/regions/operation unverified.",
+          "data": "Queries and necessary fleet data to OpenAI/Anthropic, not credentials. External technical logs/no response text distinct from Mextor chat history. Telemetry usually2 years, customer data contract+5 years, legal exceptions, transfers US etc./processors. Sensitive location data caution.",
+          "aliases": "fleet operations summary, fuel efficiency, maintenance schedule review, cold-chain temperature, temperature alerts"
+        },
+        "eo": {
+          "description": "Propra flota operacia resumo, fuelefikeco, prizorghoraroj kaj malvarmĉenaj instalaĵ/veturiltemperaturoj, alarmoj kaj agregoj.",
+          "conditions": "Kontrakto/asignitaj veturilrajtoj. Ekstera AI nurlega sen kreo/ĝisdatigo/forigo, enkonstruita Mextor-administrado aparta. Ĝenerala monata modulo/aktivaj unuoj; jara12 monatoj antaŭpago por11, ĝenerale nerepagebla, sospendo pro nepago. Konektilkotizoj/regionoj/funkciado nekontrolitaj.",
+          "data": "Demandoj kaj necesaj flotdatumoj al OpenAI/Anthropic, ne akreditaĵoj. Eksteraj teknikaj protokoloj/sen respondteksto apartaj de Mextor-babilhistorio. Telemetrio kutime2 jaroj, klientdatenoj kontrakto+5 jaroj, juraj esceptoj, transdonoj Usono ktp/prilaborantoj. Sentemaj lokdatumoj.",
+          "aliases": "flotoperacia resumo, fuelefikeco, prizorghorarrevizio, malvarmĉena temperaturo, temperaturalarmoj"
+        },
+        "fr": {
+          "description": "Consulte exploitation flotte propre, efficacité carburant, maintenance et températures/alertes/agrégats chaîne du froid véhicules et installations.",
+          "conditions": "Contrat/droits véhicules affectés. IA externe lecture seule sans création/modification/suppression ; gestion Mextor intégrée distincte. Général mensualité modules/unités actives ; annuel12 mois pour11 prépayés, généralement non remboursable, suspension impayé. Tarifs connecteur/régions/fonctionnement non vérifiés.",
+          "data": "Requête/données flotte nécessaires vers OpenAI/Anthropic, pas identifiants. Logs techniques externes/sans texte réponse distincts historique Mextor. Télémétrie normalement2 ans, données client contrat+5 ans, exceptions légales, transferts USA etc./prestataires. Données localisation sensibles.",
+          "aliases": "synthèse flotte, efficacité carburant, suivi maintenance, température chaîne froid, alertes température"
+        },
+        "es": {
+          "description": "Consulta operación flota propia, eficiencia combustible, mantenimiento y temperaturas/alertas/agregados cadena frío vehículos/instalaciones.",
+          "conditions": "Contrato/permisos vehículos asignados. IA externa solo lectura sin crear/modificar/borrar, gestión Mextor integrada aparte. General mensual módulos/unidades activas; anual12 meses por11 prepagados, normalmente sin reembolso, suspensión impago. Tarifas conector/regiones/operación sin verificar.",
+          "data": "Consulta/datos flota necesarios a OpenAI/Anthropic, no credenciales. Logs técnicos externos/sin texto respuesta distinto historial Mextor. Telemetría normalmente2 años, datos cliente contrato+5 años, excepciones legales, transferencias EEUU etc./procesadores. Datos ubicación sensibles.",
+          "aliases": "resumen flota, eficiencia combustible, revisar mantenimiento, temperatura cadena frío, alertas temperatura"
+        },
+        "de": {
+          "description": "Liest eigenen Flottenbetrieb, Kraftstoffeffizienz, Wartungspläne, Kühlkettenanlagen-/Fahrzeugtemperaturwarnungen und Aggregate.",
+          "conditions": "Vertrag/zugewiesene Fahrzeugrechte. Externe KI nur Lesen, kein Erstellen/Ändern/Löschen, integriertes Mextor-Management separat. Allgemein monatlich Module/aktive Einheiten; jährlich12 Monate für11 vorausbezahlt, meist nicht erstattbar, Sperre bei Nichtzahlung. Connector-Kosten/Regionen/Betrieb ungeprüft.",
+          "data": "Anfragen/nötige Flottendaten an OpenAI/Anthropic, keine Zugangsdaten. Externe Techniklogs/kein Antworttext getrennt Mextor-Chatverlauf. Telemetrie gewöhnlich2 Jahre, Kundendaten Vertrag+5 Jahre, gesetzliche Ausnahmen, Transfers USA etc./Dienstleister. Sensible Standortdaten.",
+          "aliases": "Flottenbetriebsübersicht, Kraftstoffeffizienz, Wartungsplanübersicht, Kühlkettentemperatur, Temperaturwarnungen"
+        },
+        "pt": {
+          "description": "Consulta operação frota própria, eficiência combustível, manutenção e temperaturas/alertas/agregados cadeia fria veículos/instalações.",
+          "conditions": "Contrato/permissões veículos atribuídos. IA externa só leitura sem criar/modificar/excluir, gestão Mextor integrada separada. Geral mensal módulos/unidades ativas; anual12 meses por11 pré-pagos, normalmente sem reembolso, suspensão inadimplência. Tarifas conector/regiões/operação não verificados.",
+          "data": "Consulta/dados frota necessários a OpenAI/Anthropic, não credenciais. Logs técnicos externos/sem texto resposta distinto histórico Mextor. Telemetria normalmente2 anos, dados cliente contrato+5 anos, exceções legais, transferências EUA etc./prestadores. Dados localização sensíveis.",
+          "aliases": "resumo frota, eficiência combustível, revisar manutenção, temperatura cadeia fria, alertas temperatura"
+        },
+        "zh": {
+          "description": "查看自有车队运营燃油效率维护计划及冷链设施车辆温度警报汇总。",
+          "conditions": "合同已分配车辆权限。外部AI只读不创建修改删除，内置Mextor管理另计。一般月费模块运行单位；年12月预付11月费用原则不退款，未付暂停。连接费地区运行未验证。",
+          "data": "查询必要车队数据给OpenAI/Anthropic，无凭据。外部技术日志不存回复正文与Mextor对话历史不同。遥测通常2年、客户数据合同期+5年、法律例外、美国等跨境及处理方。位置敏感。",
+          "aliases": "车队运营汇总，燃油效率，维护计划查看，冷链温度，温度警报"
+        },
+        "ko": {
+          "description": "자체 차량 운영·연료 효율·정비 일정, 저온 물류 시설/차량 온도·경보·집계 조회.",
+          "conditions": "계약/기존 차량 할당 권한, 외부 AI 읽기 전용 생성/변경/삭제 없음, 내장 Mextor 관리 별개. 일반 월 모듈/가동 단위, 연12개월 11개월분 선불 원칙 환불 없음, 미납 중단. 연결 요금·지역·동작 미확인.",
+          "data": "조회/필요 차량 정보 OpenAI/Anthropic 전달, 인증 정보 제외. 외부 기술 로그/응답 본문 비저장과 Mextor 대화 이력 별개. 원격 측정 통상2년, 고객 데이터 계약+5년, 법적 예외, 미국 등 이전/위탁. 위치 민감 주의.",
+          "aliases": "차량 운영 집계, 연료 효율, 정비 일정 조회, 저온 물류 온도, 온도 경보"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "未処理のlocal_or_name_body_candidate固定IDを名簿3904行以降から選択。2677,2714は固定ID本文再照合待ち。候補表示承認待ちのため独立保存のみ。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
