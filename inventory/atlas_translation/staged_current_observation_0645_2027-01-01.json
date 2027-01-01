@@ -1,0 +1,656 @@
+{
+  "schema_version": 1,
+  "batch": 645,
+  "created_at_jst": "2027-01-01T12:52:23.505+09:00",
+  "research_parent": "c8952fadcc6897024f7c7d11c07ca674ee0875b8",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Worldschedule重複表示と確定券導線、FunNow地域・一般データ、Tripuck読み取り専用・2〜5人比較、Barceló専用方針30/35日、Trailie Trip Planner見出しとTrailVerse App欄・旧版を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/worldschedule": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/worldschedule",
+      "observation_type": "source_url_observation",
+      "name": "Worldschedule",
+      "provider": "Distribusion Technologies",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/worldschedule?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1798_2026-12-22.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-22",
+          "observed_source_url": "https://chatgpt.com/plugins/worldschedule?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/worldschedule_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Distribusion Technologies"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p02l39",
+        "name": "Worldschedule",
+        "position": 1794,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "世界のバス・鉄道・空港移動を事業者網から検索し、リアルタイム運賃・在庫を案内。旧説明の公称100超国・4万超都市空港・2,500超事業者は未検証。",
+          "conditions": "会話から確定券へ進むと掲げるが決済・発券場所未検証。日本個別路線、認証、手数料、取消・運休通知不明。名簿重複表示は一件として扱う。",
+          "data": "接続時関連会話・メモリ共有の可能性。乗客情報送信先、実送信・保持未確認。",
+          "aliases": "バス鉄道検索、空港移動、運賃・在庫比較"
+        },
+        "en": {
+          "description": "Search global bus, rail and airport transfers across operators; show real-time fares and availability. Earlier provider claims of over 100 countries, 40,000 cities/airports and 2,500 operators unverified.",
+          "conditions": "Card advertises progressing to confirmed tickets from chat, but actual payment/issuance location unverified. Individual Japanese routes, authentication, fees, cancellation/disruption alerts unknown. Duplicate roster display counted once.",
+          "data": "Connection may share relevant conversations/memory. Passenger-data recipients, actual transfer and retention unverified.",
+          "aliases": "bus rail search, airport transfers, compare fares and availability"
+        },
+        "eo": {
+          "description": "Serĉu tutmondajn busojn, trajnojn kaj flughavenajn transportojn inter funkciigistoj; realtempaj tarifoj kaj disponeblo. Antaŭaj asertoj pri pli ol 100 landoj, 40 000 urboj/flughavenoj kaj 2 500 funkciigistoj nekontrolitaj.",
+          "conditions": "Karto reklamas konfirmitajn biletojn el babilejo, sed fakta pago/eldonloko nekontrolita. Individuaj japanaj itineroj, aŭtentigo, kotizoj, nuligo/interrompaj sciigoj nekonataj. Duobla nomlistmontrado kalkulata unufoje.",
+          "data": "Konekto povas kunhavigi koncernajn konversaciojn/memoron. Pasaĝerdatumaj ricevantoj, fakta transdono kaj konservado nekontrolitaj.",
+          "aliases": "busoj trajnoj, flughavenaj transportoj, kompari tarifojn kaj disponeblon"
+        },
+        "fr": {
+          "description": "Recherchez bus, trains et transferts aéroport mondiaux auprès d'opérateurs ; tarifs et disponibilités en temps réel. Anciennes annonces de plus de 100 pays, 40 000 villes/aéroports et 2 500 opérateurs non vérifiées.",
+          "conditions": "Fiche annonce billet confirmé depuis chat, mais lieu de paiement/émission non vérifié. Trajets japonais individuels, authentification, frais, annulation et alertes perturbations inconnus. Doublon de liste compté une fois.",
+          "data": "Connexion pouvant partager conversations/mémoire pertinentes. Destinataires voyageurs, transfert réel et conservation non vérifiés.",
+          "aliases": "recherche bus trains, transferts aéroport, tarifs disponibilités"
+        },
+        "es": {
+          "description": "Busca buses, trenes y traslados aeropuerto globales entre operadores; tarifas y disponibilidad en tiempo real. Afirmaciones anteriores de más de 100 países, 40.000 ciudades/aeropuertos y 2.500 operadores sin verificar.",
+          "conditions": "Ficha anuncia billete confirmado desde chat, pero lugar de pago/emisión sin verificar. Rutas japonesas individuales, autenticación, cargos, cancelación y alertas de incidencias desconocidos. Duplicado de lista contado una vez.",
+          "data": "Conexión puede compartir conversaciones/memoria pertinentes. Destinatarios datos pasajeros, transferencia real y retención sin verificar.",
+          "aliases": "buscar buses trenes, traslados aeropuerto, comparar tarifas disponibilidad"
+        },
+        "de": {
+          "description": "Suche weltweit Bus, Bahn und Flughafentransfers bei Betreibern; Echtzeitpreise und Verfügbarkeit. Frühere Anbieterangaben über 100 Länder, 40.000 Städte/Flughäfen und 2.500 Betreiber ungeprüft.",
+          "conditions": "Karte bewirbt bestätigtes Ticket aus Chat; tatsächlicher Zahlungs-/Ausstellungsort ungeprüft. Einzelne Japan-Strecken, Authentifizierung, Gebühren, Storno/Störungsmeldungen unbekannt. Doppelte Listenanzeige einmal gezählt.",
+          "data": "Verbindung kann relevante Gespräche/Erinnerungen teilen. Passagierdatenempfänger, tatsächliche Übermittlung und Speicherung ungeprüft.",
+          "aliases": "Bus Bahn Suche, Flughafentransfers, Preise Verfügbarkeit"
+        },
+        "pt": {
+          "description": "Busque ônibus, trens e traslados aeroportos globais entre operadoras; tarifas e disponibilidade em tempo real. Alegações anteriores de mais de 100 países, 40.000 cidades/aeroportos e 2.500 operadoras não verificadas.",
+          "conditions": "Ficha anuncia bilhete confirmado pelo chat, mas local de pagamento/emissão não verificado. Rotas japonesas individuais, autenticação, taxas, cancelamento e alertas desconhecidos. Duplicata da lista contada uma vez.",
+          "data": "Conexão pode compartilhar conversas/memória pertinentes. Destinatários de dados passageiros, envio real e retenção não verificados.",
+          "aliases": "buscar ônibus trens, traslados aeroporto, comparar tarifas disponibilidade"
+        },
+        "zh": {
+          "description": "从运营商网络搜索全球巴士铁路机场接送，显示实时票价库存。旧宣传超过100国、4万城市机场、2,500运营商未验证。",
+          "conditions": "卡片宣称对话内取得确认票，但实际支付出票位置未验证。日本个别线路、认证、手续费、取消停运通知不明。名簿重复显示只计一次。",
+          "data": "连接可能共享相关对话记忆。乘客数据接收方、实际传输保留未验证。",
+          "aliases": "巴士铁路搜索、机场接送、票价库存比较"
+        },
+        "ko": {
+          "description": "세계 버스·철도·공항 이동을 운영사망에서 검색, 실시간 운임·재고 안내. 이전 공칭 100개국·4만 도시/공항·2,500개 운영사 초과 미검증.",
+          "conditions": "채팅에서 확정 승차권 진행을 내세우지만 결제·발권 장소 미검증. 일본 개별 노선·인증·수수료·취소·운휴 알림 불명. 명부 중복 표시 1건으로 집계.",
+          "data": "연결 시 관련 대화·메모리 공유 가능. 승객 정보 수신처·실제 전송·보관 미확인.",
+          "aliases": "버스 철도 검색, 공항 이동, 운임 재고 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/funnow": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/funnow",
+      "observation_type": "source_url_observation",
+      "name": "FunNow",
+      "provider": "FunNow Ltd.",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/funnow?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2136_2026-12-24.json",
+          "index": 5,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/funnow?locale=id-ID",
+          "version": "3.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/funnow_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "3.0.0",
+          "provider": "FunNow Ltd."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.myfunnow.com/en/terms/privacy",
+        "https://www.myfunnow.com/en/terms/consumer"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p02l40",
+        "name": "FunNow",
+        "position": 1795,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "台湾・日本・香港・タイ・マレーシア・シンガポール・フィリピンの主要都市で飲食店を位置・好み・目的・日時から探し、直前空席・割引比較。例文は中・タイ・英語。",
+          "conditions": "予約説明と成立・決済先・割引保証を区別。一般規約の注文取消とMCP手順は別。料金・店舗実態・枠未確認。",
+          "data": "一般方針：地域事業体・親会社、履行に必要な氏名・連絡先を予約先へ、AWS日本等越境処理、位置・端末・取引・任意メッセージ、目的に必要期間。第三者広告別条件。ログアウト/アンインストールはサーバー削除でない。MCP位置取得・検索ログ保持不明、接続時関連会話・メモリ共有の可能性。",
+          "aliases": "直前レストラン空席、飲食店割引、会食候補"
+        },
+        "en": {
+          "description": "Find restaurants in major cities in Taiwan, Japan, Hong Kong, Thailand, Malaysia, Singapore and Philippines by location, preferences, occasion and date/time; compare last-minute tables and discounts. Chinese/Thai/English examples.",
+          "conditions": "Booking claims distinct from confirmed booking, payment destination and discount guarantee. General order/cancellation terms separate from MCP workflow. Fees, actual restaurants and limits unverified.",
+          "data": "General policy: regional entities/parent, names/contacts needed for fulfillment shared with venue, cross-border processing including AWS Japan, location/device/transactions/optional messages, purpose-based retention. Third-party ads separate. Logout/uninstall not server deletion. MCP location/log retention unknown; connection may share relevant conversations/memory.",
+          "aliases": "last-minute restaurant tables, dining discounts, dining options"
+        },
+        "eo": {
+          "description": "Trovu restoraciojn en ĉefaj urboj de Tajvano, Japanio, Honkongo, Tajlando, Malajzio, Singapuro kaj Filipinoj laŭ loko, preferoj, okazo, dato/horo; komparu lastmomentajn tablojn kaj rabatojn. Ĉinaj/tajaj/anglaj ekzemploj.",
+          "conditions": "Rezerva aserto aparta de konfirmita rezervo, pagrecevanto kaj rabatgarantio. Ĝeneralaj mend/nuligkondiĉoj apartaj de MCP-procedo. Kotizoj, faktaj restoracioj kaj limoj nekontrolitaj.",
+          "data": "Ĝenerala politiko: regionaj entoj/gepatra firmao, necesaj nomoj/kontaktoj al restoracio por plenumo, translima prilaboro inkluzive AWS Japanio, loko/aparato/transakcioj/laŭvolaj mesaĝoj, konservado laŭ celo. Triaj reklamoj apartaj. Elsaluto/malinstalo ne servila forigo. MCP-loko/protokoloj nekonataj; konekto povas kunhavigi koncernajn konversaciojn/memoron.",
+          "aliases": "lastmomentaj restoraciaj tabloj, manĝrabatoj, manĝebloj"
+        },
+        "fr": {
+          "description": "Trouvez restaurants dans grandes villes de Taïwan, Japon, Hong Kong, Thaïlande, Malaisie, Singapour et Philippines par lieu, préférences, occasion et horaire ; comparez tables dernière minute et remises. Exemples chinois/thaï/anglais.",
+          "conditions": "Annonce réservation distincte de confirmation, destinataire paiement et remise garantie. Conditions commande/annulation générales distinctes du MCP. Frais, restaurants réels et quotas non vérifiés.",
+          "data": "Politique générale : entités régionales/maison mère, nom/contact nécessaires transmis au lieu pour exécution, traitement transfrontalier dont AWS Japon, lieu/appareil/transactions/messages facultatifs, conservation selon finalité. Publicité tierce séparée. Déconnexion/désinstallation pas suppression serveur. Localisation/logs MCP inconnus ; connexion pouvant partager conversations/mémoire pertinentes.",
+          "aliases": "tables dernière minute, remises restaurants, choix restaurant"
+        },
+        "es": {
+          "description": "Busca restaurantes en ciudades principales de Taiwán, Japón, Hong Kong, Tailandia, Malasia, Singapur y Filipinas por ubicación, gustos, ocasión y fecha/hora; compara mesas de última hora y descuentos. Ejemplos chino/tailandés/inglés.",
+          "conditions": "Reserva anunciada distinta de confirmación, destino pago y descuento garantizado. Términos generales pedidos/cancelación separados de MCP. Tarifas, restaurantes reales y límites sin verificar.",
+          "data": "Política general: entidades regionales/matriz, nombre/contacto necesarios al local para ejecución, procesamiento transfronterizo incluido AWS Japón, ubicación/dispositivo/transacciones/mensajes opcionales, retención por finalidad. Publicidad terceros separada. Cerrar sesión/desinstalar no borra servidor. Ubicación/logs MCP desconocidos; conexión puede compartir conversaciones/memoria pertinentes.",
+          "aliases": "mesas última hora, descuentos restaurantes, opciones restaurante"
+        },
+        "de": {
+          "description": "Suche Restaurants in Großstädten Taiwan, Japan, Hongkong, Thailand, Malaysia, Singapur und Philippinen nach Ort, Vorlieben, Anlass und Termin; Last-Minute-Tische und Rabatte vergleichen. Beispiele Chinesisch/Thai/Englisch.",
+          "conditions": "Buchungswerbung getrennt von Bestätigung, Zahlungsempfänger und Rabattgarantie. Allgemeine Bestell-/Stornobedingungen getrennt vom MCP. Gebühren, tatsächliche Restaurants und Limits ungeprüft.",
+          "data": "Allgemeine Richtlinie: regionale Einheiten/Muttergesellschaft, nötige Namen/Kontakte zur Erfüllung an Lokal, grenzüberschreitende Verarbeitung inkl. AWS Japan, Standort/Gerät/Transaktionen/optionale Nachrichten, zweckgebundene Speicherung. Drittwerbung separat. Logout/Deinstallation keine Serverlöschung. MCP-Standort/Logs unbekannt; Verbindung kann relevante Gespräche/Erinnerungen teilen.",
+          "aliases": "Last-Minute-Restauranttische, Gastrorabatte, Restaurantoptionen"
+        },
+        "pt": {
+          "description": "Busque restaurantes em cidades principais de Taiwan, Japão, Hong Kong, Tailândia, Malásia, Singapura e Filipinas por local, gostos, ocasião e data/hora; compare mesas de última hora e descontos. Exemplos chinês/tailandês/inglês.",
+          "conditions": "Reserva anunciada distinta de confirmação, destino pagamento e desconto garantido. Termos gerais pedido/cancelamento separados de MCP. Taxas, restaurantes reais e limites não verificados.",
+          "data": "Política geral: entidades regionais/matriz, nome/contato necessários ao local para execução, processamento internacional incluindo AWS Japão, localização/dispositivo/transações/mensagens opcionais, retenção por finalidade. Publicidade terceiros separada. Logout/desinstalação não apaga servidor. Localização/logs MCP desconhecidos; conexão pode compartilhar conversas/memória pertinentes.",
+          "aliases": "mesas última hora, descontos restaurantes, opções restaurante"
+        },
+        "zh": {
+          "description": "按位置偏好聚餐目的日期时间搜索台湾、日本、香港、泰国、马来西亚、新加坡、菲律宾主要城市餐厅，比较临时空桌及折扣。示例中文泰语英语。",
+          "conditions": "预订宣传与实际确认付款方折扣保证区分。一般订单取消条款不等于MCP流程。费用实际餐厅额度未验证。",
+          "data": "一般政策：地区实体及母公司参与，履约所需姓名联系方式给预订方，AWS日本等跨境处理，位置设备交易可选消息，按目的期限保留。第三方广告另条件。退出卸载不等于服务器删除。MCP定位搜索日志保留不明，连接可能共享相关对话记忆。",
+          "aliases": "临时餐厅空桌、餐饮折扣、聚餐选择"
+        },
+        "ko": {
+          "description": "대만·일본·홍콩·태국·말레이시아·싱가포르·필리핀 주요 도시 식당을 위치·선호·모임 목적·일시로 검색, 임박 빈자리·할인 비교. 중국어·태국어·영어 예시.",
+          "conditions": "예약 설명과 실제 성립·결제처·할인 보장 구분. 일반 주문/취소 약관과 MCP 절차 별도. 요금·실제 식당·한도 미확인.",
+          "data": "일반 정책: 지역 법인·모회사, 이행 필요 이름·연락처 예약처 공유, AWS 일본 등 국외 처리, 위치·기기·거래·선택 메시지, 목적상 필요 기간 보관. 타사 광고 별도. 로그아웃/삭제 설치 해제는 서버 삭제 아님. MCP 위치·검색 로그 보관 불명, 연결 시 관련 대화·메모리 공유 가능.",
+          "aliases": "임박 식당 빈자리, 외식 할인, 모임 식당"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/tripuck": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/tripuck",
+      "observation_type": "source_url_observation",
+      "name": "Tripuck",
+      "provider": "Tripuck",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/tripuck?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1792_2026-12-22.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-22",
+          "observed_source_url": "https://chatgpt.com/plugins/tripuck?locale=id-ID",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/tripuck_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "Tripuck"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p02l41",
+        "name": "Tripuck",
+        "position": 1796,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "航空運賃カレンダー・乗継・荷物、宿空き・価格、プリペイドeSIM容量・日数・価格を比較。Meeting Pointは2〜5人の出発地から公平性指標、各人費用、往復日程を比較。",
+          "conditions": "読み取り専用、外部tripuck.comで購入。グループ招待・座席確保・乗継保護保証なし。旧記録はトルコ・英・アラビア・独・アゼルバイジャン・ジョージア・ウズベクの7言語。網羅、料金、取消、外部認証未確認。",
+          "data": "氏名・メール・決済情報を求めずチャット非保存と説明。MCP実装・検索転送保持、外部購入とChatGPT保持は別。接続時関連会話・メモリ共有の可能性。",
+          "aliases": "複数人の集合旅行先、航空運賃比較、ホテル、eSIM比較"
+        },
+        "en": {
+          "description": "Compare flight fare calendars, connections/baggage, hotel availability/rates, prepaid eSIM data/days/price. Meeting Point compares fairness, per-person costs and round-trip schedules for 2–5 origins.",
+          "conditions": "Read-only; purchase on tripuck.com. No guarantee of invitations, seat securing or protected connections. Prior listing: Turkish, English, Arabic, German, Azerbaijani, Georgian and Uzbek (7). Coverage, fees, cancellations, external authentication unverified.",
+          "data": "Claims no name/email/payment request or chat storage. MCP implementation/search transfer and retention, external purchases and ChatGPT retention are separate. Connection may share relevant conversations/memory.",
+          "aliases": "group meeting destination, airfare comparison, hotels, eSIM comparison"
+        },
+        "eo": {
+          "description": "Komparu flugtarifkalendarojn, konektojn/bagaĝon, hotelan disponeblon/prezojn, antaŭpagitajn eSIM-datumojn/tagojn/prezon. Meeting Point komparas justecon, po-personajn kostojn kaj ir-revenajn horarojn por 2–5 devenoj.",
+          "conditions": "Nurlega; aĉeto ĉe tripuck.com. Neniu garantio de invitoj, sidlokakiro aŭ protektitaj konektoj. Antaŭa listigo: turka, angla, araba, germana, azera, kartvela kaj uzbeka (7). Kovro, kotizoj, nuligoj, ekstera aŭtentigo nekontrolitaj.",
+          "data": "Laŭ aserto ne petas nomon/retpoŝton/pagon nek konservas babilejon. MCP-efektivigo/serĉtransdono kaj konservado, eksteraj aĉetoj kaj ChatGPT-konservado apartas. Konekto povas kunhavigi koncernajn konversaciojn/memoron.",
+          "aliases": "grupa renkontcelo, flugtarifkomparo, hoteloj, eSIM-komparo"
+        },
+        "fr": {
+          "description": "Comparez calendriers tarifs vols, correspondances/bagages, disponibilités/tarifs hôtels, données/durée/prix eSIM prépayées. Meeting Point compare équité, coûts par personne et horaires aller-retour pour 2–5 origines.",
+          "conditions": "Lecture seule ; achat sur tripuck.com. Aucune garantie invitations, places ou correspondances protégées. Ancienne fiche : turc, anglais, arabe, allemand, azéri, géorgien, ouzbek (7). Couverture, frais, annulations, authentification externe non vérifiés.",
+          "data": "Affirme ne demander ni nom/e-mail/paiement ni stocker chat. Implémentation MCP/transfert et conservation recherche, achats externes et conservation ChatGPT distincts. Connexion pouvant partager conversations/mémoire pertinentes.",
+          "aliases": "destination groupe, comparer vols, hôtels, comparateur eSIM"
+        },
+        "es": {
+          "description": "Compara calendarios tarifas vuelos, escalas/equipaje, disponibilidad/tarifas hoteles, datos/días/precio eSIM prepago. Meeting Point compara equidad, coste por persona e ida/vuelta para 2–5 orígenes.",
+          "conditions": "Solo lectura; compra en tripuck.com. Sin garantía de invitaciones, plazas o conexiones protegidas. Ficha anterior: turco, inglés, árabe, alemán, azerí, georgiano y uzbeko (7). Cobertura, cargos, cancelaciones, autenticación externa sin verificar.",
+          "data": "Afirma no solicitar nombre/correo/pago ni guardar chat. Implementación MCP/transferencia y retención búsqueda, compras externas y retención ChatGPT separadas. Conexión puede compartir conversaciones/memoria pertinentes.",
+          "aliases": "destino reunión grupo, comparar vuelos, hoteles, comparar eSIM"
+        },
+        "de": {
+          "description": "Vergleiche Flugpreiskalender, Umstiege/Gepäck, Hotelverfügbarkeit/-preise, Prepaid-eSIM-Daten/Tage/Preis. Meeting Point vergleicht Fairness, Kosten pro Person und Hin-/Rückreise für 2–5 Startorte.",
+          "conditions": "Nur lesend; Kauf auf tripuck.com. Keine Garantie für Einladungen, Plätze oder geschützte Anschlüsse. Früherer Eintrag: Türkisch, Englisch, Arabisch, Deutsch, Aserbaidschanisch, Georgisch, Usbekisch (7). Abdeckung, Gebühren, Storno, externe Anmeldung ungeprüft.",
+          "data": "Laut Anbieter keine Namens-/E-Mail-/Zahlungsabfrage und keine Chatspeicherung. MCP-Implementierung/Suchübermittlung und Speicherung, externe Käufe und ChatGPT-Speicherung getrennt. Verbindung kann relevante Gespräche/Erinnerungen teilen.",
+          "aliases": "Gruppenreise Treffpunkt, Flugpreisvergleich, Hotels, eSIM-Vergleich"
+        },
+        "pt": {
+          "description": "Compare calendários tarifas voos, conexões/bagagem, disponibilidade/tarifas hotéis, dados/dias/preço eSIM pré-pago. Meeting Point compara equidade, custo por pessoa e ida/volta para 2–5 origens.",
+          "conditions": "Somente leitura; compra em tripuck.com. Sem garantia de convites, assentos ou conexões protegidas. Ficha anterior: turco, inglês, árabe, alemão, azeri, georgiano e uzbeque (7). Cobertura, taxas, cancelamentos, autenticação externa não verificados.",
+          "data": "Declara não pedir nome/e-mail/pagamento nem guardar chat. Implementação MCP/transferência e retenção busca, compras externas e retenção ChatGPT separadas. Conexão pode compartilhar conversas/memória pertinentes.",
+          "aliases": "destino encontro grupo, comparar voos, hotéis, comparar eSIM"
+        },
+        "zh": {
+          "description": "比较机票价格日历、中转行李、酒店空房价格、预付eSIM流量天数价格。Meeting Point按2–5人出发地比较公平指标、每人成本及往返行程。",
+          "conditions": "只读，在tripuck.com购买。不保证群组邀请、锁座或中转保护。旧记录列土耳其语英语阿拉伯语德语阿塞拜疆语格鲁吉亚语乌兹别克语共7种。覆盖费用取消外部认证未验证。",
+          "data": "称不索要姓名邮箱支付信息、不保存聊天。MCP实际实现搜索传输保留、外部购买及ChatGPT保留分别处理。连接可能共享相关对话记忆。",
+          "aliases": "多人会合旅行地、机票比较、酒店、eSIM比较"
+        },
+        "ko": {
+          "description": "항공 운임 달력·환승·수하물, 호텔 재고·가격, 선불 eSIM 용량·일수·가격 비교. Meeting Point는 2~5명 출발지로 공정성·개인 비용·왕복 일정 비교.",
+          "conditions": "읽기 전용, tripuck.com 외부 구매. 그룹 초대·좌석 확보·환승 보호 보장 없음. 이전 기록 터키어·영어·아랍어·독일어·아제르바이잔어·조지아어·우즈베크어 7개. 범위·요금·취소·외부 인증 미확인.",
+          "data": "이름·이메일·결제 정보 요청 및 채팅 보관 없음 설명. MCP 구현·검색 전송 보관, 외부 구매와 ChatGPT 보관 별개. 연결 시 관련 대화·메모리 공유 가능.",
+          "aliases": "여럿 여행 집결지, 항공 운임 비교, 호텔, eSIM 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/barcelo-hotel-group": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/barcelo-hotel-group",
+      "observation_type": "source_url_observation",
+      "name": "Barceló Hotel Group",
+      "provider": "Barceló Gestión Hotelera S.L.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/barcelo-hotel-group?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2137_2026-12-24.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/barcelo-hotel-group?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/barcelo-hotel-group_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Barceló Gestión Hotelera S.L."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://barcelo-mcp.com/privacy"
+      ],
+      "unretrieved_provider_candidates": [
+        {
+          "url": "https://www.barcelo.com/en-gb/terms-and-conditions/",
+          "language": "en",
+          "scope": "リンク先規約本文取得不可",
+          "updated": null
+        }
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p02l42",
+        "name": "Barceló Hotel Group",
+        "position": 1797,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Barceló、Occidental、Royal Hideaway、Allegro系列の公称160超ホテルをスペイン・カリブ海・メキシコ等で検索。空室、料金、設備、宿泊規約、複数言語通貨、公式予約リンク。",
+          "conditions": "ChatGPT内決済なし、公式サイトへ。予約成立・価格保証なし。利用料・地域・言語通貨詳細未記載、一般規約本文取得不可。",
+          "data": "2026/10/31専用方針：都市・日付・人数を内部API、ホテル名解決にOpenAI検索。氏名・メール・電話・ID書類・GPS・カード不要、会話履歴取得なしと説明（OpenAI一般共有注意と別）。OAuthメタデータ・技術イベント・IP等、要求ログ30日、技術イベント35日削除対象・遅延あり、引数履歴・会話全文非保存。外部予約別方針、固定紹介タグ。",
+          "aliases": "Barcelóホテル検索、系列ホテル空室、ホテル公式予約リンク"
+        },
+        "en": {
+          "description": "Search claimed 160+ Barceló, Occidental, Royal Hideaway and Allegro hotels in Spain, Caribbean, Mexico and elsewhere; availability, rates, amenities, stay terms, multiple languages/currencies, official booking links.",
+          "conditions": "No ChatGPT payment; external official site. No booking/price guarantee. Fees, regions and full language/currency details unstated; general terms unavailable.",
+          "data": "Oct 31, 2026 dedicated policy: city/date/party to internal API, OpenAI search for hotel-name resolution. Says no name/email/phone/ID documents/GPS/card requested or conversation-history access (separate from OpenAI sharing warning). OAuth metadata/technical events/IP etc.; request logs 30 days, technical events deletion after 35 days with delays, no argument history/full chat storage. External booking separate policy, fixed referral tag.",
+          "aliases": "Barceló hotels, chain availability, official hotel booking links"
+        },
+        "eo": {
+          "description": "Serĉu laŭdire pli ol 160 Barceló, Occidental, Royal Hideaway kaj Allegro-hotelojn en Hispanio, Karibio, Meksiko ktp; disponeblo, tarifoj, instalaĵoj, kondiĉoj, pluraj lingvoj/valutoj kaj oficialaj rezervligiloj.",
+          "conditions": "Neniu ChatGPT-pago; ekstera oficiala retejo. Neniu rezerva/preza garantio. Kotizoj, regionoj kaj plena lingva/valuta listo ne menciitaj; ĝeneralaj kondiĉoj ne akireblaj.",
+          "data": "Specifa politiko 2026-10-31: urbo/dato/grupo al interna API, OpenAI-serĉo por hotela nomsolvo. Laŭ aserto ne petas nomon/retpoŝton/telefonon/identigilon/GPS/karton nek aliras babilhistorion (aparta de OpenAI-averto). OAuth-metadatumoj/teknikaj eventoj/IP ktp.; petprotokoloj 30 tagoj, teknikaj eventoj forigendaj post 35 tagoj kun prokrasto, neniu parametra historio/plena babilkonservado. Ekstera rezervo aparta politiko, fiksa plusenda etikedo.",
+          "aliases": "Barceló hoteloj, ĉambra disponeblo, oficialaj rezervligiloj"
+        },
+        "fr": {
+          "description": "Recherchez plus de 160 hôtels annoncés Barceló, Occidental, Royal Hideaway et Allegro en Espagne, Caraïbes, Mexique etc. ; disponibilités, prix, équipements, conditions, langues/devises multiples et liens officiels.",
+          "conditions": "Pas de paiement ChatGPT ; site officiel externe. Pas de garantie réservation/prix. Frais, régions, langues/devises complètes non précisés ; conditions générales inaccessibles.",
+          "data": "Politique dédiée 31/10/2026 : ville/date/personnes vers API interne, recherche OpenAI pour résoudre noms. Affirme ne demander ni nom/e-mail/tél./identité/GPS/carte ni historique chat (distinct avertissement OpenAI). Métadonnées OAuth/événements/IP ; logs requêtes 30 jours, événements suppression après 35 jours avec délais, pas historique des arguments/chat complet. Réservation externe autre politique, tag affiliation fixe.",
+          "aliases": "hôtels Barceló, disponibilités chaîne, liens réservation officiels"
+        },
+        "es": {
+          "description": "Busca más de 160 hoteles anunciados Barceló, Occidental, Royal Hideaway y Allegro en España, Caribe, México etc.; disponibilidad, precios, instalaciones, condiciones, varios idiomas/monedas, enlaces oficiales.",
+          "conditions": "Sin pago ChatGPT; web oficial externa. Sin garantía reserva/precio. Tarifas, regiones, idiomas/monedas completos no indicados; términos generales inaccesibles.",
+          "data": "Política dedicada 31/10/2026: ciudad/fecha/personas a API interna, búsqueda OpenAI para resolver nombres. Afirma no pedir nombre/correo/teléfono/ID/GPS/tarjeta ni historial chat (distinto aviso OpenAI). Metadatos OAuth/eventos/IP; logs solicitudes 30 días, eventos borrado tras 35 días con demoras, sin historial argumentos/chat completo. Reserva externa política distinta, etiqueta referencia fija.",
+          "aliases": "hoteles Barceló, disponibilidad cadena, enlaces reserva oficial"
+        },
+        "de": {
+          "description": "Suche laut Anbieter über 160 Hotels Barceló, Occidental, Royal Hideaway, Allegro in Spanien, Karibik, Mexiko u.a.; Verfügbarkeit, Preise, Ausstattung, Bedingungen, mehrere Sprachen/Währungen, offizielle Buchungslinks.",
+          "conditions": "Keine ChatGPT-Zahlung; offizielle Website extern. Keine Buchungs-/Preisgarantie. Gebühren, Regionen, vollständige Sprach-/Währungsliste nicht angegeben; allgemeine Bedingungen nicht abrufbar.",
+          "data": "Spezifische Richtlinie 31.10.2026: Stadt/Datum/Gruppe an interne API, OpenAI-Suche zur Hotelnamensauflösung. Laut Anbieter keine Name/E-Mail/Telefon/ID/GPS/Kartenabfrage oder Chatverlaufszugriff (getrennt von OpenAI-Hinweis). OAuth-Metadaten/Technikereignisse/IP; Anfragelogs 30 Tage, Ereignisse Löschung nach 35 Tagen mit Verzögerung, kein Argumentverlauf/voller Chat. Externe Buchung andere Richtlinie, festes Vermittlungstag.",
+          "aliases": "Barceló Hotels, Hotelketten-Verfügbarkeit, offizielle Buchungslinks"
+        },
+        "pt": {
+          "description": "Busque mais de 160 hotéis anunciados Barceló, Occidental, Royal Hideaway e Allegro na Espanha, Caribe, México etc.; disponibilidade, preços, instalações, condições, múltiplos idiomas/moedas, links oficiais.",
+          "conditions": "Sem pagamento ChatGPT; site oficial externo. Sem garantia reserva/preço. Taxas, regiões, idiomas/moedas completos não indicados; termos gerais indisponíveis.",
+          "data": "Política dedicada 31/10/2026: cidade/data/pessoas à API interna, busca OpenAI para resolver nomes. Declara não pedir nome/e-mail/telefone/ID/GPS/cartão nem histórico chat (distinto aviso OpenAI). Metadados OAuth/eventos/IP; logs pedidos 30 dias, eventos exclusão após 35 dias com atrasos, sem histórico argumentos/chat completo. Reserva externa política separada, etiqueta indicação fixa.",
+          "aliases": "hotéis Barceló, disponibilidade rede, links reserva oficial"
+        },
+        "zh": {
+          "description": "搜索西班牙加勒比墨西哥等Barceló、Occidental、Royal Hideaway、Allegro旗下公称160多酒店，空房价格设施住宿条款，多语言货币及官方预订链接。",
+          "conditions": "不在ChatGPT支付，转官方外部网站。不保证预订价格。费用地区完整语言货币未说明，一般条款正文未获取。",
+          "data": "2026年10月31日专属政策：城市日期人数传内部API，OpenAI搜索解析酒店名。称不要求姓名邮箱电话证件GPS卡号、不取对话历史（与OpenAI共享提示不同）。OAuth元数据技术事件IP等，查询日志30天，技术事件35天删除目标可延迟，不留参数历史完整聊天。外部预订另政策，固定推荐标签。",
+          "aliases": "Barceló酒店搜索、连锁酒店空房、官方预订链接"
+        },
+        "ko": {
+          "description": "Barceló·Occidental·Royal Hideaway·Allegro 공칭 160개 초과 호텔을 스페인·카리브해·멕시코 등에서 검색. 재고·가격·시설·숙박 약관, 복수 언어 통화, 공식 예약 링크.",
+          "conditions": "ChatGPT 내 결제 없음, 공식 외부 사이트. 예약 성립·가격 보장 없음. 요금·지역·전체 언어 통화 미기재, 일반 약관 본문 조회 불가.",
+          "data": "2026-10-31 전용 정책: 도시·일정·인원 내부 API, 호텔명 해석 OpenAI 검색. 이름·이메일·전화·신분증·GPS·카드 요구 안 함, 대화 이력 접근 없음 설명(OpenAI 일반 공유 안내와 별개). OAuth 메타데이터·기술 이벤트·IP 등, 요청 로그 30일, 기술 이벤트 35일 삭제 대상 지연 가능, 인수 이력·전체 채팅 미보관. 외부 예약 별도 정책, 고정 추천 태그.",
+          "aliases": "Barceló 호텔 검색, 체인 호텔 재고, 공식 예약 링크"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/trailverse": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/trailverse",
+      "observation_type": "source_url_observation",
+      "name": "Trailie Trip Planner",
+      "provider": "Krishna Sathvik Mantripragada",
+      "version": "2.1.3",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/trailverse?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1764_2026-12-21.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/trailverse?locale=id-ID",
+          "version": "2.1.3"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1663_2026-12-21.json",
+          "index": 11,
+          "scope": "prior_same_slug_provider_version_public_body",
+          "checked_on": "2026-12-21",
+          "source_url": "https://chatgpt.com/plugins/trailverse?locale=id-ID",
+          "version": "2.1.3"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_name_variant_review_2447_2026-12-26.json",
+          "scope": "prior_identity_variant_body_reread_same_slug_version_provider_app_section_label_only",
+          "checked_on": "2026-12-26",
+          "source_url": "https://chatgpt.com/plugins/trailverse",
+          "version": "2.1.3",
+          "roster_id": "atlas-pdf-travel-p02l43"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/trailverse_2026-12-08.json",
+          "scope": "prior_same_slug_provider_different_version_not_current_or_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.1.0",
+          "provider": "Krishna Sathvik Mantripragada",
+          "source_url": "https://chatgpt.com/plugins/trailverse?locale=id-ID"
+        }
+      ],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p02l43",
+        "name": "TrailVerse",
+        "position": 1798,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": {
+          "round": 2447,
+          "path": "inventory/roster_audits/roster_3941_name_variant_review_2447_2026-12-26.json",
+          "status": "current_app_section_exact_name",
+          "note_ja": "現行見出しTrailie Trip Planner、App欄TrailVerse、本文もTrailVerseが基盤と記載。短URLと同提供元、旧2.1.0→2.1.3。旧画像のIDは不明。",
+          "automatic_dictionary_eligible": false,
+          "historical_id_confirmed": false
+        },
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "現行見出しTrailie Trip Planner、アプリ欄TrailVerse。同提供元旧2.1.0と現2.1.3を分離。米国NPS外の州立公園・都市・ドライブ先も旅程対象、条件検索・2〜4公園比較はNPS限定。取得可能時に警報・天気・料金・時間・道路・駐車・登山道・キャンプ許可・イベント。",
+          "conditions": "Recreation.gov公式キャンプ・許可リンクと外部航空・宿・車検索を案内。予約・決済・料金在庫保証なし。保存済み行程と全機能は外部計画画面。現地通行・閉鎖等は公式情報確認、料金・認証未確認。",
+          "data": "接続時関連会話・メモリ共有表示と提供元保存条件は別。位置・個人データ送信・外部保存保持未検証。旧画像ID未確認。",
+          "aliases": "米国国立公園比較、州立公園入り旅程、キャンプ許可情報"
+        },
+        "en": {
+          "description": "Current heading Trailie Trip Planner, App section TrailVerse; same provider, preserve old 2.1.0 vs current 2.1.3. US itineraries can include non-NPS state parks, cities and drives; filtered search and 2–4 park comparison limited to NPS. Alerts, weather, fees, hours, roads, parking, trails, camping/permits, events where available.",
+          "conditions": "Links to official Recreation.gov camps/permits and external flight/hotel/car searches. No booking/payment/price/availability guarantee. Saved trips/full features on external planner. Check closures and road status with authorities; fees/auth unverified.",
+          "data": "Connection warning about relevant conversations/memory distinct from provider retention. Location/personal transfer and external retention unverified. Historical image ID unknown.",
+          "aliases": "US national park comparison, state park itinerary, camping permit information"
+        },
+        "eo": {
+          "description": "Nuna titolo Trailie Trip Planner, App-sekcio TrailVerse; sama liveranto, konservu malnovan 2.1.0 aparte de nuna 2.1.3. Usonaj itineroj povas inkluzivi ŝtatajn parkojn, urbojn kaj veturcelojn ekster NPS; filtrita serĉo kaj komparo de 2–4 parkoj nur NPS. Avertoj, vetero, kotizoj, horoj, vojoj, parkejoj, padoj, kampado/permesoj, eventoj kiam haveblaj.",
+          "conditions": "Ligiloj al oficialaj kampado/permesoj ĉe Recreation.gov kaj eksteraj flug/hotel/aŭtoserĉoj. Neniu garantio de rezervo/pago/prezo/disponablo. Konservitaj itineroj/plenaj funkcioj en ekstera planilo. Kontrolu fermojn/vojojn ĉe aŭtoritatoj; kotizoj/aŭtentigo nekontrolitaj.",
+          "data": "Averto pri konekta kundivido de koncernaj konversacioj/memoro aparta de liveranta konservado. Lokaj/personaj transdonoj kaj ekstera konservado nekontrolitaj. Historia bild-ID nekonata.",
+          "aliases": "kompari usonajn naciajn parkojn, ŝtatparka itinero, kampadpermesoj"
+        },
+        "fr": {
+          "description": "Titre actuel Trailie Trip Planner, section App TrailVerse ; même fournisseur, ancienne 2.1.0 distincte de 2.1.3. Itinéraires US incluant parcs d'État hors NPS, villes et routes ; recherche filtrée/comparaison 2–4 parcs limitée NPS. Alertes, météo, tarifs, horaires, routes, parking, sentiers, camping/permis, événements si disponibles.",
+          "conditions": "Liens officiels Recreation.gov camping/permis et recherches externes vols/hôtels/voitures. Pas de garantie réservation/paiement/prix/disponibilité. Voyages enregistrés et fonctions complètes dans planificateur externe. Vérifier fermetures/routes auprès autorités ; frais/authentification non vérifiés.",
+          "data": "Avertissement connexion conversations/mémoire distinct conservation fournisseur. Transfert localisation/personnel et stockage externe non vérifiés. ID image historique inconnu.",
+          "aliases": "comparaison parcs nationaux USA, itinéraire parcs d'État, permis camping"
+        },
+        "es": {
+          "description": "Título actual Trailie Trip Planner, sección App TrailVerse; mismo proveedor, versión antigua 2.1.0 separada de 2.1.3. Itinerarios EE. UU. incluyen parques estatales fuera NPS, ciudades y rutas; búsqueda filtrada/comparación 2–4 parques limitada NPS. Alertas, tiempo, precios, horarios, carreteras, aparcamiento, senderos, camping/permisos y eventos si disponibles.",
+          "conditions": "Enlaces oficiales Recreation.gov camping/permisos y búsquedas externas vuelos/hoteles/coches. Sin garantía reserva/pago/precio/disponibilidad. Viajes guardados y funciones completas en planificador externo. Verifica cierres/carreteras con autoridades; tarifas/autenticación sin verificar.",
+          "data": "Aviso conexión conversaciones/memoria distinto de retención proveedor. Transferencia ubicación/personal y retención externa sin verificar. ID histórico imagen desconocido.",
+          "aliases": "comparar parques nacionales EE. UU., itinerario parques estatales, permisos camping"
+        },
+        "de": {
+          "description": "Aktueller Titel Trailie Trip Planner, App-Abschnitt TrailVerse; gleicher Anbieter, alte 2.1.0 getrennt von 2.1.3. US-Reisepläne auch State Parks außerhalb NPS, Städte und Fahrziele; Filtersuche/Vergleich 2–4 Parks nur NPS. Warnungen, Wetter, Gebühren, Zeiten, Straßen, Parkplätze, Wege, Camping/Genehmigungen, Events falls verfügbar.",
+          "conditions": "Offizielle Recreation.gov-Camping-/Genehmigungslinks und externe Flug-/Hotel-/Autosuche. Keine Buchungs-/Zahlungs-/Preis-/Verfügbarkeitsgarantie. Gespeicherte Reisen/volle Funktionen im externen Planer. Sperrungen/Straßen bei Behörden prüfen; Gebühren/Anmeldung ungeprüft.",
+          "data": "Verbindungshinweis Gespräche/Erinnerungen getrennt von Anbieterspeicherung. Standort-/Personendatenübermittlung und externe Speicherung ungeprüft. Historische Bild-ID unbekannt.",
+          "aliases": "US-Nationalparks vergleichen, State-Park-Reiseplan, Campinggenehmigungen"
+        },
+        "pt": {
+          "description": "Título atual Trailie Trip Planner, seção App TrailVerse; mesmo fornecedor, antiga 2.1.0 separada da 2.1.3. Roteiros EUA incluem parques estaduais fora NPS, cidades e rotas; busca filtrada/comparação 2–4 parques só NPS. Alertas, clima, preços, horários, estradas, estacionamento, trilhas, camping/licenças e eventos quando disponíveis.",
+          "conditions": "Links oficiais Recreation.gov camping/licenças e buscas externas voos/hotéis/carros. Sem garantia reserva/pagamento/preço/disponibilidade. Viagens salvas/funções completas no planejador externo. Confira fechamentos/estradas com autoridades; taxas/autenticação não verificadas.",
+          "data": "Aviso conexão conversas/memória distinto de retenção fornecedor. Envio localização/pessoal e retenção externa não verificados. ID histórico imagem desconhecido.",
+          "aliases": "comparar parques nacionais EUA, roteiro parques estaduais, licenças camping"
+        },
+        "zh": {
+          "description": "当前标题Trailie Trip Planner，App栏TrailVerse，同提供方旧2.1.0与现2.1.3分开。美国行程可含NPS外州立公园城市自驾地点，条件搜索及2–4公园比较限NPS。可获取时显示警报天气费用时间道路停车步道露营许可活动。",
+          "conditions": "Recreation.gov官方露营许可链接及外部航班酒店租车搜索。不保证预订付款价格库存。已保存行程及全功能在外部规划器。封闭道路以官方为准，费用认证未验证。",
+          "data": "连接相关对话记忆共享提示不同于提供方保留。位置个人数据传输及外部保留未验证，历史图片ID不明。",
+          "aliases": "美国国家公园比较、州立公园行程、露营许可信息"
+        },
+        "ko": {
+          "description": "현행 제목 Trailie Trip Planner, App란 TrailVerse, 동일 제공사 이전 2.1.0과 현재 2.1.3 분리. 미국 NPS 외 주립공원·도시·드라이브 목적지 포함 여정, 조건 검색·2~4개 공원 비교는 NPS 한정. 조회 가능 시 경보·날씨·요금·시간·도로·주차·등산로·캠핑/허가·행사.",
+          "conditions": "Recreation.gov 공식 캠핑·허가 링크와 외부 항공·숙소·렌터카 검색. 예약·결제·가격·재고 보장 없음. 저장 여정·전체 기능 외부 플래너. 폐쇄·도로 공식 확인, 요금·인증 미확인.",
+          "data": "연결 시 관련 대화·메모리 공유 표시와 제공사 보관 별개. 위치·개인정보 전송·외부 보관 미검증. 역사 이미지 ID 불명.",
+          "aliases": "미국 국립공원 비교, 주립공원 여정, 캠핑 허가 정보"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "現行見出しTrailie Trip PlannerとApp欄TrailVerse、旧2.1.0と現2.1.3。同スラッグ・提供元と12/26再確認だが旧掲載固定ID不明。候補表示・自動統合なし。",
+        "source_paths": [
+          "inventory/roster_audits/official_description_full_body_recheck_1764_2026-12-21.json",
+          "inventory/plugin_details/trailverse_2026-12-08.json",
+          "inventory/roster_audits/official_description_full_body_recheck_1663_2026-12-21.json",
+          "inventory/roster_audits/roster_3941_name_variant_review_2447_2026-12-26.json"
+        ]
+      }
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1800行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
