@@ -1,0 +1,664 @@
+{
+  "schema_version": 1,
+  "batch": 651,
+  "created_at_jst": "2027-01-01T13:52:16.337+09:00",
+  "research_parent": "74bbcbcc4b42d99fa423f69fca0b56b2155ab400",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "SparkSpot駐車とEV充電未確認、Chapkaメール見積と保険契約・3年保持、Emperador予約操作、HelloSafe付帯保険と加入条件・版差、Dayuse旧2.0.0から12/26の2.1.0へ記録し、旧情報と30日ログ・60要求を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/sparkspot": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/sparkspot",
+      "observation_type": "source_url_observation",
+      "name": "SparkSpot",
+      "provider": "Sparkspot BV",
+      "version": "5.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-21",
+      "source_url": "https://chatgpt.com/plugins/sparkspot?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1765_2026-12-21.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/sparkspot?locale=id-ID",
+          "version": "5.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/sparkspot_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "5.0.0",
+          "provider": "Sparkspot BV"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p02r32",
+        "name": "SparkSpot",
+        "position": 1832,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "目的地近くの私有駐車枠の空きを検索、予約・支払案内。EV充電付き駐車の問い合わせ例あり。",
+          "conditions": "予約確定・チャット内支払未確認。EV車種端子速度、充電の空き・稼働保証・充電決済・料金内訳、地域、取消資格アカウント未検証。",
+          "data": "接続時関連会話・メモリ共有の可能性。車両情報、実送信・保存未確認。",
+          "aliases": "私有駐車枠検索、駐車場予約案内、EV充電付き駐車"
+        },
+        "en": {
+          "description": "Search available private parking near destination; booking/payment guidance, EV-charging parking query example.",
+          "conditions": "Confirmed booking/in-chat payment unverified. EV compatibility/connectors/speed, charger availability/operation, charging payment, price breakdown, regions, cancellation, eligibility/account unverified.",
+          "data": "Connection may share relevant conversations/memory. Vehicle data, actual transfers and retention unverified.",
+          "aliases": "private parking search, parking booking guidance, EV charging parking"
+        },
+        "eo": {
+          "description": "Serĉu liberajn privatajn parkejojn proksime de celo; rezerv/paggvido, ekzemplo de parkado kun EV-ŝargado.",
+          "conditions": "Konfirmita rezervo/babila pago nekontrolitaj. EV-kongrueco/konektiloj/rapido, ŝargila disponeblo/funkcio, ŝargpago, prezdetaloj, regionoj, nuligo, rajto/konto nekontrolitaj.",
+          "data": "Konekto povas kunhavigi koncernajn konversaciojn/memoron. Veturildatumoj, faktaj transdonoj kaj konservado nekontrolitaj.",
+          "aliases": "privataj parkejoj, parkrezervgvido, EV-ŝargparkado"
+        },
+        "fr": {
+          "description": "Recherchez places privées disponibles près de destination ; guide réservation/paiement, exemple parking avec recharge VE.",
+          "conditions": "Réservation confirmée/paiement chat non vérifiés. Compatibilité VE/connecteurs/vitesse, disponibilité/fonctionnement charge, paiement recharge, détails prix, régions, annulation, éligibilité/compte non vérifiés.",
+          "data": "Connexion pouvant partager conversations/mémoire pertinentes. Données véhicule, transferts réels et conservation non vérifiés.",
+          "aliases": "parking privé, réservation parking, parking recharge VE"
+        },
+        "es": {
+          "description": "Busca plazas privadas disponibles cerca del destino; guía reserva/pago, ejemplo aparcamiento con carga VE.",
+          "conditions": "Reserva confirmada/pago chat sin verificar. Compatibilidad/conectores/velocidad VE, disponibilidad/funcionamiento carga, pago carga, desglose precio, regiones, cancelación, elegibilidad/cuenta sin verificar.",
+          "data": "Conexión puede compartir conversaciones/memoria pertinentes. Datos vehículo, envíos reales y retención sin verificar.",
+          "aliases": "buscar parking privado, reservar parking, aparcamiento carga VE"
+        },
+        "de": {
+          "description": "Suche freie Privatparkplätze nahe Ziel; Buchungs-/Zahlungshinweise, Beispiel Parken mit E-Laden.",
+          "conditions": "Buchungsbestätigung/Chat-Zahlung ungeprüft. EV-Kompatibilität/Anschluss/Tempo, Ladeverfügbarkeit/-betrieb, Ladezahlung, Preisdetails, Regionen, Storno, Zugang/Konto ungeprüft.",
+          "data": "Verbindung kann relevante Gespräche/Erinnerungen teilen. Fahrzeugdaten, tatsächliche Übermittlung und Speicherung ungeprüft.",
+          "aliases": "Privatparkplätze suchen, Parkplatzbuchung, Parken E-Laden"
+        },
+        "pt": {
+          "description": "Busque vagas privadas próximas ao destino; orientação reserva/pagamento, exemplo estacionamento com carga VE.",
+          "conditions": "Reserva confirmada/pagamento chat não verificados. Compatibilidade/conector/velocidade VE, disponibilidade/operação carga, pagamento carga, detalhamento preço, regiões, cancelamento, elegibilidade/conta não verificados.",
+          "data": "Conexão pode compartilhar conversas/memória pertinentes. Dados veículo, envio real e retenção não verificados.",
+          "aliases": "buscar estacionamento privado, reserva estacionamento, estacionamento carga VE"
+        },
+        "zh": {
+          "description": "搜索目的地附近私人停车空位，提供预订付款指引，示例含电车充电停车。",
+          "conditions": "预订确认聊天付款未验证。电车兼容接口速度、充电可用运行、充电付款、价款明细、地区取消资格账户未验证。",
+          "data": "连接可能共享相关对话记忆。车辆数据实际传输保留未验证。",
+          "aliases": "私人停车位搜索、停车预订指引、电车充电停车"
+        },
+        "ko": {
+          "description": "목적지 근처 사유 주차 공간 재고 검색, 예약·결제 안내. EV 충전 주차 문의 예시.",
+          "conditions": "예약 확정·채팅 결제 미확인. EV 호환·단자·속도, 충전 재고·작동, 충전 결제·요금 내역·지역·취소·자격 계정 미검증.",
+          "data": "연결 시 관련 대화·메모리 공유 가능. 차량 정보·실제 전송·보관 미확인.",
+          "aliases": "사유 주차 공간 검색, 주차 예약 안내, EV 충전 주차"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/chapka": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/chapka",
+      "observation_type": "source_url_observation",
+      "name": "Chapka",
+      "provider": "AON France",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-27",
+      "source_url": "https://chatgpt.com/plugins/chapka",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1762_2026-12-21.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/chapka",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/chapka_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "AON France"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "roster_id": "atlas-pdf-travel-p02r33",
+          "scope": "prior_quality_body_reread_same_slug_version_provider",
+          "checked_on": "2026-12-27",
+          "source_url": "https://chatgpt.com/plugins/chapka",
+          "version": "2.0.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.chapkadirect.fr/?action=rgpd"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p02r33",
+        "name": "Chapka",
+        "position": 1833,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "旅程の質問から旅行保険比較・メール見積。Aon FranceのChapka、仏語例はワーホリ・旅行・出張、本文英語。",
+          "conditions": "メール見積は契約・補償開始・支払でない。送信確認、保険料、年齢地域条件未確認。",
+          "data": "仏語一般方針：見積・加入記録に連絡先・行先・日程等、契約不成立なら収集後最長3年、必要に応じ保険者委託先共有、健康銀行等は契約事故で必要時のみ別条件。見積後連絡・類似商品案内の可能性と解除。連携固有項目・保持・同意未確認、接続時関連会話・メモリ共有の可能性。",
+          "aliases": "旅行保険比較、見積メール、ワーキングホリデー保険"
+        },
+        "en": {
+          "description": "Compare travel insurance from itinerary questions and receive quote by email. Chapka brand of Aon France; French examples for working holiday, travel and business trips, English body.",
+          "conditions": "Email quote is not contract, coverage start or payment. Sending confirmation, premium, age and regional conditions unverified.",
+          "data": "French general policy: contact, destination, dates etc. for quote/enrollment; no contract means up to 3 years from collection, share with insurers/processors as needed; health/bank data only when necessary for contract/claim, separate terms. Possible post-quote contact/similar offers and opt-out. Connector-specific fields/retention/consent unverified; connection may share relevant conversations/memory.",
+          "aliases": "travel insurance comparison, emailed quote, working holiday insurance"
+        },
+        "eo": {
+          "description": "Komparu vojaĝasekuron laŭ itineraj demandoj kaj ricevu oferton retpoŝte. Chapka-marko de Aon France; francaj ekzemploj por laborferio, vojaĝo kaj komercvojaĝo, angla ĉefteksto.",
+          "conditions": "Retpoŝta oferto ne estas kontrakto, kovrokomenco aŭ pago. Sendkonfirmo, premio, aĝaj kaj regionaj kondiĉoj nekontrolitaj.",
+          "data": "Franca ĝenerala politiko: kontakto, celo, datoj ktp por oferto/aliĝo; sen kontrakto ĝis 3 jaroj post kolekto, kundivido kun asekuristoj/prilaborantoj laŭ bezono; san/bankdatumoj nur necesaj ĉe kontrakto/postulo, apartaj kondiĉoj. Eblaj postofertaj kontaktoj/similaj ofertoj kaj malabono. Specifaj kampoj/konservado/konsento nekontrolitaj; konekto povas kunhavigi koncernajn konversaciojn/memoron.",
+          "aliases": "vojaĝasekura komparo, retpoŝta oferto, laborferia asekuro"
+        },
+        "fr": {
+          "description": "Comparez assurances voyage selon questions itinéraire et recevez devis e-mail. Marque Chapka d'Aon France ; exemples français PVT, voyage, déplacement pro, texte anglais.",
+          "conditions": "Devis e-mail ni contrat, ni début couverture, ni paiement. Confirmation envoi, prime, âge/régions non vérifiés.",
+          "data": "Politique générale française : contact, destination, dates etc. pour devis/souscription ; sans contrat conservation max 3 ans après collecte, partage assureurs/prestataires si nécessaire ; santé/banque uniquement si nécessaire contrat/sinistre, conditions distinctes. Contacts/offres similaires après devis et désinscription. Champs/rétention/consentement connecteur non vérifiés ; connexion pouvant partager conversations/mémoire pertinentes.",
+          "aliases": "comparateur assurance voyage, devis e-mail, assurance PVT"
+        },
+        "es": {
+          "description": "Compara seguros viaje por preguntas itinerario y recibe cotización email. Chapka de Aon France; ejemplos franceses vacaciones trabajo, viaje, negocio, texto inglés.",
+          "conditions": "Cotización email no es contrato, inicio cobertura ni pago. Confirmación envío, prima, edad y regiones sin verificar.",
+          "data": "Política general francesa: contacto, destino, fechas etc. para cotización/alta; sin contrato hasta 3 años desde recogida, intercambio aseguradoras/encargados según necesidad; salud/banco solo si necesario contrato/siniestro, condiciones aparte. Contacto/ofertas similares posteriores y baja. Campos/retención/consentimiento conector sin verificar; conexión puede compartir conversaciones/memoria pertinentes.",
+          "aliases": "comparar seguro viaje, cotización email, seguro vacaciones trabajo"
+        },
+        "de": {
+          "description": "Vergleiche Reiseversicherungen anhand Reisefragen, Angebot per E-Mail. Chapka-Marke von Aon France; französische Beispiele Working Holiday, Reise, Dienstreise, englischer Haupttext.",
+          "conditions": "E-Mail-Angebot kein Vertrag, Schutzbeginn oder Zahlung. Versandbestätigung, Prämie, Alters-/Regionalbedingungen ungeprüft.",
+          "data": "Französische allgemeine Richtlinie: Kontakt, Ziel, Datum usw. für Angebot/Abschluss; ohne Vertrag bis 3 Jahre nach Erhebung, Weitergabe an Versicherer/Dienstleister bei Bedarf; Gesundheits-/Bankdaten nur wenn nötig für Vertrag/Schaden, separat. Mögliche Folgekontakte/ähnliche Angebote und Abmeldung. Konnektorfelder/Speicherung/Einwilligung ungeprüft; Verbindung kann relevante Gespräche/Erinnerungen teilen.",
+          "aliases": "Reiseversicherungsvergleich, E-Mail-Angebot, Working-Holiday-Versicherung"
+        },
+        "pt": {
+          "description": "Compare seguros viagem por perguntas roteiro e receba cotação e-mail. Chapka da Aon France; exemplos franceses férias trabalho, viagem, negócios, texto inglês.",
+          "conditions": "Cotação e-mail não é contrato, início cobertura ou pagamento. Confirmação envio, prêmio, idade/regiões não verificados.",
+          "data": "Política geral francesa: contato, destino, datas etc. para cotação/contratação; sem contrato até 3 anos da coleta, compartilhamento seguradoras/prestadores conforme necessidade; saúde/banco só se necessário contrato/sinistro, condições separadas. Possível contato/ofertas similares após cotação e descadastro. Campos/retenção/consentimento conector não verificados; conexão pode compartilhar conversas/memória pertinentes.",
+          "aliases": "comparar seguro viagem, cotação e-mail, seguro férias trabalho"
+        },
+        "zh": {
+          "description": "按旅程问答比较旅行保险，通过邮件收报价。Aon France的Chapka品牌；法语示例打工度假旅行出差，英语主文。",
+          "conditions": "邮件报价不是合同保障开始或支付。发送确认保费年龄地区条件未验证。",
+          "data": "法语一般政策：报价投保收联系目的地日期等，无合同自收集最长3年，必要与保险方受托商共享；合同事故需时才处理健康银行数据另条件。报价后联系类似商品推介可能及退订。连接专属字段保留同意未验证；连接可能共享相关对话记忆。",
+          "aliases": "旅行保险比较、邮件报价、打工度假保险"
+        },
+        "ko": {
+          "description": "여정 질문으로 여행보험 비교·이메일 견적. Aon France Chapka 브랜드, 프랑스어 예시 워킹홀리데이·여행·출장, 영어 본문.",
+          "conditions": "이메일 견적은 계약·보장 개시·결제 아님. 전송 확인·보험료·연령 지역 조건 미확인.",
+          "data": "프랑스어 일반 정책: 견적 가입 기록 연락처·목적지·일정, 계약 불성립 수집 후 최장 3년, 필요 시 보험사 수탁사 공유, 건강/은행 데이터 계약/사고 필요 때만 별도 조건. 견적 후 연락·유사 상품 안내 가능 및 해지. 연동 전용 항목·보관·동의 미확인, 연결 시 관련 대화·메모리 공유 가능.",
+          "aliases": "여행보험 비교, 이메일 견적, 워킹홀리데이 보험"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/hotel-emperador-madrid": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/hotel-emperador-madrid",
+      "observation_type": "source_url_observation",
+      "name": "Hotel Emperador Madrid",
+      "provider": "Mirai",
+      "version": "3.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/hotel-emperador-madrid?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_645_2026-12-14.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/hotel-emperador-madrid?search=a&locale=id-ID",
+          "version": "3.1.0"
+        },
+        {
+          "path": "inventory/plugin_details/hotel-emperador-madrid_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "3.1.0",
+          "provider": "Mirai"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://es.mirai.com/es/blog/mirai-conecta-el-canal-directo-de-los-hoteles-a-chatgpt/",
+        "https://www.mirai.com/blog/2026-the-year-your-direct-sales-broadened-their-horizons/",
+        "https://static-resources-elementor.mirai.com/wp-content/uploads/sites/889/AVISO-LEGAL-Modifcado-con-Club.pdf"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p02r34",
+        "name": "Hotel Emperador Madrid",
+        "position": 1834,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "マドリードHotel Emperador専用、客室・設備・サービス・規則・入退室時刻・空室・追加オプション、既存予約照会変更取消、新規予約・ホテル支援依頼。",
+          "conditions": "検索専用でない。予約番号・宿泊者情報が必要な場合あり。Miraiは当ホテルの会話内予約を説明するが支払・確認・取消権限未検証。総額取消オプション条件は個別。別Miraiホテルへ一般化しない。",
+          "data": "規約方針両リンク同じAGUSFERFEホテルWeb法務PDF。連携固有の予約番号・宿泊者情報保持共有先未確認。接続時関連会話・メモリ共有の可能性。",
+          "aliases": "Hotel Emperador Madrid、既存予約照会、予約変更取消、客室設備"
+        },
+        "en": {
+          "description": "Hotel Emperador Madrid only: rooms, amenities, services, rules, check-in/out, availability and add-ons; existing reservation lookup/change/cancel, new bookings and hotel support requests.",
+          "conditions": "Not search-only. Booking reference/guest data may be required. Mirai describes in-chat booking for this hotel but payment, confirmation and cancellation permissions unverified. Total/cancellation/add-ons depend on individual terms. Do not generalize to other Mirai hotels.",
+          "data": "Both legal links point to same AGUSFERFE hotel legal PDF. Connector-specific booking-reference/guest retention and recipients unverified. Connection may share relevant conversations/memory.",
+          "aliases": "Hotel Emperador Madrid, existing booking lookup, change cancel reservation, room amenities"
+        },
+        "eo": {
+          "description": "Nur Hotel Emperador Madrid: ĉambroj, instalaĵoj, servoj, reguloj, en/elregistriĝo, disponeblo kaj aldonaĵoj; ekzistaj rezervoj serĉi/ŝanĝi/nuligi, novaj rezervoj kaj hotelaj helppetoj.",
+          "conditions": "Ne nur serĉo. Rezervreferenco/gastdatumoj eble necesaj. Mirai priskribas babilrezervon por tiu hotelo sed pago, konfirmo kaj nuligrajtoj nekontrolitaj. Totalo/nuligo/aldonaĵoj laŭ individua kondiĉo. Ne ĝeneraligu al aliaj Mirai-hoteloj.",
+          "data": "Ambaŭ juraj ligiloj al sama AGUSFERFE-hotela PDF. Specifaj rezervreferencaj/gastdatumaj konservado kaj ricevantoj nekontrolitaj. Konekto povas kunhavigi koncernajn konversaciojn/memoron.",
+          "aliases": "Hotel Emperador Madrid, trovi rezervon, ŝanĝi nuligi, ĉambroinstalaĵoj"
+        },
+        "fr": {
+          "description": "Hotel Emperador Madrid uniquement : chambres, équipements, services, règles, arrivée/départ, disponibilité/options ; consulter/modifier/annuler réservation existante, nouvelle réservation, assistance hôtel.",
+          "conditions": "Pas seulement recherche. Référence/données voyageur parfois nécessaires. Mirai décrit réservation chat pour cet hôtel, paiement, confirmation et droits annulation non vérifiés. Total/annulation/options selon contrat. Ne pas généraliser autres hôtels Mirai.",
+          "data": "Deux liens juridiques vers même PDF AGUSFERFE hôtel. Conservation/destinataires spécifiques références et données voyageurs non vérifiés. Connexion pouvant partager conversations/mémoire pertinentes.",
+          "aliases": "Hotel Emperador Madrid, consulter réservation, modifier annuler, équipements"
+        },
+        "es": {
+          "description": "Solo Hotel Emperador Madrid: habitaciones, instalaciones, servicios, reglas, entrada/salida, disponibilidad y extras; consultar/modificar/cancelar reserva existente, nueva reserva y asistencia hotel.",
+          "conditions": "No solo búsqueda. Referencia/datos huésped pueden ser necesarios. Mirai describe reserva chat de este hotel, pago, confirmación y permisos cancelación sin verificar. Total/cancelación/extras según contrato. No generalizar otros hoteles Mirai.",
+          "data": "Ambos enlaces legales mismo PDF AGUSFERFE hotel. Retención/destinatarios específicos referencia y huésped sin verificar. Conexión puede compartir conversaciones/memoria pertinentes.",
+          "aliases": "Hotel Emperador Madrid, consultar reserva, cambiar cancelar, instalaciones"
+        },
+        "de": {
+          "description": "Nur Hotel Emperador Madrid: Zimmer, Ausstattung, Dienste, Regeln, Check-in/out, Verfügbarkeit/Extras; bestehende Buchung abrufen/ändern/stornieren, Neubuchung, Hotelhilfe.",
+          "conditions": "Nicht nur Suche. Buchungsnummer/Gastdaten ggf. nötig. Mirai beschreibt Chat-Buchung für dieses Hotel, Zahlung, Bestätigung und Stornorechte ungeprüft. Gesamtpreis/Storno/Extras je Vertrag. Nicht auf andere Mirai-Hotels übertragen.",
+          "data": "Beide Rechtslinks gleiches AGUSFERFE-Hotel-PDF. Konnektorspezifische Buchungsnummer-/Gastdatenspeicherung und Empfänger ungeprüft. Verbindung kann relevante Gespräche/Erinnerungen teilen.",
+          "aliases": "Hotel Emperador Madrid, Buchungsabfrage, ändern stornieren, Zimmerausstattung"
+        },
+        "pt": {
+          "description": "Somente Hotel Emperador Madrid: quartos, instalações, serviços, regras, entrada/saída, disponibilidade e extras; consultar/alterar/cancelar reserva existente, nova reserva e assistência hotel.",
+          "conditions": "Não só busca. Referência/dados hóspede podem ser necessários. Mirai descreve reserva chat deste hotel, pagamento, confirmação e permissões cancelamento não verificados. Total/cancelamento/extras por contrato. Não generalizar outros hotéis Mirai.",
+          "data": "Ambos links legais mesmo PDF AGUSFERFE hotel. Retenção/destinatários específicos referência e hóspede não verificados. Conexão pode compartilhar conversas/memória pertinentes.",
+          "aliases": "Hotel Emperador Madrid, consultar reserva, alterar cancelar, instalações"
+        },
+        "zh": {
+          "description": "仅马德里Hotel Emperador：客房设施服务规则入住退房空房附加选项；查看修改取消现有预订、新订及酒店支持请求。",
+          "conditions": "非只搜索。可能需预订号及住客信息。Mirai说明此酒店聊天内预订，但支付确认取消权限未验证。总价取消附加按个别条件。不泛化其他Mirai酒店。",
+          "data": "两法律链接同AGUSFERFE酒店网页法务PDF。连接专属预订号住客信息保留接收方未验证。连接可能共享相关对话记忆。",
+          "aliases": "Hotel Emperador Madrid、现有预订查询、修改取消、客房设施"
+        },
+        "ko": {
+          "description": "마드리드 Hotel Emperador 전용, 객실·시설·서비스·규칙·입퇴실·재고·추가 옵션, 기존 예약 조회 변경 취소, 신규 예약·호텔 지원 요청.",
+          "conditions": "검색 전용 아님. 예약번호·숙박자 정보 필요할 수 있음. Mirai는 해당 호텔 채팅 예약 설명, 결제·확인·취소 권한 미검증. 총액 취소 옵션 개별 조건. 다른 Mirai 호텔 일반화 금지.",
+          "data": "약관 정책 링크 동일 AGUSFERFE 호텔 웹 법무 PDF. 연동 전용 예약번호·숙박자 정보 보관 수신처 미확인. 연결 시 관련 대화·메모리 공유 가능.",
+          "aliases": "Hotel Emperador Madrid, 기존 예약 조회, 변경 취소, 객실 시설"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/hellosafe-travel-insurance": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/hellosafe-travel-insurance",
+      "observation_type": "source_url_observation",
+      "name": "HelloSafe Travel Insurance",
+      "provider": "HelloSafe",
+      "version": "2.4.1",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/hellosafe-travel-insurance?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_631_2026-12-13.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-13",
+          "observed_source_url": "https://chatgpt.com/plugins/hellosafe-travel-insurance?search=a&locale=id-ID",
+          "version": "2.4.1"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/hellosafe-travel-insurance_2026-12-08.json",
+          "scope": "prior_same_slug_provider_different_version_not_current_or_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.3.1",
+          "provider": "HelloSafe",
+          "source_url": "https://chatgpt.com/plugins/hellosafe-travel-insurance?locale=id-ID"
+        }
+      ],
+      "provider_sources": [
+        "https://hellosafe.com/terms",
+        "https://hellosafe.com/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p02r35",
+        "name": "HelloSafe Travel Insurance",
+        "position": 1835,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "行先・日程・年齢から旅行保険見積・補償比較、理由付き候補。公称20社超70プラン超、490超カード付帯保険条項・不足、医療・シェンゲン査証・取消・年次複数旅行。",
+          "conditions": "購入はHelloSafeサイト。旅行先全域主張と居住国販売地域加入資格査証適合別。一般サイト40社超提携でも全市場でない、カード正確数不明。一般比較無料、成約手数料・順位非影響は提供元説明。保険料契約条件個別、旧2.3.1→2.4.1機能差未検証。",
+          "data": "一般方針は見積に居住国日程人数年齢等、身元不要と説明。契約時選択保険会社へ関連情報、必要な健康情報は明示同意。連携ログ保持未確認、接続時関連会話・メモリ共有の可能性。",
+          "aliases": "旅行保険比較、カード付帯保険不足、シェンゲン保険、年間旅行"
+        },
+        "en": {
+          "description": "Compare travel insurance quotes/coverage by destination, dates and ages with reasons. Claimed 20+ insurers, 70+ plans, 490+ card insurance terms/gaps, medical, Schengen visa, cancellation and annual multi-trip.",
+          "conditions": "Purchase on HelloSafe site. Destination claim distinct from residence, sales region, eligibility and visa suitability. General site 40+ partners not whole market; exact card count unknown. General comparison free, provider says commission on sale and rankings unaffected. Premium/terms individual; 2.3.1→2.4.1 feature delta unverified.",
+          "data": "General policy uses residence/dates/party/ages for quotes, says identity unnecessary. Contract shares relevant data with selected insurer; explicit consent for necessary health data. Connector logs/retention unverified; connection may share relevant conversations/memory.",
+          "aliases": "travel insurance comparison, credit card coverage gaps, Schengen insurance, annual travel"
+        },
+        "eo": {
+          "description": "Komparu vojaĝasekurajn ofertojn/kovrojn laŭ celo, datoj kaj aĝoj kun kialoj. Laŭ aserto 20+ asekuristoj, 70+ planoj, 490+ kartasekuraj kondiĉoj/mankoj, medicina, Schengen-viza, nuliga kaj jara plurvojaĝa.",
+          "conditions": "Aĉeto ĉe HelloSafe. Celampleksa aserto aparta de loĝlando, vendregiono, rajto kaj viztaŭgeco. Ĝenerala retejo 40+ partneroj ne tuta merkato; preciza karta nombro nekonata. Ĝenerala komparo senpaga, laŭ aserto komisiono ĉe vendo kaj rangoj ne influitaj. Premio/kondiĉoj individuaj; funkcia diferenco 2.3.1→2.4.1 nekontrolita.",
+          "data": "Ĝenerala politiko uzas loĝlandon/datojn/grupon/aĝojn por oferto, identeco ne necesa laŭ aserto. Kontrakto kunhavigas rilatajn datumojn al elektita asekuristo; eksplicita konsento por necesaj sandatumoj. Konektilprotokoloj/konservado nekontrolitaj; konekto povas kunhavigi koncernajn konversaciojn/memoron.",
+          "aliases": "vojaĝasekura komparo, kartasekuraj mankoj, Schengen-asekuro, jara vojaĝo"
+        },
+        "fr": {
+          "description": "Comparez devis/garanties par destination, dates, âges avec raisons. 20+ assureurs, 70+ offres, 490+ assurances cartes et lacunes annoncés ; médical, visa Schengen, annulation, annuel multivoyages.",
+          "conditions": "Achat sur HelloSafe. Destination annoncée distincte de résidence, région vente, éligibilité et conformité visa. Site général 40+ partenaires pas tout marché ; nombre exact fiche inconnu. Comparaison générale gratuite, commission vente et classement indépendant selon fournisseur. Primes/contrats individuels, différence 2.3.1→2.4.1 non vérifiée.",
+          "data": "Politique générale utilise résidence/dates/personnes/âges pour devis, identité non nécessaire selon fournisseur. Au contrat, données pertinentes à assureur choisi ; consentement explicite santé nécessaire. Logs/rétention connecteur non vérifiés ; connexion pouvant partager conversations/mémoire pertinentes.",
+          "aliases": "comparateur assurance voyage, lacunes assurance carte, Schengen, annuel"
+        },
+        "es": {
+          "description": "Compara cotizaciones/coberturas por destino, fechas, edades con razones. 20+ aseguradoras, 70+ planes, 490+ seguros tarjeta y carencias anunciados; médico, visado Schengen, cancelación, anual multiviaje.",
+          "conditions": "Compra en HelloSafe. Destino anunciado distinto de país residencia, zona venta, elegibilidad y visado. Web general 40+ socios no todo mercado; número exacto ficha desconocido. Comparación general gratis, comisión venta/ranking no afectado según proveedor. Primas/términos individuales, diferencia 2.3.1→2.4.1 sin verificar.",
+          "data": "Política general usa residencia/fechas/personas/edades para cotizar, identidad innecesaria según proveedor. Contrato comparte datos relevantes con aseguradora elegida; consentimiento explícito salud necesaria. Logs/retención conector sin verificar; conexión puede compartir conversaciones/memoria pertinentes.",
+          "aliases": "comparar seguro viaje, carencias seguro tarjeta, Schengen, anual"
+        },
+        "de": {
+          "description": "Vergleiche Reiseversicherungsangebote/Deckung nach Ziel, Datum, Alter mit Begründung. Beworben 20+ Versicherer, 70+ Tarife, 490+ Kartenversicherungen/Lücken, Medizin, Schengen-Visum, Storno, Jahres-Multireisen.",
+          "conditions": "Kauf auf HelloSafe. Zielabdeckung getrennt von Wohnland, Verkaufsregion, Berechtigung und Visumeignung. Allgemeine Website 40+ Partner nicht Gesamtmarkt; genaue Kartenzahl unbekannt. Allgemeiner Vergleich kostenlos, Verkaufsprovision und unbeeinflusste Rangfolge laut Anbieter. Prämien/Vertrag individuell; Funktionsdelta 2.3.1→2.4.1 ungeprüft.",
+          "data": "Allgemeine Richtlinie nutzt Wohnland/Datum/Gruppe/Alter für Angebot, Identität laut Anbieter unnötig. Bei Vertrag relevante Daten an gewählten Versicherer; ausdrückliche Zustimmung für nötige Gesundheitsdaten. Konnektorlogs/Speicherung ungeprüft; Verbindung kann relevante Gespräche/Erinnerungen teilen.",
+          "aliases": "Reiseversicherungsvergleich, Kartenversicherungslücken, Schengen-Versicherung, Jahresreise"
+        },
+        "pt": {
+          "description": "Compare cotações/coberturas por destino, datas, idades com razões. 20+ seguradoras, 70+ planos, 490+ seguros cartão/lacunas anunciados; médico, visto Schengen, cancelamento, anual multiviagens.",
+          "conditions": "Compra na HelloSafe. Destino anunciado distinto de residência, região venda, elegibilidade e visto. Site geral 40+ parceiros não mercado todo; número exato ficha desconhecido. Comparação geral grátis, comissão venda/classificação não afetada segundo fornecedor. Prêmio/termos individuais, diferença 2.3.1→2.4.1 não verificada.",
+          "data": "Política geral usa residência/datas/pessoas/idades para cotação, identidade desnecessária segundo fornecedor. Contrato compartilha dados relevantes com seguradora escolhida; consentimento explícito saúde necessária. Logs/retenção conector não verificados; conexão pode compartilhar conversas/memória pertinentes.",
+          "aliases": "comparar seguro viagem, lacunas seguro cartão, Schengen, anual"
+        },
+        "zh": {
+          "description": "按目的地日期年龄比较旅行保险报价保障并说明理由，公称20多保险商70多计划490多卡附保险条款缺口，医疗申根签证取消年度多次旅行。",
+          "conditions": "HelloSafe网站购买。目的地覆盖与居住国销售地区资格签证适配不同。一般网站40多伙伴非全市场，卡片确数不明。一般比较免费，成约佣金排名不受影响为提供方说法。保费合同个别，2.3.1至2.4.1功能差未验证。",
+          "data": "一般政策报价用居住国日期人数年龄等，称无需身份；签约相关数据给选中保险商，必要健康信息明确同意。连接日志保留未验证；连接可能共享相关对话记忆。",
+          "aliases": "旅行保险比较、信用卡保险缺口、申根保险、年度旅游"
+        },
+        "ko": {
+          "description": "목적지·일정·연령 여행보험 견적·보장 비교, 이유 포함 후보. 공칭 20개사 초과·70개 플랜 초과·490개 카드 부가보험 조건·부족, 의료·셴겐 비자·취소·연간 복수 여행.",
+          "conditions": "HelloSafe 사이트 구매. 여행지 전체 주장과 거주국·판매지역·가입자격·비자 적합 별개. 일반 사이트 40개사 초과 제휴는 전체 시장 아님, 카드 정확한 수 불명. 일반 비교 무료, 성약 수수료·순위 영향 없음은 제공사 설명. 보험료 조건 개별, 2.3.1→2.4.1 기능 차이 미검증.",
+          "data": "일반 정책은 견적 거주국·일정·인원·나이 등, 신원 불필요 설명. 계약 시 선택 보험사 관련 데이터, 필요 건강 정보 명시 동의. 연동 로그 보관 미확인, 연결 시 관련 대화·메모리 공유 가능.",
+          "aliases": "여행보험 비교, 카드 부가보험 부족, 셴겐 보험, 연간 여행"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "カード20社超と一般サイト40社超の提携範囲は別。契約資格・査証適用・カード保険適用を保証しない。",
+        "source_paths": [
+          "inventory/roster_audits/official_description_full_body_recheck_631_2026-12-13.json",
+          "inventory/plugin_details/hellosafe-travel-insurance_2026-12-08.json"
+        ]
+      }
+    },
+    "https://chatgpt.com/plugins/dayuse-hotels": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/dayuse-hotels",
+      "observation_type": "source_url_observation",
+      "name": "Dayuse Hotels",
+      "provider": "Day Stay LLC",
+      "version": "2.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/dayuse-hotels?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1763_2026-12-21.json",
+          "index": 1,
+          "scope": "prior_version_public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/dayuse-hotels?locale=id-ID",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority2_quality_recheck_2483_2026-12-26.json",
+          "roster_id": "atlas-pdf-travel-p02r36",
+          "scope": "prior_quality_body_reread_same_slug_provider_new_display_version",
+          "checked_on": "2026-12-26",
+          "source_url": "https://chatgpt.com/plugins/dayuse-hotels?locale=id-ID",
+          "version": "2.1.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1763_2026-12-21.json",
+          "index": 1,
+          "scope": "prior_same_slug_provider_different_version_not_current_or_historical_identity_proof",
+          "checked_on": "2026-12-21",
+          "version": "2.0.0",
+          "provider": "Day Stay LLC",
+          "source_url": "https://chatgpt.com/plugins/dayuse-hotels?locale=id-ID"
+        },
+        {
+          "path": "inventory/plugin_details/dayuse-hotels_2026-12-08.json",
+          "scope": "prior_detail_same_slug_provider_different_version",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "Day Stay LLC",
+          "source_url": "https://chatgpt.com/plugins/dayuse-hotels?locale=id-ID"
+        }
+      ],
+      "provider_sources": [
+        "https://gptapp.dayuse-lobby.ai/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p02r36",
+        "name": "Dayuse Hotels",
+        "position": 1836,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "日中数時間のホテル利用枠を都市・予算・設備・時間で検索比較、対話地図・詳細・外部Dayuse予約リンク。宿泊対象外。旧2.0.0→現2.1.0。",
+          "conditions": "検索と外部確定別。一般ヘルプでは現地払・オンライン前払、取消期限はメール・プラン別、前払予約手数料返金不可の場合あり。一般夜間予約の説明をカードに適用しない。具体料金枠・年齢・地域未確認。",
+          "data": "12/26再確認の専用方針：ツール入力・利用記録・運用ログ最大30日、IP制限カウンタ60秒、毎分60要求。地図はブラウザからMapbox/OSM等へIPとタイル情報送信。会話履歴・アカウント非保持と入力ログ別。接続時関連会話・メモリ共有の可能性。",
+          "aliases": "ホテルデイユース、日中数時間利用、休憩ホテル、地図比較"
+        },
+        "en": {
+          "description": "Compare daytime hotel stays of a few hours by city, budget, amenities and time; interactive map, details, external Dayuse booking. No overnight stays. Prior 2.0.0→2.1.0.",
+          "conditions": "Search separate from external confirmation. General help describes on-site or online prepayment; cancellation deadline by email/plan, prepaid booking fee may be nonrefundable. General night bookings not evidence for card. Exact prices/limits, age and regions unverified.",
+          "data": "Dedicated policy rechecked Dec 26: tool inputs, usage and operating logs up to 30 days; IP rate counter 60 seconds, 60 requests/min. Map browser sends IP/tile data to Mapbox/OSM etc. No conversation history/account retention distinct from input logs. Connection may share relevant conversations/memory.",
+          "aliases": "hotel day use, daytime hours, short hotel rest, map comparison"
+        },
+        "eo": {
+          "description": "Komparu tagtempajn hotelrestadojn de kelkaj horoj laŭ urbo, buĝeto, instalaĵoj kaj horo; interaga mapo, detaloj, ekstera Dayuse-rezervo. Ne tranokto. Antaŭa 2.0.0→2.1.0.",
+          "conditions": "Serĉo aparta de ekstera konfirmo. Ĝenerala helpo: surloka aŭ reta antaŭpago; nuliglimdato laŭ retmesaĝo/plano, antaŭpagita rezervkotizo eble nerepagebla. Ĝenerala nokta rezervo ne pruvas kartan subtenon. Precizaj prezoj/limoj, aĝo kaj regionoj nekontrolitaj.",
+          "data": "Specifa politiko rekontrolita 12/26: ilenigoj, uzregistroj kaj funkciaj protokoloj ĝis 30 tagoj; IP-limigilo 60 sekundoj, 60 petoj/min. Mapretumilo sendas IP/kaheldatumojn al Mapbox/OSM ktp. Ne konservi babilhistorion/konton apartas de enigprotokoloj. Konekto povas kunhavigi koncernajn konversaciojn/memoron.",
+          "aliases": "hotela taguzo, kelkhora restado, mallonga ripozo, mapkomparo"
+        },
+        "fr": {
+          "description": "Comparez hôtels en journée pour quelques heures par ville, budget, équipements et horaire ; carte interactive, détails, réservation externe Dayuse. Pas de nuit. 2.0.0→2.1.0.",
+          "conditions": "Recherche distincte confirmation externe. Aide générale : paiement sur place ou prépaiement, annulation selon e-mail/tarif, frais prépayés parfois non remboursables. Offre de nuit générale pas preuve pour fiche. Tarifs/quotas précis, âge et régions non vérifiés.",
+          "data": "Politique dédiée revue 26/12 : entrées outils, usage, logs max 30 jours ; compteur IP 60 s, 60 requêtes/min. Carte navigateur transmet IP/tuiles à Mapbox/OSM etc. Pas d'historique chat/compte distinct des logs d'entrée. Connexion pouvant partager conversations/mémoire pertinentes.",
+          "aliases": "hôtel journée, quelques heures, repos hôtel, comparaison carte"
+        },
+        "es": {
+          "description": "Compara hoteles de día unas horas por ciudad, presupuesto, instalaciones y horario; mapa interactivo, detalles, reserva externa Dayuse. No noche. 2.0.0→2.1.0.",
+          "conditions": "Búsqueda distinta confirmación externa. Ayuda general pago local o prepago online; cancelación por email/plan, tasa prepago puede no reembolsarse. Reserva nocturna general no prueba ficha. Precios/límites exactos, edad y regiones sin verificar.",
+          "data": "Política dedicada revisada 26/12: entradas herramienta, uso y logs hasta 30 días; contador IP 60 s, 60 solicitudes/min. Mapa navegador transmite IP/teselas a Mapbox/OSM etc. No guardar historial chat/cuenta distinto de logs entrada. Conexión puede compartir conversaciones/memoria pertinentes.",
+          "aliases": "hotel de día, estancia horas, descanso hotel, comparar mapa"
+        },
+        "de": {
+          "description": "Vergleiche Tageshotels für einige Stunden nach Stadt, Budget, Ausstattung, Zeit; interaktive Karte, Details, externe Dayuse-Buchung. Keine Übernachtung. 2.0.0→2.1.0.",
+          "conditions": "Suche getrennt von externer Bestätigung. Allgemeine Hilfe: vor Ort oder online vorauszahlen; Stornofrist nach Mail/Tarif, vorausbezahlte Buchungsgebühr ggf. nicht erstattbar. Allgemeine Nachtbuchung kein Kartenbeleg. Exakte Preise/Limits, Alter, Regionen ungeprüft.",
+          "data": "Spezifische Richtlinie 26.12. nachgeprüft: Tool-Eingaben, Nutzung, Betriebslogs bis 30 Tage; IP-Zähler 60 s, 60 Anfragen/Min. Kartenbrowser sendet IP/Kacheldaten an Mapbox/OSM usw. Kein Chatverlauf/Konto-Speicher getrennt von Eingabelogs. Verbindung kann relevante Gespräche/Erinnerungen teilen.",
+          "aliases": "Tageshotel, stundenweiser Aufenthalt, Hotelpause, Kartenvergleich"
+        },
+        "pt": {
+          "description": "Compare hotéis de dia por algumas horas por cidade, orçamento, instalações e horário; mapa interativo, detalhes, reserva externa Dayuse. Sem pernoite. 2.0.0→2.1.0.",
+          "conditions": "Busca distinta confirmação externa. Ajuda geral pagamento local ou adiantado online; cancelamento por e-mail/plano, taxa pré-paga pode não ser reembolsável. Reserva noturna geral não prova ficha. Preços/limites exatos, idade e regiões não verificados.",
+          "data": "Política dedicada revista 26/12: entradas ferramenta, uso e logs até 30 dias; contador IP 60 s, 60 pedidos/min. Mapa navegador envia IP/tiles a Mapbox/OSM etc. Não guardar histórico chat/conta distinto de logs entrada. Conexão pode compartilhar conversas/memória pertinentes.",
+          "aliases": "hotel de dia, estadia horas, descanso hotel, comparar mapa"
+        },
+        "zh": {
+          "description": "按城市预算设施时间比较白天数小时酒店使用，互动地图详情及外部Dayuse预订。不含过夜。旧2.0.0至2.1.0。",
+          "conditions": "搜索与外部确认不同。一般帮助说明现场支付或在线预付，取消期限按邮件方案，预付预订费可能不退。一般夜间预订不证明卡片支持。具体价格额度年龄地区未验证。",
+          "data": "12月26日复核专属政策：工具输入使用运营日志最长30天，IP限流计数60秒，每分钟60请求。地图浏览器向Mapbox/OSM等发送IP瓦片信息。不保留对话历史账户与输入日志区分。连接可能共享相关对话记忆。",
+          "aliases": "酒店日间使用、数小时住宿、酒店休息、地图比较"
+        },
+        "ko": {
+          "description": "낮 시간 몇 시간 호텔 이용을 도시·예산·시설·시간으로 검색 비교, 대화형 지도·상세·외부 Dayuse 예약. 숙박 제외. 2.0.0→2.1.0.",
+          "conditions": "검색과 외부 확정 별개. 일반 도움말 현지 지불 또는 온라인 선불, 취소 기한 이메일·플랜별, 선불 예약 수수료 환불 안 될 수 있음. 일반 야간 예약은 카드 지원 증거 아님. 구체 요금 한도 연령 지역 미확인.",
+          "data": "12/26 재확인 전용 정책: 도구 입력·사용·운영 로그 최대 30일, IP 제한 카운터 60초, 분당 60요청. 지도 브라우저 Mapbox/OSM 등 IP·타일 전송. 대화 이력/계정 미보관과 입력 로그 별개. 연결 시 관련 대화·메모리 공유 가능.",
+          "aliases": "호텔 데이유즈, 낮 몇 시간 이용, 호텔 휴식, 지도 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "旧2.0.0と12/26再確認2.1.0を区別。一般夜間予約とカード日中利用限定を混同しない。",
+        "source_paths": [
+          "inventory/roster_audits/official_description_full_body_recheck_1763_2026-12-21.json",
+          "inventory/plugin_details/dayuse-hotels_2026-12-08.json",
+          "inventory/roster_audits/roster_3941_priority2_quality_recheck_2483_2026-12-26.json"
+        ]
+      }
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1838行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
