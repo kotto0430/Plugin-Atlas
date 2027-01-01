@@ -1,0 +1,649 @@
+{
+  "schema_version": 1,
+  "batch": 633,
+  "created_at_jst": "2027-01-01T10:52:16.689+09:00",
+  "research_parent": "e8c9c0bcc2d88f6cded9d66ca1b9bd68ee78b0e3",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Civitatisカートと予約、Iberia旧GPT版と現行、SIXT外部確定、tiket.com事業紹介とカード機能、Bolt配車見積と一般乗客ログを区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/civitatis": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/civitatis",
+      "observation_type": "source_url_observation",
+      "name": "Civitatis",
+      "provider": "Civitatis Tours, S.L",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-21",
+      "source_url": "https://chatgpt.com/plugins/civitatis?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1761_2026-12-21.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/civitatis?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/civitatis_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Civitatis Tours, S.L"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2517_2026-12-27.json",
+          "roster_id": "atlas-pdf-travel-p01l29",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.civitatis.com/blog/en/chatgpt-civitatis/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l29",
+        "name": "Civitatis",
+        "position": 1698,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "目的地のツアー体験観光詳細、空き日/回検索、旅程検討、選択回カート追加。",
+          "conditions": "確定支払いCivitatis外部サイト。カート≠席確保/予約決済完了。地域料金取消認証カート保持未確認。",
+          "data": "関連会話メモリの一般共有注意。個別送信先入力保持不明。",
+          "aliases": "現地ツアー、体験予約候補、観光、空き日検索、旅程カート"
+        },
+        "en": {
+          "description": "Search destination tours, activities and attractions, details, available dates/times, plan itinerary and add chosen slot to cart.",
+          "conditions": "Confirm/pay externally on Civitatis. Cart not secured seat or completed booking/payment. Regions, fees, cancellation, authentication and cart retention unverified.",
+          "data": "General chat/memory sharing notice; specific recipients, inputs and retention unknown.",
+          "aliases": "local tours, activity options, attractions, available dates, itinerary cart"
+        },
+        "eo": {
+          "description": "Serĉi cellokajn ekskursojn, spertojn kaj vidindaĵojn, detalojn, liberajn datojn/horojn, plani itineron kaj aldoni elektitan fojon al korbo.",
+          "conditions": "Konfirmi/pagi ekstere ĉe Civitatis. Korbo ne rezervita loko aŭ finita pago. Regionoj, kotizoj, nuligo, aŭtentikigo kaj korbkonservado nekonfirmitaj.",
+          "data": "Ĝenerala babilo/memora kunhavigavizo; specifaj ricevantoj, enigoj kaj daŭro nekonataj.",
+          "aliases": "lokaj ekskursoj, agadopcioj, vidindaĵoj, liberaj datoj, itinera korbo"
+        },
+        "fr": {
+          "description": "Chercher excursions, activités, attractions, détails et créneaux, préparer itinéraire et ajouter créneau au panier.",
+          "conditions": "Confirmation/paiement sur Civitatis externe. Panier ≠ place garantie ou réservation/payée. Régions, frais, annulation, auth et rétention panier non vérifiés.",
+          "data": "Avis général partage chat/mémoire; destinataires, entrées et rétention propres inconnus.",
+          "aliases": "excursions locales, options activités, attractions, dates disponibles, panier itinéraire"
+        },
+        "es": {
+          "description": "Busca tours, actividades y atracciones, detalles, fechas/horas disponibles, planifica itinerario y añade turno al carrito.",
+          "conditions": "Confirma/paga fuera en Civitatis. Carrito no asegura plaza ni reserva/pago final. Regiones, tarifas, cancelación, auth y retención carrito sin verificar.",
+          "data": "Aviso general compartir chat/memoria; receptores, entradas y retención específicos desconocidos.",
+          "aliases": "tours locales, opciones actividades, atracciones, fechas disponibles, carrito itinerario"
+        },
+        "de": {
+          "description": "Touren, Erlebnisse, Attraktionen am Ziel, Details, freie Tage/Zeiten suchen, Reiseplan, gewählten Termin in Warenkorb.",
+          "conditions": "Bestätigen/zahlen extern Civitatis. Warenkorb kein gesicherter Platz oder Buchungs-/Zahlungsabschluss. Regionen, Gebühren, Storno, Auth und Korbfrist ungeprüft.",
+          "data": "Allgemeiner Chat-/Memory-Hinweis; Empfänger, Eingaben, Speicherfrist unbekannt.",
+          "aliases": "lokale Touren, Erlebnisoptionen, Attraktionen, freie Termine, Reiseplan Warenkorb"
+        },
+        "pt": {
+          "description": "Busca passeios, atividades e atrações, detalhes, datas/horas disponíveis, planeja roteiro e adiciona horário ao carrinho.",
+          "conditions": "Confirma/paga fora em Civitatis. Carrinho não garante lugar nem reserva/pagamento final. Regiões, taxas, cancelamento, auth e retenção carrinho não verificados.",
+          "data": "Aviso geral compartilhamento conversa/memória; destinatários, entradas e retenção específicos desconhecidos.",
+          "aliases": "passeios locais, opções atividades, atrações, datas disponíveis, carrinho roteiro"
+        },
+        "zh": {
+          "description": "查询目的地当地游体验景点详情空闲日期场次，规划行程并将选定场次加入购物车。",
+          "conditions": "外部Civitatis确认付款。购物车非锁位或预订支付完成。地区费用取消认证购物车保存未验证。",
+          "data": "一般会话记忆共享提示，专用传输方输入保存未知。",
+          "aliases": "当地游，体验候选，景点，日期空位查询，行程购物车"
+        },
+        "ko": {
+          "description": "목적지 투어·체험·관광 상세·빈 날짜/회차 검색, 일정 계획·선택 회차 장바구니 추가.",
+          "conditions": "외부 Civitatis 확정 결제. 장바구니 자리 확보/예약 결제 완료 아님. 지역·가격·취소·인증·장바구니 보관 미검증.",
+          "data": "일반 대화/메모리 공유 안내, 개별 전송처·입력·보관 불명.",
+          "aliases": "현지 투어, 체험 후보, 관광 명소, 빈 날짜 검색, 일정 장바구니"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/iberia": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/iberia",
+      "observation_type": "source_url_observation",
+      "name": "Iberia",
+      "provider": "Iberia",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/iberia?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_656_2026-12-14.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/iberia?search=a&locale=id-ID",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/iberia_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "Iberia"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://grupo.iberia.com/news/08062026/iberia-launches-its-chatgpt-app-a-new-conversational-experience-for-travel-planning",
+        "https://www.iberia.com/es/informacion-legal/",
+        "https://www.iberia.com/es/privacy-information/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l30",
+        "name": "Iberia",
+        "position": 1699,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Iberia便の目的地候補・柔軟日程運賃比較、便/客室クラス選択。英語本文スペイン語例。",
+          "conditions": "通常Iberia環境で手続き完了。初回接続、世界展開主張と地域アカウント路線可否別。2025 GPT Store版と2026ディレクトリ版同一視なし。料金枠チャット決済未確認。",
+          "data": "一般方針予約渡航に氏名旅券連絡先支払情報等、カード検索での共有/保持日数を示すものではない。",
+          "aliases": "Iberia航空券、柔軟日程、目的地候補、運賃比較、客室クラス"
+        },
+        "en": {
+          "description": "Compare Iberia flights, flexible dates and destination suggestions, choose flight/cabin class. English body, Spanish examples.",
+          "conditions": "Complete in usual Iberia environment. Initial connection; global rollout claim distinct from route/regional account availability. 2025 GPT Store vs 2026 directory not assumed same. Fees/limits/in-chat payment unverified.",
+          "data": "General policy handles name, passport, contact and payment for booking/travel; does not establish sharing/retention for card search.",
+          "aliases": "Iberia flights, flexible dates, destination ideas, airfare comparison, cabin class"
+        },
+        "eo": {
+          "description": "Kompari Iberia-flugojn, flekseblajn datojn kaj cellokajn sugestojn, elekti flugon/kajutklason. Angla teksto, hispanaj ekzemploj.",
+          "conditions": "Fini en kutima Iberia-medio. Komenca konekto; tutmonda lanĉaserto aparta de itinera/regiona kontohaveblo. 2025 GPT Store kontraŭ 2026 dosierujo ne supozataj samaj. Kotizoj/limoj/enbabila pago nekonfirmitaj.",
+          "data": "Ĝenerala politiko traktas nomon, pasporton, kontakton kaj pagon por rezervado/vojaĝo; ne konfirmas kartserĉan kunhavigon/konservadon.",
+          "aliases": "Iberia-flugoj, flekseblaj datoj, cellokoj, flugtarifa komparo, kajutklaso"
+        },
+        "fr": {
+          "description": "Comparer vols Iberia, dates flexibles et destinations, choisir vol/classe cabine. Texte anglais, exemples espagnols.",
+          "conditions": "Finaliser environnement Iberia habituel. Connexion initiale; déploiement mondial annoncé distinct disponibilité routes/comptes régions. GPT Store 2025 et annuaire 2026 non assimilés. Prix/quotas/paiement chat non vérifiés.",
+          "data": "Politique générale nom/passeport/contact/paiement pour voyage/réservation; ne détermine pas transfert/rétention recherche fiche.",
+          "aliases": "vols Iberia, dates flexibles, destinations, comparer tarifs, classe cabine"
+        },
+        "es": {
+          "description": "Compara vuelos Iberia, fechas flexibles y destinos, elige vuelo/clase. Texto inglés, ejemplos español.",
+          "conditions": "Finaliza entorno Iberia habitual. Conexión inicial; lanzamiento mundial distinto disponibilidad rutas/cuentas región. GPT Store 2025 y directorio 2026 no equiparados. Precio/cupos/pago chat sin verificar.",
+          "data": "Política general nombre/pasaporte/contacto/pago para viaje/reserva; no establece compartición/retención búsqueda ficha.",
+          "aliases": "vuelos Iberia, fechas flexibles, destinos, comparar tarifas, clase cabina"
+        },
+        "de": {
+          "description": "Iberia-Flüge, flexible Daten und Zielideen vergleichen, Flug/Kabinenklasse wählen. Englisch, spanische Beispiele.",
+          "conditions": "Abschluss in normaler Iberia-Umgebung. Erstverbindung; weltweite Einführung ≠ Strecken-/Regionalkontoverfügbarkeit. GPT Store2025 und Verzeichnis2026 nicht gleichgesetzt. Gebühren/Limits/Chat-Zahlung ungeprüft.",
+          "data": "Allgemeine Richtlinie Name/Pass/Kontakt/Zahlung für Reise/Buchung; belegt keine Karten-Suchübertragung/Frist.",
+          "aliases": "Iberia Flüge, flexible Daten, Reiseziele, Flugtarifvergleich, Kabinenklasse"
+        },
+        "pt": {
+          "description": "Compara voos Iberia, datas flexíveis e destinos, escolhe voo/classe. Texto inglês, exemplos espanhol.",
+          "conditions": "Finaliza ambiente Iberia habitual. Conexão inicial; lançamento global distinto disponibilidade rotas/contas região. GPT Store 2025 e diretório 2026 não equiparados. Preço/cotas/pagamento chat não verificados.",
+          "data": "Política geral nome/passaporte/contato/pagamento para viagem/reserva; não estabelece compartilhamento/retenção busca ficha.",
+          "aliases": "voos Iberia, datas flexíveis, destinos, comparar tarifas, classe cabine"
+        },
+        "zh": {
+          "description": "比较Iberia航班灵活日期目的地候选，选航班舱位。正文英语西语示例。",
+          "conditions": "在常规Iberia环境完成。首次连接，全球推广主张与航线地区账户可用性不同。2025 GPT Store与2026目录不视同。费用额度聊天支付未验证。",
+          "data": "一般政策预订旅行处理姓名护照联系付款信息，不证明卡片搜索共享保存期限。",
+          "aliases": "Iberia机票，灵活日期，目的地候选，运价比较，舱位"
+        },
+        "ko": {
+          "description": "Iberia 항공편·유연 날짜·목적지 후보 비교, 항공/객실 클래스 선택. 영어 본문·스페인어 예시.",
+          "conditions": "일반 Iberia 환경에서 완료. 초기 연결, 글로벌 출시 주장과 노선/지역 계정 가능성 별도. 2025 GPT Store와 2026 디렉터리 동일시 안 함. 가격·한도·채팅 결제 미검증.",
+          "data": "일반 정책 예약 여행 이름·여권·연락·결제 처리, 카드 검색 공유/보관 기간을 확정하지 않음.",
+          "aliases": "Iberia 항공권, 유연 날짜, 목적지 후보, 운임 비교, 객실 등급"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/sixt": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/sixt",
+      "observation_type": "source_url_observation",
+      "name": "SIXT",
+      "provider": "Sixt SE",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/sixt?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1800_2026-12-22.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-22",
+          "observed_source_url": "https://chatgpt.com/plugins/sixt?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/sixt_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Sixt SE"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l32",
+        "name": "SIXT",
+        "position": 1701,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "場所日程からSIXT空き車両・車種・主要レンタル条件比較。",
+          "conditions": "冒頭チャット予約表現と詳細公式SIXT外部予約完了を区別。既存予約変更取消未確認、資格年齢保証金補償返金現地総額地域料金は個別確認。",
+          "data": "一般関連会話メモリ共有注意、実送信保持不明。",
+          "aliases": "SIXTレンタカー、車種比較、空き車両、レンタル条件、外部予約"
+        },
+        "en": {
+          "description": "Compare SIXT available vehicles, types and key rental conditions by location/dates.",
+          "conditions": "Opening suggests chat booking but details say finish on official SIXT site. Existing booking changes/cancellations unconfirmed; eligibility/age/deposit/cover/refunds/local total/regions/fees need individual checking.",
+          "data": "General chat/memory sharing notice; actual transmission and retention unknown.",
+          "aliases": "SIXT rental car, car type comparison, available cars, rental conditions, external booking"
+        },
+        "eo": {
+          "description": "Kompari SIXT-haveblajn aŭtojn, tipojn kaj ĉefajn lukondiĉojn laŭ loko/datoj.",
+          "conditions": "Enkonduko sugestas babilrezervon sed detaloj finas en oficiala SIXT-retejo. Ekzistantaj rezervŝanĝoj/nuligoj nekonfirmitaj; kvalifiko/aĝo/deponaĵo/kovro/repagoj/loka totalo/regionoj/kotizoj kontrolendaj.",
+          "data": "Ĝenerala babilo/memora kunhavigavizo; efektiva sendo/konservado nekonataj.",
+          "aliases": "SIXT luaŭto, aŭtotipa komparo, haveblaj aŭtoj, lukondiĉoj, ekstera rezervo"
+        },
+        "fr": {
+          "description": "Comparer voitures SIXT disponibles, types, conditions selon lieu/dates.",
+          "conditions": "Introduction suggère réservation chat, détails finalisation site officiel SIXT. Modifications/annulations existantes non confirmées; éligibilité/âge/dépôt/assurance/remboursement/total/régions/frais à vérifier individuellement.",
+          "data": "Avis général partage chat/mémoire; transfert/rétention réels inconnus.",
+          "aliases": "location SIXT, comparer véhicules, voitures disponibles, conditions location, réservation externe"
+        },
+        "es": {
+          "description": "Compara coches SIXT disponibles, tipos y condiciones según lugar/fechas.",
+          "conditions": "Inicio sugiere reserva chat, detalles final en sitio oficial SIXT. Cambiar/cancelar reservas existentes sin confirmar; elegibilidad/edad/depósito/cobertura/reembolsos/total/regiones/tarifas requieren revisión individual.",
+          "data": "Aviso general compartir chat/memoria; envío/retención reales desconocidos.",
+          "aliases": "alquiler SIXT, comparar vehículos, coches disponibles, condiciones alquiler, reserva externa"
+        },
+        "de": {
+          "description": "Verfügbare SIXT-Autos, Typen und Mietbedingungen nach Ort/Daten vergleichen.",
+          "conditions": "Einleitung suggeriert Chatbuchung, Details Abschluss offizielle SIXT-Seite. Bestehende Buchungsänderung/Storno ungeprüft; Berechtigung/Alter/Kaution/Deckung/Erstattung/Gesamtpreis/Regionen/Gebühren einzeln prüfen.",
+          "data": "Allgemeiner Chat-/Memory-Hinweis; tatsächliche Übertragung/Speicherung unbekannt.",
+          "aliases": "SIXT Mietwagen, Fahrzeugvergleich, verfügbare Autos, Mietbedingungen, externe Buchung"
+        },
+        "pt": {
+          "description": "Compara carros SIXT disponíveis, tipos e condições por local/datas.",
+          "conditions": "Introdução sugere reserva chat, detalhes conclusão site oficial SIXT. Alterar/cancelar existentes não confirmado; elegibilidade/idade/depósito/cobertura/reembolso/total/regiões/taxas exigem verificação individual.",
+          "data": "Aviso geral compartilhamento conversa/memória; envio/retenção reais desconhecidos.",
+          "aliases": "aluguel SIXT, comparar veículos, carros disponíveis, condições aluguel, reserva externa"
+        },
+        "zh": {
+          "description": "按地点日期比较SIXT空车车型及主要租用条件。",
+          "conditions": "开头似聊天预订，详情官方SIXT网站完成。现有预订改取消未确认；资格年龄押金保险退款现场总额地区费用需逐项核对。",
+          "data": "一般会话记忆共享提示，实际传输保存未知。",
+          "aliases": "SIXT租车，车型比较，可用车辆，租用条件，外部预订"
+        },
+        "ko": {
+          "description": "장소·날짜 SIXT 빈 차량·차종·주요 대여 조건 비교.",
+          "conditions": "도입 채팅 예약 표현과 상세 공식 SIXT 외부 완료 구분. 기존 예약 변경/취소 미확인, 자격·나이·보증금·보장·환불·현지 총액·지역·가격 개별 확인.",
+          "data": "일반 대화/메모리 공유 안내, 실제 전송·보관 불명.",
+          "aliases": "SIXT 렌터카, 차종 비교, 빈 차량, 대여 조건, 외부 예약"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "冒頭チャット予約表現と詳細のSIXT公式外部完了を区別。",
+        "source_paths": [
+          "inventory/roster_audits/official_description_full_body_recheck_1800_2026-12-22.json",
+          "inventory/plugin_details/sixt_2026-12-08.json"
+        ],
+        "source_urls": [
+          "https://chatgpt.com/plugins/sixt?locale=id-ID"
+        ]
+      }
+    },
+    "https://chatgpt.com/plugins/tiket-com": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/tiket-com",
+      "observation_type": "source_url_observation",
+      "name": "tiket.com",
+      "provider": "tiket.com",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/tiket-com?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_857_2026-12-15.json",
+          "index": 8,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/tiket-com?locale=id-ID&search=a",
+          "version": "3.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/tiket-com_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "3.0.0",
+          "provider": "tiket.com"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2517_2026-12-27.json",
+          "roster_id": "atlas-pdf-travel-p01l36",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.tiket.com/info/tos",
+        "https://www.tiket.com/info/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l36",
+        "name": "tiket.com",
+        "position": 1705,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "インドネシア旅行サービス紹介、航空鉄道宿泊ヴィライベントレンタカー、2011設立Blibli系列沿革Web/モバイル事業。",
+          "conditions": "主説明は本体事業、全商品カード検索予約対応とは限らない。チャット内予約決済・費用枠地域未確認。",
+          "data": "一般サイト規約方針リンクは異なる表示地域へ転送、カード検索購入保持地域条件を外挿しない。",
+          "aliases": "インドネシア旅行サービス、旅行商品紹介、航空鉄道、ヴィラ、イベント"
+        },
+        "en": {
+          "description": "Introduces Indonesian travel service with flights, trains, accommodation/villas, events, rental cars, 2011 founding/Blibli group history and web/mobile business.",
+          "conditions": "Main description is overall business, not proof all products searchable/bookable via connector. In-chat booking/payment, costs/limits/regions unverified.",
+          "data": "General site terms/privacy links redirect to different display region; not extrapolated to card search/purchase retention or eligibility.",
+          "aliases": "Indonesian travel service, travel product overview, flights trains, villas, events"
+        },
+        "eo": {
+          "description": "Enkondukas indonezian vojaĝservon kun flugoj, trajnoj, loĝado/vilaoj, eventoj, luaŭtoj, fondiĝo 2011/Blibli-grupo kaj reta/poŝtelefona komerco.",
+          "conditions": "Ĉefteksto ĝenerala komerco, ne pruvo ke ĉiuj produktoj serĉeblaj/rezervataj per konektilo. Enbabilaj rezervo/pago, kotizoj/limoj/regionoj nekonfirmitaj.",
+          "data": "Ĝeneralaj retkondiĉaj/privatecaj ligiloj al alia montrregiono; ne ekstrapoli kartserĉ/aĉetretenon aŭ kvalifikon.",
+          "aliases": "indonezia vojaĝservo, vojaĝprodukta superrigardo, flugoj trajnoj, vilaoj, eventoj"
+        },
+        "fr": {
+          "description": "Présente service voyage Indonésie vols, trains, hébergements/villas, événements, location auto, fondé 2011/groupe Blibli, web/mobile.",
+          "conditions": "Texte activité globale, pas preuve que tous produits recherchables/réservables via connecteur. Réservation/paiement chat, frais/quotas/régions non vérifiés.",
+          "data": "Liens conditions/confidentialité générales redirigent autre région; ne pas extrapoler rétention/recherche/achat ou éligibilité fiche.",
+          "aliases": "service voyage Indonésie, aperçu produits, vols trains, villas, événements"
+        },
+        "es": {
+          "description": "Presenta servicio viajes Indonesia vuelos, trenes, alojamiento/villas, eventos, alquiler coches, fundado 2011/grupo Blibli, web/móvil.",
+          "conditions": "Texto negocio general, no prueba todo buscable/reservable con conector. Reserva/pago chat, costes/cupos/regiones sin verificar.",
+          "data": "Enlaces términos/privacidad web generales redirigen otra región; no extrapolar retención búsqueda/compra o elegibilidad ficha.",
+          "aliases": "servicio viaje Indonesia, productos viaje, vuelos trenes, villas, eventos"
+        },
+        "de": {
+          "description": "Indonesischer Reisedienst mit Flügen, Bahn, Unterkünften/Villen, Events, Mietwagen, Gründung2011/Blibli-Gruppe, Web/Mobilgeschäft.",
+          "conditions": "Haupttext Gesamtgeschäft, kein Nachweis aller Produkte im Connector such-/buchbar. Chatbuchung/Zahlung, Kosten/Limits/Regionen ungeprüft.",
+          "data": "Allgemeine Webbedingungen/Datenschutz leiten andere Region weiter; nicht auf Kartensuche/Kauf/Speicherung oder Berechtigung übertragen.",
+          "aliases": "Indonesien Reisedienst, Reiseprodukte Übersicht, Flüge Bahn, Villen, Events"
+        },
+        "pt": {
+          "description": "Apresenta serviço viagem Indonésia voos, trens, hospedagem/vilas, eventos, aluguel carros, fundado2011/grupo Blibli, web/móvel.",
+          "conditions": "Texto negócio geral, não prova todos pesquisáveis/reserváveis pelo conector. Reserva/pagamento chat, custos/cotas/regiões não verificados.",
+          "data": "Links termos/privacidade web gerais redirecionam outra região; não extrapolar retenção busca/compra/eligibilidade ficha.",
+          "aliases": "serviço viagem Indonésia, produtos viagem, voos trens, villas, eventos"
+        },
+        "zh": {
+          "description": "介绍印尼旅行服务机票铁路住宿别墅活动租车、2011成立Blibli集团沿革网页移动业务。",
+          "conditions": "正文公司整体业务，不证明所有产品连接器可搜订。聊天预订支付费用额度地区未验证。",
+          "data": "一般网页条款隐私转不同显示地区，不外推卡片搜索购买保存或资格。",
+          "aliases": "印尼旅行服务，旅行产品介绍，机票铁路，别墅，活动"
+        },
+        "ko": {
+          "description": "인도네시아 여행 서비스 소개, 항공·철도·숙박/빌라·행사·렌터카, 2011 설립 Blibli 그룹·웹/모바일 사업.",
+          "conditions": "본문 본체 사업 소개, 모든 상품 카드 검색 예약 가능 증거 아님. 채팅 예약 결제·가격/한도·지역 미검증.",
+          "data": "일반 사이트 약관/정책 다른 표시 지역으로 이동, 카드 검색/구매 보관 자격에 외삽 안 함.",
+          "aliases": "인도네시아 여행 서비스, 여행 상품 소개, 항공 철도, 빌라, 행사"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/bolt": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/bolt",
+      "observation_type": "source_url_observation",
+      "name": "Bolt",
+      "provider": "Bolt Technology OÜ",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/bolt?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2133_2026-12-24.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/bolt?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/bolt_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Bolt Technology OÜ"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2494_2026-12-26.json",
+          "roster_id": "atlas-pdf-travel-p01l37",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://bolt.eu/en/privacy/rides/privacy-for-riders/",
+        "https://bolt.eu/en/legal/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l37",
+        "name": "Bolt",
+        "position": 1706,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Bolt Rides現在/予定配車見積比較、Boltを開く予約導線。",
+          "conditions": "確定額・実予約はBolt本体、見積と支払別。Bolt Food等別製品。地域規約料金認証枠未確認。",
+          "data": "2025-04-11乗客一般方針旅程等処理・EEAデータセンター、税務等最終乗車後10年、乗客運転者メッセージ完了後3か月等。退会とアプリ削除別。カード見積入力保持未確認。",
+          "aliases": "Bolt配車見積、乗車料金比較、事前配車、外部予約、移動手段"
+        },
+        "en": {
+          "description": "Compare Bolt Rides current or scheduled ride estimates, open Bolt for booking.",
+          "conditions": "Final fare and actual booking on Bolt; estimate not payment. Distinct Bolt Food and other products. Regional terms/price/auth/limits unverified.",
+          "data": "2025-04-11 general rider policy trip data, EEA data centers, tax etc. records 10 years after last ride, rider-driver messages 3 months after completion etc. Account closure vs app deletion separate. Card estimate inputs/retention unknown.",
+          "aliases": "Bolt ride estimate, compare fares, scheduled ride, external booking, transport"
+        },
+        "eo": {
+          "description": "Kompari Bolt Rides nunajn aŭ planitajn veturtaksojn, malfermi Bolt por rezervo.",
+          "conditions": "Fina tarifo kaj reala rezervo ĉe Bolt; takso ne pago. Apartaj Bolt Food kaj aliaj produktoj. Regionaj kondiĉoj/prezo/aŭtentikigo/limoj nekonfirmitaj.",
+          "data": "2025-04-11 ĝenerala pasaĝerpolitiko vojaĝdatumoj, EEA-datumcentroj, impostaj ktp. registroj 10 jarojn post lasta veturo, pasaĝer-ŝoforaj mesaĝoj 3 monatojn post fino ktp. Kontfermo kaj apforigo apartaj. Kartaj taksenigoj/konservado nekonataj.",
+          "aliases": "Bolt-veturtakso, tarifkomparo, planita veturo, ekstera rezervo, transporto"
+        },
+        "fr": {
+          "description": "Comparer estimations Bolt Rides immédiates/planifiées, ouvrir Bolt pour réserver.",
+          "conditions": "Tarif final et réservation réelle sur Bolt; estimation ≠ paiement. Bolt Food/autres produits distincts. Conditions régionales/prix/auth/quotas non vérifiés.",
+          "data": "Politique passager générale 2025-04-11 trajets, centres EEE, fiscalité etc. 10 ans après dernier trajet, messages passager-chauffeur 3 mois après fin etc. Fermer compte distinct supprimer app. Entrées/rétention estimation fiche inconnues.",
+          "aliases": "estimation course Bolt, comparer tarifs, course programmée, réservation externe, transport"
+        },
+        "es": {
+          "description": "Compara estimaciones Bolt Rides actuales/programadas, abre Bolt para reserva.",
+          "conditions": "Tarifa final y reserva real en Bolt; estimación no pago. Bolt Food y otros aparte. Términos regionales/precio/auth/cupos sin verificar.",
+          "data": "Política pasajero general 2025-04-11 viajes, centros EEE, fiscalidad etc. 10 años tras último viaje, mensajes pasajero-conductor 3 meses tras completar etc. Cerrar cuenta distinto borrar app. Entradas/retención estimación ficha desconocidas.",
+          "aliases": "estimación viaje Bolt, comparar tarifas, viaje programado, reserva externa, transporte"
+        },
+        "de": {
+          "description": "Aktuelle/geplante Bolt Rides Fahrpreis-Schätzungen vergleichen, Bolt zur Buchung öffnen.",
+          "conditions": "Endtarif und tatsächliche Buchung bei Bolt; Schätzung keine Zahlung. Bolt Food/andere Produkte separat. Regionale Bedingungen/Preis/Auth/Limits ungeprüft.",
+          "data": "Allgemeine Fahrgast-Richtlinie 2025-04-11 Fahrtdaten, EWR-Rechenzentren, Steuerdaten etc. 10 Jahre ab letzter Fahrt, Fahrgast-Fahrer-Nachrichten 3 Monate nach Abschluss etc. Kontoschließung getrennt App löschen. Karten-Schätzeingaben/Frist unbekannt.",
+          "aliases": "Bolt Fahrpreisschätzung, Tarife vergleichen, geplante Fahrt, externe Buchung, Transport"
+        },
+        "pt": {
+          "description": "Compara estimativas Bolt Rides atuais/agendadas, abre Bolt para reservar.",
+          "conditions": "Tarifa final e reserva real em Bolt, estimativa não pagamento. Bolt Food/outros separados. Termos regionais/preço/auth/cotas não verificados.",
+          "data": "Política geral passageiro 2025-04-11 viagens, centros EEE, fiscal etc. 10 anos após última viagem, mensagens passageiro-motorista 3 meses após conclusão etc. Encerrar conta distinto apagar app. Entradas/retenção estimativa ficha desconhecidas.",
+          "aliases": "estimativa viagem Bolt, comparar tarifas, viagem agendada, reserva externa, transporte"
+        },
+        "zh": {
+          "description": "比较Bolt Rides即时或预约叫车估价，打开Bolt预订。",
+          "conditions": "最终价格实际预订在Bolt本体，估价非付款。Bolt Food等另产品。地区条款费用认证额度未验证。",
+          "data": "2025-04-11一般乘客政策行程等处理EEA数据中心、税务等末次乘车后10年、乘客司机消息完成后3个月等。注销与删除应用不同。卡片估价输入保存未知。",
+          "aliases": "Bolt叫车估价，车费比较，预约叫车，外部预订，交通"
+        },
+        "ko": {
+          "description": "Bolt Rides 현재/예정 차량 호출 견적 비교, Bolt 열어 예약.",
+          "conditions": "최종 가격·실예약 Bolt 본체, 견적 결제 별도. Bolt Food 등 타 제품 별도. 지역 약관·가격·인증·한도 미검증.",
+          "data": "2025-04-11 일반 승객 정책 일정 등 처리·EEA 데이터센터, 세무 등 마지막 탑승 후10년, 승객-기사 메시지 완료 후3개월 등. 탈퇴 앱 삭제 별도. 카드 견적 입력/보관 불명.",
+          "aliases": "Bolt 호출 견적, 요금 비교, 사전 호출, 외부 예약, 이동수단"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1708行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
