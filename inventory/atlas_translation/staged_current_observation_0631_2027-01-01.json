@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "batch": 631,
+  "created_at_jst": "2027-01-01T10:32:44.915+09:00",
+  "research_parent": "b87c4ba9da86f08a370d01dc96ba3e88c70f86d7",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Cruise Critic品質再読、Viator予約経路未確定、同社別slugのTRIP PLANNER、TABLEALL予約リクエストと確定、Hyatt外部予約/規約未取得を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/cruise-critic": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/cruise-critic",
+      "observation_type": "source_url_observation",
+      "name": "Cruise Critic",
+      "provider": "Cruise Critic",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/cruise-critic",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1661_2026-12-21.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/cruise-critic",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/cruise-critic_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "Cruise Critic"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority2_quality_recheck_2481_2026-12-26.json",
+          "scope": "prior_quality_body_reread_same_slug_version_provider",
+          "checked_on": "2026-12-26",
+          "source_url": "https://chatgpt.com/plugins/cruise-critic",
+          "version": "2.0.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l17",
+        "name": "Cruise Critic",
+        "position": 1686,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "目的地・価格・日付・希望船会社で海洋/河川クルーズ旅行候補検索。",
+          "conditions": "候補は空席最終総額・乗船条件客室設備保証でない。予約決済仮押さえ・料金地域未検証。",
+          "data": "目的地旅行日好み予算が検索条件になり得る。個別保持処理先予約情報不明、一般接続注意別。",
+          "aliases": "クルーズ検索、船会社比較、河川クルーズ、日程料金、船旅候補"
+        },
+        "en": {
+          "description": "Search ocean/river cruises by destination, price, date and preferred cruise line.",
+          "conditions": "Candidates not guaranteed space, final total, boarding conditions, cabin or amenities. Booking/payment/holds, fees and regions unverified.",
+          "data": "Destination, dates, preferences and budget may be search inputs. Specific retention, processors and booking data unknown; general connection notice separate.",
+          "aliases": "cruise search, cruise line comparison, river cruise, dates prices, cruise options"
+        },
+        "eo": {
+          "description": "Serĉi marajn/riverajn krozvojaĝojn laŭ celloko, prezo, dato kaj preferata krozkompanio.",
+          "conditions": "Kandidatoj ne garantias lokon, finan sumon, enŝipiĝkondiĉojn, kajuton aŭ komfortaĵojn. Rezervo/pago/teno, kotizoj kaj regionoj nekonfirmitaj.",
+          "data": "Celloko, datoj, preferoj kaj buĝeto eble serĉenigoj. Specifa konservado, traktantoj kaj rezervdatumoj nekonataj; ĝenerala konektavizo aparta.",
+          "aliases": "krozvojaĝserĉo, krozkompania komparo, riverkrozo, datoj prezoj, krozopcioj"
+        },
+        "fr": {
+          "description": "Chercher croisières maritimes/fluviales par destination, prix, date et compagnie souhaitée.",
+          "conditions": "Candidats ne garantissent places, total, embarquement, cabine ou équipements. Réservation/paiement/option, frais et régions non vérifiés.",
+          "data": "Destination, dates, préférences, budget peuvent servir à recherche. Rétention, prestataires et données réservation inconnus; avis connexion distinct.",
+          "aliases": "recherche croisière, comparer compagnies, croisière fluviale, dates prix, options croisière"
+        },
+        "es": {
+          "description": "Busca cruceros marítimos/fluviales por destino, precio, fecha y naviera preferida.",
+          "conditions": "Opciones no garantizan plazas, total, embarque, camarote o servicios. Reserva/pago/bloqueo, tarifas y regiones sin verificar.",
+          "data": "Destino, fechas, preferencias y presupuesto pueden ser entradas búsqueda. Retención, encargados y datos reserva desconocidos; aviso conexión aparte.",
+          "aliases": "buscar cruceros, comparar navieras, crucero fluvial, fechas precios, opciones crucero"
+        },
+        "de": {
+          "description": "See-/Flusskreuzfahrten nach Ziel, Preis, Datum und bevorzugter Reederei suchen.",
+          "conditions": "Kandidaten garantieren keine Plätze, Endsumme, Einschiffung, Kabine/Ausstattung. Buchung/Zahlung/Halten, Gebühren/Regionen ungeprüft.",
+          "data": "Ziel, Daten, Vorlieben, Budget mögliche Sucheingaben. Speicherung, Dienstleister und Buchungsdaten unbekannt; allgemeiner Verbindungshinweis separat.",
+          "aliases": "Kreuzfahrtsuche, Reedereien vergleichen, Flusskreuzfahrt, Termine Preise, Kreuzfahrtoptionen"
+        },
+        "pt": {
+          "description": "Busca cruzeiros marítimos/fluviais por destino, preço, data e companhia preferida.",
+          "conditions": "Opções não garantem vagas, total, embarque, cabine ou comodidades. Reserva/pagamento/bloqueio, tarifas e regiões não verificados.",
+          "data": "Destino, datas, preferências e orçamento podem ser entradas. Retenção, operadores e dados reserva desconhecidos; aviso conexão separado.",
+          "aliases": "buscar cruzeiros, comparar companhias, cruzeiro fluvial, datas preços, opções cruzeiro"
+        },
+        "zh": {
+          "description": "按目的地价格日期偏好船公司搜索海洋河流邮轮。",
+          "conditions": "候选不保证空位总价登船条件客舱设施，预订付款暂留费用地区未验证。",
+          "data": "目的地日期偏好预算可能为搜索输入，专用保存处理方预订数据未知，一般连接提示另计。",
+          "aliases": "邮轮搜索，船公司比较，河流邮轮，日期价格，游船候选"
+        },
+        "ko": {
+          "description": "목적지·가격·일정·선호 선사로 해양/강 크루즈 검색.",
+          "conditions": "후보 빈자리·최종 총액·승선 조건·객실 시설 보장 아님. 예약/결제/임시 확보·비용·지역 미검증.",
+          "data": "목적지·날짜·선호·예산 검색 조건 가능, 개별 보관·처리처·예약 데이터 불명, 일반 연결 안내 별도.",
+          "aliases": "크루즈 검색, 선사 비교, 강 크루즈, 날짜 가격, 크루즈 후보"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/viator": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/viator",
+      "observation_type": "source_url_observation",
+      "name": "Viator",
+      "provider": "TripAdvisor Inc.",
+      "version": "5.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/viator?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_874_2026-12-15.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/viator?locale=id-ID&search=a",
+          "version": "5.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/viator_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "5.0.0",
+          "provider": "TripAdvisor Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.viator.com/support/termsAndConditions",
+        "https://www.viator.com/support/privacyPolicy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l19",
+        "name": "Viator",
+        "position": 1688,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "現地ツアー観光体験のカタログを自然文検索、目的地日程価格帯カテゴリで絞り実用情報比較。",
+          "conditions": "本文予約表現あり、確定決済承認場所取消手順未記載。空き最終価格料金枠未確認、ホテル中心Tripadvisor別。",
+          "data": "一般規約方針リンク、固有検索引数予約情報保持不明。",
+          "aliases": "現地ツアー検索、体験比較、観光地、予算日程、アクティビティ"
+        },
+        "en": {
+          "description": "Natural-language search of local tours, attractions and experiences, filter destination/dates/price/category and compare practical details.",
+          "conditions": "Listing mentions booking, but final confirmation, payment, approval location and cancellation not specified. Availability, final prices, fees/quotas unverified; separate hotel-focused Tripadvisor.",
+          "data": "General terms/privacy linked; specific search inputs, booking data and retention unknown.",
+          "aliases": "local tour search, experience comparison, attractions, budget dates, activities"
+        },
+        "eo": {
+          "description": "Natura lingva serĉo de lokaj ekskursoj, vidindaĵoj kaj spertoj; filtri laŭ celloko/datoj/prezo/kategorio kaj kompari praktikajn detalojn.",
+          "conditions": "Listigo mencias rezervon sed fina konfirmo, pago, aprob-loko kaj nuligo nedeklaritaj. Haveblo, finprezoj, kotizoj/kvotoj nekonfirmitaj; hotel-centra Tripadvisor aparta.",
+          "data": "Ĝeneralaj kondiĉoj/privateco ligitaj; specifaj serĉenigoj, rezervdatumoj kaj konservado nekonataj.",
+          "aliases": "lokaj ekskursoj, sperta komparo, vidindaĵoj, buĝeto datoj, agadoj"
+        },
+        "fr": {
+          "description": "Recherche naturelle excursions/attractions/expériences, filtrer destination/dates/prix/catégorie et comparer détails pratiques.",
+          "conditions": "Fiche mentionne réservation mais confirmation finale, paiement, lieu approbation et annulation non précisés. Disponibilité, prix final, frais/quotas non vérifiés; Tripadvisor hôtels distinct.",
+          "data": "Conditions/confidentialité générales liées; entrées, données réservation et rétention propres inconnues.",
+          "aliases": "recherche excursions, comparer expériences, attractions, budget dates, activités"
+        },
+        "es": {
+          "description": "Busca en lenguaje natural tours/atracciones/experiencias, filtra destino/fechas/precio/categoría y compara detalles.",
+          "conditions": "Ficha menciona reservar pero confirmación final, pago, lugar aprobación y cancelación no especificados. Disponibilidad, precio final, tarifas/cupos sin verificar; Tripadvisor hoteles aparte.",
+          "data": "Términos/privacidad generales enlazados, entradas, datos reserva y retención propios desconocidos.",
+          "aliases": "buscar tours locales, comparar experiencias, atracciones, presupuesto fechas, actividades"
+        },
+        "de": {
+          "description": "Lokale Touren, Attraktionen, Erlebnisse in natürlicher Sprache suchen, Ziel/Daten/Preis/Kategorie filtern, Praxisdetails vergleichen.",
+          "conditions": "Buchung erwähnt, finale Bestätigung, Zahlung, Freigabeort, Storno nicht spezifiziert. Verfügbarkeit, Endpreis, Gebühren/Limits ungeprüft; hotelorientiertes Tripadvisor separat.",
+          "data": "Allgemeine Bedingungen/Datenschutz verlinkt; spezifische Sucheingaben, Buchungsdaten und Speicherung unbekannt.",
+          "aliases": "lokale Tourensuche, Erlebnisse vergleichen, Attraktionen, Budget Termine, Aktivitäten"
+        },
+        "pt": {
+          "description": "Busca em linguagem natural passeios/atrações/experiências, filtra destino/datas/preço/categoria, compara detalhes.",
+          "conditions": "Ficha menciona reservar mas confirmação final, pagamento, local aprovação e cancelamento não especificados. Disponibilidade, preço final, tarifas/cotas não verificados; Tripadvisor hotéis separado.",
+          "data": "Termos/privacidade gerais vinculados, entradas, dados reserva e retenção próprios desconhecidos.",
+          "aliases": "buscar passeios locais, comparar experiências, atrações, orçamento datas, atividades"
+        },
+        "zh": {
+          "description": "自然语言检索当地游景点体验，按目的地日期价位类别筛选比较实用信息。",
+          "conditions": "提及预订但未列最终确认支付批准地点取消程序。空位最终价费用额度未验证，区别酒店为主Tripadvisor。",
+          "data": "一般条款隐私链接，专用查询参数预订信息保存未知。",
+          "aliases": "当地游搜索，体验比较，景点，预算日期，旅行活动"
+        },
+        "ko": {
+          "description": "현지 투어·관광·체험 자연어 검색, 목적지·일정·가격대·분류 필터 실용 정보 비교.",
+          "conditions": "예약 표현 있으나 최종 확정·결제·승인 장소·취소 절차 미명시. 빈자리·최종가·비용/한도 미검증, 호텔 중심 Tripadvisor 별도.",
+          "data": "일반 약관·정책 링크, 전용 검색 인수·예약 정보·보관 불명.",
+          "aliases": "현지 투어 검색, 체험 비교, 관광 명소, 예산 일정, 활동"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/trip-travel-itinerary-planner": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/trip-travel-itinerary-planner",
+      "observation_type": "source_url_observation",
+      "name": "TRIP PLANNER Travel Itinerary",
+      "provider": "Travel Vibes",
+      "version": "6.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/trip-travel-itinerary-planner?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_864_2026-12-15.json",
+          "index": 8,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/trip-travel-itinerary-planner?locale=id-ID&search=a",
+          "version": "6.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/trip-planner-travel-itinerary_2026-12-09.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "6.0.1",
+          "provider": "Travel Vibes"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2517_2026-12-27.json",
+          "roster_id": "atlas-pdf-travel-p01l20",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://travelvibes.ai/terms",
+        "https://travelvibes.ai/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l20",
+        "name": "TRIP PLANNER Travel Itinerary",
+        "position": 1689,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Scratchpad日別旅程、観光食事宿航空候補、予算活動カレンダー交通ルート、共有リンクPDF画像と計画確認メール。",
+          "conditions": "予約決済成立・メール送信条件・料金枠未確認。同社同版Travel Vibes: Trip Itinerariesと別slug/表示/接続経路、統合しない。静的出力とライブ同期別。",
+          "data": "リンクメール列挙と公開制御保持・宛先選択は別、一般方針と固有条件未確認。",
+          "aliases": "旅行日別計画、旅程カレンダー、予算、旅行PDF画像、共有旅程"
+        },
+        "en": {
+          "description": "Scratchpad daily itineraries, sights, meals, hotel/flight candidates, budget/activity calendar/routes, share links, PDF/images and plan confirmation email.",
+          "conditions": "Booking/payment completion, actual email sending terms and price/quotas unverified. Same-provider/version Travel Vibes: Trip Itineraries separate slug/title/connection; not merged. Static export not live sync.",
+          "data": "Links/emails listed, access control, retention and recipient selection unknown. General policy separate from card-specific conditions.",
+          "aliases": "daily trip planning, itinerary calendar, travel budget, trip PDF images, shared itinerary"
+        },
+        "eo": {
+          "description": "Scratchpad ĉiutagaj itineroj, vidindaĵoj, manĝoj, hotelo/flugkandidatoj, buĝeto/agada kalendaro/vojoj, kunhavigaj ligiloj, PDF/bildoj, plan-konfirma retpoŝto.",
+          "conditions": "Rezervo/paga fino, efektivaj retpoŝtkondiĉoj kaj prezo/kvotoj nekonfirmitaj. Sama provizanto/versio Travel Vibes: Trip Itineraries apartaj slug/titolo/konekto; ne kunfanditaj. Statika eksporto ne viva sinko.",
+          "data": "Ligiloj/retpoŝtoj listigitaj, alirkontrolo, konservado kaj ricevantelekto nekonataj. Ĝenerala politiko aparta de kartaj kondiĉoj.",
+          "aliases": "ĉiutaga vojaĝplano, itinera kalendaro, vojaĝbuĝeto, PDF bildoj, kunhavigita itinero"
+        },
+        "fr": {
+          "description": "Scratchpad itinéraires quotidiens, visites/repas/candidats hôtels-vols, budget/calendrier/routes, liens, PDF/images et e-mail confirmation plan.",
+          "conditions": "Réservation/paiement final, envoi e-mail réel, prix/quotas non vérifiés. Travel Vibes: Trip Itineraries même fournisseur/version mais slug/titre/connexion distincts; pas fusion. Export statique ≠ synchro live.",
+          "data": "Liens/e-mails listés, accès, rétention et destinataires inconnus. Politique générale distincte fiche.",
+          "aliases": "plan voyage quotidien, calendrier itinéraire, budget voyage, PDF images, itinéraire partagé"
+        },
+        "es": {
+          "description": "Scratchpad itinerarios diarios, visitas/comidas/hotel/vuelo, presupuesto/calendario/rutas, enlaces, PDF/imágenes y correo confirmación plan.",
+          "conditions": "Reserva/pago final, envío correo real y precio/cupos sin verificar. Travel Vibes: Trip Itineraries mismo proveedor/versión pero slug/título/conexión distintos; no fusionar. Exportación estática no sincronización viva.",
+          "data": "Enlaces/correos listados, acceso, retención y selección destinatario desconocidos. Política general distinta condiciones ficha.",
+          "aliases": "plan viaje diario, calendario itinerario, presupuesto viaje, PDF imágenes, itinerario compartido"
+        },
+        "de": {
+          "description": "Scratchpad Tagespläne, Sehenswürdigkeiten/Essen/Hotel-/Flugoptionen, Budget/Aktivitätskalender/Routen, Links/PDF/Bilder/Planbestätigungsmail.",
+          "conditions": "Buchung/Zahlungsabschluss, tatsächlicher Mailversand, Preis/Limits ungeprüft. Travel Vibes: Trip Itineraries gleicher Anbieter/Version aber anderer Slug/Titel/Verbindung; nicht zusammenführen. Statischer Export kein Live-Sync.",
+          "data": "Links/Mails genannt, Zugriff, Speicherung, Empfängerauswahl unbekannt. Allgemeine Richtlinie separat Kartendetails.",
+          "aliases": "Tagesreiseplanung, Reiseplan-Kalender, Reisebudget, Reise-PDF Bilder, geteilter Reiseplan"
+        },
+        "pt": {
+          "description": "Scratchpad itinerários diários, atrações/refeições/hotel/voo, orçamento/calendário/rotas, links, PDF/imagens e email confirmação plano.",
+          "conditions": "Reserva/pagamento final, envio email real, preço/cotas não verificados. Travel Vibes: Trip Itineraries mesmo fornecedor/versão mas slug/título/conexão distintos; não fundir. Exportação estática não sincronização ao vivo.",
+          "data": "Links/emails listados, acesso, retenção e destinatários desconhecidos. Política geral distinta condições ficha.",
+          "aliases": "planejar viagem diária, calendário itinerário, orçamento viagem, PDF imagens, roteiro compartilhado"
+        },
+        "zh": {
+          "description": "Scratchpad每日行程景点餐饮酒店航班候选，预算活动日历路线，分享链接PDF图片及计划确认邮件。",
+          "conditions": "预订付款完成、真实邮件发送、费用额度未验证。同提供方同版Travel Vibes: Trip Itineraries但不同slug标题连接，不合并。静态导出非实时同步。",
+          "data": "列链接邮件，公开访问保存收件人选择未知。一般政策与卡片条件分开。",
+          "aliases": "每日旅行计划，行程日历，旅行预算，PDF图片，共享行程"
+        },
+        "ko": {
+          "description": "Scratchpad 일별 일정, 관광·식사·숙박/항공 후보, 예산·활동 달력·경로, 링크 공유 PDF/이미지·계획 확인 메일.",
+          "conditions": "예약 결제 완료·실제 이메일 발송·가격/한도 미검증. 동일 제공사/버전 Travel Vibes: Trip Itineraries 별도 slug·표시·연결, 통합 안 함. 정적 출력과 실시간 동기 별도.",
+          "data": "링크/메일 열거, 공개 제어·보관·수신자 선택 불명. 일반 정책과 카드 조건 별도.",
+          "aliases": "일별 여행 계획, 일정 달력, 여행 예산, PDF 이미지, 공유 일정"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/tableall": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/tableall",
+      "observation_type": "source_url_observation",
+      "name": "TABLEALL",
+      "provider": "TABLEALL PTE. LTD.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-21",
+      "source_url": "https://chatgpt.com/plugins/tableall?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1757_2026-12-21.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/tableall?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/tableall_2026-12-09.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "TABLEALL PTE. LTD."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.tableall.com/terms-and-conditions",
+        "https://www.tableall.com/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l21",
+        "name": "TABLEALL",
+        "position": 1690,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "日本の飲食店をエリア料理で検索、空席・コース料金・取消規定、確定予約または予約リクエスト作成、支払いリンク。",
+          "conditions": "予約リクエスト≠確定、決済提供元外部サイト。一般規約外部取消返金、店ごと確定条件支払期限・料金枠ログイン未検証。",
+          "data": "一般方針連絡先請求情報、予約店と個人情報共有可能。チャット入力と外部決済取得、保持内訳不明。",
+          "aliases": "日本飲食店予約、空席検索、コース料理、予約リクエスト、取消条件"
+        },
+        "en": {
+          "description": "Search Japanese restaurants by area/cuisine, availability, course prices and cancellation terms; create confirmed booking or reservation request, payment link.",
+          "conditions": "Request not confirmed booking; payment on provider external site. General terms external cancellation/refunds; restaurant-specific confirmation/payment deadlines, fees/limits/login unverified.",
+          "data": "General policy contact/billing information, possible personal data sharing with restaurant. Chat inputs vs external payment collection and retention unknown.",
+          "aliases": "Japan restaurant reservation, table availability, course menus, booking request, cancellation conditions"
+        },
+        "eo": {
+          "description": "Serĉi japanajn restoraciojn laŭ areo/kuirarto, haveblon, kursoprezojn kaj nuligkondiĉojn; krei konfirmitan rezervon aŭ rezervpeton, pagligilon.",
+          "conditions": "Peto ne konfirmita rezervo; pago ĉe ekstera provizanta retejo. Ĝeneralaj kondiĉoj ekstera nuligo/repago; restoraciaj konfirm/paglimdatoj, kotizoj/limoj/ensaluto nekonfirmitaj.",
+          "data": "Ĝenerala politiko kontaktaj/fakturaj informoj, ebla persona datumkunhavigo kun restoracio. Babilejaj enigoj kontraŭ ekstera pagkolekto kaj konservado nekonataj.",
+          "aliases": "japana restoracia rezervo, tablhaveblo, kursmenuoj, rezervpeto, nuligkondiĉoj"
+        },
+        "fr": {
+          "description": "Chercher restaurants japonais par zone/cuisine, places, prix menus et annulation; créer réservation confirmée ou demande, lien paiement.",
+          "conditions": "Demande ≠ réservation confirmée, paiement site externe fournisseur. Conditions générales annulation/remboursement externe; confirmation/échéance selon restaurant, prix/quotas/connexion non vérifiés.",
+          "data": "Politique générale coordonnées/facturation, partage possible avec restaurant. Entrées chat vs paiement externe et rétention inconnus.",
+          "aliases": "réserver restaurant Japon, table disponible, menu, demande réservation, annulation"
+        },
+        "es": {
+          "description": "Busca restaurantes Japón por zona/cocina, plazas, precios menú y cancelación; crea reserva confirmada o solicitud, enlace pago.",
+          "conditions": "Solicitud no reserva confirmada, pago sitio externo proveedor. Términos generales cancelación/reembolso externos; confirmación/plazo por restaurante, tarifas/cupos/login sin verificar.",
+          "data": "Política general contacto/facturación, posible compartir datos con restaurante. Entradas chat vs datos pago externo y retención desconocidos.",
+          "aliases": "reserva restaurante Japón, disponibilidad mesa, menú degustación, solicitud reserva, cancelación"
+        },
+        "de": {
+          "description": "Japanische Restaurants nach Gebiet/Küche, Plätze, Menüpreise, Stornoregeln suchen; bestätigte Buchung oder Anfrage erstellen, Zahlungslink.",
+          "conditions": "Anfrage keine bestätigte Buchung, Zahlung externe Anbieterseite. Allgemeine Bedingungen externes Storno/Erstattung; Bestätigung/Zahlfrist je Restaurant, Gebühren/Limits/Login ungeprüft.",
+          "data": "Allgemeine Richtlinie Kontakt-/Abrechnung, ggf. Personendaten mit Restaurant geteilt. Chateingaben vs externe Zahlungserfassung und Fristen unbekannt.",
+          "aliases": "Restaurantreservierung Japan, Tischverfügbarkeit, Menü, Buchungsanfrage, Stornobedingungen"
+        },
+        "pt": {
+          "description": "Busca restaurantes Japão por área/cozinha, vagas, preços menu e cancelamento; cria reserva confirmada ou solicitação, link pagamento.",
+          "conditions": "Solicitação não reserva confirmada, pagamento site externo fornecedor. Termos gerais cancelamento/reembolso externos; confirmação/prazo por restaurante, tarifas/cotas/login não verificados.",
+          "data": "Política geral contato/cobrança, possível compartilhar dados com restaurante. Entradas chat vs pagamento externo e retenção desconhecidos.",
+          "aliases": "reserva restaurante Japão, disponibilidade mesa, menu, solicitação reserva, cancelamento"
+        },
+        "zh": {
+          "description": "按地区料理搜索日本餐厅空位套餐价格取消规则，创建确认预订或请求及付款链接。",
+          "conditions": "请求非确认预订，提供方外部网站付款。一般条款外部取消退款，各店确认付款期限费用额度登录未验证。",
+          "data": "一般政策联系账单信息，可能与预订餐厅共享个人数据。聊天输入与外部支付收集、保存细节未知。",
+          "aliases": "日本餐厅预订，空位搜索，套餐菜单，预订请求，取消条件"
+        },
+        "ko": {
+          "description": "일본 음식점 지역·요리 검색, 빈자리·코스 가격·취소 약관, 확정 예약 또는 요청 생성·결제 링크.",
+          "conditions": "예약 요청≠확정, 외부 제공사 사이트 결제. 일반 약관 외부 취소/환불, 매장별 확정·결제 기한·가격/한도·로그인 미검증.",
+          "data": "일반 정책 연락처·청구 정보, 예약 식당 개인정보 공유 가능. 채팅 입력과 외부 결제 수집·보관 내역 불명.",
+          "aliases": "일본 식당 예약, 빈자리 검색, 코스 메뉴, 예약 요청, 취소 조건"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/hyatt": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/hyatt",
+      "observation_type": "source_url_observation",
+      "name": "Hyatt",
+      "provider": "Hyatt",
+      "version": "4.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/hyatt?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_653_2026-12-14.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/hyatt?search=a&locale=id-ID",
+          "version": "4.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/hyatt_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "4.0.0",
+          "provider": "Hyatt"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://world.hyatt.com/content/gp/en/privacy/guest-policy.html",
+        "https://world.hyatt.com/content/gp/en/privacy.html"
+      ],
+      "unretrieved_provider_candidates": [
+        {
+          "url": "https://www.hyatt.com/help/terms/hyatt",
+          "scope": "direct_terms_text_unretrieved"
+        }
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l22",
+        "name": "Hyatt",
+        "position": 1691,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "世界Hyatt系列ホテルリゾートを日程希望で探し写真設備客室空き変動価格比較。",
+          "conditions": "Hyatt.com外部予約、World of Hyatt登録ログインでポイント会員料金等対象との説明。検索は客室確保決済でない。利用料枠税手数料取消未記載、地域未検証。",
+          "data": "規約リンク本文取得不可。一般ゲスト方針予約宿泊Web検索と一部提携先取扱い。外部予約とカード送信項目保持別、固有未確認。",
+          "aliases": "Hyattホテル、リゾート検索、空室料金比較、会員料金、宿泊設備"
+        },
+        "en": {
+          "description": "Find Hyatt hotels/resorts worldwide by dates/preferences; compare property photos, amenities, room detail, availability and changing prices.",
+          "conditions": "Book externally on Hyatt.com; World of Hyatt signup/login described for points/member rates etc. Search not room hold/payment. Fees/quotas/taxes/charges/cancellation not specified, user regions unverified.",
+          "data": "Terms link text unavailable. General guest policy covers booking/stay/web search and some partners. External booking distinct from card input/retention, specific scope unknown.",
+          "aliases": "Hyatt hotels, resort search, availability price comparison, member rates, hotel amenities"
+        },
+        "eo": {
+          "description": "Serĉi Hyatt-hotelojn/feriejojn tutmonde laŭ datoj/preferoj; kompari fotojn, komfortaĵojn, ĉambrodetalojn, haveblon kaj ŝanĝiĝantajn prezojn.",
+          "conditions": "Rezervi ekstere ĉe Hyatt.com; World of Hyatt registriĝo/ensaluto priskribita por poentoj/membraj prezoj ktp. Serĉo ne ĉambroteno/pago. Kotizoj/kvotoj/impostoj/nuligo nedeklaritaj, uzantregionoj nekonfirmitaj.",
+          "data": "Kondiĉa teksto nehavebla. Ĝenerala gastpolitiko rezervado/restado/retserĉo kaj iuj partneroj. Ekstera rezervo aparta de kartaj enigoj/konservado, specifa amplekso nekonata.",
+          "aliases": "Hyatt-hoteloj, ferieja serĉo, haveblo prezkomparo, membraj prezoj, hotelkomfortaĵoj"
+        },
+        "fr": {
+          "description": "Trouver hôtels/resorts Hyatt monde selon dates/préférences, comparer photos, équipements, chambres, disponibilité/prix variables.",
+          "conditions": "Réserver sur Hyatt.com externe; World of Hyatt inscription/connexion pour points/tarifs membres etc. Recherche ≠ chambre bloquée/paiement. Frais/quotas/taxes/annulation non indiqués, régions utilisateur non vérifiées.",
+          "data": "Texte conditions indisponible. Politique clients générale réservation/séjour/recherche web et certains partenaires. Réservation externe distincte données/rétention fiche, périmètre inconnu.",
+          "aliases": "hôtels Hyatt, recherche resorts, comparer disponibilité prix, tarifs membres, équipements"
+        },
+        "es": {
+          "description": "Busca hoteles/resorts Hyatt mundo por fechas/preferencias, compara fotos, servicios, habitaciones, disponibilidad/precios variables.",
+          "conditions": "Reserva externa Hyatt.com; World of Hyatt registro/login para puntos/tarifas miembros etc. Buscar no bloquear habitación/pagar. Tarifas/cupos/impuestos/cancelación no indicados, regiones usuario sin verificar.",
+          "data": "Texto términos no obtenido. Política huéspedes general reserva/estancia/búsqueda web y algunos socios. Reserva externa distinta datos/retención ficha, alcance desconocido.",
+          "aliases": "hoteles Hyatt, buscar resorts, comparar disponibilidad precio, tarifas miembros, servicios"
+        },
+        "de": {
+          "description": "Hyatt-Hotels/Resorts weltweit nach Daten/Wünschen suchen, Fotos, Ausstattung, Zimmerdetails, Verfügbarkeit/variable Preise vergleichen.",
+          "conditions": "Extern Hyatt.com buchen; World of Hyatt Registrierung/Login für Punkte/Mitgliederpreise usw. Suche keine Zimmerblockierung/Zahlung. Gebühren/Limits/Steuern/Storno nicht genannt, Nutzerregionen ungeprüft.",
+          "data": "Bedingungstext nicht abrufbar. Allgemeine Gästerichtlinie Buchung/Aufenthalt/Websuche und einige Partner. Externe Buchung getrennt von Karteneingaben/Speicherung, Umfang unbekannt.",
+          "aliases": "Hyatt Hotels, Resortsuche, Verfügbarkeit Preisvergleich, Mitgliederpreise, Ausstattung"
+        },
+        "pt": {
+          "description": "Busca hotéis/resorts Hyatt mundo por datas/preferências, compara fotos, comodidades, quartos, disponibilidade/preços variáveis.",
+          "conditions": "Reserva externa Hyatt.com; World of Hyatt cadastro/login para pontos/tarifas membros etc. Buscar não bloquear quarto/pagar. Taxas/cotas/impostos/cancelamento não indicados, regiões usuário não verificadas.",
+          "data": "Texto termos indisponível. Política hóspedes geral reserva/estadia/busca web e alguns parceiros. Reserva externa distinta dados/retenção ficha, escopo desconhecido.",
+          "aliases": "hotéis Hyatt, busca resorts, comparar disponibilidade preço, tarifas membros, comodidades"
+        },
+        "zh": {
+          "description": "按日期偏好查询全球Hyatt酒店度假村，比较照片设施客房空位及变动价格。",
+          "conditions": "外部Hyatt.com预订，World of Hyatt注册登录可获积分会员价等。搜索非留房付款，费用额度税费取消未列，用户地区未验证。",
+          "data": "条款正文未取得，一般宾客政策预订住宿网页搜索及部分伙伴。外部预订与卡片传输保存不同，专属未知。",
+          "aliases": "Hyatt酒店，度假村搜索，空房价格比较，会员价，住宿设施"
+        },
+        "ko": {
+          "description": "전세계 Hyatt 호텔·리조트 일정/희망 검색, 사진 시설 객실 빈방 변동 가격 비교.",
+          "conditions": "외부 Hyatt.com 예약, World of Hyatt 가입/로그인 포인트·회원가 등 설명. 검색 객실 확보/결제 아님. 비용·한도·세금·취소 미기재, 사용자 지역 미검증.",
+          "data": "약관 본문 미확보. 일반 고객 정책 예약·투숙·웹 검색 및 일부 제휴사 처리. 외부 예약과 카드 입력/보관 별도, 전용 범위 불명.",
+          "aliases": "Hyatt 호텔, 리조트 검색, 빈방 가격 비교, 회원 요금, 숙박 시설"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1692行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
