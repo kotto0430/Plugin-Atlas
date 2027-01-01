@@ -1,0 +1,636 @@
+{
+  "schema_version": 1,
+  "batch": 635,
+  "created_at_jst": "2027-01-01T11:12:33.619+09:00",
+  "research_parent": "a6e15adcb848e912e4e2c4464a1fe9b47eee69c2",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "EaseMyTrip検索/取消、TUI英国方針、ixigo PNRと運用ログ例外、TheHotelsNetwork一時ログ・直接予約、Pegasus外部発券未確認を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/easemytrip": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/easemytrip",
+      "observation_type": "source_url_observation",
+      "name": "EaseMyTrip",
+      "provider": "EaseMyTrip",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/easemytrip?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2134_2026-12-24.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/easemytrip?locale=id-ID",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/easemytrip_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "EaseMyTrip"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2497_2026-12-27.json",
+          "roster_id": "atlas-pdf-travel-p01r16",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.easemytrip.com/privacy-policy.html",
+        "https://www.easemytrip.com/terms.html"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r16",
+        "name": "EaseMyTrip",
+        "position": 1728,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "航空券を経路日程客室等級乗換運賃種別会社時間帯で比較、宿泊を目的地日程人数評価設備価格で検索。",
+          "conditions": "検索比較の説明、チャット購入予約確定発券空席未検証。一般規約取消返金は航空会社等処理依存、一部手数料返金不可。固有料金地域枠不明。",
+          "data": "一般方針IP端末行動広告、予約履行で航空会社ホテル等へ共有、独立管理者処理保証なし。任意Webレビュー公開可能。MCP検索保持個人情報範囲不明。",
+          "aliases": "航空券比較、ホテル検索、客室等級、乗換、宿泊設備"
+        },
+        "en": {
+          "description": "Compare flights by route/date/cabin/stops/fare type/airline/time; search accommodation by destination/dates/people/rating/amenities/price.",
+          "conditions": "Search/comparison described; in-chat purchase, confirmed booking, ticketing and actual availability untested. General terms cancellation/refunds depend on airlines etc., applicable fees nonrefundable. Specific fees/regions/limits unknown.",
+          "data": "General policy IP/device/behavior/ads, fulfillment sharing with airlines/hotels etc., no guarantee of independent controllers' use. Optional web reviews may be public. MCP search retention/personal-data scope unknown.",
+          "aliases": "flight comparison, hotel search, cabin class, connections, hotel amenities"
+        },
+        "eo": {
+          "description": "Kompari flugojn laŭ vojo/datoj/kajuto/konektoj/tariftipo/kompanio/tempo; serĉi loĝadon laŭ celloko/datoj/personoj/takso/komfortaĵoj/prezo.",
+          "conditions": "Serĉo/komparo priskribitaj; enbabila aĉeto, konfirmita rezervo, bileto kaj reala haveblo netestitaj. Ĝeneralaj kondiĉoj nuligo/repago laŭ flugkompanioj ktp., aplikeblaj kotizoj nerepageblaj. Specifaj kotizoj/regionoj/limoj nekonataj.",
+          "data": "Ĝenerala politiko IP/aparato/konduto/reklamoj, plenumkunhavigo kun flugkompanioj/hoteloj ktp., neniu garantio pri sendependaj regantoj. Laŭvolaj retrecenzoj eble publikaj. MCP-serĉreteno/persondatumamplekso nekonataj.",
+          "aliases": "flugkomparo, hotelserĉo, kajutklaso, konektoj, hotelkomfortaĵoj"
+        },
+        "fr": {
+          "description": "Comparer vols par trajet/date/cabine/escales/tarif/compagnie/horaire; hébergements par destination/dates/personnes/note/équipements/prix.",
+          "conditions": "Recherche/comparaison décrites; achat chat, réservation confirmée, billet et disponibilité réelle non testés. Conditions générales annulation/remboursement dépend des compagnies etc., frais applicables non remboursables. Frais/régions/quotas spécifiques inconnus.",
+          "data": "Politique générale IP/appareil/comportement/pub, partage exécution compagnies/hôtels etc., pas garantie des responsables indépendants. Avis web facultatifs possiblement publics. Rétention recherche MCP/périmètre personnel inconnus.",
+          "aliases": "comparer vols, recherche hôtels, classe cabine, correspondances, équipements"
+        },
+        "es": {
+          "description": "Compara vuelos por ruta/fecha/clase/escalas/tarifa/aerolínea/hora; alojamiento por destino/fechas/personas/valoración/servicios/precio.",
+          "conditions": "Describe búsqueda/comparación; compra chat, reserva confirmada, emisión y disponibilidad real sin probar. Términos generales cancelación/reembolso depende aerolíneas etc., tarifas aplicables no reembolsables. Tasas/regiones/cupos específicos desconocidos.",
+          "data": "Política general IP/dispositivo/comportamiento/anuncios, comparte cumplimiento aerolíneas/hoteles etc., sin garantía responsables independientes. Reseñas web opcionales pueden ser públicas. Retención búsqueda MCP/datos personales desconocidos.",
+          "aliases": "comparar vuelos, buscar hoteles, clase cabina, escalas, servicios hotel"
+        },
+        "de": {
+          "description": "Flüge nach Route/Daten/Klasse/Stopps/Tariftyp/Airline/Zeit vergleichen; Unterkünfte nach Ziel/Daten/Personen/Bewertung/Ausstattung/Preis suchen.",
+          "conditions": "Suche/Vergleich beschrieben; Chatkauf, Buchungsbestätigung, Tickets und echte Verfügbarkeit ungeprüft. Allgemeine Bedingungen Storno/Erstattung abhängig Airlines usw., zutreffende Gebühren nicht erstattbar. Spezifische Kosten/Regionen/Limits unbekannt.",
+          "data": "Allgemeine Richtlinie IP/Gerät/Verhalten/Werbung, Erfüllungsweitergabe an Airlines/Hotels usw., keine Garantie unabhängiger Verantwortlicher. Optionale Webbewertungen ggf. öffentlich. MCP-Suchspeicherung/Personendatenumfang unbekannt.",
+          "aliases": "Flugvergleich, Hotelsuche, Kabinenklasse, Umstieg, Hotelausstattung"
+        },
+        "pt": {
+          "description": "Compara voos por rota/data/classe/escalas/tarifa/companhia/hora; hospedagem por destino/datas/pessoas/avaliação/comodidades/preço.",
+          "conditions": "Busca/comparação descritas; compra chat, reserva confirmada, emissão e disponibilidade real não testadas. Termos gerais cancelamento/reembolso depende companhias etc., taxas aplicáveis não reembolsáveis. Taxas/regiões/cotas específicos desconhecidos.",
+          "data": "Política geral IP/dispositivo/comportamento/anúncios, compartilha execução companhias/hotéis etc., sem garantia controladores independentes. Avaliações web opcionais podem ser públicas. Retenção busca MCP/dados pessoais desconhecidos.",
+          "aliases": "comparar voos, buscar hotéis, classe cabine, escalas, comodidades hotel"
+        },
+        "zh": {
+          "description": "按航线日期舱位经停运价种类航司时段比较机票，按目的地日期人数评分设施价格查住宿。",
+          "conditions": "描述搜索比较，聊天购买确认预订出票实际空位未测。一般条款取消退款依航司等，适用手续费不退。专用费用地区额度未知。",
+          "data": "一般政策IP设备行为广告，为履约分享航司酒店等，不保证独立控制方使用。自愿网页评论可能公开。MCP搜索保存个人数据范围未知。",
+          "aliases": "机票比较，酒店搜索，舱位，转机，住宿设施"
+        },
+        "ko": {
+          "description": "항공 경로·일정·등급·환승·운임 종류·항공사·시간 비교, 숙박 목적지·날짜·인원·평가·시설·가격 검색.",
+          "conditions": "검색 비교 설명, 채팅 구매·예약 확정·발권·실제 빈자리 미검증. 일반 약관 취소/환불 항공사 등 처리 의존, 해당 수수료 환불 불가. 전용 가격·지역·한도 불명.",
+          "data": "일반 정책 IP·기기·행동·광고, 예약 이행 항공사 호텔 등 공유, 독립 관리자 이용 보장 안 함. 선택 웹 리뷰 공개 가능. MCP 검색 보관·개인정보 범위 불명.",
+          "aliases": "항공권 비교, 호텔 검색, 객실 등급, 환승, 숙박 시설"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/tui": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/tui",
+      "observation_type": "source_url_observation",
+      "name": "TUI",
+      "provider": "TUI InfoTec GmbH",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/tui?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_867_2026-12-15.json",
+          "index": 6,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/tui?locale=id-ID&search=a",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/tui_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "TUI InfoTec GmbH"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.tui.co.uk/destinations/info/website-terms-and-conditions",
+        "https://www.tui.co.uk/destinations/info/privacy-notice"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r20",
+        "name": "TUI",
+        "position": 1732,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "場所日付期間評価でホテルと現地旅行体験を探索比較。",
+          "conditions": "チャット内予約決済・パッケージ・地域プラン料金未確認。英国TUI規約リンクだけで他国可否断定しない。",
+          "data": "英国Web一般方針とカード日程場所入力・外部購入別、固有保持不明。",
+          "aliases": "ホテル検索、旅行体験、日程期間、評価比較、旅行計画"
+        },
+        "en": {
+          "description": "Find and compare hotels and travel experiences by location, dates, duration and ratings.",
+          "conditions": "In-chat booking/payment, packages, regions/plans and pricing unverified. UK TUI terms link does not establish other-country eligibility.",
+          "data": "UK general website policy distinct from card date/location inputs and external purchase; specific retention unknown.",
+          "aliases": "hotel search, travel experiences, dates duration, compare ratings, travel planning"
+        },
+        "eo": {
+          "description": "Serĉi kaj kompari hotelojn kaj vojaĝspertojn laŭ loko, datoj, daŭro kaj taksoj.",
+          "conditions": "Enbabila rezervo/pago, pakaĵoj, regionoj/planoj kaj prezo nekonfirmitaj. Brita TUI-kondiĉligilo ne konfirmas aliajn landojn.",
+          "data": "Brita ĝenerala retpolitiko aparta de kartaj dato/lok-enigoj kaj ekstera aĉeto; konservodaŭro nekonata.",
+          "aliases": "hotelserĉo, vojaĝspertoj, datoj daŭro, takskomparo, vojaĝplanado"
+        },
+        "fr": {
+          "description": "Chercher/comparer hôtels et expériences selon lieu, dates, durée et notes.",
+          "conditions": "Réservation/paiement chat, forfaits, régions/offres et prix non vérifiés. Lien conditions TUI UK ne détermine pas autres pays.",
+          "data": "Politique web UK distincte des dates/lieux saisis et achat externe; rétention propre inconnue.",
+          "aliases": "recherche hôtels, expériences voyage, dates durée, comparer notes, plan voyage"
+        },
+        "es": {
+          "description": "Busca/compara hoteles y experiencias por lugar, fechas, duración y valoraciones.",
+          "conditions": "Reserva/pago chat, paquetes, regiones/planes y precio sin verificar. Enlace términos TUI Reino Unido no establece otros países.",
+          "data": "Política web UK distinta de entradas fecha/lugar y compra externa; retención específica desconocida.",
+          "aliases": "buscar hoteles, experiencias viaje, fechas duración, comparar reseñas, plan viaje"
+        },
+        "de": {
+          "description": "Hotels und Reiseerlebnisse nach Ort, Daten, Dauer und Bewertungen suchen/vergleichen.",
+          "conditions": "Chatbuchung/Zahlung, Pakete, Regionen/Tarife und Preis ungeprüft. UK-TUI-Bedingungslink belegt keine anderen Länder.",
+          "data": "UK-Website-Richtlinie getrennt von Kartendatum/Ort und externem Kauf; spezifische Frist unbekannt.",
+          "aliases": "Hotelsuche, Reiseerlebnisse, Daten Dauer, Bewertungen vergleichen, Reiseplanung"
+        },
+        "pt": {
+          "description": "Busca/compara hotéis e experiências por local, datas, duração e avaliações.",
+          "conditions": "Reserva/pagamento chat, pacotes, regiões/planos e preço não verificados. Link termos TUI Reino Unido não determina outros países.",
+          "data": "Política web UK distinta entradas data/local e compra externa; retenção específica desconhecida.",
+          "aliases": "buscar hotéis, experiências viagem, datas duração, comparar avaliações, planejar viagem"
+        },
+        "zh": {
+          "description": "按地点日期时长评分搜索比较酒店及当地旅行体验。",
+          "conditions": "聊天预订支付套餐地区计划费用未验证，英国TUI条款链接不能断定他国资格。",
+          "data": "英国网页一般政策与卡片日期地点输入外购分开，专用保存未知。",
+          "aliases": "酒店搜索，旅行体验，日期时长，评分比较，旅行计划"
+        },
+        "ko": {
+          "description": "장소·날짜·기간·평가 호텔/여행 체험 탐색 비교.",
+          "conditions": "채팅 예약 결제·패키지·지역/플랜·가격 미검증. 영국 TUI 약관 링크만으로 타국 가능 여부 단정 안 함.",
+          "data": "영국 웹 일반 정책과 카드 날짜 장소 입력·외부 구매 별도, 전용 보관 불명.",
+          "aliases": "호텔 검색, 여행 체험, 날짜 기간, 평가 비교, 여행 계획"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/ixigo": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/ixigo",
+      "observation_type": "source_url_observation",
+      "name": "ixigo",
+      "provider": "Le Travenues Technology Ltd",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/ixigo?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2134_2026-12-24.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/ixigo?locale=id-ID",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/ixigo_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "Le Travenues Technology Ltd"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2502_2026-12-27.json",
+          "roster_id": "atlas-pdf-travel-p01r21",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://rocket.ixigo.com/chatgpt/privacy.html",
+        "https://www.ixigo.com/about/terms-of-use"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r21",
+        "name": "ixigo",
+        "position": 1733,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "国内国際片道往復便価格時刻条件・近隣日付運賃傾向、ホテル地域目印設備、運航状況、空港配車リンク。不足条件質問。",
+          "conditions": "専用方針読取、予約決済口座作成変更なし、航空宿泊配車外部ixigo。運航照会便番号/PNR、配車詳細運賃ETA返さずリンクのみ。料金地域枠未確認。",
+          "data": "専用方針検索引数空港日人数宿泊条件便番号/PNR地名等自社API。会話口座分析追跡なし主張も運用ログ検索条件応答例外・期限不明。一時処理/履歴非保持とログ別。外部予約一般方針。",
+          "aliases": "航空券日付比較、運航状況、ホテル検索、空港配車リンク、PNR照会"
+        },
+        "en": {
+          "description": "Domestic/international one-way/return flights, prices/times/conditions and nearby-date fare trends, hotels by area/landmark/amenity, flight status and airport cab links; ask for missing criteria.",
+          "conditions": "Dedicated policy read-only, no booking/payment/account creation/change. Flights/hotels/cabs external ixigo. Status uses flight number/PNR, cabs link only no detailed fare/ETA. Fees/regions/limits unverified.",
+          "data": "Dedicated policy sends airport/date/people/stay constraints/flight number/PNR/place etc. to own API. Claims no chat/account/analytics/tracking but operational-log exception may retain search/response info, duration unknown. Temporary processing/history nonretention separate from logs. External booking under general policy.",
+          "aliases": "flight date comparison, flight status, hotel search, airport taxi link, PNR lookup"
+        },
+        "eo": {
+          "description": "Enlandaj/internaciaj unudirektaj/revenaj flugoj, prezoj/tempoj/kondiĉoj kaj proksimdataj tarifoj, hoteloj laŭ areo/referencpunkto/komfortaĵoj, flugstato kaj flughavenaj taksiligiloj; demandi mankantajn kriteriojn.",
+          "conditions": "Aparta politiko nurlege, neniu rezervo/pago/kontkreo/ŝanĝo. Flugoj/hoteloj/taksioj ekstere ixigo. Stato per flugnumero/PNR, taksio nur ligilo sen detala tarifo/ETA. Kotizoj/regionoj/limoj nekonfirmitaj.",
+          "data": "Aparta politiko sendas flughavenon/daton/personojn/loĝkondiĉojn/flugnumeron/PNR/lokon al propra API. Asertas neniun babilejon/konton/analitikon/spuradon sed operacia protokolescepto povas reteni serĉ/respondinformojn, daŭro nekonata. Provizora traktado/historia ne-konservo aparta de protokoloj. Ekstera rezervo ĝenerala politiko.",
+          "aliases": "flugdatoj komparo, flugstato, hotelserĉo, flughavena taksiligilo, PNR-konsulto"
+        },
+        "fr": {
+          "description": "Vols nationaux/internationaux aller-retour ou simple, prix/horaires/conditions et tendances dates proches, hôtels zone/repère/équipement, statut vol et liens taxi aéroport; demande critères manquants.",
+          "conditions": "Politique dédiée lecture seule, ni réservation/paiement/création/modification compte. Vol/hôtel/taxi ixigo externe. Statut numéro vol/PNR, taxi lien seul sans tarif détaillé/ETA. Frais/régions/quotas non vérifiés.",
+          "data": "Politique dédiée transmet aéroport/date/personnes/séjour/numéro vol/PNR/lieu à API interne. Affirme pas chat/compte/analytique/suivi mais exception logs opérationnels recherche/réponse, durée inconnue. Traitement temporaire/non-rétention historique distincts logs. Réservation externe politique générale.",
+          "aliases": "comparer dates vols, statut vol, recherche hôtel, lien taxi aéroport, recherche PNR"
+        },
+        "es": {
+          "description": "Vuelos nacionales/internacionales ida/vuelta, precio/hora/condiciones y tendencia fechas cercanas, hoteles por zona/referencia/servicios, estado vuelo y enlaces taxi aeropuerto; pregunta criterios faltantes.",
+          "conditions": "Política específica solo lectura, sin reserva/pago/crear/cambiar cuenta. Vuelos/hoteles/taxis ixigo externo. Estado número vuelo/PNR, taxi enlace sin tarifa detallada/ETA. Precio/regiones/cupos sin verificar.",
+          "data": "Política dedicada envía aeropuerto/fecha/personas/estancia/número vuelo/PNR/lugar a API propia. Afirma no chat/cuenta/analítica/rastreo pero excepción logs operativos búsqueda/respuesta, plazo desconocido. Temporal/no guardar historial distinto logs. Reserva externa política general.",
+          "aliases": "comparar fechas vuelos, estado vuelo, buscar hotel, enlace taxi aeropuerto, consultar PNR"
+        },
+        "de": {
+          "description": "Inlands-/Auslandsflüge einfach/retour, Preise/Zeiten/Bedingungen und Nachbardatum-Trends, Hotels nach Gebiet/Landmarke/Ausstattung, Flugstatus und Flughafentaxilinks; fehlende Kriterien erfragen.",
+          "conditions": "Sonderrichtlinie Nur Lesen, keine Buchung/Zahlung/Kontoerstellung/-änderung. Flüge/Hotels/Taxi extern ixigo. Status Flugnummer/PNR, Taxi nur Link ohne Detailpreis/ETA. Gebühren/Regionen/Limits ungeprüft.",
+          "data": "Sonderrichtlinie sendet Flughafen/Datum/Personen/Unterkunft/Flugnummer/PNR/Ort usw. an eigene API. Behauptet kein Chat/Konto/Analytik/Tracking, aber Betriebslog-Ausnahme für Such-/Antwortinfos, Frist unbekannt. Temporär/kein Suchverlauf getrennt von Logs. Externe Buchung allgemeine Richtlinie.",
+          "aliases": "Flugdatenvergleich, Flugstatus, Hotelsuche, Flughafentaxi-Link, PNR-Abfrage"
+        },
+        "pt": {
+          "description": "Voos nacionais/internacionais ida/volta, preço/hora/condições e tendência datas próximas, hotéis por região/referência/comodidades, status voo e links táxi aeroporto; pede critérios faltantes.",
+          "conditions": "Política dedicada só leitura, sem reserva/pagamento/criar/alterar conta. Voos/hotéis/táxis ixigo externo. Status número voo/PNR, táxi link sem tarifa detalhada/ETA. Preço/regiões/cotas não verificados.",
+          "data": "Política específica envia aeroporto/data/pessoas/hospedagem/número voo/PNR/local à API própria. Alega sem chat/conta/analítica/rastreio mas exceção logs operacionais busca/resposta, prazo desconhecido. Temporário/não reter histórico distinto logs. Reserva externa política geral.",
+          "aliases": "comparar datas voos, status voo, buscar hotel, link táxi aeroporto, consultar PNR"
+        },
+        "zh": {
+          "description": "国内国际单程往返价格时刻条件邻近日期运价趋势、酒店区域地标设施、航班状态机场叫车链接，询问缺失条件。",
+          "conditions": "专用政策只读，不预订付款建改账户，航空住宿叫车外部ixigo。状态用航班号PNR，叫车仅链接无详细价ETA。费用地区额度未验证。",
+          "data": "专用政策机场日期人数住宿条件航班号PNR地名等传自有API。称无会话账户分析追踪但运营日志可能留查询响应信息，期限未知。临时处理不存搜索历史与日志分开，外部预订一般政策。",
+          "aliases": "机票日期比较，航班状态，酒店搜索，机场叫车链接，PNR查询"
+        },
+        "ko": {
+          "description": "국내 국제 편도 왕복 가격·시간·조건·인접 날짜 운임 추세, 호텔 지역/랜드마크/시설, 운항 상태·공항 택시 링크, 누락 조건 질문.",
+          "conditions": "전용 정책 읽기 전용, 예약 결제 계정 생성/변경 없음, 항공 숙박 택시 외부 ixigo. 상태 편번호/PNR, 택시 상세 운임 ETA 없이 링크만. 비용·지역·한도 미검증.",
+          "data": "전용 정책 공항·날짜·인원·숙박조건·편번호/PNR·지명 등 자체 API 전송. 대화/계정/분석/추적 없음 주장했으나 운영 로그 검색/응답 예외, 기간 불명. 일시 처리/이력 미보관과 기술 로그 별도. 외부 예약 일반 정책.",
+          "aliases": "항공 날짜 비교, 운항 상태, 호텔 검색, 공항 택시 링크, PNR 조회"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/thehotelsnetwork": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/thehotelsnetwork",
+      "observation_type": "source_url_observation",
+      "name": "TheHotelsNetwork",
+      "provider": "The Hotels Network",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/thehotelsnetwork?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_856_2026-12-15.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/thehotelsnetwork?locale=id-ID&search=a",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/thehotelsnetwork_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "The Hotels Network"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.mylighthouse.com/terms-and-conditions",
+        "https://info.thehotelsnetwork.com/hubfs/THN/Connect%20AI%20app%20launch/Privacy%20Policy%20Connect%20AI%20(ENG).pdf"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r22",
+        "name": "TheHotelsNetwork",
+        "position": 1734,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "行先日程設備でホテル検索、公式サイト確認情報料金写真設備条件を比較。",
+          "conditions": "ホテル自身の外部チェックアウト。直接予約特典柔軟性は常に安価保証でない、料金枠範囲未確認、規約一般B2B。",
+          "data": "専用方針質問必要技術情報即時処理、OpenAI氏名メール写真アクセスなし。本人紐付恒久会話保存なしと一時ログ最大30日、Tinybird/Pinecone等集計ベクトル処理を区別。ホテル予約別。",
+          "aliases": "ホテル公式料金、直接予約比較、設備写真、宿泊条件、ホテル検索"
+        },
+        "en": {
+          "description": "Find hotels by destination/dates/amenities and compare verified hotel-site information, rates, photos and conditions.",
+          "conditions": "Hotel's own external checkout. Direct booking perks/flexibility not guaranteed cheapest, app fees/limits/coverage unverified; terms general B2B.",
+          "data": "Dedicated policy processes questions/necessary technical data immediately, no access to OpenAI name/email/photo. No permanent identity-linked chats but temporary logs up to 30 days, aggregation/vector processing with Tinybird/Pinecone etc. Hotel booking separate.",
+          "aliases": "official hotel rates, direct booking comparison, amenities photos, stay conditions, hotel search"
+        },
+        "eo": {
+          "description": "Serĉi hotelojn laŭ celloko/datoj/komfortaĵoj, kompari kontrolitajn hotelretejajn informojn, prezojn, fotojn kaj kondiĉojn.",
+          "conditions": "Propra ekstera hotela pago. Rektrezervaj avantaĝoj/flekseblo ne garantias plej malaltan prezon; apokosto/limoj/kovro nekonfirmitaj; kondiĉoj ĝeneralaj B2B.",
+          "data": "Aparta politiko tuj traktas demandojn/necesajn teknikajn datumojn, ne aliras OpenAI-nomon/retpoŝton/foton. Neniu konstanta identec-ligita babilo sed provizoraj protokoloj ĝis 30 tagoj, agregado/vektora traktado per Tinybird/Pinecone ktp. Hotela rezervo aparta.",
+          "aliases": "oficialaj hotelprezoj, rekta rezervkomparo, komfortaĵoj fotoj, restkondiĉoj, hotelserĉo"
+        },
+        "fr": {
+          "description": "Chercher hôtels destination/dates/équipements, comparer infos vérifiées site hôtel, tarifs, photos et conditions.",
+          "conditions": "Paiement externe propre à hôtel. Avantages/flexibilité direct ne garantissent pas prix min; frais/quotas/couverture non vérifiés, conditions B2B générales.",
+          "data": "Politique dédiée traite questions/technique nécessaire immédiatement, sans accès nom/email/photo OpenAI. Pas chat permanent lié identité mais logs temporaires max30j, agrégation/vecteurs Tinybird/Pinecone etc. Réservation hôtel distincte.",
+          "aliases": "tarifs officiels hôtels, comparer réservation directe, équipements photos, conditions séjour, hôtels"
+        },
+        "es": {
+          "description": "Busca hoteles destino/fechas/servicios, compara información verificada sitio hotel, precios, fotos y condiciones.",
+          "conditions": "Pago externo propio hotel. Beneficios/flexibilidad directa no garantizan menor precio; tarifas/cupos/cobertura sin verificar, términos B2B generales.",
+          "data": "Política específica procesa preguntas/técnica necesaria inmediatamente, sin acceso nombre/email/foto OpenAI. Sin chat permanente asociado identidad pero logs temporales hasta30 días, agregación/vectores Tinybird/Pinecone etc. Reserva hotel aparte.",
+          "aliases": "tarifas oficiales hotel, comparar reserva directa, servicios fotos, condiciones estancia, buscar hoteles"
+        },
+        "de": {
+          "description": "Hotels nach Ziel/Daten/Ausstattung suchen, geprüfte Hotelwebsite-Infos, Preise, Fotos, Bedingungen vergleichen.",
+          "conditions": "Eigener externer Hotelcheckout. Direktbuchungsvorteile/Flexibilität keine Bestpreisgarantie, App-Kosten/Limits/Abdeckung ungeprüft, allgemeine B2B-Bedingungen.",
+          "data": "Sonderrichtlinie verarbeitet Fragen/nötige Technikdaten sofort, kein Zugriff OpenAI-Name/Mail/Foto. Keine permanent identitätsgebundenen Chats, aber temporäre Logs bis30 Tage, Aggregation/Vektorverarbeitung Tinybird/Pinecone usw. Hotelbuchung separat.",
+          "aliases": "offizielle Hotelpreise, Direktbuchungsvergleich, Ausstattung Fotos, Aufenthaltsbedingungen, Hotelsuche"
+        },
+        "pt": {
+          "description": "Busca hotéis destino/datas/comodidades, compara informações verificadas site hotel, tarifas, fotos e condições.",
+          "conditions": "Checkout externo próprio hotel. Benefícios/flexibilidade direto não garantem menor preço; tarifas/cotas/cobertura não verificadas, termos B2B gerais.",
+          "data": "Política dedicada processa perguntas/técnica necessária imediatamente, sem acesso nome/email/foto OpenAI. Sem chat permanente ligado identidade mas logs temporários até30 dias, agregação/vetores Tinybird/Pinecone etc. Reserva hotel separada.",
+          "aliases": "tarifas oficiais hotel, comparar reserva direta, comodidades fotos, condições estadia, buscar hotéis"
+        },
+        "zh": {
+          "description": "按目的地日期设施查询酒店，比较酒店官网核查信息价格照片条件。",
+          "conditions": "酒店自有外部结账，直订优惠灵活不保证最低价。费用额度覆盖未验证，条款为一般B2B。",
+          "data": "专用政策即时处理问题必要技术信息，不访问OpenAI姓名邮箱照片。无长期身份关联聊天但临时日志最长30天，Tinybird/Pinecone等汇总向量处理。酒店预订另计。",
+          "aliases": "酒店官方价，直订比较，设施照片，住宿条件，酒店搜索"
+        },
+        "ko": {
+          "description": "목적지·일정·시설 호텔 검색, 공식 사이트 확인 정보·가격·사진·조건 비교.",
+          "conditions": "호텔 자체 외부 체크아웃. 직예약 특전/유연성 항상 최저가 보장 아님, 비용·한도·범위 미검증, 약관 일반 B2B.",
+          "data": "전용 정책 질문·필요 기술 정보 즉시 처리, OpenAI 이름 메일 사진 접근 없음. 본인 연계 영구 대화 저장 없음과 임시 로그 최대30일, Tinybird/Pinecone 집계·벡터 처리 구분. 호텔 예약 별도.",
+          "aliases": "호텔 공식 가격, 직예약 비교, 시설 사진, 숙박 조건, 호텔 검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/pegasus-airlines": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/pegasus-airlines",
+      "observation_type": "source_url_observation",
+      "name": "Pegasus Airlines",
+      "provider": "Pegasus Airlines",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/pegasus-airlines?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_782_2026-12-15.json",
+          "index": 7,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/pegasus-airlines?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/pegasus-airlines_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Pegasus Airlines"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.flypgs.com/en/useful-info/info-about-flights/general-rules",
+        "https://www.flypgs.com/en/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r23",
+        "name": "Pegasus Airlines",
+        "position": 1735,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Pegasus便探し・路線運賃比較・運航状況確認、例イスタンブール→ベルリン。",
+          "conditions": "予約への移行案内、チャット購入座席確定手順なし。料金変更返金地域は便運賃規則等、固有限度未確認。FlyBot別。",
+          "data": "一般運送条件方針と外部予約情報、カード検索送信保持別、固有不明。",
+          "aliases": "Pegasus航空券、路線比較、運航状況、イスタンブール、運賃検索"
+        },
+        "en": {
+          "description": "Find Pegasus flights, compare routes/fares and check flight status; example Istanbul to Berlin.",
+          "conditions": "Booking handoff described, no in-chat purchase/seat confirmation procedure. Fees/changes/refunds/regions vary by flight/fare rules; card limits unverified. Separate FlyBot.",
+          "data": "General carriage terms/privacy and external booking data distinct from card search transfer/retention; specifics unknown.",
+          "aliases": "Pegasus flights, route comparison, flight status, Istanbul, airfare search"
+        },
+        "eo": {
+          "description": "Serĉi Pegasus-flugojn, kompari vojojn/tarifojn kaj kontroli flugstaton; ekzemplo Istanbulo al Berlino.",
+          "conditions": "Rezervtransdono priskribita, neniu enbabila aĉeto/sidloka konfirmprocedo. Kotizoj/ŝanĝoj/repagoj/regionoj laŭ flug/tarifreguloj; kartlimoj nekonfirmitaj. Aparta FlyBot.",
+          "data": "Ĝeneralaj transportkondiĉoj/privateco kaj ekstera rezervdatumoj apartaj de kartserĉa sendo/konservado; specifoj nekonataj.",
+          "aliases": "Pegasus-flugoj, vojkomparo, flugstato, Istanbulo, flugtarifa serĉo"
+        },
+        "fr": {
+          "description": "Chercher vols Pegasus, comparer routes/tarifs et vérifier statut; exemple Istanbul-Berlin.",
+          "conditions": "Parcours réservation indiqué, pas procédure achat/siège chat. Frais/changements/remboursements/régions selon vol/tarif; limites fiche non vérifiées. FlyBot distinct.",
+          "data": "Conditions transport/confidentialité générales et données réservation externe distinctes transfert/rétention recherche fiche; détails inconnus.",
+          "aliases": "vols Pegasus, comparaison routes, statut vol, Istanbul, recherche tarifs"
+        },
+        "es": {
+          "description": "Busca vuelos Pegasus, compara rutas/tarifas y consulta estado; ejemplo Estambul-Berlín.",
+          "conditions": "Vía reserva descrita, sin procedimiento compra/asiento chat. Tarifas/cambios/reembolsos/regiones según vuelo/reglas; límites ficha sin verificar. FlyBot aparte.",
+          "data": "Términos transporte/privacidad generales y datos reserva externa distintos envío/retención búsqueda; detalles desconocidos.",
+          "aliases": "vuelos Pegasus, comparar rutas, estado vuelo, Estambul, buscar tarifas"
+        },
+        "de": {
+          "description": "Pegasus-Flüge suchen, Routen/Tarife vergleichen, Flugstatus prüfen; Beispiel Istanbul-Berlin.",
+          "conditions": "Buchungsweiterleitung genannt, kein Chatkauf/Sitzplatzbestätigungsverfahren. Gebühren/Änderung/Erstattung/Regionen je Flug/Tarif; Kartenlimits ungeprüft. FlyBot separat.",
+          "data": "Allgemeine Beförderungs-/Datenschutzbedingungen und externe Buchungsdaten getrennt von Kartensuche/Übertragung/Frist; Details unbekannt.",
+          "aliases": "Pegasus Flüge, Routenvergleich, Flugstatus, Istanbul, Tarifsuche"
+        },
+        "pt": {
+          "description": "Busca voos Pegasus, compara rotas/tarifas e consulta status; exemplo Istambul-Berlim.",
+          "conditions": "Caminho reserva descrito, sem procedimento compra/assento chat. Taxas/alterações/reembolso/regiões por voo/regras; limites ficha não verificados. FlyBot separado.",
+          "data": "Termos transporte/privacidade gerais e dados reserva externa distintos envio/retenção busca; detalhes desconhecidos.",
+          "aliases": "voos Pegasus, comparar rotas, status voo, Istambul, busca tarifas"
+        },
+        "zh": {
+          "description": "查Pegasus航班比较航线运价查询状态，例如伊斯坦布尔到柏林。",
+          "conditions": "描述预订跳转，无聊天购买座位确认程序。费用更改退款地区依航班运价规则，卡片限制未验证。FlyBot另计。",
+          "data": "一般运输条款隐私及外部预订数据与卡片查询传输保存分开，具体未知。",
+          "aliases": "Pegasus机票，航线比较，航班状态，伊斯坦布尔，运价查询"
+        },
+        "ko": {
+          "description": "Pegasus 편 검색·노선 운임 비교·운항 상태, 이스탄불→베를린 예시.",
+          "conditions": "예약 이동 안내, 채팅 구매 좌석 확정 절차 없음. 요금·변경·환불·지역 편/운임 규칙별, 카드 한도 미검증. FlyBot 별도.",
+          "data": "일반 운송 조건·정책 및 외부 예약 데이터와 카드 검색 전송/보관 별도, 상세 불명.",
+          "aliases": "Pegasus 항공권, 노선 비교, 운항 상태, 이스탄불, 운임 검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1736行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
