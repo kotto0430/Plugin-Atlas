@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "batch": 669,
+  "created_at_jst": "2027-01-01T17:02:14.735+09:00",
+  "research_parent": "d67327d30dfe4d635bedc77a2686a4adbf15b6f2",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Taiwan Weather Lens欠測と予報・行政警報、MR. ALPSスコア非安全保証・PostHog7年、DRIVR新車のみ・連絡先表示、Earth Roulette過去価格・サーバーIP1分、TheFoilBuddy本体GPSと検索の区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/taiwan-weather-lens": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/taiwan-weather-lens",
+      "observation_type": "source_url_observation",
+      "name": "Taiwan Weather Lens",
+      "provider": "宇祥 張",
+      "version": "0.2.1",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/taiwan-weather-lens?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_849_2026-12-15.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/taiwan-weather-lens?search=a&locale=id-ID",
+          "version": "0.2.1"
+        },
+        {
+          "path": "inventory/plugin_details/taiwan-weather-lens_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "0.2.1",
+          "provider": "宇祥 張"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2518_2026-12-27.json",
+          "roster_id": "atlas-pdf-travel-p06l06",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://taiwan-weather-public-candidate.mozarshion.workers.dev/terms",
+        "https://taiwan-weather-public-candidate.mozarshion.workers.dev/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p06l06",
+        "name": "Taiwan Weather Lens",
+        "position": 2125,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "台湾中央気象署データ由来の非公式、市県・郷鎮市区の今日から3日時間別・7日昼夜予報、地区観測所、2–4短時間帯比較。降水区分・欠測・発行取得問い合わせ時刻区別。",
+          "conditions": "比較3日内、観測所地名順で最寄り保証なし。欠測補完最適時間断定・山岳レーダー履歴なし。行政警報現地情報優先、安全保証なし。料金更新未検証。",
+          "data": "提供元方針は審査準備版。地名時刻比較条件、本人情報不要。Cloudflare IP等通信・照会パス処理あり得る、保持未確認。接続時一般共有注意。",
+          "aliases": "台湾時間別天気、地区観測所、降水時間帯比較"
+        },
+        "en": {
+          "description": "Unofficial Taiwan Central Weather Administration data; city/county/township/district hourly outlook through 3 days, 7-day day/night outlook, district stations and 2–4 short-window comparisons. Preserve rainfall intervals, missing data, issue/fetch/query times.",
+          "conditions": "Compare within 3 days; stations sorted by name, not nearest guarantee. No imputation, optimal time claim, mountain/radar/history. Prioritize official warnings/local info; no safety guarantee. Fees and update delay unverified.",
+          "data": "Provider policy marked review preparation. Place/time/comparison criteria, no personal data needed. Cloudflare may process IP/request paths etc.; retention unverified. General connection notice.",
+          "aliases": "Taiwan hourly weather, district weather stations, rainfall window comparison"
+        },
+        "eo": {
+          "description": "Neoficialaj datumoj de Tajvana Centra Veteradministracio; urbo/gubernio/urbeto/distrikto hora prognozo ĝis 3 tagoj, 7-taga tag/nokta prognozo, distriktaj stacioj kaj 2–4 mallongaj tempfenestraj komparoj. Konservu pluvintervalojn, mankojn, eldon-/akiro-/demandtempojn.",
+          "conditions": "Komparu ene de 3 tagoj; stacioj laŭ nomo, ne plej proksima garantio. Neniu mankoplenigo, optimuma tempoaserto, montara/radara/historia servo. Prioritatu oficialajn avertojn/lokajn informojn; neniu sekurecgarantio. Kotizoj kaj ĝisdatiga prokrasto nekontrolitaj.",
+          "data": "Provizanta politiko markita preparado por revizio. Loko/tempo/komparkriterioj, neniuj personaj datumoj necesaj. Cloudflare eble traktas IP/petvojojn ktp.; konservado nekontrolita. Ĝenerala konekta avizo.",
+          "aliases": "tajvana hora vetero, distriktaj veterstacioj, pluvfenestra komparo"
+        },
+        "fr": {
+          "description": "Données non officielles issues de l'agence météo centrale Taïwan : prévisions horaires ville/comté/district jusqu'à 3j, jour/nuit 7j, stations du district et comparaison 2–4 créneaux courts. Intervalles pluie, valeurs manquantes, heures émission/récupération/requête distincts.",
+          "conditions": "Comparaison dans 3j, stations par nom pas proximité garantie. Pas imputation, créneau optimal, montagne/radar/historique. Prioriser alertes officielles/infos locales; aucune garantie sécurité. Frais/retard MAJ non vérifiés.",
+          "data": "Politique marquée préparation revue. Lieu/heure/critères, données personnelles inutiles. Cloudflare peut traiter IP/chemins requête etc., conservation non vérifiée. Avis général connexion.",
+          "aliases": "météo horaire Taïwan, stations météo district, comparer créneaux pluie"
+        },
+        "es": {
+          "description": "Datos no oficiales derivados agencia meteorológica central Taiwán: pronóstico horario ciudad/condado/distrito hasta 3 días, día/noche 7d, estaciones distrito y comparación 2–4 franjas cortas. Intervalos lluvia, faltantes, tiempos emisión/obtención/consulta distintos.",
+          "conditions": "Compara dentro 3d; estaciones por nombre, no más cercana garantizada. Sin imputar, franja óptima, montaña/radar/historial. Prioriza alertas oficiales/info local, no garantía seguridad. Tarifas/retraso actualización sin verificar.",
+          "data": "Política marcada preparación revisión. Lugar/hora/criterios, no datos personales necesarios. Cloudflare puede procesar IP/rutas petición etc.; retención sin verificar. Aviso general conexión.",
+          "aliases": "clima horario Taiwán, estaciones meteorológicas distrito, comparar franjas lluvia"
+        },
+        "de": {
+          "description": "Inoffizielle Daten der taiwanischen Zentralwetterbehörde: Stadt/Kreis/Gemeinde/Bezirk stündlich bis 3 Tage, 7 Tage Tag/Nacht, Bezirksstationen, 2–4 Kurzzeitfenster vergleichen. Niederschlagsintervalle, fehlende Werte, Ausgabe-/Abruf-/Anfragezeit getrennt.",
+          "conditions": "Vergleich innerhalb 3 Tagen; Stationen nach Name, nicht nächstgelegene garantiert. Keine Ergänzung, Optimalzeit, Berg/Radar/Verlauf. Offizielle Warnungen/lokale Infos priorisieren; keine Sicherheitsgarantie. Gebühren/Aktualisierungsverzug ungeprüft.",
+          "data": "Anbieterrichtlinie als Review-Vorbereitung markiert. Ort/Zeit/Vergleichskriterien, keine Personendaten nötig. Cloudflare ggf. IP/Anfragepfade usw.; Speicherung ungeprüft. Allgemeiner Verbindungshinweis.",
+          "aliases": "Taiwan Stundenwetter, Bezirkswetterstationen, Regenzeitfenstervergleich"
+        },
+        "pt": {
+          "description": "Dados não oficiais derivados agência meteorológica central Taiwan: previsão horária cidade/condado/distrito até 3 dias, dia/noite 7d, estações distrito e comparação 2–4 janelas curtas. Intervalos chuva, ausências, tempos emissão/obtenção/consulta distintos.",
+          "conditions": "Compare dentro 3d; estações por nome, não garante mais próxima. Sem imputar, janela ideal, montanha/radar/histórico. Priorize alertas oficiais/info local, sem garantia segurança. Taxas/atraso atualização não verificados.",
+          "data": "Política marcada preparação revisão. Local/hora/critérios, sem dados pessoais necessários. Cloudflare pode processar IP/caminhos pedido etc.; retenção não verificada. Aviso geral conexão.",
+          "aliases": "clima horário Taiwan, estações meteorológicas distrito, comparar janelas chuva"
+        },
+        "zh": {
+          "description": "台湾中央气象署数据的非官方工具：市县乡镇市区今起3天小时预报7天昼夜预报、地区观测站、2–4短时窗比较，降水时间区间缺测发布获取查询时刻区分。",
+          "conditions": "3天内比较，站点按名非最近保证。不补缺测不定最佳时间，无山地雷达历史。优先官方警报当地信息，不保证安全。费用更新延迟未验证。",
+          "data": "提供方政策标审查准备版，地名时间比较条件无需个人信息。Cloudflare可能处理IP请求路径等，保留未验证。一般连接提示。",
+          "aliases": "台湾小时天气、地区气象站、降水时段比较"
+        },
+        "ko": {
+          "description": "대만 중앙기상서 데이터 기반 비공식, 시 현 향진시구 오늘부터3일 시간별 7일 주야 예보, 구역 관측소 2–4 짧은 시간대 비교. 강수 구간 결측 발행 획득 조회 시각 구분.",
+          "conditions": "비교 3일 이내, 관측소 이름순 최인접 보장 없음. 결측 보완 최적 시간 단정 산악 레이더 이력 없음. 공식 경보 현지 정보 우선 안전 보장 없음. 요금 갱신 지연 미확인.",
+          "data": "제공자 정책 심사 준비판 표시. 지명 시각 비교 조건 본인 정보 불필요. Cloudflare IP 요청 경로 등 통신 처리 가능 보관 미확인. 일반 연결 안내.",
+          "aliases": "대만 시간별 날씨, 지역 관측소, 강수 시간대 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/mr-alps": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/mr-alps",
+      "observation_type": "source_url_observation",
+      "name": "MR. ALPS",
+      "provider": "Home of Outdoors",
+      "version": "1.0.2",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/mr-alps?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2141_2026-12-24.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/mr-alps?locale=id-ID",
+          "version": "1.0.2"
+        },
+        {
+          "path": "inventory/plugin_details/mr-alps_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.2",
+          "provider": "Home of Outdoors"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://mralps.com/en/terms",
+        "https://mralps.com/en/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p06l08",
+        "name": "MR. ALPS",
+        "position": 2127,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "世界山岳スキー場登山地域村を今日明日週末予報積雪営業リフトコース車鉄道所要で100点評価、理由現況ライブカメラ。36活動（スキー登山スノーシューそり自転車クライミング水辺パラグライダー温泉自然景勝鉄道文化市場子どもクラブ等）、近隣宿観測最低泊価。",
+          "conditions": "読取専用登録不要、一般規約16歳以上、スコア予報料金は参考、安全空き価格保証・登山ガイドでない。難度状態立入現地公式確認。大量抽出転載不可。",
+          "data": "専用AI節：活動場所起点日付成人数予算AI名国時間応答等、氏名メール会話アカウント不取得・IP非保存との記載。Cloudflare/Supabase、PostHog EUイベント最大7年、出発市町村Photon地理照会。Strava/Garmin等別接続GPS記録共有投稿と区別。",
+          "aliases": "山岳リゾート比較、スキー営業リフト、雪予報、自転車登山条件"
+        },
+        "en": {
+          "description": "Score worldwide mountain resorts, hiking areas and villages using today/tomorrow/weekend forecasts, snow, open lifts/slopes and car/train travel time, with reasons, conditions and webcam links. 36 activities such as ski/hike/snowshoe/sled/cycle/climb/water/paraglide/spa/nature/scenic rail/culture/markets/kids clubs; observed lowest nearby nightly rate.",
+          "conditions": "Read-only without account; general terms 16+. Scores/forecast/prices indicative, not safety/availability/price guarantees or mountain guides. Check local official difficulty/conditions/access. No bulk extraction/republication.",
+          "data": "Dedicated AI section: activity/place/origin/date/adults/budget/AI name/country/time/response etc., claims no names/email/conversations/accounts or IP stored. Cloudflare/Supabase, PostHog EU events up to 7 years, departure municipality geocoded via Photon. Separate Strava/Garmin connections, GPS tracking/sharing/posts not search rights.",
+          "aliases": "mountain resort comparison, ski lift status, snow forecast, cycling hiking conditions"
+        },
+        "eo": {
+          "description": "Poentigu mondajn montferiejojn, migrajn regionojn kaj vilaĝojn laŭ hodiaŭ/morgaŭ/semajnfinaj prognozoj, neĝo, malfermitaj liftoj/deklivoj kaj aŭta/trajna vojaĝtempo, kun kialoj, kondiĉoj kaj retkameraoj. 36 aktivaĵoj kiel skiado/migrado/neĝŝuoj/sledo/biciklo/grimpado/akvo/paraglitado/banloko/naturo/pitoreska fervojo/kulturo/bazaroj/infankluboj; observita plej malalta proksima noktprezo.",
+          "conditions": "Nurlega sen konto; ĝeneralaj kondiĉoj 16+. Poentoj/prognozoj/prezoj indikaj, ne sekurec/dispon/prezgarantioj aŭ montgvidiloj. Kontrolu lokajn oficialajn malfacilon/kondiĉojn/aliron. Neniu amasa eltiro/republikigo.",
+          "data": "Specifa AI-sekcio: aktivaĵo/loko/origino/dato/plenkreskuloj/buĝeto/AI-nomo/lando/tempo/respondo ktp., laŭdire neniuj nomoj/retpoŝto/konversacioj/kontoj aŭ IP konservataj. Cloudflare/Supabase, PostHog EU-eventoj ĝis 7 jaroj, ekira municipo geokodita per Photon. Apartaj Strava/Garmin-konektoj, GPS-registrado/kundivido/afiŝoj ne serĉrajtoj.",
+          "aliases": "montferieja komparo, skia lifta stato, neĝprognozo, bicikla migra kondiĉo"
+        },
+        "fr": {
+          "description": "Évaluez stations montagne, zones randonnée, villages monde sur 100 selon météo aujourd'hui/demain/week-end, neige, remontées/pistes ouvertes, trajet auto/train, raisons/conditions/webcams. 36 activités ski/rando/raquettes/luge/vélo/escalade/eau/parapente/thermes/nature/train panoramique/culture/marchés/clubs enfants; prix nuit min observé à proximité.",
+          "conditions": "Lecture seule sans compte; conditions générales 16+. Score/météo/prix indicatifs, pas garanties sécurité/disponibilité/prix ni guide montagne. Vérifier difficulté/état/accès auprès sources locales officielles. Pas extraction massive/republication.",
+          "data": "Section IA dédiée : activité/lieu/départ/date/adultes/budget/nom IA/pays/heure/réponse etc., déclare pas noms/mail/conversations/comptes ni IP conservée. Cloudflare/Supabase, événements PostHog UE max 7 ans, commune départ géocodée Photon. Connexions Strava/Garmin, GPS/partage/posts distincts droits recherche.",
+          "aliases": "comparaison stations montagne, remontées ski ouvertes, neige, conditions vélo randonnée"
+        },
+        "es": {
+          "description": "Puntúa zonas montaña, esquí, senderismo y pueblos mundiales sobre 100 por pronóstico hoy/mañana/finde, nieve, remontes/pistas abiertas, viaje coche/tren, razones/estado/webcams. 36 actividades esquí/senderismo/raquetas/trineo/bici/escalada/agua/parapente/termas/naturaleza/tren panorámico/cultura/mercados/club niños; mínimo noche observado cercano.",
+          "conditions": "Solo lectura sin cuenta; términos generales 16+. Puntuación/pronóstico/precio orientativos, no garantía seguridad/disponibilidad/precio ni guía montaña. Verifica dificultad/estado/acceso oficial local. No extracción masiva/republicación.",
+          "data": "Sección IA específica: actividad/lugar/origen/fecha/adultos/presupuesto/nombre IA/país/hora/respuesta etc., afirma no guardar nombres/correo/conversaciones/cuentas ni IP. Cloudflare/Supabase, eventos PostHog UE hasta 7 años, municipio origen geocodificado Photon. Strava/Garmin, GPS/compartir/posts separados derechos búsqueda.",
+          "aliases": "comparar estaciones montaña, remontes esquí, pronóstico nieve, condiciones bici senderismo"
+        },
+        "de": {
+          "description": "Bewerte weltweit Bergorte, Skigebiete, Wanderregionen und Dörfer auf 100 nach Wetter heute/morgen/Wochenende, Schnee, offene Lifte/Pisten und Auto-/Bahnzeit; Gründe, Zustand, Webcams. 36 Aktivitäten Ski/Wandern/Schneeschuh/Rodel/Rad/Klettern/Wasser/Paragleiten/Thermen/Natur/Panoramabahn/Kultur/Märkte/Kinderclubs u.a.; beobachteter naher Tiefstnachtpreis.",
+          "conditions": "Nur lesen ohne Konto; allgemeine AGB 16+. Score/Prognose/Preis Hinweise, keine Sicherheit/Verfügbarkeit/Preisgarantie oder Bergführer. Schwierigkeit/Zustand/Zugang lokal offiziell prüfen. Keine Massenextraktion/Wiederveröffentlichung.",
+          "data": "Spezifischer KI-Abschnitt: Aktivität/Ort/Start/Daten/Erwachsene/Budget/KI-Name/Land/Zeit/Antwort usw., laut Anbieter keine Namen/Mail/Gespräche/Konten oder IP gespeichert. Cloudflare/Supabase, PostHog EU-Ereignisse bis 7 Jahre, Startgemeinde Photon-Geokodierung. Strava/Garmin, GPS-Tracking/Teilen/Posts getrennt von Suchrechten.",
+          "aliases": "Bergresortvergleich, offene Skilifte, Schneeprognose, Rad Wanderbedingungen"
+        },
+        "pt": {
+          "description": "Pontue áreas montanha, esqui, trilha e vilas mundiais sobre 100 por previsão hoje/amanhã/fim semana, neve, teleféricos/pistas abertas, viagem carro/trem, razões/estado/webcams. 36 atividades esqui/trilha/raquetes/trenó/bike/escalada/água/parapente/termas/natureza/trem panorâmico/cultura/mercados/clubes infantis; mínimo diária observado próximo.",
+          "conditions": "Só leitura sem conta; termos gerais 16+. Nota/previsão/preço indicativos, sem garantia segurança/disponibilidade/preço nem guia montanha. Verifique dificuldade/estado/acesso oficial local. Sem extração em massa/republicação.",
+          "data": "Seção IA dedicada atividade/local/origem/data/adultos/orçamento/nome IA/país/hora/resposta etc., afirma não guardar nomes/email/conversas/contas nem IP. Cloudflare/Supabase, eventos PostHog UE até 7 anos, município origem geocodificado Photon. Strava/Garmin, GPS/compartilhar/posts separados direitos busca.",
+          "aliases": "comparar estações montanha, teleféricos esqui abertos, previsão neve, condições bike trilha"
+        },
+        "zh": {
+          "description": "全球山区滑雪场徒步区域村庄按今明周末预报积雪开放缆车雪道车/铁路时间100分评分理由现况摄像头。36活动如滑雪徒步雪鞋雪橇骑行攀岩水上滑翔伞温泉自然景观铁路文化市集儿童俱乐部，附近观测最低夜价。",
+          "conditions": "只读无账户，一般条款16岁以上。分数预报价格参考非安全库存价格保证非登山向导。难度状态进入条件当地官方确认。禁止大量提取转载。",
+          "data": "专属AI节活动地点起点日期成人数预算AI名国家时间响应等，称不收姓名邮箱会话账户不存IP。Cloudflare/Supabase、PostHog欧盟事件最多7年，出发市镇Photon地理查询。Strava/Garmin连接GPS记录共享投稿与搜索权限不同。",
+          "aliases": "山区度假比较、滑雪缆车开放、雪况预测、骑行徒步条件"
+        },
+        "ko": {
+          "description": "세계 산악 스키장 등산 지역 마을 오늘 내일 주말 예보 적설 영업 리프트 코스 자동차 철도 소요로100점 평가 이유 현황 웹캠. 36활동 스키 등산 스노슈 썰매 자전거 클라이밍 수상 패러글라이딩 온천 자연 경치 철도 문화 시장 어린이 클럽 등, 인근 관측 최저 숙박 단가.",
+          "conditions": "읽기 전용 무계정 일반 약관16세 이상. 점수 예보 가격 참고, 안전 재고 가격 보장 등산 안내자 아님. 난도 상태 출입 현지 공식 확인. 대량 추출 재게시 금지.",
+          "data": "전용 AI 절 활동 장소 출발지 날짜 성인 수 예산 AI명 국가 시각 응답 등. 이름 이메일 대화 계정 미수신 IP 미저장 명시. Cloudflare/Supabase PostHog EU 이벤트 최대7년 Photon 출발 시정촌 지리 조회. Strava/Garmin 별도 연결 GPS 기록 공유 게시와 검색 권한 구분.",
+          "aliases": "산악 리조트 비교, 스키 리프트 영업, 눈 예보, 자전거 등산 조건"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/drivr": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/drivr",
+      "observation_type": "source_url_observation",
+      "name": "DRIVR",
+      "provider": "DRIVR",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/drivr?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2141_2026-12-24.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/drivr?locale=id-ID",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/drivr_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.1",
+          "provider": "DRIVR"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://drivr.tn/en/terms",
+        "https://drivr.tn/en/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p06l10",
+        "name": "DRIVR",
+        "position": 2129,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "チュニジア新車メーカー型式車体燃料変速機TND価格、仕様価格変動類似割安・最大4台比較、都市日予算別レンタカー、業者WhatsApp電話表示。",
+          "conditions": "国内限定、中古不可、予約支払いなし、代理店直接契約。一般Web/アプリ18歳以上機能別登録。価格在庫仕様保証なし、税保証金未確認。元車両データ転載なし。",
+          "data": "5月一般方針氏名メールIP端末利用概略位置等提供改善不正防止・必要期間保持、GA等解析広告Cookieなしとの記載。Drivo WhatsAppではMeta提供元がメッセージ電話処理。専用検索保持認証未確認、連絡表示と送信別。",
+          "aliases": "チュニジア新車比較、TND車価格、レンタカー業者検索"
+        },
+        "en": {
+          "description": "Search new cars in Tunisia by make/model/body/fuel/transmission/TND price; specs, recent price changes, similar/value options, compare up to 4; rental cars by city/daily budget, agency WhatsApp/phone.",
+          "conditions": "Tunisia only, no used cars, no booking/payment, contract directly with agency. General web/app 18+, some functions require account. No price/stock/spec guarantee; tax/deposit unverified. No republication of vehicle dataset.",
+          "data": "May general policy processes names/email/IP/device/usage/coarse location for provision/improvement/fraud and retention as needed, GA analytics etc., claims no advertising cookies. Drivo WhatsApp messages/phone handled by Meta/provider. Dedicated search retention/auth unverified; showing contact ≠ sending.",
+          "aliases": "Tunisia new car comparison, TND vehicle prices, rental agencies"
+        },
+        "eo": {
+          "description": "Serĉu novajn aŭtojn en Tunizio laŭ marko/modelo/karoserio/brulaĵo/transmisio/TND-prezo; specifoj, lastaj prezŝanĝoj, similaj/bonvaloraj ebloj, komparu ĝis 4; luaŭtoj laŭ urbo/taga buĝeto, agenteja WhatsApp/telefono.",
+          "conditions": "Nur Tunizio, neniuj uzitaj aŭtoj, neniu rezervo/pago, kontraktu rekte kun agentejo. Ĝenerala retejo/aplikaĵo 18+, iuj funkcioj bezonas konton. Neniu prez/stok/specifgarantio; impostoj/deponaĵo nekontrolitaj. Neniu republikigo de veturildatumaro.",
+          "data": "Maja ĝenerala politiko traktas nomojn/retpoŝton/IP/aparaton/uzon/proksimuman lokon por livero/plibonigo/fraŭdoprevento kaj konservado laŭbezone, GA-analitiko ktp., asertas neniujn reklamkuketojn. Drivo WhatsApp-mesaĝoj/telefono traktataj de Meta/provizanto. Specifa serĉkonservado/aŭtentigo nekontrolitaj; kontakta montrado ne sendo.",
+          "aliases": "tunizia nov-aŭta komparo, TND veturilprezoj, luaŭtaj agentejoj"
+        },
+        "fr": {
+          "description": "Cherchez voitures neuves Tunisie par marque/modèle/catégorie/carburant/boîte/prix TND; specs, variations, similaires/bonnes affaires, comparer 4 max; location par ville/budget jour, WhatsApp/tél agences.",
+          "conditions": "Tunisie uniquement, pas occasion, ni réservation/paiement, contrat direct agence. Web/app générale 18+, certaines fonctions compte. Prix/stock/specs non garantis, taxe/caution non vérifiées. Pas republication données véhicules.",
+          "data": "Politique générale mai : nom/mail/IP/appareil/usage/localisation approximative pour service/amélioration/antifraude, conservation nécessaire, GA etc., dit pas cookies pub. Drivo WhatsApp messages/tél traités Meta/fournisseur. Conservation/auth recherche dédiées non vérifiées; affichage contact ≠ envoi.",
+          "aliases": "comparateur voitures neuves Tunisie, prix TND, agences location"
+        },
+        "es": {
+          "description": "Busca coches nuevos Túnez por marca/modelo/carrocería/combustible/cambio/precio TND; especificaciones, cambios precios, similares/buen valor, compara hasta 4; alquiler ciudad/presupuesto día, WhatsApp/teléfono agencia.",
+          "conditions": "Solo Túnez, no usados, sin reserva/pago, contrato directo agencia. Web/app general 18+, funciones pueden requerir cuenta. Sin garantía precio/stock/especificaciones; impuesto/depósito sin verificar. No republicar datos vehículos.",
+          "data": "Política general mayo: nombre/correo/IP/dispositivo/uso/ubicación aproximada para servicio/mejora/antifraude y retención necesaria, GA etc., dice sin cookies publicidad. Drivo WhatsApp mensajes/teléfono tratados Meta/proveedor. Retención/auth búsqueda específica sin verificar; mostrar contacto no enviar.",
+          "aliases": "comparar coches nuevos Túnez, precios TND, agencias alquiler"
+        },
+        "de": {
+          "description": "Suche Neuwagen in Tunesien nach Marke/Modell/Karosserie/Kraftstoff/Getriebe/TND-Preis; Daten, Preisänderungen, ähnliche/günstige Optionen, bis 4 vergleichen; Mietwagen Stadt/Tagesbudget, WhatsApp/Telefon Agentur.",
+          "conditions": "Nur Tunesien, keine Gebrauchtwagen, keine Buchung/Zahlung, Direktvertrag Agentur. Allgemeine Web/App 18+, teils Konto nötig. Keine Preis/Bestand/Daten-Garantie, Steuer/Kaution ungeprüft. Keine Fahrzeugdaten-Wiederveröffentlichung.",
+          "data": "Allgemeine Mai-Richtlinie: Name/Mail/IP/Gerät/Nutzung/grober Ort für Dienst/Verbesserung/Betrugsschutz, Speicherung nach Bedarf, GA usw., keine Werbecookies behauptet. Drivo WhatsApp Nachrichten/Tel durch Meta/Anbieter. Dedizierte Suchspeicherung/Auth ungeprüft; Kontaktanzeige ≠ Senden.",
+          "aliases": "Tunesien Neuwagenvergleich, TND Fahrzeugpreise, Mietwagenagenturen"
+        },
+        "pt": {
+          "description": "Busque carros novos Tunísia por marca/modelo/carroceria/combustível/câmbio/preço TND; especificações, mudanças, similares/valor, compara até 4; aluguel cidade/orçamento dia, WhatsApp/telefone agência.",
+          "conditions": "Só Tunísia, sem usados, reserva/pagamento, contrato direto agência. Web/app geral 18+, alguns recursos conta. Sem garantia preço/estoque/especificações, imposto/caução não verificados. Sem republicação dados veículos.",
+          "data": "Política geral maio: nome/email/IP/dispositivo/uso/localização aproximada para serviço/melhoria/antifraude e retenção necessária, GA etc., afirma sem cookies anúncios. Drivo WhatsApp mensagens/telefone tratados Meta/provedor. Retenção/auth busca específica não verificada; mostrar contato ≠ enviar.",
+          "aliases": "comparar carros novos Tunísia, preços TND, agências aluguel"
+        },
+        "zh": {
+          "description": "突尼斯新车按品牌型号车身燃料变速箱TND价格搜索，规格近期变价类似性价比最多4辆比较，城市日预算租车代理WhatsApp电话。",
+          "conditions": "仅突尼斯无二手，不预订支付，代理直接合同。一般网站应用18岁以上部分功能注册。价格库存规格不保证税押金未验证。不转载车辆数据。",
+          "data": "5月一般政策姓名邮箱IP设备使用粗略位置用于提供改进防欺诈按需留存，GA等分析称无广告Cookie。Drivo WhatsApp由Meta提供方处理消息电话。专属搜索保留认证未验证，显示联系不等于发送。",
+          "aliases": "突尼斯新车比较、TND车价、租车代理搜索"
+        },
+        "ko": {
+          "description": "튀니지 신차 제조사 모델 차체 연료 변속기 TND 가격 검색, 사양 최근 가격 변화 유사 가성비 최대4대 비교, 도시 일예산 렌터카 업체 WhatsApp 전화 표시.",
+          "conditions": "튀니지 한정 중고 불가 예약 결제 없음, 업체 직접 계약. 일반 웹 앱18세 이상 기능별 등록. 가격 재고 사양 보장 없음 세금 보증금 미확인. 차량 데이터 재게시 없음.",
+          "data": "5월 일반 정책 이름 이메일 IP 기기 이용 대략 위치 서비스 개선 부정 방지 필요 기간 보관, GA 등 분석 광고 쿠키 없음 명시. Drivo WhatsApp Meta 제공자 메시지 전화 처리. 전용 검색 보관 인증 미확인, 연락처 표시와 전송 별개.",
+          "aliases": "튀니지 신차 비교, TND 차량 가격, 렌터카 업체 검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/earth-roulette": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/earth-roulette",
+      "observation_type": "source_url_observation",
+      "name": "Earth Roulette",
+      "provider": "Ihor Varyvoda",
+      "version": "1.1.1",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/earth-roulette?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2141_2026-12-24.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/earth-roulette?locale=id-ID",
+          "version": "1.1.1"
+        },
+        {
+          "path": "inventory/plugin_details/earth-roulette_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.1.1",
+          "provider": "Ihor Varyvoda"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://earthroulette.com/terms",
+        "https://earthroulette.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p06l11",
+        "name": "Earth Roulette",
+        "position": 2130,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "数千都市地域ランダム旅行先、大陸活動日予算月平均気象で絞込、英語ガイド空港体験宿リンク。出発空港から今月–11か月先の予算候補、片道運賃月日比較。",
+          "conditions": "読取登録不要、欠損あり。運賃観測キャッシュ・宿ツアー過去照会、現空き価格保証なし。外部紹介リンク契約、一般Web/appアカウント購読別。",
+          "data": "10/11専用AI節：検索条件DB非保存、送信サーバーIPメモリ最大1分流量制限、運賃キャッシュ非個人情報。Cloudflare、Travelpayouts空港旅行月通貨のみ、外部予約流入タグ、会話氏名連絡先不取得との記載。一般アカウント削除と購読取消別。",
+          "aliases": "ランダム旅行先、予算別行先、片道運賃比較、月平均天候"
+        },
+        "en": {
+          "description": "Random destinations from thousands of cities/regions, filter continent/activity/daily budget/monthly climate; English guides, airport/tour/stay links. Budget destinations from departure airport this month through +11 months, one-way fares by month/day.",
+          "conditions": "Read-only, no account, some missing data. Fares cached observations, stay/tour rates past queries, no live availability/price guarantee. Contract via external affiliate links, general web/app account/subscription separate.",
+          "data": "Oct 11 dedicated AI section: no search criteria DB storage, source server IP in memory up to 1 min rate limiting, fare cache nonpersonal. Cloudflare, Travelpayouts only airport/travel month/currency, external referral tags; says no conversations/names/contacts. General account deletion distinct subscription cancellation.",
+          "aliases": "random destination, budget destinations, one-way fare comparison, monthly average weather"
+        },
+        "eo": {
+          "description": "Hazardaj cellokoj el miloj da urboj/regionoj, filtriloj kontinento/aktivaĵo/taga buĝeto/monata klimato; anglaj gvidiloj, flughavenaj/ekskursaj/loĝligiloj. Buĝetaj cellokoj de ekflughaveno ĉi-monate ĝis +11 monatoj, unudirektaj tarifoj laŭ monato/tago.",
+          "conditions": "Nurlega sen konto, iuj mankoj. Tarifoj observitaj en kaŝmemoro, loĝ/ekskursprezoj pasintaj demandoj; neniu realtempa dispon/prezgarantio. Kontrakto per eksteraj filiaj ligiloj, ĝenerala ret/aplikaĵa konto/abono aparte.",
+          "data": "Specifa AI-sekcio 11/10: neniu serĉkriteria DB-konservado, fontservila IP en memoro ĝis 1 min por trafiklimigo, tarifkaŝmemoro nepersona. Cloudflare, Travelpayouts nur flughaveno/vojaĝmonato/valuto, eksteraj referencetikedoj; laŭdire neniuj konversacioj/nomoj/kontaktoj. Ĝenerala kontforigo aparta de abonnuligo.",
+          "aliases": "hazarda celloko, buĝeta celloko, unudirekta tarifkomparo, monata averaĝa vetero"
+        },
+        "fr": {
+          "description": "Destinations aléatoires milliers villes/régions, filtres continent/activité/budget jour/climat mensuel; guides anglais, liens aéroport/excursions/séjours. Destinations budget depuis aéroport départ ce mois à +11 mois, tarifs aller simple mois/jour.",
+          "conditions": "Lecture seule sans compte, lacunes possibles. Tarifs cache observés, chambres/excursions anciennes recherches, pas garantie disponibilité/prix actuels. Contrat via affiliation externe, compte/abonnement web/app général distinct.",
+          "data": "Section IA 11/10 : pas critères en DB, IP serveur source en mémoire max 1 min limitation débit, cache tarif non personnel. Cloudflare, Travelpayouts seulement aéroport/mois voyage/devise, tags affiliation externes; dit pas conversation/noms/contacts. Suppression compte générale distincte annulation abonnement.",
+          "aliases": "destination aléatoire, destinations budget, comparer aller simple, météo moyenne mensuelle"
+        },
+        "es": {
+          "description": "Destinos aleatorios miles ciudades/regiones, filtros continente/actividad/presupuesto día/clima mensual; guías inglés, enlaces aeropuerto/tours/alojamiento. Destinos presupuesto desde aeropuerto este mes hasta +11 meses, tarifas ida por mes/día.",
+          "conditions": "Solo lectura sin cuenta, faltantes posibles. Tarifas caché observadas, precios estancias/tours consultas pasadas, no garantía disponibilidad/precio actual. Contrato enlaces afiliados externos, cuenta/suscripción web/app general separados.",
+          "data": "Sección IA 11/10: sin guardar criterios en BD, IP servidor origen memoria máx 1 min limitar tráfico, caché tarifas no personal. Cloudflare, Travelpayouts solo aeropuerto/mes viaje/moneda, etiquetas referido externas; afirma no conversación/nombres/contactos. Borrar cuenta general distinto cancelar suscripción.",
+          "aliases": "destino aleatorio, destinos presupuesto, comparar tarifa ida, clima medio mensual"
+        },
+        "de": {
+          "description": "Zufallsziele aus Tausenden Städten/Regionen, Filter Kontinent/Aktivität/Tagesbudget/Monatsklima; englische Guides, Flughafen-/Tour-/Unterkunftslinks. Budgetziele vom Abflughafen diesen Monat bis +11 Monate, Einzelflugpreise nach Monat/Tag.",
+          "conditions": "Nur lesen ohne Konto, Datenlücken möglich. Preise aus beobachtetem Cache, Unterkünfte/Touren vergangene Abfragen, keine aktuelle Verfügbarkeits-/Preisgarantie. Vertrag über externe Affiliate-Links; allgemeines Web/App-Konto/Abo separat.",
+          "data": "KI-Abschnitt 11.10.: keine Suchkriterien in DB, Quellserver-IP im Speicher max. 1 Min. zur Ratenbegrenzung, Tarifcache unpersönlich. Cloudflare, Travelpayouts nur Flughafen/Reisemonat/Währung, externe Referraltags; laut Anbieter keine Gespräche/Namen/Kontakte. Kontolöschung ≠ Abokündigung.",
+          "aliases": "Zufallsreiseziel, Budgetziele, Einzelflugpreisvergleich, Monatsklima"
+        },
+        "pt": {
+          "description": "Destinos aleatórios milhares cidades/regiões, filtros continente/atividade/orçamento dia/clima mensal; guias inglês, links aeroporto/passeios/hospedagem. Destinos orçamento desde aeroporto este mês até +11 meses, tarifas ida mês/dia.",
+          "conditions": "Só leitura sem conta, dados faltantes possíveis. Tarifas cache observadas, preços estadias/passeios consultas passadas, sem garantia disponibilidade/preço atual. Contrato links afiliados externos, conta/assinatura web/app geral separadas.",
+          "data": "Seção IA 11/10: sem critérios em BD, IP servidor origem memória máx 1min limitar tráfego, cache tarifas não pessoal. Cloudflare, Travelpayouts só aeroporto/mês viagem/moeda, tags indicação externas; afirma sem conversa/nomes/contatos. Excluir conta geral distinto cancelar assinatura.",
+          "aliases": "destino aleatório, destinos orçamento, comparar tarifa ida, clima médio mensal"
+        },
+        "zh": {
+          "description": "数千城市地区随机目的地，按大陆活动日预算月均气候过滤，英文指南机场游览住宿链接。出发机场本月至后11个月预算目的地，单程价按月日比较。",
+          "conditions": "只读无账户可能缺值。运价观测缓存，住宿游览价过去查询，非实时库存价保证。外部推广链接成交，一般Web/应用账户订阅另计。",
+          "data": "10/11专属AI节搜索条件不存DB，来源服务器IP内存最多1分钟限流，票价缓存非个人。Cloudflare，Travelpayouts仅机场旅行月币种，外部来源标签。称不收会话姓名联系。一般账户删除与取消订阅不同。",
+          "aliases": "随机旅行目的地、预算目的地、单程票价比较、月均天气"
+        },
+        "ko": {
+          "description": "수천 도시 지역 무작위 여행지, 대륙 활동 일예산 월평균 기후 필터, 영어 안내 공항 투어 숙소 링크. 출발 공항 이번 달부터11개월 후 예산 후보 편도 운임 월일 비교.",
+          "conditions": "읽기 전용 무계정 결측 가능. 운임 관측 캐시 숙소 투어 가격 과거 조회, 현재 재고 가격 보장 없음. 외부 제휴 링크 계약, 일반 웹 앱 계정 구독 별개.",
+          "data": "10/11 전용 AI 절 검색 조건 DB 미저장, 호출 서버 IP 메모리 최대1분 유량 제한, 운임 캐시 비개인. Cloudflare Travelpayouts 공항 여행 월 통화만, 외부 유입 태그. 대화 이름 연락처 미수신 주장. 일반 계정 삭제와 구독 취소 별개.",
+          "aliases": "무작위 여행지, 예산별 목적지, 편도 운임 비교, 월평균 날씨"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/thefoilbuddy": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/thefoilbuddy",
+      "observation_type": "source_url_observation",
+      "name": "TheFoilBuddy",
+      "provider": "TheFoilBuddy",
+      "version": "1.0.4",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/thefoilbuddy?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_855_2026-12-15.json",
+          "index": 9,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/thefoilbuddy?locale=id-ID&search=a",
+          "version": "1.0.4"
+        },
+        {
+          "path": "inventory/plugin_details/thefoilbuddy_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.4",
+          "provider": "TheFoilBuddy"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.thefoilbuddy.com/terms",
+        "https://app.thefoilbuddy.com/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p06l12",
+        "name": "TheFoilBuddy",
+        "position": 2131,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "世界150超のウイング・カイト・サーフフォイル地点、実測風速突風風向潮汐うねり水温・複数モデル予報、地域近隣検索、最近セッション投稿メッセージ閲覧。",
+          "conditions": "実地安全保証なし、更新遅延・料金アカウント未確認。リンク先販売規約はアプリ注文の証拠でない。",
+          "data": "本体アプリ方針は地点検索とセッションGPS記録別、アカウント削除後原則30日で削除。通知地図任意外部連携は本体向け。カードの背景GPS同保持未確認。接続時一般共有注意。",
+          "aliases": "フォイルスポット、風向風速潮汐、うねり水温、セッション記録閲覧"
+        },
+        "en": {
+          "description": "150+ global wing/kite/surf foil spots; measured wind/gusts/direction, tide/swell/water temperature, multi-model forecasts, region/nearby search and recent sessions/posts/messages.",
+          "conditions": "No on-site safety guarantee; update delay, charges and account needs unverified. Linked sale terms do not establish in-app purchasing.",
+          "data": "Main app policy separates spot search from session GPS tracking; generally deletes data within 30 days after account deletion. Notifications/maps/optional external connections for main app. Card background GPS or same retention unverified. General connection notice.",
+          "aliases": "foil spots, wind direction speed tide, swell water temperature, session records"
+        },
+        "eo": {
+          "description": "150+ mondaj wing/kite/surf-foil-lokoj; mezuritaj vento/ekventoj/direkto, tajdo/ondado/akvotemperaturo, plurmodelaj prognozoj, regiona/proksima serĉo kaj lastaj sesioj/afiŝoj/mesaĝoj.",
+          "conditions": "Neniu surloka sekurecgarantio; ĝisdatiga prokrasto, kotizoj kaj kontbezono nekontrolitaj. Ligitaj vendokondiĉoj ne pruvas enaplikaĵan aĉeton.",
+          "data": "Ĉefaplikaĵa politiko apartigas lokserĉon de sesia GPS-registrado; ĝenerale forigas datumojn ene 30 tagoj post kontforigo. Sciigoj/mapoj/laŭvolaj eksteraj konektoj por ĉefaplikaĵo. Karta fona GPS aŭ sama konservado nekontrolitaj. Ĝenerala konekta avizo.",
+          "aliases": "foil-lokoj, ventodirekto rapideco tajdo, ondado akvotemperaturo, sesiregistroj"
+        },
+        "fr": {
+          "description": "150+ spots wing/kite/surf foil mondiaux; vent/rafales/direction mesurés, marées/houle/température eau, prévisions multimodèles, recherche région/proximité et sessions/posts/messages récents.",
+          "conditions": "Aucune garantie sécurité sur place; retard MAJ, frais/compte non vérifiés. Conditions vente liées ne prouvent pas achat dans app.",
+          "data": "Politique app principale sépare recherche spot et GPS sessions; suppression généralement sous 30j après suppression compte. Notifications/cartes/connexions externes optionnelles app principale. GPS arrière-plan fiche ou même durée non vérifiés. Avis connexion général.",
+          "aliases": "spots foil, direction vitesse vent marées, houle température eau, historique sessions"
+        },
+        "es": {
+          "description": "150+ spots wing/kite/surf foil mundiales; viento/ráfagas/dirección medidos, mareas/oleaje/temperatura agua, pronóstico multimodelo, búsqueda región/cercanía y sesiones/posts/mensajes recientes.",
+          "conditions": "Sin garantía seguridad local; retraso actualización, cargos/cuenta sin verificar. Términos venta enlazados no prueban compra en app.",
+          "data": "Política app principal separa búsqueda spot y GPS sesiones; normalmente borra dentro 30 días tras borrar cuenta. Avisos/mapas/conexiones externas opcionales app principal. GPS fondo ficha o misma retención sin verificar. Aviso general conexión.",
+          "aliases": "spots foil, dirección velocidad viento mareas, oleaje temperatura agua, registros sesiones"
+        },
+        "de": {
+          "description": "150+ weltweite Wing-/Kite-/Surf-Foil-Spots; gemessener Wind/Böen/Richtung, Gezeiten/Dünung/Wassertemperatur, Mehrmodellprognosen, Regions-/Umgebungssuche und jüngste Sessions/Posts/Nachrichten.",
+          "conditions": "Keine Vor-Ort-Sicherheitsgarantie; Aktualisierungsverzug, Gebühren/Konto ungeprüft. Verlinkte Verkaufsbedingungen belegen keinen In-App-Kauf.",
+          "data": "Hauptapp-Richtlinie trennt Spotsuche von Session-GPS-Aufzeichnung; grundsätzlich Datenlöschung binnen 30 Tagen nach Kontolöschung. Benachrichtigungen/Karten/optionale externe Verbindungen Hauptapp. Hintergrund-GPS oder gleiche Speicherfrist der Karte ungeprüft. Allgemeiner Verbindungshinweis.",
+          "aliases": "Foil-Spots, Windrichtung Geschwindigkeit Gezeiten, Dünung Wassertemperatur, Sessionverlauf"
+        },
+        "pt": {
+          "description": "150+ spots wing/kite/surf foil mundiais; vento/rajadas/direção medidos, marés/ondulação/temperatura água, previsão multimodelo, busca região/proximidade e sessões/posts/mensagens recentes.",
+          "conditions": "Sem garantia segurança local; atraso atualização, taxas/conta não verificados. Termos venda vinculados não provam compra no app.",
+          "data": "Política app principal separa busca spot e GPS sessões; geralmente exclui em 30 dias após excluir conta. Avisos/mapas/conexões externas opcionais app principal. GPS fundo ficha ou mesma retenção não verificados. Aviso geral conexão.",
+          "aliases": "spots foil, direção velocidade vento marés, ondulação temperatura água, registros sessões"
+        },
+        "zh": {
+          "description": "全球150多翼板风筝水翼冲浪点，实测风阵风风向潮汐涌浪水温多模型预测，地区附近搜索最近活动帖子消息查看。",
+          "conditions": "不保证现场安全，更新延迟费用账户未验证。链接销售条款不证明应用内购买。",
+          "data": "本体政策区分地点搜索活动GPS记录，账户删除后原则30天删数据。通知地图可选外部连接为本体。卡片后台GPS及相同保留未验证。一般连接提示。",
+          "aliases": "水翼地点、风向风速潮汐、涌浪水温、活动记录"
+        },
+        "ko": {
+          "description": "세계150+ 윙 카이트 서프 포일 지점 실측 풍속 돌풍 풍향 조석 너울 수온 복수 모델 예보, 지역 주변 검색 최근 세션 게시 메시지 열람.",
+          "conditions": "현지 안전 보장 없음, 갱신 지연 요금 계정 미확인. 링크 판매 약관 앱 내 주문 근거 아님.",
+          "data": "본체 정책 지점 검색과 세션 GPS 기록 구분, 계정 삭제 후 원칙30일 이내 삭제. 알림 지도 선택 외부 연결 본체용. 카드 백그라운드 GPS 동일 보관 기간 미확인. 일반 연결 안내.",
+          "aliases": "포일 지점, 풍향 풍속 조석, 너울 수온, 세션 기록"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を2132行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
