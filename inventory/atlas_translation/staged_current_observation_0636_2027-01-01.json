@@ -1,0 +1,629 @@
+{
+  "schema_version": 1,
+  "batch": 636,
+  "created_at_jst": "2027-01-01T11:21:39.883+09:00",
+  "research_parent": "627b4852faa6b9b1d3b23e7e6cb69ce77444ebb2",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Traveloka検索と決済、Archipelagoホテル一般情報、Recreation.gov施設料金と許可、AbhiBus専用方針とモバイル、redBus購入未確認を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/traveloka": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/traveloka",
+      "observation_type": "source_url_observation",
+      "name": "Traveloka",
+      "provider": "Traveloka",
+      "version": "5.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/traveloka?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_863_2026-12-15.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/traveloka?locale=id-ID&search=a",
+          "version": "5.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/traveloka_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "5.0.0",
+          "provider": "Traveloka"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.traveloka.com/en-sg/termsandconditions",
+        "https://www.traveloka.com/en-sg/privacy-notice"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r24",
+        "name": "Traveloka",
+        "position": 1736,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "世界の航空券宿泊観光券体験SIM/eSIM交通カードパスを目的地日付で検索、アジア太平洋品揃え強調。",
+          "conditions": "検索候補と発券購入予約決済別。全地域商品・料金枠・口座条件未確認。",
+          "data": "一般規約方針シンガポール表示。カード検索送信と外部予約顧客支払処理別、保持不明。",
+          "aliases": "航空券ホテル検索、観光体験、旅行SIM eSIM、交通パス、アジア旅行"
+        },
+        "en": {
+          "description": "Search global flights, accommodation, attraction tickets, experiences, SIM/eSIM and transport cards/passes by destination/dates; emphasizes Asia-Pacific selection.",
+          "conditions": "Search options distinct from ticketing, purchase, confirmed booking/payment. All-region products, fees/limits and account conditions unverified.",
+          "data": "General terms/privacy Singapore display. Card-search transmission separate from external booking customer/payment processing; retention unknown.",
+          "aliases": "flight hotel search, attractions experiences, travel SIM eSIM, transport passes, Asia travel"
+        },
+        "eo": {
+          "description": "Serĉi tutmondajn flugojn, loĝadon, vidindaĵbiletojn, spertojn, SIM/eSIM kaj transportkartojn/pasojn laŭ celloko/datoj; emfazas Azio-Pacifikon.",
+          "conditions": "Serĉopcioj apartaj de bileto, aĉeto, konfirmita rezervo/pago. Ĉiuregionaj produktoj, kotizoj/limoj kaj kontkondiĉoj nekonfirmitaj.",
+          "data": "Ĝeneralaj kondiĉoj/privateco Singapura montrado. Kartserĉa sendo aparta de ekstera rezervklienta/paga traktado; konservado nekonata.",
+          "aliases": "flughotelserĉo, vidindaĵoj spertoj, vojaĝa SIM eSIM, transportpasoj, azia vojaĝo"
+        },
+        "fr": {
+          "description": "Chercher vols, hébergements, billets attractions, expériences, SIM/eSIM et passes transport selon destination/dates; accent Asie-Pacifique.",
+          "conditions": "Options distinctes émission, achat, réservation/paiement. Produits toutes régions, frais/quotas et compte non vérifiés.",
+          "data": "Conditions/confidentialité générales Singapour. Transmission recherche distincte données client/paiement réservation externe; rétention inconnue.",
+          "aliases": "recherche vols hôtels, attractions expériences, SIM eSIM voyage, passes transport, voyage Asie"
+        },
+        "es": {
+          "description": "Busca vuelos, alojamiento, entradas, experiencias, SIM/eSIM y pases transporte mundiales por destino/fechas; énfasis Asia-Pacífico.",
+          "conditions": "Opciones búsqueda distintas emisión, compra, reserva/pago confirmados. Productos todas regiones, tarifas/cupos y cuenta sin verificar.",
+          "data": "Términos/privacidad generales Singapur. Envío búsqueda distinto procesamiento cliente/pago externo; retención desconocida.",
+          "aliases": "buscar vuelos hoteles, atracciones experiencias, SIM eSIM viaje, pases transporte, viaje Asia"
+        },
+        "de": {
+          "description": "Weltweit Flüge, Unterkünfte, Attraktionstickets, Erlebnisse, SIM/eSIM und Verkehrskarten/-pässe nach Ziel/Daten suchen; Schwerpunkt Asien-Pazifik.",
+          "conditions": "Suchoptionen getrennt von Ticketausstellung, Kauf, bestätigter Buchung/Zahlung. Produkte aller Regionen, Gebühren/Limits und Kontobedingungen ungeprüft.",
+          "data": "Allgemeine Bedingungen/Datenschutz Singapur-Ansicht. Kartensuchübertragung getrennt von externer Kunden-/Zahlungsverarbeitung; Frist unbekannt.",
+          "aliases": "Flug Hotelsuche, Attraktionen Erlebnisse, Reise SIM eSIM, Verkehrspässe, Asienreise"
+        },
+        "pt": {
+          "description": "Busca voos, hospedagem, ingressos atrações, experiências, SIM/eSIM e passes transporte mundiais por destino/datas; destaque Ásia-Pacífico.",
+          "conditions": "Opções busca distintas emissão, compra, reserva/pagamento confirmados. Produtos todas regiões, tarifas/cotas e conta não verificados.",
+          "data": "Termos/privacidade gerais Singapura. Envio busca distinto processamento cliente/pagamento externo; retenção desconhecida.",
+          "aliases": "buscar voos hotéis, atrações experiências, SIM eSIM viagem, passes transporte, viagem Ásia"
+        },
+        "zh": {
+          "description": "按目的地日期搜索全球机票住宿景点票体验SIM/eSIM交通卡通票，强调亚太产品。",
+          "conditions": "搜索候选与出票购买确认预订付款分开。全地区商品费用额度账户条件未验证。",
+          "data": "一般条款隐私新加坡显示。卡片搜索传输与外部预订客户支付处理不同，保存未知。",
+          "aliases": "机票酒店搜索，景点体验，旅行SIM eSIM，交通通票，亚洲旅行"
+        },
+        "ko": {
+          "description": "세계 항공·숙박·관광권·체험·SIM/eSIM·교통카드 패스 목적지 날짜 검색, 아시아태평양 상품 강조.",
+          "conditions": "검색 후보와 발권 구매 예약 확정 결제 별도. 전 지역 상품·가격/한도·계정 미검증.",
+          "data": "일반 약관 정책 싱가포르 표시, 카드 검색 전송과 외부 예약 고객/결제 처리 별도, 보관 불명.",
+          "aliases": "항공 호텔 검색, 관광 체험, 여행 SIM eSIM, 교통 패스, 아시아 여행"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/archipelago-hotels": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/archipelago-hotels",
+      "observation_type": "source_url_observation",
+      "name": "Archipelago Hotels",
+      "provider": "PT Archipelago International Indonesia",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/archipelago-hotels?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2134_2026-12-24.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/archipelago-hotels?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/archipelago-hotels_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "PT Archipelago International Indonesia"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://archipelagohotels.com/legal"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r25",
+        "name": "Archipelago Hotels",
+        "position": 1737,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Aston、fave hotel、Hotel Neo、Harper、The Alana、Quest、Kamuela Villas等系列ホテル候補・空室を比較、出張家族都市リゾート直前候補。",
+          "conditions": "リアルタイム価格空室は提供元主張、予約決済確定本文なし。認証料金言語対応地域未検証。",
+          "data": "同/legal一般規約個人データ節、宿泊者旅程決済位置等一般業務、所有者加盟店契約法的共有。検索のみで旅券支払送信の根拠なし、MCP期限不明。",
+          "aliases": "Archipelagoホテル、Aston fave、空室比較、家族宿泊、リゾート検索"
+        },
+        "en": {
+          "description": "Compare hotel candidates/availability across Aston, fave hotel, Hotel Neo, Harper, The Alana, Quest, Kamuela Villas etc.; business/family/city/resort/last-minute options.",
+          "conditions": "Real-time prices/availability provider claims; no confirmed booking/payment in body. Authentication, fees, languages/regions untested.",
+          "data": "Same /legal page general terms/privacy section; guest, itinerary, payment, location etc. for hotel operations, sharing owners/franchise/contract/legal. No evidence search alone sends passport/payment; MCP retention unknown.",
+          "aliases": "Archipelago hotels, Aston fave, availability comparison, family stays, resort search"
+        },
+        "eo": {
+          "description": "Kompari hotelkandidatojn/haveblon ĉe Aston, fave hotel, Hotel Neo, Harper, The Alana, Quest, Kamuela Villas ktp.; komercaj/familiaj/urbaj/feriaj/lastmomentaj opcioj.",
+          "conditions": "Realtempaj prezoj/haveblo provizantaj asertoj; neniu konfirmita rezervo/pago en teksto. Aŭtentikigo, kotizoj, lingvoj/regionoj netestitaj.",
+          "data": "Sama /legal ĝeneralaj kondiĉoj/privateca sekcio; gastoj, itinero, pago, loko ktp. por hotela operacio, kunhavigo posedantoj/franĉizoj/kontrakto/leĝo. Neniu pruvo nura serĉo sendas pasporton/pagon; MCP-daŭro nekonata.",
+          "aliases": "Archipelago-hoteloj, Aston fave, havebla komparo, familia restado, ferieja serĉo"
+        },
+        "fr": {
+          "description": "Comparer hôtels/disponibilités Aston, fave hotel, Hotel Neo, Harper, The Alana, Quest, Kamuela Villas etc.; affaires/famille/ville/resort/dernière minute.",
+          "conditions": "Prix/disponibilité temps réel revendiqués, aucune réservation/paiement confirmé dans texte. Auth, frais, langues/régions non testés.",
+          "data": "Même /legal conditions générales et confidentialité; client, itinéraire, paiement, localisation etc. activités hôtelières, partage propriétaires/franchisés/contrat/loi. Pas preuve que recherche envoie passeport/paiement; durée MCP inconnue.",
+          "aliases": "hôtels Archipelago, Aston fave, disponibilité, séjour famille, recherche resorts"
+        },
+        "es": {
+          "description": "Compara hoteles/disponibilidad Aston, fave hotel, Hotel Neo, Harper, The Alana, Quest, Kamuela Villas etc.; negocios/familia/ciudad/resort/última hora.",
+          "conditions": "Precios/disponibilidad tiempo real afirmados, sin confirmación reserva/pago en texto. Auth, tarifas, idiomas/regiones sin probar.",
+          "data": "Mismo /legal términos generales/privacidad; huésped, itinerario, pago, ubicación etc. operación hotelera, comparte propietarios/franquicias/contrato/ley. No prueba que buscar envíe pasaporte/pago; retención MCP desconocida.",
+          "aliases": "hoteles Archipelago, Aston fave, comparar disponibilidad, estancia familia, buscar resorts"
+        },
+        "de": {
+          "description": "Hoteloptionen/Verfügbarkeit Aston, fave hotel, Hotel Neo, Harper, The Alana, Quest, Kamuela Villas usw. vergleichen; Geschäft/Familie/Stadt/Resort/Last-Minute.",
+          "conditions": "Echtzeitpreise/Verfügbarkeit Anbieterangabe, keine bestätigte Buchung/Zahlung im Text. Auth, Gebühren, Sprachen/Regionen ungeprüft.",
+          "data": "Gleiche /legal allgemeine Bedingungen/Datenschutz; Gast, Reiseplan, Zahlung, Standort usw. Hotelbetrieb, Weitergabe Eigentümer/Franchise/Vertrag/Recht. Keine Belege, dass Suche Pass/Zahlung sendet; MCP-Frist unbekannt.",
+          "aliases": "Archipelago Hotels, Aston fave, Verfügbarkeit vergleichen, Familienaufenthalt, Resortsuche"
+        },
+        "pt": {
+          "description": "Compara hotéis/disponibilidade Aston, fave hotel, Hotel Neo, Harper, The Alana, Quest, Kamuela Villas etc.; negócios/família/cidade/resort/última hora.",
+          "conditions": "Preços/disponibilidade tempo real alegados, sem confirmação reserva/pagamento no texto. Auth, tarifas, idiomas/regiões não testados.",
+          "data": "Mesmo /legal termos gerais/privacidade; hóspede, roteiro, pagamento, localização etc. operação hotel, compartilha proprietários/franquias/contrato/lei. Sem prova de busca enviar passaporte/pagamento; retenção MCP desconhecida.",
+          "aliases": "hotéis Archipelago, Aston fave, comparar disponibilidade, estadia família, buscar resorts"
+        },
+        "zh": {
+          "description": "比较Aston、fave hotel、Hotel Neo、Harper、The Alana、Quest、Kamuela Villas等系列酒店空房，商务家庭城市度假临时候选。",
+          "conditions": "实时价空房是提供方主张，正文无确认预订付款。认证费用语言地区未实测。",
+          "data": "同/legal一般条款隐私节，旅客行程付款位置等酒店业务，所有者加盟合同法律共享。无证据搜索即传护照支付，MCP期限未知。",
+          "aliases": "Archipelago酒店，Aston fave，空房比较，家庭住宿，度假村搜索"
+        },
+        "ko": {
+          "description": "Aston, fave hotel, Hotel Neo, Harper, The Alana, Quest, Kamuela Villas 등 호텔 후보 빈방 비교, 출장·가족·도시·리조트·직전 후보.",
+          "conditions": "실시간 가격/빈방 제공사 주장, 본문 예약 결제 확정 없음. 인증·가격·언어/지역 미검증.",
+          "data": "동일 /legal 일반 약관 개인정보 절, 투숙객·일정·결제·위치 등 호텔 업무, 소유자/가맹/계약/법적 공유. 검색만 여권 결제 전송 근거 없음, MCP 기간 불명.",
+          "aliases": "Archipelago 호텔, Aston fave, 빈방 비교, 가족 숙박, 리조트 검색"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/recreation-gov": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/recreation-gov",
+      "observation_type": "source_url_observation",
+      "name": "Recreation.gov",
+      "provider": "Booz Allen Hamilton",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/recreation-gov?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_804_2026-12-15.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/recreation-gov?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/recreation-gov_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Booz Allen Hamilton"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.recreation.gov/terms-of-service",
+        "https://www.recreation.gov/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r26",
+        "name": "Recreation.gov",
+        "position": 1738,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Recreation.govキャンプ場・サイトを地図/キーワード検索、日付空き料金写真設備、電源車長キャンプ形態で比較。",
+          "conditions": "検索空き確認、予約許可支払変更取消未確認。施設料金とカード費用別。対象範囲未検証。",
+          "data": "一般方針とカード場所日程入力、専用保持共有不明。",
+          "aliases": "キャンプ場検索、空きサイト、RV車長、電源設備、キャンプ場地図"
+        },
+        "en": {
+          "description": "Search Recreation.gov campgrounds/sites by map/keyword, compare date availability, fees, photos, amenities, electric hookups, vehicle length and camping type.",
+          "conditions": "Search/availability; reservation, permits, payment, changes/cancellation unverified. Site fees distinct from card cost. Coverage untested.",
+          "data": "General policy distinct from card location/date inputs; specific retention/sharing unknown.",
+          "aliases": "campground search, available campsites, RV vehicle length, electric hookups, camping map"
+        },
+        "eo": {
+          "description": "Serĉi Recreation.gov kampadejojn/lokojn laŭ mapo/ŝlosilvorto, kompari datan haveblon, kotizojn, fotojn, komfortaĵojn, elektrajn konektojn, veturillongon kaj kampadtipon.",
+          "conditions": "Serĉo/haveblo; rezervo, permesoj, pago, ŝanĝoj/nuligo nekonfirmitaj. Lokaj kotizoj apartaj de karta kosto. Kovro netestita.",
+          "data": "Ĝenerala politiko aparta de kartaj loko/dataj enigoj; specifa konservado/kunhavigo nekonataj.",
+          "aliases": "kampadeja serĉo, liberaj lokoj, RV-longo, elektra konekto, kampadmapo"
+        },
+        "fr": {
+          "description": "Chercher campings/emplacements Recreation.gov carte/mot-clé, comparer dates libres, tarifs, photos, équipements, branchement, longueur véhicule et type camping.",
+          "conditions": "Recherche/disponibilité, réservation/permis/paiement/modification/annulation non vérifiés. Frais site distincts coût fiche. Couverture non testée.",
+          "data": "Politique générale distincte données lieu/date; rétention/partage spécifiques inconnus.",
+          "aliases": "recherche camping, emplacements libres, longueur camping-car, branchement électrique, carte camping"
+        },
+        "es": {
+          "description": "Busca campings/parcelas Recreation.gov mapa/palabra, compara disponibilidad fechas, tarifas, fotos, servicios, electricidad, longitud vehículo y tipo camping.",
+          "conditions": "Búsqueda/disponibilidad, reserva/permisos/pago/cambios/cancelación sin verificar. Tarifas sitio distintas coste ficha. Cobertura sin probar.",
+          "data": "Política general distinta entradas lugar/fecha; retención/compartición específicos desconocidos.",
+          "aliases": "buscar camping, parcelas disponibles, longitud caravana, electricidad, mapa camping"
+        },
+        "de": {
+          "description": "Recreation.gov Campingplätze/Stellplätze Karte/Stichwort suchen, Datumsverfügbarkeit, Gebühren, Fotos, Ausstattung, Strom, Fahrzeuglänge und Campingtyp vergleichen.",
+          "conditions": "Suche/Verfügbarkeit, Buchung/Genehmigung/Zahlung/Änderung/Storno ungeprüft. Platzgebühr getrennt Kartenkosten. Abdeckung ungeprüft.",
+          "data": "Allgemeine Richtlinie getrennt von Karten-Ort/Datum; spezifische Speicherung/Weitergabe unbekannt.",
+          "aliases": "Campingplatzsuche, freie Stellplätze, Wohnmobillänge, Stromanschluss, Campingkarte"
+        },
+        "pt": {
+          "description": "Busca campings/vagas Recreation.gov mapa/palavra, compara disponibilidade datas, taxas, fotos, comodidades, energia, comprimento veículo e tipo camping.",
+          "conditions": "Busca/disponibilidade, reserva/permissões/pagamento/alteração/cancelamento não verificados. Taxa local distinta custo ficha. Cobertura não testada.",
+          "data": "Política geral distinta entradas local/data; retenção/compartilhamento específicos desconhecidos.",
+          "aliases": "buscar camping, vagas disponíveis, comprimento motorhome, energia elétrica, mapa camping"
+        },
+        "zh": {
+          "description": "地图关键词查询Recreation.gov营地营位，比较日期空位费用照片设施电源车长露营类型。",
+          "conditions": "搜索空位，预订许可付款更改取消未验证。营位费用与卡片费用分开，范围未测。",
+          "data": "一般政策与卡片地点日期输入不同，专用保存共享未知。",
+          "aliases": "营地搜索，空营位，房车长度，电源设施，营地地图"
+        },
+        "ko": {
+          "description": "Recreation.gov 캠핑장·자리 지도/키워드 검색, 날짜 빈자리·요금·사진·시설·전원·차량 길이·캠핑 유형 비교.",
+          "conditions": "검색/빈자리, 예약 허가 결제 변경 취소 미확인. 시설 가격과 카드 비용 별도, 범위 미검증.",
+          "data": "일반 정책과 카드 장소 날짜 입력 별도, 전용 보관/공유 불명.",
+          "aliases": "캠핑장 검색, 빈자리, RV 길이, 전기 시설, 캠핑장 지도"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/abhibus": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/abhibus",
+      "observation_type": "source_url_observation",
+      "name": "AbhiBus",
+      "provider": "Le Travenues Technology Limited",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/abhibus?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1660_2026-12-21.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/abhibus?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/abhibus_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Le Travenues Technology Limited"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority2_quality_recheck_2482_2026-12-26.json",
+          "scope": "prior_quality_body_reread_same_slug_version_provider",
+          "checked_on": "2026-12-26",
+          "source_url": "https://chatgpt.com/plugins/abhibus?locale=id-ID",
+          "version": "1.0.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://abhibus-mcp-production.abhibus-com-s-account.workers.dev/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r27",
+        "name": "AbhiBus",
+        "position": 1739,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "インドのバス路線、出発時間帯冷房寝台座席会社予算で絞込、時刻料金空席設備乗降場所比較。",
+          "conditions": "予約前探索比較、専用方針読取専用・予約支払口座なし、外部AbhiBusサイト/アプリ座席リンク。価格空席未確定、枠不明。",
+          "data": "専用方針検索条件一時API照会後廃棄、個人情報履歴ログ解析収集なしと説明、都市日付のみ自社API。本体モバイル位置取引方針別。",
+          "aliases": "インドバス検索、寝台バス、冷房、乗降場所、運行会社比較"
+        },
+        "en": {
+          "description": "Search Indian bus routes by departure window, AC, sleeper/seat, operator and budget; compare schedule, fares, availability, amenities and pickup/dropoff.",
+          "conditions": "Pre-booking discovery/comparison. Dedicated policy read-only, no booking/payment/account handling, external AbhiBus site/app seat link. Prices/seats not confirmed; limits unknown.",
+          "data": "Dedicated policy says temporary API lookup then discard, no personal data/history/logs/analytics collected; only cities/dates to own API. Platform mobile location/transaction policy separate.",
+          "aliases": "India bus search, sleeper bus, air conditioning, boarding stops, operator comparison"
+        },
+        "eo": {
+          "description": "Serĉi hindiajn busvojojn laŭ ekirtempo, klimatizado, dormloko/sidloko, funkciigisto kaj buĝeto; kompari horaron, tarifojn, haveblon, komfortaĵojn kaj en/elirejojn.",
+          "conditions": "Antaŭrezerva serĉo/komparo. Aparta politiko nurlege, neniu rezervo/pago/konto, ekstera AbhiBus-retejo/apo sidlokligilo. Prezoj/lokoj ne konfirmitaj; limoj nekonataj.",
+          "data": "Aparta politiko diras provizore API-konsulti kaj forĵeti, neniu persondatumoj/historio/protokoloj/analitiko; nur urboj/datoj al propra API. Platforma poŝtelefona loko/transakcipolitiko aparta.",
+          "aliases": "Hindia busserĉo, dormbuso, klimatizado, enirejoj, funkciigista komparo"
+        },
+        "fr": {
+          "description": "Chercher bus Inde selon heure départ, climatisation, couchette/siège, opérateur, budget; comparer horaires, prix, places, équipements et arrêts.",
+          "conditions": "Recherche avant réservation. Politique dédiée lecture seule, ni réservation/paiement/compte, lien places site/app AbhiBus externe. Prix/places non confirmés; quotas inconnus.",
+          "data": "Politique dédiée requête API temporaire puis suppression, affirme pas données personnelles/historique/log/analytique; villes/dates seulement API interne. Politique mobile localisation/transactions distincte.",
+          "aliases": "recherche bus Inde, bus couchette, climatisation, arrêts, comparaison opérateurs"
+        },
+        "es": {
+          "description": "Busca rutas bus India por hora salida, aire, cama/asiento, operador y presupuesto; compara horario, tarifa, plazas, servicios y paradas.",
+          "conditions": "Exploración previa reserva. Política específica solo lectura sin reserva/pago/cuenta, enlace plazas sitio/app AbhiBus externo. Precio/plazas no confirmados; cupos desconocidos.",
+          "data": "Política dedicada consulta API temporal y descarte, afirma no datos personales/historial/logs/analítica; solo ciudades/fechas API propia. Política móvil ubicación/transacciones aparte.",
+          "aliases": "buscar bus India, bus cama, aire acondicionado, paradas, comparar operadores"
+        },
+        "de": {
+          "description": "Indische Busstrecken nach Abfahrtsfenster, Klima, Liege/Sitz, Betreiber, Budget suchen; Zeiten, Preise, Plätze, Ausstattung, Ein-/Ausstieg vergleichen.",
+          "conditions": "Suche vor Buchung. Sonderrichtlinie nur Lesen, keine Buchung/Zahlung/Konto, externer AbhiBus-Sitzlink. Preise/Plätze unbestätigt, Limits unbekannt.",
+          "data": "Sonderrichtlinie temporäre API-Abfrage dann verwerfen, laut Angabe keine Personendaten/Verlauf/Logs/Analytik; nur Städte/Daten eigene API. Mobilplattform Standort/Transaktion separat.",
+          "aliases": "Indien Bussuche, Schlafbus, Klimaanlage, Haltestellen, Betreibervergleich"
+        },
+        "pt": {
+          "description": "Busca rotas ônibus Índia por horário, ar-condicionado, leito/assento, operadora e orçamento; compara horários, tarifas, vagas, comodidades e paradas.",
+          "conditions": "Exploração pré-reserva. Política dedicada só leitura, sem reserva/pagamento/conta, link assentos site/app AbhiBus externo. Preços/vagas não confirmados; cotas desconhecidas.",
+          "data": "Política específica consulta API temporária e descarte, alega sem dados pessoais/histórico/logs/analítica; só cidades/datas à API própria. Política móvel localização/transações separada.",
+          "aliases": "buscar ônibus Índia, ônibus leito, ar-condicionado, paradas, comparar operadoras"
+        },
+        "zh": {
+          "description": "印度巴士路线按出发时段空调卧铺座位公司预算筛选比较时刻价格空位设施上下车点。",
+          "conditions": "预订前搜索比较。专用政策只读不预订付款账户，外部AbhiBus网站应用座位链接。价格空位未确认，额度未知。",
+          "data": "专用政策临时API查询后丢弃，称不收个人信息历史日志分析，仅城市日期自有API。移动本体位置交易政策另计。",
+          "aliases": "印度巴士搜索，卧铺巴士，空调，上下车点，运营商比较"
+        },
+        "ko": {
+          "description": "인도 버스 노선 출발 시간대·냉방·침대/좌석·운행사·예산 필터, 시각·운임·빈자리·시설·승하차 장소 비교.",
+          "conditions": "예약 전 탐색 비교, 전용 정책 읽기 전용·예약 결제 계정 없음, 외부 AbhiBus 사이트/앱 좌석 링크. 가격 빈자리 미확정, 한도 불명.",
+          "data": "전용 정책 검색 조건 임시 API 조회 후 폐기, 개인정보 이력 로그 분석 수집 없음 주장, 도시 날짜만 자체 API. 본체 모바일 위치 거래 정책 별도.",
+          "aliases": "인도 버스 검색, 침대 버스, 냉방, 승하차 장소, 운행사 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/redbus": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/redbus",
+      "observation_type": "source_url_observation",
+      "name": "redBus",
+      "provider": "redBus",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/redbus?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_804_2026-12-15.json",
+          "index": 6,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/redbus?search=a&locale=id-ID",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/redbus_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "redBus"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.redbus.in/info/termscondition",
+        "https://www.redbus.in/info/privacypolicy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r30",
+        "name": "redBus",
+        "position": 1742,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "都市間バスを価格出発時刻会社、冷房寝台車内トイレで絞込。",
+          "conditions": "検索、予約課金発券取消外部経路・対象国料金条件未確認。",
+          "data": "一般規約方針、経路検索と外部乗客決済処理別、カード保持不明。",
+          "aliases": "都市間バス検索、冷房バス、寝台、車内トイレ、出発時刻比較"
+        },
+        "en": {
+          "description": "Filter intercity buses by fare, departure, operator, AC, sleeper and onboard toilet.",
+          "conditions": "Search only described; external booking/charge/ticket/cancellation, countries and fees unverified.",
+          "data": "General terms/privacy, route search distinct from external passenger/payment processing; card retention unknown.",
+          "aliases": "intercity bus search, air conditioned bus, sleeper, onboard toilet, departure comparison"
+        },
+        "eo": {
+          "description": "Filtri interurbajn busojn laŭ tarifo, ekiro, funkciigisto, klimatizado, dormloko kaj surbusa necesejo.",
+          "conditions": "Nur serĉo priskribita; ekstera rezervo/pago/bileto/nuligo, landoj kaj kotizoj nekonfirmitaj.",
+          "data": "Ĝeneralaj kondiĉoj/privateco, vojserĉo aparta de ekstera pasaĝera/paga traktado; karta daŭro nekonata.",
+          "aliases": "interurba busserĉo, klimatizita buso, dormloko, necesejo, ekirkomparo"
+        },
+        "fr": {
+          "description": "Filtrer bus interurbains par prix, départ, opérateur, climatisation, couchette, toilettes à bord.",
+          "conditions": "Recherche décrite; réservation/paiement/billet/annulation externes, pays et frais non vérifiés.",
+          "data": "Conditions/confidentialité générales, recherche trajet distincte traitement passager/paiement externe; rétention fiche inconnue.",
+          "aliases": "bus interurbain, bus climatisé, couchette, toilettes à bord, comparer départs"
+        },
+        "es": {
+          "description": "Filtra buses interurbanos por tarifa, salida, operador, aire, cama y baño a bordo.",
+          "conditions": "Describe búsqueda; reserva/cobro/billete/cancelación externos, países y tarifas sin verificar.",
+          "data": "Términos/privacidad generales, búsqueda ruta distinta procesamiento pasajero/pago externo; retención ficha desconocida.",
+          "aliases": "buscar bus interurbano, bus aire, cama, baño a bordo, comparar salidas"
+        },
+        "de": {
+          "description": "Fernbusse nach Preis, Abfahrt, Betreiber, Klimaanlage, Schlafplatz und Bordtoilette filtern.",
+          "conditions": "Suche beschrieben; externe Buchung/Belastung/Ticket/Storno, Länder und Gebühren ungeprüft.",
+          "data": "Allgemeine Bedingungen/Datenschutz, Streckensuche getrennt von externer Fahrgast-/Zahlungsverarbeitung; Kartenfrist unbekannt.",
+          "aliases": "Fernbussuche, Klimabus, Schlafbus, Bordtoilette, Abfahrtsvergleich"
+        },
+        "pt": {
+          "description": "Filtra ônibus intermunicipais por tarifa, partida, operadora, ar, leito e banheiro a bordo.",
+          "conditions": "Busca descrita; reserva/cobrança/bilhete/cancelamento externos, países e tarifas não verificados.",
+          "data": "Termos/privacidade gerais, busca rota distinta processamento passageiro/pagamento externo; retenção ficha desconhecida.",
+          "aliases": "buscar ônibus intermunicipal, ônibus ar, leito, banheiro a bordo, comparar partidas"
+        },
+        "zh": {
+          "description": "按价格发车时刻运营商空调卧铺车内厕所筛选城际巴士。",
+          "conditions": "描述搜索，外部预订收费出票取消及国家费用未验证。",
+          "data": "一般条款隐私，路线搜索与外部乘客支付处理不同，卡片保存未知。",
+          "aliases": "城际巴士搜索，空调巴士，卧铺，车内厕所，出发时刻比较"
+        },
+        "ko": {
+          "description": "도시간 버스 가격·출발시각·운행사·냉방·침대·차내 화장실 필터.",
+          "conditions": "검색 설명, 외부 예약 과금 발권 취소·대상국·가격 미확인.",
+          "data": "일반 약관 정책, 경로 검색과 외부 승객 결제 처리 별도, 카드 보관 불명.",
+          "aliases": "도시간 버스 검색, 냉방 버스, 침대, 차내 화장실, 출발 시간 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1743行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
