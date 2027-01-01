@@ -1,0 +1,632 @@
+{
+  "schema_version": 1,
+  "batch": 646,
+  "created_at_jst": "2027-01-01T13:01:53.324+09:00",
+  "research_parent": "a90eb8ca381e75129e83eda2db34eb0cc14e1ca5",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Pick your match個室指定・旧版・AI専用方針、SecretBox体験と外部、Hotels Booking旧英語1.0.0と現仏語1.0.2の決済差、Busbud車椅子適合・12/26再確認、Road Trip Planner外部予約を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/pick-your-match": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/pick-your-match",
+      "observation_type": "source_url_observation",
+      "name": "Pick your match",
+      "provider": "GauVendi GmbH",
+      "version": "4.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/pick-your-match?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_785_2026-12-15.json",
+          "index": 6,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/pick-your-match?search=a&locale=id-ID",
+          "version": "4.0.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/pick-your-match_2026-12-08.json",
+          "scope": "prior_same_slug_provider_different_version_not_current_or_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "GauVendi GmbH",
+          "source_url": "https://chatgpt.com/plugins/pick-your-match?locale=id-ID"
+        }
+      ],
+      "provider_sources": [
+        "https://pickyourmatch.com/terms/",
+        "https://pickyourmatch.com/ai-privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p02l45",
+        "name": "Pick your match",
+        "position": 1800,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "部屋タイプではなく個々の指定客室・住戸を眺望・階・寝具・子ども/犬可否・日程価格・テーマで検索。部屋と日付入力済みの宿予約リンクを返す。",
+          "conditions": "在庫索引毎晩更新、会員不要・読取り専用、外部で予約。旧1.0.0と4.0.0の機能差は未確定。実空室・最終料金・税や取消・対象地域未検証。",
+          "data": "AI専用方針は行先・日付・人数等を受け、照会保存・分析・共有なしと説明。Cloudflare一時技術ログ、宿フォームの個人情報と別。接続時関連会話・メモリ共有の可能性。",
+          "aliases": "客室指定検索、眺望・階、犬同伴、部屋予約リンク"
+        },
+        "en": {
+          "description": "Search individually selectable rooms/units rather than categories by view, floor, bedding, children/dogs, dates, price and theme; return prefilled room/date booking links.",
+          "conditions": "Inventory index updated nightly, no account, read-only, external booking. Functional delta from 1.0.0 to 4.0.0 unknown. Actual availability, final price, taxes, cancellations and regions unverified.",
+          "data": "Dedicated AI policy says receives destination/dates/party etc., no query storage, analytics or sharing. Cloudflare temporary technical logs and hotel form personal data separate. Connection may share relevant conversations/memory.",
+          "aliases": "specific room search, view and floor, dog-friendly, room booking links"
+        },
+        "eo": {
+          "description": "Serĉu individue elekteblajn ĉambrojn/loĝejojn anstataŭ kategorioj laŭ vido, etaĝo, litoj, infanoj/hundoj, datoj, prezo kaj temo; antaŭplenigitaj ĉambro/dataj rezervligiloj.",
+          "conditions": "Disponebla indekso ĝisdatigata nokte, sen konto, nurlega, ekstera rezervo. Funkcia diferenco 1.0.0 al 4.0.0 nekonata. Fakta disponeblo, fina prezo, impostoj, nuligoj kaj regionoj nekontrolitaj.",
+          "data": "Specifa AI-politiko deklaras ricevi celon/datojn/grupon ktp., ne konservi, analizi aŭ kundividi demandojn. Cloudflare provizoraj teknikaj protokoloj kaj hotelaj formularaj persondatumoj apartaj. Konekto povas kunhavigi koncernajn konversaciojn/memoron.",
+          "aliases": "specifa ĉambro, vido kaj etaĝo, hundoj permesataj, ĉambraj rezervligiloj"
+        },
+        "fr": {
+          "description": "Recherchez chambres/logements précisément sélectionnables plutôt que catégories par vue, étage, literie, enfants/chiens, dates, prix et thème ; liens préremplis chambre/date.",
+          "conditions": "Index disponible actualisé chaque nuit, sans compte, lecture seule, réservation externe. Écart fonctionnel 1.0.0–4.0.0 inconnu. Disponibilité réelle, prix final, taxes, annulation et régions non vérifiés.",
+          "data": "Politique IA dédiée déclare recevoir destination/dates/personnes etc., sans stockage/analyse/partage des requêtes. Logs Cloudflare temporaires et données du formulaire hôtelier distincts. Connexion pouvant partager conversations/mémoire pertinentes.",
+          "aliases": "recherche chambre précise, vue étage, chiens acceptés, lien réservation"
+        },
+        "es": {
+          "description": "Busca habitaciones/unidades seleccionables individualmente, no categorías, por vista, planta, cama, niños/perros, fechas, precio y tema; enlaces prerellenados con habitación/fecha.",
+          "conditions": "Índice actualizado cada noche, sin cuenta, solo lectura, reserva externa. Cambio funcional 1.0.0–4.0.0 desconocido. Disponibilidad real, precio final, impuestos, cancelación y regiones sin verificar.",
+          "data": "Política IA dedicada afirma recibir destino/fechas/personas etc., sin almacenar/analizar/compartir consultas. Logs temporales Cloudflare y datos del formulario hotelero separados. Conexión puede compartir conversaciones/memoria pertinentes.",
+          "aliases": "buscar habitación específica, vista planta, perros, enlaces reserva"
+        },
+        "de": {
+          "description": "Suche einzeln wählbare Zimmer/Wohneinheiten statt Kategorien nach Aussicht, Etage, Bett, Kindern/Hunden, Datum, Preis und Thema; vorausgefüllte Zimmer-/Terminlinks.",
+          "conditions": "Bestandsindex nachts aktualisiert, kein Konto, nur lesend, externe Buchung. Funktionsdelta 1.0.0–4.0.0 unbekannt. Tatsächliche Verfügbarkeit, Endpreis, Steuern, Storno und Regionen ungeprüft.",
+          "data": "KI-Richtlinie nennt Ziel, Datum, Gruppe usw., keine Speicherung/Analyse/Weitergabe der Anfragen laut Anbieter. Temporäre Cloudflare-Logs und Hotel-Formulardaten getrennt. Verbindung kann relevante Gespräche/Erinnerungen teilen.",
+          "aliases": "konkrete Zimmersuche, Aussicht Etage, Hunde erlaubt, Buchungslinks"
+        },
+        "pt": {
+          "description": "Busque quartos/unidades selecionáveis individualmente, não categorias, por vista, andar, cama, crianças/cães, datas, preço e tema; links pré-preenchidos de quarto/data.",
+          "conditions": "Índice atualizado noite, sem conta, somente leitura, reserva externa. Diferença funcional 1.0.0–4.0.0 desconhecida. Disponibilidade real, preço final, impostos, cancelamentos e regiões não verificados.",
+          "data": "Política IA dedicada declara receber destino/datas/pessoas etc., sem guardar/analisar/compartilhar consultas. Logs temporários Cloudflare e dados pessoais do formulário hoteleiro separados. Conexão pode compartilhar conversas/memória pertinentes.",
+          "aliases": "buscar quarto específico, vista andar, cães permitidos, links reserva"
+        },
+        "zh": {
+          "description": "按景观楼层床具儿童犬只允许日期价格主题搜索可单独选择的客房住宅，而非房型。返回预填房间日期的预订链接。",
+          "conditions": "库存索引每晚更新，无需账户只读，外部预订。1.0.0到4.0.0功能差异不明。实际空房最终价税费取消地区未验证。",
+          "data": "AI专属政策称接收目的地日期人数等，不保存分析共享查询；Cloudflare临时技术日志和酒店表单个人信息分开。连接可能共享相关对话记忆。",
+          "aliases": "指定客房搜索、景观楼层、可带犬、客房预订链接"
+        },
+        "ko": {
+          "description": "객실 유형 아닌 개별 지정 객실·주거를 전망·층·침구·아이/개 가능 여부·날짜 가격·테마로 검색. 객실·날짜 입력된 외부 예약 링크.",
+          "conditions": "재고 인덱스 매일 밤 갱신, 계정 불필요·읽기 전용, 외부 예약. 1.0.0→4.0.0 기능 차이 불명. 실제 재고·최종 가격·세금·취소·지역 미확인.",
+          "data": "AI 전용 정책은 목적지·날짜·인원 등을 받고 조회 보관·분석·공유 안 한다고 설명. Cloudflare 임시 기술 로그·숙소 예약 양식 개인정보 별도. 연결 시 관련 대화·메모리 공유 가능.",
+          "aliases": "객실 지정 검색, 전망 층, 반려견 동반, 객실 예약 링크"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/secretbox": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/secretbox",
+      "observation_type": "source_url_observation",
+      "name": "SecretBox",
+      "provider": "API AND YOU",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-21",
+      "source_url": "https://chatgpt.com/plugins/secretbox?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1763_2026-12-21.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/secretbox?locale=id-ID",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/secretbox_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "API AND YOU"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p02l46",
+        "name": "SecretBox",
+        "position": 1801,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "フランス・欧州の指定先で食事、ホテル滞在、スパ体験を探す。公式SecretBoxサイトで詳細。",
+          "conditions": "対象店・提供国全体・料金・ギフト期限・取消・購入予約の成立・外部アカウント未確認。",
+          "data": "接続時関連会話・メモリ共有の可能性。個別データ送信・保持未検証。",
+          "aliases": "フランス食事体験、ホテルギフト、スパ体験"
+        },
+        "en": {
+          "description": "Find dining, hotel stays and spa experiences in France and Europe; details on official SecretBox site.",
+          "conditions": "Venues, full country coverage, prices, gift expiry, cancellation, completed purchase/booking and external account requirements unverified.",
+          "data": "Connection may share relevant conversations/memory. Specific transfer/retention unverified.",
+          "aliases": "France dining experiences, hotel gifts, spa experiences"
+        },
+        "eo": {
+          "description": "Trovu manĝajn, hotelajn kaj banurbajn spertojn en Francio kaj Eŭropo; detaloj ĉe oficiala SecretBox-retejo.",
+          "conditions": "Lokoj, plena landkovro, prezoj, donaceksvalidiĝo, nuligo, finita aĉeto/rezervo kaj eksteraj kontpostuloj nekontrolitaj.",
+          "data": "Konekto povas kunhavigi koncernajn konversaciojn/memoron. Specifa transdono/konservado nekontrolitaj.",
+          "aliases": "francaj manĝspertoj, hoteldonacoj, banurbaj spertoj"
+        },
+        "fr": {
+          "description": "Trouvez repas, séjours hôteliers et expériences spa en France/Europe ; détails sur site officiel SecretBox.",
+          "conditions": "Établissements, couverture pays, prix, validité cadeau, annulation, achat/réservation finalisés et comptes externes non vérifiés.",
+          "data": "Connexion pouvant partager conversations/mémoire pertinentes. Transfert/conservation spécifiques non vérifiés.",
+          "aliases": "expériences repas France, cadeaux hôtel, expériences spa"
+        },
+        "es": {
+          "description": "Busca experiencias gastronómicas, estancias hoteleras y spa en Francia y Europa; detalles en web oficial SecretBox.",
+          "conditions": "Locales, cobertura completa de países, precios, vencimiento regalo, cancelación, compra/reserva y cuenta externa sin verificar.",
+          "data": "Conexión puede compartir conversaciones/memoria pertinentes. Transferencia/retención específicas sin verificar.",
+          "aliases": "experiencias comida Francia, regalos hotel, experiencias spa"
+        },
+        "de": {
+          "description": "Finde Essens-, Hotel- und Spa-Erlebnisse in Frankreich/Europa; Details auf offizieller SecretBox-Website.",
+          "conditions": "Anbieter, vollständige Länderabdeckung, Preise, Geschenkablauf, Storno, Kauf/Buchung und externe Konten ungeprüft.",
+          "data": "Verbindung kann relevante Gespräche/Erinnerungen teilen. Spezifische Übermittlung/Speicherung ungeprüft.",
+          "aliases": "Essensangebote Frankreich, Hotelgeschenke, Spa-Erlebnisse"
+        },
+        "pt": {
+          "description": "Encontre experiências gastronômicas, hospedagem e spa na França e Europa; detalhes no site oficial SecretBox.",
+          "conditions": "Locais, cobertura completa países, preços, validade presente, cancelamento, compra/reserva final e conta externa não verificados.",
+          "data": "Conexão pode compartilhar conversas/memória pertinentes. Envio/retenção específicos não verificados.",
+          "aliases": "experiências gastronômicas França, presentes hotel, experiências spa"
+        },
+        "zh": {
+          "description": "寻找法国欧洲指定地点餐饮酒店住宿水疗体验，官网SecretBox查看详情。",
+          "conditions": "商家完整国家覆盖价格礼券有效期取消购买预订成交及外部账户未验证。",
+          "data": "连接可能共享相关对话记忆。专属传输保留未验证。",
+          "aliases": "法国美食体验、酒店礼券、水疗体验"
+        },
+        "ko": {
+          "description": "프랑스·유럽 지정 장소 식사·호텔 숙박·스파 체험 검색, 공식 SecretBox 사이트 상세.",
+          "conditions": "대상 업소·전체 국가·요금·선물 유효기간·취소·구매/예약 성립·외부 계정 미확인.",
+          "data": "연결 시 관련 대화·메모리 공유 가능. 개별 전송·보관 미확인.",
+          "aliases": "프랑스 식사 체험, 호텔 선물권, 스파 체험"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/hotels-booking": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/hotels-booking",
+      "observation_type": "source_url_observation",
+      "name": "Hotels Booking",
+      "provider": "Agence WEBCOM",
+      "version": "1.0.2",
+      "source_language": "fr",
+      "checked_on": "2026-12-21",
+      "source_url": "https://chatgpt.com/plugins/hotels-booking",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1763_2026-12-21.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/hotels-booking",
+          "version": "1.0.2"
+        },
+        {
+          "path": "inventory/plugin_details/hotels-booking_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.2",
+          "provider": "Agence WEBCOM"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p02r01",
+        "name": "Hotels Booking",
+        "position": 1802,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "MASK提携ホテルの空室・料金、カート内見積条件を比較して予約準備。",
+          "conditions": "フランス語現1.0.2は料金プランにより外部支払ページ。旧英語索引1.0.0のチャット内完了表現と区別。見積・申込・支払・確認票は別。対象施設、料金、提出項目、経路、取消未検証。",
+          "data": "接続時関連会話・メモリ共有の可能性。セッションアクセス・保持、外部提出情報未確認。",
+          "aliases": "MASKホテル検索、宿泊見積、ホテル予約準備"
+        },
+        "en": {
+          "description": "Compare MASK partner hotel availability/rates and cart quote conditions to prepare booking.",
+          "conditions": "Current French 1.0.2 may go to external payment depending on rate plan. Distinguish older English 1.0.0 indexed in-chat completion wording. Quote, application, payment and confirmation separate. Hotels, fees, fields submitted, payment route and cancellation unverified.",
+          "data": "Connection may share relevant conversations/memory. Session access/retention and external submitted data unverified.",
+          "aliases": "MASK hotels, hotel quote, booking preparation"
+        },
+        "eo": {
+          "description": "Komparu disponeblon/tarifojn de MASK-partnerhoteloj kaj ĉarkondiĉojn por prepari rezervon.",
+          "conditions": "Nuna franca 1.0.2 povas iri al ekstera pagpaĝo laŭ tarifplano. Apartigu antaŭan anglan indeksitan 1.0.0 pri babila kompletigo. Oferto, peto, pago kaj konfirmo apartaj. Hoteloj, kotizoj, sendataj kampoj, pagvojo kaj nuligo nekontrolitaj.",
+          "data": "Konekto povas kunhavigi koncernajn konversaciojn/memoron. Seancaliro/konservado kaj eksteraj sendataj datumoj nekontrolitaj.",
+          "aliases": "MASK hoteloj, hotela oferto, rezervpreparo"
+        },
+        "fr": {
+          "description": "Comparez disponibilités/tarifs des hôtels partenaires MASK et conditions du devis panier pour préparer réservation.",
+          "conditions": "Version française actuelle 1.0.2 : paiement externe possible selon tarif. Distinguer ancienne indexation anglaise 1.0.0 annonçant finalisation chat. Devis, demande, paiement et confirmation distincts. Hôtels, frais, champs soumis, paiement et annulation non vérifiés.",
+          "data": "Connexion pouvant partager conversations/mémoire pertinentes. Accès/conservation session et données externes soumises non vérifiés.",
+          "aliases": "hôtels MASK, devis hôtel, préparation réservation"
+        },
+        "es": {
+          "description": "Compara disponibilidad/tarifas de hoteles socios MASK y condiciones del presupuesto carrito para preparar reserva.",
+          "conditions": "Versión francesa actual 1.0.2 puede ir a pago externo según tarifa. Distinguir índice inglés antiguo 1.0.0 que anunciaba completar en chat. Cotización, solicitud, pago y confirmación separados. Hoteles, cargos, campos enviados, ruta pago y cancelación sin verificar.",
+          "data": "Conexión puede compartir conversaciones/memoria pertinentes. Acceso/retención sesión y datos externos enviados sin verificar.",
+          "aliases": "hoteles MASK, presupuesto hotel, preparar reserva"
+        },
+        "de": {
+          "description": "Vergleiche Verfügbarkeit/Preise von MASK-Partnerhotels und Warenkorb-Angebotsbedingungen zur Buchungsvorbereitung.",
+          "conditions": "Aktuell Französisch 1.0.2 ggf. externe Zahlungsseite je Tarif. Ältere Englisch-Indexversion 1.0.0 mit Chat-Abschluss getrennt. Angebot, Antrag, Zahlung und Bestätigung separat. Hotels, Gebühren, Eingaben, Zahlungsweg und Storno ungeprüft.",
+          "data": "Verbindung kann relevante Gespräche/Erinnerungen teilen. Sitzungszugriff/-speicherung und externe Eingaben ungeprüft.",
+          "aliases": "MASK Hotelsuche, Hotelangebot, Buchungsvorbereitung"
+        },
+        "pt": {
+          "description": "Compare disponibilidade/tarifas de hotéis parceiros MASK e condições do orçamento carrinho para preparar reserva.",
+          "conditions": "Versão francesa atual 1.0.2 pode ir ao pagamento externo conforme tarifa. Distinguir índice inglês antigo 1.0.0 que anunciava conclusão no chat. Cotação, solicitação, pagamento e confirmação separados. Hotéis, taxas, campos enviados, rota de pagamento e cancelamento não verificados.",
+          "data": "Conexão pode compartilhar conversas/memória pertinentes. Acesso/retenção sessão e dados enviados externos não verificados.",
+          "aliases": "hotéis MASK, orçamento hotel, preparar reserva"
+        },
+        "zh": {
+          "description": "比较MASK合作酒店空房价格及购物车报价条件，准备预订。",
+          "conditions": "现法语1.0.2按费率计划可能转外部支付页。区分旧英语索引1.0.0聊天内完成说法。报价申请支付确认单分别处理。酒店费用提交字段支付路径取消未验证。",
+          "data": "连接可能共享相关对话记忆。会话访问保留及外部提交数据未验证。",
+          "aliases": "MASK酒店搜索、住宿报价、预订准备"
+        },
+        "ko": {
+          "description": "MASK 제휴 호텔 재고·요금, 장바구니 견적 조건을 비교해 예약 준비.",
+          "conditions": "현 프랑스어 1.0.2는 요금제에 따라 외부 결제 페이지. 과거 영어 색인 1.0.0 채팅 내 완료 표현과 구분. 견적·신청·결제·확인 별도. 대상 호텔·요금·제출 항목·결제 경로·취소 미확인.",
+          "data": "연결 시 관련 대화·메모리 공유 가능. 세션 접근·보관 및 외부 제출 데이터 미확인.",
+          "aliases": "MASK 호텔 검색, 숙박 견적, 예약 준비"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "旧英語索引1.0.0のチャット内完了と現フランス語1.0.2の料金プランによる外部決済を区別。旧版の機能主張を現行に適用しない。",
+        "source_paths": [
+          "inventory/roster_audits/official_description_full_body_recheck_1763_2026-12-21.json",
+          "inventory/plugin_details/hotels-booking_2026-12-08.json"
+        ]
+      }
+    },
+    "https://chatgpt.com/plugins/busbud": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/busbud",
+      "observation_type": "source_url_observation",
+      "name": "Busbud",
+      "provider": "Busbud Inc.",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/busbud?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1660_2026-12-21.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/busbud?locale=id-ID",
+          "version": "3.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/busbud_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "3.0.0",
+          "provider": "Busbud Inc."
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority2_quality_recheck_2482_2026-12-26.json",
+          "roster_id": "atlas-pdf-travel-p02r02",
+          "scope": "prior_quality_body_reread_same_slug_version_provider",
+          "checked_on": "2026-12-26",
+          "source_url": "https://chatgpt.com/plugins/busbud?locale=id-ID",
+          "version": "3.0.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p02r02",
+        "name": "Busbud",
+        "position": 1803,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "バス・鉄道の時刻、料金、空席、設備、会社、所要時間を比較。80超国、北米・中南米・欧州・アフリカ等、旧説明の数百万経路は提供元主張。",
+          "conditions": "予約掲げるが会話内決済・発券手順不明。料金、座席、車椅子スペース・支援予約は販売元確認。手数料、地域条件、取消、アカウント未確認。",
+          "data": "旅程・利用条件の会話を扱い得る。関連会話共有注意、本人・決済情報保持、検索ログ・学習未確認。",
+          "aliases": "バス鉄道時刻比較、最短・低運賃、空席設備"
+        },
+        "en": {
+          "description": "Compare bus/rail schedules, prices, seats, amenities, operators and durations. More than 80 countries including North/Latin America, Europe and Africa; earlier millions-of-routes figure is provider claim.",
+          "conditions": "Booking advertised but in-chat payment/ticketing unclear. Confirm fares, seats, wheelchair spaces and assistance booking with seller. Fees, regional conditions, cancellations and accounts unverified.",
+          "data": "May handle itinerary and travel requirements from conversation. Relevant conversation sharing warning; personal/payment data retention, search logs and training unverified.",
+          "aliases": "bus rail schedule comparison, shortest low fare, availability amenities"
+        },
+        "eo": {
+          "description": "Komparu busajn/trajnajn horarojn, prezojn, sidlokojn, instalaĵojn, funkciigistojn kaj daŭron. Pli ol 80 landoj inkluzive Nord/Latin-Amerikon, Eŭropon kaj Afrikon; antaŭa milionoj da itineroj estas liveranta aserto.",
+          "conditions": "Rezervo reklamata sed babila pago/bileteldono malklaraj. Konfirmu tarifojn, sidlokojn, rulseĝspacojn kaj helprezervon ĉe vendisto. Kotizoj, regionaj kondiĉoj, nuligoj kaj kontoj nekontrolitaj.",
+          "data": "Povas trakti itineron kaj vojaĝkondiĉojn el konversacio. Averto pri konversacia kundivido; personaj/pagaj datumoj, serĉprotokoloj kaj trejnado nekontrolitaj.",
+          "aliases": "busaj trajnaj horaroj, plej mallonga malmultekosta, disponeblo instalaĵoj"
+        },
+        "fr": {
+          "description": "Comparez horaires bus/train, prix, places, équipements, opérateurs et durées. Plus de 80 pays dont Amériques, Europe et Afrique ; anciens millions d'itinéraires selon fournisseur.",
+          "conditions": "Réservation annoncée, paiement/émission dans chat peu clairs. Confirmer prix, places, espaces fauteuil et assistance auprès vendeur. Frais, conditions régionales, annulations et comptes non vérifiés.",
+          "data": "Peut traiter itinéraire et besoins dans conversation. Avertissement partage conversations pertinentes ; conservation données personnelles/paiement, logs recherche et entraînement non vérifiés.",
+          "aliases": "horaires bus trains, trajet court tarif bas, disponibilité équipements"
+        },
+        "es": {
+          "description": "Compara horarios bus/tren, precios, plazas, instalaciones, operadores y duración. Más de 80 países incluyendo Américas, Europa y África; millones de rutas anteriores son afirmación del proveedor.",
+          "conditions": "Reserva anunciada, pago/emisión chat no claros. Confirmar tarifas, plazas, espacio silla ruedas y asistencia con vendedor. Cargos, condiciones regionales, cancelación y cuenta sin verificar.",
+          "data": "Puede tratar itinerario/requisitos de conversación. Aviso intercambio conversaciones pertinentes; retención datos personales/pago, logs búsqueda y entrenamiento sin verificar.",
+          "aliases": "comparar horarios bus tren, corto barato, plazas instalaciones"
+        },
+        "de": {
+          "description": "Vergleiche Bus-/Bahnzeiten, Preise, Plätze, Ausstattung, Betreiber und Reisezeit. Über 80 Länder inkl. Nord-/Lateinamerika, Europa, Afrika; frühere Millionen-Routen-Angabe laut Anbieter.",
+          "conditions": "Buchung beworben, Chat-Zahlung/Ticket unklar. Tarife, Plätze, Rollstuhlplätze und Assistenzbuchung beim Verkäufer prüfen. Gebühren, regionale Bedingungen, Storno, Konto ungeprüft.",
+          "data": "Reiseplan/Anforderungen aus Gespräch möglich. Hinweis zur Gesprächsweitergabe; Speicherung persönlicher/Zahlungsdaten, Suchlogs und Training ungeprüft.",
+          "aliases": "Bus Bahn Fahrplanvergleich, kürzeste günstige Fahrt, Plätze Ausstattung"
+        },
+        "pt": {
+          "description": "Compare horários ônibus/trem, preços, assentos, instalações, operadoras e duração. Mais de 80 países nas Américas, Europa, África etc.; milhões de rotas anteriores segundo fornecedor.",
+          "conditions": "Reserva anunciada, pagamento/emissão no chat incertos. Confirmar tarifa, assentos, espaço cadeirante e assistência com vendedor. Taxas, condições regionais, cancelamento e conta não verificados.",
+          "data": "Pode tratar roteiro/necessidades da conversa. Aviso compartilhamento relevante; retenção dados pessoais/pagamento, logs busca e treinamento não verificados.",
+          "aliases": "comparar horários ônibus trem, curto barato, assentos instalações"
+        },
+        "zh": {
+          "description": "比较巴士铁路时刻价格余座设施运营商耗时。80多个国家含北美拉美欧洲非洲等，旧称数百万路线为提供方主张。",
+          "conditions": "宣传预订但聊天内付款出票流程不明。票价座位轮椅空间及协助预订向销售方确认。费用地区条件取消账户未验证。",
+          "data": "可能处理对话行程及需求，相关对话共享提示；个人支付数据保留搜索日志训练未验证。",
+          "aliases": "巴士铁路时刻比较、最短低价、余座设施"
+        },
+        "ko": {
+          "description": "버스·철도 시간·요금·빈 좌석·시설·회사·소요시간 비교. 80개국 이상 북미·중남미·유럽·아프리카 등, 이전 수백만 경로는 제공사 주장.",
+          "conditions": "예약 내세우나 채팅 내 결제·발권 절차 불명. 운임·좌석·휠체어 공간·지원 예약은 판매처 확인. 수수료·지역 조건·취소·계정 미확인.",
+          "data": "여정·이용 조건 대화를 처리할 수 있다. 관련 대화 공유 주의, 개인/결제 정보 보관·검색 로그·학습 미확인.",
+          "aliases": "버스 철도 시간 비교, 최단 저가, 빈 좌석 시설"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/road-trip-planner": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/road-trip-planner",
+      "observation_type": "source_url_observation",
+      "name": "Road Trip Planner",
+      "provider": "Park With Us",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/road-trip-planner?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_810_2026-12-15.json",
+          "index": 8,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/road-trip-planner?search=a&locale=id-ID",
+          "version": "1.1.0"
+        },
+        {
+          "path": "inventory/plugin_details/road-trip-planner_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.1.0",
+          "provider": "Park With Us"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://parkwith.us/terms-and-conditions",
+        "https://parkwith.us/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p02r04",
+        "name": "Road Trip Planner",
+        "position": 1805,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "目的地・近隣座標・宿泊形態・設備からRVパーク、テントサイト、キャビン等を検索。電源・条件・規則・地図・施設数を比較しPark With Us予約リンク。",
+          "conditions": "検索と予約支払成立は別。実空き・地域・総額・更新・外部本人認証未検証。",
+          "data": "一般方針とカードに入力する行き先・近隣座標の保存を区別。個別処理・保持不明、接続時関連会話・メモリ共有の可能性。",
+          "aliases": "車旅キャンプ場、RVパーク、テントサイト、電源設備"
+        },
+        "en": {
+          "description": "Find RV parks, tent sites and cabins by destination, nearby coordinates, stay type and amenities; compare power, rules, maps and site counts, return Park With Us links.",
+          "conditions": "Search is not confirmed booking/payment. Actual availability, regions, total prices, updates and external identity checks unverified.",
+          "data": "General policy separate from card destination/coordinate retention. Specific processing/retention unknown; connection may share relevant conversations/memory.",
+          "aliases": "road trip campgrounds, RV parks, tent sites, powered sites"
+        },
+        "eo": {
+          "description": "Trovu RV-parkojn, tendolokojn kaj kabanojn laŭ celo, proksimaj koordinatoj, restadspeco kaj instalaĵoj; komparu elektron, regulojn, mapojn kaj loknombron, donu Park With Us-ligilojn.",
+          "conditions": "Serĉo ne estas konfirmita rezervo/pago. Fakta disponeblo, regionoj, totalaj prezoj, ĝisdatigoj kaj ekstera identeco nekontrolitaj.",
+          "data": "Ĝenerala politiko aparta de karta cel/koordinata konservado. Specifa prilaboro/konservado nekonata; konekto povas kunhavigi koncernajn konversaciojn/memoron.",
+          "aliases": "aŭtvojaĝaj kampadejoj, RV-parkoj, tendolokoj, elektro"
+        },
+        "fr": {
+          "description": "Trouvez parcs camping-car, emplacements tente et cabines par destination, coordonnées proches, type et équipements ; comparez électricité, règles, cartes et nombre de places, liens Park With Us.",
+          "conditions": "Recherche distincte de réservation/paiement confirmés. Disponibilité réelle, régions, prix total, mises à jour et identité externe non vérifiés.",
+          "data": "Politique générale distincte de conservation destination/coordonnées de fiche. Traitement/conservation spécifiques inconnus ; connexion pouvant partager conversations/mémoire pertinentes.",
+          "aliases": "camping road trip, parcs camping-car, emplacements tente, électricité"
+        },
+        "es": {
+          "description": "Busca parques RV, parcelas tiendas y cabañas por destino, coordenadas cercanas, tipo e instalaciones; compara electricidad, reglas, mapas y plazas, enlaces Park With Us.",
+          "conditions": "Búsqueda distinta de reserva/pago confirmado. Disponibilidad real, regiones, precio total, actualizaciones e identidad externa sin verificar.",
+          "data": "Política general separada de retención destino/coordenadas ficha. Procesamiento/retención específicos desconocidos; conexión puede compartir conversaciones/memoria pertinentes.",
+          "aliases": "campings viaje carretera, parques RV, parcelas tienda, electricidad"
+        },
+        "de": {
+          "description": "Finde Wohnmobilplätze, Zeltplätze und Hütten nach Ziel, nahen Koordinaten, Aufenthaltsart und Ausstattung; Strom, Regeln, Karten und Platzzahl vergleichen, Park-With-Us-Links.",
+          "conditions": "Suche ist keine bestätigte Buchung/Zahlung. Tatsächliche Verfügbarkeit, Regionen, Gesamtpreise, Updates und externe Identität ungeprüft.",
+          "data": "Allgemeine Richtlinie getrennt von Ziel-/Koordinatenspeicherung der Karte. Spezifische Verarbeitung/Speicherung unbekannt; Verbindung kann relevante Gespräche/Erinnerungen teilen.",
+          "aliases": "Roadtrip Campingplätze, Wohnmobilparks, Zeltplätze, Stromanschluss"
+        },
+        "pt": {
+          "description": "Encontre parques RV, vagas barracas e cabanas por destino, coordenadas próximas, tipo e instalações; compare energia, regras, mapas e número de vagas, links Park With Us.",
+          "conditions": "Busca distinta de reserva/pagamento confirmado. Disponibilidade real, regiões, preço total, atualizações e identidade externa não verificados.",
+          "data": "Política geral separada de retenção destino/coordenadas ficha. Processamento/retenção específicos desconhecidos; conexão pode compartilhar conversas/memória pertinentes.",
+          "aliases": "campings viagem carro, parques RV, vagas barracas, energia"
+        },
+        "zh": {
+          "description": "按目的地附近坐标住宿形式设施搜索房车营地帐篷营位小屋，比较电源条件规则地图营位数并给Park With Us链接。",
+          "conditions": "搜索不同于预订付款确认。实际库存地区总价更新外部身份验证未确认。",
+          "data": "一般政策与卡片目的地坐标保留区分。专属处理保留不明，连接可能共享相关对话记忆。",
+          "aliases": "自驾露营地、房车营地、帐篷营位、电源设施"
+        },
+        "ko": {
+          "description": "목적지·인근 좌표·숙박 형태·시설로 RV 파크·텐트 사이트·캐빈 검색. 전원·조건·규칙·지도·사이트 수 비교, Park With Us 예약 링크.",
+          "conditions": "검색은 예약·결제 확정과 별개. 실제 재고·지역·총액·갱신·외부 본인확인 미검증.",
+          "data": "일반 정책과 카드 입력 목적지·인근 좌표 보관 구분. 개별 처리·보관 불명, 연결 시 관련 대화·메모리 공유 가능.",
+          "aliases": "로드트립 캠핑장, RV 파크, 텐트 사이트, 전원 시설"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1806行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
