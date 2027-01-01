@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "batch": 624,
+  "created_at_jst": "2027-01-01T09:22:45.194+09:00",
+  "research_parent": "17aaa39d8d3f9a879c8c5fe9c3468b1f104546ab",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "ETFtracker月次・ASX/TMX・ログ、Finrep草案と提出、Offera検索と外部計測、Squidlor未署名準備と送金、Minhas Finanças予算削除と取引削除・外部AIを区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/etftracker": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/etftracker",
+      "observation_type": "source_url_observation",
+      "name": "ETFtracker",
+      "provider": "MARK JUSTIN MONFORT",
+      "version": "0.4.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/etftracker",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2165_2026-12-24.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/etftracker",
+          "version": "0.4.0"
+        },
+        {
+          "path": "inventory/plugin_details/etftracker_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "0.4.0",
+          "provider": "MARK JUSTIN MONFORT"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.etftracker.com.au/terms",
+        "https://www.etftracker.com.au/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-etftracker",
+        "name": "ETFtracker",
+        "position": 1613,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ASX/TMX収録ETF検索、月別総規模・資金流出入・取引所/分類/運用会社別・収益上位下位・資料要約、比較、保有重複、月次収益規模資金分配履歴のグラフ。期間単位範囲出典表示。",
+          "conditions": "公開機能アカウント不要、個人ポートフォリオ・価格履歴グラフ・取引非対応。一般登録18+無料口座、再配布不可、月次非リアルタイム・価格遅延欠損・構成比近似。一般規約豪州中心、カードTMX範囲と区別。",
+          "data": "専用部分Vercel/Supabase公開データ取得、アカウント非連結、サービス入力保存なしとの説明も検索語/銘柄ログ残り得る、委託契約次第。個人連携未有効。一般利用分析24か月、登録安全ログ90日、外部会話別。",
+          "aliases": "ETF資金流入、ASX TMX、ETF保有重複、月次分配、ETF比較グラフ"
+        },
+        "en": {
+          "description": "Search tracked ASX/TMX ETFs; monthly market size/flows by exchange, category and manager, performance leaders/laggards, document summaries, fund comparisons, holdings overlap and monthly returns/size/flows/distribution charts. Show period, units, scope and sources.",
+          "conditions": "Public tools no account. No price-history charts, personal portfolios or trades. General registration 18+, free account, no data redistribution, monthly non-real-time data, delays/gaps and approximate weights. General terms Australia-centered versus card's TMX coverage.",
+          "data": "ChatGPT part uses Vercel/Supabase public data, not linked to accounts; service says no input storage but search terms/tickers may appear in server logs per processor contract. Personal portfolio connection not enabled. General analytics 24 months, registration security logs 90 days; external chat separate.",
+          "aliases": "ETF fund flows, ASX TMX, ETF holdings overlap, monthly distributions, ETF comparison charts"
+        },
+        "eo": {
+          "description": "Serĉi registritajn ASX/TMX ETF; monata merkata amplekso/fluoj laŭ borso, kategorio kaj administranto, plej/ malplej rendimentaj, dokumentresumoj, fonduskomparo, havaĵinterkovro kaj monataj rendimento/amplekso/fluoj/distribuaj grafikaĵoj. Periodo, unuoj, amplekso, fontoj.",
+          "conditions": "Publikaj iloj sen konto. Neniu prez-historia grafikaĵo, persona portfolio aŭ komerco. Ĝenerala registriĝo 18+, senpaga konto, neniu redistribuo; monataj ne realtempaj datumoj, malfruoj/mankoj kaj proksimumaj pezoj. Ĝeneralaj kondiĉoj Aŭstralio-centraj, karto ankaŭ TMX.",
+          "data": "ChatGPT-parto uzas Vercel/Supabase publikajn datumojn, ne ligita al kontoj; servo diras ne konservi enigojn sed serĉvortoj/simboloj povas aperi en servilaj protokoloj laŭ traktkontrakto. Persona portfolio ne ebligita. Ĝenerala analitiko 24 monatoj, sekurecaj registraj protokoloj 90 tagoj; ekstera babilejo aparta.",
+          "aliases": "ETF-monsfluoj, ASX TMX, ETF-havaĵinterkovro, monataj distribuoj, ETF-kompargrafikaĵoj"
+        },
+        "fr": {
+          "description": "Chercher ETF ASX/TMX suivis; taille/flux mensuels par bourse/catégorie/gestionnaire, meilleurs/moindres rendements, synthèses documents, comparaison fonds, chevauchement positions, graphiques rendements/taille/flux/distributions mensuels. Période, unités, périmètre et sources.",
+          "conditions": "Outils publics sans compte. Pas de graphique historique des cours, portefeuille personnel ou trading. Inscription générale 18+, compte gratuit, redistribution interdite, données mensuelles non temps réel, retards/lacunes et pondérations approximatives. Conditions générales centrées Australie, fiche inclut TMX.",
+          "data": "Partie ChatGPT Vercel/Supabase données publiques, non liée comptes; service dit ne pas stocker entrées mais requêtes/symboles possibles dans logs serveur selon contrat. Portefeuille personnel non activé. Analytique générale 24 mois, logs sécurité inscription 90 jours; chat externe distinct.",
+          "aliases": "flux ETF, ASX TMX, chevauchement positions ETF, distributions mensuelles, graphiques comparaison ETF"
+        },
+        "es": {
+          "description": "Busca ETF ASX/TMX registrados; tamaño/flujos mensuales por bolsa/categoría/gestora, mejores/peores rendimientos, resúmenes, comparación fondos, solapamiento posiciones, gráficos mensuales rendimiento/tamaño/flujo/distribución. Período, unidades, alcance, fuentes.",
+          "conditions": "Herramientas públicas sin cuenta. Sin gráfico histórico precios, cartera personal ni operaciones. Registro general 18+, cuenta gratuita, sin redistribución, datos mensuales no tiempo real, retrasos/faltantes y pesos aproximados. Términos generales Australia, ficha incluye TMX.",
+          "data": "Parte ChatGPT Vercel/Supabase datos públicos, sin ligar cuenta; servicio dice no guardar entradas pero búsquedas/símbolos pueden quedar en logs servidor según contrato. Cartera personal no habilitada. Analítica general 24 meses, logs seguridad registro 90 días; chat externo aparte.",
+          "aliases": "flujos ETF, ASX TMX, solapamiento ETF, distribuciones mensuales, gráficos comparación ETF"
+        },
+        "de": {
+          "description": "Erfasste ASX/TMX-ETFs suchen; monatliche Größe/Flüsse nach Börse/Kategorie/Anbieter, Top/Flop-Renditen, Dokumentzusammenfassung, Fondsvergleich, Bestandsüberschneidung, Monatsrendite/Größe/Fluss/Ausschüttung als Diagramme. Zeitraum, Einheiten, Umfang, Quellen.",
+          "conditions": "Öffentliche Tools ohne Konto. Keine Kursverlaufscharts, Privatportfolios oder Trades. Allgemeine Registrierung 18+, Gratiskonto, keine Weiterverteilung, Monatsdaten nicht in Echtzeit, Verzögerungen/Lücken, ungefähre Gewichte. Allgemeine Bedingungen Australien-zentriert, Karte auch TMX.",
+          "data": "ChatGPT-Teil Vercel/Supabase öffentliche Daten, keine Kontoverknüpfung; Dienst speichert laut Angabe keine Eingaben, Suchbegriffe/Ticker ggf. Serverlogs nach Dienstleistervertrag. Privatportfolio nicht aktiviert. Allgemeine Analytik 24 Monate, Registrierungssicherheitslogs 90 Tage; externer Chat separat.",
+          "aliases": "ETF-Mittelflüsse, ASX TMX, ETF-Bestandsüberschneidung, monatliche Ausschüttung, ETF-Vergleichscharts"
+        },
+        "pt": {
+          "description": "Busca ETFs ASX/TMX acompanhados; tamanho/fluxos mensais por bolsa/categoria/gestora, melhores/piores retornos, resumos, comparação fundos, sobreposição posições, gráficos mensais retorno/tamanho/fluxo/distribuição. Período, unidades, escopo e fontes.",
+          "conditions": "Ferramentas públicas sem conta. Sem gráfico histórico preços, carteira pessoal ou negociação. Cadastro geral 18+, conta gratuita, sem redistribuição, dados mensais não tempo real, atrasos/faltas e pesos aproximados. Termos gerais Austrália, ficha inclui TMX.",
+          "data": "Parte ChatGPT Vercel/Supabase dados públicos, sem vínculo conta; serviço diz não guardar entradas mas buscas/tickers podem ficar em logs servidor conforme contrato. Carteira pessoal não habilitada. Analítica geral 24 meses, logs segurança cadastro 90 dias; conversa externa separada.",
+          "aliases": "fluxos ETF, ASX TMX, sobreposição ETF, distribuições mensais, gráficos comparação ETF"
+        },
+        "zh": {
+          "description": "搜索收录ASX/TMX ETF，按交易所类别管理人月度规模资金流、表现高低、资料摘要、基金比较、持仓重叠、月度收益规模资金分配历史图表；显示期间单位范围出处。",
+          "conditions": "公开工具无需账户，无价格历史图、个人组合或交易。一般注册18+免费账户、禁止再分发，月度非实时、延迟缺失及权重近似。一般条款以澳洲为主，卡片含TMX分开。",
+          "data": "ChatGPT部分Vercel/Supabase公开数据不关联账户，声称服务不存输入但搜索词代码可能留服务器日志，依委托合同。个人组合连接未启用。一般使用分析24个月、注册安全日志90天，外部会话另计。",
+          "aliases": "ETF资金流，ASX TMX，ETF持仓重叠，月度分配，ETF比较图表"
+        },
+        "ko": {
+          "description": "ASX/TMX 수록 ETF 검색, 월 규모·자금 흐름 거래소/분류/운용사별, 수익 상하위·자료 요약·펀드 비교·보유 중복·월 수익/규모/자금/분배 그래프. 기간·단위·범위·출처 표시.",
+          "conditions": "공개 도구 계정 불필요, 가격 이력 그래프·개인 포트폴리오·거래 미지원. 일반 가입18+ 무료 계정, 재배포 불가, 월간 비실시간·지연/누락·비중 근사. 일반 약관 호주 중심, 카드 TMX 별도.",
+          "data": "ChatGPT 부분 Vercel/Supabase 공개 데이터 계정 비연결, 서비스 입력 미저장 설명에도 검색어/종목 서버 로그 가능, 처리사 계약 의존. 개인 포트폴리오 미활성. 일반 분석24개월, 가입 안전 로그90일, 외부 대화 별도.",
+          "aliases": "ETF 자금 흐름, ASX TMX, ETF 보유 중복, 월 분배, ETF 비교 그래프"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/finrep": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/finrep",
+      "observation_type": "source_url_observation",
+      "name": "Finrep",
+      "provider": "Finrep",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/finrep",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2165_2026-12-24.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/finrep",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/finrep_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.1",
+          "provider": "Finrep"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.finrep.ai/terms-of-service",
+        "https://www.finrep.ai/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-finrep",
+        "name": "Finrep",
+        "position": 1614,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "SEC開示・専門会計調査、EDGAR/会計基準/SECコメントレター検索、競合開示比較、出典付き開示案、過去チャット継続、保存下書き・資料・出典表示。",
+          "conditions": "草案と正式提出・審査承認別。企業注文書で契約範囲、AI結果専門助言でなく本人レビュー承認必要。料金・書込/提出権限未確認。",
+          "data": "一般方針内蔵AI委託先ゼロ保持・学習なし、顧客内容改善/比較にも不使用。企業顧客管理者、サービス処理者。アカウント閉鎖90日、請求最低7年、顧客データ契約/DPA。外部ChatGPTに内蔵契約適用とは断定しない。",
+          "aliases": "SEC開示調査、EDGAR、会計基準、コメントレター、開示草案"
+        },
+        "en": {
+          "description": "SEC disclosure and technical accounting research: search EDGAR, accounting standards and SEC comment letters, compare peer disclosures, draft sourced disclosure, resume prior chats, view saved drafts/materials/sources.",
+          "conditions": "Draft separate from filing and regulatory approval. Enterprise order forms define scope; AI output not professional advice, user review/approval needed. Pricing and actual write/filing rights unverified.",
+          "data": "General policy internal AI processors zero retention/no training, no customer content use for improvements/benchmarking. Enterprise customer controller, service processor. Account closure 90 days, billing min 7 years, customer data contract/DPA. Internal agreement not assumed for external ChatGPT.",
+          "aliases": "SEC disclosure research, EDGAR, accounting standards, comment letters, disclosure draft"
+        },
+        "eo": {
+          "description": "SEC-malkaŝa kaj faka kontadesploro: serĉi EDGAR, kontadnormojn kaj SEC-komentleterojn, kompari samrangajn malkaŝojn, redakti fontitajn skizojn, daŭrigi antaŭajn babilejojn, vidi konservitajn skizojn/materialojn/fontojn.",
+          "conditions": "Skizo aparta de oficiala depono kaj reguliga aprobo. Entreprenaj mendiloj difinas amplekson; AI-eligo ne faka konsilo, uzanta kontrolo/aprobo necesa. Prezo kaj efektivaj skrib/deponrajtoj nekonfirmitaj.",
+          "data": "Ĝenerala politiko internaj AI-traktantoj nul konservado/sen trejnado, klientenhavo ne por plibonigo/komparo. Entreprena kliento reganto, servo traktanto. Kontfermo 90 tagoj, fakturado minimume 7 jaroj, klientdatumoj kontrakto/DPA. Interna kontrakto ne supozata por ekstera ChatGPT.",
+          "aliases": "SEC-malkaŝesploro, EDGAR, kontadnormoj, komentleteroj, malkaŝskizo"
+        },
+        "fr": {
+          "description": "Recherche déclarations SEC et comptabilité technique: EDGAR, normes, lettres commentaires SEC, comparaison concurrents, projet de déclaration sourcé, reprendre chats, voir brouillons/documents/sources sauvegardés.",
+          "conditions": "Brouillon distinct du dépôt et approbation réglementaire. Bon de commande entreprise définit périmètre; sortie IA non conseil, contrôle/accord utilisateur requis. Prix et droits écriture/dépôt non vérifiés.",
+          "data": "Politique générale sous-traitants IA internes zéro rétention/sans entraînement, contenu client non utilisé pour amélioration/comparaison. Entreprise responsable, service sous-traitant. Fermeture compte 90j, facturation min 7 ans, données client contrat/DPA. Contrat interne non présumé pour ChatGPT externe.",
+          "aliases": "recherche déclarations SEC, EDGAR, normes comptables, lettres commentaires, brouillon déclaration"
+        },
+        "es": {
+          "description": "Investigación divulgación SEC y contabilidad técnica: EDGAR, normas, cartas comentarios SEC, comparar divulgaciones pares, redactar borrador con fuentes, continuar chats, ver borradores/docs/fuentes guardados.",
+          "conditions": "Borrador distinto de presentar y aprobación regulatoria. Pedido empresarial define alcance; resultado IA no asesoría, revisión/aprobación usuario necesaria. Precio y permisos escritura/presentación sin verificar.",
+          "data": "Política general encargados IA internos cero retención/sin entrenar, contenido cliente no usado mejora/comparación. Empresa responsable, servicio encargado. Cierre cuenta 90 días, facturación mín 7 años, datos cliente contrato/DPA. Acuerdo interno no supuesto para ChatGPT externo.",
+          "aliases": "investigar divulgación SEC, EDGAR, normas contables, cartas comentarios, borrador divulgación"
+        },
+        "de": {
+          "description": "SEC-Offenlegung und Fachbuchhaltungsrecherche: EDGAR, Rechnungslegungsnormen, SEC-Kommentarbriefe, Vergleich Wettbewerber, quellenbasierter Entwurf, frühere Chats fortsetzen, gespeicherte Entwürfe/Materialien/Quellen ansehen.",
+          "conditions": "Entwurf separat von Einreichung und Aufsichtsfreigabe. Unternehmensbestellformular bestimmt Umfang; KI-Ergebnis keine Fachberatung, Nutzerprüfung/Freigabe nötig. Preis, Schreib-/Einreichrechte ungeprüft.",
+          "data": "Allgemeine Richtlinie interne KI-Auftragsverarbeiter Zero Retention/kein Training, Kundeninhalte nicht für Verbesserung/Benchmarking. Unternehmenskunde Verantwortlicher, Dienst Verarbeiter. Kontoschließung 90 Tage, Abrechnung mind. 7 Jahre, Kundendaten Vertrag/DPA. Interner Vertrag nicht für externes ChatGPT vorausgesetzt.",
+          "aliases": "SEC Offenlegungsrecherche, EDGAR, Rechnungslegungsnormen, Kommentarbriefe, Offenlegungsentwurf"
+        },
+        "pt": {
+          "description": "Pesquisa divulgação SEC e contabilidade técnica: EDGAR, normas, cartas comentários SEC, comparar divulgações pares, rascunho com fontes, retomar chats, ver rascunhos/docs/fontes salvos.",
+          "conditions": "Rascunho distinto de protocolar e aprovação regulatória. Pedido empresarial define escopo; saída IA não consultoria, revisão/aprovação usuário necessária. Preço e direitos escrita/protocolo não verificados.",
+          "data": "Política geral operadores IA internos retenção zero/sem treino, conteúdo cliente não usado melhoria/comparação. Empresa controladora, serviço operador. Encerramento conta 90 dias, cobrança mínimo 7 anos, dados cliente contrato/DPA. Contrato interno não presumido para ChatGPT externo.",
+          "aliases": "pesquisa divulgação SEC, EDGAR, normas contábeis, cartas comentários, rascunho divulgação"
+        },
+        "zh": {
+          "description": "SEC披露及专业会计研究，检索EDGAR、会计准则、SEC评论信、同行披露比较、带出处披露草稿、继续历史聊天与查看已存草稿资料来源。",
+          "conditions": "草稿不同正式提交及监管批准。企业订单定范围，AI结果非专业建议需用户审核批准。费用及写入提交权限未验证。",
+          "data": "一般政策内置AI受托方零保留无训练，客户内容亦不用于改进比较。企业客户控制者服务处理者。销户90天、账单至少7年、客户数据依合同DPA。不假设内置合同适用外部ChatGPT。",
+          "aliases": "SEC披露研究，EDGAR，会计准则，评论信，披露草稿"
+        },
+        "ko": {
+          "description": "SEC 공시·전문 회계 조사, EDGAR·회계기준·SEC 코멘트 레터 검색, 경쟁사 공시 비교, 출처 공시 초안, 과거 채팅 계속, 저장 초안·자료·출처 표시.",
+          "conditions": "초안과 정식 제출·심사 승인 별도. 기업 주문서 범위, AI 결과 전문 조언 아님 사용자 검토 승인 필요. 가격·쓰기/제출 권한 미검증.",
+          "data": "일반 정책 내장 AI 처리사 제로 보관·학습 없음, 고객 콘텐츠 개선/비교에도 미사용. 기업 고객 관리자, 서비스 처리자. 계정 폐쇄90일, 청구 최소7년, 고객 데이터 계약/DPA. 외부 ChatGPT 내장 계약 적용 단정 안 함.",
+          "aliases": "SEC 공시 조사, EDGAR, 회계기준, 코멘트 레터, 공시 초안"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/offera-ai": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/offera-ai",
+      "observation_type": "source_url_observation",
+      "name": "Offera.ai",
+      "provider": "Agência Virtues Media & Applications",
+      "version": "1.0.5",
+      "source_language": "pt",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/offera-ai?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_768_2026-12-14.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/offera-ai?search=a&locale=id-ID",
+          "version": "1.0.5"
+        },
+        {
+          "path": "inventory/plugin_details/offera-ai_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.5",
+          "provider": "Agência Virtues Media & Applications"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2517_2026-12-27.json",
+          "roster_id": "atlas-pdf-offera-ai",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://offera.ai/commerce/termos",
+        "https://offera.ai/commerce/privacidade"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-offera-ai",
+        "name": "Offera.ai",
+        "position": 1615,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ブラジル通販クーポンを店舗/語句検索、関連度・割引率/定額・最低額・期限3/7日・人気で絞込、コード/有効化方法・条件・リンク表示。",
+          "conditions": "登録不要・読取専用、店舗が早期終了する場合、購入決済なし。アフィリエイトリンクの場合あり、料金・個別枠未確認。",
+          "data": "専用方針は検索引数のみ、会話・名前・メール・AIアカウントなし。Web同意GA4最大14か月、個別利用記録最大13か月等。カード検索と外部ブラウザ計測別。",
+          "aliases": "ブラジルクーポン、店舗割引検索、割引コード、期限付き割引、適用条件"
+        },
+        "en": {
+          "description": "Search Brazilian online-shopping coupons by store/keyword, filter by relevance, percentage/fixed discount, minimum amount, 3/7-day expiry and popularity. Show code/activation, terms and merchant link.",
+          "conditions": "No signup, read-only; merchants may end offers early, no purchase/checkout. Links may be affiliate; price and quota unverified.",
+          "data": "Dedicated policy says search arguments only, no chat/name/email/AI account. Web consent-based GA4 up to 14 months, individual usage records up to 13 months etc. Card search separate from browser tracking.",
+          "aliases": "Brazil coupons, store discount search, discount codes, expiry discounts, eligibility terms"
+        },
+        "eo": {
+          "description": "Serĉi brazilajn retbutikajn kuponojn laŭ vendejo/ŝlosilvorto, filtri laŭ graveco, procenta/fiksa rabato, minimumo, 3/7-taga eksvalidiĝo kaj populareco. Montri kodon/aktivigon, kondiĉojn kaj vendistan ligilon.",
+          "conditions": "Sen registriĝo, nurlege; vendisto povas fini frue, neniu aĉeto/pago. Ligiloj eble filiaj; prezo kaj kvoto nekonfirmitaj.",
+          "data": "Aparta politiko nur serĉargumentoj, ne babilejo/nomo/retpoŝto/AI-konto. Reteja konsentbazita GA4 ĝis 14 monatoj, individuaj uzregistroj ĝis 13 monatoj ktp. Kartserĉo aparta de retumila spurado.",
+          "aliases": "brazilaj kuponoj, butikrabata serĉo, rabatkodoj, eksvalidiĝaj rabatoj, kondiĉoj"
+        },
+        "fr": {
+          "description": "Chercher coupons e-commerce Brésil par marchand/mot-clé, filtrer pertinence, réduction %/fixe, minimum, expiration 3/7 jours, popularité. Code/activation, conditions et lien marchand.",
+          "conditions": "Sans inscription, lecture seule; marchand peut arrêter avant terme, aucun achat/paiement. Liens possiblement affiliés; prix/quotas non vérifiés.",
+          "data": "Politique dédiée seulement arguments recherche, pas chat/nom/email/compte IA. Web GA4 selon consentement max 14 mois, usage individuel max 13 mois etc. Recherche fiche distincte du suivi navigateur.",
+          "aliases": "coupons Brésil, réductions magasin, codes promo, offres à échéance, conditions"
+        },
+        "es": {
+          "description": "Busca cupones tiendas Brasil por comercio/palabra, filtra relevancia, descuento %/fijo, mínimo, vencimiento 3/7 días, popularidad. Código/activación, condiciones y enlace.",
+          "conditions": "Sin registro, solo lectura; tienda puede terminar antes, sin compra/pago. Enlaces podrían ser afiliados; precio/cupo sin verificar.",
+          "data": "Política específica solo argumentos búsqueda, no chat/nombre/email/cuenta IA. Web GA4 según consentimiento máx 14 meses, uso individual máx 13 meses etc. Búsqueda ficha distinta seguimiento navegador.",
+          "aliases": "cupones Brasil, descuentos tiendas, códigos descuento, ofertas vencimiento, condiciones"
+        },
+        "de": {
+          "description": "Brasilianische Online-Shop-Gutscheine nach Händler/Stichwort suchen, Relevanz, Prozent-/Festbetrag, Mindestbetrag, Ablauf 3/7 Tage, Beliebtheit filtern. Code/Aktivierung, Bedingungen und Händlerlink.",
+          "conditions": "Ohne Registrierung, nur Lesen; Händler kann vorzeitig beenden, kein Kauf/Zahlung. Links ggf. Affiliate; Preis/Kontingent ungeprüft.",
+          "data": "Sonderrichtlinie nur Suchargumente, kein Chat/Name/Mail/KI-Konto. Web GA4 nach Einwilligung max 14 Monate, individuelle Nutzung max 13 Monate usw. Kartensuche separat Browsertracking.",
+          "aliases": "Brasilien Gutscheine, Händlerrabatte suchen, Rabattcodes, befristete Angebote, Bedingungen"
+        },
+        "pt": {
+          "description": "Busca cupons de lojas brasileiras por loja/palavra, filtra relevância, desconto percentual/fixo, mínimo, validade 3/7 dias, popularidade. Código/ativação, condições e link loja.",
+          "conditions": "Sem cadastro, somente leitura; loja pode encerrar cedo, sem compra/pagamento. Links podem ser afiliados; preço/cotas não verificados.",
+          "data": "Política específica somente argumentos busca, sem conversa/nome/email/conta IA. Web GA4 conforme consentimento até 14 meses, uso individual até 13 meses etc. Busca da ficha distinta do rastreamento navegador.",
+          "aliases": "cupons Brasil, descontos lojas, códigos promocionais, ofertas com validade, condições"
+        },
+        "zh": {
+          "description": "按店铺词语搜索巴西网购券，按相关度、百分比定额折扣、最低额、3/7日到期及人气筛选，展示码或激活方法、条件及商家链接。",
+          "conditions": "无需注册，只读，商家可能提前结束，不购买付款。可能联盟链接，费用及额度未验证。",
+          "data": "专用政策称仅搜索参数，无聊天姓名邮箱AI账户。网页同意下GA4最长14个月、单独使用记录最长13个月等。卡片搜索与外部浏览器追踪不同。",
+          "aliases": "巴西优惠券，店铺折扣搜索，优惠码，限时折扣，适用条件"
+        },
+        "ko": {
+          "description": "브라질 쇼핑 쿠폰 매장/검색어 검색, 관련도·정률/정액·최소액·3/7일 만료·인기 필터, 코드/활성화·조건·매장 링크.",
+          "conditions": "가입 불필요 읽기 전용, 매장 조기 종료 가능, 구매·결제 없음. 제휴 링크 가능, 가격·한도 미검증.",
+          "data": "전용 정책 검색 인수만, 대화·이름·메일·AI 계정 없음. 웹 동의 GA4 최대14개월, 개별 이용 기록 최대13개월 등. 카드 검색과 외부 브라우저 추적 별도.",
+          "aliases": "브라질 쿠폰, 매장 할인 검색, 할인 코드, 기간 할인, 적용 조건"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/squidlor": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/squidlor",
+      "observation_type": "source_url_observation",
+      "name": "Squidlor",
+      "provider": "Squidlor",
+      "version": "0.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/squidlor?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_838_2026-12-15.json",
+          "index": 5,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/squidlor?search=a&locale=id-ID",
+          "version": "0.1.0"
+        },
+        {
+          "path": "inventory/plugin_details/squidlor_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "0.1.0",
+          "provider": "Squidlor"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://squidlor.com/terms/",
+        "https://squidlor.com/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-squidlor",
+        "name": "Squidlor",
+        "position": 1616,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "BTC等集約価格中央値・提供元別値・鮮度乖離・履歴OHLC・監査記録、EVMアドレス残高と未署名送金データ準備。",
+          "conditions": "Read/Writeだが署名・資金移動不可。本人ウォレット署名別工程。一般規約スワップ等とカード送金準備別。上限・料金・対応ネットワーク未確認。",
+          "data": "専用方針は検索準備のアドレス・金額・宛先等・通信メタデータ、任意APIキー設定時のみ。シード秘密鍵不要、匿名利用既定。公開チェーン永続性とサービス保存別。",
+          "aliases": "暗号資産価格参照、オラクル比較、価格鮮度、EVM残高、未署名取引の説明"
+        },
+        "en": {
+          "description": "Inspect BTC and other aggregated median prices, per-source values, age/divergence, history/OHLC and audit records; EVM address balances and unsigned transfer-data preparation.",
+          "conditions": "Read/Write but cannot sign or move funds. User wallet signing separate. General terms swaps differ from card transfer preparation. Limits, pricing and networks unverified.",
+          "data": "Dedicated policy processes search/preparation addresses, amounts, recipients and communications metadata; optional API key only when configured. No seed/private key required, anonymous use default. Public chain permanence separate from service retention.",
+          "aliases": "crypto price lookup, oracle comparison, price freshness, EVM balances, unsigned transaction overview"
+        },
+        "eo": {
+          "description": "Konsulti BTC kaj aliajn agregitajn medianajn prezojn, fontajn valorojn, aĝon/diferencon, historion/OHLC kaj revizregistrojn; EVM-adresajn saldojn kaj preparon de nesubskribitaj transigdatumoj.",
+          "conditions": "Read/Write sed ne povas subskribi aŭ movi monon. Uzanta monuja subskribo aparta. Ĝeneralaj interŝanĝkondiĉoj diferencas de karta transigpreparo. Limoj, prezo kaj retoj nekonfirmitaj.",
+          "data": "Aparta politiko traktas serĉ/preparajn adresojn, sumojn, ricevantojn kaj komunikmetadatumojn; laŭvola API-ŝlosilo nur kiam agordita. Neniu semo/privata ŝlosilo bezonata, anonime defaŭlte. Publikĉena konstanteco aparta de serva konservado.",
+          "aliases": "kriptovaluta prezo, orakolkomparo, prezfreŝeco, EVM-saldoj, nesubskribita transakcia superrigardo"
+        },
+        "fr": {
+          "description": "Consulter prix médians agrégés BTC/autres, valeurs par source, ancienneté/écarts, historique/OHLC, audit; soldes adresses EVM et préparation données de transfert non signées.",
+          "conditions": "Read/Write mais ni signature ni mouvement fonds. Signature portefeuille utilisateur distincte. Swaps des conditions générales distincts préparation fiche. Limites, prix, réseaux non vérifiés.",
+          "data": "Politique dédiée traite adresses, montants, destinataires et métadonnées communication; clé API facultative seulement si configurée. Pas de seed/clé privée requis, anonyme par défaut. Persistance chaîne publique distincte rétention service.",
+          "aliases": "prix crypto, comparer oracles, fraîcheur prix, soldes EVM, aperçu transaction non signée"
+        },
+        "es": {
+          "description": "Consulta precios medianos agregados BTC/otros, valores por fuente, antigüedad/desviación, histórico/OHLC y auditoría; saldos EVM y prepara datos de transferencia sin firmar.",
+          "conditions": "Read/Write pero no firma ni mueve fondos. Firma billetera usuario aparte. Swaps términos generales distintos preparación ficha. Límites, precio, redes sin verificar.",
+          "data": "Política específica procesa direcciones, importes, destinatarios, metadatos comunicación; clave API opcional solo configurada. Sin semilla/clave privada, anónimo predeterminado. Permanencia cadena pública distinta retención servicio.",
+          "aliases": "consulta precio cripto, comparar oráculos, frescura precio, saldos EVM, resumen transacción sin firmar"
+        },
+        "de": {
+          "description": "BTC/andere aggregierte Medianpreise, Quellenwerte, Alter/Abweichung, Historie/OHLC und Prüfaufzeichnungen; EVM-Adresssalden und Vorbereitung unsignierter Transferdaten.",
+          "conditions": "Read/Write, aber keine Signatur/Geldbewegung. Nutzerwallet-Signatur separat. Swaps allgemeiner Bedingungen getrennt von Karten-Transfervorbereitung. Limits, Preis, Netze ungeprüft.",
+          "data": "Sonderrichtlinie verarbeitet Adressen, Beträge, Empfänger und Kommunikationsmetadaten; optionaler API-Key nur bei Einrichtung. Kein Seed/Privatschlüssel nötig, anonym standardmäßig. Öffentliche Chain-Permanenz getrennt von Dienstspeicherung.",
+          "aliases": "Kryptopreise abfragen, Orakelvergleich, Preisaktualität, EVM-Salden, unsignierte Transaktion Übersicht"
+        },
+        "pt": {
+          "description": "Consulta preços medianos agregados BTC/outros, valores por fonte, idade/desvio, histórico/OHLC e auditoria; saldos EVM e preparação dados transferência sem assinatura.",
+          "conditions": "Read/Write mas não assina nem move fundos. Assinatura carteira usuário separada. Swaps termos gerais distintos preparo ficha. Limites, preço, redes não verificados.",
+          "data": "Política dedicada processa endereços, valores, destinatários e metadados comunicação; chave API opcional só se configurada. Sem seed/chave privada, anônimo padrão. Permanência cadeia pública distinta retenção serviço.",
+          "aliases": "consulta preço cripto, comparar oráculos, atualidade preço, saldos EVM, visão transação sem assinatura"
+        },
+        "zh": {
+          "description": "查询BTC等聚合价格中位数、各源值、时效偏差、历史OHLC和审计记录，EVM地址余额及未签名转账数据准备。",
+          "conditions": "Read/Write但不可签名转移资金，用户钱包签名另一步。一般条款兑换与卡片转账准备分开。上限费用网络未验证。",
+          "data": "专用政策处理搜索准备所需地址金额收款方等通信元数据，可选API密钥仅配置时接收。无需助记词私钥，默认匿名。公开链永久性与服务保存不同。",
+          "aliases": "加密资产价格查询，预言机比较，价格时效，EVM余额，未签名交易概览"
+        },
+        "ko": {
+          "description": "BTC 등 집계 가격 중앙값·출처별 값·신선도/괴리·이력 OHLC·감사 기록 확인, EVM 주소 잔액과 미서명 송금 데이터 준비.",
+          "conditions": "Read/Write지만 서명·자금 이동 불가, 본인 지갑 서명 별도. 일반 약관 스왑과 카드 송금 준비 구분. 한도·가격·네트워크 미검증.",
+          "data": "전용 정책 검색/준비 주소·금액·수신처·통신 메타데이터 처리, 선택 API 키 설정 시만. 시드/개인키 불필요, 익명 기본. 공개 체인 영속성과 서비스 보관 별도.",
+          "aliases": "암호자산 가격 조회, 오라클 비교, 가격 최신성, EVM 잔액, 미서명 거래 개요"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/minhas-financas": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/minhas-financas",
+      "observation_type": "source_url_observation",
+      "name": "Minhas Finanças",
+      "provider": "Nimtech",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/minhas-financas?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_742_2026-12-14.json",
+          "index": 5,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/minhas-financas?search=a&locale=id-ID",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/minhas-financas_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.1",
+          "provider": "Nimtech"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://minhasfinancas.app.br/termos-uso",
+        "https://minhasfinancas.app.br/politicas-privacidade"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-minhas-finan-as",
+        "name": "Minhas Finanças",
+        "position": 1617,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "家計残高・収支・カード・予算・目標・ローン・メモ照会、期間比較/絞込/資金繰り推定。別権限で分割/定期取引等記帳。限定修正・入出金済み・請求全額支払記帳はレビュー確認、予算作成/個別削除は新規許可毎回確認。一般ガイドは記録アクセス不要。",
+          "conditions": "適格アカウント・枠あり、資金移動・投資売買・取引削除・ファイル出力不可。予算削除で取引消えない。推計は銀行実残高/結果保証なし。一般個人用・有料Syncとカードプラン別、費用地域不明。",
+          "data": "ポルトガル語方針は許可必要データを外部AIへ、プロファイル/口座制限可。受領後保存学習は各AI方針。本体Mia Gemini送信・Pluggy読取Open Finance別。一般6か月超未利用削除は外部AI削除でない。",
+          "aliases": "家計収支分析、資金繰り予測、分割記帳、予算管理、支払済み記録"
+        },
+        "en": {
+          "description": "View household balances, income/expenses, cards, budgets, goals, loans and notes, compare periods/filter/estimate cashflow. Separate permissions for installments/recurring entries; limited edits, paid/received marks and full-bill payment recording require review/confirmation; budget creation/individual deletion new permission and each confirmation. General guide no record access needed.",
+          "conditions": "Eligible account/quotas. No bank fund movement, investment trades, transaction deletion or file export. Budget deletion does not delete transactions. Projections not real-time bank balances or guarantees. General personal use/paid Sync distinct from card plan; cost/region unknown.",
+          "data": "Portuguese policy passes necessary permitted data to external AI, restrictable per profile/account. Received data retention/training per AI policy. Platform Mia/Gemini and Pluggy read-only Open Finance separate. General deletion after >6 months inactive does not erase external AI data.",
+          "aliases": "household income expense analysis, cashflow forecast, installment entry, budgets, paid status records"
+        },
+        "eo": {
+          "description": "Vidi hejmajn saldojn, enspezojn/elspezojn, kartojn, buĝetojn, celojn, pruntojn kaj notojn, kompari periodojn/filtri/taksi monfluon. Apartaj rajtoj por partpagaj/ripetaj enskriboj; limigitaj redaktoj, pagita/ricevita markoj kaj plena fakturpaga registrado postulas kontrolon/konfirmon; buĝetkreo/individua forigo novan permeson kaj ĉiufojan konfirmon. Ĝenerala gvido sen registra aliro.",
+          "conditions": "Kvalifika konto/kvotoj. Neniu banka monmovo, investkomerco, transakcia forigo aŭ dosiereksporto. Buĝetforigo ne forigas transakciojn. Prognozoj ne realtempaj saldobanko aŭ garantio. Ĝenerala persona uzo/paga Sync aparta de karta plano; kosto/regiono nekonataj.",
+          "data": "Portugala politiko transdonas necesajn permesitajn datumojn al ekstera AI, limigeblajn laŭ profilo/konto. Ricevitaj datumoj konservado/trejnado laŭ AI-politiko. Platforma Mia/Gemini kaj Pluggy nurlega Open Finance apartaj. Ĝenerala forigo post >6 monatoj neaktivaj ne forigas eksterajn AI-datumojn.",
+          "aliases": "hejma enspezelspezanalizo, monflua prognozo, partpaga enskribo, buĝetadministrado, pagostataj registroj"
+        },
+        "fr": {
+          "description": "Consulter soldes, revenus/dépenses, cartes, budgets, objectifs, prêts et notes, comparer périodes/filtrer/prévoir trésorerie. Droits distincts pour échéances/récurrences; modifications limitées, marques payé/reçu et enregistrement facture payée intégralement exigent revue/confirmation. Création/suppression individuelle budget nouveau droit et confirmation chaque fois. Guide général sans accès dossiers.",
+          "conditions": "Compte admissible/quotas. Aucun mouvement bancaire, trading, suppression transactions ni export fichiers. Supprimer budget ne supprime pas transactions. Prévisions ≠ solde temps réel/garantie. Usage personnel/Sync payant général distinct de l'offre fiche; prix/région inconnus.",
+          "data": "Politique portugaise transmet données nécessaires autorisées à IA externe, restriction profil/compte. Rétention/entraînement selon IA. Mia/Gemini plateforme et Pluggy Open Finance lecture seule distincts. Suppression générale après >6 mois inactifs n'efface pas IA externe.",
+          "aliases": "analyse budget foyer, prévoir trésorerie, enregistrer échéances, gérer budgets, statut payé"
+        },
+        "es": {
+          "description": "Consulta saldos, ingresos/gastos, tarjetas, presupuestos, metas, préstamos y notas, compara períodos/filtra/estima flujo. Permisos separados cuotas/recurrentes; cambios limitados, marcar pagado/recibido y registrar factura pagada total requieren revisión/confirmación; crear/borrar presupuesto permiso nuevo y cada confirmación. Guía general sin acceso registros.",
+          "conditions": "Cuenta elegible/cupos. Sin mover fondos banco, comprar/vender inversiones, borrar transacciones ni exportar archivos. Borrar presupuesto no borra operaciones. Proyecciones no saldo bancario tiempo real ni garantía. Uso personal/Sync pago general distinto plan ficha; coste/región desconocidos.",
+          "data": "Política portuguesa pasa datos necesarios permitidos a IA externa, restringible por perfil/cuenta. Retención/entrenamiento según IA. Mia/Gemini plataforma y Pluggy Open Finance solo lectura aparte. Borrado general tras >6 meses inactivo no borra IA externa.",
+          "aliases": "análisis ingresos gastos hogar, prever flujo, registrar cuotas, presupuestos, registro pagado"
+        },
+        "de": {
+          "description": "Haushaltssalden, Einnahmen/Ausgaben, Karten, Budgets, Ziele, Kredite, Notizen abfragen, Perioden vergleichen/filtern/Cashflow schätzen. Separate Rechte Raten-/Dauereinträge; begrenzte Änderungen, bezahlt/erhalten markieren und vollständig bezahlte Rechnung buchen mit Prüfung/Bestätigung. Budget erstellen/einzeln löschen neue Erlaubnis und jedes Mal Bestätigung. Allgemeine Anleitung ohne Datenzugriff.",
+          "conditions": "Geeignetes Konto/Kontingente. Keine Bankgeldbewegung, Anlagehandel, Transaktionslöschung oder Dateiexport. Budgetlöschung löscht keine Transaktionen. Prognosen keine Echtzeitbanksalden/Garantie. Allgemeine Privatnutzung/Sync bezahlt getrennt vom Kartentarif; Kosten/Region unbekannt.",
+          "data": "Portugiesische Richtlinie nötige erlaubte Daten an externe KI, nach Profil/Konto begrenzbar. Speicherung/Training nach KI-Richtlinie. Plattform Mia/Gemini und Pluggy Nur-Lese-Open-Finance separat. Allgemeine Löschung nach >6 Monaten Inaktivität löscht externe KI-Daten nicht.",
+          "aliases": "Haushaltsfinanzanalyse, Cashflow-Prognose, Ratenbuchung, Budgetverwaltung, Bezahltstatus"
+        },
+        "pt": {
+          "description": "Consulta saldos, receitas/despesas, cartões, orçamentos, metas, empréstimos e notas, compara períodos/filtra/estima fluxo. Permissões separadas parceladas/recorrentes; alterações limitadas, marcar pago/recebido e registrar fatura integral paga exigem revisão/confirmação; criar/excluir orçamento individual nova permissão e cada confirmação. Guia geral sem acessar registros.",
+          "conditions": "Conta elegível/cotas. Sem movimentar fundos bancários, negociar investimentos, excluir transações ou exportar arquivos. Excluir orçamento não apaga transações. Projeções não saldo bancário tempo real/garantia. Uso pessoal/Sync pago geral distinto plano ficha; custo/região desconhecidos.",
+          "data": "Política portuguesa envia dados necessários permitidos à IA externa, limitável por perfil/conta. Retenção/treino conforme IA. Mia/Gemini plataforma e Pluggy Open Finance só leitura separados. Exclusão geral após >6 meses inativo não apaga IA externa.",
+          "aliases": "análise receitas despesas, previsão fluxo caixa, registro parcelado, gestão orçamento, registro pago"
+        },
+        "zh": {
+          "description": "查询家庭余额收支卡预算目标贷款备注、期间比较筛选现金流估算。另权限记录分期定期交易；有限修改、标已付已收、全额账单支付记账需审核确认；创建单个删除预算需新许可每次确认。一般指南无需记录访问。",
+          "conditions": "符合资格账户及额度。不移动银行资金、不投资交易、不删交易、不导出文件。删预算不删交易。预测非银行实时余额或保证。一般个人使用付费Sync与卡片套餐不同，费用地区未知。",
+          "data": "葡语政策将许可必要数据给外部AI，可按配置账户限制。接收后保存训练按AI政策。平台Mia/Gemini与Pluggy只读Open Finance另计。一般超过6个月未用删除非外部AI删除。",
+          "aliases": "家庭收支分析，现金流预测，分期记账，预算管理，已付记录"
+        },
+        "ko": {
+          "description": "가계 잔액·수입지출·카드·예산·목표·대출·메모 조회, 기간 비교/필터/현금흐름 추정. 별도 권한 분할·정기 거래 기록, 제한 수정·입출금 완료 표시·청구 전액 지급 기록 검토 확인 필요. 예산 생성/개별 삭제 신규 허가와 매번 확인. 일반 가이드는 기록 접근 불필요.",
+          "conditions": "적격 계정·한도. 은행 자금 이동·투자 거래·거래 삭제·파일 출력 불가. 예산 삭제 거래 삭제 아님. 추정은 실시간 은행 잔액/성과 보장 아님. 일반 개인용/유료 Sync와 카드 플랜 별도, 비용·지역 불명.",
+          "data": "포르투갈어 정책 허가된 필요 데이터를 외부 AI로, 프로필/계좌별 제한 가능. 수신 후 보관·학습 AI 정책. 본체 Mia/Gemini 및 Pluggy 읽기 전용 Open Finance 별도. 일반 6개월 초과 미사용 삭제 외부 AI 삭제 아님.",
+          "aliases": "가계 수입지출 분석, 현금흐름 예측, 분할 기록, 예산 관리, 지급 완료 기록"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1621行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
