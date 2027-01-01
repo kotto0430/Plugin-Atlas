@@ -1,0 +1,653 @@
+{
+  "schema_version": 1,
+  "batch": 715,
+  "created_at_jst": "2027-01-02T00:42:10.824+09:00",
+  "research_parent": "bb8aa674052d638876542cb5fd25b9d8223c04b8",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "映画購入価格の履歴・検索範囲とGoogle Play不一致、DJメタデータと音源取得・選曲担当へのメール共有、電子音楽の読取専用、クイズの秘密出題と履歴保持、VIP卓依頼と会場承認を分離。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/cheapcharts": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/cheapcharts",
+      "observation_type": "source_url_observation",
+      "name": "CheapCharts",
+      "provider": "CheapCharts",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/cheapcharts",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2116_2026-12-24.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/cheapcharts",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/cheapcharts_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.1",
+          "provider": "CheapCharts"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.cheapcharts.com/us/privacy-policy-chatgpt",
+        "https://www.cheapcharts.com/us/terms-chatgpt"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p05l03",
+        "name": "CheapCharts",
+        "position": 2620,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "映画・TVシーズンの購入価格、値引き、Apple TV/iTunesの過去最安・履歴、売れ筋、SD/HD/4K等の推薦。公開検索は無登録。本人アカウント連携で希望・所有・独自リスト、価格通知、ストア国を読み書き。",
+          "conditions": "購入・レンタル・再生なし。Amazon価格は米独のみ、履歴iTunesのみ。カードのGoogle Playは専用規約の無認証対象列挙になく実対応未確認。価格変動、外部店で確定。大量自動アクセス禁止。",
+          "data": "10月専用方針：検索語・ID・リスト名・国・技術情報を受領、連携時リスト・操作結果をOpenAIへ返す（メール・端末IDなし）。外部OAuth、会話全体は受領せず。アクセストークン60分、更新最大30日・絶対180日、ハッシュ後処理30日等。技術ログ固定期限なし。解除後も既送結果残存、パスワード変更だけでは無効化されない。",
+          "aliases": "映画 購入価格 値引き 最安履歴 ほしい物リスト"
+        },
+        "en": {
+          "description": "Check movie/TV-season purchase prices, discounts, Apple TV/iTunes price history and historical lows, popularity and SD/HD/4K recommendations. Public search without registration; linked personal account reads/writes wishlists, owned/custom lists, alerts and store country.",
+          "conditions": "No buying, renting or playback. Amazon prices US/Germany only; history iTunes only. Card mentions Google Play but unauthenticated store list in connector terms omits it; actual support unverified. Prices change, confirmed externally. Bulk automated access prohibited.",
+          "data": "October connector policy receives queries, IDs, list names, country and technical data; linked lists/results returned to OpenAI, without email/device ID. External OAuth, no entire conversation. Access 60 min, renewal max 30 days/absolute 180 days, hash post-processing e.g.30 days. No fixed technical-log period. Disconnect leaves prior results; password change alone does not revoke link.",
+          "aliases": "movie purchase prices discounts historical lows wishlists"
+        },
+        "eo": {
+          "description": "Kontroli aĉetprezojn de filmoj/TV-sezonoj, rabatojn, prezohistorion kaj minimumojn de Apple TV/iTunes, popularecon kaj SD/HD/4K-rekomendojn. Publika serĉo sen registriĝo; ligita persona konto legas/skribas dezirlistojn, posedatajn/proprajn listojn, atentigojn kaj vendejlandon.",
+          "conditions": "Neniu aĉeto, luo aŭ reprodukto. Amazon-prezoj nur Usono/Germanio; historio nur iTunes. Karto mencias Google Play sed senrajtila listo en konektilaj kondiĉoj ne; subteno nekontrolita. Prezoj ŝanĝiĝas, ekstere konfirmataj. Amasa aŭtomata aliro malpermesita.",
+          "data": "Oktobra konektila politiko ricevas serĉojn, ID-ojn, listnomojn, landon kaj teknikajn datumojn; ligitaj listoj/rezultoj al OpenAI sen retpoŝto/aparata ID. Ekstera OAuth, ne tuta konversacio. Aliro 60 min, renovigo maks.30 tagoj/absoluta180 tagoj, haketa posttraktado ekz.30 tagoj. Neniu fiksa protokolperiodo. Malkonekto lasas jamajn rezultojn; pasvortŝanĝo sola ne nuligas ligon.",
+          "aliases": "filmoj aĉetprezoj rabatoj prezohistorio dezirlistoj"
+        },
+        "fr": {
+          "description": "Consulter prix d'achat films/saisons TV, réductions, historiques et minima Apple TV/iTunes, popularité et recommandations SD/HD/4K. Recherche publique sans inscription ; compte lié lit/modifie envies, achats/listes personnalisées, alertes et pays boutique.",
+          "conditions": "Ni achat, location ni lecture. Prix Amazon États-Unis/Allemagne seulement, historique iTunes seulement. Fiche cite Google Play absent de la liste sans authentification des conditions dédiées ; support non vérifié. Prix variables confirmés ailleurs. Accès automatisé massif interdit.",
+          "data": "Politique connecteur octobre : requêtes, ID, noms de listes, pays, données techniques ; listes/résultats liés renvoyés à OpenAI sans adresse e-mail/ID appareil. OAuth externe, pas conversation entière. Accès 60 min, renouvellement max30 j/absolu180 j, post-traitement des hachages p.ex.30 j. Pas de durée fixe logs techniques. Déconnexion laisse résultats antérieurs ; changement de mot de passe seul ne révoque pas liaison.",
+          "aliases": "films prix achat réductions historique minima listes envies"
+        },
+        "es": {
+          "description": "Consultar precios de compra películas/temporadas TV, descuentos, historial y mínimos Apple TV/iTunes, popularidad y recomendaciones SD/HD/4K. Búsqueda pública sin registro; cuenta vinculada lee/escribe deseos, compras/listas propias, avisos y país tienda.",
+          "conditions": "No compra, alquiler ni reproducción. Precios Amazon solo EE.UU./Alemania; historial iTunes únicamente. Ficha cita Google Play ausente de listado sin autenticación de términos propios; soporte sin verificar. Precios variables confirmados externamente. Acceso automatizado masivo prohibido.",
+          "data": "Política específica octubre: consultas, ID, nombres listas, país y datos técnicos; listas/resultados vinculados devueltos a OpenAI sin correo/ID dispositivo. OAuth externo, no conversación entera. Acceso 60 min, renovación máx30 d/absoluto180 d, tratamiento posterior hash p.ej.30 d. Logs técnicos sin plazo fijo. Desconexión deja resultados previos; cambiar contraseña solo no revoca vínculo.",
+          "aliases": "películas precios compra descuentos historial mínimos deseos"
+        },
+        "de": {
+          "description": "Kaufpreise für Filme/TV-Staffeln, Rabatte, Apple-TV/iTunes-Preisverlauf und Tiefstpreise, Beliebtheit und SD/HD/4K-Empfehlungen. Öffentliche Suche ohne Registrierung; verbundenes eigenes Konto liest/schreibt Wunsch-, Besitz-/eigene Listen, Preisalarme und Store-Land.",
+          "conditions": "Kein Kauf, Leihen oder Abspielen. Amazon-Preise nur USA/Deutschland, Verlauf nur iTunes. Karte nennt Google Play, in Liste ohne Anmeldung der Connector-AGB fehlt es; Unterstützung ungeprüft. Preise variabel, extern bestätigt. Massenautomatisierung verboten.",
+          "data": "Connector-Richtlinie Oktober: Suchbegriffe, IDs, Listennamen, Land und technische Daten; verbundene Listen/Ergebnisse an OpenAI ohne E-Mail/Geräte-ID. Externes OAuth, nicht ganzer Chat. Zugriff60 min, Erneuerung max30 Tage/absolut180 Tage, Hash-Nachverarbeitung z.B.30 Tage. Technische Logs ohne feste Frist. Trennen lässt frühere Ergebnisse bestehen; Passwortwechsel allein widerruft Verbindung nicht.",
+          "aliases": "Filme Kaufpreise Rabatte Preisverlauf Tiefstpreise Wunschliste"
+        },
+        "pt": {
+          "description": "Consultar preços de compra filmes/temporadas TV, descontos, histórico e mínimos Apple TV/iTunes, popularidade e recomendações SD/HD/4K. Busca pública sem cadastro; conta vinculada lê/escreve desejos, compras/listas próprias, alertas e país loja.",
+          "conditions": "Sem compra, aluguel ou reprodução. Preços Amazon só EUA/Alemanha, histórico só iTunes. Ficha cita Google Play ausente da lista sem autenticação nos termos próprios; suporte não verificado. Preços variáveis, confirmação externa. Acesso automatizado maciço proibido.",
+          "data": "Política específica outubro: consultas, IDs, nomes listas, país e dados técnicos; listas/resultados vinculados retornados à OpenAI sem e-mail/ID dispositivo. OAuth externo, não conversa inteira. Acesso60 min, renovação máx30 d/absoluto180 d, pós-processamento de hash ex.30 d. Logs técnicos sem prazo fixo. Desconexão mantém resultados anteriores; troca de senha só não revoga vínculo.",
+          "aliases": "filmes preços compra descontos histórico mínimos desejos"
+        },
+        "zh": {
+          "description": "查电影和剧集购买价、折扣、Apple TV/iTunes历史最低和价格走势、热门榜及SD/HD/4K推荐。公开搜索免注册，连接本人账号可读写心愿、已购自定义列表、降价提醒及商店国家。",
+          "conditions": "不购买租赁播放。Amazon价格仅美国德国，历史仅iTunes。卡片列Google Play但专用条款免认证商店清单未列，实际支持未核实。价格变动以外店为准，禁止大量自动访问。",
+          "data": "10月专用政策接收搜索词ID列表名国家技术信息；连接后列表及操作结果返OpenAI，不含邮箱设备ID。外部OAuth，不收完整对话。访问60分钟，刷新最长30天绝对180天，哈希后处理如30天。技术日志无固定期限。断开不清除已送结果，仅改密码不撤销连接。",
+          "aliases": "电影 购买价 折扣 历史最低 心愿列表"
+        },
+        "ko": {
+          "description": "영화·TV 시즌 구매가·할인, Apple TV/iTunes 역대 최저·이력, 인기와 SD/HD/4K 추천. 공개 검색 가입 불필요, 본인 계정 연동 희망·보유·맞춤 목록, 가격 알림·스토어 국가 읽기/쓰기.",
+          "conditions": "구매·대여·재생 없음. Amazon 가격 미국·독일만, 이력 iTunes만. 카드 Google Play 언급하나 전용 약관 비인증 대상 목록 없음, 실제 지원 미확인. 가격 변동 외부 스토어 확정, 대량 자동 접근 금지.",
+          "data": "10월 전용 정책 검색어·ID·목록명·국가·기술정보 수신, 연결 목록·결과 OpenAI 반환(이메일·기기 ID 제외). 외부 OAuth, 전체 대화 미수신. 액세스60분, 갱신 최대30일/절대180일, 해시 후처리 예30일. 기술 로그 고정기간 없음. 해제 후 기존 결과 남으며 비밀번호 변경만으로 연동 해제 안 됨.",
+          "aliases": "영화 구매가 할인 역대 최저 위시리스트"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "Google Playの無認証検索対象は公式カードと専用規約の列挙に差があり未確認。",
+        "source_paths": [
+          "inventory/roster_audits/official_description_full_body_recheck_2116_2026-12-24.json",
+          "inventory/plugin_details/cheapcharts_2026-12-08.json"
+        ]
+      }
+    },
+    "https://chatgpt.com/plugins/bangerz-army": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/bangerz-army",
+      "observation_type": "source_url_observation",
+      "name": "Bangerz Army",
+      "provider": "Bangerz Army",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/bangerz-army?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2128_2026-12-24.json",
+          "index": 7,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/bangerz-army?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/bangerz-army_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Bangerz Army"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://bangerz-army.com/privacy-policy/",
+        "https://bangerz-army.com/terms-and-conditions/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p05l06",
+        "name": "Bangerz Army",
+        "position": 2623,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "DJ向けレコードプールの曲メタデータ・リクエスト一覧（手書き画像含む）照合、曲名・作者・ジャンル・BPM・調・版・年、類似・新着・取得履歴・クレート内未取得曲。クレート作成・追加・公開リンク。",
+          "conditions": "Foundersまたは招待会員認証、他会員は案内。18歳以上。購入・削除・音源ダウンロード不可、外部サイト別。契約・MCP料金未確認。音源未取得。",
+          "data": "11/7専用節2.8：アカウントID・検索文最大200字・条件・件数・クレート・照合名/催事日等保持。未収録曲名と登録メールは選曲担当へ。主要記録400日、初回接続日はアカウント存続中。切断は削除でなく、アカウント削除後も選曲依頼/問い合わせは別途削除申請。Webユーザー名付き公開と任意設定別。",
+          "aliases": "DJ レコードプール BPM 調 曲検索 クレート"
+        },
+        "en": {
+          "description": "Search DJ record-pool track metadata and match request lists including handwritten images; title, artist, genre, BPM, key, version, year, similar/new tracks, download history and missing downloads in crates. Create/add crates and public links.",
+          "conditions": "Founders or invited member authentication; other members directed to signup. 18+. No purchase, deletion or audio download; external site separate. Subscription/connector price unverified. No audio retrieved.",
+          "data": "Nov 7 dedicated section 2.8 retains account ID, query up to 200 chars, filters/result counts, crates, matched titles/event dates etc. Missing titles sent with registered email to music curators. Main logs 400 days, first connection date for account lifetime. Disconnect not deletion; music requests/inquiries need separate removal request even after account deletion. Web username-linked crate publication/settings separate.",
+          "aliases": "DJ record pool BPM key track search crates"
+        },
+        "eo": {
+          "description": "Serĉi muzikpecajn metadatumojn en DJ-rekordpoolo kaj kongruigi petlistojn inkluzive manskribitajn bildojn; titolo, artisto, ĝenro, BPM, tonalo, versio, jaro, similaj/novaj pecoj, elŝuthistorio kaj mankantaj elŝutoj en kolektoj. Krei/aldoni kolektojn kaj publikajn ligojn.",
+          "conditions": "Aŭtentigo por Founders aŭ invititaj membroj; aliaj direktataj al aliĝo. 18+. Neniu aĉeto, forigo aŭ sonelŝuto; ekstera retejo aparta. Abonprezo/konektilkotizo nekontrolitaj. Neniu sono prenita.",
+          "data": "Specifa sekcio 2.8 de 7 novembro konservas kont-ID, serĉon ĝis200 signoj, filtrilojn/nombrojn, kolektojn, titolojn/eventdatojn ktp. Mankantaj titoloj kun registrita retpoŝto al muzikselektiloj. Ĉefaj protokoloj400 tagoj, unua konekto dum kontvivo. Malkonekto ne forigo; muzikpetoj/demandoj bezonas apartan forigpeton eĉ post kontforigo. Reta publikigo kun uzantnomo kaj agordoj apartaj.",
+          "aliases": "DJ rekordpoolo BPM tonalo muzikserĉo kolektoj"
+        },
+        "fr": {
+          "description": "Recherche métadonnées de morceaux de pool DJ, rapprochement de listes de demandes dont images manuscrites ; titre, artiste, genre, BPM, tonalité, version, année, similaires/nouveautés, historique téléchargements et manquants en crates. Création/ajout de crates et liens publics.",
+          "conditions": "Authentification Founders ou membre invité, autres orientés vers adhésion. 18+. Ni achat, suppression ni téléchargement audio ; site externe distinct. Tarifs abonnement/connecteur non vérifiés. Aucun audio récupéré.",
+          "data": "Section dédiée 2.8 du 7 nov. conserve ID compte, requête max200 caractères, filtres/nombre résultats, crates, titres rapprochés/dates événements etc. Titres absents avec e-mail inscrit aux curateurs. Journaux principaux400 j, première connexion durée du compte. Déconnexion n'efface pas ; demandes musicales/questions nécessitent suppression séparée même après compte supprimé. Publication web liée au nom utilisateur/réglages distincts.",
+          "aliases": "DJ pool musique BPM tonalité recherche morceaux crates"
+        },
+        "es": {
+          "description": "Buscar metadatos de temas del pool DJ y cotejar listas de peticiones incluidas fotos manuscritas; título, artista, género, BPM, tonalidad, versión, año, similares/nuevos, historial y descargas faltantes en crates. Crear/añadir crates y enlaces públicos.",
+          "conditions": "Autenticación Founders o invitado, otros dirigidos a alta. 18+. Sin compra, borrado ni descarga de audio; sitio externo aparte. Precios suscripción/conector sin verificar. Audio no obtenido.",
+          "data": "Sección 2.8 específica 7 nov. retiene ID cuenta, consulta máx200 caracteres, filtros/recuentos, crates, títulos/fechas eventos etc. Títulos ausentes con correo registrado enviados a curadores. Logs principales400 días, fecha primera conexión durante vida cuenta. Desconectar no borra; peticiones musicales/consultas requieren solicitud separada incluso tras borrar cuenta. Publicación web con usuario y ajustes aparte.",
+          "aliases": "DJ pool música BPM tonalidad búsqueda temas crates"
+        },
+        "de": {
+          "description": "DJ-Record-Pool-Trackmetadaten suchen und Wunschlisten inkl. handschriftlicher Bilder abgleichen; Titel, Künstler, Genre, BPM, Tonart, Version, Jahr, ähnliche/neue Tracks, Downloadverlauf und fehlende Downloads in Crates. Crates erstellen/ergänzen und öffentliche Links.",
+          "conditions": "Founders- oder Einladungsmitglied-Anmeldung, andere zur Mitgliedschaft geführt. Ab18. Kein Kauf, Löschen oder Audiodownload; externe Seite separat. Abo-/Connectorpreise ungeprüft. Kein Audio abgerufen.",
+          "data": "Spezialabschnitt2.8 vom7.11.: Konto-ID, Suche bis200 Zeichen, Filter/Trefferzahl, Crates, abgeglichene Titel/Eventdaten usw. Fehlende Titel mit registrierter E-Mail an Musikredaktion. Hauptlogs400 Tage, Erstverbindung während Kontobestand. Trennen ist keine Löschung; Musikwünsche/Anfragen auch nach Kontolöschung separat löschen lassen. Web-Veröffentlichung mit Nutzernamen/Einstellungen separat.",
+          "aliases": "DJ Record Pool BPM Tonart Tracksuche Crates"
+        },
+        "pt": {
+          "description": "Buscar metadados de faixas do pool DJ, conferir listas de pedidos inclusive imagens manuscritas; título, artista, gênero, BPM, tom, versão, ano, similares/novidades, histórico e downloads faltantes em crates. Criar/adicionar crates e links públicos.",
+          "conditions": "Autenticação Founders ou convidado, demais encaminhados à adesão. 18+. Sem compra, exclusão ou download de áudio; site externo separado. Preços assinatura/conector não verificados. Sem áudio obtido.",
+          "data": "Seção específica2.8 de7/11 retém ID conta, busca até200 caracteres, filtros/contagens, crates, títulos/datas eventos etc. Faixas ausentes com e-mail cadastrado enviados a curadores. Logs principais400 dias, primeira conexão durante vida da conta. Desconectar não apaga; pedidos musicais/consultas precisam pedido de exclusão separado mesmo após excluir conta. Publicação web com nome usuário/configuração separada.",
+          "aliases": "DJ pool música BPM tonalidade busca faixas crates"
+        },
+        "zh": {
+          "description": "检索DJ曲库元数据，核对点歌列表含手写照片；标题艺人流派BPM调性版本年份、相似新曲、下载历史及crate未下载曲目。创建追加crate与公开链接。",
+          "conditions": "Founders或受邀会员认证，其他会员引导加入。18岁以上。不购买删除下载音频，外部站另计。订阅连接费用未核实，未获取音频。",
+          "data": "11月7日专用2.8节保留账号ID、最多200字符查询、筛选结果数、crate、核对标题活动日期等。未收录曲名及注册邮箱发给选曲人员。主要记录400天、首次连接日期随账号存续。断开非删除，注销后点歌咨询仍需另行申请清除。网页用户名公开及可选设置另计。",
+          "aliases": "DJ 曲库 BPM 调性 曲目搜索 crate"
+        },
+        "ko": {
+          "description": "DJ 레코드풀 곡 메타데이터 검색·요청 목록 손글씨 이미지 포함 대조. 제목·아티스트·장르·BPM·키·버전·연도·유사/신곡·다운로드 이력·crate 미다운로드 곡. crate 생성/추가 공개 링크.",
+          "conditions": "Founders 또는 초대 회원 인증, 다른 회원 가입 안내.18세 이상. 구매·삭제·음원 다운로드 없음, 외부 사이트 별개. 계약·연동 요금 미확인. 음원 미취득.",
+          "data": "11/7 전용2.8절 계정 ID, 검색 최대200자, 조건·결과수·crate·대조 제목/행사일 등 보관. 미수록 제목과 등록 이메일 선곡 담당 전달. 주요 기록400일, 첫 연결일 계정 존속 중. 해제는 삭제 아님, 계정 삭제 후에도 선곡 요청/문의 별도 삭제 신청. 웹 사용자명 공개·선택 설정 별개.",
+          "aliases": "DJ 레코드풀 BPM 키 곡 검색 crate"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/sway": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/sway",
+      "observation_type": "source_url_observation",
+      "name": "Sway",
+      "provider": "Sway SRL",
+      "version": "1.0.2",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/sway?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_846_2026-12-15.json",
+          "index": 6,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/sway?search=a&locale=id-ID",
+          "version": "1.0.2"
+        },
+        {
+          "path": "inventory/plugin_details/sway_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.2",
+          "provider": "Sway SRL"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "unretrieved_provider_candidates": [
+        {
+          "url": "https://mcp.sway.events/terms",
+          "scope": "本文取得不可"
+        },
+        {
+          "url": "https://mcp.sway.events/privacy",
+          "scope": "本文取得不可"
+        }
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p05l09",
+        "name": "Sway",
+        "position": 2626,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "電子音楽イベントを地域・ジャンル・日付で検索し、出演者、会場、券種・価格、アーティスト、主催者を表示。",
+          "conditions": "無登録の公開カタログ閲覧のみ。公開・情報変更・券購入なし。外部チケットサイト別。対象地域、料金、更新頻度未確認。",
+          "data": "カードは個人情報を公開しないと説明。規約・方針リンク先本文取得不可、検索ログ・保持未確認。",
+          "aliases": "電子音楽 イベント 出演者 会場 チケット"
+        },
+        "en": {
+          "description": "Find electronic music events by region, genre and date; view performers, venues, ticket types/prices, artists and promoters.",
+          "conditions": "Public catalogue read-only without registration. No publishing, editing or buying tickets; external ticket site separate. Regions, fees and refresh frequency unverified.",
+          "data": "Card says personal data is not exposed. Terms/privacy body unavailable; search logs and retention unverified.",
+          "aliases": "electronic music events artists venues tickets"
+        },
+        "eo": {
+          "description": "Trovi elektronikmuzikajn eventojn laŭ regiono, ĝenro kaj dato; vidi artistojn, ejojn, biletotipojn/prezojn kaj organizantojn.",
+          "conditions": "Publika nurlega katalogo sen registriĝo. Neniu publikigo, redaktado aŭ biletaĉeto; ekstera biletvendejo aparta. Regionoj, kotizoj kaj ĝisdatigo nekontrolitaj.",
+          "data": "Karto deklaras ne publikigi personajn datumojn. Kondiĉoj/privateca teksto neatingeblaj; serĉprotokoloj kaj konservado nekontrolitaj.",
+          "aliases": "elektronika muziko eventoj artistoj ejoj biletoj"
+        },
+        "fr": {
+          "description": "Trouver événements de musique électronique par région, genre et date ; artistes, lieux, types/prix billets et promoteurs.",
+          "conditions": "Catalogue public en lecture seule sans inscription. Ni publication, modification ni achat ; billetterie externe distincte. Régions, tarifs, fréquence non vérifiés.",
+          "data": "Fiche indique ne pas exposer les données personnelles. Texte conditions/confidentialité inaccessible ; journaux et conservation non vérifiés.",
+          "aliases": "musique électronique événements artistes lieux billets"
+        },
+        "es": {
+          "description": "Buscar eventos de música electrónica por zona, género y fecha; artistas, recintos, tipos/precios de entradas y promotores.",
+          "conditions": "Catálogo público solo lectura sin registro. Sin publicar, editar ni comprar entradas; sitio externo aparte. Regiones, tarifas y actualización sin verificar.",
+          "data": "Ficha dice no exponer datos personales. Texto términos/privacidad inaccesible; registros y retención sin verificar.",
+          "aliases": "música electrónica eventos artistas recintos entradas"
+        },
+        "de": {
+          "description": "Elektronische Musikveranstaltungen nach Region, Genre und Datum suchen; Künstler, Veranstaltungsorte, Ticketarten/-preise und Veranstalter anzeigen.",
+          "conditions": "Öffentlicher Nur-Lese-Katalog ohne Anmeldung. Kein Veröffentlichen, Bearbeiten oder Ticketkauf; externer Ticketshop separat. Regionen, Gebühren, Aktualisierung ungeprüft.",
+          "data": "Karte erklärt keine Offenlegung personenbezogener Daten. AGB/Datenschutztext nicht abrufbar; Suchlogs und Aufbewahrung ungeprüft.",
+          "aliases": "elektronische Musik Events Künstler Veranstaltungsorte Tickets"
+        },
+        "pt": {
+          "description": "Buscar eventos de música eletrônica por região, gênero e data; artistas, locais, tipos/preços ingressos e promotores.",
+          "conditions": "Catálogo público somente leitura sem cadastro. Sem publicação, edição ou compra; bilheteria externa separada. Regiões, preços e atualização não verificados.",
+          "data": "Ficha diz não expor dados pessoais. Texto termos/privacidade inacessível; logs e retenção não verificados.",
+          "aliases": "música eletrônica eventos artistas locais ingressos"
+        },
+        "zh": {
+          "description": "按地区流派日期查电子音乐活动，显示艺人场地票种票价及主办方。",
+          "conditions": "免注册公开目录只读，不发布编辑购票，外部票务另计。地区费用更新频率未核实。",
+          "data": "卡片称不公开个人数据，条款和隐私正文无法取得，搜索日志和保留未核实。",
+          "aliases": "电子音乐 活动 艺人 场地 门票"
+        },
+        "ko": {
+          "description": "전자 음악 행사 지역·장르·날짜 검색, 출연·장소·티켓 종류/가격·아티스트·주최자 표시.",
+          "conditions": "가입 불필요 공개 카탈로그 읽기 전용. 공개·변경·티켓 구매 없음, 외부 티켓 사이트 별개. 지역·요금·업데이트 미확인.",
+          "data": "카드 개인정보 공개 안 한다고 설명. 약관·개인정보 본문 접근 불가, 검색 로그·보관 미확인.",
+          "aliases": "전자 음악 행사 아티스트 장소 티켓"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/playloop": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/playloop",
+      "observation_type": "source_url_observation",
+      "name": "Playloop",
+      "provider": "OÜ ootakorra",
+      "version": "0.1.1",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/playloop?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_789_2026-12-15.json",
+          "index": 6,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/playloop?search=a&locale=id-ID",
+          "version": "0.1.1"
+        },
+        {
+          "path": "inventory/plugin_details/playloop_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "0.1.1",
+          "provider": "OÜ ootakorra"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2520_2026-12-27.json",
+          "roster_id": "atlas-pdf-entertainment-p05l14",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://tryplayloop.com/terms/",
+        "https://tryplayloop.com/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p05l14",
+        "name": "Playloop",
+        "position": 2629,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "スマホで遊ぶクイズ会の部屋・問題を作成編集、過去ラウンドを検索再利用し、友人から問題を募る部屋を用意。",
+          "conditions": "参加・プレイは外部Playloop。カードは開始・進行、画像アップロード、決済なし。ホスト契約上限あり、料金・具体枠未確認。",
+          "data": "助手は他参加者の秘密の出題を読めないが、提供元は認可済み入力・問題データ受領。完了ゲーム履歴は時間で自動削除なし。技術ログ現在最大14日、問題本文等なし。削除後バックアップ最大7日。",
+          "aliases": "クイズ会 部屋 問題作成 友達 出題"
+        },
+        "en": {
+          "description": "Create/edit rooms and questions for phone-based group quizzes, search/reuse earlier rounds and prepare a room to collect questions from friends.",
+          "conditions": "Participation and play on external Playloop. Connector cannot start/run games, upload images or handle payment. Host contractual limits apply, price and exact quota unverified.",
+          "data": "Assistant cannot see other players' secret submissions, but provider receives authorized input/question data. Completed games retained as history without timed auto-deletion. Technical logs currently max14 days without question text etc.; post-deletion backups up to7 days.",
+          "aliases": "group quiz rooms question creation friends submissions"
+        },
+        "eo": {
+          "description": "Krei/redakti ĉambrojn kaj demandojn por grupaj telefonaj kvizoj, serĉi/reuzi antaŭajn rondojn kaj prepari ĉambron por amikaj demandoj.",
+          "conditions": "Partopreno kaj ludo ĉe ekstera Playloop. Konektilo ne startigas/gvidas ludojn, alŝutas bildojn aŭ pagas. Gastigantaj kontraktaj limoj; prezo kaj preciza kvoto nekontrolitaj.",
+          "data": "Asistanto ne vidas sekretajn kontribuojn de aliaj, sed provizanto ricevas rajtigitajn enigojn/demandojn. Finitaj ludoj restas historio sen laŭtempa aŭtomata forigo. Teknikaj protokoloj nun maks.14 tagoj sen demandteksto ktp.; sekurkopioj post forigo ĝis7 tagoj.",
+          "aliases": "grupa kvizo ĉambroj demandoj amikoj"
+        },
+        "fr": {
+          "description": "Créer/modifier salons et questions de quiz collectifs sur téléphone, rechercher/réutiliser manches précédentes, préparer salon de contributions d'amis.",
+          "conditions": "Participation/jeu sur Playloop externe. Connecteur ne lance ni mène jeu, ne téléverse images ni ne paie. Limites contractuelles hôte ; prix/quota précis non vérifiés.",
+          "data": "Assistant ne voit pas contributions secrètes des autres, mais fournisseur reçoit saisies autorisées/questions. Parties terminées conservées en historique sans suppression temporelle automatique. Logs techniques actuellement max14 j sans texte questions etc. ; sauvegardes après suppression max7 j.",
+          "aliases": "quiz collectif salons création questions amis contributions"
+        },
+        "es": {
+          "description": "Crear/editar salas y preguntas de concursos por móvil, buscar/reutilizar rondas anteriores y preparar sala para recibir preguntas de amigos.",
+          "conditions": "Participar/jugar en Playloop externo. Conector no inicia/dirige juego, sube imágenes ni paga. Límites contractuales anfitrión; precio/cupo exacto sin verificar.",
+          "data": "Asistente no ve aportaciones secretas ajenas, proveedor recibe entradas autorizadas/preguntas. Juegos terminados quedan en historial sin borrado automático temporal. Logs técnicos actualmente máx14 días sin texto preguntas etc.; copias tras borrado hasta7 días.",
+          "aliases": "quiz grupal salas crear preguntas amigos"
+        },
+        "de": {
+          "description": "Räume und Fragen für gemeinsame Smartphone-Quizrunden erstellen/bearbeiten, frühere Runden suchen/wiederverwenden, Raum für Fragen von Freunden vorbereiten.",
+          "conditions": "Teilnahme/Spiel extern in Playloop. Connector startet/leitet Spiele nicht, lädt keine Bilder hoch und zahlt nicht. Host-Vertragslimits; Preis/genaue Quote ungeprüft.",
+          "data": "Assistent sieht keine geheimen Beiträge anderer, Anbieter erhält autorisierte Eingaben/Fragen. Abgeschlossene Spiele verbleiben ohne zeitliche Autolöschung im Verlauf. Technische Logs derzeit max14 Tage ohne Fragetext usw.; Backups nach Löschung bis7 Tage.",
+          "aliases": "Gruppenquiz Räume Fragen erstellen Freunde"
+        },
+        "pt": {
+          "description": "Criar/editar salas e perguntas de quiz coletivo por celular, buscar/reusar rodadas anteriores e preparar sala para contribuições de amigos.",
+          "conditions": "Participação/jogo no Playloop externo. Conector não inicia/conduz jogos, envia imagens ou paga. Limites contratuais anfitrião; preço/cota exata não verificados.",
+          "data": "Assistente não vê contribuições secretas alheias, provedor recebe entradas autorizadas/perguntas. Jogos concluídos mantidos no histórico sem exclusão automática temporal. Logs técnicos atualmente máx14 dias sem texto perguntas etc.; backups após exclusão até7 dias.",
+          "aliases": "quiz coletivo salas criar perguntas amigos"
+        },
+        "zh": {
+          "description": "创建编辑手机群体问答游戏房间及题目，搜索复用往期轮次，准备房间收集朋友出题。",
+          "conditions": "参加游戏在外部Playloop，连接不启动主持游戏、不上传图片支付。主持合同限额，费用具体额度未核实。",
+          "data": "助手不能读其他玩家秘密出题，但服务商接收授权输入题目数据。已完成游戏作为历史无定时自动删除。技术日志目前最多14天不含题文等；删除后备份最多7天。",
+          "aliases": "群体问答 游戏房间 创建题目 朋友出题"
+        },
+        "ko": {
+          "description": "스마트폰 단체 퀴즈 방·문제 생성/편집, 과거 라운드 검색 재사용, 친구 문제 모집 방 준비.",
+          "conditions": "참가·플레이 외부 Playloop, 연동 게임 시작·진행·이미지 업로드·결제 없음. 호스트 계약 한도, 요금·정확한 한도 미확인.",
+          "data": "도우미는 타인 비밀 출제 못 읽지만 제공자 승인 입력·문제 데이터 수신. 완료 게임 기록 시간 경과 자동 삭제 없음. 기술 로그 현재 최대14일 문제 본문 등 제외, 삭제 후 백업 최대7일.",
+          "aliases": "단체 퀴즈 방 문제 만들기 친구 출제"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/zona": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/zona",
+      "observation_type": "source_url_observation",
+      "name": "ZONA",
+      "provider": "ZONA",
+      "version": "2.2.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/zona?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_888_2026-12-15.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/zona?locale=id-ID&search=a",
+          "version": "2.2.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/zona_2026-12-08.json",
+          "scope": "prior_same_slug_provider_different_version_not_current_or_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.1.0",
+          "provider": "ZONA",
+          "source_url": "https://chatgpt.com/plugins/zona?locale=id-ID"
+        }
+      ],
+      "provider_sources": [
+        "https://getzona.app/terms-conditions",
+        "https://getzona.app/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p05l17",
+        "name": "ZONA",
+        "position": 2632,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "マイアミのイベント・クラブ・入場券・VIP卓の候補、価格・リンクを検索。ニューヨークは掲載期間の催し、卓依頼は提供元アプリへ。",
+          "conditions": "VIP卓21歳以上、会場承認で成立。表示価格は最終料金でなく、NY期間・価格は変動。2.1.0→2.2.0機能差未検証。料金・取消条件未確認。",
+          "data": "外部購入・卓予約ではStripe決済。カード検索/依頼文と外部予約・支払データ保持は別。カード固有の保存未確認。",
+          "aliases": "マイアミ ニューヨーク ナイトライフ クラブ VIP卓 イベント"
+        },
+        "en": {
+          "description": "Find Miami nightlife events, clubs, entry tickets, VIP table options, prices and links. New York events within listed period; table requests in provider app.",
+          "conditions": "VIP tables 21+, venue confirmation required. Display price not final; NY availability period/prices vary. Version 2.1.0 to 2.2.0 feature changes unverified. Fees/cancellation terms unknown.",
+          "data": "External purchase/table reservations use Stripe. Connector search/request text distinct from external reservation/payment data retention. Connector-specific retention unverified.",
+          "aliases": "Miami New York nightlife clubs VIP tables events"
+        },
+        "eo": {
+          "description": "Trovi miamiajn noktovivajn eventojn, klubojn, enirbiletojn, VIP-tablojn, prezojn kaj ligojn. Novjorkaj eventoj en listigita periodo; tablopetoj en provizanta aplikaĵo.",
+          "conditions": "VIP-tabloj 21+, eja konfirmo necesa. Montrita prezo ne fina; NY-periodo/prezoj ŝanĝiĝas. Ŝanĝoj 2.1.0→2.2.0 nekontrolitaj. Kotizoj/nuligkondiĉoj nekonataj.",
+          "data": "Ekstera aĉeto/tablomendo uzas Stripe. Konektila serĉo/petoteksto aparta de ekstera rezerv-/pagodatenkonservado. Konektilspecifa konservado nekontrolita.",
+          "aliases": "Miamo Novjorko nokta vivo kluboj VIP-tabloj eventoj"
+        },
+        "fr": {
+          "description": "Trouver événements nocturnes, clubs, entrées, tables VIP, prix et liens à Miami. New York sur période affichée ; demandes de table via app fournisseur.",
+          "conditions": "Tables VIP 21+, confirmation du lieu requise. Prix affiché non final ; période NY/prix variables. Changements de fonctionnalités 2.1.0→2.2.0 non vérifiés. Frais/annulation inconnus.",
+          "data": "Achat/réservation externe via Stripe. Recherche/texte de demande connecteur distincts de conservation réservation/paiement externe. Rétention propre connecteur non vérifiée.",
+          "aliases": "Miami New York nightlife clubs tables VIP événements"
+        },
+        "es": {
+          "description": "Buscar eventos nocturnos, clubes, entradas, mesas VIP, precios y enlaces de Miami. Nueva York en periodo listado; solicitudes mesa en app proveedor.",
+          "conditions": "Mesas VIP 21+, requieren confirmación local. Precio mostrado no final; periodo NY/precios varían. Cambios 2.1.0→2.2.0 sin verificar. Tarifas/cancelación desconocidas.",
+          "data": "Compra/reserva externa mediante Stripe. Consulta/texto solicitud conector distinto de retención de reserva/pago externos. Retención propia conector sin verificar.",
+          "aliases": "Miami Nueva York vida nocturna clubes mesas VIP eventos"
+        },
+        "de": {
+          "description": "Miami-Nachtleben, Clubs, Eintrittskarten, VIP-Tische, Preise und Links suchen. New York für gelistete Zeiträume; Tischanfrage in Anbieter-App.",
+          "conditions": "VIP-Tische ab21, Bestätigung durch Veranstaltungsort nötig. Anzeige nicht Endpreis; NY-Zeitraum/Preise variabel. Funktionsänderungen 2.1.0→2.2.0 ungeprüft. Gebühren/Storno unbekannt.",
+          "data": "Externer Kauf/Tischreservierung via Stripe. Connector-Suche/Anfragetext von externer Reservierungs-/Zahlungsdatenspeicherung getrennt. Connector-spezifische Aufbewahrung ungeprüft.",
+          "aliases": "Miami New York Nachtleben Clubs VIP-Tische Veranstaltungen"
+        },
+        "pt": {
+          "description": "Buscar eventos noturnos, clubes, entradas, mesas VIP, preços e links de Miami. Nova York no período listado; pedidos mesa no app provedor.",
+          "conditions": "Mesas VIP 21+, confirmação do local necessária. Preço exibido não final; período NY/preços variáveis. Mudanças 2.1.0→2.2.0 não verificadas. Taxas/cancelamento desconhecidos.",
+          "data": "Compra/reserva externa via Stripe. Pesquisa/texto pedido conector distinto da retenção de reserva/pagamento externos. Retenção específica conector não verificada.",
+          "aliases": "Miami Nova York vida noturna clubes mesas VIP eventos"
+        },
+        "zh": {
+          "description": "查迈阿密夜生活活动、俱乐部、门票、VIP桌候选价格链接，纽约限所列期间活动，桌位请求转服务商应用。",
+          "conditions": "VIP桌21岁以上须场地方确认，展示价非最终价，纽约期间价格变动。2.1.0至2.2.0功能变化未核实，费用取消条件未知。",
+          "data": "外部购买桌位预约通过Stripe付款。连接搜索请求文本与外部预约支付数据保留不同，连接专用保存未核实。",
+          "aliases": "迈阿密 纽约 夜生活 俱乐部 VIP桌 活动"
+        },
+        "ko": {
+          "description": "마이애미 밤 행사·클럽·입장권·VIP 테이블 후보·가격·링크 검색. 뉴욕은 게시 기간 행사, 테이블 요청 제공자 앱.",
+          "conditions": "VIP 테이블21세 이상, 장소 승인 필요. 표시가 최종가 아님, 뉴욕 기간·가격 변동.2.1.0→2.2.0 기능차 미확인, 요금·취소 조건 불명.",
+          "data": "외부 구매·테이블 예약 Stripe 결제. 연동 검색/요청문과 외부 예약·결제 데이터 보관 별개. 연동 고유 보관 미확인.",
+          "aliases": "마이애미 뉴욕 나이트라이프 클럽 VIP 테이블 행사"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "2.1.0から2.2.0への変更内容未検証、旧版同一機能と断定しない。",
+        "source_paths": [
+          "inventory/roster_audits/official_description_full_body_recheck_888_2026-12-15.json",
+          "inventory/plugin_details/zona_2026-12-08.json"
+        ]
+      }
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を2633行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
