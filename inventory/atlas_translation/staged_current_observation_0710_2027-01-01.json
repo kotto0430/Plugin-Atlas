@@ -1,0 +1,636 @@
+{
+  "schema_version": 1,
+  "batch": 710,
+  "created_at_jst": "2027-01-01T23:52:33.707+09:00",
+  "research_parent": "42b71582e953d99cdd309ebd57793e9ae3448f63",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "アニメ公開情報と視聴履歴書込、ハロウィーン地図の公開住所と安全・別ブランド、FPSビデオゲーム操作推計と実機測定、攻略参照と別コンパニオン、スポーツセッション書込と外部招待を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/myanimetracker": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/myanimetracker",
+      "observation_type": "source_url_observation",
+      "name": "MyAnimeTracker",
+      "provider": "Justin Wright",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/myanimetracker?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_752_2026-12-14.json",
+          "index": 6,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/myanimetracker?search=a&locale=id-ID",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/myanimetracker_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.1",
+          "provider": "Justin Wright"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://myanimetracker.com/terms",
+        "https://myanimetracker.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p04l44",
+        "name": "MyAnimeTracker",
+        "position": 2569,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "アニメの公開順・観る順、アニオリ/フィラー、今週放送、話数・日付をあらすじ・画像なしで調査。一般向け作品に限定しアニメ公開DBとWikidataを出典表示。",
+          "conditions": "一般検索登録不要、リスト閲覧・シリーズ追加・視聴済み指定はアカウント必要。シーズン・映画をシリーズにまとめ、削除・上書きはしない。配信先リンク、日本放送網羅、料金・枠未確認。",
+          "data": "一般方針はリスト等をアカウントに関連付ける。公開放送検索と認証後履歴追加、外部AI会話保持を区別。連携専用ログ期間不明、ホスト共有別。",
+          "aliases": "アニメ観る順番 放送予定 話数 フィラー ネタバレなし 視聴記録"
+        },
+        "en": {
+          "description": "Look up anime release/viewing order, original/filler episodes, this week's airing, episode counts/dates without plot summaries or images. General-audience titles only, credits public anime database and Wikidata.",
+          "conditions": "Public search without registration; account for list reading, adding series and marking watched. Seasons/movies grouped by series, no deletion/overwrite. Streaming links, Japanese airing coverage, connector fees/quotas unverified.",
+          "data": "General policy associates lists with account. Distinguish public airing search, authenticated history writes and external AI chat retention. Dedicated log duration unknown; host sharing separate.",
+          "aliases": "anime viewing order airing schedule episode counts filler spoiler-free viewing tracker"
+        },
+        "eo": {
+          "description": "Konsulti animean eldon-/spektordon, originalajn/plenigajn epizodojn, ĉi-semajnajn elsendojn, epizodkvantojn/datojn sen intrigsummoj aŭ bildoj. Nur ĝeneralpublikaj titoloj, kreditas publikan animean DB kaj Wikidata.",
+          "conditions": "Publika serĉo sen registrado; konto por listlegado, seri-aldono kaj spektmarko. Sezonoj/filmoj grupigitaj laŭ serio, neniu forigo/superskribo. Elsendligiloj, japana elsenda kovrado, konektilprezoj/limigoj nekontrolitaj.",
+          "data": "Ĝenerala politiko ligas listojn al konto. Distingi publikan elsendserĉon, aŭtentikigitajn historiskribojn kaj eksteran AI-babilkonservadon. Speciala protokoldaŭro nekonata; gastiga kundivido aparta.",
+          "aliases": "animea spektordo elsendhoraro epizodkvanto pleniga epizodo senspoilera spektoregistro"
+        },
+        "fr": {
+          "description": "Consulter ordre sortie/visionnage anime, épisodes originaux/fillers, diffusion semaine, nombres/dates sans résumés ni images. Titres grand public uniquement, crédits base anime publique et Wikidata.",
+          "conditions": "Recherche publique sans inscription ; compte pour consulter listes, ajouter séries et marquer vus. Saisons/films regroupés par série, pas suppression/écrasement. Liens streaming, couverture japonaise, prix/quotas non vérifiés.",
+          "data": "Politique générale rattache listes au compte. Distinguer recherche diffusion publique, écritures historiques authentifiées et conservation chats IA externe. Durée logs dédiée inconnue ; partage hôte distinct.",
+          "aliases": "ordre visionnage anime calendrier diffusion épisodes filler sans spoiler suivi"
+        },
+        "es": {
+          "description": "Consultar orden estreno/visionado anime, episodios originales/relleno, emisión semana, número/fechas sin sinopsis ni imágenes. Solo títulos públicos generales, acredita base anime y Wikidata.",
+          "conditions": "Búsqueda pública sin registro; cuenta para ver listas, añadir series y marcar vistos. Temporadas/películas agrupadas, sin borrar/sobrescribir. Enlaces streaming, cobertura emisión japonesa, precios/cuotas sin verificar.",
+          "data": "Política general asocia listas a cuenta. Distinguir búsqueda emisión pública, escrituras historial autenticadas y retención chats IA externa. Plazo logs específico desconocido; compartir anfitrión separado.",
+          "aliases": "orden ver anime calendario emisión episodios relleno sin spoilers registro"
+        },
+        "de": {
+          "description": "Anime-Veröffentlichungs-/Sehreihenfolge, Original-/Fillerfolgen, Ausstrahlung dieser Woche, Folgenzahl/Datum ohne Handlung oder Bilder abfragen. Nur allgemein geeignete Titel, öffentliche Anime-DB und Wikidata als Quellen.",
+          "conditions": "Öffentliche Suche ohne Registrierung; Konto für Listenlesen, Serien hinzufügen und gesehen markieren. Staffeln/Filme nach Serie, kein Löschen/Überschreiben. Streaminglinks, japanische Sendeabdeckung, Gebühren/Limits ungeprüft.",
+          "data": "Allgemeine Richtlinie verknüpft Listen mit Konto. Öffentliche Sendeabfrage, autorisierte Verlaufsänderungen und externe KI-Chat-Aufbewahrung unterscheiden. Spezifische Logdauer unbekannt; Host-Weitergabe separat.",
+          "aliases": "Anime Sehreihenfolge Sendeplan Folgen Filler spoilerfrei Sehverlauf"
+        },
+        "pt": {
+          "description": "Consultar ordem estreia/visualização anime, episódios originais/filler, transmissão semana, quantidade/datas sem sinopse nem imagens. Só títulos público geral, credita base anime e Wikidata.",
+          "conditions": "Busca pública sem cadastro; conta para ver listas, adicionar séries e marcar vistos. Temporadas/filmes agrupados, sem excluir/sobrescrever. Links streaming, cobertura japonesa, taxas/cotas não verificados.",
+          "data": "Política geral associa listas à conta. Distinguir busca transmissão pública, escritas histórico autenticadas e retenção chats IA externo. Prazo logs específico desconhecido; compartilhamento anfitrião separado.",
+          "aliases": "ordem assistir anime calendário transmissão episódios filler sem spoilers registro"
+        },
+        "zh": {
+          "description": "查询动画发行观看顺序、原创及填充集、本周播出、集数日期，不提供剧情摘要图片。限一般向作品，注明公开动画数据库和Wikidata。",
+          "conditions": "公开查询无需注册，查看列表、添加系列、标已看需账号。季和电影按系列合并，不删除覆盖。流媒体链接、日本播出覆盖、连接费用额度未核实。",
+          "data": "通用政策将列表关联账号。区分公开播出搜索、认证后历史写入及外部AI聊天保留。专属日志期限未知，宿主共享另计。",
+          "aliases": "动画观看顺序 播出时间 集数 填充集 无剧透 观看记录"
+        },
+        "ko": {
+          "description": "애니 공개·시청 순서, 오리지널·필러 회차, 이번 주 방송, 회차·날짜를 줄거리·이미지 없이 조회한다. 일반 대상 작품 한정, 공개 애니 DB와 Wikidata 출처.",
+          "conditions": "공개 검색 등록 불필요, 목록 열람·시리즈 추가·시청완료 지정 계정 필요. 시즌·영화 시리즈 묶음, 삭제·덮어쓰기 없음. 스트리밍 링크·일본 방송 범위·요금·한도 미확인.",
+          "data": "일반 정책은 목록 등을 계정에 연결한다. 공개 방송 검색, 인증 후 기록 추가, 외부 AI 대화 보관 구분. 전용 로그 기간 불명, 호스트 공유 별개.",
+          "aliases": "애니 보는 순서 방송 일정 회차 필러 스포일러 없음 시청 기록"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/griezelgids": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/griezelgids",
+      "observation_type": "source_url_observation",
+      "name": "GriezelGids",
+      "provider": "GriezelGids",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-13",
+      "source_url": "https://chatgpt.com/plugins/griezelgids?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_619_2026-12-13.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-13",
+          "observed_source_url": "https://chatgpt.com/plugins/griezelgids?search=a&locale=id-ID",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/griezelgids_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.1",
+          "provider": "GriezelGids"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://griezelgids.nl/voorwaarden"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p04l46",
+        "name": "GriezelGids",
+        "position": 2571,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "オランダ・ベルギーの登録済みハロウィーン菓子配布・お化け屋敷・散策エリアを探し、地図・徒歩案内・印刷チラシ、自宅掲載案内。登録場所・日時のみ。",
+          "conditions": "無料、回答・チラシは蘭語/英語。見守り・安全保証なし、子どもの監督は保護者。自宅掲載の承認・本人確認、外部参加料・登録/利用枠未確認。Treat Trackerとは別カード。",
+          "data": "番地を回答に出さず提供元地図のみと説明するが地図は公開型近隣プラットフォーム。住所非公開の保証ではない。ハロウィーン後住所削除、正確な時期・会話/登録ログ保持未確認。ホスト共有別。",
+          "aliases": "ハロウィーンイベント オランダ ベルギー 地図 徒歩案内 チラシ"
+        },
+        "en": {
+          "description": "Find registered Halloween trick-or-treat events, haunted houses and walking areas in Netherlands/Belgium, maps, walking guidance, printable flyers and home-listing guidance. Registered places/times only.",
+          "conditions": "Free, answers/flyers Dutch or English. No supervision or safety guarantee; guardians responsible for children. Home listing approval/identity checks, external event fees and registration/use limits unverified. Separate card from Treat Tracker.",
+          "data": "Listing omits house numbers in answers but shows them on provider map, a public neighborhood platform. Not an address-confidentiality guarantee. Address deletion after Halloween; exact date and chat/registration log retention unverified. Host sharing separate.",
+          "aliases": "Halloween events Netherlands Belgium map walking directions flyers"
+        },
+        "eo": {
+          "description": "Trovi registritajn Haloven-dolĉaĵeventojn, hantitajn domojn kaj promenregionojn en Nederlando/Belgio, mapojn, piediran gvidadon, preseblajn flugfoliojn kaj hejmlistigadon. Nur registritaj lokoj/tempoj.",
+          "conditions": "Senpaga, respondoj/flugfolioj nederlandaj aŭ anglaj. Neniu superrigardo/sekurecgarantio; gepatroj respondecas pri infanoj. Hejmlistiga aprobo/identkontrolo, eksteraj eventkotizoj kaj registr/uzlimoj nekontrolitaj. Aparta karto de Treat Tracker.",
+          "data": "Karto preterlasas domnumerojn en respondoj sed montras en provizanta mapo, publika najbara platformo. Ne garantio de adresprivateco. Adresforigo post Haloveno; preciza dato kaj babil/registrprotokolkonservado nekontrolitaj. Gastiga kundivido aparta.",
+          "aliases": "Haloven-eventoj Nederlando Belgio mapo piedira gvidado flugfolioj"
+        },
+        "fr": {
+          "description": "Trouver événements Halloween enregistrés, maisons hantées et zones de promenade Pays-Bas/Belgique, carte, marche, flyers imprimables et guide d’inscription domicile. Lieux/heures enregistrés uniquement.",
+          "conditions": "Gratuit, réponses/flyers néerlandais ou anglais. Pas surveillance/garantie sécurité ; responsables des enfants. Approbation/identité domicile, coûts externes et limites non vérifiés. Fiche distincte de Treat Tracker.",
+          "data": "Numéros omis des réponses mais visibles carte fournisseur, plateforme publique de quartier. Pas garantie confidentialité adresse. Suppression après Halloween ; date précise et rétention logs chat/inscription non vérifiées. Partage hôte distinct.",
+          "aliases": "événements Halloween Pays-Bas Belgique carte itinéraire piéton flyers"
+        },
+        "es": {
+          "description": "Encontrar eventos Halloween registrados, casas encantadas y zonas paseo Países Bajos/Bélgica, mapas, rutas, folletos y guía publicar domicilio. Solo lugares/horas registrados.",
+          "conditions": "Gratis, respuestas/folletos neerlandés o inglés. Sin supervisión/garantía seguridad; tutores responsables niños. Aprobación/identidad domicilio, tasas externas y límites sin verificar. Ficha distinta Treat Tracker.",
+          "data": "Números casa omitidos en respuestas pero visibles mapa proveedor, plataforma pública vecinal. No garantiza privacidad domicilio. Borrado tras Halloween; fecha exacta y retención logs chat/registro sin verificar. Compartir anfitrión separado.",
+          "aliases": "eventos Halloween Países Bajos Bélgica mapa caminar folletos"
+        },
+        "de": {
+          "description": "Registrierte Halloween-Süßigkeiten-Events, Geisterhäuser und Spaziergebiete Niederlande/Belgien, Karten, Fußwege, Druckflyer und Wohnhaus-Listing-Hilfe. Nur registrierte Orte/Zeiten.",
+          "conditions": "Kostenlos, Antworten/Flyer Niederländisch oder Englisch. Keine Aufsicht/Sicherheitsgarantie; Sorgeberechtigte verantwortlich. Wohnhaus-Freigabe/Identprüfung, externe Kosten und Limits ungeprüft. Andere Karte als Treat Tracker.",
+          "data": "Hausnummern in Antworten ausgelassen, aber auf Anbieterkarte sichtbar, öffentliche Nachbarschaftsplattform. Keine Adressvertraulichkeitsgarantie. Adresslöschung nach Halloween; genaues Datum und Chat-/Registrierlogs ungeprüft. Host-Weitergabe separat.",
+          "aliases": "Halloween Veranstaltungen Niederlande Belgien Karte Fußwege Flyer"
+        },
+        "pt": {
+          "description": "Encontrar eventos Halloween cadastrados, casas assombradas e áreas passeio Países Baixos/Bélgica, mapas, caminhada, folhetos e guia listar casa. Só locais/horários cadastrados.",
+          "conditions": "Grátis, respostas/folhetos neerlandês ou inglês. Sem supervisão/garantia segurança; responsáveis pelas crianças. Aprovação/identidade casa, custos externos e limites não verificados. Ficha distinta Treat Tracker.",
+          "data": "Números casa omitidos respostas mas visíveis mapa fornecedor, plataforma pública vizinhança. Não garante privacidade endereço. Exclusão após Halloween; data exata e retenção logs chat/cadastro não verificadas. Compartilhamento anfitrião separado.",
+          "aliases": "eventos Halloween Países Baixos Bélgica mapa caminhada folhetos"
+        },
+        "zh": {
+          "description": "查找荷兰比利时已登记万圣节糖果活动、鬼屋散步区域，地图步行指引及可打印传单、住宅登记说明。只限已登记地点时段。",
+          "conditions": "免费，回答传单荷兰语或英语。无看护安全保证，监护人负责儿童。住宅发布批准身份验证、外部活动费及登记使用额度未核实。与Treat Tracker不同条目。",
+          "data": "称回答不显示门牌但提供方地图显示，该地图为公开社区平台，并非地址保密保证。万圣节后删除地址，具体日期、聊天登记日志期限未核实。宿主共享另计。",
+          "aliases": "万圣节活动 荷兰 比利时 地图 步行指引 传单"
+        },
+        "ko": {
+          "description": "네덜란드·벨기에 등록 핼러윈 사탕 행사·귀신의 집·산책 지역, 지도·도보 안내·인쇄 전단, 자택 등록 안내. 등록 장소·시각만.",
+          "conditions": "무료, 답변·전단 네덜란드어/영어. 감독·안전 보장 없음, 아동 보호자 책임. 자택 등록 승인·본인 확인, 외부 참가료·등록/이용 한도 미검증. Treat Tracker와 별도 카드.",
+          "data": "번지를 답변에서 제외하지만 제공자 지도 표시, 지도는 공개 지역 플랫폼. 주소 비공개 보장 아님. 핼러윈 후 주소 삭제, 정확한 날짜·대화/등록 로그 보관 미확인. 호스트 공유 별개.",
+          "aliases": "핼러윈 행사 네덜란드 벨기에 지도 도보 안내 전단"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "公開地図での住所表示・本人確認/削除の境界を実利用条件と照合するまで候補画面統合を保留。",
+        "source_paths": [
+          "inventory/roster_audits/official_description_full_body_recheck_619_2026-12-13.json",
+          "inventory/plugin_details/griezelgids_2026-12-08.json"
+        ]
+      }
+    },
+    "https://chatgpt.com/plugins/perfectsens": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/perfectsens",
+      "observation_type": "source_url_observation",
+      "name": "PerfectSens",
+      "provider": "Ömer Bilgin Bilgili",
+      "version": "1.0.3",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/perfectsens?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_783_2026-12-15.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/perfectsens?search=a&locale=id-ID",
+          "version": "1.0.3"
+        },
+        {
+          "path": "inventory/plugin_details/perfectsens_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.3",
+          "provider": "Ömer Bilgin Bilgili"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://perfectsens.com/terms/",
+        "https://perfectsens.com/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p04r01",
+        "name": "PerfectSens",
+        "position": 2572,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "FPSビデオゲーム間のマウス感度をcm/360で比較し、ブラウザー2D/3Dのゲーム操作テストと要約共有による比較を説明。",
+          "conditions": "例はValorant・CS2等のゲームのみ。利用者がDPIを入力、PCマウス・Pointer Lock必要、非対応ホストは外部実行。結果は推計で実機測定ではなくゲーム設定・機器変更なし。料金未確認。",
+          "data": "要求内容非保存・メモリ処理と説明するがウィジェットに設定・直近結果が残り得る。Google Fonts、基盤技術ログ、外部サイト解析別。ホスト会話共有別。",
+          "aliases": "FPSゲーム マウス感度比較 ゲーム操作テスト DPI ブラウザー"
+        },
+        "en": {
+          "description": "Compare mouse sensitivity across FPS video games using cm/360; browser 2D/3D game-control tests and comparing shared result summaries are described.",
+          "conditions": "Examples are video games such as Valorant and CS2. User enters DPI; desktop mouse and Pointer Lock required, unsupported hosts use external test. Estimates, not hardware measurements, no game-settings or device changes. Fees unverified.",
+          "data": "Says requests processed in memory without content retention; widget may retain settings/latest result. Google Fonts, infrastructure logs and external site analytics separate. Host chat sharing separate.",
+          "aliases": "FPS video games mouse sensitivity comparison game controls test DPI browser"
+        },
+        "eo": {
+          "description": "Kompari mus-sentemon inter FPS-videoludoj per cm/360; retumilaj 2D/3D-ludregiltestoj kaj komparo de kundividitaj resumoj priskribitaj.",
+          "conditions": "Ekzemploj nur videoludoj kiel Valorant kaj CS2. Uzanto enigas DPI; komputila muso kaj Pointer Lock bezonataj, nesubtenataj gastigantoj ekstera testo. Taksoj, ne aparataj mezuroj, neniu ŝanĝo de ludagordoj/aparatoj. Prezoj nekontrolitaj.",
+          "data": "Diras petojn prilabori en memoro sen enhavkonservado; fenestraĵo povas konservi agordojn/lasta rezulton. Google Fonts, infrastrukturaj protokoloj kaj ekstera reteja analitiko apartaj. Gastiga babilkundivido aparta.",
+          "aliases": "FPS-videoludoj mus-sentema komparo ludregiltesto DPI retumilo"
+        },
+        "fr": {
+          "description": "Comparer sensibilité souris entre jeux vidéo FPS en cm/360 ; tests commandes jeu navigateur 2D/3D et comparaison de résumés partagés décrits.",
+          "conditions": "Exemples jeux vidéo Valorant/CS2. DPI saisi ; souris ordinateur et Pointer Lock requis, test externe si hôte incompatible. Estimations, pas mesures matérielles, pas changement réglages jeu/appareil. Prix non vérifiés.",
+          "data": "Requêtes en mémoire sans conservation contenu selon fiche ; widget peut conserver réglages/résultat récent. Google Fonts, logs infrastructure et analytics site externe distincts. Partage chat hôte distinct.",
+          "aliases": "jeux vidéo FPS comparer sensibilité souris test commandes DPI navigateur"
+        },
+        "es": {
+          "description": "Comparar sensibilidad ratón entre videojuegos FPS por cm/360; pruebas controles juego navegador 2D/3D y comparar resúmenes compartidos descritos.",
+          "conditions": "Ejemplos videojuegos Valorant/CS2. Usuario introduce DPI; ratón PC y Pointer Lock necesarios, prueba externa si anfitrión incompatible. Estimaciones no medidas hardware, sin cambiar ajustes juego/dispositivo. Precios sin verificar.",
+          "data": "Afirma solicitudes en memoria sin retener contenido; widget puede guardar ajustes/último resultado. Google Fonts, logs infraestructura y analítica sitio externo separados. Compartir chat anfitrión separado.",
+          "aliases": "videojuegos FPS comparar sensibilidad ratón prueba controles DPI navegador"
+        },
+        "de": {
+          "description": "Mausempfindlichkeit zwischen FPS-Videospielen per cm/360 vergleichen; 2D/3D-Browser-Spielsteuerungstests und Vergleich geteilter Ergebniszusammenfassungen beschrieben.",
+          "conditions": "Beispiele Videospiele Valorant/CS2. Nutzer gibt DPI ein; Desktopmaus und Pointer Lock nötig, bei inkompatiblem Host externer Test. Schätzungen, keine Hardwaremessung, keine Spiel-/Geräteeinstellungsänderung. Preise ungeprüft.",
+          "data": "Anfragen laut Beschreibung im Speicher ohne Inhaltsaufbewahrung; Widget kann Einstellungen/letztes Ergebnis speichern. Google Fonts, Infrastruktur-Logs und externe Websiteanalyse separat. Host-Chatweitergabe separat.",
+          "aliases": "FPS Videospiele Mausempfindlichkeit vergleichen Spielsteuerungstest DPI Browser"
+        },
+        "pt": {
+          "description": "Comparar sensibilidade mouse entre jogos FPS por cm/360; testes controles jogo navegador 2D/3D e comparação de resumos compartilhados descritos.",
+          "conditions": "Exemplos jogos Valorant/CS2. Usuário insere DPI; mouse PC e Pointer Lock necessários, teste externo se anfitrião incompatível. Estimativas, não medições hardware, sem alterar ajustes jogo/dispositivo. Preços não verificados.",
+          "data": "Declara solicitações em memória sem reter conteúdo; widget pode guardar ajustes/último resultado. Google Fonts, logs infraestrutura e análise site externo separados. Compartilhamento chat anfitrião separado.",
+          "aliases": "jogos FPS comparar sensibilidade mouse teste controles DPI navegador"
+        },
+        "zh": {
+          "description": "按cm/360比较FPS电子游戏间鼠标灵敏度，介绍浏览器2D/3D游戏操作测试及分享结果摘要比较。",
+          "conditions": "例为Valorant及CS2电子游戏。用户输入DPI，需桌面鼠标与Pointer Lock，不兼容宿主用外部测试。结果估计非硬件测量，不改游戏设置设备。费用未核实。",
+          "data": "称请求内存处理不保留内容；组件可能留设置及最近结果。Google Fonts、基础技术日志及外部网站分析另计。宿主聊天共享另计。",
+          "aliases": "FPS电子游戏 鼠标灵敏度比较 游戏操作测试 DPI 浏览器"
+        },
+        "ko": {
+          "description": "FPS 비디오 게임 간 마우스 감도를 cm/360으로 비교하고 브라우저 2D/3D 게임 조작 테스트와 결과 요약 공유 비교를 설명한다.",
+          "conditions": "예시는 Valorant·CS2 게임. 이용자 DPI 입력, 데스크톱 마우스·Pointer Lock 필요, 호스트 미지원 시 외부 테스트. 추정값이며 하드웨어 측정·게임 설정/기기 변경 아님. 요금 미확인.",
+          "data": "요청 내용 미보관·메모리 처리 설명, 위젯 설정·최신 결과 남을 수 있음. Google Fonts·기반 기술 로그·외부 사이트 분석 별개. 호스트 대화 공유 별개.",
+          "aliases": "FPS 비디오 게임 마우스 감도 비교 게임 조작 테스트 DPI 브라우저"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/software-notion": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/software-notion",
+      "observation_type": "source_url_observation",
+      "name": "Software Notion",
+      "provider": "Software Notion",
+      "version": "1.0.6",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/software-notion?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_832_2026-12-15.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/software-notion?search=a&locale=id-ID",
+          "version": "1.0.6"
+        },
+        {
+          "path": "inventory/plugin_details/software-notion_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.6",
+          "provider": "Software Notion"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2520_2026-12-27.json",
+          "roster_id": "atlas-pdf-entertainment-p04r02",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://software-notion.de/mcp/terms",
+        "https://software-notion.de/mcp/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p04r02",
+        "name": "Software Notion",
+        "position": 2573,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ゼルダ、Elden Ring、モンハン等対応ゲームの収集物、地域、クエスト、敵、装備、レシピを独自攻略データで参照。最大20言語のゲーム内公式名と攻略コンパニオンリンク。",
+          "conditions": "正確な地図位置・画像・進捗・チェックリストは別アプリ。未発売表示は利用可能とは扱わない。非公式・アカウント不要・読取専用。料金、作品版・更新・外部条件未確認。",
+          "data": "カードは照会を保存しないと説明するが別コンパニオン機能・ホスト会話保持とは別。連携固有の技術ログ・保持は未確認。",
+          "aliases": "ゲーム攻略検索 ゼルダ エルデンリング モンハン 収集物 クエスト 装備名"
+        },
+        "en": {
+          "description": "Look up collectibles, regions, quests, enemies, gear and recipes for supported Zelda, Elden Ring, Monster Hunter and other games using independent guide data. Official in-game names in up to 20 languages and companion links.",
+          "conditions": "Exact map locations, images, progress/checklists in separate apps. Unreleased listed products not assumed available. Unofficial, no account, read-only. Fees, game editions, updates and external conditions unverified.",
+          "data": "Listing says queries not stored, distinct from separate companion functions and host chat retention. Connector-specific technical logs/retention unverified.",
+          "aliases": "game guide lookup Zelda Elden Ring Monster Hunter collectibles quests item names"
+        },
+        "eo": {
+          "description": "Konsulti kolektaĵojn, regionojn, taskojn, malamikojn, ekipaĵon kaj receptojn por subtenataj Zelda, Elden Ring, Monster Hunter kaj aliaj ludoj per sendependaj gviddatumoj. Oficialaj enludaj nomoj en ĝis 20 lingvoj kaj kunulaplikaĵaj ligiloj.",
+          "conditions": "Precizaj maplokoj, bildoj, progreso/kontrollistoj en apartaj aplikaĵoj. Ne supozi ankoraŭ neeldonitajn produktojn haveblaj. Neoficiala, sen konto, nurlega. Prezoj, ludeldonoj, ĝisdatigoj kaj eksteraj kondiĉoj nekontrolitaj.",
+          "data": "Listigo diras ne konservi serĉojn, aparte de kunulaj funkcioj kaj gastiga babilkonservado. Specifaj teknikaj protokoloj/konservado nekontrolitaj.",
+          "aliases": "ludgvidserĉo Zelda Elden Ring Monster Hunter kolektaĵoj taskoj objektnomoj"
+        },
+        "fr": {
+          "description": "Consulter collectibles, régions, quêtes, ennemis, équipement et recettes pour Zelda, Elden Ring, Monster Hunter et autres jeux pris en charge via données guides indépendantes. Noms en jeu officiels jusqu’à 20 langues et liens compagnons.",
+          "conditions": "Positions carte exactes, images, progression/listes dans apps séparées. Produits non sortis non supposés disponibles. Non officiel, sans compte, lecture seule. Prix, éditions, mises à jour et conditions externes non vérifiés.",
+          "data": "Fiche dit ne pas conserver requêtes, distinct des fonctions compagnon et conservation chats hôte. Logs/rétention spécifiques non vérifiés.",
+          "aliases": "guide jeux Zelda Elden Ring Monster Hunter collectibles quêtes noms objets"
+        },
+        "es": {
+          "description": "Consultar coleccionables, regiones, misiones, enemigos, equipo y recetas para Zelda, Elden Ring, Monster Hunter y otros compatibles con datos guía independientes. Nombres oficiales juego hasta 20 idiomas y enlaces companion.",
+          "conditions": "Ubicación mapa exacta, imágenes, progreso/listas en apps separadas. Productos no lanzados no supuestos disponibles. No oficial, sin cuenta, solo lectura. Precios, versiones, actualizaciones y condiciones externas sin verificar.",
+          "data": "Ficha dice no guardar consultas, distinto de funciones companion y retención chats anfitrión. Logs/retención específicos sin verificar.",
+          "aliases": "guía juegos Zelda Elden Ring Monster Hunter coleccionables misiones nombres objetos"
+        },
+        "de": {
+          "description": "Sammelobjekte, Regionen, Quests, Gegner, Ausrüstung und Rezepte unterstützter Zelda-, Elden-Ring-, Monster-Hunter- und anderer Spiele aus eigenen Guidedaten abfragen. Offizielle Spielnamen in bis 20 Sprachen und Companion-Links.",
+          "conditions": "Exakte Kartenorte, Bilder, Fortschritt/Checklisten in separaten Apps. Unveröffentlichte Produkte nicht verfügbar unterstellen. Inoffiziell, kein Konto, nur lesend. Preise, Spielversionen, Updates und externe Bedingungen ungeprüft.",
+          "data": "Karte sagt keine Suchspeicherung, getrennt von Companion-Funktionen und Host-Chat-Aufbewahrung. Connector-Techniklogs/-Aufbewahrung ungeprüft.",
+          "aliases": "Spielguide Zelda Elden Ring Monster Hunter Sammelobjekte Quests Itemnamen"
+        },
+        "pt": {
+          "description": "Consultar colecionáveis, regiões, missões, inimigos, equipamentos e receitas para Zelda, Elden Ring, Monster Hunter e outros compatíveis por dados guia independentes. Nomes oficiais jogo até 20 idiomas e links companion.",
+          "conditions": "Localização mapa exata, imagens, progresso/listas em apps separados. Produtos não lançados não presumidos disponíveis. Não oficial, sem conta, somente leitura. Preços, versões, atualizações e condições externas não verificados.",
+          "data": "Ficha diz não guardar consultas, distinto de funções companion e retenção chats anfitrião. Logs/retenção específicos não verificados.",
+          "aliases": "guia jogos Zelda Elden Ring Monster Hunter colecionáveis missões nomes itens"
+        },
+        "zh": {
+          "description": "从独立攻略资料查询支持的塞尔达、艾尔登法环、怪物猎人等游戏收集品、地区、任务、敌人、装备配方，最多20语言游戏官方名称及攻略配套应用链接。",
+          "conditions": "准确地图位置、图像、进度清单在独立应用。未发行产品不假定可用。非官方，无需账号，只读。费用、游戏版本、更新、外部条件未核实。",
+          "data": "卡片称不保存查询，与独立配套功能和宿主聊天保留不同。连接器技术日志保留未核实。",
+          "aliases": "游戏攻略搜索 塞尔达 艾尔登法环 怪物猎人 收集品 任务 装备名称"
+        },
+        "ko": {
+          "description": "젤다·Elden Ring·몬스터헌터 등 지원 게임 수집품·지역·퀘스트·적·장비·레시피 독자 공략 자료 조회, 최대20개 언어 게임 내 공식명·컴패니언 링크.",
+          "conditions": "정확한 지도 위치·이미지·진행·체크리스트는 별도 앱. 미출시 제품 이용 가능 단정 안 함. 비공식, 계정 불필요, 읽기 전용. 요금·게임판·업데이트·외부 조건 미확인.",
+          "data": "카드는 조회 저장 안 한다고 설명하나 별도 컴패니언 기능·호스트 대화 보관 별개. 연동 기술 로그·보관 미확인.",
+          "aliases": "게임 공략 검색 젤다 엘든링 몬스터헌터 수집품 퀘스트 장비명"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/pickleheads": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/pickleheads",
+      "observation_type": "source_url_observation",
+      "name": "Pickleheads",
+      "provider": "Pickleheads",
+      "version": "0.8.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/pickleheads?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_786_2026-12-15.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/pickleheads?search=a&locale=id-ID",
+          "version": "0.8.0"
+        },
+        {
+          "path": "inventory/plugin_details/pickleheads_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "0.8.0",
+          "provider": "Pickleheads"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.pickleheads.com/terms",
+        "https://www.pickleheads.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p04r03",
+        "name": "Pickleheads",
+        "position": 2574,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ピックルボール会場・試合、本人開催・参加者出欠・待機・承認要求・成績、グループ・リーグ・大会を参照。セッション作成編集、参加者追加、グループ招待、運営ガイド。",
+          "conditions": "本人アカウント連携・既存権限まで。書込前確認を掲げ、招待は実通信。メール・電話・チャット・決済情報非対応。料金、地域、招待公開・ネットワーク実動作未確認。",
+          "data": "検索地名、名簿、出席情報を参照できることはメール・電話が見えないことと別。一般方針を全連携項目に適用しない。連携保持・共有期限不明、ホスト会話共有別。",
+          "aliases": "ピックルボールコート 試合検索 参加者管理 出欠 セッション作成 リーグ運営"
+        },
+        "en": {
+          "description": "Find pickleball courts/matches, own events, participant attendance/waitlists/approval requests/results, groups, leagues and tournaments. Create/edit sessions, add participants, invite groups and provide league guidance.",
+          "conditions": "Account connection within existing user permissions. Listing requires confirmation before writes; invitations actual communications. Email/phone/chat/payment data unavailable. Fees, regions, invite visibility/network operation unverified.",
+          "data": "Location searches, rosters and attendance access are distinct from not seeing email/phone. Do not extend general policy to all connector fields. Connector retention/sharing duration unknown; host chat sharing separate.",
+          "aliases": "pickleball court finder match search participant management attendance session creation league management"
+        },
+        "eo": {
+          "description": "Trovi pickleball-kortojn/matĉojn, proprajn eventojn, partoprenantan ĉeeston/atendlistojn/aprobpetojn/rezultojn, grupojn, ligojn kaj turnirojn. Krei/redakti seancojn, aldoni partoprenantojn, inviti grupojn kaj liggvidado.",
+          "conditions": "Kontkonekto ene de ekzistantaj uzantrajtoj. Listigo postulas konfirmon antaŭ skriboj; invitoj realaj komunikoj. Retpoŝto/telefono/babilo/pagdatumoj ne haveblaj. Prezoj, regionoj, invitvideblo/reta funkciado nekontrolitaj.",
+          "data": "Lokserĉo, nomlistoj kaj ĉeestaliro apartaj de ne vidi retpoŝton/telefonon. Ne etendi ĝeneralan politikon al ĉiuj konektilkampoj. Konserva/kundivida daŭro nekonata; gastiga babilkundivido aparta.",
+          "aliases": "pickleball-kortoserĉo matĉoserĉo partoprenantadministrado ĉeesto seanckreo ligadministrado"
+        },
+        "fr": {
+          "description": "Trouver terrains/matchs pickleball, événements propres, présence participants/listes d’attente/demandes/notes, groupes, ligues et tournois. Créer/modifier séances, ajouter participants, inviter groupes, guide ligue.",
+          "conditions": "Compte connecté dans droits existants. Confirmation avant écriture annoncée ; invitations communications réelles. Email/téléphone/chat/paiement indisponibles. Prix, zones, visibilité invitations/fonctionnement réseau non vérifiés.",
+          "data": "Recherche lieu, listes et présence distinctes du non-accès email/téléphone. Ne pas étendre politique générale à tous champs connecteur. Durée rétention/partage inconnue ; partage chat hôte distinct.",
+          "aliases": "recherche terrains pickleball matchs gestion participants présence créer séance gérer ligue"
+        },
+        "es": {
+          "description": "Buscar pistas/partidos pickleball, eventos propios, asistencia/listas espera/solicitudes/resultados, grupos, ligas y torneos. Crear/editar sesiones, añadir participantes, invitar grupos, guía liga.",
+          "conditions": "Cuenta conectada dentro de permisos existentes. Confirmación antes de escribir anunciada; invitaciones son comunicaciones reales. Email/teléfono/chat/pago no disponibles. Precios, regiones, visibilidad invitaciones/funcionamiento red sin verificar.",
+          "data": "Búsqueda ubicación, listas y asistencia distintos de no ver email/teléfono. No extender política general a todos campos conector. Duración retención/cesión desconocida; compartir chat separado.",
+          "aliases": "buscar pistas pickleball partidos gestión participantes asistencia crear sesión gestión liga"
+        },
+        "de": {
+          "description": "Pickleball-Plätze/Spiele, eigene Veranstaltungen, Teilnehmeranwesenheit/Wartelisten/Genehmigungen/Ergebnisse, Gruppen, Ligen und Turniere abfragen. Sessions erstellen/bearbeiten, Teilnehmer hinzufügen, Gruppen einladen, Ligaleitfaden.",
+          "conditions": "Kontoverbindung innerhalb vorhandener Rechte. Bestätigung vor Schreibvorgängen beschrieben; Einladungen echte Kommunikation. E-Mail/Telefon/Chat/Zahlungsdaten nicht verfügbar. Preise, Regionen, Einladungssichtbarkeit/Netzfunktion ungeprüft.",
+          "data": "Ortssuche, Listen und Anwesenheitszugriff anders als fehlender Mail-/Telefonzugriff. Allgemeine Richtlinie nicht auf alle Connector-Felder übertragen. Aufbewahrung/Weitergabedauer unbekannt; Host-Chatweitergabe separat.",
+          "aliases": "Pickleball Platzsuche Spiele Teilnehmerverwaltung Anwesenheit Session erstellen Ligaverwaltung"
+        },
+        "pt": {
+          "description": "Buscar quadras/partidas pickleball, eventos próprios, presença/listas espera/solicitações/resultados, grupos, ligas e torneios. Criar/editar sessões, adicionar participantes, convidar grupos, guia liga.",
+          "conditions": "Conta conectada dentro dos direitos existentes. Confirmação antes de escrever anunciada; convites comunicações reais. E-mail/telefone/chat/pagamento indisponíveis. Preços, regiões, visibilidade convites/funcionamento rede não verificados.",
+          "data": "Busca localização, listas e presença distintas de não ver e-mail/telefone. Não estender política geral a todos campos conector. Duração retenção/compartilhamento desconhecida; compartilhamento chat separado.",
+          "aliases": "buscar quadras pickleball partidas gerenciar participantes presença criar sessão gestão liga"
+        },
+        "zh": {
+          "description": "查找匹克球场比赛、本人举办活动、参加出勤候补审批请求战绩、群组联赛赛事。创建编辑场次、添加参加者、群组邀请及运营指引。",
+          "conditions": "连接本人账号限既有权限。称写入前确认，邀请属于实际通信。无法访问邮箱电话聊天支付信息。费用地区邀请可见范围网络运行未核实。",
+          "data": "地名搜索、名单出勤访问与不可见邮箱电话不同。通用政策不套用全部连接字段。保留共享期限未知，宿主聊天共享另计。",
+          "aliases": "匹克球场搜索 比赛查询 参加管理 出勤 创建活动 联赛管理"
+        },
+        "ko": {
+          "description": "피클볼 코트·경기, 본인 개최·참가자 출결·대기·승인 요청·성적, 그룹·리그·대회 조회. 세션 생성·편집, 참가자 추가, 그룹 초대, 운영 가이드.",
+          "conditions": "본인 계정 연동·기존 권한까지. 쓰기 전 확인 설명, 초대는 실제 통신. 이메일·전화·채팅·결제 정보 미지원. 요금·지역·초대 공개 범위·네트워크 실제 작동 미확인.",
+          "data": "장소 검색·명부·출석 열람과 이메일·전화가 보이지 않는 것은 별개. 일반 정책을 연동 전체 항목에 적용하지 않는다. 연동 보관·공유 기간 불명, 호스트 대화 공유 별개.",
+          "aliases": "피클볼 코트 검색 경기 검색 참가자 관리 출결 세션 생성 리그 운영"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を2578行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
