@@ -1,0 +1,648 @@
+{
+  "schema_version": 1,
+  "batch": 637,
+  "created_at_jst": "2027-01-01T11:33:04.608+09:00",
+  "research_parent": "533b58168dfc004d74f690c10b2e97e0f67cb8c8",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Turoの世界からのアクセスと当時の対象旅行先5国、Travel Advisoryの公的機関との区別、FareFirstの片道本文と往復例、Yatra検索と外部契約、TourRadar別MCPでの予約開始と外部完了を保持。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/turo": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/turo",
+      "observation_type": "source_url_observation",
+      "name": "Turo",
+      "provider": "Turo Inc.",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/turo?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1800_2026-12-22.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-22",
+          "observed_source_url": "https://chatgpt.com/plugins/turo?locale=id-ID",
+          "version": "3.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/turo_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "3.0.0",
+          "provider": "Turo Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://help.turo.com/en_us/using-the-turo-app-in-chatgpt-Syk_z0Yibe"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r31",
+        "name": "Turo",
+        "position": 1743,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "個人ホストの車両を旅行先・日程から探す。空港受取、冬タイヤ、スキーラックなどの例がある。一般レンタカーの比較とは別。",
+          "conditions": "装備や在庫は車両ごとに確認。提供元ヘルプではTuroのアプリ・サイトで予約確定。対象地域、料金、補償、チャットでの決済は未確認。 提供元ヘルプの当時の対象旅行先は米・豪・加・仏・英。世界からの利用可能性と別。",
+          "data": "接続時に関連会話やメモリを共有する場合がある。実送信・保持は未確認。",
+          "aliases": "個人間カーシェア、旅行先で車を借りる、空港受取、冬タイヤ"
+        },
+        "en": {
+          "description": "Find cars from Turo hosts for a trip, with examples including airport pickup, winter tires and ski racks; distinct from general rental-car comparison.",
+          "conditions": "Verify equipment and availability for each car. Provider help directs users to Turo's app or site to finalize. Regions, prices, coverage and in-chat payment are unverified. At the time, help listed destinations in the US, Australia, Canada, France and UK, distinct from worldwide access.",
+          "data": "Connecting may share relevant conversations and memory. Actual transfers and retention are unverified.",
+          "aliases": "peer-to-peer car rental, trip car search, airport pickup, winter tires"
+        },
+        "eo": {
+          "description": "Trovu aŭtojn de gastigantoj de Turo laŭ vojaĝo; ekzemploj estas preno ĉe flughaveno, vintraj pneŭoj kaj skirakoj. Tio diferencas de ĝenerala lukomparado.",
+          "conditions": "Kontrolu ekipaĵon kaj disponeblon de ĉiu aŭto. La helpilo de Turo direktas al ĝia aplikaĵo aŭ retejo por konfirmi. Regionoj, prezoj, kovro kaj pago en babilejo ne estas kontrolitaj. Tiam la helpilo listigis vojaĝcelojn en Usono, Aŭstralio, Kanado, Francio kaj Britio, aparte de tutmonda aliro.",
+          "data": "Konekto povas kunhavigi koncernajn konversaciojn kaj memoron. Fakta transdono kaj konservado ne estas kontrolitaj.",
+          "aliases": "luo inter privatuloj, vojaĝa aŭto, flughaveno, vintraj pneŭoj"
+        },
+        "fr": {
+          "description": "Explorez les voitures des hôtes Turo selon votre voyage : retrait à l'aéroport, pneus hiver et porte-skis figurent parmi les exemples. Ce n'est pas un comparateur général de location.",
+          "conditions": "Vérifiez l'équipement et la disponibilité de chaque voiture. L'aide Turo renvoie vers son application ou site pour confirmer. Régions, prix, couverture et paiement dans le chat non vérifiés. À cette date, l’aide citait États-Unis, Australie, Canada, France et Royaume-Uni comme destinations, distinctes de l’accès mondial.",
+          "data": "La connexion peut partager les conversations et la mémoire pertinentes. Transfert réel et conservation non vérifiés.",
+          "aliases": "location entre particuliers, voiture en voyage, retrait aéroport, pneus hiver"
+        },
+        "es": {
+          "description": "Busca vehículos de anfitriones de Turo según el viaje, con ejemplos de recogida en aeropuerto, neumáticos de invierno y portaesquís. No equivale a un comparador general de alquiler.",
+          "conditions": "Comprueba equipamiento y disponibilidad de cada coche. La ayuda de Turo remite a su aplicación o web para confirmar. Regiones, tarifas, cobertura y pago en chat sin verificar. En esa fecha la ayuda enumeraba EE. UU., Australia, Canadá, Francia y Reino Unido como destinos, distintos del acceso mundial.",
+          "data": "La conexión puede compartir conversaciones y memoria pertinentes. Transferencia y conservación reales sin verificar.",
+          "aliases": "alquiler entre particulares, coche de viaje, recogida en aeropuerto, neumáticos de invierno"
+        },
+        "de": {
+          "description": "Finde Fahrzeuge von Turo-Gastgebern für eine Reise, etwa mit Abholung am Flughafen, Winterreifen oder Skiträger. Kein allgemeiner Mietwagenvergleich.",
+          "conditions": "Ausstattung und Verfügbarkeit je Fahrzeug prüfen. Laut Turo-Hilfe erfolgt die Bestätigung in App oder Website. Regionen, Preise, Versicherungsschutz und Chat-Zahlung nicht verifiziert. Die damalige Hilfe nannte USA, Australien, Kanada, Frankreich und Großbritannien als Reiseziele, getrennt vom weltweiten Zugang.",
+          "data": "Beim Verbinden können relevante Gespräche und Erinnerungen geteilt werden. Tatsächliche Übermittlung und Speicherung ungeprüft.",
+          "aliases": "private Autovermietung, Reiseauto, Flughafenabholung, Winterreifen"
+        },
+        "pt": {
+          "description": "Encontre carros de anfitriões da Turo para uma viagem; exemplos incluem retirada no aeroporto, pneus de inverno e suporte para esquis. Não é um comparador geral de locadoras.",
+          "conditions": "Confira equipamentos e disponibilidade de cada carro. A ajuda da Turo orienta concluir no app ou site. Regiões, preços, cobertura e pagamento no chat não verificados. Na época, a ajuda listava EUA, Austrália, Canadá, França e Reino Unido como destinos, distintos do acesso mundial.",
+          "data": "A conexão pode compartilhar conversas e memória pertinentes. Envio e retenção reais não verificados.",
+          "aliases": "aluguel entre particulares, carro para viagem, retirada no aeroporto, pneus de inverno"
+        },
+        "zh": {
+          "description": "按旅行需求寻找Turo车主提供的车辆，例如机场取车、冬季轮胎和滑雪板架；并非一般租车比价。",
+          "conditions": "逐台确认装备和库存。提供方帮助说明要求在Turo应用或网站确认预订。地区、价格、保障和聊天内付款均未验证。 当时帮助页列出美国、澳大利亚、加拿大、法国和英国为旅行目的地，与全球可访问性不同。",
+          "data": "连接时可能共享相关对话和记忆。实际传输和保留未验证。",
+          "aliases": "个人间租车、旅行租车、机场取车、冬季轮胎"
+        },
+        "ko": {
+          "description": "여행 조건에 맞는 Turo 호스트의 차량을 찾는다. 공항 픽업, 겨울용 타이어, 스키 랙 등이 예시이며 일반 렌터카 비교와 다르다.",
+          "conditions": "차량별 장비와 재고를 확인해야 한다. 제공사 도움말은 Turo 앱이나 웹사이트에서 예약 확정을 안내한다. 지역, 요금, 보장, 채팅 결제는 미확인. 당시 도움말은 미국, 호주, 캐나다, 프랑스, 영국을 여행 목적지로 열거했다. 전 세계 접근 가능성과 별개다.",
+          "data": "연결 시 관련 대화와 메모리가 공유될 수 있다. 실제 전송과 보관은 미확인.",
+          "aliases": "개인 간 차량 대여, 여행 렌터카, 공항 픽업, 겨울 타이어"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/travel-advisory": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/travel-advisory",
+      "observation_type": "source_url_observation",
+      "name": "Travel Advisory",
+      "provider": "Idarity Solutions LLC",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-21",
+      "source_url": "https://chatgpt.com/plugins/travel-advisory?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1762_2026-12-21.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/travel-advisory?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/travel-advisory_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Idarity Solutions LLC"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r32",
+        "name": "Travel Advisory",
+        "position": 1744,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "米国務省の渡航勧告レベル・警告と自由度、統治、安定性などの指標を国別・旅行者属性別に比較する。",
+          "conditions": "日次更新は提供元の説明。米国政府公式アプリではなく、日本外務省や現地緊急情報の代替ではない。反映遅延、粒度、料金は未確認。",
+          "data": "接続時に関連会話・メモリを共有する場合があり提供元条件が適用。保持は未確認。",
+          "aliases": "渡航勧告、海外旅行の安全、国別リスク比較"
+        },
+        "en": {
+          "description": "Compare US State Department travel advisory levels and warnings alongside freedom, governance and stability indicators by country and traveler profile.",
+          "conditions": "Daily updates are a provider claim. Not a US government app or substitute for consular and local emergency notices. Update lag, geographic detail and pricing unverified.",
+          "data": "Connection may share relevant conversations and memory under provider terms; retention unverified.",
+          "aliases": "travel advisories, country risk comparison, travel safety"
+        },
+        "eo": {
+          "description": "Komparu la vojaĝavertojn kaj nivelojn de la usona Ŝtatdepartemento kun indikiloj pri libereco, regado kaj stabileco laŭ lando kaj vojaĝanto.",
+          "conditions": "Ĉiutaga ĝisdatigo estas aserto de la liveranto. Ne usona registara aplikaĵo nek anstataŭaĵo por konsulaj aŭ lokaj urĝaj informoj. Prokrasto, detala nivelo kaj prezoj ne estas kontrolitaj.",
+          "data": "Konekto povas kunhavigi koncernajn konversaciojn kaj memoron laŭ la kondiĉoj de la liveranto; konservado nekontrolita.",
+          "aliases": "vojaĝavertoj, komparo de landaj riskoj, vojaĝsekureco"
+        },
+        "fr": {
+          "description": "Comparez niveaux d'alerte et avertissements du département d'État américain avec des indicateurs de liberté, gouvernance et stabilité par pays et profil de voyageur.",
+          "conditions": "Mise à jour quotidienne annoncée par le fournisseur. Ni application gouvernementale américaine ni substitut aux avis consulaires et urgences locales. Délai, précision géographique et tarifs non vérifiés.",
+          "data": "La connexion peut partager conversations et mémoire pertinentes selon les conditions du fournisseur ; conservation non vérifiée.",
+          "aliases": "conseils aux voyageurs, risques par pays, sécurité en voyage"
+        },
+        "es": {
+          "description": "Compara niveles y avisos de viaje del Departamento de Estado de EE. UU. con indicadores de libertad, gobernanza y estabilidad por país y perfil de viajero.",
+          "conditions": "Actualización diaria según el proveedor. No es una aplicación oficial del Gobierno de EE. UU. ni sustituye avisos consulares o emergencias locales. Retrasos, granularidad y precio sin verificar.",
+          "data": "La conexión puede compartir conversaciones y memoria pertinentes bajo las condiciones del proveedor; conservación sin verificar.",
+          "aliases": "avisos de viaje, riesgos por país, seguridad turística"
+        },
+        "de": {
+          "description": "Vergleiche Reisehinweise und Warnstufen des US-Außenministeriums mit Indikatoren für Freiheit, Regierungsführung und Stabilität nach Land und Reisendenprofil.",
+          "conditions": "Tägliche Aktualisierung laut Anbieter. Keine offizielle US-Regierungs-App und kein Ersatz für konsularische oder lokale Notfallhinweise. Verzögerung, regionale Detailtiefe und Preise ungeprüft.",
+          "data": "Beim Verbinden können relevante Gespräche und Erinnerungen gemäß Anbieterbedingungen geteilt werden; Speicherung ungeprüft.",
+          "aliases": "Reisehinweise, Länderrisiken, Reisesicherheit"
+        },
+        "pt": {
+          "description": "Compare alertas e níveis de recomendação de viagem do Departamento de Estado dos EUA com indicadores de liberdade, governança e estabilidade por país e perfil do viajante.",
+          "conditions": "Atualização diária declarada pelo fornecedor. Não é app oficial do governo dos EUA nem substitui avisos consulares e emergências locais. Atrasos, detalhamento e preço não verificados.",
+          "data": "A conexão pode compartilhar conversas e memória pertinentes conforme os termos do fornecedor; retenção não verificada.",
+          "aliases": "alertas de viagem, risco por país, segurança em viagem"
+        },
+        "zh": {
+          "description": "按国家和旅行者类型比较美国国务院旅行警示级别、警告及自由度、治理、稳定性等指标。",
+          "conditions": "每日更新是提供方的说法。并非美国政府官方应用，也不能替代领事提醒及当地紧急信息。更新延迟、地理粒度及价格未验证。",
+          "data": "连接可能按提供方条款共享相关对话和记忆；保留期限未确认。",
+          "aliases": "旅行警示、国家风险比较、海外旅行安全"
+        },
+        "ko": {
+          "description": "국가와 여행자 유형별로 미국 국무부 여행 권고 단계·경고와 자유도, 거버넌스, 안정성 지표를 비교한다.",
+          "conditions": "매일 갱신은 제공사 설명이다. 미국 정부 공식 앱이 아니며 영사기관과 현지 긴급정보를 대체하지 않는다. 반영 지연, 지역별 상세도, 요금 미확인.",
+          "data": "연결 시 제공사 조건에 따라 관련 대화와 메모리가 공유될 수 있다. 보관 미확인.",
+          "aliases": "여행 경보, 국가별 위험 비교, 해외여행 안전"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/farefirst": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/farefirst",
+      "observation_type": "source_url_observation",
+      "name": "FareFirst",
+      "provider": "FareFirst",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/farefirst?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2134_2026-12-24.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/farefirst?locale=id-ID",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/farefirst_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "FareFirst"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2497_2026-12-27.json",
+          "roster_id": "atlas-pdf-travel-p01r33",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://farefirst.com/privacy-policy",
+        "https://farefirst.com/terms-of-use"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r33",
+        "name": "FareFirst",
+        "position": 1745,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "航空会社・旅行代理店の国内外の片道航空券をメタ検索し、早期・直前の候補を比較する。参照サイト1,000超は提供元の説明。",
+          "conditions": "主説明は片道、例文は往復も含むため往復提供は未検証。最安・追加費用なし、網羅、購入価格は保証しない。外部取引は別契約、MCP料金不明。",
+          "data": "一般Web・モバイル方針は登録・支払・任意位置・通知・IP/端末・広告等を対象、アカウント存続中や法的例外の保持、削除・匿名化とバックアップ例外、18歳未満は保護者同意。MCP引数・履歴保持・権限は不明。接続時に関連会話・メモリ共有の可能性。",
+          "aliases": "片道航空券比較、直前航空券、早期航空券"
+        },
+        "en": {
+          "description": "Metasearch for domestic and international one-way airfares from airlines and travel agencies, including advance and last-minute options. More than 1,000 sites is a provider claim.",
+          "conditions": "Main description says one-way, examples include round trips; round-trip support unverified. Lowest price, no hidden fees and coverage are not guarantees. Third-party transactions are separate; MCP fee unknown.",
+          "data": "General web/mobile policy covers registration, payment, optional location, notifications, IP/device and ads; account lifetime/legal exceptions, deletion/anonymization and backup exceptions, parental consent under 18. MCP parameters, history retention and permissions unknown. Connecting may share relevant conversations and memory.",
+          "aliases": "one-way airfare comparison, last-minute flights, advance fares"
+        },
+        "eo": {
+          "description": "Metaserĉu enlandajn kaj internaciajn unudirektajn flugprezojn de flugkompanioj kaj agentejoj, frue aŭ lastmomente. Pli ol 1 000 retejoj laŭ la liveranto.",
+          "conditions": "La ĉefpriskribo indikas unudirektajn biletojn, ekzemploj ankaŭ ir-revenajn; tiuj ne estas kontrolitaj. Nek plej malalta prezo, nek foresto de kaŝitaj kotizoj, nek plena kovro estas garantiitaj. Apartaj kontraktoj kun triaj vendistoj; MCP-kosto nekonata.",
+          "data": "Ĝenerala reteja/poŝtelefona politiko traktas registradon, pagon, laŭvolan lokon, sciigojn, IP/aparaton kaj reklamojn; konservado dum konto kaj juraj esceptoj, forigo/anonimigo kun sekurkopiaj esceptoj, gepatra konsento sub 18 jaroj. MCP-parametroj, historio kaj permesoj nekonataj. Konekto povas kunhavigi koncernajn konversaciojn kaj memoron.",
+          "aliases": "unudirektaj flugprezoj, lastmomentaj flugoj, fruaj biletoj"
+        },
+        "fr": {
+          "description": "Métarecherche des vols aller simple nationaux ou internationaux auprès des compagnies et agences, y compris à l'avance ou en dernière minute. Plus de 1 000 sites selon le fournisseur.",
+          "conditions": "Le texte principal indique l'aller simple, les exemples incluent l'aller-retour, non vérifié. Prix minimal, absence de frais cachés et exhaustivité non garantis. Transactions tierces sous contrat distinct ; coût MCP inconnu.",
+          "data": "Politique web/mobile générale : inscription, paiement, localisation facultative, notifications, IP/appareil et publicité ; durée du compte et exceptions légales, suppression/anonymisation avec exceptions de sauvegarde, consentement parental avant 18 ans. Paramètres MCP, historique et permissions inconnus. La connexion peut partager conversations et mémoire pertinentes.",
+          "aliases": "comparateur aller simple, vols dernière minute, billets anticipés"
+        },
+        "es": {
+          "description": "Metabúsqueda de vuelos de ida nacionales e internacionales entre aerolíneas y agencias, anticipados o de última hora. Más de 1.000 sitios según el proveedor.",
+          "conditions": "El texto principal dice solo ida y los ejemplos incluyen ida y vuelta; esta última no está verificada. No garantiza precio mínimo, ausencia de cargos ocultos ni cobertura total. Contratos de terceros separados; coste MCP desconocido.",
+          "data": "Política web/móvil general: registro, pago, ubicación opcional, notificaciones, IP/dispositivo y publicidad; conservación durante la cuenta y excepciones legales, eliminación/anonimización con excepciones de copias, consentimiento parental para menores de 18. Parámetros MCP, historial y permisos desconocidos. La conexión puede compartir conversaciones y memoria pertinentes.",
+          "aliases": "comparar vuelos de ida, vuelos última hora, tarifas anticipadas"
+        },
+        "de": {
+          "description": "Metasuche für Inlands- und Auslands-Einzelflüge bei Airlines und Reiseagenturen, früh oder kurzfristig. Über 1.000 Seiten laut Anbieter.",
+          "conditions": "Haupttext nennt Hinflüge, Beispiele auch Hin- und Rückflug; letzterer nicht verifiziert. Tiefstpreis, keine versteckten Gebühren und Vollständigkeit nicht garantiert. Drittanbieter-Verträge separat; MCP-Kosten unbekannt.",
+          "data": "Allgemeine Web-/Mobilrichtlinie: Registrierung, Zahlung, optionaler Standort, Benachrichtigungen, IP/Gerät, Werbung; Kontolaufzeit und gesetzliche Ausnahmen, Löschung/Anonymisierung mit Backup-Ausnahmen, elterliche Zustimmung unter 18. MCP-Parameter, Verlaufsspeicherung und Berechtigungen unbekannt. Verbindung kann relevante Gespräche und Erinnerungen teilen.",
+          "aliases": "Einzelflüge vergleichen, Last-Minute-Flüge, Frühbucherpreise"
+        },
+        "pt": {
+          "description": "Metabusca de voos só de ida nacionais e internacionais de companhias e agências, antecipados ou de última hora. Mais de 1.000 sites segundo o fornecedor.",
+          "conditions": "O texto principal fala em só ida, exemplos incluem ida e volta, não verificada. Menor preço, ausência de taxas ocultas e cobertura não garantidos. Contratos de terceiros separados; custo MCP desconhecido.",
+          "data": "Política web/móvel geral: cadastro, pagamento, localização opcional, notificações, IP/dispositivo e publicidade; duração da conta e exceções legais, exclusão/anonimização com exceções de backup, consentimento parental abaixo de 18. Parâmetros MCP, histórico e permissões desconhecidos. Conexão pode compartilhar conversas e memória pertinentes.",
+          "aliases": "comparar passagem só de ida, voo de última hora, tarifa antecipada"
+        },
+        "zh": {
+          "description": "汇总航空公司及旅行代理商的国内外单程机票，比较提前及临近出发的选择。超过1,000个网站为提供方说法。",
+          "conditions": "主说明为单程，示例含往返，往返支持未验证。不保证最低价、无隐藏费用或覆盖全面。第三方交易另有合同，MCP费用不明。",
+          "data": "一般网页及移动端政策涉及注册、支付、可选位置、通知、IP/设备及广告；账户存续期间保留及法律例外，删除/匿名化及备份例外，未满18岁需监护人同意。MCP参数、历史保留和权限不明。连接可能共享相关对话及记忆。",
+          "aliases": "单程机票比价、临期航班、提前订票"
+        },
+        "ko": {
+          "description": "항공사와 여행사의 국내외 편도 항공권을 통합 검색하여 조기·임박 후보를 비교한다. 1,000개 이상 사이트는 제공사 설명.",
+          "conditions": "본문은 편도, 예시는 왕복도 포함해 왕복 지원 미확인. 최저가, 숨은 비용 없음, 전체 범위를 보장하지 않는다. 제3자 거래는 별도 계약이며 MCP 요금 불명.",
+          "data": "일반 웹·모바일 정책은 등록, 결제, 선택 위치, 알림, IP/기기, 광고를 다룬다. 계정 존속 중 및 법적 예외 보관, 삭제·익명화와 백업 예외, 18세 미만 보호자 동의. MCP 인수·기록 보관·권한은 불명. 연결 시 관련 대화와 메모리 공유 가능.",
+          "aliases": "편도 항공권 비교, 임박 항공권, 조기 항공권"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "主説明は片道、例文には往復があり往復機能未確認。片道検索として記録し、往復の提供を確定しない。",
+        "source_paths": [
+          "inventory/roster_audits/official_description_full_body_recheck_2134_2026-12-24.json",
+          "inventory/plugin_details/farefirst_2026-12-08.json"
+        ]
+      }
+    },
+    "https://chatgpt.com/plugins/yatra": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/yatra",
+      "observation_type": "source_url_observation",
+      "name": "Yatra",
+      "provider": "Yatra Online",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/yatra?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_885_2026-12-15.json",
+          "index": 7,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/yatra?locale=id-ID&search=a",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/yatra_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Yatra Online"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2517_2026-12-27.json",
+          "roster_id": "atlas-pdf-travel-p01r35",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.yatra.com/online/terms-of-service.html",
+        "https://www.yatra.com/online/privacy-policy.html"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r35",
+        "name": "Yatra",
+        "position": 1747,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "会話で航空便の時刻・運賃やホテル情報、旅行候補を検索する。",
+          "conditions": "カードは検索を説明するだけで予約・決済完了を保証しない。外部サイトの契約・払戻・手数料は別。対応地域・MCP料金未確認。",
+          "data": "一般方針は旅行予約・決済を扱うがカード検索の送信項目・保持期間は不明。接続時に関連会話・メモリ共有の可能性。",
+          "aliases": "飛行機とホテルを探す、航空運賃、旅行計画"
+        },
+        "en": {
+          "description": "Search flight schedules, fares, hotel information and travel options conversationally.",
+          "conditions": "The card describes search, not guaranteed booking or payment. External contracts, refunds and fees are separate. Coverage and MCP fees unverified.",
+          "data": "General policy covers travel bookings and payments; card search fields and retention unknown. Connecting may share relevant conversations and memory.",
+          "aliases": "flight and hotel search, airfare, trip planning"
+        },
+        "eo": {
+          "description": "Serĉu flughorarojn, flugprezojn, hotelojn kaj vojaĝeblojn per konversacio.",
+          "conditions": "La karto priskribas serĉon, ne garantias rezervon aŭ pagon. Eksteraj kontraktoj, repagoj kaj kotizoj apartas. Regionoj kaj MCP-kotizoj nekontrolitaj.",
+          "data": "Ĝenerala politiko traktas vojaĝrezervojn kaj pagojn; la serĉkampoj kaj konservado de la karto nekonataj. Konekto povas kunhavigi koncernajn konversaciojn kaj memoron.",
+          "aliases": "serĉi flugojn kaj hotelojn, flugprezoj, vojaĝplanado"
+        },
+        "fr": {
+          "description": "Recherchez horaires, tarifs aériens, hôtels et options de voyage par conversation.",
+          "conditions": "La fiche décrit la recherche, sans garantir réservation ni paiement. Contrats, remboursements et frais externes distincts. Couverture et prix MCP non vérifiés.",
+          "data": "La politique générale couvre réservations et paiements ; champs de recherche transmis et conservation de la fiche inconnus. La connexion peut partager conversations et mémoire pertinentes.",
+          "aliases": "cherche vols et hôtels, tarifs aériens, planifier un voyage"
+        },
+        "es": {
+          "description": "Busca horarios, tarifas aéreas, hoteles y opciones de viaje por conversación.",
+          "conditions": "La ficha explica búsqueda, no garantiza reserva ni pago. Contratos externos, reembolsos y cargos separados. Cobertura y tarifa MCP sin verificar.",
+          "data": "La política general trata reservas y pagos; campos enviados por la búsqueda de la ficha y conservación desconocidos. La conexión puede compartir conversaciones y memoria pertinentes.",
+          "aliases": "buscar vuelos y hoteles, tarifas aéreas, planear viaje"
+        },
+        "de": {
+          "description": "Suche im Gespräch nach Flugzeiten, Flugpreisen, Hotels und Reiseoptionen.",
+          "conditions": "Die Karte beschreibt Suche, garantiert keine Buchung oder Zahlung. Externe Verträge, Erstattungen und Gebühren separat. Regionen und MCP-Kosten ungeprüft.",
+          "data": "Allgemeine Richtlinie behandelt Reisebuchungen und Zahlungen; übermittelte Suchfelder und Speicherung der Karte unbekannt. Verbindung kann relevante Gespräche und Erinnerungen teilen.",
+          "aliases": "Flüge und Hotels suchen, Flugpreise, Reiseplanung"
+        },
+        "pt": {
+          "description": "Busque horários, tarifas aéreas, hotéis e opções de viagem por conversa.",
+          "conditions": "A ficha descreve busca, não garante reserva ou pagamento. Contratos, reembolsos e taxas externos são separados. Cobertura e tarifa MCP não verificadas.",
+          "data": "Política geral trata de reservas e pagamentos; campos de busca transmitidos e retenção da ficha desconhecidos. Conexão pode compartilhar conversas e memória pertinentes.",
+          "aliases": "buscar voos e hotéis, tarifas aéreas, planejar viagem"
+        },
+        "zh": {
+          "description": "通过对话搜索航班时刻、票价、酒店信息和旅行选择。",
+          "conditions": "卡片仅说明搜索，不保证预订或支付完成。外部合同、退款、服务费另计。覆盖地区与MCP费用未确认。",
+          "data": "一般政策涉及旅行预订和支付；卡片搜索传输字段及保留期限不明。连接可能共享相关对话及记忆。",
+          "aliases": "搜索航班酒店、机票价格、旅行计划"
+        },
+        "ko": {
+          "description": "대화로 항공편 시간과 운임, 호텔 정보, 여행 후보를 검색한다.",
+          "conditions": "카드는 검색만 설명하며 예약·결제 완료를 보장하지 않는다. 외부 계약, 환불, 수수료는 별도. 지원 지역과 MCP 요금 미확인.",
+          "data": "일반 정책은 여행 예약·결제를 다루지만 카드 검색 전송 항목과 보관 기간 불명. 연결 시 관련 대화와 메모리 공유 가능.",
+          "aliases": "항공편 호텔 검색, 항공 운임, 여행 계획"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/tourradar": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/tourradar",
+      "observation_type": "source_url_observation",
+      "name": "TourRadar",
+      "provider": "TourRadar GmbH",
+      "version": "4.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-21",
+      "source_url": "https://chatgpt.com/plugins/tourradar?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1761_2026-12-21.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/tourradar?locale=id-ID",
+          "version": "4.0.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/plugin_details/tourradar_2026-12-08.json",
+          "scope": "prior_same_slug_provider_different_version_not_current_or_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "3.0.0",
+          "provider": "TourRadar GmbH",
+          "source_url": "https://chatgpt.com/plugins/tourradar?locale=id-ID"
+        }
+      ],
+      "provider_sources": [
+        "https://www.tourradar.com/mlp/tourradar-mcp"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r36",
+        "name": "TourRadar",
+        "position": 1748,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "複数日ツアー、河川クルーズ、サファリ、体験旅行を探す。事業者・商品・対象国の数は提供元の説明。",
+          "conditions": "別の提供元MCPは出発日・価格照会、予約開始とWeb/Appでの予約・支払完了を区別する。公開カードとカスタムMCPのパスが異なり同じ操作可否は未確認。料金、取消、成約未検証。",
+          "data": "接続時に関連会話・メモリを共有する場合がある。個別保持期間、送信先、入力項目は未確認。",
+          "aliases": "複数日ツアー、河川クルーズ、サファリ旅行、体験ツアー"
+        },
+        "en": {
+          "description": "Find multi-day tours, river cruises, safaris and experiences. Operator, tour and country counts are provider claims.",
+          "conditions": "A separate provider MCP describes date and price lookup and booking initiation, with completion and payment on TourRadar web/app. Its path differs from the card MCP; equivalent capabilities, fees, cancellation and actual booking unverified.",
+          "data": "Connecting may share relevant conversations and memory. Specific retention, destinations and input fields unverified.",
+          "aliases": "multi-day tours, river cruises, safari trips, experiences"
+        },
+        "eo": {
+          "description": "Trovu plurtagajn ekskursojn, riverkrozadojn, safariojn kaj spertojn. Nombroj de organizantoj, ofertoj kaj landoj estas asertoj de la liveranto.",
+          "conditions": "Aparta MCP de la liveranto priskribas datojn, prezojn kaj komencon de rezervado, kun kompletigo kaj pago en retejo/aplikaĵo TourRadar. Ĝia vojo malsamas de la karta MCP; samaj funkcioj, kotizoj, nuligo kaj faktaj rezervoj nekontrolitaj.",
+          "data": "Konekto povas kunhavigi koncernajn konversaciojn kaj memoron. Specifaj konservado, ricevantoj kaj enigkampoj nekontrolitaj.",
+          "aliases": "plurtagaj ekskursoj, riverkrozado, safario, spertoj"
+        },
+        "fr": {
+          "description": "Recherchez circuits de plusieurs jours, croisières fluviales, safaris et expériences. Nombres d'opérateurs, offres et pays annoncés par le fournisseur.",
+          "conditions": "Un MCP distinct décrit consultation des dates/prix et début de réservation, finalisation et paiement sur le site/app TourRadar. Son chemin diffère du MCP de la fiche ; mêmes fonctions, frais, annulation et réservation réelle non vérifiés.",
+          "data": "La connexion peut partager conversations et mémoire pertinentes. Conservation spécifique, destinataires et champs transmis non vérifiés.",
+          "aliases": "circuits plusieurs jours, croisières fluviales, safaris, excursions"
+        },
+        "es": {
+          "description": "Busca circuitos de varios días, cruceros fluviales, safaris y experiencias. Cantidades de operadores, productos y países según el proveedor.",
+          "conditions": "Otro MCP del proveedor describe consultas de fechas/precios e inicio de reserva, finalizando y pagando en web/app TourRadar. Su ruta difiere del MCP de la ficha; funciones equivalentes, cargos, cancelación y reserva real sin verificar.",
+          "data": "La conexión puede compartir conversaciones y memoria pertinentes. Conservación específica, destinos y campos de entrada sin verificar.",
+          "aliases": "circuitos de varios días, cruceros fluviales, safaris, excursiones"
+        },
+        "de": {
+          "description": "Suche Mehrtagestouren, Flusskreuzfahrten, Safaris und Erlebnisse. Anbieter-, Angebots- und Länderzahlen sind Anbieterangaben.",
+          "conditions": "Ein separates Anbieter-MCP beschreibt Termin-/Preisabfrage und Buchungsbeginn, Abschluss und Zahlung über TourRadar-Web/App. Sein Pfad unterscheidet sich vom Karten-MCP; gleiche Funktionen, Gebühren, Stornierung und echte Buchung ungeprüft.",
+          "data": "Beim Verbinden können relevante Gespräche und Erinnerungen geteilt werden. Spezifische Speicherfristen, Empfänger und Eingabefelder ungeprüft.",
+          "aliases": "Mehrtagestouren, Flusskreuzfahrt, Safari, Erlebnisreisen"
+        },
+        "pt": {
+          "description": "Encontre circuitos de vários dias, cruzeiros fluviais, safáris e experiências. Quantidades de operadoras, ofertas e países são declarações do fornecedor.",
+          "conditions": "Um MCP separado descreve consulta de datas/preços e início da reserva, com conclusão e pagamento no site/app TourRadar. Seu caminho difere do MCP da ficha; funções equivalentes, taxas, cancelamento e reserva real não verificados.",
+          "data": "A conexão pode compartilhar conversas e memória pertinentes. Retenção específica, destinos e campos de entrada não verificados.",
+          "aliases": "circuitos de vários dias, cruzeiros fluviais, safári, experiências"
+        },
+        "zh": {
+          "description": "寻找多日游、河轮、野生动物观赏游及体验活动。经营商、项目和国家数量为提供方说法。",
+          "conditions": "提供方另一个MCP说明查询出发日期和价格、开始预订，最终在TourRadar网页或应用完成及付款。其路径与公开卡片的MCP不同；相同操作、费用、取消及实际成交均未验证。",
+          "data": "连接可能共享相关对话和记忆。具体保留期、接收方和输入字段未确认。",
+          "aliases": "多日旅行团、河轮、野生动物观赏游、体验活动"
+        },
+        "ko": {
+          "description": "여러 날의 투어, 강 크루즈, 사파리, 체험 여행을 찾는다. 업체·상품·국가 수는 제공사 설명.",
+          "conditions": "별도 제공사 MCP는 출발일·가격 조회와 예약 시작, TourRadar 웹/앱에서 예약·결제 완료를 구분한다. 카드 MCP와 경로가 달라 동일 기능, 요금, 취소, 실제 예약 미확인.",
+          "data": "연결 시 관련 대화와 메모리 공유 가능. 구체적 보관 기간, 수신처, 입력 항목 미확인.",
+          "aliases": "다일 투어, 리버 크루즈, 사파리, 체험 여행"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "カードのMCPパスと別の提供元MCP案内のパスが異なる。予約開始・支払完了のカード版機能を確定しない。旧3.0.0も別観測保持。",
+        "source_paths": [
+          "inventory/roster_audits/official_description_full_body_recheck_1761_2026-12-21.json",
+          "inventory/plugin_details/tourradar_2026-12-08.json"
+        ],
+        "provider_url": "https://www.tourradar.com/mlp/tourradar-mcp"
+      }
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1750行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
