@@ -1,0 +1,641 @@
+{
+  "schema_version": 1,
+  "batch": 697,
+  "created_at_jst": "2027-01-01T21:41:53.968+09:00",
+  "research_parent": "2ffecd6f68252de58dfe829be2be74998de826c6",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "ドラマの視聴範囲・地域配信とリンク、映画リストと招待実行、手相の写真処理と寿命判定、店舗BGM試聴と商用許諾、ポーランドAI音楽ランキングと生成を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/mydramadb": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/mydramadb",
+      "observation_type": "source_url_observation",
+      "name": "MyDramaDB",
+      "provider": "MyDramaDB",
+      "version": "0.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/mydramadb?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_753_2026-12-14.json",
+          "index": 6,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/mydramadb?search=a&locale=id-ID",
+          "version": "0.1.0"
+        },
+        {
+          "path": "inventory/plugin_details/mydramadb_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "0.1.0",
+          "provider": "MyDramaDB"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://mydramadb.com/terms",
+        "https://mydramadb.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p03l24",
+        "name": "MyDramaDB",
+        "position": 2460,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ドラマ、俳優、配役、話数、カタログ変更を検索。視聴済み範囲に合わせ、承認済み言い換え資料から説明し根拠不足を区別する。字幕、台詞、書き起こしは提供しない。",
+          "conditions": "公開カタログ検索はアカウント不要と方針にある。配信先リンクは居住国での視聴可能性を保証しない。料金、利用枠、地域別収録、動画再生未確認。",
+          "data": "専用方針はタイトル、人物、話数、短い質問、ネタバレ設定を受領し会話全文は受けない。伏せ字入力ログ7日、利用メタデータ90日、Google Cloud設備ログ30日（検索条件を含み得る）、Cloudflare/OpenAI別。伏せ字は完全匿名化ではない。",
+          "aliases": "ドラマ検索 俳優 キャスト エピソード ネタバレ配慮 視聴進度"
+        },
+        "en": {
+          "description": "Search dramas, actors, cast, episodes and catalog changes. Explanations use approved paraphrased material within the viewer's watched scope and flag missing evidence. No subtitles, dialogue or transcripts.",
+          "conditions": "Policy describes public catalog search without account. Streaming-platform links do not guarantee playback in the user's country. Fees, quotas, regional coverage and video playback unverified.",
+          "data": "Dedicated policy receives titles, people, episodes, short questions and spoiler settings, not full chats. Redacted input logs seven days, usage metadata 90 days, Google Cloud infrastructure logs 30 days (may include query parameters); Cloudflare/OpenAI separate. Redaction is not full anonymization.",
+          "aliases": "drama search actors cast episodes spoiler-aware viewing progress"
+        },
+        "eo": {
+          "description": "Serĉi dramojn, aktorojn, rolularon, epizodojn kaj katalogŝanĝojn. Klarigoj uzas aprobitajn parafrazitajn materialojn ene de la jam spektita amplekso kaj notas mankantajn pruvojn. Neniuj subtekstoj, dialogoj aŭ transskribaĵoj.",
+          "conditions": "Politiko priskribas publikan katalogserĉon sen konto. Elsendplatformaj ligiloj ne garantias spektadon en la lando de uzanto. Prezoj, limoj, regiona kovrado kaj reproduktado nekontrolitaj.",
+          "data": "Speciala politiko ricevas titolojn, personojn, epizodojn, mallongajn demandojn kaj spoiler-agordojn, ne tutajn babilojn. Maskitaj enigprotokoloj sep tagoj, uzmetadatumoj 90 tagoj, Google Cloud-infrastrukturaj protokoloj 30 tagoj (povas enhavi serĉparametrojn); Cloudflare/OpenAI apartaj. Maskado ne plena anonimigo.",
+          "aliases": "dramserĉo aktoroj rolularo epizodoj spoiler-evitado spektoprogreso"
+        },
+        "fr": {
+          "description": "Rechercher dramas, acteurs, casting, épisodes et modifications de catalogue. Explications à partir de paraphrases approuvées selon progression déjà vue, lacunes signalées. Pas de sous-titres, dialogues ni transcriptions.",
+          "conditions": "La politique décrit un catalogue public sans compte. Les liens de plateformes ne garantissent pas le visionnage dans le pays de l’utilisateur. Prix, quotas, couverture régionale et lecture vidéo non vérifiés.",
+          "data": "Politique dédiée : titres, personnes, épisodes, courtes questions, réglages spoilers reçus, pas chat complet. Logs d’entrées masquées 7 jours, métadonnées 90 jours, logs infrastructure Google Cloud 30 jours (paramètres de recherche possibles) ; Cloudflare/OpenAI distincts. Masquage non anonymisation complète.",
+          "aliases": "recherche dramas acteurs casting épisodes éviter spoilers progression visionnage"
+        },
+        "es": {
+          "description": "Buscar dramas, actores, reparto, episodios y cambios de catálogo. Explicaciones con material parafraseado autorizado según lo ya visto, señalando falta de evidencia. Sin subtítulos, diálogos ni transcripciones.",
+          "conditions": "La política describe búsqueda pública sin cuenta. Enlaces de plataformas no garantizan reproducción en país del usuario. Precios, cuotas, cobertura regional y reproducción sin verificar.",
+          "data": "Política específica recibe títulos, personas, episodios, preguntas breves y ajustes de spoilers, no chat completo. Logs de entrada enmascarada siete días, metadatos 90 días, logs infraestructura Google Cloud 30 días (pueden incluir parámetros); Cloudflare/OpenAI separados. Enmascaramiento no anonimización completa.",
+          "aliases": "buscar dramas actores reparto episodios evitar spoilers progreso visionado"
+        },
+        "de": {
+          "description": "Dramen, Schauspieler, Besetzung, Folgen und Katalogänderungen suchen. Erklärungen aus freigegebenen Paraphrasen entsprechend Sehfortschritt, fehlende Belege markiert. Keine Untertitel, Dialoge oder Transkripte.",
+          "conditions": "Laut Richtlinie öffentlicher Katalog ohne Konto. Streaminglinks garantieren keine Wiedergabe im Nutzerland. Preise, Kontingente, regionale Abdeckung und Videowiedergabe ungeprüft.",
+          "data": "Spezifische Richtlinie: Titel, Personen, Folgen, kurze Fragen, Spoilereinstellungen, nicht vollständige Chats. Maskierte Eingabelogs sieben Tage, Nutzungsmetadaten 90 Tage, Google-Cloud-Infrastrukturlogs 30 Tage (Suchparameter möglich); Cloudflare/OpenAI separat. Maskierung keine vollständige Anonymisierung.",
+          "aliases": "Dramen suchen Schauspieler Besetzung Folgen Spoilerschutz Sehfortschritt"
+        },
+        "pt": {
+          "description": "Buscar dramas, atores, elenco, episódios e mudanças de catálogo. Explicações com paráfrases aprovadas conforme o já assistido, indicando falta de evidência. Sem legendas, diálogos ou transcrições.",
+          "conditions": "Política descreve busca pública sem conta. Links de plataformas não garantem reprodução no país do usuário. Preços, cotas, cobertura regional e reprodução não verificados.",
+          "data": "Política específica recebe títulos, pessoas, episódios, perguntas curtas e ajustes de spoilers, não chat completo. Logs de entradas mascaradas sete dias, metadados 90 dias, logs infraestrutura Google Cloud 30 dias (podem conter parâmetros); Cloudflare/OpenAI separados. Mascaramento não anonimização completa.",
+          "aliases": "buscar dramas atores elenco episódios evitar spoilers progresso visualização"
+        },
+        "zh": {
+          "description": "搜索剧集、演员、角色阵容、集数及目录变动。依据已看范围用批准的改述资料解释，并标明依据不足。不提供字幕、台词或转录。",
+          "conditions": "政策说明公开目录查询无需账号。平台链接不保证用户所在国家可播放。费用、额度、地区收录及视频播放未核实。",
+          "data": "专用政策接收标题、人物、集数、短问题和剧透设置，不接收完整聊天。遮盖处理输入日志7天，使用元数据90天，Google Cloud基础设施日志30天（可能含查询参数）；Cloudflare/OpenAI另计。遮盖不等于完全匿名。",
+          "aliases": "电视剧搜索 演员 阵容 集数 防剧透 观看进度"
+        },
+        "ko": {
+          "description": "드라마, 배우, 배역, 회차 및 카탈로그 변경을 검색한다. 시청 범위에 맞춰 승인된 바꿔 쓴 자료로 설명하고 근거 부족을 표시한다. 자막·대사·전사는 제공하지 않는다.",
+          "conditions": "정책은 공개 카탈로그 검색 계정 불필요라고 설명한다. 플랫폼 링크가 거주국 재생 가능성을 보장하지 않는다. 요금·한도·지역 수록·영상 재생 미확인.",
+          "data": "전용 정책은 제목·인물·회차·짧은 질문·스포일러 설정을 받으며 전체 대화는 받지 않는다. 마스킹 입력 로그 7일, 이용 메타데이터 90일, Google Cloud 인프라 로그 30일(검색 조건 가능), Cloudflare/OpenAI 별개. 마스킹은 완전 익명화 아님.",
+          "aliases": "드라마 검색 배우 배역 에피소드 스포일러 방지 시청 진행률"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/moviegroupies": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/moviegroupies",
+      "observation_type": "source_url_observation",
+      "name": "moviegroupies",
+      "provider": "moviegroupies.app",
+      "version": "1.0.4",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/moviegroupies?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_750_2026-12-14.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/moviegroupies?search=a&locale=id-ID",
+          "version": "1.0.4"
+        },
+        {
+          "path": "inventory/plugin_details/moviegroupies_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.4",
+          "provider": "moviegroupies.app"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2519_2026-12-27.json",
+          "roster_id": "atlas-pdf-entertainment-p03l26",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://moviegroupies.app/terms.html",
+        "https://moviegroupies.app/privacy.html"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p03l26",
+        "name": "moviegroupies",
+        "position": 2462,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "映画検索、観たいリスト、視聴済み評価・コメント、グループ評価閲覧、グループ作成・参加・招待、IMDb Top 250等の公開リスト取込。共有リストが主で推薦フィードではない。",
+          "conditions": "メールのワンタイムリンク認証と方針にある。個人閲覧とリスト変更・グループ共有・外部招待送信は別。実変更や宛先の確認が必要。料金、利用枠、地域、取消条件未確認。",
+          "data": "アカウント存続中に保管し削除依頼受付と説明。グループ参加者への公開範囲、外部AI・技術ログ保持期限は未確定。ホストの関連会話・メモリ共有は別。",
+          "aliases": "映画共有リスト ウォッチリスト 家族と映画選び 視聴記録 グループ評価"
+        },
+        "en": {
+          "description": "Search films, manage watchlists, watched ratings and comments, view group ratings, create/join/invite groups and import public lists such as IMDb Top 250. Shared lists rather than recommendation feeds.",
+          "conditions": "Policy describes email one-time-link authentication. Personal reading differs from list changes, group sharing and external invitations. Confirm actual changes and recipients. Fees, quotas, regions and undo conditions unverified.",
+          "data": "Policy describes retention while account exists and deletion requests. Group visibility and external AI/technical-log retention periods not established. Host chat/memory sharing separate.",
+          "aliases": "shared movie lists watchlist family movie choices viewing log group ratings"
+        },
+        "eo": {
+          "description": "Serĉi filmojn, administri spektolistojn, taksojn/komentojn de spektitaj filmoj, vidi grupajn taksojn, krei/aliĝi/inviti grupojn kaj importi publikajn listojn kiel IMDb Top 250. Ĉefe komunaj listoj, ne rekomendfluo.",
+          "conditions": "Politiko priskribas unufojan retpoŝtligilan aŭtentikigon. Persona legado malsamas de listŝanĝoj, grupkundivido kaj eksteraj invitoj. Konfirmu realajn ŝanĝojn kaj ricevantojn. Prezoj, limoj, regionoj kaj malfarkondiĉoj nekontrolitaj.",
+          "data": "Politiko priskribas konservadon dum konto ekzistas kaj forigpetojn. Grupa videbleco kaj ekstera AI/teknika protokoldaŭro ne konfirmitaj. Gastiga babil/memorkundivido aparta.",
+          "aliases": "komunaj filmlistoj spektolisto familia filmelekto spektoregistro grupaj taksoj"
+        },
+        "fr": {
+          "description": "Rechercher films, gérer listes à voir, notes/commentaires vus, consulter notes du groupe, créer/rejoindre/inviter et importer listes publiques telles IMDb Top 250. Listes partagées plutôt que flux de recommandations.",
+          "conditions": "Politique : authentification par lien email à usage unique. Lecture personnelle distincte des modifications, partage groupe et invitations externes. Confirmer changements réels et destinataires. Prix, quotas, régions et annulation non vérifiés.",
+          "data": "Politique : conservation pendant existence du compte et demandes de suppression. Visibilité groupe et rétention IA externe/logs techniques non établies. Partage chats/mémoires hôte distinct.",
+          "aliases": "listes films partagées watchlist choisir film famille historique visionnage notes groupe"
+        },
+        "es": {
+          "description": "Buscar películas, gestionar listas pendientes, valoraciones y comentarios vistos, consultar valoraciones grupales, crear/unirse/invitar grupos e importar listas públicas como IMDb Top 250. Listas compartidas, no feed de recomendaciones.",
+          "conditions": "Política describe autenticación con enlace email de un uso. Lectura personal distinta de cambios, compartir grupo e invitaciones externas. Confirmar cambios reales y destinatarios. Precios, cuotas, regiones y reversión sin verificar.",
+          "data": "Política describe retención mientras exista cuenta y solicitudes de eliminación. Visibilidad grupal y retención de IA externa/logs no establecidas. Compartir chats/memorias anfitrión separado.",
+          "aliases": "listas películas compartidas watchlist elegir película familia registro visualización valoraciones grupo"
+        },
+        "de": {
+          "description": "Filme suchen, Merkliste, Bewertungen/Kommentare gesehener Filme verwalten, Gruppenbewertungen ansehen, Gruppen erstellen/beitreten/einladen, öffentliche Listen wie IMDb Top 250 importieren. Geteilte Listen statt Empfehlungsfeed.",
+          "conditions": "Richtlinie beschreibt Einmal-Link per E-Mail. Persönliches Lesen unterscheidet sich von Listenänderung, Gruppenfreigabe und externen Einladungen. Tatsächliche Änderungen und Empfänger bestätigen. Preise, Kontingente, Regionen und Rückgängigmachen ungeprüft.",
+          "data": "Richtlinie beschreibt Aufbewahrung während Kontobestand und Löschanfragen. Gruppensichtbarkeit sowie externe KI-/Logdauer nicht festgestellt. Host-Chat-/Erinnerungsteilung separat.",
+          "aliases": "geteilte Filmlisten Watchlist Filmwahl Familie Sehverlauf Gruppenbewertungen"
+        },
+        "pt": {
+          "description": "Buscar filmes, gerenciar listas a assistir, avaliações e comentários assistidos, consultar avaliações do grupo, criar/entrar/convidar grupos e importar listas públicas como IMDb Top 250. Listas compartilhadas, não feed de recomendações.",
+          "conditions": "Política descreve autenticação por link de e-mail de uso único. Leitura pessoal distinta de alterações, compartilhamento de grupo e convites externos. Confirmar alterações reais e destinatários. Preços, cotas, regiões e reversão não verificados.",
+          "data": "Política descreve retenção enquanto conta existe e pedidos de exclusão. Visibilidade do grupo e retenção de IA externa/logs não estabelecidas. Compartilhamento chats/memórias anfitrião separado.",
+          "aliases": "listas filmes compartilhadas watchlist escolher filme família registro visualização avaliações grupo"
+        },
+        "zh": {
+          "description": "搜索电影，管理想看列表、已看评分和评论，查看群组评分，创建加入邀请群组，导入IMDb Top 250等公开列表。主要为共享列表而非推荐信息流。",
+          "conditions": "政策说明邮箱一次性链接认证。个人查询与列表修改、群组共享及发送外部邀请不同。实际修改和收件方需确认。费用、额度、地区及撤销条件未核实。",
+          "data": "政策称账号存续期间保留并接受删除申请。群组可见范围、外部AI及技术日志保留期限未明确。宿主聊天记忆共享另计。",
+          "aliases": "电影共享列表 想看列表 家庭选电影 观看记录 群组评分"
+        },
+        "ko": {
+          "description": "영화 검색, 보고 싶은 목록, 시청 평가·댓글, 그룹 평가 열람, 그룹 생성·참가·초대, IMDb Top 250 등 공개 목록 가져오기. 추천 피드가 아닌 공유 목록이 주목적이다.",
+          "conditions": "정책은 이메일 일회용 링크 인증을 설명한다. 개인 열람과 목록 변경·그룹 공유·외부 초대 전송은 별개다. 실제 변경과 수신자 확인 필요. 요금·한도·지역·취소 조건 미확인.",
+          "data": "계정 존속 중 보관 및 삭제 요청 접수를 설명한다. 그룹 공개 범위와 외부 AI·기술 로그 보관 기한은 불명이다. 호스트 대화·메모리 공유는 별개다.",
+          "aliases": "영화 공유 목록 워치리스트 가족 영화 선택 시청 기록 그룹 평가"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/kaucim-palm-reading": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/kaucim-palm-reading",
+      "observation_type": "source_url_observation",
+      "name": "Kaucim Palm Reading",
+      "provider": "Starry Research Labs Limited",
+      "version": "0.1.1",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/kaucim-palm-reading?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_696_2026-12-14.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/kaucim-palm-reading?search=a&locale=id-ID",
+          "version": "0.1.1"
+        },
+        {
+          "path": "inventory/plugin_details/kaucim-palm-reading_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "0.1.1",
+          "provider": "Starry Research Labs Limited"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.kaucim.ai/en/terms",
+        "https://www.kaucim.ai/chatgpt/palm/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p03l30",
+        "name": "Kaucim Palm Reading",
+        "position": 2466,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "手のひら写真の生命線・知能線・感情線候補を英語で観察し、表示点調整や手動トレース。写真なしの図解もある。",
+          "conditions": "使用権があり線が見える写真が必要。判別不能線は空欄の場合。娯楽・内省用で健康・寿命・将来を判定しない。アカウント連携なし。料金、枠、地域未記載、別有料Palmaryとは別。",
+          "data": "写真と一時ファイル識別情報を受け、向き・サイズ補正・メタデータ除去後、英語コメント/線位置確認のためOpenAIへ送信。提供元DBに写真・結果等保存せず、乱用対策カウンター最大24時間。ビューを閉じてもChatGPT会話・アップロードは消えない。他サービス保持と別。",
+          "aliases": "手相の線 図解 生命線 知能線 感情線 写真なし手相ガイド"
+        },
+        "en": {
+          "description": "Observe candidate life, head and heart lines in a palm photo in English, adjust markers or trace manually. Illustrated guide available without photo.",
+          "conditions": "Photo must be authorized for use and lines visible; unclear lines may be blank. Entertainment/reflection, not health, lifespan or future assessment. No account connection. Fees, quotas and regions not stated; paid Palmary separate.",
+          "data": "Provider receives photo and temporary file identifier, corrects orientation/size and removes metadata, then sends to OpenAI for English comments/line localization. Says photo/results etc. not stored in provider DB; abuse counters up to 24 hours. Closing view does not delete ChatGPT chats/uploads. Other service retention separate.",
+          "aliases": "palm lines illustrated guide life line head line heart line photo-free guide"
+        },
+        "eo": {
+          "description": "Observi kandidatajn viv-, kap- kaj korliniojn en manplata foto angle, ĝustigi markilojn aŭ permane desegni laŭ linioj. Ilustrita gvidilo sen foto havebla.",
+          "conditions": "Foto devas esti permesita kaj linioj videblaj; neklaraj linioj povas resti malplenaj. Distro/memreflekto, ne san-, vivdaŭra aŭ estonta takso. Neniu kontkonekto. Prezoj, limoj, regionoj ne indikitaj; paga Palmary aparta.",
+          "data": "Provizanto ricevas foton kaj provizoran dosieridentigilon, korektas orientiĝon/grandecon kaj forigas metadatumojn, poste sendas al OpenAI por anglaj komentoj/linilokigo. Deklaras neniun foton/rezulton en propra DB; kontraŭmisuzaj kalkuliloj ĝis 24 h. Fermi vidon ne forigas ChatGPT-babilojn/alŝutojn. Aliserva konservado aparta.",
+          "aliases": "manplataj linioj ilustrita gvidilo vivlinio kaplinio korlinio senfota gvidilo"
+        },
+        "fr": {
+          "description": "Observer en anglais les lignes candidates de vie, tête et cœur sur photo de paume, ajuster points ou tracer à la main. Guide illustré sans photo.",
+          "conditions": "Photo autorisée, lignes visibles ; ligne incertaine peut rester vide. Divertissement/réflexion, pas évaluation santé, longévité ou avenir. Pas de connexion de compte. Prix, quotas, régions non indiqués ; Palmary payant distinct.",
+          "data": "Reçoit photo et identifiant de fichier temporaire, corrige orientation/taille et retire métadonnées, puis envoie à OpenAI pour commentaires anglais/localisation. Déclare ne pas stocker photo/résultats en base fournisseur ; compteurs anti-abus jusqu’à 24 h. Fermer vue ne supprime pas chats/téléversements ChatGPT. Autres services distincts.",
+          "aliases": "lignes de la main guide illustré ligne de vie tête cœur sans photo"
+        },
+        "es": {
+          "description": "Observar en inglés líneas de vida, cabeza y corazón en foto de palma, ajustar puntos o trazar manualmente. Guía ilustrada sin foto.",
+          "conditions": "Foto autorizada, líneas visibles; las dudosas pueden quedar en blanco. Entretenimiento/reflexión, no evaluación de salud, longevidad o futuro. Sin conectar cuenta. Precios, cuotas, regiones no indicados; Palmary de pago separado.",
+          "data": "Recibe foto e identificador temporal, corrige orientación/tamaño y elimina metadatos, envía a OpenAI para comentarios ingleses/localización. Declara no guardar foto/resultados en base propia; contadores antiabuso hasta 24 h. Cerrar vista no borra chats/cargas ChatGPT. Retención de otros servicios separada.",
+          "aliases": "líneas palma guía ilustrada línea vida cabeza corazón guía sin foto"
+        },
+        "de": {
+          "description": "Mögliche Lebens-, Kopf- und Herzlinien auf Handflächenfoto auf Englisch betrachten, Markierungen anpassen oder manuell nachzeichnen. Bildanleitung ohne Foto.",
+          "conditions": "Nutzungsberechtigtes Foto mit sichtbaren Linien; unklare Linien ggf. leer. Unterhaltung/Reflexion, keine Gesundheits-, Lebensdauer- oder Zukunftsbewertung. Keine Kontoverbindung. Preise, Limits, Regionen nicht angegeben; kostenpflichtiges Palmary separat.",
+          "data": "Anbieter erhält Foto und temporäre Dateikennung, korrigiert Ausrichtung/Größe und entfernt Metadaten, sendet an OpenAI für englische Kommentare/Linienposition. Laut Anbieter keine Fotos/Ergebnisse in eigener DB; Missbrauchszähler bis 24 Std. Ansicht schließen löscht keine ChatGPT-Chats/Uploads. Andere Dienste separat.",
+          "aliases": "Handlinien Bildanleitung Lebenslinie Kopflinie Herzlinie Anleitung ohne Foto"
+        },
+        "pt": {
+          "description": "Observar em inglês linhas candidatas de vida, cabeça e coração em foto da palma, ajustar pontos ou traçar manualmente. Guia ilustrado sem foto.",
+          "conditions": "Foto autorizada e linhas visíveis; linhas incertas podem ficar em branco. Entretenimento/reflexão, não avaliar saúde, longevidade ou futuro. Sem conexão de conta. Preços, cotas, regiões não indicados; Palmary pago separado.",
+          "data": "Recebe foto e identificador temporário, corrige orientação/tamanho e remove metadados, envia a OpenAI para comentários em inglês/localização. Declara não manter foto/resultados no banco próprio; contadores antiabuso até 24 h. Fechar vista não exclui chats/uploads ChatGPT. Retenção de outros serviços separada.",
+          "aliases": "linhas palma guia ilustrado linha vida cabeça coração guia sem foto"
+        },
+        "zh": {
+          "description": "用英文观察掌照中生命线、智慧线、感情线候选位置，调整标记点或手动描线。也可不发照片看图解。",
+          "conditions": "需有使用权且线条可见的照片，不明确线条可能留空。娱乐反思用途，不判断健康、寿命与未来。无账号连接。费用、额度、地区未注明；付费Palmary另计。",
+          "data": "提供方接收照片及临时文件标识，修正方向尺寸并去除元数据，送OpenAI作英文评论和线条定位。称不在提供方数据库保存照片及结果，滥用防范计数最多24小时。关闭视图不删除ChatGPT聊天或上传。其他服务保留另计。",
+          "aliases": "手相线条 图解 生命线 智慧线 感情线 无照片指南"
+        },
+        "ko": {
+          "description": "손바닥 사진의 생명선·지능선·감정선 후보를 영어로 관찰하고 표시점 조정·수동 따라 그리기. 사진 없는 그림 가이드도 있다.",
+          "conditions": "사용 권리가 있고 선이 보이는 사진 필요. 불명확한 선은 공란 가능. 오락·성찰용, 건강·수명·미래 판단 아님. 계정 연결 없음. 요금·한도·지역 미기재, 유료 Palmary 별개.",
+          "data": "제공자는 사진·임시 파일 식별자를 받아 방향·크기 보정 및 메타데이터 제거 후 영어 설명·선 위치 확인용 OpenAI로 전송한다. 제공자 DB에 사진·결과 등 저장 안 한다고 하며 남용 방지 카운터 최대 24시간. 화면 닫기가 ChatGPT 대화·업로드 삭제는 아니다. 다른 서비스 보관 별개.",
+          "aliases": "손금 선 그림 안내 생명선 지능선 감정선 사진 없는 가이드"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/sonosfera": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/sonosfera",
+      "observation_type": "source_url_observation",
+      "name": "Sonosfera",
+      "provider": "Sonosfera",
+      "version": "0.1.3",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/sonosfera?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_834_2026-12-15.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/sonosfera?search=a&locale=id-ID",
+          "version": "0.1.3"
+        },
+        {
+          "path": "inventory/plugin_details/sonosfera_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "0.1.3",
+          "provider": "Sonosfera"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.sonosfera.app/terms",
+        "https://sonosfera-chatgpt.vercel.app/privacy.html"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p03l32",
+        "name": "Sonosfera",
+        "position": 2468,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "飲食、小売、サロン、ジム、オフィスなどのBGM候補を業種・雰囲気・ジャンルで探し、公開プレイリスト・インストの試聴リンクや時間帯別音楽案を比較。",
+          "conditions": "公開リスト参照。本版はアカウント操作・保存済みリスト不可。店舗で流す商用許諾・範囲、料金、地域は別で未確認。試聴可能は商用利用権を意味しない。",
+          "data": "公開音楽参照と提供元接続ログを区別。検索保持は未確認。ホストの関連会話・メモリ共有も別。",
+          "aliases": "店舗BGM 音楽候補 オフィスBGM プレイリスト比較 時間帯別音楽"
+        },
+        "en": {
+          "description": "Find background-music options for restaurants, shops, salons, gyms and offices by business type, atmosphere or genre; compare public playlists/instrumental preview links and time-of-day plans.",
+          "conditions": "Public-list lookup. Account controls and saved playlists unavailable in this version. Business playback licensing, scope, prices and regions separate and unverified. Preview access is not commercial-use permission.",
+          "data": "Distinguish public music references and provider connection logs. Search retention unverified. Host chat/memory sharing separate.",
+          "aliases": "store background music music options office BGM playlist comparison time-of-day music"
+        },
+        "eo": {
+          "description": "Trovi fonmuzikajn eblojn por restoracioj, butikoj, salonoj, gimnastikejoj kaj oficejoj laŭ komerctipo, etoso aŭ ĝenro; kompari publikajn ludlistojn/instrumentajn antaŭaŭskultligilojn kaj tagtempajn planojn.",
+          "conditions": "Publika listkonsulto. Kontregiloj kaj konservitaj ludlistoj ne haveblaj en ĉi tiu versio. Komerca reproduktlicenco, amplekso, prezoj kaj regionoj apartaj kaj nekontrolitaj. Antaŭaŭskulto ne komercuzpermeso.",
+          "data": "Distingi publikajn muzikreferencojn de provizantaj konektoprotokoloj. Serĉkonservado nekontrolita. Gastiga babil/memorkundivido aparta.",
+          "aliases": "butika fonmuziko muzikaj ebloj oficeja fonmuziko ludlistkomparo taga muzikplano"
+        },
+        "fr": {
+          "description": "Trouver musiques d’ambiance pour restaurants, magasins, salons, salles de sport et bureaux selon activité, ambiance ou genre ; comparer listes publiques/liens d’écoute instrumentale et plans par moment de la journée.",
+          "conditions": "Consultation de listes publiques. Gestion du compte et listes sauvegardées indisponibles dans cette version. Licence de diffusion commerciale, portée, prix et zones distincts et non vérifiés. Écoute d’aperçu ne vaut pas autorisation commerciale.",
+          "data": "Distinguer références musicales publiques et logs de connexion fournisseur. Conservation des recherches non vérifiée. Partage chats/mémoires hôte distinct.",
+          "aliases": "musique ambiance magasin bureau comparaison playlists musique selon horaire"
+        },
+        "es": {
+          "description": "Encontrar música ambiental para restaurantes, tiendas, salones, gimnasios y oficinas por actividad, ambiente o género; comparar listas públicas/enlaces instrumentales y planes por horario.",
+          "conditions": "Consulta de listas públicas. Controles de cuenta y listas guardadas no disponibles en esta versión. Licencia para reproducción comercial, alcance, precios y regiones separados y sin verificar. Preescucha no es permiso comercial.",
+          "data": "Distinguir referencias musicales públicas y logs de conexión del proveedor. Retención de búsquedas sin verificar. Compartir chats/memorias anfitrión aparte.",
+          "aliases": "música ambiental tiendas oficinas comparar playlists música por horario"
+        },
+        "de": {
+          "description": "Hintergrundmusik für Restaurants, Läden, Salons, Fitnessstudios und Büros nach Branche, Stimmung oder Genre finden; öffentliche Playlists/Instrumental-Hörproben und Tageszeitpläne vergleichen.",
+          "conditions": "Öffentliche Listenabfrage. Kontosteuerung und gespeicherte Playlists in dieser Version nicht verfügbar. Gewerbliche Wiedergabelizenz, Umfang, Preise und Regionen separat und ungeprüft. Hörprobe bedeutet keine kommerzielle Nutzungserlaubnis.",
+          "data": "Öffentliche Musikreferenzen und Anbieter-Verbindungslogs unterscheiden. Suchaufbewahrung ungeprüft. Host-Chat-/Erinnerungsteilung separat.",
+          "aliases": "Hintergrundmusik Laden Musikvorschläge Büro Playlistvergleich Musik Tageszeit"
+        },
+        "pt": {
+          "description": "Encontrar música ambiente para restaurantes, lojas, salões, academias e escritórios por ramo, clima ou gênero; comparar listas públicas/links instrumentais e planos por horário.",
+          "conditions": "Consulta de listas públicas. Controles de conta e playlists salvas indisponíveis nesta versão. Licença de reprodução comercial, alcance, preços e regiões separados e não verificados. Prévia não é autorização comercial.",
+          "data": "Distinguir referências musicais públicas e logs de conexão do fornecedor. Retenção de pesquisas não verificada. Compartilhamento chats/memórias anfitrião separado.",
+          "aliases": "música ambiente lojas escritórios comparar playlists música por horário"
+        },
+        "zh": {
+          "description": "按行业、氛围或类型查找餐饮、零售、美容院、健身房、办公室背景音乐，比较公开歌单及纯音乐试听链接、分时段方案。",
+          "conditions": "公开列表查询，本版本不支持账号控制或已保存歌单。商业场所播放许可及范围、价格、地区另计且未核实。试听不代表商业使用许可。",
+          "data": "区分公开音乐引用和提供方连接日志。搜索保留未核实。宿主聊天记忆共享另计。",
+          "aliases": "店铺背景音乐 办公室BGM 歌单比较 分时段音乐"
+        },
+        "ko": {
+          "description": "음식점·소매점·살롱·헬스장·사무실 등의 배경 음악을 업종·분위기·장르로 찾고 공개 플레이리스트·인스트루멘털 미리 듣기 링크와 시간대 음악안을 비교한다.",
+          "conditions": "공개 목록 참조. 이 버전 계정 조작 및 저장 목록 미지원. 상업 공간 재생 허가·범위·요금·지역은 별개이며 미확인이다. 미리 듣기가 상업 이용 허가를 뜻하지 않는다.",
+          "data": "공개 음악 참조와 제공자 연결 로그 구분. 검색 보관 미확인. 호스트 대화·메모리 공유도 별개다.",
+          "aliases": "매장 BGM 음악 후보 사무실 배경 음악 플레이리스트 비교 시간대 음악"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/topaimuza": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/topaimuza",
+      "observation_type": "source_url_observation",
+      "name": "TopAIMuza",
+      "provider": "KrolTech Łukasz Król",
+      "version": "1.0.0",
+      "source_language": "pl",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/topaimuza?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2125_2026-12-24.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/topaimuza?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/topaimuza_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "KrolTech Łukasz Król"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://topaimuza.pl/polityka-prywatnosci/"
+      ],
+      "unretrieved_provider_candidates": [
+        {
+          "url": "https://topaimuza.pl/regulamin",
+          "language": null,
+          "scope": "取得不可",
+          "updated": null
+        },
+        {
+          "url": "https://topaimuza.pl/regulamin",
+          "scope": "規約本文取得不可"
+        }
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p03l33",
+        "name": "TopAIMuza",
+        "position": 2469,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ポーランドのAI制作音楽の全体・ジャンル順位、計測日、YouTube出典、作者名（綴り補正）、プロフィール・公開チャンネル統計・配信リンク、曲名・新着、ジャンル別作者数を検索。結果は個別カタログへリンク。",
+          "conditions": "読取専用、アカウント・キー不要。欠測や未収録をゼロとしない。曲の生成・制作ではない。料金、利用枠、掲載審査と更新間隔未確認、規約本文取得不可。",
+          "data": "11/20方針MCP専用節：検索内容メモリ処理でDB・ログに保存しないがホスティング技術ログにIP・時刻・パスが残り得る。日次IPハッシュ制限カウンター2日、非個人別ツール集計30日。Web作者アカウント・広告解析・投稿手続きは別。",
+          "aliases": "ポーランドAI音楽 音楽ランキング 作者検索 曲名検索 ジャンル統計"
+        },
+        "en": {
+          "description": "Search Polish AI-created music rankings overall/by genre with measurement date and YouTube source, creator names with spelling correction, profiles, public channel statistics, distribution links, titles/new tracks and genre creator counts. Results link to catalog pages.",
+          "conditions": "Read-only, no account/key. Missing or unlisted data is not zero. Not music generation or production. Fees, quotas, admission criteria and update interval unverified; terms text unavailable.",
+          "data": "Nov 20 MCP policy: query processed in memory, not stored in DB/logs, but hosting technical logs may record IP, time and path. Daily IP-hash rate counter two days, non-individual tool aggregates 30 days. Web creator accounts, advertising analytics and submissions separate.",
+          "aliases": "Polish AI music music rankings creator search track search genre statistics"
+        },
+        "eo": {
+          "description": "Serĉi polan AI-kreitan muzikon laŭ entutaj/ĝenraj rangoj kun mezurdato kaj YouTube-fonto, kreintnomoj kun literumkorekto, profiloj, publikaj kanalstatistikoj, distribuaj ligiloj, titoloj/novaj kantoj kaj ĝenraj kreintkvantoj. Rezultoj ligas al katalogpaĝoj.",
+          "conditions": "Nurlega, sen konto/ŝlosilo. Mankaj aŭ ne listigitaj datumoj ne estas nulo. Ne muzikgenerado aŭ produktado. Prezoj, limoj, akceptkriterioj kaj ĝisdatiga intervalo nekontrolitaj; kondiĉa teksto ne atingebla.",
+          "data": "MCP-politiko 20 novembro: serĉo en memoro, ne konservata en DB/protokoloj, sed gastigaj teknikaj protokoloj povas registri IP, tempon kaj vojon. Taga IP-haketa limkalkulilo du tagoj, neindividua ilagregato 30 tagoj. Retaj kreintkontoj, reklamanta analitiko kaj submetoj apartaj.",
+          "aliases": "pola AI-muziko muzikrangoj kreintserĉo kantserĉo ĝenraj statistikoj"
+        },
+        "fr": {
+          "description": "Chercher musique IA polonaise : classements globaux/par genre, date de mesure et source YouTube, noms d’auteurs avec correction, profils, statistiques publiques de chaînes, liens diffusion, titres/nouveautés et nombre d’auteurs par genre. Résultats vers pages du catalogue.",
+          "conditions": "Lecture seule, sans compte/clé. Donnée manquante ou non répertoriée n’est pas zéro. Pas génération/production musicale. Prix, quotas, critères d’inclusion et fréquence non vérifiés ; conditions indisponibles.",
+          "data": "Politique MCP du 20 novembre : requête en mémoire, pas en base/logs, mais logs techniques d’hébergement peuvent garder IP, heure et chemin. Compteur quotidien par empreinte IP 2 jours, agrégats outils non individuels 30 jours. Comptes auteurs Web, publicité/mesure et soumissions distincts.",
+          "aliases": "musique IA polonaise classement musical recherche auteurs titres statistiques genres"
+        },
+        "es": {
+          "description": "Buscar música IA polaca: rankings generales/por género con fecha y fuente YouTube, autores con corrección ortográfica, perfiles, estadísticas públicas de canales, enlaces de distribución, títulos/novedades y recuentos de autores por género. Resultados enlazan catálogo.",
+          "conditions": "Solo lectura, sin cuenta/clave. Datos ausentes/no catalogados no son cero. No genera ni produce música. Precios, cuotas, criterios y frecuencia sin verificar; condiciones inaccesibles.",
+          "data": "Política MCP 20 noviembre: consulta en memoria, no en base/logs, pero logs técnicos alojamiento pueden registrar IP, hora y ruta. Contador diario hash IP dos días, agregados no individuales 30 días. Cuentas autores web, publicidad/analítica y envíos separados.",
+          "aliases": "música IA polaca rankings musicales buscar autores canciones estadísticas géneros"
+        },
+        "de": {
+          "description": "Polnische KI-Musik nach Gesamt-/Genrecharts mit Messdatum und YouTube-Quelle, Urhebern mit Schreibkorrektur, Profilen, öffentlichen Kanalstatistiken, Vertriebslinks, Titeln/Neuheiten und Urheberanzahl je Genre suchen. Ergebnisse verlinken Katalogseiten.",
+          "conditions": "Nur lesend, kein Konto/Schlüssel. Fehlende/nicht gelistete Daten sind nicht null. Keine Musikgenerierung/-produktion. Preise, Limits, Aufnahmekriterien und Aktualisierungsintervall ungeprüft; AGB-Text nicht abrufbar.",
+          "data": "MCP-Richtlinie 20. November: Suche im Arbeitsspeicher, keine DB-/Logspeicherung, aber Hosting-Logs können IP, Zeit und Pfad erfassen. Täglicher IP-Hash-Limitzähler zwei Tage, nicht individuelle Tool-Aggregate 30 Tage. Web-Urheberkonten, Werbeanalyse und Einreichungen separat.",
+          "aliases": "polnische KI-Musik Musikcharts Urhebersuche Titelsuche Genrestatistik"
+        },
+        "pt": {
+          "description": "Buscar música IA polonesa: rankings gerais/por gênero com data e fonte YouTube, autores com correção de grafia, perfis, estatísticas públicas de canais, links de distribuição, títulos/novidades e contagem de autores por gênero. Resultados apontam ao catálogo.",
+          "conditions": "Somente leitura, sem conta/chave. Dado ausente/não catalogado não é zero. Não gera nem produz música. Preços, cotas, critérios e intervalo não verificados; termos indisponíveis.",
+          "data": "Política MCP 20 novembro: consulta em memória, sem banco/logs, mas logs técnicos de hospedagem podem registrar IP, hora e caminho. Contador diário hash IP dois dias, agregados de ferramentas não individuais 30 dias. Contas de autores web, publicidade/analítica e envios separados.",
+          "aliases": "música IA polonesa rankings musicais buscar autores faixas estatísticas gêneros"
+        },
+        "zh": {
+          "description": "查询波兰AI创作音乐总榜与类型榜、测量日期和YouTube来源、作者名拼写纠正、资料、公开频道统计、分发链接、曲名和新曲、类型作者数量。结果链接至目录页。",
+          "conditions": "只读，无需账号密钥。缺失及未收录数据不等于零。并非音乐生成制作。费用、额度、收录标准、更新间隔未核实；条款正文未取得。",
+          "data": "11月20日MCP专用政策：查询内存处理，不存数据库及日志，但托管技术日志可能记录IP、时间、路径。日IP哈希限流计数2天，非个人工具汇总30天。网站作者账号、广告分析与投稿流程另计。",
+          "aliases": "波兰AI音乐 音乐榜单 作者搜索 曲名搜索 类型统计"
+        },
+        "ko": {
+          "description": "폴란드 AI 제작 음악의 전체·장르별 순위, 측정일, YouTube 출처, 작가명 철자 보정, 프로필·공개 채널 통계·배포 링크, 곡명·신곡, 장르별 작가 수를 검색한다. 결과는 개별 카탈로그 링크.",
+          "conditions": "읽기 전용, 계정·키 불필요. 결측 및 미수록을 0으로 보지 않는다. 음악 생성·제작 아님. 요금·한도·수록 기준·갱신 간격 미확인, 약관 본문 취득 불가.",
+          "data": "11/20 MCP 전용 정책: 검색 내용 메모리 처리, DB·로그에 저장하지 않으나 호스팅 기술 로그 IP·시간·경로 남을 수 있다. 일별 IP 해시 제한 카운터 2일, 비개인별 도구 집계 30일. 웹 작가 계정·광고/분석·게시 절차 별개.",
+          "aliases": "폴란드 AI 음악 음악 순위 작가 검색 곡 검색 장르 통계"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を2472行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
