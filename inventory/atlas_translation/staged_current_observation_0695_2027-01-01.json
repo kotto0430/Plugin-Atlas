@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "batch": 695,
+  "created_at_jst": "2027-01-01T21:21:54.730+09:00",
+  "research_parent": "f96467ef75f911a0b1b15c389d71282fdba64173",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "サッカーの期間限定自己集計・モデルと賭け助言を区別、カードゲーム無料と物理デッキ予約、娯楽用サンタ情報、移籍価値推計と取引、出生図のオープン計算と私的リンク保存・公開範囲を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/kickwise": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/kickwise",
+      "observation_type": "source_url_observation",
+      "name": "Kickwise",
+      "provider": "Kickwise",
+      "version": "1.0.2",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/kickwise?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_699_2026-12-14.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/kickwise?search=a&locale=id-ID",
+          "version": "1.0.2"
+        },
+        {
+          "path": "inventory/plugin_details/kickwise_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.2",
+          "provider": "Kickwise"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://kickwise.ai/terms",
+        "https://kickwise.ai/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p03l07",
+        "name": "Kickwise",
+        "position": 2443,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "指定日・大会のサッカー試合、勝分敗のモデル推定、開始時刻、公式リンク、試合前・中・後の状況、先発・布陣を表示。先発確定後の約1時間前からスコア予測。事前予測を公開採点。",
+          "conditions": "未ログイン読取専用、掲載12大会・リーグ、英西仏アラビア葡語。娯楽・観戦議論用で賭け助言・オッズ・購入なし。料金・回数不明、サーバー側制限あり。自己集計2026-10-21時点：90日、確率65%以上64試合中54的中（84%）、別の30日全126中82的中。将来精度を保証しない。",
+          "data": "引数（チーム・リーグ・日付・言語等）はメモリ最大1分、入力・アドレスを含まない技術ログ最長90日、サーバーアクセスログ10日。外部AI要約には試合情報のみ送信との説明。ホスト会話共有と外部サイト条件は別。",
+          "aliases": "サッカー日程 先発 布陣 試合の見どころ 試合結果"
+        },
+        "en": {
+          "description": "Shows football fixtures by date/competition, model win/draw/loss estimates, kickoff, official links, pre/live/post-match context, lineups and formations. Score estimates begin after confirmed lineups roughly an hour before kickoff. Prior predictions publicly graded.",
+          "conditions": "Read-only without account; 12 listed competitions/leagues, English, Spanish, French, Arabic and Portuguese. Entertainment and viewing discussion, not wagering advice, odds or purchases. Fees and numeric limits unknown; server-side limits apply. Self-reported Oct 21 2026: 54/64 correct (84%) in a 90-day subset with probability ≥65%; another 30-day set 82/126. No future accuracy guarantee.",
+          "data": "Arguments such as team, league, date, language in memory up to one minute; technical logs without inputs/addresses up to 90 days; server access logs ten days. Says external AI summaries receive match info only. Host chat sharing and external-site terms separate.",
+          "aliases": "football fixtures lineups formations match preview match results"
+        },
+        "eo": {
+          "description": "Montras futbalajn matĉojn laŭ dato/konkurso, modelajn taksojn venko/remizo/malvenko, komenctempon, oficialajn ligilojn, antaŭajn/vivajn/postajn kuntekstojn kaj startajn teamojn/formaciojn. Poenttaksoj post konfirmita startteamo ĉirkaŭ unu horon antaŭ matĉo. Antaŭaj prognozoj publike taksataj.",
+          "conditions": "Nurlega sen konto; 12 listigitaj konkursoj/ligoj, angla, hispana, franca, araba, portugala. Distro kaj spektodiskuto, ne vetkonsilo, kurzoj aŭ aĉetoj. Prezoj/nombraj limoj nekonataj, servilaj limoj. Propra statistiko 21 okt. 2026: 90-taga subaro kun probablo ≥65%, 54/64 ĝustaj (84%); alia 30-taga aro 82/126. Neniu estonta precizecgarantio.",
+          "data": "Argumentoj teamo/ligo/dato/lingvo en memoro ĝis unu minuto; teknikaj protokoloj sen enigoj/adresoj ĝis 90 tagoj; servilaj alirprotokoloj 10 tagoj. Ekstera AI-resumo ricevas nur matĉinformojn laŭ priskribo. Gastiga babilkundivido kaj eksteraj retejkondiĉoj apartaj.",
+          "aliases": "futbalaj matĉoj startteamoj formacioj matĉa antaŭrigardo rezultoj"
+        },
+        "fr": {
+          "description": "Affiche matchs de football par date/compétition, estimations victoire/nul/défaite, coup d’envoi, liens officiels, contexte avant/pendant/après, compositions et formations. Scores estimés après compositions confirmées environ une heure avant le match. Prédictions antérieures évaluées publiquement.",
+          "conditions": "Lecture seule sans compte ; 12 ligues/compétitions listées, anglais, espagnol, français, arabe, portugais. Divertissement/discussion, pas conseil de pari, cotes ou achats. Tarifs/limites chiffrées inconnus, limites serveur. Bilan interne au 21/10/2026 : sous-ensemble 90 jours probabilité ≥65 %, 54/64 corrects (84 %) ; autre période 30 jours 82/126. Aucune garantie future.",
+          "data": "Arguments équipe/ligue/date/langue en mémoire jusqu’à 1 min ; logs techniques sans entrées/adresses jusqu’à 90 j, logs serveur 10 j. Résumés IA externes recevant seulement données de match selon le fournisseur. Partage chats hôte et conditions du site externe distincts.",
+          "aliases": "calendrier football compositions formations avant-match résultats"
+        },
+        "es": {
+          "description": "Muestra partidos de fútbol por fecha/competición, estimaciones victoria/empate/derrota, inicio, enlaces oficiales, contexto antes/durante/después, alineaciones y formaciones. Estimación de marcador tras alineaciones confirmadas aproximadamente una hora antes. Predicciones previas evaluadas públicamente.",
+          "conditions": "Solo lectura sin cuenta; 12 competiciones/ligas listadas, inglés, español, francés, árabe y portugués. Entretenimiento y debate, no consejo de apuestas, cuotas ni compras. Precio/límites numéricos desconocidos, límites servidor. Autoevaluación 21/10/2026: subconjunto 90 días probabilidad ≥65%, 54/64 aciertos (84%); otro período 30 días 82/126. Sin garantía futura.",
+          "data": "Argumentos de equipo/liga/fecha/idioma en memoria hasta un minuto; logs técnicos sin entradas/direcciones hasta 90 días; servidor 10 días. Afirma enviar solo datos del partido a IA externa de resumen. Compartir chats y condiciones web externas separados.",
+          "aliases": "calendario fútbol alineaciones formaciones previa partido resultados"
+        },
+        "de": {
+          "description": "Fußballspiele nach Datum/Wettbewerb, Modellschätzungen Sieg/Unentschieden/Niederlage, Anstoß, offizielle Links, Vor-/Live-/Nachspielkontext, Aufstellungen und Formationen anzeigen. Ergebnisprognosen nach bestätigter Aufstellung ca. eine Stunde vorher. Frühere Prognosen öffentlich bewertet.",
+          "conditions": "Nur lesend ohne Konto; 12 gelistete Wettbewerbe/Ligen, Englisch, Spanisch, Französisch, Arabisch, Portugiesisch. Unterhaltung/Diskussion, keine Wettberatung, Quoten oder Käufe. Preise/numerische Limits unbekannt, Serverlimits. Eigenstatistik 21.10.2026: 90-Tage-Teilmenge Wahrscheinlichkeit ≥65 %, 54/64 richtig (84 %); anderer 30-Tage-Zeitraum 82/126. Keine Zukunftsgarantie.",
+          "data": "Argumente Team/Liga/Datum/Sprache bis 1 Min. im Speicher; technische Logs ohne Eingaben/Adressen bis 90 Tage; Serverzugriffslogs 10 Tage. Externe KI-Zusammenfassung erhält laut Anbieter nur Spieldaten. Host-Chatweitergabe/externe Websitebedingungen separat.",
+          "aliases": "Fußballspielplan Aufstellungen Formationen Spielvorschau Ergebnisse"
+        },
+        "pt": {
+          "description": "Mostra jogos de futebol por data/competição, estimativas vitória/empate/derrota, início, links oficiais, contexto antes/durante/depois, escalações e formações. Placar estimado após escalação confirmada cerca de uma hora antes. Previsões anteriores avaliadas publicamente.",
+          "conditions": "Somente leitura sem conta; 12 competições/ligas listadas, inglês, espanhol, francês, árabe e português. Entretenimento/debate, sem conselho de apostas, odds ou compras. Preço/limites numéricos desconhecidos, limites servidor. Autoavaliação 21/10/2026: subconjunto 90 dias probabilidade ≥65%, 54/64 acertos (84%); outro período 30 dias 82/126. Sem garantia futura.",
+          "data": "Argumentos equipe/liga/data/idioma na memória até um minuto; logs técnicos sem entradas/endereços até 90 dias; acesso servidor 10 dias. IA externa de resumo recebe apenas informações de jogos conforme fornecedor. Compartilhamento de chats e condições web externas separados.",
+          "aliases": "calendário futebol escalações formações prévia partida resultados"
+        },
+        "zh": {
+          "description": "显示指定日期及赛事的足球比赛、模型胜平负估计、开球时间、官方链接、赛前赛中赛后信息、首发及阵型。首发确定后约开球前一小时给出比分估计，先前预测公开评分。",
+          "conditions": "无需账号只读；列出12项联赛/赛事，支持英西法阿拉伯葡语。娱乐观赛讨论用途，不提供投注建议、赔率或购买。费用与具体次数未知，有服务器限制。提供方截至2026-10-21统计：90天概率≥65%的64场中54场正确（84%），另一30天全部126场中82场正确。不保证未来准确率。",
+          "data": "球队、联赛、日期、语言等参数内存最多1分钟，无输入或地址的技术日志最多90天，服务器访问日志10天。称外部AI摘要仅发送比赛信息。宿主聊天共享及外部网站条件另计。",
+          "aliases": "足球赛程 首发 阵型 赛前看点 比赛结果"
+        },
+        "ko": {
+          "description": "지정일·대회의 축구 경기, 승무패 모델 추정, 시작 시각, 공식 링크, 경기 전·중·후 상황, 선발·포메이션을 표시한다. 선발 확정 후 약 1시간 전부터 점수 예측. 사전 예측 공개 채점.",
+          "conditions": "계정 없이 읽기 전용, 12개 대회·리그, 영어·스페인어·프랑스어·아랍어·포르투갈어. 오락·관전 토론용이며 베팅 조언·배당률·구매 없음. 요금·수치 한도 불명, 서버 제한 있음. 2026-10-21 자체 집계: 90일 중 확률 65% 이상 64경기 중 54 적중(84%), 다른 30일 전체 126 중 82 적중. 미래 정확도 보장 아님.",
+          "data": "팀·리그·날짜·언어 등 인수 메모리 최대 1분, 입력·주소 없는 기술 로그 최대 90일, 서버 접근 로그 10일. 외부 AI 요약에는 경기 정보만 보낸다고 설명한다. 호스트 대화 공유·외부 웹 조건은 별개다.",
+          "aliases": "축구 일정 선발 포메이션 경기 관전 포인트 경기 결과"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/cosmic-rebellion": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/cosmic-rebellion",
+      "observation_type": "source_url_observation",
+      "name": "Cosmic Rebellion",
+      "provider": "Axis Mundi Games",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/cosmic-rebellion?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2128_2026-12-24.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/cosmic-rebellion?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/cosmic-rebellion_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Axis Mundi Games"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2498_2026-12-27.json",
+          "roster_id": "atlas-pdf-entertainment-p03l08",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://cosmicrebellion.games/privacy",
+        "https://cosmicrebellion.games/terms"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p03l08",
+        "name": "Cosmic Rebellion",
+        "position": 2444,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ChatGPT内でスターターデッキを選び内蔵相手とカードゲーム1試合を遊ぶ。画面が配札、ルール判定、入力処理を行う。",
+          "conditions": "アカウント新設、代理着手、独自裁定なし。10/16規約は無料・購入決済なし。物理デッキの予約通知・注文は外部サービス。ルール更新で保存試合リセットの可能性、端末や対人オンライン未確認。",
+          "data": "10/16方針はデッキ、盤面、ランダム試合ID、ChatGPT匿名プレイヤーIDの一方向ハッシュ保存を説明。非活動試合は運営上削除、期限不明。通常IP等ホスティングログあり。会話全文・名前・メール非受領、Web待機通知メール別。",
+          "aliases": "カードゲーム スターターデッキ 内蔵対戦相手 対戦画面"
+        },
+        "en": {
+          "description": "Choose a starter deck and play one card-game match against a built-in opponent inside ChatGPT. The table handles dealing, rulings and input.",
+          "conditions": "No new account creation, playing on behalf of users or independent rulings. Oct 16 terms describe free play, no purchase/payment. Physical-deck preorder notifications/orders are separate external services. Rule updates may reset saved matches; devices and online human matches unverified.",
+          "data": "Oct 16 policy describes saving deck, board, random match ID and one-way hash of anonymous ChatGPT player ID. Inactive matches removed for operations, no duration specified; ordinary hosting IP logs. No full chats, name or email received; web notification waitlist email separate.",
+          "aliases": "card game starter deck built-in opponent game table"
+        },
+        "eo": {
+          "description": "Elekti komencferdekon kaj ludi unu kartludan matĉon kontraŭ enkonstruita kontraŭulo en ChatGPT. La tablo traktas kartdisdonon, reguljuĝojn kaj enigon.",
+          "conditions": "Neniu nova konto, ludado nome de uzanto aŭ sendependa juĝo. Kondiĉoj de 16 oktobro: senpaga, neniu aĉeto/pago. Antaŭmenda sciigo/mendo de fizika ferdeko aparta ekstera servo. Regulĝisdatigo povas restarigi konservitajn matĉojn; aparatoj kaj retaj homaj matĉoj nekontrolitaj.",
+          "data": "Politiko de 16 oktobro: konservi ferdekon, tabulon, hazardan matĉ-ID kaj unudirektan haketon de anonima ChatGPT-ludant-ID. Neaktivaj matĉoj forigataj por operacioj sen specifa daŭro; ordinaraj gastigaj IP-protokoloj. Neniuj plenaj babiloj, nomo aŭ retpoŝto ricevitaj; reta atendlista sciigretpoŝto aparta.",
+          "aliases": "kartludo komencferdeko enkonstruita kontraŭulo ludtablo"
+        },
+        "fr": {
+          "description": "Choisir un deck de départ et jouer une partie contre un adversaire intégré dans ChatGPT. La table gère distribution, règles et entrées.",
+          "conditions": "Pas de nouveau compte, jeu à la place de l’utilisateur ou arbitrage indépendant. Conditions du 16 octobre : gratuit, sans achat/paiement. Précommandes/notifications de decks physiques sur service externe distinct. Mise à jour des règles peut réinitialiser parties sauvegardées ; appareils et multijoueur humain non vérifiés.",
+          "data": "Politique du 16 octobre : stockage deck, plateau, ID de partie aléatoire et empreinte unidirectionnelle de l’ID joueur ChatGPT anonyme. Parties inactives supprimées pour exploitation, délai non précisé ; logs IP d’hébergement ordinaires. Pas de chat complet, nom ou email reçus ; email liste d’attente Web distinct.",
+          "aliases": "jeu de cartes deck départ adversaire intégré table de jeu"
+        },
+        "es": {
+          "description": "Elegir mazo inicial y jugar una partida contra rival incorporado en ChatGPT. La mesa reparte, aplica reglas y procesa entradas.",
+          "conditions": "Sin crear cuentas, jugar por el usuario ni dictar reglas independientes. Condiciones 16 de octubre: gratis, sin compra/pago. Avisos de reserva/pedidos de mazos físicos en servicio externo separado. Actualizaciones de reglas pueden reiniciar partidas guardadas; dispositivos y multijugador humano sin verificar.",
+          "data": "Política 16 de octubre: guarda mazo, tablero, ID aleatorio de partida y hash unidireccional de ID anónimo ChatGPT. Elimina partidas inactivas por operación, plazo no indicado; logs IP habituales de alojamiento. No recibe chats completos, nombre ni email; email lista de espera web separado.",
+          "aliases": "juego de cartas mazo inicial rival incorporado mesa de juego"
+        },
+        "de": {
+          "description": "Starterdeck wählen und eine Kartenpartie gegen eingebauten Gegner in ChatGPT spielen. Tisch übernimmt Austeilen, Regelentscheidungen und Eingaben.",
+          "conditions": "Keine Kontoerstellung, kein Spielen im Namen des Nutzers oder eigene Regelentscheidungen. Bedingungen vom 16. Oktober: kostenlos, kein Kauf/Zahlung. Vorbestellbenachrichtigung/Bestellung physischer Decks extern separat. Regelupdates können Spielstände zurücksetzen; Geräte und menschliche Online-Gegner ungeprüft.",
+          "data": "Richtlinie 16. Oktober: Deck, Spielfeld, zufällige Match-ID und Einweg-Hash anonymer ChatGPT-Spieler-ID gespeichert. Inaktive Partien betrieblich gelöscht, keine Frist; übliche Hosting-IP-Logs. Keine vollen Chats, Namen oder E-Mails empfangen; Web-Wartelistenmail separat.",
+          "aliases": "Kartenspiel Starterdeck eingebauter Gegner Spieltisch"
+        },
+        "pt": {
+          "description": "Escolher deck inicial e jogar uma partida contra adversário integrado no ChatGPT. Mesa distribui cartas, aplica regras e processa entradas.",
+          "conditions": "Sem criar conta, jogar pelo usuário ou arbitragem independente. Termos 16 de outubro: gratuito, sem compra/pagamento. Avisos de pré-venda/pedidos de decks físicos em serviço externo separado. Mudanças de regras podem reiniciar partidas salvas; dispositivos e multijogador humano não verificados.",
+          "data": "Política 16 de outubro: armazena deck, tabuleiro, ID aleatório da partida e hash unidirecional do ID anônimo ChatGPT. Partidas inativas removidas por operação, prazo não especificado; logs IP comuns de hospedagem. Sem recebimento do chat completo, nome ou e-mail; e-mail de lista de espera web separado.",
+          "aliases": "jogo de cartas deck inicial adversário integrado mesa de jogo"
+        },
+        "zh": {
+          "description": "在ChatGPT内选择入门套牌，与内置对手进行一场卡牌游戏。游戏桌负责发牌、规则裁定和输入处理。",
+          "conditions": "不新建账号、不代玩家出牌、不独立裁定。10月16日条款称免费，无购买支付。实体套牌预订通知及订单为外部独立服务。规则更新可能重置存档，设备及真人联机未核实。",
+          "data": "10月16日政策称保存套牌、场面、随机对局ID、ChatGPT匿名玩家ID单向哈希。不活跃对局因运营删除，无明确期限；普通托管IP日志。称不接收完整聊天、姓名、邮箱；网页候补通知邮箱另计。",
+          "aliases": "卡牌游戏 入门套牌 内置对手 游戏桌"
+        },
+        "ko": {
+          "description": "ChatGPT 내 스타터 덱을 선택하고 내장 상대와 카드 게임 한 판을 한다. 화면이 카드 배분·규칙 판정·입력을 처리한다.",
+          "conditions": "신규 계정, 대리 플레이, 독자 판정 없음. 10/16 약관은 무료, 구매·결제 없다고 한다. 실물 덱 예약 알림·주문은 외부 별도 서비스. 규칙 변경 시 저장 경기 초기화 가능, 기기·사람 온라인 대전 미확인.",
+          "data": "10/16 정책은 덱·판면·임의 경기 ID와 ChatGPT 익명 플레이어 ID 단방향 해시 저장을 설명한다. 비활성 경기는 운영상 삭제, 기간 불명, 일반 호스팅 IP 로그. 전체 대화·이름·이메일 미수신, 웹 대기 알림 이메일 별개.",
+          "aliases": "카드 게임 스타터 덱 내장 상대 게임 화면"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/santa-claus": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/santa-claus",
+      "observation_type": "source_url_observation",
+      "name": "Santa Claus",
+      "provider": "HUGO FM GAMES",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/santa-claus?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_814_2026-12-15.json",
+          "index": 7,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/santa-claus?search=a&locale=id-ID",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/santa-claus_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.1",
+          "provider": "HUGO FM GAMES"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2519_2026-12-27.json",
+          "roster_id": "atlas-pdf-entertainment-p03l10",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://hugo.fm/terms",
+        "https://santa.shoutoutgames.com/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p03l10",
+        "name": "Santa Claus",
+        "position": 2446,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "クリスマスのお話15本、北極ニュースとサンタ追跡、歌・カラオケ・短い活動、トナカイ、クリスマス小物・映画の提案、日数カウントダウンを楽しむ。",
+          "conditions": "対応コンテンツは動画表示を停止でき、マイク不使用と説明。追跡・ニュースは娯楽演出で実在位置情報ではない。料金、認証、言語、地域、子どもの条件未確認。",
+          "data": "HUGO.FM規約と専用方針リンクは確認。時刻・地域データやログ保持は不明。マイク不要とデータ非保存は別。ホストの接続・会話処理と提供元処理も別。",
+          "aliases": "クリスマスのお話 サンタ追跡 カウントダウン クリスマス活動 北極ニュース"
+        },
+        "en": {
+          "description": "Enjoy 15 Christmas stories, North Pole news and Santa tracking, songs/karaoke and short activities, reindeer, Christmas-object/film suggestions and a countdown.",
+          "conditions": "The listing describes disabling video on supported content and no microphone use. Tracking/news are entertainment, not real location information. Fees, authentication, languages, regions and child-use conditions unverified.",
+          "data": "HUGO.FM terms and dedicated policy links found. Time/region data and log retention unknown. No microphone does not mean no data retention. Host connection/chat processing and provider processing separate.",
+          "aliases": "Christmas stories Santa tracker countdown Christmas activities North Pole news"
+        },
+        "eo": {
+          "description": "Ĝui 15 kristnaskajn rakontojn, novaĵojn el Norda Poluso kaj Santa-spuradon, kantojn/karaoke kaj mallongajn agadojn, boacojn, kristnaskajn objekto-/filmproponojn kaj retronombradon.",
+          "conditions": "La priskribo mencias malŝalti filmetojn ĉe kongrua enhavo kaj neniun mikrofonuzon. Spurado/novaĵoj estas distro, ne realaj lokinformoj. Prezoj, aŭtentikigo, lingvoj, regionoj kaj infanuzaj kondiĉoj nekontrolitaj.",
+          "data": "HUGO.FM-kondiĉoj kaj speciala politika ligilo trovitaj. Temp-/regiondatumoj kaj protokolkonservado nekonataj. Sen mikrofono ne signifas sen datumkonservado. Gastiga konekto/babilprilaboro kaj provizanta prilaboro apartaj.",
+          "aliases": "kristnaskaj rakontoj Santa-spurado retronombrado kristnaskaj agadoj Nordpolusaj novaĵoj"
+        },
+        "fr": {
+          "description": "Profiter de 15 histoires de Noël, nouvelles du pôle Nord et suivi du Père Noël, chansons/karaoké, courtes activités, rennes, suggestions d’objets et films de Noël, compte à rebours.",
+          "conditions": "La fiche décrit désactivation vidéo pour contenus compatibles et absence d’usage du micro. Suivi/nouvelles sont du divertissement, pas de localisation réelle. Prix, authentification, langues, régions et conditions enfants non vérifiés.",
+          "data": "Liens conditions HUGO.FM et politique dédiée trouvés. Données horaires/régionales et conservation des logs inconnues. Sans micro ne signifie pas sans conservation. Traitement de connexion/chat hôte distinct du fournisseur.",
+          "aliases": "histoires Noël suivi Père Noël compte à rebours activités Noël nouvelles pôle Nord"
+        },
+        "es": {
+          "description": "Disfrutar 15 cuentos navideños, noticias del Polo Norte y seguimiento de Papá Noel, canciones/karaoke, actividades breves, renos, sugerencias de objetos/películas y cuenta regresiva.",
+          "conditions": "Se describe desactivar vídeo en contenido compatible y no usar micrófono. Seguimiento/noticias son entretenimiento, no ubicación real. Precios, autenticación, idiomas, regiones y condiciones infantiles sin verificar.",
+          "data": "Enlaces a condiciones HUGO.FM y política específica encontrados. Datos de hora/región y retención de logs desconocidos. Sin micrófono no significa sin retención. Procesamiento de conexión/chat anfitrión y del proveedor separados.",
+          "aliases": "cuentos Navidad seguimiento Papá Noel cuenta regresiva actividades Navidad noticias Polo Norte"
+        },
+        "de": {
+          "description": "15 Weihnachtsgeschichten, Nordpol-Nachrichten und Weihnachtsmann-Tracking, Lieder/Karaoke, kurze Aktivitäten, Rentiere, Weihnachtsgegenstands-/Filmideen und Countdown genießen.",
+          "conditions": "Karte beschreibt abschaltbares Video bei passenden Inhalten, keine Mikrofonnutzung. Tracking/Nachrichten sind Unterhaltung, keine echten Standortdaten. Preise, Authentifizierung, Sprachen, Regionen und Kinderbedingungen ungeprüft.",
+          "data": "HUGO.FM-AGB und spezieller Richtlinienlink gefunden. Zeit-/Regionsdaten und Logaufbewahrung unbekannt. Kein Mikrofon bedeutet nicht keine Datenspeicherung. Host-Verbindungs-/Chatverarbeitung und Anbieter separat.",
+          "aliases": "Weihnachtsgeschichten Weihnachtsmann verfolgen Countdown Weihnachtsaktivitäten Nordpol-Nachrichten"
+        },
+        "pt": {
+          "description": "Aproveitar 15 histórias de Natal, notícias do Polo Norte e rastreamento do Papai Noel, músicas/karaokê, atividades curtas, renas, sugestões natalinas e filmes, contagem regressiva.",
+          "conditions": "Ficha descreve desativar vídeo em conteúdo compatível e não usar microfone. Rastreamento/notícias são entretenimento, não localização real. Preços, autenticação, idiomas, regiões e condições infantis não verificados.",
+          "data": "Links de termos HUGO.FM e política específica encontrados. Dados de horário/região e retenção de logs desconhecidos. Sem microfone não significa sem retenção. Tratamento de conexão/chat anfitrião e fornecedor separados.",
+          "aliases": "histórias Natal rastrear Papai Noel contagem regressiva atividades Natal notícias Polo Norte"
+        },
+        "zh": {
+          "description": "介绍15个圣诞故事、北极新闻、圣诞老人追踪、歌曲与卡拉OK、短活动、驯鹿、圣诞物品和电影推荐及倒计时。",
+          "conditions": "称可关闭支持内容的视频，不使用麦克风。追踪及新闻为娱乐演出而非真实位置。费用、认证、语言、地区和儿童使用条件未核实。",
+          "data": "找到HUGO.FM条款与专用政策链接。时间地区数据及日志保留未知。不用麦克风不等于不保留数据。宿主连接聊天处理与提供方处理另计。",
+          "aliases": "圣诞故事 圣诞老人追踪 倒计时 圣诞活动 北极新闻"
+        },
+        "ko": {
+          "description": "크리스마스 이야기 15개, 북극 뉴스·산타 추적, 노래·노래방, 짧은 활동, 순록, 크리스마스 소품·영화 제안, 날짜 카운트다운을 즐긴다.",
+          "conditions": "지원 콘텐츠는 영상 표시를 끌 수 있고 마이크를 사용하지 않는다고 한다. 추적·뉴스는 오락 연출이고 실제 위치 정보가 아니다. 요금·인증·언어·지역·아동 이용 조건 미확인.",
+          "data": "HUGO.FM 약관과 전용 정책 링크 확인. 시각·지역 데이터 및 로그 보관 불명. 마이크 미사용이 데이터 미보관을 뜻하지 않는다. 호스트 연결·대화 처리와 제공자 처리는 별개다.",
+          "aliases": "크리스마스 이야기 산타 추적 카운트다운 크리스마스 활동 북극 뉴스"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/footval": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/footval",
+      "observation_type": "source_url_observation",
+      "name": "FootVal",
+      "provider": "T1M LLC",
+      "version": "2.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/footval",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2124_2026-12-24.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/footval",
+          "version": "2.1.0"
+        },
+        {
+          "path": "inventory/plugin_details/footval_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.1.0",
+          "provider": "T1M LLC"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://footval.com/en/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p03l12",
+        "name": "FootVal",
+        "position": 2448,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "サッカーの日程・結果・順位・選手統計・移籍ニュース、試合・シーズンモデル推定、過去成績、移籍価値の推計と理由、最大4選手比較、条件探索をカード表示。",
+          "conditions": "予測は欧州上位リーグ・Saudi Pro League、ライブ範囲は別。モデル推計で賭け・金融助言、売買提示ではなくオッズなし。本人サインイン、読取専用で投稿、購入、変更なし。精度・料金未検証。",
+          "data": "11/7専用章は検索に必要な情報のみ、全会話非受領。操作ログ30日、日次件数約13か月、認可記録アカウント削除まで。ChatGPT認証で同意画面後氏名・メールをAIと共有。登録氏名・メール等は運営者限定Telegram通知。一般Web同意計測180日とは別。",
+          "aliases": "サッカー日程 順位 選手統計 選手比較 移籍価値 推計"
+        },
+        "en": {
+          "description": "Shows football fixtures/results/standings, player statistics, transfer news, match/season model estimates, past model results, estimated transfer values and reasons, up to four-player comparisons and filtered player discovery.",
+          "conditions": "Predictions cover top European leagues and Saudi Pro League; live coverage differs. Model estimates, not wagering/financial advice or offers, no odds. User sign-in, read-only, no posting, purchases or changes. Accuracy and fees unverified.",
+          "data": "Nov 7 dedicated section: necessary search data only, not full chat. Operation logs 30 days, daily counts about 13 months, authorization records until account deletion. ChatGPT authentication shares name/email with AI after consent screen. Registration name/email etc. to operator-only Telegram notice. General web consent analytics 180 days separate.",
+          "aliases": "football schedule standings player statistics player comparison transfer value estimates"
+        },
+        "eo": {
+          "description": "Montras futbalajn horarojn/rezultojn/rangojn, ludantstatistikojn, transfernovaĵojn, matĉajn/sezonajn modeltaksojn, pasintajn modelrezultojn, taksitajn transfervalorojn kaj kialojn, komparon de ĝis kvar ludantoj kaj filtritan ludantserĉon.",
+          "conditions": "Prognozoj por ĉefaj eŭropaj ligoj kaj Saudi Pro League; viva kovrado aparta. Modeltaksoj, ne vetaj/financaj konsiloj aŭ komercproponoj, neniuj kurzoj. Propra ensaluto, nurlega, neniuj afiŝoj, aĉetoj aŭ ŝanĝoj. Precizeco kaj prezoj nekontrolitaj.",
+          "data": "Speciala sekcio 7 novembro: nur necesaj serĉdatumoj, ne tuta babilo. Operaciaj protokoloj 30 tagoj, tagaj kvantoj ĉirkaŭ 13 monatoj, rajtigregistroj ĝis kontforigo. ChatGPT-aŭtentikigo kundividas nomon/retpoŝton al AI post konsentekrano. Registraj nomo/retpoŝto ktp en operaciist-nura Telegram-sciigo. Ĝenerala reta konsentmezurado 180 tagoj aparta.",
+          "aliases": "futbala horaro rangoj ludantstatistikoj ludantkomparo transfervaloraj taksoj"
+        },
+        "fr": {
+          "description": "Affiche calendrier/résultats/classements de football, statistiques, actualité transferts, estimations modèle match/saison, résultats passés, valeur de transfert estimée et raisons, comparaison jusqu’à quatre joueurs et recherche filtrée.",
+          "conditions": "Prévisions sur grandes ligues européennes et Saudi Pro League ; couverture live distincte. Estimations de modèle, pas conseil de pari/financier ni offre, sans cotes. Connexion personnelle, lecture seule, sans publication, achat ou modification. Précision et prix non vérifiés.",
+          "data": "Section dédiée du 7 novembre : données nécessaires à recherche, pas chat complet. Logs opérations 30 j, nombres quotidiens env. 13 mois, autorisations jusqu’à suppression du compte. Authentification ChatGPT partage nom/email avec IA après écran de consentement. Nom/email d’inscription etc. vers notification Telegram opérateurs seuls. Mesure Web avec consentement 180 j distincte.",
+          "aliases": "calendrier football classement statistiques joueurs comparaison joueurs valeur transfert estimée"
+        },
+        "es": {
+          "description": "Muestra calendario/resultados/clasificación, estadísticas, noticias de fichajes, estimaciones de partido/temporada, desempeño histórico del modelo, valor de traspaso estimado y razones, comparación hasta cuatro jugadores y búsqueda filtrada.",
+          "conditions": "Predicciones para principales ligas europeas y Saudi Pro League, cobertura en vivo distinta. Estimaciones de modelo, no consejo de apuestas/finanzas ni ofertas, sin cuotas. Cuenta propia, solo lectura, sin publicar, comprar ni modificar. Precisión y precios sin verificar.",
+          "data": "Sección 7 de noviembre: datos necesarios para búsqueda, no chat completo. Logs 30 días, recuentos diarios unos 13 meses, autorizaciones hasta eliminar cuenta. Autenticación ChatGPT comparte nombre/email con IA tras consentimiento. Datos de inscripción a aviso Telegram solo operador. Analítica web consentida 180 días separada.",
+          "aliases": "calendario fútbol clasificación estadísticas jugadores comparar jugadores estimación valor traspaso"
+        },
+        "de": {
+          "description": "Fußballspielplan/Ergebnisse/Tabellen, Spielerstatistiken, Transfernews, Spiel-/Saisonmodellschätzungen, frühere Modellresultate, geschätzte Transferwerte mit Gründen, Vergleich bis vier Spieler und gefilterte Spielersuche anzeigen.",
+          "conditions": "Prognosen für europäische Topligen und Saudi Pro League, Live-Abdeckung separat. Modellschätzungen, keine Wett-/Finanzberatung oder Angebote, keine Quoten. Eigene Anmeldung, nur lesend, keine Posts, Käufe oder Änderungen. Genauigkeit und Preise ungeprüft.",
+          "data": "Spezifischer Abschnitt 7. November: nötige Suchdaten, kein voller Chat. Betriebslogs 30 Tage, Tageszahlen ca. 13 Monate, Autorisierungen bis Kontolöschung. ChatGPT-Auth teilt Name/E-Mail nach Einwilligungsbildschirm mit KI. Registrierungsname/-mail usw. an Telegram-Hinweis nur für Betreiber. Allgemeine zustimmungsbasierte Webmessung 180 Tage separat.",
+          "aliases": "Fußballspielplan Tabelle Spielerstatistik Spielervergleich Transferwertschätzung"
+        },
+        "pt": {
+          "description": "Mostra calendário/resultados/classificação, estatísticas, notícias transferências, estimativas de partidas/temporadas, desempenho passado, valores estimados de transferência e motivos, comparação até quatro jogadores e busca filtrada.",
+          "conditions": "Previsões para ligas europeias principais e Saudi Pro League; cobertura ao vivo distinta. Estimativas de modelo, não conselho de apostas/financeiro nem ofertas, sem odds. Login próprio, somente leitura, sem publicação, compra ou mudança. Precisão e preços não verificados.",
+          "data": "Seção de 7 novembro: dados necessários à busca, não chat completo. Logs operações 30 dias, totais diários cerca de 13 meses, autorizações até excluir conta. Autenticação ChatGPT compartilha nome/e-mail com IA após tela de consentimento. Dados de cadastro em notificação Telegram apenas operadores. Métricas web consentidas 180 dias separadas.",
+          "aliases": "calendário futebol classificação estatísticas jogadores comparar jogadores estimativa valor transferência"
+        },
+        "zh": {
+          "description": "显示足球赛程、结果、排名、球员统计和转会新闻、比赛及赛季模型估计、历史模型成绩、转会价值估计与原因、最多四名球员比较及条件筛选。",
+          "conditions": "预测覆盖欧洲顶级联赛与沙特职业联赛，直播覆盖另计。模型估计不是投注或金融建议、交易报价，无赔率。本人登录，只读，不发布、购买或修改。精度和费用未核实。",
+          "data": "11月7日专用章节称只收搜索所需信息，不收完整聊天。操作日志30天，日计数约13个月，授权记录至账号删除。ChatGPT认证经同意界面后与AI共享姓名邮箱。注册姓名邮箱等发至仅运营者可见的Telegram通知。通用网页同意计量180天另计。",
+          "aliases": "足球赛程 排名 球员统计 球员比较 转会价值估计"
+        },
+        "ko": {
+          "description": "축구 일정·결과·순위, 선수 통계·이적 뉴스, 경기·시즌 모델 추정, 과거 모델 성적, 이적 가치 추정과 이유, 최대 4선수 비교·조건 탐색을 표시한다.",
+          "conditions": "예측은 유럽 상위 리그와 Saudi Pro League, 라이브 범위는 별개다. 모델 추정이며 베팅·금융 조언, 매매 제안 아님, 배당률 없음. 본인 로그인, 읽기 전용, 게시·구매·변경 없음. 정확도·요금 미검증.",
+          "data": "11/7 전용 장은 검색 필요 정보만, 전체 대화 미수신이라고 한다. 조작 로그 30일, 일별 건수 약 13개월, 인가 기록 계정 삭제까지. ChatGPT 인증 시 동의 화면 후 이름·이메일 AI 공유. 등록 이름·이메일 등 운영자 한정 Telegram 알림. 일반 웹 동의 계측 180일 별개.",
+          "aliases": "축구 일정 순위 선수 통계 선수 비교 이적 가치 추정"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/dasha-fm": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/dasha-fm",
+      "observation_type": "source_url_observation",
+      "name": "Dasha.fm",
+      "provider": "Arvin Dang",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/dasha-fm",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2123_2026-12-24.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/dasha-fm",
+          "version": "1.1.0"
+        },
+        {
+          "path": "inventory/plugin_details/dasha-fm_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.1.0",
+          "provider": "Arvin Dang"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2519_2026-12-27.json",
+          "roster_id": "atlas-pdf-entertainment-p03l13",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://dasha.fm/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p03l13",
+        "name": "Dasha.fm",
+        "position": 2449,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ヴェーダ占星術の出生図、Vimshottariダシャー、惑星トランジット、現在の空、地点候補を計算。Swiss Ephemeris、Lahiri恒星黄道、全サイン、平均月交点。OAuth私的コレクションで計算図を保存し名称・本人指定・削除、AIによる象徴解釈。",
+          "conditions": "従来型メール・パスワードアカウント不要、私的リンク保持。熱帯黄道/Placidus、タロット、予約・決済非対応。概算時刻に警告。カード成人内省向け、一般方針16歳未満非対象。事実予測・医療等助言ではない。料金未確認。",
+          "data": "11/30方針：オープン連携で出生入力非保存・地点メモリ1時間。コレクション連携は全計算図の日付・時刻・地点・座標・名称等保持、削除復元30日、DB復元点30日。完全リンク所持者はアクセス可、共有オンは短リンクで日付・都市・図可視、匿名保証なし。他者同意、Photon地点・Open-Meteo時区・ホストAI結果処理。",
+          "aliases": "インド占星術 出生図 ヴィムショッタリ ダシャー トランジット 内省"
+        },
+        "en": {
+          "description": "Calculate Vedic birth charts, Vimshottari dasha, planetary transits, current sky and location candidates using Swiss Ephemeris, Lahiri sidereal zodiac, whole-sign houses and mean nodes. OAuth private collection saves calculated charts with naming, self designation and deletion; AI symbolic interpretation.",
+          "conditions": "No conventional email/password account; keep private link. No tropical/Placidus, tarot, booking or payment. Approximate birth-time warning. Card targets adult reflection; general policy excludes under-16s. Not factual prediction or medical/professional advice. Fees unverified.",
+          "data": "Nov 30 policy: open connector does not retain birth input, location memory one hour. Collection connection keeps all calculated chart dates/times, locations/coordinates, names etc.; recover deleted items 30 days, database restore points 30 days. Full-link holders can access; sharing on exposes date, city and chart via short link, anonymity not guaranteed. Consent for other people; Photon location, Open-Meteo time zone and host AI result processing.",
+          "aliases": "Vedic astrology birth chart Vimshottari dasha planetary transits reflection"
+        },
+        "eo": {
+          "description": "Kalkuli vedajn naskiĝmapojn, Vimshottari-daŝaojn, planedajn transirojn, nunan ĉielon kaj lokkandidatojn per Swiss Ephemeris, Lahiri sidera zodiako, tut-signaj domoj kaj mezaj nodoj. OAuth privata kolekto konservas kalkulitajn mapojn kun nomado, memindiko kaj forigo; AI simbola interpreto.",
+          "conditions": "Neniu tradicia retpoŝta/pasvorta konto; konservu privatan ligilon. Neniu tropika/Placidus, taroto, rezervado aŭ pago. Averto por proksimuma tempo. Karto por plenkreska memreflekto, ĝenerala politiko ekskludas sub-16-ulojn. Ne fakta prognozo aŭ medicina/profesia konsilo. Prezoj nekontrolitaj.",
+          "data": "Politiko 30 novembro: malferma konektilo ne konservas naskiĝenigon, lokmemoro unu horo. Kolekta konekto konservas ĉiujn mapdatojn/tempojn, lokojn/koordinatojn, nomojn ktp; forigitaj restaŭreblaj 30 tagoj, DB-restarpunktoj 30 tagoj. Plenligilhavantoj aliras; ŝaltita kundivido montras daton, urbon kaj mapon per mallonga ligilo, anonimeco ne garantiita. Konsento por aliaj; Photon-loko, Open-Meteo-tempzono kaj gastiga AI-rezultprilaboro.",
+          "aliases": "veda astrologio naskiĝmapo Vimshottari daŝao planedtransiroj memreflekto"
+        },
+        "fr": {
+          "description": "Calculer thèmes védiques, dasha Vimshottari, transits, ciel actuel et lieux candidats avec Swiss Ephemeris, zodiaque sidéral Lahiri, maisons entières et nœuds moyens. Collection privée OAuth conservant thèmes calculés, nommage, indication de soi et suppression ; interprétation symbolique IA.",
+          "conditions": "Pas de compte email/mot de passe classique ; conserver lien privé. Pas de tropical/Placidus, tarot, réservation ni paiement. Avertissement heure approximative. Fiche pour réflexion adulte ; politique générale exclut moins de 16 ans. Pas prédiction factuelle ni conseil médical/professionnel. Prix non vérifiés.",
+          "data": "Politique 30 novembre : connecteur ouvert ne garde pas données natales, mémoire lieux 1 h. Collection conserve tous thèmes calculés (date/heure, lieux/coordonnées, noms, etc.), récupération suppression 30 j, points de restauration DB 30 j. Détenteurs lien complet peuvent accéder ; partage activé expose date, ville, thème par lien court, anonymat non garanti. Consentement d’autrui ; Photon pour lieux, Open-Meteo pour fuseau, traitement résultat IA hôte.",
+          "aliases": "astrologie védique thème natal Vimshottari dasha transits réflexion"
+        },
+        "es": {
+          "description": "Calcular cartas védicas, dasha Vimshottari, tránsitos planetarios, cielo actual y lugares candidatos con Swiss Ephemeris, zodiaco sideral Lahiri, casas de signo completo y nodos medios. Colección privada OAuth guarda cartas calculadas, nombres, indicación propia y borrado; interpretación simbólica IA.",
+          "conditions": "Sin cuenta convencional correo/contraseña; conservar enlace privado. Sin tropical/Placidus, tarot, reservas o pagos. Aviso de hora aproximada. Ficha para reflexión adulta, política general excluye menores de 16. No predicción factual ni consejo médico/profesional. Precios sin verificar.",
+          "data": "Política 30 noviembre: conector abierto no guarda datos natales, memoria lugares una hora. Colección conserva todas cartas calculadas (fecha/hora, lugar/coordenadas, nombre etc.); recuperar borrados 30 días, puntos restauración DB 30 días. Quien tenga enlace completo accede; compartir activo muestra fecha, ciudad y carta con enlace corto, anonimato no garantizado. Consentimiento de terceros; Photon lugares, Open-Meteo zona horaria y procesamiento IA anfitrión.",
+          "aliases": "astrología védica carta natal Vimshottari dasha tránsitos reflexión"
+        },
+        "de": {
+          "description": "Vedische Geburtshoroskope, Vimshottari-Dasha, Planetentransite, aktuellen Himmel und Ortskandidaten mit Swiss Ephemeris, Lahiri-Sideralzeichen, Ganzzeichenhäusern und mittleren Knoten berechnen. Private OAuth-Sammlung speichert berechnete Karten, Benennung, Selbstzuordnung und Löschen; symbolische KI-Deutung.",
+          "conditions": "Kein herkömmliches E-Mail-/Passwortkonto, privaten Link aufbewahren. Kein tropisch/Placidus, Tarot, Buchung oder Zahlung. Warnung bei ungefährer Geburtszeit. Karte für Erwachsenenreflexion, allgemeine Richtlinie schließt unter 16 aus. Keine Tatsachenprognose oder Medizin-/Fachberatung. Preise ungeprüft.",
+          "data": "Richtlinie 30. November: offener Connector speichert Geburtseingaben nicht, Ortscache eine Stunde. Sammlungsverbindung speichert alle berechneten Karten mit Datum/Zeit, Ort/Koordinaten, Namen usw.; Löschwiederherstellung 30 Tage, DB-Wiederherstellungspunkte 30 Tage. Vollständiger Link ermöglicht Zugriff; Freigabe an zeigt Datum, Stadt und Karte über Kurzlink, Anonymität nicht garantiert. Einwilligung Dritter; Photon Orte, Open-Meteo Zeitzone, Host-KI verarbeitet Ergebnis.",
+          "aliases": "vedische Astrologie Geburtshoroskop Vimshottari Dasha Transite Selbstreflexion"
+        },
+        "pt": {
+          "description": "Calcular mapas védicos, dasha Vimshottari, trânsitos, céu atual e locais candidatos com Swiss Ephemeris, zodíaco sideral Lahiri, casas de signo inteiro e nodos médios. Coleção privada OAuth guarda mapas calculados, nomes, indicação própria e exclusão; interpretação simbólica IA.",
+          "conditions": "Sem conta convencional e-mail/senha; manter link privado. Sem tropical/Placidus, tarô, reserva ou pagamento. Aviso hora aproximada. Ficha para reflexão adulta, política geral exclui menores de 16. Não previsão factual nem conselho médico/profissional. Preços não verificados.",
+          "data": "Política 30 novembro: conector aberto não guarda entrada natal, memória de locais uma hora. Coleção guarda todos mapas calculados (data/hora, local/coordenadas, nome etc.); recuperação de exclusões 30 dias, pontos de restauração DB 30 dias. Detentor do link completo acessa; compartilhamento ativo expõe data, cidade e mapa por link curto, anonimato não garantido. Consentimento de terceiros; Photon locais, Open-Meteo fuso, tratamento resultado IA anfitrião.",
+          "aliases": "astrologia védica mapa natal Vimshottari dasha trânsitos reflexão"
+        },
+        "zh": {
+          "description": "计算吠陀占星出生图、Vimshottari大运、行星过境、当前天空及候选地点。使用Swiss Ephemeris、Lahiri恒星黄道、整宫制、平均交点。OAuth私人收藏保存计算图，可命名、指定本人、删除，由AI作象征性解释。",
+          "conditions": "无需传统邮箱密码账号，需保留私密链接。不支持热带黄道、Placidus、塔罗、预订或支付。出生时间估算有提示。卡片面向成人反思，通用政策排除16岁以下。非事实预测或医疗等专业建议。费用未核实。",
+          "data": "11月30日政策：开放连接不保存出生输入，地点内存1小时。收藏连接保存全部计算图日期、时间、地点、坐标、名称等；删除可恢复30天，数据库恢复点30天。完整链接持有者可访问；开启分享后短链接可见日期、城市和图，不保证匿名。需他人同意；Photon地点、Open-Meteo时区、宿主AI结果处理。",
+          "aliases": "吠陀占星 出生图 Vimshottari 大运 行星过境 反思"
+        },
+        "ko": {
+          "description": "베다 점성술 출생도, Vimshottari 다샤, 행성 트랜싯, 현재 하늘, 장소 후보를 Swiss Ephemeris, Lahiri 항성 황도, 홀사인, 평균 교점으로 계산한다. OAuth 비공개 컬렉션에 계산 차트 저장, 이름·본인 지정·삭제, AI 상징 해석.",
+          "conditions": "기존 이메일·비밀번호 계정 불필요, 비공개 링크 보관. 열대 황도·Placidus, 타로, 예약·결제 미지원. 추정 시각 경고. 카드는 성인 성찰용, 일반 정책 16세 미만 제외. 사실 예측·의료 등 전문 조언 아님. 요금 미확인.",
+          "data": "11/30 정책: 오픈 연동 출생 입력 미보관, 장소 메모리 1시간. 컬렉션 연결은 모든 계산 차트 날짜·시각·장소·좌표·이름 등 저장, 삭제 복원 30일, DB 복원점 30일. 전체 링크 소지자 접근 가능, 공유 켜면 짧은 링크로 날짜·도시·차트 표시, 익명 보장 아님. 타인 동의, Photon 장소·Open-Meteo 시간대·호스트 AI 결과 처리.",
+          "aliases": "베다 점성술 출생도 Vimshottari 다샤 트랜싯 성찰"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を2450行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
