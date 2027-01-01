@@ -1,0 +1,615 @@
+{
+  "schema_version": 1,
+  "batch": 722,
+  "created_at_jst": "2027-01-02T01:51:50.842+09:00",
+  "research_parent": "b1d2e3b1b5c78a9a374ea4efe98004d555343572",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "学校時間割の必須制約・符号化と原資料保持、模擬面接コード隔離とログ、インド/ドイツ判例の範囲・法的有効性、AI制作物の公開名簿と投稿配備不可を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/school-timetable-builder": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/school-timetable-builder",
+      "observation_type": "source_url_observation",
+      "name": "School Timetable Builder",
+      "provider": "Theis Wilbek",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/school-timetable-builder?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1981_2026-12-23.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-23",
+          "observed_source_url": "https://chatgpt.com/plugins/school-timetable-builder?locale=id-ID",
+          "version": "1.1.0"
+        },
+        {
+          "path": "inventory/plugin_details/school-timetable-builder_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.1.0",
+          "provider": "Theis Wilbek"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-education-p07l38",
+        "name": "School Timetable Builder",
+        "position": 3225,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "education_baseline_position_name_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "小中相当の週時間割をクラス・教師・教室別に作成。授業数・資格ある教員不足・空き・曜日・連続授業・専用教室・同時授業等の必須条件と矛盾を提示、表と再利用学校データを返す。",
+          "conditions": "学年0〜10、週5〜6日、日1〜12限。自由選択教科・終日行事・重み付き希望非対応。5〜8分は掲載目安、登録不要、時間/日共有上限値・料金・地域未確認。",
+          "data": "提供元は教員名を符号化して送信、教員・生徒・学校の名前不受領、処理データ24時間以内削除と説明。アップロード原資料とサービス送信範囲・ホスト保持別。符号化漏れ・他保持/共有未確認。",
+          "aliases": "学校 時間割 教員 教室 授業 スケジュール"
+        },
+        "en": {
+          "description": "Build primary/lower-secondary weekly timetables by class, teacher and room. Hard constraints on lesson counts, qualified teacher shortage, availability, weekdays, consecutive lessons, specialist rooms and parallel lessons; report conflicts, tables and reusable school data.",
+          "conditions": "Grades0–10,5–6 days/week,1–12 periods/day. No elective choice, all-day events or weighted preferences. 5–8 minutes a stated estimate; no registration; hourly/daily shared quotas, fees and regions unverified.",
+          "data": "Provider says teacher names encoded before transmission, no teacher/pupil/school names received, processed data deleted within24h. Uploaded originals distinct from service transmission and host retention. Encoding omissions/other retention/sharing unverified.",
+          "aliases": "school timetable teachers classrooms lessons scheduling"
+        },
+        "eo": {
+          "description": "Krei semajnajn horarojn de baz-/malsupra mezlernejo laŭ klaso, instruisto kaj ĉambro. Devigaj kondiĉoj pri lecionnombro, kvalifikita instruistomanko, liberaj tempoj, tagoj, sinsekvaj lecionoj, specialaj ĉambroj kaj samtempaj lecionoj; montras konfliktojn, tabelojn kaj reuzeblajn lernejdatumojn.",
+          "conditions": "Klasniveloj0–10,5–6 tagoj/semajno,1–12 lecionoj/tago. Neniuj libere elekteblaj fakoj, tuttagaj eventoj aŭ pezitaj preferoj.5–8 min anoncita takso; sen registriĝo; horaj/tagaj komunaj kvotoj, kotizoj kaj regionoj nekontrolitaj.",
+          "data": "Provizanto deklaras kodigi instruistnomojn antaŭ sendo, ne ricevi nomojn instruistoj/lernantoj/lernejoj, forigi traktitajn datumojn ene24h. Alŝutitaj originaloj apartaj de servosendo/gastiganta konservado. Kodigmankoj/alia konservado/kunhavigo nekontrolitaj.",
+          "aliases": "lerneja horaro instruistoj klasĉambroj lecionoj planado"
+        },
+        "fr": {
+          "description": "Créer emplois du temps hebdomadaires primaire/collège par classe, enseignant et salle. Contraintes strictes nombre cours, manque enseignants qualifiés, disponibilités, jours, cours consécutifs, salles dédiées, simultanéité ; conflits, tableaux et données réutilisables.",
+          "conditions": "Niveaux0–10,5–6 jours/semaine,1–12 périodes/jour. Pas options libres, journées événement ni préférences pondérées.5–8 min estimation annoncée ; sans inscription ; quotas communs horaires/journaliers, tarifs et régions non vérifiés.",
+          "data": "Fournisseur déclare coder noms enseignants avant envoi, ne recevoir noms enseignants/élèves/écoles, effacer données traitées sous24h. Fichiers originaux distincts envoi service/rétention hôte. Omission codage/autre rétention/partage non vérifiés.",
+          "aliases": "école emploi du temps enseignants salles cours planification"
+        },
+        "es": {
+          "description": "Crear horarios semanales primaria/secundaria inferior por clase, docente y aula. Restricciones firmes cantidad clases, falta docentes cualificados, disponibilidad, días, clases consecutivas, aulas especiales y simultaneidad; conflictos, tablas y datos reutilizables.",
+          "conditions": "Grados0–10,5–6 días/semana,1–12 periodos/día. Sin optativas libres, eventos día completo ni preferencias ponderadas.5–8 min estimación anunciada; sin alta; cuotas compartidas hora/día, tarifas y regiones sin verificar.",
+          "data": "Proveedor dice codificar nombres docentes antes de enviar, no recibir nombres docente/alumno/escuela, borrar datos procesados en24h. Originales subidos distintos de envío servicio/retención host. Omisión codificación/otra retención/compartición sin verificar.",
+          "aliases": "escuela horario profesores aulas clases planificación"
+        },
+        "de": {
+          "description": "Wochenstundenpläne für Grund-/untere Sekundarschule nach Klasse, Lehrkraft und Raum erstellen. Harte Vorgaben zu Stundenanzahl, Fachlehrermangel, Verfügbarkeit, Tagen, Doppelstunden, Fachräumen und Parallelunterricht; Konflikte, Tabellen und wiederverwendbare Schuldaten.",
+          "conditions": "Stufen0–10,5–6 Tage/Woche,1–12 Stunden/Tag. Keine freien Wahlfächer, Ganztagsevents oder gewichteten Wünsche.5–8 min Anbieter-Schätzung; ohne Registrierung; geteilte Stunden-/Tagesquoten, Preise/Regionen ungeprüft.",
+          "data": "Anbieter erklärt Lehrkraftnamen vor Versand zu codieren, keine Lehrkraft-/Schüler-/Schulnamen zu erhalten, verarbeitete Daten binnen24h zu löschen. Hochgeladene Originale getrennt von Dienstübermittlung/Host-Speicherung. Codierungslücken/weitere Aufbewahrung/Weitergabe ungeprüft.",
+          "aliases": "Schule Stundenplan Lehrkräfte Räume Unterricht Planung"
+        },
+        "pt": {
+          "description": "Criar horários semanais fundamental por turma, docente e sala. Restrições firmes número aulas, falta docentes qualificados, disponibilidade, dias, aulas consecutivas, salas especiais e simultaneidade; conflitos, tabelas e dados reutilizáveis.",
+          "conditions": "Séries0–10,5–6 dias/semana,1–12 períodos/dia. Sem eletivas livres, eventos dia inteiro ou preferências ponderadas.5–8 min estimativa anunciada; sem cadastro; cotas compartilhadas hora/dia, preços e regiões não verificados.",
+          "data": "Provedor diz codificar nomes docentes antes envio, não receber nomes docentes/alunos/escolas, apagar dados processados em24h. Originais enviados distintos de transmissão serviço/retenção host. Omissão codificação/outra retenção/compartilhamento não verificados.",
+          "aliases": "escola horário professores salas aulas planejamento"
+        },
+        "zh": {
+          "description": "按班级教师教室生成小学初中周课表，处理课时数合格教师不足空闲日连堂专用教室同时授课硬约束，指出冲突返回表格可复用学校数据。",
+          "conditions": "年级0至10每周5至6天每日1至12节。不支持自由选修全天活动加权偏好。5至8分钟为声明估计，免注册，小时日共享额度价格地区未核实。",
+          "data": "提供商称教师名发送前编码，不接收教师学生学校名，处理数据24小时内删除。上传原始资料与服务传输宿主保留不同，编码遗漏其他保留共享未核实。",
+          "aliases": "学校 课程表 教师 教室 课时 排课"
+        },
+        "ko": {
+          "description": "초중등 주간 시간표 학급·교사·교실별 생성, 수업수·자격교사 부족·빈시간·요일·연속수업·전용교실·동시수업 등 필수 제약·충돌 표시, 표·재사용 학교 데이터.",
+          "conditions": "학년0~10, 주5~6일, 일1~12교시. 자유 선택과목·종일 행사·가중 선호 미지원.5~8분 설명상 예상, 가입 불필요, 시간/일 공유 한도·요금·지역 미확인.",
+          "data": "교사명 전송 전 코드화, 교사·학생·학교 이름 미수신, 처리 데이터24시간 내 삭제 설명. 업로드 원자료와 서비스 전송·호스트 보관 별개. 코드화 누락·기타 보관/공유 미확인.",
+          "aliases": "학교 시간표 교사 교실 수업 일정"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/algocademy-mock-interview": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/algocademy-mock-interview",
+      "observation_type": "source_url_observation",
+      "name": "AlgoCademy Mock Interview",
+      "provider": "AlgoCademy",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/algocademy-mock-interview?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1981_2026-12-23.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-23",
+          "observed_source_url": "https://chatgpt.com/plugins/algocademy-mock-interview?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/algocademy-mock-interview_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "AlgoCademy"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-education-p07l40",
+        "name": "AlgoCademy Mock Interview",
+        "position": 3227,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "education_baseline_position_name_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "問題・タイマー・エディタでPython・JavaScript・Java等11言語解答をテスト。難度/分野選択、模擬面接・ヒント練習、手法・計算量・境界ケース・テストの講評と復習教材。",
+          "conditions": "アカウント不要。模擬スコアは採用判定・資格ではない。料金・地域・実行制約未確認。",
+          "data": "提出コードを隔離実行し保存しないとの提供元説明。会話・実行ログ・結果の保持や第三者共有は別で未確認。",
+          "aliases": "コーディング 面接 模擬練習 アルゴリズム Python テスト"
+        },
+        "en": {
+          "description": "Practice coding interviews with problems, timer and editor, test solutions in11 languages including Python, JavaScript and Java. Difficulty/topic choice, mock interview or hinted practice; review approach, complexity, edge cases, tests and study resources.",
+          "conditions": "No account. Mock score not hiring decision or certification. Fees, regions and execution constraints unverified.",
+          "data": "Provider says submitted code runs isolated and is not stored. Conversation, execution logs, results retention and third-party sharing separate and unverified.",
+          "aliases": "coding interview mock practice algorithms Python tests"
+        },
+        "eo": {
+          "description": "Ekzerci programajn intervjuojn per taskoj, tempigilo kaj redaktilo, testi solvojn en11 lingvoj inkluzive Python, JavaScript kaj Java. Elekti nivelon/temon, simula intervjuo aŭ helpa ekzercado; revizio de metodo, komplekseco, randkazoj, testoj kaj lernrimedoj.",
+          "conditions": "Sen konto. Simula poentaro ne dungdecido aŭ atestilo. Kotizoj, regionoj kaj plenumlimoj nekontrolitaj.",
+          "data": "Provizanto deklaras senditan kodon izole plenumi kaj ne konservi. Konversacio, plenumprotokoloj, rezultkonservado kaj tria kunhavigo apartaj kaj nekontrolitaj.",
+          "aliases": "programada intervjuo simula ekzercado algoritmoj Python testoj"
+        },
+        "fr": {
+          "description": "S'entraîner aux entretiens code avec problèmes, minuteur et éditeur ; tester solutions dans11 langages dont Python, JavaScript et Java. Niveau/thème, entretien simulé ou pratique avec indices ; revue méthode, complexité, cas limites, tests et ressources.",
+          "conditions": "Sans compte. Score simulé pas décision recrutement ni certification. Tarifs, régions, contraintes exécution non vérifiés.",
+          "data": "Fournisseur déclare exécuter code soumis en isolation sans stockage. Conversation, logs exécution, résultats et partage tiers distincts et non vérifiés.",
+          "aliases": "entretien programmation simulation pratique algorithmes Python tests"
+        },
+        "es": {
+          "description": "Practicar entrevistas programación con problemas, temporizador/editor; probar soluciones en11 lenguajes incluidos Python, JavaScript y Java. Dificultad/tema, entrevista simulada o práctica con pistas; revisión enfoque, complejidad, casos límite, tests y recursos.",
+          "conditions": "Sin cuenta. Puntuación simulada no decisión contratación ni certificado. Tarifas, regiones y restricciones ejecución sin verificar.",
+          "data": "Proveedor dice ejecutar código enviado aislado sin guardarlo. Conversación, logs ejecución, retención resultados y compartición terceros aparte y sin verificar.",
+          "aliases": "entrevista programación simulación práctica algoritmos Python pruebas"
+        },
+        "de": {
+          "description": "Coding-Interviews mit Aufgaben, Timer und Editor üben, Lösungen in11 Sprachen inkl. Python, JavaScript, Java testen. Schwierigkeit/Thema wählen, Probeinterview oder Hinweise; Ansatz, Komplexität, Randfälle, Tests und Lernmaterial besprechen.",
+          "conditions": "Kein Konto. Übungsscore keine Einstellungsentscheidung oder Zertifizierung. Preise, Regionen und Ausführungsgrenzen ungeprüft.",
+          "data": "Anbieter erklärt eingereichten Code isoliert auszuführen und nicht zu speichern. Chat, Ausführungslogs, Ergebnisaufbewahrung/Drittweitergabe separat ungeprüft.",
+          "aliases": "Coding Interview Probeübung Algorithmen Python Tests"
+        },
+        "pt": {
+          "description": "Praticar entrevistas programação com problemas, temporizador/editor; testar soluções em11 linguagens inclusive Python, JavaScript e Java. Dificuldade/tema, entrevista simulada ou prática com dicas; revisão abordagem, complexidade, casos limite, testes e recursos.",
+          "conditions": "Sem conta. Pontuação simulada não contratação/certificação. Preços, regiões e restrições execução não verificados.",
+          "data": "Provedor diz executar código enviado isoladamente sem guardar. Conversa, logs execução, retenção resultados e compartilhamento terceiros distintos e não verificados.",
+          "aliases": "entrevista programação simulação prática algoritmos Python testes"
+        },
+        "zh": {
+          "description": "编程面试练习题目计时编辑器，Python JavaScript Java等11语言测试答案，难度领域选择模拟面试或提示练习，评审方法复杂度边界测试复习教材。",
+          "conditions": "免账号，模拟分数非录用决定资格认证。费用地区执行限制未核实。",
+          "data": "提供商称提交代码隔离运行不存储，对话运行日志结果保留第三方共享另计未核实。",
+          "aliases": "编程 面试 模拟练习 算法 Python 测试"
+        },
+        "ko": {
+          "description": "문제·타이머·편집기로 Python·JavaScript·Java 등11언어 답안 테스트. 난도/분야, 모의 면접 또는 힌트 연습, 접근·복잡도·경계 사례·테스트 리뷰·복습 자료.",
+          "conditions": "계정 불필요, 모의 점수 채용 판정·자격 아님. 요금·지역·실행 제약 미확인.",
+          "data": "제출 코드 격리 실행·비저장 설명. 대화·실행 로그·결과 보관·제3자 공유 별개 미확인.",
+          "aliases": "코딩 면접 모의 연습 알고리즘 Python 테스트"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/mycase-ai-in": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/mycase-ai-in",
+      "observation_type": "source_url_observation",
+      "name": "MyCase.ai.in",
+      "provider": "Sovereign Legal Intelligence",
+      "version": "1.1.1",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/mycase-ai-in?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1984_2026-12-23.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-23",
+          "observed_source_url": "https://chatgpt.com/plugins/mycase-ai-in?locale=id-ID",
+          "version": "1.1.1"
+        },
+        {
+          "path": "inventory/plugin_details/mycase-ai-in_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.1.1",
+          "provider": "Sovereign Legal Intelligence"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-education-p07l41",
+        "name": "MyCase.ai.in",
+        "position": 3228,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "education_baseline_position_name_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "インド最高裁・高裁の類似判決・争点・理由と後続判決参照を検索、事件番号から公開eCourts資料確認。最高裁1950年以降、高裁2000年以降25中24（デリー除外）と説明。",
+          "conditions": "MyCaseアカウント・ベータ手動承認必要、読取専用。勝率予測・法律助言・申立提出・連絡なし。収録・後続参照は法的有効性保証でない。料金・地域・更新未確認。",
+          "data": "事案説明・検索条件を扱う。保持・第三者共有未確認。",
+          "aliases": "インド 最高裁 高裁 判例 類似事件 eCourts"
+        },
+        "en": {
+          "description": "Search similar Indian Supreme Court/High Court cases, issues, reasoning and later citations; case numbers for public eCourts records. Claimed Supreme Court since1950,24 of25 High Courts since2000 excluding Delhi.",
+          "conditions": "MyCase account and manual beta approval required, read-only. No win prediction, legal advice, filings or contact. Coverage/later references not guarantee of legal validity. Fees, regions and updates unverified.",
+          "data": "Processes case descriptions and search terms. Retention and third-party sharing unverified.",
+          "aliases": "India Supreme Court High Courts case law similar cases eCourts"
+        },
+        "eo": {
+          "description": "Serĉi similajn kazojn de barata Supera Kortumo/altkortumoj, demandojn, kialojn kaj postajn citaĵojn; kaznumeroj por publikaj eCourts-registroj. Laŭ aserto Supera Kortumo ekde1950,24 el25 altkortumoj ekde2000 krom Delhio.",
+          "conditions": "MyCase-konto kaj mana beta-aprobo necesaj, nurlega. Neniu venkoprognozo, jura konsilo, dokumentprezento aŭ kontakto. Kovrado/postaj referencoj ne garantias juran validecon. Kotizoj/regionoj/ĝisdatigo nekontrolitaj.",
+          "data": "Traktas kazpriskribojn kaj serĉvortojn. Konservado/tria kunhavigo nekontrolitaj.",
+          "aliases": "Barato Supera Kortumo altkortumoj jurisprudenco similaj kazoj eCourts"
+        },
+        "fr": {
+          "description": "Chercher affaires similaires Cour suprême/hautes cours indiennes, enjeux, motifs et citations ultérieures ; numéros affaires pour eCourts public. Couverture annoncée Cour suprême depuis1950,24/25 hautes cours depuis2000 hors Delhi.",
+          "conditions": "Compte MyCase et approbation manuelle bêta, lecture seule. Ni prévision victoire, conseil juridique, dépôt ni contact. Couverture/citations ultérieures ne garantissent validité juridique. Tarifs, régions, mises à jour non vérifiés.",
+          "data": "Traite descriptions affaires et termes recherche. Rétention/partage tiers non vérifiés.",
+          "aliases": "Inde Cour suprême hautes cours jurisprudence affaires similaires eCourts"
+        },
+        "es": {
+          "description": "Buscar casos similares Supremo/altos tribunales India, cuestiones, motivos y citas posteriores; números para eCourts público. Cobertura declarada Supremo desde1950,24/25 altos tribunales desde2000 excepto Delhi.",
+          "conditions": "Cuenta MyCase y aprobación manual beta, solo lectura. Sin predicción victoria, asesoría, presentar recursos ni contacto. Cobertura/citas posteriores no garantizan validez jurídica. Tarifas, regiones y actualización sin verificar.",
+          "data": "Procesa descripciones casos y términos búsqueda. Retención/compartición terceros sin verificar.",
+          "aliases": "India Tribunal Supremo altos tribunales jurisprudencia casos similares eCourts"
+        },
+        "de": {
+          "description": "Ähnliche Fälle des indischen Supreme Court/High Courts, Streitfragen, Gründe und spätere Zitate suchen; Aktenzeichen für öffentliche eCourts-Unterlagen. Angegeben Supreme Court ab1950,24/25 High Courts ab2000 außer Delhi.",
+          "conditions": "MyCase-Konto und manuelle Beta-Freigabe nötig, nur lesend. Keine Gewinnprognose, Rechtsberatung, Einreichung oder Kontaktaufnahme. Abdeckung/spätere Verweise keine Gültigkeitsgarantie. Preise, Regionen, Updates ungeprüft.",
+          "data": "Verarbeitet Fallbeschreibungen und Suchbegriffe. Aufbewahrung/Drittweitergabe ungeprüft.",
+          "aliases": "Indien Supreme Court High Courts Rechtsprechung ähnliche Fälle eCourts"
+        },
+        "pt": {
+          "description": "Buscar casos semelhantes Suprema Corte/High Courts Índia, questões, motivos e citações posteriores; números processos para eCourts público. Cobertura declarada Suprema Corte desde1950,24/25 High Courts desde2000 exceto Delhi.",
+          "conditions": "Conta MyCase e aprovação manual beta, somente leitura. Sem previsão vitória, orientação jurídica, protocolo ou contato. Cobertura/citações posteriores não garantem validade jurídica. Preços, regiões e atualização não verificados.",
+          "data": "Processa descrições casos e termos busca. Retenção/compartilhamento terceiros não verificados.",
+          "aliases": "Índia Suprema Corte High Courts jurisprudência casos semelhantes eCourts"
+        },
+        "zh": {
+          "description": "搜索印度最高法院高院类似判例争点理由后续引用，案件号核对公开eCourts。称最高法院1950起高院2000起25家中24不含德里。",
+          "conditions": "需MyCase账号及测试期人工批准，只读，不预测胜率法律建议提交申请联系。覆盖及后续引用不保证法律效力。费用地区更新未核实。",
+          "data": "处理案件描述搜索条件，保留第三方共享未核实。",
+          "aliases": "印度 最高法院 高院 判例 类似案件 eCourts"
+        },
+        "ko": {
+          "description": "인도 최고법원·고등법원 유사 판결·쟁점·이유·후속 인용 검색, 사건번호 공개 eCourts 확인. 공칭 최고법원1950년 이후, 고법2000년 이후25중24(델리 제외).",
+          "conditions": "MyCase 계정·베타 수동승인 필요 읽기 전용. 승률 예측·법률 조언·신청 제출·연락 없음. 수록·후속 참조 법적 유효성 보장 아님. 요금·지역·갱신 미확인.",
+          "data": "사건 설명·검색조건 처리. 보관·제3자 공유 미확인.",
+          "aliases": "인도 최고법원 고등법원 판례 유사 사건 eCourts"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/zitierfest": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/zitierfest",
+      "observation_type": "source_url_observation",
+      "name": "Zitierfest",
+      "provider": "Zitierfest",
+      "version": "5.1.0",
+      "source_language": "de",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/zitierfest?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1982_2026-12-23.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-23",
+          "observed_source_url": "https://chatgpt.com/plugins/zitierfest?locale=id-ID",
+          "version": "5.1.0"
+        },
+        {
+          "path": "inventory/plugin_details/zitierfest_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "5.1.0",
+          "provider": "Zitierfest"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-education-p07l42",
+        "name": "Zitierfest",
+        "position": 3229,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "education_baseline_position_name_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ドイツ法の条文・版、事件番号・段落付き判例、連邦法・全16州法・ミュンヘン/レーゲンスブルク地域法・統合EU法・選択条約、費用計算。",
+          "conditions": "9機能読取専用。毎晩公的資料照合との説明は網羅性・更新遅延なしの保証でない。法律助言なし。料金・地域未確認。",
+          "data": "ドイツサーバー、提供元は具体照会のみ受領し全会話受領なしと説明、ホスト側別。検索・計算入力保持・第三者共有未確認。",
+          "aliases": "ドイツ法 法令 判例 EU法 費用計算 条文"
+        },
+        "en": {
+          "description": "Retrieve German statutes with version info, cases by number/paragraph; federal law, all16 states, Munich/Regensburg local law, consolidated EU law, selected treaties and cost calculation.",
+          "conditions": "Nine functions read-only. Claimed nightly comparison with public sources not guarantee of completeness or no delay. No legal advice. Fees/regions unverified.",
+          "data": "German servers; provider says receives specific queries not whole conversation, host processing separate. Query/calculation input retention and third-party sharing unverified.",
+          "aliases": "German law statutes case law EU law cost calculation"
+        },
+        "eo": {
+          "description": "Akiri germanajn leĝtekstojn kun versio, kazojn laŭ numero/alineo; federaciaj leĝoj, ĉiuj16 landoj, Munkena/Regensburga lokleĝo, kunigita EU-leĝo, elektitaj traktatoj kaj kostkalkulo.",
+          "conditions": "Naŭ funkcioj nurlegaj. Asertita ĉiunokta komparo kun publikaj fontoj ne garantias kompletecon aŭ senprokraston. Neniu jura konsilo. Kotizoj/regionoj nekontrolitaj.",
+          "data": "Germanaj serviloj; provizanto deklaras ricevi specifajn petojn, ne tutan babiladon, gastiganto aparta. Serĉ-/kalkuleniga konservado/tria kunhavigo nekontrolitaj.",
+          "aliases": "germana leĝo statutoj jurisprudenco EU-leĝo kostkalkulo"
+        },
+        "fr": {
+          "description": "Consulter textes juridiques allemands versionnés, jurisprudence par numéro/paragraphe ; fédéral,16 Länder, droit local Munich/Ratisbonne, droit UE consolidé, traités choisis et calcul frais.",
+          "conditions": "Neuf fonctions lecture seule. Comparaison nocturne annoncée aux sources publiques ne garantit exhaustivité/absence retard. Pas conseil juridique. Tarifs/régions non vérifiés.",
+          "data": "Serveurs Allemagne ; fournisseur déclare recevoir requêtes précises pas chat entier, hôte distinct. Rétention recherches/calculs et partage tiers non vérifiés.",
+          "aliases": "droit allemand lois jurisprudence droit UE calcul frais"
+        },
+        "es": {
+          "description": "Consultar leyes alemanas con versión, jurisprudencia por número/párrafo; federal,16 estados, legislación local Múnich/Ratisbona, UE consolidada, tratados elegidos y cálculo costes.",
+          "conditions": "Nueve funciones solo lectura. Comparación nocturna declarada con fuentes públicas no garantiza exhaustividad/sin retraso. Sin asesoría jurídica. Tarifas/regiones sin verificar.",
+          "data": "Servidores Alemania; proveedor dice recibir consultas concretas no chat completo, host aparte. Retención búsqueda/cálculo y compartición terceros sin verificar.",
+          "aliases": "derecho alemán leyes jurisprudencia derecho UE cálculo costes"
+        },
+        "de": {
+          "description": "Deutsche Normtexte mit Fassungsdaten, Entscheidungen nach Aktenzeichen/Randnummer; Bundesrecht, alle16 Länder, Ortsrecht München/Regensburg, konsolidiertes EU-Recht, ausgewählte Verträge und Kostenberechnung.",
+          "conditions": "Neun Funktionen nur lesend. Angeblich nächtlicher Abgleich mit amtlichen Quellen, keine Garantie für Vollständigkeit/Verzögerungsfreiheit. Keine Rechtsberatung. Preise/Regionen ungeprüft.",
+          "data": "Server Deutschland; Anbieter erklärt nur konkrete Anfragen, nicht ganzen Chat zu erhalten, Host separat. Aufbewahrung Such-/Berechnungseingaben/Drittweitergabe ungeprüft.",
+          "aliases": "deutsches Recht Gesetze Rechtsprechung EU-Recht Kostenberechnung"
+        },
+        "pt": {
+          "description": "Consultar leis alemãs com versão, jurisprudência por número/parágrafo; federal,16 estados, lei local Munique/Regensburg, UE consolidada, tratados escolhidos e cálculo custos.",
+          "conditions": "Nove funções somente leitura. Comparação noturna declarada com fontes públicas não garante completude/sem atraso. Sem orientação jurídica. Preços/regiões não verificados.",
+          "data": "Servidores Alemanha; provedor declara receber consultas específicas não conversa inteira, host separado. Retenção consultas/cálculos e compartilhamento terceiros não verificados.",
+          "aliases": "direito alemão leis jurisprudência direito UE cálculo custos"
+        },
+        "zh": {
+          "description": "查德国法条版本案件号段落判例，联邦16州慕尼黑雷根斯堡地方法合并版欧盟法选定条约费用计算。",
+          "conditions": "9功能只读，据称每夜核对公共资料，不保证无遗漏延迟。非法律建议，费用地区未核实。",
+          "data": "德国服务器，提供商称只收具体查询不收全会话，宿主另计。查询计算输入保留第三方共享未核实。",
+          "aliases": "德国法 法条 判例 欧盟法 费用计算"
+        },
+        "ko": {
+          "description": "독일 법조문·판본·사건번호/문단 판례, 연방·16개주·뮌헨/레겐스부르크 지역법·통합 EU법·선택 조약·비용 계산.",
+          "conditions": "9기능 읽기 전용, 매일 밤 공적 자료 대조 설명은 완전성·지연 없음 보장 아님. 법률 조언 없음. 요금·지역 미확인.",
+          "data": "독일 서버, 제공자 구체 조회만 수신 전체 대화 미수신 설명, 호스트 별개. 검색·계산 입력 보관·제3자 공유 미확인.",
+          "aliases": "독일법 법령 판례 EU법 비용 계산"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/verzio": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/verzio",
+      "observation_type": "source_url_observation",
+      "name": "VERZIO",
+      "provider": "SAIFELYZAL ABBAS ALI",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/verzio?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1978_2026-12-23.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-23",
+          "observed_source_url": "https://chatgpt.com/plugins/verzio?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/verzio_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "SAIFELYZAL ABBAS ALI"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2498_2026-12-27.json",
+          "roster_id": "atlas-pdf-education-p07r25",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-education-p07r25",
+        "name": "VERZIO",
+        "position": 3253,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "education_baseline_position_name_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "AI制作アプリ・公開プロンプト/手順、制作記録、作者、公開ブログ・投稿・返信をカテゴリ/語句検索。",
+          "conditions": "匿名・無登録読取専用。投稿編集・私的アカウント/私信アクセス・購入・配備・公開用ブリーフ生成不可。順位・掲載内容保証なし。料金・地域・更新未確認。",
+          "data": "公開掲載・検索条件を扱い得る。保持・第三者共有未確認。",
+          "aliases": "AIアプリ プロンプト 制作記録 公開投稿 ディレクトリ"
+        },
+        "en": {
+          "description": "Discover AI-built apps, shared prompts/workflows, build logs, creators, public blogs/posts/replies by category/keyword.",
+          "conditions": "Anonymous read-only without account. No posting/editing, private account/messages, purchasing, deployment or publication brief generation. No rank/content guarantee. Fees, regions and updates unverified.",
+          "data": "May process public listings and search terms. Retention and third-party sharing unverified.",
+          "aliases": "AI apps prompts build logs public posts directory"
+        },
+        "eo": {
+          "description": "Malkovri AI-kreitajn aplikaĵojn, dividitajn promptojn/laborfluojn, kreoregistrojn, aŭtorojn, publikajn blogojn/afiŝojn/respondojn laŭ kategorio/vorto.",
+          "conditions": "Anonima nurlega sen konto. Neniu afiŝo/redakto, privata konto/mesaĝo, aĉeto, deplojo aŭ publikiga resumo. Neniu rango/enhavgarantio. Kotizoj, regionoj kaj ĝisdatigo nekontrolitaj.",
+          "data": "Povas trakti publikajn listigojn kaj serĉvortojn. Konservado/tria kunhavigo nekontrolitaj.",
+          "aliases": "AI-aplikaĵoj promptoj kreoregistroj publikaj afiŝoj katalogo"
+        },
+        "fr": {
+          "description": "Découvrir apps créées par IA, prompts/processus partagés, journaux création, auteurs, blogs/posts/réponses publics par catégorie/mot-clé.",
+          "conditions": "Anonyme lecture seule sans compte. Ni publication/modification, compte/messages privés, achat, déploiement ni génération brief publication. Pas garantie classement/contenu. Tarifs, régions, mises à jour non vérifiés.",
+          "data": "Peut traiter annonces publiques et termes recherche. Rétention/partage tiers non vérifiés.",
+          "aliases": "apps IA prompts journaux création posts publics annuaire"
+        },
+        "es": {
+          "description": "Descubrir apps creadas con IA, prompts/flujos compartidos, registros creación, autores, blogs/posts/respuestas públicos por categoría/palabra.",
+          "conditions": "Anónimo solo lectura sin cuenta. Sin publicar/editar, cuenta/mensajes privados, compra, despliegue ni generar resumen publicación. Sin garantías ranking/contenido. Tarifas, regiones y actualización sin verificar.",
+          "data": "Puede procesar listados públicos y términos búsqueda. Retención/compartición terceros sin verificar.",
+          "aliases": "apps IA prompts registros creación publicaciones públicas directorio"
+        },
+        "de": {
+          "description": "KI-erstellte Apps, geteilte Prompts/Abläufe, Projektprotokolle, Autoren, öffentliche Blogs/Beiträge/Antworten nach Kategorie/Stichwort finden.",
+          "conditions": "Anonym nur lesend ohne Konto. Kein Posten/Bearbeiten, private Konten/Nachrichten, Kauf, Deployment oder Veröffentlichungsbriefing. Keine Rang-/Inhaltsgarantie. Preise, Regionen, Updates ungeprüft.",
+          "data": "Kann öffentliche Einträge/Suchbegriffe verarbeiten. Aufbewahrung/Drittweitergabe ungeprüft.",
+          "aliases": "KI-Apps Prompts Projektprotokolle öffentliche Beiträge Verzeichnis"
+        },
+        "pt": {
+          "description": "Descobrir apps criados por IA, prompts/fluxos compartilhados, registros criação, autores, blogs/posts/respostas públicos por categoria/palavra.",
+          "conditions": "Anônimo somente leitura sem conta. Sem publicar/editar, conta/mensagens privadas, compra, implantação ou gerar resumo publicação. Sem garantia ranking/conteúdo. Preços, regiões, atualizações não verificados.",
+          "data": "Pode processar listagens públicas e termos busca. Retenção/compartilhamento terceiros não verificados.",
+          "aliases": "apps IA prompts registros criação posts públicos diretório"
+        },
+        "zh": {
+          "description": "按类别关键词发现AI制作应用共享提示词流程制作记录作者公开博客帖子回复。",
+          "conditions": "匿名免注册只读，不发帖编辑访问私人账号私信购买部署生成发布概要，不保证排名内容，费用地区更新未核实。",
+          "data": "可能处理公开目录搜索条件，保留第三方共享未核实。",
+          "aliases": "AI应用 提示词 制作记录 公开帖子 目录"
+        },
+        "ko": {
+          "description": "AI 제작 앱·공유 프롬프트/절차·제작 기록·작성자·공개 블로그/글/댓글 분류·검색어 검색.",
+          "conditions": "익명 가입 불필요 읽기 전용, 게시·편집·사적 계정/메시지 접근·구매·배포·공개용 브리프 생성 불가. 순위·내용 보장 없음. 요금·지역·갱신 미확인.",
+          "data": "공개 목록·검색조건 처리 가능. 보관·제3자 공유 미확인.",
+          "aliases": "AI 앱 프롬프트 제작 기록 공개 게시물 디렉터리"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を3254行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
