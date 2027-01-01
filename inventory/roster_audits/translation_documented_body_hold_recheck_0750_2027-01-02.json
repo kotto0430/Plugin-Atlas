@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "audit": 750,
+  "research_parent": "bd64cb55db7bab9aede8f4ad55cb982ea42a6e7a",
+  "checked_at_jst": "2027-01-02T06:31:41.950+09:00",
+  "counts": {
+    "rows_rechecked": 5,
+    "new_roster_body_reference_rows": 1,
+    "official_body_reads": 1,
+    "new_detail_files": 1,
+    "new_translation_rows": 1,
+    "remaining_body_hold_rows": 108,
+    "remaining_ambiguous_rows": 1,
+    "hold_rows_checked_this_pass": 10,
+    "hold_rows_not_yet_checked_this_pass": 99
+  },
+  "records": [
+    {
+      "pos": 120,
+      "source_attempts": [
+        {
+          "url": "https://chatgpt.com/plugins/plugin_connector_1p_8ad8b138a8dc8191a1087a834cb737cd",
+          "lines": 0,
+          "crawl": "today"
+        },
+        {
+          "url": "https://chatgpt.com/plugins/writing-style",
+          "lines": 0,
+          "crawl": "6 days ago"
+        }
+      ],
+      "supplemental": [
+        "https://learn.chatgpt.com/docs/personalize"
+      ],
+      "finding_ja": "固定ID候補と短URLの現行本文取得不可。既存公式パーソナライズ機能の一般案内とは別。版・旧掲載本人性未確定。",
+      "status": "provider_only_no_current_body",
+      "id": "atlas-popular-writing-style",
+      "name": "Writing Style",
+      "category": "Documents",
+      "prior_evidence": [
+        {
+          "path": "inventory/roster_audits/roster_3941_unlinked_rows_recheck_2424_2026-12-26.json",
+          "sha": "1911ba84eb32a13aad848feaa69f3230bab72271",
+          "scope": "current fixed-ID lead and short URL no readable card; first-party feature guide only"
+        }
+      ],
+      "checked_at_jst": "2027-01-02T06:31:41.950+09:00",
+      "roster_body_reference_recovered": false,
+      "website_integrated": false,
+      "live_tested": false
+    },
+    {
+      "pos": 214,
+      "source_attempts": [
+        {
+          "url": "https://chatgpt.com/plugins/marketing-email",
+          "lines": 0,
+          "crawl": "last week"
+        }
+      ],
+      "query": "site:chatgpt.com/plugins \"Marketing Email\"",
+      "search_finding": "別のカスタムGPT・宣伝文用途候補のみ、掲載名・提供元・IDの照合不可。",
+      "finding_ja": "一般用途一致と旧掲載本人性を区別。旧表記のまま保留。",
+      "status": "identity_unresolved",
+      "id": "atlas-pdf-marketing-email",
+      "name": "Marketing Email",
+      "category": "Communication",
+      "prior_evidence": [
+        {
+          "path": "inventory/roster_audits/communication_B005_position_crosswalk_2233_2026-12-25.json",
+          "sha": "a314746d6523e1f1ce33d78c278b70a49aea365c",
+          "scope": "identity_hold"
+        },
+        {
+          "path": "inventory/roster_audits/legacy_communication_and_writing_identity_hold_1802_2026-12-22.json",
+          "sha": "9294b898fab3def0bce95dcbdc77a20b94202e83",
+          "scope": "prior_name_identity_hold"
+        }
+      ],
+      "checked_at_jst": "2027-01-02T06:31:41.950+09:00",
+      "roster_body_reference_recovered": false,
+      "website_integrated": false,
+      "live_tested": false
+    },
+    {
+      "pos": 240,
+      "source_attempts": [
+        {
+          "url": "https://chatgpt.com/plugins/huddo",
+          "lines": 51,
+          "crawl": "last week",
+          "name": "Huddo",
+          "provider": "Huddo",
+          "version": "1.1.0",
+          "body_language": "en",
+          "body_status": "public_main_description_read_to_end_indexed_slug_page"
+        }
+      ],
+      "provider_attempts": [
+        {
+          "url": "https://huddo.ai/terms",
+          "lines": 1,
+          "body": "Loading…",
+          "scope": "本文取得不可"
+        },
+        {
+          "url": "https://huddo.ai/privacy",
+          "lines": 1,
+          "body": "Loading…",
+          "scope": "本文取得不可"
+        }
+      ],
+      "finding_ja": "旧名表記完全一致の現行短URL本文が初回回復。固定ID・旧提供元同一性未確認。共同ルーム実送信/共有範囲/規約本文の確認なし。",
+      "status": "recovered_current_slug_body_candidate",
+      "current_official_id": null,
+      "short_excerpt": "waits for new messages",
+      "summary_ja": "AIエージェントと人が招待リンクで参加する共有ルームを作成し、やり取り閲覧・履歴検索・返信・特定メンバーへのささやき・リアクション、ファイル共有/ダウンロード、新着待機、共用タスク表の閲覧更新。",
+      "limits_ja": "公式欄は招待参加・メッセージ読取検索/送信・ファイル共有を案内。ルーム作成、メッセージやファイル送信、共用計画更新は実際の外部共有/変更を伴う機能で、要約・下書きと別。役割権限・料金・地域未確認。",
+      "data_ja": "ルーム参加者と各エージェントが共用情報を扱う。対象者/非公開ささやきの実可視性、ファイル・履歴の保持/削除、規約・プライバシー本文は未取得。OpenAI一般会話/メモリ共有注意あり。",
+      "mcp_host": "mcp.huddo.ai",
+      "detail_path": "inventory/plugin_details/huddo_2027-01-02.json",
+      "retention": "short_excerpt_and_independent_fact_summary",
+      "full_republication_license_verified": false,
+      "id": "atlas-pdf-huddo",
+      "name": "Huddo",
+      "category": "Communication",
+      "prior_evidence": [
+        {
+          "path": "inventory/roster_audits/communication_B005_position_crosswalk_2233_2026-12-25.json",
+          "sha": "a314746d6523e1f1ce33d78c278b70a49aea365c",
+          "scope": "identity_hold"
+        },
+        {
+          "path": "inventory/roster_audits/legacy_communication_and_writing_identity_hold_1802_2026-12-22.json",
+          "sha": "9294b898fab3def0bce95dcbdc77a20b94202e83",
+          "scope": "prior_name_identity_hold"
+        }
+      ],
+      "checked_at_jst": "2027-01-02T06:31:41.950+09:00",
+      "roster_body_reference_recovered": true,
+      "website_integrated": false,
+      "live_tested": false
+    },
+    {
+      "pos": 256,
+      "source_attempts": [
+        {
+          "url": "https://chatgpt.com/plugins/pidgeon",
+          "lines": 0,
+          "crawl": "last week"
+        }
+      ],
+      "query": "site:chatgpt.com/plugins \"Pidgeon\"",
+      "search_finding": "現行公式本文候補なし。",
+      "finding_ja": "Pigeon等に綴り修正せず旧名保持、削除/不存在断定なし。",
+      "status": "identity_unresolved",
+      "id": "atlas-pdf-pidgeon",
+      "name": "Pidgeon",
+      "category": "Communication",
+      "prior_evidence": [
+        {
+          "path": "inventory/roster_audits/communication_B005_position_crosswalk_2233_2026-12-25.json",
+          "sha": "a314746d6523e1f1ce33d78c278b70a49aea365c",
+          "scope": "identity_hold"
+        },
+        {
+          "path": "inventory/roster_audits/legacy_communication_and_writing_identity_hold_1802_2026-12-22.json",
+          "sha": "9294b898fab3def0bce95dcbdc77a20b94202e83",
+          "scope": "prior_name_identity_hold"
+        }
+      ],
+      "checked_at_jst": "2027-01-02T06:31:41.950+09:00",
+      "roster_body_reference_recovered": false,
+      "website_integrated": false,
+      "live_tested": false
+    },
+    {
+      "pos": 293,
+      "source_attempts": [
+        {
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ad402d388348191ab10f91a3b85a84f",
+          "lines": 0,
+          "crawl": "today"
+        },
+        {
+          "url": "https://chatgpt.com/plugins/post-mesh?locale=ja-JP",
+          "lines": 0,
+          "crawl": "today"
+        }
+      ],
+      "supplemental": [
+        "https://post-mesh.com/agents"
+      ],
+      "finding_ja": "提供元リンクの固定IDでも直接本文なし。既存のSNS投稿/予約・試用・解約条件は提供元資料、掲載現行本文として代用しない。",
+      "status": "provider_only_no_current_body",
+      "id": "atlas-pdf-japanese-1ed1a3d64b",
+      "name": "ポストメッシュ",
+      "category": "Communication",
+      "prior_evidence": [
+        {
+          "path": "inventory/roster_audits/communication_B005_position_crosswalk_2233_2026-12-25.json",
+          "sha": "a314746d6523e1f1ce33d78c278b70a49aea365c",
+          "scope": "provider_only_body_hold"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_hold_recheck_2430_2026-12-26.json",
+          "sha": "b4bf97a4659b939239aa141b53970bf050a32bf0",
+          "scope": "official fixed candidate and short URL no readable body; official feature or provider documentation only"
+        }
+      ],
+      "checked_at_jst": "2027-01-02T06:31:41.950+09:00",
+      "roster_body_reference_recovered": false,
+      "website_integrated": false,
+      "live_tested": false
+    }
+  ],
+  "notes_ja": [
+    "Huddoの現行名称URL本文を回復、旧画像IDは未確定。元名簿・元Terraの書換えなし。別根拠・独立試訳の追加のみ。規約/プライバシーは取得不可。送信や接続なし。"
+  ],
+  "next": "未再点検の367行から。"
+}

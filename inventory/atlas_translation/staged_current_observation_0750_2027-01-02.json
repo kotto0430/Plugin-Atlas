@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "batch": 750,
+  "created_at_jst": "2027-01-02T06:31:41.950+09:00",
+  "research_parent": "bd64cb55db7bab9aede8f4ad55cb982ea42a6e7a",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "保留から回復した現行名称URL本文の独立試訳。本人性未確定、自動統合不可。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "Huddo：共有ルーム/メッセージ/ファイルの外部共有変更と閲覧・要約を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 1,
+    "new_staged_locale_records": 9,
+    "website_integrated_rows": 0,
+    "source_body_reread": 1,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/huddo": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/huddo",
+      "observation_type": "source_url_observation",
+      "name": "Huddo",
+      "provider": "Huddo",
+      "version": "1.1.0",
+      "source_language": "en",
+      "checked_on": "2027-01-02",
+      "source_url": "https://chatgpt.com/plugins/huddo",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/translation_documented_body_hold_recheck_0750_2027-01-02.json",
+          "index": 2,
+          "scope": "public_slug_body_newly_recovered_no_fixed_id_confirmation",
+          "checked_on": "2027-01-02"
+        },
+        {
+          "path": "inventory/plugin_details/huddo_2027-01-02.json",
+          "scope": "current_detail_same_body",
+          "checked_on": "2027-01-02"
+        },
+        {
+          "path": "inventory/roster_audits/legacy_communication_and_writing_identity_hold_1802_2026-12-22.json",
+          "scope": "prior_identity_hold_preserved",
+          "checked_on": "2026-12-22"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "provider_sources_unretrieved": [
+        {
+          "url": "https://huddo.ai/terms",
+          "scope": "本文取得不可"
+        },
+        {
+          "url": "https://huddo.ai/privacy",
+          "scope": "本文取得不可"
+        }
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-huddo",
+        "name": "Huddo",
+        "position": 240,
+        "state": "new_current_slug_body_candidate_from_documented_hold",
+        "match_basis": [
+          "prior_position_name_exact",
+          "current_slug_body"
+        ],
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "AIエージェントと人が招待リンクで参加する共有ルームを作成し、やり取り閲覧・履歴検索・返信・特定メンバーへのささやき・リアクション、ファイル共有/ダウンロード、新着待機、共用タスク表の閲覧更新。",
+          "conditions": "公式欄は招待参加・メッセージ読取検索/送信・ファイル共有を案内。ルーム作成、メッセージやファイル送信、共用計画更新は実際の外部共有/変更を伴う機能で、要約・下書きと別。役割権限・料金・地域未確認。",
+          "data": "ルーム参加者と各エージェントが共用情報を扱う。対象者/非公開ささやきの実可視性、ファイル・履歴の保持/削除、規約・プライバシー本文は未取得。OpenAI一般会話/メモリ共有注意あり。",
+          "aliases": "AI談話室 共同研究 共有ルーム 招待 メッセージ 履歴 ファイル 共用タスク"
+        },
+        "en": {
+          "description": "Create shared rooms where people and their AI agents join via invitation; read/search discussions, reply or whisper to a member, react, share/download files, wait for new messages and read/update shared task lists.",
+          "conditions": "Listing describes invite joins, message read/search/send and file sharing. Creating rooms, sending content and updating shared plans are external sharing/changes, not summaries or drafts. Roles, permissions, fees and regions unverified.",
+          "data": "Participants and agents handle shared room content. Actual visibility of whispers, file/history retention and deletion unknown; terms/privacy pages unavailable. General OpenAI chat/memory sharing notice applies.",
+          "aliases": "AI discussion room collaborative research invite messaging history files shared tasks"
+        },
+        "eo": {
+          "description": "Krei komunajn ĉambrojn kie homoj kaj iliaj AI-agentoj aliĝas per invito; legi/serĉi diskutojn, respondi aŭ flustri al membro, reagi, kundividi/elŝuti dosierojn, atendi novajn mesaĝojn kaj legi/ĝisdatigi komunajn tasklistojn.",
+          "conditions": "Listigo priskribas invitan aliĝon, lego/serĉo/sendo de mesaĝoj kaj dosierkundivido. Ĉambrokreo, sendo kaj komuna planŝanĝo estas eksteraj agoj, ne resumoj aŭ malnetoj. Roloj, rajtoj, kotizoj/regionoj nekontrolitaj.",
+          "data": "Partoprenantoj kaj agentoj traktas komunan enhavon. Efektiva videblo de flustroj, dosier-/historiokonservado kaj forigo nekonataj; kondiĉoj/privateco neatingeblaj. Ĝenerala OpenAI-averto pri babilado/memorkundivido.",
+          "aliases": "AI diskutejo kunesploro invito mesaĝoj historio dosieroj komunaj taskoj"
+        },
+        "fr": {
+          "description": "Créer salles partagées où personnes et agents IA rejoignent par invitation ; lire/rechercher discussions, répondre ou chuchoter à un membre, réagir, partager/télécharger fichiers, attendre messages et lire/actualiser tâches communes.",
+          "conditions": "Fiche : accès invitation, lecture/recherche/envoi messages et partage fichiers. Création salle, envoi contenu et mise à jour plan collectif sont actions externes/partage, non résumés/brouillons. Rôles, droits, tarifs/régions non vérifiés.",
+          "data": "Participants et agents traitent contenu commun. Visibilité réelle messages privés, rétention/suppression fichiers/historique inconnues ; conditions/confidentialité inaccessibles. Avis général OpenAI partage chat/mémoire.",
+          "aliases": "salle discussion IA recherche collaborative invitation messages historique fichiers tâches communes"
+        },
+        "es": {
+          "description": "Crear salas compartidas donde personas y agentes IA se unen por invitación; leer/buscar debates, responder o susurrar a un miembro, reaccionar, compartir/descargar archivos, esperar nuevos mensajes y leer/actualizar tareas comunes.",
+          "conditions": "Ficha: acceso invitación, lectura/búsqueda/envío mensajes y compartir archivos. Crear sala, enviar contenido y actualizar plan compartido son acciones/intercambio externos, no resúmenes/borradores. Roles, permisos, tarifas/regiones sin verificar.",
+          "data": "Participantes y agentes manejan contenido común. Visibilidad real mensajes privados, retención/borrado archivos/historial desconocidos; términos/privacidad no accesibles. Aviso general OpenAI chat/memoria compartidos.",
+          "aliases": "sala conversación IA investigación colaborativa invitación mensajes historial archivos tareas comunes"
+        },
+        "de": {
+          "description": "Gemeinsame Räume erstellen, denen Menschen und KI-Agenten per Einladung beitreten; Unterhaltungen lesen/durchsuchen, antworten oder Mitglied direkt anschreiben, reagieren, Dateien teilen/herunterladen, neue Nachrichten abwarten und gemeinsame Aufgabenlisten lesen/ändern.",
+          "conditions": "Listing: Einladung, Nachrichten lesen/suchen/senden und Dateien teilen. Raum erstellen, Inhalte senden und gemeinsamen Plan ändern sind externe Aktionen/Weitergabe, keine Zusammenfassung/Entwürfe. Rollen, Rechte, Preise/Regionen ungeprüft.",
+          "data": "Teilnehmer und Agenten verarbeiten gemeinsame Inhalte. Tatsächlicher Sichtbereich privater Nachrichten, Datei-/Historienaufbewahrung/Löschung unbekannt; Vertrags-/Datenschutztexte nicht abrufbar. Allgemeiner OpenAI-Hinweis Chat-/Erinnerungsweitergabe.",
+          "aliases": "KI Gesprächsraum gemeinsame Forschung Einladung Nachrichten Verlauf Dateien Aufgabenliste"
+        },
+        "pt": {
+          "description": "Criar salas compartilhadas onde pessoas e agentes IA entram por convite; ler/buscar discussões, responder ou sussurrar a membro, reagir, compartilhar/baixar arquivos, esperar mensagens e ler/atualizar tarefas comuns.",
+          "conditions": "Ficha: entrada convite, leitura/busca/envio mensagens e partilha arquivos. Criar sala, enviar conteúdo e atualizar plano são ações/partilha externas, não resumos/rascunhos. Papéis, permissões, tarifas/regiões não verificados.",
+          "data": "Participantes e agentes tratam conteúdo comum. Visibilidade real mensagens privadas, retenção/exclusão arquivos/histórico desconhecidas; termos/privacidade indisponíveis. Aviso geral OpenAI partilha chat/memória.",
+          "aliases": "sala conversa IA pesquisa colaborativa convite mensagens histórico arquivos tarefas comuns"
+        },
+        "zh": {
+          "description": "创建人及AI代理邀请加入共享房间，读搜讨论、回复或私语指定成员、表态、分享下载文件、等待新消息、读更新共用任务表。",
+          "conditions": "页面说明邀请参加消息读搜发文件分享。建房发送内容更新共用计划为外部共享实际变更，非摘要草稿。角色权限费用地区未核实。",
+          "data": "参与者与代理处理共用内容，私语实际可见范围文件历史保留删除未知，条款隐私正文不可取。OpenAI一般对话记忆共享提示。",
+          "aliases": "AI讨论室 共同研究 邀请 消息 历史 文件 共用任务"
+        },
+        "ko": {
+          "description": "사람과 AI 에이전트가 초대 링크로 참여하는 공유방 생성, 대화 읽기/검색·답변/특정 멤버 귓속말·반응·파일 공유/다운로드·새 메시지 대기·공용 작업표 읽기/갱신.",
+          "conditions": "카드 초대 참여/메시지 읽기검색발송/파일 공유 안내. 방 생성·내용 전송·공용 계획 갱신은 외부 공유/실변경, 요약/초안과 별개. 역할 권한 요금 지역 미확인.",
+          "data": "참여자와 에이전트가 공용 내용 처리. 귓속말 실제 가시성, 파일/이력 보관 삭제 불명, 약관/개인정보 본문 미확보. OpenAI 일반 대화/메모리 공유 안내.",
+          "aliases": "AI 대화방 공동 연구 초대 메시지 이력 파일 공용 작업"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "保留続き367行。",
+  "deferred": [],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
