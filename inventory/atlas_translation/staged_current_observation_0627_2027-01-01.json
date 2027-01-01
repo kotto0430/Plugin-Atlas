@@ -1,0 +1,648 @@
+{
+  "schema_version": 1,
+  "batch": 627,
+  "created_at_jst": "2027-01-01T09:52:27.732+09:00",
+  "research_parent": "5d1c7eb27ed2ba340f5e27c34ba0d7dcf4abbd1f",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Trade Chartデータ代替と上限、KashLog繰返し属性と自動予約、CashflowPot模擬融資、Coindex共有写真ライセンス・地域既定・提供元表記、Finmode年齢と推定値を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/trade-chart": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/trade-chart",
+      "observation_type": "source_url_observation",
+      "name": "Trade Chart",
+      "provider": "Agent Tools",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/trade-chart?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_861_2026-12-15.json",
+          "index": 2,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/trade-chart?locale=id-ID&search=a",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/trade-chart_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Agent Tools"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2517_2026-12-27.json",
+          "roster_id": "atlas-pdf-trade-chart",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://tools.openkrill.app/terms",
+        "https://tools.openkrill.app/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-trade-chart",
+        "name": "Trade Chart",
+        "position": 1640,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "株・ファンド・通貨・暗号資産のローソク足/出来高/SMA/RSI等をHTML表示し終値・変化・指標を説明。Yahoo Finance、暗号資産欠損時Coinbase、通貨足なし時ECB日次値、Vela0.8.0ネイティブ指標。",
+          "conditions": "APIキー不要、UTC日800件固定上限・ネットワーク制限。予測・推奨・注文・口座/ウォレット・バックテストなし。PineTS不使用。遅延・価格・上限単位・データ権利未確認。",
+          "data": "日次件数のみ永続記録とのカード説明。基盤・短期制限データ・ChatGPT保持まで否定しない。",
+          "aliases": "株価ローソク足、出来高、RSI SMA、為替チャート、暗号資産チャート"
+        },
+        "en": {
+          "description": "HTML candlestick, volume, SMA/RSI and other charts for stocks, funds, currencies and crypto; explain close, change and indicators. Yahoo Finance, Coinbase for missing crypto, ECB daily reference if FX candles unavailable; Vela 0.8.0 native indicators.",
+          "conditions": "No API key, fixed 800 per UTC day and network limits. No forecasts, recommendations, orders, account/wallet or backtesting. No PineTS. Delay, price, quota unit and data rights unverified.",
+          "data": "Card claims only daily counts persist; does not exclude infrastructure, temporary rate-limit or ChatGPT storage.",
+          "aliases": "candlestick chart, volume, RSI SMA, forex chart, crypto chart"
+        },
+        "eo": {
+          "description": "HTML-kandelingo, volumeno, SMA/RSI kaj aliaj grafikaĵoj por akcioj, fondusoj, valutoj kaj kripto; klarigi fermprezon, ŝanĝon kaj indikilojn. Yahoo Finance, Coinbase se kripto mankas, ECB ĉiutaga referenco se valutkandelingoj mankas; Vela 0.8.0 indiĝenaj indikiloj.",
+          "conditions": "Sen API-ŝlosilo, fiksa 800 por UTC-tago kaj retlimoj. Neniu prognozo, rekomendo, mendo, konto/monujo aŭ retrotesto. Sen PineTS. Malfruo, prezo, kvotunuo kaj datumrajtoj nekonfirmitaj.",
+          "data": "Karto asertas nur ĉiutagajn nombrojn persisti; ne ekskludas infrastrukturajn, provizorajn limdatumojn aŭ ChatGPT-konservadon.",
+          "aliases": "kandelinga grafikaĵo, volumeno, RSI SMA, valutcirkla grafikaĵo, kriptografikaĵo"
+        },
+        "fr": {
+          "description": "Graphiques HTML chandeliers, volume, SMA/RSI pour actions, fonds, devises et crypto; expliquer clôture, variation, indicateurs. Yahoo Finance, Coinbase si crypto manque, taux quotidien BCE si bougies FX absentes; indicateurs natifs Vela 0.8.0.",
+          "conditions": "Sans clé API, plafond fixe 800/jour UTC et limites réseau. Ni prévisions, recommandations, ordres, compte/wallet ni backtest. Sans PineTS. Retard, prix, unité quota et droits données non vérifiés.",
+          "data": "Fiche dit conserver durablement seulement compte quotidien; n'exclut infrastructure, données temporaires de limitation ou stockage ChatGPT.",
+          "aliases": "chandeliers, volume, RSI SMA, graphique devises, graphique crypto"
+        },
+        "es": {
+          "description": "Gráficos HTML velas, volumen, SMA/RSI para acciones, fondos, divisas y cripto; explica cierre, cambio e indicadores. Yahoo Finance, Coinbase si cripto falta, referencia diaria BCE si divisas sin velas; indicadores nativos Vela 0.8.0.",
+          "conditions": "Sin clave API, límite fijo 800/día UTC y límites red. Sin pronósticos, recomendaciones, órdenes, cuenta/wallet ni backtest. Sin PineTS. Retraso, precio, unidad cupo y derechos no verificados.",
+          "data": "Ficha dice persistir solo recuento diario; no excluye infraestructura, datos temporales de cuota o almacenamiento ChatGPT.",
+          "aliases": "gráfico velas, volumen, RSI SMA, gráfico divisas, gráfico cripto"
+        },
+        "de": {
+          "description": "HTML-Kerzen-, Volumen-, SMA/RSI-Charts für Aktien, Fonds, Währung und Krypto; Schlusskurs, Änderung, Indikatoren erklären. Yahoo Finance, Coinbase bei Kryptolücke, EZB-Tagesreferenz bei fehlenden FX-Kerzen; Vela 0.8.0 native Indikatoren.",
+          "conditions": "Kein API-Key, fest 800/UTC-Tag und Netzlimits. Keine Prognosen, Empfehlungen, Orders, Konten/Wallets oder Backtests. Kein PineTS. Verzögerung, Preis, Limiteinheit, Datenrechte ungeprüft.",
+          "data": "Karte behauptet nur Tageszählung dauerhaft; Infrastruktur, temporäre Limitdaten und ChatGPT-Speicherung nicht ausgeschlossen.",
+          "aliases": "Kerzenchart, Volumen, RSI SMA, Devisenchart, Kryptochart"
+        },
+        "pt": {
+          "description": "Gráficos HTML velas, volume, SMA/RSI para ações, fundos, moedas e cripto; explica fechamento, variação e indicadores. Yahoo Finance, Coinbase se cripto faltar, referência diária BCE se FX sem velas; indicadores nativos Vela 0.8.0.",
+          "conditions": "Sem chave API, limite fixo 800/dia UTC e limites rede. Sem previsões, recomendações, ordens, conta/carteira ou backtest. Sem PineTS. Atraso, preço, unidade cota e direitos não verificados.",
+          "data": "Ficha alega persistir só contagem diária; não exclui infraestrutura, dados temporários de limite ou armazenamento ChatGPT.",
+          "aliases": "gráfico velas, volume, RSI SMA, gráfico câmbio, gráfico cripto"
+        },
+        "zh": {
+          "description": "股票基金外汇加密资产HTML蜡烛图成交量及SMA/RSI等指标，解释收盘变化。Yahoo Finance，缺加密数据用Coinbase，缺外汇K线用ECB日参考，Vela0.8.0原生指标。",
+          "conditions": "无需API键，UTC每日固定800及网络限制。无预测推荐订单账户钱包回测，不用PineTS。延迟费用配额单位数据权利未验证。",
+          "data": "卡片称仅日计数永久记录，不排除基础设施临时限额及ChatGPT保存。",
+          "aliases": "K线图，成交量，RSI SMA，外汇图表，加密资产图表"
+        },
+        "ko": {
+          "description": "주식·펀드·통화·암호자산 HTML 캔들·거래량·SMA/RSI 등 지표, 종가/변화 설명. Yahoo Finance, 암호 누락 Coinbase, 외환 봉 없으면 ECB 일 기준값, Vela0.8.0 네이티브 지표.",
+          "conditions": "API 키 불필요, UTC 일800 고정·네트워크 제한. 예측 추천 주문 계좌/지갑 백테스트 없음, PineTS 미사용. 지연·가격·한도 단위·데이터 권리 미검증.",
+          "data": "카드 일별 건수만 영구 기록 주장, 인프라·단기 제한 데이터·ChatGPT 보관 배제 못 함.",
+          "aliases": "캔들 차트, 거래량, RSI SMA, 외환 차트, 암호자산 차트"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/kashlog": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/kashlog",
+      "observation_type": "source_url_observation",
+      "name": "KashLog",
+      "provider": "Andrey Kashirin",
+      "version": "1.0.3",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/kashlog?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_695_2026-12-14.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/kashlog?search=a&locale=id-ID",
+          "version": "1.0.3"
+        },
+        {
+          "path": "inventory/plugin_details/kashlog_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.3",
+          "provider": "Andrey Kashirin"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://kashlog.app/chatgpt/terms",
+        "https://kashlog.app/chatgpt/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-kashlog",
+        "name": "KashLog",
+        "position": 1641,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "個人多通貨収支・取引分類/種類照会、集計、新規手入力記帳、繰返し属性記録。",
+          "conditions": "iPhoneアプリ起動・iCloud同期で非公開DB作成後接続、追加前確認。編集削除はiOSのみ。繰返し印は将来記帳予約でなく銀行連動支払なし。価格枠地域不明。",
+          "data": "個人iCloudを要求時読取、KashLogサーバー恒久取引保存なし、金額日付通貨分類メモ処理しChatGPTへ。換算先へ通貨ペアのみの場合。暗号化iCloudトークン/ハッシュOAuth資格情報を解除/削除請求まで保持、解除でiCloud取引消えない。",
+          "aliases": "多通貨家計簿、手入力支出、iCloud同期、支出集計、繰返し属性"
+        },
+        "en": {
+          "description": "View personal multi-currency income/expenses, transaction categories/types, aggregate, add manual entries and mark recurring.",
+          "conditions": "Open iPhone app with iCloud sync and private DB before connection; confirm additions. Edit/delete only on iOS. Recurring flag not future scheduling; no bank link/payment. Price/limits/regions unknown.",
+          "data": "Reads personal iCloud on request; KashLog server no permanent transaction storage, processes amount/date/currency/category/note, returns to ChatGPT. Conversion service may receive currency pair only. Encrypted iCloud tokens/hashed OAuth credentials retained until disconnect/deletion request; disconnect does not erase iCloud transactions.",
+          "aliases": "multi-currency expense journal, manual spending entry, iCloud sync, expense totals, recurring flag"
+        },
+        "eo": {
+          "description": "Vidi personajn plurmonerajn enspezojn/elspezojn, transakciajn kategoriojn/tipojn, agregi, aldoni manajn enskribojn kaj marki ripetan.",
+          "conditions": "Malfermi iPhone-apon kun iCloud-sinko kaj privata DB antaŭ konekto; konfirmi aldonojn. Redakto/forigo nur iOS. Ripetmarko ne estonta planado; neniu bankligo/pago. Prezo/limoj/regiono nekonataj.",
+          "data": "Legas personan iCloud laŭ peto; KashLog-servilo ne konstante konservas transakciojn, traktas sumon/daton/valuton/kategorion/noton, redonas al ChatGPT. Konverta servo eble nur valutparon. Ĉifritaj iCloud-ĵetonoj/haketitaj OAuth-akreditaĵoj ĝis malkonekto/forigpeto; malkonekto ne forigas iCloud-transakciojn.",
+          "aliases": "plurmonera elspezĵurnalo, mana elspezenigo, iCloud-sinko, elspezsumoj, ripetmarko"
+        },
+        "fr": {
+          "description": "Consulter revenus/dépenses multidevises, catégories/types, agréger, ajouter écritures manuelles et marque récurrente.",
+          "conditions": "Ouvrir app iPhone avec synchro iCloud et DB privée avant connexion, confirmer ajouts. Modifier/supprimer seulement iOS. Marque récurrente ≠ planification future; ni banque ni paiement. Prix/limites/régions inconnus.",
+          "data": "Lit iCloud personnel à la demande; serveur KashLog sans stockage permanent transactions, traite montant/date/devise/catégorie/note, retourne à ChatGPT. Conversion peut recevoir seulement paire devises. Jetons iCloud chiffrés/identifiants OAuth hachés jusqu'à déconnexion/demande suppression; déconnexion n'efface pas transactions iCloud.",
+          "aliases": "journal multidevises, saisie dépenses, synchro iCloud, totaux dépenses, marque récurrente"
+        },
+        "es": {
+          "description": "Consulta ingresos/gastos multimoneda, categorías/tipos, agrega, añade registros manuales y marca recurrente.",
+          "conditions": "Abrir app iPhone con sincronización iCloud y BD privada antes de conectar; confirmar altas. Editar/borrar solo iOS. Marca recurrente no programa futuro; sin banco/pago. Precio/límites/regiones desconocidos.",
+          "data": "Lee iCloud personal a petición; servidor KashLog no guarda transacciones permanentemente, procesa importe/fecha/divisa/categoría/nota y devuelve a ChatGPT. Conversión puede recibir solo par divisas. Tokens iCloud cifrados/credenciales OAuth hash hasta desconectar/pedir borrado; desconectar no borra transacciones iCloud.",
+          "aliases": "diario gastos multidivisa, gastos manuales, sincronización iCloud, total gastos, marca recurrente"
+        },
+        "de": {
+          "description": "Persönliche Mehrwährungseinnahmen/-ausgaben, Kategorien/Typen abfragen, aggregieren, manuelle Buchungen hinzufügen und Wiederholungsmarke.",
+          "conditions": "iPhone-App mit iCloud-Sync und privater DB vor Verbindung öffnen, Zusätze bestätigen. Bearbeiten/Löschen nur iOS. Wiederholungsmarke plant nicht künftig; keine Bank/Zahlung. Preis/Limits/Region unbekannt.",
+          "data": "Liest persönliche iCloud auf Anfrage; KashLog keine dauerhafte Transaktionsspeicherung, verarbeitet Betrag/Datum/Währung/Kategorie/Notiz, gibt an ChatGPT. Umrechnung ggf. nur Währungspaar. Verschlüsselte iCloud-Tokens/gehashte OAuth-Daten bis Trennung/Löschanfrage; Trennung löscht keine iCloud-Transaktionen.",
+          "aliases": "Mehrwährungs-Haushaltsbuch, manuelle Ausgabe, iCloud-Sync, Ausgabensumme, Wiederholungsmarke"
+        },
+        "pt": {
+          "description": "Consulta receitas/despesas multimoeda, categorias/tipos, agrega, inclui registros manuais e marca recorrente.",
+          "conditions": "Abrir app iPhone com sincronização iCloud e BD privada antes de conectar, confirmar adições. Editar/excluir só iOS. Marca recorrente não agenda futuro, sem banco/pagamento. Preço/limites/regiões desconhecidos.",
+          "data": "Lê iCloud pessoal sob pedido; servidor KashLog não guarda transações permanentemente, processa valor/data/moeda/categoria/nota e retorna ChatGPT. Conversão pode receber só par moeda. Tokens iCloud criptografados/credenciais OAuth hash até desconexão/pedido exclusão; desconectar não apaga transações iCloud.",
+          "aliases": "diário gastos multimoeda, registro manual, sincronização iCloud, total gastos, marca recorrente"
+        },
+        "zh": {
+          "description": "查询个人多币种收支交易分类类型、汇总、手工新增及重复标记。",
+          "conditions": "先开启iPhone应用iCloud同步建私有DB再连接，新增前确认。编辑删除仅iOS。重复标记不预约未来记账，不接银行付款。费用上限地区未知。",
+          "data": "按需读个人iCloud，KashLog服务器不永久存交易，处理金额日期币种分类备注返ChatGPT。兑换方可能只取货币对。加密iCloud令牌及哈希OAuth凭据留至断开或删除请求；断开不删iCloud交易。",
+          "aliases": "多币种账本，手工支出，iCloud同步，支出汇总，重复标记"
+        },
+        "ko": {
+          "description": "개인 다중 통화 수입지출·거래 분류/유형 조회·집계, 수동 거래 추가·반복 속성 표시.",
+          "conditions": "iPhone 앱 열고 iCloud 동기화 사설 DB 생성 후 연결, 추가 전 확인. 편집 삭제 iOS만. 반복 표시 미래 예약 아님, 은행 연결/결제 없음. 가격·한도·지역 불명.",
+          "data": "요청 시 개인 iCloud 조회, KashLog 서버 거래 영구 보관 없음, 금액·날짜·통화·분류·메모 처리 결과 ChatGPT 반환. 환산 서비스 통화쌍만 보낼 수 있음. 암호화 iCloud 토큰·해시 OAuth 자격 연결 해제/삭제 요청까지, 해제 iCloud 거래 삭제 아님.",
+          "aliases": "다중 통화 가계부, 수동 지출, iCloud 동기화, 지출 합계, 반복 속성"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/cashflowpot": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/cashflowpot",
+      "observation_type": "source_url_observation",
+      "name": "CashflowPot",
+      "provider": "Quoll Unipessoal LDA",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/cashflowpot",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2166_2026-12-24.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/cashflowpot",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/cashflowpot_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Quoll Unipessoal LDA"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://cashflowpot.com/terms/",
+        "https://cashflowpot.com/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-cashflowpot",
+        "name": "CashflowPot",
+        "position": 1642,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "建設契約・工程・直接/下請費・前払い・遅延・留保金の編集可能資金繰り予測。貸越/PPC割引/信用状/運転資本/出資を模擬、必要資金残高比較、Excel/JSON出力。業者・入札・貸手相談向け。",
+          "conditions": "口座連携必要、銀行取引でない。一般規約は仮定依存・専門判断代替でない。費用・出力・モデル実動作未検証。",
+          "data": "一般方針は認証・案件・シナリオ・商用工程・技術データを計算保存改善、ホスト等委託。必要期間保持、国外処理の場合。MCP固有期限不明。",
+          "aliases": "建設資金繰り予測、工程支払、留保金、模擬融資、Excel JSON出力"
+        },
+        "en": {
+          "description": "Editable construction cashflow forecasts from contracts, schedule, direct/subcontract costs, advances, delays and retention. Model overdraft/PPC discount/letters of credit/working capital/equity, compare capital needs/balances, Excel/JSON export. For contractors, bids and lender discussions.",
+          "conditions": "Account connection required, not banking transactions. General terms assumption-dependent, not professional judgment. Cost, exports and model operation unverified.",
+          "data": "General policy uses authentication/project/scenario/commercial schedule/technical data for calculation, storage and improvement, hosting processors; retention as needed, possible overseas processing. MCP retention unknown.",
+          "aliases": "construction cashflow forecast, schedule payments, retention money, financing simulation, Excel JSON export"
+        },
+        "eo": {
+          "description": "Redakteblaj konstruaj monfluprognozoj el kontraktoj, horaro, rektaj/subkontraktaj kostoj, antaŭpagoj, malfruoj kaj retenoj. Modeli superkrediton/PPC-rabaton/kreditleterojn/laborkapitalon/ĉefkapitalon, kompari bezonojn/saldojn, Excel/JSON-eksporto. Por konstruistoj, ofertoj kaj pruntedonantaj diskutoj.",
+          "conditions": "Kontkonekto necesa, ne banktransakcioj. Ĝeneralaj kondiĉoj supozdependaj, ne faka juĝo. Kosto, eksporto kaj modelfunkcio nekonfirmitaj.",
+          "data": "Ĝenerala politiko uzas aŭtentikigajn/projektajn/scenarajn/komerchorarajn/teknikajn datumojn por kalkulo, konservado kaj plibonigo; gastigaj traktantoj, laŭ bezono reteno, ebla eksterlanda traktado. MCP-daŭro nekonata.",
+          "aliases": "konstrua monfluprognozo, horaraj pagoj, retena mono, financsimulado, Excel JSON-eksporto"
+        },
+        "fr": {
+          "description": "Prévisions modifiables trésorerie chantier selon contrats, calendrier, coûts directs/sous-traitance, avances, retards, retenues. Modéliser découvert/escompte PPC/crédit documentaire/fonds roulement/apport, comparer besoins/soldes, export Excel/JSON. Entreprises, offres, discussions prêteurs.",
+          "conditions": "Connexion compte requise, pas transactions bancaires. Conditions générales dépendantes hypothèses, pas jugement professionnel. Prix, export et modèle non testés.",
+          "data": "Politique générale utilise données auth/projet/scénario/commercial/calendrier/technique pour calcul, stockage, amélioration; hébergeurs, rétention selon besoin, traitement étranger possible. Durée MCP inconnue.",
+          "aliases": "prévision trésorerie chantier, paiements calendrier, retenue garantie, simulation financement, export Excel JSON"
+        },
+        "es": {
+          "description": "Pronóstico editable flujo construcción con contratos, cronograma, costes directos/subcontrata, anticipos, retrasos y retenciones. Simula descubierto/descuento PPC/cartas crédito/capital trabajo/aportes, compara necesidades/saldos, exporta Excel/JSON. Contratistas, licitaciones y prestamistas.",
+          "conditions": "Conexión cuenta requerida, no transacciones bancarias. Términos dependen supuestos, no juicio profesional. Coste, exportación y modelo sin verificar.",
+          "data": "Política general usa datos autenticación/proyecto/escenario/comerciales/cronograma/técnicos para cálculo, almacenamiento y mejora; alojamiento encargados, retención necesaria, posible exterior. Retención MCP desconocida.",
+          "aliases": "previsión flujo construcción, pagos cronograma, retenciones, simulación financiación, exportar Excel JSON"
+        },
+        "de": {
+          "description": "Editierbare Bau-Cashflow-Prognosen aus Verträgen, Zeitplan, Direkt-/Nachunternehmerkosten, Anzahlungen, Verzögerungen, Einbehalten. Überziehung/PPC-Diskont/Akkreditive/Betriebskapital/Eigenkapital modellieren, Bedarf/Salden vergleichen, Excel/JSON-Export. Bauunternehmen, Angebote, Kreditgespräche.",
+          "conditions": "Kontoverbindung nötig, keine Banktransaktionen. Allgemeine Bedingungen annahmeabhängig, kein Fachurteilersatz. Preis, Export und Modell ungeprüft.",
+          "data": "Allgemeine Richtlinie nutzt Auth-/Projekt-/Szenario-/Geschäfts-/Zeitplan-/Technikdaten für Rechnung, Speicherung, Verbesserung; Hosting-Dienstleister, nötige Frist, Ausland möglich. MCP-Frist unbekannt.",
+          "aliases": "Bau-Cashflow-Prognose, Terminzahlungen, Einbehalt, Finanzierungssimulation, Excel JSON-Export"
+        },
+        "pt": {
+          "description": "Previsão editável fluxo construção por contratos, cronograma, custos diretos/subcontratados, adiantamentos, atrasos, retenções. Simula descoberto/desconto PPC/cartas crédito/capital giro/aporte, compara necessidades/saldos, exporta Excel/JSON. Empreiteiros, propostas e credores.",
+          "conditions": "Conexão conta necessária, não transações bancárias. Termos dependem premissas, não julgamento profissional. Preço, exportação e modelo não verificados.",
+          "data": "Política geral usa dados auth/projeto/cenário/comercial/cronograma/técnicos para cálculo, armazenamento, melhoria; hospedagem operadores, retenção necessária, exterior possível. Prazo MCP desconhecido.",
+          "aliases": "previsão fluxo construção, pagamentos cronograma, retenções, simulação financiamento, exportar Excel JSON"
+        },
+        "zh": {
+          "description": "按施工合同进度直接分包成本预付延迟保留金建可编辑现金流预测，模拟透支PPC折扣信用证营运资本出资、比较资金需求余额、Excel/JSON导出，面向承包商投标贷款咨询。",
+          "conditions": "需账户连接，非银行实际交易。一般条款依假设不替代专业判断。费用导出及模型功能未验证。",
+          "data": "一般政策认证项目情景商业进度技术数据用于计算保存改善，宿主等受托方，按需保存可能境外处理。MCP期限未知。",
+          "aliases": "施工现金流预测，进度付款，保留金，融资模拟，Excel JSON导出"
+        },
+        "ko": {
+          "description": "건설 계약·일정·직접/하도급비·선급·지연·유보금 편집 가능 현금흐름 예측, 당좌대월/PPC 할인/신용장/운전자본/출자 모의, 자금 수요·잔액 비교, Excel/JSON 출력. 건설사·입찰·대출 상담용.",
+          "conditions": "계정 연결 필요, 실제 은행 거래 아님. 일반 약관 전제 의존·전문 판단 대체 아님. 비용·출력·모델 미검증.",
+          "data": "일반 정책 인증·프로젝트·시나리오·상업 일정·기술 데이터 계산 저장 개선, 호스팅 처리업체, 필요 기간·국외 처리 가능. MCP 기간 불명.",
+          "aliases": "건설 현금흐름 예측, 공정 지급, 유보금, 금융 모의, Excel JSON 출력"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/coindex": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/coindex",
+      "observation_type": "source_url_observation",
+      "name": "Coindex",
+      "provider": "Nucleus47, Inc.",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/coindex",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2166_2026-12-24.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/coindex",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/coindex_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Nucleus47, Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://coindex.app/terms/",
+        "https://coindex.app/privacy/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-coindex",
+        "name": "Coindex",
+        "position": 1647,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "金銀プラチナパラジウムUSDトロイオンス価格、店舗/Reddit提示上乗せ、地金カタログ・売手中央値/件数期間/保留理由・地金価値。ログインでアルバム/説明/共有リンク、公開HTTPS JPEG/PNG/WebP/GIF各10MB・10枚/回追加、一覧・私的フォルダ作成移動。",
+          "conditions": "提示≠成約、鑑定格付/売買助言なし。リンクを知る誰でも閲覧可、検索非掲載≠非公開。市場読取とアルバム変更別。価格・Private inventory選択未検証、カードNucleus47 Inc.とサイトLLC差保留。",
+          "data": "規約共有リンク写真（送付なし含む）の再利用/AI学習許諾あり得る、米国既定オン国外オフ、Private inventory対象外。オフ/削除は既得権・成果・学習取消なし。方針アルバム期限口座既定、削除後メタデータ自動消去期限なし、元URLホスト接触、キャッシュ最大1年、復元30日/ログ7日、OAuth1h/更新90日と記録削除別、外部AI別。",
+          "aliases": "貴金属スポット価格、地金提示価格比較、地金カタログ、写真アルバム、共有リンクの公開範囲"
+        },
+        "en": {
+          "description": "USD/troy ounce gold, silver, platinum, palladium prices, merchant/Reddit premiums, bullion catalog, seller median/count/period/hold reasons and metal value. Login for albums/descriptions/share links, add public HTTPS JPEG/PNG/WebP/GIF up to 10MB each, 10 per call, list/create/move private folders.",
+          "conditions": "Asking not sale prices; no appraisal/grading/trading advice. Anyone with link can view; unindexed not private. Market read vs album writes. Price and Private inventory selection untested; card Nucleus47 Inc. vs site LLC difference held.",
+          "data": "Terms may license reuse/AI training of share-link photos even without sending link; US default on, outside US off, Private inventory excluded. Opt-out/deletion does not undo prior rights/outputs/training. Policy album expiry account default, deleted metadata no auto-deletion period, source host contacted, cache up to 1 year, recovery 30 days/logs 7 days, OAuth 1h/refresh 90 days not erasure, external AI separate.",
+          "aliases": "precious metal spot prices, bullion asking price comparison, bullion catalog, photo albums, share link visibility"
+        },
+        "eo": {
+          "description": "USD/troja unco oro, arĝento, plateno, paladio, butikaj/Reddit-superprezoj, kataloĝo, vendanta mediano/nombro/periodo/hold-kialoj kaj metalvaloro. Ensaluto por albumoj/priskriboj/ligiloj, aldoni publikajn HTTPS JPEG/PNG/WebP/GIF ĝis 10MB ĉiu, 10/voko, listigi/krei/movi privatajn dosierujojn.",
+          "conditions": "Petprezo ne vendoprezo, neniu takso/grado/komerca konsilo. Ĉiu kun ligilo povas vidi, neindeksita ne privata. Merkato legado vs albumskribo. Prezo kaj Private inventory elekto netestitaj; karto Nucleus47 Inc. vs retejo LLC en dubo.",
+          "data": "Kondiĉoj povas licenci reuzon/AI-trejnadon de ligilfotoj eĉ sen sendado; usona defaŭlto ŝaltita, ekster Usono malŝaltita, Private inventory ekskludita. Malŝalto/forigo ne nuligas antaŭajn rajtojn/rezultojn/trejnadon. Politiko albumeksvalidiĝo laŭ konto, forigitaj metadatumoj sen aŭtomata limdato, fontgastiganto kontaktata, kaŝmemoro ĝis 1 jaro, restarigo 30 tagoj/protokoloj 7, OAuth 1h/renovigo 90 tagoj ne forigo, ekstera AI aparta.",
+          "aliases": "valormetalaj spotprezoj, metalaj petprezoj, metalkataloĝo, fotalbumoj, ligilvidebleco"
+        },
+        "fr": {
+          "description": "Cours USD/once troy or, argent, platine, palladium, primes vendeurs/Reddit, catalogue lingots, médiane/nombre/période/motifs suspens et valeur métal. Connexion albums/descriptions/liens, ajout HTTPS public JPEG/PNG/WebP/GIF 10Mo chacun, 10/appel, liste/création/déplacement dossiers privés.",
+          "conditions": "Prix demandé ≠ vente; ni expertise/grade/conseil. Tout détenteur lien voit, non indexé ≠ privé. Marché lecture vs écriture album. Prix et choix Private inventory non testés; Nucleus47 Inc. fiche vs LLC site en suspens.",
+          "data": "Conditions peuvent licencier réutilisation/entraînement IA des photos avec lien même non envoyé; défaut US activé, hors US désactivé, Private inventory exclu. Désactiver/supprimer n'annule pas droits/résultats/entraînement antérieurs. Politique expiration album défaut compte, métadonnées supprimées sans délai auto, contact hôte source, cache max 1 an, récupération 30j/logs 7j, OAuth 1h/refresh 90j distinct effacement, IA externe séparée.",
+          "aliases": "cours métaux précieux, comparer prix lingots, catalogue, albums photos, visibilité liens"
+        },
+        "es": {
+          "description": "Precios USD/onza troy oro, plata, platino, paladio, primas comercios/Reddit, catálogo, mediana vendedor/recuento/período/motivos pendientes y valor metal. Acceso álbumes/descripciones/enlaces, añadir HTTPS público JPEG/PNG/WebP/GIF 10MB cada, 10/llamada, listar/crear/mover carpetas privadas.",
+          "conditions": "Precio pedido ≠ venta, sin tasación/grado/asesoría. Cualquiera con enlace ve, no indexado ≠ privado. Mercado lectura vs escritura álbum. Precio y selección Private inventory sin probar; Nucleus47 Inc. ficha vs LLC sitio pendiente.",
+          "data": "Términos pueden licenciar reutilización/entrenamiento IA fotos con enlace aun no enviado; EEUU predeterminado sí, fuera no, Private inventory excluido. Desactivar/borrar no revoca derechos/resultados/entrenamiento previos. Política expiración álbum por cuenta, metadatos eliminados sin plazo automático, contacto host fuente, caché hasta año, recuperación 30d/logs7d, OAuth1h/refresh90d distinto borrado, IA externa aparte.",
+          "aliases": "precio metales preciosos, comparar precios lingotes, catálogo, álbumes fotos, visibilidad enlace"
+        },
+        "de": {
+          "description": "USD/Feinunze Gold/Silber/Platin/Palladium, Händler/Reddit-Aufschläge, Barren-Katalog, Verkäufermedian/Anzahl/Zeitraum/Haltegründe und Metallwert. Login Alben/Beschreibung/Freigabelinks, öffentliche HTTPS JPEG/PNG/WebP/GIF je 10MB, 10/Aufruf, private Ordner listen/erstellen/verschieben.",
+          "conditions": "Angebotspreis ≠ Abschluss, keine Bewertung/Grading/Handelsberatung. Jeder mit Link sieht, nicht indexiert ≠ privat. Markt Lesen vs Album Schreiben. Preis und Private inventory Auswahl ungeprüft; Karte Nucleus47 Inc. vs Website LLC offen.",
+          "data": "Bedingungen ggf. Lizenz Wiederverwendung/KI-Training von Freigabelink-Fotos auch ohne Versand; USA Standard an, außerhalb aus, Private inventory ausgeschlossen. Deaktivieren/Löschen widerruft keine früheren Rechte/Ergebnisse/Training. Richtlinie Albumablauf Kontostandard, gelöschte Metadaten ohne Auto-Frist, Quellhost kontaktiert, Cache max 1 Jahr, Wiederherstellung 30 Tage/Logs7 Tage, OAuth1h/Refresh90 Tage nicht Löschung, externe KI separat.",
+          "aliases": "Edelmetall-Spotpreise, Barren-Angebotspreise vergleichen, Barren-Katalog, Fotoalben, Linksichtbarkeit"
+        },
+        "pt": {
+          "description": "Preços USD/onça troy ouro, prata, platina, paládio, prêmios lojas/Reddit, catálogo, mediana vendedor/contagem/período/motivos pendentes e valor metal. Login álbuns/descrições/links, adicionar HTTPS público JPEG/PNG/WebP/GIF 10MB cada, 10/chamada, listar/criar/mover pastas privadas.",
+          "conditions": "Preço pedido ≠ venda, sem avaliação/graduação/consultoria. Qualquer um com link vê, não indexado ≠ privado. Mercado leitura vs álbum escrita. Preço e seleção Private inventory não testados; Nucleus47 Inc. ficha vs LLC site pendente.",
+          "data": "Termos podem licenciar reutilização/treino IA de fotos com link mesmo não enviado; EUA padrão ligado, fora desligado, Private inventory excluído. Desligar/excluir não revoga direitos/resultados/treino anteriores. Política expiração álbum padrão conta, metadados excluídos sem prazo automático, contato host origem, cache até 1 ano, restauração30d/logs7d, OAuth1h/refresh90d distinto exclusão, IA externa separada.",
+          "aliases": "preço metais preciosos, comparar preços barras, catálogo, álbuns fotos, visibilidade link"
+        },
+        "zh": {
+          "description": "金银铂钯USD/金衡盎司价格、店铺/Reddit卖家溢价、金属目录、卖家中位数计数期间保留原因及金属价值。登录后相册描述分享链接，添加公开HTTPS JPEG/PNG/WebP/GIF各10MB、每次10张，私有文件夹列表创建移动。",
+          "conditions": "标价非成交，不鉴定分级或交易建议。知链接者可看，未索引≠私有。市场只读与相册写入分开。费用Private inventory选择未测，卡片Nucleus47 Inc.与网站LLC差异保留。",
+          "data": "条款分享链接照片即使未发送也可能授再用AI训练许可，美国默认开境外关，Private inventory排除。关闭删除不撤销此前权利成果训练。政策相册期限账户默认，删后元数据无自动清除期，接触原URL宿主，缓存最长1年，恢复30天日志7天，OAuth1小时刷新90天非删除，外部AI另计。",
+          "aliases": "贵金属现货价，金属标价比较，金属目录，照片相册，分享链接可见范围"
+        },
+        "ko": {
+          "description": "금·은·백금·팔라듐 USD 트로이온스 가격, 매장/Reddit 매도 호가 프리미엄, 금속 카탈로그·판매자 중앙값/건수/기간/보류 이유·금속 가치. 로그인 앨범/설명/공유 링크, 공개 HTTPS JPEG/PNG/WebP/GIF 각10MB·회10장 추가, 사적 폴더 목록 생성 이동.",
+          "conditions": "호가≠체결, 감정·등급·거래 조언 없음. 링크 아는 누구나 열람, 검색 미노출≠비공개. 시장 읽기와 앨범 쓰기 별도. 가격·Private inventory 선택 미검증, 카드 Nucleus47 Inc. vs 사이트 LLC 차이 보류.",
+          "data": "약관 공유 링크 사진 미전송 포함 재사용/AI 학습 허가 가능, 미국 기본 켜짐 해외 꺼짐, Private inventory 제외. 끄기/삭제 기존 권리·성과·학습 취소 못 함. 정책 앨범 만료 계정 기본, 삭제 메타데이터 자동 소거 기한 없음, 원 URL 호스트 접촉, 캐시 최대1년, 복원30일/로그7일, OAuth1h/갱신90일 삭제와 별도, 외부 AI 별도.",
+          "aliases": "귀금속 현물 가격, 금속 호가 비교, 카탈로그, 사진 앨범, 공유 링크 공개 범위"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "カード提供元Nucleus47, Inc.とサイトLLC表記差、共有リンク写真の再利用設定とPrivate inventory選択実動作が未確認。",
+        "source_paths": [
+          "inventory/roster_audits/official_description_full_body_recheck_2166_2026-12-24.json",
+          "inventory/plugin_details/coindex_2026-12-08.json"
+        ],
+        "source_urls": [
+          "https://chatgpt.com/plugins/coindex",
+          "https://coindex.app/terms/",
+          "https://coindex.app/privacy/"
+        ]
+      }
+    },
+    "https://chatgpt.com/plugins/finmode": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/finmode",
+      "observation_type": "source_url_observation",
+      "name": "Finmode",
+      "provider": "Finmode",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/finmode",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2166_2026-12-24.json",
+          "index": 5,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/finmode",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/finmode_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Finmode"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2503_2026-12-27.json",
+          "roster_id": "atlas-pdf-finmode",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://finmode.app/legal/terms-of-service",
+        "https://finmode.app/legal/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-finmode",
+        "name": "Finmode",
+        "position": 1652,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "上場株式ETFを独自スコア・定量財務・本源価値/期待収益推定・ETF分析・変動銘柄・強弱定性理由で比較調査。",
+          "conditions": "一般規約18+、一部登録有料、個別投資助言なし。売買/個人ポートフォリオ操作記載なし。価格・市場・精度・MCP権限未検証。",
+          "data": "一般方針は口座存続と必要期間、分析クラウドメール委託、国外移転保護、削除匿名化。13歳未満対象外方針と18+規約別。MCP固有入力/期限不明。",
+          "aliases": "株式ETF比較、企業財務、独自評価スコア、推定本源価値、強気弱気分析"
+        },
+        "en": {
+          "description": "Research and compare listed stocks/ETFs by proprietary scores, financial metrics, estimated intrinsic value/expected return, ETF analysis, market movers and qualitative bull/bear reasons.",
+          "conditions": "General terms 18+, some features registration/paid, no personalized advice. Trading/personal portfolio operations not stated. Price, markets, accuracy, MCP rights unverified.",
+          "data": "General policy retention while account active/as needed, analytics/cloud/email processors, cross-border safeguards, deletion/anonymization. Privacy under-13 exclusion distinct from terms 18+. MCP inputs/period unknown.",
+          "aliases": "stock ETF comparison, company financials, proprietary score, estimated intrinsic value, bull bear analysis"
+        },
+        "eo": {
+          "description": "Esplori kaj kompari listigitajn akciojn/ETF laŭ propraj poentoj, financindikiloj, taksita interna valoro/atendata rendimento, ETF-analizo, merkataj moviĝantoj kaj optimismaj/pesimismaj kialoj.",
+          "conditions": "Ĝeneralaj kondiĉoj 18+, kelkaj funkcioj registritaj/pagaj, neniu persona konsilo. Komercado/personaj portfolio-operacioj nedeklaritaj. Prezo, merkatoj, precizeco, MCP-rajtoj nekonfirmitaj.",
+          "data": "Ĝenerala politiko konservas dum konto aktiva/laŭ bezono, analitikaj/nubaj/retpoŝtaj traktantoj, translimaj protektoj, forigo/anonimigo. Privateca <13 ekskludo aparta de 18+ kondiĉoj. MCP-enigoj/daŭro nekonataj.",
+          "aliases": "akcia ETF-komparo, firmaaj financoj, propra poentaro, taksita interna valoro, optimisma pesimisma analizo"
+        },
+        "fr": {
+          "description": "Comparer actions/ETF cotés par scores propres, métriques financières, valeur intrinsèque/rendement attendu estimés, analyse ETF, mouvements marché et arguments haussiers/baissiers.",
+          "conditions": "Conditions générales 18+, certaines fonctions inscription/payantes, pas conseil personnalisé. Trading/opérations portefeuille personnel non indiqués. Prix, marchés, précision et droits MCP non vérifiés.",
+          "data": "Politique générale durée compte/besoin, sous-traitants analyse/cloud/mail, garanties transferts, suppression/anonymisation. Exclusion confidentialité <13 distincte conditions 18+. Entrées/durée MCP inconnues.",
+          "aliases": "comparaison actions ETF, finances entreprises, score propriétaire, valeur intrinsèque estimée, analyse haussière baissière"
+        },
+        "es": {
+          "description": "Compara acciones/ETF cotizados mediante puntuaciones propias, métricas financieras, valor intrínseco/retorno esperado estimados, análisis ETF, valores movimiento y argumentos alcistas/bajistas.",
+          "conditions": "Términos generales 18+, algunas funciones registro/pago, sin asesoría personalizada. No indica negociación/operaciones cartera personal. Precio, mercados, precisión y derechos MCP sin verificar.",
+          "data": "Política general duración cuenta/necesidad, encargados análisis/nube/email, protección transferencias, borrado/anonimización. Exclusión privacidad <13 distinta términos 18+. Entradas/plazo MCP desconocidos.",
+          "aliases": "comparación acciones ETF, finanzas empresas, puntuación propia, valor intrínseco estimado, análisis alcista bajista"
+        },
+        "de": {
+          "description": "Börsennotierte Aktien/ETF nach eigenen Scores, Finanzkennzahlen, geschätztem inneren Wert/Erwartungsrendite, ETF-Analyse, Marktbewegungen und qualitativen bullischen/bärischen Gründen recherchieren.",
+          "conditions": "Allgemeine Bedingungen 18+, teils Registrierung/bezahlt, keine persönliche Beratung. Handel/Privatportfoliooperationen nicht genannt. Preis, Märkte, Genauigkeit, MCP-Rechte ungeprüft.",
+          "data": "Allgemeine Richtlinie Kontodauer/nötige Frist, Analyse-/Cloud-/Mail-Dienstleister, Transfergarantien, Löschung/Anonymisierung. Datenschutz <13 Ausschluss getrennt 18+ Bedingungen. MCP-Eingaben/Frist unbekannt.",
+          "aliases": "Aktien ETF Vergleich, Unternehmensfinanzen, eigener Score, geschätzter innerer Wert, Bullen Bären Analyse"
+        },
+        "pt": {
+          "description": "Compara ações/ETFs listados por pontuação própria, métricas financeiras, valor intrínseco/retorno esperado estimados, análise ETF, movimentos e razões alta/baixa.",
+          "conditions": "Termos gerais 18+, algumas funções cadastro/pagas, sem consultoria personalizada. Negociação/operação carteira pessoal não declaradas. Preço, mercados, precisão e direitos MCP não verificados.",
+          "data": "Política geral duração conta/necessidade, operadores análise/nuvem/email, proteção transferências, exclusão/anonimização. Exclusão privacidade <13 distinta termos 18+. Entradas/prazo MCP desconhecidos.",
+          "aliases": "comparação ações ETF, finanças empresas, pontuação própria, valor intrínseco estimado, análise alta baixa"
+        },
+        "zh": {
+          "description": "按自有评分、财务指标、内在价值/预期收益估计、ETF分析、市场异动及多空定性理由比较上市股票ETF。",
+          "conditions": "一般条款18+，部分需注册收费，不提供个别建议。未描述交易或个人组合操作。费用市场精度MCP权限未验证。",
+          "data": "一般政策账户存续及按需保存，分析云邮件受托者，跨境保护，删除匿名化。隐私13岁以下排除与条款18+不同。MCP输入期限未知。",
+          "aliases": "股票ETF比较，企业财务，自有评分，内在价值估计，多空分析"
+        },
+        "ko": {
+          "description": "상장 주식·ETF 독자 점수·정량 재무·내재가치/기대수익 추정·ETF 분석·시장 변동 종목·강약 정성 이유 비교 조사.",
+          "conditions": "일반 약관18+, 일부 가입 유료, 개인 투자 조언 없음. 거래/개인 포트폴리오 조작 미기재. 가격·시장·정확도·MCP 권한 미검증.",
+          "data": "일반 정책 계정 유지/필요 기간, 분석·클라우드·메일 처리업체, 국외 이전 보호·삭제 익명화. 13세 미만 제외 정책과 18+ 약관 별도. MCP 입력/기간 불명.",
+          "aliases": "주식 ETF 비교, 기업 재무, 독자 점수, 내재가치 추정, 강세 약세 분석"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1654行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
