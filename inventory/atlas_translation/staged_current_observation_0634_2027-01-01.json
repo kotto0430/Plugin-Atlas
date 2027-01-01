@@ -1,0 +1,679 @@
+{
+  "schema_version": 1,
+  "batch": 634,
+  "created_at_jst": "2027-01-01T11:02:16.890+09:00",
+  "research_parent": "715cbf54ff0d2c1cbf062e8e0809875791ba9b4c",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "AI Trip Planner入力地図、Buson旧キャッシュ、FlightPoints別MCP認証条件、Omio発表数・直接予約、Accor会員無料と宿泊・保持を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/map-maker": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/map-maker",
+      "observation_type": "source_url_observation",
+      "name": "AI Trip Planner",
+      "provider": "InfoseekAI",
+      "version": "4.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-21",
+      "source_url": "https://chatgpt.com/plugins/map-maker?q=travel",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1664_2026-12-21.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/map-maker?q=travel",
+          "version": "4.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/ai-trip-planner-map-maker_2026-12-09.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "4.0.0",
+          "provider": "InfoseekAI"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2517_2026-12-27.json",
+          "roster_id": "atlas-pdf-travel-p01l39",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l39",
+        "name": "AI Trip Planner",
+        "position": 1708,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "会話旅程・PDF・TikTokリンクから地名抽出しピン写真経路付き地図作成(Mapify)。名所飲食ルート学校案内例。",
+          "conditions": "抽出精度、公開範囲、オフライン利用期限、対応ファイルサイズ料金アカウント未確認。似た名称の別アプリと区別。",
+          "data": "PDF外部リンク処理を案内、収集保存第三者移転共有詳細不明。資料送信実地未検証。",
+          "aliases": "旅程地図、PDFから地名、TikTokから地図、観光ピン、飲食ルート"
+        },
+        "en": {
+          "description": "Extract locations from chat itineraries, PDFs and TikTok links to make maps with pins, photos and routes (Mapify). Sightseeing, dining routes and school guide examples.",
+          "conditions": "Extraction accuracy, visibility, offline use/expiry, file types/size, fees and accounts unverified. Distinct from similarly named apps.",
+          "data": "Describes PDF/external-link processing; collection, storage, third-party transfers and sharing unknown. No live material upload tested.",
+          "aliases": "itinerary map, PDF location extraction, TikTok map, sightseeing pins, food routes"
+        },
+        "eo": {
+          "description": "Eltiri lokojn el babilitineroj, PDF kaj TikTok-ligiloj por mapoj kun pingloj, fotoj kaj vojoj (Mapify). Vidindaĵoj, manĝovojoj kaj lernejgvidilo ekzemploj.",
+          "conditions": "Eltirprecizeco, videbleco, eksterreta uzo/eksvalidiĝo, dosiertipoj/grando, kotizoj kaj kontoj nekonfirmitaj. Aparta de similnomaj apoj.",
+          "data": "Priskribas PDF/eksterligilan traktadon; kolekto, konservado, tria transigo kaj kunhavigo nekonataj. Neniu reala dosieralŝuto testita.",
+          "aliases": "itinera mapo, PDF-lokeltirado, TikTok-mapo, vidindaĵpingloj, manĝovojoj"
+        },
+        "fr": {
+          "description": "Extraire lieux d'itinéraires chat, PDF et liens TikTok pour cartes avec repères/photos/routes (Mapify). Exemples visites, circuits repas, guide école.",
+          "conditions": "Précision extraction, visibilité, hors ligne/expiration, fichiers/taille, frais/comptes non vérifiés. Distinct des homonymes.",
+          "data": "Traitement PDF/liens indiqué; collecte, stockage, transferts tiers et partage inconnus. Aucun envoi réel testé.",
+          "aliases": "carte itinéraire, extraire lieux PDF, carte TikTok, repères touristiques, circuit repas"
+        },
+        "es": {
+          "description": "Extrae lugares de itinerarios chat, PDF y enlaces TikTok para mapas con pines/fotos/rutas (Mapify). Ejemplos turismo, rutas comida y guía escolar.",
+          "conditions": "Precisión extracción, visibilidad, sin conexión/vencimiento, archivos/tamaño, tarifas/cuentas sin verificar. Distinto de homónimos.",
+          "data": "Describe procesar PDF/enlaces; recopilación, almacenamiento, transferencias terceros y compartición desconocidos. Sin envío real probado.",
+          "aliases": "mapa itinerario, extraer lugares PDF, mapa TikTok, pines turismo, rutas comida"
+        },
+        "de": {
+          "description": "Orte aus Chatreiseplan, PDF und TikTok-Links für Karten mit Pins, Fotos und Routen extrahieren (Mapify). Beispiele Sehenswürdigkeiten, Essensrouten, Schulführer.",
+          "conditions": "Extraktionsgenauigkeit, Sichtbarkeit, Offline/Ablauf, Dateitypen/-größe, Kosten/Konten ungeprüft. Separat von Namensähnlichen.",
+          "data": "PDF/Link-Verarbeitung beschrieben; Sammlung, Speicherung, Dritttransfer und Freigabe unbekannt. Kein echter Upload getestet.",
+          "aliases": "Reiseplankarte, Orte aus PDF, TikTok-Karte, Sehenswürdigkeitspins, Essensrouten"
+        },
+        "pt": {
+          "description": "Extrai locais de roteiros chat, PDF e links TikTok para mapas com pinos/fotos/rotas (Mapify). Exemplos turismo, rotas comida e guia escolar.",
+          "conditions": "Precisão extração, visibilidade, offline/validade, arquivos/tamanho, taxas/contas não verificados. Distinto de homônimos.",
+          "data": "Descreve processamento PDF/links; coleta, armazenamento, transferências terceiros e compartilhamento desconhecidos. Sem envio real testado.",
+          "aliases": "mapa roteiro, extrair locais PDF, mapa TikTok, pinos turismo, rotas comida"
+        },
+        "zh": {
+          "description": "从聊天行程PDF TikTok链接抽取地点生成含图钉照片路线地图(Mapify)，景点餐饮路线学校导览例。",
+          "conditions": "抽取准确性公开范围离线有效期文件类型大小费用账户未验证，区别近名应用。",
+          "data": "描述PDF及外链处理，收集保存第三方传输分享细节未知，未实测上传。",
+          "aliases": "行程地图，PDF地点提取，TikTok地图，景点图钉，餐饮路线"
+        },
+        "ko": {
+          "description": "대화 일정·PDF·TikTok 링크 장소 추출 핀·사진·경로 지도(Mapify), 관광·음식 경로·학교 안내 예시.",
+          "conditions": "추출 정확성·공개 범위·오프라인/만료·파일 유형 크기·가격 계정 미검증. 유사 이름 별도.",
+          "data": "PDF/외부 링크 처리 안내, 수집·보관·제3자 전달·공유 불명. 실제 자료 업로드 미검증.",
+          "aliases": "여행 일정 지도, PDF 장소 추출, TikTok 지도, 관광 핀, 음식 경로"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/buson": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/buson",
+      "observation_type": "source_url_observation",
+      "name": "Buson",
+      "provider": "Buson",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/buson?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1660_2026-12-21.json",
+          "index": 5,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/buson?locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/buson_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Buson"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority2_quality_recheck_2481_2026-12-26.json",
+          "scope": "prior_quality_body_reread_same_slug_version_provider",
+          "checked_on": "2026-12-26",
+          "source_url": "https://chatgpt.com/plugins/buson?locale=pt-BR",
+          "version": "1.0.0"
+        }
+      ],
+      "retained_other_observations": [
+        {
+          "path": "inventory/roster_audits/roster_3941_priority2_quality_recheck_2481_2026-12-26.json",
+          "scope": "default_slug_cached_old_body_not_current_version_confirmation",
+          "source_url": "https://chatgpt.com/plugins/buson"
+        }
+      ],
+      "provider_sources": [
+        "https://www.buson.com.br/quem-somos"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01l43",
+        "name": "Buson",
+        "position": 1712,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "ブラジル国内バスの経路・時刻・会社・料金・空席設備所要時間比較。主本文英語・ポルトガル語例。",
+          "conditions": "12/26 pt-BR当日版1.0.0、id-ID同版、既定URL古いキャッシュ別。外部切符購入案内とチャット内確定/発券別。最終価格空席乗車/支援条件未確認。",
+          "data": "旅程検索入力と予約本人情報・支払・保持別。MCP具体保存不明、一般共有注意。",
+          "aliases": "ブラジルバス検索、バス会社比較、空席、発時刻、車内設備"
+        },
+        "en": {
+          "description": "Compare Brazilian domestic buses by route, operator, schedule, fare, seats, amenities and duration. English main text, Portuguese examples.",
+          "conditions": "Dec26 pt-BR current 1.0.0, id-ID same version; default URL old cache separate. External ticket purchase guidance not in-chat confirmation/ticketing. Final prices, availability, boarding/support conditions unverified.",
+          "data": "Itinerary search inputs distinct from booking identity, payment and retention. MCP retention unknown; general sharing notice.",
+          "aliases": "Brazil bus search, operator comparison, available seats, departure times, bus amenities"
+        },
+        "eo": {
+          "description": "Kompari brazilajn enlandajn busojn laŭ itinero, funkciigisto, horaro, tarifo, sidlokoj, komfortaĵoj kaj daŭro. Angla ĉefteksto, portugalaj ekzemploj.",
+          "conditions": "Dec26 pt-BR nuna 1.0.0, id-ID samversia; defaŭlta URL malnova kaŝmemoro aparta. Ekstera bileta gvido ne enbabila konfirmo/bileto. Finprezo, haveblo, eniro/subteno nekonfirmitaj.",
+          "data": "Itineraj serĉenigoj apartaj de rezerva identeco, pago kaj konservado. MCP-daŭro nekonata; ĝenerala kunhavigavizo.",
+          "aliases": "brazila busserĉo, funkciigista komparo, liberaj sidlokoj, ekirhoroj, buskomfortaĵoj"
+        },
+        "fr": {
+          "description": "Comparer bus Brésil par itinéraire, opérateur, horaire, tarif, places, équipements et durée. Texte anglais, exemples portugais.",
+          "conditions": "26/12 pt-BR actuel 1.0.0, id-ID même version; cache ancien URL défaut séparé. Achat billet externe distinct confirmation/billet chat. Prix final, places, embarquement/assistance non vérifiés.",
+          "data": "Entrées itinéraire distinctes identité réservation, paiement et rétention. Durée MCP inconnue; avis partage général.",
+          "aliases": "recherche bus Brésil, comparer opérateurs, places disponibles, départs, équipements bus"
+        },
+        "es": {
+          "description": "Compara buses Brasil por ruta, operador, horario, tarifa, asientos, servicios y duración. Texto inglés, ejemplos portugués.",
+          "conditions": "26/12 pt-BR actual 1.0.0, id-ID misma versión; caché antiguo URL por defecto aparte. Compra billete externa distinta confirmación/emisión chat. Precio final, plazas, embarque/asistencia sin verificar.",
+          "data": "Entradas itinerario distintas identidad reserva, pago y retención. Retención MCP desconocida; aviso compartir general.",
+          "aliases": "buscar bus Brasil, comparar operadores, asientos disponibles, salidas, servicios bus"
+        },
+        "de": {
+          "description": "Brasilianische Inlandsbusse nach Strecke, Betreiber, Zeiten, Tarifen, Plätzen, Ausstattung, Dauer vergleichen. Englisch Haupttext, Portugiesisch Beispiele.",
+          "conditions": "26.12. pt-BR aktuell1.0.0, id-ID gleich, Standard-URL Altcache separat. Externer Ticketkauf getrennt Chatbestätigung/Ticketausstellung. Endpreis, Plätze, Einstieg/Support ungeprüft.",
+          "data": "Reiseroutensuche getrennt Buchungsidentität, Zahlung, Speicherung. MCP-Frist unbekannt, allgemeiner Hinweis.",
+          "aliases": "Brasilien Bussuche, Betreibervergleich, freie Plätze, Abfahrtszeiten, Busausstattung"
+        },
+        "pt": {
+          "description": "Compara ônibus Brasil por rota, operadora, horário, tarifa, assentos, comodidades e duração. Texto inglês, exemplos português.",
+          "conditions": "26/12 pt-BR atual1.0.0, id-ID mesma versão; cache antigo URL padrão separado. Compra externa distinta confirmação/emissão chat. Preço final, vagas, embarque/assistência não verificados.",
+          "data": "Entradas roteiro distintas identidade reserva, pagamento e retenção. Prazo MCP desconhecido, aviso compartilhamento geral.",
+          "aliases": "buscar ônibus Brasil, comparar operadoras, assentos disponíveis, partidas, comodidades ônibus"
+        },
+        "zh": {
+          "description": "比较巴西国内巴士路线公司时刻费用座位车辆设施时长。正文英语葡语示例。",
+          "conditions": "12/26 pt-BR当日1.0.0、id-ID同版，默认URL旧缓存另计。外部购买指引非聊天确认出票。最终价空位乘车支援条件未验证。",
+          "data": "行程搜索输入区别预订身份支付保存，MCP期限未知，一般共享提示。",
+          "aliases": "巴西巴士搜索，公司比较，空座，出发时刻，车内设施"
+        },
+        "ko": {
+          "description": "브라질 국내 버스 경로·회사·시각·운임·빈자리·차내 시설·소요시간 비교. 영어 본문 포르투갈어 예시.",
+          "conditions": "12/26 pt-BR 당일1.0.0, id-ID 동일 버전, 기본 URL 오래된 캐시 별도. 외부 티켓 구매와 채팅 확정/발권 별도. 최종가·빈자리·승차/지원 미검증.",
+          "data": "일정 검색 입력과 예약 본인 정보·결제·보관 별도. MCP 기간 불명, 일반 공유 안내.",
+          "aliases": "브라질 버스 검색, 운행사 비교, 빈 좌석, 출발 시각, 차량 시설"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/flightpoints": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/flightpoints",
+      "observation_type": "source_url_observation",
+      "name": "FlightPoints",
+      "provider": "Travelscript LLC",
+      "version": "3.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/flightpoints?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2133_2026-12-24.json",
+          "index": 5,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/flightpoints?locale=id-ID",
+          "version": "3.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/flightpoints_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "3.0.0",
+          "provider": "Travelscript LLC"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2496_2026-12-26.json",
+          "roster_id": "atlas-pdf-travel-p01r06",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-26"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://flightpoints.com/privacy",
+        "https://flightpoints.com/mcp/chatgpt",
+        "https://flightpoints.com/terms"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r06",
+        "name": "FlightPoints",
+        "position": 1718,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "航空会社ロイヤルティ特典席を必要ポイント・客室・経路区間で検索比較、予約先リンク。",
+          "conditions": "カードキャッシュ未ログイン・最新はアカウント。別カスタムMCPは無料口座不要ライブ40超プログラムと記載、経路版差未確認。一般Pro月年自動更新価格不明。予約決済なし。",
+          "data": "2025-02-25専用節空港日程等級人数受領、会話全文マイル残高非保存、外部予約先個人情報送らないとの説明。一般口座活動/法的必要期間、検索期限未記載。",
+          "aliases": "特典航空券検索、マイル必要数、特典空席、客室等級、ポイント比較"
+        },
+        "en": {
+          "description": "Search airline loyalty award seats, compare points, cabin, route and segments, open booking links.",
+          "conditions": "Card cached search without login, live requires account. Separate custom MCP guide says free no-account live search 40+ programs; route/version difference unresolved. General Pro monthly/yearly auto-renew, price unknown. No booking/payment in app.",
+          "data": "2025-02-25 dedicated section receives airports/dates/class/passengers, says no full chat/mileage balance stored, no personal data sent to external booking site. General account active/legal retention; query period unspecified.",
+          "aliases": "award flight search, miles required, award availability, cabin class, point comparison"
+        },
+        "eo": {
+          "description": "Serĉi flugkompaniajn lojalajn premisidlokojn, kompari poentojn, kajutklason, vojon kaj segmentojn, malfermi rezervligilojn.",
+          "conditions": "Karta kaŝmemora serĉo sen ensaluto, viva bezonas konton. Aparta propra MCP-gvido diras senpaga senkonto viva 40+ programoj; vojo/versiodiferenco nesolvita. Ĝenerala Pro monata/jara aŭtomata renovigo, prezo nekonata. Neniu en-apa rezervo/pago.",
+          "data": "2025-02-25 aparta sekcio ricevas flughavenojn/datojn/klason/pasaĝerojn, diras ne konservi plenan babilejon/mejlosaldon, ne sendi persondatumojn al ekstera rezervloko. Ĝenerala konto aktiva/leĝa reteno; petdaŭro nedeklarita.",
+          "aliases": "premflugserĉo, bezonataj mejloj, premhaveblo, kajutklaso, poentkomparo"
+        },
+        "fr": {
+          "description": "Chercher places prime fidélité, comparer points, cabine, route/segments, ouvrir lien réservation.",
+          "conditions": "Cache fiche sans compte, live compte requis. Guide MCP personnalisé distinct dit live gratuit sans compte 40+ programmes; différence voie/version non résolue. Pro général renouvellement mensuel/annuel, prix inconnu. Aucun achat/réservation app.",
+          "data": "Section dédiée 2025-02-25 reçoit aéroports/dates/classe/passagers, dit ne pas garder chat complet/solde miles, pas données personnelles au site externe. Compte général durée active/légale; durée requête non précisée.",
+          "aliases": "vol prime, miles requis, places prime, classe cabine, comparaison points"
+        },
+        "es": {
+          "description": "Busca plazas premio de fidelización, compara puntos, clase, ruta/segmentos, abre enlace reserva.",
+          "conditions": "Caché ficha sin cuenta, vivo requiere cuenta. Guía MCP personalizado aparte dice vivo gratis sin cuenta 40+ programas; diferencia ruta/versión sin resolver. Pro general renovación mensual/anual, precio desconocido. Sin reserva/pago app.",
+          "data": "Sección específica 2025-02-25 recibe aeropuertos/fechas/clase/pasajeros, afirma no guardar chat completo/saldo millas ni enviar datos personales reserva externa. Cuenta general activa/legal; plazo consulta no indicado.",
+          "aliases": "vuelos premio, millas necesarias, plazas premio, clase cabina, comparar puntos"
+        },
+        "de": {
+          "description": "Prämienflugplätze der Loyalitätsprogramme suchen, Punkte, Kabine, Route/Segmente vergleichen, Buchungslinks öffnen.",
+          "conditions": "Karte Cache ohne Login, Live mit Konto. Separater Custom-MCP-Guide nennt gratis kontolos Live 40+ Programme; Weg/Versionsdifferenz offen. Allgemein Pro monatlich/jährlich automatisch, Preis unbekannt. Keine App-Buchung/Zahlung.",
+          "data": "Sonderabschnitt 2025-02-25 Flughäfen/Daten/Klasse/Personen, laut Angabe kein kompletter Chat/Meilenstand gespeichert, keine Personendaten an externe Buchung. Allgemein Konto aktiv/rechtlich, Anfragefrist nicht genannt.",
+          "aliases": "Prämienflugsuche, benötigte Meilen, Prämienplätze, Kabinenklasse, Punktevergleich"
+        },
+        "pt": {
+          "description": "Busca assentos prêmio fidelidade, compara pontos, classe, rota/trechos, abre link reserva.",
+          "conditions": "Cache ficha sem login, ao vivo conta. Guia MCP personalizado separado diz ao vivo grátis sem conta 40+ programas; diferença rota/versão pendente. Pro geral renovação mensal/anual, preço desconhecido. Sem reserva/pagamento app.",
+          "data": "Seção específica 2025-02-25 recebe aeroportos/datas/classe/passageiros, afirma não guardar conversa completa/saldo milhas nem enviar dados pessoais reserva externa. Conta geral ativa/legal; prazo consulta não indicado.",
+          "aliases": "voos prêmio, milhas necessárias, assentos prêmio, classe cabine, comparar pontos"
+        },
+        "zh": {
+          "description": "搜索航空忠诚奖励座位，比较所需积分舱位航线航段并打开预订链接。",
+          "conditions": "卡片缓存无需登录实时需账户，另自定义MCP指南免费免账户实时40多项目，途径版本差未定。一般Pro月年自动续订价格未知。无应用内预订付款。",
+          "data": "2025-02-25专用节接收机场日期舱等人数，称不保存完整聊天里程余额，不向外部预订传个人信息。一般账户活动/法律期限，查询期限未列。",
+          "aliases": "奖励机票搜索，所需里程，奖励空位，舱位，积分比较"
+        },
+        "ko": {
+          "description": "항공사 로열티 특전 좌석·필요 포인트·객실 등급·경로/구간 비교, 예약 링크.",
+          "conditions": "카드 캐시 미로그인·최신 계정 필요. 별도 커스텀 MCP 무료 계정 없이 실시간40+ 프로그램 안내, 경로/버전 차이 미확정. 일반 Pro 월/연 자동갱신 가격 불명. 앱 예약 결제 없음.",
+          "data": "2025-02-25 전용 절 공항·일정·등급·인원 수신, 전체 대화·마일 잔액 저장 안 함, 외부 예약처 개인정보 미전송 설명. 일반 계정 활성/법정 기간, 검색 인수 보관 미기재.",
+          "aliases": "특전 항공권 검색, 필요 마일, 특전 빈자리, 객실 등급, 포인트 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "カード最新検索はアカウント必要、別カスタムMCPは不要と記載し接続経路・版差未確定。",
+        "source_paths": [
+          "inventory/roster_audits/official_description_full_body_recheck_2133_2026-12-24.json",
+          "inventory/plugin_details/flightpoints_2026-12-08.json"
+        ],
+        "source_urls": [
+          "https://chatgpt.com/plugins/flightpoints?locale=id-ID",
+          "https://flightpoints.com/privacy",
+          "https://flightpoints.com/mcp/chatgpt",
+          "https://flightpoints.com/terms"
+        ]
+      }
+    },
+    "https://chatgpt.com/plugins/omio": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/omio",
+      "observation_type": "source_url_observation",
+      "name": "Omio",
+      "provider": "Omio Corp",
+      "version": "4.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-26",
+      "source_url": "https://chatgpt.com/plugins/omio?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1660_2026-12-21.json",
+          "index": 11,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-21",
+          "observed_source_url": "https://chatgpt.com/plugins/omio?locale=id-ID",
+          "version": "4.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/omio_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "4.0.0",
+          "provider": "Omio Corp"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority2_quality_recheck_2481_2026-12-26.json",
+          "scope": "prior_quality_body_reread_same_slug_version_provider",
+          "checked_on": "2026-12-26",
+          "source_url": "https://chatgpt.com/plugins/omio",
+          "version": "4.0.0"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.omio.com/corporate/newsroom/press-releases/omio-launches-in-chatgpt-bringing-its-real-time-multimodal-travel-search-to-900-million-users/",
+        "https://www.omio.com/corporate/newsroom/press-releases/omio-launches-plugin-chatgpt/"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r13",
+        "name": "Omio",
+        "position": 1725,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "鉄道バス航空フェリー横断で時間料金接続比較。カード46か国2300超提供元・直接予約携帯券案内。",
+          "conditions": "2026/4提供元47か国3000超・英語、集計時点範囲差で統合せず。2023外部Omio移動発表と現行直接予約、チャット決済発券実動作未確認。乗継保護・乗車変更条件・費用不明。Rome2Rio別。",
+          "data": "出発到着日程等が検索、予約支払情報の処理保存共有不明、一般共有注意。",
+          "aliases": "鉄道バス航空フェリー、交通比較、乗継、携帯切符、欧州旅行"
+        },
+        "en": {
+          "description": "Compare rail, bus, flights and ferries across journey time, prices and connections. Card claims 46 countries/2,300+ providers and direct booking/mobile tickets.",
+          "conditions": "Apr2026 provider release 47 countries/3,000+ partners, English; do not combine differing scope/date figures. 2023 external Omio route vs current direct booking wording, in-chat payment/ticketing untested. Connection protection, boarding/change conditions/fees unknown. Distinct Rome2Rio.",
+          "data": "Origin/destination/dates may be search inputs; booking/payment handling, retention/sharing unknown, general notice.",
+          "aliases": "rail bus flight ferry, transport comparison, connections, mobile tickets, Europe travel"
+        },
+        "eo": {
+          "description": "Kompari fervojon, buson, flugojn kaj pramojn laŭ vojaĝtempo, prezo kaj konektoj. Karto asertas 46 landojn/2,300+ provizantojn kaj rektan rezervon/mobilbiletojn.",
+          "conditions": "Apr2026 provizanta anonco 47 landoj/3,000+ partneroj, angla; ne kunfandi malsamampleksajn/datojn. 2023 ekstera Omio kontraŭ nuna rekta rezerva vortumo, enbabila pago/bileto netestitaj. Konektoprotekto, enir/ŝanĝkondiĉoj/kotizoj nekonataj. Rome2Rio aparta.",
+          "data": "Ekiro/celloko/datoj eble serĉenigoj; rezerv/pagtraktado, konservado/kunhavigo nekonataj, ĝenerala avizo.",
+          "aliases": "trajno buso flugo pramo, transportkomparo, konektoj, mobilbiletoj, eŭropa vojaĝo"
+        },
+        "fr": {
+          "description": "Comparer train/bus/vol/ferry par temps, prix et correspondances. Fiche annonce 46 pays/2 300+ prestataires et réservation directe/billets mobiles.",
+          "conditions": "Annonce avril2026 47 pays/3 000+ partenaires, anglais; ne pas fusionner chiffres différentes dates/périmètres. 2023 renvoi Omio externe vs libellé actuel direct, paiement/billet chat non testés. Protection correspondance, embarquement/changement/frais inconnus. Rome2Rio distinct.",
+          "data": "Départ/destination/dates possibles en recherche; traitement réservation/paiement, rétention/partage inconnus, avis général.",
+          "aliases": "train bus vol ferry, comparer transports, correspondances, billets mobiles, voyage Europe"
+        },
+        "es": {
+          "description": "Compara tren/bus/vuelo/ferry por tiempo, precios y conexiones. Ficha afirma 46 países/2.300+ proveedores y reserva directa/billetes móviles.",
+          "conditions": "Anuncio abril2026 47 países/3.000+ socios, inglés; no combinar cifras diferente alcance/fecha. 2023 redirigía Omio externo vs actual directo, pago/emisión chat sin probar. Protección conexión, embarque/cambios/tarifas desconocidos. Rome2Rio aparte.",
+          "data": "Origen/destino/fechas posibles entradas; tratamiento reserva/pago, retención/compartición desconocidos, aviso general.",
+          "aliases": "tren bus vuelo ferry, comparar transporte, conexiones, billetes móviles, viaje Europa"
+        },
+        "de": {
+          "description": "Bahn/Bus/Flüge/Fähren nach Zeit, Preis, Anschlüssen vergleichen. Karte nennt 46 Länder/2.300+ Anbieter, Direktbuchung/Mobiltickets.",
+          "conditions": "Ankündigung April2026 47 Länder/3.000+ Partner, Englisch; Zahlen mit unterschiedlichem Umfang/Zeit nicht vereinen. 2023 externe Omio-Weiterleitung vs heutige Direktbuchung, Chatzahlung/Ticket ungeprüft. Anschlussschutz, Einstieg/Änderung/Gebühr unbekannt. Rome2Rio getrennt.",
+          "data": "Start/Ziel/Daten mögliche Sucheingaben; Buchungs-/Zahlungsverarbeitung, Speicherung/Weitergabe unbekannt, allgemeiner Hinweis.",
+          "aliases": "Bahn Bus Flug Fähre, Verkehrsvergleich, Anschlüsse, Mobiltickets, Europa Reise"
+        },
+        "pt": {
+          "description": "Compara trem/ônibus/voo/ferry por tempo, preços e conexões. Ficha alega 46 países/2.300+ fornecedores e reserva direta/bilhetes móveis.",
+          "conditions": "Anúncio abril2026 47 países/3.000+ parceiros, inglês; não unir números escopo/data diferentes. 2023 redirecionava Omio externo vs atual direto, pagamento/emissão chat não testados. Proteção conexão, embarque/alteração/taxas desconhecidos. Rome2Rio separado.",
+          "data": "Origem/destino/datas possíveis entradas; tratamento reserva/pagamento, retenção/compartilhamento desconhecidos, aviso geral.",
+          "aliases": "trem ônibus voo ferry, comparar transporte, conexões, bilhetes móveis, viagem Europa"
+        },
+        "zh": {
+          "description": "铁路巴士飞机渡轮跨方式比较时间价格连接。卡片称46国2300多提供方、直接预订移动票。",
+          "conditions": "2026年4月提供方称47国3000多伙伴英语，不合并不同时间范围数字。2023外跳Omio与现直接预订措辞，聊天支付出票未测。转乘保护乘车更改费用未知，Rome2Rio另计。",
+          "data": "出发目的地日期可能搜索输入，预订付款处理保存共享未知，一般提示。",
+          "aliases": "铁路巴士航空渡轮，交通比较，换乘，移动票，欧洲旅行"
+        },
+        "ko": {
+          "description": "철도·버스·항공·페리 시간·가격·연결 비교. 카드46국2300+ 제공사·직접 예약·모바일 티켓 주장.",
+          "conditions": "2026/4 발표47국3000+ 파트너 영어, 시점/범위 다른 수치 합치지 않음. 2023 외부 Omio 이동과 현재 직접 예약 표기, 채팅 결제/발권 미검증. 환승 보호·승차/변경·비용 불명. Rome2Rio 별도.",
+          "data": "출발/목적지/일정 검색 입력 가능, 예약·결제 처리·보관·공유 불명, 일반 안내.",
+          "aliases": "철도 버스 항공 페리, 교통 비교, 환승, 모바일 티켓, 유럽 여행"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication",
+      "integration_hold": {
+        "reason_ja": "カード国数/事業者数と2026年4月発表の集計差、2023年外部遷移案内と現行直接予約表記、チャット決済未検証。",
+        "source_paths": [
+          "inventory/roster_audits/official_description_full_body_recheck_1660_2026-12-21.json",
+          "inventory/plugin_details/omio_2026-12-08.json",
+          "inventory/roster_audits/roster_3941_priority2_quality_recheck_2481_2026-12-26.json"
+        ],
+        "source_urls": [
+          "https://chatgpt.com/plugins/omio?locale=id-ID",
+          "https://www.omio.com/corporate/newsroom/press-releases/omio-launches-in-chatgpt-bringing-its-real-time-multimodal-travel-search-to-900-million-users/",
+          "https://www.omio.com/corporate/newsroom/press-releases/omio-launches-plugin-chatgpt/"
+        ]
+      }
+    },
+    "https://chatgpt.com/plugins/all-accor": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/all-accor",
+      "observation_type": "source_url_observation",
+      "name": "ALL Accor",
+      "provider": "Accor SA",
+      "version": "2.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/all-accor?locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2134_2026-12-24.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/all-accor?locale=id-ID",
+          "version": "2.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/all-accor_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "2.0.0",
+          "provider": "Accor SA"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://all.accor.com/a/en/information/data-protection.html",
+        "https://all.accor.com/a/en/information/internet-sales-conditions.html"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-travel-p01r15",
+        "name": "ALL Accor",
+        "position": 1727,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Accor5700超ホテルレジデンス110超国公称、予算旅行目的ブランドで検索、地図一覧写真口コミ設備空室料金周辺・会員料金。",
+          "conditions": "会員登録無料と宿泊オプション別、購入ALL.com。個別変更取消前払返金条件、実地域枠お得度未検証。",
+          "data": "2025-04-08一般憲章中央予約Accor SAとホテル別管理者、宿泊好み会員情報共同利用も。予約法的10年、顧客最終接点非会員3年会員6年、サイト安全等13か月。カード検索固有送信保持不明。",
+          "aliases": "Accorホテル検索、レジデンス、会員料金、地図空室、設備比較"
+        },
+        "en": {
+          "description": "Accor claims 5,700+ hotels/residences in 110+ countries. Search budget/purpose/brand, map/list, photos, reviews, amenities, availability, prices, surroundings and member rates.",
+          "conditions": "Free ALL signup distinct from paid stay/options; purchase on ALL.com. Individual change/cancellation/prepayment refund terms; regions, quotas and savings unverified.",
+          "data": "2025-04-08 guest charter: Accor SA central booking and hotels separate controllers, stays/preferences/member data may be jointly used. Booking legal retention 10 years, customer last contact nonmember 3/member 6 years, site security etc. 13 months. Card search-specific transfer/retention unknown.",
+          "aliases": "Accor hotel search, residences, member rates, map availability, amenity comparison"
+        },
+        "eo": {
+          "description": "Accor asertas 5,700+ hotelojn/loĝejojn en 110+ landoj. Serĉi buĝeton/celon/markon, mapo/listo, fotoj, recenzoj, komfortaĵoj, haveblo, prezoj, ĉirkaŭaĵo kaj membraj prezoj.",
+          "conditions": "Senpaga ALL-registriĝo aparta de pagaj restado/opcioj; aĉeto ĉe ALL.com. Individuaj ŝanĝ/nulig/antaŭpagrepagaj kondiĉoj; regionoj, kvotoj kaj ŝparo nekonfirmitaj.",
+          "data": "2025-04-08 gastĉarto: Accor SA centra rezervo kaj hoteloj apartaj regantoj, restado/preferoj/membraj datumoj eble komune uzataj. Rezervleĝa 10 jaroj, lastkontakta nemembro 3/membro 6 jaroj, reteja sekureco ktp. 13 monatoj. Kartserĉa sendo/konservado nekonataj.",
+          "aliases": "Accor hotelserĉo, loĝejoj, membraj prezoj, mapa haveblo, komfortaĵkomparo"
+        },
+        "fr": {
+          "description": "Accor annonce 5 700+ hôtels/résidences, 110+ pays. Chercher budget/motif/marque, carte/liste, photos, avis, équipements, disponibilité, prix, quartier et tarifs membres.",
+          "conditions": "Inscription ALL gratuite distincte séjour/options payants, achat ALL.com. Conditions individuelles changement/annulation/remboursement prépaiement; régions, quotas, économie non vérifiés.",
+          "data": "Charte client 2025-04-08: Accor SA centrale et hôtels responsables distincts, séjour/préférences/membres parfois usage commun. Réservation légal 10 ans, dernier contact non-membre 3/membre 6 ans, sécurité site etc. 13 mois. Transfert/rétention recherche fiche inconnus.",
+          "aliases": "recherche hôtels Accor, résidences, tarifs membres, carte disponibilité, équipements"
+        },
+        "es": {
+          "description": "Accor afirma 5.700+ hoteles/residencias, 110+ países. Busca presupuesto/motivo/marca, mapa/lista, fotos, reseñas, servicios, disponibilidad, precio, entorno y tarifa miembro.",
+          "conditions": "Registro ALL gratis distinto estancia/opciones pago; compra ALL.com. Condiciones individuales cambio/cancelación/reembolso prepago; regiones, cupos y ahorro sin verificar.",
+          "data": "Carta clientes 2025-04-08: Accor SA central y hoteles responsables separados, estancia/preferencias/membresía posible uso conjunto. Reserva legal 10 años, último contacto no miembro 3/miembro 6 años, seguridad web etc.13 meses. Transferencia/retención específica ficha desconocida.",
+          "aliases": "buscar hoteles Accor, residencias, tarifas miembros, mapa disponibilidad, comparar servicios"
+        },
+        "de": {
+          "description": "Accor nennt 5.700+ Hotels/Residenzen in 110+ Ländern. Budget/Zweck/Marke, Karte/Liste, Fotos, Bewertungen, Ausstattung, Verfügbarkeit, Preise, Umgebung und Mitgliedstarife suchen.",
+          "conditions": "Gratis ALL-Anmeldung separat von bezahltem Aufenthalt/Extras, Kauf ALL.com. Individuelle Änderungs-/Storno-/Vorauszahlungsrückgabe; Regionen, Limits, Sparvorteil ungeprüft.",
+          "data": "Gästecharta 2025-04-08: Accor SA Zentralbuchung und Hotels separate Verantwortliche, Aufenthalt/Vorlieben/Mitgliedsdaten ggf. gemeinsam. Buchung rechtlich 10 Jahre, letzter Kontakt Nichtmitglied 3/Mitglied 6 Jahre, Sitesicherheit usw.13 Monate. Kartensuche-Übertragung/Frist unbekannt.",
+          "aliases": "Accor Hotelsuche, Residenzen, Mitgliedstarife, Karte Verfügbarkeit, Ausstattung vergleichen"
+        },
+        "pt": {
+          "description": "Accor alega 5.700+ hotéis/residências, 110+ países. Busca orçamento/motivo/marca, mapa/lista, fotos, avaliações, comodidades, disponibilidade, preço, entorno e tarifas membros.",
+          "conditions": "Cadastro ALL grátis distinto estadia/opções pagas; compra ALL.com. Condições individuais alteração/cancelamento/reembolso antecipação; regiões, cotas, economia não verificados.",
+          "data": "Carta cliente 2025-04-08: Accor SA central e hotéis controladores separados, estadia/preferências/membros possível uso conjunto. Reserva legal 10 anos, último contato não membro 3/membro 6 anos, segurança site etc.13 meses. Envio/retenção busca ficha desconhecidos.",
+          "aliases": "buscar hotéis Accor, residências, tarifas membros, mapa disponibilidade, comparar comodidades"
+        },
+        "zh": {
+          "description": "Accor声称5700多酒店公寓110多国，按预算目的品牌查地图列表照片评论设施空房价格周边会员价。",
+          "conditions": "ALL注册免费与住宿选项收费不同，在ALL.com购买。各产品修改取消预付款退款条件，实际地区额度优惠未验证。",
+          "data": "2025-04-08一般宾客章程Accor SA中央预订与酒店各控制者，住宿偏好会员信息亦可能共用。预订法律目的10年，客户最后接触非会员3年会员6年，网站安全等13个月。卡片查询专属传输保存未知。",
+          "aliases": "Accor酒店搜索，公寓，会员价，地图空房，设施比较"
+        },
+        "ko": {
+          "description": "Accor 5700+ 호텔/레지던스 110+국 주장, 예산·목적·브랜드 검색, 지도/목록·사진·리뷰·시설·빈방·가격·주변·회원가.",
+          "conditions": "ALL 가입 무료와 숙박/옵션 비용 별도, ALL.com 구매. 개별 변경·취소·선결제 환불 조건, 실제 지역·한도·혜택 미검증.",
+          "data": "2025-04-08 일반 고객 헌장 Accor SA 중앙 예약과 호텔 별도 관리자, 숙박·선호·회원정보 공동 이용 가능. 예약 법적10년, 최종 접점 비회원3/회원6년, 사이트 안전 등13개월. 카드 검색 전용 전송/보관 불명.",
+          "aliases": "Accor 호텔 검색, 레지던스, 회원가, 지도 빈방, 시설 비교"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1728行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
