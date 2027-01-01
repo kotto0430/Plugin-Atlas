@@ -1,0 +1,639 @@
+{
+  "schema_version": 1,
+  "batch": 700,
+  "created_at_jst": "2027-01-01T22:13:02.886+09:00",
+  "research_parent": "7b6f08a45556eefb3724b9cb3305583ac1764c66",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "伝統占星術計算と意思決定、チェス観戦と別AI棋力分析、ゲスト盤面・アカウント盤面・許可期限、出生図生計算とLLM解釈・リンク保存、二占術計算と象徴解釈を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/vedpatrika": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/vedpatrika",
+      "observation_type": "source_url_observation",
+      "name": "VedPatrika",
+      "provider": "VedPatrika",
+      "version": "1.0.1",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/vedpatrika?locale=id-ID&search=a",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_872_2026-12-15.json",
+          "index": 11,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/vedpatrika?locale=id-ID&search=a",
+          "version": "1.0.1"
+        },
+        {
+          "path": "inventory/plugin_details/vedpatrika_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.1",
+          "provider": "VedPatrika"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://vedpatrika.in/terms",
+        "https://vedpatrika.in/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p03r09",
+        "name": "VedPatrika",
+        "position": 2490,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "伝統インド占星術の出生図、月星座・月宿、ダシャー、選択したヨーガ・ドーシャやトランジットの有無・時期を計算。ヒンディー語、ヒングリッシュ、英語で説明。",
+          "conditions": "生年月日・正確な現地出生時刻・出生市と国が必要。曖昧地名・小集落に制約あり、GPS・現住所・ログイン不要。注文・決済・有料報告配信なし。伝統分類で、害や意思決定の根拠ではない。料金未確認。",
+          "data": "専用方針は出生入力・計算結果をメモリ処理しDB/ファイルに書かないと説明。現行アプリログに出生情報・呼出元IPを残さないが旧試験ログにはIPがあり得る。運用ログ容量ローテーション、日数不明。Cloudflare/Contaboとホスト処理は別。",
+          "aliases": "インド占星術 出生図 ナクシャトラ ダシャー ヨーガ ドーシャ 内省"
+        },
+        "en": {
+          "description": "Calculate traditional Indian astrological birth charts, moon sign/mansion, dasha, selected yogas/doshas and transit presence/timing. Hindi, Hinglish and English explanations described.",
+          "conditions": "Birth date, accurate local birth time, city and country needed; ambiguous or small settlements limited. No GPS, current address or login. No orders, payments or paid report delivery. Traditional classification, not evidence of harm or a basis for decisions. Fees unverified.",
+          "data": "Dedicated policy says birth input/results processed in memory, not written to DB/files. Current app logs omit birth details and caller IP; older test logs may contain IP. Operational logs rotate by size, duration unknown. Cloudflare/Contabo and host processing separate.",
+          "aliases": "Indian astrology birth chart nakshatra dasha yoga dosha reflection"
+        },
+        "eo": {
+          "description": "Kalkuli tradiciajn hindajn astrologiajn naskiĝmapojn, lunsignon/lunloĝejon, daŝaojn, elektitajn jogojn/doŝojn kaj transiran ĉeeston/tempon. Hindiaj, Hinglish kaj anglaj klarigoj priskribitaj.",
+          "conditions": "Naskiĝdato, preciza loka tempo, urbo kaj lando bezonataj; ambiguaj aŭ malgrandaj lokoj limigitaj. Neniu GPS, nuna adreso aŭ ensaluto. Neniu mendo, pago aŭ pagraporta livero. Tradicia klasifiko, ne pruvo de damaĝo aŭ decida bazo. Prezoj nekontrolitaj.",
+          "data": "Speciala politiko diras enmemorajn naskiĝenigojn/rezultojn, ne skribi al DB/dosieroj. Nunaj aplikaĵaj protokoloj sen naskiĝdetaloj aŭ alvokanta IP; malnovaj testprotokoloj povas enhavi IP. Operaciaj protokoloj rotacias laŭ grandeco, daŭro nekonata. Cloudflare/Contabo kaj gastiga prilaboro apartaj.",
+          "aliases": "hinda astrologio naskiĝmapo nakshatra daŝao jogo doŝo memreflekto"
+        },
+        "fr": {
+          "description": "Calculer selon l’astrologie indienne traditionnelle thèmes natals, signe/lune mansion, dasha, yogas/doshas sélectionnés et présence/périodes de transits. Explications hindi, hinglish et anglais décrites.",
+          "conditions": "Date, heure locale précise, ville et pays de naissance requis ; lieux ambigus/petits limités. Pas de GPS, adresse actuelle ni connexion. Pas commande, paiement ou rapport payant. Classification traditionnelle, non preuve de danger ni base de décision. Prix non vérifiés.",
+          "data": "Politique dédiée : entrées natales/résultats en mémoire, pas en base/fichiers. Logs actuels sans naissance/IP appelante, anciens logs de test peuvent contenir IP. Rotation par taille, durée inconnue. Cloudflare/Contabo et traitement hôte distincts.",
+          "aliases": "astrologie indienne thème natal nakshatra dasha yoga dosha réflexion"
+        },
+        "es": {
+          "description": "Calcular carta natal de astrología india tradicional, signo/mansión lunar, dasha, yogas/doshas seleccionados y presencia/tiempos de tránsitos. Explicaciones hindi, hinglish e inglés.",
+          "conditions": "Fecha, hora local precisa, ciudad y país de nacimiento; lugares ambiguos/pequeños limitados. Sin GPS, dirección actual ni login. Sin pedidos, pagos o entrega de informes de pago. Clasificación tradicional, no prueba de daño ni base decisoria. Precios sin verificar.",
+          "data": "Política específica: entradas natales/resultados en memoria, no base/archivos. Logs actuales sin nacimiento/IP de llamante, antiguos de prueba pueden contener IP. Rotación por tamaño, duración desconocida. Cloudflare/Contabo y procesamiento anfitrión separados.",
+          "aliases": "astrología india carta natal nakshatra dasha yoga dosha reflexión"
+        },
+        "de": {
+          "description": "Traditionelle indische Geburtshoroskope, Mondzeichen/-station, Dasha, ausgewählte Yogas/Doshas und Transitvorkommen/-zeiten berechnen. Hindi-, Hinglish- und englische Erklärungen beschrieben.",
+          "conditions": "Geburtsdatum, genaue Ortszeit, Geburtsstadt/Land nötig; unklare/kleine Orte eingeschränkt. Kein GPS, aktuelle Adresse oder Anmeldung. Keine Bestellungen, Zahlungen oder kostenpflichtigen Berichte. Traditionelle Klassifizierung, kein Schadensnachweis/Entscheidungsgrund. Preise ungeprüft.",
+          "data": "Spezielle Richtlinie: Geburtseingaben/Ergebnisse im Speicher, nicht DB/Dateien. Aktuelle App-Logs ohne Geburtsdaten/Aufrufer-IP, alte Testlogs ggf. IP. Betriebslogs nach Größe rotiert, Dauer unbekannt. Cloudflare/Contabo und Hostverarbeitung separat.",
+          "aliases": "indische Astrologie Geburtshoroskop Nakshatra Dasha Yoga Dosha Selbstreflexion"
+        },
+        "pt": {
+          "description": "Calcular mapas natais de astrologia indiana tradicional, signo/mansão lunar, dasha, yogas/doshas selecionados e presença/períodos de trânsitos. Explicações em hindi, hinglish e inglês.",
+          "conditions": "Data, hora local precisa, cidade e país de nascimento; locais ambíguos/pequenos limitados. Sem GPS, endereço atual ou login. Sem pedidos, pagamentos ou entrega de relatórios pagos. Classificação tradicional, não prova de dano ou base de decisões. Preços não verificados.",
+          "data": "Política específica: dados natais/resultados em memória, não banco/arquivos. Logs atuais sem nascimento/IP chamador, antigos de teste podem conter IP. Rotação por tamanho, duração desconhecida. Cloudflare/Contabo e processamento anfitrião separados.",
+          "aliases": "astrologia indiana mapa natal nakshatra dasha yoga dosha reflexão"
+        },
+        "zh": {
+          "description": "计算传统印度占星出生图、月亮星座及月宿、Dasha、选定Yoga/Dosha及行星过境有无与时间。介绍印地语、印英混合语和英语说明。",
+          "conditions": "需生日、准确当地出生时间、城市及国家；含歧义地名或小村落有局限。无需GPS、现地址或登录。不下单、支付或送付费报告。传统分类非损害证据或决策依据。费用未核实。",
+          "data": "专用政策称出生输入计算结果内存处理，不写数据库文件。当前应用日志不含出生信息与调用方IP，旧测试日志可能含IP。运行日志按容量轮转，期限未知。Cloudflare/Contabo与宿主处理另计。",
+          "aliases": "印度占星 出生图 月宿 Nakshatra Dasha Yoga Dosha 反思"
+        },
+        "ko": {
+          "description": "전통 인도 점성술 출생도, 달 별자리·나크샤트라, 다샤, 선택 요가·도샤, 트랜싯 여부·시기를 계산한다. 힌디어·힌글리시·영어 설명.",
+          "conditions": "생년월일·정확한 현지 출생 시각·도시·국가 필요. 모호한 지명·작은 마을 제한, GPS·현주소·로그인 불필요. 주문·결제·유료 보고서 제공 없음. 전통 분류이며 피해나 결정 근거 아님. 요금 미확인.",
+          "data": "전용 정책은 출생 입력·계산 결과를 메모리 처리, DB/파일에 쓰지 않는다고 한다. 현재 앱 로그 출생 정보·호출 IP 미기록, 옛 시험 로그 IP 포함 가능. 운영 로그 크기 기준 순환, 기간 불명. Cloudflare/Contabo와 호스트 처리 별개.",
+          "aliases": "인도 점성술 출생도 나크샤트라 다샤 요가 도샤 성찰"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/chessever": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/chessever",
+      "observation_type": "source_url_observation",
+      "name": "ChessEver",
+      "provider": "ChessEver Inc.",
+      "version": "0.1.2",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/chessever",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2120_2026-12-24.json",
+          "index": 5,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/chessever",
+          "version": "0.1.2"
+        },
+        {
+          "path": "inventory/plugin_details/chessever_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "0.1.2",
+          "provider": "ChessEver Inc."
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2499_2026-12-27.json",
+          "roster_id": "atlas-pdf-entertainment-p03r10",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://chessever.com/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p03r10",
+        "name": "ChessEver",
+        "position": 2491,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "世界のチェス大会、開催中・過去対局、回戦、結果・棋譜を検索し、ChessEverの対局ページで観戦・再現する読取専用機能。",
+          "conditions": "配信は遅延・欠落し得る。記録順位は公認最終順位とは限らない。チャット対局、相手探し、AI棋力分析はカード非明記。視聴地域、認証、料金・有料枠未検証。",
+          "data": "10/29一般方針は登録、閲覧対局・大会、端末、支払識別子、広告計測、埋込配信情報を扱う。本体AI Botvinnikの会話・画面文脈・検索保存/外部AI処理は公開MCPと別。連携保持不明、退会≠購読解約、法定・バックアップ残留あり得る。",
+          "aliases": "チェス大会観戦 棋譜検索 チェス結果 回戦 対局再現"
+        },
+        "en": {
+          "description": "Read-only search for chess tournaments worldwide, ongoing/past games, rounds, results and game scores; watch/replay via ChessEver's game page.",
+          "conditions": "Feeds may be delayed/incomplete; recorded leaders are not necessarily certified final standings. In-chat play, opponent matching and AI strength analysis not specified. Viewing regions, login, prices and paid tiers unverified.",
+          "data": "Oct 29 general policy covers registration, viewed games/events, devices, payment identifiers, ad measurement and embedded streams. Main-app AI Botvinnik chat/screen/search retention and external AI processing differ from public MCP. Connector retention unknown; account deletion differs from subscription cancellation, legal/backups may remain.",
+          "aliases": "chess tournament viewing game scores chess results rounds game replay"
+        },
+        "eo": {
+          "description": "Nurlega serĉo de ŝakturniroj tutmonde, nunaj/pasintaj partioj, raŭndoj, rezultoj kaj partinotacioj; spekti/reprodukti ĉe ChessEver-partia paĝo.",
+          "conditions": "Fluoj povas malfrui/manki; registritaj gvidantoj ne nepre oficialaj finrangoj. Enbabila ludado, kontraŭludantserĉo kaj AI-kapablanalizo ne specifitaj. Spektregionoj, ensaluto, prezoj kaj pagnivelaj limoj nekontrolitaj.",
+          "data": "Ĝenerala politiko 29 oktobro kovras registron, spektitajn partiojn/eventojn, aparatojn, pagidentigilojn, reklammezuradon kaj enmetitajn elsendojn. Ĉefaplikaĵa AI Botvinnik babil/ekran/serĉkonservado kaj ekstera AI-prilaboro malsamas de publika MCP. Konektila konservado nekonata; kontforigo malsamas de abonnuligo, juraj/sekurkopiaj restaĵoj eblaj.",
+          "aliases": "ŝakturnira spektado partinotacioj ŝakrezultoj raŭndoj partia reludado"
+        },
+        "fr": {
+          "description": "Recherche en lecture seule de tournois d’échecs mondiaux, parties en cours/passées, rondes, résultats et notation ; regarder/rejouer sur la page ChessEver.",
+          "conditions": "Flux potentiellement retardés/incomplets ; leaders enregistrés pas forcément classement final officiel. Jeu dans le chat, recherche d’adversaire et analyse IA du niveau non précisés. Régions, connexion, prix et accès payants non vérifiés.",
+          "data": "Politique générale 29 octobre : inscription, parties/tournois vus, appareils, identifiants paiement, mesures publicitaires et flux intégrés. Conservation chat/contexte écran/recherches et IA externe de Botvinnik distinctes du MCP public. Rétention connecteur inconnue ; suppression compte distincte de résiliation, données légales/sauvegardes possibles.",
+          "aliases": "tournois échecs regarder parties notation résultats rondes rejouer partie"
+        },
+        "es": {
+          "description": "Búsqueda solo lectura de torneos de ajedrez, partidas en curso/pasadas, rondas, resultados y notación; ver/reproducir en página ChessEver.",
+          "conditions": "Flujos pueden estar retrasados/incompletos; líderes registrados no necesariamente clasificación final oficial. Jugar en chat, buscar rivales y análisis IA de nivel no descritos. Regiones, login, precios y niveles de pago sin verificar.",
+          "data": "Política general 29 octubre: registro, partidas/torneos vistos, dispositivos, identificadores de pago, publicidad y transmisiones insertadas. Retención chat/contexto pantalla/búsquedas y IA externa de Botvinnik distinta de MCP público. Retención conector desconocida; borrar cuenta distinto de cancelar suscripción, datos legales/copias pueden persistir.",
+          "aliases": "ver torneos ajedrez notación partidas resultados rondas reproducir partidas"
+        },
+        "de": {
+          "description": "Schachturniere weltweit, laufende/vergangene Partien, Runden, Ergebnisse und Notation nur lesend suchen; auf ChessEver-Partieseite ansehen/nachspielen.",
+          "conditions": "Feeds können verspätet/unvollständig sein; erfasste Spitzenplätze nicht zwingend offizielle Endstände. Chat-Partien, Gegnersuche und KI-Spielstärkenanalyse nicht angegeben. Regionen, Anmeldung, Preise/Bezahlstufen ungeprüft.",
+          "data": "Allgemeine Richtlinie 29. Oktober: Registrierung, gesehene Partien/Turniere, Geräte, Zahlungskennungen, Werbemessung und eingebettete Streams. Haupt-App-KI Botvinniks Chat-/Bildschirm-/Suchspeicherung und externe KI getrennt vom öffentlichen MCP. Connector-Aufbewahrung unbekannt; Kontolöschung ≠ Abokündigung, gesetzliche/Backup-Reste möglich.",
+          "aliases": "Schachturniere beobachten Partienotation Schachergebnisse Runden Partien nachspielen"
+        },
+        "pt": {
+          "description": "Busca somente leitura de torneios de xadrez, partidas atuais/passadas, rodadas, resultados e notação; ver/reproduzir na página ChessEver.",
+          "conditions": "Transmissões podem atrasar/faltar; líderes registrados não necessariamente classificação final oficial. Jogar no chat, achar adversários e análise IA de nível não descritos. Regiões, login, preços e níveis pagos não verificados.",
+          "data": "Política geral 29 outubro: cadastro, partidas/torneios vistos, dispositivos, identificadores pagamento, métricas publicidade e transmissões incorporadas. Retenção chat/contexto tela/buscas e IA externa de Botvinnik distinta do MCP público. Retenção conector desconhecida; excluir conta diferente de cancelar assinatura, dados legais/backups podem permanecer.",
+          "aliases": "ver torneios xadrez notação partidas resultados rodadas reproduzir partida"
+        },
+        "zh": {
+          "description": "只读搜索世界国际象棋赛事、进行中及历史对局、轮次、结果及棋谱，在ChessEver对局页观看或复盘。",
+          "conditions": "信息流可能延迟不完整；记录领先者不一定是认证最终名次。未注明聊天内对弈、找对手及AI棋力分析。观看地区、登录、费用及付费范围未核实。",
+          "data": "10月29日通用政策涉及注册、观看对局赛事、设备、支付标识、广告计量及嵌入直播。本体AI Botvinnik保存聊天、屏幕上下文、搜索及外部AI处理与公开MCP不同。连接专属保留未知；注销不同于取消订阅，法定及备份可能残留。",
+          "aliases": "国际象棋赛事观战 棋谱搜索 棋赛结果 轮次 对局复盘"
+        },
+        "ko": {
+          "description": "세계 체스 대회, 진행·과거 대국, 라운드·결과·기보를 읽기 전용으로 검색하고 ChessEver 대국 페이지에서 관전·재현한다.",
+          "conditions": "피드 지연·누락 가능, 기록 순위가 공인 최종 순위는 아닐 수 있다. 채팅 대국, 상대 찾기, AI 기력 분석은 카드 미기재. 시청 지역·인증·요금·유료 범위 미검증.",
+          "data": "10/29 일반 정책은 등록, 열람 대국·대회, 기기, 결제 식별자, 광고 계측·삽입 스트림을 다룬다. 본체 AI Botvinnik 대화·화면 맥락·검색 저장 및 외부 AI 처리와 공개 MCP는 별개. 연동 보관 불명, 탈퇴와 구독 해지 별개, 법정·백업 잔류 가능.",
+          "aliases": "체스 대회 관전 기보 검색 체스 결과 라운드 대국 재현"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/miney": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/miney",
+      "observation_type": "source_url_observation",
+      "name": "Miney",
+      "provider": "soli.blue",
+      "version": "1.1.1",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/miney?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_742_2026-12-14.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/miney?search=a&locale=id-ID",
+          "version": "1.1.1"
+        },
+        {
+          "path": "inventory/plugin_details/miney_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.1.1",
+          "provider": "soli.blue"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2519_2026-12-27.json",
+          "roster_id": "atlas-pdf-entertainment-p03r11",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://miney.soli.blue/terms",
+        "https://miney.soli.blue/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p03r11",
+        "name": "Miney",
+        "position": 2492,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "会話内の架空マインスイーパー。初手と隣接マス安全、旗・開封、6×6・地雷4から6×9・16のExpert、Lv24以降Expert、敗北時同レベル再挑戦。タッチ・キー・明暗テーマ、ランダム盤面で推測必要な場合。",
+          "conditions": "ゲストは同じブラウザーの各ウィジェット。初回後の任意ログインで端末間続行、既存アカウント盤面を上書きせずゲストと別。支払・賭け・賞品なし。対応端末・実動作未確認。",
+          "data": "ブラウザー鍵ハッシュまたはサイト限定IDをキーにCloudflare D1へ現盤面・進捗と直近最大32操作IDを保存、全操作履歴なし。チャットへ見える盤面/進捗のみ、隠し地雷は含めない。切断≠盤面削除、リセット置換と削除依頼別。90日は許可期限で盤面保持期限ではない。",
+          "aliases": "マインスイーパー 地雷パズル ゲスト保存 キーボード操作 明暗テーマ"
+        },
+        "en": {
+          "description": "Fictional Minesweeper in chat. First cell and neighbors safe, flags/opening, from 6×6 with 4 mines to 6×9 with 16 Expert; level 24+ Expert, retry same level on loss. Touch/key and light/dark themes; random boards may require guessing.",
+          "conditions": "Guest saves per widget in same browser. Optional sign-in after first game for cross-device continuation, guest separate without overwriting existing account board. No payments, wagers or prizes. Devices/operation unverified.",
+          "data": "Cloudflare D1 keyed by browser-key hash or site-specific ID stores current board/progress and up to 32 recent operation IDs, not full action history. Chat receives visible board/progress only, not hidden mines. Disconnect does not delete board; reset replacement and deletion request distinct. 90 days is access-grant expiry, not board retention.",
+          "aliases": "Minesweeper mine puzzle guest saves keyboard controls light dark theme"
+        },
+        "eo": {
+          "description": "Fikcia Minesweeper en babilo. Unua ĉelo kaj najbaroj sekuraj, flagoj/malfermo, de 6×6 kun 4 minoj al Expert 6×9 kun 16; nivelo 24+ Expert, post malvenko reprovi saman nivelon. Tuŝo/klavo kaj hela/malhela temo; hazarda tabulo povas postuli divenon.",
+          "conditions": "Gastaj konservadoj laŭ fenestraĵo en sama retumilo. Laŭvola ensaluto post unua ludo por daŭrigi trans aparatoj, gasto aparta sen superskribi konttabulon. Neniuj pagoj, vetoj aŭ premioj. Aparatoj/funkciado nekontrolitaj.",
+          "data": "Cloudflare D1 laŭ retumilŝlosila haketo aŭ reteja ID konservas nunan tabulon/progreson kaj ĝis 32 lastajn ag-ID-ojn, ne tutan aghistorion. Babilo ricevas videblan tabulon/progreson, ne kaŝitajn minojn. Malkonekto ne forigas tabulon; restariga anstataŭigo aparta de forigpeto. 90 tagoj estas alirpermesa fino, ne tabulkonservado.",
+          "aliases": "Minesweeper minenigmo gastkonservado klavarregiloj hela malhela temo"
+        },
+        "fr": {
+          "description": "Démineur fictif dans le chat. Première case/voisines sûres, drapeaux/ouverture, 6×6 avec 4 mines à Expert 6×9 avec 16 ; niveau 24+ Expert, retenter même niveau après défaite. Toucher/clavier, thèmes clair/sombre, grilles aléatoires parfois à deviner.",
+          "conditions": "Invité sauvegarde par widget dans même navigateur. Connexion facultative après première partie pour continuité multi-appareil, invité séparé sans écraser plateau compte. Pas paiement, mise, gain. Appareils/fonctionnement non vérifiés.",
+          "data": "Cloudflare D1, clé empreinte navigateur ou ID site, conserve plateau actuel/progrès et jusqu’à 32 ID d’actions récentes, pas historique complet. Chat reçoit seulement plateau visible/progrès, pas mines cachées. Déconnexion ne supprime pas plateau ; réinitialisation/remplacement distinct de demande de suppression. 90 j = expiration autorisation, pas rétention plateau.",
+          "aliases": "démineur puzzle mines sauvegarde invité clavier thème clair sombre"
+        },
+        "es": {
+          "description": "Buscaminas ficticio en chat. Primera casilla y vecinas seguras, banderas/apertura, 6×6 con 4 minas a experto 6×9 con 16; nivel 24+ experto, repetir nivel al perder. Táctil/teclado, claro/oscuro y tableros aleatorios que pueden requerir adivinar.",
+          "conditions": "Invitado guarda por widget en mismo navegador. Login opcional tras primera partida para continuar entre dispositivos, invitado separado sin sobrescribir tablero cuenta. Sin pagos, apuestas ni premios. Dispositivos/funcionamiento sin verificar.",
+          "data": "Cloudflare D1 con hash clave navegador o ID sitio guarda tablero/progreso y hasta 32 ID de acciones recientes, no historial completo. Chat solo ve tablero visible/progreso, no minas ocultas. Desconectar no borra tablero; reinicio/reemplazo distinto de solicitar borrado. 90 días es vigencia del permiso, no retención tablero.",
+          "aliases": "buscaminas puzzle minas guardado invitado teclado tema claro oscuro"
+        },
+        "de": {
+          "description": "Fiktives Minesweeper im Chat. Erstes Feld/Nachbarn sicher, Flaggen/Aufdecken, 6×6 mit 4 Minen bis Expert 6×9 mit 16; Level 24+ Expert, bei Niederlage gleiche Stufe erneut. Touch/Tasten, Hell/Dunkel, Zufallsfelder ggf. Raten nötig.",
+          "conditions": "Gast je Widget im selben Browser. Optionale Anmeldung nach erster Partie für Gerätewechsel, Gast separat ohne Kontospielfeld zu überschreiben. Keine Zahlungen, Wetten, Preise. Geräte/Funktion ungeprüft.",
+          "data": "Cloudflare D1 mit Browserschlüsselhash oder Site-ID speichert aktuelles Feld/Fortschritt und bis 32 jüngste Aktions-IDs, nicht vollständigen Verlauf. Chat nur sichtbares Feld/Fortschritt, keine versteckten Minen. Trennen löscht Feld nicht; Reset/Ersatz und Löschanfrage separat. 90 Tage Zugriffsablauf, keine Feldaufbewahrung.",
+          "aliases": "Minesweeper Minenrätsel Gastspeicher Tastatur Hell Dunkel"
+        },
+        "pt": {
+          "description": "Campo minado fictício no chat. Primeira célula/vizinhas seguras, bandeiras/abertura, 6×6 com 4 minas a Expert 6×9 com 16; nível 24+ Expert, repetir nível ao perder. Toque/teclado, claro/escuro, tabuleiros aleatórios podem exigir palpite.",
+          "conditions": "Convidado por widget no mesmo navegador. Login opcional após primeiro jogo para continuar entre dispositivos, convidado separado sem sobrescrever tabuleiro conta. Sem pagamentos, apostas, prêmios. Dispositivos/funcionamento não verificados.",
+          "data": "Cloudflare D1 com hash chave navegador ou ID site guarda tabuleiro/progresso e até 32 IDs de ações recentes, não histórico completo. Chat recebe só tabuleiro visível/progresso, não minas ocultas. Desconectar não apaga tabuleiro; reiniciar/substituir distinto pedir exclusão. 90 dias é validade da autorização, não retenção tabuleiro.",
+          "aliases": "campo minado puzzle minas salvamento convidado teclado tema claro escuro"
+        },
+        "zh": {
+          "description": "聊天内虚构扫雷。首格及邻格安全，插旗和开格，从6×6四雷至6×9十六雷专家级，24级后专家，失败重试同级。触摸键盘、明暗主题，随机盘面可能要猜测。",
+          "conditions": "访客按同浏览器组件保存。首次后可选择登录跨设备继续，访客与账号盘面分开不覆盖。无支付、投注或奖品。设备实际运行未核实。",
+          "data": "以浏览器密钥哈希或站点限定ID为键在Cloudflare D1保存当前盘面进度和最近最多32操作ID，不保存全部操作史。聊天仅接收可见盘面进度，不含隐藏雷。断开不删除盘面；重置替换与删除请求不同。90天是授权期限非盘面保留期。",
+          "aliases": "扫雷 地雷谜题 访客存档 键盘操作 明暗主题"
+        },
+        "ko": {
+          "description": "대화 내 가상 지뢰찾기. 첫 칸·인접 칸 안전, 깃발·열기, 6×6 지뢰4개부터 6×9 지뢰16개 Expert, 레벨24 이후 Expert, 패배 시 같은 레벨 재도전. 터치·키보드·명암 테마, 무작위 판은 추측 필요 가능.",
+          "conditions": "게스트는 같은 브라우저 각 위젯. 첫 게임 후 선택 로그인으로 기기 간 계속, 기존 계정 판 덮어쓰지 않고 게스트 별개. 결제·베팅·상품 없음. 기기·작동 미확인.",
+          "data": "브라우저 키 해시 또는 사이트 한정 ID로 Cloudflare D1에 현재 판·진행률·최근 최대32개 조작 ID 저장, 전체 조작 기록 없음. 채팅엔 보이는 판·진행만, 숨은 지뢰 제외. 연결 해제≠판 삭제, 리셋 교체와 삭제 요청 별개. 90일은 권한 만료이지 판 보관 기간 아님.",
+          "aliases": "지뢰찾기 퍼즐 게스트 저장 키보드 조작 밝은 어두운 테마"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/authority-astrology": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/authority-astrology",
+      "observation_type": "source_url_observation",
+      "name": "Authority Astrology",
+      "provider": "Authority Astrology",
+      "version": "0.1.1",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/authority-astrology",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2121_2026-12-24.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/authority-astrology",
+          "version": "0.1.1"
+        },
+        {
+          "path": "inventory/plugin_details/authority-astrology_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "0.1.1",
+          "provider": "Authority Astrology"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://authorityastrology.com/privacy-policy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p03r14",
+        "name": "Authority Astrology",
+        "position": 2495,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Swiss Ephemerisで出生・比較・トランジット・進行・回帰・移転等の生チャート、惑星位置・ハウス・関係角・時期・計算根拠を返す。出生時刻不確実性を残しページ分割で結果、LocationIQ地名候補。",
+          "conditions": "アカウントなし計算、接続許可で保存人物・新規生チャートの保存取得。旧形式除外、GPS不要、曖昧地名確認。解釈・採点は接続先LLMであり本体有料解釈とは別。料金・計算精度未検証。",
+          "data": "10/23追補：出生入力計算し生結果返却、地名検索に氏名/生年月日なし。匿名結果リンク所持者はアクセス可、暗号化メモリ最大15分・再起動消去。本人希望時のみ暗号化永続保存、削除/退会まで。メタログ最大90日（出生入力・結果・プロンプトなし）、広告提供なし。解除≠既送データ消去。",
+          "aliases": "占星術 生チャート 天体位置 Swiss Ephemeris トランジット 出生図 計算根拠"
+        },
+        "en": {
+          "description": "Returns raw charts for birth, comparison, transit, progression, return, relocation and more using Swiss Ephemeris: positions, houses, aspects, timing and calculation sources. Retains birth-time uncertainty, paginated results and LocationIQ location candidates.",
+          "conditions": "Calculate without account; authorized connection saves/retrieves saved people/new raw charts. Legacy formats excluded, no GPS, ambiguous place clarified. Interpretation/scoring by connected LLM, separate from paid main-site readings. Fees/calculation accuracy unverified.",
+          "data": "Oct 23 supplement: birth input calculated and raw result returned; location lookup without name/date of birth. Anonymous result link holders can access; encrypted memory up to 15 minutes, erased on restart. Encrypted persistent save only on request until deletion/account closure. Meta logs up to 90 days without birth inputs/results/prompts, no ad sharing. Disconnect does not erase already sent data.",
+          "aliases": "astrology raw chart planetary positions Swiss Ephemeris transits birth chart calculation sources"
+        },
+        "eo": {
+          "description": "Redonas krudajn mapojn por naskiĝo, komparo, transiro, progreso, reveno, translokiĝo ktp per Swiss Ephemeris: pozicioj, domoj, aspektoj, tempo kaj kalkulfontoj. Konservas naskiĝtempan necertecon, paĝigitajn rezultojn kaj LocationIQ-lokkandidatojn.",
+          "conditions": "Kalkuli sen konto; rajtigita konekto konservas/retrovas konservitajn personojn/novajn krudajn mapojn. Malnovaj formatoj ekskluditaj, GPS ne bezonata, ambiguaj lokoj klarigitaj. Interpreto/poentado de konektita LLM, aparte de pagaj ĉefreteja legaĵoj. Prezoj/kalkulprecizeco nekontrolitaj.",
+          "data": "Suplemento 23 oktobro: naskiĝenigo kalkulata kaj kruda rezulto redonata; lokserĉo sen nomo/naskiĝdato. Anonimaj rezultligilhavantoj povas aliri; ĉifrita memoro ĝis 15 minutoj, forigita ĉe restartigo. Ĉifrita daŭra konservado nur laŭ peto ĝis forigo/kontfermo. Metaprotokoloj ĝis 90 tagoj sen naskiĝenigoj/rezultoj/promptoj, neniu reklama kundivido. Malkonekto ne forviŝas jam senditajn datumojn.",
+          "aliases": "astrologio kruda mapo planedpozicioj Swiss Ephemeris transiroj naskiĝmapo kalkulfontoj"
+        },
+        "fr": {
+          "description": "Renvoie thèmes bruts natals, comparatifs, transits, progressions, retours, relocalisation etc. via Swiss Ephemeris : positions, maisons, aspects, timing et sources. Incertitude heure natale conservée, résultats paginés et candidats lieux LocationIQ.",
+          "conditions": "Calcul sans compte ; connexion autorisée pour personnes sauvegardées/nouveaux thèmes bruts. Anciens formats exclus, pas GPS, ambiguïtés de lieux clarifiées. Interprétation/score par LLM connecté, distinct des lectures payantes du site. Prix/précision non vérifiés.",
+          "data": "Supplément 23 octobre : données natales calculées et résultat brut renvoyé, recherche lieu sans nom/date de naissance. Lien anonyme accessible à son détenteur ; mémoire chiffrée jusqu’à 15 min, effacée au redémarrage. Stockage chiffré durable sur demande jusqu’à suppression/fermeture. Métalogs max 90 j sans données natales/résultats/prompts, pas partage publicitaire. Déconnexion n’efface pas données déjà transmises.",
+          "aliases": "astrologie thème brut positions planètes Swiss Ephemeris transits thème natal sources calcul"
+        },
+        "es": {
+          "description": "Devuelve cartas brutas natales, comparación, tránsitos, progresiones, retornos, reubicación etc. mediante Swiss Ephemeris: posiciones, casas, aspectos, tiempos y fuentes. Conserva incertidumbre horaria, resultados paginados y lugares LocationIQ.",
+          "conditions": "Cálculo sin cuenta; conexión autorizada para guardar/recuperar personas y cartas brutas. Formatos antiguos excluidos, sin GPS, aclara lugares ambiguos. Interpretación/puntuación por LLM conectado, distinto de lecturas de pago del sitio. Precios/precisión sin verificar.",
+          "data": "Suplemento 23 octubre: calcula datos natales y devuelve resultado bruto, busca lugar sin nombre/fecha nacimiento. Poseedores enlace anónimo pueden acceder; memoria cifrada hasta 15 min, borrada al reiniciar. Persistencia cifrada solo a petición hasta borrado/cierre. Metadatos logs hasta 90 días sin entradas/resultados/prompts, sin publicidad compartida. Desconectar no borra datos ya enviados.",
+          "aliases": "astrología carta bruta posiciones planetas Swiss Ephemeris tránsitos carta natal fuentes cálculo"
+        },
+        "de": {
+          "description": "Rohhoroskope für Geburt, Vergleich, Transite, Progression, Rückkehr, Umzug usw. mit Swiss Ephemeris: Positionen, Häuser, Aspekte, Zeitpunkte und Quellen. Geburtszeitunsicherheit, paginierte Ergebnisse und LocationIQ-Ortskandidaten.",
+          "conditions": "Berechnung ohne Konto; berechtigte Verbindung für gespeicherte Personen/neue Rohkarten. Altformate ausgeschlossen, kein GPS, unklare Orte klären. Deutung/Bewertung durch verbundenes LLM, getrennt von bezahlter Website-Deutung. Preise/Genauigkeit ungeprüft.",
+          "data": "Nachtrag 23. Oktober: Geburtseingaben berechnet, Rohresultat zurück; Ortssuche ohne Name/Geburtsdatum. Anonymer Ergebnislink für Linkinhaber; verschlüsselter Speicher bis 15 Min., Neustart löscht. Dauerhaft verschlüsselt nur auf Wunsch bis Löschung/Kontoschluss. Metadatenlogs bis 90 Tage ohne Geburtseingaben/Ergebnisse/Prompts, keine Werbeweitergabe. Trennen löscht gesendete Daten nicht.",
+          "aliases": "Astrologie Rohhoroskop Planetenpositionen Swiss Ephemeris Transite Geburtshoroskop Berechnungsquellen"
+        },
+        "pt": {
+          "description": "Retorna mapas brutos natais, comparações, trânsitos, progressões, retornos, relocação etc. via Swiss Ephemeris: posições, casas, aspectos, tempos e fontes. Mantém incerteza de hora, resultados paginados e locais LocationIQ.",
+          "conditions": "Cálculo sem conta; conexão autorizada para salvar/recuperar pessoas e mapas brutos novos. Formatos antigos excluídos, sem GPS, esclarece locais ambíguos. Interpretação/pontuação por LLM conectado, distinta de leituras pagas no site. Preços/precisão não verificados.",
+          "data": "Adendo 23 outubro: calcula dados natais e retorna bruto, busca local sem nome/data de nascimento. Detentores link anônimo acessam; memória criptografada até 15 min, apagada ao reiniciar. Persistência criptografada só a pedido até exclusão/encerrar conta. Metadados logs até 90 dias sem entradas/resultados/prompts, sem compartilhamento publicitário. Desconectar não apaga dados já enviados.",
+          "aliases": "astrologia mapa bruto posições planetas Swiss Ephemeris trânsitos mapa natal fontes cálculo"
+        },
+        "zh": {
+          "description": "使用Swiss Ephemeris返回出生、比较、过境、推运、回归、迁移等原始星图，行星位置、宫位、相位、时间及计算依据。保留出生时刻不确定性，分页结果和LocationIQ地点候选。",
+          "conditions": "无需账号计算，连接授权后保存读取已存人物或新原始图。排除旧格式，无需GPS，歧义地名需确认。解释评分由连接LLM负责，与主站付费解读不同。费用计算准确性未核实。",
+          "data": "10月23日补充：计算出生输入返回原始结果；地点搜索无姓名生日。匿名结果链接持有者可访问；加密内存最多15分钟，重启清除。仅本人请求时加密持久保存至删除注销。元日志最多90天不含出生输入结果提示，不向广告方共享。断开不删除已传输数据。",
+          "aliases": "占星 原始星图 行星位置 Swiss Ephemeris 过境 出生图 计算依据"
+        },
+        "ko": {
+          "description": "Swiss Ephemeris로 출생·비교·트랜싯·진행·회귀·이전 등의 원시 차트, 행성 위치·하우스·각·시기·계산 근거를 반환한다. 출생 시각 불확실성 보존, 페이지 분할, LocationIQ 장소 후보.",
+          "conditions": "계정 없이 계산, 연결 허가 후 저장 인물·새 원시 차트 저장/조회. 구형 형식 제외, GPS 불필요, 모호한 지명 확인. 해석·점수는 연결 LLM 담당, 본체 유료 해석 별개. 요금·계산 정확도 미검증.",
+          "data": "10/23 추가 정책: 출생 입력 계산 후 원시 결과 반환, 장소 검색에 이름·생년월일 없음. 익명 결과 링크 소지자 접근 가능, 암호화 메모리 최대15분·재시작 삭제. 본인 요청 시에만 암호화 영구 저장, 삭제·탈퇴까지. 메타 로그 최대90일(출생 입력·결과·프롬프트 없음), 광고 제공 없음. 해제는 이미 보낸 데이터 삭제 아님.",
+          "aliases": "점성술 원시 차트 행성 위치 Swiss Ephemeris 트랜싯 출생도 계산 근거"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/birth-oracle": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/birth-oracle",
+      "observation_type": "source_url_observation",
+      "name": "Birth Oracle",
+      "provider": "Vincent Tseng",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/birth-oracle",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2121_2026-12-24.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/birth-oracle",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/birth-oracle_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Vincent Tseng"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2501_2026-12-27.json",
+          "roster_id": "atlas-pdf-entertainment-p03r15",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://vcstseng.github.io/birth-oracle-site/privacy.html"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-entertainment-p03r15",
+        "name": "Birth Oracle",
+        "position": 2496,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "unique_exact_casefold_name_only"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "四柱推命（BaZi）と紫微斗数の決定的計算を対話の象徴的解釈と組み合わせ、命式の特徴、時期の解釈、二体系比較、読みの根拠を見る。",
+          "conditions": "読取専用。出生時刻省略で機能制限。計算と象徴的予測は別、実証的正確性は未検証で意思決定の根拠ではない。詳細条件、料金、認証、言語未確認。",
+          "data": "10/14専用方針：生年月日、任意出生時刻、性別、対象日等を処理、結果返却。利用者DB/永続ファイルに意図的に保存せずメモリ一時処理。Railway Trial記載ログ7日、プラン変更で変動、エラーに入力が含まれない保証なし。過去依頼が特定不能の場合あり。",
+          "aliases": "四柱推命 BaZi 紫微斗数 命式 二体系比較 象徴的解釈"
+        },
+        "en": {
+          "description": "Combines deterministic BaZi/Four Pillars and Zi Wei Dou Shu calculations with conversational symbolic interpretation: chart features, timing readings, comparison of systems and reasoning behind readings.",
+          "conditions": "Read-only. Missing birth time limits functions. Calculation differs from symbolic prediction; predictive accuracy unverified, not a decision basis. Detailed conditions, fees, authentication and languages unverified.",
+          "data": "Oct 14 dedicated policy: processes birth date, optional time, gender, target date etc., returns result. No intentional user-DB/persistent-file storage, temporary in-memory processing. Railway Trial stated logs seven days, may change with plan; errors not guaranteed free of inputs. Past individual requests may be unidentifiable.",
+          "aliases": "Four Pillars BaZi Zi Wei Dou Shu birth chart system comparison symbolic interpretation"
+        },
+        "eo": {
+          "description": "Kombinas determinismajn BaZi/kvar-kolonajn kaj Zi Wei Dou Shu-kalkulojn kun dialoga simbola interpreto: maptrajtoj, tempaj legaĵoj, sistemkomparo kaj interpretkialoj.",
+          "conditions": "Nurlega. Manka naskiĝtempo limigas funkciojn. Kalkulo malsamas de simbola prognozo; prognoza precizeco nekontrolita, ne decida bazo. Detalaj kondiĉoj, prezoj, aŭtentikigo kaj lingvoj nekontrolitaj.",
+          "data": "Speciala politiko 14 oktobro: prilaboras naskiĝdaton, laŭvolan tempon, sekson, celan daton ktp kaj redonas rezulton. Neniu intenca konservado en uzant-DB/daŭra dosiero, provizora enmemora prilaboro. Railway Trial priskribitaj protokoloj sep tagoj, povas ŝanĝiĝi laŭ plano; eraroj ne garantiite sen enigoj. Pasintaj individuaj petoj eble ne identigeblaj.",
+          "aliases": "kvar kolonoj BaZi Zi Wei Dou Shu naskiĝmapo sistemkomparo simbola interpreto"
+        },
+        "fr": {
+          "description": "Combine calculs déterministes BaZi/quatre piliers et Zi Wei Dou Shu avec interprétation symbolique dialoguée : traits du thème, périodes, comparaison des systèmes et raisons des lectures.",
+          "conditions": "Lecture seule. Heure natale manquante limite les fonctions. Calcul distinct de prédiction symbolique ; précision prédictive non vérifiée, pas base de décision. Conditions détaillées, prix, authentification et langues non vérifiés.",
+          "data": "Politique dédiée 14 octobre : traite date de naissance, heure facultative, sexe, date cible etc., renvoie résultat. Pas de stockage intentionnel base utilisateur/fichier durable, mémoire temporaire. Logs Railway Trial annoncés 7 jours, variables selon forfait ; absence d’entrées dans erreurs non garantie. Demandes passées individuelles parfois non identifiables.",
+          "aliases": "quatre piliers BaZi Zi Wei Dou Shu thème natal comparaison systèmes interprétation symbolique"
+        },
+        "es": {
+          "description": "Combina cálculos deterministas BaZi/cuatro pilares y Zi Wei Dou Shu con interpretación simbólica conversacional: rasgos, tiempos, comparación de sistemas y razones de lectura.",
+          "conditions": "Solo lectura. Omitir hora natal limita funciones. Cálculo distinto de predicción simbólica; precisión predictiva no verificada, no base de decisión. Condiciones, precios, autenticación e idiomas sin verificar.",
+          "data": "Política específica 14 octubre: procesa nacimiento, hora opcional, sexo, fecha objetivo etc. y devuelve resultado. Sin almacenamiento intencional en DB usuario/archivo persistente, procesamiento memoria temporal. Logs Railway Trial indicados siete días, variables por plan; no se garantiza ausencia de entradas en errores. Solicitudes anteriores individuales pueden no identificarse.",
+          "aliases": "cuatro pilares BaZi Zi Wei Dou Shu carta natal comparar sistemas interpretación simbólica"
+        },
+        "de": {
+          "description": "Deterministische BaZi-/Vier-Säulen- und Zi-Wei-Dou-Shu-Berechnungen mit symbolischer Dialogdeutung: Kartenmerkmale, Zeitdeutungen, Systemvergleich und Begründungen.",
+          "conditions": "Nur lesend. Fehlende Geburtszeit schränkt Funktionen ein. Berechnung anders als symbolische Vorhersage; Vorhersagegenauigkeit ungeprüft, keine Entscheidungsgrundlage. Detailbedingungen, Preise, Anmeldung und Sprachen ungeprüft.",
+          "data": "Spezifische Richtlinie 14. Oktober: Geburtsdatum, optionale Zeit, Geschlecht, Zieldatum usw. verarbeitet, Ergebnis zurück. Keine absichtliche Nutzer-DB-/Dauerspeicherung, temporärer Speicher. Railway-Trial-Logs laut Angabe sieben Tage, planabhängig; Fehler können Eingaben enthalten. Einzelne frühere Anfragen ggf. nicht identifizierbar.",
+          "aliases": "Vier Säulen BaZi Zi Wei Dou Shu Geburtshoroskop Systemvergleich symbolische Deutung"
+        },
+        "pt": {
+          "description": "Combina cálculos determinísticos BaZi/quatro pilares e Zi Wei Dou Shu com interpretação simbólica por diálogo: características, tempos, comparação de sistemas e razões de leitura.",
+          "conditions": "Somente leitura. Omitir hora natal limita funções. Cálculo distinto de previsão simbólica; precisão preditiva não verificada, não base de decisão. Condições, preços, autenticação e idiomas não verificados.",
+          "data": "Política específica 14 outubro: processa nascimento, hora opcional, sexo, data alvo etc. e retorna resultado. Sem armazenamento intencional em banco usuário/arquivo persistente, processamento temporário memória. Logs Railway Trial indicados sete dias, variam por plano; não garante entradas ausentes em erros. Solicitações passadas individuais podem não ser identificáveis.",
+          "aliases": "quatro pilares BaZi Zi Wei Dou Shu mapa natal comparar sistemas interpretação simbólica"
+        },
+        "zh": {
+          "description": "结合四柱八字与紫微斗数确定性计算及对话象征解释，查看命盘特征、时间解读、两体系比较与解读依据。",
+          "conditions": "只读。省略出生时刻限制功能。计算与象征预测不同，预测实证准确性未核实，不作决策依据。详细条件、费用、认证、语言未核实。",
+          "data": "10月14日专用政策：处理出生日期、可选时间、性别、目标日期等并返回结果。不主动保存用户数据库或持久文件，内存暂时处理。Railway Trial所述日志7天，随套餐变化；不保证错误不含输入。可能无法定位个人历史请求。",
+          "aliases": "四柱八字 紫微斗数 命盘 两体系比较 象征解释"
+        },
+        "ko": {
+          "description": "사주명리(BaZi)와 자미두수의 결정적 계산을 대화의 상징 해석과 결합해 명식 특징, 시기 해석, 두 체계 비교 및 근거를 본다.",
+          "conditions": "읽기 전용. 출생 시각 생략 시 기능 제한. 계산과 상징 예측은 별개, 예측의 실증 정확도 미검증, 결정 근거 아님. 세부 조건·요금·인증·언어 미확인.",
+          "data": "10/14 전용 정책: 생년월일·선택 출생 시각·성별·대상 날짜 등을 처리하고 결과 반환. 이용자 DB·영속 파일 의도적 저장 없음, 메모리 일시 처리. Railway Trial 명시 로그 7일, 플랜에 따라 변경, 오류에 입력 미포함 보장 없음. 개별 과거 요청 특정 불가 가능.",
+          "aliases": "사주 BaZi 자미두수 명식 두 체계 비교 상징 해석"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を2497行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
