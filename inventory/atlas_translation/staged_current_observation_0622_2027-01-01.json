@@ -1,0 +1,624 @@
+{
+  "schema_version": 1,
+  "batch": 622,
+  "created_at_jst": "2027-01-01T09:02:14.000+09:00",
+  "research_parent": "c6b57226cc530e57bc2474480113522a9ab17d67",
+  "roster_baseline": "4048a0e342d67f3fb705db2f4a6aab4017550dc0",
+  "purpose": "独立した名称URL本文観測の9言語翻訳・用途語。現行固定IDと旧名簿本人性未確定のため表示・自動統合対象外。",
+  "languages": [
+    "ja",
+    "en",
+    "eo",
+    "fr",
+    "es",
+    "de",
+    "pt",
+    "zh",
+    "ko"
+  ],
+  "locale_fields": [
+    "description",
+    "conditions",
+    "data",
+    "aliases"
+  ],
+  "general_notice_locales": {
+    "ja": "接続時に関連会話やメモリを共有する場合があるというOpenAIの一般注意。個別連携での実際の送信範囲は未検証。",
+    "en": "OpenAI's general notice says relevant conversations or memory may be shared when connecting. Actual sharing by this integration is unverified.",
+    "eo": "La ĝenerala averto de OpenAI diras, ke koncernaj konversacioj aŭ memoro povas esti kundividataj dum konekto. Efektiva kundivido per ĉi tiu integriĝo estas nekontrolita.",
+    "fr": "L'avis général d'OpenAI indique que des conversations pertinentes ou la mémoire peuvent être partagées lors de la connexion. Le partage réel de cette intégration n'a pas été vérifié.",
+    "es": "El aviso general de OpenAI indica que pueden compartirse conversaciones relevantes o memoria al conectar. No se ha verificado el intercambio real de esta integración.",
+    "de": "Der allgemeine Hinweis von OpenAI besagt, dass beim Verbinden relevante Gespräche oder Erinnerungen geteilt werden können. Die tatsächliche Weitergabe dieser Integration ist ungeprüft.",
+    "pt": "O aviso geral da OpenAI indica que conversas relevantes ou memória podem ser partilhadas ao ligar. A partilha efetiva desta integração não foi verificada.",
+    "zh": "OpenAI 的一般提示称，连接时可能共享相关对话或记忆。此集成的实际共享范围尚未核实。",
+    "ko": "OpenAI의 일반 안내는 연결 시 관련 대화나 메모리를 공유할 수 있다고 설명한다. 해당 연동의 실제 공유는 미확인이다."
+  },
+  "notes_ja": [
+    "全体監査0500の名称URL候補932件キュー。保存済み公式本文、旧詳細と品質確認を照合。固定IDを付与せず、独立URL観測として別保存。",
+    "Magnos出力済ファイルと直接接続、Drivetrain取得と書戻し未確認、Premiss模擬と実取引、イタリア投資税制試算と助言、Prop Trading IntelligenceのCC BYデータ範囲とカード本文を区別。"
+  ],
+  "counts": {
+    "new_observed_fixed_ids": 0,
+    "new_source_url_observations": 5,
+    "new_staged_locale_records": 45,
+    "website_integrated_rows": 0,
+    "source_body_reread": 0,
+    "native_reviewed": 0
+  },
+  "records": {
+    "https://chatgpt.com/plugins/magnos": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/magnos",
+      "observation_type": "source_url_observation",
+      "name": "Magnos",
+      "provider": "Magnos AI Inc.",
+      "version": "0.1.0",
+      "source_language": "en",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/magnos?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_728_2026-12-14.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/magnos?search=a&locale=id-ID",
+          "version": "0.1.0"
+        },
+        {
+          "path": "inventory/plugin_details/magnos_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "0.1.0",
+          "provider": "Magnos AI Inc."
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-magnos",
+        "name": "Magnos",
+        "position": 1575,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "試算表、台帳、銀行明細、予算、CRM、購読の出力ファイルから月次決算・照合・予実差、Excelモデル、ARR/継続率、データ概要、会議資料・HTMLを作るSkill。コードで計算・ファイル照合と説明。",
+          "conditions": "利用者提供ファイルが入力。精度、直接の口座接続、会計データ書戻し、料金・ファイル上限・地域未確認。",
+          "data": "専用規約・方針リンク空欄。同名に近い一般法務ページを同一視しない。財務ファイル送信・保存・第三者共有不明。",
+          "aliases": "月次決算、銀行照合、予実差分析、Excel財務モデル、ARR継続率"
+        },
+        "en": {
+          "description": "Skill creating month-end closing, reconciliations, variance analysis, Excel models, ARR/retention, data summaries, meeting material and HTML from trial balance, ledger, bank, budget, CRM and subscription exports. Claims code-based calculation and file reconciliation.",
+          "conditions": "User-supplied exports. Accuracy, direct account connection, accounting writeback, price, file limits and regions unverified.",
+          "data": "Dedicated terms/privacy links blank. Similar-name general legal pages not established as this listing. Transmission, storage and third-party sharing of financial files unknown.",
+          "aliases": "month end close, bank reconciliation, budget actual variance, Excel financial model, ARR retention"
+        },
+        "eo": {
+          "description": "Kapablo krei monatan fermon, repacigojn, devianalizon, Excel-modelojn, ARR/retenon, datumresumojn, kunvenmaterialojn kaj HTML el provbilanco, ĉeflibro, banko, buĝeto, CRM kaj abonaj eksportaĵoj. Asertas kodajn kalkulojn kaj dosierkomparon.",
+          "conditions": "Uzantliveritaj eksportaĵoj. Precizeco, rekta kontkonekto, kontada reskribo, prezo, dosierlimoj kaj regionoj nekonfirmitaj.",
+          "data": "Apartaj kondiĉaj/privatecaj ligiloj malplenaj. Similnomaj juraj paĝoj ne konfirmitaj kiel ĉi tiu listigo. Sendo, konservado kaj tria kunhavigo de financaj dosieroj nekonataj.",
+          "aliases": "monata fermo, bankrepacigo, buĝeta devianalizo, Excel financmodelo, ARR reteno"
+        },
+        "fr": {
+          "description": "Skill créant clôture mensuelle, rapprochements, écarts budget/réel, modèles Excel, ARR/fidélisation, synthèses, supports réunion et HTML depuis exports balance, grand livre, banque, budget, CRM, abonnements. Calcul par code et rapprochement fichiers revendiqués.",
+          "conditions": "Exports fournis par utilisateur. Précision, connexion directe compte, écriture comptable, prix, limites fichiers et régions non vérifiés.",
+          "data": "Liens dédiés conditions/confidentialité vides. Pages juridiques de noms proches non identifiées comme cette fiche. Transmission, stockage, partage tiers des fichiers financiers inconnus.",
+          "aliases": "clôture mensuelle, rapprochement bancaire, écarts budget réel, modèle financier Excel, ARR fidélisation"
+        },
+        "es": {
+          "description": "Skill que crea cierre mensual, conciliaciones, variaciones presupuesto/real, modelos Excel, ARR/retención, resúmenes, materiales reunión y HTML desde exportaciones balanza, libro, banco, presupuesto, CRM y suscripciones. Afirma calcular en código y cotejar archivos.",
+          "conditions": "Exportaciones aportadas por usuario. Exactitud, conexión directa, escritura contable, precio, límites archivos y regiones sin verificar.",
+          "data": "Enlaces dedicados términos/privacidad vacíos. Páginas legales de nombres similares no identificadas como esta ficha. Envío, almacenamiento y compartición terceros de archivos financieros desconocidos.",
+          "aliases": "cierre mensual, conciliación bancaria, diferencias presupuesto real, modelo financiero Excel, ARR retención"
+        },
+        "de": {
+          "description": "Skill für Monatsabschluss, Abstimmung, Budget-Ist-Abweichung, Excel-Modelle, ARR/Retention, Datenübersicht, Meetingunterlagen und HTML aus Probebilanz-, Hauptbuch-, Bank-, Budget-, CRM- und Aboexporten. Codebasierte Berechnung/Dateiabgleich laut Angabe.",
+          "conditions": "Nutzerexporte als Eingabe. Genauigkeit, direkte Kontoverbindung, Buchhaltungsrückschreiben, Preis, Dateilimits und Regionen ungeprüft.",
+          "data": "Eigene Bedingungen/Datenschutzlinks leer. Ähnlich benannte Rechtsseiten nicht als dieser Eintrag bestätigt. Übertragung, Speicherung und Drittweitergabe von Finanzdateien unbekannt.",
+          "aliases": "Monatsabschluss, Bankabstimmung, Budget-Ist-Abweichung, Excel-Finanzmodell, ARR Retention"
+        },
+        "pt": {
+          "description": "Skill que cria fechamento mensal, conciliações, variações orçamento/real, modelos Excel, ARR/retenção, resumos, materiais reunião e HTML de exportações balancete, razão, banco, orçamento, CRM e assinaturas. Alega cálculos em código e confronto arquivos.",
+          "conditions": "Exportações fornecidas pelo usuário. Precisão, conexão direta, escrita contábil, preço, limites arquivos e regiões não verificados.",
+          "data": "Links próprios termos/privacidade vazios. Páginas legais de nomes similares não confirmadas como esta ficha. Envio, armazenamento e compartilhamento terceiros de arquivos financeiros desconhecidos.",
+          "aliases": "fechamento mensal, conciliação bancária, variação orçamento real, modelo financeiro Excel, ARR retenção"
+        },
+        "zh": {
+          "description": "从试算表、总账、银行明细、预算、CRM、订阅导出文件生成月结、对账、预算实际差异、Excel模型、ARR留存率、数据概览、会议材料及HTML的Skill。声称通过代码计算并核对文件。",
+          "conditions": "用户提供导出文件。准确性、直接账户连接、会计回写、费用、文件上限及地区未验证。",
+          "data": "专用条款隐私链接空白。未确认类似名称法务页属此卡片。财务文件传输保存及第三方共享未知。",
+          "aliases": "月结，银行对账，预算实际差异，Excel财务模型，ARR留存率"
+        },
+        "ko": {
+          "description": "시산표·원장·은행 명세·예산·CRM·구독 내보내기로 월 결산·대사·예실차·Excel 모델·ARR/유지율·데이터 요약·회의자료·HTML 생성 Skill. 코드 계산·파일 대조 설명.",
+          "conditions": "사용자 제공 파일 입력. 정확성·직접 계좌 연결·회계 데이터 쓰기·가격·파일 한도·지역 미검증.",
+          "data": "전용 약관·정책 링크 공란. 유사 이름 법무 페이지 동일시 안 함. 재무 파일 전송·보관·제3자 공유 불명.",
+          "aliases": "월 결산, 은행 대사, 예산 실적 차이, Excel 재무 모델, ARR 유지율"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/drivetrain": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/drivetrain",
+      "observation_type": "source_url_observation",
+      "name": "Drivetrain",
+      "provider": "Drivetrain",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/drivetrain",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2164_2026-12-24.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/drivetrain",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/drivetrain_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Drivetrain"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2504_2026-12-27.json",
+          "roster_id": "atlas-pdf-drivetrain",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.drivetrain.ai/terms",
+        "https://www.drivetrain.ai/privacy-notice"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-drivetrain",
+        "name": "Drivetrain",
+        "position": 1580,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "Drivetrainの財務指標・分析軸・バージョン取得、傾向分析。月別ARRと計画比較、売上・粗利・営業費用/利益ダッシュボード例。",
+          "conditions": "取得/分析の説明。元データ更新やダッシュボード書込、契約、価格不明。生成分析と専門判断・検証別。一般規約2026-07-31改訂。",
+          "data": "一般方針は必要時入力/選択データをOpenAI/Anthropic/Google等AI委託先へ、契約で訓練制限、提供元自身の汎用モデル学習は書面承認なしに行わない。個人情報必要期間、Service DataはDPA/契約、AI委託先限定保持の場合。コネクタ期限不明。",
+          "aliases": "財務KPI取得、ARR計画比較、売上粗利、営業利益、財務ダッシュボード"
+        },
+        "en": {
+          "description": "Fetch Drivetrain financial metrics, dimensions and versions; analyze trends. Examples monthly ARR vs plan and revenue, gross margin, operating expense/profit dashboard.",
+          "conditions": "Listing describes retrieval/analysis; source updates or dashboard writeback, contract and price unknown. Generated analysis separate from professional judgment/validation. General terms revised 2026-07-31.",
+          "data": "General policy sends inputs/selected data when needed to AI processors including OpenAI/Anthropic/Google, contractual training restrictions; provider no own general-model training without written approval. Personal data as needed, Service Data under DPA/contract, AI processors may retain limited period. Connector retention unknown.",
+          "aliases": "financial KPI retrieval, ARR vs plan, revenue gross margin, operating profit, finance dashboard"
+        },
+        "eo": {
+          "description": "Akiri financajn indikilojn, dimensiojn kaj versiojn de Drivetrain; analizi tendencojn. Ekzemploj monata ARR kontraŭ plano kaj enspezo, malneta marĝeno, operaciaj elspezoj/profito en panelo.",
+          "conditions": "Listigo priskribas akiron/analizon; fontaj ĝisdatigoj aŭ panela reskribo, kontrakto kaj prezo nekonataj. Generita analizo aparta de profesia juĝo/kontrolo. Ĝeneralaj kondiĉoj reviziitaj 2026-07-31.",
+          "data": "Ĝenerala politiko sendas enigojn/elektitajn datumojn laŭ bezono al AI-traktantoj inkluzive OpenAI/Anthropic/Google, kontraktaj trejnlimigoj; provizanto ne trejnas propran ĝeneralan modelon sen skriba aprobo. Personaj datumoj laŭ bezono, Service Data laŭ DPA/kontrakto, AI-traktantoj eble limigite konservas. Konektila daŭro nekonata.",
+          "aliases": "financaj KPI, ARR kontraŭ plano, enspezo malneta marĝeno, operacia profito, financa panelo"
+        },
+        "fr": {
+          "description": "Récupérer indicateurs financiers, dimensions et versions Drivetrain, analyser tendances. Exemples ARR mensuel vs plan et tableau revenus, marge brute, charges/résultat d'exploitation.",
+          "conditions": "Fiche décrit récupération/analyse; mise à jour source ou écriture tableau, contrat et prix inconnus. Analyse générée distincte du jugement/contrôle professionnel. Conditions générales révisées 2026-07-31.",
+          "data": "Politique générale envoie si nécessaire entrées/données choisies aux prestataires IA dont OpenAI/Anthropic/Google, restrictions contractuelles entraînement; fournisseur ne forme pas son modèle général sans accord écrit. Données personnelles selon besoin, Service Data DPA/contrat, prestataires IA parfois rétention limitée. Durée connecteur inconnue.",
+          "aliases": "indicateurs financiers, ARR vs plan, revenus marge brute, résultat exploitation, tableau financier"
+        },
+        "es": {
+          "description": "Obtiene métricas financieras, dimensiones y versiones Drivetrain; analiza tendencias. Ejemplos ARR mensual vs plan, tablero ingresos, margen bruto, gastos/beneficio operativo.",
+          "conditions": "Ficha describe consulta/análisis; actualización fuente o escritura tablero, contrato y precio desconocidos. Análisis generado distinto del juicio/validación profesional. Términos generales revisados 2026-07-31.",
+          "data": "Política general envía cuando necesario entradas/datos elegidos a encargados IA como OpenAI/Anthropic/Google, restricciones contractuales entrenamiento; proveedor no entrena modelo general propio sin autorización escrita. Datos personales según necesidad, Service Data DPA/contrato, IA puede retener tiempo limitado. Retención conector desconocida.",
+          "aliases": "KPI financieros, ARR vs plan, ingresos margen bruto, beneficio operativo, tablero financiero"
+        },
+        "de": {
+          "description": "Drivetrain-Finanzkennzahlen, Dimensionen und Versionen abrufen, Trends analysieren. Beispiele monatlicher ARR vs Plan, Dashboard Umsatz, Bruttomarge, Betriebskosten/-gewinn.",
+          "conditions": "Eintrag beschreibt Abruf/Analyse; Quellupdate oder Dashboard-Rückschreiben, Vertrag und Preis unbekannt. Generierte Analyse separat von Fachurteil/Prüfung. Allgemeine Bedingungen 2026-07-31 revidiert.",
+          "data": "Allgemeine Richtlinie sendet nötige Eingaben/gewählte Daten an KI-Dienstleister wie OpenAI/Anthropic/Google, vertragliche Trainingslimits; kein eigenes allgemeines Modelltraining ohne schriftliche Freigabe. Personendaten nach Bedarf, Service Data DPA/Vertrag, KI-Dienstleister ggf. befristete Speicherung. Connector-Frist unbekannt.",
+          "aliases": "Finanzkennzahlen abrufen, ARR Planvergleich, Umsatz Bruttomarge, Betriebsgewinn, Finanzdashboard"
+        },
+        "pt": {
+          "description": "Obtém métricas financeiras, dimensões e versões Drivetrain; analisa tendências. Exemplos ARR mensal vs plano e painel receitas, margem bruta, despesas/lucro operacional.",
+          "conditions": "Ficha descreve consulta/análise; atualização fonte/escrita painel, contrato e preço desconhecidos. Análise gerada distinta de julgamento/validação profissional. Termos gerais revistos 2026-07-31.",
+          "data": "Política geral envia quando necessário entradas/dados escolhidos a operadores IA como OpenAI/Anthropic/Google, restrições contratuais treino; fornecedor não treina modelo geral próprio sem aprovação escrita. Dados pessoais conforme necessidade, Service Data DPA/contrato, IA pode reter período limitado. Retenção conector desconhecida.",
+          "aliases": "KPI financeiros, ARR vs plano, receita margem bruta, lucro operacional, painel financeiro"
+        },
+        "zh": {
+          "description": "获取Drivetrain财务指标、维度及版本并分析趋势。示例按月ARR与计划比较、收入毛利营业费用利润仪表板。",
+          "conditions": "卡片描述获取分析，源数据修改及仪表板回写、合同费用未知。生成分析区别于专业判断验证。一般条款2026-07-31修订。",
+          "data": "一般政策按需发送输入/选定数据至OpenAI/Anthropic/Google等AI处理方，合同限制训练；提供方未经书面批准不训练自身通用模型。个人数据按需、Service Data按DPA合同，AI处理方可能有限期保存。连接器期限未知。",
+          "aliases": "财务KPI查询，ARR计划比较，收入毛利，营业利润，财务仪表板"
+        },
+        "ko": {
+          "description": "Drivetrain 재무 지표·분석축·버전 조회, 추세 분석. 월별 ARR 계획 비교, 매출·매출총이익·영업비용/이익 대시보드 예시.",
+          "conditions": "조회/분석 설명, 원본 갱신·대시보드 쓰기·계약·가격 불명. 생성 분석과 전문가 판단/검증 별도. 일반 약관 2026-07-31 개정.",
+          "data": "일반 정책 필요시 입력/선택 데이터 OpenAI/Anthropic/Google 등 AI 처리업체 전송, 계약상 학습 제한, 제공사 자체 범용 모델 학습 서면 승인 없이 안 함. 개인정보 필요 기간, Service Data DPA/계약, AI 처리사 제한 보관 가능. 커넥터 기간 불명.",
+          "aliases": "재무 KPI 조회, ARR 계획 비교, 매출 총이익, 영업이익, 재무 대시보드"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/premiss": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/premiss",
+      "observation_type": "source_url_observation",
+      "name": "Premiss: Backtest Trading",
+      "provider": "LoraLabs",
+      "version": "0.2.8",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/premiss?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_794_2026-12-15.json",
+          "index": 11,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/premiss?search=a&locale=id-ID",
+          "version": "0.2.8"
+        },
+        {
+          "path": "inventory/plugin_details/premiss-backtest-trading_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "0.2.8",
+          "provider": "LoraLabs"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://premissai.com/legal/terms",
+        "https://premissai.com/legal/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-premiss-backtest-trading",
+        "name": "Premiss: Backtest Trading",
+        "position": 1582,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "株・ETF・暗号資産の過去データで自然文/独自Python戦略検証、取引明細、下落・勝率・買い持ち比較、仮想資金追跡。",
+          "conditions": "Premiss会員必須、市場別に期間・足が異なる。過去検証と模擬運用は実取引でなく将来保証なし。本体規約の実取引機能とは別。プラン・料金・試算前提未確認。",
+          "data": "コード・戦略・成績は会員専用領域。一般方針は外部処理者、退会削除・法令例外。本体取引キー・公開チェーン記録は仮想取引と別。保持日数不明。",
+          "aliases": "戦略バックテスト、Python取引検証、株ETF暗号資産、模擬取引、ドローダウン"
+        },
+        "en": {
+          "description": "Test stock/ETF/crypto strategies in natural language or custom Python against historical data; trade details, drawdowns, win rates, buy-and-hold comparison, simulated funds tracking.",
+          "conditions": "Premiss account required; history and timeframes vary by market. Backtesting/paper trading not live trading or future guarantee. Separate from live trading in platform legal terms. Plan, price and assumptions unverified.",
+          "data": "Code, strategies and results in member workspace. General policy covers external processors, deletion on closure and legal exceptions. Platform trading keys/public-chain records separate from simulation. Retention duration unknown.",
+          "aliases": "strategy backtest, Python trading test, stock ETF crypto, paper trading, drawdown"
+        },
+        "eo": {
+          "description": "Testi akciajn/ETF/kriptajn strategiojn en natura lingvo aŭ propra Python kontraŭ historiaj datumoj; transakciaj detaloj, malaltiĝoj, venkoproporcio, aĉeti-kaj-teni komparo, simula monspurado.",
+          "conditions": "Premiss-konto necesa; historio kaj tempointervaloj laŭ merkato. Retrotesto/simula komerco ne reala komerco aŭ estonta garantio. Aparta de reala platforma komercado en juraj kondiĉoj. Plano, prezo kaj supozoj nekonfirmitaj.",
+          "data": "Kodo, strategioj kaj rezultoj en membra laborspaco. Ĝenerala politiko mencias eksterajn traktantojn, forigon ĉe fermo kaj leĝajn esceptojn. Platformaj komercŝlosiloj/publikĉenaj registroj apartaj de simulado. Konservodaŭro nekonata.",
+          "aliases": "strategia retrotesto, Python-komerctesto, akcio ETF kripto, simula komerco, malaltiĝo"
+        },
+        "fr": {
+          "description": "Tester stratégies actions/ETF/crypto en langage naturel ou Python personnalisé sur historique; détails trades, drawdowns, réussite, comparaison achat-conservation, suivi fonds simulés.",
+          "conditions": "Compte Premiss requis, historiques/échelles selon marché. Backtest/paper trading ≠ trading réel ni garantie future. Distinct des fonctions réelles des conditions plateforme. Offre, prix, hypothèses non vérifiés.",
+          "data": "Code, stratégies et résultats dans espace membre. Politique générale prestataires externes, suppression fermeture et exceptions légales. Clés de trading/registre blockchain public de plateforme distincts simulation. Rétention inconnue.",
+          "aliases": "backtest stratégie, test trading Python, actions ETF crypto, simulation trading, drawdown"
+        },
+        "es": {
+          "description": "Prueba estrategias acciones/ETF/cripto en lenguaje natural o Python propio con datos históricos; operaciones, drawdowns, aciertos, comparación comprar/mantener, seguimiento fondos simulados.",
+          "conditions": "Cuenta Premiss necesaria, historial/intervalos según mercado. Backtest y simulación no son negociación real ni garantía futura. Distinto de operaciones reales de términos plataforma. Plan, precio y supuestos sin verificar.",
+          "data": "Código, estrategias y resultados en espacio miembro. Política general procesadores externos, borrado al cerrar y excepciones legales. Claves de negociación/registros cadena pública de plataforma separados de simulación. Retención desconocida.",
+          "aliases": "backtest estrategia, prueba trading Python, acciones ETF cripto, simulación trading, drawdown"
+        },
+        "de": {
+          "description": "Aktien-/ETF-/Kryptostrategien in natürlicher Sprache oder eigenem Python mit historischen Daten testen; Handelsdetails, Drawdowns, Treffer, Buy-and-Hold-Vergleich, simuliertes Kapital verfolgen.",
+          "conditions": "Premiss-Konto nötig; Historie/Zeiteinheiten je Markt. Backtest/Papertrading kein Realhandel oder Zukunftsgarantie. Separat von Realhandelsfunktion in Plattformbedingungen. Tarif, Preis und Annahmen ungeprüft.",
+          "data": "Code, Strategien, Ergebnisse im Mitgliederbereich. Allgemeine Richtlinie externe Verarbeiter, Löschung bei Schließung und Rechtsausnahmen. Plattform-Handelsschlüssel/öffentliche Chain-Records separat von Simulation. Frist unbekannt.",
+          "aliases": "Strategie Backtest, Python Handelstest, Aktien ETF Krypto, Papertrading, Drawdown"
+        },
+        "pt": {
+          "description": "Testa estratégias ações/ETF/cripto em linguagem natural ou Python próprio com histórico; detalhes operações, drawdowns, acertos, comparação comprar/manter, acompanhamento fundos simulados.",
+          "conditions": "Conta Premiss necessária, histórico/intervalos por mercado. Backtest e simulação não são negociação real nem garantia futura. Distinto de operações reais nos termos plataforma. Plano, preço e premissas não verificados.",
+          "data": "Código, estratégias e resultados em espaço membro. Política geral operadores externos, exclusão encerramento e exceções legais. Chaves de negociação/registros blockchain pública da plataforma separados da simulação. Retenção desconhecida.",
+          "aliases": "backtest estratégia, teste negociação Python, ações ETF cripto, paper trading, drawdown"
+        },
+        "zh": {
+          "description": "使用自然语言或自定义Python在股票ETF加密资产历史数据上测试策略，查看交易明细、回撤、胜率、买入持有比较及模拟资金追踪。",
+          "conditions": "需Premiss账户，各市场历史时间周期不同。回测模拟非真实交易、不保证未来；区别平台条款中的实盘功能。套餐费用及假设未验证。",
+          "data": "代码策略结果存会员专用区。一般政策外部处理者、销户删除及法律例外。平台交易密钥公开链记录区别模拟交易。保存期限未知。",
+          "aliases": "策略回测，Python交易验证，股票ETF加密资产，模拟交易，回撤"
+        },
+        "ko": {
+          "description": "주식·ETF·암호자산 과거 데이터 자연어/자체 Python 전략 검증, 거래 명세·낙폭·승률·매수보유 비교·가상 자금 추적.",
+          "conditions": "Premiss 계정 필요, 시장별 기간·시간봉 차이. 과거 검증·모의 거래 실거래 아님, 미래 보장 없음. 플랫폼 약관 실거래 기능 별도. 플랜·가격·전제 미검증.",
+          "data": "코드·전략·성과 회원 전용 공간. 일반 정책 외부 처리자·탈퇴 삭제·법률 예외. 플랫폼 거래 키·공개 체인 기록은 모의 거래 별도. 보관 기한 불명.",
+          "aliases": "전략 백테스트, Python 거래 검증, 주식 ETF 암호자산, 모의 거래, 낙폭"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/italian-investor": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/italian-investor",
+      "observation_type": "source_url_observation",
+      "name": "italian-investor",
+      "provider": "Elia Zavatta",
+      "version": "0.5.1",
+      "source_language": "it",
+      "checked_on": "2026-12-14",
+      "source_url": "https://chatgpt.com/plugins/italian-investor?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_681_2026-12-14.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-14",
+          "observed_source_url": "https://chatgpt.com/plugins/italian-investor?search=a&locale=id-ID",
+          "version": "0.5.1"
+        },
+        {
+          "path": "inventory/plugin_details/italian-investor_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "0.5.1",
+          "provider": "Elia Zavatta"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [],
+      "roster_candidate": {
+        "id": "atlas-pdf-italian-investor",
+        "name": "italian-investor",
+        "position": 1584,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "イタリア投資家向けETF/投信・株・国債/債券・証書の構成/税額分析、証券会社別損失繰越/期限、ISIN、税考慮組替え、相続税費用の試算Skill。",
+          "conditions": "分析・シミュレーションのみ、金融税務助言・売買・申告・口座同期未確認。一次法令提示は主張、正確性、適用年度、価格/上限未検証。対象イタリア税制。",
+          "data": "専用規約・方針本文・送信先取得不可。口座情報・入力保持・アクセス範囲不明。個別接続注意なしは無共有でない。",
+          "aliases": "イタリア投資税制、損失繰越試算、ISIN、税コスト比較、相続試算"
+        },
+        "en": {
+          "description": "Skill for Italian investors analyzing ETF/fund, stock, government/corporate bond and certificate allocation/tax costs, broker-specific loss carryforwards and deadlines, ISINs, tax-aware rebalancing and succession tax estimates.",
+          "conditions": "Analysis/simulation only; financial/tax advice, trading, filing and broker sync unconfirmed. Claims primary legal sources, accuracy, applicable year, price/limits unverified. Italian taxation scope.",
+          "data": "Dedicated terms/privacy text and destinations not retrieved; account/input retention and access unknown. No connection notice is not proof of no sharing.",
+          "aliases": "Italian investment taxation, loss carryforward estimate, ISIN, tax cost comparison, succession estimate"
+        },
+        "eo": {
+          "description": "Kapablo por italaj investantoj analizi ETF/fondusajn, akciajn, ŝtatajn/aliajn obligaciajn kaj atestilajn distribuojn/impostkostojn, makleristajn perditaĵojn kaj limdatojn, ISIN, impostkonscian redistribuon kaj heredimpostajn taksojn.",
+          "conditions": "Nur analizo/simulado; financa/imposta konsilo, komercado, deklaro kaj kontsinkronigo nekonfirmitaj. Asertas primarajn jurajn fontojn; precizeco, aplika jaro, prezo/limoj nekonfirmitaj. Itala impostsistemo.",
+          "data": "Apartaj kondiĉoj/privateca teksto kaj celricevantoj ne akiritaj; konto/eniga konservado kaj aliro nekonataj. Manko de konektaverto ne pruvas nekunhavigon.",
+          "aliases": "itala investimposto, perditaĵa transporto, ISIN, impostkosta komparo, heredotakso"
+        },
+        "fr": {
+          "description": "Skill pour investisseurs italiens: allocation/coût fiscal ETF/fonds, actions, obligations publiques/privées, certificats; pertes reportables par courtier/échéance, ISIN, rééquilibrage fiscal, coût succession.",
+          "conditions": "Analyse/simulation seule, conseil financier/fiscal, ordre, déclaration et synchronisation comptes non confirmés. Sources juridiques primaires revendiquées, précision, année, prix/limites non vérifiés. Fiscalité italienne.",
+          "data": "Textes dédiés conditions/confidentialité et destinataires non obtenus; rétention compte/entrées et accès inconnus. Absence d'avis connexion ne prouve pas absence partage.",
+          "aliases": "fiscalité investissement Italie, report pertes, ISIN, comparaison coûts fiscaux, estimation succession"
+        },
+        "es": {
+          "description": "Skill para inversores italianos: composición/coste fiscal ETF/fondos, acciones, bonos públicos/privados y certificados, pérdidas compensables por bróker/plazo, ISIN, reajuste fiscal y estimación sucesoria.",
+          "conditions": "Solo análisis/simulación, asesoría financiera/fiscal, compraventa, declaración y sincronización no confirmadas. Afirma fuentes legales primarias; precisión, ejercicio, precio/límites sin verificar. Fiscalidad italiana.",
+          "data": "Textos propios términos/privacidad y destinos no obtenidos; retención de cuenta/entradas y acceso desconocidos. Sin aviso conexión no prueba ausencia de compartición.",
+          "aliases": "fiscalidad inversión Italia, compensación pérdidas, ISIN, comparar costes fiscales, estimación sucesiones"
+        },
+        "de": {
+          "description": "Skill für italienische Anleger: Allokation/Steuerkosten von ETF/Fonds, Aktien, Staats-/anderen Anleihen, Zertifikaten, brokerbezogene Verlustvorträge/Fristen, ISIN, steuerbezogene Umschichtung und Erbschaftsschätzung.",
+          "conditions": "Nur Analyse/Simulation; Finanz-/Steuerberatung, Handel, Erklärung und Kontosync unbestätigt. Primäre Rechtsquellen laut Angabe; Genauigkeit, Steuerjahr, Preis/Limits ungeprüft. Italienische Besteuerung.",
+          "data": "Eigene Bedingungen/Datenschutztexte und Empfänger nicht erhalten; Konto-/Eingabespeicherung und Zugriff unbekannt. Fehlender Verbindungshinweis beweist keine Nichtweitergabe.",
+          "aliases": "italienische Anlagesteuern, Verlustvortrag, ISIN, Steuerkostenvergleich, Erbschaftsschätzung"
+        },
+        "pt": {
+          "description": "Skill para investidores italianos: composição/custo fiscal ETF/fundos, ações, títulos públicos/privados e certificados, prejuízos compensáveis por corretora/prazo, ISIN, rebalanceamento fiscal e estimativa sucessória.",
+          "conditions": "Só análise/simulação, consultoria financeira/fiscal, negociação, declaração e sincronização não confirmadas. Alega fontes legais primárias; precisão, ano, preço/limites não verificados. Tributação italiana.",
+          "data": "Textos próprios termos/privacidade e destinos não obtidos; retenção conta/entradas e acesso desconhecidos. Ausência de aviso não prova não compartilhamento.",
+          "aliases": "tributação investimento Itália, compensação perdas, ISIN, comparar custos fiscais, estimativa sucessão"
+        },
+        "zh": {
+          "description": "面向意大利投资者分析ETF基金、股票、政府及其他债券、证书配置税费，按经纪商亏损结转期限、ISIN、税务考虑再平衡及继承税估算的Skill。",
+          "conditions": "仅分析模拟，金融税务建议、买卖、申报、账户同步未确认。声称提供一手法条，准确性、适用年度、费用上限未验证。适用意大利税制。",
+          "data": "未取得专用条款隐私文本及传输目的地，账户输入保存权限未知。无连接提示不证明不共享。",
+          "aliases": "意大利投资税制，亏损结转估算，ISIN，税费比较，继承估算"
+        },
+        "ko": {
+          "description": "이탈리아 투자자 ETF/펀드·주식·국채/채권·증서 구성/세금 분석, 증권사별 손실 이월·기한, ISIN, 세금 고려 리밸런싱, 상속 세비용 추산 Skill.",
+          "conditions": "분석·시뮬레이션만, 금융/세무 조언·거래·신고·계좌 동기화 미확인. 1차 법령 제시 주장, 정확도·적용연도·비용/한도 미검증. 이탈리아 세제 대상.",
+          "data": "전용 약관·정책 본문·전송처 미확보, 계좌/입력 보관·접근 범위 불명. 연결 안내 없음은 공유 없음 증거 아님.",
+          "aliases": "이탈리아 투자 세제, 손실 이월 추산, ISIN, 세금 비용 비교, 상속 추산"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    },
+    "https://chatgpt.com/plugins/prop-trading-intelligence": {
+      "observed_official_id": null,
+      "observation_key": "https://chatgpt.com/plugins/prop-trading-intelligence",
+      "observation_type": "source_url_observation",
+      "name": "Prop Trading Intelligence",
+      "provider": "Data Vantix Ltd",
+      "version": "1.0.0",
+      "source_language": "en",
+      "checked_on": "2026-12-15",
+      "source_url": "https://chatgpt.com/plugins/prop-trading-intelligence?search=a&locale=id-ID",
+      "evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_797_2026-12-15.json",
+          "index": 0,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/prop-trading-intelligence?search=a&locale=id-ID",
+          "version": "1.0.0"
+        },
+        {
+          "path": "inventory/plugin_details/prop-trading-intelligence_2026-12-08.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Data Vantix Ltd"
+        }
+      ],
+      "retained_other_observations": [],
+      "provider_sources": [
+        "https://www.pipster.io/terms",
+        "https://www.pipster.io/privacy"
+      ],
+      "roster_candidate": {
+        "id": "atlas-pdf-prop-trading-intelligence",
+        "name": "Prop Trading Intelligence",
+        "position": 1590,
+        "state": "local_or_name_body_candidate",
+        "match_basis": [
+          "prior_position_roster_id_link"
+        ],
+        "identity_variant_review": null,
+        "historical_image_id_confirmed": false,
+        "exact_roster_fixed_id_body_candidate": false
+      },
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "locales": {
+        "ja": {
+          "description": "プロップ取引評価コースの条件、ニュース時/週末保有、損失上限、費用、利益配分、期間を出典・確認日付きで検索。用語/規則の計算補助。",
+          "conditions": "ログイン不要、FX/CFD対象。未確認は条件なしでない。通貨換算・推奨順位・口座アクセス・売買決済なし。提供元自身Pipsterも収録、利益相反に留意。網羅性・計算・料金未検証。",
+          "data": "CC BY 4.0はPipster Researchデータの表記、カード本文許諾と別。一般個人情報処理はコネクタ検索ログ条件と同一でない、保持不明。",
+          "aliases": "プロップ評価コース比較、損失上限規則、評価費用、利益配分、出典付き条件調査"
+        },
+        "en": {
+          "description": "Search prop-trading evaluation programs' conditions, news/weekend holding rules, loss limits, fees, profit splits and duration with sources/check dates; terminology and rule calculations.",
+          "conditions": "No login, FX/CFD scope. Unknown does not mean absent. No currency conversion, recommendation ranking, account access, trading or payments. Includes provider's own Pipster, potential conflict. Coverage, accuracy and price unverified.",
+          "data": "CC BY 4.0 refers to Pipster Research data, not permission for card text. General personal-data processing not connector search-log terms; retention unknown.",
+          "aliases": "prop evaluation program comparison, loss-limit rules, evaluation fees, profit split, sourced condition research"
+        },
+        "eo": {
+          "description": "Serĉi kondiĉojn de prop-komercaj taksprogramoj, novaĵaj/semajnfinaj tenreguloj, perdolimoj, kotizoj, profitdisdividoj kaj daŭro kun fontoj/kontroldatoj; terminologia/regula kalkulhelpo.",
+          "conditions": "Sen ensaluto, FX/CFD. Nekonata ne signifas forestanta. Neniu valutkonverto, rekomenda rango, kontaliro, komercado aŭ pago. Inkluzivas propran Pipster, ebla intereskonflikto. Kovrado, precizeco kaj prezo nekonfirmitaj.",
+          "data": "CC BY 4.0 rilatas al Pipster Research-datumoj, ne permeso por karta teksto. Ĝenerala persondatumtraktado ne estas konektilaj serĉprotokolaj kondiĉoj; daŭro nekonata.",
+          "aliases": "prop-taksprograma komparo, perdolimoj, taksokotizoj, profitdisdivido, fontita kondiĉesploro"
+        },
+        "fr": {
+          "description": "Rechercher conditions programmes d'évaluation prop trading, règles actualités/week-end, limites pertes, frais, partage bénéfices et durée avec sources/dates; aide calcul termes/règles.",
+          "conditions": "Sans connexion, FX/CFD. Inconnu ≠ absent. Ni conversion, classement recommandé, accès compte, trading ni paiement. Inclut Pipster du fournisseur, conflit potentiel. Couverture, précision, prix non testés.",
+          "data": "CC BY 4.0 concerne données Pipster Research, pas autorisation du texte fiche. Traitement général personnel distinct des logs de recherche connecteur; rétention inconnue.",
+          "aliases": "comparaison évaluations prop, limites pertes, frais évaluation, partage bénéfices, recherche conditions sourcées"
+        },
+        "es": {
+          "description": "Busca condiciones de evaluaciones prop trading, reglas noticias/fin de semana, límites pérdidas, tarifas, reparto beneficios y duración con fuentes/fechas; ayuda cálculo términos/reglas.",
+          "conditions": "Sin ingreso, FX/CFD. Desconocido no es ausente. Sin conversión, ranking recomendado, acceso cuenta, negociación ni pago. Incluye Pipster propio, posible conflicto. Cobertura, precisión y precio sin verificar.",
+          "data": "CC BY 4.0 se refiere a datos Pipster Research, no permiso texto ficha. Procesamiento general personal distinto de registros búsqueda conector; retención desconocida.",
+          "aliases": "comparar evaluaciones prop, reglas límite pérdidas, tarifas evaluación, reparto beneficios, investigar condiciones con fuentes"
+        },
+        "de": {
+          "description": "Bedingungen von Prop-Trading-Evaluationsprogrammen, News-/Wochenend-Halteregeln, Verlustlimits, Gebühren, Gewinnteilung und Dauer mit Quellen/Prüfdaten suchen; Begriff-/Regelrechnungshilfe.",
+          "conditions": "Ohne Login, FX/CFD. Unbekannt heißt nicht fehlend. Keine Währungsumrechnung, Empfehlungsrangliste, Kontozugriff, Handel oder Zahlung. Eigener Pipster enthalten, möglicher Interessenkonflikt. Abdeckung, Genauigkeit und Preis ungeprüft.",
+          "data": "CC BY 4.0 bezieht sich auf Pipster Research-Daten, keine Erlaubnis für Kartentext. Allgemeine Personendatenverarbeitung nicht Connector-Suchlogbedingungen; Speicherung unbekannt.",
+          "aliases": "Prop-Evaluationsvergleich, Verlustlimits, Evaluationsgebühren, Gewinnteilung, Bedingungen mit Quellen"
+        },
+        "pt": {
+          "description": "Busca condições de avaliações prop trading, regras notícias/fim de semana, limites perdas, tarifas, divisão lucros e duração com fontes/datas; ajuda cálculos termos/regras.",
+          "conditions": "Sem login, FX/CFD. Desconhecido não é ausente. Sem conversão, ranking recomendado, acesso conta, negociação ou pagamento. Inclui Pipster próprio, possível conflito. Cobertura, precisão e preço não verificados.",
+          "data": "CC BY 4.0 refere-se a dados Pipster Research, não permissão texto ficha. Tratamento geral pessoal distinto dos logs pesquisa conector; retenção desconhecida.",
+          "aliases": "comparar avaliações prop, regras limite perdas, taxas avaliação, divisão lucros, pesquisar condições com fontes"
+        },
+        "zh": {
+          "description": "检索自营交易评估项目条件、新闻/周末持仓规则、损失上限、费用、利润分配及期限，附出处核查日期，辅助术语规则计算。",
+          "conditions": "无需登录，FX/CFD范围。未知不等于无条件。不换算货币、不做推荐排名、不访问账户交易付款。含提供方自有Pipster，潜在利益冲突。覆盖准确性费用未验证。",
+          "data": "CC BY 4.0指Pipster Research数据，不是卡片文本再用许可。一般个人信息处理不等于连接器查询日志条款，保存未知。",
+          "aliases": "自营交易评估项目比较，损失上限规则，评估费用，利润分配，带来源条件研究"
+        },
+        "ko": {
+          "description": "프롭 트레이딩 평가 코스 조건·뉴스/주말 보유 규칙·손실 한도·비용·수익 배분·기간 출처와 확인일 검색, 용어/규칙 계산 보조.",
+          "conditions": "로그인 불필요, FX/CFD 대상. 미확인은 조건 없음 아님. 환산·추천 순위·계좌 접근·거래·결제 없음. 제공사 자체 Pipster 포함, 이해상충 가능. 범위·정확도·가격 미검증.",
+          "data": "CC BY 4.0은 Pipster Research 데이터 표시, 카드 원문 허가와 별도. 일반 개인정보 처리와 커넥터 검색 로그 조건은 별개, 보관 불명.",
+          "aliases": "프롭 평가 코스 비교, 손실 한도 규칙, 평가 비용, 수익 배분, 출처 있는 조건 조사"
+        }
+      },
+      "live_tested": false,
+      "translation_status": "draft_reviewed_for_source_alignment_not_native_qa",
+      "website_integrated": false,
+      "automatic_dictionary_eligible": false,
+      "retention": "independent_fact_summary_no_original_republication"
+    }
+  },
+  "next": "0500名称URL候補932件の未処理を1595行目以降から。旧名寄せ・候補表示・自動統合なし。",
+  "deferred": [
+    {
+      "roster_id": "atlas-pdf-education-p01l10",
+      "position": 2677,
+      "name": "Transkriptor",
+      "linked_official_id": "plugin_asdk_app_695bd6eb834881918b4f94586de7e913",
+      "source_url": "https://chatgpt.com/plugins/transkriptor?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2080_2026-12-24.json",
+      "evidence_index": 3,
+      "prior_detail": "inventory/plugin_details/transkriptor_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    },
+    {
+      "roster_id": "atlas-pdf-education-p01r05",
+      "position": 2714,
+      "name": "Elicit",
+      "linked_official_id": "plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02",
+      "source_url": "https://chatgpt.com/plugins/elicit?locale=id-ID",
+      "evidence_path": "inventory/roster_audits/official_description_full_body_recheck_2073_2026-12-24.json",
+      "evidence_index": 4,
+      "prior_detail": "inventory/plugin_details/elicit_2026-12-08.json",
+      "reason": "名称URLで本文確認、固定IDリンクのみ。固定ID本文未取得のため独立固定ID翻訳の件数に含めない。既存本文候補の分類は変更せず、後の固定ID照合で再検討。",
+      "status": "deferred_fixed_id_body_not_verified"
+    }
+  ],
+  "main_sync": {
+    "previous_main": "975df9cf6c9f4df723d5efa2e2d12d05ef5d65ec",
+    "observed_main": "4f69c61d1a49b6bdc4449cb9202fb4853c3e286d",
+    "author": "github-actions[bot]",
+    "observed_at_jst": "2026-12-30T06:40:00+09:00",
+    "files": [
+      "official-metadata.json",
+      "pending-translation.json",
+      "sync-report.json"
+    ],
+    "summary_ja": "12/29公式メタデータ自動更新、25ページ、既知プラグイン変更0。翻訳保存対象とのファイル重複なし。mainを操作せず、取り込み・公開なし。"
+  }
+}
