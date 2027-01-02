@@ -1,0 +1,902 @@
+{
+  "schema_version": 1,
+  "audit": 794,
+  "checked_at_jst": "2027-01-02T13:50:51.585+09:00",
+  "research_parent": "08a441a48a532c2f37d8b94bd641be0ef9eb803a",
+  "prior_review": {
+    "path": "inventory/atlas_translation/semantic_review_0793_2027-01-02.json",
+    "sha": "2b21326d28e347229475582f7ceda677a7c307cb"
+  },
+  "scope": "統合済み118正確IDの既存出典と9言語試訳を比較。新規公式本文、接続、外部操作、データ共有なし。",
+  "counts": {
+    "semantic_rows_reviewed_this": 5,
+    "semantic_locales_reviewed_this": 45,
+    "cumulative_semantic_rows_reviewed": 90,
+    "source_files_read": 7,
+    "rows_with_proposed_changes": 5,
+    "proposed_locale_records": 37,
+    "proposed_fields": 37,
+    "changes_applied_this": 0,
+    "new_official_body_reads": 0,
+    "new_roster_translations": 0,
+    "remaining_semantic_rows": 28
+  },
+  "records": [
+    {
+      "id": "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+      "name": "Railway",
+      "version": "1.0.0",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+        "sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1912_2026-12-22.json",
+          "index": 2,
+          "checked_on": "2026-12-22",
+          "sha": "94c35568bc712026b6d41739493446600eb7929a"
+        },
+        {
+          "path": "inventory/plugin_details/railway_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail",
+          "sha": "7db63b68f33ac2d6d0dc382e3dd1fd79cf135603"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "アプリ作成、ログ閲覧・デプロイ・リソース変更、Railway Agent委任の区別を維持。HTMLデプロイ、機能フラグ作成例を用途語へ。"
+      ],
+      "proposed_field_changes": 9,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugins_6a85b91f8aa081918a9daf1444559586",
+      "name": "Redis",
+      "version": "1.4.0",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+        "sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1912_2026-12-22.json",
+          "index": 3,
+          "checked_on": "2026-12-22",
+          "sha": "94c35568bc712026b6d41739493446600eb7929a"
+        },
+        {
+          "path": "inventory/plugin_details/redis_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail",
+          "sha": "357abb47087c19819bc1c226e22782375e94c8c3"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "設計スキルと別MCPの実DB管理を区別。旧カードRead/Write表示だけではDBアクセスを確認できない点を補足。Irisは個人メモリではない。"
+      ],
+      "proposed_field_changes": 9,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugin_asdk_app_6a624c56bfe081918f7544f7d58f6faf",
+      "name": "Render",
+      "version": "1.1.0",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+        "sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1913_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22",
+          "sha": "577cbd773579e49d9488192d7632564374e078e8"
+        },
+        {
+          "path": "inventory/plugin_details/render_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail",
+          "sha": "df231c6f08ef79ef4b286e95cc6ded23d1841cce"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "選択ワークスペースの権限と一般MCPの変更・デプロイ条件を区別。PTの別スキル表示を明確化。"
+      ],
+      "proposed_field_changes": 1,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+      "name": "Replit",
+      "version": "4.0.0",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+        "sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1913_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22",
+          "sha": "577cbd773579e49d9488192d7632564374e078e8"
+        },
+        {
+          "path": "inventory/plugin_details/replit_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail",
+          "sha": "1dd1a9f36e7571cbf2703b460efeb3f55247c8d6"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "全プラン種類対応と個別費用、生成と公開の区別を維持。デプロイ準備状況確認を本番準備完了や公開と区別して補足。"
+      ],
+      "proposed_field_changes": 9,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugin_asdk_app_6a1480a4a93c8191be8b8686d450db0a",
+      "name": "Rox",
+      "version": "2.0.0",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+        "sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1913_2026-12-22.json",
+          "index": 2,
+          "checked_on": "2026-12-22",
+          "sha": "577cbd773579e49d9488192d7632564374e078e8"
+        },
+        {
+          "path": "inventory/plugin_details/rox_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail",
+          "sha": "62989c0b176766ca119657e85482201dd62986c9"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "営業候補情報の取得・補足・リスト追加と送信、公開アルファとChatGPT Sales別機能を維持。Roxワークスペース接続・アクセス権を明記。"
+      ],
+      "proposed_field_changes": 9,
+      "status": "proposed_amendment_pending_batched_build"
+    }
+  ],
+  "proposed_changes": [
+    {
+      "id": "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+      "name": "Railway",
+      "locale": "ja",
+      "field": "aliases",
+      "before": "Railwayデプロイ確認 デプロイログ要約 アプリ稼働状況 プロジェクト管理 障害調査",
+      "after": "Railwayデプロイ確認 デプロイログ要約 アプリ稼働状況 プロジェクト管理 障害調査 HTMLをデプロイする 機能フラグ作成",
+      "reason_ja": "カードのHTMLデプロイと機能フラグ作成例を目的語に追加、権限条件・費用未確認を保持。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugins_6a85b91f8aa081918a9daf1444559586",
+      "name": "Redis",
+      "locale": "ja",
+      "field": "conditions",
+      "before": "設計支援と、別途接続したRedis MCPによる実DB読取/書込・サーバー管理は別。この固定IDで実DB接続・稼働環境変更は未確認。IrisはChatGPTの個人メモリではない。料金・枠・地域未確認。",
+      "after": "設計支援と、別途接続したRedis MCPによる実DB読取/書込・サーバー管理は別。この固定IDで実DB接続・稼働環境変更は未確認。IrisはChatGPTの個人メモリではない。料金・枠・地域未確認。旧カードのRead/Write表示だけで実DB接続可能とは判断しない。",
+      "reason_ja": "Read/Writeラベルと実DBに接続できるかを区別する。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+      "name": "Replit",
+      "locale": "ja",
+      "field": "conditions",
+      "before": "Replitアカウント接続が必要。提供元はChatGPT/Replit全プラン種類対応と説明するが利用条件・クレジット・公開費用は別。カードのすぐ使えるホストと一般ガイドのプレビュー/ライブ公開の差を留意。生成・試用リンク・公開・アクセス制限を分け、地域や個別条件未確認。",
+      "after": "Replitアカウント接続が必要。提供元はChatGPT/Replit全プラン種類対応と説明するが利用条件・クレジット・公開費用は別。カードのすぐ使えるホストと一般ガイドのプレビュー/ライブ公開の差を留意。生成・試用リンク・公開・アクセス制限を分け、地域や個別条件未確認。デプロイ準備状況の確認も例示されるが、実際の公開や本番準備の完了とは別。",
+      "reason_ja": "デプロイ準備確認と本番公開完了を区別。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a1480a4a93c8191be8b8686d450db0a",
+      "name": "Rox",
+      "locale": "ja",
+      "field": "conditions",
+      "before": "提供元MCPはOAuthとRox権限に従い見込み客追加などを説明するが公開アルファで機能限定。別のChatGPT Sales発表の確認後シーケンス開始は、このIDの直接送信やCRM書戻し・継続監視を保証しない。料金・地域・枠未確認。",
+      "after": "提供元MCPはOAuthとRox権限に従い見込み客追加などを説明するが公開アルファで機能限定。別のChatGPT Sales発表の確認後シーケンス開始は、このIDの直接送信やCRM書戻し・継続監視を保証しない。料金・地域・枠未確認。提供元の案内はRoxワークスペースへの接続またはアクセス権の確認を前提にする。",
+      "reason_ja": "既存詳細のワークスペース接続・権限確認を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+      "name": "Railway",
+      "locale": "en",
+      "field": "aliases",
+      "before": "Railway deployment check summarize deployment logs app status project management troubleshoot deployment",
+      "after": "Railway deployment check summarize deployment logs app status project management troubleshoot deployment deploy HTML create feature flags",
+      "reason_ja": "カードのHTMLデプロイと機能フラグ作成例を目的語に追加、権限条件・費用未確認を保持。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugins_6a85b91f8aa081918a9daf1444559586",
+      "name": "Redis",
+      "locale": "en",
+      "field": "conditions",
+      "before": "Design guidance differs from actual database reads/writes and server administration through a separately connected Redis MCP. Database access and live environment changes for this fixed ID are unverified. Iris is not ChatGPT personal memory. Fees, quotas and regions are unverified.",
+      "after": "Design guidance differs from actual database reads/writes and server administration through a separately connected Redis MCP. Database access and live environment changes for this fixed ID are unverified. Iris is not ChatGPT personal memory. Fees, quotas and regions are unverified. The earlier card's Read/Write labels do not establish access to a live database.",
+      "reason_ja": "Read/Writeラベルと実DBに接続できるかを区別する。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+      "name": "Replit",
+      "locale": "en",
+      "field": "conditions",
+      "before": "Replit account connection required. Provider describes support for all ChatGPT/Replit plan types, but terms, credits and publishing charges differ. The card's immediate hosting and general guide's separate preview/live publishing should be distinguished. Generation, trial links, publishing and access restrictions differ; regions and specific conditions are unverified.",
+      "after": "Replit account connection required. Provider describes support for all ChatGPT/Replit plan types, but terms, credits and publishing charges differ. The card's immediate hosting and general guide's separate preview/live publishing should be distinguished. Generation, trial links, publishing and access restrictions differ; regions and specific conditions are unverified. The card also lists checking deploy readiness, which differs from actual publication or verified production readiness.",
+      "reason_ja": "デプロイ準備確認と本番公開完了を区別。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a1480a4a93c8191be8b8686d450db0a",
+      "name": "Rox",
+      "locale": "en",
+      "field": "conditions",
+      "before": "Provider MCP uses OAuth and Rox permissions and describes adding prospects, but public alpha has limited functions. A separate ChatGPT Sales announcement describes starting sequences after confirmation; it does not establish direct sending, CRM writeback or continuous monitoring for this ID. Fees, regions and quotas are unverified.",
+      "after": "Provider MCP uses OAuth and Rox permissions and describes adding prospects, but public alpha has limited functions. A separate ChatGPT Sales announcement describes starting sequences after confirmation; it does not establish direct sending, CRM writeback or continuous monitoring for this ID. Fees, regions and quotas are unverified. Provider guidance assumes connecting a Rox workspace or obtaining access permission.",
+      "reason_ja": "既存詳細のワークスペース接続・権限確認を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+      "name": "Railway",
+      "locale": "eo",
+      "field": "aliases",
+      "before": "kontroli Railway-deplojon resumi deplojregistrojn aplikaĵostato projektadministrado problemserĉado",
+      "after": "kontroli Railway-deplojon resumi deplojregistrojn aplikaĵostato projektadministrado problemserĉado deploji HTML krei funkcioflagojn",
+      "reason_ja": "カードのHTMLデプロイと機能フラグ作成例を目的語に追加、権限条件・費用未確認を保持。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugins_6a85b91f8aa081918a9daf1444559586",
+      "name": "Redis",
+      "locale": "eo",
+      "field": "conditions",
+      "before": "Dezajna gvido diferencas de reala datumbaza legado/skribado kaj servila administrado per aparte konektita Redis MCP. Datumbaza aliro kaj ŝanĝoj de funkcianta medio per ĉi tiu ID nekontrolitaj. Iris ne estas persona memoro de ChatGPT. Kotizoj, kvotoj kaj regionoj nekontrolitaj.",
+      "after": "Dezajna gvido diferencas de reala datumbaza legado/skribado kaj servila administrado per aparte konektita Redis MCP. Datumbaza aliro kaj ŝanĝoj de funkcianta medio per ĉi tiu ID nekontrolitaj. Iris ne estas persona memoro de ChatGPT. Kotizoj, kvotoj kaj regionoj nekontrolitaj. La etikedoj Read/Write de la pli frua karto ne pruvas aliron al funkcianta datumbazo.",
+      "reason_ja": "Read/Writeラベルと実DBに接続できるかを区別する。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+      "name": "Replit",
+      "locale": "eo",
+      "field": "conditions",
+      "before": "Necesas konekti Replit-konton. Provizanto priskribas ĉiujn plantipojn de ChatGPT/Replit, sed kondiĉoj, kreditoj kaj publikigkostoj malsamas. Apartigu tujan gastigon de la karto disde antaŭrigardo kaj viva publikigo en ĝenerala gvido. Generado, provligiloj, publikigo kaj alirlimigoj malsamas; regionoj kaj specifaj kondiĉoj nekontrolitaj.",
+      "after": "Necesas konekti Replit-konton. Provizanto priskribas ĉiujn plantipojn de ChatGPT/Replit, sed kondiĉoj, kreditoj kaj publikigkostoj malsamas. Apartigu tujan gastigon de la karto disde antaŭrigardo kaj viva publikigo en ĝenerala gvido. Generado, provligiloj, publikigo kaj alirlimigoj malsamas; regionoj kaj specifaj kondiĉoj nekontrolitaj. La karto ankaŭ listigas kontrolon de deplojpreteco, aparta de efektiva publikigo aŭ kontrolita produktadpreteco.",
+      "reason_ja": "デプロイ準備確認と本番公開完了を区別。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a1480a4a93c8191be8b8686d450db0a",
+      "name": "Rox",
+      "locale": "eo",
+      "field": "conditions",
+      "before": "MCP de provizanto uzas OAuth kaj Rox-permesojn kaj priskribas aldoni perspektivojn, sed publika alfao havas limigitajn funkciojn. Aparta ChatGPT Sales-anonco priskribas komenci sinsekvojn post konfirmo; ĝi ne pruvas rektan sendadon, CRM-reskribon aŭ daŭran monitoradon por ĉi tiu ID. Kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+      "after": "MCP de provizanto uzas OAuth kaj Rox-permesojn kaj priskribas aldoni perspektivojn, sed publika alfao havas limigitajn funkciojn. Aparta ChatGPT Sales-anonco priskribas komenci sinsekvojn post konfirmo; ĝi ne pruvas rektan sendadon, CRM-reskribon aŭ daŭran monitoradon por ĉi tiu ID. Kotizoj, regionoj kaj kvotoj nekontrolitaj. La gvido de la provizanto antaŭsupozas konekti Rox-laborspacon aŭ akiri alirpermeson.",
+      "reason_ja": "既存詳細のワークスペース接続・権限確認を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+      "name": "Railway",
+      "locale": "fr",
+      "field": "aliases",
+      "before": "vérifier déploiement Railway résumer journaux état application gestion projet dépannage déploiement",
+      "after": "vérifier déploiement Railway résumer journaux état application gestion projet dépannage déploiement déployer HTML créer feature flags",
+      "reason_ja": "カードのHTMLデプロイと機能フラグ作成例を目的語に追加、権限条件・費用未確認を保持。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugins_6a85b91f8aa081918a9daf1444559586",
+      "name": "Redis",
+      "locale": "fr",
+      "field": "conditions",
+      "before": "Conseils de conception distincts de la lecture/écriture réelle de bases et administration de serveurs via Redis MCP connecté séparément. Accès à une base et changement d'environnement actif pour cet ID non vérifiés. Iris n'est pas la mémoire personnelle ChatGPT. Tarifs, quotas et régions non vérifiés.",
+      "after": "Conseils de conception distincts de la lecture/écriture réelle de bases et administration de serveurs via Redis MCP connecté séparément. Accès à une base et changement d'environnement actif pour cet ID non vérifiés. Iris n'est pas la mémoire personnelle ChatGPT. Tarifs, quotas et régions non vérifiés. Les indications Read/Write de la fiche antérieure n'établissent pas l'accès à une base active.",
+      "reason_ja": "Read/Writeラベルと実DBに接続できるかを区別する。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+      "name": "Replit",
+      "locale": "fr",
+      "field": "conditions",
+      "before": "Connexion d'un compte Replit requise. Le fournisseur décrit tous les types de forfaits ChatGPT/Replit, mais conditions, crédits et frais de publication diffèrent. Distinguer hébergement immédiat de la fiche et étapes aperçu/publication réelle du guide général. Génération, lien d'essai, publication et restrictions d'accès sont distincts ; régions et conditions non vérifiées.",
+      "after": "Connexion d'un compte Replit requise. Le fournisseur décrit tous les types de forfaits ChatGPT/Replit, mais conditions, crédits et frais de publication diffèrent. Distinguer hébergement immédiat de la fiche et étapes aperçu/publication réelle du guide général. Génération, lien d'essai, publication et restrictions d'accès sont distincts ; régions et conditions non vérifiées. La fiche indique aussi vérifier la préparation au déploiement, ce qui diffère d'une publication effective ou d'une préparation à la production vérifiée.",
+      "reason_ja": "デプロイ準備確認と本番公開完了を区別。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a1480a4a93c8191be8b8686d450db0a",
+      "name": "Rox",
+      "locale": "fr",
+      "field": "conditions",
+      "before": "MCP du fournisseur utilise OAuth et droits Rox, et décrit l'ajout de prospects, mais l'alpha publique est limitée. Une annonce ChatGPT Sales distincte décrit le lancement de séquences après confirmation ; elle n'établit ni envoi direct, ni écriture CRM, ni surveillance continue pour cet ID. Tarifs, régions et quotas non vérifiés.",
+      "after": "MCP du fournisseur utilise OAuth et droits Rox, et décrit l'ajout de prospects, mais l'alpha publique est limitée. Une annonce ChatGPT Sales distincte décrit le lancement de séquences après confirmation ; elle n'établit ni envoi direct, ni écriture CRM, ni surveillance continue pour cet ID. Tarifs, régions et quotas non vérifiés. Le guide du fournisseur suppose la connexion d'un espace Rox ou l'obtention d'une autorisation d'accès.",
+      "reason_ja": "既存詳細のワークスペース接続・権限確認を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+      "name": "Railway",
+      "locale": "es",
+      "field": "aliases",
+      "before": "comprobar despliegue Railway resumir registros estado aplicación gestión proyecto investigar despliegue",
+      "after": "comprobar despliegue Railway resumir registros estado aplicación gestión proyecto investigar despliegue desplegar HTML crear flags",
+      "reason_ja": "カードのHTMLデプロイと機能フラグ作成例を目的語に追加、権限条件・費用未確認を保持。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugins_6a85b91f8aa081918a9daf1444559586",
+      "name": "Redis",
+      "locale": "es",
+      "field": "conditions",
+      "before": "La orientación de diseño difiere de lectura/escritura real de bases y administración de servidores mediante Redis MCP conectado aparte. Acceso a bases y cambios de entorno activo para este ID sin verificar. Iris no es memoria personal de ChatGPT. Tarifas, cuotas y regiones sin verificar.",
+      "after": "La orientación de diseño difiere de lectura/escritura real de bases y administración de servidores mediante Redis MCP conectado aparte. Acceso a bases y cambios de entorno activo para este ID sin verificar. Iris no es memoria personal de ChatGPT. Tarifas, cuotas y regiones sin verificar. Las etiquetas Read/Write de la ficha anterior no confirman acceso a una base real.",
+      "reason_ja": "Read/Writeラベルと実DBに接続できるかを区別する。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+      "name": "Replit",
+      "locale": "es",
+      "field": "conditions",
+      "before": "Requiere conectar cuenta Replit. El proveedor describe todos los tipos de planes ChatGPT/Replit, pero condiciones, créditos y costes de publicación difieren. Distinguir alojamiento inmediato de la ficha y vista previa/publicación real del guía general. Generación, enlaces de prueba, publicación y restricciones distintos; regiones y condiciones sin verificar.",
+      "after": "Requiere conectar cuenta Replit. El proveedor describe todos los tipos de planes ChatGPT/Replit, pero condiciones, créditos y costes de publicación difieren. Distinguir alojamiento inmediato de la ficha y vista previa/publicación real del guía general. Generación, enlaces de prueba, publicación y restricciones distintos; regiones y condiciones sin verificar. La ficha también indica comprobar la preparación para desplegar, distinta de publicación efectiva o preparación para producción verificada.",
+      "reason_ja": "デプロイ準備確認と本番公開完了を区別。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a1480a4a93c8191be8b8686d450db0a",
+      "name": "Rox",
+      "locale": "es",
+      "field": "conditions",
+      "before": "MCP del proveedor usa OAuth y permisos Rox y describe añadir prospectos, pero la alfa pública es limitada. Un anuncio separado de ChatGPT Sales describe iniciar secuencias tras confirmar; no acredita envío directo, escritura CRM ni supervisión continua para este ID. Tarifas, regiones y cuotas sin verificar.",
+      "after": "MCP del proveedor usa OAuth y permisos Rox y describe añadir prospectos, pero la alfa pública es limitada. Un anuncio separado de ChatGPT Sales describe iniciar secuencias tras confirmar; no acredita envío directo, escritura CRM ni supervisión continua para este ID. Tarifas, regiones y cuotas sin verificar. La guía del proveedor presupone conectar un espacio Rox u obtener permiso de acceso.",
+      "reason_ja": "既存詳細のワークスペース接続・権限確認を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+      "name": "Railway",
+      "locale": "de",
+      "field": "aliases",
+      "before": "Railway-Deployment prüfen Deployment-Logs zusammenfassen App-Status Projektverwaltung Deployment-Fehlersuche",
+      "after": "Railway-Deployment prüfen Deployment-Logs zusammenfassen App-Status Projektverwaltung Deployment-Fehlersuche HTML deployen Feature Flags erstellen",
+      "reason_ja": "カードのHTMLデプロイと機能フラグ作成例を目的語に追加、権限条件・費用未確認を保持。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugins_6a85b91f8aa081918a9daf1444559586",
+      "name": "Redis",
+      "locale": "de",
+      "field": "conditions",
+      "before": "Entwurfsberatung unterscheidet sich von tatsächlichem Datenbanklesen/-schreiben und Serververwaltung über separat verbundenes Redis MCP. Datenbankzugriff und Änderungen laufender Umgebungen für diese ID ungeprüft. Iris ist nicht das persönliche ChatGPT-Memory. Gebühren, Kontingente und Regionen ungeprüft.",
+      "after": "Entwurfsberatung unterscheidet sich von tatsächlichem Datenbanklesen/-schreiben und Serververwaltung über separat verbundenes Redis MCP. Datenbankzugriff und Änderungen laufender Umgebungen für diese ID ungeprüft. Iris ist nicht das persönliche ChatGPT-Memory. Gebühren, Kontingente und Regionen ungeprüft. Die Read/Write-Kennzeichnung der früheren Karte belegt keinen Zugriff auf eine laufende Datenbank.",
+      "reason_ja": "Read/Writeラベルと実DBに接続できるかを区別する。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+      "name": "Replit",
+      "locale": "de",
+      "field": "conditions",
+      "before": "Replit-Kontoverbindung nötig. Anbieter beschreibt alle ChatGPT-/Replit-Tariftypen, doch Bedingungen, Credits und Veröffentlichungskosten unterscheiden sich. Sofortiges Hosting der Karte von Vorschau/Live-Veröffentlichung im allgemeinen Leitfaden unterscheiden. Generierung, Testlinks, Veröffentlichung und Zugriffsbeschränkung getrennt; Regionen und Bedingungen ungeprüft.",
+      "after": "Replit-Kontoverbindung nötig. Anbieter beschreibt alle ChatGPT-/Replit-Tariftypen, doch Bedingungen, Credits und Veröffentlichungskosten unterscheiden sich. Sofortiges Hosting der Karte von Vorschau/Live-Veröffentlichung im allgemeinen Leitfaden unterscheiden. Generierung, Testlinks, Veröffentlichung und Zugriffsbeschränkung getrennt; Regionen und Bedingungen ungeprüft. Die Karte nennt auch Prüfung der Deployment-Bereitschaft, getrennt von tatsächlicher Veröffentlichung oder verifizierter Produktionsreife.",
+      "reason_ja": "デプロイ準備確認と本番公開完了を区別。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a1480a4a93c8191be8b8686d450db0a",
+      "name": "Rox",
+      "locale": "de",
+      "field": "conditions",
+      "before": "Anbieter-MCP nutzt OAuth und Rox-Rechte und beschreibt Interessentenergänzung, öffentliche Alpha jedoch eingeschränkt. Separate ChatGPT-Sales-Ankündigung nennt Sequenzstart nach Bestätigung; kein Beleg für direkten Versand, CRM-Rückschreiben oder Dauerüberwachung dieser ID. Gebühren, Regionen und Kontingente ungeprüft.",
+      "after": "Anbieter-MCP nutzt OAuth und Rox-Rechte und beschreibt Interessentenergänzung, öffentliche Alpha jedoch eingeschränkt. Separate ChatGPT-Sales-Ankündigung nennt Sequenzstart nach Bestätigung; kein Beleg für direkten Versand, CRM-Rückschreiben oder Dauerüberwachung dieser ID. Gebühren, Regionen und Kontingente ungeprüft. Der Anbieterleitfaden setzt die Verbindung eines Rox-Arbeitsbereichs oder eine Zugriffsfreigabe voraus.",
+      "reason_ja": "既存詳細のワークスペース接続・権限確認を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+      "name": "Railway",
+      "locale": "pt",
+      "field": "aliases",
+      "before": "verificar implantação Railway resumir registos estado aplicação gestão projeto investigar implantação",
+      "after": "verificar implantação Railway resumir registos estado aplicação gestão projeto investigar implantação implantar HTML criar feature flags",
+      "reason_ja": "カードのHTMLデプロイと機能フラグ作成例を目的語に追加、権限条件・費用未確認を保持。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugins_6a85b91f8aa081918a9daf1444559586",
+      "name": "Redis",
+      "locale": "pt",
+      "field": "conditions",
+      "before": "Orientação de design difere de leitura/escrita real de bases e administração de servidores por Redis MCP ligado separadamente. Acesso a bases e alterações ambientais reais para este ID não verificados. Iris não é memória pessoal ChatGPT. Taxas, quotas e regiões não verificadas.",
+      "after": "Orientação de design difere de leitura/escrita real de bases e administração de servidores por Redis MCP ligado separadamente. Acesso a bases e alterações ambientais reais para este ID não verificados. Iris não é memória pessoal ChatGPT. Taxas, quotas e regiões não verificadas. As indicações Read/Write da ficha anterior não comprovam acesso a uma base real.",
+      "reason_ja": "Read/Writeラベルと実DBに接続できるかを区別する。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+      "name": "Replit",
+      "locale": "pt",
+      "field": "conditions",
+      "before": "Requer ligar conta Replit. Fornecedor descreve todos os tipos de planos ChatGPT/Replit, mas condições, créditos e custos de publicação diferem. Distinguir alojamento imediato da ficha de pré-visualização/publicação real do guia geral. Geração, links de teste, publicação e restrições distintos; regiões e condições não verificados.",
+      "after": "Requer ligar conta Replit. Fornecedor descreve todos os tipos de planos ChatGPT/Replit, mas condições, créditos e custos de publicação diferem. Distinguir alojamento imediato da ficha de pré-visualização/publicação real do guia geral. Geração, links de teste, publicação e restrições distintos; regiões e condições não verificados. A ficha também indica verificar a preparação para implantação, distinta de publicação efetiva ou prontidão comprovada para produção.",
+      "reason_ja": "デプロイ準備確認と本番公開完了を区別。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a1480a4a93c8191be8b8686d450db0a",
+      "name": "Rox",
+      "locale": "pt",
+      "field": "conditions",
+      "before": "MCP do fornecedor usa OAuth e permissões Rox e descreve adicionar potenciais clientes, mas alfa pública limitada. Anúncio separado ChatGPT Sales descreve iniciar sequências após confirmação; não comprova envio direto, escrita CRM ou monitorização contínua para este ID. Taxas, regiões e quotas não verificadas.",
+      "after": "MCP do fornecedor usa OAuth e permissões Rox e descreve adicionar potenciais clientes, mas alfa pública limitada. Anúncio separado ChatGPT Sales descreve iniciar sequências após confirmação; não comprova envio direto, escrita CRM ou monitorização contínua para este ID. Taxas, regiões e quotas não verificadas. O guia do fornecedor pressupõe ligar um espaço Rox ou obter autorização de acesso.",
+      "reason_ja": "既存詳細のワークスペース接続・権限確認を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+      "name": "Railway",
+      "locale": "zh",
+      "field": "aliases",
+      "before": "Railway部署检查 部署日志总结 应用运行状态 项目管理 部署故障排查",
+      "after": "Railway部署检查 部署日志总结 应用运行状态 项目管理 部署故障排查 部署HTML 创建功能标记",
+      "reason_ja": "カードのHTMLデプロイと機能フラグ作成例を目的語に追加、権限条件・費用未確認を保持。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugins_6a85b91f8aa081918a9daf1444559586",
+      "name": "Redis",
+      "locale": "zh",
+      "field": "conditions",
+      "before": "设计指导不同于另行连接 Redis MCP 后的数据库实际读写和服务器管理。该固定 ID 的数据库连接及运行环境变更未核实。Iris 不是 ChatGPT 个人记忆。费用、配额及地区未核实。",
+      "after": "设计指导不同于另行连接 Redis MCP 后的数据库实际读写和服务器管理。该固定 ID 的数据库连接及运行环境变更未核实。Iris 不是 ChatGPT 个人记忆。费用、配额及地区未核实。较早卡片的 Read/Write 标记不证明可访问真实数据库。",
+      "reason_ja": "Read/Writeラベルと実DBに接続できるかを区別する。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+      "name": "Replit",
+      "locale": "zh",
+      "field": "conditions",
+      "before": "需连接 Replit 账户。提供商称支持所有 ChatGPT/Replit 套餐类型，但条件、积分和发布费用不同。卡片的即时托管与一般指南的预览/正式发布应区分。生成、试用链接、发布及访问限制不同；地区和具体条件未核实。",
+      "after": "需连接 Replit 账户。提供商称支持所有 ChatGPT/Replit 套餐类型，但条件、积分和发布费用不同。卡片的即时托管与一般指南的预览/正式发布应区分。生成、试用链接、发布及访问限制不同；地区和具体条件未核实。页面还列出检查部署准备状态，与实际发布或已核实的生产就绪不同。",
+      "reason_ja": "デプロイ準備確認と本番公開完了を区別。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a1480a4a93c8191be8b8686d450db0a",
+      "name": "Rox",
+      "locale": "zh",
+      "field": "conditions",
+      "before": "提供商 MCP 采用 OAuth 和 Rox 权限，介绍添加潜在客户，但公共 Alpha 功能有限。独立 ChatGPT Sales 公告描述确认后启动外联顺序，不证明该 ID 支持直接发送、CRM 回写或持续监控。费用、地区、配额未核实。",
+      "after": "提供商 MCP 采用 OAuth 和 Rox 权限，介绍添加潜在客户，但公共 Alpha 功能有限。独立 ChatGPT Sales 公告描述确认后启动外联顺序，不证明该 ID 支持直接发送、CRM 回写或持续监控。费用、地区、配额未核实。提供商指南以连接 Rox 工作区或取得访问权限为前提。",
+      "reason_ja": "既存詳細のワークスペース接続・権限確認を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+      "name": "Railway",
+      "locale": "ko",
+      "field": "aliases",
+      "before": "Railway 배포 확인 배포 로그 요약 앱 가동 상태 프로젝트 관리 배포 장애 조사",
+      "after": "Railway 배포 확인 배포 로그 요약 앱 가동 상태 프로젝트 관리 배포 장애 조사 HTML 배포 기능 플래그 생성",
+      "reason_ja": "カードのHTMLデプロイと機能フラグ作成例を目的語に追加、権限条件・費用未確認を保持。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugins_6a85b91f8aa081918a9daf1444559586",
+      "name": "Redis",
+      "locale": "ko",
+      "field": "conditions",
+      "before": "설계 지원과 별도 Redis MCP 연결의 실제 DB 읽기/쓰기 및 서버 관리는 다르다. 이 고정 ID의 실제 DB 연결·가동 환경 변경 미확인. Iris는 ChatGPT 개인 메모리가 아니다. 요금·한도·지역 미확인.",
+      "after": "설계 지원과 별도 Redis MCP 연결의 실제 DB 읽기/쓰기 및 서버 관리는 다르다. 이 고정 ID의 실제 DB 연결·가동 환경 변경 미확인. Iris는 ChatGPT 개인 메모리가 아니다. 요금·한도·지역 미확인. 이전 카드의 Read/Write 표기만으로 실제 DB 접근이 가능하다고 판단하지 않는다.",
+      "reason_ja": "Read/Writeラベルと実DBに接続できるかを区別する。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+      "name": "Replit",
+      "locale": "ko",
+      "field": "conditions",
+      "before": "Replit 계정 연결 필요. 제공자는 ChatGPT/Replit 모든 요금제 유형을 지원한다고 하나 이용 조건·크레딧·공개 비용은 다르다. 카드의 즉시 호스팅과 일반 안내의 미리보기/라이브 공개를 구별한다. 생성·시험 링크·공개·접근 제한은 별개며 지역·개별 조건 미확인.",
+      "after": "Replit 계정 연결 필요. 제공자는 ChatGPT/Replit 모든 요금제 유형을 지원한다고 하나 이용 조건·크레딧·공개 비용은 다르다. 카드의 즉시 호스팅과 일반 안내의 미리보기/라이브 공개를 구별한다. 생성·시험 링크·공개·접근 제한은 별개며 지역·개별 조건 미확인. 카드는 배포 준비 상태 확인도 예시하지만 실제 공개나 운영 준비 완료 검증과 다르다.",
+      "reason_ja": "デプロイ準備確認と本番公開完了を区別。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a1480a4a93c8191be8b8686d450db0a",
+      "name": "Rox",
+      "locale": "ko",
+      "field": "conditions",
+      "before": "제공자 MCP는 OAuth·Rox 권한을 적용하고 잠재 고객 추가 등을 설명하나 공개 알파 기능에 제한이 있다. 별도 ChatGPT Sales 발표의 확인 후 시퀀스 시작은 이 ID의 직접 발송·CRM 쓰기·상시 감시를 보장하지 않는다. 요금·지역·한도 미확인.",
+      "after": "제공자 MCP는 OAuth·Rox 권한을 적용하고 잠재 고객 추가 등을 설명하나 공개 알파 기능에 제한이 있다. 별도 ChatGPT Sales 발표의 확인 후 시퀀스 시작은 이 ID의 직접 발송·CRM 쓰기·상시 감시를 보장하지 않는다. 요금·지역·한도 미확인. 제공사 안내는 Rox 작업 공간 연결 또는 접근 허용 확인을 전제로 한다.",
+      "reason_ja": "既存詳細のワークスペース接続・権限確認を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    },
+    {
+      "id": "plugin_asdk_app_6a624c56bfe081918f7544f7d58f6faf",
+      "name": "Render",
+      "locale": "pt",
+      "field": "description",
+      "before": "Cria e implanta aplicações e agentes no Render, inspeciona configuração Blueprint, investiga falhas e métricas de estado, cria Workflows e migra de Heroku. Competências incluem domínios, variáveis ambiente, Postgres, cron e escalonamento.",
+      "after": "Cria e implanta aplicações e agentes no Render, inspeciona configuração Blueprint, investiga falhas e métricas de estado, cria Workflows e migra de Heroku. Os rótulos de competências também incluem domínios, variáveis de ambiente, Postgres, cron e escalonamento.",
+      "reason_ja": "スキル表示を個別実行保証から区別し文法も調整。",
+      "pilot": "inventory/atlas_translation/pilot_0016_2026-12-27.json",
+      "pilot_sha": "adee1c48ebf0b6eeb981036b28f5344979a3138e"
+    }
+  ],
+  "review_progress": {
+    "checked_ids": [
+      "plugin_connector_1p_2eb0f69766cc81919c6912b2a2e0755a",
+      "plugin_asdk_app_69bc11db874881918718abaca20b68ce",
+      "plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698",
+      "plugin_asdk_app_69272cb413a081919685ec3c88d1744e",
+      "plugin_connector_690ab09fa43c8191bca40280e4563238",
+      "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5",
+      "plugin_connector_1p_95d39881713c8191931482a62d6edff9",
+      "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7",
+      "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "plugin_connector_1p_1a69035c238881919c4190932b2df699",
+      "plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e",
+      "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+      "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "plugin_asdk_app_69a1d78e929881919bba0dbda1f6436d",
+      "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+      "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "plugin_asdk_app_6947eaa4edd081919561e4ee3a2e5dcc",
+      "plugin_asdk_app_6a2b62fd753c8191bcff02ac79b54c6b",
+      "plugin_asdk_app_6a0783a98c4c8191841404d786d4a4b9",
+      "plugin_asdk_app_69d73fc8aa5c8191bec1583760b130c7",
+      "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+      "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+      "plugin_asdk_app_6a15fca0d57c8191a204ffdd12fbbef2",
+      "plugin_asdk_app_6966958473488191b775fdb667c52eab",
+      "plugin_asdk_app_693ca6ce2db08191bb52d66743c65184",
+      "plugin_asdk_app_6a0f9ab98bf4819197de479522d5367b",
+      "plugin_connector_690e2dabf430819196f8b3701ec838ec",
+      "plugin_asdk_app_69bd664f2a908191a3a0a47eca8559d1",
+      "plugin_asdk_app_69616780bd208191b4fb44ba44f72b61",
+      "plugin_asdk_app_6a83901dde988191b3f3cefdcc19acfa",
+      "plugin_asdk_app_6981f663d5cc8191ae0d5717a05ccc89",
+      "plugin_asdk_app_6a917708c64481918f7ddea0cef4b8e6",
+      "plugins_6a7bec8e2dc881919fc93f62e4329ee2",
+      "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+      "plugin_asdk_app_69377d07cd9c8191a988f06f15b8c674",
+      "plugin_asdk_app_6a57330f603c8191928119af462402b2",
+      "plugin_asdk_app_694574813e548191bac45327be0a61d1",
+      "plugin_asdk_app_69ef18c674308191a2f952431f91ea61",
+      "Plugin_fc9843a6fb34819195d6c7802398a8a7",
+      "Plugin_1e24c86b19248191a8c6abb5bc115819",
+      "plugin_asdk_app_69e8c7f174a08191a28b6da96c8062c4",
+      "plugin_asdk_app_6a7c7752de408191a101b78e59fda025",
+      "plugin_asdk_app_69fb51f9519081919c1f3e44ea9a5a05",
+      "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+      "plugin_asdk_app_69b31dc2110c8191b8b47dc98fe5a052",
+      "plugin_asdk_app_6a19d5012d308191a00a48780f7dcdcc",
+      "plugin_connector_68df038e0ba48191908c8434991bbac2",
+      "plugins_6a8ddf314ab88191864c208fda197798",
+      "plugin_asdk_app_6a314a73f8ac819195b0d55e36b9c609",
+      "plugin_connector_6912075cb358819187346bcafb601db8",
+      "plugin_asdk_app_6998622475e081918795d4f4c5e42df4",
+      "plugin_connector_1p_c97194162860819190a6f840a61b9889",
+      "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+      "plugin_connector_690a9430a270819196671dcb4c95898e",
+      "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "plugin_asdk_app_694638aebbec8191a888262fa0ea8561",
+      "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+      "plugin_asdk_app_6a323a8a890c819190480c9044395170",
+      "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+      "plugin_connector_6a99cb6846448190875813bf1e8e5504",
+      "plugin_asdk_app_69a089a326dc8191b32a3f2553f5be2c",
+      "plugin_asdk_app_693a0a79ffe48191901173077edcf914",
+      "plugin_asdk_app_6a883213fb288191aa91f89a5db31f60",
+      "Plugin_b823126599908191973c3f6b7592b1c5",
+      "plugin_asdk_app_69f8fe2bcac08191b6025acec161ce1e",
+      "Plugin_52b7f269362c819190348f32a2f9e7a9",
+      "plugin_asdk_app_69b2e9aed45c8191b254b207dfcc2bb4",
+      "plugin_connector_690aabb71bf481918b8d5b614ed3fd4c",
+      "plugin_asdk_app_6a5fa5e2392c8191824fb0340191afba",
+      "plugin_asdk_app_696a54f1c91c81919002b9153ce0e336",
+      "plugin_asdk_app_69e0086d87088191a3edc052fa50c29f",
+      "plugin_asdk_app_69c18c28f1188191bf5b8445c4ab0a2e",
+      "plugin_asdk_app_694e8b8715108191a49fe2db4398d9e2",
+      "plugin_connector_1p_32dba5a7095c8191adca04ee30276304",
+      "plugin_asdk_app_6abddd2c7e4c819191f1398c4bd8e9b3",
+      "plugin_asdk_app_695d84e2f06c8191861b9bac9b3fd53b",
+      "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+      "plugin_asdk_app_6a0783e216e48191957d34a5381e3b06",
+      "plugin_asdk_app_69f3c30d68288191bbd428a394a78407",
+      "plugin_asdk_app_699caef2d680819188727b0ddbb349dd",
+      "Plugin_fa77aec24fc08191bc6e57f377126d76",
+      "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+      "plugins_6a85b91f8aa081918a9daf1444559586",
+      "plugin_asdk_app_6a624c56bfe081918f7544f7d58f6faf",
+      "plugin_asdk_app_6934801c799081918131791660f02890",
+      "plugin_asdk_app_6a1480a4a93c8191be8b8686d450db0a"
+    ],
+    "remaining": [
+      {
+        "id": "plugin_asdk_app_6952b3a3f1e881918951582d59483c78",
+        "name": "Scite"
+      },
+      {
+        "id": "plugin_asdk_app_695cdd7e863c819192b88beffc2033b6",
+        "name": "Similarweb"
+      },
+      {
+        "id": "Plugin_2af00ca970e88191b55798e3995f2aa3",
+        "name": "Snowflake"
+      },
+      {
+        "id": "plugin_asdk_app_6967f065ac9481918969c660ff7686e9",
+        "name": "Statsig"
+      },
+      {
+        "id": "plugin_asdk_app_69df87e6e6748191aca3ebded268f03b",
+        "name": "Structured"
+      },
+      {
+        "id": "plugin_asdk_app_69d3e5ee6a708191baa733f7b8931995",
+        "name": "Supabase"
+      },
+      {
+        "id": "plugin_asdk_app_69a21e4058dc8191a6220fa911310d7b",
+        "name": "Superhuman Mail"
+      },
+      {
+        "id": "plugin_asdk_app_69a1247fceb88191a0fde719fd50920d",
+        "name": "Supermetrics Marketing Agent"
+      },
+      {
+        "id": "plugins~Plugin_60aea7460bd4819199fd97a9553a5e12",
+        "name": "Superpowers"
+      },
+      {
+        "id": "plugin_asdk_app_6aa240082b3c81919f204960ce7e0dc0",
+        "name": "ThoughtSpot SpotterCode"
+      },
+      {
+        "id": "plugin_asdk_app_69ddbaba3fb48191a825f22c21b0599d",
+        "name": "TickTick:To-Do List & Calendar"
+      },
+      {
+        "id": "plugin_asdk_app_695325bae7348191b58ae9349a963d22",
+        "name": "TinyFish"
+      },
+      {
+        "id": "plugin_asdk_app_6943b73823548191a9f9216c6790c453",
+        "name": "Todoist"
+      },
+      {
+        "id": "plugin_asdk_app_6a20b18a639081918c1b438f8381b27e",
+        "name": "Trello"
+      },
+      {
+        "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+        "name": "Tripsy"
+      },
+      {
+        "id": "plugin_connector_690a90ec05c881918afb6a55dc9bbaa1",
+        "name": "Vercel"
+      },
+      {
+        "id": "plugin_asdk_app_69dd11f3e50c8191b1ca48d03cf7e2ad",
+        "name": "vidIQ"
+      },
+      {
+        "id": "plugins_6a70fadd8f4881919c12bf1c3c81753b",
+        "name": "VillageSQL Skills"
+      },
+      {
+        "id": "plugin_asdk_app_694a52cfaa3c819192bea84eaa254968",
+        "name": "Windsor.ai"
+      },
+      {
+        "id": "plugin_asdk_app_6a91fcd93878819188347d20f83fe2ee",
+        "name": "WisdomAI"
+      },
+      {
+        "id": "plugin_asdk_app_6a193ef5e804819197c25f88d92d6bf7",
+        "name": "Zoho CRM"
+      },
+      {
+        "id": "plugin_asdk_app_69373a13116c819189d046aea1278836",
+        "name": "Zoom"
+      },
+      {
+        "id": "plugin_asdk_app_698a340b9230819188ba5a5eea79022d",
+        "name": "ZoomInfo"
+      },
+      {
+        "id": "plugin_asdk_app_69ea4ed2cf7c8191b742ef3622479ddd",
+        "name": "Exa"
+      },
+      {
+        "id": "plugin_asdk_app_6a244fb509e481918985fee76373b0f9",
+        "name": "WPVibe"
+      },
+      {
+        "id": "plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4",
+        "name": "Consensus"
+      },
+      {
+        "id": "plugin_asdk_app_69beacb8780c81919104bb111b56346b",
+        "name": "Fitness AI Connector"
+      },
+      {
+        "id": "plugin_asdk_app_6952514760dc8191ab148f77c5794d46",
+        "name": "Base44"
+      }
+    ],
+    "next_phase": "continue_existing_evidence_semantic_review_batch_patches_before_regenerating",
+    "applied_audits": [
+      776
+    ],
+    "pending_audits": [
+      778,
+      779,
+      780,
+      781,
+      782,
+      783,
+      784,
+      785,
+      786,
+      787,
+      788,
+      789,
+      790,
+      791,
+      792,
+      793,
+      794
+    ],
+    "last_audit": 794
+  },
+  "notes_ja": [
+    "現行canonicalとパイロットの試訳一致を確認。既存出典と意味を照合し、修正案は元の値・根拠を残したまままとめて検証・反映する。毎回の分割生成と旧資産増殖を避ける。",
+    "5行45言語の既存出典照合、5行37項目の修正案保存。公式本文新規取得・実操作なし。",
+    "出典は保存済み12月資料。新たな現行版確認、ネイティブ品質保証、実動作ではない。候補表示・旧お気に入り結合・公開なし。"
+  ]
+}
