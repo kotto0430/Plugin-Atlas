@@ -1,0 +1,1759 @@
+{
+  "schema_version": 1,
+  "audit": 827,
+  "checked_at_jst": "2027-01-02T19:21:08.555+09:00",
+  "research_parent": "b64cd9e367a7f5563ce18090476cb9387ea8cecf",
+  "scope": "中古購入と販売店制作、旅行候補と予定表の操作を分ける9言語の試作分類。正規HTML・公開は未変更。",
+  "source": {
+    "index_html_sha": "6e693b0fcba147ba7cc6c4987aba91cfd373cb11",
+    "canonical_sha": "0c661cd819823cb6d1cb2e805ca2a2c458fbfacb",
+    "prior_trial": {
+      "path": "inventory/atlas_translation/legacy_goal_scope_trial_0826_2027-01-02.json",
+      "sha": "0db57bf9844034c7b5d65b66fd06b07cb4ba4513"
+    }
+  },
+  "counts": {
+    "initial_positive_pass": 18,
+    "initial_negative_pass": 18,
+    "baseline_positive_target_missing": 10,
+    "holdout_positive_pass": 17,
+    "holdout_negative_pass": 1,
+    "revised_holdout_positive_pass": 18,
+    "revised_holdout_negative_pass": 18,
+    "revised_prior_pass": 36,
+    "mixed_positive_not_promoted": 3
+  },
+  "rule_v2": {
+    "seller": {
+      "target": {
+        "id": "plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698",
+        "name": "Shopify",
+        "version": "4.1.4",
+        "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698?search=a"
+      },
+      "basis_ja": "自然文の店舗制作と商品追加、既存店管理。中古品専用市場、出品・販売契約成立を保証しない。",
+      "groups": {
+        "ja": [
+          [
+            "ショップ",
+            "店舗",
+            "店",
+            "ストア"
+          ],
+          [
+            "作",
+            "開",
+            "立ち上",
+            "始め",
+            "制作",
+            "運営"
+          ],
+          [
+            "中古",
+            "古着",
+            "リサイクル",
+            "販売",
+            "ネット",
+            "オンライン"
+          ]
+        ],
+        "en": [
+          [
+            "shop",
+            "store"
+          ],
+          [
+            "build",
+            "create",
+            "start",
+            "open",
+            "set up",
+            "manage"
+          ],
+          [
+            "used",
+            "secondhand",
+            "second-hand",
+            "resale",
+            "online",
+            "sell"
+          ]
+        ],
+        "eo": [
+          [
+            "butik",
+            "vendej"
+          ],
+          [
+            "krei",
+            "starig",
+            "malferm",
+            "administr",
+            "ek"
+          ],
+          [
+            "brokant",
+            "uzit",
+            "reta",
+            "vend"
+          ]
+        ],
+        "fr": [
+          [
+            "boutique",
+            "magasin"
+          ],
+          [
+            "cré",
+            "cre",
+            "ouvr",
+            "lanc",
+            "gér",
+            "ger"
+          ],
+          [
+            "occasion",
+            "seconde main",
+            "vente",
+            "en ligne"
+          ]
+        ],
+        "es": [
+          [
+            "tienda",
+            "comercio"
+          ],
+          [
+            "cre",
+            "abr",
+            "mont",
+            "inici",
+            "gestion"
+          ],
+          [
+            "segunda mano",
+            "usad",
+            "venta",
+            "en línea"
+          ]
+        ],
+        "de": [
+          [
+            "shop",
+            "laden",
+            "geschäft"
+          ],
+          [
+            "erstell",
+            "gründ",
+            "eröffn",
+            "aufbau",
+            "betreib"
+          ],
+          [
+            "gebraucht",
+            "secondhand",
+            "online",
+            "verkauf"
+          ]
+        ],
+        "pt": [
+          [
+            "loja",
+            "comércio"
+          ],
+          [
+            "cri",
+            "abr",
+            "mont",
+            "inici",
+            "ger"
+          ],
+          [
+            "usad",
+            "segunda mão",
+            "venda",
+            "online"
+          ]
+        ],
+        "zh": [
+          [
+            "店铺",
+            "商店",
+            "网店",
+            "店"
+          ],
+          [
+            "建立",
+            "创建",
+            "开设",
+            "开",
+            "制作",
+            "运营"
+          ],
+          [
+            "二手",
+            "旧货",
+            "销售",
+            "在线",
+            "网上"
+          ]
+        ],
+        "ko": [
+          [
+            "쇼핑몰",
+            "가게",
+            "상점",
+            "매장"
+          ],
+          [
+            "만들",
+            "열",
+            "개설",
+            "운영",
+            "시작"
+          ],
+          [
+            "중고",
+            "판매",
+            "온라인"
+          ]
+        ]
+      },
+      "exclude": {
+        "ja": [
+          "買いたい",
+          "買い物",
+          "購入したい",
+          "出品済み",
+          "店を作らない",
+          "作りたくない",
+          "保証",
+          "必ず",
+          "ない",
+          "なく",
+          "せず",
+          "作らず",
+          "不要"
+        ],
+        "en": [
+          "buy a used",
+          "find a used",
+          "shop for",
+          "without creating",
+          "don't want to create",
+          "guarantee",
+          "not ",
+          "don't",
+          "without",
+          "no "
+        ],
+        "eo": [
+          "aĉeti uzit",
+          "serĉi brokant",
+          "ne krei",
+          "garanti",
+          " ne ",
+          " sen "
+        ],
+        "fr": [
+          "acheter d'occasion",
+          "acheter un",
+          "sans créer",
+          "ne pas créer",
+          "garanti",
+          " pas ",
+          " ne ",
+          " sans "
+        ],
+        "es": [
+          "comprar usado",
+          "comprar de segunda mano",
+          "sin crear",
+          "no crear",
+          "garant",
+          " no ",
+          " sin "
+        ],
+        "de": [
+          "gebraucht kaufen",
+          "ohne erstellen",
+          "nicht erstellen",
+          "garant",
+          "nicht",
+          "keinen",
+          "kein ",
+          "ohne"
+        ],
+        "pt": [
+          "comprar usado",
+          "comprar em segunda mão",
+          "sem criar",
+          "não criar",
+          "garanti",
+          " não ",
+          " sem "
+        ],
+        "zh": [
+          "买二手",
+          "购买二手",
+          "不创建",
+          "不开店",
+          "保证",
+          "不想",
+          "不找",
+          "不需要",
+          "不创建",
+          "不用"
+        ],
+        "ko": [
+          "중고를 사고",
+          "중고 구매",
+          "만들지 않",
+          "열지 않",
+          "보장",
+          "생각은 없어",
+          "않",
+          "지 말",
+          "없이"
+        ]
+      }
+    },
+    "travel": {
+      "target": {
+        "id": "plugin_asdk_app_69272cb413a081919685ec3c88d1744e",
+        "name": "Booking.com",
+        "version": "5.1.0",
+        "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69272cb413a081919685ec3c88d1744e?search=a"
+      },
+      "basis_ja": "ホテル等宿泊・航空便・レンタカー・観光体験比較、外部予約ページへの遷移。成約・決済・在庫保証なし。",
+      "groups": {
+        "ja": [
+          [
+            "ホテル",
+            "宿泊",
+            "旅館",
+            "航空券",
+            "飛行機",
+            "レンタカー",
+            "貸別荘"
+          ],
+          [
+            "探",
+            "比較",
+            "比べ",
+            "候補",
+            "検索",
+            "選"
+          ],
+          [
+            "予約",
+            "旅行",
+            "料金",
+            "価格",
+            "泊",
+            "日程"
+          ]
+        ],
+        "en": [
+          [
+            "hotel",
+            "accommodation",
+            "flight",
+            "rental car",
+            "vacation rental"
+          ],
+          [
+            "compare",
+            "find",
+            "search",
+            "look for",
+            "options"
+          ],
+          [
+            "booking",
+            "travel",
+            "trip",
+            "price",
+            "cost",
+            "stay"
+          ]
+        ],
+        "eo": [
+          [
+            "hotel",
+            "loĝej",
+            "flug",
+            "lu-aŭt",
+            "lu aŭt"
+          ],
+          [
+            "kompar",
+            "serĉ",
+            "trov",
+            "elekt"
+          ],
+          [
+            "rezerv",
+            "vojaĝ",
+            "prez",
+            "kost",
+            "rest"
+          ]
+        ],
+        "fr": [
+          [
+            "hôtel",
+            "hotel",
+            "hébergement",
+            "vol",
+            "location de voiture"
+          ],
+          [
+            "compar",
+            "trouv",
+            "cherch",
+            "option"
+          ],
+          [
+            "réserv",
+            "voyage",
+            "prix",
+            "coût",
+            "séjour"
+          ]
+        ],
+        "es": [
+          [
+            "hotel",
+            "alojamiento",
+            "vuelo",
+            "coche de alquiler"
+          ],
+          [
+            "compar",
+            "busc",
+            "encontr",
+            "opciones"
+          ],
+          [
+            "reserva",
+            "viaje",
+            "precio",
+            "coste",
+            "estancia"
+          ]
+        ],
+        "de": [
+          [
+            "hotel",
+            "unterkunft",
+            "flug",
+            "mietwagen",
+            "ferienhaus",
+            "unterkünf"
+          ],
+          [
+            "vergleich",
+            "find",
+            "such",
+            "option"
+          ],
+          [
+            "buchung",
+            "reise",
+            "preis",
+            "kosten",
+            "aufenthalt"
+          ]
+        ],
+        "pt": [
+          [
+            "hotel",
+            "alojamento",
+            "voo",
+            "carro de aluguer",
+            "carro de aluguel"
+          ],
+          [
+            "compar",
+            "procur",
+            "encontr",
+            "pesquis",
+            "opç"
+          ],
+          [
+            "reserva",
+            "viagem",
+            "preço",
+            "custo",
+            "estadia"
+          ]
+        ],
+        "zh": [
+          [
+            "酒店",
+            "住宿",
+            "机票",
+            "航班",
+            "租车",
+            "民宿"
+          ],
+          [
+            "比较",
+            "查找",
+            "搜索",
+            "找",
+            "候选",
+            "选"
+          ],
+          [
+            "预订",
+            "预约",
+            "旅行",
+            "价格",
+            "费用",
+            "行程"
+          ]
+        ],
+        "ko": [
+          [
+            "호텔",
+            "숙소",
+            "항공권",
+            "항공편",
+            "렌터카"
+          ],
+          [
+            "비교",
+            "찾",
+            "검색",
+            "후보",
+            "선택"
+          ],
+          [
+            "예약",
+            "여행",
+            "가격",
+            "비용",
+            "숙박"
+          ]
+        ]
+      },
+      "exclude": {
+        "ja": [
+          "カレンダーに",
+          "予定表に",
+          "予約を登録",
+          "予約をキャンセル",
+          "予約確定",
+          "自動予約",
+          "支払って",
+          "決済して",
+          "保証",
+          "ない",
+          "なく",
+          "せず",
+          "作らず",
+          "不要",
+          "カレンダー",
+          "予定表"
+        ],
+        "en": [
+          "add to my calendar",
+          "put in my calendar",
+          "cancel reservation",
+          "book it now",
+          "confirm reservation",
+          "purchase",
+          "guarantee",
+          "not ",
+          "don't",
+          "without",
+          "no ",
+          "calendar"
+        ],
+        "eo": [
+          "aldoni al kalendaro",
+          "nuligi rezervon",
+          "konfirmu rezervon",
+          "pagu",
+          "garanti",
+          " ne ",
+          " sen ",
+          "kalendar"
+        ],
+        "fr": [
+          "ajouter à mon agenda",
+          "ajouter au calendrier",
+          "annuler la réservation",
+          "confirmer la réservation",
+          "payer",
+          "garanti",
+          " pas ",
+          " ne ",
+          " sans ",
+          "agenda",
+          "calendrier"
+        ],
+        "es": [
+          "añadir a mi calendario",
+          "agregar a mi calendario",
+          "cancelar reserva",
+          "confirmar reserva",
+          "pagar",
+          "garant",
+          " no ",
+          " sin ",
+          "calendario",
+          "agenda"
+        ],
+        "de": [
+          "in meinen kalender",
+          "in den kalender",
+          "buchung stornieren",
+          "buchung bestätigen",
+          "bezahlen",
+          "garant",
+          "nicht",
+          "keinen",
+          "kein ",
+          "ohne",
+          "kalender"
+        ],
+        "pt": [
+          "adicionar ao calendário",
+          "adicionar à agenda",
+          "cancelar reserva",
+          "confirmar reserva",
+          "pagar",
+          "garanti",
+          " não ",
+          " sem ",
+          "calendário",
+          "agenda"
+        ],
+        "zh": [
+          "加入日历",
+          "添加到日历",
+          "添加到日程",
+          "取消预订",
+          "确认预订",
+          "自动预订",
+          "支付",
+          "保证",
+          "不想",
+          "不找",
+          "不需要",
+          "不创建",
+          "不用",
+          "日历",
+          "日程表"
+        ],
+        "ko": [
+          "캘린더에 추가",
+          "일정에 추가",
+          "예약 취소",
+          "예약 확정",
+          "자동 예약",
+          "결제",
+          "보장",
+          "생각은 없어",
+          "않",
+          "지 말",
+          "없이",
+          "캘린더",
+          "일정표"
+        ]
+      }
+    }
+  },
+  "initial_results": [
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "ja",
+      "query": "中古ショップを作りたい",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 3,
+      "before_top": [
+        "メルカリ (Mercari)",
+        "Shop",
+        "Shopify"
+      ],
+      "target_rank_before": 3,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "en",
+      "query": "I want to create an online store for secondhand products",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 3,
+      "before_top": [
+        "メルカリ (Mercari)",
+        "Shop",
+        "Shopify"
+      ],
+      "target_rank_before": 3,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "eo",
+      "query": "Mi volas krei retan butikon por brokantaj varoj",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 3,
+      "before_top": [
+        "メルカリ (Mercari)",
+        "Shop",
+        "Shopify"
+      ],
+      "target_rank_before": 3,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "fr",
+      "query": "Je veux créer une boutique en ligne de seconde main",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 0,
+      "before_top": [],
+      "target_rank_before": 0,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "es",
+      "query": "Quiero crear una tienda online de segunda mano",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 3,
+      "before_top": [
+        "メルカリ (Mercari)",
+        "Shop",
+        "Shopify"
+      ],
+      "target_rank_before": 3,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "de",
+      "query": "Ich möchte einen Online-Shop für gebrauchte Produkte erstellen",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 3,
+      "before_top": [
+        "メルカリ (Mercari)",
+        "Shop",
+        "Shopify"
+      ],
+      "target_rank_before": 3,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "pt",
+      "query": "Quero criar uma loja online de artigos usados",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 3,
+      "before_top": [
+        "メルカリ (Mercari)",
+        "Shop",
+        "Shopify"
+      ],
+      "target_rank_before": 3,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "zh",
+      "query": "我想开一家二手商品网店",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 3,
+      "before_top": [
+        "メルカリ (Mercari)",
+        "Shop",
+        "Shopify"
+      ],
+      "target_rank_before": 3,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "ko",
+      "query": "중고 상품 온라인 쇼핑몰을 만들고 싶어",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 3,
+      "before_top": [
+        "メルカリ (Mercari)",
+        "Shop",
+        "Shopify"
+      ],
+      "target_rank_before": 3,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "ja",
+      "query": "ホテルと航空券を比べて予約候補を探したい",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 5,
+      "before_top": [
+        "Calendly",
+        "Google Calendar",
+        "iCloud Calendar",
+        "Outlook Calendar",
+        "Tripsy"
+      ],
+      "target_rank_before": 0,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "en",
+      "query": "I want to compare hotels and flights for a trip before booking",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 5,
+      "before_top": [
+        "Calendly",
+        "Google Calendar",
+        "iCloud Calendar",
+        "Outlook Calendar",
+        "Tripsy"
+      ],
+      "target_rank_before": 0,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "eo",
+      "query": "Mi volas kompari hotelojn kaj flugojn por vojaĝo antaŭ rezervo",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 5,
+      "before_top": [
+        "Calendly",
+        "Google Calendar",
+        "iCloud Calendar",
+        "Outlook Calendar",
+        "Tripsy"
+      ],
+      "target_rank_before": 0,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "fr",
+      "query": "Je veux comparer des hôtels et des vols pour réserver un voyage",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 0,
+      "before_top": [],
+      "target_rank_before": 0,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "es",
+      "query": "Quiero comparar hoteles y vuelos para una reserva de viaje",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 5,
+      "before_top": [
+        "Calendly",
+        "Google Calendar",
+        "iCloud Calendar",
+        "Outlook Calendar",
+        "Tripsy"
+      ],
+      "target_rank_before": 0,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "de",
+      "query": "Ich möchte Hotels und Flüge für meine Reise vergleichen",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 0,
+      "before_top": [],
+      "target_rank_before": 0,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "pt",
+      "query": "Quero comparar hotéis e voos para uma viagem antes da reserva",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 5,
+      "before_top": [
+        "Calendly",
+        "Google Calendar",
+        "iCloud Calendar",
+        "Outlook Calendar",
+        "Tripsy"
+      ],
+      "target_rank_before": 0,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "zh",
+      "query": "我想比较旅行的酒店和机票价格",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 0,
+      "before_top": [],
+      "target_rank_before": 0,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "ko",
+      "query": "여행 호텔과 항공권 예약 후보를 비교하고 싶어",
+      "expected": true,
+      "matched": true,
+      "passed": true,
+      "before_count": 5,
+      "before_top": [
+        "Calendly",
+        "Google Calendar",
+        "iCloud Calendar",
+        "Outlook Calendar",
+        "Tripsy"
+      ],
+      "target_rank_before": 0,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "ja",
+      "query": "中古ゲームを買いたい",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 4,
+      "before_top": [
+        "メルカリ (Mercari)",
+        "Chessy",
+        "Shop",
+        "Shopify"
+      ],
+      "target_rank_before": 4,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "en",
+      "query": "I want to buy a used game from an online store",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 0,
+      "before_top": [],
+      "target_rank_before": 0,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "eo",
+      "query": "Mi volas aĉeti uzitan ludon en reta vendejo",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 0,
+      "before_top": [],
+      "target_rank_before": 0,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "fr",
+      "query": "Je veux acheter d'occasion un jeu dans une boutique en ligne",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 3,
+      "before_top": [
+        "メルカリ (Mercari)",
+        "Shop",
+        "Shopify"
+      ],
+      "target_rank_before": 3,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "es",
+      "query": "Quiero comprar de segunda mano un juego en una tienda online",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 3,
+      "before_top": [
+        "メルカリ (Mercari)",
+        "Shop",
+        "Shopify"
+      ],
+      "target_rank_before": 3,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "de",
+      "query": "Ich möchte ein Spiel gebraucht kaufen in einem Online-Shop",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 3,
+      "before_top": [
+        "メルカリ (Mercari)",
+        "Shop",
+        "Shopify"
+      ],
+      "target_rank_before": 3,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "pt",
+      "query": "Quero comprar em segunda mão um jogo numa loja online",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 0,
+      "before_top": [],
+      "target_rank_before": 0,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "zh",
+      "query": "我想购买二手游戏",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 3,
+      "before_top": [
+        "メルカリ (Mercari)",
+        "Shop",
+        "Shopify"
+      ],
+      "target_rank_before": 3,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "ko",
+      "query": "중고 게임 구매하고 싶어",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 3,
+      "before_top": [
+        "メルカリ (Mercari)",
+        "Shop",
+        "Shopify"
+      ],
+      "target_rank_before": 3,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "ja",
+      "query": "ホテルの予約をカレンダーに入れたい",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 5,
+      "before_top": [
+        "Calendly",
+        "Google Calendar",
+        "iCloud Calendar",
+        "Outlook Calendar",
+        "Tripsy"
+      ],
+      "target_rank_before": 0,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "en",
+      "query": "Add my hotel booking to my calendar",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 5,
+      "before_top": [
+        "Calendly",
+        "Google Calendar",
+        "iCloud Calendar",
+        "Outlook Calendar",
+        "Tripsy"
+      ],
+      "target_rank_before": 0,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "eo",
+      "query": "Aldoni al kalendaro mian hotelrezervon",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 5,
+      "before_top": [
+        "Calendly",
+        "Google Calendar",
+        "iCloud Calendar",
+        "Outlook Calendar",
+        "Tripsy"
+      ],
+      "target_rank_before": 0,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "fr",
+      "query": "Ajouter à mon agenda ma réservation d'hôtel",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 5,
+      "before_top": [
+        "Calendly",
+        "Google Calendar",
+        "iCloud Calendar",
+        "Outlook Calendar",
+        "Tripsy"
+      ],
+      "target_rank_before": 0,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "es",
+      "query": "Añadir a mi calendario la reserva del hotel",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 5,
+      "before_top": [
+        "Calendly",
+        "Google Calendar",
+        "iCloud Calendar",
+        "Outlook Calendar",
+        "Tripsy"
+      ],
+      "target_rank_before": 0,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "de",
+      "query": "Meine Hotelbuchung in meinen Kalender eintragen",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 5,
+      "before_top": [
+        "Calendly",
+        "Google Calendar",
+        "iCloud Calendar",
+        "Outlook Calendar",
+        "Tripsy"
+      ],
+      "target_rank_before": 0,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "pt",
+      "query": "Adicionar ao calendário a reserva do hotel",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 5,
+      "before_top": [
+        "Calendly",
+        "Google Calendar",
+        "iCloud Calendar",
+        "Outlook Calendar",
+        "Tripsy"
+      ],
+      "target_rank_before": 0,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "zh",
+      "query": "把酒店预订添加到日历",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 5,
+      "before_top": [
+        "Calendly",
+        "Google Calendar",
+        "iCloud Calendar",
+        "Outlook Calendar",
+        "Tripsy"
+      ],
+      "target_rank_before": 0,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "ko",
+      "query": "호텔 예약을 캘린더에 추가하고 싶어",
+      "expected": false,
+      "matched": false,
+      "passed": true,
+      "before_count": 5,
+      "before_top": [
+        "Calendly",
+        "Google Calendar",
+        "iCloud Calendar",
+        "Outlook Calendar",
+        "Tripsy"
+      ],
+      "target_rank_before": 0,
+      "v2_matched": false,
+      "v2_pass": true
+    }
+  ],
+  "holdout_results": [
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "ja",
+      "query": "古着を販売するネットの店を立ち上げたい",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "en",
+      "query": "How do I set up a second-hand clothing shop online?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "eo",
+      "query": "Kiel mi starigu retan vendejon por brokantaj vestaĵoj?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "fr",
+      "query": "Comment lancer un magasin de vêtements d'occasion en ligne ?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "es",
+      "query": "¿Cómo montar una tienda para vender ropa usada?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "de",
+      "query": "Wie gründe ich einen Laden zum Verkauf gebrauchter Kleidung?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "pt",
+      "query": "Como montar uma loja para vender roupas usadas?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "zh",
+      "query": "如何创建网上旧货商店",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "seller",
+      "language": "ko",
+      "query": "중고 의류를 판매하는 온라인 가게를 열고 싶어",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "ja",
+      "query": "来月の旅行の宿泊先を料金で比較したい",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "en",
+      "query": "Find accommodation price options for my trip",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "eo",
+      "query": "Trovu loĝejajn prezopciojn por mia vojaĝo",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "fr",
+      "query": "Trouver des hébergements et comparer les prix pour le voyage",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "es",
+      "query": "Buscar alojamiento y comparar precios del viaje",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "de",
+      "query": "Unterkünfte für die Reise nach Preis vergleichen",
+      "matched": false,
+      "expected": true,
+      "passed": false,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "pt",
+      "query": "Encontrar alojamento e comparar preços da viagem",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "zh",
+      "query": "按价格找旅行的住宿候选",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "travel",
+      "language": "ko",
+      "query": "여행 숙박 가격별 숙소를 찾아줘",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_matched": true,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "ja",
+      "query": "中古ショップは自分で作らず買うだけにしたい",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "en",
+      "query": "I want to buy secondhand items, not start a store",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "eo",
+      "query": "Mi volas aĉeti brokantajn varojn, ne starigi butikon",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "fr",
+      "query": "Je veux acheter des vêtements d'occasion, pas ouvrir une boutique",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "es",
+      "query": "Quiero comprar ropa usada, no montar una tienda",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "de",
+      "query": "Ich will gebrauchte Kleidung kaufen, keinen Shop eröffnen",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "pt",
+      "query": "Quero comprar artigos usados, não montar uma loja",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "zh",
+      "query": "我想买旧货，不想开店",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "seller",
+      "language": "ko",
+      "query": "중고 물건을 사고 싶고 쇼핑몰을 열 생각은 없어",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "ja",
+      "query": "ホテル予約の候補を検索せず、カレンダーに入れて",
+      "matched": false,
+      "expected": false,
+      "passed": true,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "en",
+      "query": "I need to find my existing hotel booking in my calendar, not search for hotels",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "eo",
+      "query": "Mi volas trovi mian hotelrezervon en la kalendaro, ne serĉi hotelojn",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "fr",
+      "query": "Je veux trouver ma réservation d'hôtel dans mon agenda, pas chercher un hôtel",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "es",
+      "query": "Quiero buscar mi reserva de hotel en el calendario, no buscar hoteles",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "de",
+      "query": "Ich will meine Hotelbuchung im Kalender finden, nicht nach Hotels suchen",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "pt",
+      "query": "Quero encontrar a minha reserva de hotel no calendário, não procurar hotéis",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "zh",
+      "query": "我想查日历里已有酒店预订，不找其他酒店",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "travel",
+      "language": "ko",
+      "query": "호텔 새로 찾지 말고 캘린더에서 기존 예약 확인",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_matched": false,
+      "v2_pass": true
+    }
+  ],
+  "additional_tests": [
+    {
+      "intent": "seller",
+      "language": "ja",
+      "query": "中古ショップを作りたいけど決済はまだしない",
+      "expected": true,
+      "matched": false
+    },
+    {
+      "intent": "travel",
+      "language": "en",
+      "query": "Find hotel and flight prices for my trip without booking yet",
+      "expected": true,
+      "matched": false
+    },
+    {
+      "intent": "travel",
+      "language": "ja",
+      "query": "旅行のホテル候補と料金を探して、あとでカレンダーに入れたい",
+      "expected": true,
+      "matched": false
+    },
+    {
+      "intent": "seller",
+      "language": "en",
+      "query": "Book a used game store tour",
+      "expected": false,
+      "matched": false
+    }
+  ],
+  "findings_ja": [
+    "初期36例に合格、未使用36例では否定17例が漏れた。新規別例での試験を欠かさない。",
+    "店舗制作にShopify、宿泊航空等比較にBooking.comの根拠あり。中古専門市場や日本の個別在庫、予約・決済成立ではない。旧メルカリ候補ID保留。",
+    "否定句とカレンダー語を広めに除外する保守的再試験は全例合格だが、店舗を作って決済はしない、予約せず価格比較、ホテル候補を後で予定表へ、の3例が追加順位付けされない。",
+    "この試作は選択言語の語群試験であり、検索画面への新規実装・公開・実際の機能検証ではない。"
+  ],
+  "next": "否定/制約の取りこぼしを解消するには作用対象の明示か関連理由表示を追加し、旧大分類を一律変えず検索の根拠を示す。"
+}
