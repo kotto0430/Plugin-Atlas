@@ -1,0 +1,1143 @@
+{
+  "schema_version": 1,
+  "audit": 778,
+  "checked_at_jst": "2027-01-02T11:12:01.506+09:00",
+  "research_parent": "7557379d931aa7fbc164d8727bfb8e6183218a0d",
+  "prior_review": {
+    "path": "inventory/atlas_translation/semantic_review_0776_2027-01-02.json",
+    "sha": "b78fe902ca796d0d9068f87c2301c2e902242279"
+  },
+  "scope": "統合済み118正確IDの既存出典と9言語試訳を比較。新規本文取得、接続、購買、送信、署名、データ共有なし。",
+  "counts": {
+    "semantic_rows_reviewed_this": 5,
+    "semantic_locales_reviewed_this": 45,
+    "cumulative_semantic_rows_reviewed": 10,
+    "source_files_read": 12,
+    "rows_with_proposed_changes": 3,
+    "proposed_locale_records": 27,
+    "proposed_fields": 36,
+    "changes_applied_this": 0,
+    "new_official_body_reads": 0,
+    "new_roster_translations": 0,
+    "remaining_semantic_rows": 108
+  },
+  "records": [
+    {
+      "id": "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5",
+      "name": "Shop",
+      "version": "1.4.0",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+        "sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1915_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22",
+          "sha": "78f01793b8af37b1bb178700c59dafeb5a6371bb"
+        },
+        {
+          "path": "inventory/plugin_details/shop_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail",
+          "sha": "d1a0e43c0c21f704361c25bce62e6afa2d593496"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "9言語の商品比較、カート準備、購入承認/注文成立、Shop Pay非対応の制約、総額と表示価格、データ取得未確認を保持。",
+        "提供元資料にある外部店舗サイト遷移とShop内承認の区別を全言語条件欄へ追記する案。"
+      ],
+      "proposed_field_changes": 9,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugin_connector_1p_95d39881713c8191931482a62d6edff9",
+      "name": "Gmail",
+      "version": "0.1.10",
+      "source_checked_on": "2026-12-24",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0008_2026-12-27.json",
+        "sha": "6b031ae9531c3c07c1f95b24e7aebcf36d5b819b"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2209_2026-12-24.json",
+          "index": 0,
+          "checked_on": "2026-12-24",
+          "sha": "c9b06083b8781a9de40bdad9e6a255296544992a"
+        },
+        {
+          "path": "inventory/plugin_details/gmail-openai_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "sha": "e5701e8306e91c1ea149ce5892e2433f11eb2e7d"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1896_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22",
+          "scope": "同ID補足",
+          "sha": "4eaa0d0c7f79717f7e07d6b29c6ad9d6a2fad106"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2499_2026-12-27.json",
+          "index": 13,
+          "checked_on": "2026-12-27",
+          "scope": "既存根拠の品質監査、公式本文再読なし",
+          "sha": "ce5c6df558b12e7c1fb42a768f97a6516b9590f3"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "返信案・下書き保存・送信・ラベル変更、権限と料金未確認を区別。Google同期データの学習例外・手動貼付・解除と会話/メモリ削除条件が9言語で保持。",
+        "今回の既存根拠照合では重大な意味不一致なし。"
+      ],
+      "proposed_field_changes": 0,
+      "status": "no_material_issue_found_in_saved_evidence"
+    },
+    {
+      "id": "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "name": "Outlook Email",
+      "version": "0.1.8",
+      "source_checked_on": "2026-12-24",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0014_2026-12-27.json",
+        "sha": "b2ba5a0e88891d1f15f46c2e34e8184361e05219"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2209_2026-12-24.json",
+          "index": 4,
+          "checked_on": "2026-12-24",
+          "sha": "c9b06083b8781a9de40bdad9e6a255296544992a"
+        },
+        {
+          "path": "inventory/plugin_details/outlook-email-openai_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail",
+          "sha": "f26afde1031cbc2bf1f076e1b875d51c7ca9a2a9"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1910_2026-12-22.json",
+          "index": 3,
+          "checked_on": "2026-12-22",
+          "sha": "fcb5e68ffa8ee24a2df9dab76c75217b972e4280"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2499_2026-12-27.json",
+          "index": 14,
+          "checked_on": "2026-12-27",
+          "scope": "triage only",
+          "sha": "ce5c6df558b12e7c1fb42a768f97a6516b9590f3"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "公式カードの返信案中心と提供元ヘルプの共有/委任メール操作、添付取得非対応、代理名義・機密ラベル・料金未確認を保持。",
+        "全員に委任送信権限が必要に読める条件文を、操作・対象メールボックス別と代理送信時の該当権限に分離する案。"
+      ],
+      "proposed_field_changes": 9,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "version": "2.0.0",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+        "sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1895_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22",
+          "sha": "d47a9aa211c040bccb2239e2bc95d1ae74943c66"
+        },
+        {
+          "path": "inventory/plugin_details/docusign_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "sha": "c0178b4f25c5e719b4c26fd0abee749219adede2"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "契約の検索・作成、署名依頼、相手署名完了の区別、部分結果、MCP管理、料金・送信権限・保持未確認を保持。",
+        "掲載にあるテンプレート利用による署名依頼の送付を、準備だけでなく説明・用途検索語にも明記する案。"
+      ],
+      "proposed_field_changes": 18,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7",
+      "name": "Google Drive",
+      "version": "0.1.28",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0008_2026-12-27.json",
+        "sha": "6b031ae9531c3c07c1f95b24e7aebcf36d5b819b"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1897_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22",
+          "sha": "d5e0afa04605ad1bd6f324fb841c4f5394794d4e"
+        },
+        {
+          "path": "inventory/plugin_details/google-drive-openai_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "sha": "d8452d691f6c0bec864c213efbcb6e531dca5a91"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "資料検索・書直し・進捗草案、Docs等の別スキル、読む/更新/公開/権限範囲、Google同期データの学習例外・解除と削除の区別を全言語維持。",
+        "今回の既存根拠照合では重大な意味不一致なし。"
+      ],
+      "proposed_field_changes": 0,
+      "status": "no_material_issue_found_in_saved_evidence"
+    }
+  ],
+  "proposed_changes": [
+    {
+      "id": "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5",
+      "name": "Shop",
+      "locale": "ja",
+      "field": "conditions",
+      "before": "検索・カート・購入承認・注文成立は別。Shopアカウント、店舗・地域・承認対応による。非Shop Payは対象制限あり。表示価格と税・送料・手数料を含む最終総額・返品条件は別。固有料金・日本対応未確認。",
+      "after": "検索・カート・購入承認・注文成立は別。Shopアカウント、店舗・地域・承認対応による。非Shop Payは対象制限あり。表示価格と税・送料・手数料を含む最終総額・返品条件は別。固有料金・日本対応未確認。提供元の案内では、外部店舗サイトへ移動する経路とShop内で購入を承認する経路を区別する。",
+      "reason_ja": "12/7提供元資料の外部店舗遷移とShop内承認を区別。すべてチャットで購入完了するとはみなさない。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5",
+      "name": "Shop",
+      "locale": "en",
+      "field": "conditions",
+      "before": "Search, cart, purchase approval and successful order are separate. Depends on Shop account, merchant, region and approval support. Non-Shop-Pay is eligibility-limited. Listed price differs from final total including tax, shipping and fees and return conditions. Listing fees and Japan availability unverified.",
+      "after": "Search, cart, purchase approval and successful order are separate. Depends on Shop account, merchant, region and approval support. Non-Shop-Pay is eligibility-limited. Listed price differs from final total including tax, shipping and fees and return conditions. Listing fees and Japan availability unverified. Provider guidance distinguishes checkout that redirects to a merchant site from approval within Shop.",
+      "reason_ja": "12/7提供元資料の外部店舗遷移とShop内承認を区別。すべてチャットで購入完了するとはみなさない。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5",
+      "name": "Shop",
+      "locale": "eo",
+      "field": "conditions",
+      "before": "Serĉo, ĉaro, aĉetaprobo kaj sukcesa mendo apartaj. Dependas de Shop-konto, butiko, regiono kaj aproba subteno. Ne-Shop-Pay limigita laŭ elekteblo. Montra prezo malsamas de fina sumo kun imposto, liverkosto kaj kotizoj kaj revenkondiĉoj. Listigaj kotizoj kaj Japana havebleco nekontrolitaj.",
+      "after": "Serĉo, ĉaro, aĉetaprobo kaj sukcesa mendo apartaj. Dependas de Shop-konto, butiko, regiono kaj aproba subteno. Ne-Shop-Pay limigita laŭ elekteblo. Montra prezo malsamas de fina sumo kun imposto, liverkosto kaj kotizoj kaj revenkondiĉoj. Listigaj kotizoj kaj Japana havebleco nekontrolitaj. La provizantgvidilo distingas transiron al retejo de la vendisto disde aprobo ene de Shop.",
+      "reason_ja": "12/7提供元資料の外部店舗遷移とShop内承認を区別。すべてチャットで購入完了するとはみなさない。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5",
+      "name": "Shop",
+      "locale": "fr",
+      "field": "conditions",
+      "before": "Recherche, panier, approbation et commande réussie sont distincts. Dépend du compte Shop, boutique, région et éligibilité d'approbation. Hors Shop Pay sous conditions. Prix affiché différent du total final taxes/livraison/frais et conditions de retour. Tarifs et disponibilité Japon non vérifiés.",
+      "after": "Recherche, panier, approbation et commande réussie sont distincts. Dépend du compte Shop, boutique, région et éligibilité d'approbation. Hors Shop Pay sous conditions. Prix affiché différent du total final taxes/livraison/frais et conditions de retour. Tarifs et disponibilité Japon non vérifiés. Le guide du fournisseur distingue le renvoi vers le site du marchand et l’approbation dans Shop.",
+      "reason_ja": "12/7提供元資料の外部店舗遷移とShop内承認を区別。すべてチャットで購入完了するとはみなさない。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5",
+      "name": "Shop",
+      "locale": "es",
+      "field": "conditions",
+      "before": "Búsqueda, carrito, aprobación y pedido exitoso son distintos. Depende de cuenta Shop, tienda, región y soporte de aprobación. Sin Shop Pay sujeto a elegibilidad. Precio mostrado difiere del total impuestos/envío/comisiones y condiciones de devolución. Tarifas y disponibilidad en Japón sin verificar.",
+      "after": "Búsqueda, carrito, aprobación y pedido exitoso son distintos. Depende de cuenta Shop, tienda, región y soporte de aprobación. Sin Shop Pay sujeto a elegibilidad. Precio mostrado difiere del total impuestos/envío/comisiones y condiciones de devolución. Tarifas y disponibilidad en Japón sin verificar. La guía del proveedor distingue la redirección al sitio del comercio de la aprobación dentro de Shop.",
+      "reason_ja": "12/7提供元資料の外部店舗遷移とShop内承認を区別。すべてチャットで購入完了するとはみなさない。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5",
+      "name": "Shop",
+      "locale": "de",
+      "field": "conditions",
+      "before": "Suche, Warenkorb, Kaufbestätigung und erfolgreiche Bestellung getrennt. Abhängig von Shop-Konto, Händler, Region und Freigabeunterstützung. Ohne Shop Pay gilt Eignungsbeschränkung. Angezeigter Preis unterscheidet sich vom Endbetrag mit Steuer/Versand/Gebühren und Rückgabebedingungen. Gebühren und Japan-Verfügbarkeit ungeprüft.",
+      "after": "Suche, Warenkorb, Kaufbestätigung und erfolgreiche Bestellung getrennt. Abhängig von Shop-Konto, Händler, Region und Freigabeunterstützung. Ohne Shop Pay gilt Eignungsbeschränkung. Angezeigter Preis unterscheidet sich vom Endbetrag mit Steuer/Versand/Gebühren und Rückgabebedingungen. Gebühren und Japan-Verfügbarkeit ungeprüft. Der Anbieterleitfaden unterscheidet die Weiterleitung zur Händlerseite von der Freigabe innerhalb von Shop.",
+      "reason_ja": "12/7提供元資料の外部店舗遷移とShop内承認を区別。すべてチャットで購入完了するとはみなさない。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5",
+      "name": "Shop",
+      "locale": "pt",
+      "field": "conditions",
+      "before": "Pesquisa, carrinho, aprovação e encomenda concluída são distintos. Depende de conta Shop, loja, região e suporte de aprovação. Sem Shop Pay sujeito a elegibilidade. Preço indicado difere do total com imposto/envio/taxas e condições de devolução. Taxas e disponibilidade Japão não verificadas.",
+      "after": "Pesquisa, carrinho, aprovação e encomenda concluída são distintos. Depende de conta Shop, loja, região e suporte de aprovação. Sem Shop Pay sujeito a elegibilidade. Preço indicado difere do total com imposto/envio/taxas e condições de devolução. Taxas e disponibilidade Japão não verificadas. O guia do fornecedor distingue o redirecionamento para o site da loja da aprovação dentro do Shop.",
+      "reason_ja": "12/7提供元資料の外部店舗遷移とShop内承認を区別。すべてチャットで購入完了するとはみなさない。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5",
+      "name": "Shop",
+      "locale": "zh",
+      "field": "conditions",
+      "before": "搜索、购物车、购买批准及订单成立不同。取决于 Shop 账户、商店、地区和审批支持。非 Shop Pay 有资格限制。显示价格不同于含税、运费及手续费的最终总价和退货条件。卡片费用及日本可用性未核实。",
+      "after": "搜索、购物车、购买批准及订单成立不同。取决于 Shop 账户、商店、地区和审批支持。非 Shop Pay 有资格限制。显示价格不同于含税、运费及手续费的最终总价和退货条件。卡片费用及日本可用性未核实。提供商指南区分前往外部商家网站的流程与在 Shop 内批准购买的流程。",
+      "reason_ja": "12/7提供元資料の外部店舗遷移とShop内承認を区別。すべてチャットで購入完了するとはみなさない。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5",
+      "name": "Shop",
+      "locale": "ko",
+      "field": "conditions",
+      "before": "검색·장바구니·구매 승인·주문 성립은 별개다. Shop 계정·상점·지역·승인 지원에 따른다. 비 Shop Pay는 대상 제한이 있다. 표시 가격과 세금·배송비·수수료 포함 최종 금액 및 반품 조건은 별개다. 개별 요금·일본 지원 미확인.",
+      "after": "검색·장바구니·구매 승인·주문 성립은 별개다. Shop 계정·상점·지역·승인 지원에 따른다. 비 Shop Pay는 대상 제한이 있다. 표시 가격과 세금·배송비·수수료 포함 최종 금액 및 반품 조건은 별개다. 개별 요금·일본 지원 미확인. 제공사 안내는 외부 상점 사이트로 이동하는 경로와 Shop 내 구매 승인 경로를 구분한다.",
+      "reason_ja": "12/7提供元資料の外部店舗遷移とShop内承認を区別。すべてチャットで購入完了するとはみなさない。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "name": "Outlook Email",
+      "locale": "ja",
+      "field": "conditions",
+      "before": "返信案と実送信は別。Microsoft Graph権限・Entra管理者許可、ChatGPT操作設定、正確な対象メールボックス・代理送信権限が必要。共有/委任メール添付取得はヘルプで非対応。独自料金・地域・送信枠・全件取得未確認。",
+      "after": "返信案と実送信は別。操作はMicrosoft Graph権限・ChatGPT操作設定・対象メールボックスに依存し、必要に応じEntra管理者許可が必要。代理送信には該当する委任権限が必要。共有/委任メール添付取得はヘルプで非対応。独自料金・地域・送信枠・全件取得未確認。",
+      "reason_ja": "12/7・12/22・12/24の既存根拠に従い、管理者許可や委任送信権限を全検索・個人メール操作の一律必須条件として読ませない。",
+      "pilot": "inventory/atlas_translation/pilot_0014_2026-12-27.json",
+      "pilot_sha": "b2ba5a0e88891d1f15f46c2e34e8184361e05219"
+    },
+    {
+      "id": "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "name": "Outlook Email",
+      "locale": "en",
+      "field": "conditions",
+      "before": "Drafting and sending are distinct. Requires Microsoft Graph permissions, Entra admin approval where applicable, ChatGPT action settings, correct mailbox and delegated sending permission. Help says shared/delegated mailbox attachment retrieval is unsupported. Listing-specific fees, regions, sending quotas and complete retrieval are unverified.",
+      "after": "Drafting and sending are distinct. Operations depend on Microsoft Graph permissions, ChatGPT action settings and the correct mailbox; Entra admin approval may be needed. Delegated sending requires the relevant delegated permission. Help says shared/delegated mailbox attachment retrieval is unsupported. Listing-specific fees, regions, sending quotas and complete retrieval are unverified.",
+      "reason_ja": "12/7・12/22・12/24の既存根拠に従い、管理者許可や委任送信権限を全検索・個人メール操作の一律必須条件として読ませない。",
+      "pilot": "inventory/atlas_translation/pilot_0014_2026-12-27.json",
+      "pilot_sha": "b2ba5a0e88891d1f15f46c2e34e8184361e05219"
+    },
+    {
+      "id": "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "name": "Outlook Email",
+      "locale": "eo",
+      "field": "conditions",
+      "before": "Malnetado kaj sendado diferencas. Necesas Microsoft Graph-permesoj, Entra-administra aprobo laŭbezone, ChatGPT-agagordoj, ĝusta leterkesto kaj delegita sendrajto. Helpo diras nesubtenata akiro de aldonaĵoj en komunaj/delegitaj leterkestoj. Listigaj kotizoj, regionoj, sendokvotoj kaj kompleta akiro nekontrolitaj.",
+      "after": "Malnetado kaj sendado diferencas. Agoj dependas de Microsoft Graph-permesoj, ChatGPT-agagordoj kaj la ĝusta leterkesto; Entra-administra aprobo povas esti bezonata. Delegita sendado postulas la koncernan delegitan rajton. Helpo diras nesubtenata akiro de aldonaĵoj en komunaj/delegitaj leterkestoj. Listigaj kotizoj, regionoj, sendokvotoj kaj kompleta akiro nekontrolitaj.",
+      "reason_ja": "12/7・12/22・12/24の既存根拠に従い、管理者許可や委任送信権限を全検索・個人メール操作の一律必須条件として読ませない。",
+      "pilot": "inventory/atlas_translation/pilot_0014_2026-12-27.json",
+      "pilot_sha": "b2ba5a0e88891d1f15f46c2e34e8184361e05219"
+    },
+    {
+      "id": "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "name": "Outlook Email",
+      "locale": "fr",
+      "field": "conditions",
+      "before": "Brouillon et envoi distincts. Droits Microsoft Graph, accord Entra si applicable, réglages d'action ChatGPT, boîte correcte et droit d'envoi délégué requis. Récupération des pièces jointes des boîtes partagées/déléguées non prise en charge selon l'aide. Tarifs spécifiques, régions, quotas et exhaustivité non vérifiés.",
+      "after": "Brouillon et envoi distincts. Les opérations dépendent des droits Microsoft Graph, des réglages d’action ChatGPT et de la boîte concernée ; l’accord de l’administrateur Entra peut être requis. L’envoi délégué nécessite le droit correspondant. Récupération des pièces jointes des boîtes partagées/déléguées non prise en charge selon l’aide. Tarifs spécifiques, régions, quotas et exhaustivité non vérifiés.",
+      "reason_ja": "12/7・12/22・12/24の既存根拠に従い、管理者許可や委任送信権限を全検索・個人メール操作の一律必須条件として読ませない。",
+      "pilot": "inventory/atlas_translation/pilot_0014_2026-12-27.json",
+      "pilot_sha": "b2ba5a0e88891d1f15f46c2e34e8184361e05219"
+    },
+    {
+      "id": "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "name": "Outlook Email",
+      "locale": "es",
+      "field": "conditions",
+      "before": "Borrador y envío son distintos. Requiere permisos Microsoft Graph, aprobación Entra cuando corresponda, ajustes de acciones ChatGPT, buzón correcto y permiso de envío delegado. Recuperar adjuntos de buzones compartidos/delegados no es compatible según ayuda. Tarifas específicas, regiones, cuotas y recuperación completa sin verificar.",
+      "after": "Borrador y envío son distintos. Las operaciones dependen de permisos Microsoft Graph, ajustes de acciones de ChatGPT y el buzón correcto; puede requerirse aprobación del administrador de Entra. El envío delegado requiere el permiso correspondiente. Recuperar adjuntos de buzones compartidos/delegados no es compatible según la ayuda. Tarifas específicas, regiones, cuotas y recuperación completa sin verificar.",
+      "reason_ja": "12/7・12/22・12/24の既存根拠に従い、管理者許可や委任送信権限を全検索・個人メール操作の一律必須条件として読ませない。",
+      "pilot": "inventory/atlas_translation/pilot_0014_2026-12-27.json",
+      "pilot_sha": "b2ba5a0e88891d1f15f46c2e34e8184361e05219"
+    },
+    {
+      "id": "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "name": "Outlook Email",
+      "locale": "de",
+      "field": "conditions",
+      "before": "Entwurf und Versand getrennt. Microsoft-Graph-Rechte, ggf. Entra-Freigabe, ChatGPT-Aktionseinstellungen, korrektes Postfach und delegiertes Versandrecht nötig. Anhangabruf in geteilten/delegierten Postfächern laut Hilfe nicht unterstützt. Spezifische Gebühren, Regionen, Versandkontingente und vollständiger Abruf ungeprüft.",
+      "after": "Entwurf und Versand getrennt. Aktionen hängen von Microsoft-Graph-Rechten, ChatGPT-Aktionseinstellungen und dem richtigen Postfach ab; ggf. ist Entra-Adminfreigabe nötig. Delegierter Versand erfordert das entsprechende Recht. Anhangabruf in geteilten/delegierten Postfächern laut Hilfe nicht unterstützt. Spezifische Gebühren, Regionen, Versandkontingente und vollständiger Abruf ungeprüft.",
+      "reason_ja": "12/7・12/22・12/24の既存根拠に従い、管理者許可や委任送信権限を全検索・個人メール操作の一律必須条件として読ませない。",
+      "pilot": "inventory/atlas_translation/pilot_0014_2026-12-27.json",
+      "pilot_sha": "b2ba5a0e88891d1f15f46c2e34e8184361e05219"
+    },
+    {
+      "id": "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "name": "Outlook Email",
+      "locale": "pt",
+      "field": "conditions",
+      "before": "Rascunho e envio são distintos. Requer permissões Microsoft Graph, aprovação Entra se aplicável, definições de ações ChatGPT, caixa correta e permissão de envio delegado. Obter anexos de caixas partilhadas/delegadas não suportado segundo ajuda. Taxas específicas, regiões, quotas e obtenção completa não verificadas.",
+      "after": "Rascunho e envio são distintos. As ações dependem das permissões Microsoft Graph, definições de ações do ChatGPT e caixa correta; pode ser necessária aprovação do administrador Entra. O envio delegado requer a permissão correspondente. Obter anexos de caixas partilhadas/delegadas não é suportado segundo a ajuda. Taxas específicas, regiões, quotas e obtenção completa não verificadas.",
+      "reason_ja": "12/7・12/22・12/24の既存根拠に従い、管理者許可や委任送信権限を全検索・個人メール操作の一律必須条件として読ませない。",
+      "pilot": "inventory/atlas_translation/pilot_0014_2026-12-27.json",
+      "pilot_sha": "b2ba5a0e88891d1f15f46c2e34e8184361e05219"
+    },
+    {
+      "id": "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "name": "Outlook Email",
+      "locale": "zh",
+      "field": "conditions",
+      "before": "拟稿与发送不同。需要 Microsoft Graph 权限、适用时 Entra 管理员批准、ChatGPT 操作设置、正确邮箱及委托发送权限。帮助称不支持获取共享/委托邮箱附件。具体费用、地区、发送配额及完整获取未核实。",
+      "after": "拟稿与发送不同。操作取决于 Microsoft Graph 权限、ChatGPT 操作设置及正确的邮箱；必要时需 Entra 管理员批准。委托发送需对应委托权限。帮助称不支持获取共享/委托邮箱附件。具体费用、地区、发送配额及完整获取未核实。",
+      "reason_ja": "12/7・12/22・12/24の既存根拠に従い、管理者許可や委任送信権限を全検索・個人メール操作の一律必須条件として読ませない。",
+      "pilot": "inventory/atlas_translation/pilot_0014_2026-12-27.json",
+      "pilot_sha": "b2ba5a0e88891d1f15f46c2e34e8184361e05219"
+    },
+    {
+      "id": "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "name": "Outlook Email",
+      "locale": "ko",
+      "field": "conditions",
+      "before": "초안과 실제 발송은 별개다. Microsoft Graph 권한·필요시 Entra 승인·ChatGPT 작업 설정·정확한 메일함·위임 발송 권한 필요. 도움말상 공유/위임 메일함 첨부 취득 미지원. 개별 비용·지역·발송 한도·전체 취득 미확인.",
+      "after": "초안과 실제 발송은 별개다. 작업은 Microsoft Graph 권한·ChatGPT 작업 설정·정확한 메일함에 의존하며 필요시 Entra 관리자 승인이 필요하다. 위임 발송에는 해당 위임 권한이 필요하다. 도움말상 공유/위임 메일함 첨부 취득 미지원. 개별 비용·지역·발송 한도·전체 취득 미확인.",
+      "reason_ja": "12/7・12/22・12/24の既存根拠に従い、管理者許可や委任送信権限を全検索・個人メール操作の一律必須条件として読ませない。",
+      "pilot": "inventory/atlas_translation/pilot_0014_2026-12-27.json",
+      "pilot_sha": "b2ba5a0e88891d1f15f46c2e34e8184361e05219"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "ja",
+      "field": "description",
+      "before": "契約書作成、テンプレートから署名依頼、未署名案件の送付日時・経過確認、完了契約の更新日や義務の抽出、契約作業の自動化例を案内。一般提供元資料はChatGPT/Claudeのローカル文書アップロード画面も説明。",
+      "after": "契約書作成、テンプレートから署名依頼の準備・送付、未署名案件の送付日時・経過確認、完了契約の更新日や義務の抽出、契約作業の自動化例を案内。一般提供元資料はChatGPT/Claudeのローカル文書アップロード画面も説明。",
+      "reason_ja": "12/7・12/22の契約作成・署名依頼送付の掲載説明を明示。準備・実送付・相手署名は条件で区別。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "ja",
+      "field": "aliases",
+      "before": "契約書作成 署名依頼準備 契約更新日 抽出 署名状況 未署名案件 契約義務確認",
+      "after": "契約書作成 署名依頼準備 契約更新日 抽出 署名状況 未署名案件 契約義務確認 署名依頼送付",
+      "reason_ja": "掲載にある署名依頼送付を用途検索に追加。実行や権限確認ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "en",
+      "field": "description",
+      "before": "Describes creating agreements, preparing signature requests using templates, checking sent-but-unsigned cases and elapsed time, extracting renewal dates and obligations from completed agreements, and agreement workflow automation examples. General provider guidance also describes local-document upload UI in ChatGPT/Claude.",
+      "after": "Describes creating agreements, preparing and sending signature requests using templates, checking sent-but-unsigned cases and elapsed time, extracting renewal dates and obligations from completed agreements, and agreement workflow automation examples. General provider guidance also describes local-document upload UI in ChatGPT/Claude.",
+      "reason_ja": "12/7・12/22の契約作成・署名依頼送付の掲載説明を明示。準備・実送付・相手署名は条件で区別。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "en",
+      "field": "aliases",
+      "before": "agreement creation prepare signature request renewal dates extraction signature status unsigned agreements obligations review",
+      "after": "agreement creation prepare signature request renewal dates extraction signature status unsigned agreements obligations review send signature request",
+      "reason_ja": "掲載にある署名依頼送付を用途検索に追加。実行や権限確認ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "eo",
+      "field": "description",
+      "before": "Priskribas kreadon de kontraktoj, preparadon de subskribpetoj el ŝablonoj, kontroladon de senditaj sed nesubskribitaj kazoj kaj pasinta tempo, ekstraktadon de renovigdatoj kaj devoj el finitaj kontraktoj, kaj ekzemplojn de kontrakta aŭtomatigo. Ĝenerala provizantgvidilo ankaŭ priskribas alŝutinterfacon de lokaj dokumentoj en ChatGPT/Claude.",
+      "after": "Priskribas kreadon de kontraktoj, preparadon kaj sendadon de subskribpetoj el ŝablonoj, kontroladon de senditaj sed nesubskribitaj kazoj kaj pasinta tempo, ekstraktadon de renovigdatoj kaj devoj el finitaj kontraktoj, kaj ekzemplojn de kontrakta aŭtomatigo. Ĝenerala provizantgvidilo ankaŭ priskribas alŝutinterfacon de lokaj dokumentoj en ChatGPT/Claude.",
+      "reason_ja": "12/7・12/22の契約作成・署名依頼送付の掲載説明を明示。準備・実送付・相手署名は条件で区別。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "eo",
+      "field": "aliases",
+      "before": "krei kontrakton prepari subskribpeton renovigdatoj ekstrakti subskriba stato nesubskribitaj kontraktoj kontroli devojn",
+      "after": "krei kontrakton prepari subskribpeton renovigdatoj ekstrakti subskriba stato nesubskribitaj kontraktoj kontroli devojn sendi subskribpeton",
+      "reason_ja": "掲載にある署名依頼送付を用途検索に追加。実行や権限確認ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "fr",
+      "field": "description",
+      "before": "Décrit création d'accords, préparation de demandes de signature sur modèles, suivi des envois non signés/délais, extraction d'échéances de renouvellement et obligations des accords terminés, exemples d'automatisation. Guide général présente aussi interface d'import de documents locaux dans ChatGPT/Claude.",
+      "after": "Décrit création d'accords, préparation et envoi de demandes de signature sur modèles, suivi des envois non signés/délais, extraction d'échéances de renouvellement et obligations des accords terminés, exemples d'automatisation. Guide général présente aussi interface d'import de documents locaux dans ChatGPT/Claude.",
+      "reason_ja": "12/7・12/22の契約作成・署名依頼送付の掲載説明を明示。準備・実送付・相手署名は条件で区別。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "fr",
+      "field": "aliases",
+      "before": "créer contrat préparer demande signature dates renouvellement extraction statut signature accords non signés obligations",
+      "after": "créer contrat préparer demande signature dates renouvellement extraction statut signature accords non signés obligations envoyer demande signature",
+      "reason_ja": "掲載にある署名依頼送付を用途検索に追加。実行や権限確認ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "es",
+      "field": "description",
+      "before": "Describe crear contratos, preparar solicitudes de firma con plantillas, consultar envíos sin firmar y tiempo transcurrido, extraer fechas de renovación y obligaciones de contratos finalizados y automatización contractual. Guía general también describe interfaz de subida de documentos locales en ChatGPT/Claude.",
+      "after": "Describe crear contratos, preparar y enviar solicitudes de firma con plantillas, consultar envíos sin firmar y tiempo transcurrido, extraer fechas de renovación y obligaciones de contratos finalizados y automatización contractual. Guía general también describe interfaz de subida de documentos locales en ChatGPT/Claude.",
+      "reason_ja": "12/7・12/22の契約作成・署名依頼送付の掲載説明を明示。準備・実送付・相手署名は条件で区別。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "es",
+      "field": "aliases",
+      "before": "crear contrato preparar solicitud firma fecha renovación extracción estado firma contratos sin firmar revisar obligaciones",
+      "after": "crear contrato preparar solicitud firma fecha renovación extracción estado firma contratos sin firmar revisar obligaciones enviar solicitud firma",
+      "reason_ja": "掲載にある署名依頼送付を用途検索に追加。実行や権限確認ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "de",
+      "field": "description",
+      "before": "Beschreibt Erstellen von Verträgen, Vorbereiten von Signaturanfragen aus Vorlagen, Prüfung gesendeter/unsignierter Fälle und Dauer, Extraktion von Verlängerungsterminen und Pflichten aus abgeschlossenen Verträgen, Automatisierungsbeispiele. Allgemeiner Leitfaden nennt Upload lokaler Dokumente in ChatGPT/Claude.",
+      "after": "Beschreibt Erstellen von Verträgen, Vorbereiten und Senden von Signaturanfragen aus Vorlagen, Prüfung gesendeter/unsignierter Fälle und Dauer, Extraktion von Verlängerungsterminen und Pflichten aus abgeschlossenen Verträgen, Automatisierungsbeispiele. Allgemeiner Leitfaden nennt Upload lokaler Dokumente in ChatGPT/Claude.",
+      "reason_ja": "12/7・12/22の契約作成・署名依頼送付の掲載説明を明示。準備・実送付・相手署名は条件で区別。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "de",
+      "field": "aliases",
+      "before": "Vertrag erstellen Signaturanfrage vorbereiten Verlängerungsdaten extrahieren Signaturstatus unsignierte Verträge Pflichten prüfen",
+      "after": "Vertrag erstellen Signaturanfrage vorbereiten Verlängerungsdaten extrahieren Signaturstatus unsignierte Verträge Pflichten prüfen Signaturanfrage senden",
+      "reason_ja": "掲載にある署名依頼送付を用途検索に追加。実行や権限確認ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "pt",
+      "field": "description",
+      "before": "Descreve criar contratos, preparar pedidos de assinatura com modelos, verificar envios não assinados e tempo decorrido, extrair datas de renovação e obrigações de contratos concluídos e automatização de fluxos. Guia geral descreve envio de documentos locais em ChatGPT/Claude.",
+      "after": "Descreve criar contratos, preparar e enviar pedidos de assinatura com modelos, verificar envios não assinados e tempo decorrido, extrair datas de renovação e obrigações de contratos concluídos e automatização de fluxos. Guia geral descreve envio de documentos locais em ChatGPT/Claude.",
+      "reason_ja": "12/7・12/22の契約作成・署名依頼送付の掲載説明を明示。準備・実送付・相手署名は条件で区別。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "pt",
+      "field": "aliases",
+      "before": "criar contrato preparar pedido assinatura datas renovação extrair estado assinatura contratos não assinados obrigações",
+      "after": "criar contrato preparar pedido assinatura datas renovação extrair estado assinatura contratos não assinados obrigações enviar pedido assinatura",
+      "reason_ja": "掲載にある署名依頼送付を用途検索に追加。実行や権限確認ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "zh",
+      "field": "description",
+      "before": "说明创建合同、使用模板准备签署请求、查看已发送未签署事项及经过时间、从已完成合同提取续约日期和义务，以及合同流程自动化示例。通用指南也介绍 ChatGPT/Claude 本地文档上传界面。",
+      "after": "说明创建合同、使用模板准备并发送签署请求、查看已发送未签署事项及经过时间、从已完成合同提取续约日期和义务，以及合同流程自动化示例。通用指南也介绍 ChatGPT/Claude 本地文档上传界面。",
+      "reason_ja": "12/7・12/22の契約作成・署名依頼送付の掲載説明を明示。準備・実送付・相手署名は条件で区別。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "zh",
+      "field": "aliases",
+      "before": "创建合同 签署请求准备 续约日期 提取 签署状态 未签合同 合同义务查看",
+      "after": "创建合同 签署请求准备 续约日期 提取 签署状态 未签合同 合同义务查看 发送签署请求",
+      "reason_ja": "掲載にある署名依頼送付を用途検索に追加。実行や権限確認ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "ko",
+      "field": "description",
+      "before": "계약서 작성, 템플릿 서명 요청 준비, 발송 후 미서명 건과 경과 시간 확인, 완료 계약 갱신일·의무 추출 및 계약 절차 자동화 예를 안내한다. 일반 제공사 자료는 ChatGPT/Claude 로컬 문서 업로드 화면도 설명한다.",
+      "after": "계약서 작성, 템플릿을 이용한 서명 요청 준비·발송, 발송 후 미서명 건과 경과 시간 확인, 완료 계약 갱신일·의무 추출 및 계약 절차 자동화 예를 안내한다. 일반 제공사 자료는 ChatGPT/Claude 로컬 문서 업로드 화면도 설명한다.",
+      "reason_ja": "12/7・12/22の契約作成・署名依頼送付の掲載説明を明示。準備・実送付・相手署名は条件で区別。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    },
+    {
+      "id": "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "name": "Docusign",
+      "locale": "ko",
+      "field": "aliases",
+      "before": "계약 작성 서명 요청 준비 갱신 날짜 추출 서명 상태 미서명 계약 의무 확인",
+      "after": "계약 작성 서명 요청 준비 갱신 날짜 추출 서명 상태 미서명 계약 의무 확인 서명 요청 발송",
+      "reason_ja": "掲載にある署名依頼送付を用途検索に追加。実行や権限確認ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0006_2026-12-27.json",
+      "pilot_sha": "73853b985cc72a9c3c87f096a4515190f37ded61"
+    }
+  ],
+  "review_progress": {
+    "checked_ids": [
+      "plugin_connector_1p_2eb0f69766cc81919c6912b2a2e0755a",
+      "plugin_asdk_app_69bc11db874881918718abaca20b68ce",
+      "plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698",
+      "plugin_asdk_app_69272cb413a081919685ec3c88d1744e",
+      "plugin_connector_690ab09fa43c8191bca40280e4563238",
+      "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5",
+      "plugin_connector_1p_95d39881713c8191931482a62d6edff9",
+      "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7"
+    ],
+    "remaining": [
+      {
+        "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+        "name": "Google Calendar"
+      },
+      {
+        "id": "plugin_connector_1p_1a69035c238881919c4190932b2df699",
+        "name": "GitHub"
+      },
+      {
+        "id": "plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e",
+        "name": "Plugin Creator"
+      },
+      {
+        "id": "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+        "name": "Remote Desktop Commander"
+      },
+      {
+        "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+        "name": "Box"
+      },
+      {
+        "id": "plugin_asdk_app_69a1d78e929881919bba0dbda1f6436d",
+        "name": "Slack"
+      },
+      {
+        "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+        "name": "Teams"
+      },
+      {
+        "id": "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+        "name": "SharePoint"
+      },
+      {
+        "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+        "name": "HubSpot"
+      },
+      {
+        "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+        "name": "Klaviyo"
+      },
+      {
+        "id": "plugin_asdk_app_6947eaa4edd081919561e4ee3a2e5dcc",
+        "name": "Wix"
+      },
+      {
+        "id": "plugin_asdk_app_6a2b62fd753c8191bcff02ac79b54c6b",
+        "name": "WordPress"
+      },
+      {
+        "id": "plugin_asdk_app_6a0783a98c4c8191841404d786d4a4b9",
+        "name": "Webflow"
+      },
+      {
+        "id": "plugin_asdk_app_69d73fc8aa5c8191bec1583760b130c7",
+        "name": "Metricool"
+      },
+      {
+        "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+        "name": "Canva"
+      },
+      {
+        "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+        "name": "Runway"
+      },
+      {
+        "id": "plugin_asdk_app_6a15fca0d57c8191a204ffdd12fbbef2",
+        "name": "Actively"
+      },
+      {
+        "id": "plugin_asdk_app_6966958473488191b775fdb667c52eab",
+        "name": "Ahrefs"
+      },
+      {
+        "id": "plugin_asdk_app_693ca6ce2db08191bb52d66743c65184",
+        "name": "Airtable"
+      },
+      {
+        "id": "plugin_asdk_app_6a0f9ab98bf4819197de479522d5367b",
+        "name": "Alation"
+      },
+      {
+        "id": "plugin_connector_690e2dabf430819196f8b3701ec838ec",
+        "name": "Amplitude"
+      },
+      {
+        "id": "plugin_asdk_app_69bd664f2a908191a3a0a47eca8559d1",
+        "name": "Apollo.io"
+      },
+      {
+        "id": "plugin_asdk_app_69616780bd208191b4fb44ba44f72b61",
+        "name": "Asana"
+      },
+      {
+        "id": "plugin_asdk_app_6a83901dde988191b3f3cefdcc19acfa",
+        "name": "Atlassian"
+      },
+      {
+        "id": "plugin_asdk_app_6981f663d5cc8191ae0d5717a05ccc89",
+        "name": "Attio"
+      },
+      {
+        "id": "plugin_asdk_app_6a917708c64481918f7ddea0cef4b8e6",
+        "name": "AWS Data Analytics"
+      },
+      {
+        "id": "plugins_6a7bec8e2dc881919fc93f62e4329ee2",
+        "name": "Azure Cosmos DB"
+      },
+      {
+        "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+        "name": "Calendly"
+      },
+      {
+        "id": "plugin_asdk_app_69377d07cd9c8191a988f06f15b8c674",
+        "name": "Clay for reps"
+      },
+      {
+        "id": "plugin_asdk_app_6a57330f603c8191928119af462402b2",
+        "name": "ClickHouse"
+      },
+      {
+        "id": "plugin_asdk_app_694574813e548191bac45327be0a61d1",
+        "name": "Close"
+      },
+      {
+        "id": "plugin_asdk_app_69ef18c674308191a2f952431f91ea61",
+        "name": "Context7"
+      },
+      {
+        "id": "Plugin_fc9843a6fb34819195d6c7802398a8a7",
+        "name": "Data"
+      },
+      {
+        "id": "Plugin_1e24c86b19248191a8c6abb5bc115819",
+        "name": "Databricks Genie"
+      },
+      {
+        "id": "plugin_asdk_app_69e8c7f174a08191a28b6da96c8062c4",
+        "name": "Datadog"
+      },
+      {
+        "id": "plugin_asdk_app_6a7c7752de408191a101b78e59fda025",
+        "name": "Datadog Experiments"
+      },
+      {
+        "id": "plugin_asdk_app_69fb51f9519081919c1f3e44ea9a5a05",
+        "name": "Deepnote"
+      },
+      {
+        "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+        "name": "Descript"
+      },
+      {
+        "id": "plugin_asdk_app_69b31dc2110c8191b8b47dc98fe5a052",
+        "name": "Dropbox"
+      },
+      {
+        "id": "plugin_asdk_app_6a19d5012d308191a00a48780f7dcdcc",
+        "name": "fal"
+      },
+      {
+        "id": "plugin_connector_68df038e0ba48191908c8434991bbac2",
+        "name": "Figma"
+      },
+      {
+        "id": "plugins_6a8ddf314ab88191864c208fda197798",
+        "name": "Firebase"
+      },
+      {
+        "id": "plugin_asdk_app_6a314a73f8ac819195b0d55e36b9c609",
+        "name": "Firecrawl"
+      },
+      {
+        "id": "plugin_connector_6912075cb358819187346bcafb601db8",
+        "name": "Fireflies"
+      },
+      {
+        "id": "plugin_asdk_app_6998622475e081918795d4f4c5e42df4",
+        "name": "G2 MCP"
+      },
+      {
+        "id": "plugin_connector_1p_c97194162860819190a6f840a61b9889",
+        "name": "Google Contacts"
+      },
+      {
+        "id": "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+        "name": "Granola"
+      },
+      {
+        "id": "plugin_connector_690a9430a270819196671dcb4c95898e",
+        "name": "Hex"
+      },
+      {
+        "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+        "name": "HeyGen"
+      },
+      {
+        "id": "plugin_asdk_app_694638aebbec8191a888262fa0ea8561",
+        "name": "HG Insights - RGI"
+      },
+      {
+        "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+        "name": "Higgsfield"
+      },
+      {
+        "id": "plugin_asdk_app_6a323a8a890c819190480c9044395170",
+        "name": "Hostinger Mail"
+      },
+      {
+        "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+        "name": "iCloud Calendar"
+      },
+      {
+        "id": "plugin_connector_6a99cb6846448190875813bf1e8e5504",
+        "name": "iCloud Mail"
+      },
+      {
+        "id": "plugin_asdk_app_69a089a326dc8191b32a3f2553f5be2c",
+        "name": "Linear"
+      },
+      {
+        "id": "plugin_asdk_app_693a0a79ffe48191901173077edcf914",
+        "name": "Lovable"
+      },
+      {
+        "id": "plugin_asdk_app_6a883213fb288191aa91f89a5db31f60",
+        "name": "MagicPath"
+      },
+      {
+        "id": "Plugin_b823126599908191973c3f6b7592b1c5",
+        "name": "Metabase"
+      },
+      {
+        "id": "plugin_asdk_app_69f8fe2bcac08191b6025acec161ce1e",
+        "name": "Meticulate"
+      },
+      {
+        "id": "Plugin_52b7f269362c819190348f32a2f9e7a9",
+        "name": "Microsoft Power BI"
+      },
+      {
+        "id": "plugin_asdk_app_69b2e9aed45c8191b254b207dfcc2bb4",
+        "name": "Mixpanel"
+      },
+      {
+        "id": "plugin_connector_690aabb71bf481918b8d5b614ed3fd4c",
+        "name": "monday.com"
+      },
+      {
+        "id": "plugin_asdk_app_6a5fa5e2392c8191824fb0340191afba",
+        "name": "MongoDB Atlas"
+      },
+      {
+        "id": "plugin_asdk_app_696a54f1c91c81919002b9153ce0e336",
+        "name": "MotherDuck"
+      },
+      {
+        "id": "plugin_asdk_app_69e0086d87088191a3edc052fa50c29f",
+        "name": "Neon"
+      },
+      {
+        "id": "plugin_asdk_app_69c18c28f1188191bf5b8445c4ab0a2e",
+        "name": "Notion"
+      },
+      {
+        "id": "plugin_asdk_app_694e8b8715108191a49fe2db4398d9e2",
+        "name": "Omni"
+      },
+      {
+        "id": "plugin_connector_1p_32dba5a7095c8191adca04ee30276304",
+        "name": "OpenAI Developers"
+      },
+      {
+        "id": "plugin_asdk_app_6abddd2c7e4c819191f1398c4bd8e9b3",
+        "name": "OpenSEO"
+      },
+      {
+        "id": "plugin_asdk_app_695d84e2f06c8191861b9bac9b3fd53b",
+        "name": "Otter.ai"
+      },
+      {
+        "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+        "name": "Outlook Calendar"
+      },
+      {
+        "id": "plugin_asdk_app_6a0783e216e48191957d34a5381e3b06",
+        "name": "Outreach"
+      },
+      {
+        "id": "plugin_asdk_app_69f3c30d68288191bbd428a394a78407",
+        "name": "Plaud"
+      },
+      {
+        "id": "plugin_asdk_app_699caef2d680819188727b0ddbb349dd",
+        "name": "PostHog"
+      },
+      {
+        "id": "Plugin_fa77aec24fc08191bc6e57f377126d76",
+        "name": "Product Design"
+      },
+      {
+        "id": "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+        "name": "Railway"
+      },
+      {
+        "id": "plugins_6a85b91f8aa081918a9daf1444559586",
+        "name": "Redis"
+      },
+      {
+        "id": "plugin_asdk_app_6a624c56bfe081918f7544f7d58f6faf",
+        "name": "Render"
+      },
+      {
+        "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+        "name": "Replit"
+      },
+      {
+        "id": "plugin_asdk_app_6a1480a4a93c8191be8b8686d450db0a",
+        "name": "Rox"
+      },
+      {
+        "id": "plugin_asdk_app_6952b3a3f1e881918951582d59483c78",
+        "name": "Scite"
+      },
+      {
+        "id": "plugin_asdk_app_695cdd7e863c819192b88beffc2033b6",
+        "name": "Similarweb"
+      },
+      {
+        "id": "Plugin_2af00ca970e88191b55798e3995f2aa3",
+        "name": "Snowflake"
+      },
+      {
+        "id": "plugin_asdk_app_6967f065ac9481918969c660ff7686e9",
+        "name": "Statsig"
+      },
+      {
+        "id": "plugin_asdk_app_69df87e6e6748191aca3ebded268f03b",
+        "name": "Structured"
+      },
+      {
+        "id": "plugin_asdk_app_69d3e5ee6a708191baa733f7b8931995",
+        "name": "Supabase"
+      },
+      {
+        "id": "plugin_asdk_app_69a21e4058dc8191a6220fa911310d7b",
+        "name": "Superhuman Mail"
+      },
+      {
+        "id": "plugin_asdk_app_69a1247fceb88191a0fde719fd50920d",
+        "name": "Supermetrics Marketing Agent"
+      },
+      {
+        "id": "plugins~Plugin_60aea7460bd4819199fd97a9553a5e12",
+        "name": "Superpowers"
+      },
+      {
+        "id": "plugin_asdk_app_6aa240082b3c81919f204960ce7e0dc0",
+        "name": "ThoughtSpot SpotterCode"
+      },
+      {
+        "id": "plugin_asdk_app_69ddbaba3fb48191a825f22c21b0599d",
+        "name": "TickTick:To-Do List & Calendar"
+      },
+      {
+        "id": "plugin_asdk_app_695325bae7348191b58ae9349a963d22",
+        "name": "TinyFish"
+      },
+      {
+        "id": "plugin_asdk_app_6943b73823548191a9f9216c6790c453",
+        "name": "Todoist"
+      },
+      {
+        "id": "plugin_asdk_app_6a20b18a639081918c1b438f8381b27e",
+        "name": "Trello"
+      },
+      {
+        "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+        "name": "Tripsy"
+      },
+      {
+        "id": "plugin_connector_690a90ec05c881918afb6a55dc9bbaa1",
+        "name": "Vercel"
+      },
+      {
+        "id": "plugin_asdk_app_69dd11f3e50c8191b1ca48d03cf7e2ad",
+        "name": "vidIQ"
+      },
+      {
+        "id": "plugins_6a70fadd8f4881919c12bf1c3c81753b",
+        "name": "VillageSQL Skills"
+      },
+      {
+        "id": "plugin_asdk_app_694a52cfaa3c819192bea84eaa254968",
+        "name": "Windsor.ai"
+      },
+      {
+        "id": "plugin_asdk_app_6a91fcd93878819188347d20f83fe2ee",
+        "name": "WisdomAI"
+      },
+      {
+        "id": "plugin_asdk_app_6a193ef5e804819197c25f88d92d6bf7",
+        "name": "Zoho CRM"
+      },
+      {
+        "id": "plugin_asdk_app_69373a13116c819189d046aea1278836",
+        "name": "Zoom"
+      },
+      {
+        "id": "plugin_asdk_app_698a340b9230819188ba5a5eea79022d",
+        "name": "ZoomInfo"
+      },
+      {
+        "id": "plugin_asdk_app_69ea4ed2cf7c8191b742ef3622479ddd",
+        "name": "Exa"
+      },
+      {
+        "id": "plugin_asdk_app_6a244fb509e481918985fee76373b0f9",
+        "name": "WPVibe"
+      },
+      {
+        "id": "plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4",
+        "name": "Consensus"
+      },
+      {
+        "id": "plugin_asdk_app_69beacb8780c81919104bb111b56346b",
+        "name": "Fitness AI Connector"
+      },
+      {
+        "id": "plugin_asdk_app_6952514760dc8191ab148f77c5794d46",
+        "name": "Base44"
+      }
+    ],
+    "next_phase": "continue_existing_evidence_semantic_review_batch_patches_before_regenerating",
+    "applied_audits": [
+      776
+    ],
+    "pending_audits": [
+      778
+    ]
+  },
+  "notes_ja": [
+    "#777の反映済み118件から選択。5件ともパイロットと現行canonicalの試訳一致。",
+    "修正案は次の監査分とまとめて元の値・根拠を遡れる状態で検証・反映する。毎回の分割生成・古い資産増殖を避ける。",
+    "出典は保存済み12月資料。新たな現行版確認/ネイティブ/実動作ではない。候補表示・旧お気に入り結合・公開なし。"
+  ]
+}
