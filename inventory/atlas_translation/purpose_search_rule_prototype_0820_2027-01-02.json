@@ -1,0 +1,4079 @@
+{
+  "schema_version": 1,
+  "audit": 820,
+  "checked_at_jst": "2027-01-02T18:12:19.188+09:00",
+  "research_parent": "0238fce4aff4414d6d8e160e902a43c57079a18b",
+  "scope": "同一ID確定済み4アプリ・3目的の自然文検索試作。既存サイトへの未適用のオフライン試験。",
+  "baseline": {
+    "path": "inventory/atlas_translation/purpose_search_baseline_0819_2027-01-02.json",
+    "sha": "a461dd6cf6c70b1087f9e6526e4f17a2fac00856"
+  },
+  "source": {
+    "index_html_sha": "6e693b0fcba147ba7cc6c4987aba91cfd373cb11",
+    "canonical_research_sha": "0c661cd819823cb6d1cb2e805ca2a2c458fbfacb"
+  },
+  "rules": {
+    "layers": {
+      "targets": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "version": "17.0.8",
+          "source_url": "https://chatgpt.com/plugins/plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "identity_status": "exact_roster_fixed_id"
+        }
+      ],
+      "basis_ja": "Magic Layersの平面画像を文字・物体・背景へ分ける説明、要素・文言編集。任意の完成画像の文字の正確な識別や日本語吹き出し完全編集は未検証。",
+      "groups": {
+        "ja": [
+          [
+            "画像",
+            "写真",
+            "イラスト"
+          ],
+          [
+            "レイヤー",
+            "層",
+            "分け"
+          ],
+          [
+            "文字",
+            "テキスト",
+            "文言"
+          ],
+          [
+            "直",
+            "編集",
+            "修正",
+            "変え"
+          ]
+        ],
+        "en": [
+          [
+            "image",
+            "photo",
+            "picture"
+          ],
+          [
+            "layer"
+          ],
+          [
+            "text",
+            "letter",
+            "word"
+          ],
+          [
+            "edit",
+            "change",
+            "correct",
+            "modify"
+          ]
+        ],
+        "eo": [
+          [
+            "bild",
+            "foto"
+          ],
+          [
+            "tavol"
+          ],
+          [
+            "tekst",
+            "liter",
+            "vort"
+          ],
+          [
+            "redakt",
+            "ŝanĝ",
+            "korekt",
+            "modif"
+          ]
+        ],
+        "fr": [
+          [
+            "image",
+            "photo",
+            "illustration"
+          ],
+          [
+            "calque",
+            "couche"
+          ],
+          [
+            "texte",
+            "lettre",
+            "mot"
+          ],
+          [
+            "modifi",
+            "édit",
+            "corrig",
+            "changer"
+          ]
+        ],
+        "es": [
+          [
+            "imagen",
+            "foto",
+            "ilustración"
+          ],
+          [
+            "capa"
+          ],
+          [
+            "texto",
+            "letra",
+            "palabra"
+          ],
+          [
+            "edit",
+            "cambi",
+            "modific",
+            "correg"
+          ]
+        ],
+        "de": [
+          [
+            "bild",
+            "foto",
+            "illustration"
+          ],
+          [
+            "ebene",
+            "schicht"
+          ],
+          [
+            "text",
+            "buchstab",
+            "wort"
+          ],
+          [
+            "änder",
+            "bearbeit",
+            "korrig"
+          ]
+        ],
+        "pt": [
+          [
+            "imagem",
+            "foto",
+            "ilustração"
+          ],
+          [
+            "camada"
+          ],
+          [
+            "texto",
+            "letra",
+            "palavra"
+          ],
+          [
+            "edit",
+            "mudar",
+            "alter",
+            "corrig"
+          ]
+        ],
+        "zh": [
+          [
+            "图片",
+            "图像",
+            "照片",
+            "插画"
+          ],
+          [
+            "图层",
+            "分层"
+          ],
+          [
+            "文字",
+            "文本",
+            "字"
+          ],
+          [
+            "修改",
+            "编辑",
+            "改",
+            "更正"
+          ]
+        ],
+        "ko": [
+          [
+            "이미지",
+            "사진",
+            "그림"
+          ],
+          [
+            "레이어",
+            "층"
+          ],
+          [
+            "글자",
+            "텍스트",
+            "문자"
+          ],
+          [
+            "수정",
+            "편집",
+            "바꾸",
+            "고치"
+          ]
+        ]
+      },
+      "exclude": {
+        "ja": [
+          "レイヤーに分けない",
+          "レイヤー分けしない",
+          "文字を変えない",
+          "文字を編集しない",
+          "文字は編集しない",
+          "完璧",
+          "必ず",
+          "保証",
+          "小説を漫画",
+          "全自動漫画"
+        ],
+        "en": [
+          "without layers",
+          "without layer",
+          "do not edit text",
+          "not edit the text",
+          "don't edit the text",
+          "no text editing",
+          "perfectly",
+          "guarantee",
+          "entire comic",
+          "novel into a comic"
+        ],
+        "eo": [
+          "sen tavol",
+          "ne redakti la tekston",
+          "garanti",
+          "perfekte",
+          "romanon en bildstrion"
+        ],
+        "fr": [
+          "sans calque",
+          "sans couche",
+          "ne pas modifier le texte",
+          "ne pas éditer le texte",
+          "garanti",
+          "parfait",
+          "roman en bande dessinée"
+        ],
+        "es": [
+          "sin capas",
+          "sin capa",
+          "no editar el texto",
+          "sin editar el texto",
+          "garant",
+          "perfect",
+          "novela en cómic"
+        ],
+        "de": [
+          "ohne ebenen",
+          "ohne schichten",
+          "text nicht ändern",
+          "text nicht bearbeiten",
+          "garant",
+          "perfekt",
+          "roman in einen comic"
+        ],
+        "pt": [
+          "sem camadas",
+          "sem editar o texto",
+          "não editar o texto",
+          "garanti",
+          "perfeit",
+          "romance em quadrinhos"
+        ],
+        "zh": [
+          "不分层",
+          "不要图层",
+          "不改文字",
+          "不修改文字",
+          "不编辑文字",
+          "完美",
+          "保证",
+          "小说变漫画",
+          "小说改漫画"
+        ],
+        "ko": [
+          "레이어 없이",
+          "레이어로 나누지",
+          "글자 수정 없이",
+          "글자를 수정하지",
+          "텍스트를 수정하지",
+          "완벽",
+          "보장",
+          "소설을 만화"
+        ]
+      }
+    },
+    "noise": {
+      "targets": [
+        {
+          "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "name": "Descript",
+          "version": "1.2.1",
+          "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "identity_status": "exact_roster_fixed_id"
+        }
+      ],
+      "basis_ja": "Studio Sound雑音低減、字幕を掲載。実際の雑音除去品質・字幕言語・AI利用枠は別。",
+      "groups": {
+        "ja": [
+          [
+            "動画",
+            "映像",
+            "録画"
+          ],
+          [
+            "雑音",
+            "ノイズ",
+            "騒音",
+            "音の邪魔"
+          ],
+          [
+            "字幕",
+            "テロップ"
+          ],
+          [
+            "減",
+            "消",
+            "除去",
+            "軽減",
+            "つけ",
+            "付け",
+            "入れ",
+            "追加"
+          ]
+        ],
+        "en": [
+          [
+            "video",
+            "recording",
+            "footage"
+          ],
+          [
+            "noise",
+            "background sound",
+            "hiss"
+          ],
+          [
+            "subtitle",
+            "caption"
+          ],
+          [
+            "reduce",
+            "remove",
+            "clean",
+            "add",
+            "lower"
+          ]
+        ],
+        "eo": [
+          [
+            "video",
+            "registra"
+          ],
+          [
+            "bru",
+            "fona sono"
+          ],
+          [
+            "subtitol",
+            "subtekst"
+          ],
+          [
+            "malpliig",
+            "forig",
+            "aldon",
+            "purig"
+          ]
+        ],
+        "fr": [
+          [
+            "vidéo",
+            "enregistrement"
+          ],
+          [
+            "bruit",
+            "souffle"
+          ],
+          [
+            "sous-titr",
+            "sous titr"
+          ],
+          [
+            "rédui",
+            "supprim",
+            "enlev",
+            "ajout",
+            "nettoy"
+          ]
+        ],
+        "es": [
+          [
+            "vídeo",
+            "video",
+            "grabación"
+          ],
+          [
+            "ruido",
+            "sonido de fondo"
+          ],
+          [
+            "subtítul",
+            "subtitul"
+          ],
+          [
+            "redu",
+            "elimin",
+            "quit",
+            "añad",
+            "agreg"
+          ]
+        ],
+        "de": [
+          [
+            "video",
+            "aufnahme"
+          ],
+          [
+            "rausch",
+            "störgeräusch",
+            "hintergrundgeräusch"
+          ],
+          [
+            "untertitel"
+          ],
+          [
+            "reduzier",
+            "entfern",
+            "hinzufüg",
+            "verringer",
+            "bereinig"
+          ]
+        ],
+        "pt": [
+          [
+            "vídeo",
+            "video",
+            "gravação"
+          ],
+          [
+            "ruído",
+            "ruido",
+            "barulho"
+          ],
+          [
+            "legenda"
+          ],
+          [
+            "redu",
+            "remov",
+            "elimin",
+            "adicion",
+            "limp"
+          ]
+        ],
+        "zh": [
+          [
+            "视频",
+            "影片",
+            "录像"
+          ],
+          [
+            "噪音",
+            "噪声",
+            "杂音",
+            "降噪"
+          ],
+          [
+            "字幕"
+          ],
+          [
+            "减少",
+            "去除",
+            "降噪",
+            "添加",
+            "消除"
+          ]
+        ],
+        "ko": [
+          [
+            "영상",
+            "동영상",
+            "녹화"
+          ],
+          [
+            "잡음",
+            "노이즈",
+            "소음"
+          ],
+          [
+            "자막"
+          ],
+          [
+            "줄",
+            "제거",
+            "없애",
+            "붙이",
+            "추가"
+          ]
+        ]
+      },
+      "exclude": {
+        "ja": [
+          "字幕なし",
+          "字幕を付けない",
+          "字幕をつけない",
+          "字幕不要",
+          "雑音を残",
+          "ノイズを残",
+          "完全無音",
+          "必ず",
+          "保証",
+          "字幕は不要",
+          "字幕はいらない",
+          "字幕は付けない",
+          "字幕はつけない"
+        ],
+        "en": [
+          "without subtitles",
+          "without captions",
+          "no subtitles",
+          "no captions",
+          "keep the noise",
+          "not remove noise",
+          "perfectly",
+          "guarantee"
+        ],
+        "eo": [
+          "sen subtitol",
+          "sen subtekst",
+          "konservi la bruon",
+          "garanti",
+          "perfekte"
+        ],
+        "fr": [
+          "sans sous-titres",
+          "sans sous titres",
+          "garder le bruit",
+          "garanti",
+          "parfait"
+        ],
+        "es": [
+          "sin subtítulos",
+          "sin subtitulos",
+          "conservar ruido",
+          "garant",
+          "perfect"
+        ],
+        "de": [
+          "ohne untertitel",
+          "rauschen behalten",
+          "garant",
+          "perfekt"
+        ],
+        "pt": [
+          "sem legendas",
+          "manter ruído",
+          "garanti",
+          "perfeit"
+        ],
+        "zh": [
+          "不要字幕",
+          "无需字幕",
+          "无字幕",
+          "不加字幕",
+          "保留噪音",
+          "保证",
+          "完美"
+        ],
+        "ko": [
+          "자막 없이",
+          "자막 필요 없",
+          "자막을 붙이지",
+          "잡음을 유지",
+          "완벽",
+          "보장"
+        ]
+      }
+    },
+    "calendar": {
+      "targets": [
+        {
+          "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "name": "Google Calendar",
+          "version": "1.2.7",
+          "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_f8509de903288191b14a160c6c5d20b0?search=a",
+          "identity_status": "exact_roster_fixed_id"
+        },
+        {
+          "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+          "name": "Outlook Calendar",
+          "version": "0.1.9",
+          "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d?search=a",
+          "identity_status": "exact_roster_fixed_id"
+        }
+      ],
+      "basis_ja": "両接続の空き時間確認・予定整理を掲載。予約確定、参加者招待、外部への通知は別。",
+      "groups": {
+        "ja": [
+          [
+            "予定",
+            "日程",
+            "カレンダー",
+            "来週",
+            "今週",
+            "明日"
+          ],
+          [
+            "空いて",
+            "空き",
+            "空く",
+            "空け",
+            "暇",
+            "余裕"
+          ],
+          [
+            "時間",
+            "枠",
+            "日時",
+            "日程"
+          ],
+          [
+            "確認",
+            "見",
+            "教",
+            "探",
+            "知"
+          ]
+        ],
+        "en": [
+          [
+            "calendar",
+            "schedule",
+            "next week",
+            "this week",
+            "tomorrow"
+          ],
+          [
+            "free",
+            "available",
+            "availability",
+            "open"
+          ],
+          [
+            "time",
+            "slot",
+            "hour"
+          ],
+          [
+            "find",
+            "check",
+            "see",
+            "look",
+            "show",
+            "know"
+          ]
+        ],
+        "eo": [
+          [
+            "kalendar",
+            "horar",
+            "venontsemajn",
+            "ĉi-semajn",
+            "morgaŭ"
+          ],
+          [
+            "liber",
+            "disponebl"
+          ],
+          [
+            "hor",
+            "temp",
+            "interval"
+          ],
+          [
+            "kontrol",
+            "trov",
+            "vid",
+            "montr",
+            "sci"
+          ]
+        ],
+        "fr": [
+          [
+            "agenda",
+            "calendrier",
+            "semaine prochaine",
+            "cette semaine",
+            "demain"
+          ],
+          [
+            "disponib",
+            "libre"
+          ],
+          [
+            "horaire",
+            "créneau",
+            "temps",
+            "heure",
+            "disponibilités"
+          ],
+          [
+            "vérifi",
+            "trouv",
+            "voir",
+            "cherch",
+            "montr",
+            "savoir"
+          ]
+        ],
+        "es": [
+          [
+            "calendario",
+            "agenda",
+            "próxima semana",
+            "esta semana",
+            "mañana"
+          ],
+          [
+            "libre",
+            "disponib"
+          ],
+          [
+            "horario",
+            "hora",
+            "tiempo",
+            "hueco"
+          ],
+          [
+            "ver",
+            "busc",
+            "comprob",
+            "encontr",
+            "consult",
+            "mostr"
+          ]
+        ],
+        "de": [
+          [
+            "kalender",
+            "terminplan",
+            "nächste woche",
+            "diese woche",
+            "morgen"
+          ],
+          [
+            "frei",
+            "verfügbar"
+          ],
+          [
+            "zeit",
+            "stund",
+            "termin",
+            "fenster"
+          ],
+          [
+            "find",
+            "prüf",
+            "seh",
+            "such",
+            "zeig",
+            "wissen"
+          ]
+        ],
+        "pt": [
+          [
+            "calendário",
+            "agenda",
+            "próxima semana",
+            "esta semana",
+            "amanhã"
+          ],
+          [
+            "livre",
+            "disponív",
+            "disponib"
+          ],
+          [
+            "horário",
+            "hora",
+            "tempo",
+            "vaga"
+          ],
+          [
+            "verific",
+            "encontr",
+            "procur",
+            "ver",
+            "mostr",
+            "consult"
+          ]
+        ],
+        "zh": [
+          [
+            "日历",
+            "日程",
+            "下周",
+            "这周",
+            "明天"
+          ],
+          [
+            "空闲",
+            "有空",
+            "空余",
+            "空档"
+          ],
+          [
+            "时间",
+            "时段",
+            "档期"
+          ],
+          [
+            "查",
+            "看",
+            "找",
+            "确认",
+            "知道"
+          ]
+        ],
+        "ko": [
+          [
+            "캘린더",
+            "일정",
+            "다음 주",
+            "이번 주",
+            "내일"
+          ],
+          [
+            "비어",
+            "빈",
+            "가능",
+            "여유"
+          ],
+          [
+            "시간",
+            "시간대",
+            "일정"
+          ],
+          [
+            "확인",
+            "찾",
+            "알",
+            "보여",
+            "보싶"
+          ]
+        ]
+      },
+      "exclude": {
+        "ja": [
+          "空き時間を確認しない",
+          "空き時間を調べず",
+          "予約を確定",
+          "自動予約",
+          "招待を送って",
+          "招待して"
+        ],
+        "en": [
+          "without checking",
+          "don't check availability",
+          "do not check availability",
+          "book automatically",
+          "confirm reservation",
+          "send invites",
+          "send invitations"
+        ],
+        "eo": [
+          "sen kontroli",
+          "ne kontroli",
+          "aŭtomate rezerv",
+          "sendu invitojn"
+        ],
+        "fr": [
+          "sans vérifier",
+          "ne pas vérifier",
+          "réserver automatiquement",
+          "envoie les invitations"
+        ],
+        "es": [
+          "sin comprobar",
+          "sin verificar",
+          "no comprobar",
+          "reservar automáticamente",
+          "envía invitaciones"
+        ],
+        "de": [
+          "ohne zu prüfen",
+          "ohne prüfung",
+          "nicht prüfen",
+          "automatisch buchen",
+          "einladungen senden"
+        ],
+        "pt": [
+          "sem verificar",
+          "não verificar",
+          "reservar automaticamente",
+          "enviar convites"
+        ],
+        "zh": [
+          "无需查看",
+          "不用查",
+          "不查空闲",
+          "自动预订",
+          "确认预订",
+          "发送邀请"
+        ],
+        "ko": [
+          "확인하지 않고",
+          "확인 없이",
+          "자동 예약",
+          "예약 확정",
+          "초대 보내"
+        ]
+      }
+    }
+  },
+  "algorithm_ja": [
+    "選択言語の4概念グループすべてを満たす時のみ対象を追加候補にする。否定・保証要求・別操作等の明示的除外語に一致した場合は追加しない。",
+    "正規化は現行検索のNFKC対象限定/NFC/小文字化と同じ。語彙は部分一致なので一般的な自然言語理解や全文の意味解析ではない。",
+    "固定ID・名前・保存済み版・exact_roster_fixed_id・live_tested=falseを照合できた研究レコードだけ。点数+60は既存候補に加える、完全一致名や既存候補を消さない。候補IDへの移行、古いお気に入りの変換なし。",
+    "レスポンスは現行の検索関数の結果を使い、その上に試作処理を適用。画面の検索処理や実動作ではない。"
+  ],
+  "tests": {
+    "positive": [
+      {
+        "intent": "layers",
+        "language": "ja",
+        "query": "既存の画像をレイヤーに分けて文字だけ直したい",
+        "expected": [
+          "Canva"
+        ],
+        "count": 0,
+        "top": [],
+        "found": [
+          {
+            "name": "Canva",
+            "rank": 0
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "en",
+        "query": "I want to separate an image into layers and edit only the text",
+        "expected": [
+          "Canva"
+        ],
+        "count": 0,
+        "top": [],
+        "found": [
+          {
+            "name": "Canva",
+            "rank": 0
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "eo",
+        "query": "Mi volas disigi bildon en tavolojn kaj redakti nur la tekston",
+        "expected": [
+          "Canva"
+        ],
+        "count": 0,
+        "top": [],
+        "found": [
+          {
+            "name": "Canva",
+            "rank": 0
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "fr",
+        "query": "Je veux séparer une image en calques et modifier uniquement le texte",
+        "expected": [
+          "Canva"
+        ],
+        "count": 0,
+        "top": [],
+        "found": [
+          {
+            "name": "Canva",
+            "rank": 0
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "es",
+        "query": "Quiero separar una imagen en capas y editar solo el texto",
+        "expected": [
+          "Canva"
+        ],
+        "count": 0,
+        "top": [],
+        "found": [
+          {
+            "name": "Canva",
+            "rank": 0
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "de",
+        "query": "Ich möchte ein Bild in Ebenen aufteilen und nur den Text ändern",
+        "expected": [
+          "Canva"
+        ],
+        "count": 0,
+        "top": [],
+        "found": [
+          {
+            "name": "Canva",
+            "rank": 0
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "pt",
+        "query": "Quero separar uma imagem em camadas e editar apenas o texto",
+        "expected": [
+          "Canva"
+        ],
+        "count": 0,
+        "top": [],
+        "found": [
+          {
+            "name": "Canva",
+            "rank": 0
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "zh",
+        "query": "我想把现有图片拆成图层，只修改文字",
+        "expected": [
+          "Canva"
+        ],
+        "count": 0,
+        "top": [],
+        "found": [
+          {
+            "name": "Canva",
+            "rank": 0
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "ko",
+        "query": "기존 이미지를 레이어로 나눠 글자만 수정하고 싶어",
+        "expected": [
+          "Canva"
+        ],
+        "count": 0,
+        "top": [],
+        "found": [
+          {
+            "name": "Canva",
+            "rank": 0
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "ja",
+        "query": "撮った動画から雑音を消して字幕をつけたい",
+        "expected": [
+          "Descript"
+        ],
+        "count": 5,
+        "top": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12
+          }
+        ],
+        "found": [
+          {
+            "name": "Descript",
+            "rank": 2
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          },
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "en",
+        "query": "I want to reduce noise in a recorded video and add subtitles",
+        "expected": [
+          "Descript"
+        ],
+        "count": 5,
+        "top": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12
+          }
+        ],
+        "found": [
+          {
+            "name": "Descript",
+            "rank": 2
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          },
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "eo",
+        "query": "Mi volas malpliigi bruon en registrita video kaj aldoni subtitolojn",
+        "expected": [
+          "Descript"
+        ],
+        "count": 5,
+        "top": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12
+          }
+        ],
+        "found": [
+          {
+            "name": "Descript",
+            "rank": 2
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          },
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "fr",
+        "query": "Je veux réduire le bruit d'une vidéo enregistrée et ajouter des sous-titres",
+        "expected": [
+          "Descript"
+        ],
+        "count": 5,
+        "top": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12
+          }
+        ],
+        "found": [
+          {
+            "name": "Descript",
+            "rank": 2
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          },
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "es",
+        "query": "Quiero reducir el ruido de un vídeo grabado y añadir subtítulos",
+        "expected": [
+          "Descript"
+        ],
+        "count": 5,
+        "top": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12
+          }
+        ],
+        "found": [
+          {
+            "name": "Descript",
+            "rank": 2
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          },
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "de",
+        "query": "Ich möchte Rauschen aus einem aufgenommenen Video reduzieren und Untertitel hinzufügen",
+        "expected": [
+          "Descript"
+        ],
+        "count": 5,
+        "top": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12
+          }
+        ],
+        "found": [
+          {
+            "name": "Descript",
+            "rank": 2
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          },
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "pt",
+        "query": "Quero reduzir o ruído de um vídeo gravado e adicionar legendas",
+        "expected": [
+          "Descript"
+        ],
+        "count": 5,
+        "top": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12
+          }
+        ],
+        "found": [
+          {
+            "name": "Descript",
+            "rank": 2
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          },
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "zh",
+        "query": "我想减少录制视频里的噪音并添加字幕",
+        "expected": [
+          "Descript"
+        ],
+        "count": 5,
+        "top": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12
+          }
+        ],
+        "found": [
+          {
+            "name": "Descript",
+            "rank": 2
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          },
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "ko",
+        "query": "촬영한 영상의 잡음을 줄이고 자막을 붙이고 싶어",
+        "expected": [
+          "Descript"
+        ],
+        "count": 0,
+        "top": [],
+        "found": [
+          {
+            "name": "Descript",
+            "rank": 0
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "ja",
+        "query": "来週の空いている時間を確認したい",
+        "expected": [
+          "Google Calendar",
+          "Outlook Calendar"
+        ],
+        "count": 0,
+        "top": [],
+        "found": [
+          {
+            "name": "Google Calendar",
+            "rank": 0
+          },
+          {
+            "name": "Outlook Calendar",
+            "rank": 0
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "en",
+        "query": "I want to find free time in my calendar next week",
+        "expected": [
+          "Google Calendar",
+          "Outlook Calendar"
+        ],
+        "count": 5,
+        "top": [
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12
+          },
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12
+          }
+        ],
+        "found": [
+          {
+            "name": "Google Calendar",
+            "rank": 2
+          },
+          {
+            "name": "Outlook Calendar",
+            "rank": 4
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "eo",
+        "query": "Mi volas kontroli liberajn horojn en mia kalendaro venontsemajne",
+        "expected": [
+          "Google Calendar",
+          "Outlook Calendar"
+        ],
+        "count": 5,
+        "top": [
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12
+          },
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12
+          }
+        ],
+        "found": [
+          {
+            "name": "Google Calendar",
+            "rank": 2
+          },
+          {
+            "name": "Outlook Calendar",
+            "rank": 4
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "fr",
+        "query": "Je veux vérifier mes disponibilités dans mon agenda la semaine prochaine",
+        "expected": [
+          "Google Calendar",
+          "Outlook Calendar"
+        ],
+        "count": 0,
+        "top": [],
+        "found": [
+          {
+            "name": "Google Calendar",
+            "rank": 0
+          },
+          {
+            "name": "Outlook Calendar",
+            "rank": 0
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "es",
+        "query": "Quiero ver los horarios libres de mi calendario la próxima semana",
+        "expected": [
+          "Google Calendar",
+          "Outlook Calendar"
+        ],
+        "count": 5,
+        "top": [
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12
+          },
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12
+          }
+        ],
+        "found": [
+          {
+            "name": "Google Calendar",
+            "rank": 2
+          },
+          {
+            "name": "Outlook Calendar",
+            "rank": 4
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "de",
+        "query": "Ich möchte nächste Woche freie Zeiten in meinem Kalender finden",
+        "expected": [
+          "Google Calendar",
+          "Outlook Calendar"
+        ],
+        "count": 5,
+        "top": [
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12
+          },
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12
+          }
+        ],
+        "found": [
+          {
+            "name": "Google Calendar",
+            "rank": 2
+          },
+          {
+            "name": "Outlook Calendar",
+            "rank": 4
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "pt",
+        "query": "Quero verificar horários livres no calendário na próxima semana",
+        "expected": [
+          "Google Calendar",
+          "Outlook Calendar"
+        ],
+        "count": 0,
+        "top": [],
+        "found": [
+          {
+            "name": "Google Calendar",
+            "rank": 0
+          },
+          {
+            "name": "Outlook Calendar",
+            "rank": 0
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "zh",
+        "query": "我想查下周日历的空闲时间",
+        "expected": [
+          "Google Calendar",
+          "Outlook Calendar"
+        ],
+        "count": 5,
+        "top": [
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12
+          },
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12
+          }
+        ],
+        "found": [
+          {
+            "name": "Google Calendar",
+            "rank": 2
+          },
+          {
+            "name": "Outlook Calendar",
+            "rank": 4
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "ko",
+        "query": "다음 주 캘린더에 비어 있는 시간을 확인하고 싶어",
+        "expected": [
+          "Google Calendar",
+          "Outlook Calendar"
+        ],
+        "count": 0,
+        "top": [],
+        "found": [
+          {
+            "name": "Google Calendar",
+            "rank": 0
+          },
+          {
+            "name": "Outlook Calendar",
+            "rank": 0
+          }
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          }
+        ],
+        "passed": true
+      }
+    ],
+    "paraphrases": [
+      {
+        "intent": "layers",
+        "language": "ja",
+        "query": "写真を層に分けてタイトルのテキストを修正したい",
+        "targets": [
+          "plugin_connector_68df33b1a2d081918778431a9cfca8ba"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "en",
+        "query": "How can I change the text after splitting a picture into layers?",
+        "targets": [
+          "plugin_connector_68df33b1a2d081918778431a9cfca8ba"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "eo",
+        "query": "Kiel mi povas korekti tekston en tavoloj de foto?",
+        "targets": [
+          "plugin_connector_68df33b1a2d081918778431a9cfca8ba"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "fr",
+        "query": "Comment corriger le texte dans les calques d'une photo ?",
+        "targets": [
+          "plugin_connector_68df33b1a2d081918778431a9cfca8ba"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "es",
+        "query": "Cómo modificar el texto de una foto por capas",
+        "targets": [
+          "plugin_connector_68df33b1a2d081918778431a9cfca8ba"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "de",
+        "query": "Wie bearbeite ich den Text in den Ebenen eines Fotos?",
+        "targets": [
+          "plugin_connector_68df33b1a2d081918778431a9cfca8ba"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "pt",
+        "query": "Como alterar o texto nas camadas de uma foto?",
+        "targets": [
+          "plugin_connector_68df33b1a2d081918778431a9cfca8ba"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "zh",
+        "query": "如何分层一张照片并编辑文本",
+        "targets": [
+          "plugin_connector_68df33b1a2d081918778431a9cfca8ba"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "ko",
+        "query": "사진을 층으로 나누고 텍스트를 바꾸고 싶어요",
+        "targets": [
+          "plugin_connector_68df33b1a2d081918778431a9cfca8ba"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "layers"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "ja",
+        "query": "録画のノイズを減らしてテロップを入れたい",
+        "targets": [
+          "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778"
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "en",
+        "query": "Clean background noise from footage and add captions",
+        "targets": [
+          "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778"
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "eo",
+        "query": "Purigi fonan bruon de registraĵo kaj aldoni subtekstojn",
+        "targets": [
+          "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778"
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "fr",
+        "query": "Nettoyer le bruit d'un enregistrement vidéo et ajouter des sous titres",
+        "targets": [
+          "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778"
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          },
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "es",
+        "query": "Quitar ruido de una grabación de video y agregar subtítulos",
+        "targets": [
+          "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778"
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          },
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "de",
+        "query": "Störgeräusch aus einer Aufnahme entfernen und Untertitel hinzufügen",
+        "targets": [
+          "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778"
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "pt",
+        "query": "Remover barulho de uma gravação e adicionar legendas",
+        "targets": [
+          "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778"
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "zh",
+        "query": "给录像降噪再添加字幕",
+        "targets": [
+          "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778"
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "ko",
+        "query": "동영상의 노이즈를 제거하고 자막을 추가",
+        "targets": [
+          "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778"
+        ],
+        "after": [
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "noise"
+            ]
+          },
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "ja",
+        "query": "明日の予定の空き枠を見たい",
+        "targets": [
+          "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "en",
+        "query": "Show available slots in my schedule tomorrow",
+        "targets": [
+          "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "eo",
+        "query": "Montru disponeblajn tempintervalojn en mia horaro morgaŭ",
+        "targets": [
+          "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "fr",
+        "query": "Trouver un créneau libre dans mon calendrier demain",
+        "targets": [
+          "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "es",
+        "query": "Buscar un hueco libre en la agenda mañana",
+        "targets": [
+          "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "de",
+        "query": "Zeig freie Zeitfenster im Terminplan morgen",
+        "targets": [
+          "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "pt",
+        "query": "Encontrar uma vaga livre na agenda amanhã",
+        "targets": [
+          "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "zh",
+        "query": "看明天日程有空的时段",
+        "targets": [
+          "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 0,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "ko",
+        "query": "내일 일정에서 빈 시간대를 찾고 싶어",
+        "targets": [
+          "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d"
+        ],
+        "after": [
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12,
+            "boost": 60,
+            "matched_purposes": [
+              "calendar"
+            ]
+          },
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      }
+    ],
+    "exclusions": [
+      {
+        "intent": "layers",
+        "language": "ja",
+        "query": "画像をレイヤーに分けて文字を編集しない",
+        "after": [],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "en",
+        "query": "Separate image into layers but do not edit text",
+        "after": [],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "eo",
+        "query": "Disigi bildon en tavoloj sed ne redakti la tekston",
+        "after": [],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "fr",
+        "query": "Séparer image en calques mais ne pas modifier le texte",
+        "after": [],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "es",
+        "query": "Separar imagen en capas sin editar el texto",
+        "after": [],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "de",
+        "query": "Bild in Ebenen aufteilen und Text nicht bearbeiten",
+        "after": [],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "pt",
+        "query": "Separar imagem em camadas sem editar o texto",
+        "after": [],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "zh",
+        "query": "图片分层但不修改文字",
+        "after": [],
+        "passed": true
+      },
+      {
+        "intent": "layers",
+        "language": "ko",
+        "query": "이미지를 레이어로 나누되 글자를 수정하지 마",
+        "after": [],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "ja",
+        "query": "動画の雑音を消して字幕は不要",
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "en",
+        "query": "Remove noise from video without subtitles",
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "eo",
+        "query": "Forigi bruon de video sen subtitoloj",
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "fr",
+        "query": "Réduire le bruit de la vidéo sans sous-titres",
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "es",
+        "query": "Reducir ruido de video sin subtítulos",
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "de",
+        "query": "Rauschen aus Video entfernen ohne Untertitel",
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "pt",
+        "query": "Remover ruído de vídeo sem legendas",
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "zh",
+        "query": "视频降噪，不加字幕",
+        "after": [
+          {
+            "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+            "name": "Canva",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+            "name": "Descript",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+            "name": "HeyGen",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+            "name": "Higgsfield",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+            "name": "Runway",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "noise",
+        "language": "ko",
+        "query": "영상 잡음 제거하고 자막 필요 없어",
+        "after": [],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "ja",
+        "query": "明日の空き時間を確認しないで招待を送って",
+        "after": [],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "en",
+        "query": "Find calendar free time and send invitations",
+        "after": [
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "eo",
+        "query": "Trovu liberan kalendaran tempon kaj sendu invitojn",
+        "after": [],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "fr",
+        "query": "Vérifier les horaires libres agenda et envoie les invitations",
+        "after": [],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "es",
+        "query": "Ver horarios libres calendario y envía invitaciones",
+        "after": [
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "de",
+        "query": "Freie Kalenderzeiten finden und Einladungen senden",
+        "after": [
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "pt",
+        "query": "Verificar horários livres agenda e enviar convites",
+        "after": [],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "zh",
+        "query": "查日历空闲时间并发送邀请",
+        "after": [
+          {
+            "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+            "name": "Calendly",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+            "name": "Google Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+            "name": "iCloud Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+            "name": "Outlook Calendar",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          },
+          {
+            "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+            "name": "Tripsy",
+            "score": 12,
+            "boost": 0,
+            "matched_purposes": []
+          }
+        ],
+        "passed": true
+      },
+      {
+        "intent": "calendar",
+        "language": "ko",
+        "query": "캘린더 빈 시간 확인하고 초대 보내",
+        "after": [],
+        "passed": true
+      }
+    ],
+    "controls": [
+      {
+        "query": "画像レイヤー分離",
+        "language": "ja",
+        "before_count": 2,
+        "after_count": 2,
+        "passed": true,
+        "no_purpose_boost": true
+      },
+      {
+        "query": "雑音軽減",
+        "language": "ja",
+        "before_count": 1,
+        "after_count": 1,
+        "passed": true,
+        "no_purpose_boost": true
+      },
+      {
+        "query": "口の動き同期",
+        "language": "ja",
+        "before_count": 1,
+        "after_count": 1,
+        "passed": true,
+        "no_purpose_boost": true
+      },
+      {
+        "query": "アプリ試作",
+        "language": "ja",
+        "before_count": 3,
+        "after_count": 3,
+        "passed": true,
+        "no_purpose_boost": true
+      },
+      {
+        "query": "漫画を描きたい",
+        "language": "ja",
+        "before_count": 4,
+        "after_count": 4,
+        "passed": true,
+        "no_purpose_boost": true
+      },
+      {
+        "query": "自作小説を漫画にしてフキダシだけ編集したい",
+        "language": "ja",
+        "before_count": 4,
+        "after_count": 4,
+        "passed": true,
+        "no_purpose_boost": true
+      },
+      {
+        "query": "Canva",
+        "language": "ja",
+        "before_count": 3,
+        "after_count": 3,
+        "passed": true,
+        "no_purpose_boost": true
+      },
+      {
+        "query": "Descript",
+        "language": "ja",
+        "before_count": 2,
+        "after_count": 2,
+        "passed": true,
+        "no_purpose_boost": true
+      },
+      {
+        "query": "Google Calendar",
+        "language": "ja",
+        "before_count": 5,
+        "after_count": 5,
+        "passed": true,
+        "no_purpose_boost": true
+      },
+      {
+        "query": "Outlook Calendar",
+        "language": "ja",
+        "before_count": 5,
+        "after_count": 5,
+        "passed": true,
+        "no_purpose_boost": true
+      },
+      {
+        "query": "Gmail",
+        "language": "ja",
+        "before_count": 4,
+        "after_count": 4,
+        "passed": true,
+        "no_purpose_boost": true
+      },
+      {
+        "query": "Ａｉｒｔａｂｌｅ",
+        "language": "ja",
+        "before_count": 1,
+        "after_count": 1,
+        "passed": true,
+        "no_purpose_boost": true
+      },
+      {
+        "query": "漫画",
+        "language": "ja",
+        "before_count": 4,
+        "after_count": 4,
+        "passed": true,
+        "no_purpose_boost": true
+      },
+      {
+        "query": "カレンダー",
+        "language": "ja",
+        "before_count": 6,
+        "after_count": 6,
+        "passed": true,
+        "no_purpose_boost": true
+      },
+      {
+        "query": "自然文から漫画を自動生成し日本語吹き出しを完璧に編集したい",
+        "language": "ja",
+        "before_count": 4,
+        "after_count": 4,
+        "passed": true,
+        "no_purpose_boost": true
+      },
+      {
+        "query": "動画を見たいだけ",
+        "language": "ja",
+        "before_count": 5,
+        "after_count": 5,
+        "passed": true,
+        "no_purpose_boost": true
+      }
+    ],
+    "identity_guards": [
+      {
+        "mode": "unknown_id",
+        "passed": true
+      },
+      {
+        "mode": "name_mismatch",
+        "passed": true
+      },
+      {
+        "mode": "version_mismatch",
+        "passed": true
+      },
+      {
+        "mode": "candidate_identity",
+        "passed": true
+      },
+      {
+        "mode": "live_status_changed",
+        "passed": true
+      },
+      {
+        "mode": "missing_research_record",
+        "passed": true
+      }
+    ],
+    "counts": {
+      "positive_pass": 27,
+      "paraphrase_pass": 27,
+      "exclusions_pass": 27,
+      "controls_pass": 16,
+      "guards_pass": 6
+    }
+  },
+  "counts": {
+    "positive_pass": 27,
+    "paraphrase_pass": 27,
+    "exclusions_pass": 27,
+    "controls_pass": 16,
+    "guards_pass": 6
+  },
+  "validation_notes_ja": [
+    "最初の試験で中国語『降噪』語彙不足と日本語『字幕は不要』の除外漏れを発見・追加。再試験に全例合格。試験に合わせただけの過学習に注意。未提示の言い回しは別途検証必要。",
+    "27自然文例すべて根拠のある候補が先頭（空き時間は2件）が得られた。26/27→27/27言い換え、26/27→27/27明示否定、既存短語/名前/漫画条件の16対照とID/版異常6対照も合格。",
+    "『漫画を自作小説から作り日本語フキダシ文字だけ編集』は依然旧goalIndexの広い候補。今回の試作では追加・上位優遇をしない。任意の画像の文字や吹き出しの完全な編集は保証しない。",
+    "実際の利用・料金・接続・機能完遂、リアルブラウザと9言語ネイティブQAは未実施。既存HTML・辞書・研究索引・候補公開設定は変更していない。"
+  ],
+  "next": "別の未使用自然文/混合目的/誤肯定テスト、辞書と実行時の安全な組込み設計、既存UIの回帰。精度が足りなければ保留。"
+}
