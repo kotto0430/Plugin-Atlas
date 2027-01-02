@@ -1212,55 +1212,55 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "広告アカウント、キャンペーン、広告グループ、広告の検索・管理、成果・コンバージョン・変更履歴分析、画像素材アップロード、利用可能なセルフサービス設定を案内。",
+          "description": "広告アカウント、キャンペーン、広告グループ、広告の検索・管理、成果・コンバージョン・変更履歴分析、画像素材アップロード、利用可能なセルフサービス設定を案内。 アカウントを選択すると直近の実績を示す説明もある。",
           "conditions": "対象アカウント・権限・提供条件に依存。定期レビューは提案のみ、草稿/プレビュー、素材アップロード、公開・配信は別操作。変更には差分確認と別途承認。広告請求ガイドのインプレッション等の購入方式は配信費用で掲載料金ではない。最低予算、料金・地域・上限未確認。0.1.42→0.1.43を確認。",
           "data": "広告アカウント、成果、変更履歴、設定、制作素材を扱い得る。ログ・素材の送信、保持、第三者共有は未検証。",
           "aliases": "広告成果分析 コンバージョン分析 キャンペーン管理 広告グループ 変更履歴 画像素材アップロード 広告アカウント"
         },
         "en": {
-          "description": "Describes searching and managing ad accounts, campaigns, ad groups and ads, analyzing performance, conversions and change history, uploading image assets and eligible self-service setup.",
+          "description": "Describes searching and managing ad accounts, campaigns, ad groups and ads, analyzing performance, conversions and change history, uploading image assets and eligible self-service setup. The listing also describes showing recent performance when an account is selected.",
           "conditions": "Depends on account, permissions and availability. Periodic review is suggestions only; draft/preview, asset upload, publication and delivery differ. Changes require reviewing differences and separate approval. Billing guide's impression and other buying modes concern ad spend, not listing fees. Minimum budget, pricing, regions and limits unverified. Observed 0.1.42→0.1.43.",
           "data": "May handle ad accounts, performance, change history, settings and creative assets. Actual transfer, retention and third-party sharing of logs/assets unverified.",
           "aliases": "ad performance analysis conversion analytics campaign management ad groups change history image asset upload ad account"
         },
         "eo": {
-          "description": "Priskribas serĉadon kaj administradon de reklamkontoj, kampanjoj, reklamgrupoj kaj reklamoj, analizon de rendimento, konvertiĝoj kaj ŝanĝhistorio, alŝuton de bildmaterialoj kaj elekteblan memservan agordon.",
+          "description": "Priskribas serĉadon kaj administradon de reklamkontoj, kampanjoj, reklamgrupoj kaj reklamoj, analizon de rendimento, konvertiĝoj kaj ŝanĝhistorio, alŝuton de bildmaterialoj kaj elekteblan memservan agordon. La listigo ankaŭ priskribas la montradon de lastatempa rendimento post elekto de konto.",
           "conditions": "Dependas de konto, permesoj kaj havebleco. Perioda revizio nur sugestas; malneto/antaŭvido, alŝuto, publikigo kaj liverado estas apartaj. Ŝanĝoj postulas revizion de diferencoj kaj apartan aprobon. Aĉetmanieroj laŭ impresoj ktp en la fakturgvidilo rilatas al reklamspezo, ne listiga kotizo. Minimuma buĝeto, prezoj, regionoj kaj limoj nekontrolitaj. Observita 0.1.42→0.1.43.",
           "data": "Povas trakti reklamkontojn, rendimenton, ŝanĝhistorion, agordojn kaj kreajn materialojn. Efektiva transigo, konservado kaj kundivido de protokoloj/materialoj kun triaj partioj nekontrolitaj.",
           "aliases": "reklamrendimento konvertiĝa analizo kampanja administrado reklamgrupoj ŝanĝhistorio alŝuti bildmaterialojn reklamkonto"
         },
         "fr": {
-          "description": "Décrit recherche et gestion de comptes publicitaires, campagnes, groupes et annonces, analyse des résultats, conversions et historique des changements, téléversement d'images et configuration libre-service si éligible.",
+          "description": "Décrit recherche et gestion de comptes publicitaires, campagnes, groupes et annonces, analyse des résultats, conversions et historique des changements, téléversement d'images et configuration libre-service si éligible. La fiche décrit aussi l’affichage des résultats récents lors de la sélection d’un compte.",
           "conditions": "Selon compte, droits et disponibilité. Revue périodique : suggestions seules ; brouillon/aperçu, ajout de ressources, publication et diffusion distincts. Modifications nécessitent examen des écarts et approbation séparée. Modes d'achat par impressions etc. du guide de facturation concernent la dépense publicitaire, pas le prix de la fiche. Budget minimal, prix, régions et limites non vérifiés. 0.1.42→0.1.43 observé.",
           "data": "Peut traiter comptes, résultats, historique, paramètres et ressources publicitaires. Transfert, conservation et partage tiers des journaux/ressources non vérifiés.",
           "aliases": "analyse performance publicitaire conversions gestion campagne groupes annonces historique changements téléverser images compte publicitaire"
         },
         "es": {
-          "description": "Describe búsqueda y gestión de cuentas publicitarias, campañas, grupos y anuncios, análisis de rendimiento, conversiones e historial de cambios, carga de imágenes y configuración de autoservicio si procede.",
-          "conditions": "Depende de cuenta, permisos y disponibilidad. Revisión periódica solo sugiere; borrador/vista previa, cargar materiales, publicar y difundir son distintos. Cambios requieren revisar diferencias y aprobación separada. Modos de compra por impresiones etc. del guía de facturación son gasto publicitario, no precio de la ficha. Presupuesto mínimo, precios, regiones y límites sin verificar. Observado 0.1.42→0.1.43.",
+          "description": "Describe búsqueda y gestión de cuentas publicitarias, campañas, grupos y anuncios, análisis de rendimiento, conversiones e historial de cambios, carga de imágenes y configuración de autoservicio si procede. La ficha también describe mostrar el rendimiento reciente al seleccionar una cuenta.",
+          "conditions": "Depende de cuenta, permisos y disponibilidad. Revisión periódica solo sugiere; borrador/vista previa, cargar materiales, publicar y difundir son distintos. Cambios requieren revisar diferencias y aprobación separada. Modos de compra por impresiones etc. de la guía de facturación son gasto publicitario, no precio de la ficha. Presupuesto mínimo, precios, regiones y límites sin verificar. Observado 0.1.42→0.1.43.",
           "data": "Puede tratar cuentas, rendimiento, historial, configuración y materiales creativos. Transferencia, retención e intercambio con terceros de registros/materiales sin verificar.",
           "aliases": "análisis rendimiento anuncios conversiones gestionar campañas grupos anuncios historial cambios cargar imágenes cuenta publicitaria"
         },
         "de": {
-          "description": "Beschreibt Suche und Verwaltung von Werbekonten, Kampagnen, Anzeigengruppen und Anzeigen, Analyse von Leistung, Conversions und Änderungshistorie, Bildmaterial-Upload und Self-Service-Einstellung bei Eignung.",
+          "description": "Beschreibt Suche und Verwaltung von Werbekonten, Kampagnen, Anzeigengruppen und Anzeigen, Analyse von Leistung, Conversions und Änderungshistorie, Bildmaterial-Upload und Self-Service-Einstellung bei Eignung. Der Eintrag beschreibt außerdem die Anzeige der jüngsten Leistung bei Auswahl eines Kontos.",
           "conditions": "Abhängig von Konto, Rechten und Verfügbarkeit. Regelmäßige Prüfung liefert nur Vorschläge; Entwurf/Vorschau, Material-Upload, Veröffentlichung und Auslieferung sind getrennt. Änderungen benötigen Differenzprüfung und separate Genehmigung. Kaufarten nach Impressionen usw. im Abrechnungsleitfaden betreffen Werbeausgaben, nicht Eintragspreis. Mindestbudget, Preise, Regionen, Limits ungeprüft. 0.1.42→0.1.43 beobachtet.",
           "data": "Kann Werbekonten, Leistung, Änderungshistorie, Einstellungen und Kreativmaterial behandeln. Tatsächliche Übertragung, Speicherung und Weitergabe an Dritte von Logs/Materialien ungeprüft.",
           "aliases": "Anzeigenleistung Conversion-Analyse Kampagnenverwaltung Anzeigengruppen Änderungshistorie Bildmaterial hochladen Werbekonto"
         },
         "pt": {
-          "description": "Descreve pesquisa e gestão de contas publicitárias, campanhas, grupos e anúncios, análise de desempenho, conversões e histórico de alterações, envio de imagens e configuração self-service quando elegível.",
+          "description": "Descreve pesquisa e gestão de contas publicitárias, campanhas, grupos e anúncios, análise de desempenho, conversões e histórico de alterações, envio de imagens e configuração self-service quando elegível. A ficha também descreve mostrar o desempenho recente ao selecionar uma conta.",
           "conditions": "Depende da conta, permissões e disponibilidade. Revisão periódica apenas sugere; rascunho/prévia, envio de materiais, publicação e difusão distintos. Alterações exigem rever diferenças e aprovação separada. Modos de compra por impressões etc. do guia de faturação são despesa publicitária, não preço da ficha. Orçamento mínimo, preços, regiões e limites não verificados. Observado 0.1.42→0.1.43.",
           "data": "Pode tratar contas, desempenho, histórico, configurações e materiais criativos. Transferência, retenção e partilha com terceiros de registos/materiais não verificadas.",
           "aliases": "análise desempenho anúncios conversões gerir campanhas grupos anúncios histórico alterações enviar imagens conta publicitária"
         },
         "zh": {
-          "description": "说明搜索和管理广告账户、广告系列、广告组与广告，分析效果、转化及变更历史，上传图片素材，以及符合条件的自助设置。",
+          "description": "说明搜索和管理广告账户、广告系列、广告组与广告，分析效果、转化及变更历史，上传图片素材，以及符合条件的自助设置。 页面还说明，选择账户后可显示近期表现。",
           "conditions": "取决于账户、权限和可用性。定期审查仅提供建议；草稿/预览、素材上传、发布及投放是不同操作。修改需审查差异并另行批准。账单指南中的展示次数等购买方式是广告投放费用，不是此页面价格。最低预算、价格、地区及限额未核实。确认0.1.42→0.1.43。",
           "data": "可能涉及广告账户、效果、变更历史、设置、创意素材。日志/素材实际传输、保留与第三方共享未核实。",
           "aliases": "广告效果分析 转化分析 广告系列管理 广告组 变更历史 上传图片素材 广告账户"
         },
         "ko": {
-          "description": "광고 계정, 캠페인, 광고 그룹과 광고를 검색·관리하고 성과·전환·변경 이력을 분석하며 이미지 소재 업로드 및 해당 계정의 셀프서비스 설정을 안내한다.",
+          "description": "광고 계정, 캠페인, 광고 그룹과 광고를 검색·관리하고 성과·전환·변경 이력을 분석하며 이미지 소재 업로드 및 해당 계정의 셀프서비스 설정을 안내한다. 계정을 선택할 때 최근 실적을 보여 주는 설명도 있다.",
           "conditions": "대상 계정·권한·제공 조건에 의존한다. 정기 검토는 제안만, 초안·미리보기/소재 업로드/공개·광고 집행은 별개다. 변경 차이를 확인하고 별도 승인 필요. 청구 가이드의 노출 등 구매 방식은 집행 비용이며 목록 가격이 아니다. 최소 예산·가격·지역·한도 미확인. 0.1.42→0.1.43 확인.",
           "data": "광고 계정·성과·변경 이력·설정 및 제작 소재를 처리할 수 있다. 로그·소재의 실제 전송·보존·제3자 공유 미확인.",
           "aliases": "광고 성과 분석 전환 분석 캠페인 관리 광고 그룹 변경 이력 이미지 소재 업로드 광고 계정"
@@ -5985,58 +5985,58 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "販売者向け。自然文からオンライン店舗制作・商品追加を支援し、既存店では拠点別在庫・割引コード・注文・顧客情報・売上分析を案内。店舗販売、B2B、外部市場、越境、デジタル商品等はShopify全体の説明も含む。",
+          "description": "販売者向け。自然文によるオンライン店舗制作・商品追加を支援。既存店では拠点別在庫・割引コードの管理、注文・顧客情報の確認、売上分析を案内。店舗販売、B2B、外部市場、越境、デジタル商品等はShopify全体の説明も含む。",
           "conditions": "Shopifyアカウント・店舗権限が必要。ChatGPT側掲載でShopify App Storeとは別。店舗制作と公開・決済設定・販売開始、売上閲覧と在庫/割引変更を区別。一般API権限はこの版の全操作を保証しない。店舗プラン・決済手数料・ChatGPT契約は別。料金・地域・チャネル対応未確認。買い手向けShopと別。",
           "data": "店舗の在庫、売上、注文、顧客情報を扱い得る。買い手個人のShop Payや保存住所の連携と区別。実取得・共有・保持未検証。",
-          "aliases": "ネットショップ制作 商品追加 在庫管理 割引コード 売上分析 注文管理"
+          "aliases": "ネットショップ制作 商品追加 在庫管理 割引コード 売上分析 注文確認 顧客情報確認"
         },
         "en": {
-          "description": "For merchants: build online stores and add products from natural language; manage location-specific inventory, discount codes, orders, customer data and sales analysis for existing stores. Physical, B2B, marketplaces, cross-border and digital sales also describe the wider Shopify service.",
+          "description": "For merchants: helps create online stores and add products from natural language. For existing stores, describes managing location-specific inventory and discount codes, viewing orders and customer information, and analyzing sales. Physical, B2B, marketplace, cross-border and digital sales also describe the wider Shopify service.",
           "conditions": "Requires Shopify account and store permissions. Listed in ChatGPT, not Shopify App Store. Store creation differs from publishing, payment setup and starting sales; reading sales differs from inventory/discount changes. General API scopes do not guarantee all operations in this version. Store plans, payment fees and ChatGPT subscription are separate. Prices, regions and channel support unverified. Distinct from shopper-facing Shop.",
           "data": "May handle store inventory, revenue, order and customer data. Distinguish from buyers' own Shop Pay and saved address connections. Actual retrieval, sharing and retention unverified.",
-          "aliases": "build online store add products inventory management discount codes sales analysis order management"
+          "aliases": "build online store add products inventory management discount codes sales analysis order lookup customer information lookup"
         },
         "eo": {
-          "description": "Por vendistoj: konstruu retbutikojn kaj aldonu produktojn el natura lingvo; administru lokspecifan stokon, rabatkodojn, mendojn, klientdatumojn kaj vendanalizon por ekzistantaj butikoj. Fizika, B2B, merkateja, translanda kaj cifereca vendo ankaŭ priskribas la pli vastan Shopify-servon.",
+          "description": "Por vendistoj: helpas krei retbutikojn kaj aldoni produktojn per natura lingvo. Por ekzistantaj butikoj priskribas administradon de lokspecifa stoko kaj rabatkodoj, konsulton de mendoj kaj klientinformoj, kaj analizon de vendoj. Fizika, B2B, merkateja, translanda kaj cifereca vendo ankaŭ priskribas la pli vastan Shopify-servon.",
           "conditions": "Necesas Shopify-konto kaj butikpermesoj. Listigita en ChatGPT, aparte de Shopify App Store. Butikkreado diferencas de publikigo, pagagordado kaj vendokomenco; vendorigardo de stoko/rabatŝanĝoj. Ĝeneralaj API-rajtoj ne garantias ĉiujn agojn de ĉi tiu versio. Butikplanoj, pagokotizoj kaj ChatGPT-abono apartaj. Prezoj, regionoj kaj kanalsubteno nekontrolitaj. Aparta de Shop por aĉetantoj.",
           "data": "Povas trakti butikstokojn, enspezojn, mendojn kaj klientdatumojn. Distingi de propraj Shop Pay kaj adreskonektoj de aĉetantoj. Reala akiro, kundivido kaj konservado nekontrolitaj.",
-          "aliases": "konstrui retbutikon aldoni produktojn administri stokon rabatkodoj vendanalizo mendoj"
+          "aliases": "krei retbutikon aldoni produktojn administri stokon rabatkodoj vendanalizo konsulti mendojn konsulti klientinformojn"
         },
         "fr": {
-          "description": "Pour commerçants : crée des boutiques en ligne et ajoute des produits en langage naturel ; gère stocks par emplacement, codes promo, commandes, clients et analyses de vente des boutiques existantes. Magasins physiques, B2B, marketplaces, international et numérique décrivent aussi Shopify au sens large.",
+          "description": "Pour commerçants : aide à créer des boutiques en ligne et à ajouter des produits en langage naturel. Pour les boutiques existantes, décrit la gestion des stocks par emplacement et des codes promo, la consultation des commandes et informations clients, et l’analyse des ventes. Magasins physiques, B2B, marketplaces, international et numérique décrivent aussi Shopify au sens large.",
           "conditions": "Compte Shopify et droits boutique requis. Fiche dans ChatGPT, distincte du Shopify App Store. Création boutique distincte de publication, paiement et démarrage des ventes ; consulter ventes distinct de changer stocks/remises. Droits API généraux ne garantissent pas chaque opération. Forfait boutique, frais de paiement et abonnement ChatGPT distincts. Tarifs, régions et canaux non vérifiés. Différent de Shop acheteur.",
           "data": "Peut traiter stock, recettes, commandes et clients. Distinguer du Shop Pay et des adresses personnelles des acheteurs. Collecte, partage et conservation réels non vérifiés.",
-          "aliases": "créer boutique en ligne ajouter produits gérer stocks codes promo analyse ventes gestion commandes"
+          "aliases": "créer boutique en ligne ajouter produits gestion stocks codes promo analyse ventes consulter commandes consulter informations clients"
         },
         "es": {
-          "description": "Para vendedores: crea tiendas online y añade productos en lenguaje natural; gestiona inventario por ubicación, descuentos, pedidos, clientes y análisis de ventas. Venta física, B2B, mercados, internacional y digital también describen Shopify en general.",
+          "description": "Para vendedores: ayuda a crear tiendas online y añadir productos mediante lenguaje natural. Para tiendas existentes, describe gestión de inventario por ubicación y códigos de descuento, consulta de pedidos e información de clientes, y análisis de ventas. La venta física, B2B, marketplaces, internacional y digital también describe el servicio Shopify en general.",
           "conditions": "Requiere cuenta Shopify y permisos de tienda. Ficha ChatGPT distinta de Shopify App Store. Crear tienda no equivale a publicar, configurar pago o iniciar ventas; consultar ventas distinto de cambiar inventario/descuentos. Permisos API generales no garantizan todas operaciones. Planes de tienda, comisiones de pago y suscripción ChatGPT separados. Tarifas, regiones y canales sin verificar. Distinto de Shop comprador.",
           "data": "Puede tratar inventario, ingresos, pedidos y clientes. Distinguir de Shop Pay y direcciones personales del comprador. Recogida, intercambio y conservación reales sin verificar.",
-          "aliases": "crear tienda online añadir productos gestión inventario códigos descuento análisis ventas gestionar pedidos"
+          "aliases": "crear tienda online añadir productos gestión inventario códigos descuento análisis ventas consultar pedidos consultar información clientes"
         },
         "de": {
-          "description": "Für Händler: erstellt Online-Shops und fügt Produkte in natürlicher Sprache hinzu; verwaltet standortbezogene Bestände, Rabattcodes, Bestellungen, Kundendaten und Verkaufsanalysen bestehender Shops. Stationär, B2B, Marktplätze, international und digital beschreiben auch Shopify insgesamt.",
+          "description": "Für Händler: unterstützt das Erstellen von Online-Shops und Hinzufügen von Produkten in natürlicher Sprache. Für bestehende Shops beschreibt der Eintrag die Verwaltung standortbezogener Bestände und Rabattcodes, das Einsehen von Bestellungen und Kundeninformationen sowie Verkaufsanalysen. Stationär, B2B, Marktplätze, international und digital beschreiben auch Shopify insgesamt.",
           "conditions": "Shopify-Konto und Shop-Rechte erforderlich. ChatGPT-Eintrag getrennt vom Shopify App Store. Shop-Erstellung ≠ Veröffentlichung, Zahlungseinrichtung oder Verkaufsstart; Umsätze lesen ≠ Bestands-/Rabattänderung. Allgemeine API-Rechte garantieren nicht alle Aktionen. Shop-Tarif, Zahlungsgebühren und ChatGPT-Abo getrennt. Preise, Regionen und Kanäle ungeprüft. Getrennt von Shop für Käufer.",
           "data": "Kann Bestand, Umsatz, Bestellungen und Kundendaten verarbeiten. Getrennt von Käufer-Shop-Pay und gespeicherten Adressen. Abruf, Weitergabe und Speicherung ungeprüft.",
-          "aliases": "Online-Shop erstellen Produkte hinzufügen Bestandsverwaltung Rabattcodes Verkaufsanalyse Bestellverwaltung"
+          "aliases": "Online-Shop erstellen Produkte hinzufügen Bestandsverwaltung Rabattcodes Verkaufsanalyse Bestellungen einsehen Kundeninformationen einsehen"
         },
         "pt": {
-          "description": "Para vendedores: cria lojas online e adiciona produtos em linguagem natural; gere inventário por localização, códigos de desconto, encomendas, clientes e análise de vendas. Venda física, B2B, mercados, internacional e digital também descrevem Shopify em geral.",
+          "description": "Para vendedores: ajuda a criar lojas online e adicionar produtos em linguagem natural. Para lojas existentes, descreve gestão de inventário por localização e códigos de desconto, consulta de encomendas e informações de clientes, e análise de vendas. Vendas físicas, B2B, marketplaces, internacionais e digitais também descrevem o serviço Shopify em geral.",
           "conditions": "Requer conta Shopify e permissões de loja. Ficha ChatGPT distinta de Shopify App Store. Criar loja difere de publicar, configurar pagamento ou iniciar vendas; consultar vendas difere de alterar inventário/descontos. Permissões API gerais não garantem todas as operações. Plano loja, taxas pagamento e subscrição ChatGPT separados. Preços, regiões e canais não verificados. Distinto de Shop comprador.",
           "data": "Pode tratar inventário, receitas, encomendas e clientes. Distinguir do Shop Pay e moradas pessoais dos compradores. Obtenção, partilha e retenção reais não verificadas.",
-          "aliases": "criar loja online adicionar produtos gerir inventário códigos desconto analisar vendas gerir encomendas"
+          "aliases": "criar loja online adicionar produtos gerir inventário códigos desconto analisar vendas consultar encomendas consultar informações clientes"
         },
         "zh": {
-          "description": "面向商家：根据自然语言帮助创建网店和添加商品；为已有店铺管理分地点库存、折扣码、订单、客户信息及销售分析。线下、B2B、市场平台、跨境及数字商品也含 Shopify 整体服务说明。",
+          "description": "面向商家：使用自然语言辅助创建网店和添加商品；为已有店铺说明分地点库存与折扣码管理、订单和客户信息查询及销售分析。线下、B2B、市场平台、跨境及数字商品也包含 Shopify 整体服务的说明。",
           "conditions": "需要 Shopify 账户及店铺权限。ChatGPT 卡片不同于 Shopify App Store。创建店铺与发布、设置收款及开售不同；查看销售与修改库存/折扣不同。通用 API 权限不保证该版本所有操作。店铺套餐、支付费及 ChatGPT 订阅不同。费用、地区、渠道未核实。不同于买家 Shop。",
           "data": "可能处理店铺库存、营收、订单、客户信息。不同于买家个人 Shop Pay 及保存地址连接。实际获取、共享及保留未核实。",
-          "aliases": "创建网店 添加商品 库存管理 折扣码 销售分析 订单管理"
+          "aliases": "创建网店 添加商品 库存管理 折扣码 销售分析 订单查询 客户信息查询"
         },
         "ko": {
-          "description": "판매자용. 자연어로 온라인 점포 제작·상품 추가를 지원하고 기존 점포의 위치별 재고·할인 코드·주문·고객 정보·매출 분석을 안내한다. 오프라인·B2B·마켓플레이스·해외·디지털 상품은 Shopify 전체 서비스 설명도 포함한다.",
+          "description": "판매자용. 자연어로 온라인 점포 제작과 상품 추가를 지원한다. 기존 점포의 위치별 재고와 할인 코드 관리, 주문·고객 정보 조회, 매출 분석을 안내한다. 오프라인·B2B·마켓플레이스·해외·디지털 상품은 Shopify 전체 서비스 설명도 포함한다.",
           "conditions": "Shopify 계정·점포 권한 필요. ChatGPT 카드로 Shopify App Store와 별개다. 점포 제작과 공개·결제 설정·판매 시작, 매출 조회와 재고/할인 변경은 별개다. 일반 API 권한이 이 버전 모든 작업을 보장하지 않는다. 점포 요금제·결제 수수료·ChatGPT 구독은 별개다. 요금·지역·채널 지원 미확인. 구매자용 Shop과 다르다.",
           "data": "점포 재고·매출·주문·고객 정보를 다룰 수 있다. 구매자의 개인 Shop Pay·저장 주소 연결과 구별한다. 실제 취득·공유·보존 미확인.",
-          "aliases": "온라인 쇼핑몰 제작 상품 추가 재고 관리 할인 코드 매출 분석 주문 관리"
+          "aliases": "온라인 쇼핑몰 제작 상품 추가 재고 관리 할인 코드 매출 분석 주문 조회 고객 정보 조회"
         }
       },
       "live_tested": false
@@ -6357,7 +6357,7 @@ globalThis.atlasResearchV1 = {
         },
         "eo": {
           "description": "Helpu integri Stripe-pagojn, financajn funkciojn kaj enspezmodelojn per MCP kaj efektivigaj praktikoj, konsulto de klientoj kaj plej vendataj produktoj kaj dezajno de abonaj entreprenoj. Integriĝplanado, Connect, pagoj, projektoj kaj dokumentaro estas apartaj kapabloj.",
-          "conditions": "Provizanto priskribas elekton de medio kaj permesoj dum OAuth-konekto. Sandbox diferencas de produktado. Legado de klientoj/enspezoj, kreo de fakturoj, sukcesaj pagoj kaj repagoj estas apartaj. Ĉiuj ĝeneralaj MCP-iloj ne garantiitaj. Kontaktivigo/identigkontrolo, pagokotizoj kontraŭ aplikaĵkotizoj, regionoj, realaj rajtoj kaj kvotoj nekontrolitaj.",
+          "conditions": "Provizanto priskribas elekton de medio kaj permesoj dum OAuth-konekto. Sandbox diferencas de produktado. Legado de klientoj/enspezoj, kreo de fakturoj, sukcesaj pagoj kaj repagoj estas apartaj. Ne ĉiuj ĝeneralaj MCP-iloj estas garantiitaj. Kontoaktivigo/identigkontrolo, pagokotizoj kontraŭ aplikaĵkotizoj, regionoj, realaj rajtoj kaj kvotoj nekontrolitaj.",
           "data": "Povas trakti aĉetantajn, fakturajn, vendajn kaj produktajn datumojn. Konekta rajtigo diferencas de klienta pagaprobo. Reala kartdatumakiro, transdono kaj konservado nekontrolitaj.",
           "aliases": "Stripe-paga integriĝo abona entreprendezajno plej vendataj produktoj klientinformoj paga evolugvidilo"
         },
@@ -8271,55 +8271,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "IBKR口座の保有銘柄、残高、損益、配分、未約定注文、市場・過去データを照会。取引指示案を口座側に確認・承認用として渡す。",
-          "conditions": "指示案転送・本人発注・約定は別。ChatGPTは市場への直接発注を行わないと掲載。投資推奨ではない。提供元は既存口座連携の追加費用なしと説明するが、取引手数料や相場データ契約、リアルタイム性、対象市場・地域は個別確認が必要。",
+          "conditions": "既存のIBKR口座を接続し、利用者がIBKR側で確認・承認する必要がある。指示案転送・本人発注・約定は別。ChatGPTは市場への直接発注を行わないと掲載。投資推奨ではない。提供元は既存口座連携の追加費用なしと説明するが、取引手数料や相場データ契約、リアルタイム性、対象市場・地域は個別確認が必要。",
           "data": "保有残高・損益・注文状況を扱い得る。提供元は認証パスワードやAPIキーをAI提供元と共有しないと説明。実際の取得・転送・保持・権限未確認。",
           "aliases": "IBKR保有銘柄確認 証券口座残高 ポートフォリオ配分 市場過去データ 注文案確認"
         },
         "en": {
           "description": "Queries IBKR account holdings, balance, profit/loss, allocation, open orders, market and historical data. Sends draft trade instructions to the account for user review and approval.",
-          "conditions": "Draft transfer, personal order submission and execution are distinct; the listing says ChatGPT does not submit directly to markets. Not investment advice. The provider describes no extra charge for existing-account integration, but commissions, market data subscriptions, timeliness, markets and regions require separate verification.",
+          "conditions": "An existing IBKR account must be connected, and the user must review and approve in IBKR. Draft transfer, personal order submission and execution are distinct; the listing says ChatGPT does not submit directly to markets. Not investment advice. The provider describes no extra charge for existing-account integration, but commissions, market data subscriptions, timeliness, markets and regions require separate verification.",
           "data": "May handle holdings, balance, P/L and order status. Provider says authentication passwords and API keys are not shared with the AI provider. Actual retrieval, transfer, retention and permissions unverified.",
           "aliases": "IBKR holdings review brokerage account balance portfolio allocation historical market data review draft order"
         },
         "eo": {
           "description": "Konsultas la posedaĵojn, saldon, profiton/perdon, distribuon, neplenumitajn mendojn, merkatajn kaj historiajn datumojn de IBKR-konto. Transdonas malnetajn komercinstrukciojn al la konto por uzanta revizio kaj aprobo.",
-          "conditions": "Transdono de malneto, persona mendosendo kaj plenumo malsamas; la listigo diras ke ChatGPT ne sendas mendojn rekte al merkato. Ne investkonsilo. La provizanto priskribas neniun aldonan koston por ligi ekzistantan konton, sed komisionoj, merkataj abonoj, aktualeco, merkatoj kaj regionoj bezonas apartan kontrolon.",
+          "conditions": "Necesas ligi ekzistantan IBKR-konton; la uzanto devas revizii kaj aprobi en IBKR. Transdono de malneto, persona mendosendo kaj plenumo malsamas; la listigo diras ke ChatGPT ne sendas mendojn rekte al merkato. Ne investkonsilo. La provizanto priskribas neniun aldonan koston por ligi ekzistantan konton, sed komisionoj, merkataj abonoj, aktualeco, merkatoj kaj regionoj bezonas apartan kontrolon.",
           "data": "Povas trakti posedaĵojn, saldon, profiton/perdon kaj mendostaton. La provizanto diras ke aŭtentikigaj pasvortoj kaj API-ŝlosiloj ne estas kundividataj kun la AI-provizanto. Reala akiro, transdono, konservado kaj permesoj nekontrolitaj.",
           "aliases": "IBKR kontroli posedaĵojn saldo de maklerista konto biletuja distribuo historiaj merkataj datumoj revizii mendmalneton"
         },
         "fr": {
           "description": "Consulte titres détenus, solde, gains/pertes, allocation, ordres ouverts et données de marché actuelles ou historiques du compte IBKR. Transmet des projets d'instructions au compte pour examen et approbation par l'utilisateur.",
-          "conditions": "Transmission du projet, passage personnel de l'ordre et exécution sont distincts; la fiche indique que ChatGPT ne transmet pas directement d'ordres au marché. Pas un conseil d'investissement. Le fournisseur indique aucun surcoût de liaison à un compte existant; commissions, abonnements aux données, actualité, marchés et régions restent à vérifier.",
+          "conditions": "Il faut connecter un compte IBKR existant ; l’utilisateur doit examiner et approuver dans IBKR. Transmission du projet, passage personnel de l'ordre et exécution sont distincts; la fiche indique que ChatGPT ne transmet pas directement d'ordres au marché. Pas un conseil d'investissement. Le fournisseur indique aucun surcoût de liaison à un compte existant; commissions, abonnements aux données, actualité, marchés et régions restent à vérifier.",
           "data": "Peut traiter positions, solde, gains/pertes et statut des ordres. Le fournisseur indique que mots de passe et clés API ne sont pas partagés avec le fournisseur IA. Collecte, transfert, conservation et droits réels non vérifiés.",
           "aliases": "IBKR vérifier positions solde compte titres allocation portefeuille données historiques marché vérifier projet ordre"
         },
         "es": {
           "description": "Consulta posiciones, saldo, ganancias/pérdidas, asignación, órdenes abiertas y datos actuales e históricos del mercado en IBKR. Transmite borradores de instrucciones a la cuenta para revisión y aprobación del usuario.",
-          "conditions": "Transferir borrador, presentar personalmente una orden y ejecutarla son distintos; la ficha indica que ChatGPT no coloca órdenes directamente en el mercado. No es consejo de inversión. El proveedor indica integración sin coste adicional con cuenta existente; comisiones, suscripciones de datos, actualidad, mercados y regiones requieren verificación separada.",
+          "conditions": "Se debe conectar una cuenta IBKR existente; el usuario debe revisar y aprobar en IBKR. Transferir borrador, presentar personalmente una orden y ejecutarla son distintos; la ficha indica que ChatGPT no coloca órdenes directamente en el mercado. No es consejo de inversión. El proveedor indica integración sin coste adicional con cuenta existente; comisiones, suscripciones de datos, actualidad, mercados y regiones requieren verificación separada.",
           "data": "Puede manejar posiciones, saldo, ganancias/pérdidas y estado de órdenes. El proveedor afirma que contraseñas de autenticación y claves API no se comparten con el proveedor IA. Obtención, transferencia, retención y permisos reales sin verificar.",
           "aliases": "IBKR consultar posiciones saldo cuenta de valores distribución cartera datos históricos mercado revisar borrador orden"
         },
         "de": {
           "description": "Fragt Bestände, Saldo, Gewinn/Verlust, Portfolioverteilung, offene Aufträge sowie Markt- und historische Daten des IBKR-Kontos ab. Übergibt Handelsentwürfe zur Prüfung und Freigabe durch den Nutzer an das Konto.",
-          "conditions": "Entwurfsübertragung, persönliche Auftragserteilung und Ausführung sind getrennt; laut Eintrag erteilt ChatGPT keine direkten Marktaufträge. Keine Anlageberatung. Anbieter nennt keine Zusatzkosten für bestehende Konten; Provisionen, Marktdatenabos, Aktualität, Märkte und Regionen gesondert prüfen.",
+          "conditions": "Ein bestehendes IBKR-Konto muss verbunden werden; Prüfung und Freigabe erfolgen durch den Nutzer bei IBKR. Entwurfsübertragung, persönliche Auftragserteilung und Ausführung sind getrennt; laut Eintrag erteilt ChatGPT keine direkten Marktaufträge. Keine Anlageberatung. Anbieter nennt keine Zusatzkosten für bestehende Konten; Provisionen, Marktdatenabos, Aktualität, Märkte und Regionen gesondert prüfen.",
           "data": "Kann Bestände, Saldo, Gewinn/Verlust und Auftragsstatus verarbeiten. Anbieter erklärt, Authentifizierungspasswörter und API-Schlüssel würden nicht mit dem KI-Anbieter geteilt. Tatsächlicher Abruf, Übertragung, Speicherung und Rechte ungeprüft.",
           "aliases": "IBKR Bestände prüfen Depotkontostand Portfolioaufteilung historische Marktdaten Auftragsentwurf prüfen"
         },
         "pt": {
           "description": "Consulta ativos, saldo, ganhos/perdas, alocação, ordens abertas e dados de mercado atuais e históricos da conta IBKR. Envia propostas de instruções à conta para revisão e aprovação pelo utilizador.",
-          "conditions": "Transferir proposta, emitir pessoalmente a ordem e executá-la são distintos; a ficha indica que ChatGPT não envia ordens diretamente ao mercado. Não é aconselhamento de investimento. O fornecedor indica ligação sem custo adicional à conta existente; comissões, subscrições de dados, atualidade, mercados e regiões requerem confirmação separada.",
+          "conditions": "É necessário ligar uma conta IBKR existente; o utilizador deve rever e aprovar na IBKR. Transferir proposta, emitir pessoalmente a ordem e executá-la são distintos; a ficha indica que ChatGPT não envia ordens diretamente ao mercado. Não é aconselhamento de investimento. O fornecedor indica ligação sem custo adicional à conta existente; comissões, subscrições de dados, atualidade, mercados e regiões requerem confirmação separada.",
           "data": "Pode tratar ativos, saldo, ganhos/perdas e estado das ordens. O fornecedor afirma que palavras-passe e chaves API não são partilhadas com o fornecedor IA. Recolha, transferência, retenção e permissões efetivas não verificadas.",
           "aliases": "IBKR consultar ativos saldo conta corretora alocação carteira dados históricos mercado rever proposta ordem"
         },
         "zh": {
           "description": "查询 IBKR 持仓、余额、损益、配置、未成交订单、市场与历史数据。将交易指令草案传至账户，由用户核对和批准。",
-          "conditions": "草案传输、本人下单、市场成交不同。页面称 ChatGPT 不直接向市场下单。不是投资推荐。提供商称现有账户集成无额外费用，但佣金、行情订阅、实时性、市场和地区需另行核实。",
+          "conditions": "需连接已有 IBKR 账户，由用户在 IBKR 内核对并批准。草案传输、本人下单、市场成交不同。页面称 ChatGPT 不直接向市场下单。不是投资推荐。提供商称现有账户集成无额外费用，但佣金、行情订阅、实时性、市场和地区需另行核实。",
           "data": "可能处理持仓、余额、损益和订单状态。提供商称认证密码和 API 密钥不与 AI 提供商共享。实际获取、传输、保留及权限未核实。",
           "aliases": "IBKR持仓查询 证券账户余额 投资组合配置 历史市场数据 核对订单草案"
         },
         "ko": {
           "description": "IBKR 계좌의 보유 종목, 잔액, 손익, 배분, 미체결 주문, 시세 및 과거 데이터를 조회한다. 거래 지시 초안을 계좌로 전달해 사용자가 검토·승인하도록 한다.",
-          "conditions": "초안 전달, 본인 주문, 체결은 별개다. ChatGPT는 시장에 직접 주문하지 않는다고 명시한다. 투자 추천이 아니다. 제공사는 기존 계좌 연동의 추가 비용이 없다고 설명하나 거래 수수료, 시세 구독, 실시간성, 대상 시장 및 지역은 별도 확인이 필요하다.",
+          "conditions": "기존 IBKR 계좌를 연결하고 사용자가 IBKR에서 검토·승인해야 한다. 초안 전달, 본인 주문, 체결은 별개다. ChatGPT는 시장에 직접 주문하지 않는다고 명시한다. 투자 추천이 아니다. 제공사는 기존 계좌 연동의 추가 비용이 없다고 설명하나 거래 수수료, 시세 구독, 실시간성, 대상 시장 및 지역은 별도 확인이 필요하다.",
           "data": "보유 자산, 잔액, 손익, 주문 상태를 처리할 수 있다. 제공사는 인증 비밀번호와 API 키를 AI 제공사와 공유하지 않는다고 설명한다. 실제 취득·전송·보존·권한 미확인.",
           "aliases": "IBKR 보유 종목 확인 증권 계좌 잔액 포트폴리오 배분 과거 시세 주문 초안 검토"
         }
