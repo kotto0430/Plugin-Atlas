@@ -1,0 +1,1422 @@
+{
+  "schema_version": 1,
+  "audit": 780,
+  "checked_at_jst": "2027-01-02T11:32:03.537+09:00",
+  "research_parent": "e2adf294fee03f6b2d61860765917018d00bd006",
+  "prior_review": {
+    "path": "inventory/atlas_translation/semantic_review_0779_2027-01-02.json",
+    "sha": "28fbf046bb825853838ab96a14b3ad188eed0aa9"
+  },
+  "scope": "統合済み118正確IDの既存出典と9言語試訳を比較。新規公式本文、接続、外部操作、データ共有なし。",
+  "counts": {
+    "semantic_rows_reviewed_this": 5,
+    "semantic_locales_reviewed_this": 45,
+    "cumulative_semantic_rows_reviewed": 20,
+    "source_files_read": 14,
+    "rows_with_proposed_changes": 4,
+    "proposed_locale_records": 36,
+    "proposed_fields": 63,
+    "changes_applied_this": 0,
+    "new_official_body_reads": 0,
+    "new_roster_translations": 0,
+    "remaining_semantic_rows": 98
+  },
+  "records": [
+    {
+      "id": "plugin_asdk_app_69a1d78e929881919bba0dbda1f6436d",
+      "name": "Slack",
+      "version": "0.1.8",
+      "source_checked_on": "2026-12-24",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0018_2026-12-27.json",
+        "sha": "a0d9437bc757904d1cca6c796a5eaa68f01fc5f1"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2209_2026-12-24.json",
+          "index": 1,
+          "checked_on": "2026-12-24",
+          "sha": "c9b06083b8781a9de40bdad9e6a255296544992a"
+        },
+        {
+          "path": "inventory/plugin_details/slack-chatgpt_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail",
+          "sha": "3cc97f25c9c9cec2a6a24b912aa992d3e7fee5ec"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2505_2026-12-27.json",
+          "index": 30,
+          "checked_on": "2026-12-27",
+          "scope": "triage only",
+          "sha": "4abd215cf5aa20c51ac6322915f3df77ecd0305c"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1916_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22",
+          "sha": "e2b4fefa345840e1a6fd9e4a780b1e12df30f963"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "9言語の返信案/実投稿・認可範囲、Slack AI Searchの対象契約、Slack内@ChatGPTとChatGPT連携の差、共有タスクリンクによる認証引継ぎなしを維持。",
+        "保存済み根拠との重大な意味不一致なし。"
+      ],
+      "proposed_field_changes": 0,
+      "status": "no_material_issue_found_in_saved_evidence"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "version": "0.1.9",
+      "source_checked_on": "2026-12-24",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+        "sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2209_2026-12-24.json",
+          "index": 2,
+          "checked_on": "2026-12-24",
+          "sha": "c9b06083b8781a9de40bdad9e6a255296544992a"
+        },
+        {
+          "path": "inventory/plugin_details/teams-openai_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail",
+          "sha": "ec4f10f0e7944f32ffe6ff4146a50762901fe3e0"
+        },
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1919_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22",
+          "sha": "1978ce223c072c504dbe3588cc9eb4f46b5989e5"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "職場/学校アカウント必須、個人非対応、返信送信とPlanner変更・既存文字起こし/録画メタデータ、組織権限・定期認可の区別を維持。",
+        "12/7の依存関係整理を用途説明に追加し、掲載の返信送信を用途語に加える案。"
+      ],
+      "proposed_field_changes": 18,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+      "name": "SharePoint",
+      "version": "0.1.8",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+        "sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1914_2026-12-22.json",
+          "index": 2,
+          "checked_on": "2026-12-22",
+          "sha": "70da67e027720b94b004f3a0ac8da3528fa838c3"
+        },
+        {
+          "path": "inventory/plugin_details/sharepoint-openai_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail",
+          "sha": "b43dfcdaec4cbaed69791f638c144f32e0ab0e91"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2500_2026-12-27.json",
+          "index": 28,
+          "checked_on": "2026-12-27",
+          "scope": "triage only",
+          "sha": "ce9d86f8c11ef5bc7e250e4fe6424ee2fa9bdac3"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "ライブ/同期、読取/変更/共有、既存権限、検索取得100 MiB/ファイルと直接添付の区別を保持。",
+        "Microsoft認可とChatGPT側設定を明確化し、全読取りに変更・共有操作有効化が一律必須とは読ませない案。"
+      ],
+      "proposed_field_changes": 9,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "version": "7.1.0",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+        "sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1902_2026-12-22.json",
+          "index": 2,
+          "checked_on": "2026-12-22",
+          "sha": "65403282fa10902fed9202c61dc783fe691c04ed"
+        },
+        {
+          "path": "inventory/plugin_details/hubspot_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail plus provider guide",
+          "sha": "0766ea369ee5e73756e66ad6f00e89fae4dedd7d"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2501_2026-12-27.json",
+          "index": 35,
+          "checked_on": "2026-12-27",
+          "scope": "triage not body reread",
+          "sha": "5aa0e2efcfdf6b0e41652e9a5bab62751eb44e42"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "オブジェクト別許可、CRM参照と変更、メール活動記録と実送信、保存/外部共有未確認を保持。",
+        "スーパー管理者またはApp Marketplace権限の事前承認不要の説明、補助資料のキャンペーン指標・Web分析を明記する案。"
+      ],
+      "proposed_field_changes": 18,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "version": "4.1.1",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+        "sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1904_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22",
+          "sha": "08fcf89bb54f17adcd9400acfe23fa5dba4e2959"
+        },
+        {
+          "path": "inventory/plugin_details/klaviyo_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail plus provider guide",
+          "sha": "0d32bffe88d041e2cc2650f20fde8e0ac46e1c37"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "開封・クリック・転換・帰属売上と因果の区別、20行表示上限と配信枠、OAuth/権限/確認後の送信を保持。",
+        "配信下書きとフロー・リスト・セグメント作成を分け、後者の用途検索語も追加する案。"
+      ],
+      "proposed_field_changes": 18,
+      "status": "proposed_amendment_pending_batched_build"
+    }
+  ],
+  "proposed_changes": [
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "ja",
+      "field": "description",
+      "before": "職場Teamsのメッセージ検索・会話要約、返信送信、Plannerタスク管理を案内。担当・期限・行動リスト、チャンネル概況、共有リンク整理を例示。",
+      "after": "職場Teamsのメッセージ検索・会話要約、返信送信、Plannerタスク管理を案内。担当・期限・依存関係・行動リスト、チャンネル概況、共有リンク整理を例示。",
+      "reason_ja": "12/7掲載例の依存関係整理を追加。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "ja",
+      "field": "aliases",
+      "before": "Teamsメッセージ検索 会話要約 Plannerタスク管理 担当期限整理 共有リンク整理",
+      "after": "Teamsメッセージ検索 会話要約 Plannerタスク管理 担当期限整理 共有リンク整理 Teams返信送信 依存関係整理",
+      "reason_ja": "12/22・12/24本文にある返信送信、12/7依存関係整理を用途語に追加。実際の投稿・許可は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "en",
+      "field": "description",
+      "before": "Search workplace Teams messages, summarize conversations, send replies and manage Planner tasks. Examples include organizing owners, deadlines, action lists, channel catch-ups and shared links.",
+      "after": "Search workplace Teams messages, summarize conversations, send replies and manage Planner tasks. Examples include organizing owners, deadlines, dependencies, action lists, channel catch-ups and shared links.",
+      "reason_ja": "12/7掲載例の依存関係整理を追加。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "en",
+      "field": "aliases",
+      "before": "Teams message search thread summary Planner task management organize owners deadlines shared links",
+      "after": "Teams message search thread summary Planner task management organize owners deadlines shared links send Teams replies organize dependencies",
+      "reason_ja": "12/22・12/24本文にある返信送信、12/7依存関係整理を用途語に追加。実際の投稿・許可は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "eo",
+      "field": "description",
+      "before": "Serĉu laborajn Teams-mesaĝojn, resumu konversaciojn, sendu respondojn kaj administru Planner-taskojn. Ekzemploj: ordigi respondeculojn, limdatojn, agadlistojn, kanalresumojn kaj komunajn ligilojn.",
+      "after": "Serĉu laborajn Teams-mesaĝojn, resumu konversaciojn, sendu respondojn kaj administru Planner-taskojn. Ekzemploj: ordigi respondeculojn, limdatojn, dependecojn, agadlistojn, kanalresumojn kaj komunajn ligilojn.",
+      "reason_ja": "12/7掲載例の依存関係整理を追加。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "eo",
+      "field": "aliases",
+      "before": "Teams-mesaĝserĉo fadenresumo Planner-taskadministrado respondeculoj limdatoj komunaj ligiloj",
+      "after": "Teams-mesaĝserĉo fadenresumo Planner-taskadministrado respondeculoj limdatoj komunaj ligiloj sendi Teams-respondojn ordigi dependecojn",
+      "reason_ja": "12/22・12/24本文にある返信送信、12/7依存関係整理を用途語に追加。実際の投稿・許可は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "fr",
+      "field": "description",
+      "before": "Recherche des messages Teams professionnels, résume conversations, envoie des réponses et gère tâches Planner. Exemples : responsables, échéances, listes d'actions, rattrapage des canaux et liens partagés.",
+      "after": "Recherche des messages Teams professionnels, résume conversations, envoie des réponses et gère tâches Planner. Exemples : responsables, échéances, dépendances, listes d'actions, rattrapage des canaux et liens partagés.",
+      "reason_ja": "12/7掲載例の依存関係整理を追加。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "fr",
+      "field": "aliases",
+      "before": "recherche messages Teams résumé fil gestion tâches Planner responsables échéances liens partagés",
+      "after": "recherche messages Teams résumé fil gestion tâches Planner responsables échéances liens partagés envoyer réponses Teams organiser dépendances",
+      "reason_ja": "12/22・12/24本文にある返信送信、12/7依存関係整理を用途語に追加。実際の投稿・許可は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "es",
+      "field": "description",
+      "before": "Busca mensajes Teams de trabajo, resume conversaciones, envía respuestas y gestiona tareas Planner. Ejemplos: organizar responsables, plazos, acciones, resumen de canales y enlaces compartidos.",
+      "after": "Busca mensajes Teams de trabajo, resume conversaciones, envía respuestas y gestiona tareas Planner. Ejemplos: organizar responsables, plazos, dependencias, acciones, resumen de canales y enlaces compartidos.",
+      "reason_ja": "12/7掲載例の依存関係整理を追加。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "es",
+      "field": "aliases",
+      "before": "buscar mensajes Teams resumir hilos gestionar tareas Planner organizar responsables plazos enlaces compartidos",
+      "after": "buscar mensajes Teams resumir hilos gestionar tareas Planner organizar responsables plazos enlaces compartidos enviar respuestas Teams organizar dependencias",
+      "reason_ja": "12/22・12/24本文にある返信送信、12/7依存関係整理を用途語に追加。実際の投稿・許可は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "de",
+      "field": "description",
+      "before": "Sucht geschäftliche Teams-Nachrichten, fasst Gespräche zusammen, sendet Antworten und verwaltet Planner-Aufgaben. Beispiele: Verantwortliche, Fristen, Aktionslisten, Kanalüberblick und geteilte Links.",
+      "after": "Sucht geschäftliche Teams-Nachrichten, fasst Gespräche zusammen, sendet Antworten und verwaltet Planner-Aufgaben. Beispiele: Verantwortliche, Fristen, Abhängigkeiten, Aktionslisten, Kanalüberblick und geteilte Links.",
+      "reason_ja": "12/7掲載例の依存関係整理を追加。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "de",
+      "field": "aliases",
+      "before": "Teams-Nachrichten suchen Thread zusammenfassen Planner-Aufgaben Verantwortliche Fristen geteilte Links",
+      "after": "Teams-Nachrichten suchen Thread zusammenfassen Planner-Aufgaben Verantwortliche Fristen geteilte Links Teams-Antworten senden Abhängigkeiten ordnen",
+      "reason_ja": "12/22・12/24本文にある返信送信、12/7依存関係整理を用途語に追加。実際の投稿・許可は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "pt",
+      "field": "description",
+      "before": "Pesquisa mensagens Teams de trabalho, resume conversas, envia respostas e gere tarefas Planner. Exemplos: organizar responsáveis, prazos, ações, resumo de canais e ligações partilhadas.",
+      "after": "Pesquisa mensagens Teams de trabalho, resume conversas, envia respostas e gere tarefas Planner. Exemplos: organizar responsáveis, prazos, dependências, ações, resumo de canais e ligações partilhadas.",
+      "reason_ja": "12/7掲載例の依存関係整理を追加。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "pt",
+      "field": "aliases",
+      "before": "pesquisar mensagens Teams resumir conversas gerir tarefas Planner organizar responsáveis prazos ligações partilhadas",
+      "after": "pesquisar mensagens Teams resumir conversas gerir tarefas Planner organizar responsáveis prazos ligações partilhadas enviar respostas Teams organizar dependências",
+      "reason_ja": "12/22・12/24本文にある返信送信、12/7依存関係整理を用途語に追加。実際の投稿・許可は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "zh",
+      "field": "description",
+      "before": "搜索工作 Teams 消息、总结会话、发送回复、管理 Planner 任务。示例包括整理负责人、截止日期、行动清单、频道概况及共享链接。",
+      "after": "搜索工作 Teams 消息、总结会话、发送回复、管理 Planner 任务。示例包括整理负责人、截止日期、依赖关系、行动清单、频道概况及共享链接。",
+      "reason_ja": "12/7掲載例の依存関係整理を追加。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "zh",
+      "field": "aliases",
+      "before": "Teams消息搜索 会话摘要 Planner任务管理 整理负责人截止日期 共享链接整理",
+      "after": "Teams消息搜索 会话摘要 Planner任务管理 整理负责人截止日期 共享链接整理 发送Teams回复 整理依赖关系",
+      "reason_ja": "12/22・12/24本文にある返信送信、12/7依存関係整理を用途語に追加。実際の投稿・許可は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "ko",
+      "field": "description",
+      "before": "업무용 Teams 메시지 검색·대화 요약·답장 발송·Planner 작업 관리를 안내한다. 담당자·기한·행동 목록·채널 개요·공유 링크 정리를 예시한다.",
+      "after": "업무용 Teams 메시지 검색·대화 요약·답장 발송·Planner 작업 관리를 안내한다. 담당자·기한·의존 관계·행동 목록·채널 개요·공유 링크 정리를 예시한다.",
+      "reason_ja": "12/7掲載例の依存関係整理を追加。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "name": "Teams",
+      "locale": "ko",
+      "field": "aliases",
+      "before": "Teams 메시지 검색 대화 요약 Planner 작업 관리 담당 기한 정리 공유 링크 정리",
+      "after": "Teams 메시지 검색 대화 요약 Planner 작업 관리 담당 기한 정리 공유 링크 정리 Teams 답장 발송 의존 관계 정리",
+      "reason_ja": "12/22・12/24本文にある返信送信、12/7依存関係整理を用途語に追加。実際の投稿・許可は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0019_2026-12-27.json",
+      "pilot_sha": "c4fc16a62f231e50f124b8adce9c4d0c395663cc"
+    },
+    {
+      "id": "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+      "name": "SharePoint",
+      "locale": "ja",
+      "field": "conditions",
+      "before": "Microsoft職場/学校アカウント、既存権限、必要なEntra同意とChatGPTワークスペースの操作有効化が条件。ライブアクセスと同期、読取と変更・共有は別。接続で権限は拡張されない。ヘルプの検索/取得は1ファイル100 MiB上限で直接添付枠とは別。料金・地域・その他枠未確認。",
+      "after": "Microsoft職場/学校アカウントと既存権限が前提。必要なEntra同意とChatGPTワークスペースの設定は別で、変更・共有などは有効になった操作に依存する。ライブアクセスと同期、読取と変更・共有は別。接続で権限は拡張されない。ヘルプの検索/取得は1ファイル100 MiB上限で直接添付枠とは別。料金・地域・その他枠未確認。",
+      "reason_ja": "12/7・12/22根拠。Microsoft認可とChatGPT操作有効化を別にし、変更・共有の有効化を全読取の一律必須条件にしない。100 MiBは検索取得範囲。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+      "name": "SharePoint",
+      "locale": "en",
+      "field": "conditions",
+      "before": "Requires Microsoft work/school account, existing permissions, applicable Entra consent and enabled ChatGPT workspace actions. Live access differs from sync; reading differs from editing/sharing. Connection does not expand permissions. Help specifies 100 MiB per file for search/retrieval, distinct from direct attachment limits. Fees, regions and other quotas unverified.",
+      "after": "Requires a Microsoft work/school account and existing access rights. Applicable Entra consent and ChatGPT workspace settings are distinct; changes and sharing depend on enabled actions. Live access differs from sync; reading differs from editing/sharing. Connection does not expand permissions. Help specifies 100 MiB per file for search/retrieval, distinct from direct attachment limits. Fees, regions and other quotas unverified.",
+      "reason_ja": "12/7・12/22根拠。Microsoft認可とChatGPT操作有効化を別にし、変更・共有の有効化を全読取の一律必須条件にしない。100 MiBは検索取得範囲。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+      "name": "SharePoint",
+      "locale": "eo",
+      "field": "conditions",
+      "before": "Necesas Microsoft laborlerneja konto, ekzistantaj permesoj, aplikebla Entra-konsento kaj ebligitaj ChatGPT-laborspacaj agoj. Viva aliro diferencas de sinkronigo; legado de redaktado/kundivido. Konekto ne vastigas rajtojn. Helpo indikas 100 MiB por dosiero por serĉo/akiro, aparte de rektaj aldonaĵoj. Kotizoj, regionoj kaj aliaj kvotoj nekontrolitaj.",
+      "after": "Necesas Microsoft laborlerneja konto kaj ekzistantaj alirrajtoj. Aplikebla Entra-konsento kaj ChatGPT-laborspacaj agordoj estas apartaj; ŝanĝoj kaj kundivido dependas de ebligitaj agoj. Viva aliro diferencas de sinkronigo; legado de redaktado/kundivido. Konekto ne vastigas rajtojn. Helpo indikas 100 MiB por dosiero por serĉo/akiro, aparte de rektaj aldonaĵoj. Kotizoj, regionoj kaj aliaj kvotoj nekontrolitaj.",
+      "reason_ja": "12/7・12/22根拠。Microsoft認可とChatGPT操作有効化を別にし、変更・共有の有効化を全読取の一律必須条件にしない。100 MiBは検索取得範囲。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+      "name": "SharePoint",
+      "locale": "fr",
+      "field": "conditions",
+      "before": "Compte Microsoft professionnel/scolaire, droits existants, consentement Entra applicable et actions de l'espace ChatGPT activées requis. Accès direct distinct de la synchronisation ; lecture distincte de modification/partage. Connexion n'élargit pas les droits. L'aide indique 100 MiB par fichier pour recherche/récupération, distinct de la limite de pièce jointe directe. Tarifs, régions et autres quotas non vérifiés.",
+      "after": "Compte Microsoft professionnel/scolaire et droits d'accès existants requis. Le consentement Entra applicable et les réglages de l'espace ChatGPT sont distincts ; modification et partage dépendent des actions activées. Accès direct distinct de la synchronisation ; lecture distincte de modification/partage. Connexion n'élargit pas les droits. L'aide indique 100 MiB par fichier pour recherche/récupération, distinct de la limite de pièce jointe directe. Tarifs, régions et autres quotas non vérifiés.",
+      "reason_ja": "12/7・12/22根拠。Microsoft認可とChatGPT操作有効化を別にし、変更・共有の有効化を全読取の一律必須条件にしない。100 MiBは検索取得範囲。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+      "name": "SharePoint",
+      "locale": "es",
+      "field": "conditions",
+      "before": "Requiere cuenta laboral/escolar Microsoft, permisos existentes, consentimiento Entra aplicable y acciones habilitadas en espacio ChatGPT. Acceso directo difiere de sincronización; lectura de edición/uso compartido. Conectar no amplía permisos. Ayuda indica 100 MiB por archivo para búsqueda/recuperación, distinto del límite de adjunto directo. Tarifas, regiones y otras cuotas sin verificar.",
+      "after": "Requiere cuenta laboral/escolar Microsoft y permisos de acceso existentes. El consentimiento Entra aplicable y los ajustes del espacio ChatGPT son distintos; modificar y compartir dependen de las acciones habilitadas. Acceso directo difiere de sincronización; lectura de edición/uso compartido. Conectar no amplía permisos. La ayuda indica 100 MiB por archivo para búsqueda/recuperación, distinto del límite de adjunto directo. Tarifas, regiones y otras cuotas sin verificar.",
+      "reason_ja": "12/7・12/22根拠。Microsoft認可とChatGPT操作有効化を別にし、変更・共有の有効化を全読取の一律必須条件にしない。100 MiBは検索取得範囲。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+      "name": "SharePoint",
+      "locale": "de",
+      "field": "conditions",
+      "before": "Microsoft-Geschäfts-/Schulkonto, bestehende Rechte, ggf. Entra-Zustimmung und aktivierte ChatGPT-Arbeitsbereichsaktionen erforderlich. Livezugriff getrennt von Sync; Lesen von Bearbeiten/Teilen. Verbindung erweitert keine Rechte. Hilfe nennt 100 MiB pro Datei für Suche/Abruf, getrennt vom direkten Anhangslimit. Gebühren, Regionen und sonstige Kontingente ungeprüft.",
+      "after": "Microsoft-Geschäfts-/Schulkonto und bestehende Zugriffsrechte erforderlich. Ggf. nötige Entra-Zustimmung und ChatGPT-Arbeitsbereichseinstellungen sind getrennt; Ändern und Teilen hängen von aktivierten Aktionen ab. Livezugriff getrennt von Sync; Lesen von Bearbeiten/Teilen. Verbindung erweitert keine Rechte. Hilfe nennt 100 MiB pro Datei für Suche/Abruf, getrennt vom direkten Anhangslimit. Gebühren, Regionen und sonstige Kontingente ungeprüft.",
+      "reason_ja": "12/7・12/22根拠。Microsoft認可とChatGPT操作有効化を別にし、変更・共有の有効化を全読取の一律必須条件にしない。100 MiBは検索取得範囲。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+      "name": "SharePoint",
+      "locale": "pt",
+      "field": "conditions",
+      "before": "Requer conta Microsoft profissional/escolar, permissões existentes, consentimento Entra aplicável e ações ChatGPT ativadas. Acesso direto difere de sincronização; leitura de edição/partilha. Ligar não amplia direitos. Ajuda indica 100 MiB por ficheiro para pesquisa/obtenção, distinto do limite de anexo direto. Taxas, regiões e outras quotas não verificadas.",
+      "after": "Requer conta Microsoft profissional/escolar e permissões de acesso existentes. Consentimento Entra aplicável e definições do espaço ChatGPT são distintos; alterações e partilha dependem das ações ativadas. Acesso direto difere de sincronização; leitura de edição/partilha. Ligar não amplia direitos. A ajuda indica 100 MiB por ficheiro para pesquisa/obtenção, distinto do limite de anexo direto. Taxas, regiões e outras quotas não verificadas.",
+      "reason_ja": "12/7・12/22根拠。Microsoft認可とChatGPT操作有効化を別にし、変更・共有の有効化を全読取の一律必須条件にしない。100 MiBは検索取得範囲。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+      "name": "SharePoint",
+      "locale": "zh",
+      "field": "conditions",
+      "before": "需要 Microsoft 工作/学校账户、现有权限、适用的 Entra 同意及启用 ChatGPT 工作区操作。实时访问与同步、读取与编辑/共享不同。连接不会扩大权限。帮助称搜索/获取每文件上限100 MiB，与直接附件上限不同。费用、地区及其他配额未核实。",
+      "after": "需要 Microsoft 工作/学校账户及现有访问权限。适用的 Entra 同意与 ChatGPT 工作区设置不同；修改和共享等取决于启用的操作。实时访问与同步、读取与编辑/共享不同。连接不会扩大权限。帮助称搜索/获取每文件上限100 MiB，与直接附件上限不同。费用、地区及其他配额未核实。",
+      "reason_ja": "12/7・12/22根拠。Microsoft認可とChatGPT操作有効化を別にし、変更・共有の有効化を全読取の一律必須条件にしない。100 MiBは検索取得範囲。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+      "name": "SharePoint",
+      "locale": "ko",
+      "field": "conditions",
+      "before": "Microsoft 직장/학교 계정, 기존 권한·해당 Entra 동의·ChatGPT 작업 공간 작업 활성화 필요. 라이브 접근과 동기화, 읽기와 변경·공유는 별개다. 연결은 권한을 확대하지 않는다. 도움말상 검색/취득 파일당 100 MiB는 직접 첨부 한도와 다르다. 요금·지역·기타 한도 미확인.",
+      "after": "Microsoft 직장/학교 계정 및 기존 접근 권한이 전제다. 필요한 Entra 동의와 ChatGPT 작업 공간 설정은 별개이며 변경·공유 등은 활성화된 작업에 의존한다. 라이브 접근과 동기화, 읽기와 변경·공유는 별개다. 연결은 권한을 확대하지 않는다. 도움말상 검색/취득 파일당 100 MiB는 직접 첨부 한도와 다르다. 요금·지역·기타 한도 미확인.",
+      "reason_ja": "12/7・12/22根拠。Microsoft認可とChatGPT操作有効化を別にし、変更・共有の有効化を全読取の一律必須条件にしない。100 MiBは検索取得範囲。",
+      "pilot": "inventory/atlas_translation/pilot_0017_2026-12-27.json",
+      "pilot_sha": "263feffdc063f7c9e447817c5b2bae281c1a9fa4"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "ja",
+      "field": "conditions",
+      "before": "HubSpotとOpenAIのアカウントが必要。提供元は全HubSpotプラン対応、管理者・App Marketplace権限による接続とオブジェクト別権限を案内。保存レポートやBuyer Intentの読取りは更新とは別、メール活動記録は送信機能を意味しない。個別料金・地域・枠は未確認。",
+      "after": "HubSpotとOpenAIのアカウントが必要。提供元は全HubSpotプランが対象と説明し、スーパー管理者またはApp Marketplace権限のある利用者は事前のアプリ承認なしで接続できると案内。操作はオブジェクト別権限に依存。保存レポートやBuyer Intentの読取りは更新とは別、メール活動記録は送信機能を意味しない。個別料金・地域・枠は未確認。",
+      "reason_ja": "12/7提供元補助資料の事前アプリ承認不要となる条件を具体化。全員の役割要件と混同しない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "ja",
+      "field": "description",
+      "before": "権限のある取引・会社・連絡先・チケット・活動ログを参照・分析し、報告や商談準備に活用する。権限に応じた取引段階変更、通話・メールの活動記録、タスク作成を案内。",
+      "after": "権限のある取引・会社・連絡先・チケット・活動ログを参照・分析し、報告や商談準備に活用する。権限に応じた取引段階変更、通話・メールの活動記録、タスク作成を案内。提供元資料はキャンペーン指標やWebコンテンツ分析にも言及する。",
+      "reason_ja": "12/7提供元資料の分析対象を出典種別付きで保持。個別掲載/APIの全操作保証ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "en",
+      "field": "conditions",
+      "before": "Requires HubSpot and OpenAI accounts. The provider describes all HubSpot plans, administrator or App Marketplace access and object-specific permissions. Reading saved reports or Buyer Intent differs from editing; logging email activity does not establish sending. Individual fees, regions and quotas are unverified.",
+      "after": "Requires HubSpot and OpenAI accounts. The provider describes all HubSpot plans; super admins or users with App Marketplace access can connect without prior app approval. Operations depend on object-specific permissions. Reading saved reports or Buyer Intent differs from editing; logging email activity does not establish sending. Individual fees, regions and quotas are unverified.",
+      "reason_ja": "12/7提供元補助資料の事前アプリ承認不要となる条件を具体化。全員の役割要件と混同しない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "en",
+      "field": "description",
+      "before": "View and analyze authorized deals, companies, contacts, tickets and activity logs for reports and sales preparation. The card describes updating deal stages, logging calls and emails, and creating tasks where permitted.",
+      "after": "View and analyze authorized deals, companies, contacts, tickets and activity logs for reports and sales preparation. The card describes updating deal stages, logging calls and emails, and creating tasks where permitted. Provider guidance also mentions campaign metrics and web content analysis.",
+      "reason_ja": "12/7提供元資料の分析対象を出典種別付きで保持。個別掲載/APIの全操作保証ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "eo",
+      "field": "conditions",
+      "before": "Necesas kontoj de HubSpot kaj OpenAI. La provizanto priskribas ĉiujn HubSpot-planojn, administran aŭ App Marketplace-aliron kaj objektospecifajn permesojn. Legado de konservitaj raportoj aŭ Buyer Intent diferencas de redaktado; agada registrado de retpoŝto ne pruvas sendadon. Individuaj kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+      "after": "Necesas kontoj de HubSpot kaj OpenAI. La provizanto priskribas ĉiujn HubSpot-planojn; superadministrantoj aŭ uzantoj kun App Marketplace-aliro povas konekti sen antaŭa aprobo de la aplikaĵo. Agoj dependas de objektospecifaj permesoj. Legado de konservitaj raportoj aŭ Buyer Intent diferencas de redaktado; agada registrado de retpoŝto ne pruvas sendadon. Individuaj kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+      "reason_ja": "12/7提供元補助資料の事前アプリ承認不要となる条件を具体化。全員の役割要件と混同しない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "eo",
+      "field": "description",
+      "before": "Rigardu kaj analizu permesitajn negocojn, firmaojn, kontaktojn, biletojn kaj agadregistrojn por raportoj kaj venda preparado. La karto priskribas ĝisdatigon de negocaj stadioj, registradon de alvokoj kaj retpoŝta agado, kaj kreadon de taskoj laŭ permesoj.",
+      "after": "Rigardu kaj analizu permesitajn negocojn, firmaojn, kontaktojn, biletojn kaj agadregistrojn por raportoj kaj venda preparado. La karto priskribas ĝisdatigon de negocaj stadioj, registradon de alvokoj kaj retpoŝta agado, kaj kreadon de taskoj laŭ permesoj. Provizantgvido ankaŭ mencias kampanjajn metrikojn kaj analizon de retenhavo.",
+      "reason_ja": "12/7提供元資料の分析対象を出典種別付きで保持。個別掲載/APIの全操作保証ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "fr",
+      "field": "conditions",
+      "before": "Comptes HubSpot et OpenAI nécessaires. Le fournisseur décrit tous les forfaits HubSpot, l'accès administrateur ou App Marketplace et les droits par objet. Lire des rapports enregistrés ou Buyer Intent diffère de modifier ; journaliser un e-mail n'établit pas l'envoi. Frais individuels, régions et quotas non vérifiés.",
+      "after": "Comptes HubSpot et OpenAI nécessaires. Le fournisseur indique tous les forfaits HubSpot ; les super-administrateurs ou utilisateurs disposant de l’accès à l’App Marketplace peuvent connecter sans approbation préalable de l’application. Les actions dépendent des droits par objet. Lire des rapports enregistrés ou Buyer Intent diffère de modifier ; journaliser un e-mail n'établit pas l'envoi. Frais individuels, régions et quotas non vérifiés.",
+      "reason_ja": "12/7提供元補助資料の事前アプリ承認不要となる条件を具体化。全員の役割要件と混同しない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "fr",
+      "field": "description",
+      "before": "Consulte et analyse les transactions, entreprises, contacts, tickets et activités autorisés pour les rapports et la préparation commerciale. La fiche décrit la mise à jour des étapes des transactions, la journalisation d'appels et d'e-mails, et la création de tâches selon les droits.",
+      "after": "Consulte et analyse les transactions, entreprises, contacts, tickets et activités autorisés pour les rapports et la préparation commerciale. La fiche décrit la mise à jour des étapes des transactions, la journalisation d'appels et d'e-mails, et la création de tâches selon les droits. La documentation du fournisseur mentionne aussi les indicateurs de campagnes et l’analyse de contenu Web.",
+      "reason_ja": "12/7提供元資料の分析対象を出典種別付きで保持。個別掲載/APIの全操作保証ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "es",
+      "field": "conditions",
+      "before": "Requiere cuentas de HubSpot y OpenAI. El proveedor indica todos los planes de HubSpot, acceso de administrador o App Marketplace y permisos por objeto. Leer informes guardados o Buyer Intent no equivale a modificar; registrar actividad de correo no confirma el envío. Tarifas individuales, regiones y cuotas sin verificar.",
+      "after": "Requiere cuentas de HubSpot y OpenAI. El proveedor indica todos los planes de HubSpot; los superadministradores o usuarios con acceso a App Marketplace pueden conectar sin aprobación previa de la app. Las operaciones dependen de los permisos por objeto. Leer informes guardados o Buyer Intent no equivale a modificar; registrar actividad de correo no confirma el envío. Tarifas individuales, regiones y cuotas sin verificar.",
+      "reason_ja": "12/7提供元補助資料の事前アプリ承認不要となる条件を具体化。全員の役割要件と混同しない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "es",
+      "field": "description",
+      "before": "Consulta y analiza negocios, empresas, contactos, tickets y actividades autorizados para informes y preparación comercial. La ficha describe actualizar etapas de negocios, registrar llamadas y correos y crear tareas según permisos.",
+      "after": "Consulta y analiza negocios, empresas, contactos, tickets y actividades autorizados para informes y preparación comercial. La ficha describe actualizar etapas de negocios, registrar llamadas y correos y crear tareas según permisos. La guía del proveedor también menciona métricas de campañas y análisis de contenido web.",
+      "reason_ja": "12/7提供元資料の分析対象を出典種別付きで保持。個別掲載/APIの全操作保証ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "de",
+      "field": "conditions",
+      "before": "HubSpot- und OpenAI-Konto erforderlich. Anbieter nennt alle HubSpot-Tarife, Administrator- oder App-Marketplace-Zugriff und objektspezifische Rechte. Gespeicherte Berichte oder Buyer Intent lesen ist keine Änderung; E-Mail-Aktivitäten protokollieren belegt keinen Versand. Einzelgebühren, Regionen und Kontingente ungeprüft.",
+      "after": "HubSpot- und OpenAI-Konto erforderlich. Anbieter nennt alle HubSpot-Tarife; Super-Administratoren oder Nutzer mit App-Marketplace-Zugriff können ohne vorherige App-Freigabe verbinden. Aktionen hängen von objektspezifischen Rechten ab. Gespeicherte Berichte oder Buyer Intent lesen ist keine Änderung; E-Mail-Aktivitäten protokollieren belegt keinen Versand. Einzelgebühren, Regionen und Kontingente ungeprüft.",
+      "reason_ja": "12/7提供元補助資料の事前アプリ承認不要となる条件を具体化。全員の役割要件と混同しない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "de",
+      "field": "description",
+      "before": "Liest und analysiert berechtigte Deals, Unternehmen, Kontakte, Tickets und Aktivitäten für Berichte und Vertriebsvorbereitung. Die Karte beschreibt das Aktualisieren von Deal-Phasen, Protokollieren von Anrufen und E-Mails sowie Erstellen von Aufgaben je nach Recht.",
+      "after": "Liest und analysiert berechtigte Deals, Unternehmen, Kontakte, Tickets und Aktivitäten für Berichte und Vertriebsvorbereitung. Die Karte beschreibt das Aktualisieren von Deal-Phasen, Protokollieren von Anrufen und E-Mails sowie Erstellen von Aufgaben je nach Recht. Anbieter-Dokumentation nennt außerdem Kampagnenmetriken und Webinhaltsanalyse.",
+      "reason_ja": "12/7提供元資料の分析対象を出典種別付きで保持。個別掲載/APIの全操作保証ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "pt",
+      "field": "conditions",
+      "before": "Requer contas HubSpot e OpenAI. O fornecedor indica todos os planos HubSpot, acesso de administrador ou App Marketplace e permissões por objeto. Ler relatórios guardados ou Buyer Intent difere de editar; registar atividade de e-mail não comprova envio. Taxas individuais, regiões e quotas não verificadas.",
+      "after": "Requer contas HubSpot e OpenAI. O fornecedor indica todos os planos HubSpot; superadministradores ou utilizadores com acesso ao App Marketplace podem ligar sem aprovação prévia da app. As ações dependem de permissões por objeto. Ler relatórios guardados ou Buyer Intent difere de editar; registar atividade de e-mail não comprova envio. Taxas individuais, regiões e quotas não verificadas.",
+      "reason_ja": "12/7提供元補助資料の事前アプリ承認不要となる条件を具体化。全員の役割要件と混同しない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "pt",
+      "field": "description",
+      "before": "Consulta e analisa negócios, empresas, contactos, tickets e atividades autorizados para relatórios e preparação comercial. A ficha descreve atualizar fases de negócios, registar chamadas e e-mails e criar tarefas consoante as permissões.",
+      "after": "Consulta e analisa negócios, empresas, contactos, tickets e atividades autorizados para relatórios e preparação comercial. A ficha descreve atualizar fases de negócios, registar chamadas e e-mails e criar tarefas consoante as permissões. O guia do fornecedor também menciona métricas de campanhas e análise de conteúdo Web.",
+      "reason_ja": "12/7提供元資料の分析対象を出典種別付きで保持。個別掲載/APIの全操作保証ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "zh",
+      "field": "conditions",
+      "before": "需要 HubSpot 和 OpenAI 账户。提供商称支持所有 HubSpot 套餐，并说明管理员或 App Marketplace 权限和对象级权限。读取已保存报告或 Buyer Intent 与更新不同，记录邮件活动并不证明能发送邮件。具体费用、地区和配额未核实。",
+      "after": "需要 HubSpot 和 OpenAI 账户。提供商称支持所有 HubSpot 套餐；超级管理员或具有 App Marketplace 权限的用户可以无需事先应用批准而连接。操作取决于对象级权限。读取已保存报告或 Buyer Intent 与更新不同，记录邮件活动并不证明能发送邮件。具体费用、地区和配额未核实。",
+      "reason_ja": "12/7提供元補助資料の事前アプリ承認不要となる条件を具体化。全員の役割要件と混同しない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "zh",
+      "field": "description",
+      "before": "读取和分析获授权的交易、公司、联系人、工单及活动日志，用于报告和销售准备。卡片介绍按权限更新交易阶段、记录通话及邮件活动、创建任务。",
+      "after": "读取和分析获授权的交易、公司、联系人、工单及活动日志，用于报告和销售准备。卡片介绍按权限更新交易阶段、记录通话及邮件活动、创建任务。提供商指南还提及营销活动指标与网页内容分析。",
+      "reason_ja": "12/7提供元資料の分析対象を出典種別付きで保持。個別掲載/APIの全操作保証ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "ko",
+      "field": "conditions",
+      "before": "HubSpot 및 OpenAI 계정 필요. 제공자는 모든 HubSpot 요금제, 관리자 또는 App Marketplace 접근 및 객체별 권한을 안내한다. 저장된 보고서나 Buyer Intent 읽기는 수정과 별개이며 메일 활동 기록이 발송 기능을 의미하지 않는다. 개별 요금·지역·한도 미확인.",
+      "after": "HubSpot 및 OpenAI 계정 필요. 제공자는 모든 HubSpot 요금제 대상이며 슈퍼 관리자 또는 App Marketplace 접근 권한 보유자는 사전 앱 승인 없이 연결할 수 있다고 설명한다. 작업은 객체별 권한에 의존한다. 저장된 보고서나 Buyer Intent 읽기는 수정과 별개이며 메일 활동 기록이 발송 기능을 의미하지 않는다. 개별 요금·지역·한도 미확인.",
+      "reason_ja": "12/7提供元補助資料の事前アプリ承認不要となる条件を具体化。全員の役割要件と混同しない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "name": "HubSpot",
+      "locale": "ko",
+      "field": "description",
+      "before": "권한이 있는 거래·회사·연락처·티켓·활동 로그를 조회·분석하여 보고와 영업 준비에 활용한다. 권한에 따른 거래 단계 변경, 통화·메일 활동 기록, 작업 생성이 안내된다.",
+      "after": "권한이 있는 거래·회사·연락처·티켓·활동 로그를 조회·분석하여 보고와 영업 준비에 활용한다. 권한에 따른 거래 단계 변경, 통화·메일 활동 기록, 작업 생성이 안내된다. 제공사 자료는 캠페인 지표와 웹 콘텐츠 분석도 언급한다.",
+      "reason_ja": "12/7提供元資料の分析対象を出典種別付きで保持。個別掲載/APIの全操作保証ではない。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "ja",
+      "field": "description",
+      "before": "メール・SMSの開封、クリック、転換、帰属売上や配信フローの離脱を分析し、配信時刻・テスト・対象層の改善を提案する。メール・SMS案、配信フロー、顧客リストやセグメントの作成を案内。",
+      "after": "メール・SMSの開封、クリック、転換、帰属売上や配信フローの離脱を分析し、配信時刻・テスト・対象層の改善を提案する。メール・SMS配信の下書き、配信フロー・顧客リスト・セグメントの作成を案内。",
+      "reason_ja": "12/22・12/7根拠。配信草案とフロー/リスト/セグメント作成を分離。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "ja",
+      "field": "aliases",
+      "before": "メール配信分析 SMS配信分析 開封率分析 配信フロー改善 キャンペーン案 顧客セグメント",
+      "after": "メール配信分析 SMS配信分析 開封率分析 配信フロー改善 キャンペーン案 顧客セグメント 配信フロー作成 顧客リスト作成 セグメント作成",
+      "reason_ja": "掲載の作成対象を用途語に追加、実送信・権限は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "en",
+      "field": "description",
+      "before": "Analyze email and SMS opens, clicks, conversions, attributed revenue and flow drop-offs; suggest timing, test and audience improvements. The card describes preparing email/SMS campaigns, flows, customer lists and segments.",
+      "after": "Analyze email and SMS opens, clicks, conversions, attributed revenue and flow drop-offs; suggest timing, test and audience improvements. The card describes drafting email/SMS campaigns and creating flows, customer lists and segments.",
+      "reason_ja": "12/22・12/7根拠。配信草案とフロー/リスト/セグメント作成を分離。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "en",
+      "field": "aliases",
+      "before": "email campaign analytics SMS analytics open rate flow improvement campaign drafts customer segmentation",
+      "after": "email campaign analytics SMS analytics open rate flow improvement campaign drafts customer segmentation create flows create customer lists create segments",
+      "reason_ja": "掲載の作成対象を用途語に追加、実送信・権限は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "eo",
+      "field": "description",
+      "before": "Analizu malfermojn de retpoŝto kaj SMS, klakojn, konvertiĝojn, atribuitajn enspezojn kaj forlasojn de laborfluoj; proponu plibonigojn de tempo, testoj kaj celgrupoj. La karto priskribas preparadon de retpoŝtaj/SMS-kampanjoj, fluoj, klientlistoj kaj segmentoj.",
+      "after": "Analizu malfermojn de retpoŝto kaj SMS, klakojn, konvertiĝojn, atribuitajn enspezojn kaj forlasojn de laborfluoj; proponu plibonigojn de tempo, testoj kaj celgrupoj. La karto priskribas malnetadon de retpoŝtaj/SMS-kampanjoj kaj kreadon de fluoj, klientlistoj kaj segmentoj.",
+      "reason_ja": "12/22・12/7根拠。配信草案とフロー/リスト/セグメント作成を分離。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "eo",
+      "field": "aliases",
+      "before": "retpoŝta kampanja analizo SMS-analizo malfermoprocento plibonigi fluon kampanjaj malnetoj klientsegmentado",
+      "after": "retpoŝta kampanja analizo SMS-analizo malfermoprocento plibonigi fluon kampanjaj malnetoj klientsegmentado krei fluojn krei klientlistojn krei segmentojn",
+      "reason_ja": "掲載の作成対象を用途語に追加、実送信・権限は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "fr",
+      "field": "description",
+      "before": "Analyse ouvertures, clics, conversions, revenus attribués et abandons des flux e-mail/SMS ; propose des améliorations de calendrier, tests et audiences. La fiche décrit la préparation de campagnes, flux, listes et segments clients.",
+      "after": "Analyse ouvertures, clics, conversions, revenus attribués et abandons des flux e-mail/SMS ; propose des améliorations de calendrier, tests et audiences. La fiche décrit la rédaction de brouillons de campagnes e-mail/SMS et la création de flux, listes et segments clients.",
+      "reason_ja": "12/22・12/7根拠。配信草案とフロー/リスト/セグメント作成を分離。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "fr",
+      "field": "aliases",
+      "before": "analyse campagnes e-mail analyse SMS taux d'ouverture amélioration des flux brouillons campagnes segmentation clients",
+      "after": "analyse campagnes e-mail analyse SMS taux d'ouverture amélioration des flux brouillons campagnes segmentation clients créer flux créer listes clients créer segments",
+      "reason_ja": "掲載の作成対象を用途語に追加、実送信・権限は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "es",
+      "field": "description",
+      "before": "Analiza aperturas, clics, conversiones, ingresos atribuidos y abandonos de flujos de correo/SMS; sugiere mejoras de horario, pruebas y audiencias. La ficha describe preparar campañas, flujos, listas y segmentos de clientes.",
+      "after": "Analiza aperturas, clics, conversiones, ingresos atribuidos y abandonos de flujos de correo/SMS; sugiere mejoras de horario, pruebas y audiencias. La ficha describe redactar borradores de campañas de correo/SMS y crear flujos, listas y segmentos de clientes.",
+      "reason_ja": "12/22・12/7根拠。配信草案とフロー/リスト/セグメント作成を分離。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "es",
+      "field": "aliases",
+      "before": "análisis campañas correo análisis SMS tasa de apertura mejorar flujos borradores de campaña segmentación de clientes",
+      "after": "análisis campañas correo análisis SMS tasa de apertura mejorar flujos borradores de campaña segmentación de clientes crear flujos crear listas clientes crear segmentos",
+      "reason_ja": "掲載の作成対象を用途語に追加、実送信・権限は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "de",
+      "field": "description",
+      "before": "Analysiert Öffnungen, Klicks, Konversionen, zugeordneten Umsatz und Abbrüche in E-Mail-/SMS-Flows; schlägt Verbesserungen bei Zeitpunkt, Tests und Zielgruppen vor. Die Karte beschreibt das Vorbereiten von Kampagnen, Flows, Kundenlisten und Segmenten.",
+      "after": "Analysiert Öffnungen, Klicks, Konversionen, zugeordneten Umsatz und Abbrüche in E-Mail-/SMS-Flows; schlägt Verbesserungen bei Zeitpunkt, Tests und Zielgruppen vor. Die Karte beschreibt das Entwerfen von E-Mail-/SMS-Kampagnen und Erstellen von Flows, Kundenlisten und Segmenten.",
+      "reason_ja": "12/22・12/7根拠。配信草案とフロー/リスト/セグメント作成を分離。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "de",
+      "field": "aliases",
+      "before": "E-Mail-Kampagnenanalyse SMS-Analyse Öffnungsrate Flows verbessern Kampagnenentwürfe Kundensegmentierung",
+      "after": "E-Mail-Kampagnenanalyse SMS-Analyse Öffnungsrate Flows verbessern Kampagnenentwürfe Kundensegmentierung Flows erstellen Kundenlisten erstellen Segmente erstellen",
+      "reason_ja": "掲載の作成対象を用途語に追加、実送信・権限は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "pt",
+      "field": "description",
+      "before": "Analisa aberturas, cliques, conversões, receita atribuída e desistências em fluxos de e-mail/SMS; sugere melhorias de horários, testes e públicos. A ficha descreve preparação de campanhas, fluxos, listas e segmentos de clientes.",
+      "after": "Analisa aberturas, cliques, conversões, receita atribuída e desistências em fluxos de e-mail/SMS; sugere melhorias de horários, testes e públicos. A ficha descreve criação de rascunhos de campanhas e-mail/SMS e de fluxos, listas e segmentos de clientes.",
+      "reason_ja": "12/22・12/7根拠。配信草案とフロー/リスト/セグメント作成を分離。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "pt",
+      "field": "aliases",
+      "before": "análise campanhas e-mail análise SMS taxa de abertura melhorar fluxos rascunhos de campanha segmentação clientes",
+      "after": "análise campanhas e-mail análise SMS taxa de abertura melhorar fluxos rascunhos de campanha segmentação clientes criar fluxos criar listas clientes criar segmentos",
+      "reason_ja": "掲載の作成対象を用途語に追加、実送信・権限は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "zh",
+      "field": "description",
+      "before": "分析邮件和短信的打开、点击、转化、归因收入及流程流失，提出发送时间、测试和受众改进建议。卡片介绍准备邮件/短信活动、流程、客户列表和细分群体。",
+      "after": "分析邮件和短信的打开、点击、转化、归因收入及流程流失，提出发送时间、测试和受众改进建议。卡片介绍拟写邮件/短信活动草稿并创建流程、客户列表及细分群体。",
+      "reason_ja": "12/22・12/7根拠。配信草案とフロー/リスト/セグメント作成を分離。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "zh",
+      "field": "aliases",
+      "before": "邮件营销分析 短信分析 打开率分析 优化营销流程 活动草稿 客户细分",
+      "after": "邮件营销分析 短信分析 打开率分析 优化营销流程 活动草稿 客户细分 创建营销流程 创建客户列表 创建细分群体",
+      "reason_ja": "掲載の作成対象を用途語に追加、実送信・権限は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "ko",
+      "field": "description",
+      "before": "메일·SMS 열람, 클릭, 전환, 귀속 매출 및 플로 이탈을 분석하고 발송 시점·테스트·대상 개선을 제안한다. 메일/SMS 캠페인, 플로, 고객 목록과 세그먼트 작성이 안내된다.",
+      "after": "메일·SMS 열람, 클릭, 전환, 귀속 매출 및 플로 이탈을 분석하고 발송 시점·테스트·대상 개선을 제안한다. 메일/SMS 캠페인 초안과 플로·고객 목록·세그먼트 생성이 안내된다.",
+      "reason_ja": "12/22・12/7根拠。配信草案とフロー/リスト/セグメント作成を分離。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    },
+    {
+      "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "name": "Klaviyo",
+      "locale": "ko",
+      "field": "aliases",
+      "before": "메일 캠페인 분석 SMS 분석 열람률 분석 발송 플로 개선 캠페인 초안 고객 세분화",
+      "after": "메일 캠페인 분석 SMS 분석 열람률 분석 발송 플로 개선 캠페인 초안 고객 세분화 플로 생성 고객 목록 생성 세그먼트 생성",
+      "reason_ja": "掲載の作成対象を用途語に追加、実送信・権限は未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0010_2026-12-27.json",
+      "pilot_sha": "1727306ce2fa8e5caa73ff6969bece402ba20f06"
+    }
+  ],
+  "review_progress": {
+    "checked_ids": [
+      "plugin_connector_1p_2eb0f69766cc81919c6912b2a2e0755a",
+      "plugin_asdk_app_69bc11db874881918718abaca20b68ce",
+      "plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698",
+      "plugin_asdk_app_69272cb413a081919685ec3c88d1744e",
+      "plugin_connector_690ab09fa43c8191bca40280e4563238",
+      "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5",
+      "plugin_connector_1p_95d39881713c8191931482a62d6edff9",
+      "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7",
+      "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "plugin_connector_1p_1a69035c238881919c4190932b2df699",
+      "plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e",
+      "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+      "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "plugin_asdk_app_69a1d78e929881919bba0dbda1f6436d",
+      "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+      "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4"
+    ],
+    "remaining": [
+      {
+        "id": "plugin_asdk_app_6947eaa4edd081919561e4ee3a2e5dcc",
+        "name": "Wix"
+      },
+      {
+        "id": "plugin_asdk_app_6a2b62fd753c8191bcff02ac79b54c6b",
+        "name": "WordPress"
+      },
+      {
+        "id": "plugin_asdk_app_6a0783a98c4c8191841404d786d4a4b9",
+        "name": "Webflow"
+      },
+      {
+        "id": "plugin_asdk_app_69d73fc8aa5c8191bec1583760b130c7",
+        "name": "Metricool"
+      },
+      {
+        "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+        "name": "Canva"
+      },
+      {
+        "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+        "name": "Runway"
+      },
+      {
+        "id": "plugin_asdk_app_6a15fca0d57c8191a204ffdd12fbbef2",
+        "name": "Actively"
+      },
+      {
+        "id": "plugin_asdk_app_6966958473488191b775fdb667c52eab",
+        "name": "Ahrefs"
+      },
+      {
+        "id": "plugin_asdk_app_693ca6ce2db08191bb52d66743c65184",
+        "name": "Airtable"
+      },
+      {
+        "id": "plugin_asdk_app_6a0f9ab98bf4819197de479522d5367b",
+        "name": "Alation"
+      },
+      {
+        "id": "plugin_connector_690e2dabf430819196f8b3701ec838ec",
+        "name": "Amplitude"
+      },
+      {
+        "id": "plugin_asdk_app_69bd664f2a908191a3a0a47eca8559d1",
+        "name": "Apollo.io"
+      },
+      {
+        "id": "plugin_asdk_app_69616780bd208191b4fb44ba44f72b61",
+        "name": "Asana"
+      },
+      {
+        "id": "plugin_asdk_app_6a83901dde988191b3f3cefdcc19acfa",
+        "name": "Atlassian"
+      },
+      {
+        "id": "plugin_asdk_app_6981f663d5cc8191ae0d5717a05ccc89",
+        "name": "Attio"
+      },
+      {
+        "id": "plugin_asdk_app_6a917708c64481918f7ddea0cef4b8e6",
+        "name": "AWS Data Analytics"
+      },
+      {
+        "id": "plugins_6a7bec8e2dc881919fc93f62e4329ee2",
+        "name": "Azure Cosmos DB"
+      },
+      {
+        "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+        "name": "Calendly"
+      },
+      {
+        "id": "plugin_asdk_app_69377d07cd9c8191a988f06f15b8c674",
+        "name": "Clay for reps"
+      },
+      {
+        "id": "plugin_asdk_app_6a57330f603c8191928119af462402b2",
+        "name": "ClickHouse"
+      },
+      {
+        "id": "plugin_asdk_app_694574813e548191bac45327be0a61d1",
+        "name": "Close"
+      },
+      {
+        "id": "plugin_asdk_app_69ef18c674308191a2f952431f91ea61",
+        "name": "Context7"
+      },
+      {
+        "id": "Plugin_fc9843a6fb34819195d6c7802398a8a7",
+        "name": "Data"
+      },
+      {
+        "id": "Plugin_1e24c86b19248191a8c6abb5bc115819",
+        "name": "Databricks Genie"
+      },
+      {
+        "id": "plugin_asdk_app_69e8c7f174a08191a28b6da96c8062c4",
+        "name": "Datadog"
+      },
+      {
+        "id": "plugin_asdk_app_6a7c7752de408191a101b78e59fda025",
+        "name": "Datadog Experiments"
+      },
+      {
+        "id": "plugin_asdk_app_69fb51f9519081919c1f3e44ea9a5a05",
+        "name": "Deepnote"
+      },
+      {
+        "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+        "name": "Descript"
+      },
+      {
+        "id": "plugin_asdk_app_69b31dc2110c8191b8b47dc98fe5a052",
+        "name": "Dropbox"
+      },
+      {
+        "id": "plugin_asdk_app_6a19d5012d308191a00a48780f7dcdcc",
+        "name": "fal"
+      },
+      {
+        "id": "plugin_connector_68df038e0ba48191908c8434991bbac2",
+        "name": "Figma"
+      },
+      {
+        "id": "plugins_6a8ddf314ab88191864c208fda197798",
+        "name": "Firebase"
+      },
+      {
+        "id": "plugin_asdk_app_6a314a73f8ac819195b0d55e36b9c609",
+        "name": "Firecrawl"
+      },
+      {
+        "id": "plugin_connector_6912075cb358819187346bcafb601db8",
+        "name": "Fireflies"
+      },
+      {
+        "id": "plugin_asdk_app_6998622475e081918795d4f4c5e42df4",
+        "name": "G2 MCP"
+      },
+      {
+        "id": "plugin_connector_1p_c97194162860819190a6f840a61b9889",
+        "name": "Google Contacts"
+      },
+      {
+        "id": "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+        "name": "Granola"
+      },
+      {
+        "id": "plugin_connector_690a9430a270819196671dcb4c95898e",
+        "name": "Hex"
+      },
+      {
+        "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+        "name": "HeyGen"
+      },
+      {
+        "id": "plugin_asdk_app_694638aebbec8191a888262fa0ea8561",
+        "name": "HG Insights - RGI"
+      },
+      {
+        "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+        "name": "Higgsfield"
+      },
+      {
+        "id": "plugin_asdk_app_6a323a8a890c819190480c9044395170",
+        "name": "Hostinger Mail"
+      },
+      {
+        "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+        "name": "iCloud Calendar"
+      },
+      {
+        "id": "plugin_connector_6a99cb6846448190875813bf1e8e5504",
+        "name": "iCloud Mail"
+      },
+      {
+        "id": "plugin_asdk_app_69a089a326dc8191b32a3f2553f5be2c",
+        "name": "Linear"
+      },
+      {
+        "id": "plugin_asdk_app_693a0a79ffe48191901173077edcf914",
+        "name": "Lovable"
+      },
+      {
+        "id": "plugin_asdk_app_6a883213fb288191aa91f89a5db31f60",
+        "name": "MagicPath"
+      },
+      {
+        "id": "Plugin_b823126599908191973c3f6b7592b1c5",
+        "name": "Metabase"
+      },
+      {
+        "id": "plugin_asdk_app_69f8fe2bcac08191b6025acec161ce1e",
+        "name": "Meticulate"
+      },
+      {
+        "id": "Plugin_52b7f269362c819190348f32a2f9e7a9",
+        "name": "Microsoft Power BI"
+      },
+      {
+        "id": "plugin_asdk_app_69b2e9aed45c8191b254b207dfcc2bb4",
+        "name": "Mixpanel"
+      },
+      {
+        "id": "plugin_connector_690aabb71bf481918b8d5b614ed3fd4c",
+        "name": "monday.com"
+      },
+      {
+        "id": "plugin_asdk_app_6a5fa5e2392c8191824fb0340191afba",
+        "name": "MongoDB Atlas"
+      },
+      {
+        "id": "plugin_asdk_app_696a54f1c91c81919002b9153ce0e336",
+        "name": "MotherDuck"
+      },
+      {
+        "id": "plugin_asdk_app_69e0086d87088191a3edc052fa50c29f",
+        "name": "Neon"
+      },
+      {
+        "id": "plugin_asdk_app_69c18c28f1188191bf5b8445c4ab0a2e",
+        "name": "Notion"
+      },
+      {
+        "id": "plugin_asdk_app_694e8b8715108191a49fe2db4398d9e2",
+        "name": "Omni"
+      },
+      {
+        "id": "plugin_connector_1p_32dba5a7095c8191adca04ee30276304",
+        "name": "OpenAI Developers"
+      },
+      {
+        "id": "plugin_asdk_app_6abddd2c7e4c819191f1398c4bd8e9b3",
+        "name": "OpenSEO"
+      },
+      {
+        "id": "plugin_asdk_app_695d84e2f06c8191861b9bac9b3fd53b",
+        "name": "Otter.ai"
+      },
+      {
+        "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+        "name": "Outlook Calendar"
+      },
+      {
+        "id": "plugin_asdk_app_6a0783e216e48191957d34a5381e3b06",
+        "name": "Outreach"
+      },
+      {
+        "id": "plugin_asdk_app_69f3c30d68288191bbd428a394a78407",
+        "name": "Plaud"
+      },
+      {
+        "id": "plugin_asdk_app_699caef2d680819188727b0ddbb349dd",
+        "name": "PostHog"
+      },
+      {
+        "id": "Plugin_fa77aec24fc08191bc6e57f377126d76",
+        "name": "Product Design"
+      },
+      {
+        "id": "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+        "name": "Railway"
+      },
+      {
+        "id": "plugins_6a85b91f8aa081918a9daf1444559586",
+        "name": "Redis"
+      },
+      {
+        "id": "plugin_asdk_app_6a624c56bfe081918f7544f7d58f6faf",
+        "name": "Render"
+      },
+      {
+        "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+        "name": "Replit"
+      },
+      {
+        "id": "plugin_asdk_app_6a1480a4a93c8191be8b8686d450db0a",
+        "name": "Rox"
+      },
+      {
+        "id": "plugin_asdk_app_6952b3a3f1e881918951582d59483c78",
+        "name": "Scite"
+      },
+      {
+        "id": "plugin_asdk_app_695cdd7e863c819192b88beffc2033b6",
+        "name": "Similarweb"
+      },
+      {
+        "id": "Plugin_2af00ca970e88191b55798e3995f2aa3",
+        "name": "Snowflake"
+      },
+      {
+        "id": "plugin_asdk_app_6967f065ac9481918969c660ff7686e9",
+        "name": "Statsig"
+      },
+      {
+        "id": "plugin_asdk_app_69df87e6e6748191aca3ebded268f03b",
+        "name": "Structured"
+      },
+      {
+        "id": "plugin_asdk_app_69d3e5ee6a708191baa733f7b8931995",
+        "name": "Supabase"
+      },
+      {
+        "id": "plugin_asdk_app_69a21e4058dc8191a6220fa911310d7b",
+        "name": "Superhuman Mail"
+      },
+      {
+        "id": "plugin_asdk_app_69a1247fceb88191a0fde719fd50920d",
+        "name": "Supermetrics Marketing Agent"
+      },
+      {
+        "id": "plugins~Plugin_60aea7460bd4819199fd97a9553a5e12",
+        "name": "Superpowers"
+      },
+      {
+        "id": "plugin_asdk_app_6aa240082b3c81919f204960ce7e0dc0",
+        "name": "ThoughtSpot SpotterCode"
+      },
+      {
+        "id": "plugin_asdk_app_69ddbaba3fb48191a825f22c21b0599d",
+        "name": "TickTick:To-Do List & Calendar"
+      },
+      {
+        "id": "plugin_asdk_app_695325bae7348191b58ae9349a963d22",
+        "name": "TinyFish"
+      },
+      {
+        "id": "plugin_asdk_app_6943b73823548191a9f9216c6790c453",
+        "name": "Todoist"
+      },
+      {
+        "id": "plugin_asdk_app_6a20b18a639081918c1b438f8381b27e",
+        "name": "Trello"
+      },
+      {
+        "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+        "name": "Tripsy"
+      },
+      {
+        "id": "plugin_connector_690a90ec05c881918afb6a55dc9bbaa1",
+        "name": "Vercel"
+      },
+      {
+        "id": "plugin_asdk_app_69dd11f3e50c8191b1ca48d03cf7e2ad",
+        "name": "vidIQ"
+      },
+      {
+        "id": "plugins_6a70fadd8f4881919c12bf1c3c81753b",
+        "name": "VillageSQL Skills"
+      },
+      {
+        "id": "plugin_asdk_app_694a52cfaa3c819192bea84eaa254968",
+        "name": "Windsor.ai"
+      },
+      {
+        "id": "plugin_asdk_app_6a91fcd93878819188347d20f83fe2ee",
+        "name": "WisdomAI"
+      },
+      {
+        "id": "plugin_asdk_app_6a193ef5e804819197c25f88d92d6bf7",
+        "name": "Zoho CRM"
+      },
+      {
+        "id": "plugin_asdk_app_69373a13116c819189d046aea1278836",
+        "name": "Zoom"
+      },
+      {
+        "id": "plugin_asdk_app_698a340b9230819188ba5a5eea79022d",
+        "name": "ZoomInfo"
+      },
+      {
+        "id": "plugin_asdk_app_69ea4ed2cf7c8191b742ef3622479ddd",
+        "name": "Exa"
+      },
+      {
+        "id": "plugin_asdk_app_6a244fb509e481918985fee76373b0f9",
+        "name": "WPVibe"
+      },
+      {
+        "id": "plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4",
+        "name": "Consensus"
+      },
+      {
+        "id": "plugin_asdk_app_69beacb8780c81919104bb111b56346b",
+        "name": "Fitness AI Connector"
+      },
+      {
+        "id": "plugin_asdk_app_6952514760dc8191ab148f77c5794d46",
+        "name": "Base44"
+      }
+    ],
+    "next_phase": "continue_existing_evidence_semantic_review_batch_patches_before_regenerating",
+    "applied_audits": [
+      776
+    ],
+    "pending_audits": [
+      778,
+      779,
+      780
+    ],
+    "last_audit": 780
+  },
+  "notes_ja": [
+    "現行canonicalとパイロットの試訳一致を確認。既存出典と意味を照合し、修正案は元の値・根拠を残したまままとめて検証・反映する。毎回の分割生成と旧資産増殖を避ける。",
+    "保存済み5件の意味・条件比較。今回4件63項目、累計未反映11件145項目を追加。",
+    "出典は保存済み12月資料。新たな現行版確認、ネイティブ品質保証、実動作ではない。候補表示・旧お気に入り結合・公開なし。"
+  ]
+}
