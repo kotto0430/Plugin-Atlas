@@ -4,12 +4,12 @@ const root=path.resolve(__dirname,'../..'),read=file=>fs.readFileSync(path.join(
 const html=read('index.html').toString(),source=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)][0][1],loaderSrc=read('data/atlas-research-loader.js').toString(),canonicalSrc=read('data/atlas-research-localized.js').toString();
 const dir='data/atlas-research-shards/',manifest=JSON.parse(read(dir+'manifest.json')),first=manifest.record_ids[0],second=manifest.record_ids[1],group=manifest.id_to_group[first];
 const canon={};vm.runInNewContext(canonicalSrc,canon);const canonical=JSON.parse(JSON.stringify(canon.atlasResearchV1));
-function init({override,language='ja',fileMode=false,clipboard,execCopy=()=>false}={}){
+function init({override,language='ja',fileMode=false,clipboard,execCopy=()=>false,initialFavorites=[]}={}){
  const els=new Map();let doc,ctx;
  class E{constructor(){this.value='';this.children=[];this.attrs={};this.dataset={};this.style={};this.options=[{},{}];this.isConnected=true;const s=new Set;this.classList={add:x=>s.add(x),remove:x=>s.delete(x),contains:x=>s.has(x),toggle:(x,v)=>{if(v===undefined)v=!s.has(x);v?s.add(x):s.delete(x);return v}}}
  replaceChildren(){for(const child of this.children)child.detach();this.children=[]}detach(){this.isConnected=false;if(doc.activeElement===this)doc.activeElement=doc.body;for(const child of this.children)child.detach()}append(...x){this.children.push(...x)}setAttribute(k,v){this.attrs[k]=v}getAttribute(k){return this.attrs[k]}removeAttribute(k){delete this.attrs[k]}scrollIntoView(){}focus(){doc.activeElement=this}select(){this.focus()}remove(){this.detach()}}
  const get=id=>{if(!els.has(id))els.set(id,new E);return els.get(id)},starter=['comic','mail','used'].map(k=>{const e=new E;e.dataset.starter=k;return e});
- const requests=[],opened=[],copyAttempts=[],listeners=new Map(),stored=new Map([['pluginAtlasLang_v1',language]]);
+ const requests=[],opened=[],copyAttempts=[],listeners=new Map(),stored=new Map([['pluginAtlasLang_v1',language],['pluginAtlasFavorites_v1',JSON.stringify(initialFavorites)]]);
  doc={getElementById:get,createElement:()=>new E,querySelector:x=>starter.find(e=>x.includes(e.dataset.starter)),querySelectorAll:()=>starter,documentElement:{},body:new E,head:{append(script){requests.push(script.src);setImmediate(()=>{vm.runInContext(canonicalSrc,ctx);script.onload()})}},activeElement:null,addEventListener(type,fn){listeners.set(type,fn)},execCommand(command){copyAttempts.push({command,text:doc.activeElement?.value});return execCopy(command)}};
  ctx=vm.createContext({location:{protocol:fileMode?'file:':'https:'},window:{open:(...args)=>opened.push(args)},document:doc,localStorage:{getItem:k=>stored.get(k)||null,setItem:(k,v)=>stored.set(k,v)},navigator:{languages:[language],clipboard},URL,TextEncoder,TextDecoder,crypto:webcrypto,setTimeout,clearTimeout,fetch:async(file,opt)=>{requests.push(file);const response=await override?.(file,opt);return response??new Response(read(file))},console});
  vm.runInContext(loaderSrc,ctx);vm.runInContext(source,ctx);return {get,requests,opened,stored,copyAttempts,keyDown:e=>listeners.get('keydown')?.(e),active:()=>doc.activeElement,run:s=>vm.runInContext(s,ctx)};
@@ -85,6 +85,34 @@ const gate=new Promise(r=>{release=r});
  exportFail=false;await e.get('download').onclick();assert.equal(e.run('JSON.stringify(capture.data.researchDetails)'),JSON.stringify(canonical));
  const d=init({fileMode:true});await wait(()=>settled(d));assert.deepEqual(d.requests,['data/atlas-research-localized.js']);assert(query(d,'リンク獲得').includes('Ahrefs'));open(d,first);assert(detailText(d).includes(canonical.records[first].locales.ja.description));
 
+
+
+ // Import only exact IDs, documented legacy aliases, or unambiguous names when no ID was supplied.
+ const fv=init({initialFavorites:[first]});await wait(()=>settled(fv));
+ const catId=name=>fv.run('byName.get('+JSON.stringify(name.toLowerCase())+')'),favoritesOf=x=>JSON.parse(x.run('JSON.stringify(favorites)'));
+ const gmail=catId('Gmail'),airtable=catId('Airtable'),canva=catId('Canva'),drive=catId('Google Drive'),box=catId('Box'),dropbox=catId('Dropbox'),adkraft=catId('AdKraft');
+ const data=apps=>JSON.stringify({format:'plugin-atlas-favorites',version:1,apps});
+ const importRaw=(x,raw,size=raw.length)=>x.get('favoritesFile').onchange({target:{files:[{size,text:async()=>raw}],value:'fixture.json'}});
+ const importApps=(x,apps)=>importRaw(x,data(apps));
+ const unknownId='plugin_asdk_app_fixture_unknown_not_a_roster_id';
+ const fixture=[{id:'gmail',name:'Gmail old name'},{id:'airtable',name:'Airtable old name'},{id:canva,name:'Gmail'},{id:'drive',name:'Canva'},{name:'Box'},{id:'',name:'Dropbox'},{id:gmail,name:'Gmail'},{id:unknownId,name:'AdKraft'},{id:'unrecognized-v1-id',name:'AdKraft'},{id:'__proto__',name:'Gmail'},{id:2,name:'Slack'},{name:'no such app'}];
+ await importApps(fv,fixture);
+ const wanted=[first,gmail,airtable,canva,drive,box,dropbox];
+ assert.deepEqual(favoritesOf(fv),wanted,'legacy alias must survive stale name; unknown ID must not match name');
+ assert(!favoritesOf(fv).includes(adkraft));assert.deepEqual(JSON.parse(fv.stored.get('pluginAtlasFavorites_v1')),wanted);
+ assert(fv.get('favoriteMessage').textContent.includes(fv.run("importUnresolvedLabels.ja.replace('{n}','5')")));
+ await importApps(fv,fixture);assert.deepEqual(favoritesOf(fv),wanted);
+ for(const lang of manifest.languages){setLang(fv,lang);await importApps(fv,[{id:unknownId,name:'AdKraft'}]);assert.equal(fv.get('favoriteMessage').textContent,fv.run("t('importNoNew')+' · '+importUnresolvedLabels[language].replace('{n}','1')"));assert.deepEqual(favoritesOf(fv),wanted)}
+ setLang(fv,'ja');
+ await importRaw(fv,'{invalid');assert.equal(fv.get('favoriteMessage').textContent,fv.run("t('importInvalid')"));
+ await importRaw(fv,data([]),1048577);assert.equal(fv.get('favoriteMessage').textContent,fv.run("t('importTooBig')"));assert.deepEqual(favoritesOf(fv),wanted);
+ fv.run('globalThis.favoriteExport=null;saveJsonFile=(d,n)=>{globalThis.favoriteExport={d,n}}');fv.get('exportFavorites').onclick();
+ const exported=JSON.parse(fv.run('JSON.stringify(favoriteExport)'));assert.equal(exported.d.format,'plugin-atlas-favorites');assert.equal(exported.d.version,1);assert.deepEqual(exported.d.apps.map(x=>x.id),wanted);
+ const restored=init();await wait(()=>settled(restored));await importRaw(restored,JSON.stringify(exported.d));assert.deepEqual(favoritesOf(restored),wanted);
+ const oldStorage=init({initialFavorites:['gmail','gmail','airtable',first]});await wait(()=>settled(oldStorage));assert.deepEqual(favoritesOf(oldStorage),[gmail,airtable,first]);
+ const allAliases=JSON.parse(fv.run('JSON.stringify(aliases)'));assert.equal(Object.keys(allAliases).length,42);
+ assert(Object.values(allAliases).every(name=>fv.run('catalog.filter(p=>p.name.toLowerCase()==='+JSON.stringify(name.toLowerCase())+').length')===1));
+ console.log(JSON.stringify({oldShortIdWithStaleName:true,aliasPrecedesConflictingName:true,exactIdPrecedesName:true,uniqueNameWithoutId:true,unknownIdNotNameMapped:true,prototypeKeyRejected:true,invalidTypeRejected:true,unresolvedStatusNineLanguages:true,duplicatesIgnored:true,existingFavoritesRetained:true,storagePersisted:true,exportV1RoundTrip:true,oldStorageMigrationUnchanged:true,all42AliasesUnique:true,invalidFileRejected:true,sizeLimitRetained:true,realUserFavorites:false}));
 
  // Copy the chosen Japanese example, distinguish real success and fallback failure, restore focus.
  assert(/id="copyStatus"[^>]*role="status"[^>]*aria-live="polite"[^>]*aria-atomic="true"/.test(html));

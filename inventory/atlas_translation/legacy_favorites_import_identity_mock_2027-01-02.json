@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "audit": 773,
+  "checked_at_jst": "2027-01-02T10:22:20.070+09:00",
+  "research_parent": "1642afb3d7b2ad2fc401f1fdacd22b54fcecaede",
+  "scope": "既存v1お気に入りJSON取込の旧ID別名と同名誤結合。ダミーのブラウザ内ストレージのみ。",
+  "baseline": {
+    "new_fixture_on_old_code_exit": 1,
+    "observed": "旧gmail/airtable別名+古い表示名でIDが失われる。drive別名+Canva名、未知ID+AdKraft名で別項目へ結合。実際の利用者データ消失を確認したものではない。"
+  },
+  "changes_ja": [
+    "既存の完全一致IDを最優先、次に明示済み旧短ID別名42件を優先。名称不一致でも既知IDを変更しない。",
+    "IDなし/空の旧互換入力のみ一意名で解決。未知の非空ID、無効型、同名曖昧・不存在等は未追加。候補表示/旧IDへの結合は実施しない。",
+    "未識別行数と原ファイル保管の案内を9言語表示。既存お気に入りは追記のみ、重複除外、旧起動時短ID移行とv1書出し形式は変更しない。"
+  ],
+  "mock_results": {
+    "oldShortIdWithStaleName": true,
+    "aliasPrecedesConflictingName": true,
+    "exactIdPrecedesName": true,
+    "uniqueNameWithoutId": true,
+    "unknownIdNotNameMapped": true,
+    "prototypeKeyRejected": true,
+    "invalidTypeRejected": true,
+    "unresolvedStatusNineLanguages": true,
+    "duplicatesIgnored": true,
+    "existingFavoritesRetained": true,
+    "storagePersisted": true,
+    "exportV1RoundTrip": true,
+    "oldStorageMigrationUnchanged": true,
+    "all42AliasesUnique": true,
+    "invalidFileRejected": true,
+    "sizeLimitRetained": true,
+    "copyRegression": true,
+    "searchCompletionRegression": true,
+    "detailShardRetryRegression": true,
+    "canonicalExportRegression": true,
+    "offlineFileFallback": true,
+    "realUserFavorites": false
+  },
+  "verified_unchanged": {
+    "exact_source_lines": [
+      "const catalog=",
+      "const locale=",
+      "const legacyDetail=",
+      "const legacyLocalized=",
+      "const additionalLocalized=",
+      "const goalIndex=",
+      "const detailLabels=",
+      "const STORAGE_FAV=",
+      "const STORAGE_LANG=",
+      "const aliases=",
+      "const byName=",
+      "favorites=[...new Set(favorites.map",
+      "$('exportFavorites').onclick=",
+      "$('launch').onclick="
+    ],
+    "manifest_sha": "4d415651cfa63705f57422aa587cda851f75cf0e",
+    "exact_integrated_rows": 118,
+    "independent_translation_rows": 3714,
+    "roster_count": 3941,
+    "all_data_files_unchanged": true,
+    "candidate_display": false,
+    "existing_favorites_ids_unchanged": true
+  },
+  "limitations_ja": [
+    "既知別名以外の古い非空IDは名前だけで救済しないため、以前取込可能だった一部ファイルを保留する場合がある。未識別数を通知し原本は残す。",
+    "実際のブラウザファイル選択・外部保存・貼付け・読み上げ未検証。本番公開も実施しない。"
+  ],
+  "next": "既存画面のブランド戻り動作、アプリ名付きの読み上げラベル、検索入力正規化の小規模改善を検証。候補表示は未承認。"
+}

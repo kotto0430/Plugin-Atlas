@@ -369,7 +369,32 @@ function saveJsonFile(data,name){const b=new Blob([JSON.stringify(data,null,2)],
 function favoriteStatus(message){setText('favoriteMessage',message)}
 $('exportFavorites').onclick=()=>{const items=favorites.map(id=>catalog.find(p=>p.id===id)).filter(Boolean).map(p=>({id:p.id,name:p.name}));saveJsonFile({format:'plugin-atlas-favorites',version:1,exportedAt:new Date().toISOString(),apps:items},'plugin-atlas-favorites.json');favoriteStatus(t('exportDone'))};
 $('importFavorites').onclick=()=>$('favoritesFile').click();
-$('favoritesFile').onchange=async e=>{const file=e.target.files?.[0];e.target.value='';if(!file)return;if(file.size>1048576){favoriteStatus(t('importTooBig'));return}try{const parsed=JSON.parse(await file.text());if(parsed?.format!=='plugin-atlas-favorites'||parsed?.version!==1||!Array.isArray(parsed.apps)||parsed.apps.length>5000)throw Error('format');const known=new Set(catalog.map(p=>p.id));const additions=[];for(const item of parsed.apps){if(!item||typeof item!=='object')continue;let id=typeof item.id==='string'?item.id:'';if(!known.has(id)&&typeof item.name==='string')id=byName.get(item.name.toLowerCase())||'';if(!known.has(id)&&aliases[id])id=byName.get(aliases[id].toLowerCase())||'';if(known.has(id)&&!favorites.includes(id)&&!additions.includes(id))additions.push(id)}favorites=[...favorites,...additions];safeSet(STORAGE_FAV,JSON.stringify(favorites));render();favoriteStatus(additions.length?`${additions.length} ${t('importAdded')}`:t('importNoNew'))}catch(err){favoriteStatus(t('importInvalid'))}};
+const importUnresolvedLabels={"ja":"ID・名称を確認できない{n}件は追加していません。元のファイルは保管してください。","en":"{n} entries could not be identified and were not added. Keep the original file.","eo":"Ne eblis identigi {n} erojn; ili ne estis aldonitaj. Konservu la originalan dosieron.","fr":"{n} entrées non identifiées n’ont pas été ajoutées. Conservez le fichier d’origine.","es":"No se añadieron {n} entradas sin identificar. Conserva el archivo original.","de":"{n} nicht eindeutig zugeordnete Einträge wurden nicht hinzugefügt. Bewahre die Originaldatei auf.","pt":"{n} entradas não identificadas não foram adicionadas. Guarde o arquivo original.","zh":"有{n}项无法确认身份，未添加。请保留原始文件。","ko":"식별할 수 없는 {n}개 항목은 추가하지 않았습니다. 원본 파일을 보관해 주세요."};
+$('favoritesFile').onchange=async e=>{
+ const file=e.target.files?.[0];e.target.value='';if(!file)return;
+ if(file.size>1048576){favoriteStatus(t('importTooBig'));return}
+ try{
+  const parsed=JSON.parse(await file.text());
+  if(parsed?.format!=='plugin-atlas-favorites'||parsed?.version!==1||!Array.isArray(parsed.apps)||parsed.apps.length>5000)throw Error('format');
+  const known=new Set(catalog.map(p=>p.id)),uniqueNames=new Map(),additions=[];
+  for(const p of catalog){const key=p.name.toLowerCase();uniqueNames.set(key,uniqueNames.has(key)?null:p.id)}
+  let unresolved=0;
+  for(const item of parsed.apps){
+   if(!item||typeof item!=='object'||Array.isArray(item)){unresolved++;continue}
+   let id=null;
+   if(typeof item.id==='string'&&item.id!==''){
+    if(known.has(item.id))id=item.id;
+    else if(Object.prototype.hasOwnProperty.call(aliases,item.id))id=uniqueNames.get(aliases[item.id].toLowerCase());
+    // An unknown nonempty ID must not silently resolve to a different app by its display name.
+   }else if((item.id==null||item.id==='')&&typeof item.name==='string')id=uniqueNames.get(item.name.toLowerCase());
+   if(!known.has(id)){unresolved++;continue}
+   if(!favorites.includes(id)&&!additions.includes(id))additions.push(id);
+  }
+  favorites=[...favorites,...additions];safeSet(STORAGE_FAV,JSON.stringify(favorites));render();
+  const message=additions.length?`${additions.length} ${t('importAdded')}`:t('importNoNew');
+  favoriteStatus(message+(unresolved?' · '+importUnresolvedLabels[language].replace('{n}',String(unresolved)):''));
+ }catch(err){favoriteStatus(t('importInvalid'))}
+};
 $('download').onclick=async()=>{
  if(exportPending)return;exportPending=true;$('download').disabled=true;setText('researchExportMessage',loadLabels[language][5]);
  try{
