@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "audit": 823,
+  "checked_at_jst": "2027-01-02T18:43:05.178+09:00",
+  "research_parent": "650eeab0a5fd8ac314c690f474a6d0044e761687",
+  "scope": "現行HTMLのコピーに自然文検索試作を適用したNode mock DOM・Fetch試験。公開サイト、研究データ、正規index.htmlは変更なし。",
+  "source": {
+    "baseline_index_sha": "6e693b0fcba147ba7cc6c4987aba91cfd373cb11",
+    "scratch_patched_index_sha": "2cb18ba8d91aacbce3e899291c2653239af3fe50",
+    "canonical_sha": "0c661cd819823cb6d1cb2e805ca2a2c458fbfacb",
+    "manifest_sha": "99ce7b152fe36dfa93037999be4dddd60cb84664"
+  },
+  "artifacts": [
+    {
+      "path": "inventory/atlas_translation/purpose_search_trial_0823.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4e6d8e962d372630177b77f7487e3e0e33c6227"
+    },
+    {
+      "path": "inventory/atlas_translation/purpose_search_scratch_test_0823.cjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e07f781389781047aec5202294f73c3e7408718"
+    }
+  ],
+  "counts": {
+    "positive_natural_examples": 81,
+    "negative_exclusions": 54,
+    "boundary_examples": 8,
+    "legacy_controls": 16,
+    "runtime_guards": 8,
+    "all_passed_in_scratch": true,
+    "roster": 3941,
+    "integrated": 118,
+    "languages": 9
+  },
+  "tested_ja": [
+    "選択言語索引とmanifest canonical SHAが一致するときだけ試作を有効化。オフラインcanonicalはcrypto.subtleでSHA256照合し一致時のみ有効。暗号APIなし/失敗/版不一致は従前検索。",
+    "81正例で固定IDの対象候補を最上位（空き時間は2件）。54否定、8境界は追加優遇なし。混合制約の正例3件も従前検索に戻す。16既存短語・名前・漫画条件の結果IDと並びは旧版と一致。",
+    "選択索引503からの再試行、古いmanifest、オフライン一致/不一致、cryptoなし、お気に入り対象内外、選択言語外8条件。起動2リクエスト、9言語を切替えてmanifest+9索引のみ、詳細や一括JSのネット取得なし。",
+    "既存のresearch_ui_sharded_test.cjs（お気に入り、詳細、言語、遅延、コピー、エクスポート、アクセシビリティ用ラベル）合格。research_shards_test.cjs、research_loader_test.cjs、build_research_data.cjs再生成合格。canonical・manifestは元のGit blobと一致。",
+    "実ブラウザ、実端末、スクリーンリーダー、ネイティブ翻訳、実アプリ動作は未検証。"
+  ],
+  "reproduction_ja": [
+    "専用ブランチのコピーに元のindex.htmlを別ファイルとして退避し、patchをコピー側に適用。patch対象は上記元blobのHTMLのみ。",
+    "ATLAS_BASELINE_HTMLに退避ファイルのパスを設定して、node inventory/atlas_translation/purpose_search_scratch_test_0823.cjs を実行。移植用試験スクリプトは結果・fixtureを同じにして、環境固有パスを除去。別途移植版の再実行中。",
+    "正規index.htmlへの適用はしていない。パッチを別記録に保存し、プロトタイプと現行サイトを誤認しない。"
+  ],
+  "next": "移植版試験の完了を確認し、パッチが元blobから再現できるか検証。複合制約の取りこぼしが残るため、サイトへの適用は急がない。"
+}
