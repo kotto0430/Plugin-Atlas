@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "audit": 828,
+  "checked_at_jst": "2027-01-02T19:31:26.675+09:00",
+  "research_parent": "7d7ecf17062e461faa1f5b10da828a0e0134bbfc",
+  "scope": "検索関連理由の9言語表示案。5目的6件の同一ID確定済み公式説明から、関連機能と未確認事項の短い対を作成。UI未実装。",
+  "source": {
+    "canonical_sha": "0c661cd819823cb6d1cb2e805ca2a2c458fbfacb",
+    "purpose_trial": "inventory/atlas_translation/purpose_search_scratch_0823_2027-01-02.json",
+    "compound_trial": {
+      "path": "inventory/atlas_translation/legacy_goal_compound_intent_trial_0827_2027-01-02.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a297694a10414253b3e6a123606de26fdfad0c92"
+    }
+  },
+  "counts": {
+    "intents": 5,
+    "unique_exact_ids": 6,
+    "locale_reason_pairs": 45,
+    "locale_common_labels": 9,
+    "site_changes": 0
+  },
+  "common_labels": {
+    "ja": {
+      "related": "関連機能",
+      "notice": "公式説明の確認記録に基づく候補です。依頼全体ができることや実動作を保証しません。",
+      "details": "詳細・条件を確認"
+    },
+    "en": {
+      "related": "Related capability",
+      "notice": "Candidate based on a recorded official description; not a guarantee of the entire request or live operation.",
+      "details": "View details and conditions"
+    },
+    "eo": {
+      "related": "Rilata kapablo",
+      "notice": "Kandidato laŭ registrita oficiala priskribo; ne garantias la tutan peton aŭ realan funkciadon.",
+      "details": "Vidi detalojn kaj kondiĉojn"
+    },
+    "fr": {
+      "related": "Fonction associée",
+      "notice": "Suggestion fondée sur une description officielle enregistrée ; ne garantit ni l'ensemble de la demande ni le fonctionnement réel.",
+      "details": "Voir détails et conditions"
+    },
+    "es": {
+      "related": "Función relacionada",
+      "notice": "Candidato basado en una descripción oficial registrada; no garantiza toda la solicitud ni el funcionamiento real.",
+      "details": "Ver detalles y condiciones"
+    },
+    "de": {
+      "related": "Passende Teilfunktion",
+      "notice": "Vorschlag anhand der dokumentierten offiziellen Beschreibung; keine Garantie für die gesamte Anfrage oder die tatsächliche Funktion.",
+      "details": "Details und Bedingungen ansehen"
+    },
+    "pt": {
+      "related": "Função relacionada",
+      "notice": "Opção baseada numa descrição oficial registada; não garante o pedido inteiro nem o funcionamento real.",
+      "details": "Ver detalhes e condições"
+    },
+    "zh": {
+      "related": "相关功能",
+      "notice": "依据已记录的官方说明提供候选；不保证能完成整个请求或实际运行。",
+      "details": "查看详情与条件"
+    },
+    "ko": {
+      "related": "관련 기능",
+      "notice": "기록된 공식 설명에 따른 후보이며 전체 요청 수행이나 실제 작동을 보장하지 않습니다.",
+      "details": "상세 및 조건 확인"
+    }
+  },
+  "records": {
+    "layers": {
+      "targets": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "version": "17.0.8",
+          "checked_on": "2026-12-24",
+          "source_url": "https://chatgpt.com/plugins/plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "identity_status": "exact_roster_fixed_id"
+        }
+      ],
+      "locales": {
+        "ja": {
+          "reason": "画像をレイヤーに分ける・文字編集",
+          "constraint": "任意の完成画像、日本語や吹き出しの文字の正確な復元は未検証。"
+        },
+        "en": {
+          "reason": "Separate image layers and edit text",
+          "constraint": "Accurate recovery of text in arbitrary flattened images, Japanese text and speech bubbles is unverified."
+        },
+        "eo": {
+          "reason": "Disigi bildtavolojn kaj redakti tekston",
+          "constraint": "Preciza reakiro de teksto el arbitraj platigitaj bildoj, japanaj tekstoj kaj bildstriaj parolvezikoj estas nekontrolita."
+        },
+        "fr": {
+          "reason": "Séparer les calques d’une image et modifier le texte",
+          "constraint": "La récupération exacte du texte de toute image aplatie, du japonais et des bulles de BD n’est pas vérifiée."
+        },
+        "es": {
+          "reason": "Separar capas de una imagen y editar texto",
+          "constraint": "No se ha verificado la recuperación exacta del texto de cualquier imagen acoplada, del japonés ni de los globos de diálogo."
+        },
+        "de": {
+          "reason": "Bildebenen trennen und Text bearbeiten",
+          "constraint": "Die genaue Wiederherstellung von Text in beliebigen abgeflachten Bildern, japanischem Text und Sprechblasen ist ungeprüft."
+        },
+        "pt": {
+          "reason": "Separar camadas de imagem e editar texto",
+          "constraint": "A recuperação exata de texto de qualquer imagem achatada, texto japonês e balões de fala não foi verificada."
+        },
+        "zh": {
+          "reason": "分离图片图层、编辑文字",
+          "constraint": "尚未验证任意合并图层图片中的文字、日语文字或漫画对话框能否准确恢复。"
+        },
+        "ko": {
+          "reason": "이미지 레이어 분리 및 글자 편집",
+          "constraint": "임의의 평면 이미지, 일본어 글자 및 말풍선 속 글자의 정확한 복원은 미검증입니다."
+        }
+      }
+    },
+    "noise": {
+      "targets": [
+        {
+          "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "name": "Descript",
+          "version": "1.2.1",
+          "checked_on": "2026-12-24",
+          "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "identity_status": "exact_roster_fixed_id"
+        }
+      ],
+      "locales": {
+        "ja": {
+          "reason": "動画の雑音軽減・字幕",
+          "constraint": "雑音軽減品質、字幕の対応言語、AI利用枠は未検証。"
+        },
+        "en": {
+          "reason": "Video noise reduction and captions",
+          "constraint": "Noise-reduction quality, subtitle-language coverage and AI allowance are unverified."
+        },
+        "eo": {
+          "reason": "Redukti videobruon kaj aldoni subtitolojn",
+          "constraint": "Bruoredukta kvalito, subtitola lingvoamplekso kaj AI-kvoto estas nekontrolitaj."
+        },
+        "fr": {
+          "reason": "Réduction du bruit vidéo et sous-titres",
+          "constraint": "Qualité de réduction du bruit, langues de sous-titres et quota IA non vérifiés."
+        },
+        "es": {
+          "reason": "Reducción de ruido de vídeo y subtítulos",
+          "constraint": "Calidad de reducción de ruido, idiomas de subtítulos y cuota IA sin verificar."
+        },
+        "de": {
+          "reason": "Videorauschen mindern und Untertitel",
+          "constraint": "Qualität der Rauschminderung, Untertitelsprachen und KI-Kontingent ungeprüft."
+        },
+        "pt": {
+          "reason": "Redução de ruído de vídeo e legendas",
+          "constraint": "Qualidade da redução de ruído, idiomas de legendas e quota de IA não verificados."
+        },
+        "zh": {
+          "reason": "视频降噪与字幕",
+          "constraint": "降噪质量、字幕语言范围及AI额度未验证。"
+        },
+        "ko": {
+          "reason": "영상 잡음 감소 및 자막",
+          "constraint": "잡음 감소 품질, 자막 언어 범위 및 AI 사용 한도는 미검증입니다."
+        }
+      }
+    },
+    "calendar": {
+      "targets": [
+        {
+          "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "name": "Google Calendar",
+          "version": "1.2.7",
+          "checked_on": "2026-12-22",
+          "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_f8509de903288191b14a160c6c5d20b0?search=a",
+          "identity_status": "exact_roster_fixed_id"
+        },
+        {
+          "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+          "name": "Outlook Calendar",
+          "version": "0.1.9",
+          "checked_on": "2026-12-22",
+          "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d?search=a",
+          "identity_status": "exact_roster_fixed_id"
+        }
+      ],
+      "locales": {
+        "ja": {
+          "reason": "認可済み予定表の空き確認",
+          "constraint": "予定作成・確定、招待通知、権限変更は別。"
+        },
+        "en": {
+          "reason": "Check availability in authorized calendars",
+          "constraint": "Creating or confirming events, notifying invitees and changing permissions are separate."
+        },
+        "eo": {
+          "reason": "Kontroli liberajn tempojn en rajtigitaj kalendaroj",
+          "constraint": "Krei aŭ konfirmi eventojn, sciigi invititojn kaj ŝanĝi rajtojn estas apartaj agoj."
+        },
+        "fr": {
+          "reason": "Vérifier les disponibilités des agendas autorisés",
+          "constraint": "Créer ou confirmer un événement, notifier les invités et modifier les droits sont des actions distinctes."
+        },
+        "es": {
+          "reason": "Consultar disponibilidad en calendarios autorizados",
+          "constraint": "Crear o confirmar eventos, notificar invitados y cambiar permisos son acciones distintas."
+        },
+        "de": {
+          "reason": "Freie Zeiten in autorisierten Kalendern prüfen",
+          "constraint": "Termine erstellen oder bestätigen, Eingeladene benachrichtigen und Rechte ändern sind separate Vorgänge."
+        },
+        "pt": {
+          "reason": "Consultar disponibilidade em calendários autorizados",
+          "constraint": "Criar ou confirmar eventos, notificar convidados e alterar permissões são ações distintas."
+        },
+        "zh": {
+          "reason": "查询已授权日历的空闲时间",
+          "constraint": "创建或确认日程、发送邀请通知和更改权限属于不同操作。"
+        },
+        "ko": {
+          "reason": "허가된 일정표의 빈 시간 확인",
+          "constraint": "일정 생성·확정, 초대 알림 발송 및 권한 변경은 별도 작업입니다."
+        }
+      }
+    },
+    "seller": {
+      "targets": [
+        {
+          "id": "plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698",
+          "name": "Shopify",
+          "version": "4.1.4",
+          "checked_on": "2026-12-22",
+          "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698?search=a",
+          "identity_status": "exact_roster_fixed_id"
+        }
+      ],
+      "locales": {
+        "ja": {
+          "reason": "オンライン店舗の制作・商品追加",
+          "constraint": "中古品専用市場や中古品の販売可否・決済成立は未確認。"
+        },
+        "en": {
+          "reason": "Create an online store and add products",
+          "constraint": "A dedicated secondhand marketplace, eligibility to sell used goods and completed payments are unverified."
+        },
+        "eo": {
+          "reason": "Krei retbutikon kaj aldoni produktojn",
+          "constraint": "Speciala brokanta merkatejo, permeso vendi uzitajn varojn kaj plenumitaj pagoj estas nekontrolitaj."
+        },
+        "fr": {
+          "reason": "Créer une boutique en ligne et ajouter des produits",
+          "constraint": "Une place de marché d’occasion, l’autorisation de vendre des produits d’occasion et les paiements effectifs ne sont pas vérifiés."
+        },
+        "es": {
+          "reason": "Crear una tienda online y añadir productos",
+          "constraint": "Mercado especializado de segunda mano, autorización de venta y pagos efectivos sin verificar."
+        },
+        "de": {
+          "reason": "Online-Shop erstellen und Produkte hinzufügen",
+          "constraint": "Ein spezieller Gebrauchtmarkt, Verkaufszulässigkeit gebrauchter Waren und abgeschlossene Zahlungen sind ungeprüft."
+        },
+        "pt": {
+          "reason": "Criar loja online e adicionar produtos",
+          "constraint": "Mercado exclusivo de usados, autorização para vender usados e pagamentos concluídos não verificados."
+        },
+        "zh": {
+          "reason": "创建网店、添加商品",
+          "constraint": "尚未验证是否具有独立二手市场、是否允许销售二手商品及支付实际完成。"
+        },
+        "ko": {
+          "reason": "온라인 상점 생성 및 상품 추가",
+          "constraint": "중고품 전용 시장, 중고품 판매 가능 여부 및 실제 결제 완료는 미확인입니다."
+        }
+      }
+    },
+    "travel": {
+      "targets": [
+        {
+          "id": "plugin_asdk_app_69272cb413a081919685ec3c88d1744e",
+          "name": "Booking.com",
+          "version": "5.1.0",
+          "checked_on": "2026-12-23",
+          "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69272cb413a081919685ec3c88d1744e?search=a",
+          "identity_status": "exact_roster_fixed_id"
+        }
+      ],
+      "locales": {
+        "ja": {
+          "reason": "宿泊・航空便などの旅行候補比較",
+          "constraint": "外部予約画面への移動と予約成立・決済・最終料金は別。"
+        },
+        "en": {
+          "reason": "Compare accommodation, flight and other travel options",
+          "constraint": "Opening the external booking page differs from confirmed bookings, payments and final prices."
+        },
+        "eo": {
+          "reason": "Kompari loĝejojn, flugojn kaj aliajn vojaĝelektojn",
+          "constraint": "Malfermo de ekstera rezervpaĝo apartas de konfirmitaj rezervoj, pagoj kaj finaj prezoj."
+        },
+        "fr": {
+          "reason": "Comparer hébergements, vols et autres options de voyage",
+          "constraint": "Ouvrir la page de réservation externe ne signifie pas confirmation, paiement ni prix définitif."
+        },
+        "es": {
+          "reason": "Comparar alojamientos, vuelos y otras opciones de viaje",
+          "constraint": "Abrir la página externa de reserva no equivale a confirmar, pagar ni conocer el precio final."
+        },
+        "de": {
+          "reason": "Unterkünfte, Flüge und weitere Reiseoptionen vergleichen",
+          "constraint": "Die externe Buchungsseite öffnen ist nicht gleich Buchungsbestätigung, Zahlung oder Endpreis."
+        },
+        "pt": {
+          "reason": "Comparar alojamentos, voos e outras opções de viagem",
+          "constraint": "Abrir a página externa de reserva é diferente de reserva confirmada, pagamento e preço final."
+        },
+        "zh": {
+          "reason": "比较住宿、航班等旅行候选",
+          "constraint": "打开外部预订页面不等于预订确认、付款完成或最终价格。"
+        },
+        "ko": {
+          "reason": "숙박·항공편 등 여행 후보 비교",
+          "constraint": "외부 예약 페이지 이동과 예약 확정·결제·최종 가격은 별개입니다."
+        }
+      }
+    }
+  },
+  "design_ja": [
+    "結果カードは関連理由の短い見出しだけ、詳細を開くと対応機能・条件・未確認事項・原典確認日へ。『依頼全体を実行できる』ではなく関連機能の候補と表示。",
+    "旧goalIndexの広い関連結果に、新規の固定ID根拠付き理由を同じ意味として付けない。旧名簿の未確定ID・外部起動・お気に入りを変更しない。",
+    "通常のアプリ名検索・全件表示・カテゴリ・お気に入りには不要な表示を増やさない。複合目的は複数の独立要素を判別できた場合に、別機能の候補と注意を示す。",
+    "検索語を外部サービスに送らず、選択言語の索引・既存manifestを使用。モックでは可読なテキストを使い、誤解を招く緑チェックや実動作成功の表現は避ける。",
+    "詳細への既存ボタン・読み上げ・フォーカス・検索結果完了通知を保持。9言語切替、文字拡大、狭い端末、スクリーンリーダー/実ブラウザは適用前に別途検証。"
+  ],
+  "notes_ja": [
+    "5目的の部分一致であって、任意の日本語フキダシの編集、全動画ノイズ除去、外部予定確定、中古商品取引、旅行契約を保証しない。",
+    "翻訳案は保存済み本文から作成し、ネイティブレビュー・実ブラウザ未実施。現行のサイト・辞書・索引に未反映。"
+  ],
+  "next": "まず既存検索カードに表示理由を出す際の最小差分と、関連度・根拠・制約の表示が誤読されないかを試験する。"
+}
