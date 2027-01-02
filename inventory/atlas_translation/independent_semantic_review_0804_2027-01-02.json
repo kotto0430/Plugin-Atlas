@@ -1,0 +1,474 @@
+{
+  "schema_version": 1,
+  "audit": 804,
+  "checked_at_jst": "2027-01-02T15:31:17.219+09:00",
+  "research_parent": "169746c1e80f7e5d11f5b47d59a12166243c4e0e",
+  "prior_review": {
+    "path": "inventory/atlas_translation/independent_semantic_review_0803_2027-01-02.json",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "27b84cfe15bd9ff6edc689be00bd5eb1c6451fbf"
+  },
+  "scope": "独立観測の分野別重点品質監査。保存済み根拠と9言語を照合、候補表示・統合・旧ID結合なし。",
+  "sample_selection": "固定ID独立候補の金融5件（#0150）。模擬・実口座、記録・証券発注、参考価格・市場データ、算定例・投資助言の誤認リスクを重点確認。",
+  "stage": {
+    "path": "inventory/atlas_translation/staged_current_observation_0150_2026-12-29.json",
+    "sha": "995279bc82a3779d6443b645087e6959ac379a3f",
+    "batch": 150
+  },
+  "counts": {
+    "reviewed_independent_rows": 5,
+    "cumulative_reviewed_independent_rows": 15,
+    "locale_records_reviewed": 45,
+    "new_body_reads": 0,
+    "new_translations": 0,
+    "proposed_changed_rows": 4,
+    "proposed_fields": 22,
+    "applied_fields": 0
+  },
+  "records": [
+    {
+      "key": "plugin_asdk_app_6a3cdf9e34b881918505f1cd5e06dbd8",
+      "name": "Alpaca Paper Trading",
+      "position": 1185,
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "source_refs": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2167_2026-12-24.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-24",
+          "sha": "3436261c4f64297564adc8893395ee837cc0c226"
+        },
+        {
+          "path": "inventory/plugin_details/alpaca-paper-trading_2026-12-07.json",
+          "scope": "earlier_provider_only_documentation_not_card_identity_or_feature_proof",
+          "checked_on": "2026-12-07",
+          "version": null,
+          "provider": "Alpaca",
+          "sha": "ad07e288de5907b6d0c8516366295302c9e73122"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2497_2026-12-27.json",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27",
+          "sha": "da2d2dd6f1c805c3fd13cf327498b45b4ac0c982"
+        },
+        {
+          "path": "inventory/plugin_details/alpaca-paper-trading_2026-12-07.json",
+          "source_url": "https://alpaca.markets/blog/paper-trading-and-live-portfolio-monitoring-now-available-in-chatgpt-with-alpaca/",
+          "version": null,
+          "provider": "Alpaca",
+          "checked_on": "2026-12-07",
+          "scope": "provider_documentation_only",
+          "sha": "ad07e288de5907b6d0c8516366295302c9e73122"
+        }
+      ],
+      "locales": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "findings_ja": "仮想資金・実口座読取・自己運用MCPとログ方針を区別、別Liveの実注文送信/変更/取消なし、模擬約定と実約定の差を明記。"
+    },
+    {
+      "key": "plugin_asdk_app_6a75b3c25e848191a9b44c892a4b3120",
+      "name": "TickerLayer",
+      "position": 1188,
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "source_refs": [
+        {
+          "path": "inventory/roster_audits/roster_3941_hold_recheck_2435_2026-12-26.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-26",
+          "sha": "580d104bd55ea3772997d71450fc58631ec70607"
+        },
+        {
+          "path": "inventory/plugin_details/tickerlayer_2026-12-07.json",
+          "scope": "earlier_provider_only_documentation_not_card_identity_or_feature_proof",
+          "checked_on": "2026-12-07",
+          "version": null,
+          "provider": "TickerLayer",
+          "sha": "20045f4092105b3dd693d18297e11372afad31a9"
+        },
+        {
+          "path": "inventory/plugin_details/tickerlayer_2026-12-07.json",
+          "source_url": "https://tickerlayer.com/ai/agent-plugins",
+          "version": null,
+          "provider": "TickerLayer",
+          "checked_on": "2026-12-07",
+          "scope": "provider_documentation_only",
+          "sha": "20045f4092105b3dd693d18297e11372afad31a9"
+        }
+      ],
+      "locales": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "findings_ja": "参考値と取引所直値、無料枠・有料プラン・再配布、ログ期間と公開チェーン別記録を区別。価格観測日と現行未確認を補足。"
+    },
+    {
+      "key": "plugin_asdk_app_69ea210ba4008191a754c8761ab25f5d",
+      "name": "Portfolio Dividend Tracker",
+      "position": 1189,
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "source_refs": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_793_2026-12-15.json",
+          "index": 1,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-15",
+          "sha": "50a8efc8dc0297ec03d5565c9ee8a17536177cdd"
+        },
+        {
+          "path": "inventory/plugin_details/portfolio-dividend-tracker_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "Portfolio Dividend Tracker",
+          "sha": "d0af967154c6eb94432f19df2edbfa4d8d416d9b"
+        }
+      ],
+      "locales": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "findings_ja": "取引記帳、現金補正と注文成立/送金、アカウント復元期間と全データ保管を分離。重大な差なし。"
+    },
+    {
+      "key": "plugin_asdk_app_6a6fc95ba1f0819190aa1d20ae56d0ec",
+      "name": "StrategyTune: Backtesting",
+      "position": 1190,
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "source_refs": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_410_2026-12-12.json",
+          "index": 2,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-12",
+          "sha": "4ef153af9970e832d612bfc9c327d4cc4bfc96e3"
+        },
+        {
+          "path": "inventory/plugin_details/strategytune_backtesting_2026-11-14.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-11-14",
+          "version": "1.2.0",
+          "provider": "StrategyTune",
+          "sha": "7b97f4ce93fd8525be1bc009aff2e1e0582f1180"
+        }
+      ],
+      "locales": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "findings_ja": "過去価格の試算、実注文なし、限られた対応銘柄、未来データ不使用の主張未検証を保持。EOの下落幅・保存試算回を修正。"
+    },
+    {
+      "key": "plugin_asdk_app_69a1c78a17c08191a2281f4b3b86395c",
+      "name": "Next Stock - Market Insights",
+      "position": 1193,
+      "identity_status": "current_fixed_id_observation_only_old_roster_identity_unverified",
+      "source_refs": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_760_2026-12-14.json",
+          "index": 4,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-14",
+          "sha": "a445e38a4dcac5d27b7af85900445a501ffde6ad"
+        },
+        {
+          "path": "inventory/plugin_details/next-stock-market-insights_2026-12-09.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-09",
+          "version": "1.0.0",
+          "provider": "Otaner Tech Inc.",
+          "sha": "a21d0c0e6aff8dff1b0844b2029c49bfcb8627fa"
+        }
+      ],
+      "locales": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "findings_ja": "自主調査、配分例、実注文・将来成果未確認、プライバシー本文未取得を維持。EO資産配分と決算会議、ES/PT決算会議の訳を修正。"
+    }
+  ],
+  "proposed_changes": [
+    {
+      "key": "plugin_asdk_app_6a3cdf9e34b881918505f1cd5e06dbd8",
+      "name": "Alpaca Paper Trading",
+      "position": 1185,
+      "locale": "ja",
+      "field": "conditions",
+      "before": "仮想資金のみ、実資金実証券取引不可。別Alpaca Liveは実口座閲覧のみ。模擬成績と実取引別。認可地域制限、データ契約適格性料金不明、投資勧告なし。",
+      "after": "仮想資金のみ、実資金実証券取引不可。別Alpaca Liveは実口座閲覧のみ。模擬成績と実取引別。認可地域制限、データ契約適格性料金不明、投資勧告なし。提供元の別Live案内では実注文の送信・変更・取消は行わないと説明。模擬約定は実約定ではない。",
+      "reason_ja": "旧別Live案内とPaper模擬実行を明確に区別する。"
+    },
+    {
+      "key": "plugin_asdk_app_6a75b3c25e848191a9b44c892a4b3120",
+      "name": "TickerLayer",
+      "position": 1188,
+      "locale": "ja",
+      "field": "conditions",
+      "before": "アカウント必要、資産区分契約依存。一般無料3,000呼出/30日一部、Individual USD49/月/配信枠〜、Business USD449〜、Enterprise個別。ChatGPT/Claude呼出も枠消費、追加MCP費なし。再配布権プラン依存、売買なし。",
+      "after": "アカウント必要、資産区分契約依存。一般無料3,000呼出/30日一部、Individual USD49/月/配信枠〜、Business USD449〜、Enterprise個別。ChatGPT/Claude呼出も枠消費、追加MCP費なし。再配布権プラン依存、売買なし。記載の一般料金は2026-12-26時点の確認で、現行固定IDの価格・地域・枠は未確認。",
+      "reason_ja": "一般契約料金・枠は観測日付きで扱い現行固定IDへの保証にしない。"
+    },
+    {
+      "key": "plugin_asdk_app_6a3cdf9e34b881918505f1cd5e06dbd8",
+      "name": "Alpaca Paper Trading",
+      "position": 1185,
+      "locale": "en",
+      "field": "conditions",
+      "before": "Simulated funds only; no real money/securities trade. Separate Alpaca Live reads live accounts only. Simulated results differ from real trades. Authorized-region restrictions, data agreements/eligibility and price unconfirmed; not investment advice.",
+      "after": "Simulated funds only; no real money/securities trade. Separate Alpaca Live reads live accounts only. Simulated results differ from real trades. Authorized-region restrictions, data agreements/eligibility and price unconfirmed; not investment advice. The separate provider Live guide describes no submission, modification or cancellation of real orders. Simulated fills are not real fills.",
+      "reason_ja": "旧別Live案内とPaper模擬実行を明確に区別する。"
+    },
+    {
+      "key": "plugin_asdk_app_6a75b3c25e848191a9b44c892a4b3120",
+      "name": "TickerLayer",
+      "position": 1188,
+      "locale": "en",
+      "field": "conditions",
+      "before": "Account required; asset class by contract. General free 3,000 calls/30 days limited coverage, Individual from USD49/month/feed, Business from USD449, custom Enterprise. ChatGPT/Claude calls count, no extra MCP fee. Redistribution rights plan-dependent; no trade execution.",
+      "after": "Account required; asset class by contract. General free 3,000 calls/30 days limited coverage, Individual from USD49/month/feed, Business from USD449, custom Enterprise. ChatGPT/Claude calls count, no extra MCP fee. Redistribution rights plan-dependent; no trade execution. These general prices were observed on 2026-12-26; current fixed-ID prices, regions and quotas are unverified.",
+      "reason_ja": "一般契約料金・枠は観測日付きで扱い現行固定IDへの保証にしない。"
+    },
+    {
+      "key": "plugin_asdk_app_6a3cdf9e34b881918505f1cd5e06dbd8",
+      "name": "Alpaca Paper Trading",
+      "position": 1185,
+      "locale": "eo",
+      "field": "conditions",
+      "before": "Nur simulita mono; neniu realmona/valorpapera komerco. Aparta Alpaca Live nurlegas realajn kontojn. Simulitaj rezultoj malsamas de realaj. Rajtigitaj regionlimoj, datumkontraktoj/kvalifiko kaj prezo nekonfirmitaj; ne investkonsilo.",
+      "after": "Nur simulita mono; neniu realmona/valorpapera komerco. Aparta Alpaca Live nurlegas realajn kontojn. Simulitaj rezultoj malsamas de realaj. Rajtigitaj regionlimoj, datumkontraktoj/kvalifiko kaj prezo nekonfirmitaj; ne investkonsilo. La aparta Live-gvido de la provizanto priskribas neniun sendadon, ŝanĝon aŭ nuligon de realaj mendoj. Simulitaj plenumoj ne estas realaj.",
+      "reason_ja": "旧別Live案内とPaper模擬実行を明確に区別する。"
+    },
+    {
+      "key": "plugin_asdk_app_6a75b3c25e848191a9b44c892a4b3120",
+      "name": "TickerLayer",
+      "position": 1188,
+      "locale": "eo",
+      "field": "conditions",
+      "before": "Konto necesa; aktivaĵklaso laŭ kontrakto. Ĝenerale senpaga 3,000 vokoj/30 tagoj limigita amplekso, Individual ekde USD49/monato/datumfluo, Business ekde USD449, Enterprise individua. ChatGPT/Claude vokoj enkotiĝas, neniu aldona MCP-kosto. Redistribuaj rajtoj laŭ plano; neniu komercplenumo.",
+      "after": "Konto necesa; aktivaĵklaso laŭ kontrakto. Ĝenerale senpaga 3,000 vokoj/30 tagoj limigita amplekso, Individual ekde USD49/monato/datumfluo, Business ekde USD449, Enterprise individua. ChatGPT/Claude vokoj enkotiĝas, neniu aldona MCP-kosto. Redistribuaj rajtoj laŭ plano; neniu komercplenumo. Tiuj ĝeneralaj prezoj estis observitaj je 2026-12-26; aktualaj prezoj, regionoj kaj kvotoj de la fiksa ID nekontrolitaj.",
+      "reason_ja": "一般契約料金・枠は観測日付きで扱い現行固定IDへの保証にしない。"
+    },
+    {
+      "key": "plugin_asdk_app_6a3cdf9e34b881918505f1cd5e06dbd8",
+      "name": "Alpaca Paper Trading",
+      "position": 1185,
+      "locale": "fr",
+      "field": "conditions",
+      "before": "Fonds simulés seuls; pas d'argent réel ni transaction réelle. Alpaca Live distinct lit seulement comptes réels. Résultats simulés distincts du réel. Restrictions régions autorisées, contrats données/éligibilité, prix non confirmés; pas conseil investissement.",
+      "after": "Fonds simulés seuls; pas d'argent réel ni transaction réelle. Alpaca Live distinct lit seulement comptes réels. Résultats simulés distincts du réel. Restrictions régions autorisées, contrats données/éligibilité, prix non confirmés; pas conseil investissement. Le guide distinct Live exclut l'envoi, la modification et l'annulation d'ordres réels. Les exécutions simulées ne sont pas réelles.",
+      "reason_ja": "旧別Live案内とPaper模擬実行を明確に区別する。"
+    },
+    {
+      "key": "plugin_asdk_app_6a75b3c25e848191a9b44c892a4b3120",
+      "name": "TickerLayer",
+      "position": 1188,
+      "locale": "fr",
+      "field": "conditions",
+      "before": "Compte requis, classes selon contrat. Général gratuit 3 000 appels/30 jours couverture limitée, Individual dès USD49/mois/flux, Business dès USD449, Enterprise sur mesure. Appels ChatGPT/Claude comptés, sans frais MCP supplémentaires. Redistribution selon forfait; pas exécution.",
+      "after": "Compte requis, classes selon contrat. Général gratuit 3 000 appels/30 jours couverture limitée, Individual dès USD49/mois/flux, Business dès USD449, Enterprise sur mesure. Appels ChatGPT/Claude comptés, sans frais MCP supplémentaires. Redistribution selon forfait; pas exécution. Tarifs généraux observés le 2026-12-26 ; prix, régions et quotas actuels de l'ID fixe non vérifiés.",
+      "reason_ja": "一般契約料金・枠は観測日付きで扱い現行固定IDへの保証にしない。"
+    },
+    {
+      "key": "plugin_asdk_app_6a3cdf9e34b881918505f1cd5e06dbd8",
+      "name": "Alpaca Paper Trading",
+      "position": 1185,
+      "locale": "es",
+      "field": "conditions",
+      "before": "Fondos simulados únicamente, sin dinero ni valores reales. Alpaca Live separado solo lee cuentas reales. Resultados simulados distintos del real. Restricciones regiones autorizadas, contratos/elegibilidad datos y precio sin confirmar; no consejo inversión.",
+      "after": "Fondos simulados únicamente, sin dinero ni valores reales. Alpaca Live separado solo lee cuentas reales. Resultados simulados distintos del real. Restricciones regiones autorizadas, contratos/elegibilidad datos y precio sin confirmar; no consejo inversión. La guía separada Live excluye enviar, modificar o cancelar órdenes reales. Las ejecuciones simuladas no son reales.",
+      "reason_ja": "旧別Live案内とPaper模擬実行を明確に区別する。"
+    },
+    {
+      "key": "plugin_asdk_app_6a75b3c25e848191a9b44c892a4b3120",
+      "name": "TickerLayer",
+      "position": 1188,
+      "locale": "es",
+      "field": "conditions",
+      "before": "Cuenta requerida; clases según contrato. General gratis 3.000 llamadas/30 días cobertura parcial, Individual desde USD49/mes/flujo, Business desde USD449, Enterprise personalizado. Llamadas ChatGPT/Claude cuentan, sin extra MCP. Redistribución según plan; sin ejecutar operaciones.",
+      "after": "Cuenta requerida; clases según contrato. General gratis 3.000 llamadas/30 días cobertura parcial, Individual desde USD49/mes/flujo, Business desde USD449, Enterprise personalizado. Llamadas ChatGPT/Claude cuentan, sin extra MCP. Redistribución según plan; sin ejecutar operaciones. Tarifas generales observadas el 2026-12-26; precios, regiones y cuotas actuales del ID fijo sin verificar.",
+      "reason_ja": "一般契約料金・枠は観測日付きで扱い現行固定IDへの保証にしない。"
+    },
+    {
+      "key": "plugin_asdk_app_6a3cdf9e34b881918505f1cd5e06dbd8",
+      "name": "Alpaca Paper Trading",
+      "position": 1185,
+      "locale": "de",
+      "field": "conditions",
+      "before": "Nur virtuelles Geld, kein echtes Geld/Wertpapierhandel. Separates Alpaca Live liest nur echte Konten. Simulationsergebnisse unterscheiden sich vom realen Handel. Zulässige Regionen, Datenverträge/Eignung, Preis offen; keine Anlageberatung.",
+      "after": "Nur virtuelles Geld, kein echtes Geld/Wertpapierhandel. Separates Alpaca Live liest nur echte Konten. Simulationsergebnisse unterscheiden sich vom realen Handel. Zulässige Regionen, Datenverträge/Eignung, Preis offen; keine Anlageberatung. Der separate Live-Leitfaden schließt Übermitteln, Ändern und Stornieren echter Orders aus. Simulierte Ausführungen sind keine realen.",
+      "reason_ja": "旧別Live案内とPaper模擬実行を明確に区別する。"
+    },
+    {
+      "key": "plugin_asdk_app_6a75b3c25e848191a9b44c892a4b3120",
+      "name": "TickerLayer",
+      "position": 1188,
+      "locale": "de",
+      "field": "conditions",
+      "before": "Konto nötig; Anlageklassen vertragsabhängig. Allgemein gratis 3.000 Abrufe/30 Tage begrenzt, Individual ab USD49/Monat/Feed, Business ab USD449, Enterprise individuell. ChatGPT/Claude-Abrufe zählen, keine MCP-Zusatzgebühr. Weiterverteilung tarifabhängig; keine Handelsausführung.",
+      "after": "Konto nötig; Anlageklassen vertragsabhängig. Allgemein gratis 3.000 Abrufe/30 Tage begrenzt, Individual ab USD49/Monat/Feed, Business ab USD449, Enterprise individuell. ChatGPT/Claude-Abrufe zählen, keine MCP-Zusatzgebühr. Weiterverteilung tarifabhängig; keine Handelsausführung. Allgemeine Preise am 2026-12-26 beobachtet; aktuelle Preise, Regionen und Kontingente dieser ID ungeprüft.",
+      "reason_ja": "一般契約料金・枠は観測日付きで扱い現行固定IDへの保証にしない。"
+    },
+    {
+      "key": "plugin_asdk_app_6a3cdf9e34b881918505f1cd5e06dbd8",
+      "name": "Alpaca Paper Trading",
+      "position": 1185,
+      "locale": "pt",
+      "field": "conditions",
+      "before": "Fundos simulados apenas, sem dinheiro ou títulos reais. Alpaca Live separado só lê contas reais. Resultados simulados distintos do real. Restrições regiões autorizadas, contratos/elegibilidade dados e preço não confirmados; sem aconselhamento investimento.",
+      "after": "Fundos simulados apenas, sem dinheiro ou títulos reais. Alpaca Live separado só lê contas reais. Resultados simulados distintos do real. Restrições regiões autorizadas, contratos/elegibilidade dados e preço não confirmados; sem aconselhamento investimento. O guia separado Live exclui enviar, alterar ou cancelar ordens reais. Execuções simuladas não são reais.",
+      "reason_ja": "旧別Live案内とPaper模擬実行を明確に区別する。"
+    },
+    {
+      "key": "plugin_asdk_app_6a75b3c25e848191a9b44c892a4b3120",
+      "name": "TickerLayer",
+      "position": 1188,
+      "locale": "pt",
+      "field": "conditions",
+      "before": "Conta necessária; classes segundo contrato. Geral grátis 3.000 chamadas/30 dias cobertura parcial, Individual desde USD49/mês/feed, Business desde USD449, Enterprise personalizado. Chamadas ChatGPT/Claude contam, sem extra MCP. Redistribuição segundo plano; sem executar transações.",
+      "after": "Conta necessária; classes segundo contrato. Geral grátis 3.000 chamadas/30 dias cobertura parcial, Individual desde USD49/mês/feed, Business desde USD449, Enterprise personalizado. Chamadas ChatGPT/Claude contam, sem extra MCP. Redistribuição segundo plano; sem executar transações. Preços gerais observados em 2026-12-26; preços, regiões e quotas atuais deste ID não verificados.",
+      "reason_ja": "一般契約料金・枠は観測日付きで扱い現行固定IDへの保証にしない。"
+    },
+    {
+      "key": "plugin_asdk_app_6a3cdf9e34b881918505f1cd5e06dbd8",
+      "name": "Alpaca Paper Trading",
+      "position": 1185,
+      "locale": "zh",
+      "field": "conditions",
+      "before": "仅虚拟资金，无真实资金证券交易。独立Alpaca Live只读真实账户。模拟结果与实盘不同。认可地区限制、数据合同适格性费用未确认，非投资建议。",
+      "after": "仅虚拟资金，无真实资金证券交易。独立Alpaca Live只读真实账户。模拟结果与实盘不同。认可地区限制、数据合同适格性费用未确认，非投资建议。独立Live指南称不发送、修改或取消真实订单。模拟成交不等于真实成交。",
+      "reason_ja": "旧別Live案内とPaper模擬実行を明確に区別する。"
+    },
+    {
+      "key": "plugin_asdk_app_6a75b3c25e848191a9b44c892a4b3120",
+      "name": "TickerLayer",
+      "position": 1188,
+      "locale": "zh",
+      "field": "conditions",
+      "before": "需账户资产类别看合同。一般免费3000次/30天部分范围，Individual每月每数据流49美元起，Business449美元起，Enterprise定制。ChatGPT/Claude调用计额度，无额外MCP费。再分发看方案，不交易。",
+      "after": "需账户资产类别看合同。一般免费3000次/30天部分范围，Individual每月每数据流49美元起，Business449美元起，Enterprise定制。ChatGPT/Claude调用计额度，无额外MCP费。再分发看方案，不交易。上述一般费用于2026-12-26确认；固定ID当前价格、地区及配额未核实。",
+      "reason_ja": "一般契約料金・枠は観測日付きで扱い現行固定IDへの保証にしない。"
+    },
+    {
+      "key": "plugin_asdk_app_6a3cdf9e34b881918505f1cd5e06dbd8",
+      "name": "Alpaca Paper Trading",
+      "position": 1185,
+      "locale": "ko",
+      "field": "conditions",
+      "before": "가상자금만 실제자금/증권거래 불가. 별도 Alpaca Live 실계좌 조회만. 모의성과와 실거래 별개. 허가지역 제한·데이터계약/적격성·가격 미확인, 투자조언 아님.",
+      "after": "가상자금만 실제자금/증권거래 불가. 별도 Alpaca Live 실계좌 조회만. 모의성과와 실거래 별개. 허가지역 제한·데이터계약/적격성·가격 미확인, 투자조언 아님. 별도 Live 안내는 실주문 발송·변경·취소를 하지 않는다고 설명한다. 모의 체결은 실제 체결이 아니다.",
+      "reason_ja": "旧別Live案内とPaper模擬実行を明確に区別する。"
+    },
+    {
+      "key": "plugin_asdk_app_6a75b3c25e848191a9b44c892a4b3120",
+      "name": "TickerLayer",
+      "position": 1188,
+      "locale": "ko",
+      "field": "conditions",
+      "before": "계정 필요 자산구분 계약 의존. 일반 무료3000회/30일 일부, Individual USD49/월/피드~ Business USD449~ Enterprise 개별. ChatGPT/Claude 호출도 한도산입 MCP 추가료 없음. 재배포권 요금제별, 거래실행 없음.",
+      "after": "계정 필요 자산구분 계약 의존. 일반 무료3000회/30일 일부, Individual USD49/월/피드~ Business USD449~ Enterprise 개별. ChatGPT/Claude 호출도 한도산입 MCP 추가료 없음. 재배포권 요금제별, 거래실행 없음. 위 일반 요금은 2026-12-26 확인 자료이며 현재 고정 ID 가격·지역·한도 미확인.",
+      "reason_ja": "一般契約料金・枠は観測日付きで扱い現行固定IDへの保証にしない。"
+    },
+    {
+      "key": "plugin_asdk_app_6a6fc95ba1f0819190aa1d20ae56d0ec",
+      "name": "StrategyTune: Backtesting",
+      "position": 1190,
+      "locale": "eo",
+      "field": "description",
+      "before": "El tekstideoj fari strategiregulojn/indikilojn/kondiĉojn kaj nubajn simulojn per historiaj aĉet/vendprezoj. Valutoj, BTC/ETH, oro/aliaj varoj, indeksoj, unu prova usona akcio. Montri profiton/perdon, falfalton, venkproporcion kaj simulitajn komercojn, konservi kurojn; ekzameni valorojn/eventoftecon kaj malfermitajn diagramajn indikilojn/simbolon/tempintervalon. Aparta produkto raportoj/diagramoj kaj mana historia reprodukto.",
+      "after": "El tekstideoj fari strategiregulojn/indikilojn/kondiĉojn kaj nubajn simulojn per historiaj aĉet/vendprezoj. Valutoj, BTC/ETH, oro/aliaj varoj, indeksoj, unu prova usona akcio. Montri profiton/perdon, malaltiĝon de la kapitalvaloro, venkproporcion kaj simulitajn komercojn, konservi simulprovojn; ekzameni valorojn/eventoftecon kaj malfermitajn diagramajn indikilojn/simbolon/tempintervalon. Aparta produkto raportoj/diagramoj kaj mana historia reprodukto.",
+      "reason_ja": "試算回と下落幅を自然な意味で表現。"
+    },
+    {
+      "key": "plugin_asdk_app_69a1c78a17c08191a2281f4b3b86395c",
+      "name": "Next Stock - Market Insights",
+      "position": 1193,
+      "locale": "eo",
+      "field": "description",
+      "before": "Esplori mallong/longtempajn kandidatlistojn kaj kategorirangojn laŭ publikaj financaj datumoj kaj pasintaj rezultoj, ekzemplajn biletujojn, rezultkernojn/voktekstojn kaj merkatkomenton. Kompari kreskajn, valorajn, dividendajn kaj konservativajn stilojn.",
+      "after": "Esplori mallong/longtempajn kandidatlistojn kaj kategorirangojn laŭ publikaj financaj datumoj kaj pasintaj rezultoj, ekzemplojn de investaĵaj biletujoj, ĉefpunktojn de financaj rezultoj kaj transskribaĵojn de rezultprezentaj kunvokoj kaj merkatkomenton. Kompari kreskajn, valorajn, dividendajn kaj konservativajn stilojn.",
+      "reason_ja": "資産配分例と決算会議書き起こしを明確化。"
+    },
+    {
+      "key": "plugin_asdk_app_69a1c78a17c08191a2281f4b3b86395c",
+      "name": "Next Stock - Market Insights",
+      "position": 1193,
+      "locale": "es",
+      "field": "description",
+      "before": "Investiga listas candidatos corto/largo plazo y rankings por categoría según datos financieros públicos/resultados previos, desglose cartera ejemplo, puntos resultados/transcripciones llamadas y comentarios mercado. Compara crecimiento, valor, dividendos y conservador.",
+      "after": "Investiga listas candidatos corto/largo plazo y rankings por categoría según datos financieros públicos/resultados previos, desglose cartera ejemplo, puntos resultados/transcripciones de conferencias de resultados y comentarios mercado. Compara crecimiento, valor, dividendos y conservador.",
+      "reason_ja": "一般電話の記録ではなく決算会議記録。"
+    },
+    {
+      "key": "plugin_asdk_app_69a1c78a17c08191a2281f4b3b86395c",
+      "name": "Next Stock - Market Insights",
+      "position": 1193,
+      "locale": "pt",
+      "field": "description",
+      "before": "Pesquisa listas candidatos curto/longo prazo e rankings por categoria segundo dados financeiros públicos/resultados passados, exemplos alocação, pontos resultados/transcrições chamadas e comentários mercado. Compara crescimento, valor, dividendos e conservador.",
+      "after": "Pesquisa listas candidatos curto/longo prazo e rankings por categoria segundo dados financeiros públicos/resultados passados, exemplos alocação, pontos resultados/transcrições de conferências de resultados e comentários mercado. Compara crescimento, valor, dividendos e conservador.",
+      "reason_ja": "一般電話の記録ではなく決算会議記録。"
+    }
+  ],
+  "reviewed_keys": [
+    "https://chatgpt.com/plugins/coinmarketcap",
+    "https://chatgpt.com/plugins/coingecko",
+    "https://chatgpt.com/plugins/webull",
+    "https://chatgpt.com/plugins/stocktwits",
+    "https://chatgpt.com/plugins/tipranks",
+    "plugin_asdk_app_69c4d4163c8c819183a9bdcf6d2ac262",
+    "plugin_asdk_app_6943d405cbac8191bc7aa723c333335e",
+    "plugin_asdk_app_697889aa44408191a672657ce9a3dde1",
+    "plugin_asdk_app_69450d740e508191bdb697e0ac33717d",
+    "plugin_asdk_app_69c018134d508191b3a46476b0440d51",
+    "plugin_asdk_app_6a3cdf9e34b881918505f1cd5e06dbd8",
+    "plugin_asdk_app_6a75b3c25e848191a9b44c892a4b3120",
+    "plugin_asdk_app_69ea210ba4008191a754c8761ab25f5d",
+    "plugin_asdk_app_6a6fc95ba1f0819190aa1d20ae56d0ec",
+    "plugin_asdk_app_69a1c78a17c08191a2281f4b3b86395c"
+  ],
+  "notes_ja": [
+    "旧ステージ・既存ペイロード索引・候補IDを維持。修正案を別記録で追跡、再利用時に根拠とともに適用検討。",
+    "保存資料の比較であり、現行価格・機能・実動作・ネイティブ翻訳確認ではない。"
+  ],
+  "next": "健康情報・個人データ扱い、外部操作の候補群をサンプル監査。"
+}
