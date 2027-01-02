@@ -1,0 +1,1546 @@
+{
+  "schema_version": 1,
+  "audit": 819,
+  "checked_at_jst": "2027-01-02T18:01:43.702+09:00",
+  "research_parent": "7561ea4aff0aaccff9a3ee0f265c997d5ed60f10",
+  "scope": "自然文の目的検索の課題を現行専用ブランチの実際の純粋検索関数で再現。サイト公開・実ブラウザ・ライブ接続・新しい候補表示なし。",
+  "source": {
+    "index_html_sha": "6e693b0fcba147ba7cc6c4987aba91cfd373cb11",
+    "canonical_research_sha": "0c661cd819823cb6d1cb2e805ca2a2c458fbfacb",
+    "catalog_rows": 3941,
+    "exact_integrated_rows": 118
+  },
+  "method": "index.htmlの既存catalog、goalIndex、legacyLocalized/additionalLocalized、catNamesとmatches/searchRelevance/normalizeSearchText/neededResearchLanguages/researchAliases/researchRecordを抽出、既存オフライン研究データを入力としてOS非依存のJSで実行。DOM、表示、ブラウザ、ネットワークはテスト対象外。期待値は保存済み公式説明の機能を理由に選択した例示候補で、完遂保証や適合認定ではない。",
+  "counts": {
+    "ja_examples": 18,
+    "ja_examples_with_expected": 17,
+    "ja_all_expected_found": 8,
+    "ja_no_result": 6,
+    "multilingual_examples": 27,
+    "multilingual_all_expected_found": 13,
+    "multilingual_any_expected_found": 13,
+    "multilingual_expected_at_rank1": 0,
+    "multilingual_no_result": 14
+  },
+  "evidence_targets": [
+    {
+      "name": "Canva",
+      "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+      "version": "17.0.8",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Runway",
+      "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+      "version": "1.6.1",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3?search=a",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Descript",
+      "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+      "version": "1.2.1",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "HeyGen",
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "version": "4.13.0",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4?search=a",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Lovable",
+      "id": "plugin_asdk_app_693a0a79ffe48191901173077edcf914",
+      "version": "3.0.0",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_693a0a79ffe48191901173077edcf914?search=a",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Base44",
+      "id": "plugin_asdk_app_6952514760dc8191ab148f77c5794d46",
+      "version": "4.0.2",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6952514760dc8191ab148f77c5794d46?search=a",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Replit",
+      "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+      "version": "4.0.0",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6934801c799081918131791660f02890?search=a",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "WordPress",
+      "id": "plugin_asdk_app_6a2b62fd753c8191bcff02ac79b54c6b",
+      "version": "5.4.0",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a2b62fd753c8191bcff02ac79b54c6b?search=a",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Webflow",
+      "id": "plugin_asdk_app_6a0783a98c4c8191841404d786d4a4b9",
+      "version": "4.0.0",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a0783a98c4c8191841404d786d4a4b9?search=a",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Gmail",
+      "id": "plugin_connector_1p_95d39881713c8191931482a62d6edff9",
+      "version": "0.1.10",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_95d39881713c8191931482a62d6edff9",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Granola",
+      "id": "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+      "version": "1.0.0",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b?search=a",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Fireflies",
+      "id": "plugin_connector_6912075cb358819187346bcafb601db8",
+      "version": "1.0.0",
+      "checked_on": "2026-12-27",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_6912075cb358819187346bcafb601db8?search=a",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Google Calendar",
+      "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "version": "1.2.7",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_f8509de903288191b14a160c6c5d20b0?search=a",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Outlook Calendar",
+      "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+      "version": "0.1.9",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d?search=a",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Interactive Brokers (IBKR)",
+      "id": "plugin_asdk_app_69bc11db874881918718abaca20b68ce",
+      "version": "8.0.0",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69bc11db874881918718abaca20b68ce?search=a",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Fitness AI Connector",
+      "id": "plugin_asdk_app_69beacb8780c81919104bb111b56346b",
+      "version": "2.0.0",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69beacb8780c81919104bb111b56346b?search=a",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Shopify",
+      "id": "plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698",
+      "version": "4.1.4",
+      "checked_on": "2026-12-22",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698?search=a",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Booking.com",
+      "id": "plugin_asdk_app_69272cb413a081919685ec3c88d1744e",
+      "version": "5.1.0",
+      "checked_on": "2026-12-23",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69272cb413a081919685ec3c88d1744e?search=a",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Scite",
+      "id": "plugin_asdk_app_6952b3a3f1e881918951582d59483c78",
+      "version": "2.1.0",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6952b3a3f1e881918951582d59483c78?locale=id-ID",
+      "identity_status": "exact_roster_fixed_id"
+    },
+    {
+      "name": "Consensus",
+      "id": "plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4",
+      "version": "5.0.1",
+      "checked_on": "2026-12-24",
+      "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4",
+      "identity_status": "exact_roster_fixed_id"
+    }
+  ],
+  "japanese_examples": [
+    {
+      "query": "既存の画像をレイヤーに分けて文字だけ直したい",
+      "expected": [
+        "Canva"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Canva",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "query": "画像レイヤー分離",
+      "expected": [
+        "Canva",
+        "Runway"
+      ],
+      "count": 2,
+      "top": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "score": 0
+        },
+        {
+          "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+          "name": "Runway",
+          "score": 0
+        }
+      ],
+      "found": [
+        {
+          "name": "Canva",
+          "rank": 1
+        },
+        {
+          "name": "Runway",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "query": "撮った動画から雑音を消して字幕をつけたい",
+      "expected": [
+        "Descript"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "name": "Descript",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+          "name": "HeyGen",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+          "name": "Higgsfield",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+          "name": "Runway",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Descript",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "query": "雑音軽減",
+      "expected": [
+        "Descript"
+      ],
+      "count": 1,
+      "top": [
+        {
+          "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "name": "Descript",
+          "score": 0
+        }
+      ],
+      "found": [
+        {
+          "name": "Descript",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "query": "動画の口の動きに合わせて吹き替えたい",
+      "expected": [
+        "HeyGen"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "name": "Descript",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+          "name": "HeyGen",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+          "name": "Higgsfield",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+          "name": "Runway",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "HeyGen",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "query": "口の動き同期",
+      "expected": [
+        "HeyGen"
+      ],
+      "count": 1,
+      "top": [
+        {
+          "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+          "name": "HeyGen",
+          "score": 0
+        }
+      ],
+      "found": [
+        {
+          "name": "HeyGen",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "query": "文章だけでウェブアプリを試作したい",
+      "expected": [
+        "Lovable",
+        "Base44",
+        "Replit"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Lovable",
+          "rank": 0
+        },
+        {
+          "name": "Base44",
+          "rank": 0
+        },
+        {
+          "name": "Replit",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "query": "アプリ試作",
+      "expected": [
+        "Lovable",
+        "Base44",
+        "Replit"
+      ],
+      "count": 3,
+      "top": [
+        {
+          "id": "plugin_asdk_app_6952514760dc8191ab148f77c5794d46",
+          "name": "Base44",
+          "score": 0
+        },
+        {
+          "id": "plugin_asdk_app_693a0a79ffe48191901173077edcf914",
+          "name": "Lovable",
+          "score": 0
+        },
+        {
+          "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+          "name": "Replit",
+          "score": 0
+        }
+      ],
+      "found": [
+        {
+          "name": "Lovable",
+          "rank": 2
+        },
+        {
+          "name": "Base44",
+          "rank": 1
+        },
+        {
+          "name": "Replit",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "query": "自分のブログ記事を下書きして公開はまだしない",
+      "expected": [
+        "WordPress",
+        "Webflow"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_asdk_app_6a883213fb288191aa91f89a5db31f60",
+          "name": "MagicPath",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_690a90ec05c881918afb6a55dc9bbaa1",
+          "name": "Vercel",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a0783a98c4c8191841404d786d4a4b9",
+          "name": "Webflow",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6947eaa4edd081919561e4ee3a2e5dcc",
+          "name": "Wix",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a2b62fd753c8191bcff02ac79b54c6b",
+          "name": "WordPress",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "WordPress",
+          "rank": 5
+        },
+        {
+          "name": "Webflow",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "query": "会議の決定事項と次の対応を探したい",
+      "expected": [
+        "Gmail",
+        "Granola",
+        "Fireflies"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Gmail",
+          "rank": 0
+        },
+        {
+          "name": "Granola",
+          "rank": 0
+        },
+        {
+          "name": "Fireflies",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "query": "来週の空いている時間を確認したい",
+      "expected": [
+        "Google Calendar",
+        "Outlook Calendar"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Google Calendar",
+          "rank": 0
+        },
+        {
+          "name": "Outlook Calendar",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "query": "保有銘柄の残高だけを確認したい",
+      "expected": [
+        "Interactive Brokers (IBKR)"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Interactive Brokers (IBKR)",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "query": "睡眠と歩数を週ごとに比べたい",
+      "expected": [
+        "Fitness AI Connector"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Fitness AI Connector",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "query": "注文した商品の売上や在庫を見たい",
+      "expected": [
+        "Shopify"
+      ],
+      "count": 6,
+      "top": [
+        {
+          "id": "plugin_asdk_app_693ca6ce2db08191bb52d66743c65184",
+          "name": "Airtable",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7",
+          "name": "Google Drive",
+          "score": 12
+        },
+        {
+          "id": "Plugin_b823126599908191973c3f6b7592b1c5",
+          "name": "Metabase",
+          "score": 12
+        },
+        {
+          "id": "Plugin_52b7f269362c819190348f32a2f9e7a9",
+          "name": "Microsoft Power BI",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69b2e9aed45c8191b254b207dfcc2bb4",
+          "name": "Mixpanel",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_699caef2d680819188727b0ddbb349dd",
+          "name": "PostHog",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Shopify",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "query": "ホテルと航空券を比べて予約候補を探したい",
+      "expected": [
+        "Booking.com"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+          "name": "Calendly",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "name": "Google Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+          "name": "iCloud Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+          "name": "Outlook Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+          "name": "Tripsy",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Booking.com",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "query": "論文の引用元を確認して根拠を整理したい",
+      "expected": [
+        "Scite",
+        "Consensus"
+      ],
+      "count": 3,
+      "top": [
+        {
+          "id": "plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7",
+          "name": "Google Drive",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69c18c28f1188191bf5b8445c4ab0a2e",
+          "name": "Notion",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6952b3a3f1e881918951582d59483c78",
+          "name": "Scite",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Scite",
+          "rank": 3
+        },
+        {
+          "name": "Consensus",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "query": "漫画を描きたい",
+      "expected": [
+        "Canva"
+      ],
+      "count": 4,
+      "top": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+          "name": "Higgsfield",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a883213fb288191aa91f89a5db31f60",
+          "name": "MagicPath",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+          "name": "Runway",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Canva",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "query": "自作小説を漫画にしてフキダシだけ編集したい",
+      "expected": [],
+      "count": 4,
+      "top": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+          "name": "Higgsfield",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a883213fb288191aa91f89a5db31f60",
+          "name": "MagicPath",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+          "name": "Runway",
+          "score": 12
+        }
+      ],
+      "found": []
+    }
+  ],
+  "multilingual_examples": [
+    {
+      "intent": "layers",
+      "language": "ja",
+      "query": "既存の画像をレイヤーに分けて文字だけ直したい",
+      "expected": [
+        "Canva"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Canva",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "intent": "layers",
+      "language": "en",
+      "query": "I want to separate an image into layers and edit only the text",
+      "expected": [
+        "Canva"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Canva",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "intent": "layers",
+      "language": "eo",
+      "query": "Mi volas disigi bildon en tavolojn kaj redakti nur la tekston",
+      "expected": [
+        "Canva"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Canva",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "intent": "layers",
+      "language": "fr",
+      "query": "Je veux séparer une image en calques et modifier uniquement le texte",
+      "expected": [
+        "Canva"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Canva",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "intent": "layers",
+      "language": "es",
+      "query": "Quiero separar una imagen en capas y editar solo el texto",
+      "expected": [
+        "Canva"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Canva",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "intent": "layers",
+      "language": "de",
+      "query": "Ich möchte ein Bild in Ebenen aufteilen und nur den Text ändern",
+      "expected": [
+        "Canva"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Canva",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "intent": "layers",
+      "language": "pt",
+      "query": "Quero separar uma imagem em camadas e editar apenas o texto",
+      "expected": [
+        "Canva"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Canva",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "intent": "layers",
+      "language": "zh",
+      "query": "我想把现有图片拆成图层，只修改文字",
+      "expected": [
+        "Canva"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Canva",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "intent": "layers",
+      "language": "ko",
+      "query": "기존 이미지를 레이어로 나눠 글자만 수정하고 싶어",
+      "expected": [
+        "Canva"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Canva",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "intent": "noise",
+      "language": "ja",
+      "query": "撮った動画から雑音を消して字幕をつけたい",
+      "expected": [
+        "Descript"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "name": "Descript",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+          "name": "HeyGen",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+          "name": "Higgsfield",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+          "name": "Runway",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Descript",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "intent": "noise",
+      "language": "en",
+      "query": "I want to reduce noise in a recorded video and add subtitles",
+      "expected": [
+        "Descript"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "name": "Descript",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+          "name": "HeyGen",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+          "name": "Higgsfield",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+          "name": "Runway",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Descript",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "intent": "noise",
+      "language": "eo",
+      "query": "Mi volas malpliigi bruon en registrita video kaj aldoni subtitolojn",
+      "expected": [
+        "Descript"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "name": "Descript",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+          "name": "HeyGen",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+          "name": "Higgsfield",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+          "name": "Runway",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Descript",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "intent": "noise",
+      "language": "fr",
+      "query": "Je veux réduire le bruit d'une vidéo enregistrée et ajouter des sous-titres",
+      "expected": [
+        "Descript"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "name": "Descript",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+          "name": "HeyGen",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+          "name": "Higgsfield",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+          "name": "Runway",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Descript",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "intent": "noise",
+      "language": "es",
+      "query": "Quiero reducir el ruido de un vídeo grabado y añadir subtítulos",
+      "expected": [
+        "Descript"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "name": "Descript",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+          "name": "HeyGen",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+          "name": "Higgsfield",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+          "name": "Runway",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Descript",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "intent": "noise",
+      "language": "de",
+      "query": "Ich möchte Rauschen aus einem aufgenommenen Video reduzieren und Untertitel hinzufügen",
+      "expected": [
+        "Descript"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "name": "Descript",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+          "name": "HeyGen",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+          "name": "Higgsfield",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+          "name": "Runway",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Descript",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "intent": "noise",
+      "language": "pt",
+      "query": "Quero reduzir o ruído de um vídeo gravado e adicionar legendas",
+      "expected": [
+        "Descript"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "name": "Descript",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+          "name": "HeyGen",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+          "name": "Higgsfield",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+          "name": "Runway",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Descript",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "intent": "noise",
+      "language": "zh",
+      "query": "我想减少录制视频里的噪音并添加字幕",
+      "expected": [
+        "Descript"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "name": "Descript",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+          "name": "HeyGen",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+          "name": "Higgsfield",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+          "name": "Runway",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Descript",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "intent": "noise",
+      "language": "ko",
+      "query": "촬영한 영상의 잡음을 줄이고 자막을 붙이고 싶어",
+      "expected": [
+        "Descript"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Descript",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "intent": "calendar",
+      "language": "ja",
+      "query": "来週の空いている時間を確認したい",
+      "expected": [
+        "Google Calendar",
+        "Outlook Calendar"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Google Calendar",
+          "rank": 0
+        },
+        {
+          "name": "Outlook Calendar",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "intent": "calendar",
+      "language": "en",
+      "query": "I want to find free time in my calendar next week",
+      "expected": [
+        "Google Calendar",
+        "Outlook Calendar"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+          "name": "Calendly",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "name": "Google Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+          "name": "iCloud Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+          "name": "Outlook Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+          "name": "Tripsy",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Google Calendar",
+          "rank": 2
+        },
+        {
+          "name": "Outlook Calendar",
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "intent": "calendar",
+      "language": "eo",
+      "query": "Mi volas kontroli liberajn horojn en mia kalendaro venontsemajne",
+      "expected": [
+        "Google Calendar",
+        "Outlook Calendar"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+          "name": "Calendly",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "name": "Google Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+          "name": "iCloud Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+          "name": "Outlook Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+          "name": "Tripsy",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Google Calendar",
+          "rank": 2
+        },
+        {
+          "name": "Outlook Calendar",
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "intent": "calendar",
+      "language": "fr",
+      "query": "Je veux vérifier mes disponibilités dans mon agenda la semaine prochaine",
+      "expected": [
+        "Google Calendar",
+        "Outlook Calendar"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Google Calendar",
+          "rank": 0
+        },
+        {
+          "name": "Outlook Calendar",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "intent": "calendar",
+      "language": "es",
+      "query": "Quiero ver los horarios libres de mi calendario la próxima semana",
+      "expected": [
+        "Google Calendar",
+        "Outlook Calendar"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+          "name": "Calendly",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "name": "Google Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+          "name": "iCloud Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+          "name": "Outlook Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+          "name": "Tripsy",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Google Calendar",
+          "rank": 2
+        },
+        {
+          "name": "Outlook Calendar",
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "intent": "calendar",
+      "language": "de",
+      "query": "Ich möchte nächste Woche freie Zeiten in meinem Kalender finden",
+      "expected": [
+        "Google Calendar",
+        "Outlook Calendar"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+          "name": "Calendly",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "name": "Google Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+          "name": "iCloud Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+          "name": "Outlook Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+          "name": "Tripsy",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Google Calendar",
+          "rank": 2
+        },
+        {
+          "name": "Outlook Calendar",
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "intent": "calendar",
+      "language": "pt",
+      "query": "Quero verificar horários livres no calendário na próxima semana",
+      "expected": [
+        "Google Calendar",
+        "Outlook Calendar"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Google Calendar",
+          "rank": 0
+        },
+        {
+          "name": "Outlook Calendar",
+          "rank": 0
+        }
+      ]
+    },
+    {
+      "intent": "calendar",
+      "language": "zh",
+      "query": "我想查下周日历的空闲时间",
+      "expected": [
+        "Google Calendar",
+        "Outlook Calendar"
+      ],
+      "count": 5,
+      "top": [
+        {
+          "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+          "name": "Calendly",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "name": "Google Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+          "name": "iCloud Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+          "name": "Outlook Calendar",
+          "score": 12
+        },
+        {
+          "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+          "name": "Tripsy",
+          "score": 12
+        }
+      ],
+      "found": [
+        {
+          "name": "Google Calendar",
+          "rank": 2
+        },
+        {
+          "name": "Outlook Calendar",
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "intent": "calendar",
+      "language": "ko",
+      "query": "다음 주 캘린더에 비어 있는 시간을 확인하고 싶어",
+      "expected": [
+        "Google Calendar",
+        "Outlook Calendar"
+      ],
+      "count": 0,
+      "top": [],
+      "found": [
+        {
+          "name": "Google Calendar",
+          "rank": 0
+        },
+        {
+          "name": "Outlook Calendar",
+          "rank": 0
+        }
+      ]
+    }
+  ],
+  "findings_ja": [
+    "画像をレイヤーに分けて文字を直す自然文は9言語全て候補なし。『画像レイヤー分離』短語はCanva/Runwayに一致。機能がないのではなく、検索句全体の一致と語彙不足。",
+    "撮影動画の雑音軽減+字幕という複合目的は、8言語で動画の大分類に一致しDescriptは2位、韓国語では0件。幅広い動画ツールの同順位をその機能の保証にしない。",
+    "来週の空き時間は5言語で一般予約・予定・旅行が同順位、4言語（ja/fr/pt/ko）で0件。空き確認と予約成立を区別。",
+    "Webアプリ試作、会議の対応事項、IBKR保有、Garmin週比較、Shopify在庫、Booking.com旅行候補の自然文にも現行の一致漏れあり。",
+    "『漫画を描きたい』は旧goalIndexで4件、『自作小説を漫画にしてフキダシだけ編集したい』も同じ4件。Canvaのレイヤー分離・文字編集の掲載と、完成漫画生成/日本語吹き出し完全編集は別。既存の結果を機能の証明としない。"
+  ],
+  "recommended_next_ja": [
+    "現行108件等の同一性保留や独立候補を表示するのではなく、118のexact_roster_fixed_id内で、保存本文に根拠のある複合目的の語彙と順位を追加する小規模案。",
+    "同義語は9言語個別の語群、複数の必要概念の組合せに限定し、単一の一般語を根拠に別機能を推測しない。JSONに固定ID/元記録/根拠/未確認事項を保存。",
+    "まず画像レイヤー/文字、雑音/字幕、空き時間の3目的×9言語で、自然文・短語・無関連・否定/未確認機能をテスト。旧検索・お気に入り・詳細導線の回帰も別途必要。",
+    "検索結果の順位改善と機能実動作の保証は別。OSブラウザ環境がないため見た目/実操作は未検証。"
+  ]
+}
