@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "audit": 802,
+  "checked_at_jst": "2027-01-02T15:11:06.499+09:00",
+  "research_parent": "6ca7f801c8289e96ee78d7bc8ca2e1b5d0ef29c0",
+  "scope": "独立観測試訳の分野別品質サンプル開始。金融情報用途と取引、価格鮮度、権限、個人情報・保持の境界を既存出典と9言語で照合。候補表示・統合・旧ID結合なし。",
+  "sample_selection": "公開名URL観測のfinance 5行（#0600）を最初に選定。高リスクな機能・費用・データ境界を重点化。全3,714件のネイティブ検証を意味しない。",
+  "stage": {
+    "path": "inventory/atlas_translation/staged_current_observation_0600_2027-01-01.json",
+    "sha": "925a8763f278b6f33646d0762405b8bbfccd9a4c",
+    "batch": 600
+  },
+  "counts": {
+    "reviewed_independent_rows": 5,
+    "cumulative_reviewed_independent_rows": 5,
+    "locale_records_reviewed": 45,
+    "new_body_reads": 0,
+    "new_translations": 0,
+    "proposed_changed_rows": 3,
+    "proposed_fields": 14,
+    "applied_fields": 0
+  },
+  "records": [
+    {
+      "key": "https://chatgpt.com/plugins/coinmarketcap",
+      "name": "CoinMarketCap",
+      "position": 1216,
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "source_refs": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2156_2026-12-24.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/coinmarketcap",
+          "version": "2.0.10",
+          "sha": "71afb1217a6603cae5f078602d70d851ac22b258"
+        },
+        {
+          "path": "inventory/plugin_details/coinmarketcap_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.0.10",
+          "provider": "CoinMarketCap Mgmt Ltd",
+          "sha": "48106f2b9e016f80465d9ce7c2a81bef67083766"
+        }
+      ],
+      "locales": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "findings_ja": "読取専用・鮮度・一般AI方針とMCPを区別。資金調達率と具体的加重平均表現を補足。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/coingecko",
+      "name": "Coingecko",
+      "position": 1217,
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "source_refs": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2156_2026-12-24.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-24",
+          "observed_source_url": "https://chatgpt.com/plugins/coingecko",
+          "version": "2.1.1",
+          "sha": "71afb1217a6603cae5f078602d70d851ac22b258"
+        },
+        {
+          "path": "inventory/plugin_details/coingecko_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "2.1.1",
+          "provider": "Gecko Labs PTE LTD",
+          "sha": "6849739d6f89213307a69239a5b04bf70a0d6227"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2503_2026-12-27.json",
+          "roster_id": "atlas-pdf-coingecko",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27",
+          "sha": "45a086ea0ad341bc5dd3fde3d3febe02e8353e99"
+        }
+      ],
+      "locales": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "findings_ja": "4銘柄比較、スワップリンクと売買非記載、21歳未満一般方針とMCP適用未確認を保持。重大差なし。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/webull",
+      "name": "Webull",
+      "position": 1218,
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "source_refs": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_879_2026-12-15.json",
+          "index": 3,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/webull?locale=id-ID&search=a",
+          "version": "1.2.3",
+          "sha": "d14845d972545e82b9900aa91b606409a8959514"
+        },
+        {
+          "path": "inventory/plugin_details/webull_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.2.3",
+          "provider": "Webull",
+          "sha": "5e326d072aba649e19e1c4b5e7fedecba46d300a"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2516_2026-12-27.json",
+          "roster_id": "atlas-pdf-webull",
+          "scope": "quality_triage_existing_evidence_no_new_body_reread",
+          "checked_on": "2026-12-27",
+          "sha": "ae4668b7cbdfdea3a639f13afc47931f36ff70ee"
+        }
+      ],
+      "locales": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "findings_ja": "OAuth・市場/口座/注文・重要操作確認の区別と実売買未確認を保持。中国語で銘柄コードを明示、韓国語の運用表現を調整。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/stocktwits",
+      "name": "Stocktwits",
+      "position": 1220,
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "source_refs": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_842_2026-12-15.json",
+          "index": 1,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/stocktwits?search=a&locale=id-ID",
+          "version": "1.0.0",
+          "sha": "e6c6fe93d0a0aa1a31715f82c3b717d4702f1d79"
+        },
+        {
+          "path": "inventory/plugin_details/stocktwits_2026-12-07.json",
+          "scope": "same_slug_version_provider_prior_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "Stocktwits",
+          "sha": "982f6f2610994221fe6adb15a68d8b2b5e26b04a"
+        }
+      ],
+      "locales": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "findings_ja": "コミュニティ反応と公式開示・売買を区別、投稿や通知未確認を保持。重大差なし。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/tipranks",
+      "name": "TipRanks",
+      "position": 1223,
+      "identity_status": "public_slug_body_observation_only_current_fixed_id_and_historical_identity_unverified",
+      "source_refs": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_858_2026-12-15.json",
+          "index": 4,
+          "scope": "public_slug_url_body_no_fixed_id_confirmation",
+          "checked_on": "2026-12-15",
+          "observed_source_url": "https://chatgpt.com/plugins/tipranks?locale=id-ID&search=a",
+          "version": "2.0.0",
+          "sha": "eff8062972c5917205d57065d9e58e8e72f1e1f6"
+        },
+        {
+          "path": "inventory/plugin_details/tipranks_2026-12-07.json",
+          "scope": "prior_same_slug_provider_different_version_not_current_or_historical_identity_proof",
+          "checked_on": "2026-12-07",
+          "version": "1.0.0",
+          "provider": "TipRanks Ltd.",
+          "source_url": "https://chatgpt.com/plugins/tipranks",
+          "sha": "d859f549fc944cba60069e85d17090b5ef8d633f"
+        }
+      ],
+      "locales": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "findings_ja": "相場遅延、規約速度・月枠、ログ保持120/90/30日、外部相場照会ID非紐付けを維持。エスペラントの更新トークン等の表現を具体化。"
+    }
+  ],
+  "proposed_changes": [
+    {
+      "key": "https://chatgpt.com/plugins/coinmarketcap",
+      "name": "CoinMarketCap",
+      "position": 1216,
+      "locale": "ja",
+      "field": "description",
+      "before": "暗号資産価格（出来高加重平均）、24時間/7日変動、時価総額・希薄化後評価・出来高、指数・構成比、先物関連・保有集中・市場テーマ、日報、プロジェクト資料、ニュース/イベントを参照。",
+      "after": "暗号資産価格（出来高加重平均）、24時間/7日変動、時価総額・希薄化後評価・出来高、指数・構成比、先物関連・保有集中・市場テーマ、日報、プロジェクト資料、ニュース/イベントを参照。先物関連には資金調達率も旧同版詳細に記録。",
+      "reason_ja": "同版旧詳細にある資金調達率を具体化。取引は行わない。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/coinmarketcap",
+      "name": "CoinMarketCap",
+      "position": 1216,
+      "locale": "en",
+      "field": "description",
+      "before": "Reads crypto volume-weighted prices, 24h/7d changes, market cap/diluted valuation/volume, indices/dominance, futures-related and concentration/theme metrics, daily reports, project materials/news/events.",
+      "after": "Reads crypto volume-weighted prices, 24h/7d changes, market cap/diluted valuation/volume, indices/dominance, futures-related and concentration/theme metrics, daily reports, project materials/news/events. Earlier same-version details also list funding rates among futures metrics.",
+      "reason_ja": "同版旧詳細にある資金調達率を具体化。取引は行わない。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/coinmarketcap",
+      "name": "CoinMarketCap",
+      "position": 1216,
+      "locale": "eo",
+      "field": "description",
+      "before": "Legas kriptajn laŭvolumajn pezaverĝajn prezojn, 24h/7t ŝanĝojn, merkatvaloron/diluitan takson/volumon, indeksojn/dominadon, futuraĵajn kaj koncentriĝajn/temajn mezurojn, tagraportojn, projektmaterialojn/novaĵojn/eventojn.",
+      "after": "Legas kriptajn laŭvolumajn pezaverĝajn prezojn, 24h/7t ŝanĝojn, merkatvaloron/diluitan takson/volumon, indeksojn/dominadon, futuraĵajn kaj koncentriĝajn/temajn mezurojn, tagraportojn, projektmaterialojn/novaĵojn/eventojn. La pli fruaj samversiaj detaloj ankaŭ listigas financadkurzojn inter futuraĵaj indikiloj.",
+      "reason_ja": "同版旧詳細にある資金調達率を具体化。取引は行わない。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/coinmarketcap",
+      "name": "CoinMarketCap",
+      "position": 1216,
+      "locale": "fr",
+      "field": "description",
+      "before": "Consulte prix crypto pondérés volume, variations24h/7j, capitalisation/valorisation diluée/volume, indices/dominance, indicateurs dérivés/concentration/thèmes, rapports quotidiens, projets/news/événements.",
+      "after": "Consulte prix crypto pondérés volume, variations24h/7j, capitalisation/valorisation diluée/volume, indices/dominance, indicateurs dérivés/concentration/thèmes, rapports quotidiens, projets/news/événements. La fiche antérieure de même version mentionne également les taux de financement parmi les indicateurs de contrats à terme.",
+      "reason_ja": "同版旧詳細にある資金調達率を具体化。取引は行わない。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/coinmarketcap",
+      "name": "CoinMarketCap",
+      "position": 1216,
+      "locale": "es",
+      "field": "description",
+      "before": "Consulta precios cripto ponderados volumen, cambios24h/7d, capitalización/valor diluido/volumen, índices/dominancia, métricas futuros/concentración/temas, reportes diarios, proyectos/noticias/eventos.",
+      "after": "Consulta precios cripto ponderados volumen, cambios24h/7d, capitalización/valor diluido/volumen, índices/dominancia, métricas futuros/concentración/temas, reportes diarios, proyectos/noticias/eventos. La ficha anterior de la misma versión también menciona tasas de financiación entre las métricas de futuros.",
+      "reason_ja": "同版旧詳細にある資金調達率を具体化。取引は行わない。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/coinmarketcap",
+      "name": "CoinMarketCap",
+      "position": 1216,
+      "locale": "pt",
+      "field": "description",
+      "before": "Consulta preços cripto ponderados por volume, mudanças24h/7d, capitalização/valor diluído/volume, índices/dominância, métricas futuros/concentração/temas, relatórios diários, projetos/notícias/eventos.",
+      "after": "Consulta preços cripto ponderados por volume, mudanças24h/7d, capitalização/valor diluído/volume, índices/dominância, métricas futuros/concentração/temas, relatórios diários, projetos/notícias/eventos. A ficha anterior da mesma versão também menciona taxas de financiamento entre as métricas de futuros.",
+      "reason_ja": "同版旧詳細にある資金調達率を具体化。取引は行わない。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/coinmarketcap",
+      "name": "CoinMarketCap",
+      "position": 1216,
+      "locale": "zh",
+      "field": "description",
+      "before": "读取加密资产成交量加权价格、24小时/7日变化、市值/稀释估值/成交量、指数占比、期货相关/持仓集中/主题指标、日报、项目资料新闻事件。",
+      "after": "读取加密资产成交量加权价格、24小时/7日变化、市值/稀释估值/成交量、指数占比、期货相关/持仓集中/主题指标、日报、项目资料新闻事件。较早同版详情还列出期货相关资金费率。",
+      "reason_ja": "同版旧詳細にある資金調達率を具体化。取引は行わない。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/coinmarketcap",
+      "name": "CoinMarketCap",
+      "position": 1216,
+      "locale": "ko",
+      "field": "description",
+      "before": "암호자산 거래량 가중 평균 가격, 24시간/7일 변화, 시총·희석 평가·거래량, 지수/비중, 선물 관련/보유 집중/시장 테마, 일보·프로젝트 자료·뉴스/이벤트 조회.",
+      "after": "암호자산 거래량 가중 평균 가격, 24시간/7일 변화, 시총·희석 평가·거래량, 지수/비중, 선물 관련/보유 집중/시장 테마, 일보·프로젝트 자료·뉴스/이벤트 조회. 이전 동일 버전 상세에는 선물 관련 펀딩 비율도 있다.",
+      "reason_ja": "同版旧詳細にある資金調達率を具体化。取引は行わない。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/coinmarketcap",
+      "name": "CoinMarketCap",
+      "position": 1216,
+      "locale": "eo",
+      "field": "conditions",
+      "before": "Nurlega esploro, neniu komerca efektivigo. Kovro, periodoj kaj freŝeco varias laŭ ilo; specifa prezo/API-kontrakto/regiono nekonfirmitaj.",
+      "after": "Nurlega merkata esploro, sen efektivigo de komercoj. Kovro, periodoj kaj freŝeco varias laŭ ilo; specifa prezo, API-kontrakto kaj regiono nekonfirmitaj.",
+      "reason_ja": "「売買実行なし」を商業活動一般の禁止と混同しない。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/coinmarketcap",
+      "name": "CoinMarketCap",
+      "position": 1216,
+      "locale": "de",
+      "field": "description",
+      "before": "Liest volumenbasierte Krypto-Preise, 24h/7T-Änderung, Marktkapitalisierung/verwässerte Bewertung/Volumen, Indizes/Dominanz, Futures-/Konzentrations-/Themenwerte, Tagesberichte, Projektmaterial/News/Ereignisse.",
+      "after": "Liest volumengewichtete Krypto-Preise, 24h/7T-Änderung, Marktkapitalisierung/verwässerte Bewertung/Volumen, Indizes/Dominanz, Futures-/Konzentrations-/Themenwerte, Tagesberichte, Projektmaterial/News/Ereignisse. Frühere Details derselben Version nennen auch Funding-Raten unter Futures-Kennzahlen.",
+      "reason_ja": "出来高加重を明確化。上記同版補足も維持。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/webull",
+      "name": "Webull",
+      "position": 1218,
+      "locale": "zh",
+      "field": "description",
+      "before": "卡片描述代码市场研究、关联账户余额持仓及支持的订单相关操作。",
+      "after": "卡片描述证券代码及市场研究、关联账户余额和持仓及支持的订单相关操作。",
+      "reason_ja": "銘柄コードをプログラムコードと混同しない。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/webull",
+      "name": "Webull",
+      "position": 1218,
+      "locale": "zh",
+      "field": "aliases",
+      "before": "代码研究、市场信息、余额查看、持仓信息",
+      "after": "证券代码研究、市场信息、账户余额查看、持仓信息",
+      "reason_ja": "銘柄検索の意図を明確化。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/webull",
+      "name": "Webull",
+      "position": 1218,
+      "locale": "ko",
+      "field": "description",
+      "before": "종목·시장 조사, 연결 계좌 잔액/보유·지원 주문 관련 조작을 설명한 카드.",
+      "after": "종목·시장 조사, 연결 계좌 잔액·보유 정보 및 지원되는 주문 관련 작업을 설명한다.",
+      "reason_ja": "操作を自然な韓国語に調整、実行範囲は未確認。"
+    },
+    {
+      "key": "https://chatgpt.com/plugins/tipranks",
+      "name": "TipRanks",
+      "position": 1223,
+      "locale": "eo",
+      "field": "data",
+      "before": "Dediĉita politiko ĝenerale ne stokas argumentojn krom erara nevalida valoro citita. Uzprotokoloj120t, aŭtentikigo ktp90t, refreŝsignoj ordinare30t. Ekstermerkataj petoj ne ligitaj al uzant-ID laŭ politiko. Gastiganta kunhavigo aparta.",
+      "after": "Dediĉita politiko ĝenerale ne konservas argumentojn, krom nevalidaj valoroj cititaj en erarmesaĝoj. Uzprotokoloj 120 tagoj, aŭtentikigaj kaj similaj protokoloj 90 tagoj, refreŝigaj ĵetonoj ordinare 30 tagoj. Eksteraj merkatdatumaj petoj ne estas ligitaj al uzantidentigilo laŭ la politiko. Kundivido fare de la gastiganto estas aparta.",
+      "reason_ja": "更新トークンと認証ログ、外部相場照会の非紐付けを自然な語で区別。"
+    }
+  ],
+  "notes_ja": [
+    "旧ステージ・既存ペイロード索引・候補IDは不変。修正案は別の監査記録で追跡し、今後の再利用時に根拠とともに適用を検討する。",
+    "出典確認済みの保存資料との比較であり、現行価格・機能・外部取引・ネイティブ品質の確認ではない。"
+  ],
+  "next": "固定ID候補のうち金融・健康・外部書込み等の高リスク項目を抽出し、9言語で同様に監査。"
+}
