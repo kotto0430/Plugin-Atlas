@@ -4,15 +4,15 @@ const root=path.resolve(__dirname,'../..'),read=file=>fs.readFileSync(path.join(
 const html=read('index.html').toString(),source=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)][0][1],loaderSrc=read('data/atlas-research-loader.js').toString(),canonicalSrc=read('data/atlas-research-localized.js').toString();
 const dir='data/atlas-research-shards/',manifest=JSON.parse(read(dir+'manifest.json')),first=manifest.record_ids[0],second=manifest.record_ids[1],group=manifest.id_to_group[first];
 const canon={};vm.runInNewContext(canonicalSrc,canon);const canonical=JSON.parse(JSON.stringify(canon.atlasResearchV1));
-function init({override,language='ja',fileMode=false}={}){
+function init({override,language='ja',fileMode=false,clipboard,execCopy=()=>false}={}){
  const els=new Map();let doc,ctx;
  class E{constructor(){this.value='';this.children=[];this.attrs={};this.dataset={};this.style={};this.options=[{},{}];this.isConnected=true;const s=new Set;this.classList={add:x=>s.add(x),remove:x=>s.delete(x),contains:x=>s.has(x),toggle:(x,v)=>{if(v===undefined)v=!s.has(x);v?s.add(x):s.delete(x);return v}}}
- replaceChildren(){for(const child of this.children)child.detach();this.children=[]}detach(){this.isConnected=false;if(doc.activeElement===this)doc.activeElement=doc.body;for(const child of this.children)child.detach()}append(...x){this.children.push(...x)}setAttribute(k,v){this.attrs[k]=v}getAttribute(k){return this.attrs[k]}removeAttribute(k){delete this.attrs[k]}scrollIntoView(){}focus(){doc.activeElement=this}remove(){this.detach()}}
+ replaceChildren(){for(const child of this.children)child.detach();this.children=[]}detach(){this.isConnected=false;if(doc.activeElement===this)doc.activeElement=doc.body;for(const child of this.children)child.detach()}append(...x){this.children.push(...x)}setAttribute(k,v){this.attrs[k]=v}getAttribute(k){return this.attrs[k]}removeAttribute(k){delete this.attrs[k]}scrollIntoView(){}focus(){doc.activeElement=this}select(){this.focus()}remove(){this.detach()}}
  const get=id=>{if(!els.has(id))els.set(id,new E);return els.get(id)},starter=['comic','mail','used'].map(k=>{const e=new E;e.dataset.starter=k;return e});
- const requests=[],opened=[],stored=new Map([['pluginAtlasLang_v1',language]]);
- doc={getElementById:get,createElement:()=>new E,querySelector:x=>starter.find(e=>x.includes(e.dataset.starter)),querySelectorAll:()=>starter,documentElement:{},body:new E,head:{append(script){requests.push(script.src);setImmediate(()=>{vm.runInContext(canonicalSrc,ctx);script.onload()})}},activeElement:null,addEventListener(){}};
- ctx=vm.createContext({location:{protocol:fileMode?'file:':'https:'},window:{open:(...args)=>opened.push(args)},document:doc,localStorage:{getItem:k=>stored.get(k)||null,setItem:(k,v)=>stored.set(k,v)},navigator:{languages:[language]},URL,TextEncoder,TextDecoder,crypto:webcrypto,setTimeout,clearTimeout,fetch:async(file,opt)=>{requests.push(file);const response=await override?.(file,opt);return response??new Response(read(file))},console});
- vm.runInContext(loaderSrc,ctx);vm.runInContext(source,ctx);return {get,requests,opened,stored,active:()=>doc.activeElement,run:s=>vm.runInContext(s,ctx)};
+ const requests=[],opened=[],copyAttempts=[],listeners=new Map(),stored=new Map([['pluginAtlasLang_v1',language]]);
+ doc={getElementById:get,createElement:()=>new E,querySelector:x=>starter.find(e=>x.includes(e.dataset.starter)),querySelectorAll:()=>starter,documentElement:{},body:new E,head:{append(script){requests.push(script.src);setImmediate(()=>{vm.runInContext(canonicalSrc,ctx);script.onload()})}},activeElement:null,addEventListener(type,fn){listeners.set(type,fn)},execCommand(command){copyAttempts.push({command,text:doc.activeElement?.value});return execCopy(command)}};
+ ctx=vm.createContext({location:{protocol:fileMode?'file:':'https:'},window:{open:(...args)=>opened.push(args)},document:doc,localStorage:{getItem:k=>stored.get(k)||null,setItem:(k,v)=>stored.set(k,v)},navigator:{languages:[language],clipboard},URL,TextEncoder,TextDecoder,crypto:webcrypto,setTimeout,clearTimeout,fetch:async(file,opt)=>{requests.push(file);const response=await override?.(file,opt);return response??new Response(read(file))},console});
+ vm.runInContext(loaderSrc,ctx);vm.runInContext(source,ctx);return {get,requests,opened,stored,copyAttempts,keyDown:e=>listeners.get('keydown')?.(e),active:()=>doc.activeElement,run:s=>vm.runInContext(s,ctx)};
 }
 const wait=async(predicate,message)=>{for(let n=0;n<200;n++){if(predicate())return;await new Promise(r=>setTimeout(r,5))}throw Error(message||'not settled')};
 const names=a=>Array.from(a.run('visible().map(p=>p.name)'));
@@ -84,6 +84,27 @@ const gate=new Promise(r=>{release=r});
  assert.equal(e.run('capture'),null);assert(e.get('researchExportMessage').textContent.includes('失敗'));assert.equal(e.get('download').disabled,false);
  exportFail=false;await e.get('download').onclick();assert.equal(e.run('JSON.stringify(capture.data.researchDetails)'),JSON.stringify(canonical));
  const d=init({fileMode:true});await wait(()=>settled(d));assert.deepEqual(d.requests,['data/atlas-research-localized.js']);assert(query(d,'リンク獲得').includes('Ahrefs'));open(d,first);assert(detailText(d).includes(canonical.records[first].locales.ja.description));
+
+
+ // Copy the chosen Japanese example, distinguish real success and fallback failure, restore focus.
+ assert(/id="copyStatus"[^>]*role="status"[^>]*aria-live="polite"[^>]*aria-atomic="true"/.test(html));
+ const writes=[];let reject=false,legacyResult=false,throwLegacy=false,holdCopy=null;
+ const cp=init({clipboard:{writeText:async text=>{writes.push(text);if(holdCopy)return holdCopy;if(reject)throw Error('denied')}},execCopy:()=>{if(throwLegacy)throw Error('denied');return legacyResult}});
+ await wait(()=>settled(cp));query(cp,'Gmail');
+ const gmailCard=cp.get('cards').children.find(c=>c.children[0].children[1].children[0].textContent==='Gmail'),openGmail=gmailCard.children[1].children[1],copy=cp.get('copy'),status=cp.get('copyStatus');
+ openGmail.focus();openGmail.onclick();assert.equal(cp.active(),cp.get('dialogClose'));
+ const promptButton=cp.get('exampleList').children[0];assert(promptButton);promptButton.onclick();
+ const example=cp.get('dialogPrompt').textContent,buttonLabel=copy.textContent;assert(example.includes('件名'));
+ copy.focus();await copy.onclick();assert.equal(writes.at(-1),example);assert.equal(status.textContent,cp.run('copyLabels.ja[0]'));assert.equal(copy.textContent,buttonLabel);assert.equal(cp.active(),copy);
+ reject=true;legacyResult=true;await copy.onclick();assert.deepEqual(cp.copyAttempts.at(-1),{command:'copy',text:example});assert.equal(status.textContent,cp.run('copyLabels.ja[0]'));assert.equal(cp.active(),copy);
+ legacyResult=false;await copy.onclick();assert.equal(status.textContent,cp.run('copyLabels.ja[1]'));assert.equal(copy.textContent,buttonLabel);assert.equal(cp.active(),copy);
+ throwLegacy=true;await copy.onclick();assert.equal(status.textContent,cp.run('copyLabels.ja[1]'));assert.equal(cp.active(),copy);throwLegacy=false;
+ let releaseCopy;holdCopy=new Promise((_,rejectCopy)=>{releaseCopy=rejectCopy});const oldCopy=copy.onclick(),beforeFallback=cp.copyAttempts.length;
+ cp.get('exampleList').children[1].onclick();assert.equal(status.textContent,'');releaseCopy(Error('denied'));await oldCopy;assert.equal(cp.copyAttempts.length,beforeFallback);assert.equal(status.textContent,'');holdCopy=null;
+ for(const lang of manifest.languages){setLang(cp,lang);assert.equal(status.textContent,'');await copy.onclick();assert.equal(status.textContent,cp.run('copyLabels[language][1]'));assert.equal(copy.textContent,cp.run("t('copy')"))}
+ setLang(cp,'ja');let resolveCopy;holdCopy=new Promise(r=>{resolveCopy=r});const pending=copy.onclick();let prevented=false;cp.keyDown({key:'Escape',preventDefault(){prevented=true}});assert(prevented);assert.equal(cp.active().dataset.atlasFocus,openGmail.dataset.atlasFocus);resolveCopy();await pending;assert.equal(status.textContent,'');holdCopy=null;
+ const unavailable=init({execCopy:()=>false});await wait(()=>settled(unavailable));open(unavailable,first);await unavailable.get('copy').onclick();assert.equal(unavailable.get('copyStatus').textContent,unavailable.run('copyLabels.ja[1]'));
+ console.log(JSON.stringify({copyExactJapaneseExample:true,stableLabel:true,clipboardSuccess:true,legacyTrueSuccess:true,legacyFalseFailure:true,legacyThrowFailure:true,clipboardUnavailableFailure:true,staleExampleRejected:true,staleClosedDialogIgnored:true,nineLocaleCopyStatus:true,focusRestored:true,escapeRestoresOpener:true,realClipboard:false,realScreenReader:false}));
 
  // Persistent result announcement: delayed fallback, stale results, true zero, IME, and partial failure.
  assert(/id="searchCompletionStatus"[^>]*role="status"[^>]*aria-live="polite"[^>]*aria-atomic="true"/.test(html));
