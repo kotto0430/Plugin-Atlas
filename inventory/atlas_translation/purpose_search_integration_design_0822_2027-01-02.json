@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "audit": 822,
+  "checked_at_jst": "2027-01-02T18:31:36.057+09:00",
+  "research_parent": "1e29994aa2abef861fa09a6ecfccda0981a577e8",
+  "scope": "検索試作を現行分割ロードに安全に組み込む設計検討。サイトや現行検索は未変更。",
+  "source": {
+    "index_html": {
+      "path": "index.html",
+      "sha": "6e693b0fcba147ba7cc6c4987aba91cfd373cb11"
+    },
+    "canonical": {
+      "path": "data/atlas-research-localized.js",
+      "sha": "0c661cd819823cb6d1cb2e805ca2a2c458fbfacb"
+    },
+    "manifest": {
+      "path": "data/atlas-research-shards/manifest.json",
+      "sha": "99ce7b152fe36dfa93037999be4dddd60cb84664",
+      "canonical_sha256": "c7209e9e442afc4dbcf7e02a34be29057f5e05abfa8787b3b43fe945fc9592e5"
+    },
+    "prototype": {
+      "path": "inventory/atlas_translation/purpose_search_holdout_0821_2027-01-02.json",
+      "sha": "22bb3401c0a82ecb47b223ab36dc3c82acfba131"
+    }
+  },
+  "verified_local_scratch_file_hashes": true,
+  "findings_ja": [
+    "現行検索は研究別名のみを選択言語索引から読み込む。詳細・版・提供元は個別詳細シャードにあり、検索時に全詳細を読み込まない設計。",
+    "現行ローダーは共有manifestをページ内で固定し、各ファイルSHA256/バイト長/構造を確認する。検索中に追加詳細要求を発生させない。",
+    "ブラウザ確認は今回も失敗。クラウド実行機にローカルChromium本体はなく、クラウドブラウザによるfile: URLのアクセスはポリシーで拒否。外部公開や制限迂回なし。Nodeの既存模擬DOMテストは利用可能。"
+  ],
+  "design_options": [
+    {
+      "id": "embedded_rules",
+      "merit_ja": "小規模試作なら約8.6千文字のルールをHTML内で保持、追加ネット要求なし。現行manifestのcanonical_sha256と一致かつ選択索引ロード済みの時だけ適用。",
+      "risk_ja": "全9言語語彙が初期HTMLに載る。キャッシュ旧HTMLと新研究manifestの不一致で安全に無効化。更新毎の再生成必要。オフラインは版/名前だけでなく同じ根拠データを検証する方法が必要。",
+      "decision": "scratch_test_only"
+    },
+    {
+      "id": "selected_locale_index",
+      "merit_ja": "目的語彙を各言語alias indexに含める。選択言語だけ取得し、manifestの既存ハッシュ検証・ページ固定で整合。",
+      "risk_ja": "builder/loaderのスキーマ・旧索引互換・offline exportと完全復元の設計が必要。ユーザー承認の軽量化を維持。",
+      "decision": "preferred_if_scaled"
+    },
+    {
+      "id": "loading_all_details",
+      "merit_ja": "各詳細版を検索時確認できる。",
+      "risk_ja": "初期ロード拡大、読み込みエラー・競合、以前の軽量化要件を壊す。",
+      "decision": "rejected"
+    }
+  ],
+  "guard_ja": [
+    "現在の118確定IDだけ対象、候補・旧名簿ID・お気に入りは変更しない。",
+    "manifestの同一canonical指紋、選択索引のロード成功、対象固定IDがmanifest/索引/名簿と一致していること。旧HTML古い規則と新manifestで一致しなければ従前検索に戻る。",
+    "ユーザーの入力に対してルールの追加候補/順位だけを変更し、会話/他サイト/アプリに送信しない。原検索、検索語、既存お気に入り、全件表示、カテゴリ、詳細の遷移を保持。",
+    "語彙一致は機能の候補、完遂保証ではない。否定/保証要求/別操作に対する保守的フォールバックの取りこぼしを表示しない。実際の意図の理解と断定しない。"
+  ],
+  "test_plan_ja": [
+    "scratchで小規模埋込み方式を再現、27自然文、27言い換え、27否定、54追加試験、16名前/短語/漫画制約と6異常ID条件を回帰。既存の肯定/否定/混合条件3件の漏れを明記。",
+    "検索索引未ロード・失敗・旧manifest・version不一致・未知ID・誤言語・未確認候補では追加優遇しない。再試行後のみ有効。",
+    "既存UI mockの全件数・お気に入り・言語切替・遅延応答・URL/コピー・詳細・エクスポート・ローダー/シャード全検査。実ブラウザにアクセスが復帰したら画面表示・キーボード・読み上げを別試験。"
+  ],
+  "next": "専用ブランチへの反映前にscratchで検索試作を稼働させ、現行ローダーと検索・詳細・お気に入りの回帰結果を記録する。"
+}
