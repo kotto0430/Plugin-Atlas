@@ -1,0 +1,1165 @@
+{
+  "schema_version": 1,
+  "audit": 815,
+  "checked_at_jst": "2027-01-02T17:20:19.612+09:00",
+  "research_parent": "06a281cb1088de1c025ecf986333a4459f497b71",
+  "scope": "独立訳の数値情報を機械抽出して追加確認候補を作る。意味監査や誤訳確定ではない。",
+  "source_index": {
+    "path": "inventory/atlas_translation/translation_payload_index_0747_2027-01-02.json",
+    "sha": "2e637c4161d23af48cf1658a63d970631f4e8e5a"
+  },
+  "prior_audit": {
+    "path": "inventory/atlas_translation/independent_numeric_triage_0814_2027-01-02.json",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "8ca875bd70a06ad821d2de4d53593af0fb3d2306"
+  },
+  "range": {
+    "from_batch": 301,
+    "to_batch": 450
+  },
+  "method": {
+    "languages": [
+      "ja",
+      "en",
+      "eo",
+      "fr",
+      "es",
+      "de",
+      "pt",
+      "zh",
+      "ko"
+    ],
+    "fields": [
+      "description",
+      "conditions",
+      "data"
+    ],
+    "numeric_extraction": "NFKC, comma/dot thousands heuristic, decimals, >=10 or decimal tokens, fallback raw digit runs and separated decimal components, plus target-only spaced thousands and Esperanto digit+mil and Korean digit+천",
+    "signal": "Numbers parsed in both Japanese and English but absent from normalized or raw digit runs/alternative thousands of another language in same field",
+    "limitations": [
+      "単位、文脈、日付・版数、数詞表現、桁単位の置換、記号や構文の差による偽陽性・偽陰性あり。日付を別表記する場合や小数構成数字が別に出現する場合に検出漏れの可能性。",
+      "日本語と英語の両方が誤っている場合、単位や否定の差、別の数値の混入は検出できない。",
+      "点数は候補の優先順位であって誤訳数ではない。元資料を読むまでは修正しない。"
+    ]
+  },
+  "counts": {
+    "stages": 150,
+    "positions": 748,
+    "locale_records": 6732,
+    "fields_checked": 20196,
+    "common_numeric_fields": 540,
+    "flagged_positions": 2,
+    "flagged_fields": 2,
+    "missing_numeric_locale_signals": 5,
+    "already_reviewed_flagged_positions": 0,
+    "format_equivalent_positions": 2,
+    "confirmed_numeric_mismatch_positions": 0,
+    "unresolved_flagged_positions": 0,
+    "semantic_clarification_positions": 1,
+    "proposed_fields": 9,
+    "applied_fields": 0
+  },
+  "source_stages": [
+    {
+      "batch": 301,
+      "path": "inventory/atlas_translation/staged_current_observation_0301_2026-12-30.json",
+      "sha": "b426d0c67034bbae1842bdbc73ed3fe24de93d9e",
+      "rows": 5
+    },
+    {
+      "batch": 302,
+      "path": "inventory/atlas_translation/staged_current_observation_0302_2026-12-30.json",
+      "sha": "a232831165794de4d6c4436c89063a876fe1e29e",
+      "rows": 5
+    },
+    {
+      "batch": 303,
+      "path": "inventory/atlas_translation/staged_current_observation_0303_2026-12-30.json",
+      "sha": "c74e1ca2d322db7db799ef6d24cd69332e4d0ea2",
+      "rows": 5
+    },
+    {
+      "batch": 304,
+      "path": "inventory/atlas_translation/staged_current_observation_0304_2026-12-30.json",
+      "sha": "08700feb7fb7f2adf1b7e5df066783ab57f7d073",
+      "rows": 5
+    },
+    {
+      "batch": 305,
+      "path": "inventory/atlas_translation/staged_current_observation_0305_2026-12-30.json",
+      "sha": "5f8fb32260ab7375b3796d4eeb34a41b05fd7034",
+      "rows": 5
+    },
+    {
+      "batch": 306,
+      "path": "inventory/atlas_translation/staged_current_observation_0306_2026-12-30.json",
+      "sha": "2567dd92669b3895ad0a8089fe5c2a4f845bc259",
+      "rows": 5
+    },
+    {
+      "batch": 307,
+      "path": "inventory/atlas_translation/staged_current_observation_0307_2026-12-30.json",
+      "sha": "e161265bd7d7be66fa281c6a303f8aebe0fb5188",
+      "rows": 5
+    },
+    {
+      "batch": 308,
+      "path": "inventory/atlas_translation/staged_current_observation_0308_2026-12-30.json",
+      "sha": "8a0d68dda25f3ee0705417837ebf8f2588deb5fe",
+      "rows": 5
+    },
+    {
+      "batch": 309,
+      "path": "inventory/atlas_translation/staged_current_observation_0309_2026-12-30.json",
+      "sha": "d2ba0b7cb0e8c2c92b7abfabe824760a7b1e1563",
+      "rows": 5
+    },
+    {
+      "batch": 310,
+      "path": "inventory/atlas_translation/staged_current_observation_0310_2026-12-30.json",
+      "sha": "7b96d39900b9668975e863579c32c1b625923b5d",
+      "rows": 5
+    },
+    {
+      "batch": 311,
+      "path": "inventory/atlas_translation/staged_current_observation_0311_2026-12-30.json",
+      "sha": "3165016d6dd5aa0a3271f47f44c2427aa18b874d",
+      "rows": 5
+    },
+    {
+      "batch": 312,
+      "path": "inventory/atlas_translation/staged_current_observation_0312_2026-12-30.json",
+      "sha": "ea14aac70643f9147793c38a2982db03d66bc323",
+      "rows": 5
+    },
+    {
+      "batch": 313,
+      "path": "inventory/atlas_translation/staged_current_observation_0313_2026-12-30.json",
+      "sha": "db5b2bfb2614b1530c737edd9212751d4ba81b3b",
+      "rows": 4
+    },
+    {
+      "batch": 314,
+      "path": "inventory/atlas_translation/staged_current_observation_0314_2026-12-30.json",
+      "sha": "ad2dd0c98cdaa40489e3c9231bc277cb71df5d3e",
+      "rows": 5
+    },
+    {
+      "batch": 315,
+      "path": "inventory/atlas_translation/staged_current_observation_0315_2026-12-30.json",
+      "sha": "e82e7157d0f85603095f200a3e26b4126b8d1051",
+      "rows": 5
+    },
+    {
+      "batch": 316,
+      "path": "inventory/atlas_translation/staged_current_observation_0316_2026-12-30.json",
+      "sha": "39463ec8ef3ed9aeaa197cb487e19e3fac246027",
+      "rows": 5
+    },
+    {
+      "batch": 317,
+      "path": "inventory/atlas_translation/staged_current_observation_0317_2026-12-30.json",
+      "sha": "1a9238333ff22c3b23548b5d6c1d7606f71b29d4",
+      "rows": 5
+    },
+    {
+      "batch": 318,
+      "path": "inventory/atlas_translation/staged_current_observation_0318_2026-12-30.json",
+      "sha": "644045bce0f5f92e6be8a9681c17e72f50989a84",
+      "rows": 5
+    },
+    {
+      "batch": 319,
+      "path": "inventory/atlas_translation/staged_current_observation_0319_2026-12-30.json",
+      "sha": "fd6afdaebe20ffb36f098fc53cbfe5edabb0e446",
+      "rows": 5
+    },
+    {
+      "batch": 320,
+      "path": "inventory/atlas_translation/staged_current_observation_0320_2026-12-30.json",
+      "sha": "2b88b63e6407944424bb01f453d991475328676a",
+      "rows": 4
+    },
+    {
+      "batch": 321,
+      "path": "inventory/atlas_translation/staged_current_observation_0321_2026-12-30.json",
+      "sha": "86cc735d856f2088c4375d6d44584475be659da5",
+      "rows": 5
+    },
+    {
+      "batch": 322,
+      "path": "inventory/atlas_translation/staged_current_observation_0322_2026-12-30.json",
+      "sha": "96f65cdd198ec897b9c2142760b1c45e6cfa4215",
+      "rows": 5
+    },
+    {
+      "batch": 323,
+      "path": "inventory/atlas_translation/staged_current_observation_0323_2026-12-30.json",
+      "sha": "7739828e59c6061412972dbf72db290e86ce38aa",
+      "rows": 5
+    },
+    {
+      "batch": 324,
+      "path": "inventory/atlas_translation/staged_current_observation_0324_2026-12-30.json",
+      "sha": "3d9c7e6241d930336d4fd31801498c9d23e2f2ef",
+      "rows": 5
+    },
+    {
+      "batch": 325,
+      "path": "inventory/atlas_translation/staged_current_observation_0325_2026-12-30.json",
+      "sha": "fbb8683fc3a48bf2f32295b09d8ec2dbea07a408",
+      "rows": 5
+    },
+    {
+      "batch": 326,
+      "path": "inventory/atlas_translation/staged_current_observation_0326_2026-12-30.json",
+      "sha": "ed6c056471773f59e06af4e925e6858668d5fbac",
+      "rows": 5
+    },
+    {
+      "batch": 327,
+      "path": "inventory/atlas_translation/staged_current_observation_0327_2026-12-30.json",
+      "sha": "075c26ebeab45e00778eb0b4179bc1b8a237908a",
+      "rows": 5
+    },
+    {
+      "batch": 328,
+      "path": "inventory/atlas_translation/staged_current_observation_0328_2026-12-30.json",
+      "sha": "0b6693deb3d9b41c779beabd3100a3e10d56e68d",
+      "rows": 5
+    },
+    {
+      "batch": 329,
+      "path": "inventory/atlas_translation/staged_current_observation_0329_2026-12-30.json",
+      "sha": "87cae8f99f4f6d3638e56f08cd3c576f6c7371aa",
+      "rows": 5
+    },
+    {
+      "batch": 330,
+      "path": "inventory/atlas_translation/staged_current_observation_0330_2026-12-30.json",
+      "sha": "2d9035cf4057dd2640137682a3c20d62f493e848",
+      "rows": 5
+    },
+    {
+      "batch": 331,
+      "path": "inventory/atlas_translation/staged_current_observation_0331_2026-12-30.json",
+      "sha": "27e1d9edf3d5c320cbf9de51c9b68384cb91fae2",
+      "rows": 5
+    },
+    {
+      "batch": 332,
+      "path": "inventory/atlas_translation/staged_current_observation_0332_2026-12-30.json",
+      "sha": "00c9e23233c2585b59d3f54fdc081ce757dc57ad",
+      "rows": 5
+    },
+    {
+      "batch": 333,
+      "path": "inventory/atlas_translation/staged_current_observation_0333_2026-12-30.json",
+      "sha": "c32b1ede805d3ba69def8a588445e8792f35c7c8",
+      "rows": 5
+    },
+    {
+      "batch": 334,
+      "path": "inventory/atlas_translation/staged_current_observation_0334_2026-12-30.json",
+      "sha": "eca327c9881fe540d1f724eab908aff4acdb05ee",
+      "rows": 5
+    },
+    {
+      "batch": 335,
+      "path": "inventory/atlas_translation/staged_current_observation_0335_2026-12-30.json",
+      "sha": "a877b118f225bb9219b9a6b54754722d5c75d5e6",
+      "rows": 5
+    },
+    {
+      "batch": 336,
+      "path": "inventory/atlas_translation/staged_current_observation_0336_2026-12-30.json",
+      "sha": "453a27b00a246d2a30ec7dd4fc7785a0a365930f",
+      "rows": 5
+    },
+    {
+      "batch": 337,
+      "path": "inventory/atlas_translation/staged_current_observation_0337_2026-12-30.json",
+      "sha": "39d80b2d51c6c905e315cdfa4736e548e9c70392",
+      "rows": 5
+    },
+    {
+      "batch": 338,
+      "path": "inventory/atlas_translation/staged_current_observation_0338_2026-12-30.json",
+      "sha": "d31fa6dffa44a74f44b6e8e8a5b73694e83e1cab",
+      "rows": 5
+    },
+    {
+      "batch": 339,
+      "path": "inventory/atlas_translation/staged_current_observation_0339_2026-12-30.json",
+      "sha": "55e1ebb567ac3829fd9ac3101a1ca408c634b554",
+      "rows": 5
+    },
+    {
+      "batch": 340,
+      "path": "inventory/atlas_translation/staged_current_observation_0340_2026-12-30.json",
+      "sha": "8723f0fe15008ea181b4fa41a3ebb09486a00961",
+      "rows": 5
+    },
+    {
+      "batch": 341,
+      "path": "inventory/atlas_translation/staged_current_observation_0341_2026-12-30.json",
+      "sha": "477d857196d81b51983d6c449b9a1ec022467b57",
+      "rows": 5
+    },
+    {
+      "batch": 342,
+      "path": "inventory/atlas_translation/staged_current_observation_0342_2026-12-30.json",
+      "sha": "6380230882056d8bfff53c7d94c06c839e8b3817",
+      "rows": 5
+    },
+    {
+      "batch": 343,
+      "path": "inventory/atlas_translation/staged_current_observation_0343_2026-12-30.json",
+      "sha": "a70e501679b7f841731b754a492bc77105eeb49f",
+      "rows": 5
+    },
+    {
+      "batch": 344,
+      "path": "inventory/atlas_translation/staged_current_observation_0344_2026-12-30.json",
+      "sha": "33ff386d3581739563b1e1746721d4c0c1d28971",
+      "rows": 5
+    },
+    {
+      "batch": 345,
+      "path": "inventory/atlas_translation/staged_current_observation_0345_2026-12-30.json",
+      "sha": "8889ef36f0c65a098aa711f1027c7b8298673c55",
+      "rows": 5
+    },
+    {
+      "batch": 346,
+      "path": "inventory/atlas_translation/staged_current_observation_0346_2026-12-30.json",
+      "sha": "e777e5ea5e127c2a29b2b551c4435a516156a7bc",
+      "rows": 5
+    },
+    {
+      "batch": 347,
+      "path": "inventory/atlas_translation/staged_current_observation_0347_2026-12-30.json",
+      "sha": "4567df43ef31f841d76dfa903e935d0347d48ae7",
+      "rows": 5
+    },
+    {
+      "batch": 348,
+      "path": "inventory/atlas_translation/staged_current_observation_0348_2026-12-30.json",
+      "sha": "c1987fefeb74a8cd88b60b33f637331822b51839",
+      "rows": 5
+    },
+    {
+      "batch": 349,
+      "path": "inventory/atlas_translation/staged_current_observation_0349_2026-12-30.json",
+      "sha": "b3d34084189d1e38ecb08adbcb4ed8a773d1c46c",
+      "rows": 5
+    },
+    {
+      "batch": 350,
+      "path": "inventory/atlas_translation/staged_current_observation_0350_2026-12-30.json",
+      "sha": "280940e46f348ba930b8c7d184686c09ee0a8145",
+      "rows": 5
+    },
+    {
+      "batch": 351,
+      "path": "inventory/atlas_translation/staged_current_observation_0351_2026-12-30.json",
+      "sha": "e42dd3e1f6551aa31ae19538cf0c7a4630567e45",
+      "rows": 5
+    },
+    {
+      "batch": 352,
+      "path": "inventory/atlas_translation/staged_current_observation_0352_2026-12-30.json",
+      "sha": "d1306f5a38fbd42fa4875055ccca9a752aea6d5e",
+      "rows": 5
+    },
+    {
+      "batch": 353,
+      "path": "inventory/atlas_translation/staged_current_observation_0353_2026-12-30.json",
+      "sha": "6acaa20d405814e01ec71284d099553131b2341f",
+      "rows": 5
+    },
+    {
+      "batch": 354,
+      "path": "inventory/atlas_translation/staged_current_observation_0354_2026-12-30.json",
+      "sha": "2cba2d51b2ccafb955925ff016cc70575f688eba",
+      "rows": 5
+    },
+    {
+      "batch": 355,
+      "path": "inventory/atlas_translation/staged_current_observation_0355_2026-12-30.json",
+      "sha": "bc4bb8943405e2c3e64f4f29cd586ddaf09ce5c9",
+      "rows": 5
+    },
+    {
+      "batch": 356,
+      "path": "inventory/atlas_translation/staged_current_observation_0356_2026-12-30.json",
+      "sha": "06832f7dcf13a5eca63b61718ed29bb8511cb58e",
+      "rows": 5
+    },
+    {
+      "batch": 357,
+      "path": "inventory/atlas_translation/staged_current_observation_0357_2026-12-30.json",
+      "sha": "10b1265e3fc64805c8088044e8b7cf9040e308b3",
+      "rows": 5
+    },
+    {
+      "batch": 358,
+      "path": "inventory/atlas_translation/staged_current_observation_0358_2026-12-30.json",
+      "sha": "22400ab3f387733d934cbc767ee18655000c83cb",
+      "rows": 5
+    },
+    {
+      "batch": 359,
+      "path": "inventory/atlas_translation/staged_current_observation_0359_2026-12-30.json",
+      "sha": "4948bdd1ce3bd9baebea8d04f320deba22403349",
+      "rows": 5
+    },
+    {
+      "batch": 360,
+      "path": "inventory/atlas_translation/staged_current_observation_0360_2026-12-30.json",
+      "sha": "e882739276a43930fc219ccae700b28afeb9bc2a",
+      "rows": 5
+    },
+    {
+      "batch": 361,
+      "path": "inventory/atlas_translation/staged_current_observation_0361_2026-12-30.json",
+      "sha": "7cd786387d49db60650dda40698f0dd2502da980",
+      "rows": 5
+    },
+    {
+      "batch": 362,
+      "path": "inventory/atlas_translation/staged_current_observation_0362_2026-12-30.json",
+      "sha": "f186e46fd8ba793fde696a675f408508a6d734fd",
+      "rows": 5
+    },
+    {
+      "batch": 363,
+      "path": "inventory/atlas_translation/staged_current_observation_0363_2026-12-30.json",
+      "sha": "d444bd82de4e4b0c22e86acf19c3aaedc0572bc3",
+      "rows": 5
+    },
+    {
+      "batch": 364,
+      "path": "inventory/atlas_translation/staged_current_observation_0364_2026-12-30.json",
+      "sha": "80581e4826dd58c2f36145e84d8d547befa370c2",
+      "rows": 5
+    },
+    {
+      "batch": 365,
+      "path": "inventory/atlas_translation/staged_current_observation_0365_2026-12-30.json",
+      "sha": "80103afebc30794c6003b0b127ec6ae5ad37d0eb",
+      "rows": 5
+    },
+    {
+      "batch": 366,
+      "path": "inventory/atlas_translation/staged_current_observation_0366_2026-12-30.json",
+      "sha": "99a9344c1a04d68702af88d6e7637f0e6f671e8d",
+      "rows": 5
+    },
+    {
+      "batch": 367,
+      "path": "inventory/atlas_translation/staged_current_observation_0367_2026-12-30.json",
+      "sha": "2275d4740b95847d5119cf32f9f2efe046d7c002",
+      "rows": 5
+    },
+    {
+      "batch": 368,
+      "path": "inventory/atlas_translation/staged_current_observation_0368_2026-12-30.json",
+      "sha": "5594b9cdce0294c732ff38913d570adb6cb7f03c",
+      "rows": 5
+    },
+    {
+      "batch": 369,
+      "path": "inventory/atlas_translation/staged_current_observation_0369_2026-12-30.json",
+      "sha": "ed389a71731255082c5706a01426785d5dba1a65",
+      "rows": 5
+    },
+    {
+      "batch": 370,
+      "path": "inventory/atlas_translation/staged_current_observation_0370_2026-12-30.json",
+      "sha": "1b45bcfb25e7640cf852fa7ba94d4f0662966edb",
+      "rows": 5
+    },
+    {
+      "batch": 371,
+      "path": "inventory/atlas_translation/staged_current_observation_0371_2026-12-30.json",
+      "sha": "84bd3b923575c887529e0b3cf30d96eeadfa4475",
+      "rows": 5
+    },
+    {
+      "batch": 372,
+      "path": "inventory/atlas_translation/staged_current_observation_0372_2026-12-30.json",
+      "sha": "2c83148d48a5e9015b104719a08750fb5fa4b53c",
+      "rows": 5
+    },
+    {
+      "batch": 373,
+      "path": "inventory/atlas_translation/staged_current_observation_0373_2026-12-30.json",
+      "sha": "b7f23217eb4c220be67f85651782587968c00e44",
+      "rows": 5
+    },
+    {
+      "batch": 374,
+      "path": "inventory/atlas_translation/staged_current_observation_0374_2026-12-30.json",
+      "sha": "01bcc88ec256e336b10abf2563978d28748b40c6",
+      "rows": 5
+    },
+    {
+      "batch": 375,
+      "path": "inventory/atlas_translation/staged_current_observation_0375_2026-12-30.json",
+      "sha": "73f486a3c22987855f829840b38f25e98bf6fe94",
+      "rows": 5
+    },
+    {
+      "batch": 376,
+      "path": "inventory/atlas_translation/staged_current_observation_0376_2026-12-30.json",
+      "sha": "4e5e7e63846116bd9c9f0713271a901d12101c62",
+      "rows": 5
+    },
+    {
+      "batch": 377,
+      "path": "inventory/atlas_translation/staged_current_observation_0377_2026-12-30.json",
+      "sha": "8aeb134cb66e83a4165aaa120e1694a18a6a7c62",
+      "rows": 5
+    },
+    {
+      "batch": 378,
+      "path": "inventory/atlas_translation/staged_current_observation_0378_2026-12-30.json",
+      "sha": "972b5277a7ed0804827796c88cdafd914f24f98b",
+      "rows": 5
+    },
+    {
+      "batch": 379,
+      "path": "inventory/atlas_translation/staged_current_observation_0379_2026-12-30.json",
+      "sha": "4db0ec0b0821447a019f0770b245b9ceeba87590",
+      "rows": 5
+    },
+    {
+      "batch": 380,
+      "path": "inventory/atlas_translation/staged_current_observation_0380_2026-12-30.json",
+      "sha": "d08acb09d276c3e1369a1a50891dbe71dafbd457",
+      "rows": 5
+    },
+    {
+      "batch": 381,
+      "path": "inventory/atlas_translation/staged_current_observation_0381_2026-12-30.json",
+      "sha": "44813038878fe3b8ebe8f4a26f4b141f061445e4",
+      "rows": 5
+    },
+    {
+      "batch": 382,
+      "path": "inventory/atlas_translation/staged_current_observation_0382_2026-12-30.json",
+      "sha": "3a7db626408f510a41404c63ba02cf71cb81f85f",
+      "rows": 5
+    },
+    {
+      "batch": 383,
+      "path": "inventory/atlas_translation/staged_current_observation_0383_2026-12-30.json",
+      "sha": "303700161c22b1721304de8dd85447dcab81f470",
+      "rows": 5
+    },
+    {
+      "batch": 384,
+      "path": "inventory/atlas_translation/staged_current_observation_0384_2026-12-30.json",
+      "sha": "aa868052213d679c26037884d6f39fe967551be1",
+      "rows": 5
+    },
+    {
+      "batch": 385,
+      "path": "inventory/atlas_translation/staged_current_observation_0385_2026-12-30.json",
+      "sha": "59604cd6633b6be1c1fec36f1ad48b4580c4271a",
+      "rows": 5
+    },
+    {
+      "batch": 386,
+      "path": "inventory/atlas_translation/staged_current_observation_0386_2026-12-30.json",
+      "sha": "c33f4a38ee463c1fde5bff1f0723f53c910e05ba",
+      "rows": 5
+    },
+    {
+      "batch": 387,
+      "path": "inventory/atlas_translation/staged_current_observation_0387_2026-12-30.json",
+      "sha": "1a048eab8a0a0292842a2982246abb8f5d348ffe",
+      "rows": 5
+    },
+    {
+      "batch": 388,
+      "path": "inventory/atlas_translation/staged_current_observation_0388_2026-12-30.json",
+      "sha": "d96092e6d52b64963198f2ed73ec63efc1d7fd3b",
+      "rows": 5
+    },
+    {
+      "batch": 389,
+      "path": "inventory/atlas_translation/staged_current_observation_0389_2026-12-30.json",
+      "sha": "4b69358f404e59f840ceacf929be3f99b3a5b15b",
+      "rows": 5
+    },
+    {
+      "batch": 390,
+      "path": "inventory/atlas_translation/staged_current_observation_0390_2026-12-30.json",
+      "sha": "d3d3564d3e7851779f3d996f1eba15ec83ac549f",
+      "rows": 5
+    },
+    {
+      "batch": 391,
+      "path": "inventory/atlas_translation/staged_current_observation_0391_2026-12-30.json",
+      "sha": "2e0eae0cd8f20467001ddf563c1a21516e8a493e",
+      "rows": 5
+    },
+    {
+      "batch": 392,
+      "path": "inventory/atlas_translation/staged_current_observation_0392_2026-12-30.json",
+      "sha": "b418a9d850833068a0b4ec394bd9da6d146e632a",
+      "rows": 5
+    },
+    {
+      "batch": 393,
+      "path": "inventory/atlas_translation/staged_current_observation_0393_2026-12-30.json",
+      "sha": "671f0e490704acdb72a04e843c906ddb9961fc28",
+      "rows": 5
+    },
+    {
+      "batch": 394,
+      "path": "inventory/atlas_translation/staged_current_observation_0394_2026-12-30.json",
+      "sha": "eaffa44e3fbf817a2c8d756a968db23d46d52ba4",
+      "rows": 5
+    },
+    {
+      "batch": 395,
+      "path": "inventory/atlas_translation/staged_current_observation_0395_2026-12-30.json",
+      "sha": "b77dd3273078e3eaaee5480c56b7d575b864fa03",
+      "rows": 5
+    },
+    {
+      "batch": 396,
+      "path": "inventory/atlas_translation/staged_current_observation_0396_2026-12-30.json",
+      "sha": "68e2e5a24b094cad08778a84fa1ce0ff63291b84",
+      "rows": 5
+    },
+    {
+      "batch": 397,
+      "path": "inventory/atlas_translation/staged_current_observation_0397_2026-12-30.json",
+      "sha": "907323b5fa007b11a068c9dd9bc4115569b417e1",
+      "rows": 5
+    },
+    {
+      "batch": 398,
+      "path": "inventory/atlas_translation/staged_current_observation_0398_2026-12-30.json",
+      "sha": "0da3d45b28ccb37f6dc10ecc8ce6c69175a3f520",
+      "rows": 5
+    },
+    {
+      "batch": 399,
+      "path": "inventory/atlas_translation/staged_current_observation_0399_2026-12-30.json",
+      "sha": "df718aeeeb82e0988b7838ee47c847292437a916",
+      "rows": 5
+    },
+    {
+      "batch": 400,
+      "path": "inventory/atlas_translation/staged_current_observation_0400_2026-12-30.json",
+      "sha": "957eab3d755cecbca100a9bae5db9ecfdda18ae5",
+      "rows": 5
+    },
+    {
+      "batch": 401,
+      "path": "inventory/atlas_translation/staged_current_observation_0401_2026-12-30.json",
+      "sha": "d7c58fa11238c410d21489929e47cc5702579c79",
+      "rows": 5
+    },
+    {
+      "batch": 402,
+      "path": "inventory/atlas_translation/staged_current_observation_0402_2026-12-30.json",
+      "sha": "50f5c7e380212c3434686f600fed8df7aaaf53e9",
+      "rows": 5
+    },
+    {
+      "batch": 403,
+      "path": "inventory/atlas_translation/staged_current_observation_0403_2026-12-30.json",
+      "sha": "eac604f0976c418631a56b4a793d76b142621854",
+      "rows": 5
+    },
+    {
+      "batch": 404,
+      "path": "inventory/atlas_translation/staged_current_observation_0404_2026-12-30.json",
+      "sha": "957eea7b3f5fd9942bd73ad8243ecdd0c57dc058",
+      "rows": 5
+    },
+    {
+      "batch": 405,
+      "path": "inventory/atlas_translation/staged_current_observation_0405_2026-12-30.json",
+      "sha": "b87758172e6866de943d2aaf8321f86a1bae497c",
+      "rows": 5
+    },
+    {
+      "batch": 406,
+      "path": "inventory/atlas_translation/staged_current_observation_0406_2026-12-30.json",
+      "sha": "11a34dbe0b77c63575ba6a8c688499e81babf8d4",
+      "rows": 5
+    },
+    {
+      "batch": 407,
+      "path": "inventory/atlas_translation/staged_current_observation_0407_2026-12-30.json",
+      "sha": "3be1bc95ff167fe44cc2d0c2fcd1115dec6ebae2",
+      "rows": 5
+    },
+    {
+      "batch": 408,
+      "path": "inventory/atlas_translation/staged_current_observation_0408_2026-12-30.json",
+      "sha": "e5d5f598701bf2b70ba1bff6d72c365e7b97385d",
+      "rows": 5
+    },
+    {
+      "batch": 409,
+      "path": "inventory/atlas_translation/staged_current_observation_0409_2026-12-30.json",
+      "sha": "75db24d337196011e1bb9109192d1a0c9501a828",
+      "rows": 5
+    },
+    {
+      "batch": 410,
+      "path": "inventory/atlas_translation/staged_current_observation_0410_2026-12-30.json",
+      "sha": "454cd88a7da825978cb0c4c6c403a9bd76c4cc38",
+      "rows": 5
+    },
+    {
+      "batch": 411,
+      "path": "inventory/atlas_translation/staged_current_observation_0411_2026-12-30.json",
+      "sha": "d83823852de783211e3a7d2bf98d058d5d893832",
+      "rows": 5
+    },
+    {
+      "batch": 412,
+      "path": "inventory/atlas_translation/staged_current_observation_0412_2026-12-30.json",
+      "sha": "8af7e72cfceada7ce8681336f2e97838cdfea690",
+      "rows": 5
+    },
+    {
+      "batch": 413,
+      "path": "inventory/atlas_translation/staged_current_observation_0413_2026-12-30.json",
+      "sha": "bb452cf96671ee1d667e2856623477243308ee4b",
+      "rows": 5
+    },
+    {
+      "batch": 414,
+      "path": "inventory/atlas_translation/staged_current_observation_0414_2026-12-30.json",
+      "sha": "fbb5345a64d9cd7c414eba756b932020a18f9f2a",
+      "rows": 5
+    },
+    {
+      "batch": 415,
+      "path": "inventory/atlas_translation/staged_current_observation_0415_2026-12-30.json",
+      "sha": "bcc8db785d37508d48f81f604676cdd821205c2a",
+      "rows": 5
+    },
+    {
+      "batch": 416,
+      "path": "inventory/atlas_translation/staged_current_observation_0416_2026-12-30.json",
+      "sha": "4bee6acd9e215c4040d86e2afd1b6c4d5d807bc0",
+      "rows": 5
+    },
+    {
+      "batch": 417,
+      "path": "inventory/atlas_translation/staged_current_observation_0417_2026-12-30.json",
+      "sha": "668ebe256ad66367e491236b8379ddda43ad38ae",
+      "rows": 5
+    },
+    {
+      "batch": 418,
+      "path": "inventory/atlas_translation/staged_current_observation_0418_2026-12-30.json",
+      "sha": "2a20a3021ffcc293771505eb5143ac17519ea526",
+      "rows": 5
+    },
+    {
+      "batch": 419,
+      "path": "inventory/atlas_translation/staged_current_observation_0419_2026-12-30.json",
+      "sha": "49d8efaf04154508808da03a5b6da3f27b04a93f",
+      "rows": 5
+    },
+    {
+      "batch": 420,
+      "path": "inventory/atlas_translation/staged_current_observation_0420_2026-12-30.json",
+      "sha": "e76f5ce342ee1cb95e12fe29135fcece0814731a",
+      "rows": 5
+    },
+    {
+      "batch": 421,
+      "path": "inventory/atlas_translation/staged_current_observation_0421_2026-12-30.json",
+      "sha": "e37fdd28ee01aa35413e7c418b109a7ebb633948",
+      "rows": 5
+    },
+    {
+      "batch": 422,
+      "path": "inventory/atlas_translation/staged_current_observation_0422_2026-12-30.json",
+      "sha": "c1d2800a96338853f9579ba0153b92b646c41a2f",
+      "rows": 5
+    },
+    {
+      "batch": 423,
+      "path": "inventory/atlas_translation/staged_current_observation_0423_2026-12-30.json",
+      "sha": "a4b7b912acf2f096f394db197aa55487b929127c",
+      "rows": 5
+    },
+    {
+      "batch": 424,
+      "path": "inventory/atlas_translation/staged_current_observation_0424_2026-12-31.json",
+      "sha": "ce02b5c7b28e157b0c9f7e532d798bdb1878b211",
+      "rows": 5
+    },
+    {
+      "batch": 425,
+      "path": "inventory/atlas_translation/staged_current_observation_0425_2026-12-31.json",
+      "sha": "9568b72e360f0572aa79ed051c1eab2710645e97",
+      "rows": 5
+    },
+    {
+      "batch": 426,
+      "path": "inventory/atlas_translation/staged_current_observation_0426_2026-12-31.json",
+      "sha": "17a982b8ecffce3d53febb42f508372cc37a5d94",
+      "rows": 5
+    },
+    {
+      "batch": 427,
+      "path": "inventory/atlas_translation/staged_current_observation_0427_2026-12-31.json",
+      "sha": "c77c8c83227604298c4147227c33e5d67d16bca1",
+      "rows": 5
+    },
+    {
+      "batch": 428,
+      "path": "inventory/atlas_translation/staged_current_observation_0428_2026-12-31.json",
+      "sha": "fae7e65a04c5a38f73a793ee031c654a8e8a0160",
+      "rows": 5
+    },
+    {
+      "batch": 429,
+      "path": "inventory/atlas_translation/staged_current_observation_0429_2026-12-31.json",
+      "sha": "387d5229654f7d9bcf3cef5527e9f2b7d0cc3450",
+      "rows": 5
+    },
+    {
+      "batch": 430,
+      "path": "inventory/atlas_translation/staged_current_observation_0430_2026-12-31.json",
+      "sha": "289f46c0ff68ef17e0bad6d39b51376fd128dabc",
+      "rows": 5
+    },
+    {
+      "batch": 431,
+      "path": "inventory/atlas_translation/staged_current_observation_0431_2026-12-31.json",
+      "sha": "b7213f8b77e1dd307c08045b1a3ac0f3f20eeb32",
+      "rows": 5
+    },
+    {
+      "batch": 432,
+      "path": "inventory/atlas_translation/staged_current_observation_0432_2026-12-31.json",
+      "sha": "adaccf24813f79e0261ff3f269affb52cf80adfa",
+      "rows": 5
+    },
+    {
+      "batch": 433,
+      "path": "inventory/atlas_translation/staged_current_observation_0433_2026-12-31.json",
+      "sha": "a38e0d947b8af09f015e6b32a5d2d2fda9c5f3d2",
+      "rows": 5
+    },
+    {
+      "batch": 434,
+      "path": "inventory/atlas_translation/staged_current_observation_0434_2026-12-31.json",
+      "sha": "5a64235eeb661f1f49dc739201930b024dcd96e0",
+      "rows": 5
+    },
+    {
+      "batch": 435,
+      "path": "inventory/atlas_translation/staged_current_observation_0435_2026-12-31.json",
+      "sha": "525c5393ca8a4a4a7e69a9ecfc250265283cb765",
+      "rows": 5
+    },
+    {
+      "batch": 436,
+      "path": "inventory/atlas_translation/staged_current_observation_0436_2026-12-31.json",
+      "sha": "760f377ac85857ea4294737c8a6d690a6b0d1837",
+      "rows": 5
+    },
+    {
+      "batch": 437,
+      "path": "inventory/atlas_translation/staged_current_observation_0437_2026-12-31.json",
+      "sha": "b250646777eaf59cf22ab628e5ad52701974b565",
+      "rows": 5
+    },
+    {
+      "batch": 438,
+      "path": "inventory/atlas_translation/staged_current_observation_0438_2026-12-31.json",
+      "sha": "2777ba775246c0a60b8497d2955a5ce4c3b63528",
+      "rows": 5
+    },
+    {
+      "batch": 439,
+      "path": "inventory/atlas_translation/staged_current_observation_0439_2026-12-31.json",
+      "sha": "3f32056ec298962397cc0074f8f0404fa3d3eb31",
+      "rows": 5
+    },
+    {
+      "batch": 440,
+      "path": "inventory/atlas_translation/staged_current_observation_0440_2026-12-31.json",
+      "sha": "fb3f56f13bee3909a9a97e5e1b96dc42cba335e5",
+      "rows": 5
+    },
+    {
+      "batch": 441,
+      "path": "inventory/atlas_translation/staged_current_observation_0441_2026-12-31.json",
+      "sha": "329c53c93d02af9e1cb33b20717c5850630e07c0",
+      "rows": 5
+    },
+    {
+      "batch": 442,
+      "path": "inventory/atlas_translation/staged_current_observation_0442_2026-12-31.json",
+      "sha": "05e4018401cccf80dcff6846ef5395c495435129",
+      "rows": 5
+    },
+    {
+      "batch": 443,
+      "path": "inventory/atlas_translation/staged_current_observation_0443_2026-12-31.json",
+      "sha": "2dd15ec82eee5f536b020807e9f1368b212b0ab4",
+      "rows": 5
+    },
+    {
+      "batch": 444,
+      "path": "inventory/atlas_translation/staged_current_observation_0444_2026-12-31.json",
+      "sha": "cd47303072d490bebaa129fabaa818029e0a2f2c",
+      "rows": 5
+    },
+    {
+      "batch": 445,
+      "path": "inventory/atlas_translation/staged_current_observation_0445_2026-12-31.json",
+      "sha": "2a3759b6ae366457940c8ef62b2604b3b819e888",
+      "rows": 5
+    },
+    {
+      "batch": 446,
+      "path": "inventory/atlas_translation/staged_current_observation_0446_2026-12-31.json",
+      "sha": "208470001123d4c2467630a0559fe4a3264aab78",
+      "rows": 5
+    },
+    {
+      "batch": 447,
+      "path": "inventory/atlas_translation/staged_current_observation_0447_2026-12-31.json",
+      "sha": "687fa1588d905fe2d9088bdad33636fc2de05475",
+      "rows": 5
+    },
+    {
+      "batch": 448,
+      "path": "inventory/atlas_translation/staged_current_observation_0448_2026-12-31.json",
+      "sha": "6c5c30db7e9264e0782cc048bc242b0200957575",
+      "rows": 5
+    },
+    {
+      "batch": 449,
+      "path": "inventory/atlas_translation/staged_current_observation_0449_2026-12-31.json",
+      "sha": "551917f0a7c74bfe478ed14a4eeb72a42f84f279",
+      "rows": 5
+    },
+    {
+      "batch": 450,
+      "path": "inventory/atlas_translation/staged_current_observation_0450_2026-12-31.json",
+      "sha": "7dd25d86e85d6977fe9623b8340e606929ad8bdf",
+      "rows": 5
+    }
+  ],
+  "flagged_rows": [
+    {
+      "key": "plugin_asdk_app_6ae51b54accc819182fc45ed050a4f0c",
+      "name": "Their First Words",
+      "position": 3321,
+      "category": "Research",
+      "stage_batch": 397,
+      "stage_sha": "907323b5fa007b11a068c9dd9bc4115569b417e1",
+      "already_sampled": false,
+      "signals": [
+        {
+          "field": "conditions",
+          "locale": "fr",
+          "missing_common_ja_en": [
+            "11"
+          ],
+          "observed_numeric_tokens": [
+            "24"
+          ]
+        },
+        {
+          "field": "conditions",
+          "locale": "es",
+          "missing_common_ja_en": [
+            "11"
+          ],
+          "observed_numeric_tokens": [
+            "24"
+          ]
+        },
+        {
+          "field": "conditions",
+          "locale": "de",
+          "missing_common_ja_en": [
+            "11"
+          ],
+          "observed_numeric_tokens": [
+            "24"
+          ]
+        },
+        {
+          "field": "conditions",
+          "locale": "pt",
+          "missing_common_ja_en": [
+            "11"
+          ],
+          "observed_numeric_tokens": [
+            "24"
+          ]
+        }
+      ],
+      "priority_score": 12,
+      "source_refs": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1975_2026-12-23.json",
+          "index": 3,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-23",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6ae51b54accc819182fc45ed050a4f0c?locale=id-ID",
+          "version": "1.0.6",
+          "sha": "450e3e25195de64a957a878f1091c393f881f961"
+        },
+        {
+          "path": "inventory/plugin_details/their-first-words_2026-12-08.json",
+          "scope": "same_version_existing_detail_not_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.6",
+          "provider": "Their First Words LLC",
+          "sha": "0901a024cc5d19defe26d83f4b7b1c067d44254b"
+        }
+      ],
+      "numeric_disposition": "format_equivalent_not_confirmed_mismatch",
+      "disposition_ja": "仏/西/独/葡語onze/once/elf/onzeは11。同値。ただし場所そのものの数と誤読し得るため、条件欄の資料種別を明確にする。",
+      "proposed_corrections": [
+        {
+          "locale": "ja",
+          "field": "conditions",
+          "before": "児童が直接使う用途ではない。単語/表現8言語と場所11言語は別。印刷リンク24時間、家庭・教室利用と再配布権は別。料金・地域未確認。",
+          "after": "保護者・教員等が活動を準備するためのもので、児童が直接使う用途ではない。単語・日常表現の8言語と、場所についての話の11言語は別。印刷リンクは24時間、家庭・教室利用と素材再配布権は別。料金・地域未確認。",
+          "reason_ja": "11は場所の数でなく場所の話の対応言語数。8言語の単語/表現と用途、印刷リンク条件を区別。",
+          "applied": false
+        },
+        {
+          "locale": "en",
+          "field": "conditions",
+          "before": "Not for children's direct operation. Eight word/phrase languages separate from 11 place languages. Print link 24 hours; home/classroom use distinct from redistribution rights. Price/region unverified.",
+          "after": "For adults such as parents and teachers to prepare activities, not for children's direct operation. Words/everyday phrases are available in eight languages; stories about places are a separate collection in 11 languages. Print link lasts 24 hours; home/classroom use distinct from redistribution rights. Price/region unverified.",
+          "reason_ja": "11は場所の数でなく場所の話の対応言語数。8言語の単語/表現と用途、印刷リンク条件を区別。",
+          "applied": false
+        },
+        {
+          "locale": "eo",
+          "field": "conditions",
+          "before": "Ne por rekta infanuzo. Ok vort/esprimlingvoj apartaj de 11 loklingvoj. Presligilo 24 horoj; hejma/klasĉambra uzo aparta de redistriburajtoj. Prezo/regiono ne kontrolitaj.",
+          "after": "Por plenkreskuloj, ekzemple gepatroj kaj instruistoj, prepari aktivecojn, ne por rekta infanuzo. Vortoj kaj ĉiutagaj esprimoj en ok lingvoj; rakontoj pri lokoj estas aparta kolekto en 11 lingvoj. Presligilo 24 horoj; hejma/klasĉambra uzo aparta de redistriburajtoj. Prezo/regiono ne kontrolitaj.",
+          "reason_ja": "11は場所の数でなく場所の話の対応言語数。8言語の単語/表現と用途、印刷リンク条件を区別。",
+          "applied": false
+        },
+        {
+          "locale": "fr",
+          "field": "conditions",
+          "before": "Pas usage direct enfant. Huit langues mots/expressions distinctes des onze lieux. Lien impression 24 h; usage maison/classe distinct du droit de redistribution. Tarifs/régions non vérifiés.",
+          "after": "Pour préparer des activités par des adultes, notamment parents et enseignants, pas pour un usage direct par les enfants. Mots et expressions courantes en huit langues ; récits sur les lieux dans une collection distincte en onze langues. Lien d'impression 24 h ; usage familial/scolaire distinct du droit de redistribution. Tarifs/régions non vérifiés.",
+          "reason_ja": "11は場所の数でなく場所の話の対応言語数。8言語の単語/表現と用途、印刷リンク条件を区別。",
+          "applied": false
+        },
+        {
+          "locale": "es",
+          "field": "conditions",
+          "before": "No para uso directo de niños. Ocho idiomas de palabras/frases distintos de once de lugares. Enlace impresión 24 h; uso hogar/aula distinto de redistribución. Precio/región sin verificar.",
+          "after": "Para que adultos como padres y docentes preparen actividades, no para uso directo de niños. Palabras y expresiones cotidianas en ocho idiomas; relatos sobre lugares en una colección separada de once idiomas. Enlace de impresión 24 h; uso doméstico/aula distinto del derecho de redistribución. Precio/región sin verificar.",
+          "reason_ja": "11は場所の数でなく場所の話の対応言語数。8言語の単語/表現と用途、印刷リンク条件を区別。",
+          "applied": false
+        },
+        {
+          "locale": "de",
+          "field": "conditions",
+          "before": "Nicht direkt für Kinder. Acht Wort-/Ausdruckssprachen getrennt von elf Ortssprachen. Drucklink 24 Std.; Haus-/Unterrichtsnutzung ≠ Weiterverteilungsrecht. Preise/Region ungeprüft.",
+          "after": "Für Erwachsene wie Eltern und Lehrkräfte zur Vorbereitung von Aktivitäten, nicht zur direkten Nutzung durch Kinder. Wörter und Alltagsausdrücke in acht Sprachen; Geschichten über Orte als separate Sammlung in elf Sprachen. Drucklink 24 Stunden; Haus-/Unterrichtsnutzung ≠ Weiterverteilungsrecht. Preise/Region ungeprüft.",
+          "reason_ja": "11は場所の数でなく場所の話の対応言語数。8言語の単語/表現と用途、印刷リンク条件を区別。",
+          "applied": false
+        },
+        {
+          "locale": "pt",
+          "field": "conditions",
+          "before": "Não uso infantil direto. Oito idiomas de palavras/frases distintos de onze de lugares. Link impressão 24 h; uso casa/aula distinto de direito redistribuir. Preços/região não verificados.",
+          "after": "Para adultos, como pais e professores, prepararem atividades, não para uso direto por crianças. Palavras e expressões quotidianas em oito idiomas; histórias sobre lugares numa coleção distinta em onze idiomas. Ligação de impressão 24 h; uso em casa/aula distinto do direito de redistribuição. Preços/região não verificados.",
+          "reason_ja": "11は場所の数でなく場所の話の対応言語数。8言語の単語/表現と用途、印刷リンク条件を区別。",
+          "applied": false
+        },
+        {
+          "locale": "zh",
+          "field": "conditions",
+          "before": "非儿童直接操作。词句8语与地点11语不同。打印链接24小时，家庭课堂使用不同于再分发权。价格地区未验证。",
+          "after": "供家长、教师等成年人准备活动，不供儿童直接操作。单词及日常表达有8种语言；关于地点的故事是独立内容，提供11种语言。打印链接24小时，家庭或课堂使用与素材再分发权不同。价格地区未验证。",
+          "reason_ja": "11は場所の数でなく場所の話の対応言語数。8言語の単語/表現と用途、印刷リンク条件を区別。",
+          "applied": false
+        },
+        {
+          "locale": "ko",
+          "field": "conditions",
+          "before": "아동 직접 사용용 아님. 단어/표현 8언어와 장소 11언어 구분. 인쇄 링크 24시간, 가정/교실 사용과 재배포 권리 별도. 요금·지역 미확인.",
+          "after": "보호자·교사 등 성인이 활동을 준비하는 용도로 아동이 직접 사용하는 것이 아님. 단어·일상 표현은 8개 언어, 장소에 관한 이야기 자료는 별도 11개 언어. 인쇄 링크 24시간, 가정/교실 사용과 소재 재배포 권리는 별개. 요금·지역 미확인.",
+          "reason_ja": "11は場所の数でなく場所の話の対応言語数。8言語の単語/表現と用途、印刷リンク条件を区別。",
+          "applied": false
+        }
+      ]
+    },
+    {
+      "key": "plugin_asdk_app_6a3b06c861bc8191ab6c15bbf83dae60",
+      "name": "TapWaterMap",
+      "position": 2762,
+      "category": "Research",
+      "stage_batch": 330,
+      "stage_sha": "2d9035cf4057dd2640137682a3c20d62f493e848",
+      "already_sampled": false,
+      "signals": [
+        {
+          "field": "description",
+          "locale": "pt",
+          "missing_common_ja_en": [
+            "19000"
+          ],
+          "observed_numeric_tokens": [
+            "19",
+            "50"
+          ]
+        }
+      ],
+      "priority_score": 1,
+      "source_refs": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_2064_2026-12-23.json",
+          "index": 4,
+          "scope": "current_fixed_id_body",
+          "checked_on": "2026-12-23",
+          "observed_source_url": "https://chatgpt.com/plugins/plugin_asdk_app_6a3b06c861bc8191ab6c15bbf83dae60?locale=ja-JP",
+          "version": "1.0.0",
+          "sha": "d822a58b7c24bdef080d2d9fa9d276ce7bbaf729"
+        },
+        {
+          "path": "inventory/plugin_details/tapwatermap_2026-12-08.json",
+          "scope": "earlier_slug_only_not_fixed_id_or_historical_identity_proof",
+          "checked_on": "2026-12-08",
+          "version": "1.0.0",
+          "provider": "Squidcode LLC",
+          "sha": "8ecd79e9b144679f91b94ed13138d256847c34ac"
+        }
+      ],
+      "numeric_disposition": "format_equivalent_not_confirmed_mismatch",
+      "disposition_ja": "ポルトガル語19 milは19,000。同じ数値。"
+    }
+  ],
+  "notes_ja": [
+    "#813の点検で確認した千区切り空白とエスペラントの数字＋mil、#814で確認した韓国語の数字＋천表記を補助一致として許容。",
+    "候補表示、既存翻訳、サイト、旧ID、公開版には一切変更なし。",
+    "50件監査済みの候補はフラグに残し、再監査の重複を避ける。",
+    "2候補は数詞/千単位の同値。Their First Wordsの11言語は場所の話の対応言語数であり、場所の数ではないため9言語の条件欄の修正案を記録。既存根拠照合であり全項目意味監査とは別。"
+  ],
+  "next": "451–600番の数値検査。10–99の欧州言語数詞とポルトガル語milの補助一致を検討。"
+}
