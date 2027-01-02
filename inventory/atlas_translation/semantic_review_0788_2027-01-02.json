@@ -1,0 +1,994 @@
+{
+  "schema_version": 1,
+  "audit": 788,
+  "checked_at_jst": "2027-01-02T12:51:35.953+09:00",
+  "research_parent": "0a2fb080bb1b25fa59a5a95212aa5b0ac55ae2a9",
+  "prior_review": {
+    "path": "inventory/atlas_translation/semantic_review_0787_2027-01-02.json",
+    "sha": "97c3a7188a2ec61cf490eddc0ab2d2503409e7d7"
+  },
+  "scope": "統合済み118正確IDの既存出典と9言語試訳を比較。新規公式本文、接続、外部操作、データ共有なし。",
+  "counts": {
+    "semantic_rows_reviewed_this": 5,
+    "semantic_locales_reviewed_this": 45,
+    "cumulative_semantic_rows_reviewed": 60,
+    "source_files_read": 12,
+    "rows_with_proposed_changes": 3,
+    "proposed_locale_records": 27,
+    "proposed_fields": 36,
+    "changes_applied_this": 0,
+    "new_official_body_reads": 0,
+    "new_roster_translations": 0,
+    "remaining_semantic_rows": 58
+  },
+  "records": [
+    {
+      "id": "plugin_connector_1p_c97194162860819190a6f840a61b9889",
+      "name": "Google Contacts",
+      "version": "1.0.0",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0008_2026-12-27.json",
+        "sha": "6b031ae9531c3c07c1f95b24e7aebcf36d5b819b"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1896_2026-12-22.json",
+          "index": 2,
+          "checked_on": "2026-12-22",
+          "sha": "4eaa0d0c7f79717f7e07d6b29c6ad9d6a2fad106"
+        },
+        {
+          "path": "inventory/plugin_details/google-contacts-openai_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "sha": "0906c631c2d199dbd9daed725ed18713a97e2790"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2493_2026-12-26.json",
+          "index": 5,
+          "checked_on": "2026-12-26",
+          "scope": "既存根拠の品質監査、公式本文再読なし",
+          "sha": "062e309b2eced6bf6b5ebd0f240527fca4327b58"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "保存連絡先・組織権限内の読み取りと公開検索/編集/送信を区別。直接同期データの学習例外・削除と解除の区別も保持。既存出典に対する重大な意味差なし。"
+      ],
+      "proposed_field_changes": 0,
+      "status": "no_material_issue_found_in_saved_evidence"
+    },
+    {
+      "id": "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+      "name": "Granola",
+      "version": "1.0.0",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+        "sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1893_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22",
+          "sha": "5edd443db1941382f19ee37bec6297caaa9d069b"
+        },
+        {
+          "path": "inventory/plugin_details/granola_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail and provider conditions",
+          "sha": "af5348086a7be0e2e184efea92ddb1b885f3766c"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "会議を根拠にした資料作成、Basic30日と上位プランの許可範囲、読取のみ・生音声除外を維持。初期の本人所有限定と後日直接共有・非公開共有フォルダ等の範囲の違いを9言語で具体化。"
+      ],
+      "proposed_field_changes": 9,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugin_connector_690a9430a270819196671dcb4c95898e",
+      "name": "Hex",
+      "version": "1.0.1",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+        "sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1902_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22",
+          "sha": "65403282fa10902fed9202c61dc783fe691c04ed"
+        },
+        {
+          "path": "inventory/plugin_details/hex_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail and provider conditions",
+          "sha": "c79aa25e4c25034dfb8114f24dc59690369bf158"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "Explorer/Editorの役割と個別プロジェクトの編集権、既定の機密データ制限を維持。管理者ロール単独では全編集不可、Business/Enterpriseの有効化条件を補足。"
+      ],
+      "proposed_field_changes": 9,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "version": "4.13.0",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+        "sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1903_2026-12-22.json",
+          "index": 0,
+          "checked_on": "2026-12-22",
+          "sha": "3b834c8d5736dc5dc38dd280e1b068dbb7b0916a"
+        },
+        {
+          "path": "inventory/plugin_details/heygen_2026-11-15.json",
+          "checked_on": "2026-11-15",
+          "scope": "Terra historical 4.7.0 same listing; retained, not current version",
+          "sha": "bd6647074b7cd476769500cb03a52ee5e6c7e0e5"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_name_variant_review_2448_2026-12-26.json",
+          "checked_on": "2026-12-26",
+          "scope": "same fixed ID, name evolution; not body reread",
+          "sha": "d7e22107b35b735b59be5851367d90647b8a52ee"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "4.13.0現行観測とTerra4.7.0、4.12.0の名称変化を区別。クレジット、同意用動画、SNS公開と制作を分離。画像編集・画質改善・対象変更、口の動き同期の目的語を補足。"
+      ],
+      "proposed_field_changes": 18,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugin_asdk_app_694638aebbec8191a888262fa0ea8561",
+      "name": "HG Insights - RGI",
+      "version": "1.0.0",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+        "sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1902_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22",
+          "sha": "65403282fa10902fed9202c61dc783fe691c04ed"
+        },
+        {
+          "path": "inventory/plugin_details/hg-insights-rgi_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail and provider conditions",
+          "sha": "d736896e245be8f54bc276a29e9d4cc826ac1aca"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2505_2026-12-27.json",
+          "index": 29,
+          "checked_on": "2026-12-27",
+          "scope": "triage only; not a body reread",
+          "sha": "4abd215cf5aa20c51ac6322915f3df77ecd0305c"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "企業データ、個人連絡先、照会と連絡・CRM更新、推計と購買・契約確定を区別。必要アカウント種別、未確認の国・料金・更新頻度も維持。"
+      ],
+      "proposed_field_changes": 0,
+      "status": "no_material_issue_found_in_saved_evidence"
+    }
+  ],
+  "proposed_changes": [
+    {
+      "id": "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+      "name": "Granola",
+      "locale": "ja",
+      "field": "conditions",
+      "before": "提供元のChatGPT向け案内ではBasicは30日、Business・Enterpriseは全履歴と書き起こしにアクセスできるが、許可された記録のみ。共有ノートの範囲は初期案内と後日の案内で異なる。料金・地域・個別設定は未確認。読取専用で新規録音・編集は確認していない。",
+      "after": "提供元のChatGPT向け案内ではBasicは30日、Business・Enterpriseは全履歴と書き起こしにアクセスできるが、許可された記録のみ。共有ノートの範囲は、初期の本人所有限定から後日の直接共有・非公開共有フォルダ等を含む案内へ変わっており、同時点の条件ではない。料金・地域・個別設定は未確認。読取専用で新規録音・編集は確認していない。",
+      "reason_ja": "保存済み根拠の初期本人所有限定と後日直接共有・非公開共有フォルダを含む範囲の変化を具体化。現行実権限は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+      "name": "Granola",
+      "locale": "en",
+      "field": "conditions",
+      "before": "The provider's ChatGPT guidance describes 30 days for Basic and full history and transcripts for Business and Enterprise, limited to authorized records. Shared-note scope differs between earlier and later guidance. Prices, regions and individual settings are unverified. Read-only; new recording or editing is not established.",
+      "after": "The provider's ChatGPT guidance describes 30 days for Basic and full history and transcripts for Business and Enterprise, limited to authorized records. The shared-note scope changed from an earlier own-notes-only description to later guidance covering directly shared notes and private shared folders, among others; these are not conditions from the same date. Prices, regions and individual settings are unverified. Read-only; new recording or editing is not established.",
+      "reason_ja": "保存済み根拠の初期本人所有限定と後日直接共有・非公開共有フォルダを含む範囲の変化を具体化。現行実権限は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+      "name": "Granola",
+      "locale": "eo",
+      "field": "conditions",
+      "before": "La gvidilo de la provizanto por ChatGPT indikas 30 tagojn por Basic kaj plenan historion kaj transskribaĵojn por Business kaj Enterprise, nur por permesitaj registroj. La amplekso de komunaj notoj malsamas inter pli frua kaj posta gvido. Prezoj, regionoj kaj individuaj agordoj estas nekontrolitaj. Nur legado; nova registrado aŭ redaktado ne estas konfirmita.",
+      "after": "La gvidilo de la provizanto por ChatGPT indikas 30 tagojn por Basic kaj plenan historion kaj transskribaĵojn por Business kaj Enterprise, nur por permesitaj registroj. La amplekso ŝanĝiĝis de pli frua priskribo pri nur propraj notoj al posta gvido inkluzivanta rekte kundividitajn notojn kaj privatajn komunajn dosierujojn, interalie; ne estas samtempaj kondiĉoj. Prezoj, regionoj kaj individuaj agordoj estas nekontrolitaj. Nur legado; nova registrado aŭ redaktado ne estas konfirmita.",
+      "reason_ja": "保存済み根拠の初期本人所有限定と後日直接共有・非公開共有フォルダを含む範囲の変化を具体化。現行実権限は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+      "name": "Granola",
+      "locale": "fr",
+      "field": "conditions",
+      "before": "Le guide ChatGPT du fournisseur indique 30 jours pour Basic et l'historique complet avec transcriptions pour Business et Enterprise, uniquement pour les documents autorisés. Le périmètre des notes partagées a évolué entre les guides. Tarifs, régions et réglages individuels non vérifiés. Lecture seule ; nouveaux enregistrements ou modifications non établis.",
+      "after": "Le guide ChatGPT du fournisseur indique 30 jours pour Basic et l'historique complet avec transcriptions pour Business et Enterprise, uniquement pour les documents autorisés. Le périmètre est passé d'une description limitée aux notes personnelles à un guide ultérieur incluant notamment les notes partagées directement et les dossiers partagés privés ; ces conditions ne datent pas du même moment. Tarifs, régions et réglages individuels non vérifiés. Lecture seule ; nouveaux enregistrements ou modifications non établis.",
+      "reason_ja": "保存済み根拠の初期本人所有限定と後日直接共有・非公開共有フォルダを含む範囲の変化を具体化。現行実権限は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+      "name": "Granola",
+      "locale": "es",
+      "field": "conditions",
+      "before": "La guía de ChatGPT del proveedor indica 30 días para Basic e historial completo y transcripciones para Business y Enterprise, solo en registros autorizados. El alcance de las notas compartidas cambió entre guías. Precios, regiones y ajustes individuales sin verificar. Solo lectura; no se ha establecido la grabación nueva ni la edición.",
+      "after": "La guía de ChatGPT del proveedor indica 30 días para Basic e historial completo y transcripciones para Business y Enterprise, solo en registros autorizados. El alcance pasó de una descripción limitada a notas propias a una guía posterior que incluye notas compartidas directamente y carpetas compartidas privadas, entre otras; no son condiciones de la misma fecha. Precios, regiones y ajustes individuales sin verificar. Solo lectura; no se ha establecido la grabación nueva ni la edición.",
+      "reason_ja": "保存済み根拠の初期本人所有限定と後日直接共有・非公開共有フォルダを含む範囲の変化を具体化。現行実権限は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+      "name": "Granola",
+      "locale": "de",
+      "field": "conditions",
+      "before": "Der ChatGPT-Leitfaden des Anbieters nennt 30 Tage für Basic sowie vollständigen Verlauf und Transkripte für Business und Enterprise, nur für berechtigte Datensätze. Der Umfang geteilter Notizen unterscheidet sich zwischen früheren und späteren Hinweisen. Preise, Regionen und individuelle Einstellungen ungeprüft. Nur lesend; neue Aufzeichnung oder Bearbeitung nicht bestätigt.",
+      "after": "Der ChatGPT-Leitfaden des Anbieters nennt 30 Tage für Basic sowie vollständigen Verlauf und Transkripte für Business und Enterprise, nur für berechtigte Datensätze. Der Umfang änderte sich von der früheren Beschränkung auf eigene Notizen zu späteren Hinweisen, die unter anderem direkt geteilte Notizen und private freigegebene Ordner umfassen; das sind keine zeitgleichen Bedingungen. Preise, Regionen und individuelle Einstellungen ungeprüft. Nur lesend; neue Aufzeichnung oder Bearbeitung nicht bestätigt.",
+      "reason_ja": "保存済み根拠の初期本人所有限定と後日直接共有・非公開共有フォルダを含む範囲の変化を具体化。現行実権限は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+      "name": "Granola",
+      "locale": "pt",
+      "field": "conditions",
+      "before": "O guia do fornecedor para ChatGPT indica 30 dias para Basic e histórico completo e transcrições para Business e Enterprise, só para registos autorizados. O âmbito das notas partilhadas mudou entre guias. Preços, regiões e definições individuais não verificados. Só leitura; nova gravação ou edição não confirmada.",
+      "after": "O guia do fornecedor para ChatGPT indica 30 dias para Basic e histórico completo e transcrições para Business e Enterprise, só para registos autorizados. O âmbito passou de uma descrição limitada às notas próprias para orientações posteriores que incluem notas partilhadas diretamente e pastas partilhadas privadas, entre outras; não são condições da mesma data. Preços, regiões e definições individuais não verificados. Só leitura; nova gravação ou edição não confirmada.",
+      "reason_ja": "保存済み根拠の初期本人所有限定と後日直接共有・非公開共有フォルダを含む範囲の変化を具体化。現行実権限は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+      "name": "Granola",
+      "locale": "zh",
+      "field": "conditions",
+      "before": "提供商的 ChatGPT 指南说明 Basic 可查30天，Business 和 Enterprise 可访问完整历史及转录，但限有权限的记录。早期和后期指南对共享笔记的范围不同。价格、地区和个人设置未核实。只读；新录音或编辑尚未确认。",
+      "after": "提供商的 ChatGPT 指南说明 Basic 可查30天，Business 和 Enterprise 可访问完整历史及转录，但限有权限的记录。共享笔记范围由早期仅本人拥有，变为后来指南还包括直接共享笔记、私人共享文件夹等；不能视为同一时点的条件。价格、地区和个人设置未核实。只读；新录音或编辑尚未确认。",
+      "reason_ja": "保存済み根拠の初期本人所有限定と後日直接共有・非公開共有フォルダを含む範囲の変化を具体化。現行実権限は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+      "name": "Granola",
+      "locale": "ko",
+      "field": "conditions",
+      "before": "제공자의 ChatGPT 안내는 Basic 30일, Business·Enterprise 전체 이력과 전사문 접근을 설명하며 허용된 기록만 해당한다. 공유 노트 범위는 초기와 이후 안내가 다르다. 가격·지역·개별 설정 미확인. 읽기 전용이며 새 녹음이나 편집은 확인되지 않았다.",
+      "after": "제공자의 ChatGPT 안내는 Basic 30일, Business·Enterprise 전체 이력과 전사문 접근을 설명하며 허용된 기록만 해당한다. 공유 노트 범위는 초기 본인 소유만에서 이후 직접 공유 노트·비공개 공유 폴더 등을 포함하는 안내로 바뀌었으며 같은 시점의 조건은 아니다. 가격·지역·개별 설정 미확인. 읽기 전용이며 새 녹음이나 편집은 확인되지 않았다.",
+      "reason_ja": "保存済み根拠の初期本人所有限定と後日直接共有・非公開共有フォルダを含む範囲の変化を具体化。現行実権限は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_connector_690a9430a270819196671dcb4c95898e",
+      "name": "Hex",
+      "locale": "ja",
+      "field": "conditions",
+      "before": "提供元の一般利用はExplorer以上、編集はEditor以上と個別プロジェクト編集権限が必要。既存プロジェクトでの新規ThreadとHex側起点Threadの継続には制約。カスタムURLは別経路。料金・計算枠・実権限は未確認。",
+      "after": "提供元の一般利用はExplorer以上、編集はEditor以上と個別プロジェクト編集権限が必要。既存プロジェクトでの新規ThreadとHex側起点Threadの継続には制約。カスタムURLは別経路。料金・計算枠・実権限は未確認。提供元の既存ガイドでは管理者ロールだけでは全プロジェクトを編集できず、ChatGPT Business/Enterprise側の管理者有効化が必要な場合もある。",
+      "reason_ja": "既存詳細のプロジェクトごとの編集権限、ChatGPTワークスペース管理者有効化条件を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_connector_690a9430a270819196671dcb4c95898e",
+      "name": "Hex",
+      "locale": "en",
+      "field": "conditions",
+      "before": "The provider requires Explorer or above for general use and Editor or above plus project edit permission for editing. New threads within existing projects and continuing threads started in Hex have restrictions. Custom URLs use a separate connection route. Price, compute quotas and actual permissions are unverified.",
+      "after": "The provider requires Explorer or above for general use and Editor or above plus project edit permission for editing. New threads within existing projects and continuing threads started in Hex have restrictions. Custom URLs use a separate connection route. Price, compute quotas and actual permissions are unverified. The earlier provider guide states that an administrator role alone does not confer edit rights to every project, and ChatGPT Business/Enterprise may require admin enablement.",
+      "reason_ja": "既存詳細のプロジェクトごとの編集権限、ChatGPTワークスペース管理者有効化条件を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_connector_690a9430a270819196671dcb4c95898e",
+      "name": "Hex",
+      "locale": "eo",
+      "field": "conditions",
+      "before": "Por ĝenerala uzo necesas Explorer aŭ pli alta rolo; por redaktado Editor aŭ pli alta rolo kaj projekta redaktopermeso. Novaj fadenoj en ekzistantaj projektoj kaj daŭrigo de fadenoj komencitaj en Hex estas limigitaj. Propraj URL-oj uzas alian konektovojon. Prezo, komputadaj kvotoj kaj realaj permesoj ne kontrolitaj.",
+      "after": "Por ĝenerala uzo necesas Explorer aŭ pli alta rolo; por redaktado Editor aŭ pli alta rolo kaj projekta redaktopermeso. Novaj fadenoj en ekzistantaj projektoj kaj daŭrigo de fadenoj komencitaj en Hex estas limigitaj. Propraj URL-oj uzas alian konektovojon. Prezo, komputadaj kvotoj kaj realaj permesoj ne kontrolitaj. La pli frua gvidilo diras, ke administra rolo sola ne donas redaktorajton por ĉiuj projektoj, kaj ChatGPT Business/Enterprise eble bezonas administran aktivigon.",
+      "reason_ja": "既存詳細のプロジェクトごとの編集権限、ChatGPTワークスペース管理者有効化条件を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_connector_690a9430a270819196671dcb4c95898e",
+      "name": "Hex",
+      "locale": "fr",
+      "field": "conditions",
+      "before": "Le fournisseur exige Explorer ou supérieur pour l'usage courant, Editor ou supérieur et le droit de modifier le projet pour l'édition. Restrictions sur les nouveaux fils dans les projets existants et la reprise de fils commencés dans Hex. Les URL personnalisées utilisent une autre connexion. Tarifs, capacité de calcul et droits réels non vérifiés.",
+      "after": "Le fournisseur exige Explorer ou supérieur pour l'usage courant, Editor ou supérieur et le droit de modifier le projet pour l'édition. Restrictions sur les nouveaux fils dans les projets existants et la reprise de fils commencés dans Hex. Les URL personnalisées utilisent une autre connexion. Tarifs, capacité de calcul et droits réels non vérifiés. Le guide antérieur précise que le rôle administrateur seul ne permet pas de modifier tous les projets et qu'une activation administrative peut être nécessaire dans ChatGPT Business/Enterprise.",
+      "reason_ja": "既存詳細のプロジェクトごとの編集権限、ChatGPTワークスペース管理者有効化条件を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_connector_690a9430a270819196671dcb4c95898e",
+      "name": "Hex",
+      "locale": "es",
+      "field": "conditions",
+      "before": "El proveedor exige Explorer o superior para uso general y Editor o superior más permiso de edición del proyecto para editar. Hay restricciones para hilos nuevos en proyectos existentes y continuar hilos iniciados en Hex. Las URL personalizadas usan otra conexión. Precio, cuotas de cálculo y permisos reales sin verificar.",
+      "after": "El proveedor exige Explorer o superior para uso general y Editor o superior más permiso de edición del proyecto para editar. Hay restricciones para hilos nuevos en proyectos existentes y continuar hilos iniciados en Hex. Las URL personalizadas usan otra conexión. Precio, cuotas de cálculo y permisos reales sin verificar. La guía anterior indica que el rol de administrador por sí solo no permite editar todos los proyectos y que ChatGPT Business/Enterprise puede requerir habilitación administrativa.",
+      "reason_ja": "既存詳細のプロジェクトごとの編集権限、ChatGPTワークスペース管理者有効化条件を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_connector_690a9430a270819196671dcb4c95898e",
+      "name": "Hex",
+      "locale": "de",
+      "field": "conditions",
+      "before": "Für allgemeine Nutzung verlangt der Anbieter Explorer oder höher, für Bearbeitung Editor oder höher plus Projektbearbeitungsrecht. Neue Threads in bestehenden Projekten und die Fortsetzung in Hex begonnener Threads sind eingeschränkt. Eigene URLs nutzen einen anderen Verbindungsweg. Preise, Rechenkontingente und tatsächliche Rechte ungeprüft.",
+      "after": "Für allgemeine Nutzung verlangt der Anbieter Explorer oder höher, für Bearbeitung Editor oder höher plus Projektbearbeitungsrecht. Neue Threads in bestehenden Projekten und die Fortsetzung in Hex begonnener Threads sind eingeschränkt. Eigene URLs nutzen einen anderen Verbindungsweg. Preise, Rechenkontingente und tatsächliche Rechte ungeprüft. Laut früherem Leitfaden gewährt die Administratorrolle allein nicht für alle Projekte Bearbeitungsrechte; ChatGPT Business/Enterprise kann eine Admin-Aktivierung erfordern.",
+      "reason_ja": "既存詳細のプロジェクトごとの編集権限、ChatGPTワークスペース管理者有効化条件を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_connector_690a9430a270819196671dcb4c95898e",
+      "name": "Hex",
+      "locale": "pt",
+      "field": "conditions",
+      "before": "O fornecedor exige Explorer ou superior para uso geral e Editor ou superior mais permissão de edição do projeto para editar. Há restrições a novos tópicos em projetos existentes e à continuação de tópicos iniciados no Hex. URLs personalizadas usam outra ligação. Preço, quotas de cálculo e permissões reais não verificados.",
+      "after": "O fornecedor exige Explorer ou superior para uso geral e Editor ou superior mais permissão de edição do projeto para editar. Há restrições a novos tópicos em projetos existentes e à continuação de tópicos iniciados no Hex. URLs personalizadas usam outra ligação. Preço, quotas de cálculo e permissões reais não verificados. O guia anterior indica que o papel de administrador por si só não permite editar todos os projetos e que o ChatGPT Business/Enterprise pode exigir ativação administrativa.",
+      "reason_ja": "既存詳細のプロジェクトごとの編集権限、ChatGPTワークスペース管理者有効化条件を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_connector_690a9430a270819196671dcb4c95898e",
+      "name": "Hex",
+      "locale": "zh",
+      "field": "conditions",
+      "before": "提供商要求一般使用为 Explorer 或以上，编辑为 Editor 或以上且拥有项目编辑权限。现有项目内新建线程和继续在 Hex 内发起的线程有限制。自定义 URL 采用不同连接方式。价格、计算配额和实际权限未核实。",
+      "after": "提供商要求一般使用为 Explorer 或以上，编辑为 Editor 或以上且拥有项目编辑权限。现有项目内新建线程和继续在 Hex 内发起的线程有限制。自定义 URL 采用不同连接方式。价格、计算配额和实际权限未核实。较早的提供商指南指出，仅有管理员角色并不能编辑所有项目，ChatGPT Business/Enterprise 可能还需管理员启用。",
+      "reason_ja": "既存詳細のプロジェクトごとの編集権限、ChatGPTワークスペース管理者有効化条件を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_connector_690a9430a270819196671dcb4c95898e",
+      "name": "Hex",
+      "locale": "ko",
+      "field": "conditions",
+      "before": "일반 사용은 Explorer 이상, 편집은 Editor 이상과 프로젝트 편집 권한이 필요하다는 안내다. 기존 프로젝트의 새 스레드 및 Hex에서 시작한 스레드의 계속 사용에 제약이 있다. 맞춤 URL은 별도 연결 경로다. 가격·연산 한도·실제 권한 미확인.",
+      "after": "일반 사용은 Explorer 이상, 편집은 Editor 이상과 프로젝트 편집 권한이 필요하다는 안내다. 기존 프로젝트의 새 스레드 및 Hex에서 시작한 스레드의 계속 사용에 제약이 있다. 맞춤 URL은 별도 연결 경로다. 가격·연산 한도·실제 권한 미확인. 이전 제공사 안내상 관리자 역할만으로 모든 프로젝트를 편집할 수 없으며 ChatGPT Business/Enterprise의 관리자 활성화가 필요할 수도 있다.",
+      "reason_ja": "既存詳細のプロジェクトごとの編集権限、ChatGPTワークスペース管理者有効化条件を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "ja",
+      "field": "description",
+      "before": "名簿HeyGenと同一IDの掲載名HeyGen Computer（4.13.0）。文章・写真・資料・既存動画からアバター映像、広告、ナレーション、画像、複数場面動画を制作し、声設計・声変換、素材編集、背景処理、二人司会、長尺の縦型抜粋、吹替・字幕・口の動きの同期を案内する。",
+      "after": "名簿HeyGenと同一IDの掲載名HeyGen Computer（4.13.0）。文章・写真・資料・既存動画からアバター映像、広告、ナレーション、画像、複数場面動画を制作し、声設計・声変換、素材編集、背景処理、二人司会、長尺の縦型抜粋、吹替・字幕・口の動きの同期を案内する。画像の生成・編集・画質改善や対象変更も案内。",
+      "reason_ja": "12/22の4.13.0カードが案内した画像編集・画質改善・対象変更を補足。実動作は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "ja",
+      "field": "aliases",
+      "before": "アバター動画制作 AIナレーション 動画吹替 動画の字幕翻訳 長尺動画切り抜き 二人司会",
+      "after": "アバター動画制作 AIナレーション 動画吹替 動画の字幕翻訳 長尺動画切り抜き 二人司会 画像編集 画質改善 口の動き同期",
+      "reason_ja": "掲載で案内された画像編集・画質改善・口の動き同期を目的検索へ追加。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "en",
+      "field": "description",
+      "before": "The roster's HeyGen has the same ID as the listing HeyGen Computer (4.13.0). The card describes creating avatar videos, ads, narration, images and multi-scene videos from text, photos, documents or footage, plus voice design and conversion, editing, background processing, two presenters, vertical clips, dubbing, subtitles and lip sync.",
+      "after": "The roster's HeyGen has the same ID as the listing HeyGen Computer (4.13.0). The card describes creating avatar videos, ads, narration, images and multi-scene videos from text, photos, documents or footage, plus voice design and conversion, editing, background processing, two presenters, vertical clips, dubbing, subtitles and lip sync. The card also lists image generation, editing, quality enhancement and subject changes.",
+      "reason_ja": "12/22の4.13.0カードが案内した画像編集・画質改善・対象変更を補足。実動作は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "en",
+      "field": "aliases",
+      "before": "avatar video creation AI narration video dubbing subtitle translation long video clips two presenters",
+      "after": "avatar video creation AI narration video dubbing subtitle translation long video clips two presenters image editing image quality enhancement lip sync",
+      "reason_ja": "掲載で案内された画像編集・画質改善・口の動き同期を目的検索へ追加。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "eo",
+      "field": "description",
+      "before": "La nomlista HeyGen havas la saman ID kiel HeyGen Computer (4.13.0). La karto priskribas kreadon de avataraj filmetoj, reklamoj, rakontvoĉoj, bildoj kaj plur-scena filmetoj el teksto, fotoj, dokumentoj aŭ filmaĵoj, kaj voĉdezajnon, voĉŝanĝon, redaktadon, fontraktadon, du prezentantojn, vertikalajn eltiraĵojn, dubladon, subtekstojn kaj lipsinkronigon.",
+      "after": "La nomlista HeyGen havas la saman ID kiel HeyGen Computer (4.13.0). La karto priskribas kreadon de avataraj filmetoj, reklamoj, rakontvoĉoj, bildoj kaj plur-scena filmetoj el teksto, fotoj, dokumentoj aŭ filmaĵoj, kaj voĉdezajnon, voĉŝanĝon, redaktadon, fontraktadon, du prezentantojn, vertikalajn eltiraĵojn, dubladon, subtekstojn kaj lipsinkronigon. La karto ankaŭ listigas bildgeneradon, redaktadon, kvalitplibonigon kaj ŝanĝojn de bildobjektoj.",
+      "reason_ja": "12/22の4.13.0カードが案内した画像編集・画質改善・対象変更を補足。実動作は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "eo",
+      "field": "aliases",
+      "before": "avataraj filmetoj AI rakontvoĉo dublado traduki subtekstojn vertikalaj eltiraĵoj du prezentantoj",
+      "after": "avataraj filmetoj AI rakontvoĉo dublado traduki subtekstojn vertikalaj eltiraĵoj du prezentantoj bildredaktado bildkvalita plibonigo lipsinkronigo",
+      "reason_ja": "掲載で案内された画像編集・画質改善・口の動き同期を目的検索へ追加。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "fr",
+      "field": "description",
+      "before": "HeyGen du catalogue correspond par ID à HeyGen Computer (4.13.0). La fiche décrit la création de vidéos d'avatars, publicités, narrations, images et vidéos multiscènes à partir de texte, photos, documents ou séquences, ainsi que conception et conversion vocales, montage, traitement du fond, deux présentateurs, extraits verticaux, doublage, sous-titres et synchronisation labiale.",
+      "after": "HeyGen du catalogue correspond par ID à HeyGen Computer (4.13.0). La fiche décrit la création de vidéos d'avatars, publicités, narrations, images et vidéos multiscènes à partir de texte, photos, documents ou séquences, ainsi que conception et conversion vocales, montage, traitement du fond, deux présentateurs, extraits verticaux, doublage, sous-titres et synchronisation labiale. La fiche mentionne aussi génération et retouche d'images, amélioration de la qualité et changement de sujet.",
+      "reason_ja": "12/22の4.13.0カードが案内した画像編集・画質改善・対象変更を補足。実動作は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "fr",
+      "field": "aliases",
+      "before": "vidéo avatar narration IA doublage vidéo traduction de sous-titres extraits verticaux deux présentateurs",
+      "after": "vidéo avatar narration IA doublage vidéo traduction de sous-titres extraits verticaux deux présentateurs retouche image amélioration qualité image synchronisation labiale",
+      "reason_ja": "掲載で案内された画像編集・画質改善・口の動き同期を目的検索へ追加。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "es",
+      "field": "description",
+      "before": "HeyGen del catálogo tiene el mismo ID que HeyGen Computer (4.13.0). La ficha describe crear vídeos con avatares, anuncios, narración, imágenes y vídeos multiescena a partir de texto, fotos, documentos o vídeos, además de diseño y conversión de voz, edición, fondos, dos presentadores, clips verticales, doblaje, subtítulos y sincronización labial.",
+      "after": "HeyGen del catálogo tiene el mismo ID que HeyGen Computer (4.13.0). La ficha describe crear vídeos con avatares, anuncios, narración, imágenes y vídeos multiescena a partir de texto, fotos, documentos o vídeos, además de diseño y conversión de voz, edición, fondos, dos presentadores, clips verticales, doblaje, subtítulos y sincronización labial. La ficha también enumera generación y edición de imágenes, mejora de calidad y cambio de sujeto.",
+      "reason_ja": "12/22の4.13.0カードが案内した画像編集・画質改善・対象変更を補足。実動作は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "es",
+      "field": "aliases",
+      "before": "crear vídeo con avatar narración IA doblaje de vídeo traducir subtítulos clips verticales dos presentadores",
+      "after": "crear vídeo con avatar narración IA doblaje de vídeo traducir subtítulos clips verticales dos presentadores editar imágenes mejorar calidad de imagen sincronización labial",
+      "reason_ja": "掲載で案内された画像編集・画質改善・口の動き同期を目的検索へ追加。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "de",
+      "field": "description",
+      "before": "HeyGen im Katalog hat dieselbe ID wie HeyGen Computer (4.13.0). Die Karte beschreibt Avatarvideos, Werbung, Sprechertexte, Bilder und Videos mit mehreren Szenen aus Text, Fotos, Dokumenten oder Material sowie Stimmdesign und -umwandlung, Bearbeitung, Hintergrundverarbeitung, zwei Moderatoren, vertikale Ausschnitte, Synchronisation, Untertitel und Lippensynchronität.",
+      "after": "HeyGen im Katalog hat dieselbe ID wie HeyGen Computer (4.13.0). Die Karte beschreibt Avatarvideos, Werbung, Sprechertexte, Bilder und Videos mit mehreren Szenen aus Text, Fotos, Dokumenten oder Material sowie Stimmdesign und -umwandlung, Bearbeitung, Hintergrundverarbeitung, zwei Moderatoren, vertikale Ausschnitte, Synchronisation, Untertitel und Lippensynchronität. Die Karte nennt auch Bildgenerierung, Bildbearbeitung, Qualitätsverbesserung und Motivwechsel.",
+      "reason_ja": "12/22の4.13.0カードが案内した画像編集・画質改善・対象変更を補足。実動作は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "de",
+      "field": "aliases",
+      "before": "Avatarvideo erstellen KI-Sprechertext Videodubbing Untertitel übersetzen vertikale Videoausschnitte zwei Moderatoren",
+      "after": "Avatarvideo erstellen KI-Sprechertext Videodubbing Untertitel übersetzen vertikale Videoausschnitte zwei Moderatoren Bildbearbeitung Bildqualität verbessern Lippensynchronität",
+      "reason_ja": "掲載で案内された画像編集・画質改善・口の動き同期を目的検索へ追加。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "pt",
+      "field": "description",
+      "before": "HeyGen no catálogo tem o mesmo ID de HeyGen Computer (4.13.0). A ficha descreve criação de vídeos de avatar, anúncios, narração, imagens e vídeos com várias cenas a partir de texto, fotos, documentos ou gravações, além de design e conversão de voz, edição, fundos, dois apresentadores, excertos verticais, dobragem, legendas e sincronização labial.",
+      "after": "HeyGen no catálogo tem o mesmo ID de HeyGen Computer (4.13.0). A ficha descreve criação de vídeos de avatar, anúncios, narração, imagens e vídeos com várias cenas a partir de texto, fotos, documentos ou gravações, além de design e conversão de voz, edição, fundos, dois apresentadores, excertos verticais, dobragem, legendas e sincronização labial. A ficha indica também geração e edição de imagens, melhoria de qualidade e alteração do objeto.",
+      "reason_ja": "12/22の4.13.0カードが案内した画像編集・画質改善・対象変更を補足。実動作は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "pt",
+      "field": "aliases",
+      "before": "criar vídeo de avatar narração IA dobragem de vídeo tradução de legendas excertos verticais dois apresentadores",
+      "after": "criar vídeo de avatar narração IA dobragem de vídeo tradução de legendas excertos verticais dois apresentadores editar imagens melhorar qualidade imagem sincronização labial",
+      "reason_ja": "掲載で案内された画像編集・画質改善・口の動き同期を目的検索へ追加。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "zh",
+      "field": "description",
+      "before": "名簿中的 HeyGen 与 HeyGen Computer（4.13.0）为同一 ID。卡片介绍使用文字、照片、文档或现有视频制作数字人视频、广告、旁白、图片和多场景视频，以及声音设计与转换、编辑、背景处理、双人主持、竖屏片段、配音、字幕和口型同步。",
+      "after": "名簿中的 HeyGen 与 HeyGen Computer（4.13.0）为同一 ID。卡片介绍使用文字、照片、文档或现有视频制作数字人视频、广告、旁白、图片和多场景视频，以及声音设计与转换、编辑、背景处理、双人主持、竖屏片段、配音、字幕和口型同步。页面还介绍图像生成与编辑、画质增强及对象更换。",
+      "reason_ja": "12/22の4.13.0カードが案内した画像編集・画質改善・対象変更を補足。実動作は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "zh",
+      "field": "aliases",
+      "before": "数字人视频制作 AI旁白 视频配音 字幕翻译 长视频竖屏剪辑 双人主持",
+      "after": "数字人视频制作 AI旁白 视频配音 字幕翻译 长视频竖屏剪辑 双人主持 图像编辑 画质增强 口型同步",
+      "reason_ja": "掲載で案内された画像編集・画質改善・口の動き同期を目的検索へ追加。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "ko",
+      "field": "description",
+      "before": "명부 HeyGen은 HeyGen Computer(4.13.0)와 같은 ID다. 카드에는 글·사진·문서·기존 영상으로 아바타 영상, 광고, 내레이션, 이미지, 여러 장면의 영상을 만들고 음성 설계·변환, 편집, 배경 처리, 두 진행자, 세로형 클립, 더빙·자막·입 모양 동기화를 하는 기능이 안내된다.",
+      "after": "명부 HeyGen은 HeyGen Computer(4.13.0)와 같은 ID다. 카드에는 글·사진·문서·기존 영상으로 아바타 영상, 광고, 내레이션, 이미지, 여러 장면의 영상을 만들고 음성 설계·변환, 편집, 배경 처리, 두 진행자, 세로형 클립, 더빙·자막·입 모양 동기화를 하는 기능이 안내된다. 카드는 이미지 생성·편집·화질 개선·대상 변경도 안내한다.",
+      "reason_ja": "12/22の4.13.0カードが案内した画像編集・画質改善・対象変更を補足。実動作は未確認。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    },
+    {
+      "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "name": "HeyGen",
+      "locale": "ko",
+      "field": "aliases",
+      "before": "아바타 영상 제작 AI 내레이션 영상 더빙 자막 번역 긴 영상 클립 두 진행자",
+      "after": "아바타 영상 제작 AI 내레이션 영상 더빙 자막 번역 긴 영상 클립 두 진행자 이미지 편집 화질 개선 입 모양 동기화",
+      "reason_ja": "掲載で案内された画像編集・画質改善・口の動き同期を目的検索へ追加。",
+      "pilot": "inventory/atlas_translation/pilot_0009_2026-12-27.json",
+      "pilot_sha": "a4696ac3d4b82b366375ec189d8f439969c0589b"
+    }
+  ],
+  "review_progress": {
+    "checked_ids": [
+      "plugin_connector_1p_2eb0f69766cc81919c6912b2a2e0755a",
+      "plugin_asdk_app_69bc11db874881918718abaca20b68ce",
+      "plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698",
+      "plugin_asdk_app_69272cb413a081919685ec3c88d1744e",
+      "plugin_connector_690ab09fa43c8191bca40280e4563238",
+      "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5",
+      "plugin_connector_1p_95d39881713c8191931482a62d6edff9",
+      "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7",
+      "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "plugin_connector_1p_1a69035c238881919c4190932b2df699",
+      "plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e",
+      "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+      "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "plugin_asdk_app_69a1d78e929881919bba0dbda1f6436d",
+      "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+      "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+      "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+      "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+      "plugin_asdk_app_6947eaa4edd081919561e4ee3a2e5dcc",
+      "plugin_asdk_app_6a2b62fd753c8191bcff02ac79b54c6b",
+      "plugin_asdk_app_6a0783a98c4c8191841404d786d4a4b9",
+      "plugin_asdk_app_69d73fc8aa5c8191bec1583760b130c7",
+      "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+      "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+      "plugin_asdk_app_6a15fca0d57c8191a204ffdd12fbbef2",
+      "plugin_asdk_app_6966958473488191b775fdb667c52eab",
+      "plugin_asdk_app_693ca6ce2db08191bb52d66743c65184",
+      "plugin_asdk_app_6a0f9ab98bf4819197de479522d5367b",
+      "plugin_connector_690e2dabf430819196f8b3701ec838ec",
+      "plugin_asdk_app_69bd664f2a908191a3a0a47eca8559d1",
+      "plugin_asdk_app_69616780bd208191b4fb44ba44f72b61",
+      "plugin_asdk_app_6a83901dde988191b3f3cefdcc19acfa",
+      "plugin_asdk_app_6981f663d5cc8191ae0d5717a05ccc89",
+      "plugin_asdk_app_6a917708c64481918f7ddea0cef4b8e6",
+      "plugins_6a7bec8e2dc881919fc93f62e4329ee2",
+      "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+      "plugin_asdk_app_69377d07cd9c8191a988f06f15b8c674",
+      "plugin_asdk_app_6a57330f603c8191928119af462402b2",
+      "plugin_asdk_app_694574813e548191bac45327be0a61d1",
+      "plugin_asdk_app_69ef18c674308191a2f952431f91ea61",
+      "Plugin_fc9843a6fb34819195d6c7802398a8a7",
+      "Plugin_1e24c86b19248191a8c6abb5bc115819",
+      "plugin_asdk_app_69e8c7f174a08191a28b6da96c8062c4",
+      "plugin_asdk_app_6a7c7752de408191a101b78e59fda025",
+      "plugin_asdk_app_69fb51f9519081919c1f3e44ea9a5a05",
+      "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+      "plugin_asdk_app_69b31dc2110c8191b8b47dc98fe5a052",
+      "plugin_asdk_app_6a19d5012d308191a00a48780f7dcdcc",
+      "plugin_connector_68df038e0ba48191908c8434991bbac2",
+      "plugins_6a8ddf314ab88191864c208fda197798",
+      "plugin_asdk_app_6a314a73f8ac819195b0d55e36b9c609",
+      "plugin_connector_6912075cb358819187346bcafb601db8",
+      "plugin_asdk_app_6998622475e081918795d4f4c5e42df4",
+      "plugin_connector_1p_c97194162860819190a6f840a61b9889",
+      "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+      "plugin_connector_690a9430a270819196671dcb4c95898e",
+      "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+      "plugin_asdk_app_694638aebbec8191a888262fa0ea8561"
+    ],
+    "remaining": [
+      {
+        "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+        "name": "Higgsfield"
+      },
+      {
+        "id": "plugin_asdk_app_6a323a8a890c819190480c9044395170",
+        "name": "Hostinger Mail"
+      },
+      {
+        "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+        "name": "iCloud Calendar"
+      },
+      {
+        "id": "plugin_connector_6a99cb6846448190875813bf1e8e5504",
+        "name": "iCloud Mail"
+      },
+      {
+        "id": "plugin_asdk_app_69a089a326dc8191b32a3f2553f5be2c",
+        "name": "Linear"
+      },
+      {
+        "id": "plugin_asdk_app_693a0a79ffe48191901173077edcf914",
+        "name": "Lovable"
+      },
+      {
+        "id": "plugin_asdk_app_6a883213fb288191aa91f89a5db31f60",
+        "name": "MagicPath"
+      },
+      {
+        "id": "Plugin_b823126599908191973c3f6b7592b1c5",
+        "name": "Metabase"
+      },
+      {
+        "id": "plugin_asdk_app_69f8fe2bcac08191b6025acec161ce1e",
+        "name": "Meticulate"
+      },
+      {
+        "id": "Plugin_52b7f269362c819190348f32a2f9e7a9",
+        "name": "Microsoft Power BI"
+      },
+      {
+        "id": "plugin_asdk_app_69b2e9aed45c8191b254b207dfcc2bb4",
+        "name": "Mixpanel"
+      },
+      {
+        "id": "plugin_connector_690aabb71bf481918b8d5b614ed3fd4c",
+        "name": "monday.com"
+      },
+      {
+        "id": "plugin_asdk_app_6a5fa5e2392c8191824fb0340191afba",
+        "name": "MongoDB Atlas"
+      },
+      {
+        "id": "plugin_asdk_app_696a54f1c91c81919002b9153ce0e336",
+        "name": "MotherDuck"
+      },
+      {
+        "id": "plugin_asdk_app_69e0086d87088191a3edc052fa50c29f",
+        "name": "Neon"
+      },
+      {
+        "id": "plugin_asdk_app_69c18c28f1188191bf5b8445c4ab0a2e",
+        "name": "Notion"
+      },
+      {
+        "id": "plugin_asdk_app_694e8b8715108191a49fe2db4398d9e2",
+        "name": "Omni"
+      },
+      {
+        "id": "plugin_connector_1p_32dba5a7095c8191adca04ee30276304",
+        "name": "OpenAI Developers"
+      },
+      {
+        "id": "plugin_asdk_app_6abddd2c7e4c819191f1398c4bd8e9b3",
+        "name": "OpenSEO"
+      },
+      {
+        "id": "plugin_asdk_app_695d84e2f06c8191861b9bac9b3fd53b",
+        "name": "Otter.ai"
+      },
+      {
+        "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+        "name": "Outlook Calendar"
+      },
+      {
+        "id": "plugin_asdk_app_6a0783e216e48191957d34a5381e3b06",
+        "name": "Outreach"
+      },
+      {
+        "id": "plugin_asdk_app_69f3c30d68288191bbd428a394a78407",
+        "name": "Plaud"
+      },
+      {
+        "id": "plugin_asdk_app_699caef2d680819188727b0ddbb349dd",
+        "name": "PostHog"
+      },
+      {
+        "id": "Plugin_fa77aec24fc08191bc6e57f377126d76",
+        "name": "Product Design"
+      },
+      {
+        "id": "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+        "name": "Railway"
+      },
+      {
+        "id": "plugins_6a85b91f8aa081918a9daf1444559586",
+        "name": "Redis"
+      },
+      {
+        "id": "plugin_asdk_app_6a624c56bfe081918f7544f7d58f6faf",
+        "name": "Render"
+      },
+      {
+        "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+        "name": "Replit"
+      },
+      {
+        "id": "plugin_asdk_app_6a1480a4a93c8191be8b8686d450db0a",
+        "name": "Rox"
+      },
+      {
+        "id": "plugin_asdk_app_6952b3a3f1e881918951582d59483c78",
+        "name": "Scite"
+      },
+      {
+        "id": "plugin_asdk_app_695cdd7e863c819192b88beffc2033b6",
+        "name": "Similarweb"
+      },
+      {
+        "id": "Plugin_2af00ca970e88191b55798e3995f2aa3",
+        "name": "Snowflake"
+      },
+      {
+        "id": "plugin_asdk_app_6967f065ac9481918969c660ff7686e9",
+        "name": "Statsig"
+      },
+      {
+        "id": "plugin_asdk_app_69df87e6e6748191aca3ebded268f03b",
+        "name": "Structured"
+      },
+      {
+        "id": "plugin_asdk_app_69d3e5ee6a708191baa733f7b8931995",
+        "name": "Supabase"
+      },
+      {
+        "id": "plugin_asdk_app_69a21e4058dc8191a6220fa911310d7b",
+        "name": "Superhuman Mail"
+      },
+      {
+        "id": "plugin_asdk_app_69a1247fceb88191a0fde719fd50920d",
+        "name": "Supermetrics Marketing Agent"
+      },
+      {
+        "id": "plugins~Plugin_60aea7460bd4819199fd97a9553a5e12",
+        "name": "Superpowers"
+      },
+      {
+        "id": "plugin_asdk_app_6aa240082b3c81919f204960ce7e0dc0",
+        "name": "ThoughtSpot SpotterCode"
+      },
+      {
+        "id": "plugin_asdk_app_69ddbaba3fb48191a825f22c21b0599d",
+        "name": "TickTick:To-Do List & Calendar"
+      },
+      {
+        "id": "plugin_asdk_app_695325bae7348191b58ae9349a963d22",
+        "name": "TinyFish"
+      },
+      {
+        "id": "plugin_asdk_app_6943b73823548191a9f9216c6790c453",
+        "name": "Todoist"
+      },
+      {
+        "id": "plugin_asdk_app_6a20b18a639081918c1b438f8381b27e",
+        "name": "Trello"
+      },
+      {
+        "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+        "name": "Tripsy"
+      },
+      {
+        "id": "plugin_connector_690a90ec05c881918afb6a55dc9bbaa1",
+        "name": "Vercel"
+      },
+      {
+        "id": "plugin_asdk_app_69dd11f3e50c8191b1ca48d03cf7e2ad",
+        "name": "vidIQ"
+      },
+      {
+        "id": "plugins_6a70fadd8f4881919c12bf1c3c81753b",
+        "name": "VillageSQL Skills"
+      },
+      {
+        "id": "plugin_asdk_app_694a52cfaa3c819192bea84eaa254968",
+        "name": "Windsor.ai"
+      },
+      {
+        "id": "plugin_asdk_app_6a91fcd93878819188347d20f83fe2ee",
+        "name": "WisdomAI"
+      },
+      {
+        "id": "plugin_asdk_app_6a193ef5e804819197c25f88d92d6bf7",
+        "name": "Zoho CRM"
+      },
+      {
+        "id": "plugin_asdk_app_69373a13116c819189d046aea1278836",
+        "name": "Zoom"
+      },
+      {
+        "id": "plugin_asdk_app_698a340b9230819188ba5a5eea79022d",
+        "name": "ZoomInfo"
+      },
+      {
+        "id": "plugin_asdk_app_69ea4ed2cf7c8191b742ef3622479ddd",
+        "name": "Exa"
+      },
+      {
+        "id": "plugin_asdk_app_6a244fb509e481918985fee76373b0f9",
+        "name": "WPVibe"
+      },
+      {
+        "id": "plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4",
+        "name": "Consensus"
+      },
+      {
+        "id": "plugin_asdk_app_69beacb8780c81919104bb111b56346b",
+        "name": "Fitness AI Connector"
+      },
+      {
+        "id": "plugin_asdk_app_6952514760dc8191ab148f77c5794d46",
+        "name": "Base44"
+      }
+    ],
+    "next_phase": "continue_existing_evidence_semantic_review_batch_patches_before_regenerating",
+    "applied_audits": [
+      776
+    ],
+    "pending_audits": [
+      778,
+      779,
+      780,
+      781,
+      782,
+      783,
+      784,
+      785,
+      786,
+      787,
+      788
+    ],
+    "last_audit": 788
+  },
+  "notes_ja": [
+    "現行canonicalとパイロットの試訳一致を確認。既存出典と意味を照合し、修正案は元の値・根拠を残したまままとめて検証・反映する。毎回の分割生成と旧資産増殖を避ける。",
+    "5行45言語を保存済み根拠と照合。3行36項目の明確化を修正案として保存。新規取得・接続・外部公開ではない。",
+    "出典は保存済み12月資料。新たな現行版確認、ネイティブ品質保証、実動作ではない。候補表示・旧お気に入り結合・公開なし。"
+  ]
+}
