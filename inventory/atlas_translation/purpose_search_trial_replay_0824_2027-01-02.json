@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "audit": 824,
+  "checked_at_jst": "2027-01-02T18:50:45.964+09:00",
+  "research_parent": "afe17595d3b94871b434c088f8a37378ea0544a6",
+  "scope": "別保存のパッチと移植版テストの再現性を検証。正規HTML・候補表示を変更しない。",
+  "artifact_refs": [
+    {
+      "path": "inventory/atlas_translation/purpose_search_trial_0823.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4e6d8e962d372630177b77f7487e3e0e33c6227"
+    },
+    {
+      "path": "inventory/atlas_translation/purpose_search_scratch_test_0823.cjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e07f781389781047aec5202294f73c3e7408718"
+    },
+    {
+      "path": "inventory/atlas_translation/purpose_search_scratch_0823_2027-01-02.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7da2d5a3d5c4058484c85591500311ba3856505"
+    }
+  ],
+  "verification": {
+    "positive": 81,
+    "negative": 54,
+    "extra": 8,
+    "control": 16,
+    "guards": 8,
+    "requestsBefore": 2,
+    "requestsAfter": 10,
+    "realBrowser": false,
+    "actualUiEntryPointMock": true,
+    "test_blob": "2e07f781389781047aec5202294f73c3e7408718",
+    "patch_blob": "b4e6d8e962d372630177b77f7487e3e0e33c6227",
+    "replayed_html_blob": "2cb18ba8d91aacbce3e899291c2653239af3fe50"
+  },
+  "baseline_index_sha": "6e693b0fcba147ba7cc6c4987aba91cfd373cb11",
+  "source_research_data_sha": "0c661cd819823cb6d1cb2e805ca2a2c458fbfacb",
+  "source_manifest_sha": "99ce7b152fe36dfa93037999be4dddd60cb84664",
+  "notes_ja": [
+    "移植試験の内容をGitHub保存blobと一致確認。別コピーの元HTMLにpatchを適用し、試作HTMLと同一Git hash再現。",
+    "移植版Nodeテストを実行して81正例・54否定・8境界・16既存対照・8実行時ガードすべて合格。既存UIの回帰結果は#823記録を参照。",
+    "まだ保守的ルールは正の複合制約も見送る。実ブラウザによる表示・キーボード・ネイティブQAなし。正規検索へ適用しない。"
+  ],
+  "next": "候補とは異なる確定118件の既存検索語彙に不正確な旧一般表現がないか調べ、利用者に役立つ意図を根拠とともに整理する。"
+}
