@@ -88,6 +88,27 @@ const gate=new Promise(r=>{release=r});
 
 
 
+
+ // Search-width equivalence without modifying the raw query, IDs, or displayed text.
+ const normUi=init();await wait(()=>settled(normUi));
+ const searchPairs=[['Gmail','Ｇｍａｉｌ'],['Airtable','Ａｉｒtable'],['Gmail','　Ｇｍａｉｌ　'],['メルカリ','ﾒﾙｶﾘ'],['マンガ','ﾏﾝｶﾞ'],['パ','ﾊﾟ']];
+ for(const [plain,variant] of searchPairs){
+  const baseNames=query(normUi,plain);await wait(()=>settled(normUi));const expected=names(normUi);assert(expected.length>0,'fixture has results: '+plain);
+  query(normUi,variant);await wait(()=>settled(normUi));const actual=names(normUi);
+  assert(actual.length===expected.length&&actual.every((n,i)=>n===expected[i]),'width equivalence: '+plain+' vs '+variant+' ('+actual.length+' vs '+expected.length+')');
+  assert.equal(normUi.get('search').value,variant);assert.deepEqual(actual,expected);
+ }
+ assert.equal(query(normUi,'Ｇｍａｉｌ')[0],'Gmail');
+ for(const [a,b] of [['ＡＢＣ１２３','abc123'],['ﾊﾟﾋﾟﾌﾟﾍﾟﾎﾟ','パピプペポ'],['e\u0301','é'],['①','①'],['²','²'],['ﬀ','ﬀ']]){assert.equal(normUi.run('normalizeSearchText('+JSON.stringify(a)+')'),b)}
+ assert.notEqual(normUi.run("normalizeSearchText('é')"),normUi.run("normalizeSearchText('e')"));
+ const rawQuery='Ｇｍａｉｌ';query(normUi,rawQuery);await wait(()=>(normUi.get('searchCompletionStatus').textContent||'').startsWith(rawQuery+': '));assert.equal(normUi.get('search').value,rawQuery);
+ assert.equal(normUi.requests.length,2,'no extra locale index for normalized Japanese-interface queries');
+ const fallbackNorm=init({language:'en'});await wait(()=>settled(fallbackNorm));assert.equal(fallbackNorm.requests.length,2);
+ query(fallbackNorm,'ﾘﾝｸ獲得');await wait(()=>settled(fallbackNorm)&&names(fallbackNorm).includes('Ahrefs'));assert.equal(fallbackNorm.requests.length,3);assert(fallbackNorm.requests.includes(dir+manifest.refs.ja.index.file));
+ const normalizedFallback=names(fallbackNorm);query(fallbackNorm,'リンク獲得');assert.deepEqual(names(fallbackNorm),normalizedFallback);assert.equal(fallbackNorm.requests.length,3);
+ assert.equal(query(fallbackNorm,'ｚｚｙｙｑｘｘｎｏｒｅｓｕｌｔ').length,0);
+ console.log(JSON.stringify({fullwidthLatin:true,halfwidthKana:true,voicedKana:true,ideographicSpace:true,canonicalAccent:true,nonWidthCompatibilityPreserved:true,rawQueryAndAnnouncementPreserved:true,sameResultAndRank:true,boundedJapaneseFallback:true,noAdditionalOtherLocaleRequests:true,zeroUnrelatedResults:true,realBrowser:false}));
+
  // Home is a native button: reset navigation and scroll, retain language and favorites.
  assert(/<button[^>]*id="brandHome"[^>]*type="button"/.test(html));
  let resolveHomeJa;const homeJaGate=new Promise(r=>{resolveHomeJa=r});

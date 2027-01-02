@@ -139,6 +139,7 @@ async function ensureResearchIndex(lang){
  await pinResearchManifest();const idx=await researchLoader.loadIndex(lang);researchIndexes.set(lang,idx);return idx;
 }
 function neededResearchLanguages(query=$('search').value){
+ query=normalizeSearchText(query);
  const langs=[language];
  // Bounded fallback for Japanese-purpose searches in another interface language.
  // Han characters alone are not language detection; other cross-language aliases
@@ -251,6 +252,9 @@ function renderResearch(p){
   renderResearchContent(p,r,r.item,idx.labels,idx.notice);
  })().catch(()=>{if(active())status(true)});
 }
+// Search-only width folding: preserve unrelated compatibility characters, app IDs and displayed text.
+function normalizeSearchText(value){return String(value??'').replace(/[\u3000\uFF01-\uFF5E\uFF61-\uFF9F]+/g,s=>s.normalize('NFKC')).normalize('NFC').toLocaleLowerCase()}
+const normalizedGoalEntries=Object.entries(goalIndex).map(([term,names])=>[normalizeSearchText(term),names]);
 function matches(p,q,langs=neededResearchLanguages(q)){
  const localized=legacyLocalized[p.name]||additionalLocalized[p.name];
  const texts=[p.name,p.category,trCat(p.category),p.aliases||'',p.description||''];
@@ -260,19 +264,19 @@ function matches(p,q,langs=neededResearchLanguages(q)){
  }
  // Index only affirmative, evidence-reviewed research aliases; avoid indexing caveats.
  texts.push(...researchAliases(p,langs));
- if(texts.join(' ').toLocaleLowerCase().includes(q))return true;
- for(const [term,names] of Object.entries(goalIndex)){
+ if(normalizeSearchText(texts.join(' ')).includes(q))return true;
+ for(const [term,names] of normalizedGoalEntries){
   if((term.includes(q)&&q.length>=2||q.includes(term))&&names.includes(p.name))return true;
  }
  return false;
 }
 function searchRelevance(p,q){
  if(!q)return 0;
- const norm=v=>String(v||'').toLocaleLowerCase();
+ const norm=normalizeSearchText;
  const name=norm(p.name),aliases=norm(p.aliases),categoryText=norm(trCat(p.category));
  const localized=(legacyLocalized[p.name]||additionalLocalized[p.name]||{})[language]||{};
  const description=norm(localized.description||p.description);
- const goals=Object.entries(goalIndex).filter(([term,names])=>(term.includes(q)&&q.length>=2||q.includes(term))&&names.includes(p.name));
+ const goals=normalizedGoalEntries.filter(([term,names])=>(term.includes(q)&&q.length>=2||q.includes(term))&&names.includes(p.name));
  let score=0;
  if(name===q)score+=120;
  else if(name.includes(q))score+=85;
@@ -287,7 +291,7 @@ function searchRelevance(p,q){
  }
  return score;
 }
-function visible(){const q=$('search').value.trim().toLocaleLowerCase(),langs=neededResearchLanguages(q);let out=catalog.filter(p=>(view==='all'||favorites.includes(p.id))&&(category==='all'||p.category===category)&&(!q||matches(p,q,langs))&&(!starterFilter||starterFilter.has(p.name)));const mode=$('sort').value;out.sort((a,b)=>q?searchRelevance(b,q)-searchRelevance(a,q)||a.name.localeCompare(b.name):mode==='cat'?trCat(a.category).localeCompare(trCat(b.category),language)||a.name.localeCompare(b.name):a.name.localeCompare(b.name));return out}
+function visible(){const q=normalizeSearchText($('search').value).trim(),langs=neededResearchLanguages(q);let out=catalog.filter(p=>(view==='all'||favorites.includes(p.id))&&(category==='all'||p.category===category)&&(!q||matches(p,q,langs))&&(!starterFilter||starterFilter.has(p.name)));const mode=$('sort').value;out.sort((a,b)=>q?searchRelevance(b,q)-searchRelevance(a,q)||a.name.localeCompare(b.name):mode==='cat'?trCat(a.category).localeCompare(trCat(b.category),language)||a.name.localeCompare(b.name):a.name.localeCompare(b.name));return out}
 let focusTargets=new Map();function tagFocus(el,key){el.dataset.atlasFocus=key;focusTargets.set(key,el);return el}
 function renderCategories(){const totals=new Map(catOrder.map(c=>[c,0]));for(const p of catalog){if(view==='my'&&!favorites.includes(p.id))continue;totals.set(p.category,(totals.get(p.category)||0)+1)}const cats=[['all',t('all'),view==='all'?catalog.length:favorites.length],...catOrder.filter(c=>totals.get(c)>0).map(c=>[c,trCat(c),totals.get(c)])];$('catList').replaceChildren();$('mobileCategories').replaceChildren();for(const [key,name,num] of cats){const b=tagFocus(document.createElement('button'),'cat:'+key);b.className='catBtn';b.setAttribute('aria-pressed',String(category===key));const label=document.createElement('span');label.textContent=name;const n=document.createElement('span');n.className='number';n.textContent=num;b.append(label,n);b.onclick=()=>{category=key;starterFilter=null;render()};$('catList').append(b);const o=document.createElement('option');o.value=key;o.textContent=`${name} (${num})`;$('mobileCategories').append(o)}$('mobileCategories').value=category}
 function toggleFavorite(id,restoreFocus=false){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];safeSet(STORAGE_FAV,JSON.stringify(favorites));render(restoreFocus?id:null)}

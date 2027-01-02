@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "audit": 775,
+  "checked_at_jst": "2027-01-02T10:42:55.620+09:00",
+  "research_parent": "cc76e6e92ba6162e03c15361310d8bc5d65d9639",
+  "scope": "検索照合だけの全角ASCII・半角カナ・正準アクセント対応。専用ブランチ、DOM/fetchモック。",
+  "baseline": {
+    "new_fixture_on_old_code_exit": 1,
+    "first_failure": "Gmail 4 results vs Ｇｍａｉｌ 0 results in mock"
+  },
+  "changes_ja": [
+    "検索文字列の全角ASCII・全角空白・半角カナ範囲だけNFKC変換し、正準等価をNFCで合わせる。検索対象の文・名称・カテゴリ・目的語・順位・日本語別索引の判定を揃える。",
+    "丸数字・上付き数字・合字とアクセント差等を広く同一化する全体NFKCを避ける。表示文、入力欄、読み上げ用検索語、ID、お気に入りに変換をかけない。",
+    "目的語の正規化済み一覧を一度準備。追加無関係言語索引を要求しない。"
+  ],
+  "mock_results": {
+    "fullwidthLatin": true,
+    "halfwidthKana": true,
+    "voicedKana": true,
+    "ideographicSpace": true,
+    "canonicalAccent": true,
+    "nonWidthCompatibilityPreserved": true,
+    "rawQueryAndAnnouncementPreserved": true,
+    "sameResultAndRank": true,
+    "boundedJapaneseFallback": true,
+    "noAdditionalOtherLocaleRequests": true,
+    "zeroUnrelatedResults": true,
+    "homeAndNamedActionsRegression": true,
+    "legacyFavoritesImportRegression": true,
+    "copyRegression": true,
+    "searchCompletionRegression": true,
+    "detailShardRetryRegression": true,
+    "canonicalExportRegression": true,
+    "offlineFileFallback": true,
+    "realBrowser": false
+  },
+  "examples": [
+    "Gmail ↔ Ｇｍａｉｌ",
+    "Airtable ↔ Ａｉｒtable",
+    "メルカリ ↔ ﾒﾙｶﾘ",
+    "マンガ ↔ ﾏﾝｶﾞ",
+    "パ ↔ ﾊﾟ",
+    "リンク獲得 ↔ ﾘﾝｸ獲得（英語表示・日本語索引限定）"
+  ],
+  "verified_unchanged": {
+    "exact_source_lines": [
+      "const catalog=",
+      "const locale=",
+      "const legacyDetail=",
+      "const legacyLocalized=",
+      "const additionalLocalized=",
+      "const goalIndex=",
+      "const detailLabels=",
+      "const STORAGE_FAV=",
+      "const STORAGE_LANG=",
+      "const aliases=",
+      "const byName=",
+      "favorites=[...new Set(favorites.map",
+      "$('exportFavorites').onclick=",
+      "$('launch').onclick=",
+      "function toggleFavorite("
+    ],
+    "manifest_sha": "4d415651cfa63705f57422aa587cda851f75cf0e",
+    "exact_integrated_rows": 118,
+    "independent_translation_rows": 3714,
+    "roster_count": 3941,
+    "all_data_files_unchanged": true,
+    "candidate_display": false,
+    "existing_favorites_ids_unchanged": true
+  },
+  "limitations_ja": [
+    "実機IME・ブラウザでの発話・検索速度、複数ロケールの実際の入力は未検証。モックは検索結果と順序・要求本数を比較。",
+    "初回の新コードモック実行は初期ステータス未定義のテスト側の参照エラーで中断。テストの空文字ガードを修正し全回帰を再実行、合格。"
+  ],
+  "next": "出典と9言語の意味・用途に関する品質監査を継続。自動候補統合や公開なし。"
+}
