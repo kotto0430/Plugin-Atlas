@@ -1,0 +1,1233 @@
+{
+  "schema_version": 1,
+  "audit": 779,
+  "checked_at_jst": "2027-01-02T11:21:21.116+09:00",
+  "research_parent": "48b2e7bbd21fee15e599771b8c6822eeb7d2e446",
+  "prior_review": {
+    "path": "inventory/atlas_translation/semantic_review_0778_2027-01-02.json",
+    "sha": "8b675ae6627db11d40eb02d7af52a307bdc23660"
+  },
+  "scope": "統合済み118正確IDの既存出典と9言語試訳を比較。新規公式本文、接続、外部操作、データ共有なし。",
+  "counts": {
+    "semantic_rows_reviewed_this": 5,
+    "semantic_locales_reviewed_this": 45,
+    "cumulative_semantic_rows_reviewed": 15,
+    "source_files_read": 13,
+    "rows_with_proposed_changes": 4,
+    "proposed_locale_records": 36,
+    "proposed_fields": 46,
+    "changes_applied_this": 0,
+    "new_official_body_reads": 0,
+    "new_roster_translations": 0,
+    "remaining_semantic_rows": 103
+  },
+  "records": [
+    {
+      "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "name": "Google Calendar",
+      "version": "1.2.7",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0008_2026-12-27.json",
+        "sha": "6b031ae9531c3c07c1f95b24e7aebcf36d5b819b"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1896_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22",
+          "sha": "4eaa0d0c7f79717f7e07d6b29c6ad9d6a2fad106"
+        },
+        {
+          "path": "inventory/plugin_details/google-calendar-openai_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "sha": "befbf83419db0d8f2a0fab75addb383869ccd1e1"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2493_2026-12-26.json",
+          "index": 6,
+          "checked_on": "2026-12-26",
+          "scope": "既存根拠の品質監査、公式本文再読なし",
+          "sha": "062e309b2eced6bf6b5ebd0f240527fca4327b58"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "9言語で作成・更新・削除、権限別・通知/会議資料・同期の例外を保持。",
+        "用途語に明示のイベント削除を追加する案。通知や招待取消しを自動で保証しない。"
+      ],
+      "proposed_field_changes": 9,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugin_connector_1p_1a69035c238881919c4190932b2df699",
+      "name": "GitHub",
+      "version": "0.1.13-77c10e110b37",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0008_2026-12-27.json",
+        "sha": "6b031ae9531c3c07c1f95b24e7aebcf36d5b819b"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1897_2026-12-22.json",
+          "index": 1,
+          "checked_on": "2026-12-22",
+          "sha": "d5e0afa04605ad1bd6f324fb841c4f5394794d4e"
+        },
+        {
+          "path": "inventory/plugin_details/github-openai_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "sha": "82ef32413d2e57ea226e37f7658be3824ab5167d"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority4_existing_evidence_triage_2507_2026-12-27.json",
+          "index": 18,
+          "checked_on": "2026-12-27",
+          "scope": "既存根拠の品質監査、公式本文再読なし",
+          "sha": "03cf1a02649e33cfa80261114768110b8ae8b8d6"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "通常ChatGPTの参照とCodex編集/push、権限・CI/公開の区別、取得/保持未確認を9言語維持。",
+        "既存根拠の照合で重大な意味不一致なし。"
+      ],
+      "proposed_field_changes": 0,
+      "status": "no_material_issue_found_in_saved_evidence"
+    },
+    {
+      "id": "plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e",
+      "name": "Plugin Creator",
+      "version": "0.1.28",
+      "source_checked_on": "2026-12-22",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+        "sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1911_2026-12-22.json",
+          "index": 2,
+          "checked_on": "2026-12-22",
+          "sha": "b760954df0d6ae5bef1f3a35b8d50df95c026af0"
+        },
+        {
+          "path": "inventory/plugin_details/plugin-creator-openai_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "scope": "prior existing detail",
+          "sha": "0875a1df68a773e58eb8c73079b6d99b7a00deb7"
+        },
+        {
+          "path": "inventory/roster_audits/roster_3941_priority3_existing_evidence_triage_2500_2026-12-27.json",
+          "index": 27,
+          "checked_on": "2026-12-27",
+          "scope": "triage only",
+          "sha": "ce9d86f8c11ef5bc7e250e4fe6424ee2fa9bdac3"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "作成/編集/共有・審査/公開と権限、個人アプリ認可を共有しない一般資料の説明を保持。",
+        "一般提供元のスキル/接続アプリをまとめる構成を出典種別付きで追記する案。"
+      ],
+      "proposed_field_changes": 9,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+      "name": "Remote Desktop Commander",
+      "version": "2.0.3",
+      "source_checked_on": "2026-12-23",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0023_2026-12-28.json",
+        "sha": "8cc3fcd867e9b32bbcf71b44bc6c0460a8a742ae"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1935_2026-12-23.json",
+          "index": 1,
+          "checked_on": "2026-12-23",
+          "sha": "64e77b3d5959b29f09b28fbb21f110aa00e658d0"
+        },
+        {
+          "path": "inventory/plugin_details/remote-desktop-commander_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "sha": "551d3947a29d418819ee99cdf4caaa3f58ba4be4"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "Remote料金の12/23時点・Free10,000回/月、Pro20米ドル＋税/月・無制限、AI契約別、地域未確認とデータ経路を保持。",
+        "本人接続許可と解除可能を明記、ポルトガル語の電源条件、韓国語の転送後削除時期を正確化する案。実アクセスなし。"
+      ],
+      "proposed_field_changes": 10,
+      "status": "proposed_amendment_pending_batched_build"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "version": "8.1.1",
+      "source_checked_on": "2026-12-23",
+      "pilot": {
+        "path": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+        "sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+      },
+      "source_evidence": [
+        {
+          "path": "inventory/roster_audits/official_description_full_body_recheck_1930_2026-12-23.json",
+          "index": 1,
+          "checked_on": "2026-12-23",
+          "sha": "2652ac40bcea35d0013cf93c54bae02d26830668"
+        },
+        {
+          "path": "inventory/plugin_details/box_2026-12-07.json",
+          "checked_on": "2026-12-07",
+          "sha": "83141cc614bf5bc0d8f769ab65230d7f803d5b30"
+        }
+      ],
+      "locales_reviewed": [
+        "ja",
+        "en",
+        "eo",
+        "fr",
+        "es",
+        "de",
+        "pt",
+        "zh",
+        "ko"
+      ],
+      "fields_reviewed": [
+        "description",
+        "conditions",
+        "data",
+        "aliases"
+      ],
+      "findings_ja": [
+        "既存閲覧権限、移動・コピー・コメント・リンク共有の違い、8.0.1/8.1.1と開始時提供条件の分離を保持。",
+        "管理者のMCPツール制御と提供元の出典プレビュー案内を全言語に追記する案。"
+      ],
+      "proposed_field_changes": 18,
+      "status": "proposed_amendment_pending_batched_build"
+    }
+  ],
+  "proposed_changes": [
+    {
+      "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "name": "Google Calendar",
+      "locale": "ja",
+      "field": "aliases",
+      "before": "予定要約 空き時間確認 カレンダー一覧 イベント作成 イベント更新 会議準備 予定分析",
+      "after": "予定要約 空き時間確認 カレンダー一覧 イベント作成 イベント更新 会議準備 予定分析 イベント削除 予定削除",
+      "reason_ja": "12/22本文にある予定削除を用途検索に追加。通知・招待取消し・実行権限は別。",
+      "pilot": "inventory/atlas_translation/pilot_0008_2026-12-27.json",
+      "pilot_sha": "6b031ae9531c3c07c1f95b24e7aebcf36d5b819b"
+    },
+    {
+      "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "name": "Google Calendar",
+      "locale": "en",
+      "field": "aliases",
+      "before": "schedule summary availability check calendar list create events update events meeting prep schedule analysis",
+      "after": "schedule summary availability check calendar list create events update events meeting prep schedule analysis delete calendar events",
+      "reason_ja": "12/22本文にある予定削除を用途検索に追加。通知・招待取消し・実行権限は別。",
+      "pilot": "inventory/atlas_translation/pilot_0008_2026-12-27.json",
+      "pilot_sha": "6b031ae9531c3c07c1f95b24e7aebcf36d5b819b"
+    },
+    {
+      "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "name": "Google Calendar",
+      "locale": "eo",
+      "field": "aliases",
+      "before": "horarresumo disponebleckontrolo kalendarlisto krei eventojn ĝisdatigi eventojn kunvenpreparo horaranalizo",
+      "after": "horarresumo disponebleckontrolo kalendarlisto krei eventojn ĝisdatigi eventojn kunvenpreparo horaranalizo forigi kalendarajn eventojn",
+      "reason_ja": "12/22本文にある予定削除を用途検索に追加。通知・招待取消し・実行権限は別。",
+      "pilot": "inventory/atlas_translation/pilot_0008_2026-12-27.json",
+      "pilot_sha": "6b031ae9531c3c07c1f95b24e7aebcf36d5b819b"
+    },
+    {
+      "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "name": "Google Calendar",
+      "locale": "fr",
+      "field": "aliases",
+      "before": "résumé agenda vérifier disponibilité liste calendriers créer événement modifier événement préparer réunion analyse agenda",
+      "after": "résumé agenda vérifier disponibilité liste calendriers créer événement modifier événement préparer réunion analyse agenda supprimer événements calendrier",
+      "reason_ja": "12/22本文にある予定削除を用途検索に追加。通知・招待取消し・実行権限は別。",
+      "pilot": "inventory/atlas_translation/pilot_0008_2026-12-27.json",
+      "pilot_sha": "6b031ae9531c3c07c1f95b24e7aebcf36d5b819b"
+    },
+    {
+      "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "name": "Google Calendar",
+      "locale": "es",
+      "field": "aliases",
+      "before": "resumir agenda comprobar disponibilidad lista calendarios crear eventos actualizarlos preparar reunión analizar agenda",
+      "after": "resumir agenda comprobar disponibilidad lista calendarios crear eventos actualizarlos preparar reunión analizar agenda eliminar eventos calendario",
+      "reason_ja": "12/22本文にある予定削除を用途検索に追加。通知・招待取消し・実行権限は別。",
+      "pilot": "inventory/atlas_translation/pilot_0008_2026-12-27.json",
+      "pilot_sha": "6b031ae9531c3c07c1f95b24e7aebcf36d5b819b"
+    },
+    {
+      "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "name": "Google Calendar",
+      "locale": "de",
+      "field": "aliases",
+      "before": "Terminübersicht Verfügbarkeit Kalenderliste Ereignis erstellen aktualisieren Meetingvorbereitung Terminanalyse",
+      "after": "Terminübersicht Verfügbarkeit Kalenderliste Ereignis erstellen aktualisieren Meetingvorbereitung Terminanalyse Kalenderereignisse löschen Termine löschen",
+      "reason_ja": "12/22本文にある予定削除を用途検索に追加。通知・招待取消し・実行権限は別。",
+      "pilot": "inventory/atlas_translation/pilot_0008_2026-12-27.json",
+      "pilot_sha": "6b031ae9531c3c07c1f95b24e7aebcf36d5b819b"
+    },
+    {
+      "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "name": "Google Calendar",
+      "locale": "pt",
+      "field": "aliases",
+      "before": "resumo agenda verificar disponibilidade lista calendários criar evento atualizar evento preparar reunião analisar agenda",
+      "after": "resumo agenda verificar disponibilidade lista calendários criar evento atualizar evento preparar reunião analisar agenda eliminar eventos calendário",
+      "reason_ja": "12/22本文にある予定削除を用途検索に追加。通知・招待取消し・実行権限は別。",
+      "pilot": "inventory/atlas_translation/pilot_0008_2026-12-27.json",
+      "pilot_sha": "6b031ae9531c3c07c1f95b24e7aebcf36d5b819b"
+    },
+    {
+      "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "name": "Google Calendar",
+      "locale": "zh",
+      "field": "aliases",
+      "before": "日程摘要 检查空闲时间 日历列表 创建事件 更新事件 会议准备 日程分析",
+      "after": "日程摘要 检查空闲时间 日历列表 创建事件 更新事件 会议准备 日程分析 删除日历事件 删除日程",
+      "reason_ja": "12/22本文にある予定削除を用途検索に追加。通知・招待取消し・実行権限は別。",
+      "pilot": "inventory/atlas_translation/pilot_0008_2026-12-27.json",
+      "pilot_sha": "6b031ae9531c3c07c1f95b24e7aebcf36d5b819b"
+    },
+    {
+      "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "name": "Google Calendar",
+      "locale": "ko",
+      "field": "aliases",
+      "before": "일정 요약 가능 시간 확인 캘린더 목록 이벤트 생성 이벤트 수정 회의 준비 일정 분석",
+      "after": "일정 요약 가능 시간 확인 캘린더 목록 이벤트 생성 이벤트 수정 회의 준비 일정 분석 캘린더 이벤트 삭제 일정 삭제",
+      "reason_ja": "12/22本文にある予定削除を用途検索に追加。通知・招待取消し・実行権限は別。",
+      "pilot": "inventory/atlas_translation/pilot_0008_2026-12-27.json",
+      "pilot_sha": "6b031ae9531c3c07c1f95b24e7aebcf36d5b819b"
+    },
+    {
+      "id": "plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e",
+      "name": "Plugin Creator",
+      "locale": "ja",
+      "field": "description",
+      "before": "アイデアや日常手順からプラグインを作る支援、既存の指示・スキル・挙動の編集を案内。新規作成、更新、提出準備は別スキル。",
+      "after": "アイデアや日常手順からプラグインを作る支援、既存の指示・スキル・挙動の編集を案内。新規作成、更新、提出準備は別スキル。一般の提供元資料では、スキルと接続アプリをまとめる構成も説明している。",
+      "reason_ja": "12/7提供元一般資料のスキル/接続アプリ構成を明記。この掲載の自動構築や個人認可共有を保証しない。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e",
+      "name": "Plugin Creator",
+      "locale": "en",
+      "field": "description",
+      "before": "Help create plugins from ideas and routine workflows, and edit existing instructions, skills and behavior. New creation, updating and submission preparation are separate skills.",
+      "after": "Help create plugins from ideas and routine workflows, and edit existing instructions, skills and behavior. New creation, updating and submission preparation are separate skills. General provider guidance also describes bundling skills and connected apps.",
+      "reason_ja": "12/7提供元一般資料のスキル/接続アプリ構成を明記。この掲載の自動構築や個人認可共有を保証しない。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e",
+      "name": "Plugin Creator",
+      "locale": "eo",
+      "field": "description",
+      "before": "Helpu krei kromprogramojn el ideoj kaj rutinaj laborfluoj kaj redakti ekzistantajn instrukciojn, kapablojn kaj konduton. Nova kreado, ĝisdatigo kaj senda preparado estas apartaj kapabloj.",
+      "after": "Helpu krei kromprogramojn el ideoj kaj rutinaj laborfluoj kaj redakti ekzistantajn instrukciojn, kapablojn kaj konduton. Nova kreado, ĝisdatigo kaj senda preparado estas apartaj kapabloj. Ĝenerala provizantgvido ankaŭ priskribas kunpakadon de kapabloj kaj konektitaj aplikaĵoj.",
+      "reason_ja": "12/7提供元一般資料のスキル/接続アプリ構成を明記。この掲載の自動構築や個人認可共有を保証しない。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e",
+      "name": "Plugin Creator",
+      "locale": "fr",
+      "field": "description",
+      "before": "Aide à créer des plugins à partir d'idées et de tâches habituelles et à éditer instructions, compétences et comportement existants. Création, mise à jour et préparation de soumission sont des compétences distinctes.",
+      "after": "Aide à créer des plugins à partir d'idées et de tâches habituelles et à éditer instructions, compétences et comportement existants. Création, mise à jour et préparation de soumission sont des compétences distinctes. La documentation générale du fournisseur décrit aussi le regroupement de compétences et d’applications connectées.",
+      "reason_ja": "12/7提供元一般資料のスキル/接続アプリ構成を明記。この掲載の自動構築や個人認可共有を保証しない。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e",
+      "name": "Plugin Creator",
+      "locale": "es",
+      "field": "description",
+      "before": "Ayuda a crear plugins a partir de ideas y tareas habituales y a editar instrucciones, habilidades y comportamiento existentes. Creación, actualización y preparación de envío son habilidades separadas.",
+      "after": "Ayuda a crear plugins a partir de ideas y tareas habituales y a editar instrucciones, habilidades y comportamiento existentes. Creación, actualización y preparación de envío son habilidades separadas. La guía general del proveedor también describe agrupar habilidades y aplicaciones conectadas.",
+      "reason_ja": "12/7提供元一般資料のスキル/接続アプリ構成を明記。この掲載の自動構築や個人認可共有を保証しない。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e",
+      "name": "Plugin Creator",
+      "locale": "de",
+      "field": "description",
+      "before": "Hilft bei Plugins aus Ideen und wiederkehrenden Abläufen sowie beim Bearbeiten vorhandener Anweisungen, Skills und Verhalten. Neuerstellung, Aktualisierung und Einreichungsvorbereitung sind separate Skills.",
+      "after": "Hilft bei Plugins aus Ideen und wiederkehrenden Abläufen sowie beim Bearbeiten vorhandener Anweisungen, Skills und Verhalten. Neuerstellung, Aktualisierung und Einreichungsvorbereitung sind separate Skills. Allgemeine Anbieter-Dokumentation beschreibt auch das Bündeln von Skills und verbundenen Apps.",
+      "reason_ja": "12/7提供元一般資料のスキル/接続アプリ構成を明記。この掲載の自動構築や個人認可共有を保証しない。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e",
+      "name": "Plugin Creator",
+      "locale": "pt",
+      "field": "description",
+      "before": "Ajuda a criar plugins a partir de ideias e tarefas recorrentes e a editar instruções, competências e comportamento existentes. Criação, atualização e preparação de submissão são competências distintas.",
+      "after": "Ajuda a criar plugins a partir de ideias e tarefas recorrentes e a editar instruções, competências e comportamento existentes. Criação, atualização e preparação de submissão são competências distintas. O guia geral do fornecedor também descreve agrupar competências e aplicações ligadas.",
+      "reason_ja": "12/7提供元一般資料のスキル/接続アプリ構成を明記。この掲載の自動構築や個人認可共有を保証しない。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e",
+      "name": "Plugin Creator",
+      "locale": "zh",
+      "field": "description",
+      "before": "帮助根据创意和日常工作流程创建插件，编辑已有指令、技能及行为。新建、更新和提交准备是不同技能。",
+      "after": "帮助根据创意和日常工作流程创建插件，编辑已有指令、技能及行为。新建、更新和提交准备是不同技能。提供商的通用指南还介绍将技能和已连接应用组合在一起的结构。",
+      "reason_ja": "12/7提供元一般資料のスキル/接続アプリ構成を明記。この掲載の自動構築や個人認可共有を保証しない。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e",
+      "name": "Plugin Creator",
+      "locale": "ko",
+      "field": "description",
+      "before": "아이디어·일상 절차로 플러그인 생성과 기존 지침·스킬·동작 편집을 지원한다. 새로 만들기·갱신·제출 준비는 별도 스킬이다.",
+      "after": "아이디어·일상 절차로 플러그인 생성과 기존 지침·스킬·동작 편집을 지원한다. 새로 만들기·갱신·제출 준비는 별도 스킬이다. 일반 제공사 자료는 스킬과 연결 앱을 묶는 구성도 설명한다.",
+      "reason_ja": "12/7提供元一般資料のスキル/接続アプリ構成を明記。この掲載の自動構築や個人認可共有を保証しない。",
+      "pilot": "inventory/atlas_translation/pilot_0015_2026-12-27.json",
+      "pilot_sha": "8b27875b9bc6c2d9540c5e2f835296ab6a879fcd"
+    },
+    {
+      "id": "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+      "name": "Remote Desktop Commander",
+      "locale": "ja",
+      "field": "conditions",
+      "before": "対象端末へのインストール・メールでのサインイン、稼働・通信が必要。12/23の提供元Remote料金資料はFree月10,000回、Pro月20米ドル＋税で無制限と説明、AI契約は別。地域制限あり、日本での実利用・個別権限未検証。",
+      "after": "対象端末へのインストール・メールでのサインイン、稼働・通信が必要。12/23の提供元Remote料金資料はFree月10,000回、Pro月20米ドル＋税で無制限と説明、AI契約は別。地域制限あり、日本での実利用・個別権限未検証。対象は利用者が接続を許可した端末で、掲載は接続を解除できると説明する。",
+      "reason_ja": "12/7公式根拠の本人許可・接続解除を明記。ポルトガル語は通電/オンラインと電源ケーブルを区別。割当・接続・操作未実施。",
+      "pilot": "inventory/atlas_translation/pilot_0023_2026-12-28.json",
+      "pilot_sha": "8cc3fcd867e9b32bbcf71b44bc6c0460a8a742ae"
+    },
+    {
+      "id": "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+      "name": "Remote Desktop Commander",
+      "locale": "en",
+      "field": "conditions",
+      "before": "Requires installation, email sign-in, powered-on online machine. The provider's Remote plan guide checked Dec 23 describes Free 10,000 calls/month and Pro US$20/month plus tax with unlimited calls, separate from AI subscriptions. Regional restrictions apply; actual availability in Japan and individual permissions unverified.",
+      "after": "Requires installation, email sign-in, powered-on online machine. The provider's Remote plan guide checked Dec 23 describes Free 10,000 calls/month and Pro US$20/month plus tax with unlimited calls, separate from AI subscriptions. Regional restrictions apply; actual availability in Japan and individual permissions unverified. Connection is to a machine authorized by the user; the listing describes the ability to disconnect.",
+      "reason_ja": "12/7公式根拠の本人許可・接続解除を明記。ポルトガル語は通電/オンラインと電源ケーブルを区別。割当・接続・操作未実施。",
+      "pilot": "inventory/atlas_translation/pilot_0023_2026-12-28.json",
+      "pilot_sha": "8cc3fcd867e9b32bbcf71b44bc6c0460a8a742ae"
+    },
+    {
+      "id": "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+      "name": "Remote Desktop Commander",
+      "locale": "eo",
+      "field": "conditions",
+      "before": "Postulas instaladon, retpoŝtan ensaluton kaj ŝaltitan retkonektitan aparaton. La Remote-gvidilo kontrolita la 23-an de decembro priskribas Free 10 000 vokojn monate kaj Pro 20 USD monate plus imposto kun senlimaj vokoj, aparte de AI-abono. Regionaj limigoj; efektiva havebleco en Japanio kaj individuaj permesoj nekontrolitaj.",
+      "after": "Postulas instaladon, retpoŝtan ensaluton kaj ŝaltitan retkonektitan aparaton. La Remote-gvidilo kontrolita la 23-an de decembro priskribas Free 10 000 vokojn monate kaj Pro 20 USD monate plus imposto kun senlimaj vokoj, aparte de AI-abono. Regionaj limigoj; efektiva havebleco en Japanio kaj individuaj permesoj nekontrolitaj. La konekto celas aparaton rajtigitan de la uzanto; la listigo priskribas eblon malkonekti.",
+      "reason_ja": "12/7公式根拠の本人許可・接続解除を明記。ポルトガル語は通電/オンラインと電源ケーブルを区別。割当・接続・操作未実施。",
+      "pilot": "inventory/atlas_translation/pilot_0023_2026-12-28.json",
+      "pilot_sha": "8cc3fcd867e9b32bbcf71b44bc6c0460a8a742ae"
+    },
+    {
+      "id": "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+      "name": "Remote Desktop Commander",
+      "locale": "fr",
+      "field": "conditions",
+      "before": "Installation, connexion par e-mail, machine allumée et en ligne requises. Le guide Remote vérifié le 23 décembre indique Free 10 000 appels/mois, Pro 20 USD/mois plus taxes avec appels illimités, abonnement IA séparé. Limites régionales; disponibilité réelle au Japon et droits individuels non vérifiés.",
+      "after": "Installation, connexion par e-mail, machine allumée et en ligne requises. Le guide Remote vérifié le 23 décembre indique Free 10 000 appels/mois, Pro 20 USD/mois plus taxes avec appels illimités, abonnement IA séparé. Limites régionales; disponibilité réelle au Japon et droits individuels non vérifiés. La connexion vise un appareil autorisé par l’utilisateur ; la fiche indique qu’elle peut être interrompue.",
+      "reason_ja": "12/7公式根拠の本人許可・接続解除を明記。ポルトガル語は通電/オンラインと電源ケーブルを区別。割当・接続・操作未実施。",
+      "pilot": "inventory/atlas_translation/pilot_0023_2026-12-28.json",
+      "pilot_sha": "8cc3fcd867e9b32bbcf71b44bc6c0460a8a742ae"
+    },
+    {
+      "id": "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+      "name": "Remote Desktop Commander",
+      "locale": "es",
+      "field": "conditions",
+      "before": "Requiere instalación, inicio por correo y máquina encendida y conectada. La guía Remote consultada el 23 de diciembre indica Free 10 000 llamadas/mes, Pro 20 USD/mes más impuestos con llamadas ilimitadas, suscripción IA aparte. Restricciones regionales; disponibilidad real en Japón y permisos individuales sin verificar.",
+      "after": "Requiere instalación, inicio por correo y máquina encendida y conectada. La guía Remote consultada el 23 de diciembre indica Free 10 000 llamadas/mes, Pro 20 USD/mes más impuestos con llamadas ilimitadas, suscripción IA aparte. Restricciones regionales; disponibilidad real en Japón y permisos individuales sin verificar. La conexión se dirige a un equipo autorizado por el usuario; la ficha indica que puede desconectarse.",
+      "reason_ja": "12/7公式根拠の本人許可・接続解除を明記。ポルトガル語は通電/オンラインと電源ケーブルを区別。割当・接続・操作未実施。",
+      "pilot": "inventory/atlas_translation/pilot_0023_2026-12-28.json",
+      "pilot_sha": "8cc3fcd867e9b32bbcf71b44bc6c0460a8a742ae"
+    },
+    {
+      "id": "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+      "name": "Remote Desktop Commander",
+      "locale": "de",
+      "field": "conditions",
+      "before": "Installation, E-Mail-Anmeldung und eingeschaltetes Online-Gerät nötig. Der am 23. Dezember geprüfte Remote-Tarifleitfaden nennt Free 10.000 Aufrufe/Monat, Pro 20 USD/Monat plus Steuern mit unbegrenzten Aufrufen; KI-Abonnement separat. Regionale Einschränkungen; tatsächliche Verfügbarkeit in Japan und individuelle Rechte ungeprüft.",
+      "after": "Installation, E-Mail-Anmeldung und eingeschaltetes Online-Gerät nötig. Der am 23. Dezember geprüfte Remote-Tarifleitfaden nennt Free 10.000 Aufrufe/Monat, Pro 20 USD/Monat plus Steuern mit unbegrenzten Aufrufen; KI-Abonnement separat. Regionale Einschränkungen; tatsächliche Verfügbarkeit in Japan und individuelle Rechte ungeprüft. Die Verbindung betrifft ein vom Nutzer autorisiertes Gerät; der Eintrag nennt die Möglichkeit zum Trennen.",
+      "reason_ja": "12/7公式根拠の本人許可・接続解除を明記。ポルトガル語は通電/オンラインと電源ケーブルを区別。割当・接続・操作未実施。",
+      "pilot": "inventory/atlas_translation/pilot_0023_2026-12-28.json",
+      "pilot_sha": "8cc3fcd867e9b32bbcf71b44bc6c0460a8a742ae"
+    },
+    {
+      "id": "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+      "name": "Remote Desktop Commander",
+      "locale": "pt",
+      "field": "conditions",
+      "before": "Requer instalação, início por e-mail e máquina ligada à corrente e à rede. O guia Remote consultado em 23 de dezembro indica Free 10 000 chamadas/mês, Pro 20 USD/mês mais impostos com chamadas ilimitadas; subscrição IA separada. Restrições regionais; disponibilidade efetiva no Japão e permissões individuais não verificadas.",
+      "after": "Requer instalação, início por e-mail e máquina ligada e com acesso à Internet. O guia Remote consultado em 23 de dezembro indica Free 10 000 chamadas/mês, Pro 20 USD/mês mais impostos com chamadas ilimitadas; subscrição IA separada. Restrições regionais; disponibilidade efetiva no Japão e permissões individuais não verificadas. A ligação destina-se a um equipamento autorizado pelo utilizador; a ficha indica que pode ser desligada.",
+      "reason_ja": "12/7公式根拠の本人許可・接続解除を明記。ポルトガル語は通電/オンラインと電源ケーブルを区別。割当・接続・操作未実施。",
+      "pilot": "inventory/atlas_translation/pilot_0023_2026-12-28.json",
+      "pilot_sha": "8cc3fcd867e9b32bbcf71b44bc6c0460a8a742ae"
+    },
+    {
+      "id": "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+      "name": "Remote Desktop Commander",
+      "locale": "zh",
+      "field": "conditions",
+      "before": "须安装、电子邮件登录且设备开机联网。12月23日查阅的 Remote 套餐指南称 Free 每月10,000次调用，Pro 每月20美元另加税、调用不限，AI 订阅另计。有地区限制，日本实际可用性和个别权限未核实。",
+      "after": "须安装、电子邮件登录且设备开机联网。12月23日查阅的 Remote 套餐指南称 Free 每月10,000次调用，Pro 每月20美元另加税、调用不限，AI 订阅另计。有地区限制，日本实际可用性和个别权限未核实。连接对象须经用户授权；页面说明可以解除连接。",
+      "reason_ja": "12/7公式根拠の本人許可・接続解除を明記。ポルトガル語は通電/オンラインと電源ケーブルを区別。割当・接続・操作未実施。",
+      "pilot": "inventory/atlas_translation/pilot_0023_2026-12-28.json",
+      "pilot_sha": "8cc3fcd867e9b32bbcf71b44bc6c0460a8a742ae"
+    },
+    {
+      "id": "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+      "name": "Remote Desktop Commander",
+      "locale": "ko",
+      "field": "conditions",
+      "before": "설치, 이메일 로그인, 기기의 전원 및 온라인 상태가 필요하다. 12월 23일 확인한 제공사 Remote 요금 안내는 Free 월 10,000회, Pro 월 20달러＋세금으로 호출 무제한이며 AI 구독 별도라고 설명한다. 지역 제한이 있으며 일본에서 실제 이용 가능 여부와 개별 권한은 미검증이다.",
+      "after": "설치, 이메일 로그인, 기기의 전원 및 온라인 상태가 필요하다. 12월 23일 확인한 제공사 Remote 요금 안내는 Free 월 10,000회, Pro 월 20달러＋세금으로 호출 무제한이며 AI 구독 별도라고 설명한다. 지역 제한이 있으며 일본에서 실제 이용 가능 여부와 개별 권한은 미검증이다. 사용자가 연결을 허용한 기기가 대상이며, 목록은 연결 해제가 가능하다고 설명한다.",
+      "reason_ja": "12/7公式根拠の本人許可・接続解除を明記。ポルトガル語は通電/オンラインと電源ケーブルを区別。割当・接続・操作未実施。",
+      "pilot": "inventory/atlas_translation/pilot_0023_2026-12-28.json",
+      "pilot_sha": "8cc3fcd867e9b32bbcf71b44bc6c0460a8a742ae"
+    },
+    {
+      "id": "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+      "name": "Remote Desktop Commander",
+      "locale": "ko",
+      "field": "data",
+      "before": "제공사 Remote 도움말은 요청·결과가 서버를 거쳐 전송 직후 삭제된다고 설명한다. 파일 내용·결과가 AI 제공사에 전달될 수 있다. 사용 횟수·시각·도구명·관리 정보는 별개다. 실제 보존·전송 미확인, 로컬 MCP와 별개.",
+      "after": "제공사 Remote 도움말은 요청·결과가 서버를 거쳐 전송 후 얼마 지나지 않아 삭제된다고 설명한다. 파일 내용·결과가 AI 제공사에 전달될 수 있다. 사용 횟수·시각·도구명·관리 정보는 별개다. 실제 보존·전송 미확인, 로컬 MCP와 별개.",
+      "reason_ja": "提供元説明の「転送後まもなく」を即時削除の断定に強めない。",
+      "pilot": "inventory/atlas_translation/pilot_0023_2026-12-28.json",
+      "pilot_sha": "8cc3fcd867e9b32bbcf71b44bc6c0460a8a742ae"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "ja",
+      "field": "conditions",
+      "before": "Box接続・既存ファイル権限・組織の管理設定に従う。読み取りと移動/複製/コメント、共有リンクによるアクセス範囲変更は別。旧8.0.1と現行8.1.1を区別。開始時のBox全顧客・ChatGPT有料枠への展開説明は現行利用保証ではない。個別料金・地域・操作上限未確認。",
+      "after": "Box接続・既存ファイル権限・組織の管理設定に従う。読み取りと移動/複製/コメント、共有リンクによるアクセス範囲変更は別。旧8.0.1と現行8.1.1を区別。開始時のBox全顧客・ChatGPT有料枠への展開説明は現行利用保証ではない。個別料金・地域・操作上限未確認。提供元資料ではBox管理者が利用可能なMCPツール・操作を管理できると説明する。",
+      "reason_ja": "12/7提供元根拠の管理者によるMCPツール範囲管理を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "ja",
+      "field": "data",
+      "before": "文書分類、既存閲覧者、送付先のアクセスを区別。許可されたファイルを会話/プロジェクト文脈に使えるとの説明。実際の取得・リンク発行・転送・保持は未検証。",
+      "after": "文書分類、既存閲覧者、送付先のアクセスを区別。許可されたファイルを会話/プロジェクト文脈に使えるとの説明。実際の取得・リンク発行・転送・保持は未検証。提供元は出典のプレビューを案内するが、実際の表示は未検証。",
+      "reason_ja": "12/7提供元説明の出典プレビューを保持、実表示未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "en",
+      "field": "conditions",
+      "before": "Box connection, existing file rights and organization settings apply. Reading differs from moving/copying/commenting and from widening access using a shared link. Distinguish old 8.0.1 from current 8.1.1. Launch announcement for all Box customers and paid ChatGPT tiers is not a current availability guarantee. Listing price, regions and action limits unverified.",
+      "after": "Box connection, existing file rights and organization settings apply. Reading differs from moving/copying/commenting and from widening access using a shared link. Distinguish old 8.0.1 from current 8.1.1. Launch announcement for all Box customers and paid ChatGPT tiers is not a current availability guarantee. Listing price, regions and action limits unverified. Provider guidance says Box administrators can manage available MCP tools and actions.",
+      "reason_ja": "12/7提供元根拠の管理者によるMCPツール範囲管理を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "en",
+      "field": "data",
+      "before": "Distinguish document classification, existing viewers and recipient access. Describes using permitted files in chat/project context. Actual retrieval, link issuance, transfer and retention unverified.",
+      "after": "Distinguish document classification, existing viewers and recipient access. Describes using permitted files in chat/project context. Actual retrieval, link issuance, transfer and retention unverified. The provider describes source previews; actual display is unverified.",
+      "reason_ja": "12/7提供元説明の出典プレビューを保持、実表示未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "eo",
+      "field": "conditions",
+      "before": "Box-konekto, ekzistantaj dosieraj rajtoj kaj organizaj agordoj aplikiĝas. Legado diferencas de movado/kopiado/komentado kaj de vastigo de aliro per ligilo. Distingu malnovan 8.0.1 disde aktuala 8.1.1. Lanĉanonco por ĉiuj Box-klientoj kaj pagataj ChatGPT-planoj ne garantias nunan haveblecon. Prezo, regionoj kaj aglimoj nekontrolitaj.",
+      "after": "Box-konekto, ekzistantaj dosieraj rajtoj kaj organizaj agordoj aplikiĝas. Legado diferencas de movado/kopiado/komentado kaj de vastigo de aliro per ligilo. Distingu malnovan 8.0.1 disde aktuala 8.1.1. Lanĉanonco por ĉiuj Box-klientoj kaj pagataj ChatGPT-planoj ne garantias nunan haveblecon. Prezo, regionoj kaj aglimoj nekontrolitaj. Provizantgvido diras, ke Box-administrantoj povas administri disponeblajn MCP-ilojn kaj agojn.",
+      "reason_ja": "12/7提供元根拠の管理者によるMCPツール範囲管理を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "eo",
+      "field": "data",
+      "before": "Distingu dokumentan klasifikon, ekzistantajn legantojn kaj aliron de ricevantoj. Priskribas uzon de rajtigitaj dosieroj en babilado/projektoj. Efektiva akiro, ligileldono, transigo kaj reteno nekontrolitaj.",
+      "after": "Distingu dokumentan klasifikon, ekzistantajn legantojn kaj aliron de ricevantoj. Priskribas uzon de rajtigitaj dosieroj en babilado/projektoj. Efektiva akiro, ligileldono, transigo kaj reteno nekontrolitaj. La provizanto priskribas fontantaŭvidojn; efektiva montrado estas nekontrolita.",
+      "reason_ja": "12/7提供元説明の出典プレビューを保持、実表示未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "fr",
+      "field": "conditions",
+      "before": "Connexion Box, droits existants et réglages organisationnels applicables. Lecture distincte de déplacement/copie/commentaire et élargissement de l'accès par lien. Distinguer ancienne 8.0.1 et actuelle 8.1.1. Annonce de lancement pour tous les clients Box et forfaits ChatGPT payants ne garantit pas la disponibilité actuelle. Prix, régions et limites d'action non vérifiés.",
+      "after": "Connexion Box, droits existants et réglages organisationnels applicables. Lecture distincte de déplacement/copie/commentaire et élargissement de l'accès par lien. Distinguer ancienne 8.0.1 et actuelle 8.1.1. Annonce de lancement pour tous les clients Box et forfaits ChatGPT payants ne garantit pas la disponibilité actuelle. Prix, régions et limites d'action non vérifiés. La documentation du fournisseur indique que les administrateurs Box peuvent gérer les outils et actions MCP disponibles.",
+      "reason_ja": "12/7提供元根拠の管理者によるMCPツール範囲管理を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "fr",
+      "field": "data",
+      "before": "Distinguer classification du document, lecteurs existants et accès du destinataire. Décrit utilisation de fichiers autorisés en conversation/projet. Récupération réelle, émission de liens, transfert et conservation non vérifiés.",
+      "after": "Distinguer classification du document, lecteurs existants et accès du destinataire. Décrit utilisation de fichiers autorisés en conversation/projet. Récupération réelle, émission de liens, transfert et conservation non vérifiés. Le fournisseur décrit l’aperçu des sources ; l’affichage réel n’a pas été vérifié.",
+      "reason_ja": "12/7提供元説明の出典プレビューを保持、実表示未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "es",
+      "field": "conditions",
+      "before": "Aplican conexión Box, permisos existentes y ajustes de organización. Leer difiere de mover/copiar/comentar y ampliar acceso mediante enlaces. Distinguir 8.0.1 antigua de 8.1.1 actual. Anuncio inicial para todos los clientes Box y planes ChatGPT de pago no garantiza disponibilidad actual. Precio, regiones y límites sin verificar.",
+      "after": "Aplican conexión Box, permisos existentes y ajustes de organización. Leer difiere de mover/copiar/comentar y ampliar acceso mediante enlaces. Distinguir 8.0.1 antigua de 8.1.1 actual. Anuncio inicial para todos los clientes Box y planes ChatGPT de pago no garantiza disponibilidad actual. Precio, regiones y límites sin verificar. La guía del proveedor indica que los administradores de Box pueden gestionar herramientas y operaciones MCP disponibles.",
+      "reason_ja": "12/7提供元根拠の管理者によるMCPツール範囲管理を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "es",
+      "field": "data",
+      "before": "Distinguir clasificación del documento, lectores existentes y acceso del destinatario. Describe usar archivos permitidos en chat/proyecto. Obtención real, emisión de enlaces, transferencia y retención sin verificar.",
+      "after": "Distinguir clasificación del documento, lectores existentes y acceso del destinatario. Describe usar archivos permitidos en chat/proyecto. Obtención real, emisión de enlaces, transferencia y retención sin verificar. El proveedor describe vistas previas de fuentes; la visualización real no está verificada.",
+      "reason_ja": "12/7提供元説明の出典プレビューを保持、実表示未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "de",
+      "field": "conditions",
+      "before": "Box-Verbindung, vorhandene Dateirechte und Organisationseinstellungen gelten. Lesen ist nicht Verschieben/Kopieren/Kommentieren oder Zugriffsverbreiterung per Freigabelink. Alte 8.0.1 und aktuelle 8.1.1 unterscheiden. Startankündigung für alle Box-Kunden und kostenpflichtige ChatGPT-Tarife garantiert keine heutige Verfügbarkeit. Preis, Regionen und Aktionslimits ungeprüft.",
+      "after": "Box-Verbindung, vorhandene Dateirechte und Organisationseinstellungen gelten. Lesen ist nicht Verschieben/Kopieren/Kommentieren oder Zugriffsverbreiterung per Freigabelink. Alte 8.0.1 und aktuelle 8.1.1 unterscheiden. Startankündigung für alle Box-Kunden und kostenpflichtige ChatGPT-Tarife garantiert keine heutige Verfügbarkeit. Preis, Regionen und Aktionslimits ungeprüft. Laut Anbieter können Box-Administratoren verfügbare MCP-Tools und Aktionen verwalten.",
+      "reason_ja": "12/7提供元根拠の管理者によるMCPツール範囲管理を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "de",
+      "field": "data",
+      "before": "Dokumentklassifikation, vorhandene Betrachter und Empfängerzugriff unterscheiden. Nutzung berechtigter Dateien im Chat/Projekt beschrieben. Tatsächlicher Abruf, Linkerstellung, Übertragung und Speicherung ungeprüft.",
+      "after": "Dokumentklassifikation, vorhandene Betrachter und Empfängerzugriff unterscheiden. Nutzung berechtigter Dateien im Chat/Projekt beschrieben. Tatsächlicher Abruf, Linkerstellung, Übertragung und Speicherung ungeprüft. Der Anbieter beschreibt Quellenvorschauen; die tatsächliche Anzeige ist ungeprüft.",
+      "reason_ja": "12/7提供元説明の出典プレビューを保持、実表示未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "pt",
+      "field": "conditions",
+      "before": "Aplicam-se ligação Box, permissões existentes e definições organizacionais. Leitura difere de mover/copiar/comentar e de alargar acesso por ligação. Distinguir 8.0.1 antiga e 8.1.1 atual. Anúncio inicial para todos os clientes Box e planos ChatGPT pagos não garante disponibilidade atual. Preço, regiões e limites não verificados.",
+      "after": "Aplicam-se ligação Box, permissões existentes e definições organizacionais. Leitura difere de mover/copiar/comentar e de alargar acesso por ligação. Distinguir 8.0.1 antiga e 8.1.1 atual. Anúncio inicial para todos os clientes Box e planos ChatGPT pagos não garante disponibilidade atual. Preço, regiões e limites não verificados. O guia do fornecedor indica que administradores Box podem gerir ferramentas e ações MCP disponíveis.",
+      "reason_ja": "12/7提供元根拠の管理者によるMCPツール範囲管理を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "pt",
+      "field": "data",
+      "before": "Distinguir classificação do documento, leitores existentes e acesso do destinatário. Descreve uso de ficheiros autorizados em conversa/projeto. Obtenção real, emissão de ligações, transferência e retenção não verificadas.",
+      "after": "Distinguir classificação do documento, leitores existentes e acesso do destinatário. Descreve uso de ficheiros autorizados em conversa/projeto. Obtenção real, emissão de ligações, transferência e retenção não verificadas. O fornecedor descreve pré-visualização de fontes; a apresentação efetiva não foi verificada.",
+      "reason_ja": "12/7提供元説明の出典プレビューを保持、実表示未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "zh",
+      "field": "conditions",
+      "before": "遵循 Box 连接、现有文件权限及组织设置。读取与移动/复制/评论及通过链接扩大访问范围是不同操作。区分旧版8.0.1与当前8.1.1。上线时面向所有 Box 客户和付费 ChatGPT 套餐的公告不保证当前可用性。具体价格、地区和操作限额未核实。",
+      "after": "遵循 Box 连接、现有文件权限及组织设置。读取与移动/复制/评论及通过链接扩大访问范围是不同操作。区分旧版8.0.1与当前8.1.1。上线时面向所有 Box 客户和付费 ChatGPT 套餐的公告不保证当前可用性。具体价格、地区和操作限额未核实。提供商指南称 Box 管理员可管理可用的 MCP 工具及操作。",
+      "reason_ja": "12/7提供元根拠の管理者によるMCPツール範囲管理を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "zh",
+      "field": "data",
+      "before": "区分文档分类、现有查看者及接收方权限。说明可在对话或项目中使用授权文件。实际获取、链接创建、传输和保留均未核实。",
+      "after": "区分文档分类、现有查看者及接收方权限。说明可在对话或项目中使用授权文件。实际获取、链接创建、传输和保留均未核实。提供商介绍来源预览；实际显示未核实。",
+      "reason_ja": "12/7提供元説明の出典プレビューを保持、実表示未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "ko",
+      "field": "conditions",
+      "before": "Box 연결·기존 파일 권한·조직 관리 설정을 따른다. 읽기와 이동·복제·댓글 및 공유 링크로 접근 범위 확대는 별개다. 이전 8.0.1과 현재 8.1.1을 구분한다. 출시 당시 모든 Box 고객·ChatGPT 유료 요금제 대상 안내는 현재 이용 보장이 아니다. 가격·지역·작업 한도 미확인.",
+      "after": "Box 연결·기존 파일 권한·조직 관리 설정을 따른다. 읽기와 이동·복제·댓글 및 공유 링크로 접근 범위 확대는 별개다. 이전 8.0.1과 현재 8.1.1을 구분한다. 출시 당시 모든 Box 고객·ChatGPT 유료 요금제 대상 안내는 현재 이용 보장이 아니다. 가격·지역·작업 한도 미확인. 제공사 자료는 Box 관리자가 이용 가능한 MCP 도구와 작업을 관리할 수 있다고 설명한다.",
+      "reason_ja": "12/7提供元根拠の管理者によるMCPツール範囲管理を明記。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    },
+    {
+      "id": "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7",
+      "name": "Box",
+      "locale": "ko",
+      "field": "data",
+      "before": "문서 분류·기존 열람자·수신자 접근을 구분한다. 허가된 파일을 대화·프로젝트 맥락에 사용한다고 설명한다. 실제 취득·링크 발행·전송·보존 미확인.",
+      "after": "문서 분류·기존 열람자·수신자 접근을 구분한다. 허가된 파일을 대화·프로젝트 맥락에 사용한다고 설명한다. 실제 취득·링크 발행·전송·보존 미확인. 제공사는 출처 미리보기를 안내하나 실제 표시는 미검증이다.",
+      "reason_ja": "12/7提供元説明の出典プレビューを保持、実表示未検証。",
+      "pilot": "inventory/atlas_translation/pilot_0003_2026-12-27.json",
+      "pilot_sha": "190449f0e620f47fb295d0d6bcc772d3cf085247"
+    }
+  ],
+  "review_progress": {
+    "checked_ids": [
+      "plugin_connector_1p_2eb0f69766cc81919c6912b2a2e0755a",
+      "plugin_asdk_app_69bc11db874881918718abaca20b68ce",
+      "plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698",
+      "plugin_asdk_app_69272cb413a081919685ec3c88d1744e",
+      "plugin_connector_690ab09fa43c8191bca40280e4563238",
+      "plugin_asdk_app_6982cfb482bc81918416ec35e7cc90e5",
+      "plugin_connector_1p_95d39881713c8191931482a62d6edff9",
+      "plugin_connector_1p_6bcb5879c73c819196abc70016166099",
+      "plugin_asdk_app_69fcc3b7582c81918df4ffae40cb7204",
+      "plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7",
+      "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+      "plugin_connector_1p_1a69035c238881919c4190932b2df699",
+      "plugin_connector_1p_e1a10c53223481918a42f1510ec46c1e",
+      "plugin_asdk_app_6a057d268ebc81919918d37eec718425",
+      "plugin_asdk_app_695bfc98071c8191bac7bc479aa27de7"
+    ],
+    "remaining": [
+      {
+        "id": "plugin_asdk_app_69a1d78e929881919bba0dbda1f6436d",
+        "name": "Slack"
+      },
+      {
+        "id": "plugin_connector_1p_eba8b52fe53881918408d4b46b957644",
+        "name": "Teams"
+      },
+      {
+        "id": "plugin_connector_1p_dca009ae2c848191ae14df3a47c5e7fd",
+        "name": "SharePoint"
+      },
+      {
+        "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14",
+        "name": "HubSpot"
+      },
+      {
+        "id": "plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4",
+        "name": "Klaviyo"
+      },
+      {
+        "id": "plugin_asdk_app_6947eaa4edd081919561e4ee3a2e5dcc",
+        "name": "Wix"
+      },
+      {
+        "id": "plugin_asdk_app_6a2b62fd753c8191bcff02ac79b54c6b",
+        "name": "WordPress"
+      },
+      {
+        "id": "plugin_asdk_app_6a0783a98c4c8191841404d786d4a4b9",
+        "name": "Webflow"
+      },
+      {
+        "id": "plugin_asdk_app_69d73fc8aa5c8191bec1583760b130c7",
+        "name": "Metricool"
+      },
+      {
+        "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+        "name": "Canva"
+      },
+      {
+        "id": "plugin_asdk_app_6a05e3b201788191be12b590b43e6ce3",
+        "name": "Runway"
+      },
+      {
+        "id": "plugin_asdk_app_6a15fca0d57c8191a204ffdd12fbbef2",
+        "name": "Actively"
+      },
+      {
+        "id": "plugin_asdk_app_6966958473488191b775fdb667c52eab",
+        "name": "Ahrefs"
+      },
+      {
+        "id": "plugin_asdk_app_693ca6ce2db08191bb52d66743c65184",
+        "name": "Airtable"
+      },
+      {
+        "id": "plugin_asdk_app_6a0f9ab98bf4819197de479522d5367b",
+        "name": "Alation"
+      },
+      {
+        "id": "plugin_connector_690e2dabf430819196f8b3701ec838ec",
+        "name": "Amplitude"
+      },
+      {
+        "id": "plugin_asdk_app_69bd664f2a908191a3a0a47eca8559d1",
+        "name": "Apollo.io"
+      },
+      {
+        "id": "plugin_asdk_app_69616780bd208191b4fb44ba44f72b61",
+        "name": "Asana"
+      },
+      {
+        "id": "plugin_asdk_app_6a83901dde988191b3f3cefdcc19acfa",
+        "name": "Atlassian"
+      },
+      {
+        "id": "plugin_asdk_app_6981f663d5cc8191ae0d5717a05ccc89",
+        "name": "Attio"
+      },
+      {
+        "id": "plugin_asdk_app_6a917708c64481918f7ddea0cef4b8e6",
+        "name": "AWS Data Analytics"
+      },
+      {
+        "id": "plugins_6a7bec8e2dc881919fc93f62e4329ee2",
+        "name": "Azure Cosmos DB"
+      },
+      {
+        "id": "plugin_asdk_app_69d7f67021c88191bb8aac736eff6cb3",
+        "name": "Calendly"
+      },
+      {
+        "id": "plugin_asdk_app_69377d07cd9c8191a988f06f15b8c674",
+        "name": "Clay for reps"
+      },
+      {
+        "id": "plugin_asdk_app_6a57330f603c8191928119af462402b2",
+        "name": "ClickHouse"
+      },
+      {
+        "id": "plugin_asdk_app_694574813e548191bac45327be0a61d1",
+        "name": "Close"
+      },
+      {
+        "id": "plugin_asdk_app_69ef18c674308191a2f952431f91ea61",
+        "name": "Context7"
+      },
+      {
+        "id": "Plugin_fc9843a6fb34819195d6c7802398a8a7",
+        "name": "Data"
+      },
+      {
+        "id": "Plugin_1e24c86b19248191a8c6abb5bc115819",
+        "name": "Databricks Genie"
+      },
+      {
+        "id": "plugin_asdk_app_69e8c7f174a08191a28b6da96c8062c4",
+        "name": "Datadog"
+      },
+      {
+        "id": "plugin_asdk_app_6a7c7752de408191a101b78e59fda025",
+        "name": "Datadog Experiments"
+      },
+      {
+        "id": "plugin_asdk_app_69fb51f9519081919c1f3e44ea9a5a05",
+        "name": "Deepnote"
+      },
+      {
+        "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+        "name": "Descript"
+      },
+      {
+        "id": "plugin_asdk_app_69b31dc2110c8191b8b47dc98fe5a052",
+        "name": "Dropbox"
+      },
+      {
+        "id": "plugin_asdk_app_6a19d5012d308191a00a48780f7dcdcc",
+        "name": "fal"
+      },
+      {
+        "id": "plugin_connector_68df038e0ba48191908c8434991bbac2",
+        "name": "Figma"
+      },
+      {
+        "id": "plugins_6a8ddf314ab88191864c208fda197798",
+        "name": "Firebase"
+      },
+      {
+        "id": "plugin_asdk_app_6a314a73f8ac819195b0d55e36b9c609",
+        "name": "Firecrawl"
+      },
+      {
+        "id": "plugin_connector_6912075cb358819187346bcafb601db8",
+        "name": "Fireflies"
+      },
+      {
+        "id": "plugin_asdk_app_6998622475e081918795d4f4c5e42df4",
+        "name": "G2 MCP"
+      },
+      {
+        "id": "plugin_connector_1p_c97194162860819190a6f840a61b9889",
+        "name": "Google Contacts"
+      },
+      {
+        "id": "plugin_asdk_app_697761cab6f48191b5ed345919a3ce8b",
+        "name": "Granola"
+      },
+      {
+        "id": "plugin_connector_690a9430a270819196671dcb4c95898e",
+        "name": "Hex"
+      },
+      {
+        "id": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
+        "name": "HeyGen"
+      },
+      {
+        "id": "plugin_asdk_app_694638aebbec8191a888262fa0ea8561",
+        "name": "HG Insights - RGI"
+      },
+      {
+        "id": "plugin_asdk_app_6a3293e129088191abf0875820e839da",
+        "name": "Higgsfield"
+      },
+      {
+        "id": "plugin_asdk_app_6a323a8a890c819190480c9044395170",
+        "name": "Hostinger Mail"
+      },
+      {
+        "id": "plugin_connector_6a99cb684648819088fe4d6a0e373614",
+        "name": "iCloud Calendar"
+      },
+      {
+        "id": "plugin_connector_6a99cb6846448190875813bf1e8e5504",
+        "name": "iCloud Mail"
+      },
+      {
+        "id": "plugin_asdk_app_69a089a326dc8191b32a3f2553f5be2c",
+        "name": "Linear"
+      },
+      {
+        "id": "plugin_asdk_app_693a0a79ffe48191901173077edcf914",
+        "name": "Lovable"
+      },
+      {
+        "id": "plugin_asdk_app_6a883213fb288191aa91f89a5db31f60",
+        "name": "MagicPath"
+      },
+      {
+        "id": "Plugin_b823126599908191973c3f6b7592b1c5",
+        "name": "Metabase"
+      },
+      {
+        "id": "plugin_asdk_app_69f8fe2bcac08191b6025acec161ce1e",
+        "name": "Meticulate"
+      },
+      {
+        "id": "Plugin_52b7f269362c819190348f32a2f9e7a9",
+        "name": "Microsoft Power BI"
+      },
+      {
+        "id": "plugin_asdk_app_69b2e9aed45c8191b254b207dfcc2bb4",
+        "name": "Mixpanel"
+      },
+      {
+        "id": "plugin_connector_690aabb71bf481918b8d5b614ed3fd4c",
+        "name": "monday.com"
+      },
+      {
+        "id": "plugin_asdk_app_6a5fa5e2392c8191824fb0340191afba",
+        "name": "MongoDB Atlas"
+      },
+      {
+        "id": "plugin_asdk_app_696a54f1c91c81919002b9153ce0e336",
+        "name": "MotherDuck"
+      },
+      {
+        "id": "plugin_asdk_app_69e0086d87088191a3edc052fa50c29f",
+        "name": "Neon"
+      },
+      {
+        "id": "plugin_asdk_app_69c18c28f1188191bf5b8445c4ab0a2e",
+        "name": "Notion"
+      },
+      {
+        "id": "plugin_asdk_app_694e8b8715108191a49fe2db4398d9e2",
+        "name": "Omni"
+      },
+      {
+        "id": "plugin_connector_1p_32dba5a7095c8191adca04ee30276304",
+        "name": "OpenAI Developers"
+      },
+      {
+        "id": "plugin_asdk_app_6abddd2c7e4c819191f1398c4bd8e9b3",
+        "name": "OpenSEO"
+      },
+      {
+        "id": "plugin_asdk_app_695d84e2f06c8191861b9bac9b3fd53b",
+        "name": "Otter.ai"
+      },
+      {
+        "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+        "name": "Outlook Calendar"
+      },
+      {
+        "id": "plugin_asdk_app_6a0783e216e48191957d34a5381e3b06",
+        "name": "Outreach"
+      },
+      {
+        "id": "plugin_asdk_app_69f3c30d68288191bbd428a394a78407",
+        "name": "Plaud"
+      },
+      {
+        "id": "plugin_asdk_app_699caef2d680819188727b0ddbb349dd",
+        "name": "PostHog"
+      },
+      {
+        "id": "Plugin_fa77aec24fc08191bc6e57f377126d76",
+        "name": "Product Design"
+      },
+      {
+        "id": "plugin_asdk_app_6a502589384081919c5decf93496c9d1",
+        "name": "Railway"
+      },
+      {
+        "id": "plugins_6a85b91f8aa081918a9daf1444559586",
+        "name": "Redis"
+      },
+      {
+        "id": "plugin_asdk_app_6a624c56bfe081918f7544f7d58f6faf",
+        "name": "Render"
+      },
+      {
+        "id": "plugin_asdk_app_6934801c799081918131791660f02890",
+        "name": "Replit"
+      },
+      {
+        "id": "plugin_asdk_app_6a1480a4a93c8191be8b8686d450db0a",
+        "name": "Rox"
+      },
+      {
+        "id": "plugin_asdk_app_6952b3a3f1e881918951582d59483c78",
+        "name": "Scite"
+      },
+      {
+        "id": "plugin_asdk_app_695cdd7e863c819192b88beffc2033b6",
+        "name": "Similarweb"
+      },
+      {
+        "id": "Plugin_2af00ca970e88191b55798e3995f2aa3",
+        "name": "Snowflake"
+      },
+      {
+        "id": "plugin_asdk_app_6967f065ac9481918969c660ff7686e9",
+        "name": "Statsig"
+      },
+      {
+        "id": "plugin_asdk_app_69df87e6e6748191aca3ebded268f03b",
+        "name": "Structured"
+      },
+      {
+        "id": "plugin_asdk_app_69d3e5ee6a708191baa733f7b8931995",
+        "name": "Supabase"
+      },
+      {
+        "id": "plugin_asdk_app_69a21e4058dc8191a6220fa911310d7b",
+        "name": "Superhuman Mail"
+      },
+      {
+        "id": "plugin_asdk_app_69a1247fceb88191a0fde719fd50920d",
+        "name": "Supermetrics Marketing Agent"
+      },
+      {
+        "id": "plugins~Plugin_60aea7460bd4819199fd97a9553a5e12",
+        "name": "Superpowers"
+      },
+      {
+        "id": "plugin_asdk_app_6aa240082b3c81919f204960ce7e0dc0",
+        "name": "ThoughtSpot SpotterCode"
+      },
+      {
+        "id": "plugin_asdk_app_69ddbaba3fb48191a825f22c21b0599d",
+        "name": "TickTick:To-Do List & Calendar"
+      },
+      {
+        "id": "plugin_asdk_app_695325bae7348191b58ae9349a963d22",
+        "name": "TinyFish"
+      },
+      {
+        "id": "plugin_asdk_app_6943b73823548191a9f9216c6790c453",
+        "name": "Todoist"
+      },
+      {
+        "id": "plugin_asdk_app_6a20b18a639081918c1b438f8381b27e",
+        "name": "Trello"
+      },
+      {
+        "id": "plugin_asdk_app_6a03b72913d88191b464189e99b02d38",
+        "name": "Tripsy"
+      },
+      {
+        "id": "plugin_connector_690a90ec05c881918afb6a55dc9bbaa1",
+        "name": "Vercel"
+      },
+      {
+        "id": "plugin_asdk_app_69dd11f3e50c8191b1ca48d03cf7e2ad",
+        "name": "vidIQ"
+      },
+      {
+        "id": "plugins_6a70fadd8f4881919c12bf1c3c81753b",
+        "name": "VillageSQL Skills"
+      },
+      {
+        "id": "plugin_asdk_app_694a52cfaa3c819192bea84eaa254968",
+        "name": "Windsor.ai"
+      },
+      {
+        "id": "plugin_asdk_app_6a91fcd93878819188347d20f83fe2ee",
+        "name": "WisdomAI"
+      },
+      {
+        "id": "plugin_asdk_app_6a193ef5e804819197c25f88d92d6bf7",
+        "name": "Zoho CRM"
+      },
+      {
+        "id": "plugin_asdk_app_69373a13116c819189d046aea1278836",
+        "name": "Zoom"
+      },
+      {
+        "id": "plugin_asdk_app_698a340b9230819188ba5a5eea79022d",
+        "name": "ZoomInfo"
+      },
+      {
+        "id": "plugin_asdk_app_69ea4ed2cf7c8191b742ef3622479ddd",
+        "name": "Exa"
+      },
+      {
+        "id": "plugin_asdk_app_6a244fb509e481918985fee76373b0f9",
+        "name": "WPVibe"
+      },
+      {
+        "id": "plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4",
+        "name": "Consensus"
+      },
+      {
+        "id": "plugin_asdk_app_69beacb8780c81919104bb111b56346b",
+        "name": "Fitness AI Connector"
+      },
+      {
+        "id": "plugin_asdk_app_6952514760dc8191ab148f77c5794d46",
+        "name": "Base44"
+      }
+    ],
+    "next_phase": "continue_existing_evidence_semantic_review_batch_patches_before_regenerating",
+    "applied_audits": [
+      776
+    ],
+    "pending_audits": [
+      778,
+      779
+    ],
+    "last_audit": 779
+  },
+  "notes_ja": [
+    "現行canonicalとパイロットの試訳一致を確認。既存出典と意味を照合し、修正案は元の値・根拠を残したまままとめて検証・反映する。毎回の分割生成と旧資産増殖を避ける。",
+    "5件の既存根拠を再照合。4件46項目の修正案を追加、#778と合わせ7件82項目の未反映案。",
+    "出典は保存済み12月資料。新たな現行版確認、ネイティブ品質保証、実動作ではない。候補表示・旧お気に入り結合・公開なし。"
+  ]
+}
