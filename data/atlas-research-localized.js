@@ -182,57 +182,57 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "営業先単位で稼働するActivelyのエージェントを参照し、見込み客や連絡先を調査し、商談準備、次の行動提案、優先順位、営業地域戦略を整理する。CRM・通話記録・メール・外部のシグナルを組み合わせる。",
+          "description": "営業先単位で稼働するActivelyのエージェントを参照し、見込み客や連絡先を調査し、商談準備、次の行動提案、優先順位、営業地域戦略を整理する。CRM・通話記録・メール・外部のシグナルを組み合わせる。提供元の用例には理想顧客像に沿った候補付けもある。",
           "conditions": "既存のActivelyの営業データ・エージェントが前提。ChatGPT WorkやCodex、ワークスペース設定・管理者承認で利用可否が異なり得る。継続監視と依頼時の照会は別。自動送信、CRM直接変更、料金・利用枠・対応CRM・地域は未確認。購買シグナルは契約を保証しない。",
-          "data": "取引先・連絡先、CRM、通話の文字起こし、メールを分析資料として扱い得る。実際の取得・共有範囲、保存期間は未確認。",
+          "data": "取引先・連絡先、CRM、通話の文字起こし、メールを分析資料として扱い得る。実際の取得・共有範囲、保存期間は未確認。これはActively側エージェントの情報源の説明で、ChatGPTがCRM全体を送信することを示すものではない。",
           "aliases": "営業先調査 見込み客優先順位 商談準備 次の行動 営業地域戦略 CRM"
         },
         "en": {
-          "description": "Uses Actively agents for individual accounts to research prospects and contacts, prepare for sales conversations, suggest next steps, prioritize accounts and plan sales territories. Combines CRM information, call records, emails and external signals.",
+          "description": "Uses Actively agents for individual accounts to research prospects and contacts, prepare for sales conversations, suggest next steps, prioritize accounts and plan sales territories. Combines CRM information, call records, emails and external signals. Provider examples also include prioritizing prospects using an ideal customer profile.",
           "conditions": "Assumes existing Actively sales data and agents. Availability may depend on ChatGPT Work or Codex, workspace settings and administrator approval. Ongoing monitoring is distinct from an on-demand query. Automatic sending, direct CRM edits, price, quotas, supported CRMs and regions remain unverified. Buying signals do not guarantee a contract.",
-          "data": "May use account and contact information, CRM records, call transcripts and emails for analysis. Actual retrieval and sharing scope and retention periods are unverified.",
+          "data": "May use account and contact information, CRM records, call transcripts and emails for analysis. Actual retrieval and sharing scope and retention periods are unverified. These are sources for Actively's agents, not evidence that ChatGPT transmits the entire CRM.",
           "aliases": "sales prospect research lead prioritization meeting preparation next action territory planning CRM"
         },
         "eo": {
-          "description": "Uzante la agentojn de Actively por unuopaj klientkontoj, ĝi esploras eblajn klientojn kaj kontaktojn, preparas vendajn interparolojn, proponas sekvajn agojn, prioritatas kontojn kaj planas vendajn teritoriojn. Ĝi kombinas CRM-informojn, alvokregistrojn, retpoŝtojn kaj eksterajn signalojn.",
+          "description": "Uzante la agentojn de Actively por unuopaj klientkontoj, ĝi esploras eblajn klientojn kaj kontaktojn, preparas vendajn interparolojn, proponas sekvajn agojn, prioritatas kontojn kaj planas vendajn teritoriojn. Ĝi kombinas CRM-informojn, alvokregistrojn, retpoŝtojn kaj eksterajn signalojn. La provizantaj ekzemploj ankaŭ inkluzivas prioritatigon laŭ ideala klientprofilo.",
           "conditions": "Ĝi antaŭsupozas ekzistantajn vendajn datumojn kaj agentojn de Actively. Havebleco povas dependi de ChatGPT Work aŭ Codex, laborspacaj agordoj kaj administra aprobo. Daŭra monitorado diferencas de laŭpeta konsulto. Aŭtomata sendado, rektaj CRM-ŝanĝoj, prezo, kvotoj, subtenataj CRM-sistemoj kaj regionoj restas nekontrolitaj. Aĉetsignaloj ne garantias kontrakton.",
-          "data": "Datumoj pri kontoj kaj kontaktoj, CRM-registroj, transskriboj de alvokoj kaj retpoŝtoj povas servi por analizo. La efektivaj ampleksoj de akiro kaj kundivido kaj konservoperiodoj estas nekontrolitaj.",
+          "data": "Datumoj pri kontoj kaj kontaktoj, CRM-registroj, transskriboj de alvokoj kaj retpoŝtoj povas servi por analizo. La efektivaj ampleksoj de akiro kaj kundivido kaj konservoperiodoj estas nekontrolitaj. Tiuj estas informfontoj por la agentoj de Actively, ne pruvo ke ChatGPT transdonas la tutan CRM.",
           "aliases": "esplori eblajn klientojn prioritatigi kontaktojn prepari vendan kunvenon sekva ago venda teritorio CRM"
         },
         "fr": {
-          "description": "S'appuie sur les agents Actively associés à chaque compte pour étudier les prospects et contacts, préparer les échanges commerciaux, proposer les prochaines actions, hiérarchiser les comptes et planifier les territoires de vente. Combine données CRM, comptes rendus d'appels, e-mails et signaux externes.",
+          "description": "S'appuie sur les agents Actively associés à chaque compte pour étudier les prospects et contacts, préparer les échanges commerciaux, proposer les prochaines actions, hiérarchiser les comptes et planifier les territoires de vente. Combine données CRM, comptes rendus d'appels, e-mails et signaux externes. Les exemples du fournisseur comprennent la priorisation selon un profil client idéal.",
           "conditions": "Suppose des données commerciales et agents Actively existants. La disponibilité peut dépendre de ChatGPT Work ou Codex, des réglages de l'espace de travail et de l'accord de l'administrateur. Une surveillance continue n'est pas une consultation à la demande. Envoi automatique, modification directe du CRM, tarifs, quotas, CRM compatibles et régions non vérifiés. Les signaux d'achat ne garantissent pas un contrat.",
-          "data": "Les données des comptes et contacts, informations CRM, transcriptions d'appels et e-mails peuvent servir à l'analyse. Étendue réelle de la collecte et du partage, durée de conservation non vérifiées.",
+          "data": "Les données des comptes et contacts, informations CRM, transcriptions d'appels et e-mails peuvent servir à l'analyse. Étendue réelle de la collecte et du partage, durée de conservation non vérifiées. Il s'agit de sources pour les agents Actively, pas d'une preuve que ChatGPT transmet l'intégralité du CRM.",
           "aliases": "prospection commerciale prioriser les prospects préparer un rendez-vous prochaine action territoire de vente CRM"
         },
         "es": {
-          "description": "Utiliza agentes de Actively para cuentas individuales a fin de investigar contactos y clientes potenciales, preparar conversaciones de venta, proponer próximos pasos, priorizar cuentas y planificar territorios comerciales. Combina información de CRM, registros de llamadas, correos y señales externas.",
+          "description": "Utiliza agentes de Actively para cuentas individuales a fin de investigar contactos y clientes potenciales, preparar conversaciones de venta, proponer próximos pasos, priorizar cuentas y planificar territorios comerciales. Combina información de CRM, registros de llamadas, correos y señales externas. Los ejemplos del proveedor incluyen priorizar según un perfil de cliente ideal.",
           "conditions": "Presupone datos comerciales y agentes existentes de Actively. La disponibilidad puede depender de ChatGPT Work o Codex, la configuración del espacio de trabajo y la aprobación del administrador. El seguimiento continuo no equivale a una consulta a petición. No se han verificado el envío automático, las modificaciones directas del CRM, precios, cuotas, CRM compatibles ni regiones. Las señales de compra no garantizan un contrato.",
-          "data": "Puede usar información de cuentas y contactos, registros del CRM, transcripciones de llamadas y correos para analizar. No se han verificado el alcance real de la obtención ni del intercambio de datos o su conservación.",
+          "data": "Puede usar información de cuentas y contactos, registros del CRM, transcripciones de llamadas y correos para analizar. No se han verificado el alcance real de la obtención ni del intercambio de datos o su conservación. Son fuentes de información de los agentes Actively, no prueba de que ChatGPT envíe todo el CRM.",
           "aliases": "investigar prospectos priorizar clientes potenciales preparar una reunión comercial próximo paso territorio comercial CRM"
         },
         "de": {
-          "description": "Nutzt Actively-Agenten für einzelne Kundenkonten, um Interessenten und Kontakte zu recherchieren, Verkaufsgespräche vorzubereiten, nächste Schritte vorzuschlagen, Konten zu priorisieren und Vertriebsgebiete zu planen. Verbindet CRM-Informationen, Gesprächsaufzeichnungen, E-Mails und externe Signale.",
+          "description": "Nutzt Actively-Agenten für einzelne Kundenkonten, um Interessenten und Kontakte zu recherchieren, Verkaufsgespräche vorzubereiten, nächste Schritte vorzuschlagen, Konten zu priorisieren und Vertriebsgebiete zu planen. Verbindet CRM-Informationen, Gesprächsaufzeichnungen, E-Mails und externe Signale. Anbieterbeispiele umfassen die Priorisierung anhand eines idealen Kundenprofils.",
           "conditions": "Setzt vorhandene Actively-Vertriebsdaten und Agenten voraus. Verfügbarkeit kann von ChatGPT Work oder Codex, Arbeitsbereichseinstellungen und Administratorfreigabe abhängen. Laufende Überwachung ist nicht dasselbe wie eine Abfrage auf Anfrage. Automatischer Versand, direkte CRM-Änderungen, Preise, Kontingente, unterstützte CRM-Systeme und Regionen sind ungeprüft. Kaufsignale garantieren keinen Vertrag.",
-          "data": "Konto- und Kontaktinformationen, CRM-Daten, Gesprächstranskripte und E-Mails können der Analyse dienen. Tatsächlicher Umfang von Abruf und Weitergabe sowie Speicherdauer sind ungeprüft.",
+          "data": "Konto- und Kontaktinformationen, CRM-Daten, Gesprächstranskripte und E-Mails können der Analyse dienen. Tatsächlicher Umfang von Abruf und Weitergabe sowie Speicherdauer sind ungeprüft. Dies sind Informationsquellen der Actively-Agenten, kein Nachweis, dass ChatGPT das gesamte CRM überträgt.",
           "aliases": "Vertriebsrecherche Interessenten priorisieren Verkaufsgespräch vorbereiten nächste Schritte Vertriebsgebiet CRM"
         },
         "pt": {
-          "description": "Usa agentes da Actively por conta para pesquisar potenciais clientes e contactos, preparar conversas de vendas, sugerir próximos passos, priorizar contas e planear territórios comerciais. Combina dados de CRM, registos de chamadas, e-mails e sinais externos.",
+          "description": "Usa agentes da Actively por conta para pesquisar potenciais clientes e contactos, preparar conversas de vendas, sugerir próximos passos, priorizar contas e planear territórios comerciais. Combina dados de CRM, registos de chamadas, e-mails e sinais externos. Os exemplos do fornecedor incluem priorizar segundo um perfil de cliente ideal.",
           "conditions": "Pressupõe dados comerciais e agentes já existentes na Actively. A disponibilidade pode depender do ChatGPT Work ou Codex, das definições do espaço de trabalho e da aprovação do administrador. A monitorização contínua é distinta de uma consulta a pedido. Envio automático, alterações diretas no CRM, preços, quotas, CRMs compatíveis e regiões não foram verificados. Sinais de compra não garantem um contrato.",
-          "data": "Informações de contas e contactos, registos de CRM, transcrições de chamadas e e-mails podem servir para análise. O âmbito efetivo da obtenção e partilha e o período de retenção não foram verificados.",
+          "data": "Informações de contas e contactos, registos de CRM, transcrições de chamadas e e-mails podem servir para análise. O âmbito efetivo da obtenção e partilha e o período de retenção não foram verificados. São fontes dos agentes da Actively, não prova de que o ChatGPT transmite todo o CRM.",
           "aliases": "pesquisar potenciais clientes priorizar oportunidades preparar reunião comercial próximos passos território comercial CRM"
         },
         "zh": {
-          "description": "利用 Actively 按客户账户运行的代理调查潜在客户及联系人、准备销售洽谈、提出后续行动、排列客户优先级并规划销售区域。结合 CRM 信息、通话记录、电子邮件和外部信号。",
+          "description": "利用 Actively 按客户账户运行的代理调查潜在客户及联系人、准备销售洽谈、提出后续行动、排列客户优先级并规划销售区域。结合 CRM 信息、通话记录、电子邮件和外部信号。提供商示例还包含根据理想客户画像确定潜在客户优先级。",
           "conditions": "以已有的 Actively 销售数据和代理为前提。可用性可能取决于 ChatGPT Work 或 Codex、工作区设置和管理员批准。连续监测不等于按请求查询。自动发送、直接修改 CRM、价格、配额、支持的 CRM 和地区均未核实。购买信号不保证签约。",
-          "data": "可能使用客户账户、联系人、CRM 记录、通话转录及邮件进行分析。实际获取与共享范围、保留期限尚未核实。",
+          "data": "可能使用客户账户、联系人、CRM 记录、通话转录及邮件进行分析。实际获取与共享范围、保留期限尚未核实。这些是 Actively 代理的信息来源，并不证明 ChatGPT 会传输整个 CRM。",
           "aliases": "销售线索调查 潜在客户优先级 准备销售洽谈 后续行动 销售区域 CRM"
         },
         "ko": {
-          "description": "고객 계정별 Actively 에이전트를 활용해 잠재 고객과 연락처를 조사하고 영업 상담을 준비하며 다음 행동을 제안하고 계정 우선순위와 영업 지역 전략을 정리한다. CRM 정보, 통화 기록, 이메일, 외부 신호를 결합한다.",
+          "description": "고객 계정별 Actively 에이전트를 활용해 잠재 고객과 연락처를 조사하고 영업 상담을 준비하며 다음 행동을 제안하고 계정 우선순위와 영업 지역 전략을 정리한다. CRM 정보, 통화 기록, 이메일, 외부 신호를 결합한다. 제공사 예시는 이상적 고객 프로필에 따른 우선순위 정하기도 포함한다.",
           "conditions": "기존 Actively 영업 데이터와 에이전트를 전제로 한다. ChatGPT Work 또는 Codex, 작업 공간 설정 및 관리자 승인에 따라 이용 가능성이 달라질 수 있다. 지속 모니터링과 요청 시 조회는 별개다. 자동 발송, CRM 직접 수정, 가격, 한도, 지원 CRM과 지역은 미확인이다. 구매 신호가 계약을 보장하지 않는다.",
-          "data": "계정·연락처 정보, CRM 기록, 통화 녹취문, 이메일을 분석 자료로 사용할 수 있다. 실제 취득·공유 범위 및 보존 기간은 미확인이다.",
+          "data": "계정·연락처 정보, CRM 기록, 통화 녹취문, 이메일을 분석 자료로 사용할 수 있다. 실제 취득·공유 범위 및 보존 기간은 미확인이다. 이는 Actively 에이전트의 정보원에 대한 설명이지 ChatGPT가 CRM 전체를 전송한다는 근거가 아니다.",
           "aliases": "영업 대상 조사 잠재 고객 우선순위 영업 상담 준비 다음 행동 영업 지역 전략 CRM"
         }
       },
@@ -290,49 +290,49 @@ globalThis.atlasResearchV1 = {
           "description": "Analyzes search terms, rankings, traffic trends, backlinks, competitor metrics and brand mentions in AI search and LLMs. Describes assessing visibility share, promising terms, trends over time and link-building directions, and combining analyses into reports in chat.",
           "conditions": "Ranking and traffic estimates are not the site owner's measured data or guarantees of better rankings or AI recommendations. The provider's custom SEO MCP plans, developer mode and API allowances are separate from this listing's pricing and usage limits. Earlier provider quota figures are retained separately; current version conditions and regions are unverified.",
           "data": "Target domains, search terms and research inputs may be sent externally. Access to raw visitor or customer data, input retention and reuse are unverified.",
-          "aliases": "SEO search ranking keyword research backlinks competitor analysis brand mentions AI search"
+          "aliases": "SEO search ranking keyword research backlinks competitor analysis brand mentions AI search link-building strategy"
         },
         "eo": {
           "description": "Analizas serĉvortojn, rangojn, tendencojn de trafiko, alidirektajn ligilojn, konkurantajn indikilojn kaj menciojn de markoj en AI-serĉado kaj LLM-oj. La priskribo mencias videblecan parton, promesplenajn vortojn, tempajn komparojn, ligilakiron kaj raportojn en la babilado.",
           "conditions": "Taksoj de rangoj kaj trafiko ne estas mezuroj de la retejposedanto nek garantioj pri pli bonaj rangoj aŭ AI-rekomendoj. La planoj, programista reĝimo kaj API-kvotoj de la propra SEO MCP de la provizanto diferencas de ĉi tiu listigo. Antaŭaj provizantaj kvotoj estas aparte konservitaj; nunaj versiokondiĉoj kaj regionoj estas nekontrolitaj.",
           "data": "Celaj domajnoj, serĉvortoj kaj esplorenigaĵoj povas esti senditaj ekstere. Aliro al krudaj vizitanto- aŭ klientdatumoj, konservado kaj reuzo de enigaĵoj estas nekontrolitaj.",
-          "aliases": "SEO serĉrangoj esplori ŝlosilvortojn retligiloj konkuranta analizo markmencioj AI-serĉado"
+          "aliases": "SEO serĉrangoj esplori ŝlosilvortojn retligiloj konkuranta analizo markmencioj AI-serĉado strategio de ligilakiro"
         },
         "fr": {
           "description": "Analyse requêtes, positions, tendances de trafic, liens entrants, indicateurs des concurrents et mentions de marque dans les recherches IA et LLM. Décrit l'étude de la part de visibilité, des mots-clés prometteurs, des évolutions temporelles, des pistes de création de liens et des rapports dans la conversation.",
           "conditions": "Les estimations ne sont ni des mesures du propriétaire du site ni des garanties de classement ou de recommandation par l'IA. Les offres, le mode développeur et les quotas API du MCP SEO personnalisé du fournisseur sont distincts des tarifs et limites de cette fiche. Anciens quotas du fournisseur conservés séparément ; conditions actuelles et régions non vérifiées.",
           "data": "Domaines cibles, requêtes et données d'analyse peuvent être envoyés à l'extérieur. Accès aux données brutes des visiteurs ou clients, conservation et réutilisation des saisies non vérifiés.",
-          "aliases": "SEO positionnement recherche de mots-clés liens entrants analyse concurrentielle mentions de marque recherche IA"
+          "aliases": "SEO positionnement recherche de mots-clés liens entrants analyse concurrentielle mentions de marque recherche IA stratégie acquisition liens"
         },
         "es": {
           "description": "Analiza términos de búsqueda, posiciones, tendencias de tráfico, enlaces entrantes, métricas de competidores y menciones de marca en búsquedas con IA y LLM. Describe el análisis de cuota de visibilidad, palabras prometedoras, cambios temporales, estrategias de enlaces e informes en el chat.",
           "conditions": "Las estimaciones no son mediciones reales del propietario ni garantías de mejorar posiciones o recomendaciones de IA. Los planes, modo de desarrollador y cuotas API del MCP SEO personalizado del proveedor son distintos de los precios y límites de esta ficha. Las cuotas anteriores se conservan por separado; condiciones actuales y regiones sin verificar.",
           "data": "Los dominios objetivo, términos y datos de investigación pueden enviarse a servicios externos. Acceso a datos brutos de visitantes o clientes, conservación y reutilización de entradas sin verificar.",
-          "aliases": "SEO posicionamiento investigar palabras clave enlaces entrantes análisis de competencia menciones de marca búsqueda IA"
+          "aliases": "SEO posicionamiento investigar palabras clave enlaces entrantes análisis de competencia menciones de marca búsqueda IA estrategia de captación de enlaces"
         },
         "de": {
           "description": "Analysiert Suchbegriffe, Rankings, Traffic-Trends, Backlinks, Wettbewerbskennzahlen und Markenerwähnungen in KI-Suche und LLMs. Beschreibt die Bewertung von Sichtbarkeitsanteilen, vielversprechenden Begriffen, zeitlichen Vergleichen, Linkaufbau und Berichten im Chat.",
           "conditions": "Schätzwerte sind weder Messdaten des Website-Betreibers noch Garantien für bessere Rankings oder KI-Empfehlungen. Tarife, Entwicklermodus und API-Kontingente des eigenen SEO-MCP des Anbieters sind nicht mit Preisen und Grenzen dieses Eintrags gleichzusetzen. Frühere Anbieter-Kontingente werden separat dokumentiert; aktuelle Bedingungen und Regionen ungeprüft.",
           "data": "Zieldomains, Suchbegriffe und Rechercheeingaben können extern übertragen werden. Zugriff auf rohe Besucher- oder Kundendaten, Speicherung und Wiederverwendung der Eingaben ungeprüft.",
-          "aliases": "SEO Suchranking Keyword-Recherche Backlinks Wettbewerbsanalyse Markenerwähnungen KI-Suche"
+          "aliases": "SEO Suchranking Keyword-Recherche Backlinks Wettbewerbsanalyse Markenerwähnungen KI-Suche Linkaufbau-Strategie"
         },
         "pt": {
           "description": "Analisa termos de pesquisa, classificações, tendências de tráfego, backlinks, métricas de concorrentes e menções de marca em pesquisas por IA e LLM. Descreve a avaliação da quota de visibilidade, termos promissores, comparações temporais, estratégias de links e relatórios na conversa.",
           "conditions": "As estimativas não são medições do proprietário do site nem garantias de melhor classificação ou recomendação de IA. Planos, modo de programador e quotas API do MCP SEO personalizado do fornecedor são distintos dos preços e limites desta ficha. Quotas anteriores preservadas em separado; condições atuais e regiões não verificadas.",
           "data": "Domínios-alvo, termos de pesquisa e dados da análise podem ser enviados externamente. Acesso a dados brutos de visitantes ou clientes, retenção e reutilização das entradas não verificados.",
-          "aliases": "SEO classificação de pesquisa pesquisa de palavras-chave backlinks análise de concorrência menções de marca pesquisa IA"
+          "aliases": "SEO classificação de pesquisa pesquisa de palavras-chave backlinks análise de concorrência menções de marca pesquisa IA estratégia de aquisição de links"
         },
         "zh": {
           "description": "分析搜索词、排名、流量趋势、反向链接、竞争指标及品牌在 AI 搜索和 LLM 中的提及情况。说明可评估曝光份额、有潜力的关键词、时间变化与链接获取方向，并在对话中整理报告。",
           "conditions": "排名和流量估算不等于网站所有者的实测，也不保证排名改善或 AI 推荐。提供方自定义 SEO MCP 的套餐、开发者模式和 API 配额与此固定页面的价格及使用限额不同。旧配额表另存；当前版本具体条件及地区未核实。",
           "data": "目标域名、搜索词和研究内容可能被传至外部。访问原始访客或客户数据、输入保留及再利用情况尚未核实。",
-          "aliases": "SEO 搜索排名 关键词研究 反向链接 竞争分析 品牌提及 AI搜索"
+          "aliases": "SEO 搜索排名 关键词研究 反向链接 竞争分析 品牌提及 AI搜索 链接获取策略"
         },
         "ko": {
           "description": "검색어, 순위, 유입 추세, 백링크, 경쟁 지표와 AI 검색·LLM의 브랜드 언급을 분석한다. 노출 비율, 유망 키워드, 시계열 비교, 링크 확보 방향을 살피고 대화에서 보고서를 작성할 수 있다고 설명한다.",
           "conditions": "순위·유입 추정은 사이트 소유자의 실측이나 순위 개선·AI 추천 보장이 아니다. 제공사의 맞춤형 SEO MCP 요금제, 개발자 모드, API 한도는 해당 목록의 가격과 사용 한도와 구분된다. 이전 제공사 한도표는 별도 보존하며 현재 버전 조건·지역은 미확인이다.",
           "data": "대상 도메인, 검색어, 조사 내용이 외부로 전송될 수 있다. 방문자·고객 원시 데이터 접근, 입력 저장과 재사용은 미확인이다.",
-          "aliases": "SEO 검색 순위 키워드 조사 백링크 경쟁 분석 브랜드 언급 AI 검색"
+          "aliases": "SEO 검색 순위 키워드 조사 백링크 경쟁 분석 브랜드 언급 AI 검색 링크 확보 전략"
         }
       },
       "live_tested": false
@@ -499,55 +499,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "接続ワークスペースでチャート・ダッシュボードを検索し、製品の利用行動、指標、実験結果、イベント属性を調べる。チャート・ダッシュボード・アラート作成更新も掲載。一般MCPはコホート等も案内するがこのIDの全機能とは限らない。",
-          "conditions": "提供元一般MCPはOAuthの既存権限、書込にはUse MCP(write)と製品別権限。ChatGPT既定ツールはクライアント・認可・地域・製品で差があり、EU所在地は別掲載Amplitude EUを案内。無料Starter含む全プラン対象との一般説明だがAI契約・具体上限・掲載料金は別。実験結果閲覧と割当/フラグ変更、計測定義と本番イベント送信も別で、MCPは後者をしない。",
+          "conditions": "提供元一般MCPはOAuthの既存権限、書込にはUse MCP(write)と製品別権限。ChatGPT既定ツールはクライアント・認可・地域・製品で差があり、EU所在地は別掲載Amplitude EUを案内。無料Starter含む全プラン対象との一般説明だがAI契約・具体上限・掲載料金は別。実験結果閲覧と割当/フラグ変更、計測定義と本番イベント送信も別で、MCPは後者をしない。 アラート設定も指標の読み取りとは別操作。",
           "data": "行動データ・イベント属性・分析結果が権限内でAIへ返る可能性。Headless一般資料はプロンプト非閲覧・非保持、利用指標の取得を説明するが、掲載固有ログ、AI側の保持・外部共有、アラート送付先は未検証。",
           "aliases": "製品分析 ユーザー行動 指標 ダッシュボード 実験結果 イベント属性 アラート"
         },
         "en": {
           "description": "Finds charts and dashboards in a connected workspace, examines product usage, metrics, experiment results and event properties; describes creating and updating charts, dashboards and alerts. General MCP also describes cohorts and other tools, not guaranteed for this ID.",
-          "conditions": "General MCP uses existing OAuth permissions; writes require Use MCP(write) and product permissions. ChatGPT tools vary by client, authorization, region and product; a separate Amplitude EU listing is indicated for EU residency. General MCP supports all plans including free Starter; AI subscription, product limits and listing price are separate. Reading experiment results is distinct from allocation/flag edits; managing measurement definitions is distinct from sending live events, which MCP does not do.",
+          "conditions": "General MCP uses existing OAuth permissions; writes require Use MCP(write) and product permissions. ChatGPT tools vary by client, authorization, region and product; a separate Amplitude EU listing is indicated for EU data residency. General MCP supports all plans including free Starter; AI subscription, product limits and listing price are separate. Reading experiment results is distinct from allocation/flag edits; managing measurement definitions is distinct from sending live events, which MCP does not do. Alert configuration is also separate from reading metrics.",
           "data": "Authorized behavioral data, event properties and analysis results may be returned to AI. General Headless documentation says prompts are not viewed or retained and usage metrics are collected; listing logs, AI retention, external sharing and alert recipients are unverified.",
           "aliases": "product analytics user behavior metrics dashboards experiment results event properties alerts"
         },
         "eo": {
           "description": "Trovas diagramojn kaj panelojn en konektita laborspaco, esploras produktuzon, mezurilojn, eksperimentajn rezultojn kaj eventatributojn; priskribas kreadon kaj ĝisdatigon de diagramoj, paneloj kaj atentigoj. Ĝenerala MCP ankaŭ mencias kohortojn, sed ne garantias ĉiujn ilojn por ĉi tiu ID.",
-          "conditions": "Ĝenerala MCP uzas ekzistantajn OAuth-permesojn; skribado bezonas Use MCP(write) kaj produktajn permesojn. ChatGPT-iloj varias laŭ kliento, rajtigo, regiono kaj produkto; aparta Amplitude EU estas indikita por EU-datumloko. Ĝenerala MCP subtenas ĉiujn planojn inkluzive senpagan Starter; AI-abono, produktolimoj kaj listiga prezo estas apartaj. Eksperimentaj rezultoj ne egalas asignadon aŭ flagŝanĝojn; mezurdifinoj diferencas de sendado de realaj eventoj, kion MCP ne faras.",
+          "conditions": "Ĝenerala MCP uzas ekzistantajn OAuth-permesojn; skribado bezonas Use MCP(write) kaj produktajn permesojn. ChatGPT-iloj varias laŭ kliento, rajtigo, regiono kaj produkto; aparta Amplitude EU estas indikita por EU-datumloko. Ĝenerala MCP subtenas ĉiujn planojn inkluzive senpagan Starter; AI-abono, produktolimoj kaj listiga prezo estas apartaj. Eksperimentaj rezultoj ne egalas asignadon aŭ flagŝanĝojn; mezurdifinoj diferencas de sendado de realaj eventoj, kion MCP ne faras. Agordi atentigojn ankaŭ diferencas de legado de mezuriloj.",
           "data": "Rajtigitaj uzagaj datumoj, eventatributoj kaj rezultoj povas esti redonitaj al AI. Ĝenerala Headless-dokumentaro diras, ke promptoj ne estas legataj aŭ konservataj kaj uzmezuriloj estas kolektataj; listigaj protokoloj, AI-konservado, ekstera kundivido kaj ricevantoj de atentigoj estas nekontrolitaj.",
           "aliases": "produktanalizo uzanta konduto mezuriloj paneloj eksperimentoj eventatributoj atentigoj"
         },
         "fr": {
           "description": "Recherche graphiques et tableaux de bord de l'espace connecté, analyse l'usage du produit, indicateurs, expériences et attributs d'événements ; création et mise à jour de graphiques, tableaux de bord et alertes décrites. Le MCP général inclut aussi des cohortes, sans garantie pour cet ID.",
-          "conditions": "MCP général : droits OAuth existants ; écriture exige Use MCP(write) et droits produit. Outils ChatGPT variables selon client, autorisation, région et produit ; fiche Amplitude EU distincte indiquée pour résidence UE. Tous les plans dont Starter gratuit sont annoncés pour MCP général ; abonnement IA, limites produit et prix de la fiche séparés. Lecture des résultats ≠ attribution/flags ; définitions de mesure ≠ envoi d'événements réels, que MCP n'effectue pas.",
+          "conditions": "MCP général : droits OAuth existants ; écriture exige Use MCP(write) et droits produit. Outils ChatGPT variables selon client, autorisation, région et produit ; fiche Amplitude EU distincte indiquée pour la résidence des données dans l’UE. Tous les plans dont Starter gratuit sont annoncés pour MCP général ; abonnement IA, limites produit et prix de la fiche séparés. Lecture des résultats ≠ attribution/flags ; définitions de mesure ≠ envoi d'événements réels, que MCP n'effectue pas. La configuration des alertes est également distincte de la lecture des indicateurs.",
           "data": "Données comportementales, attributs et résultats autorisés peuvent être renvoyés à l'IA. Documentation Headless générale : invites non consultées ni conservées, métriques d'usage collectées ; journaux de la fiche, conservation IA, partage externe et destinataires des alertes non vérifiés.",
           "aliases": "analyse produit comportement utilisateur métriques tableaux de bord expériences attributs événements alertes"
         },
         "es": {
           "description": "Busca gráficos y paneles en el espacio conectado, examina uso del producto, métricas, experimentos y atributos de eventos; describe crear y actualizar gráficos, paneles y alertas. El MCP general también incluye cohortes, sin garantizar herramientas para este ID.",
-          "conditions": "MCP general usa permisos OAuth existentes; escribir requiere Use MCP(write) y permisos del producto. Herramientas de ChatGPT varían según cliente, autorización, región y producto; se indica Amplitude EU por separado para residencia UE. MCP general cubre todos los planes incluso Starter gratis; suscripción IA, límites de producto y precio de esta ficha son distintos. Leer resultados no es asignar o cambiar flags; gestionar definiciones no equivale a enviar eventos reales, algo que MCP no hace.",
+          "conditions": "MCP general usa permisos OAuth existentes; escribir requiere Use MCP(write) y permisos del producto. Herramientas de ChatGPT varían según cliente, autorización, región y producto; se indica Amplitude EU por separado para la residencia de datos en la UE. MCP general cubre todos los planes incluso Starter gratis; suscripción IA, límites de producto y precio de esta ficha son distintos. Leer resultados no es asignar o cambiar flags; gestionar definiciones no equivale a enviar eventos reales, algo que MCP no hace. Configurar alertas también es distinto de consultar métricas.",
           "data": "Datos conductuales, atributos y resultados autorizados pueden devolverse a IA. Documentación general Headless: no lee ni retiene instrucciones, recopila métricas de uso; registros de la ficha, retención de IA, cesión externa y destinatarios de alertas sin verificar.",
           "aliases": "analítica de producto comportamiento métricas paneles experimentos atributos de eventos alertas"
         },
         "de": {
           "description": "Sucht Diagramme und Dashboards im verbundenen Arbeitsbereich, untersucht Produktnutzung, Kennzahlen, Experimente und Ereignisattribute; Erstellen und Aktualisieren von Diagrammen, Dashboards und Alarmen beschrieben. Allgemeiner MCP nennt auch Kohorten, ohne Garantie für diese ID.",
-          "conditions": "Allgemeiner MCP nutzt bestehende OAuth-Rechte; Schreiben erfordert Use MCP(write) und Produktrechte. ChatGPT-Tools variieren nach Client, Autorisierung, Region und Produkt; separate Amplitude-EU-Listung für EU-Datenhaltung. Allgemeiner MCP für alle Tarife inkl. kostenloses Starter; KI-Abo, Produktlimits und Eintragspreis separat. Ergebnisse lesen ≠ Zuteilung/Flagänderung; Messdefinitionen verwalten ≠ Live-Ereignisse senden, Letzteres macht MCP nicht.",
+          "conditions": "Allgemeiner MCP nutzt bestehende OAuth-Rechte; Schreiben erfordert Use MCP(write) und Produktrechte. ChatGPT-Tools variieren nach Client, Autorisierung, Region und Produkt; separate Amplitude-EU-Listung für EU-Datenhaltung. Allgemeiner MCP für alle Tarife inkl. kostenloses Starter; KI-Abo, Produktlimits und Eintragspreis separat. Ergebnisse lesen ≠ Zuteilung/Flagänderung; Messdefinitionen verwalten ≠ Live-Ereignisse senden, Letzteres macht MCP nicht. Alarmkonfiguration ist ebenfalls vom Lesen der Kennzahlen zu trennen.",
           "data": "Autorisierte Verhaltensdaten, Ereignisattribute und Ergebnisse können an KI zurückgegeben werden. Allgemeine Headless-Dokumentation: Prompts werden nicht eingesehen oder gespeichert, Nutzungsmetriken erhoben; Eintragslogs, KI-Speicherung, externe Weitergabe und Alarmempfänger ungeprüft.",
           "aliases": "Produktanalyse Nutzerverhalten Kennzahlen Dashboards Experimente Ereignisattribute Alarme"
         },
         "pt": {
           "description": "Pesquisa gráficos e painéis no espaço ligado, examina utilização do produto, métricas, experiências e atributos de eventos; descreve criar e atualizar gráficos, painéis e alertas. MCP geral também refere coortes, sem garantir todas as ferramentas para este ID.",
-          "conditions": "MCP geral usa permissões OAuth existentes; escrita requer Use MCP(write) e direitos do produto. Ferramentas ChatGPT variam pelo cliente, autorização, região e produto; Amplitude EU separado para residência na UE. MCP geral abrange todos os planos, inclusive Starter gratuito; subscrição IA, limites e preço desta ficha são distintos. Ler resultados não é atribuir/alterar flags; gerir definições não é enviar eventos reais, algo que MCP não faz.",
+          "conditions": "MCP geral usa permissões OAuth existentes; escrita requer Use MCP(write) e direitos do produto. Ferramentas ChatGPT variam pelo cliente, autorização, região e produto; Amplitude EU separado para residência de dados na UE. MCP geral abrange todos os planos, inclusive Starter gratuito; subscrição IA, limites e preço desta ficha são distintos. Ler resultados não é atribuir/alterar flags; gerir definições não é enviar eventos reais, algo que MCP não faz. Configurar alertas também difere de consultar métricas.",
           "data": "Dados comportamentais, atributos e resultados autorizados podem regressar à IA. Documentação geral Headless: não consulta nem retém prompts, recolhe métricas de uso; logs da ficha, retenção IA, partilha externa e destinatários de alertas não verificados.",
           "aliases": "análise de produto comportamento métricas painéis experiências atributos de eventos alertas"
         },
         "zh": {
           "description": "在已连接工作区搜索图表和仪表板，调查产品使用行为、指标、实验结果及事件属性；说明也可创建和更新图表、仪表板、告警。通用 MCP 还介绍分群等工具，但不能保证此 ID 具备全部功能。",
-          "conditions": "通用 MCP 使用现有 OAuth 权限，写入需 Use MCP(write) 和产品权限。ChatGPT 工具因客户端、授权、地区和产品而异；欧盟数据所在地另有 Amplitude EU。通用 MCP 宣称适用所有方案（含免费 Starter），AI 订阅、产品额度及此页面价格另计。查看实验结果与分配/标志修改不同；管理计量定义与发送生产事件不同，MCP 不做后者。",
+          "conditions": "通用 MCP 使用现有 OAuth 权限，写入需 Use MCP(write) 和产品权限。ChatGPT 工具因客户端、授权、地区和产品而异；欧盟数据所在地另有 Amplitude EU。通用 MCP 宣称适用所有方案（含免费 Starter），AI 订阅、产品额度及此页面价格另计。查看实验结果与分配/标志修改不同；管理计量定义与发送生产事件不同，MCP 不做后者。配置告警也不同于读取指标。",
           "data": "权限内的行为数据、事件属性及结果可能返回 AI。Headless 通用资料称不查看或保留提示词、会收集使用指标；此页面日志、AI 保留和外部共享、告警接收者未核实。",
           "aliases": "产品分析 用户行为 指标 仪表板 实验结果 事件属性 告警"
         },
         "ko": {
           "description": "연결된 작업 공간의 차트·대시보드를 검색하고 제품 이용 행동, 지표, 실험 결과, 이벤트 속성을 조사한다. 차트·대시보드·알림 생성 및 수정도 설명한다. 일반 MCP의 코호트 등 모든 도구가 이 ID에 있다는 보장은 없다.",
-          "conditions": "일반 MCP는 기존 OAuth 권한을 사용하며 쓰기는 Use MCP(write)와 제품별 권한이 필요하다. ChatGPT 도구는 클라이언트·인증·지역·제품별로 다르고 EU 데이터는 별도 Amplitude EU를 안내한다. 무료 Starter 포함 전 요금제 대상이라는 일반 안내와 AI 구독·제품 한도·목록 가격은 별개다. 결과 열람과 실험 할당·플래그 변경, 측정 정의와 실제 이벤트 전송은 각각 별개며 MCP는 실제 전송을 하지 않는다.",
+          "conditions": "일반 MCP는 기존 OAuth 권한을 사용하며 쓰기는 Use MCP(write)와 제품별 권한이 필요하다. ChatGPT 도구는 클라이언트·인증·지역·제품별로 다르고 EU 데이터는 별도 Amplitude EU를 안내한다. 무료 Starter 포함 전 요금제 대상이라는 일반 안내와 AI 구독·제품 한도·목록 가격은 별개다. 결과 열람과 실험 할당·플래그 변경, 측정 정의와 실제 이벤트 전송은 각각 별개며 MCP는 실제 전송을 하지 않는다. 알림 설정도 지표 읽기와 별개 작업이다.",
           "data": "권한 내 이용 행동·이벤트 속성·분석 결과를 AI에 반환할 수 있다. Headless 일반 문서는 프롬프트 비열람·비보존 및 사용 지표 수집을 설명하나 목록 로그, AI 보존·외부 공유, 알림 수신자는 미확인이다.",
           "aliases": "제품 분석 사용자 행동 지표 대시보드 실험 결과 이벤트 속성 알림"
         }
@@ -573,55 +573,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "Apollo内の企業・人物の検索と情報補完、見込み候補判断、リスト・メモ・タスク、営業連絡の草稿やシーケンス準備を案内。一般MCP資料には登録/解除、個別メール送信、送信元検索、結果分析もあるがこのIDでの全操作は未検証。",
-          "conditions": "OAuth・既存プラン、ロール・チーム権限。草稿と実送信は別で送信元・宛先・文面・日程・シーケンス確認が必要。大量削除・無制限一括更新なし。一般MCPはFree含む全プラン、人物検索・多くの記録操作/単発送信はクレジットなし、企業検索・補完・検証等は消費。例: AI調査1/件、外部Web検索3/件、地図結果保存1/企業。無料人物検索APIは勤務先メールが必要。検証のクライアント差、掲載個別料金・枠・地域は未確認。",
+          "conditions": "OAuth・既存プラン、ロール・チーム権限。草稿と実送信は別で送信元・宛先・文面・日程・シーケンス確認が必要。大量削除・無制限一括更新なし。一般MCPはFree含む全プラン、人物検索・多くの記録操作/単発送信はクレジットなし、企業検索・補完・検証等は消費。例: AI調査1/件、外部Web検索3/件、地図結果保存1/企業。無料人物検索APIは勤務先メールが必要。検証のクライアント差、掲載個別料金・枠・地域は未確認。 12/7連携資料はOAuthでAPIキー不要と説明。12/27一般MCP資料のメール/電話検証はClaudeで案内され、ChatGPT等の対応は未確認。エージェント調査・検証は費用確認・承認の説明がある。",
           "data": "新規人物のプロフィールは一部非表示で連絡先開示は補完操作。業務連絡先、送信口座、宛先、追客記録を扱い得る。既存権限と第三者への送信承認は別。外部AIの取扱いと契約側の訓練禁止主張は区別。個別保持期限未確認。",
           "aliases": "営業先調査 見込み客検索 企業情報補完 営業リスト 連絡草稿 シーケンス"
         },
         "en": {
           "description": "Describes searching and enriching companies and people in Apollo, qualifying prospects, lists, notes, tasks, outreach drafts and sequence preparation. General MCP also describes enrollment/removal, individual email sending, sender lookup and outcome analysis; not all are verified for this ID.",
-          "conditions": "OAuth, existing plan, roles and team permissions apply. Drafts differ from actual sending; confirm sender, recipient, wording, schedule and sequence. No bulk deletion or unlimited mass updates. General MCP covers all plans including Free; people search, many record actions and one-off sending are credit-free, company search, enrichment and verification may consume credits. Examples: AI research 1/item, external web search 3/item, map result save 1/company. Free people-search API requires work email. Client differences, listing price, limits and regions unverified.",
+          "conditions": "OAuth, existing plan, roles and team permissions apply. Drafts differ from actual sending; confirm sender, recipient, wording, schedule and sequence. No bulk deletion or unlimited mass updates. General MCP covers all plans including Free; people search, many record actions and one-off sending are credit-free, company search, enrichment and verification may consume credits. Examples: AI research 1/item, external web search 3/item, map result save 1/company. Free people-search API requires work email. Client differences, listing price, limits and regions unverified. The connection guide recorded Dec 7 says OAuth needs no API key. General MCP guidance recorded Dec 27 describes email/phone verification for Claude; availability in ChatGPT and other clients is unverified. Agent research and verification have cost-review and approval guidance.",
           "data": "New profiles may be partially hidden; contact disclosure is enrichment. May handle business contacts, sender accounts, recipients and follow-up records. Existing permissions are distinct from approval to send to others; external AI handling differs from contractual no-training claims. Specific retention unverified.",
           "aliases": "sales prospect research company enrichment lead qualification sales lists outreach drafts sequences"
         },
         "eo": {
           "description": "Priskribas serĉadon kaj riĉigon de kompanioj kaj personoj en Apollo, kvalifikadon de eblaj klientoj, listojn, notojn, taskojn, kontaktmalnetojn kaj sinsekvopreparon. Ĝenerala MCP ankaŭ mencias enskribon/forigon, sendadon de unuopaj retpoŝtoj, sendantoserĉon kaj rezultanalizon; ne ĉiuj estas kontrolitaj por ĉi tiu ID.",
-          "conditions": "OAuth, ekzistanta plano, roloj kaj teamaj permesoj aplikiĝas. Malneto diferencas de efektiva sendo; sendanto, ricevanto, teksto, horaro kaj sinsekvo devas esti kontrolitaj. Neniu amasa forigo aŭ senlima amasa ĝisdatigo. Ĝenerala MCP por ĉiuj planoj inkluzive Free; personserĉo, multaj rikordagoj kaj unuopa sendo sen kreditoj; kompaniserĉo, riĉigo kaj kontrolo povas konsumi kreditojn. Ekz.: AI-esploro 1/ero, ekstera retserĉo 3/ero, konservi maprezulton 1/kompanio. Senpaga personserĉa API bezonas laborretpoŝton. Klientdiferencoj, listiga prezo, limoj kaj regionoj nekontrolitaj.",
+          "conditions": "OAuth, ekzistanta plano, roloj kaj teamaj permesoj aplikiĝas. Malneto diferencas de efektiva sendo; sendanto, ricevanto, teksto, horaro kaj sinsekvo devas esti kontrolitaj. Neniu amasa forigo aŭ senlima amasa ĝisdatigo. Ĝenerala MCP por ĉiuj planoj inkluzive Free; personserĉo, multaj rikordagoj kaj unuopa sendo sen kreditoj; kompaniserĉo, riĉigo kaj kontrolo povas konsumi kreditojn. Ekz.: AI-esploro 1/ero, ekstera retserĉo 3/ero, konservi maprezulton 1/kompanio. Senpaga personserĉa API bezonas laborretpoŝton. Klientdiferencoj, listiga prezo, limoj kaj regionoj nekontrolitaj. La konektgvido registrita la 7-an de decembro diras, ke OAuth ne bezonas API-ŝlosilon. La ĝenerala MCP-gvido registrita la 27-an de decembro priskribas retpoŝtan/telefonan kontrolon por Claude; havebleco en ChatGPT kaj aliaj klientoj nekontrolita. Agentesploro kaj kontrolo havas gvidon pri kostkontrolo kaj aprobo.",
           "data": "Novaj profiloj povas esti parte kaŝitaj; malkaŝo de kontaktoj estas riĉigo. Povas trakti laborajn kontaktojn, sendantokontojn, ricevantojn kaj sekvajn rikordojn. Ekzistanta rajtigo ne estas senda aprobo; ekstera AI-traktado diferencas de kontraktaj netrejnaj asertoj. Specifa reteno nekontrolita.",
           "aliases": "esplori vendocelojn personserĉo firmaoriĉigo kvalifiki eblajn klientojn vendolistoj kontaktmalnetoj sinsekvoj"
         },
         "fr": {
           "description": "Recherche et enrichissement de sociétés et personnes dans Apollo, qualification des prospects, listes, notes, tâches, brouillons de prospection et préparation de séquences. MCP général : inscription/retrait, envoi d'e-mail individuel, recherche du compte expéditeur et analyse des résultats ; disponibilité de tous ces outils sur cet ID non vérifiée.",
-          "conditions": "OAuth, plan, rôles et droits d'équipe existants. Brouillon ≠ envoi ; vérifier expéditeur, destinataire, texte, horaire et séquence. Pas de suppression massive ni mises à jour massives illimitées. MCP général tous plans dont Free ; recherche de personnes, nombreuses opérations et envoi ponctuel sans crédits ; recherche d'entreprises, enrichissement et vérification peuvent en consommer. Ex.: étude IA 1/élément, recherche Web externe 3/élément, sauvegarde carte 1/entreprise. API gratuite de recherche de personnes exige e-mail professionnel. Différences client, prix de la fiche, limites et régions non vérifiés.",
+          "conditions": "OAuth, plan, rôles et droits d'équipe existants. Brouillon ≠ envoi ; vérifier expéditeur, destinataire, texte, horaire et séquence. Pas de suppression massive ni mises à jour massives illimitées. MCP général tous plans dont Free ; recherche de personnes, nombreuses opérations et envoi ponctuel sans crédits ; recherche d'entreprises, enrichissement et vérification peuvent en consommer. Ex.: étude IA 1/élément, recherche Web externe 3/élément, sauvegarde carte 1/entreprise. API gratuite de recherche de personnes exige e-mail professionnel. Différences client, prix de la fiche, limites et régions non vérifiés. Le guide de connexion relevé le 7 décembre indique qu'OAuth ne nécessite pas de clé API. La documentation MCP générale relevée le 27 décembre décrit la vérification d'e-mails/téléphones pour Claude ; disponibilité dans ChatGPT et autres clients non vérifiée. La recherche par agent et la vérification font l'objet d'une vérification des coûts et d'une approbation.",
           "data": "Profils nouveaux partiellement masqués ; divulguer les contacts relève de l'enrichissement. Peut traiter contacts professionnels, comptes expéditeurs, destinataires et suivi. Droits existants distincts de l'accord pour envoyer à autrui ; traitement par IA externe distinct des clauses de non-entraînement. Conservation précise non vérifiée.",
           "aliases": "prospection recherche de personnes enrichissement entreprises qualifier prospects listes commerciales brouillons séquences"
         },
         "es": {
           "description": "Busca y enriquece empresas y personas en Apollo, califica prospectos, prepara listas, notas, tareas, borradores de contacto y secuencias. MCP general describe inscripción/baja, envío individual de correo, búsqueda de remitente y análisis de resultados; no todos verificados para este ID.",
-          "conditions": "OAuth, plan, roles y permisos existentes. Borrador ≠ envío; confirmar remitente, destinatario, texto, horario y secuencia. Sin borrado masivo ni actualizaciones masivas ilimitadas. MCP general todos los planes incluido Free; búsqueda de personas, muchas acciones de registros y envío puntual sin créditos; búsqueda de empresas, enriquecimiento y verificación pueden consumir. Ej.: investigación IA 1/elemento, Web externa 3/elemento, guardar mapa 1/empresa. API gratuita de búsqueda de personas exige correo laboral. Diferencias de cliente, precio, límites y regiones sin verificar.",
+          "conditions": "OAuth, plan, roles y permisos existentes. Borrador ≠ envío; confirmar remitente, destinatario, texto, horario y secuencia. Sin borrado masivo ni actualizaciones masivas ilimitadas. MCP general todos los planes incluido Free; búsqueda de personas, muchas acciones de registros y envío puntual sin créditos; búsqueda de empresas, enriquecimiento y verificación pueden consumir. Ej.: investigación IA 1/elemento, Web externa 3/elemento, guardar mapa 1/empresa. API gratuita de búsqueda de personas exige correo laboral. Diferencias de cliente, precio, límites y regiones sin verificar. La guía de conexión registrada el 7 de diciembre indica que OAuth no necesita clave API. La guía MCP general registrada el 27 de diciembre describe la verificación de correo/teléfono para Claude; disponibilidad en ChatGPT y otros clientes sin verificar. La investigación por agentes y la verificación tienen indicaciones de revisión de costes y aprobación.",
           "data": "Perfiles nuevos pueden ocultarse parcialmente; revelar contactos es enriquecimiento. Puede tratar contactos laborales, cuentas remitentes, destinatarios y seguimiento. Permisos existentes no equivalen a autorización de envío a otros; tratamiento de IA externa distinto de afirmaciones contractuales de no entrenamiento. Retención específica sin verificar.",
           "aliases": "prospectar buscar personas enriquecer empresas calificar prospectos listas comerciales borradores secuencias"
         },
         "de": {
           "description": "Sucht und ergänzt Firmen- und Personeninformationen in Apollo, qualifiziert Interessenten, erstellt Listen, Notizen, Aufgaben, Kontaktentwürfe und Sequenzvorbereitung. Allgemeiner MCP beschreibt auch Aufnahme/Entfernung aus Sequenzen, Einzelmailversand, Absendersuche und Ergebnisanalyse; nicht alles für diese ID verifiziert.",
-          "conditions": "OAuth, bestehender Tarif, Rollen und Teamrechte gelten. Entwurf ≠ Versand; Absender, Empfänger, Text, Zeitplan und Sequenz prüfen. Keine Massenlöschung oder unbegrenzte Massenupdates. Allgemeiner MCP alle Tarife inkl. Free; Personensuche, viele Datensatzaktionen und Einzelversand ohne Credits; Firmensuche, Anreicherung und Prüfung können Credits verbrauchen. Beispiele: KI-Recherche 1/Element, externe Websuche 3/Element, Kartenergebnis speichern 1/Firma. Kostenlose Personensuch-API benötigt Geschäfts-E-Mail. Client-Unterschiede, Eintragspreise, Limits und Regionen ungeprüft.",
+          "conditions": "OAuth, bestehender Tarif, Rollen und Teamrechte gelten. Entwurf ≠ Versand; Absender, Empfänger, Text, Zeitplan und Sequenz prüfen. Keine Massenlöschung oder unbegrenzte Massenupdates. Allgemeiner MCP alle Tarife inkl. Free; Personensuche, viele Datensatzaktionen und Einzelversand ohne Credits; Firmensuche, Anreicherung und Prüfung können Credits verbrauchen. Beispiele: KI-Recherche 1/Element, externe Websuche 3/Element, Kartenergebnis speichern 1/Firma. Kostenlose Personensuch-API benötigt Geschäfts-E-Mail. Client-Unterschiede, Eintragspreise, Limits und Regionen ungeprüft. Der am 7. Dezember erfasste Verbindungsleitfaden nennt OAuth ohne API-Schlüssel. Die am 27. Dezember erfassten allgemeinen MCP-Hinweise beschreiben E-Mail-/Telefonprüfung für Claude; Verfügbarkeit in ChatGPT und weiteren Clients ungeprüft. Agentenrecherche und Prüfung haben Hinweise zu Kostenprüfung und Freigabe.",
           "data": "Neue Profile teils verborgen; Kontaktoffenlegung ist Anreicherung. Geschäftskontakte, Absenderkonten, Empfänger und Nachfassdaten können verarbeitet werden. Rechte ≠ Zustimmung zum Versand an Dritte; externe KI-Verarbeitung getrennt von vertraglicher Nicht-Trainingsaussage. Spezifische Aufbewahrung ungeprüft.",
           "aliases": "Vertriebsrecherche Personensuche Firmenanreicherung Leads qualifizieren Vertriebslisten Kontaktentwürfe Sequenzen"
         },
         "pt": {
           "description": "Pesquisa e enriquece empresas e pessoas no Apollo, qualifica potenciais clientes, prepara listas, notas, tarefas, rascunhos de contacto e sequências. MCP geral descreve inscrição/remoção, envio individual de e-mail, pesquisa de remetente e análise de resultados; nem tudo verificado para este ID.",
-          "conditions": "OAuth, plano, funções e permissões existentes. Rascunho ≠ envio; confirmar remetente, destinatário, texto, horário e sequência. Sem eliminação maciça nem atualizações em massa ilimitadas. MCP geral todos os planos incluindo Free; pesquisa de pessoas, muitas ações de registos e envio pontual sem créditos; pesquisa de empresas, enriquecimento e verificação podem consumir. Ex.: investigação IA 1/item, Web externa 3/item, guardar mapa 1/empresa. API gratuita de pesquisa de pessoas requer e-mail profissional. Diferenças de cliente, preço, limites e regiões não verificados.",
+          "conditions": "OAuth, plano, funções e permissões existentes. Rascunho ≠ envio; confirmar remetente, destinatário, texto, horário e sequência. Sem eliminação maciça nem atualizações em massa ilimitadas. MCP geral todos os planos incluindo Free; pesquisa de pessoas, muitas ações de registos e envio pontual sem créditos; pesquisa de empresas, enriquecimento e verificação podem consumir. Ex.: investigação IA 1/item, Web externa 3/item, guardar mapa 1/empresa. API gratuita de pesquisa de pessoas requer e-mail profissional. Diferenças de cliente, preço, limites e regiões não verificados. O guia de ligação registado a 7 de dezembro indica que OAuth dispensa chave API. A documentação MCP geral registada a 27 de dezembro descreve verificação de e-mail/telefone para Claude; disponibilidade em ChatGPT e outros clientes não verificada. Pesquisa por agente e verificação têm indicações de revisão de custos e aprovação.",
           "data": "Perfis novos podem ser parcialmente ocultos; divulgar contactos é enriquecimento. Pode tratar contactos profissionais, contas remetentes, destinatários e seguimento. Permissões existentes distintas da autorização de enviar a terceiros; tratamento de IA externa distinto de alegações contratuais de não treino. Retenção específica não verificada.",
           "aliases": "prospeção pesquisa de pessoas enriquecimento empresas qualificar clientes potenciais listas comerciais rascunhos sequências"
         },
         "zh": {
           "description": "在 Apollo 中搜索和补充企业、人员资料，筛选潜在客户，制作列表、备注、任务、销售联络草稿和序列准备。通用 MCP 还介绍加入/移出序列、单封邮件发送、发件账户查找和结果分析；此 ID 的全部操作未核实。",
-          "conditions": "使用 OAuth、现有套餐、角色及团队权限。草稿与实际发送不同，需确认发件人、收件人、内容、时间和序列。不支持批量删除或无限批量更新。通用 MCP 适用所有套餐含 Free；人员搜索、多数记录操作及单次发送不耗额度，企业搜索、信息补充和验证等可能消耗。示例：AI 调查1/项，外部网页搜索3/项，地图结果保存1/企业。免费人员搜索 API 需工作邮箱。客户端差异、此页面价格、限额和地区未核实。",
+          "conditions": "使用 OAuth、现有套餐、角色及团队权限。草稿与实际发送不同，需确认发件人、收件人、内容、时间和序列。不支持批量删除或无限批量更新。通用 MCP 适用所有套餐含 Free；人员搜索、多数记录操作及单次发送不耗额度，企业搜索、信息补充和验证等可能消耗。示例：AI 调查1/项，外部网页搜索3/项，地图结果保存1/企业。免费人员搜索 API 需工作邮箱。客户端差异、此页面价格、限额和地区未核实。12月7日记录的连接指南称 OAuth 无需 API 密钥。12月27日记录的通用 MCP 指南介绍 Claude 中的邮件/电话验证；ChatGPT 等客户端支持尚未核实。代理调查及验证有费用核对和批准说明。",
           "data": "新人员档案可能部分隐藏，公开联系人属信息补充操作。可能处理工作联系方式、发件账户、收件人及跟进记录。已有权限与向第三方发送的批准不同；外部 AI 处理与合同中不训练的说法不同。具体保留期限未核实。",
           "aliases": "销售线索调查 人员搜索 企业信息补充 潜客筛选 销售列表 联络草稿 序列"
         },
         "ko": {
           "description": "Apollo 내 기업·인물 검색과 정보 보완, 잠재 고객 선별, 목록·메모·작업, 영업 연락 초안과 시퀀스 준비를 설명한다. 일반 MCP는 시퀀스 등록·해제, 개별 이메일 발송, 발신 계정 검색, 결과 분석도 안내하나 이 ID에서의 전체 기능은 미확인이다.",
-          "conditions": "OAuth, 기존 요금제·역할·팀 권한 적용. 초안과 실제 발송은 별개로 발신 계정·수신자·문안·일정·시퀀스 확인 필요. 대량 삭제나 무제한 일괄 업데이트 없음. 일반 MCP는 Free 포함 모든 요금제, 인물 검색·많은 기록 작업·단건 발송은 크레딧 없이, 기업 검색·정보 보완·검증 등은 소모 가능. 예: AI 조사 1/건, 외부 웹 검색 3/건, 지도 결과 저장 1/기업. 무료 인물 검색 API는 업무 이메일 필요. 클라이언트 차이·목록 가격·한도·지역 미확인.",
+          "conditions": "OAuth, 기존 요금제·역할·팀 권한 적용. 초안과 실제 발송은 별개로 발신 계정·수신자·문안·일정·시퀀스 확인 필요. 대량 삭제나 무제한 일괄 업데이트 없음. 일반 MCP는 Free 포함 모든 요금제, 인물 검색·많은 기록 작업·단건 발송은 크레딧 없이, 기업 검색·정보 보완·검증 등은 소모 가능. 예: AI 조사 1/건, 외부 웹 검색 3/건, 지도 결과 저장 1/기업. 무료 인물 검색 API는 업무 이메일 필요. 클라이언트 차이·목록 가격·한도·지역 미확인. 12월 7일 기록한 연결 가이드는 OAuth에 API 키가 필요 없다고 설명한다. 12월 27일 일반 MCP 자료는 Claude의 이메일/전화 검증을 안내하며 ChatGPT 등 클라이언트 지원은 미확인이다. 에이전트 조사·검증에는 비용 확인 및 승인 안내가 있다.",
           "data": "신규 인물 프로필은 일부 숨겨질 수 있으며 연락처 공개는 정보 보완 작업이다. 업무 연락처·발신 계정·수신자·후속 기록을 처리할 수 있다. 기존 권한과 제3자 발송 승인은 별개이며 외부 AI 처리와 계약상 학습 금지 주장은 구분된다. 개별 보존 기간 미확인.",
           "aliases": "영업 대상 조사 인물 검색 기업 정보 보완 잠재 고객 선별 영업 목록 연락 초안 시퀀스"
         }
@@ -643,57 +643,57 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "Asanaのタスク・子タスク、コメント、期限、プロジェクト情報から要約、優先付け、進捗報告を作る。新規タスク/プロジェクト作成、担当・期限変更、ポートフォリオ閲覧を案内。",
-          "conditions": "Interactive/Write表示。閲覧、草稿、タスク作成、担当・期限調整、コメント送信は別操作。接続先の組織権限、管理者設定に従う。提供元ガイドはPersonal、Starter、Advanced、Enterprise、Enterprise+を対象とし、Enterprise/EduのUI差も説明。掲載個別料金、利用枠、地域は未確認。",
+          "conditions": "Interactive/Write表示。閲覧、草稿、タスク作成、担当・期限調整、コメント送信は別操作。接続先の組織権限、管理者設定に従う。提供元ガイドはPersonal、Starter、Advanced、Enterprise、Enterprise+を対象とし、Enterprise/EduのUI差も説明。掲載個別料金、利用枠、地域は未確認。 Enterprise/EduでUIが表示されない場合、管理者によるツール更新が必要なことがあるとの提供元説明。別のCommand MCPの仕様とは区別。",
           "data": "APIを介しAsanaとAI間でデータ交換。担当者、期限、コメント・案件情報が返る可能性。アプリ管理の説明と具体的な保持・学習・組織外共有の条件は別で、後者未確認。",
-          "aliases": "タスク整理 子タスク 期限管理 優先順位 進捗報告 担当者設定 プロジェクト管理"
+          "aliases": "タスク整理 子タスク 期限管理 優先順位 進捗報告 担当者設定 プロジェクト管理 タスク作成 プロジェクト作成 自分のタスク確認"
         },
         "en": {
           "description": "Summarizes tasks, subtasks, comments, deadlines and project information, prioritizes work and prepares progress reports. Describes creating tasks/projects, changing assignees and dates and viewing portfolios.",
-          "conditions": "Marked Interactive/Write. Reading, drafting, creating tasks, changing assignees or dates and posting comments are distinct. Organization access and admin settings apply. Provider guide lists Personal, Starter, Advanced, Enterprise and Enterprise+ and Enterprise/Edu UI differences. Listing price, quotas and regions unverified.",
+          "conditions": "Marked Interactive/Write. Reading, drafting, creating tasks, changing assignees or dates and posting comments are distinct. Organization access and admin settings apply. Provider guide lists Personal, Starter, Advanced, Enterprise and Enterprise+ and Enterprise/Edu UI differences. Listing price, quotas and regions unverified. Provider guidance says an admin tool refresh may be needed when the UI is missing in Enterprise/Edu. Distinct from the separate Command MCP.",
           "data": "Asana and AI exchange data via API. Assignees, dates, comments and project information may be returned. App management is distinct from specific retention, training and external-sharing conditions, which are unverified.",
-          "aliases": "task organization subtasks deadlines priorities progress report assignee project management"
+          "aliases": "task organization subtasks deadlines priorities progress report assignee project management create tasks create projects view my tasks"
         },
         "eo": {
           "description": "Resumas taskojn, subtaskojn, komentojn, templimojn kaj projektinformojn, prioritatas laboron kaj preparas progresraportojn. Priskribas kreadon de taskoj/projektoj, ŝanĝadon de respondeculoj kaj datoj kaj legadon de projektaroj.",
-          "conditions": "Montras Interactive/Write. Legado, malnetado, taskokreado, ŝanĝo de respondeculoj aŭ datoj kaj publikigo de komentoj estas apartaj agoj. Organizaj rajtoj kaj administraj agordoj aplikiĝas. Gvidilo de provizanto listigas Personal, Starter, Advanced, Enterprise kaj Enterprise+ kaj UI-diferencojn por Enterprise/Edu. Listiga prezo, kvotoj kaj regionoj nekontrolitaj.",
+          "conditions": "Montras Interactive/Write. Legado, malnetado, taskokreado, ŝanĝo de respondeculoj aŭ datoj kaj publikigo de komentoj estas apartaj agoj. Organizaj rajtoj kaj administraj agordoj aplikiĝas. Gvidilo de provizanto listigas Personal, Starter, Advanced, Enterprise kaj Enterprise+ kaj UI-diferencojn por Enterprise/Edu. Listiga prezo, kvotoj kaj regionoj nekontrolitaj. Provizantgvido diras, ke administra iloĝisdatigo povas esti bezonata se la UI ne aperas en Enterprise/Edu. Aparta de Command MCP.",
           "data": "Asana kaj AI interŝanĝas datumojn per API. Respondeculoj, datoj, komentoj kaj projektinformoj povas esti redonitaj. Aplikaĵadministrado diferencas de specifaj konservado, trejnado kaj ekstera kundivido, kiuj estas nekontrolitaj.",
-          "aliases": "ordigi taskojn subtaskoj templimoj prioritatoj progresraporto respondeculo projektadministrado"
+          "aliases": "ordigi taskojn subtaskoj templimoj prioritatoj progresraporto respondeculo projektadministrado krei taskojn krei projektojn vidi miajn taskojn"
         },
         "fr": {
           "description": "Résume tâches, sous-tâches, commentaires, échéances et informations projet, aide à prioriser et à préparer les rapports d'avancement. Décrit création de tâches/projets, modification de responsables ou échéances et consultation des portefeuilles.",
-          "conditions": "Indiqué Interactive/Write. Lecture, brouillon, création, changement de responsable/date et envoi de commentaire sont distincts. Droits d'organisation et réglages administrateur applicables. Guide fournisseur : Personal, Starter, Advanced, Enterprise et Enterprise+, et différences UI Enterprise/Edu. Prix de la fiche, quotas et régions non vérifiés.",
+          "conditions": "Indiqué Interactive/Write. Lecture, brouillon, création, changement de responsable/date et envoi de commentaire sont distincts. Droits d'organisation et réglages administrateur applicables. Guide fournisseur : Personal, Starter, Advanced, Enterprise et Enterprise+, et différences UI Enterprise/Edu. Prix de la fiche, quotas et régions non vérifiés. Selon le guide fournisseur, une mise à jour des outils par l'administrateur peut être nécessaire si l'interface n'apparaît pas dans Enterprise/Edu. Distinct du Command MCP.",
           "data": "Échange de données entre Asana et IA via API. Responsables, échéances, commentaires et informations projet peuvent être renvoyés. Gestion d'application distincte de la conservation, entraînement et partage externe spécifiques, non vérifiés.",
-          "aliases": "gestion des tâches sous-tâches échéances priorités rapport d'avancement responsable projet"
+          "aliases": "gestion des tâches sous-tâches échéances priorités rapport d'avancement responsable projet créer tâches créer projets consulter mes tâches"
         },
         "es": {
           "description": "Resume tareas, subtareas, comentarios, fechas y proyectos, prioriza trabajo y prepara informes de avance. Describe crear tareas/proyectos, cambiar responsables y fechas y consultar carteras.",
-          "conditions": "Marcado Interactive/Write. Leer, preparar borrador, crear, cambiar responsable/fecha y publicar comentarios son operaciones distintas. Aplican permisos de organización y ajustes de administrador. Guía del proveedor: Personal, Starter, Advanced, Enterprise y Enterprise+, diferencias UI Enterprise/Edu. Precio de esta ficha, cuotas y regiones sin verificar.",
+          "conditions": "Marcado Interactive/Write. Leer, preparar borrador, crear, cambiar responsable/fecha y publicar comentarios son operaciones distintas. Aplican permisos de organización y ajustes de administrador. Guía del proveedor: Personal, Starter, Advanced, Enterprise y Enterprise+, diferencias UI Enterprise/Edu. Precio de esta ficha, cuotas y regiones sin verificar. La guía del proveedor indica que puede requerirse actualizar herramientas por el administrador si no aparece la interfaz en Enterprise/Edu. Distinto del Command MCP.",
           "data": "Asana e IA intercambian datos por API. Pueden devolverse responsables, fechas, comentarios e información de proyectos. Gestionar aplicaciones no establece condiciones específicas de retención, entrenamiento ni intercambio externo, sin verificar.",
-          "aliases": "organizar tareas subtareas fechas límite prioridades informe de avance responsables proyectos"
+          "aliases": "organizar tareas subtareas fechas límite prioridades informe de avance responsables proyectos crear tareas crear proyectos ver mis tareas"
         },
         "de": {
           "description": "Fasst Aufgaben, Unteraufgaben, Kommentare, Fristen und Projektdaten zusammen, priorisiert Arbeit und erstellt Fortschrittsberichte. Beschreibt Aufgaben-/Projekterstellung, Änderungen von Zuständigkeiten und Terminen sowie Portfolioansicht.",
-          "conditions": "Kennzeichnung Interactive/Write. Lesen, Entwurf, Erstellen, Zuständigkeit/Termin ändern und Kommentieren sind verschiedene Aktionen. Organisationsrechte und Admin-Einstellungen gelten. Anbieterleitfaden: Personal, Starter, Advanced, Enterprise und Enterprise+, UI-Unterschiede Enterprise/Edu. Eintragspreis, Kontingente, Regionen ungeprüft.",
+          "conditions": "Kennzeichnung Interactive/Write. Lesen, Entwurf, Erstellen, Zuständigkeit/Termin ändern und Kommentieren sind verschiedene Aktionen. Organisationsrechte und Admin-Einstellungen gelten. Anbieterleitfaden: Personal, Starter, Advanced, Enterprise und Enterprise+, UI-Unterschiede Enterprise/Edu. Eintragspreis, Kontingente, Regionen ungeprüft. Laut Anbieter kann bei fehlender UI in Enterprise/Edu eine Tool-Aktualisierung durch Administratoren nötig sein. Getrennt vom Command MCP.",
           "data": "Asana und KI tauschen Daten über API aus. Zuständigkeiten, Fristen, Kommentare und Projektinformationen können zurückgegeben werden. App-Verwaltung ist getrennt von konkreter Speicherung, Training und externer Weitergabe; diese ungeprüft.",
-          "aliases": "Aufgaben organisieren Unteraufgaben Fristen Prioritäten Fortschrittsbericht Zuständigkeiten Projektmanagement"
+          "aliases": "Aufgaben organisieren Unteraufgaben Fristen Prioritäten Fortschrittsbericht Zuständigkeiten Projektmanagement Aufgaben erstellen Projekte erstellen eigene Aufgaben ansehen"
         },
         "pt": {
           "description": "Resume tarefas, subtarefas, comentários, prazos e projetos, prioriza trabalho e prepara relatórios de progresso. Descreve criação de tarefas/projetos, alteração de responsáveis e datas e consulta de portefólios.",
-          "conditions": "Indicado Interactive/Write. Leitura, rascunho, criação, mudança de responsável/data e publicação de comentários são operações distintas. Aplicam-se direitos da organização e definições de administrador. Guia: Personal, Starter, Advanced, Enterprise e Enterprise+, diferenças UI Enterprise/Edu. Preço da ficha, quotas e regiões não verificados.",
+          "conditions": "Indicado Interactive/Write. Leitura, rascunho, criação, mudança de responsável/data e publicação de comentários são operações distintas. Aplicam-se direitos da organização e definições de administrador. Guia: Personal, Starter, Advanced, Enterprise e Enterprise+, diferenças UI Enterprise/Edu. Preço da ficha, quotas e regiões não verificados. O guia do fornecedor indica que pode ser necessária atualização das ferramentas pelo administrador se a interface não aparecer em Enterprise/Edu. Distinto do Command MCP.",
           "data": "Asana e IA trocam dados por API. Responsáveis, prazos, comentários e dados de projetos podem ser devolvidos. Gestão de aplicações difere de condições específicas de retenção, treino e partilha externa, não verificadas.",
-          "aliases": "organizar tarefas subtarefas prazos prioridades relatório de progresso responsáveis gestão de projetos"
+          "aliases": "organizar tarefas subtarefas prazos prioridades relatório de progresso responsáveis gestão de projetos criar tarefas criar projetos consultar minhas tarefas"
         },
         "zh": {
           "description": "利用 Asana 任务、子任务、评论、截止日期及项目信息生成摘要、优先级和进度报告。说明可创建任务/项目、调整负责人和期限，以及查看项目组合。",
-          "conditions": "标示 Interactive/Write。查看、草稿、创建任务、调整负责人或期限及发送评论是不同操作。遵守组织权限与管理员设置。提供方指南列出 Personal、Starter、Advanced、Enterprise 和 Enterprise+，并说明 Enterprise/Edu 界面差异。此页面具体价格、配额及地区未核实。",
+          "conditions": "标示 Interactive/Write。查看、草稿、创建任务、调整负责人或期限及发送评论是不同操作。遵守组织权限与管理员设置。提供方指南列出 Personal、Starter、Advanced、Enterprise 和 Enterprise+，并说明 Enterprise/Edu 界面差异。此页面具体价格、配额及地区未核实。提供商指南称 Enterprise/Edu 中界面未显示时，可能需要管理员刷新工具。不同于独立的 Command MCP。",
           "data": "Asana 与 AI 通过 API 交换数据。可能返回负责人、期限、评论及项目信息。应用管理说明不等于具体保留、训练和组织外共享条件，后者未核实。",
-          "aliases": "任务整理 子任务 截止日期 优先级 进度报告 负责人 项目管理"
+          "aliases": "任务整理 子任务 截止日期 优先级 进度报告 负责人 项目管理 创建任务 创建项目 查看我的任务"
         },
         "ko": {
           "description": "Asana의 작업·하위 작업, 댓글, 기한, 프로젝트 정보로 요약·우선순위·진행 보고서를 만든다. 작업/프로젝트 생성, 담당자·기한 변경 및 포트폴리오 열람도 설명한다.",
-          "conditions": "Interactive/Write 표기. 열람·초안·작업 생성·담당자/기한 수정·댓글 전송은 별개다. 연결 조직 권한과 관리자 설정을 따른다. 제공사 가이드 대상은 Personal, Starter, Advanced, Enterprise, Enterprise+이며 Enterprise/Edu UI 차도 설명한다. 목록 가격·한도·지역 미확인.",
+          "conditions": "Interactive/Write 표기. 열람·초안·작업 생성·담당자/기한 수정·댓글 전송은 별개다. 연결 조직 권한과 관리자 설정을 따른다. 제공사 가이드 대상은 Personal, Starter, Advanced, Enterprise, Enterprise+이며 Enterprise/Edu UI 차도 설명한다. 목록 가격·한도·지역 미확인. 제공사 가이드는 Enterprise/Edu에서 UI가 표시되지 않을 때 관리자의 도구 업데이트가 필요할 수 있다고 설명한다. 별도 Command MCP와 구분한다.",
           "data": "API로 Asana와 AI 간 데이터 교환. 담당자·기한·댓글·프로젝트 정보 등이 반환될 수 있다. 앱 관리 안내와 개별 보존·학습·조직 외 공유 조건은 별개이며 후자는 미확인이다.",
-          "aliases": "작업 정리 하위 작업 기한 관리 우선순위 진행 보고서 담당자 프로젝트 관리"
+          "aliases": "작업 정리 하위 작업 기한 관리 우선순위 진행 보고서 담당자 프로젝트 관리 작업 생성 프로젝트 생성 내 작업 확인"
         }
       },
       "live_tested": false
@@ -859,7 +859,7 @@ globalThis.atlasResearchV1 = {
         "ja": {
           "description": "S3 Tables上のIceberg表、Glue Data Catalogの資産探索、Athena横断照会、JDBC系DB・Redshift・Snowflake・BigQuery・DynamoDBからの取込、S3 Vectorsへの保存・意味検索を扱う分析・ETLスキル。別記事はRedshiftとChatGPT Workの分析・ダッシュボードを説明。",
           "conditions": "列挙された全サービスを無接続で操作できるわけではない。WorkとAgent Toolkitでは環境条件が異なり、権限・サービス・管理者設定が関係する。Redshiftの既存アクセス制御・コスト管理の説明を他サービス全体へ広げない。掲載料金、AWS処理費合計、契約・回数上限・地域は未確認。",
-          "data": "資産や項目の探索、取込、照会・推論検索、実行結果やストレージへの書込みは別。既存権限、外部共有・送信項目、保持期間・地域は未検証。",
+          "data": "資産や項目の探索、取込、照会・意味検索、実行結果やストレージへの書込みは別。既存権限、外部共有・送信項目、保持期間・地域は未検証。",
           "aliases": "AWS分析 データレイク Iceberg S3 Tables Glue Athena Redshift ETL ベクトル検索 意味検索"
         },
         "en": {
@@ -928,58 +928,58 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "Cosmos DBのデータモデル、パーティションキー、クエリ最適化・SDK、複合・空間索引、不要項目除外、ベクトル/全文/混合検索、複数リージョンと競合解決、認証・権限、容量・監視、変更フィード・一括処理の設計スキル。",
+          "description": "Cosmos DBのデータモデル、パーティションキー、クエリ最適化・SDK、複合・空間索引、不要項目除外、ベクトル/全文/混合検索、複数リージョンと競合解決、認証・権限、スループット・容量設計・監視、変更フィード・一括処理の設計スキル。",
           "conditions": "Read表記の設計支援スキル集。コード案・運用助言と実DB接続、索引適用、構成・権限変更は別。別製品Hosted MCPプレビューと同一視しない。RU節約・性能向上は未実測。掲載料金、契約、アカウント要否、上限・地域は未確認。",
           "data": "設計書・コード・クエリの提供と稼働DBの内容取得は別で、実データを読み取る機能や転送、保存の詳細は未確認。",
-          "aliases": "Cosmos DB データモデル パーティションキー クエリ最適化 SDK インデックス ベクトル検索 変更フィード 容量設計"
+          "aliases": "Cosmos DB データモデル パーティションキー クエリ最適化 SDK インデックス ベクトル検索 変更フィード 容量設計 スループット設計"
         },
         "en": {
-          "description": "Design skills for Cosmos DB data models, partition keys, query optimization and SDK use, composite/spatial indexes and exclusions, vector/full-text/hybrid search, multi-region conflict resolution, authentication and access, capacity/monitoring, change feed and batch processing.",
+          "description": "Design skills for Cosmos DB data models, partition keys, query optimization and SDK use, composite/spatial indexes and exclusions, vector/full-text/hybrid search, multi-region conflict resolution, authentication and access, throughput and capacity planning/monitoring, change feed and batch processing.",
           "conditions": "Read-labeled design guidance. Code and operational advice differ from connecting to a live database, applying indexes or changing configuration and rights. Separate Hosted MCP preview is not part of this ID. RU savings and performance gains not measured. Listing price, contract, account requirement, limits and regions unverified.",
           "data": "Providing designs, code or queries differs from reading live database contents. Actual data reading, transfer and storage are unverified.",
-          "aliases": "Cosmos DB data modeling partition key query optimization SDK indexes vector search change feed capacity design"
+          "aliases": "Cosmos DB data modeling partition key query optimization SDK indexes vector search change feed capacity design throughput planning"
         },
         "eo": {
-          "description": "Dezajnaj kapabloj por datumodeloj de Cosmos DB, dispartigaj ŝlosiloj, optimumigo de petoj kaj SDK, kunmetitaj/spacaj indeksoj kaj ekskludoj, vektora/plenteksta/miksa serĉo, plurregiona konfliktsolvado, aŭtentigo kaj aliro, kapacito/monitorado, ŝanĝfluo kaj grupa prilaborado.",
+          "description": "Dezajnaj kapabloj por datumodeloj de Cosmos DB, dispartigaj ŝlosiloj, optimumigo de petoj kaj SDK, kunmetitaj/spacaj indeksoj kaj ekskludoj, vektora/plenteksta/miksa serĉo, plurregiona konfliktsolvado, aŭtentigo kaj aliro, trairkapacito, kapacitoplanado kaj monitorado, ŝanĝfluo kaj grupa prilaborado.",
           "conditions": "Dezajna gvidado kun etikedo Read. Kodproponoj kaj operaciaj konsiloj diferencas de konekto al aktiva datumbazo, aplikado de indeksoj kaj ŝanĝo de agordo aŭ rajtoj. Aparta Hosted MCP antaŭvido ne apartenas al ĉi tiu ID. RU-ŝparo kaj pliboniĝo de rendimento ne mezuritaj. Prezo, kontrakto, kontobezono, limoj kaj regionoj nekontrolitaj.",
           "data": "Doni dezajnojn, kodon aŭ petojn diferencas de legado de aktiva datumbazo. Efektiva datumlegado, transigo kaj konservado nekontrolitaj.",
-          "aliases": "Cosmos DB datumodelado dispartiga ŝlosilo optimumigi petojn SDK indeksoj vektora serĉo ŝanĝfluo kapacitodezajno"
+          "aliases": "Cosmos DB datumodelado dispartiga ŝlosilo optimumigi petojn SDK indeksoj vektora serĉo ŝanĝfluo kapacitodezajno plani trairkapaciton"
         },
         "fr": {
-          "description": "Compétences de conception Cosmos DB : modèles, clés de partition, optimisation des requêtes et SDK, index composites/spatiaux et exclusions, recherche vectorielle/plein texte/hybride, résolution des conflits multirégion, authentification et droits, capacité/surveillance, flux de modifications et traitement par lots.",
+          "description": "Compétences de conception Cosmos DB : modèles, clés de partition, optimisation des requêtes et SDK, index composites/spatiaux et exclusions, recherche vectorielle/plein texte/hybride, résolution des conflits multirégion, authentification et droits, débit, planification de capacité et surveillance, flux de modifications et traitement par lots.",
           "conditions": "Conseils de conception marqués Read. Proposer du code et conseiller l'exploitation diffèrent d'une connexion à la base active, application d'index ou modification de configuration et droits. Aperçu Hosted MCP distinct, non inclus dans cet ID. Gains RU et performances non mesurés. Prix, contrat, compte, quotas, régions non vérifiés.",
           "data": "Fournir conceptions, code ou requêtes diffère de lire la base active. Lecture réelle, transfert et conservation non vérifiés.",
-          "aliases": "Cosmos DB modélisation clé de partition optimisation requêtes SDK index recherche vectorielle flux modifications capacité"
+          "aliases": "Cosmos DB modélisation clé de partition optimisation requêtes SDK index recherche vectorielle flux modifications capacité planification débit"
         },
         "es": {
-          "description": "Habilidades de diseño Cosmos DB: modelos, claves de partición, optimización de consultas y SDK, índices compuestos/espaciales y exclusiones, búsqueda vectorial/texto completo/híbrida, resolución de conflictos multirregión, autenticación y derechos, capacidad/monitoreo, flujo de cambios y lotes.",
+          "description": "Habilidades de diseño Cosmos DB: modelos, claves de partición, optimización de consultas y SDK, índices compuestos/espaciales y exclusiones, búsqueda vectorial/texto completo/híbrida, resolución de conflictos multirregión, autenticación y derechos, rendimiento de procesamiento, capacidad y monitoreo, flujo de cambios y lotes.",
           "conditions": "Guía de diseño marcada Read. Propuestas de código y consejos operativos no equivalen a conectar a una base activa, aplicar índices o cambiar configuración/derechos. Vista previa Hosted MCP separada de este ID. Ahorro de RU y rendimiento no medidos. Precio, contrato, cuenta, límites y regiones sin verificar.",
           "data": "Proporcionar diseños, código o consultas difiere de leer datos de una base activa. Lectura real, transferencia y almacenamiento sin verificar.",
-          "aliases": "Cosmos DB modelado clave de partición optimización consultas SDK índices búsqueda vectorial flujo de cambios capacidad"
+          "aliases": "Cosmos DB modelado clave de partición optimización consultas SDK índices búsqueda vectorial flujo de cambios capacidad planificación de rendimiento"
         },
         "de": {
-          "description": "Design-Skills für Cosmos DB: Datenmodelle, Partitionsschlüssel, Abfrageoptimierung und SDK, zusammengesetzte/räumliche Indizes und Ausschlüsse, Vektor-/Volltext-/Hybridsuche, Konfliktlösung in mehreren Regionen, Authentifizierung und Rechte, Kapazität/Monitoring, Change Feed und Batch-Verarbeitung.",
+          "description": "Design-Skills für Cosmos DB: Datenmodelle, Partitionsschlüssel, Abfrageoptimierung und SDK, zusammengesetzte/räumliche Indizes und Ausschlüsse, Vektor-/Volltext-/Hybridsuche, Konfliktlösung in mehreren Regionen, Authentifizierung und Rechte, Durchsatz, Kapazitätsplanung und Monitoring, Change Feed und Batch-Verarbeitung.",
           "conditions": "Mit Read gekennzeichnete Design-Hilfe. Codevorschläge und Betriebsberatung sind nicht Verbindung zur Live-Datenbank, Indexanwendung oder Änderung von Konfiguration/Rechten. Separate Hosted-MCP-Vorschau nicht Teil dieser ID. RU-Einsparung und Leistungsgewinn nicht gemessen. Preis, Vertrag, Kontobedarf, Limits und Regionen ungeprüft.",
           "data": "Entwürfe, Code oder Abfragen bereitstellen ist nicht Lesen laufender Datenbankinhalte. Tatsächlicher Datenabruf, Transfer und Speicherung ungeprüft.",
-          "aliases": "Cosmos DB Datenmodell Partitionsschlüssel Abfrageoptimierung SDK Indizes Vektorsuche Change Feed Kapazität"
+          "aliases": "Cosmos DB Datenmodell Partitionsschlüssel Abfrageoptimierung SDK Indizes Vektorsuche Change Feed Kapazität Durchsatzplanung"
         },
         "pt": {
-          "description": "Competências de design Cosmos DB: modelos, chaves de partição, otimização de consultas e SDK, índices compostos/espaciais e exclusões, pesquisa vetorial/texto integral/híbrida, resolução de conflitos multirregião, autenticação e direitos, capacidade/monitorização, fluxo de alterações e lotes.",
+          "description": "Competências de design Cosmos DB: modelos, chaves de partição, otimização de consultas e SDK, índices compostos/espaciais e exclusões, pesquisa vetorial/texto integral/híbrida, resolução de conflitos multirregião, autenticação e direitos, débito, planeamento de capacidade e monitorização, fluxo de alterações e lotes.",
           "conditions": "Orientação de design marcada Read. Propor código e aconselhar operação difere de ligar a uma base ativa, aplicar índices ou mudar configuração/direitos. Prévia Hosted MCP separada deste ID. Poupança de RU e ganhos de desempenho não medidos. Preço, contrato, conta, limites e regiões não verificados.",
           "data": "Fornecer desenhos, código ou consultas difere de ler a base ativa. Leitura real, transferência e armazenamento não verificados.",
-          "aliases": "Cosmos DB modelação chave de partição otimização consultas SDK índices pesquisa vetorial fluxo de alterações capacidade"
+          "aliases": "Cosmos DB modelação chave de partição otimização consultas SDK índices pesquisa vetorial fluxo de alterações capacidade planeamento de débito"
         },
         "zh": {
-          "description": "Cosmos DB 设计技能：数据模型、分区键、查询优化和 SDK、复合/空间索引及排除项、向量/全文/混合搜索、多区域冲突解决、认证与权限、容量和监控、变更源及批处理。",
+          "description": "Cosmos DB 设计技能：数据模型、分区键、查询优化和 SDK、复合/空间索引及排除项、向量/全文/混合搜索、多区域冲突解决、认证与权限、吞吐量与容量规划及监控、变更源及批处理。",
           "conditions": "标示 Read 的设计指导。代码建议与运维咨询不同于连接运行中的数据库、应用索引或修改配置和权限。不包含另行提供的 Hosted MCP 预览版。RU 节省及性能提升未实测。价格、合同、账户需求、额度及地区未核实。",
           "data": "提供设计、代码或查询与获取运行数据库内容不同。实际数据读取、传输及保存细节未核实。",
-          "aliases": "Cosmos DB 数据建模 分区键 查询优化 SDK 索引 向量搜索 变更源 容量设计"
+          "aliases": "Cosmos DB 数据建模 分区键 查询优化 SDK 索引 向量搜索 变更源 容量设计 吞吐量规划"
         },
         "ko": {
-          "description": "Cosmos DB 데이터 모델, 파티션 키, 쿼리 최적화·SDK, 복합·공간 인덱스와 제외 항목, 벡터·전체 텍스트·혼합 검색, 다중 지역 충돌 해결, 인증·권한, 용량·모니터링, 변경 피드와 일괄 처리 설계 스킬이다.",
+          "description": "Cosmos DB 데이터 모델, 파티션 키, 쿼리 최적화·SDK, 복합·공간 인덱스와 제외 항목, 벡터·전체 텍스트·혼합 검색, 다중 지역 충돌 해결, 인증·권한, 처리량·용량 설계·모니터링, 변경 피드와 일괄 처리 설계 스킬이다.",
           "conditions": "Read 표기 설계 지원. 코드 제안·운영 조언과 실제 DB 연결, 인덱스 적용, 구성·권한 변경은 별개다. 별도의 Hosted MCP 미리보기와 동일시하지 않는다. RU 절약·성능 향상 미측정. 가격·계약·계정 필요성·한도·지역 미확인.",
           "data": "설계·코드·쿼리 제공과 운영 DB 내용 조회는 별개다. 실제 데이터 읽기·전송·저장 미확인.",
-          "aliases": "Cosmos DB 데이터 모델 파티션 키 쿼리 최적화 SDK 인덱스 벡터 검색 변경 피드 용량 설계"
+          "aliases": "Cosmos DB 데이터 모델 파티션 키 쿼리 최적화 SDK 인덱스 벡터 검색 변경 피드 용량 설계 처리량 설계"
         }
       },
       "live_tested": false
@@ -1000,56 +1000,56 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "Boxファイル・フォルダ探索、文書の質問・要約・比較・抽出、フォルダ作成、コピー/移動、メタデータ追加、コメントや共有リンクによる共同作業を案内。",
-          "conditions": "Box接続・既存ファイル権限・組織の管理設定に従う。読み取りと移動/複製/コメント、共有リンクによるアクセス範囲変更は別。旧8.0.1と現行8.1.1を区別。開始時のBox全顧客・ChatGPT有料枠への展開説明は現行利用保証ではない。個別料金・地域・操作上限未確認。",
-          "data": "文書分類、既存閲覧者、送付先のアクセスを区別。許可されたファイルを会話/プロジェクト文脈に使えるとの説明。実際の取得・リンク発行・転送・保持は未検証。",
+          "conditions": "Box接続・既存ファイル権限・組織の管理設定に従う。読み取りと移動/複製/コメント、共有リンクによるアクセス範囲変更は別。旧8.0.1と現行8.1.1を区別。開始時のBox全顧客・ChatGPT有料枠への展開説明は現行利用保証ではない。個別料金・地域・操作上限未確認。提供元資料ではBox管理者が利用可能なMCPツール・操作を管理できると説明する。",
+          "data": "文書分類、既存閲覧者、送付先のアクセスを区別。許可されたファイルを会話/プロジェクト文脈に使えるとの説明。実際の取得・リンク発行・転送・保持は未検証。提供元は出典のプレビューを案内するが、実際の表示は未検証。",
           "aliases": "文書検索 PDF要約 文書比較 情報抽出 ファイル整理 メタデータ コメント 共有リンク"
         },
         "en": {
           "description": "Describes Box file/folder discovery, document questions, summaries, comparison and extraction, folder creation, copy/move, metadata, comments and collaboration through shared links.",
-          "conditions": "Box connection, existing file rights and organization settings apply. Reading differs from moving/copying/commenting and from widening access using a shared link. Distinguish old 8.0.1 from current 8.1.1. Launch announcement for all Box customers and paid ChatGPT tiers is not a current availability guarantee. Listing price, regions and action limits unverified.",
-          "data": "Distinguish document classification, existing viewers and recipient access. Describes using permitted files in chat/project context. Actual retrieval, link issuance, transfer and retention unverified.",
+          "conditions": "Box connection, existing file rights and organization settings apply. Reading differs from moving/copying/commenting and from widening access using a shared link. Distinguish old 8.0.1 from current 8.1.1. Launch announcement for all Box customers and paid ChatGPT tiers is not a current availability guarantee. Listing price, regions and action limits unverified. Provider guidance says Box administrators can manage available MCP tools and actions.",
+          "data": "Distinguish document classification, existing viewers and recipient access. Describes using permitted files in chat/project context. Actual retrieval, link issuance, transfer and retention unverified. The provider describes source previews; actual display is unverified.",
           "aliases": "document search PDF summary document comparison extraction file organization metadata comments shared links"
         },
         "eo": {
           "description": "Priskribas serĉon de Box-dosieroj kaj dosierujoj, demandojn pri dokumentoj, resumojn, komparon kaj ekstraktadon, kreadon de dosierujoj, kopiadon/movadon, metadatumojn, komentojn kaj kunlaboron per komunaj ligiloj.",
-          "conditions": "Box-konekto, ekzistantaj dosieraj rajtoj kaj organizaj agordoj aplikiĝas. Legado diferencas de movado/kopiado/komentado kaj de vastigo de aliro per ligilo. Distingu malnovan 8.0.1 disde aktuala 8.1.1. Lanĉanonco por ĉiuj Box-klientoj kaj pagataj ChatGPT-planoj ne garantias nunan haveblecon. Prezo, regionoj kaj aglimoj nekontrolitaj.",
-          "data": "Distingu dokumentan klasifikon, ekzistantajn legantojn kaj aliron de ricevantoj. Priskribas uzon de rajtigitaj dosieroj en babilado/projektoj. Efektiva akiro, ligileldono, transigo kaj reteno nekontrolitaj.",
+          "conditions": "Box-konekto, ekzistantaj dosieraj rajtoj kaj organizaj agordoj aplikiĝas. Legado diferencas de movado/kopiado/komentado kaj de vastigo de aliro per ligilo. Distingu malnovan 8.0.1 disde aktuala 8.1.1. Lanĉanonco por ĉiuj Box-klientoj kaj pagataj ChatGPT-planoj ne garantias nunan haveblecon. Prezo, regionoj kaj aglimoj nekontrolitaj. Provizantgvido diras, ke Box-administrantoj povas administri disponeblajn MCP-ilojn kaj agojn.",
+          "data": "Distingu dokumentan klasifikon, ekzistantajn legantojn kaj aliron de ricevantoj. Priskribas uzon de rajtigitaj dosieroj en babilado/projektoj. Efektiva akiro, ligileldono, transigo kaj reteno nekontrolitaj. La provizanto priskribas fontantaŭvidojn; efektiva montrado estas nekontrolita.",
           "aliases": "dokumentserĉo PDF-resumo dokumentkomparo ekstraktado dosierordigo metadatumoj komentoj komunaj ligiloj"
         },
         "fr": {
           "description": "Décrit recherche de fichiers/dossiers Box, questions, résumés, comparaison et extraction de documents, création de dossiers, copie/déplacement, métadonnées, commentaires et collaboration via liens partagés.",
-          "conditions": "Connexion Box, droits existants et réglages organisationnels applicables. Lecture distincte de déplacement/copie/commentaire et élargissement de l'accès par lien. Distinguer ancienne 8.0.1 et actuelle 8.1.1. Annonce de lancement pour tous les clients Box et forfaits ChatGPT payants ne garantit pas la disponibilité actuelle. Prix, régions et limites d'action non vérifiés.",
-          "data": "Distinguer classification du document, lecteurs existants et accès du destinataire. Décrit utilisation de fichiers autorisés en conversation/projet. Récupération réelle, émission de liens, transfert et conservation non vérifiés.",
+          "conditions": "Connexion Box, droits existants et réglages organisationnels applicables. Lecture distincte de déplacement/copie/commentaire et élargissement de l'accès par lien. Distinguer ancienne 8.0.1 et actuelle 8.1.1. Annonce de lancement pour tous les clients Box et forfaits ChatGPT payants ne garantit pas la disponibilité actuelle. Prix, régions et limites d'action non vérifiés. La documentation du fournisseur indique que les administrateurs Box peuvent gérer les outils et actions MCP disponibles.",
+          "data": "Distinguer classification du document, lecteurs existants et accès du destinataire. Décrit utilisation de fichiers autorisés en conversation/projet. Récupération réelle, émission de liens, transfert et conservation non vérifiés. Le fournisseur décrit l’aperçu des sources ; l’affichage réel n’a pas été vérifié.",
           "aliases": "recherche de documents résumé PDF comparaison extraction organisation fichiers métadonnées commentaires liens partagés"
         },
         "es": {
           "description": "Describe búsqueda de archivos/carpetas Box, preguntas, resúmenes, comparación y extracción documental, creación de carpetas, copia/movimiento, metadatos, comentarios y colaboración con enlaces compartidos.",
-          "conditions": "Aplican conexión Box, permisos existentes y ajustes de organización. Leer difiere de mover/copiar/comentar y ampliar acceso mediante enlaces. Distinguir 8.0.1 antigua de 8.1.1 actual. Anuncio inicial para todos los clientes Box y planes ChatGPT de pago no garantiza disponibilidad actual. Precio, regiones y límites sin verificar.",
-          "data": "Distinguir clasificación del documento, lectores existentes y acceso del destinatario. Describe usar archivos permitidos en chat/proyecto. Obtención real, emisión de enlaces, transferencia y retención sin verificar.",
+          "conditions": "Aplican conexión Box, permisos existentes y ajustes de organización. Leer difiere de mover/copiar/comentar y ampliar acceso mediante enlaces. Distinguir 8.0.1 antigua de 8.1.1 actual. Anuncio inicial para todos los clientes Box y planes ChatGPT de pago no garantiza disponibilidad actual. Precio, regiones y límites sin verificar. La guía del proveedor indica que los administradores de Box pueden gestionar herramientas y operaciones MCP disponibles.",
+          "data": "Distinguir clasificación del documento, lectores existentes y acceso del destinatario. Describe usar archivos permitidos en chat/proyecto. Obtención real, emisión de enlaces, transferencia y retención sin verificar. El proveedor describe vistas previas de fuentes; la visualización real no está verificada.",
           "aliases": "buscar documentos resumen PDF comparar documentos extraer información organizar archivos metadatos comentarios enlaces compartidos"
         },
         "de": {
           "description": "Beschreibt Suche nach Box-Dateien/Ordnern, Dokumentfragen, Zusammenfassungen, Vergleiche und Extraktion, Ordner erstellen, kopieren/verschieben, Metadaten, Kommentare und Zusammenarbeit per Freigabelinks.",
-          "conditions": "Box-Verbindung, vorhandene Dateirechte und Organisationseinstellungen gelten. Lesen ist nicht Verschieben/Kopieren/Kommentieren oder Zugriffsverbreiterung per Freigabelink. Alte 8.0.1 und aktuelle 8.1.1 unterscheiden. Startankündigung für alle Box-Kunden und kostenpflichtige ChatGPT-Tarife garantiert keine heutige Verfügbarkeit. Preis, Regionen und Aktionslimits ungeprüft.",
-          "data": "Dokumentklassifikation, vorhandene Betrachter und Empfängerzugriff unterscheiden. Nutzung berechtigter Dateien im Chat/Projekt beschrieben. Tatsächlicher Abruf, Linkerstellung, Übertragung und Speicherung ungeprüft.",
+          "conditions": "Box-Verbindung, vorhandene Dateirechte und Organisationseinstellungen gelten. Lesen ist nicht Verschieben/Kopieren/Kommentieren oder Zugriffsverbreiterung per Freigabelink. Alte 8.0.1 und aktuelle 8.1.1 unterscheiden. Startankündigung für alle Box-Kunden und kostenpflichtige ChatGPT-Tarife garantiert keine heutige Verfügbarkeit. Preis, Regionen und Aktionslimits ungeprüft. Laut Anbieter können Box-Administratoren verfügbare MCP-Tools und Aktionen verwalten.",
+          "data": "Dokumentklassifikation, vorhandene Betrachter und Empfängerzugriff unterscheiden. Nutzung berechtigter Dateien im Chat/Projekt beschrieben. Tatsächlicher Abruf, Linkerstellung, Übertragung und Speicherung ungeprüft. Der Anbieter beschreibt Quellenvorschauen; die tatsächliche Anzeige ist ungeprüft.",
           "aliases": "Dokumentsuche PDF-Zusammenfassung Dokumentvergleich Extraktion Dateiordnung Metadaten Kommentare Freigabelinks"
         },
         "pt": {
           "description": "Descreve pesquisa de ficheiros/pastas Box, perguntas, resumos, comparação e extração de documentos, criação de pastas, cópia/movimento, metadados, comentários e colaboração por ligações partilhadas.",
-          "conditions": "Aplicam-se ligação Box, permissões existentes e definições organizacionais. Leitura difere de mover/copiar/comentar e de alargar acesso por ligação. Distinguir 8.0.1 antiga e 8.1.1 atual. Anúncio inicial para todos os clientes Box e planos ChatGPT pagos não garante disponibilidade atual. Preço, regiões e limites não verificados.",
-          "data": "Distinguir classificação do documento, leitores existentes e acesso do destinatário. Descreve uso de ficheiros autorizados em conversa/projeto. Obtenção real, emissão de ligações, transferência e retenção não verificadas.",
+          "conditions": "Aplicam-se ligação Box, permissões existentes e definições organizacionais. Leitura difere de mover/copiar/comentar e de alargar acesso por ligação. Distinguir 8.0.1 antiga e 8.1.1 atual. Anúncio inicial para todos os clientes Box e planos ChatGPT pagos não garante disponibilidade atual. Preço, regiões e limites não verificados. O guia do fornecedor indica que administradores Box podem gerir ferramentas e ações MCP disponíveis.",
+          "data": "Distinguir classificação do documento, leitores existentes e acesso do destinatário. Descreve uso de ficheiros autorizados em conversa/projeto. Obtenção real, emissão de ligações, transferência e retenção não verificadas. O fornecedor descreve pré-visualização de fontes; a apresentação efetiva não foi verificada.",
           "aliases": "pesquisa de documentos resumo PDF comparação extração organizar ficheiros metadados comentários ligações partilhadas"
         },
         "zh": {
           "description": "说明 Box 文件和文件夹搜索、文档问答、摘要、比较和提取、创建文件夹、复制/移动、添加元数据、评论及通过共享链接协作。",
-          "conditions": "遵循 Box 连接、现有文件权限及组织设置。读取与移动/复制/评论及通过链接扩大访问范围是不同操作。区分旧版8.0.1与当前8.1.1。上线时面向所有 Box 客户和付费 ChatGPT 套餐的公告不保证当前可用性。具体价格、地区和操作限额未核实。",
-          "data": "区分文档分类、现有查看者及接收方权限。说明可在对话或项目中使用授权文件。实际获取、链接创建、传输和保留均未核实。",
+          "conditions": "遵循 Box 连接、现有文件权限及组织设置。读取与移动/复制/评论及通过链接扩大访问范围是不同操作。区分旧版8.0.1与当前8.1.1。上线时面向所有 Box 客户和付费 ChatGPT 套餐的公告不保证当前可用性。具体价格、地区和操作限额未核实。提供商指南称 Box 管理员可管理可用的 MCP 工具及操作。",
+          "data": "区分文档分类、现有查看者及接收方权限。说明可在对话或项目中使用授权文件。实际获取、链接创建、传输和保留均未核实。提供商介绍来源预览；实际显示未核实。",
           "aliases": "文档搜索 PDF摘要 文档比较 信息提取 文件整理 元数据 评论 共享链接"
         },
         "ko": {
           "description": "Box 파일·폴더 검색, 문서 질문·요약·비교·정보 추출, 폴더 생성, 복사·이동, 메타데이터 추가, 댓글과 공유 링크 협업을 설명한다.",
-          "conditions": "Box 연결·기존 파일 권한·조직 관리 설정을 따른다. 읽기와 이동·복제·댓글 및 공유 링크로 접근 범위 확대는 별개다. 이전 8.0.1과 현재 8.1.1을 구분한다. 출시 당시 모든 Box 고객·ChatGPT 유료 요금제 대상 안내는 현재 이용 보장이 아니다. 가격·지역·작업 한도 미확인.",
-          "data": "문서 분류·기존 열람자·수신자 접근을 구분한다. 허가된 파일을 대화·프로젝트 맥락에 사용한다고 설명한다. 실제 취득·링크 발행·전송·보존 미확인.",
+          "conditions": "Box 연결·기존 파일 권한·조직 관리 설정을 따른다. 읽기와 이동·복제·댓글 및 공유 링크로 접근 범위 확대는 별개다. 이전 8.0.1과 현재 8.1.1을 구분한다. 출시 당시 모든 Box 고객·ChatGPT 유료 요금제 대상 안내는 현재 이용 보장이 아니다. 가격·지역·작업 한도 미확인. 제공사 자료는 Box 관리자가 이용 가능한 MCP 도구와 작업을 관리할 수 있다고 설명한다.",
+          "data": "문서 분류·기존 열람자·수신자 접근을 구분한다. 허가된 파일을 대화·프로젝트 맥락에 사용한다고 설명한다. 실제 취득·링크 발행·전송·보존 미확인. 제공사는 출처 미리보기를 안내하나 실제 표시는 미검증이다.",
           "aliases": "문서 검색 PDF 요약 문서 비교 정보 추출 파일 정리 메타데이터 댓글 공유 링크"
         }
       },
@@ -1070,55 +1070,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "予約用リンク・単回リンクの生成、イベントタイプ作成/更新、空き時間・ブロック確認/変更、面談の予約・取消を区別して案内。Notetakerの記録要約も説明。",
-          "conditions": "Calendly接続・元アカウントの役割/プランが適用。作成・変更・削除の前に確認との案内。一般MCP接続はCalendly有料契約なし、ChatGPT全プラン対象という説明だが一部操作はプラン依存。候補時間のメール送信はCalendly有料プランとGmail/Outlook連携、Notetaker記録要約はNotetakerが必要。個別価格・上限・地域は未確認。",
+          "conditions": "Calendly接続・元アカウントの役割/プランが適用。作成・変更・削除の前に確認との案内。一般MCP接続はCalendly有料契約なし、ChatGPT全プラン対象という説明だが一部操作はプラン依存。候補時間のメール送信はCalendly有料プランとGmail/Outlook連携、Notetaker記録要約はNotetakerが必要。個別価格・上限・地域は未確認。 Notetakerの記録要約は録音・録画本体の取得や再生ができることを保証しない。",
           "data": "空き時間・イベント・予約・相手情報が関係する。リンク生成と通知/予約変更は別で、実際の相手情報取得範囲、通知の宛先・有無、保持期間は未確認。",
           "aliases": "予約リンク 単回リンク 日程調整 空き時間 イベントタイプ 会議予約 取消 Notetaker要約"
         },
         "en": {
           "description": "Describes distinct actions for booking and single-use links, creating/updating event types, checking or changing availability/blocks, booking or canceling meetings, and Notetaker recording summaries.",
-          "conditions": "Calendly connection, account roles and plans apply. Provider advises confirmation before creating, changing or deleting. General MCP connection described as not requiring paid Calendly, with all ChatGPT plans; some actions depend on the plan. Emailing proposed times requires a paid Calendly plan and Gmail/Outlook connection; recording summaries require Notetaker. Listing price, limits and regions unverified.",
+          "conditions": "Calendly connection, account roles and plans apply. Provider advises confirmation before creating, changing or deleting. General MCP connection described as not requiring paid Calendly, with all ChatGPT plans; some actions depend on the plan. Emailing proposed times requires a paid Calendly plan and Gmail/Outlook connection; recording summaries require Notetaker. Listing price, limits and regions unverified. Summarizing Notetaker meeting records does not establish retrieval or playback of the recording itself.",
           "data": "Availability, event, booking and participant details may be involved. Link generation differs from notification and meeting changes; actual participant data access, notification recipients/existence and retention unverified.",
           "aliases": "booking link single-use link scheduling availability event type meeting booking cancellation Notetaker summary"
         },
         "eo": {
           "description": "Priskribas apartajn agojn: rezervoligiloj kaj unuuzaj ligiloj, krei/ĝisdatigi eventtipojn, kontroli aŭ ŝanĝi disponeblecon/blokojn, rezervi aŭ nuligi kunvenojn, kaj resumoj de registraĵoj per Notetaker.",
-          "conditions": "Calendly-konekto, kontaj roloj kaj planoj aplikiĝas. Provizanto konsilas konfirmon antaŭ kreado, ŝanĝo aŭ forigo. Ĝenerala MCP-konekto estas priskribita sen bezono de pagata Calendly kaj por ĉiuj ChatGPT-planoj; iuj agoj dependas de plano. Retpoŝti proponitajn horojn bezonas pagatan Calendly kaj Gmail/Outlook-konekton; registraĵresumoj bezonas Notetaker. Prezo, limoj kaj regionoj nekontrolitaj.",
+          "conditions": "Calendly-konekto, kontaj roloj kaj planoj aplikiĝas. Provizanto konsilas konfirmon antaŭ kreado, ŝanĝo aŭ forigo. Ĝenerala MCP-konekto estas priskribita sen bezono de pagata Calendly kaj por ĉiuj ChatGPT-planoj; iuj agoj dependas de plano. Retpoŝti proponitajn horojn bezonas pagatan Calendly kaj Gmail/Outlook-konekton; registraĵresumoj bezonas Notetaker. Prezo, limoj kaj regionoj nekontrolitaj. Resumi kunvenregistrojn de Notetaker ne konfirmas akiron aŭ reproduktadon de la registraĵo mem.",
           "data": "Disponebleco, eventoj, rezervoj kaj partoprenantaj informoj povas esti traktataj. Ligilo diferencas de sciigo kaj kunvenŝanĝo; efektivaj partoprenantaj datumoj, sciigoricevantoj aŭ ekzisto kaj konservado nekontrolitaj.",
           "aliases": "rezervoligilo unuuzligilo horplanado disponebleco eventtipo kunvenrezervo nuligo Notetaker-resumo"
         },
         "fr": {
           "description": "Décrit séparément liens de réservation et à usage unique, création/mise à jour de types d'événement, consultation/modification de disponibilités/blocs, réservation/annulation de réunions et résumés d'enregistrements Notetaker.",
-          "conditions": "Connexion Calendly, rôles et plans du compte applicables. Confirmation recommandée avant création, modification ou suppression. MCP général annoncé sans abonnement Calendly payant et pour tous les plans ChatGPT ; certaines actions dépendent du forfait. Envoi d'horaires proposés par e-mail nécessite Calendly payant et Gmail/Outlook ; résumés d'enregistrements nécessitent Notetaker. Prix, limites et régions non vérifiés.",
+          "conditions": "Connexion Calendly, rôles et plans du compte applicables. Confirmation recommandée avant création, modification ou suppression. MCP général annoncé sans abonnement Calendly payant et pour tous les plans ChatGPT ; certaines actions dépendent du forfait. Envoi d'horaires proposés par e-mail nécessite Calendly payant et Gmail/Outlook ; résumés d'enregistrements nécessitent Notetaker. Prix, limites et régions non vérifiés. Résumer les comptes rendus Notetaker ne garantit pas la récupération ou la lecture de l’enregistrement lui-même.",
           "data": "Disponibilités, événements, réservations et participants peuvent être concernés. Créer un lien diffère de notifier ou modifier une réunion ; données réelles des participants, destinataires/existence des notifications et conservation non vérifiés.",
           "aliases": "lien de réservation lien à usage unique planification disponibilités type d'événement réunion annulation résumé Notetaker"
         },
         "es": {
           "description": "Distingue enlaces de reserva y de un solo uso, crear/actualizar tipos de evento, comprobar/cambiar disponibilidad y bloques, reservar/cancelar reuniones y resúmenes de grabaciones Notetaker.",
-          "conditions": "Aplican conexión Calendly, roles y plan de cuenta. Proveedor recomienda confirmar antes de crear, modificar o eliminar. MCP general anunciado sin Calendly de pago y para todos los planes ChatGPT; algunas acciones dependen del plan. Enviar horarios propuestos por correo requiere Calendly de pago y Gmail/Outlook; resúmenes de grabaciones requieren Notetaker. Precio, límites y regiones sin verificar.",
+          "conditions": "Aplican conexión Calendly, roles y plan de cuenta. Proveedor recomienda confirmar antes de crear, modificar o eliminar. MCP general anunciado sin Calendly de pago y para todos los planes ChatGPT; algunas acciones dependen del plan. Enviar horarios propuestos por correo requiere Calendly de pago y Gmail/Outlook; resúmenes de grabaciones requieren Notetaker. Precio, límites y regiones sin verificar. Resumir los registros de reunión de Notetaker no confirma recuperar o reproducir la grabación en sí.",
           "data": "Disponibilidad, eventos, reservas y participantes pueden intervenir. Generar enlaces difiere de notificar o cambiar reuniones; acceso real a datos de participantes, destinatarios/existencia de avisos y conservación sin verificar.",
           "aliases": "enlace de reserva enlace de un uso agendar disponibilidad tipo de evento reservar reunión cancelar resumen Notetaker"
         },
         "de": {
           "description": "Unterscheidet Buchungs- und einmalige Links, Erstellen/Aktualisieren von Ereignistypen, Verfügbarkeit/Blöcke prüfen und ändern, Meetings buchen/stornieren und Notetaker-Aufzeichnungszusammenfassungen.",
-          "conditions": "Calendly-Verbindung, Rollen und Tarif gelten. Anbieter empfiehlt Bestätigung vor Erstellen, Ändern oder Löschen. Allgemeiner MCP-Zugang ohne kostenpflichtiges Calendly und für alle ChatGPT-Tarife beschrieben; manche Aktionen tarifabhängig. Vorgeschlagene Zeiten per Mail erfordern kostenpflichtiges Calendly und Gmail/Outlook; Aufzeichnungszusammenfassung erfordert Notetaker. Preis, Limits und Regionen ungeprüft.",
+          "conditions": "Calendly-Verbindung, Rollen und Tarif gelten. Anbieter empfiehlt Bestätigung vor Erstellen, Ändern oder Löschen. Allgemeiner MCP-Zugang ohne kostenpflichtiges Calendly und für alle ChatGPT-Tarife beschrieben; manche Aktionen tarifabhängig. Vorgeschlagene Zeiten per Mail erfordern kostenpflichtiges Calendly und Gmail/Outlook; Aufzeichnungszusammenfassung erfordert Notetaker. Preis, Limits und Regionen ungeprüft. Das Zusammenfassen von Notetaker-Meetingunterlagen belegt weder Abruf noch Wiedergabe der Aufnahme selbst.",
           "data": "Verfügbarkeit, Ereignisse, Buchungen und Teilnehmerdaten können betroffen sein. Linkerstellung unterscheidet sich von Benachrichtigung und Terminänderung; tatsächlicher Teilnehmerdatenzugriff, Benachrichtigungsempfänger/-existenz und Speicherung ungeprüft.",
           "aliases": "Buchungslink Einmallink Terminplanung Verfügbarkeit Ereignistyp Termin buchen stornieren Notetaker-Zusammenfassung"
         },
         "pt": {
           "description": "Distingue ligações de reserva e de utilização única, criar/atualizar tipos de evento, consultar/alterar disponibilidades e blocos, reservar/cancelar reuniões e resumos de gravações Notetaker.",
-          "conditions": "Ligação Calendly, papéis e plano da conta aplicam-se. Fornecedor recomenda confirmação antes de criar, alterar ou eliminar. MCP geral descrito sem Calendly pago e para todos os planos ChatGPT; certas ações dependem do plano. Enviar horários por e-mail requer Calendly pago e Gmail/Outlook; resumos de gravações requerem Notetaker. Preço, limites e regiões não verificados.",
+          "conditions": "Ligação Calendly, papéis e plano da conta aplicam-se. Fornecedor recomenda confirmação antes de criar, alterar ou eliminar. MCP geral descrito sem Calendly pago e para todos os planos ChatGPT; certas ações dependem do plano. Enviar horários por e-mail requer Calendly pago e Gmail/Outlook; resumos de gravações requerem Notetaker. Preço, limites e regiões não verificados. Resumir registos de reunião do Notetaker não comprova obter ou reproduzir a gravação em si.",
           "data": "Disponibilidade, eventos, reservas e participantes podem ser envolvidos. Criar ligação difere de notificar ou alterar reunião; acesso efetivo a dados de participantes, destinatários/existência de avisos e retenção não verificados.",
           "aliases": "ligação de reserva ligação única agendamento disponibilidade tipo de evento reservar reunião cancelamento resumo Notetaker"
         },
         "zh": {
           "description": "区分生成预约链接和一次性链接、创建或更新事件类型、查看或调整空闲时间及阻塞时段、预约或取消会议，以及 Notetaker 录制摘要。",
-          "conditions": "需连接 Calendly，遵守原账户角色和套餐。提供方建议创建、修改或删除前确认。通用 MCP 连接说明无需付费 Calendly 且适用所有 ChatGPT 套餐，但部分操作依赖套餐。邮件发送候选时间需付费 Calendly 和 Gmail/Outlook 连接；录制摘要需 Notetaker。具体价格、限额及地区未核实。",
+          "conditions": "需连接 Calendly，遵守原账户角色和套餐。提供方建议创建、修改或删除前确认。通用 MCP 连接说明无需付费 Calendly 且适用所有 ChatGPT 套餐，但部分操作依赖套餐。邮件发送候选时间需付费 Calendly 和 Gmail/Outlook 连接；录制摘要需 Notetaker。具体价格、限额及地区未核实。总结 Notetaker 会议记录并不证明可以获取或播放录音录像本体。",
           "data": "可能涉及空闲时间、事件、预约和参与者信息。生成链接与通知/修改会议不同，实际获取参与者信息范围、通知接收人及是否发送、保留期限未核实。",
           "aliases": "预约链接 一次性链接 日程安排 空闲时间 事件类型 会议预约 取消 Notetaker摘要"
         },
         "ko": {
           "description": "예약 링크·일회용 링크 생성, 이벤트 유형 생성·수정, 가능한 시간·블록 확인과 변경, 회의 예약·취소, Notetaker 녹화 요약을 구분해 설명한다.",
-          "conditions": "Calendly 연결, 원래 계정 역할·요금제 적용. 생성·변경·삭제 전 확인하도록 안내한다. 일반 MCP 연결은 Calendly 유료 구독 없이 ChatGPT 전 요금제 대상이라 설명하나 일부 작업은 요금제에 의존한다. 후보 시간 이메일은 유료 Calendly와 Gmail/Outlook 연동 필요, 녹화 요약에는 Notetaker 필요. 가격·한도·지역 미확인.",
+          "conditions": "Calendly 연결, 원래 계정 역할·요금제 적용. 생성·변경·삭제 전 확인하도록 안내한다. 일반 MCP 연결은 Calendly 유료 구독 없이 ChatGPT 전 요금제 대상이라 설명하나 일부 작업은 요금제에 의존한다. 후보 시간 이메일은 유료 Calendly와 Gmail/Outlook 연동 필요, 녹화 요약에는 Notetaker 필요. 가격·한도·지역 미확인. Notetaker 회의 기록 요약은 녹음·녹화 본체의 취득 또는 재생이 가능하다는 근거가 아니다.",
           "data": "가능 시간·이벤트·예약·상대 정보가 관련된다. 링크 생성과 알림/예약 변경은 별개이며 실제 상대 정보 취득 범위, 알림 수신자·발신 유무, 보존 기간은 미확인이다.",
           "aliases": "예약 링크 일회용 링크 일정 조정 가능 시간 이벤트 유형 회의 예약 취소 Notetaker 요약"
         }
@@ -1142,55 +1142,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "企画・文書・PDF・写真等から編集可能なプレゼン、SNS投稿、広告、動画、Webページ、履歴書、資料、招待状を作成。Magic Layersで平面画像を文字・物体・背景のレイヤーに分ける案内、画像生成・再スタイル化・背景除去、要素選択/配置/サイズ/文言/書式編集、ブランドキット作成・整合性検査、可読性・アクセシビリティ助言、SNS別サイズ・シリーズ、動画サムネイル、表データの一括デザインを説明。",
-          "conditions": "Canvaアカウント接続が必要。提供元案内はFree/Education含むアカウント、組織の管理者許可・ブランドテンプレートのプラン差に言及。Bulk Createは対象Enterprise。生成とMagic LayersにはCanva AIクレジットを使用し、消費量・地域・契約別上限は不明。作成、エディター仕上げ、書出し、外部投稿は別。このIDで17.0.4から17.0.8へ更新確認。",
+          "conditions": "Canvaアカウント接続が必要。提供元案内はFree/Education含むアカウント、組織の管理者許可・ブランドテンプレートのプラン差に言及。Bulk Createは対象Enterprise。生成とMagic LayersにはCanva AIクレジットを使用し、消費量・地域・契約別上限は不明。作成、エディター仕上げ、書出し、外部投稿は別。このIDで17.0.4から17.0.8へ更新確認。 Magic Layersで任意の完成画像の文字を完全に識別・編集できるか、日本語文字や吹き出しの再現精度は未検証。",
           "data": "成果はCanvaアカウントに保存され、添付・表・ブランド素材を持ち込める。一般規約は連携間の許可情報の送受信、AI学習設定・国外処理に言及。個別の転送内容・保持期間・公開権限は未確認。",
           "aliases": "プレゼン作成 SNSデザイン ポスター 画像生成 画像レイヤー分離 背景除去 文字編集 ブランドキット サムネイル 一括デザイン"
         },
         "en": {
           "description": "Creates editable presentations, social posts, ads, videos, web pages, résumés, documents and invitations from ideas, documents, PDFs and photos. Describes Magic Layers separating flat images into text/object/background layers; image generation, restyling, background removal, element layout/resizing/text/format editing, brand kits and consistency review, readability/accessibility advice, social variants, thumbnails and bulk designs from tables.",
-          "conditions": "Requires a Canva account. Provider guidance includes Free/Education accounts, admin permissions and plan-dependent brand templates. Bulk Create requires eligible Enterprise. Generation and Magic Layers use Canva AI credits; consumption, regions and plan limits unknown. Creation, editor finishing, export and external posting differ. Same ID observed updating 17.0.4 to 17.0.8.",
+          "conditions": "Requires a Canva account. Provider guidance includes Free/Education accounts, admin permissions and plan-dependent brand templates. Bulk Create requires eligible Enterprise. Generation and Magic Layers use Canva AI credits; consumption, regions and plan limits unknown. Creation, editor finishing, export and external posting differ. Same ID observed updating 17.0.4 to 17.0.8. Whether Magic Layers can accurately recover and edit text in every flattened image, including Japanese text and speech bubbles, is unverified.",
           "data": "Outputs saved to Canva account; attachments, tables and brand assets may be imported. General policies discuss exchange of authorized information, AI training settings and overseas processing. Specific transfers, retention and publication access unverified.",
           "aliases": "presentation design social graphics poster image generation image layer separation background removal text editing brand kit thumbnails bulk design"
         },
         "eo": {
           "description": "Kreas redakteblajn prezentojn, sociajn afiŝojn, reklamojn, filmetojn, retpaĝojn, vivresumojn, dokumentojn kaj invitojn el ideoj, dokumentoj, PDF-oj kaj fotoj. Priskribas Magic Layers disigantan platajn bildojn en tekstajn, objektajn kaj fonajn tavolojn; bildgeneradon, restiligadon, fonforigon, aranĝon/grandigon/tekston/formaton, markilaron kaj konformkontrolon, konsilojn pri legebleco kaj alirebleco, variaĵojn por sociaj retoj, bildetojn kaj amasajn desegnaĵojn el tabeloj.",
-          "conditions": "Necesas Canva-konto. Gvidilo inkluzivas Free/Education, administrajn permesojn kaj laŭplanajn markŝablonojn. Bulk Create bezonas elekteblan Enterprise. Generado kaj Magic Layers uzas Canva AI-kreditojn; konsumo, regionoj kaj planlimoj nekonataj. Kreado, finredaktado, eksportado kaj ekstera publikigo estas apartaj. Sama ID ĝisdatigita de 17.0.4 al 17.0.8.",
+          "conditions": "Necesas Canva-konto. Gvidilo inkluzivas Free/Education, administrajn permesojn kaj laŭplanajn markŝablonojn. Bulk Create bezonas elekteblan Enterprise. Generado kaj Magic Layers uzas Canva AI-kreditojn; konsumo, regionoj kaj planlimoj nekonataj. Kreado, finredaktado, eksportado kaj ekstera publikigo estas apartaj. Sama ID ĝisdatigita de 17.0.4 al 17.0.8. Nekontrolite, ĉu Magic Layers povas precize rekoni kaj redakti tekston en ĉiu plata bildo, inkluzive japanan tekston kaj parolvezikojn.",
           "data": "Rezultoj konservataj en Canva-konto; aldonaĵoj, tabeloj kaj markmaterialoj importeblaj. Ĝeneralaj politikoj mencias interŝanĝon de rajtigitaj informoj, AI-trejnagordojn kaj eksterlandan prilaboradon. Specifaj transigoj, reteno kaj publikigrajtoj nekontrolitaj.",
           "aliases": "prezentodezajno sociaj afiŝoj afiŝo bildgenerado disigi bildtavolojn fonforigo tekstredaktado markilaro bildetoj amasa desegnado"
         },
         "fr": {
           "description": "Crée présentations modifiables, publications sociales, publicités, vidéos, pages Web, CV, documents et invitations depuis idées, documents, PDF et photos. Magic Layers sépare images planes en calques texte/objet/fond ; génération, changement de style, suppression du fond, position/taille/texte/format, kit de marque et contrôle de cohérence, lisibilité/accessibilité, variantes sociales, miniatures et création en masse depuis tableaux.",
-          "conditions": "Compte Canva requis. Guide inclut Free/Education, permissions admin et modèles de marque selon forfait. Bulk Create nécessite Enterprise éligible. Génération et Magic Layers utilisent des crédits IA Canva ; consommation, régions et limites inconnues. Création, finition dans l'éditeur, export et publication externe distincts. Même ID : 17.0.4 à 17.0.8.",
+          "conditions": "Compte Canva requis. Guide inclut Free/Education, permissions admin et modèles de marque selon forfait. Bulk Create nécessite Enterprise éligible. Génération et Magic Layers utilisent des crédits IA Canva ; consommation, régions et limites inconnues. Création, finition dans l'éditeur, export et publication externe distincts. Même ID : 17.0.4 à 17.0.8. La récupération et l’édition exactes du texte de n’importe quelle image aplatie, notamment du japonais ou des bulles de dialogue, ne sont pas vérifiées.",
           "data": "Résultats enregistrés dans Canva ; pièces jointes, tableaux et ressources de marque importables. Politiques générales : échange d'informations autorisées, réglages d'entraînement IA et traitement à l'étranger. Transferts, conservation et droits de publication précis non vérifiés.",
           "aliases": "présentation design réseaux sociaux affiche génération image séparation calques suppression arrière-plan édition texte kit de marque miniature création en masse"
         },
         "es": {
           "description": "Crea presentaciones editables, publicaciones sociales, anuncios, vídeos, páginas Web, currículos, documentos e invitaciones a partir de ideas, documentos, PDF y fotos. Magic Layers separa imágenes planas en capas de texto/objetos/fondo; generación, cambio de estilo, quitar fondo, posición/tamaño/texto/formato, kit de marca y coherencia, legibilidad/accesibilidad, variantes sociales, miniaturas y diseño masivo desde tablas.",
-          "conditions": "Requiere cuenta Canva. Guía incluye Free/Education, autorización administrativa y plantillas de marca según plan. Bulk Create exige Enterprise apto. Generación y Magic Layers consumen créditos IA Canva; consumo, regiones y límites desconocidos. Crear, terminar en editor, exportar y publicar externamente son distintos. Mismo ID actualizado 17.0.4 a 17.0.8.",
+          "conditions": "Requiere cuenta Canva. Guía incluye Free/Education, autorización administrativa y plantillas de marca según plan. Bulk Create exige Enterprise apto. Generación y Magic Layers consumen créditos IA Canva; consumo, regiones y límites desconocidos. Crear, terminar en editor, exportar y publicar externamente son distintos. Mismo ID actualizado 17.0.4 a 17.0.8. No se ha verificado que Magic Layers pueda recuperar y editar fielmente el texto de cualquier imagen plana, incluidas letras japonesas y bocadillos.",
           "data": "Resultados guardados en Canva; permite importar adjuntos, tablas y activos de marca. Políticas generales describen intercambio autorizado, ajustes de entrenamiento IA y procesamiento fuera del país. Transferencia, conservación y permisos de publicación concretos sin verificar.",
           "aliases": "presentación diseño redes sociales cartel generar imágenes separar capas quitar fondo editar texto kit de marca miniaturas diseño masivo"
         },
         "de": {
           "description": "Erstellt bearbeitbare Präsentationen, Social-Media-Posts, Anzeigen, Videos, Webseiten, Lebensläufe, Dokumente und Einladungen aus Ideen, Dokumenten, PDFs und Fotos. Magic Layers trennt flache Bilder in Text-/Objekt-/Hintergrundebenen; Bilderzeugung, Umgestaltung, Hintergrundentfernung, Layout/Größe/Text/Format, Brand Kit und Konsistenzprüfung, Lesbarkeit/Barrierefreiheit, Social-Varianten, Vorschaubilder und Massendesigns aus Tabellen beschrieben.",
-          "conditions": "Canva-Konto nötig. Anbieter nennt Free/Education, Admin-Freigabe und tarifabhängige Markenvorlagen. Bulk Create erfordert berechtigtes Enterprise. Generierung und Magic Layers verbrauchen Canva-KI-Credits; Verbrauch, Regionen und Tariflimits unbekannt. Erstellung, Editor-Fertigstellung, Export und externe Veröffentlichung getrennt. Gleiche ID von 17.0.4 auf 17.0.8 aktualisiert.",
+          "conditions": "Canva-Konto nötig. Anbieter nennt Free/Education, Admin-Freigabe und tarifabhängige Markenvorlagen. Bulk Create erfordert berechtigtes Enterprise. Generierung und Magic Layers verbrauchen Canva-KI-Credits; Verbrauch, Regionen und Tariflimits unbekannt. Erstellung, Editor-Fertigstellung, Export und externe Veröffentlichung getrennt. Gleiche ID von 17.0.4 auf 17.0.8 aktualisiert. Ob Magic Layers Text in jedem flachen Bild, auch japanischen Text und Sprechblasen, exakt erkennen und bearbeiten kann, ist ungeprüft.",
           "data": "Ergebnisse im Canva-Konto gespeichert; Anhänge, Tabellen, Markenmaterial importierbar. Allgemeine Richtlinien nennen autorisierten Informationsaustausch, KI-Trainingseinstellungen und Auslandsverarbeitung. Konkrete Transfers, Aufbewahrung und Veröffentlichungsrechte ungeprüft.",
           "aliases": "Präsentation Social-Media-Design Poster Bilder erstellen Bildebenen trennen Hintergrund entfernen Textbearbeitung Brand Kit Vorschaubild Massendesign"
         },
         "pt": {
           "description": "Cria apresentações editáveis, publicações sociais, anúncios, vídeos, páginas Web, currículos, documentos e convites a partir de ideias, documentos, PDF e fotos. Magic Layers separa imagens planas em camadas de texto/objeto/fundo; geração, mudança de estilo, remoção de fundo, posição/tamanho/texto/formato, kit de marca e consistência, legibilidade/acessibilidade, variantes sociais, miniaturas e design em massa a partir de tabelas.",
-          "conditions": "Conta Canva necessária. Guia inclui Free/Education, autorização administrativa e modelos de marca conforme plano. Bulk Create exige Enterprise elegível. Geração e Magic Layers usam créditos IA Canva; consumo, regiões e limites desconhecidos. Criação, acabamento no editor, exportação e publicação externa distintos. Mesmo ID atualizado 17.0.4 para 17.0.8.",
+          "conditions": "Conta Canva necessária. Guia inclui Free/Education, autorização administrativa e modelos de marca conforme plano. Bulk Create exige Enterprise elegível. Geração e Magic Layers usam créditos IA Canva; consumo, regiões e limites desconhecidos. Criação, acabamento no editor, exportação e publicação externa distintos. Mesmo ID atualizado 17.0.4 para 17.0.8. Não foi verificado se Magic Layers recupera e edita com precisão texto de qualquer imagem plana, incluindo japonês e balões de fala.",
           "data": "Resultados guardados no Canva; anexos, tabelas e ativos de marca importáveis. Políticas gerais tratam troca de informação autorizada, definições de treino IA e processamento internacional. Transferências, retenção e acesso de publicação específicos não verificados.",
           "aliases": "apresentação design redes sociais cartaz gerar imagem separar camadas remover fundo editar texto kit de marca miniatura criação em massa"
         },
         "zh": {
           "description": "由创意、文档、PDF 和照片制作可编辑演示文稿、社媒帖子、广告、视频、网页、简历、资料及邀请函。说明 Magic Layers 可将平面图像拆为文字、物体和背景图层；图像生成、风格修改、去背景、元素布局/尺寸/文字/格式编辑、品牌套件与一致性检查、可读性及无障碍建议、社媒尺寸变体、缩略图、基于表格的批量设计。",
-          "conditions": "需连接 Canva 账户。提供方指南包括 Free/Education、管理员授权和品牌模板套餐差异。Bulk Create 需适用 Enterprise。生成及 Magic Layers 使用 Canva AI 额度；消耗量、地区、套餐限额未核实。创作、编辑器精修、导出与外部发布不同。同 ID 由17.0.4更新至17.0.8。",
+          "conditions": "需连接 Canva 账户。提供方指南包括 Free/Education、管理员授权和品牌模板套餐差异。Bulk Create 需适用 Enterprise。生成及 Magic Layers 使用 Canva AI 额度；消耗量、地区、套餐限额未核实。创作、编辑器精修、导出与外部发布不同。同 ID 由17.0.4更新至17.0.8。Magic Layers 是否可精确识别并编辑任意平面图像中的文字（含日文及对话气泡）尚未核实。",
           "data": "成果保存至 Canva 账户，可导入附件、表格和品牌素材。通用政策提及授权信息交换、AI 训练设置和境外处理。具体传输、保留期限和发布权限未核实。",
           "aliases": "演示文稿 社媒设计 海报 图像生成 图层拆分 去背景 文字编辑 品牌套件 缩略图 批量设计"
         },
         "ko": {
           "description": "기획·문서·PDF·사진으로 편집 가능한 프레젠테이션, SNS 게시물, 광고, 영상, 웹페이지, 이력서, 자료, 초대장을 만든다. Magic Layers로 평면 이미지를 문자·물체·배경 레이어로 분리, 이미지 생성·스타일 변경·배경 제거, 요소 배치·크기·문구·형식 수정, 브랜드 키트·일관성 점검, 가독성·접근성 조언, SNS별 변형, 썸네일, 표 기반 대량 디자인을 설명한다.",
-          "conditions": "Canva 계정 연결 필요. 제공사 안내는 Free/Education, 관리자 권한 및 브랜드 템플릿 요금제 차이를 언급한다. Bulk Create는 해당 Enterprise. 생성과 Magic Layers는 Canva AI 크레딧을 쓰며 소비량·지역·요금제 한도는 미확인. 제작·편집기 마무리·내보내기·외부 게시 별개. 동일 ID 17.0.4→17.0.8 확인.",
+          "conditions": "Canva 계정 연결 필요. 제공사 안내는 Free/Education, 관리자 권한 및 브랜드 템플릿 요금제 차이를 언급한다. Bulk Create는 해당 Enterprise. 생성과 Magic Layers는 Canva AI 크레딧을 쓰며 소비량·지역·요금제 한도는 미확인. 제작·편집기 마무리·내보내기·외부 게시 별개. 동일 ID 17.0.4→17.0.8 확인. Magic Layers가 모든 평면 이미지의 문자(일본어·말풍선 포함)를 정확히 인식하고 편집할 수 있는지는 미검증이다.",
           "data": "결과는 Canva 계정에 저장되고 첨부·표·브랜드 자료를 가져올 수 있다. 일반 정책은 승인 정보 교환, AI 학습 설정, 국외 처리를 설명한다. 개별 전송·보존·공개 권한 미확인.",
           "aliases": "프레젠테이션 SNS 디자인 포스터 이미지 생성 레이어 분리 배경 제거 문자 편집 브랜드 키트 썸네일 대량 디자인"
         }
@@ -1283,55 +1283,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "営業先候補を発見・働きかけ準備する掲載。人物・会社検索、担当者情報の補完、個別営業文案、管理チームが設定した承認済み調査・評価・連絡準備プロセスを提供元が説明。",
-          "conditions": "Clayサインインが必要。営業担当者用MCPとワークスペース作成編集用MCPは別。承認済み処理は管理チーム設定による。提供元案内の試用500クレジット、消費後は補完なし検索無料または有料プラン、管理者上限設定を記録。掲載固有の現在価格・枠・地域は未確認。候補検索・補完・文案と実送信は別。",
+          "conditions": "Clayサインインが必要。営業担当者用MCPとワークスペース作成編集用MCPは別。承認済み処理は管理チーム設定による。12/7提供元のChatGPT向け資料の試用500クレジット、消費後は補完なし検索無料または有料プラン、管理者上限設定を記録。掲載固有の現在価格・枠・地域は未確認。候補検索・補完・文案と実送信は別。",
           "data": "人物・企業・勤務先・連絡先を検索/補完と文案に用い得る。連絡先情報提供は送信承認ではない。取得元、共有、保持、連絡送信は未検証。",
           "aliases": "営業候補検索 企業検索 人物検索 連絡先情報補完 営業文案 営業責任者調査"
         },
         "en": {
           "description": "Listing describes finding prospects and preparing engagement. Provider describes people/company search, contact enrichment, personalized outreach drafts and admin-preapproved research, scoring and outreach preparation workflows.",
-          "conditions": "Clay sign-in required. Rep-focused MCP is distinct from workspace creation/editing MCP. Approved workflows depend on admin setup. Provider guidance describes 500 trial credits; afterward free search without enrichment or paid plan, and admin credit caps. Current listing-specific price, quotas and regions unverified. Searching, enriching and drafting differ from actual sending.",
+          "conditions": "Clay sign-in required. Rep-focused MCP is distinct from workspace creation/editing MCP. Approved workflows depend on admin setup. Provider guidance recorded Dec 7 for ChatGPT describes 500 trial credits; afterward free search without enrichment or paid plan, and admin credit caps. Current listing-specific price, quotas and regions unverified. Searching, enriching and drafting differ from actual sending.",
           "data": "People, companies, employers and contact details may be used for search/enrichment and drafts. Providing contact information is not permission to send. Sources, sharing, retention and actual sending unverified.",
           "aliases": "prospect search company search people search contact enrichment outreach drafts sales leader research"
         },
         "eo": {
           "description": "Listigo priskribas trovi eblajn klientojn kaj prepari kontakton. Provizanto mencias serĉon de personoj/firmaoj, kontaktinforman riĉigon, individuajn vendomalnetojn kaj jam adminaprobitajn esplorajn, taksajn kaj kontaktpreparajn laborfluojn.",
-          "conditions": "Necesas ensaluti al Clay. MCP por vendistoj diferencas de MCP por krei/redakti laborspacojn. Aprobitaj fluoj dependas de administra agordo. Provizanto priskribas 500 provkreditojn; poste senpaga serĉo sen riĉigo aŭ pagata plano, kaj adminaj kreditlimoj. Nunaj listigaj prezoj, kvotoj kaj regionoj nekontrolitaj. Serĉo, riĉigo kaj malneto diferencas de efektiva sendo.",
+          "conditions": "Necesas ensaluti al Clay. MCP por vendistoj diferencas de MCP por krei/redakti laborspacojn. Aprobitaj fluoj dependas de administra agordo. Provizantgvido por ChatGPT registrita la 7-an de decembro priskribas 500 provkreditojn; poste senpaga serĉo sen riĉigo aŭ pagata plano, kaj adminaj kreditlimoj. Nunaj listigaj prezoj, kvotoj kaj regionoj nekontrolitaj. Serĉo, riĉigo kaj malneto diferencas de efektiva sendo.",
           "data": "Personoj, firmaoj, dungantoj kaj kontaktinformoj uzeblas por serĉo/riĉigo kaj malnetoj. Kontaktinformo ne estas senda aprobo. Fontoj, kundivido, reteno kaj efektiva sendo nekontrolitaj.",
           "aliases": "serĉo de eblaj klientoj firmaoserĉo personserĉo kontaktoriĉigo vendomalnetoj esploro de vendgvidantoj"
         },
         "fr": {
           "description": "La fiche décrit découverte de prospects et préparation du contact. Le fournisseur décrit recherche de personnes/entreprises, enrichissement de contacts, brouillons personnalisés et flux de recherche, évaluation et préparation préapprouvés par les administrateurs.",
-          "conditions": "Connexion Clay requise. MCP pour commerciaux distinct du MCP de création/édition d'espace de travail. Flux approuvés selon réglages admin. Guide : 500 crédits d'essai, puis recherche gratuite sans enrichissement ou forfait payant, plafonds admin. Prix, quotas et régions actuels propres à la fiche non vérifiés. Recherche, enrichissement et brouillon distincts de l'envoi.",
+          "conditions": "Connexion Clay requise. MCP pour commerciaux distinct du MCP de création/édition d'espace de travail. Flux approuvés selon réglages admin. Guide fournisseur ChatGPT relevé le 7 décembre : 500 crédits d'essai, puis recherche gratuite sans enrichissement ou forfait payant, plafonds admin. Prix, quotas et régions actuels propres à la fiche non vérifiés. Recherche, enrichissement et brouillon distincts de l'envoi.",
           "data": "Personnes, entreprises, employeurs et contacts peuvent servir aux recherches/enrichissements et brouillons. Informations de contact ≠ autorisation d'envoi. Sources, partage, conservation et envoi réel non vérifiés.",
           "aliases": "prospection recherche entreprises recherche personnes enrichissement contacts brouillons commerciaux recherche responsables commerciaux"
         },
         "es": {
           "description": "La ficha describe descubrir prospectos y preparar contacto. El proveedor describe buscar personas/empresas, enriquecer contactos, borradores personalizados y flujos de investigación, calificación y preparación del contacto previamente aprobados.",
-          "conditions": "Requiere inicio en Clay. MCP para vendedores distinto del MCP para crear/editar espacios. Flujos aprobados dependen de ajustes administrativos. Guía: 500 créditos de prueba; después búsqueda gratis sin enriquecimiento o plan pago, límites administrativos. Precio, cuotas y regiones actuales de esta ficha sin verificar. Buscar, enriquecer y redactar difiere de enviar.",
+          "conditions": "Requiere inicio en Clay. MCP para vendedores distinto del MCP para crear/editar espacios. Flujos aprobados dependen de ajustes administrativos. Guía del proveedor para ChatGPT registrada el 7 de diciembre: 500 créditos de prueba; después búsqueda gratis sin enriquecimiento o plan pago, límites administrativos. Precio, cuotas y regiones actuales de esta ficha sin verificar. Buscar, enriquecer y redactar difiere de enviar.",
           "data": "Personas, empresas, empleadores y contactos pueden usarse para búsqueda/enriquecimiento y borradores. Contacto disponible no autoriza envío. Fuentes, intercambio, retención y envío real sin verificar.",
           "aliases": "prospectos búsqueda empresas búsqueda personas enriquecer contactos borradores comerciales investigar responsables de ventas"
         },
         "de": {
           "description": "Eintrag beschreibt Interessenten finden und Kontakt vorbereiten. Anbieter nennt Personen-/Firmensuche, Kontaktanreicherung, personalisierte Vertriebsentwürfe und admin-vorabgenehmigte Recherche-, Bewertungs- und Kontaktvorbereitungsabläufe.",
-          "conditions": "Clay-Anmeldung nötig. MCP für Vertriebsmitarbeiter unterscheidet sich vom MCP zur Arbeitsbereichserstellung/-bearbeitung. Genehmigte Abläufe hängen von Admin-Setup ab. Anbieterleitfaden: 500 Testcredits; danach kostenlose Suche ohne Anreicherung oder Bezahlplan, Admin-Kreditlimits. Aktuelle Eintragspreise, Quoten, Regionen ungeprüft. Suche, Anreicherung und Entwurf ≠ Versand.",
+          "conditions": "Clay-Anmeldung nötig. MCP für Vertriebsmitarbeiter unterscheidet sich vom MCP zur Arbeitsbereichserstellung/-bearbeitung. Genehmigte Abläufe hängen von Admin-Setup ab. Am 7. Dezember erfasster Anbieterleitfaden für ChatGPT: 500 Testcredits; danach kostenlose Suche ohne Anreicherung oder Bezahlplan, Admin-Kreditlimits. Aktuelle Eintragspreise, Quoten, Regionen ungeprüft. Suche, Anreicherung und Entwurf ≠ Versand.",
           "data": "Personen, Firmen, Arbeitgeber und Kontaktdaten können für Suche/Anreicherung und Entwürfe genutzt werden. Kontaktdaten sind keine Sendeerlaubnis. Quellen, Weitergabe, Speicherung und tatsächlicher Versand ungeprüft.",
           "aliases": "Interessentensuche Firmensuche Personensuche Kontaktanreicherung Vertriebsentwürfe Vertriebsleiter recherchieren"
         },
         "pt": {
           "description": "Ficha descreve encontrar potenciais clientes e preparar contacto. Fornecedor descreve pesquisa de pessoas/empresas, enriquecimento de contactos, rascunhos personalizados e fluxos de pesquisa, avaliação e preparação pré-aprovados.",
-          "conditions": "Requer autenticação Clay. MCP para comerciais distinto do MCP de criação/edição de espaços. Fluxos aprovados dependem de definições administrativas. Guia: 500 créditos de teste; depois pesquisa gratuita sem enriquecimento ou plano pago, limites definidos pelo administrador. Preço, quotas e regiões da ficha não verificados. Pesquisa, enriquecimento e rascunho distintos de envio.",
+          "conditions": "Requer autenticação Clay. MCP para comerciais distinto do MCP de criação/edição de espaços. Fluxos aprovados dependem de definições administrativas. Guia do fornecedor para ChatGPT registado a 7 de dezembro: 500 créditos de teste; depois pesquisa gratuita sem enriquecimento ou plano pago, limites definidos pelo administrador. Preço, quotas e regiões da ficha não verificados. Pesquisa, enriquecimento e rascunho distintos de envio.",
           "data": "Pessoas, empresas, empregadores e contactos podem servir para pesquisa/enriquecimento e rascunhos. Informação de contacto não autoriza envio. Fontes, partilha, retenção e envio real não verificados.",
           "aliases": "prospeção pesquisa empresas pesquisa pessoas enriquecimento contactos rascunhos comerciais pesquisa responsáveis vendas"
         },
         "zh": {
           "description": "页面说明发现潜在客户和准备联络。提供方介绍人员/企业搜索、联系人信息补充、个性化销售文案，以及由管理团队预先批准的调查、评分和联络准备工作流。",
-          "conditions": "需登录 Clay。销售人员 MCP 与工作区创建编辑 MCP 不同。批准流程依赖管理员设置。提供方指南说明500试用额度，耗尽后可继续免费搜索但不补充信息，或使用付费套餐；管理员可设额度上限。此页面具体当前价格、额度及地区未核实。搜索、补充及草稿与实际发送不同。",
+          "conditions": "需登录 Clay。销售人员 MCP 与工作区创建编辑 MCP 不同。批准流程依赖管理员设置。12月7日记录的 ChatGPT 提供商指南说明500试用额度，耗尽后可继续免费搜索但不补充信息，或使用付费套餐；管理员可设额度上限。此页面具体当前价格、额度及地区未核实。搜索、补充及草稿与实际发送不同。",
           "data": "可能使用人员、企业、雇主与联系方式进行搜索、补充及起草。提供联系人不等于批准发送。实际来源、共享、保留及发送未核实。",
           "aliases": "销售线索搜索 企业搜索 人员搜索 联系信息补充 销售文案 销售负责人调查"
         },
         "ko": {
           "description": "잠재 고객 발견과 연락 준비를 안내한다. 제공사는 인물·기업 검색, 연락처 정보 보완, 개인화된 영업 초안, 관리팀이 사전 승인한 조사·평가·연락 준비 워크플로를 설명한다.",
-          "conditions": "Clay 로그인 필요. 영업 담당자용 MCP와 작업 공간 만들기·편집용 MCP는 별개다. 승인 흐름은 관리자 설정에 의존. 제공사 가이드의 시험 크레딧 500, 소진 후 보완 없는 무료 검색 또는 유료 요금제, 관리자 크레딧 한도 설정을 기록한다. 목록 현재 가격·한도·지역 미확인. 검색·보완·초안과 실발송은 별개다.",
+          "conditions": "Clay 로그인 필요. 영업 담당자용 MCP와 작업 공간 만들기·편집용 MCP는 별개다. 승인 흐름은 관리자 설정에 의존. 12월 7일 기록한 ChatGPT용 제공사 가이드의 시험 크레딧 500, 소진 후 보완 없는 무료 검색 또는 유료 요금제, 관리자 크레딧 한도 설정을 기록한다. 목록 현재 가격·한도·지역 미확인. 검색·보완·초안과 실발송은 별개다.",
           "data": "인물·기업·직장·연락처를 검색·보완 및 초안에 사용할 수 있다. 연락처 제공이 발송 승인은 아니다. 실제 출처·공유·보존·발송 미확인.",
           "aliases": "잠재 고객 검색 기업 검색 인물 검색 연락처 정보 보완 영업 초안 영업 담당자 조사"
         }
@@ -1567,58 +1567,58 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "接続済み倉庫・BI・計測、文書・会話・表計算・添付・貼付・明示した見本から指標/KPI変動、品質、事業機会を調査する。表・グラフ・ダッシュボード・ノート・報告書に根拠を残し、指標・リンク・作業前提を再利用用に整理できると説明。",
+          "description": "接続済み倉庫・BI・計測、文書・会話・表計算・添付・貼付・明示した見本から指標/KPI変動、品質、事業機会を調査する。表・グラフ・ダッシュボード・ノート・報告書に根拠を残し、指標・リンク・作業前提を再利用用に整理できると説明。可能な範囲で出典を確認するとの説明。KPI定義、市場機会の試算、再利用するデザイン例・好み、PDF・文書・スライドの作成スキルも掲載。",
           "conditions": "見本・手元ファイルと実接続データは区別。接続先既存権限が前提。作成と共有・Sites公開、定期再取得の設定は別で、倉庫の全操作や統計結論を保証しない。データ源追加権限、掲載料金・地域・利用枠未確認。",
           "data": "接続由来の指標・根拠リンク・業務データが成果物に残り得る。個人用とチーム用の文脈、外部公開、共有範囲・実保持は区別し未検証。",
-          "aliases": "KPI分析 指標変動 データ品質 事業分析 表グラフ ダッシュボード 報告書 ノート"
+          "aliases": "KPI分析 指標変動 データ品質 事業分析 表グラフ ダッシュボード 報告書 ノート KPI定義 市場機会試算 PDF報告書 スライド資料"
         },
         "en": {
-          "description": "Investigates KPI/metric changes, quality and business opportunities using connected warehouses, BI and product analytics, documents, chat, spreadsheets, attachments, pasted or explicitly labeled sample data. Describes evidence-linked tables, charts, dashboards, notes and reports, plus reusable metric links and working assumptions.",
+          "description": "Investigates KPI/metric changes, quality and business opportunities using connected warehouses, BI and product analytics, documents, chat, spreadsheets, attachments, pasted or explicitly labeled sample data. Describes evidence-linked tables, charts, dashboards, notes and reports, plus reusable metric links and working assumptions. The listing describes checking sources where possible, defining KPIs, estimating market opportunities, reusing design examples and preferences, and skills for PDF, document and slide creation.",
           "conditions": "Separate sample/local files from actual connected data; existing source permissions apply. Creating, sharing/publishing to Sites and scheduled refresh settings differ. Does not guarantee all warehouse actions or statistical conclusions. Extra source permissions, listing prices, regions and usage limits unverified.",
           "data": "Connected metrics, evidence links and business data may remain in outputs. Personal and team context, external publication, actual access and retention are distinct and unverified.",
-          "aliases": "KPI analysis metric changes data quality business analysis tables charts dashboards reports notes"
+          "aliases": "KPI analysis metric changes data quality business analysis tables charts dashboards reports notes define KPIs market opportunity estimate PDF reports slide documents"
         },
         "eo": {
-          "description": "Esploras ŝanĝojn de KPI/mezuriloj, kvaliton kaj komercajn ŝancojn per konektitaj datumtenejoj, BI kaj produktanalitiko, dokumentoj, babiloj, kalkultabeloj, aldonaĵoj, algluitaj aŭ eksplicite markitaj specimenaj datumoj. Priskribas tabelojn, diagramojn, panelojn, notojn, raportojn kun evidentaj ligiloj kaj reuzeblajn mezurilojn kaj laborajn supozojn.",
+          "description": "Esploras ŝanĝojn de KPI/mezuriloj, kvaliton kaj komercajn ŝancojn per konektitaj datumtenejoj, BI kaj produktanalitiko, dokumentoj, babiloj, kalkultabeloj, aldonaĵoj, algluitaj aŭ eksplicite markitaj specimenaj datumoj. Priskribas tabelojn, diagramojn, panelojn, notojn, raportojn kun evidentaj ligiloj kaj reuzeblajn mezurilojn kaj laborajn supozojn. La listigo priskribas kontrolon de fontoj kiam eble, KPI-difinojn, taksadon de merkataj ŝancoj, reuzon de dezajnaj ekzemploj kaj preferoj, kaj kapablojn por krei PDF-ojn, dokumentojn kaj diapozitivojn.",
           "conditions": "Specimenoj/lokaj dosieroj diferencas de efektivaj konektitaj datumoj; ekzistantaj fontpermesoj aplikiĝas. Kreado, kundivido/publikigo al Sites kaj planita refreŝigo malsamas. Neniu garantio pri ĉiuj tenejagoj aŭ statistikaj konkludoj. Pliaj fontpermesoj, prezoj, regionoj kaj limoj nekontrolitaj.",
           "data": "Konektitaj mezuriloj, evidentaj ligiloj kaj komercaj datumoj povas resti en rezultoj. Persona kaj teama kunteksto, ekstera publikigo, efektiva aliro kaj konservado malsamas kaj estas nekontrolitaj.",
-          "aliases": "KPI-analizo mezurilŝanĝoj datumkvalito komerca analizo tabeloj diagramoj paneloj raportoj notoj"
+          "aliases": "KPI-analizo mezurilŝanĝoj datumkvalito komerca analizo tabeloj diagramoj paneloj raportoj notoj difini KPI taksi merkatajn ŝancojn PDF-raportoj diapozitivoj"
         },
         "fr": {
-          "description": "Étudie évolutions des KPI/indicateurs, qualité et opportunités à partir d'entrepôts connectés, BI, analyses produit, documents, conversations, tableurs, pièces jointes, données collées ou explicitement d'exemple. Décrit tableaux, graphiques, dashboards, notes et rapports avec preuves, indicateurs/liens/hypothèses réutilisables.",
+          "description": "Étudie évolutions des KPI/indicateurs, qualité et opportunités à partir d'entrepôts connectés, BI, analyses produit, documents, conversations, tableurs, pièces jointes, données collées ou explicitement d'exemple. Décrit tableaux, graphiques, dashboards, notes et rapports avec preuves, indicateurs/liens/hypothèses réutilisables. La fiche décrit la vérification des sources lorsque possible, la définition des KPI, l’estimation d’opportunités de marché, la réutilisation d’exemples et de préférences de design et des compétences de création de PDF, documents et présentations.",
           "conditions": "Distinguer exemples/fichiers locaux et données réellement connectées ; droits existants requis. Création, partage/publication Sites et rafraîchissement programmé sont distincts. Ne garantit pas toutes les opérations d'entrepôt ni conclusions statistiques. Droits supplémentaires, prix, régions et quotas non vérifiés.",
           "data": "Indicateurs, liens de preuve et données métier connectées peuvent subsister dans les livrables. Contexte individuel/équipe, publication externe, accès et conservation réels distincts et non vérifiés.",
-          "aliases": "analyse KPI variation indicateurs qualité données analyse métier tableaux graphiques tableaux de bord rapports notes"
+          "aliases": "analyse KPI variation indicateurs qualité données analyse métier tableaux graphiques tableaux de bord rapports notes définir KPI estimer opportunités marché rapports PDF présentations"
         },
         "es": {
-          "description": "Estudia cambios de KPI/métricas, calidad y oportunidades usando almacenes conectados, BI, analítica de producto, documentos, chat, hojas de cálculo, adjuntos, datos pegados o muestras explícitas. Describe tablas, gráficos, paneles, notas e informes con evidencias, métricas, enlaces y supuestos reutilizables.",
+          "description": "Estudia cambios de KPI/métricas, calidad y oportunidades usando almacenes conectados, BI, analítica de producto, documentos, chat, hojas de cálculo, adjuntos, datos pegados o muestras explícitas. Describe tablas, gráficos, paneles, notas e informes con evidencias, métricas, enlaces y supuestos reutilizables. La ficha describe comprobar fuentes cuando sea posible, definir KPI, estimar oportunidades de mercado, reutilizar ejemplos y preferencias de diseño y habilidades para crear PDF, documentos y diapositivas.",
           "conditions": "Distinguir muestras/archivos locales de datos conectados; aplican permisos de origen. Crear, compartir/publicar en Sites y configurar actualización programada son distintos. No garantiza todas las operaciones del almacén ni conclusiones estadísticas. Permisos extra, precio, regiones y cuotas sin verificar.",
           "data": "Métricas, enlaces de evidencia y datos empresariales conectados pueden quedar en entregables. Contexto personal/equipo, publicación externa, acceso y retención reales son distintos y sin verificar.",
-          "aliases": "análisis KPI cambios métricas calidad de datos análisis empresarial tablas gráficos paneles informes notas"
+          "aliases": "análisis KPI cambios métricas calidad de datos análisis empresarial tablas gráficos paneles informes notas definir KPI estimar oportunidades mercado informes PDF diapositivas"
         },
         "de": {
-          "description": "Untersucht KPI-/Kennzahländerungen, Qualität und Geschäftschancen mit verbundenen Warehouses, BI, Produktanalysen, Dokumenten, Chats, Tabellen, Anhängen, eingefügten oder ausdrücklich gekennzeichneten Beispieldaten. Beschreibt Tabellen, Diagramme, Dashboards, Notizen und Berichte mit Belegen sowie wiederverwendbare Kennzahlen, Links und Annahmen.",
+          "description": "Untersucht KPI-/Kennzahländerungen, Qualität und Geschäftschancen mit verbundenen Warehouses, BI, Produktanalysen, Dokumenten, Chats, Tabellen, Anhängen, eingefügten oder ausdrücklich gekennzeichneten Beispieldaten. Beschreibt Tabellen, Diagramme, Dashboards, Notizen und Berichte mit Belegen sowie wiederverwendbare Kennzahlen, Links und Annahmen. Der Eintrag beschreibt Quellenprüfung soweit möglich, KPI-Definitionen, Schätzung von Marktchancen, Wiederverwendung von Designbeispielen und Vorlieben sowie Skills zur Erstellung von PDFs, Dokumenten und Folien.",
           "conditions": "Beispiele/lokale Dateien von verbundenen Daten unterscheiden; vorhandene Quellenrechte gelten. Erstellen, Teilen/Veröffentlichen in Sites und geplante Aktualisierung sind getrennt. Keine Garantie aller Warehouse-Aktionen oder statistischer Schlussfolgerungen. Zusatzrechte, Preise, Regionen und Limits ungeprüft.",
           "data": "Verbundene Kennzahlen, Beleglinks und Geschäftsdaten können in Ergebnissen bleiben. Persönlicher/Team-Kontext, externe Veröffentlichung, Zugriff und Speicherung getrennt und ungeprüft.",
-          "aliases": "KPI-Analyse Kennzahländerungen Datenqualität Geschäftsanalyse Tabellen Diagramme Dashboards Berichte Notizen"
+          "aliases": "KPI-Analyse Kennzahländerungen Datenqualität Geschäftsanalyse Tabellen Diagramme Dashboards Berichte Notizen KPI definieren Marktchancen schätzen PDF-Berichte Folien"
         },
         "pt": {
-          "description": "Investiga alterações de KPI/métricas, qualidade e oportunidades a partir de armazéns ligados, BI, análise de produto, documentos, conversas, folhas de cálculo, anexos, dados colados ou amostras explícitas. Descreve tabelas, gráficos, painéis, notas e relatórios com evidências e métricas, ligações e pressupostos reutilizáveis.",
+          "description": "Investiga alterações de KPI/métricas, qualidade e oportunidades a partir de armazéns ligados, BI, análise de produto, documentos, conversas, folhas de cálculo, anexos, dados colados ou amostras explícitas. Descreve tabelas, gráficos, painéis, notas e relatórios com evidências e métricas, ligações e pressupostos reutilizáveis. A ficha descreve verificar fontes quando possível, definir KPI, estimar oportunidades de mercado, reutilizar exemplos e preferências de design e competências para criar PDFs, documentos e diapositivos.",
           "conditions": "Distinguir amostras/ficheiros locais de dados ligados; aplicam-se permissões existentes. Criar, partilhar/publicar em Sites e configurar atualização programada são distintos. Não garante todas as operações do armazém nem conclusões estatísticas. Permissões adicionais, preço, regiões e quotas não verificados.",
           "data": "Métricas ligadas, ligações de evidência e dados empresariais podem ficar nos resultados. Contexto pessoal/equipa, publicação externa, acesso e retenção distintos e não verificados.",
-          "aliases": "análise KPI alterações métricas qualidade dados análise empresarial tabelas gráficos painéis relatórios notas"
+          "aliases": "análise KPI alterações métricas qualidade dados análise empresarial tabelas gráficos painéis relatórios notas definir KPI estimar oportunidades mercado relatórios PDF diapositivos"
         },
         "zh": {
-          "description": "利用已连接的数据仓库、BI、产品分析、文档、对话、表格、附件、粘贴或明确标示的样本数据调查 KPI/指标变化、质量及业务机会。说明可创建保留依据的表格、图表、仪表板、笔记和报告，并整理可复用的指标、链接及工作假设。",
+          "description": "利用已连接的数据仓库、BI、产品分析、文档、对话、表格、附件、粘贴或明确标示的样本数据调查 KPI/指标变化、质量及业务机会。说明可创建保留依据的表格、图表、仪表板、笔记和报告，并整理可复用的指标、链接及工作假设。页面说明尽可能核查来源、定义 KPI、估算市场机会、复用设计示例与偏好，以及制作 PDF、文档和幻灯片的技能。",
           "conditions": "区分样本/本地文件与实际连接数据，遵守原有数据源权限。制作、共享/Sites 发布与设置定期刷新不同。不保证数据仓库全部操作或统计结论。额外权限、页面价格、地区及限额未核实。",
           "data": "连接数据的指标、证据链接和业务数据可能留在成果中。个人与团队上下文、对外发布、实际共享与保留不同且未核实。",
-          "aliases": "KPI分析 指标变化 数据质量 业务分析 表格 图表 仪表板 报告 笔记"
+          "aliases": "KPI分析 指标变化 数据质量 业务分析 表格 图表 仪表板 报告 笔记 定义KPI 市场机会估算 PDF报告 幻灯片资料"
         },
         "ko": {
-          "description": "연결된 데이터 웨어하우스·BI·계측, 문서·대화·스프레드시트·첨부·붙여넣기·명시된 샘플로 KPI·지표 변화, 품질·사업 기회를 조사한다. 근거가 있는 표·그래프·대시보드·노트·보고서와 재사용할 지표·링크·작업 전제 정리를 설명한다.",
+          "description": "연결된 데이터 웨어하우스·BI·계측, 문서·대화·스프레드시트·첨부·붙여넣기·명시된 샘플로 KPI·지표 변화, 품질·사업 기회를 조사한다. 근거가 있는 표·그래프·대시보드·노트·보고서와 재사용할 지표·링크·작업 전제 정리를 설명한다. 가능한 범위에서 출처 확인, KPI 정의, 시장 기회 추산, 디자인 예·선호 재사용, PDF·문서·슬라이드 작성 스킬도 설명한다.",
           "conditions": "샘플·로컬 파일과 실제 연결 데이터는 구분하고 기존 권한을 따른다. 제작과 공유/Sites 공개, 정기 재수집 설정은 별개다. 웨어하우스 전체 작업이나 통계 결론을 보장하지 않는다. 추가 권한·목록 가격·지역·한도 미확인.",
           "data": "연결 지표·근거 링크·업무 데이터가 결과물에 남을 수 있다. 개인·팀 맥락, 외부 공개, 실제 공유 및 보존은 구분되며 미검증이다.",
-          "aliases": "KPI 분석 지표 변화 데이터 품질 사업 분석 표 그래프 대시보드 보고서 노트"
+          "aliases": "KPI 분석 지표 변화 데이터 품질 사업 분석 표 그래프 대시보드 보고서 노트 KPI 정의 시장 기회 추산 PDF 보고서 슬라이드 자료"
         }
       },
       "live_tested": false
@@ -1641,55 +1641,55 @@ globalThis.atlasResearchV1 = {
           "description": "Databricksのデータ探索・分析・クエリ結果取得、AI/BIダッシュボードAPIによる検索・作成・更新・公開・エクスポートを説明。指標変動要因・クエリ経路・分析計画と検証手順が用例。",
           "conditions": "ワークスペース接続が前提。分析、作成、公開、外部埋込みは別。提供元資料は閲覧者/公開者基準で元データ権限が異なる公開設定を説明するがこのIDで両設定を選択可能とは未確認。旧公開版のジョブ・モデル・パイプラインは現行本文で未確認。権限・料金・契約・上限・地域未検証。",
           "data": "クエリ結果・集計共有と基礎データ公開/閲覧権限は別。取得、エクスポート形式、共有先、保持は未検証。",
-          "aliases": "Databricks データ探索 クエリ結果 指標分析 AI/BIダッシュボード 作成 更新 エクスポート"
+          "aliases": "Databricks データ探索 クエリ結果 指標分析 AI/BIダッシュボード 作成 更新 エクスポート ダッシュボード公開"
         },
         "en": {
           "description": "Describes Databricks data discovery, analysis, query results and AI/BI dashboard API search, creation, updates, publishing and export. Examples include metric drivers, query paths, analysis plans and validation steps.",
           "conditions": "Requires workspace connection. Analysis, creation, publication and external embedding differ. Provider documents viewer- versus publisher-based underlying data permissions, but both choices are not verified for this ID. Jobs, models and pipelines from an older public variant are unconfirmed here. Rights, price, contract, quotas and regions unverified.",
           "data": "Sharing results and aggregates differs from making underlying data accessible. Actual retrieval, export format, sharing destinations and retention unverified.",
-          "aliases": "Databricks data discovery query results metrics analysis AI/BI dashboards create update export"
+          "aliases": "Databricks data discovery query results metrics analysis AI/BI dashboards create update export publish dashboard"
         },
         "eo": {
           "description": "Priskribas Databricks-datumesploron, analizon, petrezultojn kaj AI/BI-panelan API-serĉon, kreadon, ĝisdatigon, publikigon kaj eksportadon. Ekzemploj: kaŭzoj de mezurilŝanĝoj, petvojoj, analizplanoj kaj kontrolpaŝoj.",
           "conditions": "Necesas laborspaca konekto. Analizo, kreado, publikigo kaj ekstera enkorpigo malsamas. Provizanto dokumentas bazdatumajn rajtojn laŭ spektanto aŭ publikiganto, sed ambaŭ elektoj ne estas kontrolitaj por ĉi tiu ID. Taskoj, modeloj kaj duktoj de malnova publika varianto ĉi tie nekonfirmitaj. Rajtoj, prezo, kontrakto, kvotoj kaj regionoj nekontrolitaj.",
           "data": "Kundividi rezultojn kaj agregaĵojn diferencas de aliri bazdatumojn. Efektiva akiro, eksportformato, kundividoceloj kaj reteno nekontrolitaj.",
-          "aliases": "Databricks datumesploro petrezultoj mezurilanalizo AI/BI paneloj krei ĝisdatigi eksporti"
+          "aliases": "Databricks datumesploro petrezultoj mezurilanalizo AI/BI paneloj krei ĝisdatigi eksporti publikigi panelon"
         },
         "fr": {
           "description": "Décrit exploration/analyse Databricks, résultats de requêtes et API AI/BI de recherche, création, mise à jour, publication et export des tableaux de bord. Exemples : causes des variations, chemins de requêtes, plans d'analyse et validation.",
           "conditions": "Connexion à l'espace requise. Analyse, création, publication et intégration externe distinctes. Le fournisseur documente des droits de données sous-jacentes selon lecteur ou éditeur, sans vérification des deux options pour cet ID. Jobs, modèles et pipelines d'une ancienne variante non confirmés ici. Droits, prix, contrat, quotas et régions non vérifiés.",
           "data": "Partage de résultats/agrégats distinct de l'accès aux données sous-jacentes. Récupération, format d'export, destinations et conservation réels non vérifiés.",
-          "aliases": "Databricks exploration données résultats requêtes analyse métriques tableaux de bord AI/BI créer mettre à jour exporter"
+          "aliases": "Databricks exploration données résultats requêtes analyse métriques tableaux de bord AI/BI créer mettre à jour exporter publier tableau de bord"
         },
         "es": {
           "description": "Describe exploración/análisis Databricks, resultados de consultas y API de paneles AI/BI para buscar, crear, actualizar, publicar y exportar. Ejemplos: causas de variaciones, rutas de consulta, planes de análisis y validación.",
           "conditions": "Requiere conexión del espacio. Analizar, crear, publicar e incrustar externamente son distintos. Proveedor documenta permisos subyacentes según espectador/publicador, sin verificar ambas opciones para este ID. Trabajos, modelos y pipelines de variante anterior no confirmados aquí. Permisos, precio, contrato, límites y regiones sin verificar.",
           "data": "Compartir resultados y agregados difiere de permitir acceso a datos subyacentes. Obtención, formato de exportación, destinatarios y retención reales sin verificar.",
-          "aliases": "Databricks explorar datos resultados consultas analizar métricas paneles AI/BI crear actualizar exportar"
+          "aliases": "Databricks explorar datos resultados consultas analizar métricas paneles AI/BI crear actualizar exportar publicar panel"
         },
         "de": {
           "description": "Beschreibt Databricks-Datenentdeckung, Analyse, Abfrageergebnisse und AI/BI-Dashboard-API für Suche, Erstellung, Aktualisierung, Veröffentlichung und Export. Beispiele: Kennzahlenursachen, Abfragepfade, Analysepläne und Validierung.",
           "conditions": "Arbeitsbereichsverbindung nötig. Analyse, Erstellung, Veröffentlichung und externe Einbettung getrennt. Anbieter dokumentiert Basisdatenrechte nach Betrachter oder Veröffentlichendem, beide Optionen für diese ID ungeprüft. Jobs, Modelle und Pipelines einer älteren Variante hier nicht bestätigt. Rechte, Preis, Vertrag, Kontingente und Regionen ungeprüft.",
           "data": "Ergebnisse/Aggregate teilen ist nicht Basisdatenzugriff freigeben. Tatsächlicher Abruf, Exportformat, Freigabeziele und Speicherung ungeprüft.",
-          "aliases": "Databricks Datenentdeckung Abfrageergebnisse Kennzahlenanalyse AI/BI Dashboards erstellen aktualisieren exportieren"
+          "aliases": "Databricks Datenentdeckung Abfrageergebnisse Kennzahlenanalyse AI/BI Dashboards erstellen aktualisieren exportieren Dashboard veröffentlichen"
         },
         "pt": {
           "description": "Descreve descoberta/análise Databricks, resultados de consultas e API AI/BI de pesquisa, criação, atualização, publicação e exportação de painéis. Exemplos: causas de alterações, caminhos de consultas, planos de análise e validação.",
           "conditions": "Requer ligação do espaço. Análise, criação, publicação e incorporação externa distintos. Fornecedor documenta permissões subjacentes segundo visualizador/publicador, sem verificar ambas as opções para este ID. Jobs, modelos e pipelines de variante anterior não confirmados. Permissões, preço, contrato, quotas e regiões não verificados.",
           "data": "Partilhar resultados/agregados difere de permitir acesso aos dados subjacentes. Obtenção, formato de exportação, destinos e retenção reais não verificados.",
-          "aliases": "Databricks descobrir dados resultados consultas análise métricas painéis AI/BI criar atualizar exportar"
+          "aliases": "Databricks descobrir dados resultados consultas análise métricas painéis AI/BI criar atualizar exportar publicar painel"
         },
         "zh": {
           "description": "说明 Databricks 数据探索、分析、查询结果获取，以及通过 AI/BI 仪表板 API 进行搜索、创建、更新、发布、导出。示例包括指标变化原因、查询路径、分析计划和验证步骤。",
           "conditions": "需连接工作区。分析、制作、发布、外部嵌入不同。提供方资料说明按查看者或发布者基准的底层数据权限，但未核实此 ID 能否选择两种设置。旧公开版中的作业、模型、管道在此未确认。权限、价格、合同、额度及地区未核实。",
           "data": "共享查询结果、汇总与开放底层数据权限不同。实际获取、导出格式、共享对象及保留未核实。",
-          "aliases": "Databricks 数据探索 查询结果 指标分析 AI/BI仪表板 创建 更新 导出"
+          "aliases": "Databricks 数据探索 查询结果 指标分析 AI/BI仪表板 创建 更新 导出 发布仪表板"
         },
         "ko": {
           "description": "Databricks 데이터 탐색·분석·쿼리 결과 취득과 AI/BI 대시보드 API의 검색·생성·수정·공개·내보내기를 안내한다. 지표 변동 원인·쿼리 경로·분석 계획 및 검증 절차 예시가 있다.",
           "conditions": "작업 공간 연결 전제. 분석·제작·공개·외부 임베드는 별개다. 제공사 자료의 뷰어/게시자 기준 원본 데이터 권한은 이 ID에서 두 설정을 선택할 수 있다는 확인이 아니다. 구형 공개 변형의 작업·모델·파이프라인은 현행 본문 미확인. 권한·가격·계약·한도·지역 미확인.",
           "data": "결과·집계 공유와 기초 데이터 공개·열람 권한은 구분된다. 실제 취득·내보내기 형식·공유 대상·보존 미검증.",
-          "aliases": "Databricks 데이터 탐색 쿼리 결과 지표 분석 AI/BI 대시보드 생성 수정 내보내기"
+          "aliases": "Databricks 데이터 탐색 쿼리 결과 지표 분석 AI/BI 대시보드 생성 수정 내보내기 대시보드 공개"
         }
       },
       "live_tested": false
@@ -1711,55 +1711,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "非推奨の旧US1版。名簿名Datadogと固定IDは一致するが公式表示はDatadog (Legacy, US1) 13.0.0。過去の説明は指標、ログ、トレース、RUM、監視、障害、ホスト、変更履歴、ダッシュボード、ノートブックの参照・可視化。現行利用可能性として保証しない。",
-          "conditions": "カードは廃止扱いを明記し全Datadogサイト向け別IDへの導線を示す。旧版の接続可否、OAuth・組織権限、料金・上限・地域は未確認。別IDや一般MCPの書込み範囲を引き継がない。",
+          "conditions": "カードは非推奨を明記し全Datadogサイト向け別IDへの導線を示す。旧版の接続可否、OAuth・組織権限、料金・上限・地域は未確認。別IDや一般MCPの書込み範囲を引き継がない。 非推奨表示だけで削除・完全停止を確定しない。",
           "data": "旧版の監視・ログは内部情報を含み得る。旧接続範囲と一般MCP権限・組織設定を区別。取得・送信・保存範囲は未検証。",
           "aliases": "Datadog Legacy US1 旧版 非推奨"
         },
         "en": {
           "description": "Deprecated legacy US1 version. Roster name Datadog matches the exact ID, whose listing title is Datadog (Legacy, US1) 13.0.0. Former description covers metrics, logs, traces, RUM, monitors, incidents, hosts, change history, dashboards and notebooks for lookup/visualization; not a guarantee of current use.",
-          "conditions": "Card marks it deprecated and links a different ID covering all Datadog sites. Legacy connection, OAuth/organization rights, price, limits and region unverified. Do not inherit other-ID or general MCP write scope.",
+          "conditions": "Card marks it deprecated and links a different ID covering all Datadog sites. Legacy connection, OAuth/organization rights, price, limits and region unverified. Do not inherit other-ID or general MCP write scope. The deprecated label alone does not establish removal or complete shutdown.",
           "data": "Legacy monitoring/logs may include internal information. Separate old connection scope from general MCP permissions and organization settings. Actual retrieval, transfers and retention unverified.",
           "aliases": "Datadog Legacy US1 deprecated old version"
         },
         "eo": {
           "description": "Malrekomendita malnova US1-versio. Nomara Datadog kongruas kun la preciza ID; oficiala titolo estas Datadog (Legacy, US1) 13.0.0. Antaŭa priskribo mencias mezurilojn, protokolojn, spurojn, RUM, monitorojn, incidentojn, gastigantojn, ŝanĝhistorion, panelojn kaj kajerojn por konsulto/bildigo, ne garantio pri nuna uzo.",
-          "conditions": "Karto markas ĝin malrekomendita kaj ligas alian ID por ĉiuj Datadog-ejoj. Malnova konekto, OAuth/organizaj rajtoj, prezo, limoj kaj regiono nekontrolitaj. Ne heredi skribrajtojn de alia ID aŭ ĝenerala MCP.",
+          "conditions": "Karto markas ĝin malrekomendita kaj ligas alian ID por ĉiuj Datadog-ejoj. Malnova konekto, OAuth/organizaj rajtoj, prezo, limoj kaj regiono nekontrolitaj. Ne heredi skribrajtojn de alia ID aŭ ĝenerala MCP. La etikedo malrekomendita sola ne pruvas forigon aŭ kompletan ĉeson.",
           "data": "Malnovaj monitoraj datumoj kaj protokoloj povas enhavi internajn informojn. Distingu malnovan konektamplekson de ĝeneralaj MCP-rajtoj kaj organizagordoj. Efektiva akiro, transigo kaj reteno nekontrolitaj.",
           "aliases": "Datadog Legacy US1 malrekomendita malnova versio"
         },
         "fr": {
           "description": "Ancienne version US1 dépréciée. Le nom du catalogue Datadog correspond à l'ID exact ; titre officiel Datadog (Legacy, US1) 13.0.0. Ancienne description : consultation/visualisation de métriques, journaux, traces, RUM, moniteurs, incidents, hôtes, historique, tableaux de bord et notebooks ; pas de garantie d'usage actuel.",
-          "conditions": "Fiche dépréciée renvoyant à un autre ID couvrant tous les sites Datadog. Connexion de l'ancienne version, OAuth/droits organisationnels, prix, limites et région non vérifiés. Ne pas hériter des écritures de l'autre ID ou du MCP général.",
+          "conditions": "Fiche dépréciée renvoyant à un autre ID couvrant tous les sites Datadog. Connexion de l'ancienne version, OAuth/droits organisationnels, prix, limites et région non vérifiés. Ne pas hériter des écritures de l'autre ID ou du MCP général. Le seul statut déprécié ne prouve ni suppression ni arrêt complet.",
           "data": "Surveillance et journaux anciens peuvent contenir des informations internes. Distinguer ancien périmètre des permissions MCP général et réglages organisationnels. Récupération, transfert et conservation non vérifiés.",
           "aliases": "Datadog Legacy US1 version ancienne dépréciée"
         },
         "es": {
           "description": "Versión antigua US1 obsoleta. Nombre de lista Datadog coincide con ID exacto; título oficial Datadog (Legacy, US1) 13.0.0. Descripción anterior: consulta/visualización de métricas, logs, trazas, RUM, monitores, incidentes, hosts, historial, paneles y notebooks; no garantiza uso actual.",
-          "conditions": "Ficha marcada obsoleta y enlaza otro ID para todos los sitios Datadog. Conexión antigua, OAuth/derechos organizativos, precio, límites y región sin verificar. No heredar escrituras del otro ID ni MCP general.",
+          "conditions": "Ficha marcada obsoleta y enlaza otro ID para todos los sitios Datadog. Conexión antigua, OAuth/derechos organizativos, precio, límites y región sin verificar. No heredar escrituras del otro ID ni MCP general. La etiqueta obsoleta por sí sola no demuestra eliminación ni cese total.",
           "data": "Monitoreo y logs anteriores pueden contener información interna. Separar alcance antiguo de permisos MCP general y ajustes de organización. Obtención, transferencia y retención sin verificar.",
           "aliases": "Datadog Legacy US1 versión antigua obsoleta"
         },
         "de": {
           "description": "Veraltete, als abgekündigt markierte US1-Version. Katalogname Datadog stimmt mit genauer ID überein; Titel Datadog (Legacy, US1) 13.0.0. Alte Beschreibung nennt Abruf/Visualisierung von Metriken, Logs, Traces, RUM, Monitoren, Vorfällen, Hosts, Verlauf, Dashboards und Notebooks; keine Garantie aktueller Nutzung.",
-          "conditions": "Eintrag als deprecated markiert, verweist auf andere ID für alle Datadog-Sites. Legacy-Verbindung, OAuth/Organisationsrechte, Preis, Limits und Region ungeprüft. Schreibrechte anderer ID oder allgemeiner MCP nicht übernehmen.",
+          "conditions": "Eintrag als deprecated markiert, verweist auf andere ID für alle Datadog-Sites. Legacy-Verbindung, OAuth/Organisationsrechte, Preis, Limits und Region ungeprüft. Schreibrechte anderer ID oder allgemeiner MCP nicht übernehmen. Die Deprecated-Kennzeichnung allein belegt keine Entfernung oder vollständige Abschaltung.",
           "data": "Alte Überwachung und Logs können interne Informationen enthalten. Alter Verbindungsumfang getrennt von allgemeinen MCP-Rechten und Organisationskonfiguration. Abruf, Übertragung und Speicherung ungeprüft.",
           "aliases": "Datadog Legacy US1 alte Version deprecated"
         },
         "pt": {
-          "description": "Versão antiga US1 descontinuada/depreciada. Nome de catálogo Datadog corresponde ao ID exato; título Datadog (Legacy, US1) 13.0.0. Descrição anterior: consulta/visualização de métricas, logs, traces, RUM, monitores, incidentes, hosts, histórico, painéis e notebooks; não garante uso atual.",
-          "conditions": "Ficha marcada como deprecated e encaminha para outro ID de todos os sites Datadog. Ligação antiga, OAuth/direitos da organização, preço, limites e região não verificados. Não herdar escrita do outro ID ou MCP geral.",
+          "description": "Versão antiga US1 marcada como deprecated. Nome de catálogo Datadog corresponde ao ID exato; título Datadog (Legacy, US1) 13.0.0. Descrição anterior: consulta/visualização de métricas, logs, traces, RUM, monitores, incidentes, hosts, histórico, painéis e notebooks; não garante uso atual.",
+          "conditions": "Ficha marcada como deprecated e encaminha para outro ID de todos os sites Datadog. Ligação antiga, OAuth/direitos da organização, preço, limites e região não verificados. Não herdar escrita do outro ID ou MCP geral. A indicação deprecated, por si só, não comprova remoção ou encerramento completo.",
           "data": "Monitorização e registos antigos podem conter informação interna. Distinguir âmbito antigo de permissões MCP geral e definições organizacionais. Obtenção, transmissão e retenção não verificadas.",
           "aliases": "Datadog Legacy US1 versão antiga deprecated"
         },
         "zh": {
           "description": "已标为弃用的旧 US1 版本。名簿名为 Datadog，固定 ID 一致，官方标题为 Datadog (Legacy, US1) 13.0.0。旧说明包括查看和可视化指标、日志、追踪、RUM、监控、事件、主机、变更历史、仪表板与笔记本，不保证当前可用。",
-          "conditions": "页面明确标为弃用，并链接面向所有 Datadog 站点的另一 ID。旧版能否连接、OAuth/组织权限、价格、限额及地区未核实。不继承另一 ID 或通用 MCP 的写入功能。",
+          "conditions": "页面明确标为弃用，并链接面向所有 Datadog 站点的另一 ID。旧版能否连接、OAuth/组织权限、价格、限额及地区未核实。不继承另一 ID 或通用 MCP 的写入功能。仅凭弃用标记不能确认已删除或完全停止。",
           "data": "旧版监控和日志可能含内部信息。区分旧版连接范围、通用 MCP 权限与组织设置。实际获取、传输及保留未核实。",
           "aliases": "Datadog Legacy US1 旧版 已弃用"
         },
         "ko": {
           "description": "더 이상 권장되지 않는 구형 US1 버전. 명부 Datadog과 고정 ID는 일치하나 공식 표시명 Datadog (Legacy, US1) 13.0.0이다. 이전 설명은 지표·로그·트레이스·RUM·모니터링·장애·호스트·변경 이력·대시보드·노트북 조회와 시각화이며 현재 이용 보장이 아니다.",
-          "conditions": "페이지가 deprecated로 명시되고 모든 Datadog 사이트 대상 별도 ID로 안내한다. 구버전 연결·OAuth·조직 권한·가격·한도·지역 미확인. 다른 ID나 일반 MCP 쓰기 범위를 승계하지 않는다.",
+          "conditions": "페이지가 deprecated로 명시되고 모든 Datadog 사이트 대상 별도 ID로 안내한다. 구버전 연결·OAuth·조직 권한·가격·한도·지역 미확인. 다른 ID나 일반 MCP 쓰기 범위를 승계하지 않는다. 비권장 표시만으로 삭제 또는 완전 중단을 확정하지 않는다.",
           "data": "이전 모니터링·로그에는 내부 정보가 포함될 수 있다. 구 연결 범위와 일반 MCP 권한·조직 설정을 구분한다. 실제 취득·전송·보존 미검증.",
           "aliases": "Datadog Legacy US1 구버전 비권장"
         }
@@ -1786,55 +1786,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "製品行動分析、離脱箇所、実験の妥当性と結果、段階配信の機能フラグ作成・更新を説明。一般MCP資料には実験照会・作成・開始・確定・中止、環境別フラグ変更・割当同期もあるが固定IDで全操作は未確認。",
-          "conditions": "一般MCPは既存RBAC、組織書込設定、個別権限制限。実験とフラグ書込みは別権限。開始は準備確認、不備時変更なし。割当同期は対象環境割当の全置換と確認を要求。一般公平利用枠は50回/10秒、月上限なしと説明（変更可）だが製品課金・掲載個別上限・価格・地域・操作権限未確認。",
+          "conditions": "一般MCPは既存RBAC、組織書込設定、個別権限制限。実験とフラグ書込みは別権限。開始は準備確認、不備時変更なし。割当同期は対象環境割当の全置換と確認を要求。一般公平利用枠は50回/10秒、月上限なしと説明（変更可）だが製品課金・掲載個別上限・価格・地域・操作権限未確認。 50回/10秒等は12/27一般資料の説明で、非推奨の旧Datadog (Legacy, US1)とは別ID。",
           "data": "行動・実験対象属性を扱い得る。一般MCPは要求・エラー・利用者識別子・プロンプト等を収集、Audit Trailに操作名・利用者・クライアント・通常引数（一部自由文例外）、使用指標にIDやメール等。掲載個別保持・組織データ制御・AI側保持・個人識別と生データの範囲未確認。",
           "aliases": "製品行動分析 離脱分析 実験結果 A/Bテスト妥当性 機能フラグ作成 機能フラグ更新 段階配信設定"
         },
         "en": {
           "description": "Describes product behavior analytics, drop-off analysis, experiment validity/results and creating/updating feature flags for staged rollout. General MCP also describes experiment retrieval/creation/start/finalization/cancel, environment-specific flag changes and assignment sync; not all verified for this ID.",
-          "conditions": "General MCP applies existing RBAC, organization write settings and granular rights; experiment and flag writes require separate permissions. Start checks readiness and makes no change if invalid; assignment sync replaces all assignments in target environment and requires confirmation. General fair-use 50 calls/10 seconds, no monthly call cap (may change) is distinct from product charges and listing-specific quotas, prices, regions and operational rights, unverified.",
+          "conditions": "General MCP applies existing RBAC, organization write settings and granular rights; experiment and flag writes require separate permissions. Start checks readiness and makes no change if invalid; assignment sync replaces all assignments in target environment and requires confirmation. General fair-use 50 calls/10 seconds, no monthly call cap (may change) is distinct from product charges and listing-specific quotas, prices, regions and operational rights, unverified. The 50/10-second guidance was recorded Dec 27 in general MCP documentation. This is a separate ID from deprecated Datadog (Legacy, US1).",
           "data": "Behavior and experiment attributes may be involved. General MCP collects requests, errors, user identifiers and usage context such as prompts; Audit Trail logs action, user, client and usually arguments with free-text exceptions; usage metrics may include ID/email. Listing retention, organization data controls, AI retention, identification and raw-data scope unverified.",
           "aliases": "product behavior analytics drop-off analysis experiment results A/B test validity create feature flags update feature flags staged rollout settings"
         },
         "eo": {
           "description": "Priskribas produktuzan analizon, forlaspunktojn, eksperimentan validecon/rezultojn kaj kreadon/ĝisdatigon de funkcioflagoj por laŭgrada distribuado. Ĝenerala MCP mencias eksperimentan konsulton, kreadon, starton, finigon, nuligon, flagŝanĝojn laŭ medio kaj asignosinkronigon; ne ĉiuj kontrolitaj por ĉi tiu ID.",
-          "conditions": "Ĝenerala MCP aplikas ekzistantan RBAC, organizajn skribagordojn kaj apartajn rajtojn; eksperimenta kaj flaga skribado bezonas apartajn permesojn. Starto kontrolas pretecon kaj ne ŝanĝas se nevalida; sinkronigo tute anstataŭigas asignojn en cela medio kaj postulas konfirmon. Ĝenerala justa uzo 50 petoj/10 sekundoj, sen monata limo (ŝanĝebla), apartas de produktokostoj kaj nekontrolitaj listigaj kvotoj, prezoj, regionoj kaj rajtoj.",
+          "conditions": "Ĝenerala MCP aplikas ekzistantan RBAC, organizajn skribagordojn kaj apartajn rajtojn; eksperimenta kaj flaga skribado bezonas apartajn permesojn. Starto kontrolas pretecon kaj ne ŝanĝas se nevalida; sinkronigo tute anstataŭigas asignojn en cela medio kaj postulas konfirmon. Ĝenerala justa uzo 50 petoj/10 sekundoj, sen monata limo (ŝanĝebla), apartas de produktokostoj kaj nekontrolitaj listigaj kvotoj, prezoj, regionoj kaj rajtoj. La gvido pri 50/10 sekundoj estis registrita la 27-an de decembro en ĝenerala MCP-dokumentaro. Ĉi tiu ID diferencas de malrekomendita Datadog (Legacy, US1).",
           "data": "Konduto kaj eksperimentatributoj povas esti traktataj. Ĝenerala MCP kolektas petojn, erarojn, uzantidentigilojn kaj kuntekston kiel promptojn; Audit Trail registras agon, uzanton, klienton kaj kutime argumentojn kun esceptoj pri libera teksto; uzindikiloj povas inkluzivi ID/retpoŝton. Listiga reteno, organizaj datumregiloj, AI-reteno, identigo kaj kruda datumamplekso nekontrolitaj.",
           "aliases": "produktuza analizo forlasanalizo eksperimentrezultoj valideco A/B-testo krei funkcioflagojn ĝisdatigi flagojn laŭgrada distribuado"
         },
         "fr": {
           "description": "Décrit analyse comportementale produit, abandons, validité/résultats d'expériences et création/mise à jour de feature flags pour déploiement progressif. MCP général : consultation/création/démarrage/finalisation/annulation d'expériences, flags par environnement et synchronisation d'affectations ; pas tous vérifiés pour cet ID.",
-          "conditions": "MCP général applique RBAC, réglages d'écriture de l'organisation et droits précis ; écriture expérience/flag distincte. Démarrage vérifie préparation et ne change rien si invalide ; synchronisation remplace toutes les affectations de l'environnement et exige confirmation. Usage équitable général 50 appels/10 s, sans plafond mensuel (modifiable), distinct de la facturation produit et quotas, prix, régions, droits de cette fiche non vérifiés.",
+          "conditions": "MCP général applique RBAC, réglages d'écriture de l'organisation et droits précis ; écriture expérience/flag distincte. Démarrage vérifie préparation et ne change rien si invalide ; synchronisation remplace toutes les affectations de l'environnement et exige confirmation. Usage équitable général 50 appels/10 s, sans plafond mensuel (modifiable), distinct de la facturation produit et quotas, prix, régions, droits de cette fiche non vérifiés. La limite générale de 50 appels/10 s provient de la documentation MCP relevée le 27 décembre. Cet ID est distinct de Datadog (Legacy, US1) déprécié.",
           "data": "Comportement et attributs d'expérience peuvent être traités. MCP général collecte requêtes, erreurs, identifiants et contexte (invites) ; Audit Trail enregistre action, utilisateur, client et généralement arguments avec exceptions de texte libre ; métriques ID/e-mail possibles. Conservation de la fiche, contrôle organisation, conservation IA, identification et données brutes non vérifiés.",
           "aliases": "analyse comportement produit abandon résultats expérience validité test A/B créer feature flags modifier flags déploiement progressif"
         },
         "es": {
           "description": "Describe analítica conductual, abandono, validez/resultados de experimentos y creación/actualización de feature flags para despliegue gradual. MCP general describe consultar/crear/iniciar/finalizar/cancelar experimentos, flags por entorno y sincronizar asignaciones; no todo verificado para este ID.",
-          "conditions": "MCP general aplica RBAC, configuración de escritura y permisos específicos; escrituras de experimento y flag separadas. Inicio verifica preparación y no cambia si no válida; sincronización reemplaza todas las asignaciones del entorno y exige confirmación. Uso justo general 50 llamadas/10 segundos, sin límite mensual (puede cambiar), distinto de facturación del producto y cuotas, precio, regiones, permisos de la ficha sin verificar.",
+          "conditions": "MCP general aplica RBAC, configuración de escritura y permisos específicos; escrituras de experimento y flag separadas. Inicio verifica preparación y no cambia si no válida; sincronización reemplaza todas las asignaciones del entorno y exige confirmación. Uso justo general 50 llamadas/10 segundos, sin límite mensual (puede cambiar), distinto de facturación del producto y cuotas, precio, regiones, permisos de la ficha sin verificar. La indicación general de 50 llamadas/10 segundos se registró el 27 de diciembre en documentación MCP. Este ID es distinto de Datadog (Legacy, US1) obsoleto.",
           "data": "Puede tratar conducta y atributos de experimentos. MCP general recoge solicitudes, errores, identificadores y contexto (prompts); Audit Trail registra acción, usuario, cliente y normalmente argumentos con excepciones de texto libre; métricas pueden incluir ID/correo. Retención de ficha, controles organizativos, retención IA, identificación y datos brutos sin verificar.",
           "aliases": "analítica conductual abandono resultados experimento validez test A/B crear feature flags actualizar flags despliegue gradual"
         },
         "de": {
           "description": "Beschreibt Produktverhalten, Abbruchanalyse, Experimentvalidität/-ergebnisse und Erstellen/Aktualisieren von Feature Flags für gestaffelte Auslieferung. Allgemeiner MCP nennt Abruf/Erstellung/Start/Abschluss/Abbruch von Experimenten, umgebungsspezifische Flags und Zuweisungssynchronisierung; nicht alles für diese ID geprüft.",
-          "conditions": "Allgemeiner MCP nutzt RBAC, Organisations-Schreibsettings und Einzelrechte; Experiment- und Flag-Schreiben getrennt. Start prüft Bereitschaft, keine Änderung bei Fehler; Synchronisierung ersetzt alle Zuweisungen der Zielumgebung und verlangt Bestätigung. Allgemeine faire Nutzung 50 Aufrufe/10 Sekunden, kein Monatslimit (änderbar), getrennt von Produktkosten und ungeprüften Eintragslimits, Preisen, Regionen und Rechten.",
+          "conditions": "Allgemeiner MCP nutzt RBAC, Organisations-Schreibsettings und Einzelrechte; Experiment- und Flag-Schreiben getrennt. Start prüft Bereitschaft, keine Änderung bei Fehler; Synchronisierung ersetzt alle Zuweisungen der Zielumgebung und verlangt Bestätigung. Allgemeine faire Nutzung 50 Aufrufe/10 Sekunden, kein Monatslimit (änderbar), getrennt von Produktkosten und ungeprüften Eintragslimits, Preisen, Regionen und Rechten. Die Angabe 50 Aufrufe/10 Sekunden stammt aus der am 27. Dezember erfassten allgemeinen MCP-Dokumentation. Andere ID als das veraltete Datadog (Legacy, US1).",
           "data": "Verhalten und Experimentattribute können betroffen sein. Allgemeiner MCP sammelt Anfragen, Fehler, Nutzerkennungen und Kontext wie Prompts; Audit Trail protokolliert Aktion, Nutzer, Client und meist Argumente mit Freitext-Ausnahmen; Nutzungsmetriken können ID/E-Mail enthalten. Eintragsspeicherung, Organisationskontrollen, KI-Speicherung, Identifizierung und Rohdatenumfang ungeprüft.",
           "aliases": "Produktverhalten Abbruchanalyse Experimentergebnisse A/B-Test Validität Feature Flags erstellen aktualisieren gestaffelte Auslieferung"
         },
         "pt": {
           "description": "Descreve análise comportamental, abandono, validade/resultados de experiências e criação/atualização de feature flags para lançamento gradual. MCP geral descreve consulta/criação/início/finalização/cancelamento de experiências, flags por ambiente e sincronização de atribuições; nem tudo verificado para este ID.",
-          "conditions": "MCP geral aplica RBAC, definições de escrita organizacionais e direitos específicos; escrita de experiência e de flag distinta. Início verifica preparação e não altera se inválida; sincronização substitui todas as atribuições do ambiente e exige confirmação. Uso justo geral 50 chamadas/10 segundos, sem limite mensal (alterável), distinto de custos do produto e quotas, preço, regiões e direitos da ficha não verificados.",
+          "conditions": "MCP geral aplica RBAC, definições de escrita organizacionais e direitos específicos; escrita de experiência e de flag distinta. Início verifica preparação e não altera se inválida; sincronização substitui todas as atribuições do ambiente e exige confirmação. Uso justo geral 50 chamadas/10 segundos, sem limite mensal (alterável), distinto de custos do produto e quotas, preço, regiões e direitos da ficha não verificados. A indicação geral de 50 chamadas/10 segundos foi registada a 27 de dezembro na documentação MCP. Este ID é distinto do Datadog (Legacy, US1) marcado como deprecated.",
           "data": "Comportamento e atributos de experiências podem ser usados. MCP geral recolhe pedidos, erros, identificadores e contexto como prompts; Audit Trail regista ação, utilizador, cliente e geralmente argumentos com exceções de texto livre; métricas podem incluir ID/e-mail. Retenção da ficha, controlo organizacional, retenção IA, identificação e dados brutos não verificados.",
           "aliases": "análise comportamento abandono resultados experiências validade teste A/B criar feature flags atualizar flags lançamento gradual"
         },
         "zh": {
           "description": "说明产品行为分析、流失点、实验有效性及结果、为分阶段发布创建或更新功能标志。通用 MCP 还说明查询、创建、开始、确定或取消实验、按环境修改标志及同步分配；此 ID 的全部操作未核实。",
-          "conditions": "通用 MCP 遵循现有 RBAC、组织写入设置及具体权限；实验写入与标志写入权限不同。启动前检查就绪状态，无效则不修改；同步会完全替换目标环境的分配，需要确认。通用公平使用额度50次/10秒、无月调用上限（可变），与产品费用及此页面额度、价格、地区、操作权限不同，后者未核实。",
+          "conditions": "通用 MCP 遵循现有 RBAC、组织写入设置及具体权限；实验写入与标志写入权限不同。启动前检查就绪状态，无效则不修改；同步会完全替换目标环境的分配，需要确认。通用公平使用额度50次/10秒、无月调用上限（可变），与产品费用及此页面额度、价格、地区、操作权限不同，后者未核实。50次/10秒为12月27日记录的通用 MCP 资料说明。本 ID 与已弃用的 Datadog (Legacy, US1) 不同。",
           "data": "可能涉及行为和实验参与属性。通用 MCP 收集请求、错误、用户标识及提示词等上下文；Audit Trail 记录操作、用户、客户端与通常的参数（自由文本等例外）；使用指标可能含 ID、邮箱。此应用保留、组织数据控制、AI 保留、个体识别及原始数据范围未核实。",
           "aliases": "产品行为分析 流失分析 实验结果 A/B测试有效性 创建功能标志 更新功能标志 分阶段发布设置"
         },
         "ko": {
           "description": "제품 행동 분석·이탈 지점·실험 타당성 및 결과·단계 배포용 기능 플래그 생성·수정을 설명한다. 일반 MCP는 실험 조회·생성·시작·확정·취소, 환경별 플래그 변경·할당 동기화도 안내하나 이 ID에서 모두 가능한지는 미확인이다.",
-          "conditions": "일반 MCP는 기존 RBAC, 조직 쓰기 설정, 개별 권한 적용. 실험과 플래그 쓰기는 권한 별개. 시작은 준비 상태 확인 후 무효면 변경하지 않고, 동기화는 대상 환경 할당 전체 교체 및 확인 요구. 일반 공정 사용량 50회/10초, 월 상한 없음(변경 가능)은 제품 과금·목록 한도·가격·지역·작업 권한과 별개로 후자 미확인.",
+          "conditions": "일반 MCP는 기존 RBAC, 조직 쓰기 설정, 개별 권한 적용. 실험과 플래그 쓰기는 권한 별개. 시작은 준비 상태 확인 후 무효면 변경하지 않고, 동기화는 대상 환경 할당 전체 교체 및 확인 요구. 일반 공정 사용량 50회/10초, 월 상한 없음(변경 가능)은 제품 과금·목록 한도·가격·지역·작업 권한과 별개로 후자 미확인. 50회/10초 안내는 12월 27일 기록한 일반 MCP 자료의 설명이다. 비권장 Datadog (Legacy, US1)과 별도 ID다.",
           "data": "행동·실험 대상 속성이 관련될 수 있다. 일반 MCP는 요청·오류·사용자 식별자·프롬프트 등 맥락 수집, Audit Trail은 작업·사용자·클라이언트·통상 인수(자유 텍스트 예외)를 기록하며 사용 지표에 ID·이메일 가능. 해당 앱 보존, 조직 데이터 제어, AI 보존, 개인 식별·원시 데이터 범위 미확인.",
           "aliases": "제품 행동 분석 이탈 분석 실험 결과 A/B 테스트 타당성 기능 플래그 생성 기능 플래그 수정 단계 배포 설정"
         }
@@ -1931,58 +1931,58 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "ファイル・URL・Descriptライブラリの録画からUnderlordで手編集可能なプロジェクトを作り、文字起こしによるカット、撮り直し・フィラー・無音除去、Studio Soundの雑音低減、縦動画・字幕・話者位置、60超言語への字幕翻訳、題字/テロップ/アニメ文字/B-roll、背景・視線補正、BGM/効果音、録画検索・要約・番組ノートを案内。共有URL・SRT・Premiere Pro/DaVinci Resolve/Final Cut Pro向けタイムライン、台本動画・一括編集・吹替も技能欄にある。",
+          "description": "ファイル・URL・Descriptライブラリの録画からUnderlordで手編集可能なプロジェクトを作り、文字起こしによるカット、撮り直し・フィラー・無音除去、Studio Soundの雑音低減、縦動画・字幕・話者位置、60超言語への字幕翻訳、題字/テロップ/アニメ文字/B-roll、背景・視線補正、BGM/効果音、録画検索・要約・番組ノートを案内。共有URL・SRT・Premiere Pro/DaVinci Resolve/Final Cut Pro向けタイムライン、台本動画・一括編集・吹替も技能欄にある。導入部分のカット、記事から動画作成も掲載例。",
           "conditions": "接続が必要でWork/Codexやワークスペースによる差。取込・AI編集は通常の利用枠を消費するという案内。字幕言語と吹替対応、共有URL・SRT・編集タイムライン・外部SNS投稿は別。料金、AI分数、アップロード上限、言語別品質や互換性・地域は未確認。旧1.1.0と1.2.1を区別。",
           "data": "録音・動画・テキストが編集素材。旧ライブラリ閲覧と新規取込・プロジェクト変更・共有を区別。一般AI Speakers条件は音声モデル、アカウントから分離した研究用学習データ、品質確認の担当者聴取、同意確認用声紋を目的達成または最終利用後3年の早い方まで保管と説明。通常編集/字幕とAI Speakersは別。素材保持・リンク閲覧範囲は未確認。",
-          "aliases": "動画編集 文字起こしカット 無音除去 雑音軽減 縦長クリップ 字幕翻訳 テロップ B-roll 番組ノート SRT タイムライン"
+          "aliases": "動画編集 文字起こしカット 無音除去 雑音軽減 縦長クリップ 字幕翻訳 テロップ B-roll 番組ノート SRT タイムライン 記事から動画 台本から動画 吹替"
         },
         "en": {
-          "description": "Underlord edits hand-editable projects from files, URLs or Descript recordings. Describes transcript-based cuts, retake/filler/silence removal, Studio Sound noise reduction, vertical clips, captions/speaker framing, subtitle translation into 60+ languages, titles/lower thirds/animated text/B-roll, background and eye-contact adjustment, music/sound effects, recording search/summaries and show notes. Shared URL, SRT, editable timelines for Premiere Pro/DaVinci Resolve/Final Cut Pro; skills list batch edits, script-to-video and dubbing.",
+          "description": "Underlord edits hand-editable projects from files, URLs or Descript recordings. Describes transcript-based cuts, retake/filler/silence removal, Studio Sound noise reduction, vertical clips, captions/speaker framing, subtitle translation into 60+ languages, titles/lower thirds/animated text/B-roll, background and eye-contact adjustment, music/sound effects, recording search/summaries and show notes. Shared URL, SRT, editable timelines for Premiere Pro/DaVinci Resolve/Final Cut Pro; skills list batch edits, script-to-video and dubbing. Also describes removing introductory segments and article-to-video creation.",
           "conditions": "Requires connection; availability can vary across Work/Codex and workspaces. Provider says import and AI edits consume normal allowance. Subtitle languages differ from dubbing coverage; shared URLs, SRT, editable timelines and external social posting differ. Pricing, AI minutes, upload limits, language quality, export compatibility and regions unverified. Distinguish old 1.1.0 from 1.2.1.",
           "data": "Recordings, video and text may be edit material; library reading differs from importing, editing and sharing. General AI Speakers policy describes voice models, disassociated training data for research, possible human listening for quality, and consent voiceprints kept until purpose achieved or 3 years after last use, whichever earlier. Ordinary edits/subtitles differ from AI Speakers. Material retention and link access scope unverified.",
-          "aliases": "video editing transcript cuts remove silence noise reduction vertical clips subtitle translation captions B-roll show notes SRT timeline"
+          "aliases": "video editing transcript cuts remove silence noise reduction vertical clips subtitle translation captions B-roll show notes SRT timeline article to video script to video dubbing"
         },
         "eo": {
-          "description": "Underlord redaktas mane redakteblajn projektojn el dosieroj, URL-oj aŭ Descript-registraĵoj. Priskribas tranĉojn laŭ transskribo, forigon de refaraĵoj/plenigvortoj/silento, Studio Sound-bruredukton, vertikalajn klipojn, subtitolojn/parolantan enkadrigon, subtitoltradukon al 60+ lingvoj, titolojn/malsuprajn tekstojn/animacian tekston/B-roll, fonon kaj rigardon, muzikon/sonojn, registroserĉon/resumojn kaj programnotojn. Kundivida URL, SRT, redakteblaj templinioj por Premiere Pro/DaVinci Resolve/Final Cut Pro; kapabloj inkluzivas amasan redaktadon, scenaran filmeton kaj dubladon.",
+          "description": "Underlord redaktas mane redakteblajn projektojn el dosieroj, URL-oj aŭ Descript-registraĵoj. Priskribas tranĉojn laŭ transskribo, forigon de refaraĵoj/plenigvortoj/silento, Studio Sound-bruredukton, vertikalajn klipojn, subtitolojn/parolantan enkadrigon, subtitoltradukon al 60+ lingvoj, titolojn/malsuprajn tekstojn/animacian tekston/B-roll, fonon kaj rigardon, muzikon/sonojn, registroserĉon/resumojn kaj programnotojn. Kundivida URL, SRT, redakteblaj templinioj por Premiere Pro/DaVinci Resolve/Final Cut Pro; kapabloj inkluzivas amasan redaktadon, scenaran filmeton kaj dubladon. Ankaŭ priskribas forigon de enkondukaj segmentoj kaj kreadon de filmeto el artikolo.",
           "conditions": "Konekto necesas; havebleco varias laŭ Work/Codex kaj laborspaco. Importo kaj AI-redaktado laŭ provizanto konsumas normalan kvoton. Subtitolaj lingvoj diferencas de dublado; URL, SRT, templinioj kaj ekstera afiŝado malsamas. Prezo, AI-minutoj, alŝutlimoj, lingvokvalito, eksportkongrueco kaj regionoj nekontrolitaj. Distingu 1.1.0 kaj 1.2.1.",
           "data": "Registraĵoj, filmetoj kaj tekstoj povas esti redaktmaterialo; biblioteklegado diferencas de importo, redakto kaj kundivido. Ĝenerala AI Speakers-politiko priskribas voĉmodelojn, apartigitajn trejnajn datumojn por esploro, eblan homan aŭskulton por kvalito, kaj konsentajn voĉspurojn ĝis celo atingita aŭ 3 jaroj post lasta uzo, kiu pli fruas. Ordinara redakto/subtitoloj diferencas. Materialreteno kaj ligilaliro nekontrolitaj.",
-          "aliases": "videoredaktado tranĉi laŭ transskribo forigi silenton bruredukto vertikalaj klipoj subtitoltraduko tekstoj B-roll programnotoj SRT templinio"
+          "aliases": "videoredaktado tranĉi laŭ transskribo forigi silenton bruredukto vertikalaj klipoj subtitoltraduko tekstoj B-roll programnotoj SRT templinio filmeto el artikolo filmeto el scenaro dublado"
         },
         "fr": {
-          "description": "Underlord édite des projets modifiables manuellement à partir de fichiers, URL ou enregistrements Descript. Décrit coupes par transcription, suppression reprises/hésitations/silences, réduction du bruit Studio Sound, clips verticaux, sous-titres/cadrage, traduction de sous-titres en 60+ langues, titres/bandeaux/texte animé/B-roll, arrière-plan/regard, musique/effets, recherche/synthèse d'enregistrements et notes d'émission. URL de partage, SRT, timelines éditables Premiere Pro/DaVinci Resolve/Final Cut Pro ; édition par lots, script vers vidéo, doublage dans les compétences.",
+          "description": "Underlord édite des projets modifiables manuellement à partir de fichiers, URL ou enregistrements Descript. Décrit coupes par transcription, suppression reprises/hésitations/silences, réduction du bruit Studio Sound, clips verticaux, sous-titres/cadrage, traduction de sous-titres en 60+ langues, titres/bandeaux/texte animé/B-roll, arrière-plan/regard, musique/effets, recherche/synthèse d'enregistrements et notes d'émission. URL de partage, SRT, timelines éditables Premiere Pro/DaVinci Resolve/Final Cut Pro ; édition par lots, script vers vidéo, doublage dans les compétences. Décrit aussi la suppression d’introductions et la création de vidéos à partir d’articles.",
           "conditions": "Connexion requise ; disponibilité selon Work/Codex et espace. Import/édition IA consomment des quotas habituels. Langues de sous-titres ≠ doublage ; URL, SRT, timeline et publication sociale distincts. Tarifs, minutes IA, limites d'envoi, qualité linguistique, compatibilité d'export et régions non vérifiés. Distinguer 1.1.0 de 1.2.1.",
           "data": "Enregistrements, vidéos et textes servent de matériaux ; lecture bibliothèque distincte d'import, édition et partage. Politique générale AI Speakers : modèles de voix, données d'entraînement dissociées pour recherche, écoute humaine possible pour qualité, empreintes vocales de consentement conservées jusqu'à objectif atteint ou 3 ans après dernier usage, au plus tôt. Édition/sous-titres ordinaires distincts. Conservation et accès des liens non vérifiés.",
-          "aliases": "montage vidéo coupe transcription suppression silences réduction bruit clips verticaux traduction sous-titres bandeaux B-roll notes émission SRT timeline"
+          "aliases": "montage vidéo coupe transcription suppression silences réduction bruit clips verticaux traduction sous-titres bandeaux B-roll notes émission SRT timeline article vers vidéo script vers vidéo doublage"
         },
         "es": {
-          "description": "Underlord edita proyectos modificables a mano desde archivos, URL o grabaciones Descript. Describe cortes por transcripción, quitar tomas repetidas/muletillas/silencios, reducir ruido Studio Sound, clips verticales, subtítulos/encuadre, traducción de subtítulos a 60+ idiomas, títulos/rótulos/texto animado/B-roll, fondo y mirada, música/efectos, búsqueda/resumen de grabaciones y notas. URL compartida, SRT y líneas de tiempo editables Premiere Pro/DaVinci Resolve/Final Cut Pro; habilidades incluyen edición por lotes, guion a vídeo y doblaje.",
+          "description": "Underlord edita proyectos modificables a mano desde archivos, URL o grabaciones Descript. Describe cortes por transcripción, quitar tomas repetidas/muletillas/silencios, reducir ruido Studio Sound, clips verticales, subtítulos/encuadre, traducción de subtítulos a 60+ idiomas, títulos/rótulos/texto animado/B-roll, fondo y mirada, música/efectos, búsqueda/resumen de grabaciones y notas. URL compartida, SRT y líneas de tiempo editables Premiere Pro/DaVinci Resolve/Final Cut Pro; habilidades incluyen edición por lotes, guion a vídeo y doblaje. También describe eliminar introducciones y crear vídeos a partir de artículos.",
           "conditions": "Requiere conexión; varía según Work/Codex y espacio. Importación y edición IA consumen cuotas normales. Idiomas de subtítulos y doblaje distintos; URL, SRT, timeline y publicación social diferenciados. Precio, minutos IA, límites de subida, calidad lingüística, compatibilidad de exportación y regiones sin verificar. Distinguir 1.1.0 y 1.2.1.",
           "data": "Grabaciones, vídeos y texto pueden ser materiales; leer biblioteca difiere de importar, editar y compartir. Política general AI Speakers describe modelos de voz, datos de entrenamiento desvinculados para investigación, posible escucha humana para calidad y huellas de consentimiento hasta cumplir el propósito o 3 años tras último uso, lo que ocurra antes. Edición/subtítulos normales distintos. Retención de materiales y acceso de enlaces sin verificar.",
-          "aliases": "edición de vídeo corte transcripción quitar silencios reducir ruido clips verticales traducir subtítulos rótulos B-roll notas SRT línea de tiempo"
+          "aliases": "edición de vídeo corte transcripción quitar silencios reducir ruido clips verticales traducir subtítulos rótulos B-roll notas SRT línea de tiempo artículo a vídeo guion a vídeo doblaje"
         },
         "de": {
-          "description": "Underlord bearbeitet manuell editierbare Projekte aus Dateien, URLs oder Descript-Aufnahmen. Beschreibt Transkriptschnitt, Entfernen von Neuaufnahmen/Füllwörtern/Pausen, Studio-Sound-Rauschminderung, Hochformatclips, Untertitel/Sprecherrahmung, Untertitelübersetzung in 60+ Sprachen, Titel/Bauchbinden/animierten Text/B-Roll, Hintergrund/Blick, Musik/Effekte, Aufnahmensuche/-resümee und Shownotes. Freigabe-URL, SRT, editierbare Timelines für Premiere Pro/DaVinci Resolve/Final Cut Pro; Skills nennen Stapelbearbeitung, Skript-zu-Video und Synchronisation.",
+          "description": "Underlord bearbeitet manuell editierbare Projekte aus Dateien, URLs oder Descript-Aufnahmen. Beschreibt Transkriptschnitt, Entfernen von Neuaufnahmen/Füllwörtern/Pausen, Studio-Sound-Rauschminderung, Hochformatclips, Untertitel/Sprecherrahmung, Untertitelübersetzung in 60+ Sprachen, Titel/Bauchbinden/animierten Text/B-Roll, Hintergrund/Blick, Musik/Effekte, Aufnahmensuche/-resümee und Shownotes. Freigabe-URL, SRT, editierbare Timelines für Premiere Pro/DaVinci Resolve/Final Cut Pro; Skills nennen Stapelbearbeitung, Skript-zu-Video und Synchronisation. Beschreibt auch das Entfernen von Einleitungen und die Erstellung von Videos aus Artikeln.",
           "conditions": "Verbindung nötig; Verfügbarkeit nach Work/Codex und Arbeitsbereich. Import und KI-Bearbeitung verbrauchen normale Kontingente. Untertitelsprachen ≠ Synchronisation; URL, SRT, Timeline und externe Social-Veröffentlichung getrennt. Preise, KI-Minuten, Uploadlimits, Sprachqualität, Exportkompatibilität und Regionen ungeprüft. 1.1.0 und 1.2.1 unterscheiden.",
           "data": "Aufnahmen, Videos, Text können Bearbeitungsmaterial sein; Bibliothek lesen ≠ importieren, bearbeiten, teilen. Allgemeine AI-Speakers-Richtlinie nennt Stimmmodelle, entkoppelte Trainingsdaten für Forschung, mögliche menschliche Qualitätskontrolle und Zustimmungs-Stimmabdrücke bis Zweck erfüllt oder 3 Jahre ab letzter Nutzung, je nachdem was früher eintritt. Normale Bearbeitung/Untertitel getrennt. Materialspeicherung und Linkzugriff ungeprüft.",
-          "aliases": "Videobearbeitung Transkriptschnitt Pausen entfernen Rauschminderung Hochformatclips Untertitelübersetzung Bauchbinden B-Roll Shownotes SRT Timeline"
+          "aliases": "Videobearbeitung Transkriptschnitt Pausen entfernen Rauschminderung Hochformatclips Untertitelübersetzung Bauchbinden B-Roll Shownotes SRT Timeline Artikel-zu-Video Skript-zu-Video Synchronisation"
         },
         "pt": {
-          "description": "Underlord edita projetos ajustáveis manualmente a partir de ficheiros, URL ou gravações Descript. Descreve cortes pela transcrição, remoção de repetições/hesitações/silêncios, redução de ruído Studio Sound, clips verticais, legendas/enquadramento, tradução de legendas para 60+ idiomas, títulos/letreiros/texto animado/B-roll, fundo/olhar, música/efeitos, pesquisa/resumo de gravações e notas. URL de partilha, SRT, timelines editáveis Premiere Pro/DaVinci Resolve/Final Cut Pro; competências incluem edição em lote, guião para vídeo e dobragem.",
+          "description": "Underlord edita projetos ajustáveis manualmente a partir de ficheiros, URL ou gravações Descript. Descreve cortes pela transcrição, remoção de repetições/hesitações/silêncios, redução de ruído Studio Sound, clips verticais, legendas/enquadramento, tradução de legendas para 60+ idiomas, títulos/letreiros/texto animado/B-roll, fundo/olhar, música/efeitos, pesquisa/resumo de gravações e notas. URL de partilha, SRT, timelines editáveis Premiere Pro/DaVinci Resolve/Final Cut Pro; competências incluem edição em lote, guião para vídeo e dobragem. Também descreve remover introduções e criar vídeos a partir de artigos.",
           "conditions": "Requer ligação; varia por Work/Codex e espaço. Importação/edições IA consomem quotas habituais. Idiomas de legendas e dobragem distintos; URL, SRT, timeline e publicação social separados. Preço, minutos IA, limites de envio, qualidade por idioma, compatibilidade de exportação e regiões não verificados. Distinguir 1.1.0 de 1.2.1.",
           "data": "Gravações, vídeo e texto podem servir para edição; ler biblioteca difere de importar, editar e partilhar. Política geral AI Speakers descreve modelos de voz, dados de treino dissociados para investigação, possível escuta humana para qualidade e impressões vocais de consentimento até objetivo alcançado ou 3 anos após último uso, o que ocorrer primeiro. Edição/legendas normais distintas. Retenção e acesso de ligações não verificados.",
-          "aliases": "edição vídeo cortes transcrição remover silêncios redução ruído clips verticais tradução legendas letreiros B-roll notas SRT linha temporal"
+          "aliases": "edição vídeo cortes transcrição remover silêncios redução ruído clips verticais tradução legendas letreiros B-roll notas SRT linha temporal artigo para vídeo guião para vídeo dobragem"
         },
         "zh": {
-          "description": "Underlord 从文件、链接或 Descript 录制内容生成可手动编辑的项目。说明按转录剪辑、去重录片段/填充词/静音、Studio Sound 降噪、竖屏短片、字幕及说话者位置、字幕翻译至60多种语言、标题/角标/动画文字/B-roll、背景和视线调整、音乐/音效、录制搜索及摘要和节目笔记。共享 URL、SRT、Premiere Pro/DaVinci Resolve/Final Cut Pro 可编辑时间线；技能栏含批量编辑、脚本转视频及配音。",
+          "description": "Underlord 从文件、链接或 Descript 录制内容生成可手动编辑的项目。说明按转录剪辑、去重录片段/填充词/静音、Studio Sound 降噪、竖屏短片、字幕及说话者位置、字幕翻译至60多种语言、标题/角标/动画文字/B-roll、背景和视线调整、音乐/音效、录制搜索及摘要和节目笔记。共享 URL、SRT、Premiere Pro/DaVinci Resolve/Final Cut Pro 可编辑时间线；技能栏含批量编辑、脚本转视频及配音。还说明删减开头片段及从文章生成视频。",
           "conditions": "需连接，Work/Codex 和工作区可能存在差异。导入和 AI 编辑按提供方说明消耗正常额度。字幕语言与配音范围不同；共享 URL、SRT、时间线及外部社媒发布不同。价格、AI 分钟、上传限额、各语言质量、导出兼容性及地区未核实。区分旧1.1.0和1.2.1。",
           "data": "录音、视频和文本可作编辑素材，查看库不同于导入、编辑和共享。AI Speakers 通用政策说明声音模型、与账户分离的研究训练数据、可能由人员聆听进行质量检查，以及同意验证声纹保留至目的达成或最后使用后3年（以较早者为准）。普通剪辑/字幕与 AI Speakers 不同。素材保留与链接权限未核实。",
-          "aliases": "视频编辑 按转录剪辑 删除静音 降噪 竖屏短片 字幕翻译 标题字幕 B-roll 节目笔记 SRT 时间线"
+          "aliases": "视频编辑 按转录剪辑 删除静音 降噪 竖屏短片 字幕翻译 标题字幕 B-roll 节目笔记 SRT 时间线 文章转视频 脚本转视频 配音"
         },
         "ko": {
-          "description": "Underlord로 파일·URL·Descript 녹화에서 손편집 가능한 프로젝트를 편집한다. 전사 기반 컷, 재촬영·군더더기·무음 제거, Studio Sound 잡음 완화, 세로 클립·자막·화자 위치, 60개 이상 언어 자막 번역, 제목·자막 그래픽·애니메이션 문자·B-roll, 배경·시선, 음악·효과음, 녹화 검색·요약·쇼 노트를 설명한다. 공유 URL/SRT와 Premiere Pro·DaVinci Resolve·Final Cut Pro 편집 타임라인, 일괄 편집·대본 영상·더빙 스킬도 열거한다.",
+          "description": "Underlord로 파일·URL·Descript 녹화에서 손편집 가능한 프로젝트를 편집한다. 전사 기반 컷, 재촬영·군더더기·무음 제거, Studio Sound 잡음 완화, 세로 클립·자막·화자 위치, 60개 이상 언어 자막 번역, 제목·자막 그래픽·애니메이션 문자·B-roll, 배경·시선, 음악·효과음, 녹화 검색·요약·쇼 노트를 설명한다. 공유 URL/SRT와 Premiere Pro·DaVinci Resolve·Final Cut Pro 편집 타임라인, 일괄 편집·대본 영상·더빙 스킬도 열거한다. 도입부 제거와 기사에서 영상 만들기도 설명한다.",
           "conditions": "연결 필요, Work/Codex·작업 공간에 따라 다름. 가져오기와 AI 편집은 일반 한도를 소모한다는 제공사 안내. 자막 언어와 더빙 범위, URL·SRT·타임라인·외부 SNS 게시는 각각 별개다. 가격·AI 분량·업로드 한도·언어 품질·내보내기 호환·지역 미확인. 1.1.0과 1.2.1 구분.",
           "data": "녹음·영상·텍스트가 편집 소재가 되며 라이브러리 열람과 가져오기·수정·공유 별개. AI Speakers 일반 정책은 음성 모델, 계정에서 분리한 연구용 학습 데이터, 품질 확인을 위한 담당자 청취 가능성, 동의 확인용 성문을 목적 달성 또는 마지막 사용 후3년 중 빠른 시점까지 보존한다고 설명한다. 일반 편집·자막과 AI Speakers는 별개. 소재 보존·링크 접근 미검증.",
-          "aliases": "동영상 편집 전사 컷 무음 제거 잡음 완화 세로 클립 자막 번역 타이틀 B-roll 쇼 노트 SRT 타임라인"
+          "aliases": "동영상 편집 전사 컷 무음 제거 잡음 완화 세로 클립 자막 번역 타이틀 B-roll 쇼 노트 SRT 타임라인 기사로 영상 만들기 대본 영상 더빙"
         }
       },
       "live_tested": false
@@ -2002,58 +2002,58 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "契約書作成、テンプレートから署名依頼、未署名案件の送付日時・経過確認、完了契約の更新日や義務の抽出、契約作業の自動化例を案内。一般提供元資料はChatGPT/Claudeのローカル文書アップロード画面も説明。",
+          "description": "契約書作成、テンプレートから署名依頼の準備・送付、未署名案件の送付日時・経過確認、完了契約の更新日や義務の抽出、契約作業の自動化例を案内。一般提供元資料はChatGPT/Claudeのローカル文書アップロード画面も説明。",
           "conditions": "アカウント単位のMCP管理者制御。契約検索/確認・署名依頼送出・相手の署名完了は別。検索が部分的な場合は明示するとの説明。掲載個別の導入・送信権限・契約プラン・署名件数枠・料金・地域未確認。",
           "data": "契約本文、署名状態、更新日、相手先・受信宛先が関係し得る。既存閲覧と外部文書送付を区別。取得範囲、個別保持、第三者送信の詳細未検証。",
-          "aliases": "契約書作成 署名依頼準備 契約更新日 抽出 署名状況 未署名案件 契約義務確認"
+          "aliases": "契約書作成 署名依頼準備 契約更新日 抽出 署名状況 未署名案件 契約義務確認 署名依頼送付"
         },
         "en": {
-          "description": "Describes creating agreements, preparing signature requests using templates, checking sent-but-unsigned cases and elapsed time, extracting renewal dates and obligations from completed agreements, and agreement workflow automation examples. General provider guidance also describes local-document upload UI in ChatGPT/Claude.",
+          "description": "Describes creating agreements, preparing and sending signature requests using templates, checking sent-but-unsigned cases and elapsed time, extracting renewal dates and obligations from completed agreements, and agreement workflow automation examples. General provider guidance also describes local-document upload UI in ChatGPT/Claude.",
           "conditions": "MCP admin control per account. Searching/reviewing agreements, sending signature requests and completion by signers are separate. Provider says partial search results are indicated. Listing deployment, sending permissions, plan, signature quotas, price and regions unverified.",
           "data": "Agreement text, signature status, renewal dates, counterparties and recipients may be involved. Existing viewing differs from sending documents externally. Retrieval scope, retention and third-party sending details unverified.",
-          "aliases": "agreement creation prepare signature request renewal dates extraction signature status unsigned agreements obligations review"
+          "aliases": "agreement creation prepare signature request renewal dates extraction signature status unsigned agreements obligations review send signature request"
         },
         "eo": {
-          "description": "Priskribas kreadon de kontraktoj, preparadon de subskribpetoj el ŝablonoj, kontroladon de senditaj sed nesubskribitaj kazoj kaj pasinta tempo, ekstraktadon de renovigdatoj kaj devoj el finitaj kontraktoj, kaj ekzemplojn de kontrakta aŭtomatigo. Ĝenerala provizantgvidilo ankaŭ priskribas alŝutinterfacon de lokaj dokumentoj en ChatGPT/Claude.",
+          "description": "Priskribas kreadon de kontraktoj, preparadon kaj sendadon de subskribpetoj el ŝablonoj, kontroladon de senditaj sed nesubskribitaj kazoj kaj pasinta tempo, ekstraktadon de renovigdatoj kaj devoj el finitaj kontraktoj, kaj ekzemplojn de kontrakta aŭtomatigo. Ĝenerala provizantgvidilo ankaŭ priskribas alŝutinterfacon de lokaj dokumentoj en ChatGPT/Claude.",
           "conditions": "MCP-adminregado laŭ konto. Serĉi/revizi kontraktojn, sendi subskribpetojn kaj ricevi finitan subskribon estas apartaj. Provizanto diras, ke partaj rezultoj estas indikitaj. Listiga enkonduko, sendrajtigo, plano, subskribkvoto, prezo kaj regionoj nekontrolitaj.",
           "data": "Kontraktteksto, subskriba stato, renovigdatoj, kontraŭpartioj kaj ricevantoj povas esti traktataj. Ekzistanta legado diferencas de ekstera sendo. Akiramplekso, reteno kaj triapartia sendo nekontrolitaj.",
-          "aliases": "krei kontrakton prepari subskribpeton renovigdatoj ekstrakti subskriba stato nesubskribitaj kontraktoj kontroli devojn"
+          "aliases": "krei kontrakton prepari subskribpeton renovigdatoj ekstrakti subskriba stato nesubskribitaj kontraktoj kontroli devojn sendi subskribpeton"
         },
         "fr": {
-          "description": "Décrit création d'accords, préparation de demandes de signature sur modèles, suivi des envois non signés/délais, extraction d'échéances de renouvellement et obligations des accords terminés, exemples d'automatisation. Guide général présente aussi interface d'import de documents locaux dans ChatGPT/Claude.",
+          "description": "Décrit création d'accords, préparation et envoi de demandes de signature sur modèles, suivi des envois non signés/délais, extraction d'échéances de renouvellement et obligations des accords terminés, exemples d'automatisation. Guide général présente aussi interface d'import de documents locaux dans ChatGPT/Claude.",
           "conditions": "Contrôle admin MCP par compte. Rechercher/examiner, envoyer une demande de signature et obtenir la signature du destinataire sont distincts. Résultats partiels indiqués selon fournisseur. Déploiement, droits d'envoi, forfait, quotas de signatures, prix et régions non vérifiés.",
           "data": "Textes contractuels, état de signature, renouvellements, parties et destinataires peuvent être concernés. Consultation existante distincte de transmission externe. Périmètre d'accès, conservation et envoi à des tiers non vérifiés.",
-          "aliases": "créer contrat préparer demande signature dates renouvellement extraction statut signature accords non signés obligations"
+          "aliases": "créer contrat préparer demande signature dates renouvellement extraction statut signature accords non signés obligations envoyer demande signature"
         },
         "es": {
-          "description": "Describe crear contratos, preparar solicitudes de firma con plantillas, consultar envíos sin firmar y tiempo transcurrido, extraer fechas de renovación y obligaciones de contratos finalizados y automatización contractual. Guía general también describe interfaz de subida de documentos locales en ChatGPT/Claude.",
+          "description": "Describe crear contratos, preparar y enviar solicitudes de firma con plantillas, consultar envíos sin firmar y tiempo transcurrido, extraer fechas de renovación y obligaciones de contratos finalizados y automatización contractual. Guía general también describe interfaz de subida de documentos locales en ChatGPT/Claude.",
           "conditions": "Control administrativo MCP por cuenta. Buscar/revisar contratos, enviar solicitudes y firma completada por destinatario son distintos. Proveedor indica resultados parciales. Despliegue, permisos de envío, plan, cuotas de firmas, precio y regiones sin verificar.",
           "data": "Texto del contrato, estado de firma, renovaciones, contrapartes y destinatarios pueden intervenir. Consultar documentos existentes difiere de enviarlos fuera. Alcance, retención y envío a terceros sin verificar.",
-          "aliases": "crear contrato preparar solicitud firma fecha renovación extracción estado firma contratos sin firmar revisar obligaciones"
+          "aliases": "crear contrato preparar solicitud firma fecha renovación extracción estado firma contratos sin firmar revisar obligaciones enviar solicitud firma"
         },
         "de": {
-          "description": "Beschreibt Erstellen von Verträgen, Vorbereiten von Signaturanfragen aus Vorlagen, Prüfung gesendeter/unsignierter Fälle und Dauer, Extraktion von Verlängerungsterminen und Pflichten aus abgeschlossenen Verträgen, Automatisierungsbeispiele. Allgemeiner Leitfaden nennt Upload lokaler Dokumente in ChatGPT/Claude.",
+          "description": "Beschreibt Erstellen von Verträgen, Vorbereiten und Senden von Signaturanfragen aus Vorlagen, Prüfung gesendeter/unsignierter Fälle und Dauer, Extraktion von Verlängerungsterminen und Pflichten aus abgeschlossenen Verträgen, Automatisierungsbeispiele. Allgemeiner Leitfaden nennt Upload lokaler Dokumente in ChatGPT/Claude.",
           "conditions": "MCP-Adminsteuerung pro Konto. Suchen/prüfen, Signaturanfrage senden und abgeschlossene Gegenzeichnung getrennt. Anbieter kennzeichnet Teilergebnisse. Einrichtungs-/Senderechte, Tarif, Signaturkontingente, Preis und Regionen ungeprüft.",
           "data": "Vertragstext, Signaturstatus, Verlängerungsdaten, Vertragspartner und Empfänger können betroffen sein. Bestehende Dokumente ansehen ≠ extern versenden. Abrufumfang, Speicherung und Drittversand ungeprüft.",
-          "aliases": "Vertrag erstellen Signaturanfrage vorbereiten Verlängerungsdaten extrahieren Signaturstatus unsignierte Verträge Pflichten prüfen"
+          "aliases": "Vertrag erstellen Signaturanfrage vorbereiten Verlängerungsdaten extrahieren Signaturstatus unsignierte Verträge Pflichten prüfen Signaturanfrage senden"
         },
         "pt": {
-          "description": "Descreve criar contratos, preparar pedidos de assinatura com modelos, verificar envios não assinados e tempo decorrido, extrair datas de renovação e obrigações de contratos concluídos e automatização de fluxos. Guia geral descreve envio de documentos locais em ChatGPT/Claude.",
+          "description": "Descreve criar contratos, preparar e enviar pedidos de assinatura com modelos, verificar envios não assinados e tempo decorrido, extrair datas de renovação e obrigações de contratos concluídos e automatização de fluxos. Guia geral descreve envio de documentos locais em ChatGPT/Claude.",
           "conditions": "Controlo administrativo MCP por conta. Pesquisar/rever, enviar pedido de assinatura e assinatura concluída pelo destinatário distintos. Fornecedor indica resultados parciais. Implementação, permissão de envio, plano, quotas de assinaturas, preço e regiões não verificados.",
           "data": "Texto contratual, estado de assinatura, datas de renovação, contraparte e destinatários podem estar envolvidos. Consulta existente difere de envio externo. Âmbito, retenção e envio a terceiros não verificados.",
-          "aliases": "criar contrato preparar pedido assinatura datas renovação extrair estado assinatura contratos não assinados obrigações"
+          "aliases": "criar contrato preparar pedido assinatura datas renovação extrair estado assinatura contratos não assinados obrigações enviar pedido assinatura"
         },
         "zh": {
-          "description": "说明创建合同、使用模板准备签署请求、查看已发送未签署事项及经过时间、从已完成合同提取续约日期和义务，以及合同流程自动化示例。通用指南也介绍 ChatGPT/Claude 本地文档上传界面。",
+          "description": "说明创建合同、使用模板准备并发送签署请求、查看已发送未签署事项及经过时间、从已完成合同提取续约日期和义务，以及合同流程自动化示例。通用指南也介绍 ChatGPT/Claude 本地文档上传界面。",
           "conditions": "MCP 按账户由管理员控制。搜索/查看合同、发送签署请求及对方完成签署是不同操作。提供方称部分搜索结果会标示。此页面部署、发送权限、套餐、签署额度、价格及地区未核实。",
           "data": "可能涉及合同正文、签署状态、续约日期、交易对方和接收人。查看现有资料不同于对外发送文档。实际获取范围、保留及第三方发送细节未核实。",
-          "aliases": "创建合同 签署请求准备 续约日期 提取 签署状态 未签合同 合同义务查看"
+          "aliases": "创建合同 签署请求准备 续约日期 提取 签署状态 未签合同 合同义务查看 发送签署请求"
         },
         "ko": {
-          "description": "계약서 작성, 템플릿 서명 요청 준비, 발송 후 미서명 건과 경과 시간 확인, 완료 계약 갱신일·의무 추출 및 계약 절차 자동화 예를 안내한다. 일반 제공사 자료는 ChatGPT/Claude 로컬 문서 업로드 화면도 설명한다.",
+          "description": "계약서 작성, 템플릿을 이용한 서명 요청 준비·발송, 발송 후 미서명 건과 경과 시간 확인, 완료 계약 갱신일·의무 추출 및 계약 절차 자동화 예를 안내한다. 일반 제공사 자료는 ChatGPT/Claude 로컬 문서 업로드 화면도 설명한다.",
           "conditions": "계정 단위 MCP 관리자 제어. 계약 검색·확인, 서명 요청 발송, 상대방 서명 완료는 별개다. 제공사는 부분 검색 결과를 명시한다고 설명한다. 목록 도입·발송 권한·계약 요금제·서명 한도·가격·지역 미확인.",
           "data": "계약문·서명 상태·갱신일·계약 상대·수신자 정보가 관련될 수 있다. 기존 열람과 외부 문서 발송 구분. 실제 취득 범위·보존·제3자 전송 미확인.",
-          "aliases": "계약 작성 서명 요청 준비 갱신 날짜 추출 서명 상태 미서명 계약 의무 확인"
+          "aliases": "계약 작성 서명 요청 준비 갱신 날짜 추출 서명 상태 미서명 계약 의무 확인 서명 요청 발송"
         }
       },
       "live_tested": false
@@ -2147,55 +2147,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "画像・動画・音声・3D素材の生成と編集、保存メディアやコレクション閲覧、キャラクター・画風・参照素材の再利用、チャット中の調整、画像動画プレビューを案内。商品販促・映像・ゲーム素材・3D再生成・ワークフロー・モデル選択・物語・UGC等の技能表示。",
-          "conditions": "falアカウント接続が必要、UIはホスト依存。モデル一般の料金はモデル/秒数/本数等で異なるが、この固定IDの利用可能モデル・適用価格・支払要件・上限・地域・商用条件は未確認。Terra旧1.3.2から現行観察1.3.3を区別。提供元文字列は画面表記のfeatures and labels。",
+          "conditions": "falアカウント接続が必要、UIはホスト依存。モデル一般の料金はモデル/秒数/本数等で異なるが、この固定IDの利用可能モデル・適用価格・支払要件・上限・地域・商用条件は未確認。Terra旧1.3.2から現行観察1.3.3を区別。提供元文字列は画面表記のfeatures and labels。 キャラクター・画風の参照再利用で出力間の人物や外見を常に同一に維持できるかは未検証。",
           "data": "一般プライバシーはプロンプト・ファイル・画像・音声・動画入力を収集。個人情報は有効アカウント中、閉鎖後30日以内または2年不使用後削除、その他目的に必要な期間、広告パートナーとの識別子等共有を説明。企業契約の処理と一般条件は別。保存媒体/生成物全体の期限・外部モデルへの入力・公開範囲は未確認。",
           "aliases": "画像生成 動画生成 音声素材 3D素材 キャラクター参照 画風再利用 保存メディア 画像プレビュー 商品動画 ゲーム素材"
         },
         "en": {
           "description": "Describes generating and editing images, video, audio and 3D assets, viewing saved media and collections, reusing character/style/reference materials, refining in chat and image/video previews. Skills list product promotion, video, game assets, 3D regeneration, workflows, model selection, storytelling and UGC.",
-          "conditions": "Requires connected fal account; UI depends on host. General model pricing varies by model/seconds/items, but available models, applicable prices, payment requirements, allowances, regions and commercial conditions of this ID unverified. Distinguish Terra's 1.3.2 from observed 1.3.3. Provider displayed literally as features and labels.",
+          "conditions": "Requires connected fal account; UI depends on host. General model pricing varies by model/seconds/items, but available models, applicable prices, payment requirements, allowances, regions and commercial conditions of this ID unverified. Distinguish Terra's 1.3.2 from observed 1.3.3. Provider displayed literally as features and labels. Whether reuse of character/style references consistently preserves the same appearance across outputs is unverified.",
           "data": "General privacy policy describes collecting prompts/files/images/audio/video; personal information while account active, deletion within 30 days of closure or after 2 years' inactivity, other data as long as necessary, and identifier sharing with advertising partners. Enterprise processing differs from general policy. Retention for all saved/generated media, external model inputs and publication access unverified.",
           "aliases": "image generation video generation audio assets 3D assets character reference style reuse saved media image preview product video game assets"
         },
         "eo": {
           "description": "Priskribas generadon/redaktadon de bildoj, filmetoj, sono kaj 3D-materialoj, vidon de konservitaj medioj kaj kolektoj, reuzon de roluloj/stiloj/referencoj, ĝustigon en babilado kaj bildajn/videoajn antaŭrigardojn. Kapabloj listigas varbajn produktojn, filmetojn, ludmaterialojn, 3D-regeneradon, laborfluojn, modelielekton, rakontadon kaj UGC.",
-          "conditions": "Necesas konektita fal-konto; interfaco dependas de gastiganto. Ĝeneralaj modelprezoj varias laŭ modelo/sekundoj/eroj; por ĉi tiu ID la modeloj, efektivaj prezoj, pagpostuloj, kvotoj, regionoj kaj komercaj kondiĉoj nekontrolitaj. Distingu Terra 1.3.2 kaj observitan 1.3.3. Provizanto laŭvorte montriĝas features and labels.",
+          "conditions": "Necesas konektita fal-konto; interfaco dependas de gastiganto. Ĝeneralaj modelprezoj varias laŭ modelo/sekundoj/eroj; por ĉi tiu ID la modeloj, efektivaj prezoj, pagpostuloj, kvotoj, regionoj kaj komercaj kondiĉoj nekontrolitaj. Distingu Terra 1.3.2 kaj observitan 1.3.3. Provizanto laŭvorte montriĝas features and labels. Nekontrolite, ĉu reuzo de rolulaj/stilaj referencoj konstante konservas saman aspekton inter rezultoj.",
           "data": "Ĝenerala privateca politiko mencias kolekton de promptoj/dosieroj/bildoj/sono/video; personaj informoj dum aktiva konto, forigo ene de 30 tagoj post fermo aŭ post 2 jaroj senaktive, aliaj datumoj laŭ neceso, kaj identigila kundivido kun reklamaj partneroj. Entreprena prilaborado malsamas. Reteno de tutaj konservitaj/generitaj medioj, eksteraj modelenigoj kaj publikigaliro nekontrolitaj.",
           "aliases": "bildgenerado videogenerado sonmaterialoj 3D-materialoj rolulreferenco stilreuzo konservitaj medioj bilda antaŭrigardo produkta video ludmaterialoj"
         },
         "fr": {
           "description": "Décrit génération/édition d'images, vidéos, audio et éléments 3D, consultation de médias et collections, réemploi de références de personnage/style, ajustement dans le chat et aperçus. Compétences : promotion produit, vidéo, ressources de jeu, régénération 3D, workflows, choix de modèles, narration et UGC.",
-          "conditions": "Compte fal connecté requis ; UI selon l'hôte. Tarifs généraux varient par modèle/seconde/unité ; modèles accessibles, prix appliqués, paiement, quotas, régions et conditions commerciales de cet ID non vérifiés. Distinguer Terra 1.3.2 et observation 1.3.3. Fournisseur affiché littéralement features and labels.",
+          "conditions": "Compte fal connecté requis ; UI selon l'hôte. Tarifs généraux varient par modèle/seconde/unité ; modèles accessibles, prix appliqués, paiement, quotas, régions et conditions commerciales de cet ID non vérifiés. Distinguer Terra 1.3.2 et observation 1.3.3. Fournisseur affiché littéralement features and labels. Il n'a pas été vérifié que le réemploi de références de personnage ou de style maintienne toujours la même apparence entre les résultats.",
           "data": "Politique générale : collecte prompts/fichiers/images/audio/vidéo ; données personnelles durant compte actif, suppression sous 30 jours de fermeture ou après 2 ans d'inactivité, autres données selon nécessité, partage d'identifiants avec partenaires publicitaires. Traitement entreprise distinct. Conservation de tous médias sauvegardés/générés, entrées de modèles externes et accès de publication non vérifiés.",
           "aliases": "génération image génération vidéo ressources audio éléments 3D référence personnage réutiliser style médias sauvegardés aperçu vidéo produit ressources jeu"
         },
         "es": {
           "description": "Describe generar y editar imágenes, vídeo, audio y recursos 3D, consultar medios guardados y colecciones, reutilizar referencias de personajes/estilo, ajustar en chat y previsualizar. Habilidades listan promoción de productos, vídeos, recursos de juegos, regeneración 3D, flujos, selección de modelos, narración y UGC.",
-          "conditions": "Requiere cuenta fal conectada; UI depende del anfitrión. Precios generales varían por modelo/segundos/unidades; modelos accesibles, precios aplicados, pago, cuotas, regiones y condiciones comerciales de este ID sin verificar. Distinguir Terra 1.3.2 y observado 1.3.3. Proveedor figura literalmente features and labels.",
+          "conditions": "Requiere cuenta fal conectada; UI depende del anfitrión. Precios generales varían por modelo/segundos/unidades; modelos accesibles, precios aplicados, pago, cuotas, regiones y condiciones comerciales de este ID sin verificar. Distinguir Terra 1.3.2 y observado 1.3.3. Proveedor figura literalmente features and labels. No se ha verificado que reutilizar referencias de personaje o estilo preserve siempre la misma apariencia entre resultados.",
           "data": "Política general: recoge prompts/archivos/imágenes/audio/vídeo; información personal mientras cuenta activa, borrado en 30 días tras cierre o tras 2 años de inactividad, otros datos según necesidad, comparte identificadores con socios publicitarios. Procesamiento empresarial distinto. Retención de medios guardados/generados, entradas de modelos externos y acceso de publicación sin verificar.",
           "aliases": "generar imágenes generar vídeo recursos audio recursos 3D referencia personaje reutilizar estilo medios guardados vista previa vídeo producto recursos juegos"
         },
         "de": {
           "description": "Beschreibt Erzeugen/Bearbeiten von Bildern, Videos, Audio und 3D-Material, gespeicherte Medien/Sammlungen ansehen, Figuren-/Stilreferenzen wiederverwenden, im Chat verfeinern und Vorschauen. Skills nennen Produktwerbung, Video, Spiel-Assets, 3D-Neuerzeugung, Workflows, Modellwahl, Storytelling und UGC.",
-          "conditions": "Verbundenes fal-Konto nötig; UI hostabhängig. Allgemeine Modellpreise variieren nach Modell/Sekunden/Einheiten; verfügbare Modelle, konkrete Preise, Zahlung, Limits, Regionen und kommerzielle Bedingungen dieser ID ungeprüft. Terra 1.3.2 von beobachteter 1.3.3 unterscheiden. Anbieter wörtlich features and labels angezeigt.",
+          "conditions": "Verbundenes fal-Konto nötig; UI hostabhängig. Allgemeine Modellpreise variieren nach Modell/Sekunden/Einheiten; verfügbare Modelle, konkrete Preise, Zahlung, Limits, Regionen und kommerzielle Bedingungen dieser ID ungeprüft. Terra 1.3.2 von beobachteter 1.3.3 unterscheiden. Anbieter wörtlich features and labels angezeigt. Ob die Wiederverwendung von Figuren-/Stilreferenzen über Ergebnisse hinweg stets dasselbe Aussehen erhält, ist ungeprüft.",
           "data": "Allgemeine Datenschutzrichtlinie nennt Prompts/Dateien/Bilder/Audio/Video, persönliche Daten bei aktivem Konto, Löschung binnen 30 Tagen nach Schließung oder nach 2 Jahren Inaktivität, andere Daten solange nötig und Kennungsweitergabe an Werbepartner. Unternehmensverarbeitung separat. Speicherfrist aller Medien/Erzeugnisse, externe Modelleingaben und Veröffentlichungsrechte ungeprüft.",
           "aliases": "Bilderzeugung Videoerzeugung Audio-Assets 3D-Assets Figurenreferenz Stil wiederverwenden gespeicherte Medien Vorschau Produktvideo Spiel-Assets"
         },
         "pt": {
           "description": "Descreve geração/edição de imagens, vídeos, áudio e recursos 3D, ver meios guardados e coleções, reutilizar referências de personagem/estilo, ajustar em conversa e pré-visualizar. Competências listam promoção de produtos, vídeo, recursos de jogos, regeneração 3D, fluxos, seleção de modelos, narrativa e UGC.",
-          "conditions": "Requer conta fal ligada; UI depende do anfitrião. Preços gerais variam por modelo/segundos/unidades; modelos disponíveis, preço aplicado, pagamento, quotas, regiões e condições comerciais deste ID não verificados. Distinguir Terra 1.3.2 da observada 1.3.3. Fornecedor exibido literalmente features and labels.",
+          "conditions": "Requer conta fal ligada; UI depende do anfitrião. Preços gerais variam por modelo/segundos/unidades; modelos disponíveis, preço aplicado, pagamento, quotas, regiões e condições comerciais deste ID não verificados. Distinguir Terra 1.3.2 da observada 1.3.3. Fornecedor exibido literalmente features and labels. Não foi verificado se reutilizar referências de personagem ou estilo mantém sempre a mesma aparência entre resultados.",
           "data": "Política geral: recolhe prompts/ficheiros/imagens/áudio/vídeo; dados pessoais enquanto conta ativa, eliminação em 30 dias após fecho ou após 2 anos de inatividade, outros conforme necessidade, partilha identificadores com parceiros publicitários. Tratamento empresarial distinto. Retenção de meios guardados/gerados, entradas em modelos externos e acesso de publicação não verificados.",
           "aliases": "gerar imagens gerar vídeos recursos áudio recursos 3D referência personagem reutilizar estilo meios guardados pré-visualização vídeo produto recursos jogos"
         },
         "zh": {
           "description": "说明生成与编辑图像、视频、音频和3D素材，查看已保存媒体及集合，复用角色/画风/参考素材，在对话中调整并预览图像视频。技能列出产品推广、视频、游戏素材、3D重新生成、工作流、模型选择、故事及 UGC。",
-          "conditions": "需连接 fal 账户，界面取决于宿主。通用模型价格按模型、秒数或数量等变化；此 ID 可用模型、实际单价、支付要求、额度、地区及商业使用条件未核实。区分 Terra 1.3.2 和观察到的1.3.3。提供方原样显示 features and labels。",
+          "conditions": "需连接 fal 账户，界面取决于宿主。通用模型价格按模型、秒数或数量等变化；此 ID 可用模型、实际单价、支付要求、额度、地区及商业使用条件未核实。区分 Terra 1.3.2 和观察到的1.3.3。提供方原样显示 features and labels。复用角色或风格参考能否始终在不同输出中保持同样外观尚未核实。",
           "data": "通用隐私政策说明收集提示、文件、图像、音频、视频；个人信息保留于账户有效期间，关闭后30天内或不活跃2年后删除，其他为必要期限，可能与广告伙伴共享标识符。企业合同处理不同。所有保存/生成媒体保留期限、向外部模型输入及发布范围未核实。",
           "aliases": "图像生成 视频生成 音频素材 3D素材 角色参考 画风复用 已保存媒体 图片预览 产品视频 游戏素材"
         },
         "ko": {
           "description": "이미지·영상·음성·3D 소재 생성·편집, 저장 미디어·컬렉션 열람, 캐릭터·스타일·참조 소재 재사용, 대화 중 수정과 이미지·영상 미리보기를 설명한다. 상품 홍보, 영상, 게임 소재, 3D 재생성, 워크플로, 모델 선택, 이야기, UGC 스킬도 열거한다.",
-          "conditions": "fal 계정 연결 필요, UI는 호스트에 의존한다. 일반 모델 가격은 모델·초·개수별로 다르며 이 ID의 제공 모델·적용 가격·결제 조건·한도·지역·상업 이용 조건 미확인. Terra 1.3.2와 관찰 1.3.3 구분. 제공사 표시 문자열은 features and labels 그대로다.",
+          "conditions": "fal 계정 연결 필요, UI는 호스트에 의존한다. 일반 모델 가격은 모델·초·개수별로 다르며 이 ID의 제공 모델·적용 가격·결제 조건·한도·지역·상업 이용 조건 미확인. Terra 1.3.2와 관찰 1.3.3 구분. 제공사 표시 문자열은 features and labels 그대로다. 캐릭터·스타일 참조 재사용이 결과물마다 항상 같은 외형을 유지하는지는 미검증이다.",
           "data": "일반 개인정보 정책은 프롬프트·파일·이미지·음성·영상 입력 수집; 계정 활성 중 개인정보 보존, 폐쇄 후30일 이내 또는 2년 미사용 후 삭제, 기타는 필요 기간, 광고 파트너 식별자 등 공유를 설명한다. 기업 계약 처리 별개. 저장·생성 미디어 전체 보존 기한, 외부 모델 입력, 공개 범위 미확인.",
           "aliases": "이미지 생성 영상 생성 음성 소재 3D 소재 캐릭터 참조 스타일 재사용 저장 미디어 미리보기 상품 영상 게임 소재"
         }
@@ -2219,55 +2219,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "FigJamでチームのアイデアを出し、Specで実装方針を文書化、Slidesで計画を共有。Figma Designのファイルを共同キャンバスで開き、選択部品を会話の文脈として手動・チャットの双方から改訂する。別技能にはデザイン生成、プロトタイプ、図、コード連携、モーション、3D等がある。",
-          "conditions": "接続が必要。ファイルアクセスはFigma側設定で管理し、リンク共有だけで設定変更しない。技能欄すべてが同権限で使えるとは未確認。FigmaのAI操作はクレジットを消費するとの案内、席料金・AI枠・ファイル権限・地域・ワークスペース可否未確認。25.0.0→28.0.0を区別。",
+          "conditions": "接続が必要。ファイルアクセスはFigma側設定で管理し、リンク共有だけで設定変更しない。技能欄すべてが同権限で使えるとは未確認。通常のChatGPT操作とFigma側のAI機能は区別され、FigmaのAI操作はクレジットを消費するとの案内、席料金・AI枠・ファイル権限・地域・ワークスペース可否未確認。25.0.0→28.0.0を区別。",
           "data": "選択部品・共同キャンバスを文脈へ渡し得る。一般プライバシーはAI機能とコンテンツ学習設定を別に説明し、該当AIサービス委託先の独自モデル訓練を契約で禁止するとする。適用範囲に注意。連携固有の保持・追加共有未確認。",
           "aliases": "FigJam 共同デザイン アイデア出し 実装仕様書 Figma Slides デザインキャンバス 要素選択 デザイン修正"
         },
         "en": {
           "description": "Uses FigJam for team brainstorming, records implementation choices in Spec, shares plans in Slides and opens Figma Design files on a shared canvas, selecting elements for chat context and revising manually or via chat. Separate listed skills include design generation, prototyping, diagrams, code integration, motion and 3D.",
-          "conditions": "Requires connection. File access is managed in Figma; sharing a link does not change access settings. Not all listed skills verified under the same permissions. Figma AI actions are described as consuming credits; seat pricing, AI allowance, file permissions, regions and workspace availability unverified. Distinguish 25.0.0 from 28.0.0.",
+          "conditions": "Requires connection. File access is managed in Figma; sharing a link does not change access settings. Not all listed skills verified under the same permissions. Ordinary ChatGPT operations differ from Figma AI features; Figma AI actions are described as consuming credits; seat pricing, AI allowance, file permissions, regions and workspace availability unverified. Distinguish 25.0.0 from 28.0.0.",
           "data": "Selected elements and shared canvas may be passed as context. General privacy guidance distinguishes AI features from content-training settings and describes contractual prohibitions on covered AI providers training their own models on inputs/outputs. Scope matters. Integration retention and further sharing unverified.",
           "aliases": "FigJam collaborative design brainstorming implementation spec Figma Slides design canvas select elements design revisions"
         },
         "eo": {
           "description": "Uzas FigJam por teama ideado, Spec por dokumenti realigajn decidojn, Slides por dividi planojn, kaj Figma Design-dosierojn en komuna kanvaso; elektas erojn por babilkunteksto kaj revizias mane aŭ babilante. Apartaj kapabloj mencias dezajngeneradon, prototipojn, diagramojn, kodintegriĝon, movbildon kaj 3D.",
-          "conditions": "Necesas konekto. Dosieraliro estas administrata en Figma; kundividi ligilon ne ŝanĝas aliragordojn. Ne ĉiuj listigitaj kapabloj kontrolitaj kun samaj rajtoj. Figma-AI-agoj konsumas kreditojn laŭ gvidilo; sidlokprezo, AI-kvoto, dosierrajtoj, regionoj kaj laborspaca havebleco nekontrolitaj. Distingu 25.0.0 kaj 28.0.0.",
+          "conditions": "Necesas konekto. Dosieraliro estas administrata en Figma; kundividi ligilon ne ŝanĝas aliragordojn. Ne ĉiuj listigitaj kapabloj kontrolitaj kun samaj rajtoj. Ordinaraj ChatGPT-agoj diferencas de la AI-funkcioj de Figma; Figma-AI-agoj konsumas kreditojn laŭ gvidilo; sidlokprezo, AI-kvoto, dosierrajtoj, regionoj kaj laborspaca havebleco nekontrolitaj. Distingu 25.0.0 kaj 28.0.0.",
           "data": "Elektitaj eroj kaj komuna kanvaso povas servi kiel kunteksto. Ĝenerala privateca gvidilo apartigas AI-funkciojn kaj enhavtrejnajn agordojn kaj priskribas kontraktan malpermeson de alcelitaj AI-provizantoj trejni proprajn modelojn per enigoj/eligoj. Aplikeblo gravas. Aparta reteno kaj plua kundivido nekontrolitaj.",
           "aliases": "FigJam komuna dezajno ideoj realiga specifo Figma Slides kanvaso elekti erojn dezajnrevizio"
         },
         "fr": {
           "description": "FigJam pour brainstorming en équipe, Spec pour documenter les décisions d'implémentation, Slides pour partager des plans, fichiers Figma Design sur canevas commun ; sélection d'éléments comme contexte et révision manuelle ou par chat. Compétences distinctes listées : génération, prototypes, diagrammes, intégration code, motion et 3D.",
-          "conditions": "Connexion nécessaire. Accès gérés dans Figma ; partager un lien ne modifie pas les droits. Toutes les compétences sous les mêmes permissions non vérifiées. Actions IA Figma consomment des crédits selon guide ; prix des sièges, quotas IA, droits, régions et accès espace non vérifiés. Distinguer 25.0.0 et 28.0.0.",
+          "conditions": "Connexion nécessaire. Accès gérés dans Figma ; partager un lien ne modifie pas les droits. Toutes les compétences sous les mêmes permissions non vérifiées. Les opérations ChatGPT ordinaires sont distinctes des fonctions IA Figma ; les actions IA Figma consomment des crédits selon guide ; prix des sièges, quotas IA, droits, régions et accès espace non vérifiés. Distinguer 25.0.0 et 28.0.0.",
           "data": "Éléments sélectionnés et canevas peuvent servir de contexte. Politique générale distingue fonctions IA et réglages d'entraînement ; décrit l'interdiction contractuelle pour les prestataires IA concernés d'entraîner leurs propres modèles sur entrées/sorties. Périmètre à distinguer. Conservation de l'intégration et partage ultérieur non vérifiés.",
           "aliases": "FigJam conception collaborative brainstorming spécification Figma Slides canevas sélection éléments révision design"
         },
         "es": {
           "description": "FigJam para lluvia de ideas en equipo, Spec para documentar decisiones de implementación, Slides para compartir planes, archivos Figma Design en lienzo compartido; selecciona elementos para contexto y modifica manualmente o por chat. Habilidades aparte listan generación, prototipos, diagramas, integración de código, animación y 3D.",
-          "conditions": "Requiere conexión. Acceso gestionado en Figma; compartir enlace no cambia permisos. No todas las habilidades verificadas con iguales derechos. Operaciones IA Figma consumen créditos según guía; precio por plaza, cuota IA, permisos, región y disponibilidad del espacio sin verificar. Distinguir 25.0.0 y 28.0.0.",
+          "conditions": "Requiere conexión. Acceso gestionado en Figma; compartir enlace no cambia permisos. No todas las habilidades verificadas con iguales derechos. Las operaciones habituales de ChatGPT se distinguen de las funciones IA de Figma; las operaciones IA Figma consumen créditos según guía; precio por plaza, cuota IA, permisos, región y disponibilidad del espacio sin verificar. Distinguir 25.0.0 y 28.0.0.",
           "data": "Elementos seleccionados y lienzo pueden pasar como contexto. Política general distingue funciones IA de ajustes de entrenamiento y describe prohibición contractual a proveedores IA cubiertos de entrenar modelos propios con entradas/salidas. Distinguir alcance. Retención y cesión adicional no verificadas.",
           "aliases": "FigJam diseño colaborativo ideas especificaciones Figma Slides lienzo seleccionar elementos revisar diseño"
         },
         "de": {
           "description": "FigJam für Team-Ideen, Spec für Umsetzungsentscheidungen, Slides für Pläne, Figma-Design-Dateien auf gemeinsamer Arbeitsfläche; Elemente als Chat-Kontext wählen und manuell oder per Chat ändern. Separate Skills nennen Designgenerierung, Prototypen, Diagramme, Codeintegration, Motion und 3D.",
-          "conditions": "Verbindung nötig. Dateizugriff in Figma verwaltet; Linkfreigabe ändert Zugriffseinstellungen nicht. Nicht alle Skills mit denselben Rechten geprüft. Figma-KI-Aktionen verbrauchen laut Leitfaden Credits; Sitzpreis, KI-Limits, Dateirechte, Regionen und Workspace-Verfügbarkeit ungeprüft. 25.0.0 und 28.0.0 unterscheiden.",
+          "conditions": "Verbindung nötig. Dateizugriff in Figma verwaltet; Linkfreigabe ändert Zugriffseinstellungen nicht. Nicht alle Skills mit denselben Rechten geprüft. Normale ChatGPT-Aktionen sind von Figma-KI-Funktionen zu unterscheiden; Figma-KI-Aktionen verbrauchen laut Leitfaden Credits; Sitzpreis, KI-Limits, Dateirechte, Regionen und Workspace-Verfügbarkeit ungeprüft. 25.0.0 und 28.0.0 unterscheiden.",
           "data": "Gewählte Elemente und Arbeitsfläche können als Kontext dienen. Allgemeine Datenschutzinformation trennt KI-Funktionen von Trainingseinstellungen und nennt vertragliches Verbot des Trainings eigener Modelle durch erfasste KI-Dienstleister mit Ein-/Ausgaben. Anwendungsbereich beachten. Speicherung und weitere Weitergabe ungeprüft.",
           "aliases": "FigJam kollaboratives Design Ideen Umsetzungsspezifikation Figma Slides Arbeitsfläche Elemente wählen Design ändern"
         },
         "pt": {
           "description": "FigJam para ideias em equipa, Spec para documentar decisões de implementação, Slides para partilhar planos, ficheiros Figma Design em tela partilhada; seleciona elementos como contexto e revê manualmente ou por chat. Competências separadas listam geração, protótipos, diagramas, integração de código, motion e 3D.",
-          "conditions": "Requer ligação. Acesso gerido no Figma; partilhar ligação não altera permissões. Nem todas as competências verificadas com os mesmos direitos. Operações IA Figma consomem créditos segundo guia; preço por lugar, quota IA, permissões, regiões e disponibilidade do espaço não verificados. Distinguir 25.0.0 e 28.0.0.",
+          "conditions": "Requer ligação. Acesso gerido no Figma; partilhar ligação não altera permissões. Nem todas as competências verificadas com os mesmos direitos. As operações habituais do ChatGPT distinguem-se das funções IA do Figma; as operações IA Figma consomem créditos segundo guia; preço por lugar, quota IA, permissões, regiões e disponibilidade do espaço não verificados. Distinguir 25.0.0 e 28.0.0.",
           "data": "Elementos selecionados e tela podem servir de contexto. Política geral distingue funções IA de definições de treino e descreve proibição contratual de prestadores IA abrangidos treinarem modelos próprios com entradas/saídas. Âmbito importa. Retenção e partilha posterior não verificadas.",
           "aliases": "FigJam design colaborativo ideias especificação Figma Slides tela selecionar elementos revisão design"
         },
         "zh": {
           "description": "用 FigJam 团队构思，Spec 记录实现决策，Slides 分享计划，在共享画布打开 Figma Design 文件，选择元素作为对话上下文并手工或对话修改。其他技能列有设计生成、原型、图示、代码连接、动效、3D等。",
-          "conditions": "需连接。文件权限由 Figma 设置管理，分享链接不会自动修改权限。未核实所有列出技能可用同样权限执行。指南称 Figma AI 操作消耗额度；席位费、AI额度、文件权限、地区及工作区可用性未核实。区分25.0.0与28.0.0。",
+          "conditions": "需连接。文件权限由 Figma 设置管理，分享链接不会自动修改权限。未核实所有列出技能可用同样权限执行。常规 ChatGPT 操作与 Figma 侧 AI 功能有别；指南称 Figma AI 操作消耗额度；席位费、AI额度、文件权限、地区及工作区可用性未核实。区分25.0.0与28.0.0。",
           "data": "选中元素和共同画布可能作为上下文传递。通用隐私说明区分 AI 功能和内容训练设置，并说明合同禁止适用范围内的 AI 服务供应商用输入输出训练自身模型。需注意适用范围。此连接保留和进一步共享未核实。",
           "aliases": "FigJam 协同设计 头脑风暴 实现规范 Figma Slides 设计画布 选择元素 设计修改"
         },
         "ko": {
           "description": "FigJam 팀 아이디어 회의, Spec 구현 방향 문서화, Slides 계획 공유, 공동 캔버스에서 Figma Design 파일 열기, 요소 선택을 대화 맥락으로 전달해 수동·대화 편집을 설명한다. 별도 스킬에 디자인 생성, 프로토타입, 도표, 코드 연동, 모션·3D 등이 표시된다.",
-          "conditions": "연결 필요. 파일 접근은 Figma 설정에서 관리하며 링크 공유가 접근 설정을 자동 변경하지 않는다. 모든 스킬을 동일 권한으로 사용 가능한지 미확인. Figma AI 작업은 크레딧 소모 안내; 좌석 가격·AI 한도·파일 권한·지역·작업 공간 제공 여부 미확인. 25.0.0과28.0.0 구분.",
+          "conditions": "연결 필요. 파일 접근은 Figma 설정에서 관리하며 링크 공유가 접근 설정을 자동 변경하지 않는다. 모든 스킬을 동일 권한으로 사용 가능한지 미확인. 일반 ChatGPT 작업과 Figma 측 AI 기능은 구분되며, Figma AI 작업은 크레딧 소모 안내; 좌석 가격·AI 한도·파일 권한·지역·작업 공간 제공 여부 미확인. 25.0.0과28.0.0 구분.",
           "data": "선택 요소와 공동 캔버스가 문맥으로 전달될 수 있다. 일반 개인정보 안내는 AI 기능과 콘텐츠 학습 설정을 구분하고 대상 AI 서비스 위탁사의 자체 모델 학습을 계약으로 금지한다고 설명한다. 적용 범위 주의. 개별 보존·추가 공유 미확인.",
           "aliases": "FigJam 공동 디자인 아이디어 회의 구현 명세 Figma Slides 디자인 캔버스 요소 선택 디자인 수정"
         }
@@ -2366,55 +2366,55 @@ globalThis.atlasResearchV1 = {
           "description": "Web検索、ページ・文書の内容抽出、構造化データ提供元の探索、開発資料・論文調査、ブラウザ操作、複数ページ収集、調査ジョブ、サイト差分監視、クレジット使用量確認を案内。",
           "conditions": "検索、単一抽出、広い収集、提供元照会、監視設定は別。対象サイトのアクセス条件・取得権限・規約が適用。一般APIは検索・抽出のクレジット単位や追加消費が処理別。掲載固有無料枠、課金条件、監視運用、取得対象/容量・地域未確認。名簿ResearchとカードProductivityを分けて保持。",
           "data": "URL、検索語、ページ・文書内容を処理し得る。一般APIのゼロ保持は処理・上流提供元により異なり、全ての掲載操作に適用とはみなさない。認証コンテンツ範囲、送信・保持・第三者共有未確認。",
-          "aliases": "Web検索 ページ抽出 文書抽出 構造化データ探索 開発資料 論文調査 複数ページ収集 サイト差分監視"
+          "aliases": "Web検索 ページ抽出 文書抽出 構造化データ探索 開発資料 論文調査 複数ページ収集 サイト差分監視 利用クレジット確認"
         },
         "en": {
           "description": "Describes web search, extracting page/document content, finding structured-data providers, developer-documentation and paper research, browser actions, multipage collection, research jobs, site-change monitoring and checking credit usage.",
           "conditions": "Search, single extraction, broad collection, provider query and monitor setup differ. Target site access conditions, permissions and terms apply. General API credit units and extra consumption vary by search/extraction. Listing free allowance, charges, monitoring operation, target/capacity and regions unverified. Roster Research versus card Productivity kept distinct.",
           "data": "May process URLs, search terms, page/document text. General API zero-retention conditions vary by operation and upstream provider; not assumed for every listing action. Authentication content scope, transfers, retention and third-party sharing unverified.",
-          "aliases": "web search page extraction document extraction structured data discovery developer docs paper research multipage collection site change monitoring"
+          "aliases": "web search page extraction document extraction structured data discovery developer docs paper research multipage collection site change monitoring check credit usage"
         },
         "eo": {
-          "description": "Priskribas retserĉon, ekstraktadon de paĝoj/dokumentoj, trovoprovizantojn de strukturitaj datumoj, esploron de programdokumentoj kaj artikoloj, retumilagojn, plurpaĝan kolektadon, esplortaskojn, retpaĝŝanĝan monitoradon kaj kredituzokontrolon.",
+          "description": "Priskribas retserĉon, ekstraktadon de paĝoj/dokumentoj, trovadon de provizantoj de strukturitaj datumoj, esploron de programdokumentoj kaj artikoloj, retumilagojn, plurpaĝan kolektadon, esplortaskojn, retpaĝŝanĝan monitoradon kaj kredituzokontrolon.",
           "conditions": "Serĉo, unuopa ekstrakto, vasta kolekto, provizanta konsulto kaj monitora agordo malsamas. Alirkondiĉoj, rajtoj kaj regularo de celretejo validas. Ĝeneralaj API-kreditunuoj kaj plia konsumo varias laŭ operacio. Senpaga kvoto, fakturado, monitora funkciado, celamplekso/kapacito kaj regionoj nekontrolitaj. Nomara Research aparta de karta Productivity.",
           "data": "Povas prilabori URL-ojn, serĉvortojn kaj paĝan/dokumentan enhavon. Ĝeneralaj API-kondiĉoj de nula reteno varias laŭ operacio kaj provizanto; ne supozu por ĉiuj listigaj agoj. Aŭtentigita enhavamplekso, transigo, konservado kaj tria kundivido nekontrolitaj.",
-          "aliases": "retserĉo paĝa ekstrakto dokumenta ekstrakto strukturitaj datumoj programdokumentaro esplori artikolojn plurpaĝa kolekto monitori retejoŝanĝojn"
+          "aliases": "retserĉo paĝa ekstrakto dokumenta ekstrakto strukturitaj datumoj programdokumentaro esplori artikolojn plurpaĝa kolekto monitori retejoŝanĝojn kontroli kredituzon"
         },
         "fr": {
           "description": "Décrit recherche Web, extraction de pages/documents, découverte de fournisseurs de données structurées, recherche de documentation et articles scientifiques, opérations navigateur, collecte multipage, tâches de recherche, surveillance de changements et suivi de crédits.",
           "conditions": "Recherche, extraction unitaire, collecte étendue, requête fournisseur et configuration de surveillance distinctes. Conditions d'accès, droits et termes du site cible applicables. Unités et consommation API générales varient selon traitement. Quota gratuit, facturation, fonctionnement de surveillance, capacité/périmètre et régions de la fiche non vérifiés. Research du catalogue distinct de Productivity de la fiche.",
           "data": "Peut traiter URL, requêtes et contenus de pages/documents. Conditions générales API de non-conservation varient selon opération et fournisseur amont ; non supposées pour tous les usages. Accès authentifié, transferts, conservation et partage tiers non vérifiés.",
-          "aliases": "recherche web extraction pages extraction documents données structurées documentation technique recherche articles collecte multipage surveillance changements site"
+          "aliases": "recherche web extraction pages extraction documents données structurées documentation technique recherche articles collecte multipage surveillance changements site vérifier consommation crédits"
         },
         "es": {
           "description": "Describe búsqueda web, extracción de páginas/documentos, descubrir proveedores de datos estructurados, investigación técnica y de artículos, acciones de navegador, colección multipágina, trabajos de investigación, vigilancia de cambios y consulta de créditos.",
           "conditions": "Búsqueda, extracción unitaria, recolección amplia, consulta a proveedor y configurar vigilancia distintos. Aplican condiciones, permisos y términos del sitio objetivo. Unidades y consumo extra API generales varían según procesamiento. Cuota gratis, facturación, vigilancia, alcance/capacidad y regiones de ficha sin verificar. Research del catálogo separado de Productivity de la ficha.",
           "data": "Puede procesar URL, consultas y contenido de páginas/documentos. Retención cero de API general depende de proceso y proveedor upstream; no asumir todas las acciones. Alcance de contenido autenticado, transferencias, retención y cesión a terceros sin verificar.",
-          "aliases": "búsqueda web extracción páginas documentos datos estructurados documentación técnica investigar artículos recopilar páginas vigilar cambios sitio"
+          "aliases": "búsqueda web extracción páginas documentos datos estructurados documentación técnica investigar artículos recopilar páginas vigilar cambios sitio consultar uso de créditos"
         },
         "de": {
           "description": "Beschreibt Websuche, Seiten-/Dokumentextraktion, Auffinden strukturierter Datenanbieter, Recherche in Entwicklerdokumentation und Fachartikeln, Browseraktionen, Mehrseitensammlung, Recherchjobs, Website-Änderungsüberwachung und Credit-Verbrauchsprüfung.",
           "conditions": "Suche, Einzelextraktion, breite Sammlung, Anbieterabfrage und Überwachungseinrichtung getrennt. Zugangsbedingungen, Rechte und Regeln der Zielsite gelten. Allgemeine API-Crediteinheiten und Zusatzverbrauch je Verarbeitung verschieden. Freikontingent, Abrechnung, Überwachungsbetrieb, Zielumfang/Kapazität und Regionen ungeprüft. Katalog Research getrennt von Karte Productivity.",
           "data": "Kann URLs, Suchbegriffe und Seiten-/Dokumentinhalte verarbeiten. Allgemeine API-Zero-Retention hängt von Vorgang und Upstream-Anbieter ab; nicht für alle Eintragsaktionen annehmen. Authentifizierter Inhalt, Transfer, Speicherung und Drittweitergabe ungeprüft.",
-          "aliases": "Websuche Seitenextraktion Dokumentextraktion strukturierte Daten Entwicklerdokumentation Literaturrecherche mehrere Seiten Website-Änderungen beobachten"
+          "aliases": "Websuche Seitenextraktion Dokumentextraktion strukturierte Daten Entwicklerdokumentation Literaturrecherche mehrere Seiten Website-Änderungen beobachten Credit-Verbrauch prüfen"
         },
         "pt": {
           "description": "Descreve pesquisa Web, extração de páginas/documentos, descoberta de fornecedores de dados estruturados, pesquisa técnica e de artigos, ações de navegador, recolha multipágina, tarefas, vigilância de alterações e consulta de créditos.",
           "conditions": "Pesquisa, extração individual, recolha ampla, consulta a fornecedor e configurar vigilância distintos. Condições, permissões e termos do site-alvo aplicam-se. Unidades e consumo extra API gerais variam por processamento. Quota gratuita, faturação, funcionamento da vigilância, âmbito/capacidade e regiões não verificados. Research do catálogo separado de Productivity da ficha.",
           "data": "Pode processar URLs, termos e conteúdo de páginas/documentos. Retenção zero API geral varia com operação e fornecedor upstream; não assumida em todas as ações. Âmbito autenticado, transferências, retenção e partilha com terceiros não verificados.",
-          "aliases": "pesquisa web extração páginas documentos dados estruturados documentação técnica investigação artigos recolha multipágina vigiar alterações site"
+          "aliases": "pesquisa web extração páginas documentos dados estruturados documentação técnica investigação artigos recolha multipágina vigiar alterações site consultar consumo de créditos"
         },
         "zh": {
           "description": "说明网页搜索、网页及文档内容提取、寻找结构化数据提供方、开发文档和论文调查、浏览器操作、多页采集、调查任务、网站变化监测及查看额度使用。",
           "conditions": "搜索、单页提取、大范围采集、向数据方查询和设置监测不同。需遵守目标网站访问条件、采集权限及条款。通用 API 的搜索、提取额度及额外消耗因处理而异。页面免费额度、收费、监测运行、采集范围/容量与地区未核实。名簿Research与页面Productivity分类分开。",
           "data": "可能处理 URL、搜索词及网页/文档内容。通用 API 零保留条件因操作和上游提供方而异，不假定适用全部页面操作。认证内容获取范围、实际传输、保留与第三方共享未核实。",
-          "aliases": "网页搜索 网页提取 文档提取 结构化数据寻找 开发文档 论文调查 多页采集 网站变化监测"
+          "aliases": "网页搜索 网页提取 文档提取 结构化数据寻找 开发文档 论文调查 多页采集 网站变化监测 查询额度使用"
         },
         "ko": {
           "description": "웹 검색·페이지/문서 내용 추출·구조화 데이터 제공원 탐색·개발 문서와 논문 조사, 브라우저 조작·다중 페이지 수집·조사 작업·사이트 변경 모니터링·크레딧 사용량 조회를 안내한다.",
           "conditions": "검색·단일 추출·광범위 수집·제공원 조회·감시 설정 별개. 대상 사이트 접근 조건·수집 권한·약관 적용. 일반 API 크레딧 단위와 추가 소모는 처리별 차이. 목록 무료 한도·과금·감시 운용·수집 범위/용량·지역 미확인. 명부 Research와 카드 Productivity 분류 구분.",
           "data": "URL·검색어·페이지/문서 내용을 처리할 수 있다. 일반 API 무보존 조건은 처리·상위 제공원에 따라 다르며 목록 모든 작업에 적용된다고 보지 않는다. 인증 콘텐츠 범위·전송·보존·제3자 공유 미확인.",
-          "aliases": "웹 검색 페이지 추출 문서 추출 구조화 데이터 제공원 개발 문서 논문 조사 다중 페이지 수집 사이트 변경 모니터링"
+          "aliases": "웹 검색 페이지 추출 문서 추출 구조화 데이터 제공원 개발 문서 논문 조사 다중 페이지 수집 사이트 변경 모니터링 크레딧 사용량 확인"
         }
       },
       "live_tested": false
@@ -2449,31 +2449,31 @@ globalThis.atlasResearchV1 = {
         "eo": {
           "description": "Codex-karto priskribas eltiri ĉefpunktojn, decidojn, taskojn, sentojn, klientpetojn/problemojn el ekzistantaj kunvenoj, serĉi pasintajn konversaciojn kaj mencias CRM-ĝisdatigojn. La ChatGPT-konektgvidilo listigas propran profilon, tutan transskribon kaj kondiĉan serĉon de pasintaj transskriboj.",
           "conditions": "ChatGPT uzas OAuth sen API-ŝlosilo. Tutorganiza aliro ekster rajtigo kaj rektaj CRM-ĝisdatigoj per ĉi tiu sola konekto nekontrolitaj. Apartaj API/MCP-sonalŝutkondiĉoj kaj font-specifaj kvotoj ne aŭtomate aplikiĝas al serĉo de ekzistantaj transskriboj. Nova registrado, legado kaj ŝanĝo de alia servo malsamas. Prezo, akirkvoto, plano kaj regionoj nekontrolitaj.",
-          "data": "Povas redoni tutajn ekzistantajn transskribojn kaj personajn informojn. Provizanto distingas netrejnajn kontraktojn kun propraj AI-subkontraktantoj de datumoj al tria MCP, sen garantii forigon, retenon aŭ netrejnadon tie. Kondiĉoj de ricevanto validas; registrado-konsento kaj kundividamplekso nekontrolitaj.",
+          "data": "Povas redoni tutajn ekzistantajn transskribojn kaj personajn informojn. Provizanto distingas netrejnajn kontraktojn kun propraj AI-subkontraktantoj de datumoj al tria MCP, sen garantii forigon, konservodaŭron aŭ netrejnadon tie. Kondiĉoj de ricevanto validas; registrado-konsento kaj kundividamplekso nekontrolitaj.",
           "aliases": "serĉi pasintajn kunvenojn akiri transskribon kunvenresumo decidoj agadlisto klientpetoj sentanalizo"
         },
         "fr": {
           "description": "Carte Codex : extrait points clés, décisions, actions, sentiment, demandes/problèmes clients de réunions existantes, recherche de conversations passées, mention de mise à jour CRM. Guide ChatGPT liste profil, récupération de transcription intégrale, recherche historique conditionnelle.",
           "conditions": "OAuth ChatGPT sans clé API. Accès global au-delà des droits et mise à jour CRM directe par cette seule connexion non vérifiés. Conditions d'envoi audio d'une autre API/MCP et quotas selon source ne s'appliquent pas automatiquement à la recherche d'anciennes transcriptions. Nouvel enregistrement, lecture et mise à jour d'un autre service distincts. Prix, quotas de récupération, forfait et régions non vérifiés.",
-          "data": "Peut renvoyer transcriptions intégrales et données personnelles. Contrats sans entraînement de ses sous-traitants IA distincts des données transférées par MCP tiers, dont suppression, conservation et non-entraînement non garantis. Conditions du destinataire applicables ; consentement à enregistrer et périmètre de partage non vérifiés.",
+          "data": "Peut renvoyer transcriptions intégrales et données personnelles. Contrats sans entraînement de ses sous-traitants IA distincts des données transférées par MCP tiers, dont suppression, durée de conservation et non-entraînement non garantis. Conditions du destinataire applicables ; consentement à enregistrer et périmètre de partage non vérifiés.",
           "aliases": "rechercher réunions passées récupérer transcription résumé réunion décisions actions demandes clients sentiment"
         },
         "es": {
           "description": "Ficha Codex: extrae puntos clave, decisiones, tareas, sentimiento, peticiones y problemas de clientes de reuniones existentes, busca conversaciones pasadas y menciona actualizar CRM. Guía ChatGPT lista perfil propio, recuperar transcripciones completas y búsqueda histórica condicional.",
           "conditions": "OAuth ChatGPT sin clave API. Acceso organizativo más allá de derechos y actualización CRM directa mediante esta sola conexión sin verificar. Condiciones de carga de audio de otra API/MCP y cuotas por fuente no se aplican automáticamente a búsqueda de transcripciones existentes. Grabar, leer y actualizar otro servicio son distintos. Precio, cuotas de obtención, plan y regiones sin verificar.",
-          "data": "Puede devolver transcripciones completas e información personal. Proveedor distingue contratos sin entrenamiento de sus subcontratistas IA de datos enviados a MCP de terceros, sin garantizar borrado, retención ni no entrenamiento. Aplican condiciones de destino; consentimiento y alcance de intercambio sin verificar.",
+          "data": "Puede devolver transcripciones completas e información personal. Proveedor distingue contratos sin entrenamiento de sus subcontratistas IA de datos enviados a MCP de terceros, sin garantizar borrado, plazo de retención ni ausencia de entrenamiento. Aplican condiciones de destino; consentimiento y alcance de intercambio sin verificar.",
           "aliases": "buscar reuniones pasadas obtener transcripción resumen de reunión decisiones tareas peticiones clientes sentimiento"
         },
         "de": {
           "description": "Codex-Karte: Kernaussagen, Entscheidungen, Aufgaben, Stimmung, Kundenwünsche und Probleme aus vorhandenen Meetings, frühere Gespräche suchen; CRM-Updates erwähnt. ChatGPT-Leitfaden nennt eigenes Profil, vollständiges Transkript und bedingte frühere Transkriptsuche.",
           "conditions": "ChatGPT OAuth ohne API-Schlüssel. Organisationsweiter Zugriff außerhalb Freigaben und direkte CRM-Updates allein durch diese Verbindung ungeprüft. Audio-Upload anderer API/MCP und quellabhängige Quoten nicht automatisch für Transkriptsuche gültig. Neu aufnehmen, Vorhandenes lesen und anderen Dienst ändern getrennt. Preis, Abruflimits, Tarif und Regionen ungeprüft.",
-          "data": "Kann vollständige Transkripte und persönliche Informationen zurückgeben. Anbieter trennt Nicht-Trainingsverträge eigener KI-Unterauftragnehmer von Daten an Dritt-MCP, für die Löschung, Aufbewahrung und Nicht-Training nicht garantiert sind. Zielbedingungen gelten; Aufnahmezustimmung und Weitergabeumfang ungeprüft.",
+          "data": "Kann vollständige Transkripte und persönliche Informationen zurückgeben. Anbieter trennt Nicht-Trainingsverträge eigener KI-Unterauftragnehmer von Daten an Dritt-MCP, für die Löschung, Aufbewahrungsdauer und Nicht-Training nicht garantiert sind. Zielbedingungen gelten; Aufnahmezustimmung und Weitergabeumfang ungeprüft.",
           "aliases": "frühere Meetings suchen Transkript abrufen Meeting-Zusammenfassung Entscheidungen Aufgaben Kundenwünsche Stimmung"
         },
         "pt": {
           "description": "Ficha Codex: extrair pontos-chave, decisões, ações, sentimento, pedidos e problemas de reuniões existentes, procurar conversas anteriores, menciona atualizar CRM. Guia ChatGPT lista perfil próprio, transcrição completa e pesquisa anterior condicional.",
           "conditions": "OAuth ChatGPT sem chave API. Acesso global além de direitos e atualização direta CRM por esta única ligação não verificados. Condições de envio áudio de outra API/MCP e quotas por fonte não se aplicam automaticamente à pesquisa de transcrições existentes. Gravar novo, ler e alterar outro serviço distintos. Preço, quotas de obtenção, plano e regiões não verificados.",
-          "data": "Pode devolver transcrições integrais e dados pessoais. Fornecedor distingue contratos sem treino com subcontratantes IA próprios de dados enviados via MCP terceiro, sem garantir eliminação, retenção ou não treino. Termos do destino aplicáveis; consentimento de gravação e partilha não verificados.",
+          "data": "Pode devolver transcrições integrais e dados pessoais. Fornecedor distingue contratos sem treino com subcontratantes IA próprios de dados enviados via MCP terceiro, sem garantir eliminação, prazo de retenção ou ausência de treino. Termos do destino aplicáveis; consentimento de gravação e partilha não verificados.",
           "aliases": "pesquisar reuniões anteriores obter transcrição resumo reunião decisões ações pedidos clientes sentimento"
         },
         "zh": {
@@ -2485,7 +2485,7 @@ globalThis.atlasResearchV1 = {
         "ko": {
           "description": "Codex 카드가 기존 회의의 요점·의사 결정·대응 사항·감정 경향·고객 요청과 문제 추출, 과거 대화 검색, CRM 등 업데이트를 언급한다. ChatGPT 제공사 연결 도구는 본인 프로필·전체 전사 취득·조건부 과거 전사 검색을 열거한다.",
           "conditions": "ChatGPT OAuth로 API 키 불필요. 인가 범위를 초과한 전사적 조회나 해당 연결 단독 CRM 업데이트 미확인. 별도 API/MCP 음성 업로드 조건 및 입력원별 한도를 기존 전사 검색에 자동 적용하지 않는다. 신규 녹음·기존 열람·타서비스 업데이트 별개. 가격·검색 취득 한도·계약·지역 미확인.",
-          "data": "기존 전체 전사·개인정보를 반환할 수 있다. 제공사의 자체 AI 위탁사 학습 금지 계약과 제3자 MCP로 전송된 데이터는 별개이며 후자의 삭제·보존·비학습을 보장하지 않는다. 수신 조건 적용, 녹음 동의·공유 범위 미검증.",
+          "data": "기존 전체 전사·개인정보를 반환할 수 있다. 제공사의 자체 AI 위탁사 학습 금지 계약과 제3자 MCP로 전송된 데이터는 별개이며 후자의 삭제·보존 기간·비학습을 보장하지 않는다. 수신 조건 적용, 녹음 동의·공유 범위 미검증.",
           "aliases": "과거 회의 검색 회의 전사 취득 회의 요약 결정 사항 대응 사항 고객 요청 감정 경향"
         }
       },
@@ -2720,55 +2720,55 @@ globalThis.atlasResearchV1 = {
           "description": "日程の要約、空き時間確認、カレンダー一覧、イベント作成・更新・削除を案内。会議準備、数週間の予定分析、次の会議の参加者等をまとめる例もある。",
           "conditions": "Interactive/Write。接続Googleアカウント・組織設定と対象カレンダー権限。空き確認と予定確定、共有カレンダーへの書込、招待送出・通知の有無は別。Google Meet許可は録音・要約へのアクセス保証でない。料金・プラン・枠・地域未確認。",
           "data": "空き枠、イベント詳細、参加者、会議資料は異なる情報。実際の通知・共有は未検証。 Google同期の注意とFAQは、直接同期したデータのパーソナライズ利用、一般化モデル学習の対象外（フィードバック・回答への包含は例外となり得る）を説明。手動貼付は別。会話の削除でその会話のアプリデータを削除できるという案内だが、接続解除、チャット削除、メモリ削除は別操作。実際の取得・保持範囲未検証。",
-          "aliases": "予定要約 空き時間確認 カレンダー一覧 イベント作成 イベント更新 会議準備 予定分析"
+          "aliases": "予定要約 空き時間確認 カレンダー一覧 イベント作成 イベント更新 会議準備 予定分析 イベント削除 予定削除"
         },
         "en": {
           "description": "Describes schedule summaries, availability checks, calendar listing and creating/updating/deleting events. Examples include meeting prep, multiweek schedule analysis and briefings about next meeting participants.",
           "conditions": "Interactive/Write. Connected Google account, organization settings and calendar permissions apply. Availability differs from final scheduling, shared-calendar writing and sending invitations/notifications. Google Meet permission does not guarantee access to recordings or summaries. Pricing, plan, limits and regions unverified.",
           "data": "Free/busy slots, event details, attendees and meeting materials are distinct information. Actual notification and sharing unverified. Google sync notice and FAQ describe personalization using directly synced data and exclusion from generalized model training (feedback or inclusion in responses may be exceptions). Manual pasting is separate. Deleting a conversation can delete app data used in that conversation, but disconnecting, chat deletion and memory deletion are separate. Actual retrieval and retention unverified.",
-          "aliases": "schedule summary availability check calendar list create events update events meeting prep schedule analysis"
+          "aliases": "schedule summary availability check calendar list create events update events meeting prep schedule analysis delete calendar events"
         },
         "eo": {
           "description": "Priskribas horarresumojn, disponebleckontrolon, kalendarliston kaj kreadon/ĝisdatigon/forigon de eventoj. Ekzemploj: kunvenpreparo, plursemana analizo kaj antaŭinformoj pri venonta kunveno/partoprenantoj.",
           "conditions": "Interactive/Write. Konektita Google-konto, organizaj agordoj kaj kalendarrajtoj validas. Disponebleco diferencas de fina rezervado, skribado en komuna kalendaro kaj invitoj/sciigoj. Google Meet-permeso ne garantias aliron al registraĵoj aŭ resumoj. Prezo, plano, limoj kaj regionoj nekontrolitaj.",
           "data": "Libera/okupita tempo, eventdetaloj, partoprenantoj kaj kunvenmaterialoj estas apartaj informoj. Efektivaj sciigoj kaj kundivido nekontrolitaj. La Google-sinkroniga averto kaj FAQ priskribas personigon per rekte sinkronigitaj datumoj kaj ekskludon de ĝenerala modeltrejnado (retrosciigo aŭ inkludo en respondo povas esti esceptoj). Mana algluo apartas. Forigi konversacion povas forigi aplikaĵdatumojn uzitajn en ĝi; malkonekto, forigo de babilo kaj memoro estas apartaj. Efektiva akiro kaj reteno nekontrolitaj.",
-          "aliases": "horarresumo disponebleckontrolo kalendarlisto krei eventojn ĝisdatigi eventojn kunvenpreparo horaranalizo"
+          "aliases": "horarresumo disponebleckontrolo kalendarlisto krei eventojn ĝisdatigi eventojn kunvenpreparo horaranalizo forigi kalendarajn eventojn"
         },
         "fr": {
           "description": "Décrit résumés d'agenda, disponibilités, liste de calendriers, création/modification/suppression d'événements. Exemples : préparation de réunions, analyse sur plusieurs semaines, briefing participants de prochaine réunion.",
           "conditions": "Interactive/Write. Connexion Google, paramètres organisation et droits calendriers applicables. Créneaux disponibles ≠ confirmation, écriture sur agenda partagé ni envoi d'invitations/notifications. Permission Google Meet ne garantit pas accès à enregistrements/résumés. Prix, forfait, limites et régions non vérifiés.",
           "data": "Créneaux libre/occupé, détails, participants et documents de réunion sont distincts. Notification et partage réels non vérifiés. L'avis de synchronisation Google et la FAQ décrivent la personnalisation via données synchronisées directement et leur exclusion de l'entraînement des modèles généraux (avis utilisateur ou inclusion dans les réponses peuvent être des exceptions). Le collage manuel est distinct. Supprimer la conversation peut supprimer ses données d'application, mais déconnecter, supprimer le chat et la mémoire sont distincts. Récupération et conservation effectives non vérifiées.",
-          "aliases": "résumé agenda vérifier disponibilité liste calendriers créer événement modifier événement préparer réunion analyse agenda"
+          "aliases": "résumé agenda vérifier disponibilité liste calendriers créer événement modifier événement préparer réunion analyse agenda supprimer événements calendrier"
         },
         "es": {
           "description": "Describe resumen de agenda, disponibilidad, lista de calendarios y crear/actualizar/eliminar eventos. Ejemplos: preparar reuniones, análisis de varias semanas e información de los participantes de la próxima reunión.",
           "conditions": "Interactive/Write. Aplican cuenta Google, ajustes de organización y permisos del calendario. Disponibilidad distinta de confirmar, escribir calendarios compartidos y enviar invitaciones/notificaciones. Permiso Google Meet no garantiza acceso a grabaciones o resúmenes. Precio, plan, límites y regiones sin verificar.",
           "data": "Franjas libres/ocupadas, detalles del evento, asistentes y materiales de reunión son datos distintos. Notificación e intercambio reales sin verificar. El aviso de sincronización Google y la FAQ describen personalización con datos sincronizados directamente y exclusión del entrenamiento generalizado (comentarios del usuario o inclusión en respuestas pueden ser excepciones). Pegar manualmente es distinto. Eliminar una conversación puede eliminar los datos de aplicación usados allí; desconectar, eliminar chat y memoria son operaciones distintas. Obtención y retención reales sin verificar.",
-          "aliases": "resumir agenda comprobar disponibilidad lista calendarios crear eventos actualizarlos preparar reunión analizar agenda"
+          "aliases": "resumir agenda comprobar disponibilidad lista calendarios crear eventos actualizarlos preparar reunión analizar agenda eliminar eventos calendario"
         },
         "de": {
           "description": "Beschreibt Terminübersichten, Verfügbarkeit, Kalenderliste und Erstellen/Aktualisieren/Löschen von Ereignissen. Beispiele: Meetingvorbereitung, Wochenanalyse, Briefing zu Teilnehmenden des nächsten Termins.",
           "conditions": "Interactive/Write. Verbundenes Google-Konto, Organisationssettings und Kalenderrechte gelten. Verfügbarkeit ist nicht Terminbestätigung, Schreiben in geteilte Kalender oder Einladung/Benachrichtigung senden. Google-Meet-Rechte garantieren keinen Aufnahme-/Zusammenfassungszugriff. Preis, Tarif, Limits und Regionen ungeprüft.",
           "data": "Frei/Belegt-Zeiten, Details, Teilnehmende und Meetingunterlagen sind unterschiedliche Daten. Tatsächliche Benachrichtigung/Freigabe ungeprüft. Google-Synchronisierungshinweis und FAQ beschreiben Personalisierung mit direkt synchronisierten Daten und Ausschluss vom allgemeinen Modelltraining (Feedback oder Aufnahme in Antworten können Ausnahmen sein). Manuelles Einfügen getrennt. Löschen eines Chats kann die darin verwendeten App-Daten löschen; Trennen, Chat- und Speicherlöschung sind getrennte Vorgänge. Tatsächlicher Abruf und Speicherung ungeprüft.",
-          "aliases": "Terminübersicht Verfügbarkeit Kalenderliste Ereignis erstellen aktualisieren Meetingvorbereitung Terminanalyse"
+          "aliases": "Terminübersicht Verfügbarkeit Kalenderliste Ereignis erstellen aktualisieren Meetingvorbereitung Terminanalyse Kalenderereignisse löschen Termine löschen"
         },
         "pt": {
           "description": "Descreve resumos de agenda, disponibilidade, lista de calendários e criar/atualizar/eliminar eventos. Exemplos: preparação de reuniões, análise de várias semanas e briefing dos próximos participantes.",
           "conditions": "Interactive/Write. Conta Google, definições organizacionais e permissões do calendário aplicam-se. Disponibilidade difere de confirmação, escrita em calendário partilhado e enviar convites/notificações. Permissão Google Meet não garante acesso a gravações/resumos. Preço, plano, limites e regiões não verificados.",
           "data": "Horários livre/ocupado, detalhes, participantes e materiais de reunião são informações distintas. Notificação e partilha reais não verificadas. Aviso de sincronização Google e FAQ descrevem personalização com dados sincronizados diretamente e exclusão do treino de modelos gerais (feedback ou inclusão em respostas podem ser exceções). Colagem manual é distinta. Eliminar uma conversa pode eliminar dados da app usados nela; desligar, eliminar conversa e memória são ações distintas. Obtenção e retenção reais não verificadas.",
-          "aliases": "resumo agenda verificar disponibilidade lista calendários criar evento atualizar evento preparar reunião analisar agenda"
+          "aliases": "resumo agenda verificar disponibilidade lista calendários criar evento atualizar evento preparar reunião analisar agenda eliminar eventos calendário"
         },
         "zh": {
           "description": "说明日程摘要、空闲时间检查、列出日历及创建、更新、删除事件。示例包括会议准备、多周日程分析及下一场会议参与者简报。",
           "conditions": "Interactive/Write。遵循连接的 Google 账户、组织设置及目标日历权限。空闲检查不同于确认安排、写入共享日历、发送邀请或通知。Google Meet 权限不保证可获取录音或摘要。价格、套餐、额度及地区未核实。",
           "data": "空闲/忙碌时段、事件详情、参与者及会议资料是不同信息。实际通知和共享未核实。 Google 同步提示及 FAQ 说明，直接同步数据可用于个性化，不用于通用模型训练（反馈或包含于回答中的情况可能例外）。手动粘贴不同。删除对话可删除该对话使用的应用数据，但解除连接、删除对话及删除记忆是不同操作。实际获取及保留范围未核实。",
-          "aliases": "日程摘要 检查空闲时间 日历列表 创建事件 更新事件 会议准备 日程分析"
+          "aliases": "日程摘要 检查空闲时间 日历列表 创建事件 更新事件 会议准备 日程分析 删除日历事件 删除日程"
         },
         "ko": {
           "description": "일정 요약·가능 시간 확인·캘린더 목록, 이벤트 생성·수정·삭제를 안내한다. 회의 준비·수 주 일정 분석·다음 회의 참가자 브리핑 등 예시가 있다.",
           "conditions": "Interactive/Write. 연결 Google 계정·조직 설정·캘린더 권한 적용. 가능 시간 확인과 일정 확정, 공유 캘린더 쓰기, 초대·알림 발송은 별개다. Google Meet 권한이 녹화·요약 접근을 보장하지 않는다. 가격·계약·한도·지역 미확인.",
           "data": "빈 시간/바쁨, 일정 세부 정보, 참가자·회의 자료는 다른 유형이다. 실제 알림·공유 미검증. Google 동기화 안내와 FAQ는 직접 동기화한 데이터의 개인화 이용 및 일반 모델 학습 제외(피드백 또는 응답에 포함된 경우 예외 가능)를 설명한다. 수동 붙여넣기는 별개다. 대화 삭제 시 해당 대화 앱 데이터도 삭제할 수 있다는 안내지만 연결 해제·채팅 삭제·메모리 삭제는 별개다. 실제 취득·보존 미검증.",
-          "aliases": "일정 요약 가능 시간 확인 캘린더 목록 이벤트 생성 이벤트 수정 회의 준비 일정 분석"
+          "aliases": "일정 요약 가능 시간 확인 캘린더 목록 이벤트 생성 이벤트 수정 회의 준비 일정 분석 캘린더 이벤트 삭제 일정 삭제"
         }
       },
       "live_tested": false
@@ -2932,55 +2932,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "CodexでGranolaの過去の会議を話題・人物・会社・時期で検索し、会話を根拠に要件書、提案書、報告、スライド、コードや分析の背景を整理する。",
-          "conditions": "提供元のChatGPT向け案内ではBasicは30日、Business・Enterpriseは全履歴と書き起こしにアクセスできるが、許可された記録のみ。共有ノートの範囲は初期案内と後日の案内で異なる。料金・地域・個別設定は未確認。読取専用で新規録音・編集は確認していない。",
+          "conditions": "提供元のChatGPT向け案内ではBasicは30日、Business・Enterpriseは全履歴と書き起こしにアクセスできるが、許可された記録のみ。共有ノートの範囲は、初期の本人所有限定から後日の直接共有・非公開共有フォルダ等を含む案内へ変わっており、同時点の条件ではない。料金・地域・個別設定は未確認。読取専用で新規録音・編集は確認していない。",
           "data": "会議ノートがChatGPTへ渡り得る。生音声は対象外との案内。企業管理連携と本人OAuthは別。転送項目・保存期間は未検証。",
           "aliases": "過去の会議検索 議事録を探す 会議の決定事項 要件書の根拠 提案書の根拠"
         },
         "en": {
           "description": "Search past Granola meetings in Codex by topic, person, company or date and use the conversations as evidence for requirements, proposals, reports, slides, code context and analysis.",
-          "conditions": "The provider's ChatGPT guidance describes 30 days for Basic and full history and transcripts for Business and Enterprise, limited to authorized records. Shared-note scope differs between earlier and later guidance. Prices, regions and individual settings are unverified. Read-only; new recording or editing is not established.",
+          "conditions": "The provider's ChatGPT guidance describes 30 days for Basic and full history and transcripts for Business and Enterprise, limited to authorized records. The shared-note scope changed from an earlier own-notes-only description to later guidance covering directly shared notes and private shared folders, among others; these are not conditions from the same date. Prices, regions and individual settings are unverified. Read-only; new recording or editing is not established.",
           "data": "Meeting notes may be transferred to ChatGPT; raw audio is excluded according to the guidance. Enterprise-managed access differs from personal OAuth. Transfer fields and retention are unverified.",
           "aliases": "find past meetings search meeting notes meeting decisions requirements evidence proposal evidence"
         },
         "eo": {
           "description": "Serĉu pasintajn kunvenojn de Granola en Codex laŭ temo, persono, firmao aŭ dato kaj uzu la konversaciojn kiel pruvojn por postuloj, proponoj, raportoj, lumbildoj, koda kunteksto kaj analizo.",
-          "conditions": "La gvidilo de la provizanto por ChatGPT indikas 30 tagojn por Basic kaj plenan historion kaj transskribaĵojn por Business kaj Enterprise, nur por permesitaj registroj. La amplekso de komunaj notoj malsamas inter pli frua kaj posta gvido. Prezoj, regionoj kaj individuaj agordoj estas nekontrolitaj. Nur legado; nova registrado aŭ redaktado ne estas konfirmita.",
+          "conditions": "La gvidilo de la provizanto por ChatGPT indikas 30 tagojn por Basic kaj plenan historion kaj transskribaĵojn por Business kaj Enterprise, nur por permesitaj registroj. La amplekso ŝanĝiĝis de pli frua priskribo pri nur propraj notoj al posta gvido inkluzivanta rekte kundividitajn notojn kaj privatajn komunajn dosierujojn, interalie; ne estas samtempaj kondiĉoj. Prezoj, regionoj kaj individuaj agordoj estas nekontrolitaj. Nur legado; nova registrado aŭ redaktado ne estas konfirmita.",
           "data": "Kunvenaj notoj povas esti transdonataj al ChatGPT; laŭ la gvidilo kruda aŭdio estas ekskludita. Entreprena administrata aliro diferencas de persona OAuth. Transdonataj kampoj kaj konservodaŭro estas nekontrolitaj.",
           "aliases": "serĉi pasintajn kunvenojn kunvenaj notoj decidoj postuloj pruvoj por propono"
         },
         "fr": {
           "description": "Recherche les réunions Granola passées dans Codex par sujet, personne, entreprise ou date et utilise les échanges comme preuves pour les exigences, propositions, rapports, diapositives, contexte de code et analyses.",
-          "conditions": "Le guide ChatGPT du fournisseur indique 30 jours pour Basic et l'historique complet avec transcriptions pour Business et Enterprise, uniquement pour les documents autorisés. Le périmètre des notes partagées a évolué entre les guides. Tarifs, régions et réglages individuels non vérifiés. Lecture seule ; nouveaux enregistrements ou modifications non établis.",
+          "conditions": "Le guide ChatGPT du fournisseur indique 30 jours pour Basic et l'historique complet avec transcriptions pour Business et Enterprise, uniquement pour les documents autorisés. Le périmètre est passé d'une description limitée aux notes personnelles à un guide ultérieur incluant notamment les notes partagées directement et les dossiers partagés privés ; ces conditions ne datent pas du même moment. Tarifs, régions et réglages individuels non vérifiés. Lecture seule ; nouveaux enregistrements ou modifications non établis.",
           "data": "Des notes de réunion peuvent être transmises à ChatGPT ; l'audio brut est exclu selon le guide. L'accès géré en entreprise diffère d'OAuth personnel. Champs transmis et conservation non vérifiés.",
           "aliases": "retrouver une réunion notes de réunion décisions exigences preuves pour une proposition"
         },
         "es": {
           "description": "Busca reuniones anteriores de Granola en Codex por tema, persona, empresa o fecha y usa las conversaciones como evidencia para requisitos, propuestas, informes, diapositivas, contexto de código y análisis.",
-          "conditions": "La guía de ChatGPT del proveedor indica 30 días para Basic e historial completo y transcripciones para Business y Enterprise, solo en registros autorizados. El alcance de las notas compartidas cambió entre guías. Precios, regiones y ajustes individuales sin verificar. Solo lectura; no se ha establecido la grabación nueva ni la edición.",
+          "conditions": "La guía de ChatGPT del proveedor indica 30 días para Basic e historial completo y transcripciones para Business y Enterprise, solo en registros autorizados. El alcance pasó de una descripción limitada a notas propias a una guía posterior que incluye notas compartidas directamente y carpetas compartidas privadas, entre otras; no son condiciones de la misma fecha. Precios, regiones y ajustes individuales sin verificar. Solo lectura; no se ha establecido la grabación nueva ni la edición.",
           "data": "Las notas de reuniones pueden transferirse a ChatGPT; según la guía se excluye el audio original. El acceso gestionado por empresa difiere de OAuth personal. Campos transferidos y conservación sin verificar.",
           "aliases": "buscar reuniones anteriores notas de reunión decisiones requisitos pruebas para propuestas"
         },
         "de": {
           "description": "Sucht in Codex nach früheren Granola-Besprechungen nach Thema, Person, Unternehmen oder Datum und nutzt Gespräche als Belege für Anforderungen, Angebote, Berichte, Folien, Codekontext und Analysen.",
-          "conditions": "Der ChatGPT-Leitfaden des Anbieters nennt 30 Tage für Basic sowie vollständigen Verlauf und Transkripte für Business und Enterprise, nur für berechtigte Datensätze. Der Umfang geteilter Notizen unterscheidet sich zwischen früheren und späteren Hinweisen. Preise, Regionen und individuelle Einstellungen ungeprüft. Nur lesend; neue Aufzeichnung oder Bearbeitung nicht bestätigt.",
+          "conditions": "Der ChatGPT-Leitfaden des Anbieters nennt 30 Tage für Basic sowie vollständigen Verlauf und Transkripte für Business und Enterprise, nur für berechtigte Datensätze. Der Umfang änderte sich von der früheren Beschränkung auf eigene Notizen zu späteren Hinweisen, die unter anderem direkt geteilte Notizen und private freigegebene Ordner umfassen; das sind keine zeitgleichen Bedingungen. Preise, Regionen und individuelle Einstellungen ungeprüft. Nur lesend; neue Aufzeichnung oder Bearbeitung nicht bestätigt.",
           "data": "Besprechungsnotizen können an ChatGPT übermittelt werden; Rohaudio ist laut Leitfaden ausgeschlossen. Unternehmensverwalteter Zugriff ist von persönlichem OAuth zu unterscheiden. Übertragene Felder und Speicherdauer ungeprüft.",
           "aliases": "frühere Besprechungen suchen Sitzungsnotizen Entscheidungen Anforderungen Belege für Angebote"
         },
         "pt": {
           "description": "Pesquisa reuniões anteriores no Granola através do Codex por tema, pessoa, empresa ou data e usa conversas como evidência para requisitos, propostas, relatórios, diapositivos, contexto de código e análises.",
-          "conditions": "O guia do fornecedor para ChatGPT indica 30 dias para Basic e histórico completo e transcrições para Business e Enterprise, só para registos autorizados. O âmbito das notas partilhadas mudou entre guias. Preços, regiões e definições individuais não verificados. Só leitura; nova gravação ou edição não confirmada.",
+          "conditions": "O guia do fornecedor para ChatGPT indica 30 dias para Basic e histórico completo e transcrições para Business e Enterprise, só para registos autorizados. O âmbito passou de uma descrição limitada às notas próprias para orientações posteriores que incluem notas partilhadas diretamente e pastas partilhadas privadas, entre outras; não são condições da mesma data. Preços, regiões e definições individuais não verificados. Só leitura; nova gravação ou edição não confirmada.",
           "data": "As notas de reunião podem ser transferidas para ChatGPT; áudio bruto excluído segundo o guia. O acesso gerido pela empresa difere de OAuth pessoal. Campos transferidos e retenção não verificados.",
           "aliases": "pesquisar reuniões anteriores notas de reunião decisões requisitos evidências para propostas"
         },
         "zh": {
           "description": "在 Codex 中按主题、人员、公司或日期查找 Granola 以往的会议，利用对话作为需求文档、提案、报告、幻灯片、代码背景和分析的依据。",
-          "conditions": "提供商的 ChatGPT 指南说明 Basic 可查30天，Business 和 Enterprise 可访问完整历史及转录，但限有权限的记录。早期和后期指南对共享笔记的范围不同。价格、地区和个人设置未核实。只读；新录音或编辑尚未确认。",
+          "conditions": "提供商的 ChatGPT 指南说明 Basic 可查30天，Business 和 Enterprise 可访问完整历史及转录，但限有权限的记录。共享笔记范围由早期仅本人拥有，变为后来指南还包括直接共享笔记、私人共享文件夹等；不能视为同一时点的条件。价格、地区和个人设置未核实。只读；新录音或编辑尚未确认。",
           "data": "会议笔记可能传给 ChatGPT；指南称不含原始音频。企业管理访问与个人 OAuth 不同。传输字段和保留时间未核实。",
           "aliases": "查找过去的会议 会议笔记 会议决定 需求文档依据 提案依据"
         },
         "ko": {
           "description": "Codex에서 주제·인물·회사·날짜로 Granola의 지난 회의를 찾아 대화를 요구사항, 제안서, 보고서, 슬라이드, 코드 맥락, 분석의 근거로 활용한다.",
-          "conditions": "제공자의 ChatGPT 안내는 Basic 30일, Business·Enterprise 전체 이력과 전사문 접근을 설명하며 허용된 기록만 해당한다. 공유 노트 범위는 초기와 이후 안내가 다르다. 가격·지역·개별 설정 미확인. 읽기 전용이며 새 녹음이나 편집은 확인되지 않았다.",
+          "conditions": "제공자의 ChatGPT 안내는 Basic 30일, Business·Enterprise 전체 이력과 전사문 접근을 설명하며 허용된 기록만 해당한다. 공유 노트 범위는 초기 본인 소유만에서 이후 직접 공유 노트·비공개 공유 폴더 등을 포함하는 안내로 바뀌었으며 같은 시점의 조건은 아니다. 가격·지역·개별 설정 미확인. 읽기 전용이며 새 녹음이나 편집은 확인되지 않았다.",
           "data": "회의 노트가 ChatGPT에 전달될 수 있으며 안내상 원본 음성은 제외된다. 기업 관리 접근과 개인 OAuth는 별개다. 전송 항목과 보존 기간 미확인.",
           "aliases": "과거 회의 검색 회의 노트 회의 결정 요구사항 근거 제안서 근거"
         }
@@ -3002,55 +3002,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "Hex Agentでデータに質問し、新しい分析を始める。提供元MCPガイドではプロジェクト検索・参照、新規分析スレッド、権限に応じたノートブックの作成・セル編集・実行を説明。",
-          "conditions": "提供元の一般利用はExplorer以上、編集はEditor以上と個別プロジェクト編集権限が必要。既存プロジェクトでの新規ThreadとHex側起点Threadの継続には制約。カスタムURLは別経路。料金・計算枠・実権限は未確認。",
+          "conditions": "提供元の一般利用はExplorer以上、編集はEditor以上と個別プロジェクト編集権限が必要。既存プロジェクトでの新規ThreadとHex側起点Threadの継続には制約。カスタムURLは別経路。料金・計算枠・実権限は未確認。提供元の既存ガイドでは管理者ロールだけでは全プロジェクトを編集できず、ChatGPT Business/Enterprise側の管理者有効化が必要な場合もある。",
           "data": "機密指定のデータ接続・出力は外部MCPで既定ではアクセス不可との案内。管理者許可で変わる。照会、実行、公開は別で、実際の転送・保持は未検証。",
           "aliases": "データに質問 分析を始める 分析スレッド ノートブック分析"
         },
         "en": {
           "description": "Ask data questions and start new analyses with Hex Agent. The provider's MCP guide describes searching and viewing projects, new analysis threads and, with permission, notebook creation, cell edits and execution.",
-          "conditions": "The provider requires Explorer or above for general use and Editor or above plus project edit permission for editing. New threads within existing projects and continuing threads started in Hex have restrictions. Custom URLs use a separate connection route. Price, compute quotas and actual permissions are unverified.",
+          "conditions": "The provider requires Explorer or above for general use and Editor or above plus project edit permission for editing. New threads within existing projects and continuing threads started in Hex have restrictions. Custom URLs use a separate connection route. Price, compute quotas and actual permissions are unverified. The earlier provider guide states that an administrator role alone does not confer edit rights to every project, and ChatGPT Business/Enterprise may require admin enablement.",
           "data": "The guide says sensitive data connections and outputs are unavailable to external MCP by default, subject to administrator permission. Querying, executing and publishing are distinct; actual transfer and retention are unverified.",
           "aliases": "ask data questions start analysis analysis thread notebook analysis"
         },
         "eo": {
           "description": "Demandu pri datumoj kaj komencu novajn analizojn per Hex Agent. La MCP-gvidilo de la provizanto priskribas serĉadon kaj rigardon de projektoj, novajn analizfadenojn kaj, kun permeso, kreadon de notlibroj, redaktadon kaj plenumon de ĉeloj.",
-          "conditions": "Por ĝenerala uzo necesas Explorer aŭ pli alta rolo; por redaktado Editor aŭ pli alta rolo kaj projekta redaktopermeso. Novaj fadenoj en ekzistantaj projektoj kaj daŭrigo de fadenoj komencitaj en Hex estas limigitaj. Propraj URL-oj uzas alian konektovojon. Prezo, komputadaj kvotoj kaj realaj permesoj ne kontrolitaj.",
+          "conditions": "Por ĝenerala uzo necesas Explorer aŭ pli alta rolo; por redaktado Editor aŭ pli alta rolo kaj projekta redaktopermeso. Novaj fadenoj en ekzistantaj projektoj kaj daŭrigo de fadenoj komencitaj en Hex estas limigitaj. Propraj URL-oj uzas alian konektovojon. Prezo, komputadaj kvotoj kaj realaj permesoj ne kontrolitaj. La pli frua gvidilo diras, ke administra rolo sola ne donas redaktorajton por ĉiuj projektoj, kaj ChatGPT Business/Enterprise eble bezonas administran aktivigon.",
           "data": "Laŭ la gvidilo sentemaj datumkonektoj kaj eligoj defaŭlte ne haveblas al ekstera MCP, depende de administra permeso. Demando, plenumo kaj publikigo estas apartaj; efektiva transdono kaj konservado nekontrolitaj.",
           "aliases": "demandi pri datumoj komenci analizon analiza fadeno notlibra analizo"
         },
         "fr": {
           "description": "Interroge les données et lance de nouvelles analyses avec Hex Agent. Le guide MCP du fournisseur décrit la recherche et la consultation de projets, les fils d'analyse et, avec les droits requis, la création de notebooks, la modification et l'exécution des cellules.",
-          "conditions": "Le fournisseur exige Explorer ou supérieur pour l'usage courant, Editor ou supérieur et le droit de modifier le projet pour l'édition. Restrictions sur les nouveaux fils dans les projets existants et la reprise de fils commencés dans Hex. Les URL personnalisées utilisent une autre connexion. Tarifs, capacité de calcul et droits réels non vérifiés.",
+          "conditions": "Le fournisseur exige Explorer ou supérieur pour l'usage courant, Editor ou supérieur et le droit de modifier le projet pour l'édition. Restrictions sur les nouveaux fils dans les projets existants et la reprise de fils commencés dans Hex. Les URL personnalisées utilisent une autre connexion. Tarifs, capacité de calcul et droits réels non vérifiés. Le guide antérieur précise que le rôle administrateur seul ne permet pas de modifier tous les projets et qu'une activation administrative peut être nécessaire dans ChatGPT Business/Enterprise.",
           "data": "Selon le guide, les connexions et résultats sensibles sont inaccessibles par défaut au MCP externe, sauf autorisation administrative. Consultation, exécution et publication sont distinctes ; transfert et conservation réels non vérifiés.",
           "aliases": "interroger les données lancer une analyse fil d'analyse analyse notebook"
         },
         "es": {
           "description": "Pregunta sobre datos e inicia nuevos análisis con Hex Agent. La guía MCP del proveedor describe la búsqueda y consulta de proyectos, hilos nuevos de análisis y, con permiso, creación de cuadernos, edición y ejecución de celdas.",
-          "conditions": "El proveedor exige Explorer o superior para uso general y Editor o superior más permiso de edición del proyecto para editar. Hay restricciones para hilos nuevos en proyectos existentes y continuar hilos iniciados en Hex. Las URL personalizadas usan otra conexión. Precio, cuotas de cálculo y permisos reales sin verificar.",
+          "conditions": "El proveedor exige Explorer o superior para uso general y Editor o superior más permiso de edición del proyecto para editar. Hay restricciones para hilos nuevos en proyectos existentes y continuar hilos iniciados en Hex. Las URL personalizadas usan otra conexión. Precio, cuotas de cálculo y permisos reales sin verificar. La guía anterior indica que el rol de administrador por sí solo no permite editar todos los proyectos y que ChatGPT Business/Enterprise puede requerir habilitación administrativa.",
           "data": "Según la guía, las conexiones y resultados sensibles no son accesibles desde MCP externo por defecto, salvo autorización administrativa. Consultar, ejecutar y publicar son acciones distintas; transferencia y conservación reales sin verificar.",
           "aliases": "preguntar sobre datos iniciar análisis hilo de análisis análisis en cuaderno"
         },
         "de": {
           "description": "Stellt Datenfragen und startet neue Analysen mit Hex Agent. Der MCP-Leitfaden des Anbieters beschreibt Projektsuche und -ansicht, neue Analyse-Threads und mit Berechtigung das Erstellen von Notebooks sowie Bearbeiten und Ausführen von Zellen.",
-          "conditions": "Für allgemeine Nutzung verlangt der Anbieter Explorer oder höher, für Bearbeitung Editor oder höher plus Projektbearbeitungsrecht. Neue Threads in bestehenden Projekten und die Fortsetzung in Hex begonnener Threads sind eingeschränkt. Eigene URLs nutzen einen anderen Verbindungsweg. Preise, Rechenkontingente und tatsächliche Rechte ungeprüft.",
+          "conditions": "Für allgemeine Nutzung verlangt der Anbieter Explorer oder höher, für Bearbeitung Editor oder höher plus Projektbearbeitungsrecht. Neue Threads in bestehenden Projekten und die Fortsetzung in Hex begonnener Threads sind eingeschränkt. Eigene URLs nutzen einen anderen Verbindungsweg. Preise, Rechenkontingente und tatsächliche Rechte ungeprüft. Laut früherem Leitfaden gewährt die Administratorrolle allein nicht für alle Projekte Bearbeitungsrechte; ChatGPT Business/Enterprise kann eine Admin-Aktivierung erfordern.",
           "data": "Laut Leitfaden sind sensible Datenverbindungen und Ausgaben standardmäßig für externes MCP gesperrt, abhängig von Adminfreigaben. Abfrage, Ausführung und Veröffentlichung sind getrennt; tatsächliche Übertragung und Speicherung ungeprüft.",
           "aliases": "Datenfragen neue Analyse Analyse-Thread Notebookanalyse"
         },
         "pt": {
           "description": "Faz perguntas sobre dados e inicia novas análises com Hex Agent. O guia MCP do fornecedor descreve pesquisa e consulta de projetos, novos tópicos de análise e, com permissão, criação de notebooks, edição e execução de células.",
-          "conditions": "O fornecedor exige Explorer ou superior para uso geral e Editor ou superior mais permissão de edição do projeto para editar. Há restrições a novos tópicos em projetos existentes e à continuação de tópicos iniciados no Hex. URLs personalizadas usam outra ligação. Preço, quotas de cálculo e permissões reais não verificados.",
+          "conditions": "O fornecedor exige Explorer ou superior para uso geral e Editor ou superior mais permissão de edição do projeto para editar. Há restrições a novos tópicos em projetos existentes e à continuação de tópicos iniciados no Hex. URLs personalizadas usam outra ligação. Preço, quotas de cálculo e permissões reais não verificados. O guia anterior indica que o papel de administrador por si só não permite editar todos os projetos e que o ChatGPT Business/Enterprise pode exigir ativação administrativa.",
           "data": "Segundo o guia, ligações e resultados sensíveis não estão acessíveis por MCP externo por predefinição, salvo autorização administrativa. Consultar, executar e publicar são distintos; transferência e retenção reais não verificadas.",
           "aliases": "perguntar sobre dados iniciar análise tópico de análise análise notebook"
         },
         "zh": {
           "description": "通过 Hex Agent 提问数据并开始新分析。提供商 MCP 指南介绍项目搜索与查看、新建分析线程，以及有权限时创建笔记本、编辑和执行单元格。",
-          "conditions": "提供商要求一般使用为 Explorer 或以上，编辑为 Editor 或以上且拥有项目编辑权限。现有项目内新建线程和继续在 Hex 内发起的线程有限制。自定义 URL 采用不同连接方式。价格、计算配额和实际权限未核实。",
+          "conditions": "提供商要求一般使用为 Explorer 或以上，编辑为 Editor 或以上且拥有项目编辑权限。现有项目内新建线程和继续在 Hex 内发起的线程有限制。自定义 URL 采用不同连接方式。价格、计算配额和实际权限未核实。较早的提供商指南指出，仅有管理员角色并不能编辑所有项目，ChatGPT Business/Enterprise 可能还需管理员启用。",
           "data": "指南称敏感数据连接及输出默认不向外部 MCP 开放，管理员授权可改变此设置。查询、执行和发布不是同一操作；实际传输及保留未核实。",
           "aliases": "数据提问 新建分析 分析线程 笔记本分析"
         },
         "ko": {
           "description": "Hex Agent로 데이터에 질문하고 새로운 분석을 시작한다. 제공자의 MCP 가이드는 프로젝트 검색·조회, 새 분석 스레드 및 권한에 따른 노트북 생성, 셀 편집·실행을 설명한다.",
-          "conditions": "일반 사용은 Explorer 이상, 편집은 Editor 이상과 프로젝트 편집 권한이 필요하다는 안내다. 기존 프로젝트의 새 스레드 및 Hex에서 시작한 스레드의 계속 사용에 제약이 있다. 맞춤 URL은 별도 연결 경로다. 가격·연산 한도·실제 권한 미확인.",
+          "conditions": "일반 사용은 Explorer 이상, 편집은 Editor 이상과 프로젝트 편집 권한이 필요하다는 안내다. 기존 프로젝트의 새 스레드 및 Hex에서 시작한 스레드의 계속 사용에 제약이 있다. 맞춤 URL은 별도 연결 경로다. 가격·연산 한도·실제 권한 미확인. 이전 제공사 안내상 관리자 역할만으로 모든 프로젝트를 편집할 수 없으며 ChatGPT Business/Enterprise의 관리자 활성화가 필요할 수도 있다.",
           "data": "안내상 민감 데이터 연결과 출력은 외부 MCP에 기본 비공개이며 관리자 허용에 따라 달라진다. 조회·실행·공개는 별개이며 실제 전송·보존 미확인.",
           "aliases": "데이터에 질문 새 분석 분석 스레드 노트북 분석"
         }
@@ -3073,58 +3073,58 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "名簿HeyGenと同一IDの掲載名HeyGen Computer（4.13.0）。文章・写真・資料・既存動画からアバター映像、広告、ナレーション、画像、複数場面動画を制作し、声設計・声変換、素材編集、背景処理、二人司会、長尺の縦型抜粋、吹替・字幕・口の動きの同期を案内する。",
+          "description": "名簿HeyGenと同一IDの掲載名HeyGen Computer（4.13.0）。文章・写真・資料・既存動画からアバター映像、広告、ナレーション、画像、複数場面動画を制作し、声設計・声変換、素材編集、背景処理、二人司会、長尺の縦型抜粋、吹替・字幕・口の動きの同期を案内する。画像の生成・編集・画質改善や対象変更も案内。",
           "conditions": "HeyGenアカウントとプランのクレジットが必要。175以上は言語・方言の数で品質保証ではない。実在人物のVideo Digital Twinは提供元が同意動画を要求。SNS投稿や予約は制作とは別、有料条件・個別接続で未検証。",
           "data": "素材、画像、文書、音声、動画の送信と出力取得、外部公開は別。選択ワークスペースで権限・クレジットが異なる。保持期間・公開範囲は未検証。",
-          "aliases": "アバター動画制作 AIナレーション 動画吹替 動画の字幕翻訳 長尺動画切り抜き 二人司会"
+          "aliases": "アバター動画制作 AIナレーション 動画吹替 動画の字幕翻訳 長尺動画切り抜き 二人司会 画像編集 画質改善 口の動き同期"
         },
         "en": {
-          "description": "The roster's HeyGen has the same ID as the listing HeyGen Computer (4.13.0). The card describes creating avatar videos, ads, narration, images and multi-scene videos from text, photos, documents or footage, plus voice design and conversion, editing, background processing, two presenters, vertical clips, dubbing, subtitles and lip sync.",
+          "description": "The roster's HeyGen has the same ID as the listing HeyGen Computer (4.13.0). The card describes creating avatar videos, ads, narration, images and multi-scene videos from text, photos, documents or footage, plus voice design and conversion, editing, background processing, two presenters, vertical clips, dubbing, subtitles and lip sync. The card also lists image generation, editing, quality enhancement and subject changes.",
           "conditions": "Requires a HeyGen account and plan credits. The 175+ figure refers to languages and dialects, not guaranteed quality. The provider requires a consent video for a real person's Video Digital Twin. Social posting or scheduling is separate from production, with paid conditions and untested individual connections.",
           "data": "Sending materials, images, documents, voice and footage, retrieving outputs and publishing externally are distinct. Credits and permissions depend on the selected workspace. Retention and visibility are unverified.",
-          "aliases": "avatar video creation AI narration video dubbing subtitle translation long video clips two presenters"
+          "aliases": "avatar video creation AI narration video dubbing subtitle translation long video clips two presenters image editing image quality enhancement lip sync"
         },
         "eo": {
-          "description": "La nomlista HeyGen havas la saman ID kiel HeyGen Computer (4.13.0). La karto priskribas kreadon de avataraj filmetoj, reklamoj, rakontvoĉoj, bildoj kaj plur-scena filmetoj el teksto, fotoj, dokumentoj aŭ filmaĵoj, kaj voĉdezajnon, voĉŝanĝon, redaktadon, fontraktadon, du prezentantojn, vertikalajn eltiraĵojn, dubladon, subtekstojn kaj lipsinkronigon.",
+          "description": "La nomlista HeyGen havas la saman ID kiel HeyGen Computer (4.13.0). La karto priskribas kreadon de avataraj filmetoj, reklamoj, rakontvoĉoj, bildoj kaj plur-scena filmetoj el teksto, fotoj, dokumentoj aŭ filmaĵoj, kaj voĉdezajnon, voĉŝanĝon, redaktadon, fontraktadon, du prezentantojn, vertikalajn eltiraĵojn, dubladon, subtekstojn kaj lipsinkronigon. La karto ankaŭ listigas bildgeneradon, redaktadon, kvalitplibonigon kaj ŝanĝojn de bildobjektoj.",
           "conditions": "Necesas konto de HeyGen kaj kreditunuoj de la plano. 175+ rilatas al lingvoj kaj dialektoj, ne garantia kvalito. La provizanto postulas filmeton de konsento por Video Digital Twin de reala persono. Socia publikigo kaj planado estas apartaj de produktado, kun pagaj kondiĉoj kaj nekontrolitaj individuaj konektoj.",
           "data": "Transdono de materialoj, bildoj, dokumentoj, voĉo kaj filmaĵoj, akiro de rezultoj kaj ekstera publikigo estas apartaj. Kreditoj kaj permesoj dependas de la elektita laborspaco. Konservodaŭro kaj videbleco nekontrolitaj.",
-          "aliases": "avataraj filmetoj AI rakontvoĉo dublado traduki subtekstojn vertikalaj eltiraĵoj du prezentantoj"
+          "aliases": "avataraj filmetoj AI rakontvoĉo dublado traduki subtekstojn vertikalaj eltiraĵoj du prezentantoj bildredaktado bildkvalita plibonigo lipsinkronigo"
         },
         "fr": {
-          "description": "HeyGen du catalogue correspond par ID à HeyGen Computer (4.13.0). La fiche décrit la création de vidéos d'avatars, publicités, narrations, images et vidéos multiscènes à partir de texte, photos, documents ou séquences, ainsi que conception et conversion vocales, montage, traitement du fond, deux présentateurs, extraits verticaux, doublage, sous-titres et synchronisation labiale.",
+          "description": "HeyGen du catalogue correspond par ID à HeyGen Computer (4.13.0). La fiche décrit la création de vidéos d'avatars, publicités, narrations, images et vidéos multiscènes à partir de texte, photos, documents ou séquences, ainsi que conception et conversion vocales, montage, traitement du fond, deux présentateurs, extraits verticaux, doublage, sous-titres et synchronisation labiale. La fiche mentionne aussi génération et retouche d'images, amélioration de la qualité et changement de sujet.",
           "conditions": "Compte HeyGen et crédits du forfait nécessaires. Le chiffre 175+ désigne langues et dialectes, sans garantie de qualité. Le fournisseur exige une vidéo de consentement pour le Video Digital Twin d'une personne réelle. Publication ou programmation sociale distincte de la création, sous conditions payantes et sans essai des connexions individuelles.",
           "data": "Transmission des ressources, images, documents, voix et vidéos, récupération des résultats et publication externe sont distinctes. Crédits et droits dépendent de l'espace choisi. Conservation et visibilité non vérifiées.",
-          "aliases": "vidéo avatar narration IA doublage vidéo traduction de sous-titres extraits verticaux deux présentateurs"
+          "aliases": "vidéo avatar narration IA doublage vidéo traduction de sous-titres extraits verticaux deux présentateurs retouche image amélioration qualité image synchronisation labiale"
         },
         "es": {
-          "description": "HeyGen del catálogo tiene el mismo ID que HeyGen Computer (4.13.0). La ficha describe crear vídeos con avatares, anuncios, narración, imágenes y vídeos multiescena a partir de texto, fotos, documentos o vídeos, además de diseño y conversión de voz, edición, fondos, dos presentadores, clips verticales, doblaje, subtítulos y sincronización labial.",
+          "description": "HeyGen del catálogo tiene el mismo ID que HeyGen Computer (4.13.0). La ficha describe crear vídeos con avatares, anuncios, narración, imágenes y vídeos multiescena a partir de texto, fotos, documentos o vídeos, además de diseño y conversión de voz, edición, fondos, dos presentadores, clips verticales, doblaje, subtítulos y sincronización labial. La ficha también enumera generación y edición de imágenes, mejora de calidad y cambio de sujeto.",
           "conditions": "Requiere cuenta de HeyGen y créditos del plan. 175+ se refiere a idiomas y dialectos, no a calidad garantizada. El proveedor exige un vídeo de consentimiento para el Video Digital Twin de una persona real. Publicar o programar en redes es distinto de producir, sujeto a condiciones de pago y conexiones individuales sin probar.",
           "data": "Enviar materiales, imágenes, documentos, voz y vídeos, obtener resultados y publicar externamente son acciones distintas. Créditos y permisos dependen del espacio elegido. Conservación y visibilidad sin verificar.",
-          "aliases": "crear vídeo con avatar narración IA doblaje de vídeo traducir subtítulos clips verticales dos presentadores"
+          "aliases": "crear vídeo con avatar narración IA doblaje de vídeo traducir subtítulos clips verticales dos presentadores editar imágenes mejorar calidad de imagen sincronización labial"
         },
         "de": {
-          "description": "HeyGen im Katalog hat dieselbe ID wie HeyGen Computer (4.13.0). Die Karte beschreibt Avatarvideos, Werbung, Sprechertexte, Bilder und Videos mit mehreren Szenen aus Text, Fotos, Dokumenten oder Material sowie Stimmdesign und -umwandlung, Bearbeitung, Hintergrundverarbeitung, zwei Moderatoren, vertikale Ausschnitte, Synchronisation, Untertitel und Lippensynchronität.",
+          "description": "HeyGen im Katalog hat dieselbe ID wie HeyGen Computer (4.13.0). Die Karte beschreibt Avatarvideos, Werbung, Sprechertexte, Bilder und Videos mit mehreren Szenen aus Text, Fotos, Dokumenten oder Material sowie Stimmdesign und -umwandlung, Bearbeitung, Hintergrundverarbeitung, zwei Moderatoren, vertikale Ausschnitte, Synchronisation, Untertitel und Lippensynchronität. Die Karte nennt auch Bildgenerierung, Bildbearbeitung, Qualitätsverbesserung und Motivwechsel.",
           "conditions": "HeyGen-Konto und Tarif-Credits erforderlich. 175+ bezeichnet Sprachen und Dialekte, keine Qualitätsgarantie. Für den Video Digital Twin einer realen Person verlangt der Anbieter ein Einwilligungsvideo. Social-Media-Veröffentlichung oder Planung ist getrennt von der Produktion, mit kostenpflichtigen Bedingungen und ungeprüften Einzelverbindungen.",
           "data": "Übermitteln von Material, Bildern, Dokumenten, Stimme und Videos, Abrufen von Ergebnissen und externe Veröffentlichung sind getrennt. Credits und Rechte hängen vom gewählten Arbeitsbereich ab. Speicherdauer und Sichtbarkeit ungeprüft.",
-          "aliases": "Avatarvideo erstellen KI-Sprechertext Videodubbing Untertitel übersetzen vertikale Videoausschnitte zwei Moderatoren"
+          "aliases": "Avatarvideo erstellen KI-Sprechertext Videodubbing Untertitel übersetzen vertikale Videoausschnitte zwei Moderatoren Bildbearbeitung Bildqualität verbessern Lippensynchronität"
         },
         "pt": {
-          "description": "HeyGen no catálogo tem o mesmo ID de HeyGen Computer (4.13.0). A ficha descreve criação de vídeos de avatar, anúncios, narração, imagens e vídeos com várias cenas a partir de texto, fotos, documentos ou gravações, além de design e conversão de voz, edição, fundos, dois apresentadores, excertos verticais, dobragem, legendas e sincronização labial.",
+          "description": "HeyGen no catálogo tem o mesmo ID de HeyGen Computer (4.13.0). A ficha descreve criação de vídeos de avatar, anúncios, narração, imagens e vídeos com várias cenas a partir de texto, fotos, documentos ou gravações, além de design e conversão de voz, edição, fundos, dois apresentadores, excertos verticais, dobragem, legendas e sincronização labial. A ficha indica também geração e edição de imagens, melhoria de qualidade e alteração do objeto.",
           "conditions": "Requer conta HeyGen e créditos do plano. 175+ refere-se a idiomas e dialetos, não a qualidade garantida. O fornecedor exige vídeo de consentimento para Video Digital Twin de uma pessoa real. Publicação ou agendamento social são distintos da produção, com condições pagas e ligações individuais não testadas.",
           "data": "Enviar materiais, imagens, documentos, voz e vídeos, obter resultados e publicar externamente são ações distintas. Créditos e permissões dependem do espaço escolhido. Retenção e visibilidade não verificadas.",
-          "aliases": "criar vídeo de avatar narração IA dobragem de vídeo tradução de legendas excertos verticais dois apresentadores"
+          "aliases": "criar vídeo de avatar narração IA dobragem de vídeo tradução de legendas excertos verticais dois apresentadores editar imagens melhorar qualidade imagem sincronização labial"
         },
         "zh": {
-          "description": "名簿中的 HeyGen 与 HeyGen Computer（4.13.0）为同一 ID。卡片介绍使用文字、照片、文档或现有视频制作数字人视频、广告、旁白、图片和多场景视频，以及声音设计与转换、编辑、背景处理、双人主持、竖屏片段、配音、字幕和口型同步。",
+          "description": "名簿中的 HeyGen 与 HeyGen Computer（4.13.0）为同一 ID。卡片介绍使用文字、照片、文档或现有视频制作数字人视频、广告、旁白、图片和多场景视频，以及声音设计与转换、编辑、背景处理、双人主持、竖屏片段、配音、字幕和口型同步。页面还介绍图像生成与编辑、画质增强及对象更换。",
           "conditions": "需要 HeyGen 账户和套餐积分。175+ 指语言及方言数量，并非质量保证。提供商要求为真人 Video Digital Twin 提交同意视频。社交平台发布或预约与制作不同，有付费条件，单独连接未测试。",
           "data": "发送素材、图像、文档、声音和视频、获取输出与对外发布是不同操作。积分和权限取决于所选工作区。保留时间和可见范围未核实。",
-          "aliases": "数字人视频制作 AI旁白 视频配音 字幕翻译 长视频竖屏剪辑 双人主持"
+          "aliases": "数字人视频制作 AI旁白 视频配音 字幕翻译 长视频竖屏剪辑 双人主持 图像编辑 画质增强 口型同步"
         },
         "ko": {
-          "description": "명부 HeyGen은 HeyGen Computer(4.13.0)와 같은 ID다. 카드에는 글·사진·문서·기존 영상으로 아바타 영상, 광고, 내레이션, 이미지, 여러 장면의 영상을 만들고 음성 설계·변환, 편집, 배경 처리, 두 진행자, 세로형 클립, 더빙·자막·입 모양 동기화를 하는 기능이 안내된다.",
+          "description": "명부 HeyGen은 HeyGen Computer(4.13.0)와 같은 ID다. 카드에는 글·사진·문서·기존 영상으로 아바타 영상, 광고, 내레이션, 이미지, 여러 장면의 영상을 만들고 음성 설계·변환, 편집, 배경 처리, 두 진행자, 세로형 클립, 더빙·자막·입 모양 동기화를 하는 기능이 안내된다. 카드는 이미지 생성·편집·화질 개선·대상 변경도 안내한다.",
           "conditions": "HeyGen 계정과 요금제 크레딧 필요. 175+는 언어·방언 수이며 품질 보장이 아니다. 실존 인물 Video Digital Twin에는 제공자가 동의 영상을 요구한다. SNS 게시·예약은 제작과 별개이며 유료 조건 및 개별 연결은 미검증이다.",
           "data": "소재·이미지·문서·음성·영상 전송, 결과물 취득 및 외부 공개는 별개다. 선택한 작업 공간에 따라 크레딧·권한이 달라진다. 보존 기간·공개 범위 미확인.",
-          "aliases": "아바타 영상 제작 AI 내레이션 영상 더빙 자막 번역 긴 영상 클립 두 진행자"
+          "aliases": "아바타 영상 제작 AI 내레이션 영상 더빙 자막 번역 긴 영상 클립 두 진행자 이미지 편집 화질 개선 입 모양 동기화"
         }
       },
       "live_tested": false
@@ -3355,56 +3355,56 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "権限のある取引・会社・連絡先・チケット・活動ログを参照・分析し、報告や商談準備に活用する。権限に応じた取引段階変更、通話・メールの活動記録、タスク作成を案内。",
-          "conditions": "HubSpotとOpenAIのアカウントが必要。提供元は全HubSpotプラン対応、管理者・App Marketplace権限による接続とオブジェクト別権限を案内。保存レポートやBuyer Intentの読取りは更新とは別、メール活動記録は送信機能を意味しない。個別料金・地域・枠は未確認。",
+          "description": "権限のある取引・会社・連絡先・チケット・活動ログを参照・分析し、報告や商談準備に活用する。権限に応じた取引段階変更、通話・メールの活動記録、タスク作成を案内。提供元資料はキャンペーン指標やWebコンテンツ分析にも言及する。",
+          "conditions": "HubSpotとOpenAIのアカウントが必要。提供元は全HubSpotプランが対象と説明し、スーパー管理者またはApp Marketplace権限のある利用者は事前のアプリ承認なしで接続できると案内。操作はオブジェクト別権限に依存。保存レポートやBuyer Intentの読取りは更新とは別、メール活動記録は送信機能を意味しない。個別料金・地域・枠は未確認。",
           "data": "CRM顧客・取引・サポート情報・活動履歴を扱う。参照、更新、ファイル作成は別操作。許可されたデータのみという条件は保持・外部共有を保証しない。",
           "aliases": "CRM分析 取引段階更新 営業報告 商談準備 活動記録 タスク作成"
         },
         "en": {
-          "description": "View and analyze authorized deals, companies, contacts, tickets and activity logs for reports and sales preparation. The card describes updating deal stages, logging calls and emails, and creating tasks where permitted.",
-          "conditions": "Requires HubSpot and OpenAI accounts. The provider describes all HubSpot plans, administrator or App Marketplace access and object-specific permissions. Reading saved reports or Buyer Intent differs from editing; logging email activity does not establish sending. Individual fees, regions and quotas are unverified.",
+          "description": "View and analyze authorized deals, companies, contacts, tickets and activity logs for reports and sales preparation. The card describes updating deal stages, logging calls and emails, and creating tasks where permitted. Provider guidance also mentions campaign metrics and web content analysis.",
+          "conditions": "Requires HubSpot and OpenAI accounts. The provider describes all HubSpot plans; super admins or users with App Marketplace access can connect without prior app approval. Operations depend on object-specific permissions. Reading saved reports or Buyer Intent differs from editing; logging email activity does not establish sending. Individual fees, regions and quotas are unverified.",
           "data": "Handles CRM customer, deal, support and activity data. Reading, updating and creating files have distinct effects. Access to authorized data does not guarantee retention or external-sharing practices.",
           "aliases": "CRM analysis update deal stage sales reporting meeting preparation activity logging task creation"
         },
         "eo": {
-          "description": "Rigardu kaj analizu permesitajn negocojn, firmaojn, kontaktojn, biletojn kaj agadregistrojn por raportoj kaj venda preparado. La karto priskribas ĝisdatigon de negocaj stadioj, registradon de alvokoj kaj retpoŝta agado, kaj kreadon de taskoj laŭ permesoj.",
-          "conditions": "Necesas kontoj de HubSpot kaj OpenAI. La provizanto priskribas ĉiujn HubSpot-planojn, administran aŭ App Marketplace-aliron kaj objektospecifajn permesojn. Legado de konservitaj raportoj aŭ Buyer Intent diferencas de redaktado; agada registrado de retpoŝto ne pruvas sendadon. Individuaj kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "description": "Rigardu kaj analizu permesitajn negocojn, firmaojn, kontaktojn, biletojn kaj agadregistrojn por raportoj kaj venda preparado. La karto priskribas ĝisdatigon de negocaj stadioj, registradon de alvokoj kaj retpoŝta agado, kaj kreadon de taskoj laŭ permesoj. Provizantgvido ankaŭ mencias kampanjajn metrikojn kaj analizon de retenhavo.",
+          "conditions": "Necesas kontoj de HubSpot kaj OpenAI. La provizanto priskribas ĉiujn HubSpot-planojn; superadministrantoj aŭ uzantoj kun App Marketplace-aliro povas konekti sen antaŭa aprobo de la aplikaĵo. Agoj dependas de objektospecifaj permesoj. Legado de konservitaj raportoj aŭ Buyer Intent diferencas de redaktado; agada registrado de retpoŝto ne pruvas sendadon. Individuaj kotizoj, regionoj kaj kvotoj nekontrolitaj.",
           "data": "Traktas klientajn, negocajn, subtenajn kaj agadatumojn de CRM. Legado, ĝisdatigo kaj dosierkreado havas apartajn efikojn. Permesita aliro ne garantias konservadon aŭ eksteran kundividon.",
           "aliases": "CRM-analizo ĝisdatigi negocan stadion venda raportado prepari kunvenon agadregistro krei taskon"
         },
         "fr": {
-          "description": "Consulte et analyse les transactions, entreprises, contacts, tickets et activités autorisés pour les rapports et la préparation commerciale. La fiche décrit la mise à jour des étapes des transactions, la journalisation d'appels et d'e-mails, et la création de tâches selon les droits.",
-          "conditions": "Comptes HubSpot et OpenAI nécessaires. Le fournisseur décrit tous les forfaits HubSpot, l'accès administrateur ou App Marketplace et les droits par objet. Lire des rapports enregistrés ou Buyer Intent diffère de modifier ; journaliser un e-mail n'établit pas l'envoi. Frais individuels, régions et quotas non vérifiés.",
+          "description": "Consulte et analyse les transactions, entreprises, contacts, tickets et activités autorisés pour les rapports et la préparation commerciale. La fiche décrit la mise à jour des étapes des transactions, la journalisation d'appels et d'e-mails, et la création de tâches selon les droits. La documentation du fournisseur mentionne aussi les indicateurs de campagnes et l’analyse de contenu Web.",
+          "conditions": "Comptes HubSpot et OpenAI nécessaires. Le fournisseur indique tous les forfaits HubSpot ; les super-administrateurs ou utilisateurs disposant de l’accès à l’App Marketplace peuvent connecter sans approbation préalable de l’application. Les actions dépendent des droits par objet. Lire des rapports enregistrés ou Buyer Intent diffère de modifier ; journaliser un e-mail n'établit pas l'envoi. Frais individuels, régions et quotas non vérifiés.",
           "data": "Traite données clients, transactions, support et activités CRM. Lecture, mise à jour et création de fichiers ont des effets distincts. L'accès autorisé ne garantit pas la conservation ni le partage externe.",
           "aliases": "analyse CRM mettre à jour étape transaction rapport commercial préparation rendez-vous journal d'activité créer tâche"
         },
         "es": {
-          "description": "Consulta y analiza negocios, empresas, contactos, tickets y actividades autorizados para informes y preparación comercial. La ficha describe actualizar etapas de negocios, registrar llamadas y correos y crear tareas según permisos.",
-          "conditions": "Requiere cuentas de HubSpot y OpenAI. El proveedor indica todos los planes de HubSpot, acceso de administrador o App Marketplace y permisos por objeto. Leer informes guardados o Buyer Intent no equivale a modificar; registrar actividad de correo no confirma el envío. Tarifas individuales, regiones y cuotas sin verificar.",
+          "description": "Consulta y analiza negocios, empresas, contactos, tickets y actividades autorizados para informes y preparación comercial. La ficha describe actualizar etapas de negocios, registrar llamadas y correos y crear tareas según permisos. La guía del proveedor también menciona métricas de campañas y análisis de contenido web.",
+          "conditions": "Requiere cuentas de HubSpot y OpenAI. El proveedor indica todos los planes de HubSpot; los superadministradores o usuarios con acceso a App Marketplace pueden conectar sin aprobación previa de la app. Las operaciones dependen de los permisos por objeto. Leer informes guardados o Buyer Intent no equivale a modificar; registrar actividad de correo no confirma el envío. Tarifas individuales, regiones y cuotas sin verificar.",
           "data": "Trata datos CRM de clientes, negocios, soporte y actividades. Consultar, actualizar y crear archivos tienen efectos distintos. Acceso autorizado no garantiza conservación o intercambio externo.",
           "aliases": "análisis CRM actualizar etapa de negocio informe comercial preparar reunión registrar actividad crear tareas"
         },
         "de": {
-          "description": "Liest und analysiert berechtigte Deals, Unternehmen, Kontakte, Tickets und Aktivitäten für Berichte und Vertriebsvorbereitung. Die Karte beschreibt das Aktualisieren von Deal-Phasen, Protokollieren von Anrufen und E-Mails sowie Erstellen von Aufgaben je nach Recht.",
-          "conditions": "HubSpot- und OpenAI-Konto erforderlich. Anbieter nennt alle HubSpot-Tarife, Administrator- oder App-Marketplace-Zugriff und objektspezifische Rechte. Gespeicherte Berichte oder Buyer Intent lesen ist keine Änderung; E-Mail-Aktivitäten protokollieren belegt keinen Versand. Einzelgebühren, Regionen und Kontingente ungeprüft.",
+          "description": "Liest und analysiert berechtigte Deals, Unternehmen, Kontakte, Tickets und Aktivitäten für Berichte und Vertriebsvorbereitung. Die Karte beschreibt das Aktualisieren von Deal-Phasen, Protokollieren von Anrufen und E-Mails sowie Erstellen von Aufgaben je nach Recht. Anbieter-Dokumentation nennt außerdem Kampagnenmetriken und Webinhaltsanalyse.",
+          "conditions": "HubSpot- und OpenAI-Konto erforderlich. Anbieter nennt alle HubSpot-Tarife; Super-Administratoren oder Nutzer mit App-Marketplace-Zugriff können ohne vorherige App-Freigabe verbinden. Aktionen hängen von objektspezifischen Rechten ab. Gespeicherte Berichte oder Buyer Intent lesen ist keine Änderung; E-Mail-Aktivitäten protokollieren belegt keinen Versand. Einzelgebühren, Regionen und Kontingente ungeprüft.",
           "data": "Verarbeitet CRM-Kunden-, Deal-, Support- und Aktivitätsdaten. Lesen, Aktualisieren und Dateierstellung haben unterschiedliche Auswirkungen. Berechtigter Datenzugriff garantiert keine Speicherung oder externe Weitergabepraxis.",
           "aliases": "CRM-Analyse Deal-Phase aktualisieren Vertriebsbericht Gesprächsvorbereitung Aktivitäten protokollieren Aufgabe erstellen"
         },
         "pt": {
-          "description": "Consulta e analisa negócios, empresas, contactos, tickets e atividades autorizados para relatórios e preparação comercial. A ficha descreve atualizar fases de negócios, registar chamadas e e-mails e criar tarefas consoante as permissões.",
-          "conditions": "Requer contas HubSpot e OpenAI. O fornecedor indica todos os planos HubSpot, acesso de administrador ou App Marketplace e permissões por objeto. Ler relatórios guardados ou Buyer Intent difere de editar; registar atividade de e-mail não comprova envio. Taxas individuais, regiões e quotas não verificadas.",
+          "description": "Consulta e analisa negócios, empresas, contactos, tickets e atividades autorizados para relatórios e preparação comercial. A ficha descreve atualizar fases de negócios, registar chamadas e e-mails e criar tarefas consoante as permissões. O guia do fornecedor também menciona métricas de campanhas e análise de conteúdo Web.",
+          "conditions": "Requer contas HubSpot e OpenAI. O fornecedor indica todos os planos HubSpot; superadministradores ou utilizadores com acesso ao App Marketplace podem ligar sem aprovação prévia da app. As ações dependem de permissões por objeto. Ler relatórios guardados ou Buyer Intent difere de editar; registar atividade de e-mail não comprova envio. Taxas individuais, regiões e quotas não verificadas.",
           "data": "Trata dados CRM de clientes, negócios, apoio e atividades. Consultar, atualizar e criar ficheiros têm efeitos distintos. Acesso autorizado não garante práticas de retenção ou partilha externa.",
           "aliases": "análise CRM atualizar fase do negócio relatório comercial preparar reunião registar atividade criar tarefas"
         },
         "zh": {
-          "description": "读取和分析获授权的交易、公司、联系人、工单及活动日志，用于报告和销售准备。卡片介绍按权限更新交易阶段、记录通话及邮件活动、创建任务。",
-          "conditions": "需要 HubSpot 和 OpenAI 账户。提供商称支持所有 HubSpot 套餐，并说明管理员或 App Marketplace 权限和对象级权限。读取已保存报告或 Buyer Intent 与更新不同，记录邮件活动并不证明能发送邮件。具体费用、地区和配额未核实。",
+          "description": "读取和分析获授权的交易、公司、联系人、工单及活动日志，用于报告和销售准备。卡片介绍按权限更新交易阶段、记录通话及邮件活动、创建任务。提供商指南还提及营销活动指标与网页内容分析。",
+          "conditions": "需要 HubSpot 和 OpenAI 账户。提供商称支持所有 HubSpot 套餐；超级管理员或具有 App Marketplace 权限的用户可以无需事先应用批准而连接。操作取决于对象级权限。读取已保存报告或 Buyer Intent 与更新不同，记录邮件活动并不证明能发送邮件。具体费用、地区和配额未核实。",
           "data": "处理 CRM 客户、交易、支持与活动数据。读取、更新、创建文件具有不同影响。授权数据访问不保证保留或对外共享行为。",
           "aliases": "CRM分析 更新交易阶段 销售报告 销售会议准备 活动记录 创建任务"
         },
         "ko": {
-          "description": "권한이 있는 거래·회사·연락처·티켓·활동 로그를 조회·분석하여 보고와 영업 준비에 활용한다. 권한에 따른 거래 단계 변경, 통화·메일 활동 기록, 작업 생성이 안내된다.",
-          "conditions": "HubSpot 및 OpenAI 계정 필요. 제공자는 모든 HubSpot 요금제, 관리자 또는 App Marketplace 접근 및 객체별 권한을 안내한다. 저장된 보고서나 Buyer Intent 읽기는 수정과 별개이며 메일 활동 기록이 발송 기능을 의미하지 않는다. 개별 요금·지역·한도 미확인.",
+          "description": "권한이 있는 거래·회사·연락처·티켓·활동 로그를 조회·분석하여 보고와 영업 준비에 활용한다. 권한에 따른 거래 단계 변경, 통화·메일 활동 기록, 작업 생성이 안내된다. 제공사 자료는 캠페인 지표와 웹 콘텐츠 분석도 언급한다.",
+          "conditions": "HubSpot 및 OpenAI 계정 필요. 제공자는 모든 HubSpot 요금제 대상이며 슈퍼 관리자 또는 App Marketplace 접근 권한 보유자는 사전 앱 승인 없이 연결할 수 있다고 설명한다. 작업은 객체별 권한에 의존한다. 저장된 보고서나 Buyer Intent 읽기는 수정과 별개이며 메일 활동 기록이 발송 기능을 의미하지 않는다. 개별 요금·지역·한도 미확인.",
           "data": "CRM 고객·거래·지원·활동 데이터를 다룬다. 조회·갱신·파일 생성은 영향이 다르다. 허용된 데이터 접근이 보존·외부 공유 관행을 보장하지 않는다.",
           "aliases": "CRM 분석 거래 단계 갱신 영업 보고 상담 준비 활동 기록 작업 생성"
         }
@@ -3426,55 +3426,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "AppleのiCloudカレンダーと予定を確認・管理し、公開案内では予定の更新も示す。カードの情報欄は読取・書込。",
-          "conditions": "iCloud Mailとは別に接続し、主Apple AccountのメールとAppleのアプリ用パスワードを接続フォームに入力する。通常パスワードを会話に入力しない。連絡先は読取専用。予定作成・繰り返し・招待通知など個別仕様、料金・地域・利用枠は未確認。",
+          "conditions": "iCloud Mailとは別に接続し、主Apple AccountのメールとAppleのアプリ用パスワードを接続フォームに入力する。通常パスワードを会話に入力しない。連絡先は読取専用。予定作成・繰り返し・招待通知など個別仕様、料金・地域・利用枠は未確認。主Apple AccountのメールはiCloud Mail用アドレスと異なる場合がある。共有カレンダー操作も未確認。",
           "data": "予定・参加者・連絡先の閲覧と更新・通知を区別。連携解除だけではApple側のアプリ用パスワードは失効しないとの案内。保持と共有範囲は未検証。",
           "aliases": "iCloud予定確認 カレンダー管理 予定を更新 Appleカレンダー"
         },
         "en": {
           "description": "View and manage calendars and events in Apple's iCloud; public guidance also describes updating events. The card lists read and write access.",
-          "conditions": "Connect separately from iCloud Mail using the primary Apple Account email and an Apple app-specific password in the connection form. Do not enter the normal password in chat. Contacts are read-only. Individual event creation, recurrence and invitation notification behavior, fees, regions and quotas are unverified.",
+          "conditions": "Connect separately from iCloud Mail using the primary Apple Account email and an Apple app-specific password in the connection form. Do not enter the normal password in chat. Contacts are read-only. Individual event creation, recurrence and invitation notification behavior, fees, regions and quotas are unverified. The primary Apple Account email may differ from the iCloud Mail address. Shared-calendar operations are also unverified.",
           "data": "Distinguish viewing events, attendees and contacts from updates or notifications. Guidance says disconnecting alone does not revoke Apple's app-specific password. Retention and sharing scope are unverified.",
           "aliases": "check iCloud events manage calendar update events Apple calendar"
         },
         "eo": {
           "description": "Rigardu kaj administru kalendarojn kaj eventojn en iCloud de Apple; publika gvido ankaŭ priskribas ĝisdatigon de eventoj. La karto indikas legadon kaj skribadon.",
-          "conditions": "Konektu aparte de iCloud Mail per la ĉefa retpoŝtadreso de Apple Account kaj pasvorto por aplikaĵo de Apple en la konekta formularo. Ne enigu la ordinaran pasvorton en babilejon. Kontaktoj estas nurlegeblaj. Eventokreado, ripetoj, invitaj sciigoj, kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "conditions": "Konektu aparte de iCloud Mail per la ĉefa retpoŝtadreso de Apple Account kaj pasvorto por aplikaĵo de Apple en la konekta formularo. Ne enigu la ordinaran pasvorton en babilejon. Kontaktoj estas nurlegeblaj. Eventokreado, ripetoj, invitaj sciigoj, kotizoj, regionoj kaj kvotoj nekontrolitaj. La ĉefa retpoŝtadreso de Apple Account povas malsami de la adreso de iCloud Mail. Agoj en komunaj kalendaroj ankaŭ nekontrolitaj.",
           "data": "Rigardado de eventoj, partoprenantoj kaj kontaktoj diferencas de ĝisdatigoj aŭ sciigoj. Laŭ gvido nur malkonekti ne nuligas la aplikaĵan pasvorton ĉe Apple. Konservado kaj kundivida amplekso nekontrolitaj.",
           "aliases": "kontroli iCloud-eventojn administri kalendaron ĝisdatigi eventojn Apple-kalendaro"
         },
         "fr": {
           "description": "Consulte et gère les calendriers et événements iCloud d'Apple ; les indications publiques décrivent aussi la mise à jour d'événements. La fiche indique lecture et écriture.",
-          "conditions": "Connexion séparée d'iCloud Mail avec l'e-mail principal du compte Apple et un mot de passe spécifique à l'application dans le formulaire. Ne pas saisir le mot de passe habituel dans le chat. Contacts en lecture seule. Création d'événements, récurrence, notifications d'invitation, tarifs, régions et quotas non vérifiés.",
+          "conditions": "Connexion séparée d'iCloud Mail avec l'e-mail principal du compte Apple et un mot de passe spécifique à l'application dans le formulaire. Ne pas saisir le mot de passe habituel dans le chat. Contacts en lecture seule. Création d'événements, récurrence, notifications d'invitation, tarifs, régions et quotas non vérifiés. L'e-mail principal du compte Apple peut différer de l'adresse iCloud Mail. Les opérations sur les calendriers partagés ne sont pas non plus vérifiées.",
           "data": "Distinguer consultation des événements, participants et contacts des modifications ou notifications. Selon le guide, déconnecter ne révoque pas le mot de passe spécifique chez Apple. Conservation et périmètre du partage non vérifiés.",
           "aliases": "consulter événements iCloud gérer calendrier mettre à jour événements calendrier Apple"
         },
         "es": {
           "description": "Consulta y gestiona calendarios y eventos de iCloud de Apple; la guía pública también describe actualizar eventos. La ficha indica lectura y escritura.",
-          "conditions": "Conecta por separado de iCloud Mail con el correo principal de Apple Account y una contraseña específica de app de Apple en el formulario de conexión. No introduzcas la contraseña normal en el chat. Contactos de solo lectura. Creación de eventos, recurrencia, avisos de invitación, tarifas, regiones y cuotas sin verificar.",
+          "conditions": "Conecta por separado de iCloud Mail con el correo principal de Apple Account y una contraseña específica de app de Apple en el formulario de conexión. No introduzcas la contraseña normal en el chat. Contactos de solo lectura. Creación de eventos, recurrencia, avisos de invitación, tarifas, regiones y cuotas sin verificar. El correo principal de Apple Account puede diferir de la dirección de iCloud Mail. Las operaciones en calendarios compartidos tampoco están verificadas.",
           "data": "Distingue consultar eventos, asistentes y contactos de actualizar o notificar. Según la guía, desconectar no revoca por sí solo la contraseña específica de Apple. Conservación y alcance de intercambio sin verificar.",
           "aliases": "consultar eventos iCloud gestionar calendario actualizar eventos calendario Apple"
         },
         "de": {
           "description": "Zeigt und verwaltet Kalender und Termine in Apples iCloud; öffentliche Hinweise beschreiben auch Terminaktualisierungen. Die Karte nennt Lese- und Schreibzugriff.",
-          "conditions": "Separat von iCloud Mail mit der Haupt-E-Mail des Apple Accounts und einem anwendungsspezifischen Apple-Passwort im Verbindungsformular verbinden. Normales Passwort nicht im Chat eingeben. Kontakte nur lesbar. Terminerstellung, Wiederholung, Einladungsbenachrichtigungen, Gebühren, Regionen und Kontingente ungeprüft.",
+          "conditions": "Separat von iCloud Mail mit der Haupt-E-Mail des Apple Accounts und einem anwendungsspezifischen Apple-Passwort im Verbindungsformular verbinden. Normales Passwort nicht im Chat eingeben. Kontakte nur lesbar. Terminerstellung, Wiederholung, Einladungsbenachrichtigungen, Gebühren, Regionen und Kontingente ungeprüft. Die Haupt-E-Mail des Apple Accounts kann von der iCloud-Mail-Adresse abweichen. Vorgänge in freigegebenen Kalendern sind ebenfalls ungeprüft.",
           "data": "Termin-, Teilnehmer- und Kontaktansicht sind von Änderungen oder Benachrichtigungen zu unterscheiden. Laut Leitfaden widerruft Trennen allein das anwendungsspezifische Passwort bei Apple nicht. Speicherdauer und Weitergabeumfang ungeprüft.",
           "aliases": "iCloud-Termine prüfen Kalender verwalten Termine aktualisieren Apple-Kalender"
         },
         "pt": {
           "description": "Consulta e gere calendários e eventos no iCloud da Apple; as indicações públicas também descrevem atualização de eventos. A ficha indica leitura e escrita.",
-          "conditions": "Ligar separadamente do iCloud Mail com o e-mail principal da Conta Apple e uma palavra-passe específica de app da Apple no formulário. Não inserir a palavra-passe normal no chat. Contactos só de leitura. Criação de eventos, repetição, avisos de convite, taxas, regiões e quotas não verificados.",
+          "conditions": "Ligar separadamente do iCloud Mail com o e-mail principal da Conta Apple e uma palavra-passe específica de app da Apple no formulário. Não inserir a palavra-passe normal no chat. Contactos só de leitura. Criação de eventos, repetição, avisos de convite, taxas, regiões e quotas não verificados. O e-mail principal da Conta Apple pode ser diferente do endereço iCloud Mail. Operações em calendários partilhados também não verificadas.",
           "data": "Distinguir consulta de eventos, participantes e contactos de atualizações ou notificações. Segundo o guia, desligar não revoga por si a palavra-passe específica na Apple. Retenção e âmbito de partilha não verificados.",
           "aliases": "consultar eventos iCloud gerir calendário atualizar eventos calendário Apple"
         },
         "zh": {
           "description": "查看和管理 Apple iCloud 日历及日程，公开指南还提到更新日程。卡片标注读取和写入。",
-          "conditions": "与 iCloud Mail 分开连接，在连接表单中使用 Apple Account 主邮箱和 Apple App 专用密码。不要在聊天中输入普通密码。联系人只读。具体日程创建、重复及邀请通知、费用、地区和配额未核实。",
+          "conditions": "与 iCloud Mail 分开连接，在连接表单中使用 Apple Account 主邮箱和 Apple App 专用密码。不要在聊天中输入普通密码。联系人只读。具体日程创建、重复及邀请通知、费用、地区和配额未核实。Apple Account 主邮箱可能与 iCloud Mail 地址不同。共享日历的操作也未核实。",
           "data": "查看日程、参与者及联系人与更新和通知不同。指南称仅断开连接不会撤销 Apple 端的 App 专用密码。保留期限和共享范围未核实。",
           "aliases": "查看iCloud日程 管理日历 更新日程 Apple日历"
         },
         "ko": {
           "description": "Apple iCloud 캘린더와 일정을 조회·관리하며 공개 안내에는 일정 갱신도 있다. 카드에는 읽기·쓰기 권한이 표시된다.",
-          "conditions": "iCloud Mail과 별도로 연결하며 Apple Account 주 이메일과 Apple 앱 전용 암호를 연결 양식에 입력한다. 일반 암호는 채팅에 입력하지 않는다. 연락처는 읽기 전용이다. 일정 생성·반복·초대 알림 등 개별 동작, 요금·지역·한도 미확인.",
+          "conditions": "iCloud Mail과 별도로 연결하며 Apple Account 주 이메일과 Apple 앱 전용 암호를 연결 양식에 입력한다. 일반 암호는 채팅에 입력하지 않는다. 연락처는 읽기 전용이다. 일정 생성·반복·초대 알림 등 개별 동작, 요금·지역·한도 미확인. Apple Account 주 이메일은 iCloud Mail 주소와 다를 수 있다. 공유 캘린더 작업도 미확인이다.",
           "data": "일정·참석자·연락처 조회와 변경·알림은 별개다. 안내상 연결 해제만으로 Apple의 앱 전용 암호가 철회되지 않는다. 보존 및 공유 범위 미확인.",
           "aliases": "iCloud 일정 확인 캘린더 관리 일정 갱신 Apple 캘린더"
         }
@@ -3496,55 +3496,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "iCloud Mailのメールを検索・閲覧し、受信箱を把握・管理する案内。情報欄は読取・書込。",
-          "conditions": "Calendarとは別接続。iCloudメールアドレスとAppleのアプリ用パスワードを接続フォームに使用し、通常パスワードを会話に入力しない。連絡先は読取専用。送信・削除・下書き・添付など個別操作、料金・地域・利用枠は未確認。",
+          "conditions": "Calendarとは別接続。iCloudメールアドレスとAppleのアプリ用パスワードを接続フォームに使用し、通常パスワードを会話に入力しない。連絡先は読取専用。送信・削除・下書き・ラベル・添付など個別操作、料金・地域・利用枠は未確認。",
           "data": "既存メールの閲覧・管理、外部送信、連絡先変更は別。連携解除だけでApple側アプリ用パスワードは失効しないとの案内。共有・保持は未検証。",
           "aliases": "iCloudメール検索 受信箱を把握 メールを読む iCloudメール管理"
         },
         "en": {
           "description": "Search and view iCloud Mail messages and understand or manage the inbox. The card lists read and write access.",
-          "conditions": "Connect separately from Calendar. Use the iCloud email address and Apple's app-specific password in the connection form; do not enter the normal password in chat. Contacts are read-only. Sending, deletion, drafts, attachments, fees, regions and quotas are unverified.",
+          "conditions": "Connect separately from Calendar. Use the iCloud email address and Apple's app-specific password in the connection form; do not enter the normal password in chat. Contacts are read-only. Sending, deletion, drafts, labels, attachments, fees, regions and quotas are unverified.",
           "data": "Reading or managing existing mail, external sending and changing contacts are distinct. Guidance says disconnecting alone does not revoke Apple's app-specific password. Sharing and retention are unverified.",
           "aliases": "search iCloud Mail inbox overview read email manage iCloud mail"
         },
         "eo": {
           "description": "Serĉu kaj rigardu mesaĝojn en iCloud Mail kaj komprenu aŭ administru la enirkeston. La karto indikas legadon kaj skribadon.",
-          "conditions": "Konektu aparte de Calendar. Uzu la retpoŝtadreson de iCloud kaj pasvorton por aplikaĵo de Apple en la konekta formularo; ne enigu la ordinaran pasvorton en babilejon. Kontaktoj estas nurlegeblaj. Sendado, forigo, malnetoj, aldonaĵoj, kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "conditions": "Konektu aparte de Calendar. Uzu la retpoŝtadreson de iCloud kaj pasvorton por aplikaĵo de Apple en la konekta formularo; ne enigu la ordinaran pasvorton en babilejon. Kontaktoj estas nurlegeblaj. Sendado, forigo, malnetoj, etikedoj, aldonaĵoj, kotizoj, regionoj kaj kvotoj nekontrolitaj.",
           "data": "Legado aŭ administrado de ekzistanta retpoŝto, ekstera sendado kaj ŝanĝo de kontaktoj estas apartaj. Laŭ gvido nur malkonekti ne nuligas la aplikaĵan pasvorton ĉe Apple. Kundivido kaj konservado nekontrolitaj.",
           "aliases": "serĉi iCloud Mail superrigardi enirkeston legi retpoŝton administri iCloud-retpoŝton"
         },
         "fr": {
           "description": "Recherche et consulte les e-mails d'iCloud Mail et aide à comprendre ou gérer la boîte de réception. La fiche indique lecture et écriture.",
-          "conditions": "Connexion séparée de Calendar. Utiliser l'adresse iCloud et un mot de passe spécifique à l'application Apple dans le formulaire ; ne pas saisir le mot de passe habituel dans le chat. Contacts en lecture seule. Envoi, suppression, brouillons, pièces jointes, tarifs, régions et quotas non vérifiés.",
+          "conditions": "Connexion séparée de Calendar. Utiliser l'adresse iCloud et un mot de passe spécifique à l'application Apple dans le formulaire ; ne pas saisir le mot de passe habituel dans le chat. Contacts en lecture seule. Envoi, suppression, brouillons, libellés, pièces jointes, tarifs, régions et quotas non vérifiés.",
           "data": "Lecture ou gestion des e-mails existants, envoi externe et modification des contacts sont distincts. Selon le guide, déconnecter ne révoque pas le mot de passe spécifique chez Apple. Partage et conservation non vérifiés.",
           "aliases": "rechercher e-mails iCloud vue boîte de réception lire e-mail gérer iCloud Mail"
         },
         "es": {
           "description": "Busca y consulta mensajes de iCloud Mail y ayuda a comprender o gestionar la bandeja de entrada. La ficha indica lectura y escritura.",
-          "conditions": "Conexión independiente de Calendar. Usa el correo iCloud y la contraseña específica de app de Apple en el formulario; no introduzcas la contraseña normal en el chat. Contactos de solo lectura. Envío, eliminación, borradores, adjuntos, tarifas, regiones y cuotas sin verificar.",
+          "conditions": "Conexión independiente de Calendar. Usa el correo iCloud y la contraseña específica de app de Apple en el formulario; no introduzcas la contraseña normal en el chat. Contactos de solo lectura. Envío, eliminación, borradores, etiquetas, adjuntos, tarifas, regiones y cuotas sin verificar.",
           "data": "Leer o gestionar correo existente, enviar fuera y modificar contactos son acciones distintas. Según la guía, desconectar no revoca por sí solo la contraseña específica de Apple. Intercambio y conservación sin verificar.",
           "aliases": "buscar iCloud Mail revisar bandeja leer correo gestionar correo iCloud"
         },
         "de": {
           "description": "Sucht und liest Nachrichten in iCloud Mail und hilft bei Übersicht oder Verwaltung des Posteingangs. Die Karte nennt Lese- und Schreibzugriff.",
-          "conditions": "Separat von Calendar verbinden. iCloud-E-Mail-Adresse und anwendungsspezifisches Apple-Passwort im Verbindungsformular nutzen; normales Passwort nicht im Chat eingeben. Kontakte nur lesbar. Versand, Löschen, Entwürfe, Anhänge, Gebühren, Regionen und Kontingente ungeprüft.",
+          "conditions": "Separat von Calendar verbinden. iCloud-E-Mail-Adresse und anwendungsspezifisches Apple-Passwort im Verbindungsformular nutzen; normales Passwort nicht im Chat eingeben. Kontakte nur lesbar. Versand, Löschen, Entwürfe, Labels, Anhänge, Gebühren, Regionen und Kontingente ungeprüft.",
           "data": "Lesen oder Verwalten vorhandener E-Mails, externer Versand und Kontaktänderungen sind getrennt. Laut Leitfaden widerruft Trennen allein das anwendungsspezifische Passwort bei Apple nicht. Weitergabe und Speicherung ungeprüft.",
           "aliases": "iCloud Mail suchen Posteingang überblicken E-Mail lesen iCloud-Mail verwalten"
         },
         "pt": {
           "description": "Pesquisa e consulta mensagens do iCloud Mail e ajuda a compreender ou gerir a caixa de entrada. A ficha indica leitura e escrita.",
-          "conditions": "Ligação separada de Calendar. Usar o endereço iCloud e a palavra-passe específica de app da Apple no formulário; não inserir a palavra-passe normal no chat. Contactos só de leitura. Envio, eliminação, rascunhos, anexos, taxas, regiões e quotas não verificados.",
+          "conditions": "Ligação separada de Calendar. Usar o endereço iCloud e a palavra-passe específica de app da Apple no formulário; não inserir a palavra-passe normal no chat. Contactos só de leitura. Envio, eliminação, rascunhos, etiquetas, anexos, taxas, regiões e quotas não verificados.",
           "data": "Ler ou gerir correio existente, enviar externamente e alterar contactos são ações distintas. Segundo o guia, desligar não revoga por si a palavra-passe específica na Apple. Partilha e retenção não verificadas.",
           "aliases": "pesquisar iCloud Mail visão da caixa de entrada ler e-mail gerir correio iCloud"
         },
         "zh": {
           "description": "搜索和查看 iCloud Mail 中的邮件，了解或管理收件箱。卡片标注读取和写入。",
-          "conditions": "与 Calendar 分开连接，在连接表单中使用 iCloud 邮箱地址和 Apple App 专用密码，不要在聊天中输入普通密码。联系人只读。发送、删除、草稿、附件、费用、地区和配额未核实。",
+          "conditions": "与 Calendar 分开连接，在连接表单中使用 iCloud 邮箱地址和 Apple App 专用密码，不要在聊天中输入普通密码。联系人只读。发送、删除、草稿、标签、附件、费用、地区和配额未核实。",
           "data": "查看或管理现有邮件、外部发送与修改联系人是不同操作。指南称仅断开连接不会撤销 Apple 端的 App 专用密码。共享和保留未核实。",
           "aliases": "搜索iCloud邮件 查看收件箱 阅读邮件 管理iCloud邮件"
         },
         "ko": {
           "description": "iCloud Mail의 메일을 검색·조회하고 받은 편지함을 파악·관리한다. 카드에는 읽기·쓰기 권한이 표시된다.",
-          "conditions": "Calendar와 별도 연결한다. iCloud 메일 주소와 Apple 앱 전용 암호를 연결 양식에 사용하며 일반 암호는 채팅에 입력하지 않는다. 연락처는 읽기 전용이다. 발송·삭제·초안·첨부 등 개별 작업, 요금·지역·한도 미확인.",
+          "conditions": "Calendar와 별도 연결한다. iCloud 메일 주소와 Apple 앱 전용 암호를 연결 양식에 사용하며 일반 암호는 채팅에 입력하지 않는다. 연락처는 읽기 전용이다. 발송·삭제·초안·라벨·첨부 등 개별 작업, 요금·지역·한도 미확인.",
           "data": "기존 메일 읽기·관리, 외부 발송, 연락처 변경은 별개다. 안내상 연결 해제만으로 Apple 앱 전용 암호가 철회되지 않는다. 공유·보존 미확인.",
           "aliases": "iCloud 메일 검색 받은 편지함 확인 메일 읽기 iCloud 메일 관리"
         }
@@ -3565,58 +3565,58 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "メール・SMSの開封、クリック、転換、帰属売上や配信フローの離脱を分析し、配信時刻・テスト・対象層の改善を提案する。メール・SMS案、配信フロー、顧客リストやセグメントの作成を案内。",
+          "description": "メール・SMSの開封、クリック、転換、帰属売上や配信フローの離脱を分析し、配信時刻・テスト・対象層の改善を提案する。メール・SMS配信の下書き、配信フロー・顧客リスト・セグメントの作成を案内。",
           "conditions": "対応ChatGPT画面、Klaviyo OAuthと操作権限が必要。提供元ヘルプのキャンペーン・フロー表は最大20行で配信枠とは別。実送信は確認後。帰属売上は因果関係の証明ではない。料金・地域・送信枠未確認。",
           "data": "指標参照、顧客リスト・セグメント変更、メール/SMS実送信は別。取得する顧客項目、保持期間・共有範囲は未検証。",
-          "aliases": "メール配信分析 SMS配信分析 開封率分析 配信フロー改善 キャンペーン案 顧客セグメント"
+          "aliases": "メール配信分析 SMS配信分析 開封率分析 配信フロー改善 キャンペーン案 顧客セグメント 配信フロー作成 顧客リスト作成 セグメント作成"
         },
         "en": {
-          "description": "Analyze email and SMS opens, clicks, conversions, attributed revenue and flow drop-offs; suggest timing, test and audience improvements. The card describes preparing email/SMS campaigns, flows, customer lists and segments.",
+          "description": "Analyze email and SMS opens, clicks, conversions, attributed revenue and flow drop-offs; suggest timing, test and audience improvements. The card describes drafting email/SMS campaigns and creating flows, customer lists and segments.",
           "conditions": "Requires a supported ChatGPT app screen, Klaviyo OAuth and operation permissions. The provider help describes campaign and flow tables limited to 20 rows, distinct from sending quotas. Actual sending follows confirmation. Attributed revenue is not proof of causation. Fees, regions and sending quotas are unverified.",
           "data": "Viewing metrics, changing customer lists or segments, and actually sending email/SMS are distinct. Customer fields retrieved, retention and sharing scope are unverified.",
-          "aliases": "email campaign analytics SMS analytics open rate flow improvement campaign drafts customer segmentation"
+          "aliases": "email campaign analytics SMS analytics open rate flow improvement campaign drafts customer segmentation create flows create customer lists create segments"
         },
         "eo": {
-          "description": "Analizu malfermojn de retpoŝto kaj SMS, klakojn, konvertiĝojn, atribuitajn enspezojn kaj forlasojn de laborfluoj; proponu plibonigojn de tempo, testoj kaj celgrupoj. La karto priskribas preparadon de retpoŝtaj/SMS-kampanjoj, fluoj, klientlistoj kaj segmentoj.",
+          "description": "Analizu malfermojn de retpoŝto kaj SMS, klakojn, konvertiĝojn, atribuitajn enspezojn kaj forlasojn de laborfluoj; proponu plibonigojn de tempo, testoj kaj celgrupoj. La karto priskribas malnetadon de retpoŝtaj/SMS-kampanjoj kaj kreadon de fluoj, klientlistoj kaj segmentoj.",
           "conditions": "Necesas subtenata ChatGPT-aplikaĵa ekrano, Klaviyo OAuth kaj operaciaj permesoj. La helpilo de la provizanto indikas maksimume 20 vicojn en kampanjaj kaj fluaj tabeloj, aparte de sendokvotoj. Efektiva sendado sekvas konfirmon. Atribuita enspezo ne pruvas kaŭzecon. Kotizoj, regionoj kaj sendokvotoj nekontrolitaj.",
           "data": "Rigardi metrikojn, ŝanĝi klientlistojn aŭ segmentojn kaj efektive sendi retpoŝton/SMS estas apartaj. Akiritaj klientaj kampoj, konservado kaj kundivida amplekso nekontrolitaj.",
-          "aliases": "retpoŝta kampanja analizo SMS-analizo malfermoprocento plibonigi fluon kampanjaj malnetoj klientsegmentado"
+          "aliases": "retpoŝta kampanja analizo SMS-analizo malfermoprocento plibonigi fluon kampanjaj malnetoj klientsegmentado krei fluojn krei klientlistojn krei segmentojn"
         },
         "fr": {
-          "description": "Analyse ouvertures, clics, conversions, revenus attribués et abandons des flux e-mail/SMS ; propose des améliorations de calendrier, tests et audiences. La fiche décrit la préparation de campagnes, flux, listes et segments clients.",
+          "description": "Analyse ouvertures, clics, conversions, revenus attribués et abandons des flux e-mail/SMS ; propose des améliorations de calendrier, tests et audiences. La fiche décrit la rédaction de brouillons de campagnes e-mail/SMS et la création de flux, listes et segments clients.",
           "conditions": "Écran d'application ChatGPT compatible, OAuth Klaviyo et droits nécessaires. L'aide fournisseur indique 20 lignes maximum dans les tableaux de campagnes et flux, distinct des quotas d'envoi. Envoi effectif après confirmation. Le revenu attribué ne prouve pas la causalité. Tarifs, régions et quotas d'envoi non vérifiés.",
           "data": "Consulter les métriques, modifier listes ou segments clients et envoyer effectivement e-mails/SMS sont distincts. Champs clients obtenus, conservation et partage non vérifiés.",
-          "aliases": "analyse campagnes e-mail analyse SMS taux d'ouverture amélioration des flux brouillons campagnes segmentation clients"
+          "aliases": "analyse campagnes e-mail analyse SMS taux d'ouverture amélioration des flux brouillons campagnes segmentation clients créer flux créer listes clients créer segments"
         },
         "es": {
-          "description": "Analiza aperturas, clics, conversiones, ingresos atribuidos y abandonos de flujos de correo/SMS; sugiere mejoras de horario, pruebas y audiencias. La ficha describe preparar campañas, flujos, listas y segmentos de clientes.",
+          "description": "Analiza aperturas, clics, conversiones, ingresos atribuidos y abandonos de flujos de correo/SMS; sugiere mejoras de horario, pruebas y audiencias. La ficha describe redactar borradores de campañas de correo/SMS y crear flujos, listas y segmentos de clientes.",
           "conditions": "Requiere interfaz de app ChatGPT compatible, OAuth de Klaviyo y permisos de operación. La ayuda del proveedor indica un máximo de 20 filas en tablas de campañas y flujos, distinto de cuotas de envío. El envío efectivo es posterior a la confirmación. Ingresos atribuidos no prueban causalidad. Tarifas, regiones y cuotas sin verificar.",
           "data": "Consultar métricas, modificar listas o segmentos de clientes y enviar realmente correo/SMS son acciones distintas. Campos de clientes obtenidos, conservación y alcance de intercambio sin verificar.",
-          "aliases": "análisis campañas correo análisis SMS tasa de apertura mejorar flujos borradores de campaña segmentación de clientes"
+          "aliases": "análisis campañas correo análisis SMS tasa de apertura mejorar flujos borradores de campaña segmentación de clientes crear flujos crear listas clientes crear segmentos"
         },
         "de": {
-          "description": "Analysiert Öffnungen, Klicks, Konversionen, zugeordneten Umsatz und Abbrüche in E-Mail-/SMS-Flows; schlägt Verbesserungen bei Zeitpunkt, Tests und Zielgruppen vor. Die Karte beschreibt das Vorbereiten von Kampagnen, Flows, Kundenlisten und Segmenten.",
+          "description": "Analysiert Öffnungen, Klicks, Konversionen, zugeordneten Umsatz und Abbrüche in E-Mail-/SMS-Flows; schlägt Verbesserungen bei Zeitpunkt, Tests und Zielgruppen vor. Die Karte beschreibt das Entwerfen von E-Mail-/SMS-Kampagnen und Erstellen von Flows, Kundenlisten und Segmenten.",
           "conditions": "Unterstützte ChatGPT-App-Ansicht, Klaviyo OAuth und Aktionsrechte erforderlich. Anbieterhilfe nennt maximal 20 Zeilen in Kampagnen- und Flow-Tabellen, getrennt von Versandkontingenten. Tatsächlicher Versand nach Bestätigung. Zugeordneter Umsatz ist kein Kausalitätsnachweis. Gebühren, Regionen und Versandkontingente ungeprüft.",
           "data": "Metriken lesen, Kundenlisten oder Segmente ändern und E-Mails/SMS tatsächlich versenden sind getrennt. Abgerufene Kundenfelder, Speicherung und Weitergabeumfang ungeprüft.",
-          "aliases": "E-Mail-Kampagnenanalyse SMS-Analyse Öffnungsrate Flows verbessern Kampagnenentwürfe Kundensegmentierung"
+          "aliases": "E-Mail-Kampagnenanalyse SMS-Analyse Öffnungsrate Flows verbessern Kampagnenentwürfe Kundensegmentierung Flows erstellen Kundenlisten erstellen Segmente erstellen"
         },
         "pt": {
-          "description": "Analisa aberturas, cliques, conversões, receita atribuída e desistências em fluxos de e-mail/SMS; sugere melhorias de horários, testes e públicos. A ficha descreve preparação de campanhas, fluxos, listas e segmentos de clientes.",
+          "description": "Analisa aberturas, cliques, conversões, receita atribuída e desistências em fluxos de e-mail/SMS; sugere melhorias de horários, testes e públicos. A ficha descreve criação de rascunhos de campanhas e-mail/SMS e de fluxos, listas e segmentos de clientes.",
           "conditions": "Requer interface de app ChatGPT compatível, OAuth Klaviyo e permissões de operação. A ajuda do fornecedor indica máximo de 20 linhas nas tabelas de campanhas e fluxos, distinto de quotas de envio. Envio efetivo após confirmação. Receita atribuída não prova causalidade. Taxas, regiões e quotas não verificadas.",
           "data": "Consultar métricas, alterar listas ou segmentos de clientes e enviar efetivamente e-mail/SMS são ações distintas. Campos de clientes obtidos, retenção e âmbito de partilha não verificados.",
-          "aliases": "análise campanhas e-mail análise SMS taxa de abertura melhorar fluxos rascunhos de campanha segmentação clientes"
+          "aliases": "análise campanhas e-mail análise SMS taxa de abertura melhorar fluxos rascunhos de campanha segmentação clientes criar fluxos criar listas clientes criar segmentos"
         },
         "zh": {
-          "description": "分析邮件和短信的打开、点击、转化、归因收入及流程流失，提出发送时间、测试和受众改进建议。卡片介绍准备邮件/短信活动、流程、客户列表和细分群体。",
+          "description": "分析邮件和短信的打开、点击、转化、归因收入及流程流失，提出发送时间、测试和受众改进建议。卡片介绍拟写邮件/短信活动草稿并创建流程、客户列表及细分群体。",
           "conditions": "需要受支持的 ChatGPT 应用界面、Klaviyo OAuth 及操作权限。提供商帮助称活动及流程表格最多20行，与发送配额不同。实际发送须经确认。归因收入不证明因果关系。费用、地区、发送配额未核实。",
           "data": "查看指标、修改客户列表或细分群体、实际发送邮件或短信不同。取得的客户字段、保留期限和共享范围未核实。",
-          "aliases": "邮件营销分析 短信分析 打开率分析 优化营销流程 活动草稿 客户细分"
+          "aliases": "邮件营销分析 短信分析 打开率分析 优化营销流程 活动草稿 客户细分 创建营销流程 创建客户列表 创建细分群体"
         },
         "ko": {
-          "description": "메일·SMS 열람, 클릭, 전환, 귀속 매출 및 플로 이탈을 분석하고 발송 시점·테스트·대상 개선을 제안한다. 메일/SMS 캠페인, 플로, 고객 목록과 세그먼트 작성이 안내된다.",
+          "description": "메일·SMS 열람, 클릭, 전환, 귀속 매출 및 플로 이탈을 분석하고 발송 시점·테스트·대상 개선을 제안한다. 메일/SMS 캠페인 초안과 플로·고객 목록·세그먼트 생성이 안내된다.",
           "conditions": "지원되는 ChatGPT 앱 화면, Klaviyo OAuth 및 작업 권한 필요. 제공자 도움말의 캠페인·플로 표는 최대 20행으로 발송 한도와 별개다. 실제 발송은 확인 후 진행한다. 귀속 매출은 인과관계 증명이 아니다. 요금·지역·발송 한도 미확인.",
           "data": "지표 조회, 고객 목록·세그먼트 변경, 메일/SMS 실제 발송은 별개다. 취득 고객 항목, 보존 기간·공유 범위 미확인.",
-          "aliases": "메일 캠페인 분석 SMS 분석 열람률 분석 발송 플로 개선 캠페인 초안 고객 세분화"
+          "aliases": "메일 캠페인 분석 SMS 분석 열람률 분석 발송 플로 개선 캠페인 초안 고객 세분화 플로 생성 고객 목록 생성 세그먼트 생성"
         }
       },
       "live_tested": false
@@ -3640,55 +3640,55 @@ globalThis.atlasResearchV1 = {
           "description": "CodexからLinearの課題・プロジェクト・チーム作業を管理し、対象課題を整理して次の行動や優先順位を明らかにする。提供元MCP案内は権限に応じた新規課題・更新・コメントを説明。",
           "conditions": "閲覧スコープを限定する接続と更新を許された接続は別。深掘り調査や課題からCodexを呼ぶ別機能から、この掲載のコード変更・PR作成権限は推定しない。料金・プラン制限・地域・通知や削除の仕様は未確認。",
           "data": "チーム課題・プロジェクト情報を扱い、既存のアクセス権に従う。参照、課題作成・更新、コメント投稿は別。保管・再共有は未検証。",
-          "aliases": "課題を整理 プロジェクト進捗 チーム課題管理 課題の優先順位"
+          "aliases": "課題を整理 プロジェクト進捗 チーム課題管理 課題の優先順位 課題を新規作成 課題の更新 課題にコメント"
         },
         "en": {
           "description": "Manage Linear issues, projects and team workflows from Codex, triaging issues and clarifying priorities and next steps. The provider MCP guide describes creating, updating and commenting on issues when permitted.",
           "conditions": "Read-limited access differs from a connection approved for updates. Separate deep research or invoking Codex from an issue does not establish code editing or PR creation rights for this listing. Prices, plan caps, regions, notification and deletion behavior are unverified.",
           "data": "Handles team issues and project information within existing access rights. Reading, creating or updating issues, and posting comments are distinct. Retention and resharing are unverified.",
-          "aliases": "triage issues project progress team issue management issue prioritization"
+          "aliases": "triage issues project progress team issue management issue prioritization create issue update issue comment on issue"
         },
         "eo": {
           "description": "Administru taskojn, projektojn kaj teamajn laborfluojn de Linear el Codex, ordigante taskojn kaj klarigante prioritatojn kaj sekvajn agojn. La MCP-gvidilo de la provizanto priskribas kreadon, ĝisdatigon kaj komentadon de taskoj laŭ permesoj.",
           "conditions": "Limigita lega aliro diferencas de konekto aprobita por ĝisdatigoj. Aparta profunda esploro aŭ alvoko de Codex el tasko ne pruvas rajtojn redakti kodon aŭ krei PR en ĉi tiu listigo. Prezoj, planlimoj, regionoj, sciigoj kaj forigo nekontrolitaj.",
           "data": "Traktas teamajn taskojn kaj projektinformojn laŭ ekzistantaj alirrajtoj. Legado, kreado aŭ ĝisdatigo kaj komentado estas apartaj. Konservado kaj plua kundivido nekontrolitaj.",
-          "aliases": "ordigi taskojn projektprogreso teamaj taskoj prioritatigi taskojn"
+          "aliases": "ordigi taskojn projektprogreso teamaj taskoj prioritatigi taskojn krei taskon ĝisdatigi taskon komenti taskon"
         },
         "fr": {
           "description": "Gère les tickets, projets et flux d'équipe Linear depuis Codex, trie les tickets et clarifie priorités et prochaines actions. Le guide MCP du fournisseur décrit création, mise à jour et commentaire selon les droits.",
           "conditions": "L'accès limité en lecture diffère d'une connexion autorisée à modifier. La recherche approfondie ou l'appel de Codex depuis un ticket sont des fonctions distinctes qui ne prouvent pas les droits d'édition de code ou de création de PR de cette fiche. Tarifs, limites des forfaits, régions, notifications et suppression non vérifiés.",
           "data": "Traite tickets et informations de projet selon les droits existants. Lecture, création ou modification de tickets et commentaires sont distincts. Conservation et repartage non vérifiés.",
-          "aliases": "trier tickets avancement projet gestion tickets équipe priorité tickets"
+          "aliases": "trier tickets avancement projet gestion tickets équipe priorité tickets créer un ticket mettre à jour un ticket commenter un ticket"
         },
         "es": {
           "description": "Gestiona incidencias, proyectos y flujos de equipo de Linear desde Codex, clasificando incidencias y aclarando prioridades y próximos pasos. La guía MCP del proveedor describe crear, actualizar y comentar incidencias según permisos.",
           "conditions": "El acceso limitado a lectura difiere de una conexión autorizada para actualizar. La investigación profunda o invocar Codex desde una incidencia son funciones distintas y no acreditan permisos para editar código ni crear PR en esta ficha. Precios, límites de planes, regiones, notificaciones y eliminación sin verificar.",
           "data": "Trata incidencias de equipo e información de proyectos según derechos existentes. Leer, crear o actualizar incidencias y publicar comentarios son acciones distintas. Conservación y redistribución sin verificar.",
-          "aliases": "clasificar incidencias progreso proyecto gestionar incidencias de equipo priorizar incidencias"
+          "aliases": "clasificar incidencias progreso proyecto gestionar incidencias de equipo priorizar incidencias crear incidencia actualizar incidencia comentar incidencia"
         },
         "de": {
           "description": "Verwaltet Linear-Issues, Projekte und Teamabläufe aus Codex, sortiert Issues und klärt Prioritäten sowie nächste Schritte. Der MCP-Leitfaden beschreibt Erstellen, Aktualisieren und Kommentieren von Issues mit Berechtigung.",
           "conditions": "Lesebeschränkter Zugriff unterscheidet sich von einer für Änderungen freigegebenen Verbindung. Separate Tiefenrecherche oder Codex-Aufruf aus einem Issue belegen keine Codebearbeitungs- oder PR-Erstellungsrechte dieser Karte. Preise, Tarifgrenzen, Regionen, Benachrichtigungen und Löschen ungeprüft.",
           "data": "Verarbeitet Team-Issues und Projektinformationen gemäß vorhandenen Zugriffsgenehmigungen. Lesen, Erstellen oder Ändern von Issues und Kommentieren sind getrennt. Speicherung und erneute Weitergabe ungeprüft.",
-          "aliases": "Issues sortieren Projektfortschritt Team-Issue-Verwaltung Issue-Priorisierung"
+          "aliases": "Issues sortieren Projektfortschritt Team-Issue-Verwaltung Issue-Priorisierung Issue erstellen Issue aktualisieren Issue kommentieren"
         },
         "pt": {
           "description": "Gere issues, projetos e fluxos de equipa do Linear através do Codex, classificando issues e clarificando prioridades e próximos passos. O guia MCP do fornecedor descreve criar, atualizar e comentar issues com permissão.",
           "conditions": "O acesso limitado à leitura difere de ligação autorizada a atualizar. Pesquisa aprofundada ou invocar Codex a partir de um issue são funções distintas e não comprovam direitos de editar código ou criar PR nesta ficha. Preços, limites de planos, regiões, notificações e eliminação não verificados.",
           "data": "Trata issues da equipa e informação de projetos segundo os direitos existentes. Ler, criar ou atualizar issues e comentar são ações distintas. Retenção e nova partilha não verificadas.",
-          "aliases": "classificar issues progresso projeto gerir issues da equipa priorizar issues"
+          "aliases": "classificar issues progresso projeto gerir issues da equipa priorizar issues criar issue atualizar issue comentar issue"
         },
         "zh": {
           "description": "在 Codex 中管理 Linear 的问题、项目和团队工作流，对问题分类并明确优先级和下一步行动。提供商 MCP 指南介绍按权限创建、更新和评论问题。",
           "conditions": "限制为只读的连接与获准更新的连接不同。独立深度研究功能或从问题调用 Codex 不证明该卡片具备修改代码或创建 PR 权限。价格、套餐限制、地区、通知和删除行为未核实。",
           "data": "按现有访问权限处理团队问题和项目信息。读取、创建或更新问题、发表评论均为不同操作。保留和再次共享未核实。",
-          "aliases": "问题分类 项目进度 团队问题管理 问题优先级"
+          "aliases": "问题分类 项目进度 团队问题管理 问题优先级 创建问题 更新问题 评论问题"
         },
         "ko": {
           "description": "Codex에서 Linear 이슈·프로젝트·팀 워크플로를 관리하고 이슈를 분류해 우선순위와 다음 행동을 정리한다. 제공자 MCP 안내는 권한에 따른 새 이슈 생성·갱신·댓글을 설명한다.",
           "conditions": "읽기 범위 제한 연결과 수정 승인 연결은 별개다. 별도 심층 조사나 이슈에서 Codex 호출 기능이 이 카드의 코드 변경·PR 생성 권한을 의미하지 않는다. 가격·요금제 한도·지역·알림·삭제 동작 미확인.",
           "data": "기존 접근 권한 내 팀 이슈·프로젝트 정보를 다룬다. 조회, 이슈 생성·갱신, 댓글 게시가 별개다. 보존·재공유 미확인.",
-          "aliases": "이슈 분류 프로젝트 진행 팀 이슈 관리 이슈 우선순위"
+          "aliases": "이슈 분류 프로젝트 진행 팀 이슈 관리 이슈 우선순위 이슈 생성 이슈 갱신 이슈 댓글"
         }
       },
       "live_tested": false
@@ -3707,55 +3707,55 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "自然文の要件からWebアプリのプロジェクト、TypeScript等のコード、動作プレビューを生成し、追加指示による改良、コード差分、DB・外部連携、プロジェクト知識、公開URLを案内。",
+          "description": "自然文の要件からWebアプリのプロジェクト、TypeScript等のコード、動作プレビューを生成し、追加指示による改良、コード差分、DB・外部連携、プロジェクト知識、公開URLを案内。TypeScript・Tailwind・shadcn/uiを用いた構成も既存掲載で案内。",
           "conditions": "公式カードは広い操作を示す一方、提供元のChatGPT向け手順は初期生成後の編集・公開をLovable側で行う。ChatGPT内で全操作が完結するとは未確認。生成クレジット、公開コスト、DB/外部サービス費用、地域は未確認。",
           "data": "要件・コード・プロジェクト情報とDB/外部サービス接続を扱い得る。公開URLは第三者閲覧に影響し得る別操作。可視範囲・保存は未検証。",
           "aliases": "文章からWebアプリを作る アプリ試作 動作プレビュー コード差分"
         },
         "en": {
-          "description": "Generate a web app project, code such as TypeScript and a working preview from natural-language requirements. The card describes refinement, code diffs, database and external integrations, project knowledge and public URLs.",
+          "description": "Generate a web app project, code such as TypeScript and a working preview from natural-language requirements. The card describes refinement, code diffs, database and external integrations, project knowledge and public URLs. The earlier listing also described a stack using TypeScript, Tailwind and shadcn/ui.",
           "conditions": "The card describes broad functionality, while the provider's ChatGPT workflow places editing and publishing after initial generation in Lovable itself. Completion of all operations in ChatGPT is unverified. Generation credits, publishing costs, database or external service costs and regions are unverified.",
           "data": "May handle requirements, code, project information and database or external connections. A public URL is a separate operation that may affect third-party access. Visibility and retention are unverified.",
           "aliases": "build web app from text app prototype working preview code diff"
         },
         "eo": {
-          "description": "Generu retaplikaĵan projekton, kodon kiel TypeScript kaj funkcian antaŭrigardon el naturlingvaj postuloj. La karto priskribas rafinadon, koddiferencojn, datumbazajn kaj eksterajn integriĝojn, projektan scion kaj publikajn URL-ojn.",
+          "description": "Generu retaplikaĵan projekton, kodon kiel TypeScript kaj funkcian antaŭrigardon el naturlingvaj postuloj. La karto priskribas rafinadon, koddiferencojn, datumbazajn kaj eksterajn integriĝojn, projektan scion kaj publikajn URL-ojn. La pli frua karto ankaŭ priskribis konstruon per TypeScript, Tailwind kaj shadcn/ui.",
           "conditions": "La karto priskribas vastajn funkciojn, sed la ChatGPT-laborfluo de la provizanto metas redaktadon kaj publikigon post komenca generado en Lovable mem. Plenumo de ĉiuj agoj en ChatGPT nekontrolita. Generadkreditoj, publikigkostoj, datumbazaj aŭ eksteraj kostoj kaj regionoj nekontrolitaj.",
           "data": "Povas trakti postulojn, kodon, projektinformojn kaj datumbazajn aŭ eksterajn konektojn. Publika URL estas aparta ago kiu povas influi aliron de aliaj. Videbleco kaj konservado nekontrolitaj.",
           "aliases": "krei retaplikaĵon el teksto aplikaĵa prototipo funkcia antaŭrigardo koddiferencoj"
         },
         "fr": {
-          "description": "Génère un projet d'application web, du code tel que TypeScript et un aperçu fonctionnel depuis des exigences en langage naturel. La fiche décrit l'affinage, les différences de code, les intégrations de bases de données et externes, les connaissances projet et les URL publiques.",
+          "description": "Génère un projet d'application web, du code tel que TypeScript et un aperçu fonctionnel depuis des exigences en langage naturel. La fiche décrit l'affinage, les différences de code, les intégrations de bases de données et externes, les connaissances projet et les URL publiques. La fiche antérieure décrivait également une pile TypeScript, Tailwind et shadcn/ui.",
           "conditions": "La fiche décrit des fonctions étendues, mais le parcours ChatGPT du fournisseur place l'édition et la publication après la génération initiale dans Lovable. La réalisation de toutes les opérations dans ChatGPT n'est pas vérifiée. Crédits de génération, coûts de publication, bases ou services externes et régions non vérifiés.",
           "data": "Peut traiter exigences, code, informations projet et connexions aux bases ou services externes. Une URL publique est une opération distincte pouvant modifier l'accès de tiers. Visibilité et conservation non vérifiées.",
           "aliases": "créer application web depuis texte prototype application aperçu fonctionnel différences de code"
         },
         "es": {
-          "description": "Genera un proyecto de aplicación web, código como TypeScript y una vista previa funcional a partir de requisitos en lenguaje natural. La ficha describe ajustes, diferencias de código, bases de datos e integraciones externas, conocimiento del proyecto y URL públicas.",
+          "description": "Genera un proyecto de aplicación web, código como TypeScript y una vista previa funcional a partir de requisitos en lenguaje natural. La ficha describe ajustes, diferencias de código, bases de datos e integraciones externas, conocimiento del proyecto y URL públicas. La ficha anterior también describía una arquitectura con TypeScript, Tailwind y shadcn/ui.",
           "conditions": "La ficha describe funciones amplias, pero el flujo de ChatGPT del proveedor sitúa la edición y publicación posteriores a la generación inicial en Lovable. No se ha verificado completar todas las operaciones en ChatGPT. Créditos de generación, costes de publicación, bases o servicios externos y regiones sin verificar.",
           "data": "Puede tratar requisitos, código, información de proyecto y conexiones a bases de datos o servicios externos. Una URL pública es una operación distinta que puede afectar al acceso de terceros. Visibilidad y conservación sin verificar.",
           "aliases": "crear aplicación web desde texto prototipo de aplicación vista previa funcional diferencias de código"
         },
         "de": {
-          "description": "Erstellt aus natürlichsprachlichen Anforderungen ein Web-App-Projekt, Code etwa in TypeScript und eine funktionsfähige Vorschau. Die Karte beschreibt Verfeinerung, Code-Diffs, Datenbank- und externe Integrationen, Projektwissen und öffentliche URLs.",
+          "description": "Erstellt aus natürlichsprachlichen Anforderungen ein Web-App-Projekt, Code etwa in TypeScript und eine funktionsfähige Vorschau. Die Karte beschreibt Verfeinerung, Code-Diffs, Datenbank- und externe Integrationen, Projektwissen und öffentliche URLs. Der frühere Eintrag beschrieb auch einen Stack mit TypeScript, Tailwind und shadcn/ui.",
           "conditions": "Die Karte nennt umfangreiche Funktionen, der ChatGPT-Leitfaden des Anbieters verortet Bearbeitung und Veröffentlichung nach der anfänglichen Generierung jedoch in Lovable selbst. Alle Aktionen in ChatGPT abzuschließen ist ungeprüft. Generierungskontingente, Veröffentlichungskosten, Datenbank-/Dienstkosten und Regionen ungeprüft.",
           "data": "Kann Anforderungen, Code, Projektinformationen und Datenbank- oder externe Verbindungen verarbeiten. Eine öffentliche URL ist eine separate Aktion, die den Zugriff Dritter beeinflussen kann. Sichtbarkeit und Speicherung ungeprüft.",
           "aliases": "Web-App aus Text erstellen App-Prototyp funktionierende Vorschau Code-Diff"
         },
         "pt": {
-          "description": "Gera um projeto de aplicação web, código como TypeScript e pré-visualização funcional a partir de requisitos em linguagem natural. A ficha descreve refinamento, diferenças de código, bases de dados e integrações externas, conhecimento do projeto e URLs públicas.",
+          "description": "Gera um projeto de aplicação web, código como TypeScript e pré-visualização funcional a partir de requisitos em linguagem natural. A ficha descreve refinamento, diferenças de código, bases de dados e integrações externas, conhecimento do projeto e URLs públicas. A ficha anterior também descrevia uma estrutura com TypeScript, Tailwind e shadcn/ui.",
           "conditions": "A ficha descreve funções abrangentes, mas o fluxo ChatGPT do fornecedor indica edição e publicação no Lovable após a geração inicial. Não está verificado concluir todas as operações no ChatGPT. Créditos de geração, custos de publicação, bases de dados ou serviços externos e regiões não verificados.",
           "data": "Pode tratar requisitos, código, informação do projeto e ligações a bases de dados ou serviços externos. URL pública é ação distinta que pode afetar acesso de terceiros. Visibilidade e retenção não verificadas.",
           "aliases": "criar aplicação web a partir de texto protótipo aplicação pré-visualização funcional diferenças de código"
         },
         "zh": {
-          "description": "从自然语言需求生成 Web 应用项目、TypeScript 等代码和可运行预览。卡片介绍后续调整、代码差异、数据库及外部集成、项目知识和公开 URL。",
+          "description": "从自然语言需求生成 Web 应用项目、TypeScript 等代码和可运行预览。卡片介绍后续调整、代码差异、数据库及外部集成、项目知识和公开 URL。较早的页面说明还介绍采用 TypeScript、Tailwind 和 shadcn/ui 的结构。",
           "conditions": "卡片描述广泛功能，但提供商的 ChatGPT 工作流说明初次生成后在 Lovable 中编辑和发布。未核实能否在 ChatGPT 内完成所有操作。生成积分、发布成本、数据库或外部服务费用及地区未核实。",
           "data": "可能处理需求、代码、项目信息及数据库或外部服务连接。公开 URL 是可能影响第三方访问的独立操作。可见范围及保留未核实。",
           "aliases": "文字创建Web应用 应用原型 可运行预览 代码差异"
         },
         "ko": {
-          "description": "자연어 요구사항으로 웹 앱 프로젝트, TypeScript 등 코드, 작동 미리보기를 생성한다. 카드에는 추가 개선, 코드 차이, DB·외부 연동, 프로젝트 지식, 공개 URL 안내가 있다.",
+          "description": "자연어 요구사항으로 웹 앱 프로젝트, TypeScript 등 코드, 작동 미리보기를 생성한다. 카드에는 추가 개선, 코드 차이, DB·외부 연동, 프로젝트 지식, 공개 URL 안내가 있다. 이전 카드에는 TypeScript·Tailwind·shadcn/ui 구성도 안내되었다.",
           "conditions": "카드는 넓은 기능을 안내하지만 제공자의 ChatGPT 절차는 초기 생성 후 편집·공개를 Lovable에서 진행하도록 한다. ChatGPT 안에서 모든 작업 완료 가능 여부는 미확인이다. 생성 크레딧·공개 비용·DB/외부 서비스 비용·지역 미확인.",
           "data": "요구사항·코드·프로젝트 정보 및 DB·외부 서비스 연결을 다룰 수 있다. 공개 URL은 외부 열람에 영향을 줄 수 있는 별도 작업이다. 가시 범위·보존 미확인.",
           "aliases": "글로 웹 앱 만들기 앱 프로토타입 작동 미리보기 코드 차이"
@@ -3775,58 +3775,58 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "共有キャンバスでWebサイト、UI、ダッシュボードの対話型試作、レイアウト・テーマの比較、メモや要件からフロー図・ワイヤーフレーム・ユーザー導線を作り、チームのレビューリンクを案内。",
+          "description": "共有キャンバスでWebサイト、UI、ダッシュボードの対話型試作、レイアウト・テーマの比較、メモや要件からフロー図・ワイヤーフレーム・ユーザー導線を作り、チームのレビューリンクを案内。編集可能なランディングページ、ワークショップ用ボードとチーム内プロジェクト管理も案内。",
           "conditions": "React UIの持込みやReact/TypeScriptの書出しはファイルにアクセスできるコーディング環境向けとの説明。試作やレビューリンクは本番公開とは別。料金・利用枠・地域は未確認。",
           "data": "設計・素材・メモ・既存コードの入力、チーム保存・レビューリンク発行を分ける。リンク閲覧者・保持期間は未検証。",
-          "aliases": "UIプロトタイプ ワイヤーフレーム ユーザー導線 フロー図 デザイン比較"
+          "aliases": "UIプロトタイプ ワイヤーフレーム ユーザー導線 フロー図 デザイン比較 ランディングページ試作 ワークショップ用ボード"
         },
         "en": {
-          "description": "Create interactive website, UI and dashboard prototypes on a shared canvas; compare layouts and themes and turn notes or requirements into flowcharts, wireframes and user journeys. The card describes team review links.",
+          "description": "Create interactive website, UI and dashboard prototypes on a shared canvas; compare layouts and themes and turn notes or requirements into flowcharts, wireframes and user journeys. The card describes team review links. The card also describes editable landing pages, workshop boards and team project management.",
           "conditions": "Importing existing React UI or exporting React/TypeScript is described for coding environments with file access. Prototyping and review links are distinct from production publishing. Prices, quotas and regions are unverified.",
           "data": "Distinguish supplying designs, materials, notes and existing code from team storage and issuing review links. Link audience and retention are unverified.",
-          "aliases": "UI prototype wireframe user journey flowchart compare designs"
+          "aliases": "UI prototype wireframe user journey flowchart compare designs landing page prototype workshop board"
         },
         "eo": {
-          "description": "Kreu interagajn prototipojn de retejoj, UI kaj paneloj sur komuna kanvaso; komparu aranĝojn kaj temojn kaj transformu notojn aŭ postulojn en fludiagramojn, dratkadron kaj uzantovojojn. La karto priskribas teamajn reviziajn ligilojn.",
+          "description": "Kreu interagajn prototipojn de retejoj, UI kaj paneloj sur komuna kanvaso; komparu aranĝojn kaj temojn kaj transformu notojn aŭ postulojn en fludiagramojn, dratkadron kaj uzantovojojn. La karto priskribas teamajn reviziajn ligilojn. La karto ankaŭ priskribas redakteblajn alteriĝpaĝojn, laboratelierajn tabulojn kaj teaman projektadministradon.",
           "conditions": "Importo de ekzistanta React-UI aŭ eksporto de React/TypeScript estas priskribitaj por kodmedio kun dosieraliro. Prototipado kaj reviziaj ligiloj diferencas de produkta publikigo. Prezoj, kvotoj kaj regionoj nekontrolitaj.",
           "data": "Apartigu enigon de dezajnoj, materialoj, notoj kaj ekzistanta kodo de teama konservado kaj kreado de reviziaj ligiloj. Ligilaj spektantoj kaj konservado nekontrolitaj.",
-          "aliases": "UI-prototipo dratkadro uzantovojo fludiagramo kompari dezajnojn"
+          "aliases": "UI-prototipo dratkadro uzantovojo fludiagramo kompari dezajnojn alteriĝpaĝa prototipo laborateliera tabulo"
         },
         "fr": {
-          "description": "Crée des prototypes interactifs de sites, interfaces et tableaux de bord sur un canevas partagé ; compare dispositions et thèmes et transforme notes ou exigences en diagrammes, maquettes filaires et parcours utilisateur. La fiche décrit des liens de revue d'équipe.",
+          "description": "Crée des prototypes interactifs de sites, interfaces et tableaux de bord sur un canevas partagé ; compare dispositions et thèmes et transforme notes ou exigences en diagrammes, maquettes filaires et parcours utilisateur. La fiche décrit des liens de revue d'équipe. La fiche décrit également des pages de destination modifiables, des tableaux d'atelier et la gestion de projets d'équipe.",
           "conditions": "L'import d'une interface React existante ou l'export React/TypeScript sont décrits pour un environnement de code avec accès aux fichiers. Prototypes et liens de revue ne sont pas une publication en production. Tarifs, quotas et régions non vérifiés.",
           "data": "Distinguer apport de designs, ressources, notes et code existant du stockage d'équipe et de la création de liens de revue. Audience des liens et conservation non vérifiées.",
-          "aliases": "prototype interface maquette filaire parcours utilisateur diagramme comparer designs"
+          "aliases": "prototype interface maquette filaire parcours utilisateur diagramme comparer designs prototype page de destination tableau d'atelier"
         },
         "es": {
-          "description": "Crea prototipos interactivos de sitios, interfaces y paneles en un lienzo compartido; compara diseños y temas y transforma notas o requisitos en diagramas de flujo, wireframes y recorridos de usuario. La ficha describe enlaces de revisión de equipo.",
+          "description": "Crea prototipos interactivos de sitios, interfaces y paneles en un lienzo compartido; compara diseños y temas y transforma notas o requisitos en diagramas de flujo, wireframes y recorridos de usuario. La ficha describe enlaces de revisión de equipo. La ficha también describe páginas de destino editables, tableros para talleres y gestión de proyectos de equipo.",
           "conditions": "Importar una interfaz React existente o exportar React/TypeScript se describe para entornos de código con acceso a archivos. Prototipos y enlaces de revisión no equivalen a publicación en producción. Precios, cuotas y regiones sin verificar.",
           "data": "Distinguir introducir diseños, materiales, notas y código existente de almacenar en equipo y emitir enlaces de revisión. Audiencia de enlaces y conservación sin verificar.",
-          "aliases": "prototipo interfaz wireframe recorrido de usuario diagrama de flujo comparar diseños"
+          "aliases": "prototipo interfaz wireframe recorrido de usuario diagrama de flujo comparar diseños prototipo página de destino tablero de taller"
         },
         "de": {
-          "description": "Erstellt interaktive Website-, UI- und Dashboard-Prototypen auf einer gemeinsamen Leinwand; vergleicht Layouts und Themen und macht aus Notizen oder Anforderungen Flussdiagramme, Wireframes und Nutzerpfade. Die Karte beschreibt Team-Review-Links.",
+          "description": "Erstellt interaktive Website-, UI- und Dashboard-Prototypen auf einer gemeinsamen Leinwand; vergleicht Layouts und Themen und macht aus Notizen oder Anforderungen Flussdiagramme, Wireframes und Nutzerpfade. Die Karte beschreibt Team-Review-Links. Die Karte beschreibt außerdem bearbeitbare Landingpages, Workshop-Boards und Projektverwaltung im Team.",
           "conditions": "Import bestehender React-Oberflächen oder Export von React/TypeScript wird für Programmierumgebungen mit Dateizugriff beschrieben. Prototyping und Review-Links sind nicht gleich Produktivveröffentlichung. Preise, Kontingente und Regionen ungeprüft.",
           "data": "Eingabe von Designs, Material, Notizen und vorhandenem Code von Teamspeicherung und Erstellen von Review-Links trennen. Zielgruppe der Links und Speicherung ungeprüft.",
-          "aliases": "UI-Prototyp Wireframe Nutzerpfad Flussdiagramm Designvergleich"
+          "aliases": "UI-Prototyp Wireframe Nutzerpfad Flussdiagramm Designvergleich Landingpage-Prototyp Workshop-Board"
         },
         "pt": {
-          "description": "Cria protótipos interativos de sites, interfaces e dashboards numa tela partilhada; compara layouts e temas e transforma notas ou requisitos em fluxogramas, wireframes e percursos de utilizador. A ficha descreve ligações de revisão de equipa.",
+          "description": "Cria protótipos interativos de sites, interfaces e dashboards numa tela partilhada; compara layouts e temas e transforma notas ou requisitos em fluxogramas, wireframes e percursos de utilizador. A ficha descreve ligações de revisão de equipa. A ficha descreve ainda páginas de destino editáveis, quadros de workshop e gestão de projetos da equipa.",
           "conditions": "Importar UI React existente ou exportar React/TypeScript é descrito para ambientes de código com acesso a ficheiros. Prototipagem e ligações de revisão são distintas de publicação em produção. Preços, quotas e regiões não verificados.",
           "data": "Distinguir fornecer designs, materiais, notas e código existente de guardar na equipa e criar ligações de revisão. Público das ligações e retenção não verificados.",
-          "aliases": "protótipo UI wireframe percurso de utilizador fluxograma comparar designs"
+          "aliases": "protótipo UI wireframe percurso de utilizador fluxograma comparar designs protótipo página de destino quadro de workshop"
         },
         "zh": {
-          "description": "在共享画布上制作网站、UI 和仪表盘的交互原型，比较布局和主题，并将笔记或需求转换为流程图、线框图和用户路径。卡片介绍团队评审链接。",
+          "description": "在共享画布上制作网站、UI 和仪表盘的交互原型，比较布局和主题，并将笔记或需求转换为流程图、线框图和用户路径。卡片介绍团队评审链接。页面还介绍可编辑的落地页、研讨会白板和团队项目管理。",
           "conditions": "导入已有 React UI 或导出 React/TypeScript 的说明适用于可访问文件的编程环境。原型和评审链接与正式发布不同。价格、配额及地区未核实。",
           "data": "输入设计、素材、笔记、代码，与团队存储和生成评审链接不同。链接访问者及保留未核实。",
-          "aliases": "UI原型 线框图 用户路径 流程图 比较设计"
+          "aliases": "UI原型 线框图 用户路径 流程图 比较设计 落地页原型 研讨会白板"
         },
         "ko": {
-          "description": "공유 캔버스에서 웹사이트·UI·대시보드의 인터랙티브 프로토타입을 만들고 레이아웃·테마를 비교하며 메모·요구사항을 흐름도·와이어프레임·사용자 동선으로 변환한다. 팀 검토 링크를 안내한다.",
+          "description": "공유 캔버스에서 웹사이트·UI·대시보드의 인터랙티브 프로토타입을 만들고 레이아웃·테마를 비교하며 메모·요구사항을 흐름도·와이어프레임·사용자 동선으로 변환한다. 팀 검토 링크를 안내한다. 카드는 편집 가능한 랜딩 페이지·워크숍 보드·팀 프로젝트 관리도 안내한다.",
           "conditions": "기존 React UI 가져오기나 React/TypeScript 내보내기는 파일 접근이 가능한 코딩 환경용 설명이다. 프로토타입과 검토 링크는 실제 서비스 공개와 별개다. 가격·한도·지역 미확인.",
           "data": "디자인·소재·메모·기존 코드 입력과 팀 저장·검토 링크 발행은 구별한다. 링크 열람자와 보존 기간 미확인.",
-          "aliases": "UI 프로토타입 와이어프레임 사용자 동선 흐름도 디자인 비교"
+          "aliases": "UI 프로토타입 와이어프레임 사용자 동선 흐름도 디자인 비교 랜딩 페이지 프로토타입 워크숍 보드"
         }
       },
       "live_tested": false
@@ -3987,55 +3987,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "接続したブランドのSNS・広告実績を調べ、予定投稿の確認・推奨時刻・投稿作成/更新、レビュー向け投稿・レビュー依頼を案内。",
-          "conditions": "Metricoolアカウントの認可と契約枠が必要。提供元案内ではFreeもMCP対応（1ブランド・月20投稿・分析30日）、完全機能の手動MCPとAPIは別条件（手動MCPのフル機能は有料、APIはAdvanced/Custom）。ネイティブ版は作成/更新後の直接リンク未対応。受信箱・コメント・Googleレビュー・自動リスト・Canva/Drive資料・広告/Smartlinks管理は一般MCP対象外。予約・レビュー・公開成功は別。個別料金・モバイル動作未確認。",
+          "conditions": "Metricoolアカウントの認可と契約枠が必要。提供元案内ではFreeもMCP対応（1ブランド・月20投稿・分析30日）、完全機能の手動MCPとAPIは別条件（手動MCPのフル機能は有料、APIはAdvanced/Custom）。ネイティブ版は作成/更新後の直接リンク未対応。受信箱・コメント・Googleレビュー・自動リスト・Canva/Drive資料・広告/Smartlinks管理は一般MCP対象外。予約・レビュー・公開成功は別。個別料金・モバイル動作未確認。 12/27提供元資料の説明で、接続先ChatGPTの対応契約・アプリ画面・iOS対応はMetricool契約とは別条件。投稿レビュー依頼はGoogle等の顧客レビュー管理とは別。",
           "data": "ブランド・広告の分析と素材保存・SNS公開を分ける。素材を公開リンクにする別手順は任意で秘密保持や削除を保証しない。実際の共有・保存期間未検証。",
           "aliases": "SNS実績分析 投稿予定を確認 最適投稿時刻 投稿案作成 広告実績分析"
         },
         "en": {
           "description": "Inspect social and ad performance for connected brands, check scheduled posts and recommended times, create or update posts, and prepare posts for review or request reviews.",
-          "conditions": "Requires authorized Metricool account and plan allowances. Provider guidance says MCP includes Free (1 brand, 20 posts/month, 30 days of analytics); full manual MCP functionality is paid, and the API requires Advanced/Custom. Native integration lacks direct links after creation or update. General MCP excludes inbox, comments, Google reviews, autolists, Canva/Drive assets and ad/Smartlinks management. Review, scheduling and successful publication differ. Individual fees and mobile operation are unverified.",
+          "conditions": "Requires authorized Metricool account and plan allowances. Provider guidance says MCP includes Free (1 brand, 20 posts/month, 30 days of analytics); full manual MCP functionality is paid, and the API requires Advanced/Custom. Native integration lacks direct links after creation or update. General MCP excludes inbox, comments, Google reviews, autolists, Canva/Drive assets and ad/Smartlinks management. Review, scheduling and successful publication differ. Individual fees and mobile operation are unverified. Provider guidance recorded Dec 27 distinguishes host ChatGPT plan/app-screen/iOS eligibility from Metricool plans. Post-review requests differ from managing customer reviews such as Google reviews.",
           "data": "Brand and ad analysis differs from saving assets and publishing to social media. Separate optional public-link instructions for assets do not guarantee confidentiality or deletion. Actual sharing and retention are unverified.",
           "aliases": "social media analytics scheduled posts best posting time create post draft ad performance analysis"
         },
         "eo": {
           "description": "Esploru rezultojn de sociaj retoj kaj reklamoj por konektitaj markoj, kontrolu planitajn afiŝojn kaj rekomendatajn tempojn, kreu aŭ ĝisdatigu afiŝojn kaj preparu ilin por revizio aŭ petu revizion.",
-          "conditions": "Necesas rajtigita konto Metricool kaj planlimoj. La provizanto indikas MCP ankaŭ por Free (1 marko, 20 afiŝoj monate, 30 tagoj de analizo); plenfunkcia mana MCP estas paga kaj API postulas Advanced/Custom. La denaska integriĝo ne havas rektajn ligilojn post kreado aŭ ĝisdatigo. Ĝenerala MCP ekskludas enirkeston, komentojn, Google-recenzojn, aŭtomatajn listojn, Canva/Drive-materialojn kaj administradon de reklamoj/Smartlinks. Revizio, planado kaj sukcesa publikigo malsamas. Individuaj kotizoj kaj poŝtelefona funkciado nekontrolitaj.",
+          "conditions": "Necesas rajtigita konto Metricool kaj planlimoj. La provizanto indikas MCP ankaŭ por Free (1 marko, 20 afiŝoj monate, 30 tagoj de analizo); plenfunkcia mana MCP estas paga kaj API postulas Advanced/Custom. La denaska integriĝo ne havas rektajn ligilojn post kreado aŭ ĝisdatigo. Ĝenerala MCP ekskludas enirkeston, komentojn, Google-recenzojn, aŭtomatajn listojn, Canva/Drive-materialojn kaj administradon de reklamoj/Smartlinks. Revizio, planado kaj sukcesa publikigo malsamas. Individuaj kotizoj kaj poŝtelefona funkciado nekontrolitaj. Provizantgvido registrita la 27-an de decembro distingas taŭgecon de la gastiga ChatGPT-plano, aplikaĵa ekrano kaj iOS disde Metricool-planoj. Petoj pri afiŝrevizio diferencas de administrado de klientrecenzoj, ekzemple Google-recenzoj.",
           "data": "Analizo de markoj kaj reklamoj diferencas de konservado de materialoj kaj afiŝado. Aparta laŭvola publika ligilo por materialoj ne garantias konfidencon aŭ forigon. Kundivido kaj konservado nekontrolitaj.",
           "aliases": "analizo sociaj retoj planitaj afiŝoj optimuma afiŝtempo krei malneton reklama analizo"
         },
         "fr": {
           "description": "Consulte les performances sociales et publicitaires des marques connectées, vérifie les publications programmées et horaires recommandés, crée ou modifie des publications et les prépare pour revue ou demande une revue.",
-          "conditions": "Compte Metricool autorisé et quotas du forfait requis. Selon le fournisseur, MCP inclut Free (1 marque, 20 publications/mois, 30 jours d'analyse) ; MCP manuel complet est payant, API réservée à Advanced/Custom. L'intégration native n'a pas de lien direct après création ou mise à jour. MCP général exclut boîte, commentaires, avis Google, listes automatiques, ressources Canva/Drive et gestion publicitaire/Smartlinks. Revue, programmation et publication réussie sont distinctes. Tarifs individuels et usage mobile non vérifiés.",
+          "conditions": "Compte Metricool autorisé et quotas du forfait requis. Selon le fournisseur, MCP inclut Free (1 marque, 20 publications/mois, 30 jours d'analyse) ; MCP manuel complet est payant, API réservée à Advanced/Custom. L'intégration native n'a pas de lien direct après création ou mise à jour. MCP général exclut boîte, commentaires, avis Google, listes automatiques, ressources Canva/Drive et gestion publicitaire/Smartlinks. Revue, programmation et publication réussie sont distinctes. Tarifs individuels et usage mobile non vérifiés. La documentation fournisseur relevée le 27 décembre distingue le forfait, l'interface et l'éligibilité iOS de ChatGPT des forfaits Metricool. La demande de revue d'une publication diffère de la gestion des avis clients, notamment Google.",
           "data": "Analyse des marques et publicités distincte du stockage des ressources et de la publication. Un lien public facultatif vers les ressources ne garantit ni confidentialité ni suppression. Partage et conservation réels non vérifiés.",
           "aliases": "analyse réseaux sociaux publications programmées meilleur horaire préparer publication analyse publicitaire"
         },
         "es": {
           "description": "Consulta rendimiento social y publicitario de marcas conectadas, revisa publicaciones programadas y horarios recomendados, crea o actualiza publicaciones y las prepara para revisión o solicita revisión.",
-          "conditions": "Requiere cuenta Metricool autorizada y límites del plan. Según el proveedor MCP incluye Free (1 marca, 20 publicaciones/mes, 30 días de análisis); MCP manual completo es de pago y API exige Advanced/Custom. La integración nativa no ofrece enlace directo tras crear o actualizar. MCP general excluye bandeja, comentarios, reseñas Google, listas automáticas, recursos Canva/Drive y gestión de anuncios/Smartlinks. Revisión, programación y publicación efectiva son distintas. Tarifas individuales y móvil sin verificar.",
+          "conditions": "Requiere cuenta Metricool autorizada y límites del plan. Según el proveedor MCP incluye Free (1 marca, 20 publicaciones/mes, 30 días de análisis); MCP manual completo es de pago y API exige Advanced/Custom. La integración nativa no ofrece enlace directo tras crear o actualizar. MCP general excluye bandeja, comentarios, reseñas Google, listas automáticas, recursos Canva/Drive y gestión de anuncios/Smartlinks. Revisión, programación y publicación efectiva son distintas. Tarifas individuales y móvil sin verificar. La guía del proveedor registrada el 27 de diciembre distingue el plan, la interfaz y la compatibilidad iOS de ChatGPT de los planes Metricool. Pedir revisión de una publicación no equivale a gestionar reseñas de clientes como las de Google.",
           "data": "Analizar marcas y anuncios es distinto de guardar materiales y publicar. El enlace público opcional para materiales no garantiza confidencialidad ni eliminación. Intercambio y conservación reales sin verificar.",
           "aliases": "análisis redes sociales publicaciones programadas mejor horario preparar publicación análisis publicitario"
         },
         "de": {
           "description": "Prüft Social-Media- und Werbeleistung verbundener Marken, geplante Beiträge und empfohlene Zeiten, erstellt oder aktualisiert Beiträge und bereitet sie zur Prüfung vor bzw. fordert diese an.",
-          "conditions": "Autorisiertes Metricool-Konto und Tarifkontingente erforderlich. Laut Anbieter MCP auch Free (1 Marke, 20 Beiträge/Monat, 30 Tage Analyse); vollständige manuelle MCP-Funktion kostenpflichtig, API Advanced/Custom. Native Integration bietet nach Erstellung/Änderung keinen Direktlink. Allgemeines MCP umfasst nicht Posteingang, Kommentare, Google-Rezensionen, Autolisten, Canva-/Drive-Ressourcen oder Werbe-/Smartlinks-Verwaltung. Prüfung, Planung und erfolgreiche Veröffentlichung getrennt. Einzelpreise und mobile Nutzung ungeprüft.",
+          "conditions": "Autorisiertes Metricool-Konto und Tarifkontingente erforderlich. Laut Anbieter MCP auch Free (1 Marke, 20 Beiträge/Monat, 30 Tage Analyse); vollständige manuelle MCP-Funktion kostenpflichtig, API Advanced/Custom. Native Integration bietet nach Erstellung/Änderung keinen Direktlink. Allgemeines MCP umfasst nicht Posteingang, Kommentare, Google-Rezensionen, Autolisten, Canva-/Drive-Ressourcen oder Werbe-/Smartlinks-Verwaltung. Prüfung, Planung und erfolgreiche Veröffentlichung getrennt. Einzelpreise und mobile Nutzung ungeprüft. Die am 27. Dezember erfassten Anbieterhinweise trennen ChatGPT-Tarif, App-Oberfläche und iOS-Eignung von Metricool-Tarifen. Beitragsprüfanfragen sind keine Verwaltung von Kundenrezensionen, etwa Google-Rezensionen.",
           "data": "Marken- und Werbeanalyse unterscheiden sich vom Speichern von Material und Veröffentlichung. Optionale öffentliche Links für Material garantieren weder Vertraulichkeit noch Löschung. Tatsächliche Weitergabe und Speicherung ungeprüft.",
           "aliases": "Social-Media-Analyse geplante Beiträge beste Postingzeit Beitragsentwurf Werbeleistungsanalyse"
         },
         "pt": {
           "description": "Consulta desempenho social e publicitário de marcas ligadas, verifica publicações agendadas e horários recomendados, cria ou atualiza publicações e prepara ou pede revisão.",
-          "conditions": "Requer conta Metricool autorizada e limites do plano. O fornecedor indica MCP também Free (1 marca, 20 publicações/mês, 30 dias de análise); MCP manual completo é pago e API exige Advanced/Custom. Integração nativa não tem ligação direta após criar/atualizar. MCP geral exclui caixa de entrada, comentários, avaliações Google, listas automáticas, recursos Canva/Drive e gestão de anúncios/Smartlinks. Revisão, agendamento e publicação bem-sucedida são distintos. Taxas individuais e funcionamento móvel não verificados.",
+          "conditions": "Requer conta Metricool autorizada e limites do plano. O fornecedor indica MCP também Free (1 marca, 20 publicações/mês, 30 dias de análise); MCP manual completo é pago e API exige Advanced/Custom. Integração nativa não tem ligação direta após criar/atualizar. MCP geral exclui caixa de entrada, comentários, avaliações Google, listas automáticas, recursos Canva/Drive e gestão de anúncios/Smartlinks. Revisão, agendamento e publicação bem-sucedida são distintos. Taxas individuais e funcionamento móvel não verificados. O guia do fornecedor registado a 27 de dezembro distingue plano, interface e elegibilidade iOS do ChatGPT dos planos Metricool. Pedir revisão de publicação difere de gerir avaliações de clientes, como no Google.",
           "data": "Analisar marcas e anúncios difere de guardar materiais e publicar. Ligação pública opcional para materiais não garante confidencialidade nem eliminação. Partilha e retenção reais não verificadas.",
           "aliases": "análise redes sociais publicações agendadas melhor horário preparar publicação análise publicitária"
         },
         "zh": {
           "description": "查看已连接品牌的社交媒体和广告表现、计划发布与推荐时间，创建或更新帖子，并准备待审核帖子或请求审核。",
-          "conditions": "需要授权 Metricool 账户及套餐额度。提供商称 MCP 支持 Free（1个品牌、每月20帖、30天分析）；完整手动 MCP 功能收费，API 需 Advanced/Custom。原生集成在创建或更新后不支持直接链接。一般 MCP 不支持收件箱、评论、Google 评价、自动列表、Canva/Drive 素材及广告/Smartlinks 管理。审核、预约和发布成功各自独立。具体费用与移动端未核实。",
+          "conditions": "需要授权 Metricool 账户及套餐额度。提供商称 MCP 支持 Free（1个品牌、每月20帖、30天分析）；完整手动 MCP 功能收费，API 需 Advanced/Custom。原生集成在创建或更新后不支持直接链接。一般 MCP 不支持收件箱、评论、Google 评价、自动列表、Canva/Drive 素材及广告/Smartlinks 管理。审核、预约和发布成功各自独立。具体费用与移动端未核实。12月27日记录的提供商指南将 ChatGPT 端的套餐、应用界面及 iOS 支持条件与 Metricool 套餐区分。帖子审核请求不同于管理 Google 等客户评价。",
           "data": "品牌与广告分析不同于存储素材和社交发布。素材可选公开链接步骤不保证保密或删除。实际共享和保留未核实。",
           "aliases": "社交媒体分析 查看计划发布 最佳发布时间 创建帖子草稿 广告表现分析"
         },
         "ko": {
           "description": "연결한 브랜드의 SNS·광고 성과, 예약 게시물·추천 시각을 확인하고 게시물 생성·갱신, 검토용 게시물 및 검토 요청을 안내한다.",
-          "conditions": "승인된 Metricool 계정과 요금제 한도 필요. 제공자 안내상 MCP는 Free 포함(브랜드 1개, 월 게시물 20개, 분석 30일); 완전 기능 수동 MCP는 유료, API는 Advanced/Custom 필요. 기본 통합은 생성·갱신 후 직접 링크 미지원. 일반 MCP는 받은 편지함·댓글·Google 리뷰·자동 목록·Canva/Drive 자료·광고/Smartlinks 관리 제외. 검토·예약·공개 성공은 별개다. 개별 요금·모바일 동작 미확인.",
+          "conditions": "승인된 Metricool 계정과 요금제 한도 필요. 제공자 안내상 MCP는 Free 포함(브랜드 1개, 월 게시물 20개, 분석 30일); 완전 기능 수동 MCP는 유료, API는 Advanced/Custom 필요. 기본 통합은 생성·갱신 후 직접 링크 미지원. 일반 MCP는 받은 편지함·댓글·Google 리뷰·자동 목록·Canva/Drive 자료·광고/Smartlinks 관리 제외. 검토·예약·공개 성공은 별개다. 개별 요금·모바일 동작 미확인. 12월 27일 기록한 제공사 안내는 ChatGPT 쪽 요금제·앱 화면·iOS 지원 조건을 Metricool 계약과 구분한다. 게시물 검토 요청과 Google 등 고객 리뷰 관리는 별개다.",
           "data": "브랜드·광고 분석과 소재 저장·SNS 공개는 별개다. 소재용 공개 링크 안내는 선택 사항이며 비밀 유지·삭제를 보장하지 않는다. 실제 공유·보존 미확인.",
           "aliases": "SNS 성과 분석 예약 게시물 확인 최적 게시 시간 게시물 초안 광고 성과 분석"
         }
@@ -4056,55 +4056,55 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "サインイン済みのPower BI Web画面で既存レポートを確認し、図表作成やダッシュボード・ワークスペースの変更を行うブラウザ操作用スキル。",
+          "description": "サインイン済みのPower BI Web画面で既存レポートを確認し、図表作成やダッシュボード・ワークスペースの変更を行うブラウザ操作用スキル。既存のセマンティックモデルをもとにした作成や、公開先ワークスペースの指定も旧掲載で例示。",
           "conditions": "ローカルブラウザにアクセスできるChatGPT DesktopまたはデスクトップCodex向け。Web版ChatGPT、モバイル、クラウドタスクは対象外と掲載。API/MCP接続なし。製品版・役割・既存ログイン・閲覧/編集/共有権限に依存。料金・地域・枠未確認。",
           "data": "組織の既存権限で表示データを扱う。組織ワークスペースへの公開とインターネット一般公開は異なる。実際の閲覧者・転送・保存は未検証。",
           "aliases": "Power BIレポート確認 Power BI図表作成 ダッシュボード作成"
         },
         "en": {
-          "description": "A browser-operation skill for inspecting reports in signed-in Power BI web UI, creating visuals and making dashboard or workspace changes.",
+          "description": "A browser-operation skill for inspecting reports in signed-in Power BI web UI, creating visuals and making dashboard or workspace changes. The earlier listing also gave examples of creating from a semantic model and selecting a target workspace for publishing.",
           "conditions": "The card requires ChatGPT Desktop or desktop Codex with local browser access; ChatGPT web, mobile and cloud tasks are excluded. No API/MCP connection. Depends on edition, role, existing login and view/edit/share rights. Fees, regions and quotas are unverified.",
           "data": "Uses visible organizational data with existing permissions. Publishing to an organizational workspace differs from public internet access. Actual audience, transfer and retention are unverified.",
           "aliases": "inspect Power BI reports create Power BI visuals build dashboard"
         },
         "eo": {
-          "description": "Retumila operacia kapablo por inspekti raportojn en ensalutinta Power BI-retinterfaco, krei bildigojn kaj ŝanĝi panelojn aŭ laborspacojn.",
+          "description": "Retumila operacia kapablo por inspekti raportojn en ensalutinta Power BI-retinterfaco, krei bildigojn kaj ŝanĝi panelojn aŭ laborspacojn. La pli frua karto ankaŭ ekzempligis kreadon el semantika modelo kaj elekton de cela laborspaco por publikigo.",
           "conditions": "La karto postulas ChatGPT Desktop aŭ labortablan Codex kun loka retumilaliro; reteja ChatGPT, poŝtelefono kaj nubaj taskoj estas ekskluditaj. Neniu API/MCP-konekto. Dependas de eldono, rolo, ensaluto kaj rigardaj/redaktaj/kundividaj rajtoj. Kotizoj, regionoj kaj kvotoj nekontrolitaj.",
           "data": "Uzas videblajn organizajn datumojn laŭ ekzistantaj permesoj. Publikigo en organiza laborspaco diferencas de publika interreta aliro. Efektivaj spektantoj, transdono kaj konservado nekontrolitaj.",
           "aliases": "inspekti Power BI-raportojn krei Power BI-bildigojn krei panelon"
         },
         "fr": {
-          "description": "Compétence de pilotage navigateur pour examiner les rapports dans l'interface web Power BI déjà connectée, créer des visuels et modifier tableaux de bord ou espaces de travail.",
+          "description": "Compétence de pilotage navigateur pour examiner les rapports dans l'interface web Power BI déjà connectée, créer des visuels et modifier tableaux de bord ou espaces de travail. La fiche antérieure donnait aussi des exemples de création à partir d'un modèle sémantique et de choix d'un espace de publication.",
           "conditions": "La fiche exige ChatGPT Desktop ou Codex de bureau avec accès au navigateur local ; ChatGPT web, mobile et tâches cloud exclus. Aucune connexion API/MCP. Dépend de l'édition, du rôle, de la session existante et des droits de lecture, édition et partage. Tarifs, régions et quotas non vérifiés.",
           "data": "Utilise les données visibles de l'organisation avec les droits existants. Publication dans un espace organisationnel distincte d'un accès Internet public. Audience, transfert et conservation réels non vérifiés.",
           "aliases": "consulter rapports Power BI créer visuels Power BI créer tableau de bord"
         },
         "es": {
-          "description": "Habilidad de control del navegador para consultar informes en la interfaz web de Power BI con sesión iniciada, crear visualizaciones y cambiar paneles o espacios de trabajo.",
+          "description": "Habilidad de control del navegador para consultar informes en la interfaz web de Power BI con sesión iniciada, crear visualizaciones y cambiar paneles o espacios de trabajo. La ficha anterior también ejemplificaba crear a partir de un modelo semántico y seleccionar un espacio para publicar.",
           "conditions": "La ficha exige ChatGPT Desktop o Codex de escritorio con acceso al navegador local; excluye web, móvil y tareas en la nube. Sin conexión API/MCP. Depende de edición, rol, sesión y permisos de consulta, edición y uso compartido. Tarifas, regiones y cuotas sin verificar.",
           "data": "Usa datos visibles de la organización según permisos existentes. Publicar en un espacio organizativo difiere del acceso público en Internet. Audiencia, transferencia y conservación reales sin verificar.",
           "aliases": "consultar informes Power BI crear visualizaciones Power BI crear panel"
         },
         "de": {
-          "description": "Browserbedienungs-Skill zum Prüfen von Berichten in angemeldeter Power-BI-Weboberfläche, Erstellen von Visualisierungen und Ändern von Dashboards oder Arbeitsbereichen.",
+          "description": "Browserbedienungs-Skill zum Prüfen von Berichten in angemeldeter Power-BI-Weboberfläche, Erstellen von Visualisierungen und Ändern von Dashboards oder Arbeitsbereichen. Der frühere Eintrag nannte auch Erstellung aus einem semantischen Modell und Auswahl des Veröffentlichungsarbeitsbereichs als Beispiele.",
           "conditions": "Die Karte verlangt ChatGPT Desktop oder Desktop-Codex mit lokalem Browserzugriff; ChatGPT Web, Mobilgeräte und Cloud-Aufgaben ausgeschlossen. Keine API-/MCP-Verbindung. Abhängig von Edition, Rolle, bestehender Anmeldung und Lese-, Bearbeitungs- und Freigaberechten. Gebühren, Regionen und Kontingente ungeprüft.",
           "data": "Nutzt sichtbare Organisationsdaten mit vorhandenen Rechten. Veröffentlichung im Organisationsarbeitsbereich ist etwas anderes als öffentlicher Internetzugriff. Tatsächliche Zielgruppe, Übertragung und Speicherung ungeprüft.",
           "aliases": "Power BI-Berichte prüfen Power BI-Visualisierungen erstellen Dashboard erstellen"
         },
         "pt": {
-          "description": "Competência de operação do navegador para consultar relatórios na interface web Power BI com sessão iniciada, criar visuais e alterar dashboards ou espaços de trabalho.",
+          "description": "Competência de operação do navegador para consultar relatórios na interface web Power BI com sessão iniciada, criar visuais e alterar dashboards ou espaços de trabalho. A ficha anterior também exemplificava criar a partir de um modelo semântico e escolher o espaço de publicação.",
           "conditions": "A ficha exige ChatGPT Desktop ou Codex de desktop com acesso local ao navegador; exclui ChatGPT web, móvel e tarefas cloud. Sem ligação API/MCP. Depende da edição, função, sessão e direitos de leitura, edição e partilha. Taxas, regiões e quotas não verificados.",
           "data": "Usa dados visíveis da organização segundo permissões existentes. Publicação num espaço organizacional difere de acesso público na Internet. Público real, transferência e retenção não verificados.",
           "aliases": "consultar relatórios Power BI criar visuais Power BI criar dashboard"
         },
         "zh": {
-          "description": "浏览器操作技能，在已登录的 Power BI 网页界面中查看报告、创建可视化以及修改仪表盘或工作区。",
+          "description": "浏览器操作技能，在已登录的 Power BI 网页界面中查看报告、创建可视化以及修改仪表盘或工作区。较早页面还举例从语义模型创建内容及指定发布工作区。",
           "conditions": "卡片要求可访问本地浏览器的 ChatGPT Desktop 或桌面 Codex；不支持 ChatGPT 网页、移动端和云端任务。无 API/MCP 连接。取决于产品版本、角色、现有登录及查看/编辑/共享权限。费用、地区与配额未核实。",
           "data": "使用组织已有权限所能看到的数据。发布到组织工作区不同于在互联网上公开。实际访问者、传输及保留未核实。",
           "aliases": "查看Power BI报告 创建Power BI图表 制作仪表盘"
         },
         "ko": {
-          "description": "로그인된 Power BI 웹 화면에서 기존 보고서를 확인하고 시각화를 생성하며 대시보드·작업 공간을 변경하는 브라우저 작업용 스킬이다.",
+          "description": "로그인된 Power BI 웹 화면에서 기존 보고서를 확인하고 시각화를 생성하며 대시보드·작업 공간을 변경하는 브라우저 작업용 스킬이다. 이전 카드에서 시맨틱 모델을 통한 생성 및 게시 대상 작업 공간 지정도 예시로 들었다.",
           "conditions": "카드상 로컬 브라우저 접근이 가능한 ChatGPT Desktop 또는 데스크톱 Codex 필요; 웹·모바일·클라우드 작업은 대상 외다. API/MCP 연결 없음. 제품 에디션·역할·기존 로그인·조회/편집/공유 권한에 따른다. 요금·지역·한도 미확인.",
           "data": "기존 조직 권한으로 보이는 데이터를 다룬다. 조직 작업 공간 게시와 인터넷 일반 공개는 다르다. 실제 열람자·전송·보존 미확인.",
           "aliases": "Power BI 보고서 확인 Power BI 시각화 생성 대시보드 만들기"
@@ -4198,58 +4198,58 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "ボードを検索し、項目・列の作成/変更、担当者・日程・進捗更新、チーム業務・CRM管理を案内。公式ナレッジ検索、複数段階の自動化、再利用コードの実行・保存、他エージェント構成も掲載。",
-          "conditions": "OAuthと既存アクセス権、管理者の接続統制が条件。提供元は全monday.comアカウントでMCPを用意すると説明するが、ChatGPT側条件と機能別費用・クレジット・枠は別。フロー設計と有効化・実行、他エージェントの権限は別に確認が必要。",
+          "description": "ボードを検索し、項目・列の作成/変更、担当者・日程・進捗更新、チーム業務・CRM管理を案内。公式ナレッジ検索、複数段階の自動化、再利用コードの実行・保存、他エージェント構成も掲載。旧詳細ではタスクの依存関係、作業負荷、承認・依頼受付、顧客・案件情報の管理も案内。",
+          "conditions": "OAuthと既存アクセス権が前提で、管理者が接続を許可する必要がある場合がある。提供元は全monday.comアカウントでMCPを用意すると説明するが、ChatGPT側条件と機能別費用・クレジット・枠は別。フロー設計と有効化・実行、他エージェントの権限は別に確認が必要。",
           "data": "案件、顧客、ボードの参照、更新投稿、コード保存・下流処理有効化は別。作用先、通知、共有・保持は未検証。",
-          "aliases": "ボード検索 担当者割り当て 期限設定 進捗更新 プロジェクトボード CRM管理"
+          "aliases": "ボード検索 担当者割り当て 期限設定 進捗更新 プロジェクトボード CRM管理 タスク依存関係 作業負荷 複数段階の自動化 依頼受付"
         },
         "en": {
-          "description": "Search boards, create or edit items and columns, assign owners, update dates and progress, and manage team work and CRM. The card also lists knowledge-base lookup, multi-step automation, reusable code execution/storage and configuring other agents.",
-          "conditions": "Requires OAuth, existing access and administrator connector governance. The provider offers MCP across monday.com accounts, but ChatGPT-side conditions and per-feature fees, credits and quotas are separate. Workflow design differs from activation and execution; permissions granted to other agents require separate checks.",
+          "description": "Search boards, create or edit items and columns, assign owners, update dates and progress, and manage team work and CRM. The card also lists knowledge-base lookup, multi-step automation, reusable code execution/storage and configuring other agents. Earlier listing details also describe task dependencies, workload, approvals, request intake and customer/deal information management.",
+          "conditions": "Requires OAuth and existing access; administrator enablement may be required. The provider says MCP is available for all monday.com accounts, but ChatGPT-side conditions and per-feature fees, credits and quotas are separate. Workflow design differs from activation and execution; permissions granted to other agents require separate checks.",
           "data": "Reading deals, customers and boards, posting updates, storing code and enabling downstream actions are distinct. Destinations, notifications, sharing and retention are unverified.",
-          "aliases": "search boards assign owners set deadlines update progress project boards CRM management"
+          "aliases": "search boards assign owners set deadlines update progress project boards CRM management task dependencies workload multi-step automation request intake"
         },
         "eo": {
-          "description": "Serĉu panelojn, kreu aŭ redaktu erojn kaj kolumnojn, asignu respondeculojn, ĝisdatigu datojn kaj progreson kaj administru teamlaboron kaj CRM. La karto ankaŭ listigas scibazan konsulton, plurpaŝan aŭtomatigon, plenumon kaj konservadon de reuzebla kodo kaj agordon de aliaj agentoj.",
-          "conditions": "Necesas OAuth, ekzistanta aliro kaj administra konektilkontrolo. La provizanto ofertas MCP por monday.com-kontoj, sed ChatGPT-kondiĉoj kaj funkciaj kotizoj, kreditoj kaj kvotoj estas apartaj. Laborflua dezajno diferencas de aktivigo kaj plenumo; permesoj al aliaj agentoj bezonas apartan kontrolon.",
+          "description": "Serĉu panelojn, kreu aŭ redaktu erojn kaj kolumnojn, asignu respondeculojn, ĝisdatigu datojn kaj progreson kaj administru teamlaboron kaj CRM. La karto ankaŭ listigas scibazan konsulton, plurpaŝan aŭtomatigon, plenumon kaj konservadon de reuzebla kodo kaj agordon de aliaj agentoj. Pli frua priskribo ankaŭ mencias taskajn dependecojn, laborŝarĝon, aprobojn, ricevon de petoj kaj administradon de klientaj kaj negocaj informoj.",
+          "conditions": "Necesas OAuth kaj ekzistanta aliro; administra aktivigo povas esti bezonata. La provizanto diras ke MCP haveblas por ĉiuj monday.com-kontoj, sed ChatGPT-kondiĉoj kaj funkciaj kotizoj, kreditoj kaj kvotoj estas apartaj. Laborflua dezajno diferencas de aktivigo kaj plenumo; permesoj al aliaj agentoj bezonas apartan kontrolon.",
           "data": "Legado de negocoj, klientoj kaj paneloj, afiŝado de ĝisdatigoj, konservado de kodo kaj aktivigo de postaj agoj estas apartaj. Celoj, sciigoj, kundivido kaj konservado nekontrolitaj.",
-          "aliases": "serĉi panelojn asigni respondeculojn fiksi limdatojn ĝisdatigi progreson projektpaneloj CRM"
+          "aliases": "serĉi panelojn asigni respondeculojn fiksi limdatojn ĝisdatigi progreson projektpaneloj CRM taskaj dependecoj laborŝarĝo plurpaŝa aŭtomatigo ricevi petojn"
         },
         "fr": {
-          "description": "Recherche des tableaux, crée ou modifie éléments et colonnes, assigne des responsables, met à jour échéances et avancement et gère travail d'équipe et CRM. La fiche mentionne aussi base de connaissances, automatisations multiétapes, exécution/stockage de code réutilisable et configuration d'autres agents.",
-          "conditions": "OAuth, droits existants et gouvernance administrateur requis. MCP est proposé par le fournisseur pour les comptes monday.com, mais conditions ChatGPT, frais, crédits et quotas par fonction sont distincts. Concevoir un flux diffère de l'activer ou l'exécuter ; droits d'autres agents à vérifier séparément.",
+          "description": "Recherche des tableaux, crée ou modifie éléments et colonnes, assigne des responsables, met à jour échéances et avancement et gère travail d'équipe et CRM. La fiche mentionne aussi base de connaissances, automatisations multiétapes, exécution/stockage de code réutilisable et configuration d'autres agents. La fiche antérieure décrit aussi dépendances de tâches, charge de travail, approbations, réception de demandes et gestion d'informations clients et affaires.",
+          "conditions": "OAuth et droits existants nécessaires ; une activation administrative peut être requise. Selon le fournisseur, MCP est proposé à tous les comptes monday.com, mais conditions ChatGPT, frais, crédits et quotas par fonction sont distincts. Concevoir un flux diffère de l'activer ou l'exécuter ; droits d'autres agents à vérifier séparément.",
           "data": "Consulter affaires, clients et tableaux, publier des mises à jour, stocker du code et activer des actions en aval sont distincts. Destinations, notifications, partage et conservation non vérifiés.",
-          "aliases": "rechercher tableaux attribuer responsables fixer échéances mettre à jour avancement tableaux projet CRM"
+          "aliases": "rechercher tableaux attribuer responsables fixer échéances mettre à jour avancement tableaux projet CRM dépendances tâches charge de travail automatisation multiétapes réception demandes"
         },
         "es": {
-          "description": "Busca tableros, crea o edita elementos y columnas, asigna responsables, actualiza fechas y progreso y gestiona trabajo de equipo y CRM. La ficha también menciona base de conocimientos, automatización multietapa, ejecutar/guardar código reutilizable y configurar otros agentes.",
-          "conditions": "Requiere OAuth, acceso existente y gobernanza administrativa. El proveedor ofrece MCP para cuentas monday.com, pero condiciones de ChatGPT, tarifas, créditos y cuotas por función son distintos. Diseñar flujos difiere de activar y ejecutar; permisos de otros agentes requieren verificación separada.",
+          "description": "Busca tableros, crea o edita elementos y columnas, asigna responsables, actualiza fechas y progreso y gestiona trabajo de equipo y CRM. La ficha también menciona base de conocimientos, automatización multietapa, ejecutar/guardar código reutilizable y configurar otros agentes. La ficha anterior también describe dependencias de tareas, carga de trabajo, aprobaciones, recepción de solicitudes y gestión de datos de clientes y oportunidades.",
+          "conditions": "Requiere OAuth y acceso existente; puede ser necesaria habilitación administrativa. El proveedor indica que MCP está disponible para todas las cuentas monday.com, pero las condiciones de ChatGPT, tarifas, créditos y cuotas por función son distintos. Diseñar flujos difiere de activar y ejecutar; permisos de otros agentes requieren verificación separada.",
           "data": "Consultar negocios, clientes y tableros, publicar actualizaciones, guardar código y activar acciones posteriores son distintos. Destinos, notificaciones, intercambio y conservación sin verificar.",
-          "aliases": "buscar tableros asignar responsables fijar plazos actualizar progreso tablero de proyecto CRM"
+          "aliases": "buscar tableros asignar responsables fijar plazos actualizar progreso tablero de proyecto CRM dependencias de tareas carga de trabajo automatización multietapa recepción solicitudes"
         },
         "de": {
-          "description": "Sucht Boards, erstellt oder ändert Elemente und Spalten, weist Verantwortliche zu, aktualisiert Termine und Fortschritt und verwaltet Teamarbeit und CRM. Die Karte nennt auch Wissensbasisabfragen, mehrstufige Automatisierung, Ausführen/Speichern wiederverwendbaren Codes und Konfiguration anderer Agenten.",
-          "conditions": "OAuth, bestehender Zugriff und administrative Connector-Steuerung erforderlich. Anbieter bietet MCP für monday.com-Konten an, ChatGPT-Bedingungen, funktionsbezogene Gebühren, Credits und Kontingente sind getrennt. Workflow-Entwurf ist nicht Aktivierung oder Ausführung; Rechte anderer Agenten separat prüfen.",
+          "description": "Sucht Boards, erstellt oder ändert Elemente und Spalten, weist Verantwortliche zu, aktualisiert Termine und Fortschritt und verwaltet Teamarbeit und CRM. Die Karte nennt auch Wissensbasisabfragen, mehrstufige Automatisierung, Ausführen/Speichern wiederverwendbaren Codes und Konfiguration anderer Agenten. Der frühere Eintrag beschreibt auch Aufgabenabhängigkeiten, Arbeitslast, Freigaben, Anfrageannahme sowie Verwaltung von Kunden- und Geschäftsdaten.",
+          "conditions": "OAuth und bestehender Zugriff erforderlich; eine Admin-Freigabe kann nötig sein. Laut Anbieter steht MCP für alle monday.com-Konten bereit; ChatGPT-Bedingungen, funktionsbezogene Gebühren, Credits und Kontingente sind getrennt. Workflow-Entwurf ist nicht Aktivierung oder Ausführung; Rechte anderer Agenten separat prüfen.",
           "data": "Lesen von Deals, Kunden und Boards, Posten von Updates, Codespeicherung und Aktivierung nachgelagerter Aktionen sind getrennt. Ziele, Benachrichtigungen, Weitergabe und Speicherung ungeprüft.",
-          "aliases": "Boards suchen Verantwortliche zuweisen Fristen setzen Fortschritt aktualisieren Projektboards CRM"
+          "aliases": "Boards suchen Verantwortliche zuweisen Fristen setzen Fortschritt aktualisieren Projektboards CRM Aufgabenabhängigkeiten Arbeitslast mehrstufige Automatisierung Anfragen annehmen"
         },
         "pt": {
-          "description": "Pesquisa quadros, cria ou edita itens e colunas, atribui responsáveis, atualiza datas e progresso e gere trabalho de equipa e CRM. A ficha também menciona base de conhecimento, automatização multietapas, execução/armazenamento de código reutilizável e configuração de outros agentes.",
-          "conditions": "Requer OAuth, acesso existente e controlo administrativo de conectores. O fornecedor oferece MCP para contas monday.com, mas condições ChatGPT, taxas, créditos e quotas por função são distintos. Conceber fluxos difere de ativar e executar; permissões de outros agentes exigem verificação separada.",
+          "description": "Pesquisa quadros, cria ou edita itens e colunas, atribui responsáveis, atualiza datas e progresso e gere trabalho de equipa e CRM. A ficha também menciona base de conhecimento, automatização multietapas, execução/armazenamento de código reutilizável e configuração de outros agentes. A ficha anterior também indica dependências de tarefas, carga de trabalho, aprovações, receção de pedidos e gestão de dados de clientes e negócios.",
+          "conditions": "Requer OAuth e acesso existente; pode ser necessária ativação administrativa. O fornecedor diz que MCP está disponível para todas as contas monday.com, mas condições ChatGPT, taxas, créditos e quotas por função são distintos. Conceber fluxos difere de ativar e executar; permissões de outros agentes exigem verificação separada.",
           "data": "Consultar negócios, clientes e quadros, publicar atualizações, guardar código e ativar ações a jusante são distintos. Destinos, notificações, partilha e retenção não verificados.",
-          "aliases": "pesquisar quadros atribuir responsáveis definir prazos atualizar progresso quadros projeto CRM"
+          "aliases": "pesquisar quadros atribuir responsáveis definir prazos atualizar progresso quadros projeto CRM dependências de tarefas carga de trabalho automatização multietapas receber pedidos"
         },
         "zh": {
-          "description": "搜索看板，创建或修改项目和列，分配负责人，更新日期和进度，管理团队工作及 CRM。卡片也列出知识库查询、多步骤自动化、运行和保存可复用代码、配置其他代理。",
-          "conditions": "需要 OAuth、现有访问权限及管理员连接器控制。提供商称 monday.com 账户均提供 MCP，但 ChatGPT 侧条件及各功能费用、积分和配额不同。设计流程与激活执行不同，授予其他代理权限需单独验证。",
+          "description": "搜索看板，创建或修改项目和列，分配负责人，更新日期和进度，管理团队工作及 CRM。卡片也列出知识库查询、多步骤自动化、运行和保存可复用代码、配置其他代理。较早页面还介绍任务依赖、工作负荷、审批和请求受理，以及客户及商机信息管理。",
+          "conditions": "需要 OAuth 及现有访问权限，可能还需管理员启用。提供商称所有 monday.com 账户均提供 MCP，但 ChatGPT 侧条件及各功能费用、积分和配额不同。设计流程与激活执行不同，授予其他代理权限需单独验证。",
           "data": "读取交易、客户和看板，发布更新，保存代码及激活下游操作是不同操作。作用对象、通知、共享及保留未核实。",
-          "aliases": "搜索看板 分配负责人 设置截止日期 更新进度 项目看板 CRM管理"
+          "aliases": "搜索看板 分配负责人 设置截止日期 更新进度 项目看板 CRM管理 任务依赖 工作负荷 多步骤自动化 请求受理"
         },
         "ko": {
-          "description": "보드 검색, 항목·열 생성 및 변경, 담당자 지정, 날짜·진행 갱신, 팀 업무·CRM 관리를 안내한다. 지식 기반 조회, 여러 단계 자동화, 재사용 코드 실행·저장, 다른 에이전트 구성도 카드에 있다.",
-          "conditions": "OAuth·기존 접근 권한·관리자 연결 통제 필요. 제공자는 monday.com 계정의 MCP 제공을 안내하지만 ChatGPT 측 조건과 기능별 비용·크레딧·한도는 별도다. 흐름 설계와 활성화·실행은 별개이며 다른 에이전트 권한은 따로 확인해야 한다.",
+          "description": "보드 검색, 항목·열 생성 및 변경, 담당자 지정, 날짜·진행 갱신, 팀 업무·CRM 관리를 안내한다. 지식 기반 조회, 여러 단계 자동화, 재사용 코드 실행·저장, 다른 에이전트 구성도 카드에 있다. 이전 상세에는 작업 의존 관계·업무 부하·승인·요청 접수 및 고객·거래 정보 관리도 안내된다.",
+          "conditions": "OAuth와 기존 접근 권한 필요, 관리자 활성화가 필요할 수도 있다. 제공자는 모든 monday.com 계정에 MCP를 제공한다고 안내하지만 ChatGPT 측 조건과 기능별 비용·크레딧·한도는 별도다. 흐름 설계와 활성화·실행, 다른 에이전트 권한은 따로 확인해야 한다.",
           "data": "거래·고객·보드 조회, 업데이트 게시, 코드 저장·후속 처리 활성화는 별개다. 작용 대상·알림·공유·보존 미확인.",
-          "aliases": "보드 검색 담당자 지정 마감일 설정 진행 갱신 프로젝트 보드 CRM 관리"
+          "aliases": "보드 검색 담당자 지정 마감일 설정 진행 갱신 프로젝트 보드 CRM 관리 작업 의존 관계 업무 부하 여러 단계 자동화 요청 접수"
         }
       },
       "live_tested": false
@@ -4271,56 +4271,56 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "MongoDBのクエリ、集計、件数、スキーマ・索引調査、性能改善・遅いクエリ分析、文書の追加/更新/削除、コレクション・索引・Atlasクラスタの作成/更新、ユーザー/IP許可、ストリーム処理の構成・監視、公式資料検索を案内。",
-          "conditions": "カードは広いクラスタ対応を示すが、提供元はAtlas管理型とMongoDB Localを区別。非Atlasへの接続は未確認。Atlas App Connectionsは組織のAI接続許可、読取専用/読書きモード、利用者ロールに制限される。検索と変更は別。ChatGPT Work Data統合とも別。独自料金・枠・地域・ファイル書出し未確認。",
+          "description": "MongoDBのクエリ、集計、件数、スキーマ・索引調査、性能改善・遅いクエリ分析、文書の追加/更新/削除、コレクション・索引の作成、Atlasクラスタの作成/更新、ユーザー/IP許可、ストリーム処理の構成・監視、公式資料検索を案内。",
+          "conditions": "カードは広いクラスタ対応を示すが、提供元はAtlas管理型とMongoDB Localを区別。非Atlasへの接続は未確認。Atlas App Connectionsは組織のAI接続許可、読取専用/読書きモード、利用者ロールに制限される。検索と変更は別。ChatGPT Work Data統合とも別。独自料金・枠・地域・ファイル書出し未確認。Atlas基盤サービスの費用は掲載固有の料金と区別。",
           "data": "OAuthで権限を委任し、パスワードや長期認証情報はAIクライアントへ渡さないとの提供元案内。検索結果の共有は別。組織監査イベントと全ツール呼出しログを区別。実際の転送先・保持・削除は未検証。",
           "aliases": "MongoDBクエリ 集計 スキーマ確認 索引調査 遅いクエリ分析 Atlasクラスタ情報"
         },
         "en": {
-          "description": "The card describes MongoDB queries, aggregation, counts, schema/index inspection, performance and slow-query analysis, document inserts/updates/deletes, collection/index and Atlas cluster creation or updates, user/IP access settings, stream-processing setup and monitoring, and documentation search.",
-          "conditions": "The card describes broad cluster access, but the provider separates managed Atlas from MongoDB Local. Non-Atlas support is unverified. Atlas App Connections depend on organization AI enablement, read-only/read-write mode and user roles. Querying differs from changes and from ChatGPT Work Data integration. Specific fees, quotas, regions and file export are unverified.",
+          "description": "The card describes MongoDB queries, aggregation, counts, schema/index inspection, performance and slow-query analysis, document inserts/updates/deletes, collection/index creation and Atlas cluster creation or updates, user/IP access settings, stream-processing setup and monitoring, and documentation search.",
+          "conditions": "The card describes broad cluster access, but the provider separates managed Atlas from MongoDB Local. Non-Atlas support is unverified. Atlas App Connections depend on organization AI enablement, read-only/read-write mode and user roles. Querying differs from changes and from ChatGPT Work Data integration. Specific fees, quotas, regions and file export are unverified. Atlas infrastructure costs are distinct from listing-specific fees.",
           "data": "The provider says OAuth delegates permissions without exposing passwords or long-lived credentials to the AI client; this does not exclude query-result sharing. Organizational audit events differ from all-tool-call logs. Actual destinations, retention and deletion are unverified.",
           "aliases": "MongoDB queries aggregation inspect schema index inspection slow query analysis Atlas cluster information"
         },
         "eo": {
-          "description": "La karto priskribas MongoDB-demandojn, agregadon, nombrojn, skemojn kaj indeksan inspektadon, rendimenton kaj analizon de malrapidaj demandoj, aldonon/ĝisdatigon/forigon de dokumentoj, kreadon aŭ ĝisdatigon de kolektoj, indeksoj kaj Atlas-aretoj, uzantajn/IP-alirajn agordojn, fluprilaboradon kaj monitoradon, kaj dokumentaran serĉadon.",
-          "conditions": "La karto priskribas vastan aret-aliron, sed la provizanto distingas administratan Atlas kaj MongoDB Local. Ne-Atlas-subteno nekontrolita. Atlas App Connections dependas de organiza AI-permeso, nurlega aŭ legskriba reĝimo kaj uzantoroloj. Demandado diferencas de ŝanĝoj kaj ChatGPT Work Data-integriĝo. Specifaj kotizoj, kvotoj, regionoj kaj dosiereksporto nekontrolitaj.",
+          "description": "La karto priskribas MongoDB-demandojn, agregadon, nombrojn, skemojn kaj indeksan inspektadon, rendimenton kaj analizon de malrapidaj demandoj, aldonon/ĝisdatigon/forigon de dokumentoj, kreadon de kolektoj kaj indeksoj kaj kreadon aŭ ĝisdatigon de Atlas-aretoj, uzantajn/IP-alirajn agordojn, fluprilaboradon kaj monitoradon, kaj dokumentaran serĉadon.",
+          "conditions": "La karto priskribas vastan aret-aliron, sed la provizanto distingas administratan Atlas kaj MongoDB Local. Ne-Atlas-subteno nekontrolita. Atlas App Connections dependas de organiza AI-permeso, nurlega aŭ legskriba reĝimo kaj uzantoroloj. Demandado diferencas de ŝanĝoj kaj ChatGPT Work Data-integriĝo. Specifaj kotizoj, kvotoj, regionoj kaj dosiereksporto nekontrolitaj. Kostoj de Atlas-infrastrukturo diferencas de kotizoj de la listigo.",
           "data": "La provizanto diras ke OAuth delegas permesojn sen doni pasvortojn aŭ longdaŭrajn akreditaĵojn al la AI-kliento; tio ne ekskludas kundividon de demandrezultoj. Organizaj reviziaj eventoj malsamas al registroj de ĉiuj ilvokoj. Realaj celoj, konservado kaj forigo nekontrolitaj.",
           "aliases": "MongoDB-demandoj agregado skema inspektado indeksoj malrapidaj demandoj Atlas-aretinformoj"
         },
         "fr": {
-          "description": "La fiche décrit requêtes MongoDB, agrégations, comptages, inspection des schémas/index, analyse de performance et de requêtes lentes, insertion/modification/suppression de documents, création ou mise à jour de collections, index et clusters Atlas, accès utilisateur/IP, configuration et surveillance des flux et recherche documentaire.",
-          "conditions": "La fiche évoque un accès large aux clusters, mais le fournisseur distingue Atlas géré de MongoDB Local. Support hors Atlas non vérifié. Atlas App Connections dépend de l'autorisation IA de l'organisation, du mode lecture seule/lecture-écriture et des rôles utilisateur. Requête distincte de modification et de l'intégration ChatGPT Work Data. Frais spécifiques, quotas, régions et export de fichiers non vérifiés.",
+          "description": "La fiche décrit requêtes MongoDB, agrégations, comptages, inspection des schémas/index, analyse de performance et de requêtes lentes, insertion/modification/suppression de documents, création de collections et index, création ou mise à jour de clusters Atlas, accès utilisateur/IP, configuration et surveillance des flux et recherche documentaire.",
+          "conditions": "La fiche évoque un accès large aux clusters, mais le fournisseur distingue Atlas géré de MongoDB Local. Support hors Atlas non vérifié. Atlas App Connections dépend de l'autorisation IA de l'organisation, du mode lecture seule/lecture-écriture et des rôles utilisateur. Requête distincte de modification et de l'intégration ChatGPT Work Data. Frais spécifiques, quotas, régions et export de fichiers non vérifiés. Les coûts d'infrastructure Atlas sont distincts des frais de cette fiche.",
           "data": "Selon le fournisseur OAuth délègue les droits sans transmettre mots de passe ni identifiants longue durée au client IA ; cela n'exclut pas le partage des résultats. Les événements d'audit organisationnels diffèrent des journaux de tous les appels d'outils. Destinations, conservation et suppression réelles non vérifiées.",
           "aliases": "requêtes MongoDB agrégation inspection schéma index analyse requêtes lentes informations cluster Atlas"
         },
         "es": {
-          "description": "La ficha describe consultas MongoDB, agregaciones, recuentos, inspección de esquemas e índices, análisis de rendimiento y consultas lentas, insertar/actualizar/eliminar documentos, crear o actualizar colecciones, índices y clústeres Atlas, acceso de usuarios/IP, configurar y supervisar flujos y buscar documentación.",
-          "conditions": "La ficha indica acceso amplio a clústeres, pero el proveedor distingue Atlas gestionado de MongoDB Local. Compatibilidad no Atlas sin verificar. Atlas App Connections depende de habilitación IA organizativa, modo solo lectura o lectura/escritura y roles. Consultar difiere de modificar y de la integración ChatGPT Work Data. Tarifas específicas, cuotas, regiones y exportación de archivos sin verificar.",
+          "description": "La ficha describe consultas MongoDB, agregaciones, recuentos, inspección de esquemas e índices, análisis de rendimiento y consultas lentas, insertar/actualizar/eliminar documentos, crear colecciones e índices y crear o actualizar clústeres Atlas, acceso de usuarios/IP, configurar y supervisar flujos y buscar documentación.",
+          "conditions": "La ficha indica acceso amplio a clústeres, pero el proveedor distingue Atlas gestionado de MongoDB Local. Compatibilidad no Atlas sin verificar. Atlas App Connections depende de habilitación IA organizativa, modo solo lectura o lectura/escritura y roles. Consultar difiere de modificar y de la integración ChatGPT Work Data. Tarifas específicas, cuotas, regiones y exportación de archivos sin verificar. Los costes de infraestructura Atlas son distintos de las tarifas de la ficha.",
           "data": "El proveedor indica que OAuth delega permisos sin exponer contraseñas ni credenciales duraderas al cliente IA; no excluye compartir resultados. Eventos de auditoría organizativos difieren de registros de todas las llamadas a herramientas. Destinos, conservación y eliminación reales sin verificar.",
           "aliases": "consultas MongoDB agregación inspeccionar esquema índices análisis consultas lentas información clúster Atlas"
         },
         "de": {
-          "description": "Die Karte beschreibt MongoDB-Abfragen, Aggregation, Zählungen, Schema-/Indexprüfung, Leistungs- und Langsamabfrageanalyse, Einfügen/Ändern/Löschen von Dokumenten, Erstellen oder Aktualisieren von Collections, Indizes und Atlas-Clustern, Benutzer-/IP-Zugriff, Stream-Verarbeitung und Überwachung sowie Dokumentationssuche.",
-          "conditions": "Die Karte nennt breiten Clusterzugriff, der Anbieter unterscheidet verwaltetes Atlas von MongoDB Local. Nicht-Atlas-Unterstützung ungeprüft. Atlas App Connections hängen von organisatorischer KI-Freigabe, Lese-/Schreibmodus und Nutzerrollen ab. Abfragen unterscheiden sich von Änderungen und der ChatGPT Work Data-Integration. Spezifische Gebühren, Kontingente, Regionen und Dateiexport ungeprüft.",
+          "description": "Die Karte beschreibt MongoDB-Abfragen, Aggregation, Zählungen, Schema-/Indexprüfung, Leistungs- und Langsamabfrageanalyse, Einfügen/Ändern/Löschen von Dokumenten, Erstellen von Collections und Indizes, Erstellen oder Aktualisieren von Atlas-Clustern, Benutzer-/IP-Zugriff, Stream-Verarbeitung und Überwachung sowie Dokumentationssuche.",
+          "conditions": "Die Karte nennt breiten Clusterzugriff, der Anbieter unterscheidet verwaltetes Atlas von MongoDB Local. Nicht-Atlas-Unterstützung ungeprüft. Atlas App Connections hängen von organisatorischer KI-Freigabe, Lese-/Schreibmodus und Nutzerrollen ab. Abfragen unterscheiden sich von Änderungen und der ChatGPT Work Data-Integration. Spezifische Gebühren, Kontingente, Regionen und Dateiexport ungeprüft. Atlas-Infrastrukturkosten sind von eintragsspezifischen Gebühren zu unterscheiden.",
           "data": "Laut Anbieter delegiert OAuth Rechte ohne Passwörter oder langlebige Zugangsdaten an den KI-Client zu geben; dies schließt Weitergabe von Abfrageergebnissen nicht aus. Organisations-Auditereignisse unterscheiden sich von Logs aller Toolaufrufe. Tatsächliche Empfänger, Speicherung und Löschung ungeprüft.",
           "aliases": "MongoDB-Abfragen Aggregation Schema prüfen Indexprüfung langsame Abfragen analysieren Atlas-Clusterinformationen"
         },
         "pt": {
-          "description": "A ficha descreve consultas MongoDB, agregação, contagens, inspeção de esquemas e índices, análise de desempenho e consultas lentas, inserir/atualizar/eliminar documentos, criar ou atualizar coleções, índices e clusters Atlas, acesso de utilizadores/IP, configurar e monitorizar streams e pesquisar documentação.",
-          "conditions": "A ficha refere acesso amplo a clusters, mas o fornecedor distingue Atlas gerido de MongoDB Local. Suporte fora de Atlas não verificado. Atlas App Connections depende de autorização de IA da organização, modo só leitura ou leitura/escrita e funções do utilizador. Consultar difere de alterar e de ChatGPT Work Data. Taxas específicas, quotas, regiões e exportação de ficheiros não verificados.",
+          "description": "A ficha descreve consultas MongoDB, agregação, contagens, inspeção de esquemas e índices, análise de desempenho e consultas lentas, inserir/atualizar/eliminar documentos, criar coleções e índices e criar ou atualizar clusters Atlas, acesso de utilizadores/IP, configurar e monitorizar streams e pesquisar documentação.",
+          "conditions": "A ficha refere acesso amplo a clusters, mas o fornecedor distingue Atlas gerido de MongoDB Local. Suporte fora de Atlas não verificado. Atlas App Connections depende de autorização de IA da organização, modo só leitura ou leitura/escrita e funções do utilizador. Consultar difere de alterar e de ChatGPT Work Data. Taxas específicas, quotas, regiões e exportação de ficheiros não verificados. Os custos de infraestrutura Atlas são distintos das taxas da ficha.",
           "data": "Segundo o fornecedor OAuth delega permissões sem expor palavras-passe ou credenciais duradouras ao cliente IA; isso não exclui partilha de resultados. Eventos de auditoria organizacionais diferem de logs de todas as chamadas de ferramentas. Destinos, retenção e eliminação reais não verificados.",
           "aliases": "consultas MongoDB agregação inspeção esquema índices análise consultas lentas informações cluster Atlas"
         },
         "zh": {
-          "description": "卡片介绍 MongoDB 查询、聚合、计数、模式与索引检查、性能及慢查询分析、文档新增/更新/删除、集合与索引及 Atlas 集群的创建或更新、用户/IP 访问设置、流处理配置与监控和文档搜索。",
-          "conditions": "卡片描述广泛的集群访问，但提供商区分托管 Atlas 与 MongoDB Local。非 Atlas 支持未核实。Atlas App Connections 受组织 AI 授权、只读/读写模式和用户角色限制。查询、变更及 ChatGPT Work Data 集成各不相同。具体费用、配额、地区及文件导出未核实。",
+          "description": "卡片介绍 MongoDB 查询、聚合、计数、模式与索引检查、性能及慢查询分析、文档新增/更新/删除、集合与索引的创建及 Atlas 集群的创建或更新、用户/IP 访问设置、流处理配置与监控和文档搜索。",
+          "conditions": "卡片描述广泛的集群访问，但提供商区分托管 Atlas 与 MongoDB Local。非 Atlas 支持未核实。Atlas App Connections 受组织 AI 授权、只读/读写模式和用户角色限制。查询、变更及 ChatGPT Work Data 集成各不相同。具体费用、配额、地区及文件导出未核实。Atlas 基础服务费用与该页面的专属费用不同。",
           "data": "提供商称 OAuth 委派权限，不向 AI 客户端提供密码或长期凭据，但不排除查询结果共享。组织审计事件与全部工具调用日志不同。实际传输对象、保留及删除未核实。",
           "aliases": "MongoDB查询 聚合 模式检查 索引检查 慢查询分析 Atlas集群信息"
         },
         "ko": {
-          "description": "카드는 MongoDB 쿼리·집계·개수·스키마와 인덱스 조사, 성능 및 느린 쿼리 분석, 문서 추가/갱신/삭제, 컬렉션·인덱스·Atlas 클러스터 생성/갱신, 사용자/IP 허용, 스트림 처리 구성·감시 및 문서 검색을 안내한다.",
-          "conditions": "카드는 넓은 클러스터 접근을 설명하지만 제공자는 관리형 Atlas와 MongoDB Local을 구별한다. 비 Atlas 지원 미확인. Atlas App Connections는 조직 AI 허용, 읽기 전용/읽기 쓰기 모드, 사용자 역할에 따라 제한된다. 조회와 변경 및 ChatGPT Work Data 통합은 별개다. 개별 요금·한도·지역·파일 내보내기 미확인.",
+          "description": "카드는 MongoDB 쿼리·집계·개수·스키마와 인덱스 조사, 성능 및 느린 쿼리 분석, 문서 추가/갱신/삭제, 컬렉션·인덱스 생성 및 Atlas 클러스터 생성/갱신, 사용자/IP 허용, 스트림 처리 구성·감시 및 문서 검색을 안내한다.",
+          "conditions": "카드는 넓은 클러스터 접근을 설명하지만 제공자는 관리형 Atlas와 MongoDB Local을 구별한다. 비 Atlas 지원 미확인. Atlas App Connections는 조직 AI 허용, 읽기 전용/읽기 쓰기 모드, 사용자 역할에 따라 제한된다. 조회와 변경 및 ChatGPT Work Data 통합은 별개다. 개별 요금·한도·지역·파일 내보내기 미확인. Atlas 기반 서비스 비용은 개별 카드 요금과 구별한다.",
           "data": "제공자는 OAuth 권한 위임 시 AI 클라이언트에 암호나 장기 자격 증명을 주지 않는다고 안내하나 쿼리 결과 공유가 배제되는 것은 아니다. 조직 감사 이벤트와 전체 도구 호출 로그는 다르다. 실제 전송 대상·보존·삭제 미확인.",
           "aliases": "MongoDB 쿼리 집계 스키마 확인 인덱스 조사 느린 쿼리 분석 Atlas 클러스터 정보"
         }
@@ -4416,55 +4416,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "Neon Postgresのプロジェクトを管理し、SQL・トランザクション実行、スキーマ調査・比較、コピーオンライトの分離ブランチで移行試行、Auth/Data API設定、Functions/Object Storageログ調査、遅いクエリ改善、資料検索を案内。AI Gatewayも機能欄に掲載。",
-          "conditions": "OAuthで読取専用/フルアクセスを選択。操作前の確認・承認を求める説明は全操作で強制確認される保証ではない。提供元のMCPは開発・試験向けで本番利用非推奨。分離ブランチでの試験と本番反映は別。料金・SQL枠・地域未確認。",
+          "conditions": "OAuthで読取専用/フルアクセスを選択。操作前の確認・承認を求める説明は全操作で強制確認される保証ではない。提供元のMCPは開発・試験向けで本番利用非推奨。分離ブランチでの試験と本番反映は別。料金・SQL枠・地域未確認。提供元の製品一般の課金説明を掲載固有料金と同一視しない。",
           "data": "スキーマ、クエリ結果、アプリログを扱い得る。OAuth選択とDBロールによる権限は別。実際の取得範囲・保持・処理場所未検証。",
           "aliases": "Postgresスキーマ比較 SQL分析 分離ブランチ 移行試験 遅いクエリ調査"
         },
         "en": {
           "description": "Manage Neon Postgres projects: SQL and transactions, schema inspection and comparison, migration trials in isolated copy-on-write branches, Auth/Data API settings, Functions/Object Storage log inspection, slow-query improvements and documentation search. AI Gateway is also listed.",
-          "conditions": "Choose read-only or full access through OAuth. The instruction to review and approve operations is not proof of enforced confirmation for every action. Provider MCP is intended for development and testing and not recommended for production. Branch trials differ from production deployment. Fees, SQL quotas and regions are unverified.",
+          "conditions": "Choose read-only or full access through OAuth. The instruction to review and approve operations is not proof of enforced confirmation for every action. Provider MCP is intended for development and testing and not recommended for production. Branch trials differ from production deployment. Fees, SQL quotas and regions are unverified. General provider product charges are not assumed to be listing-specific fees.",
           "data": "May handle schemas, query results and application logs. OAuth selection differs from permissions imposed by database roles. Actual retrieval scope, retention and processing location are unverified.",
           "aliases": "Postgres schema comparison SQL analysis isolated branch migration testing slow query research"
         },
         "eo": {
           "description": "Administru Neon Postgres-projektojn: SQL kaj transakcioj, skeminspektado kaj komparo, migroprovoj en izolitaj kopio-ĉe-skribo-branĉoj, Auth/Data API-agordoj, Functions/Object Storage-registroj, plibonigo de malrapidaj demandoj kaj dokumentara serĉo. AI Gateway ankaŭ listigita.",
-          "conditions": "Elektu nurlegan aŭ plenan aliron per OAuth. Instrukcio kontroli kaj aprobi agojn ne pruvas trudatan konfirmon de ĉiu ago. La MCP de la provizanto estas por evoluigo kaj testado, ne rekomendata por produktado. Branĉprovoj diferencas de produktada deplojo. Kotizoj, SQL-kvotoj kaj regionoj nekontrolitaj.",
+          "conditions": "Elektu nurlegan aŭ plenan aliron per OAuth. Instrukcio kontroli kaj aprobi agojn ne pruvas trudatan konfirmon de ĉiu ago. La MCP de la provizanto estas por evoluigo kaj testado, ne rekomendata por produktado. Branĉprovoj diferencas de produktada deplojo. Kotizoj, SQL-kvotoj kaj regionoj nekontrolitaj. Ĝenerala produktfakturado de la provizanto ne estas supozata esti kotizo de la listigo.",
           "data": "Povas trakti skemojn, demandrezultojn kaj aplikaĵajn registrojn. Elekto de OAuth diferencas de permesoj de datumbazaj roloj. Akiramplekso, konservado kaj prilaborejo nekontrolitaj.",
           "aliases": "Postgres-skema komparo SQL-analizo izolita branĉo migrotesto malrapida demando"
         },
         "fr": {
           "description": "Gère des projets Neon Postgres : SQL et transactions, inspection et comparaison de schémas, essais de migration en branches isolées copy-on-write, réglages Auth/Data API, journaux Functions/Object Storage, amélioration des requêtes lentes et recherche documentaire. AI Gateway est aussi mentionné.",
-          "conditions": "OAuth en lecture seule ou accès complet. La consigne de vérifier et approuver les actions ne prouve pas une confirmation obligatoire pour chacune. Le MCP du fournisseur est destiné au développement et aux tests, déconseillé en production. Essai en branche distinct du déploiement. Tarifs, quotas SQL et régions non vérifiés.",
+          "conditions": "OAuth en lecture seule ou accès complet. La consigne de vérifier et approuver les actions ne prouve pas une confirmation obligatoire pour chacune. Le MCP du fournisseur est destiné au développement et aux tests, déconseillé en production. Essai en branche distinct du déploiement. Tarifs, quotas SQL et régions non vérifiés. La facturation générale du produit n'est pas assimilée aux tarifs de la fiche.",
           "data": "Peut traiter schémas, résultats de requêtes et journaux d'applications. Choix OAuth distinct des droits liés au rôle de base. Étendue réelle, conservation et lieu de traitement non vérifiés.",
           "aliases": "comparaison schémas Postgres analyse SQL branche isolée test de migration requêtes lentes"
         },
         "es": {
           "description": "Gestiona proyectos Neon Postgres: SQL y transacciones, inspección y comparación de esquemas, pruebas de migración en ramas aisladas de copia en escritura, ajustes Auth/Data API, registros Functions/Object Storage, mejora de consultas lentas y búsqueda documental. También figura AI Gateway.",
-          "conditions": "OAuth de solo lectura o acceso completo. La indicación de revisar y aprobar operaciones no prueba confirmación obligatoria para todas. MCP del proveedor se destina a desarrollo y pruebas, no se recomienda en producción. Pruebas en ramas distintas de despliegue productivo. Tarifas, cuotas SQL y regiones sin verificar.",
+          "conditions": "OAuth de solo lectura o acceso completo. La indicación de revisar y aprobar operaciones no prueba confirmación obligatoria para todas. MCP del proveedor se destina a desarrollo y pruebas, no se recomienda en producción. Pruebas en ramas distintas de despliegue productivo. Tarifas, cuotas SQL y regiones sin verificar. La facturación general del producto no se equipara a las tarifas de la ficha.",
           "data": "Puede tratar esquemas, resultados de consultas y registros de aplicaciones. La selección OAuth difiere de permisos de roles de base de datos. Alcance real, conservación y lugar de procesamiento sin verificar.",
           "aliases": "comparar esquemas Postgres análisis SQL rama aislada prueba migración consultas lentas"
         },
         "de": {
           "description": "Verwaltet Neon-Postgres-Projekte: SQL und Transaktionen, Schemaansicht und -vergleich, Migrationstests in isolierten Copy-on-Write-Branches, Auth/Data-API-Einstellungen, Functions-/Object-Storage-Logs, Optimierung langsamer Abfragen und Dokusuche. AI Gateway ebenfalls aufgeführt.",
-          "conditions": "OAuth mit Nur-Lese- oder Vollzugriff wählbar. Aufforderung zur Prüfung und Freigabe von Aktionen beweist keine erzwungene Bestätigung für jede Aktion. Anbieter-MCP ist für Entwicklung und Tests gedacht, nicht für Produktion empfohlen. Branch-Tests sind kein Produktivdeployment. Gebühren, SQL-Kontingente und Regionen ungeprüft.",
+          "conditions": "OAuth mit Nur-Lese- oder Vollzugriff wählbar. Aufforderung zur Prüfung und Freigabe von Aktionen beweist keine erzwungene Bestätigung für jede Aktion. Anbieter-MCP ist für Entwicklung und Tests gedacht, nicht für Produktion empfohlen. Branch-Tests sind kein Produktivdeployment. Gebühren, SQL-Kontingente und Regionen ungeprüft. Allgemeine Produktgebühren nicht den eintragsspezifischen Gebühren gleichsetzen.",
           "data": "Kann Schemata, Abfrageergebnisse und App-Logs verarbeiten. OAuth-Auswahl unterscheidet sich von Datenbankrollenrechten. Tatsächlicher Abrufumfang, Speicherung und Verarbeitungsort ungeprüft.",
           "aliases": "Postgres-Schemavergleich SQL-Analyse isolierter Branch Migrationstest langsame Abfragen"
         },
         "pt": {
           "description": "Gere projetos Neon Postgres: SQL e transações, inspeção e comparação de esquemas, testes de migração em ramos isolados copy-on-write, definições Auth/Data API, registos Functions/Object Storage, melhoria de consultas lentas e pesquisa documental. AI Gateway também listado.",
-          "conditions": "OAuth com só leitura ou acesso total. A instrução de rever e aprovar operações não prova confirmação obrigatória em todas. O MCP do fornecedor destina-se a desenvolvimento e testes, não recomendado em produção. Teste em ramo distinto da implantação em produção. Taxas, quotas SQL e regiões não verificadas.",
+          "conditions": "OAuth com só leitura ou acesso total. A instrução de rever e aprovar operações não prova confirmação obrigatória em todas. O MCP do fornecedor destina-se a desenvolvimento e testes, não recomendado em produção. Teste em ramo distinto da implantação em produção. Taxas, quotas SQL e regiões não verificadas. A faturação geral do produto não é equiparada às taxas da ficha.",
           "data": "Pode tratar esquemas, resultados de consultas e registos de aplicações. Escolha OAuth difere de permissões dos papéis da base de dados. Âmbito real, retenção e local de processamento não verificados.",
           "aliases": "comparar esquemas Postgres análise SQL ramo isolado teste migração consultas lentas"
         },
         "zh": {
           "description": "管理 Neon Postgres 项目：SQL 与事务、模式检查及比较、在写时复制的隔离分支中试迁移、Auth/Data API 设置、Functions/Object Storage 日志检查、慢查询改进和文档搜索。功能栏还列出 AI Gateway。",
-          "conditions": "OAuth 可选只读或完全访问。要求操作前复核并批准不证明每项操作都强制确认。提供商 MCP 面向开发测试，不建议生产使用。隔离分支测试不同于生产部署。费用、SQL 配额和地区未核实。",
+          "conditions": "OAuth 可选只读或完全访问。要求操作前复核并批准不证明每项操作都强制确认。提供商 MCP 面向开发测试，不建议生产使用。隔离分支测试不同于生产部署。费用、SQL 配额和地区未核实。不能将提供商产品的一般计费视作该页面费用。",
           "data": "可能处理模式、查询结果和应用日志。OAuth 选择与数据库角色权限不同。实际获取范围、保留及处理地点未核实。",
           "aliases": "Postgres模式比较 SQL分析 隔离分支 迁移测试 慢查询分析"
         },
         "ko": {
           "description": "Neon Postgres 프로젝트 관리, SQL·트랜잭션 실행, 스키마 검사·비교, 쓰기 시 복사 방식의 격리 브랜치 마이그레이션 시험, Auth/Data API 설정, Functions/Object Storage 로그 조사, 느린 쿼리 개선 및 문서 검색을 안내한다. AI Gateway도 목록에 있다.",
-          "conditions": "OAuth 읽기 전용·전체 접근 선택 가능. 실행 전 확인·승인 안내가 모든 작업의 강제 확인을 보장하지 않는다. 제공자 MCP는 개발·시험용이며 운영 사용을 권장하지 않는다. 분리 브랜치 시험과 운영 반영은 별개다. 요금·SQL 한도·지역 미확인.",
+          "conditions": "OAuth 읽기 전용·전체 접근 선택 가능. 실행 전 확인·승인 안내가 모든 작업의 강제 확인을 보장하지 않는다. 제공자 MCP는 개발·시험용이며 운영 사용을 권장하지 않는다. 분리 브랜치 시험과 운영 반영은 별개다. 요금·SQL 한도·지역 미확인. 제공사 제품의 일반 과금과 개별 카드 요금을 동일시하지 않는다.",
           "data": "스키마·쿼리 결과·앱 로그를 다룰 수 있다. OAuth 선택과 DB 역할 권한은 별개다. 실제 가져오기 범위·보존·처리 장소 미확인.",
           "aliases": "Postgres 스키마 비교 SQL 분석 격리 브랜치 마이그레이션 시험 느린 쿼리 조사"
         }
@@ -4489,55 +4489,55 @@ globalThis.atlasResearchV1 = {
           "description": "権限のあるNotionページ・DBを検索し、会話から文書・調査メモを作り、タスク・状態・DB・コメントを更新する。予定調整、再利用指針保存、Custom Agentsへの委任も掲載。",
           "conditions": "アクセス権と管理設定が前提。自動接続は承認方法の変更で権限拡張ではない。提供元はチャット内操作と隣接ページ表示の管理設定、編集者が承認する提案と直接編集を区別。Notion指針とChatGPTメモリ、Notion予定と外部予定表は別。費用・Custom Agents枠・外部連携は未確認。",
           "data": "個人/共有ページ、顧客・プロジェクト情報を扱い得る。ワークスペースのアクセス設定を引き継ぐ。チーム編集・外部公開・他エージェント委任は個別に閲覧者確認が必要。保持未検証。",
-          "aliases": "Notionページ検索 調査メモ保存 文書作成 タスク進捗管理 DB更新"
+          "aliases": "Notionページ検索 調査メモ保存 文書作成 タスク進捗管理 DB更新 チームが見られるページに保存する Notionで指針保存"
         },
         "en": {
           "description": "Search authorized Notion pages and databases, create research notes and documents from chat, and update tasks, status, databases and comments. Scheduling, reusable guidance and delegation to Custom Agents are also listed.",
           "conditions": "Requires access rights and administrative settings. Auto-connect changes approval method, not access scope. Provider distinguishes chat actions from adjacent-page display settings and suggested changes awaiting editor approval from direct editing. Notion guidance differs from ChatGPT memory, Notion scheduling from external calendars. Fees, Custom Agents quotas and external integrations are unverified.",
           "data": "May handle personal/shared pages and customer or project information within workspace access settings. Team editing, external publishing and agent delegation require separate audience checks. Retention is unverified.",
-          "aliases": "search Notion pages save research notes create documents track tasks update database"
+          "aliases": "search Notion pages save research notes create documents track tasks update database save to team pages save reusable guidance"
         },
         "eo": {
           "description": "Serĉu rajtigitajn Notion-paĝojn kaj datumbazojn, kreu esplornotojn kaj dokumentojn el babilejo kaj ĝisdatigu taskojn, statojn, datumbazojn kaj komentojn. Planado, reuzeblaj gvidlinioj kaj delego al Custom Agents ankaŭ listigitaj.",
           "conditions": "Necesas alirrajtoj kaj administraj agordoj. Aŭtomata konekto ŝanĝas aprobmetodon, ne aliramplekson. La provizanto distingas babilejajn agojn de flankpaĝaj agordoj kaj proponojn atendantajn redaktoran aprobon de rekta redaktado. Notion-gvidlinioj diferencas de ChatGPT-memoro, Notion-horaro de eksteraj kalendaroj. Kotizoj, Custom Agents-kvotoj kaj eksteraj integriĝoj nekontrolitaj.",
           "data": "Povas trakti personajn/komunajn paĝojn kaj klientajn aŭ projektajn informojn laŭ laborspacaj aliragordoj. Teama redaktado, ekstera publikigo kaj delego postulas apartan kontrolon de spektantoj. Konservado nekontrolita.",
-          "aliases": "serĉi Notion-paĝojn konservi esplornotojn krei dokumentojn taskprogreso ĝisdatigi datumbazon"
+          "aliases": "serĉi Notion-paĝojn konservi esplornotojn krei dokumentojn taskprogreso ĝisdatigi datumbazon konservi en teampaĝoj konservi reuzeblajn gvidliniojn"
         },
         "fr": {
           "description": "Recherche les pages et bases Notion autorisées, crée notes de recherche et documents depuis le chat, met à jour tâches, états, bases et commentaires. Planification, consignes réutilisables et délégation aux Custom Agents sont aussi mentionnées.",
           "conditions": "Droits et réglages administratifs requis. Auto-connect modifie le mode d'approbation, pas le périmètre des droits. Le fournisseur distingue actions dans le chat et réglages d'affichage adjacent, propositions soumises à validation d'un éditeur et édition directe. Consignes Notion et mémoire ChatGPT différentes, planification Notion et calendriers externes distincts. Frais, quotas Custom Agents et intégrations externes non vérifiés.",
           "data": "Peut traiter pages personnelles ou partagées, informations clients et projets selon les droits de l'espace. Édition d'équipe, publication externe et délégation exigent de vérifier l'audience séparément. Conservation non vérifiée.",
-          "aliases": "rechercher pages Notion sauvegarder notes de recherche créer documents suivre tâches mettre à jour base"
+          "aliases": "rechercher pages Notion sauvegarder notes de recherche créer documents suivre tâches mettre à jour base enregistrer dans pages équipe sauvegarder consignes réutilisables"
         },
         "es": {
           "description": "Busca páginas y bases Notion autorizadas, crea notas de investigación y documentos desde el chat y actualiza tareas, estados, bases y comentarios. También figuran planificación, instrucciones reutilizables y delegación a Custom Agents.",
           "conditions": "Requiere permisos y ajustes administrativos. Auto-connect cambia el método de aprobación, no el alcance. El proveedor distingue acciones del chat de ajustes de páginas adyacentes y sugerencias pendientes de aprobación de editor de edición directa. Instrucciones Notion distintas de memoria ChatGPT; planificación Notion de calendarios externos. Tarifas, cuotas Custom Agents e integraciones externas sin verificar.",
           "data": "Puede tratar páginas personales/compartidas e información de clientes o proyectos según acceso del espacio. Edición de equipo, publicación externa y delegación requieren comprobar audiencia separadamente. Conservación sin verificar.",
-          "aliases": "buscar páginas Notion guardar notas investigación crear documentos seguimiento tareas actualizar base datos"
+          "aliases": "buscar páginas Notion guardar notas investigación crear documentos seguimiento tareas actualizar base datos guardar en páginas equipo guardar instrucciones reutilizables"
         },
         "de": {
           "description": "Sucht berechtigte Notion-Seiten und Datenbanken, erstellt Recherchenotizen und Dokumente aus Chat und aktualisiert Aufgaben, Status, Datenbanken und Kommentare. Terminplanung, wiederverwendbare Leitlinien und Delegation an Custom Agents ebenfalls genannt.",
           "conditions": "Zugriffsrechte und administrative Einstellungen erforderlich. Auto-connect ändert Freigabemethode, nicht Zugriffsbereich. Anbieter unterscheidet Chataktionen von Einstellungen für Seitenanzeige daneben sowie auf Freigabe wartende Vorschläge von direkter Bearbeitung. Notion-Leitlinien ≠ ChatGPT-Memory, Notion-Planung ≠ externe Kalender. Gebühren, Custom-Agents-Kontingente und externe Integrationen ungeprüft.",
           "data": "Kann persönliche/geteilte Seiten, Kunden- und Projektinformationen gemäß Arbeitsbereichsrechten verarbeiten. Team-Bearbeitung, externe Veröffentlichung und Delegation erfordern separate Zielgruppenprüfung. Speicherung ungeprüft.",
-          "aliases": "Notion-Seiten suchen Recherchenotizen speichern Dokumente erstellen Aufgabenfortschritt Datenbank aktualisieren"
+          "aliases": "Notion-Seiten suchen Recherchenotizen speichern Dokumente erstellen Aufgabenfortschritt Datenbank aktualisieren in Teamseiten speichern wiederverwendbare Leitlinien speichern"
         },
         "pt": {
           "description": "Pesquisa páginas e bases Notion autorizadas, cria notas de investigação e documentos a partir do chat e atualiza tarefas, estados, bases e comentários. Agendamento, orientações reutilizáveis e delegação a Custom Agents também listados.",
           "conditions": "Requer direitos de acesso e definições administrativas. Auto-connect altera o método de aprovação, não o âmbito do acesso. O fornecedor distingue ações no chat de definições de apresentação adjacente e sugestões que aguardam aprovação de editor de edição direta. Orientações Notion diferem da memória ChatGPT, agendamento Notion de calendários externos. Taxas, quotas Custom Agents e integrações externas não verificadas.",
           "data": "Pode tratar páginas pessoais/partilhadas, informação de clientes ou projetos segundo acesso ao espaço. Edição de equipa, publicação externa e delegação exigem verificar público separadamente. Retenção não verificada.",
-          "aliases": "pesquisar páginas Notion guardar notas investigação criar documentos acompanhar tarefas atualizar base de dados"
+          "aliases": "pesquisar páginas Notion guardar notas investigação criar documentos acompanhar tarefas atualizar base de dados guardar em páginas da equipa guardar orientações reutilizáveis"
         },
         "zh": {
           "description": "搜索获授权 Notion 页面及数据库，从聊天创建研究笔记和文档，更新任务、状态、数据库及评论。还列出日程安排、保存可复用指引及委派 Custom Agents。",
           "conditions": "需要访问权限及管理设置。Auto-connect 改变审批方式而非扩大权限。提供商区分聊天操作及侧边页面显示设置、等待编辑者批准的建议与直接编辑。Notion 指引不同于 ChatGPT 记忆，Notion 日程不同于外部日历。费用、Custom Agents 配额及外部集成未核实。",
           "data": "可能按工作区访问设置处理个人/共享页面、客户或项目信息。团队编辑、对外发布及委派代理需分别核实访问者。保留未核实。",
-          "aliases": "搜索Notion页面 保存研究笔记 创建文档 任务进度管理 更新数据库"
+          "aliases": "搜索Notion页面 保存研究笔记 创建文档 任务进度管理 更新数据库 保存到团队页面 保存可复用指引"
         },
         "ko": {
           "description": "권한 있는 Notion 페이지·DB를 검색하고 채팅에서 연구 메모·문서를 만들며 작업·상태·DB·댓글을 갱신한다. 일정 조정, 재사용 지침 저장, Custom Agents 위임도 목록에 있다.",
           "conditions": "접근 권한·관리 설정 필요. Auto-connect는 승인 방식만 변경하고 접근 범위 확대가 아니다. 제공자는 채팅 내 작업과 옆 페이지 표시 설정, 편집자 승인 대기 제안과 직접 편집을 구별한다. Notion 지침과 ChatGPT 메모리, Notion 일정과 외부 캘린더는 별개다. 비용·Custom Agents 한도·외부 연동 미확인.",
           "data": "작업 공간 접근 설정에 따라 개인/공유 페이지와 고객·프로젝트 정보를 다룰 수 있다. 팀 편집·외부 공개·에이전트 위임은 열람자 별도 확인 필요. 보존 미확인.",
-          "aliases": "Notion 페이지 검색 연구 메모 저장 문서 생성 작업 진행 관리 DB 갱신"
+          "aliases": "Notion 페이지 검색 연구 메모 저장 문서 생성 작업 진행 관리 DB 갱신 팀 페이지에 저장 재사용 지침 저장"
         }
       },
       "live_tested": false
@@ -4629,58 +4629,58 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "OpenAI API Platform組織の利用状況・請求閲覧とAPIキー管理を掲載。開発ガイド、モデル選定、エージェント・画像・音声等の開発、移行とAPIエラー調査などの補助スキルを案内。",
+          "description": "OpenAI API Platform組織の利用状況・請求閲覧とAPIキー管理を掲載。開発ガイド、モデル選定、エージェント・画像・音声等の開発、移行とAPIエラー調査などの補助スキルを案内。旧詳細の補助スキルにはマルチモーダル機能、Agents API、ホスト型実行環境、音声エージェント、ブラウザ・デスクトップSDK、プロンプト改善もある。",
           "conditions": "API組織・プロジェクト権限が必要な操作がある。請求閲覧は支払方法変更・クレジット購入とは別。API利用料はキーを所有するAPI組織に請求され、ChatGPT契約と異なる。ChatGPT/Codex用掲載で別クライアント移植版は別。具体的なロール、地域、単価・枠・特典は未確認。",
           "data": "組織利用・請求・キー、設定・コードを扱い得る。プロジェクトキー作成と秘密情報の保管は別。キーの値を会話に掲載しない。実際の表示・保存先・保持・権限は未検証。",
-          "aliases": "OpenAI API使用量確認 API請求閲覧 API開発ガイド エージェント開発 APIエラー調査 API移行"
+          "aliases": "OpenAI API使用量確認 API請求閲覧 API開発ガイド エージェント開発 APIエラー調査 API移行 APIキー管理 音声エージェント開発 プロンプト改善"
         },
         "en": {
-          "description": "The listing describes viewing OpenAI API Platform organization usage and billing and managing API keys. Supporting skills include development guidance, model choice, agent, image and audio development, migration and API troubleshooting.",
+          "description": "The listing describes viewing OpenAI API Platform organization usage and billing and managing API keys. Supporting skills include development guidance, model choice, agent, image and audio development, migration and API troubleshooting. Earlier listed supporting skills also cover multimodal features, Agents API, hosted execution environments, voice agents, browser and desktop SDKs, and prompt improvement.",
           "conditions": "Some operations require API organization/project permissions. Viewing billing differs from changing payment methods or buying credits. API use is billed to the API organization owning the key, separately from ChatGPT subscriptions. The listing is for ChatGPT/Codex; ports to other clients may differ. Specific roles, regions, rates, quotas and offers are unverified.",
           "data": "May handle organization usage, billing, keys, configuration and code. Project-key creation differs from secret storage; do not put key values in chat. Actual display, storage, retention and access are unverified.",
-          "aliases": "OpenAI API usage billing view API development guide agent development API troubleshooting API migration"
+          "aliases": "OpenAI API usage billing view API development guide agent development API troubleshooting API migration API key management voice agent development prompt improvement"
         },
         "eo": {
-          "description": "La listigo priskribas rigardon de uzado kaj fakturado de organizo de OpenAI API Platform kaj administradon de API-ŝlosiloj. Helpaj kapabloj inkluzivas evoluigajn gvidilojn, modelelektadon, agentan, bildan kaj aŭdian evoluigon, migradon kaj API-problemsolvadon.",
+          "description": "La listigo priskribas rigardon de uzado kaj fakturado de organizo de OpenAI API Platform kaj administradon de API-ŝlosiloj. Helpaj kapabloj inkluzivas evoluigajn gvidilojn, modelelektadon, agentan, bildan kaj aŭdian evoluigon, migradon kaj API-problemsolvadon. Pli frue listigitaj helpaj kapabloj ankaŭ kovras plurmodalajn funkciojn, Agents API, gastigatajn plenumajn mediojn, voĉagentojn, retumilajn kaj labortablajn SDK-ojn kaj plibonigon de instigoj.",
           "conditions": "Iuj agoj postulas permesojn de API-organizo aŭ projekto. Rigardi fakturadon diferencas de ŝanĝi pagmetodon aŭ aĉeti kreditojn. API-uzado fakturiĝas al la API-organizo posedanta la ŝlosilon, aparte de ChatGPT-abonoj. La listigo estas por ChatGPT/Codex; adaptaĵoj por aliaj klientoj povas malsami. Roloj, regionoj, tarifoj, kvotoj kaj ofertoj nekontrolitaj.",
           "data": "Povas trakti organizan uzadon, fakturadon, ŝlosilojn, agordojn kaj kodon. Krei projektŝlosilon diferencas de konservi sekretojn; ne metu ŝlosilvalorojn en babilejon. Realaj montrado, konservloko, reteno kaj aliro nekontrolitaj.",
-          "aliases": "OpenAI API-uzado fakturado API-evoluigaj gvidiloj agenta evoluigo API-problemsolvado API-migrado"
+          "aliases": "OpenAI API-uzado fakturado API-evoluigaj gvidiloj agenta evoluigo API-problemsolvado API-migrado API-ŝlosila administrado voĉagenta evoluigo instigplibonigo"
         },
         "fr": {
-          "description": "La fiche décrit la consultation de l'utilisation et de la facturation d'une organisation OpenAI API Platform et la gestion des clés API. Compétences d'aide : guide de développement, choix de modèle, agents, image et audio, migration et dépannage API.",
+          "description": "La fiche décrit la consultation de l'utilisation et de la facturation d'une organisation OpenAI API Platform et la gestion des clés API. Compétences d'aide : guide de développement, choix de modèle, agents, image et audio, migration et dépannage API. Les compétences d'aide de la fiche antérieure couvrent aussi fonctions multimodales, Agents API, environnements d'exécution hébergés, agents vocaux, SDK navigateur et bureau, et amélioration des prompts.",
           "conditions": "Certaines opérations nécessitent des droits API d'organisation ou projet. Consulter la facturation diffère de modifier le paiement ou acheter des crédits. L'usage API est facturé à l'organisation propriétaire de la clé, séparément de l'abonnement ChatGPT. Fiche pour ChatGPT/Codex ; adaptations pour d'autres clients peuvent différer. Rôles, régions, tarifs, quotas et offres non vérifiés.",
           "data": "Peut traiter utilisation, facturation, clés, paramètres et code. Créer une clé de projet n'est pas stocker un secret ; ne pas mettre les valeurs de clés dans le chat. Affichage, stockage, conservation et droits réels non vérifiés.",
-          "aliases": "utilisation OpenAI API consulter facturation guide développement API développement agents dépannage API migration API"
+          "aliases": "utilisation OpenAI API consulter facturation guide développement API développement agents dépannage API migration API gestion clés API développement agent vocal amélioration prompts"
         },
         "es": {
-          "description": "La ficha describe consultar uso y facturación de una organización OpenAI API Platform y gestionar claves API. Habilidades de apoyo: guía de desarrollo, selección de modelos, agentes, imagen y audio, migración y solución de errores API.",
+          "description": "La ficha describe consultar uso y facturación de una organización OpenAI API Platform y gestionar claves API. Habilidades de apoyo: guía de desarrollo, selección de modelos, agentes, imagen y audio, migración y solución de errores API. Las habilidades de apoyo anteriormente listadas incluyen funciones multimodales, Agents API, entornos de ejecución alojados, agentes de voz, SDK de navegador y escritorio y mejora de prompts.",
           "conditions": "Algunas operaciones requieren permisos de organización o proyecto API. Consultar facturación difiere de cambiar métodos de pago o comprar créditos. El uso API se factura a la organización propietaria de la clave, por separado de ChatGPT. Ficha para ChatGPT/Codex; adaptaciones a otros clientes pueden diferir. Roles, regiones, tarifas, cuotas y ofertas sin verificar.",
           "data": "Puede tratar uso, facturación, claves, configuración y código. Crear clave de proyecto es distinto de almacenar secretos; no pongas valores de claves en el chat. Visualización, almacenamiento, conservación y permisos reales sin verificar.",
-          "aliases": "uso OpenAI API consultar facturación guía desarrollo API desarrollo agentes errores API migración API"
+          "aliases": "uso OpenAI API consultar facturación guía desarrollo API desarrollo agentes errores API migración API gestión claves API desarrollo agente voz mejorar prompts"
         },
         "de": {
-          "description": "Die Karte beschreibt Einsicht in Nutzung und Abrechnung einer OpenAI-API-Platform-Organisation sowie API-Schlüsselverwaltung. Hilfskompetenzen: Entwicklungsleitfaden, Modellwahl, Agenten-, Bild- und Audioentwicklung, Migration und API-Fehlersuche.",
+          "description": "Die Karte beschreibt Einsicht in Nutzung und Abrechnung einer OpenAI-API-Platform-Organisation sowie API-Schlüsselverwaltung. Hilfskompetenzen: Entwicklungsleitfaden, Modellwahl, Agenten-, Bild- und Audioentwicklung, Migration und API-Fehlersuche. Frühere Hilfsskills umfassen auch multimodale Funktionen, Agents API, gehostete Ausführungsumgebungen, Sprachagenten, Browser- und Desktop-SDKs sowie Prompt-Verbesserung.",
           "conditions": "Manche Aktionen verlangen API-Organisations-/Projektrechte. Abrechnung ansehen ist weder Zahlungsmethoden ändern noch Credits kaufen. API-Nutzung wird der Organisation des Schlüssels unabhängig von ChatGPT-Abos berechnet. Karte für ChatGPT/Codex; Portierungen für andere Clients können abweichen. Rollen, Regionen, Tarife, Kontingente und Angebote ungeprüft.",
           "data": "Kann Organisationsnutzung, Abrechnung, Schlüssel, Konfiguration und Code verarbeiten. Projektschlüssel erstellen unterscheidet sich von Geheimnisspeicherung; Schlüsselwerte nicht in Chat eingeben. Tatsächliche Anzeige, Speicherort, Dauer und Zugriff ungeprüft.",
-          "aliases": "OpenAI API-Nutzung Abrechnung ansehen API-Entwicklungsleitfaden Agentenentwicklung API-Fehlersuche API-Migration"
+          "aliases": "OpenAI API-Nutzung Abrechnung ansehen API-Entwicklungsleitfaden Agentenentwicklung API-Fehlersuche API-Migration API-Schlüsselverwaltung Sprachagent entwickeln Prompt verbessern"
         },
         "pt": {
-          "description": "A ficha descreve consulta de utilização e faturação da organização OpenAI API Platform e gestão de chaves API. Competências de apoio: guia de desenvolvimento, seleção de modelos, desenvolvimento de agentes, imagem e áudio, migração e resolução de problemas API.",
+          "description": "A ficha descreve consulta de utilização e faturação da organização OpenAI API Platform e gestão de chaves API. Competências de apoio: guia de desenvolvimento, seleção de modelos, desenvolvimento de agentes, imagem e áudio, migração e resolução de problemas API. As competências de apoio da ficha anterior também incluem funções multimodais, Agents API, ambientes de execução alojados, agentes de voz, SDK de navegador e desktop e melhoria de prompts.",
           "conditions": "Algumas operações exigem permissões de organização/projeto API. Consultar faturação difere de alterar pagamento ou comprar créditos. O uso API é faturado à organização proprietária da chave, separadamente da subscrição ChatGPT. Ficha para ChatGPT/Codex; adaptações a outros clientes podem diferir. Funções, regiões, tarifas, quotas e ofertas não verificadas.",
           "data": "Pode tratar utilização, faturação, chaves, configuração e código. Criar chave de projeto é distinto de armazenar segredos; não colocar valores de chaves no chat. Visualização, armazenamento, retenção e acesso reais não verificados.",
-          "aliases": "utilização OpenAI API consultar faturação guia desenvolvimento API desenvolver agentes resolver erros API migração API"
+          "aliases": "utilização OpenAI API consultar faturação guia desenvolvimento API desenvolver agentes resolver erros API migração API gestão chaves API desenvolvimento agente de voz melhorar prompts"
         },
         "zh": {
-          "description": "卡片介绍查看 OpenAI API Platform 组织用量和账单，以及管理 API 密钥。辅助技能包括开发指南、模型选择、代理及图像/音频开发、迁移和 API 故障排查。",
+          "description": "卡片介绍查看 OpenAI API Platform 组织用量和账单，以及管理 API 密钥。辅助技能包括开发指南、模型选择、代理及图像/音频开发、迁移和 API 故障排查。较早页面的辅助技能还包括多模态功能、Agents API、托管执行环境、语音代理、浏览器和桌面 SDK 及提示词改进。",
           "conditions": "部分操作需要 API 组织或项目权限。查看账单与修改支付方式、购买积分不同。API 用量向密钥所属 API 组织计费，与 ChatGPT 订阅分开。该卡片面向 ChatGPT/Codex，移植到其他客户端可能不同。具体角色、地区、单价、额度及优惠未核实。",
           "data": "可能处理组织用量、账单、密钥、设置和代码。创建项目密钥与保存秘密信息不同；不要在聊天中输入密钥值。实际显示、保存位置、保留及权限未核实。",
-          "aliases": "OpenAI API用量查看 API账单查询 API开发指南 代理开发 API故障排查 API迁移"
+          "aliases": "OpenAI API用量查看 API账单查询 API开发指南 代理开发 API故障排查 API迁移 API密钥管理 语音代理开发 提示词改进"
         },
         "ko": {
-          "description": "OpenAI API Platform 조직의 사용량·청구 조회와 API 키 관리를 안내한다. 개발 가이드, 모델 선택, 에이전트·이미지·오디오 개발, 마이그레이션·API 오류 조사 등 지원 스킬도 있다.",
+          "description": "OpenAI API Platform 조직의 사용량·청구 조회와 API 키 관리를 안내한다. 개발 가이드, 모델 선택, 에이전트·이미지·오디오 개발, 마이그레이션·API 오류 조사 등 지원 스킬도 있다. 이전 상세의 지원 스킬에는 멀티모달 기능, Agents API, 호스팅 실행 환경, 음성 에이전트, 브라우저·데스크톱 SDK, 프롬프트 개선도 있다.",
           "conditions": "일부 작업은 API 조직·프로젝트 권한이 필요하다. 청구 조회와 결제 수단 변경·크레딧 구매는 별개다. API 사용료는 키를 소유한 API 조직에 청구되며 ChatGPT 구독과 별개다. ChatGPT/Codex용 카드이며 다른 클라이언트 이식판은 다를 수 있다. 구체 역할·지역·단가·한도·혜택 미확인.",
           "data": "조직 사용량·청구·키, 설정·코드를 다룰 수 있다. 프로젝트 키 생성과 비밀 정보 보관은 별개이며 키 값을 채팅에 입력하지 않는다. 실제 표시·저장 위치·보존·권한 미확인.",
-          "aliases": "OpenAI API 사용량 확인 API 청구 조회 API 개발 가이드 에이전트 개발 API 오류 조사 API 마이그레이션"
+          "aliases": "OpenAI API 사용량 확인 API 청구 조회 API 개발 가이드 에이전트 개발 API 오류 조사 API 마이그레이션 API 키 관리 음성 에이전트 개발 프롬프트 개선"
         }
       },
       "live_tested": false
@@ -4772,56 +4772,56 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "既存Otter会議をキーワード、日付、参加者、フォルダ・チャンネルで検索し、議事要約、タスク、メタデータ、発言者付き文字起こしを取得。会議準備、過去の決定確認、複数会議横断要約を案内。",
-          "conditions": "個人/企業OtterワークスペースとOAuth認可が前提。既存会議の取得は新規録音、録音ボット参加、招待、議事録の外部送信ではない。掲載固有料金・検索量・地域未確認。",
+          "description": "既存Otter会議をキーワード、日付範囲、参加者、フォルダ・チャンネルで検索し、議事要約、タスク、メタデータ、発言者付き全文文字起こしを取得。会議準備、過去の決定確認、複数会議横断要約を案内。",
+          "conditions": "個人/企業OtterワークスペースとOAuth認可が前提。既存会議の取得は新規録音、録音ボット参加、招待、議事録の外部送信ではない。掲載固有料金・検索量・地域未確認。別のMCP設定案内の全条件がこの掲載にも適用されるとは限らない。文字起こし取得枠も未確認。",
           "data": "参加者・発言・会議内容を扱う。提供元は明示認可された会議のみと説明。録音同意、共有会議やフォルダからの伝播・保持・削除・再共有は未検証。",
           "aliases": "過去の会議文字起こし 発言者付き議事録 会議検索 複数会議要約 決定事項確認"
         },
         "en": {
-          "description": "Search existing Otter meetings by keyword, date, participant, folder or channel and retrieve summaries, action items, metadata and speaker-attributed transcripts. The listing describes meeting preparation, checking prior decisions and cross-meeting summaries.",
-          "conditions": "Requires personal or business Otter workspace and OAuth authorization. Retrieving archives is distinct from recording new meetings, adding a recording bot, invitations or sending minutes externally. Listing-specific plan prices, search limits and regions are unverified.",
+          "description": "Search existing Otter meetings by keyword, date range, participant, folder or channel and retrieve summaries, action items, metadata and full speaker-attributed transcripts. The listing describes meeting preparation, checking prior decisions and cross-meeting summaries.",
+          "conditions": "Requires personal or business Otter workspace and OAuth authorization. Retrieving archives is distinct from recording new meetings, adding a recording bot, invitations or sending minutes externally. Listing-specific plan prices, search limits and regions are unverified. Not every condition of the separate MCP setup guide is necessarily applicable to this listing. Transcript retrieval allowances are also unverified.",
           "data": "Handles participants, speech and prior meeting contents. Provider says access is limited to explicitly authorized meetings. Recording consent, propagation from shared meetings/folders, retention, deletion and resharing are unverified.",
           "aliases": "past meeting transcripts speaker-attributed meeting notes meeting search cross-meeting summary check decisions"
         },
         "eo": {
-          "description": "Serĉu ekzistantajn Otter-kunvenojn laŭ ŝlosilvorto, dato, partoprenanto, dosierujo aŭ kanalo kaj akiru resumojn, agadpunktojn, metadatumojn kaj transskribaĵojn kun parolantoj. La listigo priskribas preparadon, kontrolon de antaŭaj decidoj kaj plurkunvenajn resumojn.",
-          "conditions": "Necesas persona aŭ komerca Otter-laborspaco kaj OAuth-rajtigo. Akiri arkivon diferencas de nova registrado, aldono de registrada roboto, invito aŭ ekstera sendo de protokolo. Listigaj prezoj, serĉlimoj kaj regionoj nekontrolitaj.",
+          "description": "Serĉu ekzistantajn Otter-kunvenojn laŭ ŝlosilvorto, datintervalo, partoprenanto, dosierujo aŭ kanalo kaj akiru resumojn, agadpunktojn, metadatumojn kaj plenajn transskribaĵojn kun identigitaj parolantoj. La listigo priskribas preparadon, kontrolon de antaŭaj decidoj kaj plurkunvenajn resumojn.",
+          "conditions": "Necesas persona aŭ komerca Otter-laborspaco kaj OAuth-rajtigo. Akiri arkivon diferencas de nova registrado, aldono de registrada roboto, invito aŭ ekstera sendo de protokolo. Listigaj prezoj, serĉlimoj kaj regionoj nekontrolitaj. Ne ĉiuj kondiĉoj de aparta MCP-agorda gvidilo nepre aplikiĝas al ĉi tiu listigo. Transskribaĵakiraj kvotoj ankaŭ nekontrolitaj.",
           "data": "Traktas partoprenantojn, parolon kaj pasintan kunvenenhavon. Provizanto diras aliro limigita al eksplicite rajtigitaj kunvenoj. Registra konsento, disvastiĝo de komunaj kunvenoj/dosierujoj, konservado, forigo kaj plua kundivido nekontrolitaj.",
           "aliases": "pasintaj kunventransskribaĵoj notoj kun parolantoj kunvenserĉo plurkunvena resumo kontroli decidojn"
         },
         "fr": {
-          "description": "Recherche les réunions Otter existantes par mot-clé, date, participant, dossier ou canal et récupère résumés, actions, métadonnées et transcriptions avec attribution des intervenants. La fiche décrit préparation, vérification des décisions passées et synthèse multi-réunions.",
-          "conditions": "Espace Otter personnel ou professionnel et autorisation OAuth requis. Récupérer les archives diffère d'un nouvel enregistrement, d'ajouter un robot d'enregistrement, d'inviter ou d'envoyer des comptes rendus à l'extérieur. Tarifs spécifiques, limites de recherche et régions non vérifiés.",
+          "description": "Recherche les réunions Otter existantes par mot-clé, plage de dates, participant, dossier ou canal et récupère résumés, actions, métadonnées et transcriptions intégrales avec attribution des intervenants. La fiche décrit préparation, vérification des décisions passées et synthèse multi-réunions.",
+          "conditions": "Espace Otter personnel ou professionnel et autorisation OAuth requis. Récupérer les archives diffère d'un nouvel enregistrement, d'ajouter un robot d'enregistrement, d'inviter ou d'envoyer des comptes rendus à l'extérieur. Tarifs spécifiques, limites de recherche et régions non vérifiés. Toutes les conditions du guide de configuration MCP distinct ne s'appliquent pas nécessairement à cette fiche. Quotas de récupération des transcriptions non vérifiés également.",
           "data": "Traite participants, paroles et contenu des réunions passées. Le fournisseur indique un accès limité aux réunions explicitement autorisées. Consentement d'enregistrement, propagation des réunions/dossiers partagés, conservation, suppression et repartage non vérifiés.",
           "aliases": "transcriptions réunions passées intervenants identifiés rechercher réunions synthèse multi-réunions vérifier décisions"
         },
         "es": {
-          "description": "Busca reuniones existentes de Otter por palabra clave, fecha, participante, carpeta o canal y recupera resúmenes, tareas, metadatos y transcripciones con hablantes identificados. La ficha describe preparar reuniones, revisar decisiones y resumir varias reuniones.",
-          "conditions": "Requiere espacio Otter personal o empresarial y autorización OAuth. Recuperar archivos difiere de grabar nuevas reuniones, añadir un bot, invitar o enviar actas fuera. Precios específicos, límites de búsqueda y regiones sin verificar.",
+          "description": "Busca reuniones existentes de Otter por palabra clave, intervalo de fechas, participante, carpeta o canal y recupera resúmenes, tareas, metadatos y transcripciones completas con hablantes identificados. La ficha describe preparar reuniones, revisar decisiones y resumir varias reuniones.",
+          "conditions": "Requiere espacio Otter personal o empresarial y autorización OAuth. Recuperar archivos difiere de grabar nuevas reuniones, añadir un bot, invitar o enviar actas fuera. Precios específicos, límites de búsqueda y regiones sin verificar. No todas las condiciones de la guía MCP independiente se aplican necesariamente a esta ficha. Las cuotas de obtención de transcripciones tampoco están verificadas.",
           "data": "Trata participantes, intervenciones y contenido de reuniones anteriores. El proveedor dice acceso limitado a reuniones autorizadas explícitamente. Consentimiento de grabación, propagación de reuniones/carpetas compartidas, conservación, eliminación y redistribución sin verificar.",
           "aliases": "transcripciones reuniones anteriores actas con hablantes buscar reuniones resumen varias reuniones revisar decisiones"
         },
         "de": {
-          "description": "Sucht vorhandene Otter-Besprechungen nach Stichwort, Datum, Teilnehmer, Ordner oder Kanal und ruft Zusammenfassungen, Aufgaben, Metadaten und Transkripte mit Sprecherzuordnung ab. Die Karte nennt Vorbereitung, frühere Entscheidungen und besprechungsübergreifende Zusammenfassungen.",
-          "conditions": "Persönlicher oder geschäftlicher Otter-Arbeitsbereich und OAuth-Freigabe erforderlich. Archivabruf ist nicht neue Aufzeichnung, Aufnahmebot hinzufügen, Einladung oder externer Protokollversand. Spezifische Preise, Suchlimits und Regionen ungeprüft.",
+          "description": "Sucht vorhandene Otter-Besprechungen nach Stichwort, Datumsbereich, Teilnehmer, Ordner oder Kanal und ruft Zusammenfassungen, Aufgaben, Metadaten und vollständige Transkripte mit Sprecherzuordnung ab. Die Karte nennt Vorbereitung, frühere Entscheidungen und besprechungsübergreifende Zusammenfassungen.",
+          "conditions": "Persönlicher oder geschäftlicher Otter-Arbeitsbereich und OAuth-Freigabe erforderlich. Archivabruf ist nicht neue Aufzeichnung, Aufnahmebot hinzufügen, Einladung oder externer Protokollversand. Spezifische Preise, Suchlimits und Regionen ungeprüft. Nicht alle Bedingungen der separaten MCP-Einrichtungsanleitung gelten zwangsläufig für diese Karte. Abrufkontingente für Transkripte ebenfalls ungeprüft.",
           "data": "Verarbeitet Teilnehmer, Äußerungen und frühere Besprechungsinhalte. Anbieter nennt Zugriff nur auf ausdrücklich freigegebene Meetings. Aufnahmeeinwilligung, Weitergabe aus geteilten Meetings/Ordnern, Speicherung, Löschung und erneute Weitergabe ungeprüft.",
           "aliases": "frühere Besprechungstranskripte Sprecherzuordnung Besprechungssuche mehrere Meetings zusammenfassen Entscheidungen prüfen"
         },
         "pt": {
-          "description": "Pesquisa reuniões Otter existentes por palavra-chave, data, participante, pasta ou canal e obtém resumos, ações, metadados e transcrições com orador identificado. A ficha descreve preparação, verificação de decisões e síntese de várias reuniões.",
-          "conditions": "Requer espaço Otter pessoal ou empresarial e autorização OAuth. Obter arquivos difere de nova gravação, adicionar bot de gravação, convidar ou enviar atas externamente. Preços específicos, limites de pesquisa e regiões não verificados.",
+          "description": "Pesquisa reuniões Otter existentes por palavra-chave, intervalo de datas, participante, pasta ou canal e obtém resumos, ações, metadados e transcrições integrais com orador identificado. A ficha descreve preparação, verificação de decisões e síntese de várias reuniões.",
+          "conditions": "Requer espaço Otter pessoal ou empresarial e autorização OAuth. Obter arquivos difere de nova gravação, adicionar bot de gravação, convidar ou enviar atas externamente. Preços específicos, limites de pesquisa e regiões não verificados. Nem todas as condições do guia MCP distinto se aplicam necessariamente à ficha. Quotas de obtenção de transcrições também não verificadas.",
           "data": "Trata participantes, falas e conteúdo de reuniões anteriores. Segundo fornecedor acesso só a reuniões explicitamente autorizadas. Consentimento de gravação, propagação de reuniões/pastas partilhadas, retenção, eliminação e nova partilha não verificados.",
           "aliases": "transcrições reuniões anteriores atas com oradores pesquisar reuniões resumo várias reuniões verificar decisões"
         },
         "zh": {
-          "description": "按关键词、日期、参与者、文件夹或频道搜索已有 Otter 会议，获取摘要、行动项、元数据和标注发言人的转录。卡片介绍会议准备、查看过去决定及跨会议总结。",
-          "conditions": "需要个人或企业 Otter 工作区及 OAuth 授权。获取归档与新录音、添加录音机器人、发邀请或对外发送纪要不同。具体费用、搜索额度及地区未核实。",
+          "description": "按关键词、日期范围、参与者、文件夹或频道搜索已有 Otter 会议，获取摘要、行动项、元数据和标注发言人的完整转录。卡片介绍会议准备、查看过去决定及跨会议总结。",
+          "conditions": "需要个人或企业 Otter 工作区及 OAuth 授权。获取归档与新录音、添加录音机器人、发邀请或对外发送纪要不同。具体费用、搜索额度及地区未核实。单独 MCP 设置指南的所有条件不一定适用于此卡片；转录获取额度也未核实。",
           "data": "处理参与者、发言及过去会议内容。提供商称仅访问明确授权的会议。录音同意、共享会议/文件夹传播、保留、删除及再次共享未核实。",
           "aliases": "历史会议转录 发言人标注会议纪要 会议搜索 跨会议总结 查看决定"
         },
         "ko": {
-          "description": "기존 Otter 회의를 키워드·날짜·참가자·폴더·채널별로 검색해 요약·작업·메타데이터·화자 표시 전사문을 취득한다. 회의 준비, 과거 결정 확인, 여러 회의 종합 요약을 안내한다.",
-          "conditions": "개인 또는 기업 Otter 작업 공간과 OAuth 승인 필요. 아카이브 취득은 새 녹음·녹음 봇 참가·초대·회의록 외부 전송과 별개다. 개별 가격·검색량·지역 미확인.",
+          "description": "기존 Otter 회의를 키워드·날짜 범위·참가자·폴더·채널별로 검색해 요약·작업·메타데이터·화자 표시 전체 전사문을 취득한다. 회의 준비, 과거 결정 확인, 여러 회의 종합 요약을 안내한다.",
+          "conditions": "개인 또는 기업 Otter 작업 공간과 OAuth 승인 필요. 아카이브 취득은 새 녹음·녹음 봇 참가·초대·회의록 외부 전송과 별개다. 개별 가격·검색량·지역 미확인. 별도 MCP 설정 안내의 모든 조건이 이 카드에도 적용된다고 볼 수 없으며 전사문 취득 한도도 미확인이다.",
           "data": "참가자·발언·과거 회의 내용을 다룬다. 제공자는 명시 승인된 회의만 접근 가능하다고 안내한다. 녹음 동의·공유 회의/폴더 전파·보존·삭제·재공유 미확인.",
           "aliases": "과거 회의 전사 화자 표시 회의록 회의 검색 여러 회의 요약 결정 사항 확인"
         }
@@ -4843,57 +4843,57 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "Outlookの空き状況、会議準備、週次予定の整理・重複確認、集中枠候補、予定作成・招待管理を案内。",
-          "conditions": "Microsoftアカウント、対象カレンダーの既存共有/委任権限、必要に応じEntra管理者同意、ChatGPTワークスペース設定が条件。共有予定表作成・更新・回答・取消・削除は対応条件次第。空き確認・返答案と実変更・招待通知は別。接続でMicrosoft新規権限は付かない。追加料金・地域・枠未確認。",
+          "conditions": "Microsoftアカウントと対象予定表のアクセス権（共有・委任の場合は既存の共有/委任権限）、必要に応じEntra管理者同意、ChatGPTワークスペース設定が条件。共有予定表内の予定作成・更新・出欠回答・取消・削除は対応条件次第で、個人・共有・委任の予定表で同じ操作が可能とは限らない。空き確認・返答案と実変更・招待通知は別。接続でMicrosoft新規権限は付かない。追加料金・地域・枠未確認。",
           "data": "予定名、時刻、場所、説明、参加者、空き情報を扱い得る。検索で全件が見つかる保証なし。実際の転送・保持・共有範囲未検証。",
-          "aliases": "Outlook空き時間確認 会議予定調整 予定重複確認 週次予定整理 集中時間候補"
+          "aliases": "Outlook空き時間確認 会議予定調整 予定重複確認 週次予定整理 集中時間候補 予定作成 招待管理 予定の重複確認"
         },
         "en": {
           "description": "Check Outlook availability, prepare meetings, organize weekly schedules, identify conflicts and focus-time options, create events and manage invitations.",
-          "conditions": "Requires Microsoft account, existing calendar sharing/delegation rights, Entra admin consent where applicable and ChatGPT workspace settings. Creating, editing, responding, cancelling or deleting in shared calendars depends on supported conditions. Availability and response drafts differ from actual changes and invitation notifications. Connecting grants no new Microsoft rights. Extra fees, regions and quotas are unverified.",
+          "conditions": "Requires a Microsoft account and access to the target calendar (existing sharing/delegation rights for shared/delegated calendars), Entra admin consent where applicable and ChatGPT workspace settings. Creating, editing, responding to, cancelling or deleting events in shared calendars depends on supported conditions; personal, shared and delegated calendars may differ. Availability and response drafts differ from actual changes and invitation notifications. Connecting grants no new Microsoft rights. Extra fees, regions and quotas are unverified.",
           "data": "May handle event names, times, places, descriptions, participants and availability. Search is not guaranteed to retrieve all results. Actual transfer, retention and sharing scope are unverified.",
-          "aliases": "check Outlook availability plan meetings find conflicts organize weekly schedule focus time options"
+          "aliases": "check Outlook availability plan meetings find conflicts organize weekly schedule focus time options create calendar event manage invitations schedule conflict check"
         },
         "eo": {
           "description": "Kontrolu Outlook-haveblecon, preparu kunvenojn, ordigu semajnajn horarojn, trovu konfliktojn kaj fokusajn tempojn, kreu eventojn kaj administru invitojn.",
-          "conditions": "Necesas Microsoft-konto, ekzistantaj kundividaj/delegitaj kalendaraj rajtoj, Entra-administra konsento laŭbezone kaj ChatGPT-laborspacaj agordoj. Krei, redakti, respondi, nuligi aŭ forigi en komunaj kalendaroj dependas de subtenataj kondiĉoj. Havebleco kaj respondmalnetoj diferencas de realaj ŝanĝoj kaj invitosciigoj. Konekto ne donas novajn Microsoft-rajtojn. Kromkotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "conditions": "Necesas Microsoft-konto kaj alirrajto al la cela kalendaro (ekzistantaj kundividaj/delegitaj rajtoj por komunaj/delegitaj kalendaroj), Entra-administra konsento laŭbezone kaj ChatGPT-laborspacaj agordoj. Krei, redakti, respondi al, nuligi aŭ forigi eventojn en komunaj kalendaroj dependas de subtenataj kondiĉoj; personaj, komunaj kaj delegitaj kalendaroj povas malsami. Havebleco kaj respondmalnetoj diferencas de realaj ŝanĝoj kaj invitosciigoj. Konekto ne donas novajn Microsoft-rajtojn. Kromkotizoj, regionoj kaj kvotoj nekontrolitaj.",
           "data": "Povas trakti eventnomojn, tempojn, lokojn, priskribojn, partoprenantojn kaj haveblecon. Serĉo ne garantias ĉiujn rezultojn. Realaj transdono, konservado kaj kundivido nekontrolitaj.",
-          "aliases": "kontroli Outlook-haveblecon plani kunvenojn trovi konfliktojn ordigi semajnon fokustempo"
+          "aliases": "kontroli Outlook-haveblecon plani kunvenojn trovi konfliktojn ordigi semajnon fokustempo krei kalendaran eventon administri invitojn kontroli horarkonfliktojn"
         },
         "fr": {
           "description": "Vérifie les disponibilités Outlook, prépare les réunions, organise les agendas hebdomadaires, repère conflits et créneaux de concentration, crée des événements et gère les invitations.",
-          "conditions": "Compte Microsoft, droits de partage/délégation déjà existants, consentement administrateur Entra si nécessaire et réglages de l'espace ChatGPT requis. Création, modification, réponse, annulation ou suppression dans les calendriers partagés dépendent des conditions prises en charge. Disponibilités et brouillons de réponse distincts des modifications et notifications. Connexion ne confère aucun nouveau droit Microsoft. Frais supplémentaires, régions et quotas non vérifiés.",
+          "conditions": "Compte Microsoft et droits d'accès au calendrier cible (partage/délégation existants pour les calendriers partagés/délégués), consentement administrateur Entra si nécessaire et réglages de l'espace ChatGPT requis. Créer, modifier, répondre, annuler ou supprimer des événements dans des calendriers partagés dépend des conditions prises en charge ; calendriers personnels, partagés et délégués peuvent différer. Disponibilités et brouillons de réponse distincts des modifications et notifications. Connexion ne confère aucun nouveau droit Microsoft. Frais supplémentaires, régions et quotas non vérifiés.",
           "data": "Peut traiter titres, heures, lieux, descriptions, participants et disponibilités. La recherche ne garantit pas tous les résultats. Transfert, conservation et périmètre réels non vérifiés.",
-          "aliases": "vérifier disponibilités Outlook planifier réunion conflits agenda organiser semaine créneau concentration"
+          "aliases": "vérifier disponibilités Outlook planifier réunion conflits agenda organiser semaine créneau concentration créer événement calendrier gérer invitations vérifier conflits agenda"
         },
         "es": {
           "description": "Comprueba disponibilidad en Outlook, prepara reuniones, organiza agendas semanales, identifica conflictos y bloques de concentración, crea eventos y gestiona invitaciones.",
-          "conditions": "Requiere cuenta Microsoft, permisos de uso compartido/delegación existentes, consentimiento administrador Entra cuando corresponda y ajustes del espacio ChatGPT. Crear, editar, responder, cancelar o eliminar en calendarios compartidos depende de condiciones compatibles. Disponibilidad y borradores de respuesta difieren de cambios y avisos reales. Conectar no otorga derechos Microsoft nuevos. Tarifas adicionales, regiones y cuotas sin verificar.",
+          "conditions": "Requiere cuenta Microsoft y acceso al calendario objetivo (permisos de uso compartido/delegación existentes en calendarios compartidos/delegados), consentimiento administrador Entra cuando corresponda y ajustes del espacio ChatGPT. Crear, editar, responder a, cancelar o eliminar eventos en calendarios compartidos depende de condiciones compatibles; los calendarios personales, compartidos y delegados pueden diferir. Disponibilidad y borradores de respuesta difieren de cambios y avisos reales. Conectar no otorga derechos Microsoft nuevos. Tarifas adicionales, regiones y cuotas sin verificar.",
           "data": "Puede tratar nombres, horas, lugares, descripciones, participantes y disponibilidad. La búsqueda no garantiza todos los resultados. Transferencia, conservación y alcance real de intercambio sin verificar.",
-          "aliases": "consultar disponibilidad Outlook planificar reuniones conflictos agenda organizar semana bloques concentración"
+          "aliases": "consultar disponibilidad Outlook planificar reuniones conflictos agenda organizar semana bloques concentración crear evento calendario gestionar invitaciones revisar conflictos agenda"
         },
         "de": {
           "description": "Prüft Outlook-Verfügbarkeit, bereitet Besprechungen vor, organisiert Wochenplanung, erkennt Überschneidungen und Fokuszeitoptionen, erstellt Termine und verwaltet Einladungen.",
-          "conditions": "Microsoft-Konto, bestehende Kalenderfreigabe-/Delegationsrechte, ggf. Entra-Adminzustimmung und ChatGPT-Arbeitsbereichseinstellungen erforderlich. Erstellen, Ändern, Antworten, Absagen oder Löschen geteilter Kalender abhängig von unterstützten Bedingungen. Verfügbarkeit und Antwortentwürfe unterscheiden sich von tatsächlichen Änderungen und Einladungsbenachrichtigungen. Verbindung verleiht keine neuen Microsoft-Rechte. Zusatzkosten, Regionen und Kontingente ungeprüft.",
+          "conditions": "Microsoft-Konto und Zugriff auf den Zielkalender (bestehende Freigabe-/Delegationsrechte bei geteilten/delegierten Kalendern), ggf. Entra-Adminzustimmung und ChatGPT-Arbeitsbereichseinstellungen erforderlich. Erstellen, Ändern, Beantworten, Absagen oder Löschen von Terminen in geteilten Kalendern hängt von unterstützten Bedingungen ab; persönliche, geteilte und delegierte Kalender können sich unterscheiden. Verfügbarkeit und Antwortentwürfe unterscheiden sich von tatsächlichen Änderungen und Einladungsbenachrichtigungen. Verbindung verleiht keine neuen Microsoft-Rechte. Zusatzkosten, Regionen und Kontingente ungeprüft.",
           "data": "Kann Terminbezeichnungen, Zeiten, Orte, Beschreibungen, Teilnehmer und Verfügbarkeit verarbeiten. Suche garantiert keine vollständigen Ergebnisse. Tatsächliche Übertragung, Speicherung und Weitergabeumfang ungeprüft.",
-          "aliases": "Outlook-Verfügbarkeit prüfen Meetings planen Terminkonflikte Wochenplanung Fokuszeit"
+          "aliases": "Outlook-Verfügbarkeit prüfen Meetings planen Terminkonflikte Wochenplanung Fokuszeit Kalendertermin erstellen Einladungen verwalten Terminkonflikte prüfen"
         },
         "pt": {
           "description": "Verifica disponibilidade Outlook, prepara reuniões, organiza agenda semanal, identifica conflitos e períodos de concentração, cria eventos e gere convites.",
-          "conditions": "Requer conta Microsoft, direitos existentes de partilha/delegação, consentimento administrativo Entra se aplicável e definições do espaço ChatGPT. Criar, editar, responder, cancelar ou eliminar em calendários partilhados depende das condições suportadas. Disponibilidade e rascunhos são distintos de alterações e avisos efetivos. Ligar não concede novos direitos Microsoft. Taxas adicionais, regiões e quotas não verificadas.",
+          "conditions": "Requer conta Microsoft e acesso ao calendário-alvo (direitos existentes de partilha/delegação em calendários partilhados/delegados), consentimento administrativo Entra se aplicável e definições do espaço ChatGPT. Criar, editar, responder a, cancelar ou eliminar eventos em calendários partilhados depende das condições suportadas; calendários pessoais, partilhados e delegados podem diferir. Disponibilidade e rascunhos são distintos de alterações e avisos efetivos. Ligar não concede novos direitos Microsoft. Taxas adicionais, regiões e quotas não verificadas.",
           "data": "Pode tratar nomes, horas, locais, descrições, participantes e disponibilidade. Pesquisa não garante todos os resultados. Transferência, retenção e âmbito real de partilha não verificados.",
-          "aliases": "verificar disponibilidade Outlook planear reuniões conflitos de agenda organizar semana tempo concentração"
+          "aliases": "verificar disponibilidade Outlook planear reuniões conflitos de agenda organizar semana tempo concentração criar evento calendário gerir convites verificar conflitos agenda"
         },
         "zh": {
           "description": "查看 Outlook 空闲时间、准备会议、整理每周日程、检查冲突及专注时间候选，创建日程并管理邀请。",
-          "conditions": "需要 Microsoft 账户、现有日历共享/委托权限、必要时 Entra 管理员同意及 ChatGPT 工作区设置。共享日历创建、更新、回复、取消和删除取决于支持条件。查询空闲和回复草稿不同于实际更改及邀请通知。连接不授予新 Microsoft 权限。额外费用、地区与配额未核实。",
+          "conditions": "需要 Microsoft 账户及目标日历访问权限（共享/委托日历需现有共享/委托权限）、必要时 Entra 管理员同意及 ChatGPT 工作区设置。共享日历内创建、更新、回复、取消或删除日程取决于支持条件；个人、共享和委托日历的操作可能不同。查询空闲和回复草稿不同于实际更改及邀请通知。连接不授予新 Microsoft 权限。额外费用、地区与配额未核实。",
           "data": "可能处理日程名称、时间、地点、描述、参与者及空闲信息。搜索不保证找齐所有结果。实际传输、保留和共享范围未核实。",
-          "aliases": "查看Outlook空闲时间 安排会议 检查日程冲突 整理每周日程 专注时间"
+          "aliases": "查看Outlook空闲时间 安排会议 检查日程冲突 整理每周日程 专注时间 创建日程 管理邀请 检查日程冲突"
         },
         "ko": {
           "description": "Outlook 빈 시간 확인, 회의 준비, 주간 일정 정리, 중복 확인과 집중 시간 후보, 일정 생성·초대 관리를 안내한다.",
-          "conditions": "Microsoft 계정·기존 일정 공유/위임 권한·필요시 Entra 관리자 동의·ChatGPT 작업 공간 설정 필요. 공유 캘린더 생성·수정·응답·취소·삭제는 지원 조건에 따른다. 빈 시간 확인·응답 초안과 실제 변경·초대 알림은 별개다. 연결이 새 Microsoft 권한을 부여하지 않는다. 추가 비용·지역·한도 미확인.",
+          "conditions": "Microsoft 계정과 대상 캘린더 접근 권한(공유/위임 캘린더의 기존 공유/위임 권한), 필요시 Entra 관리자 동의 및 ChatGPT 작업 공간 설정 필요. 공유 캘린더 내 일정 생성·수정·응답·취소·삭제는 지원 조건에 따르며 개인·공유·위임 캘린더 간 동작이 다를 수 있다. 빈 시간 확인·응답 초안과 실제 변경·초대 알림은 별개다. 연결이 새 Microsoft 권한을 부여하지 않는다. 추가 비용·지역·한도 미확인.",
           "data": "일정명·시간·장소·설명·참석자·빈 시간 정보를 다룰 수 있다. 검색 결과 전체가 보장되지는 않는다. 실제 전송·보존·공유 범위 미확인.",
-          "aliases": "Outlook 빈 시간 확인 회의 일정 조율 일정 중복 확인 주간 일정 정리 집중 시간 후보"
+          "aliases": "Outlook 빈 시간 확인 회의 일정 조율 일정 중복 확인 주간 일정 정리 집중 시간 후보 일정 생성 초대 관리 일정 중복 확인"
         }
       },
       "live_tested": false
@@ -4913,55 +4913,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "仕事用Outlookメール検索、スレッド要約、返信案、要返信メールの緊急度・フォローアップ整理を案内。公式ヘルプは対応共有/委任メールボックスで読取・既読変更・移動・平文送信、対応条件で連絡先操作も説明。",
-          "conditions": "返信案と実送信は別。Microsoft Graph権限・Entra管理者許可、ChatGPT操作設定、正確な対象メールボックス・代理送信権限が必要。共有/委任メール添付取得はヘルプで非対応。独自料金・地域・送信枠・全件取得未確認。",
+          "conditions": "返信案と実送信は別。操作はMicrosoft Graph権限・ChatGPT操作設定・対象メールボックスに依存し、必要に応じEntra管理者許可が必要。代理送信には該当する委任権限が必要。共有/委任メール添付取得はヘルプで非対応。独自料金・地域・送信枠・全件取得未確認。",
           "data": "件名・送受信者・時刻・本文等を扱う。代理名義はMicrosoft側権限次第。対応Enterpriseでは機密ラベルを検索・読取・操作から除外できる。実際の転送・保持・削除は未検証。",
           "aliases": "Outlookメール検索 スレッド要約 返信案を作る フォローアップ整理 要返信メール確認"
         },
         "en": {
           "description": "Search work Outlook mail, summarize threads, draft replies, prioritize messages needing response and organize follow-up. Official help also describes reading, read/unread changes, moving and plain-text sending in supported shared/delegated mailboxes and contact operations under supported conditions.",
-          "conditions": "Drafting and sending are distinct. Requires Microsoft Graph permissions, Entra admin approval where applicable, ChatGPT action settings, correct mailbox and delegated sending permission. Help says shared/delegated mailbox attachment retrieval is unsupported. Listing-specific fees, regions, sending quotas and complete retrieval are unverified.",
+          "conditions": "Drafting and sending are distinct. Operations depend on Microsoft Graph permissions, ChatGPT action settings and the correct mailbox; Entra admin approval may be needed. Delegated sending requires the relevant delegated permission. Help says shared/delegated mailbox attachment retrieval is unsupported. Listing-specific fees, regions, sending quotas and complete retrieval are unverified.",
           "data": "Handles subject, sender/recipient, time and body. Delegated sender identity depends on Microsoft permissions. Supported Enterprise settings can exclude sensitivity-labelled content from search, reading and actions. Actual transfer, retention and deletion are unverified.",
           "aliases": "Outlook mail search summarize email thread draft replies organize follow-up find unanswered mail"
         },
         "eo": {
           "description": "Serĉu laboran Outlook-retpoŝton, resumu fadenojn, preparu respondmalnetojn, prioritatu respondendaĵojn kaj ordigu sekvajn agojn. Oficiala helpo ankaŭ priskribas legadon, legita/nelegita-statuson, movadon kaj plattekstan sendadon en subtenataj komunaj/delegitaj leterkestoj kaj kontaktajn agojn laŭ kondiĉoj.",
-          "conditions": "Malnetado kaj sendado diferencas. Necesas Microsoft Graph-permesoj, Entra-administra aprobo laŭbezone, ChatGPT-agagordoj, ĝusta leterkesto kaj delegita sendrajto. Helpo diras nesubtenata akiro de aldonaĵoj en komunaj/delegitaj leterkestoj. Listigaj kotizoj, regionoj, sendokvotoj kaj kompleta akiro nekontrolitaj.",
+          "conditions": "Malnetado kaj sendado diferencas. Agoj dependas de Microsoft Graph-permesoj, ChatGPT-agagordoj kaj la ĝusta leterkesto; Entra-administra aprobo povas esti bezonata. Delegita sendado postulas la koncernan delegitan rajton. Helpo diras nesubtenata akiro de aldonaĵoj en komunaj/delegitaj leterkestoj. Listigaj kotizoj, regionoj, sendokvotoj kaj kompleta akiro nekontrolitaj.",
           "data": "Traktas temlinion, sendinton/ricevanton, tempon kaj enhavon. Delegita sendidenteco dependas de Microsoft-rajtoj. Subtenata Enterprise-agordo povas ekskludi sentem-etikedan enhavon de serĉo, legado kaj agoj. Realaj transdono, konservado kaj forigo nekontrolitaj.",
           "aliases": "serĉi Outlook-retpoŝton resumi retpoŝtfadenon prepari respondon ordigi sekvajn agojn trovi neresponditajn mesaĝojn"
         },
         "fr": {
           "description": "Recherche les e-mails professionnels Outlook, résume les fils, prépare les réponses, priorise les messages à traiter et organise le suivi. L'aide officielle décrit aussi lecture, état lu/non lu, déplacement et envoi texte simple dans les boîtes partagées/déléguées compatibles et opérations de contacts selon conditions.",
-          "conditions": "Brouillon et envoi distincts. Droits Microsoft Graph, accord Entra si applicable, réglages d'action ChatGPT, boîte correcte et droit d'envoi délégué requis. Récupération des pièces jointes des boîtes partagées/déléguées non prise en charge selon l'aide. Tarifs spécifiques, régions, quotas et exhaustivité non vérifiés.",
+          "conditions": "Brouillon et envoi distincts. Les opérations dépendent des droits Microsoft Graph, des réglages d’action ChatGPT et de la boîte concernée ; l’accord de l’administrateur Entra peut être requis. L’envoi délégué nécessite le droit correspondant. Récupération des pièces jointes des boîtes partagées/déléguées non prise en charge selon l’aide. Tarifs spécifiques, régions, quotas et exhaustivité non vérifiés.",
           "data": "Traite objet, expéditeur/destinataire, heure et corps. Identité d'envoi délégué dépend des droits Microsoft. Réglages Enterprise compatibles peuvent exclure les contenus étiquetés sensibles de la recherche, lecture et actions. Transfert, conservation et suppression réels non vérifiés.",
           "aliases": "recherche e-mail Outlook résumer fil préparer réponse organiser suivi trouver mails sans réponse"
         },
         "es": {
           "description": "Busca correo de trabajo Outlook, resume hilos, redacta respuestas, prioriza mensajes pendientes y organiza seguimiento. La ayuda oficial también describe lectura, cambio leído/no leído, mover y envío en texto plano en buzones compartidos/delegados compatibles y operaciones de contactos según condiciones.",
-          "conditions": "Borrador y envío son distintos. Requiere permisos Microsoft Graph, aprobación Entra cuando corresponda, ajustes de acciones ChatGPT, buzón correcto y permiso de envío delegado. Recuperar adjuntos de buzones compartidos/delegados no es compatible según ayuda. Tarifas específicas, regiones, cuotas y recuperación completa sin verificar.",
+          "conditions": "Borrador y envío son distintos. Las operaciones dependen de permisos Microsoft Graph, ajustes de acciones de ChatGPT y el buzón correcto; puede requerirse aprobación del administrador de Entra. El envío delegado requiere el permiso correspondiente. Recuperar adjuntos de buzones compartidos/delegados no es compatible según la ayuda. Tarifas específicas, regiones, cuotas y recuperación completa sin verificar.",
           "data": "Trata asunto, remitente/destinatario, hora y cuerpo. Identidad de envío delegado depende de permisos Microsoft. Ajustes Enterprise compatibles pueden excluir contenido etiquetado sensible de búsqueda, lectura y acciones. Transferencia, conservación y eliminación reales sin verificar.",
           "aliases": "buscar correo Outlook resumir hilo redactar respuesta organizar seguimiento encontrar correos pendientes"
         },
         "de": {
           "description": "Sucht geschäftliche Outlook-Mails, fasst Threads zusammen, entwirft Antworten, priorisiert offene Nachrichten und organisiert Nachverfolgung. Offizielle Hilfe nennt außerdem Lesen, Gelesen/Ungelesen-Status, Verschieben und Klartextversand in unterstützten geteilten/delegierten Postfächern sowie Kontaktaktionen unter Bedingungen.",
-          "conditions": "Entwurf und Versand getrennt. Microsoft-Graph-Rechte, ggf. Entra-Freigabe, ChatGPT-Aktionseinstellungen, korrektes Postfach und delegiertes Versandrecht nötig. Anhangabruf in geteilten/delegierten Postfächern laut Hilfe nicht unterstützt. Spezifische Gebühren, Regionen, Versandkontingente und vollständiger Abruf ungeprüft.",
+          "conditions": "Entwurf und Versand getrennt. Aktionen hängen von Microsoft-Graph-Rechten, ChatGPT-Aktionseinstellungen und dem richtigen Postfach ab; ggf. ist Entra-Adminfreigabe nötig. Delegierter Versand erfordert das entsprechende Recht. Anhangabruf in geteilten/delegierten Postfächern laut Hilfe nicht unterstützt. Spezifische Gebühren, Regionen, Versandkontingente und vollständiger Abruf ungeprüft.",
           "data": "Verarbeitet Betreff, Absender/Empfänger, Zeit und Inhalt. Delegierte Absenderidentität hängt von Microsoft-Rechten ab. Unterstützte Enterprise-Einstellungen können vertraulich markierte Inhalte von Suche, Lesen und Aktionen ausschließen. Tatsächliche Übertragung, Speicherung und Löschung ungeprüft.",
           "aliases": "Outlook-Mail suchen Thread zusammenfassen Antwort entwerfen Nachverfolgung offene E-Mails"
         },
         "pt": {
           "description": "Pesquisa correio de trabalho Outlook, resume conversas, prepara respostas, prioriza mensagens por responder e organiza seguimento. A ajuda oficial também descreve leitura, estado lido/não lido, movimentação e envio em texto simples em caixas partilhadas/delegadas compatíveis e ações de contactos sob condições.",
-          "conditions": "Rascunho e envio são distintos. Requer permissões Microsoft Graph, aprovação Entra se aplicável, definições de ações ChatGPT, caixa correta e permissão de envio delegado. Obter anexos de caixas partilhadas/delegadas não suportado segundo ajuda. Taxas específicas, regiões, quotas e obtenção completa não verificadas.",
+          "conditions": "Rascunho e envio são distintos. As ações dependem das permissões Microsoft Graph, definições de ações do ChatGPT e caixa correta; pode ser necessária aprovação do administrador Entra. O envio delegado requer a permissão correspondente. Obter anexos de caixas partilhadas/delegadas não é suportado segundo a ajuda. Taxas específicas, regiões, quotas e obtenção completa não verificadas.",
           "data": "Trata assunto, remetente/destinatário, hora e corpo. Identidade do envio delegado depende das permissões Microsoft. Definições Enterprise compatíveis podem excluir conteúdos com etiqueta sensível de pesquisa, leitura e ações. Transferência, retenção e eliminação reais não verificadas.",
           "aliases": "pesquisar correio Outlook resumir conversa preparar resposta organizar seguimento mensagens por responder"
         },
         "zh": {
           "description": "搜索工作 Outlook 邮件、总结会话、拟写回复、按紧急程度整理待回复邮件和后续跟进。官方帮助还介绍在受支持共享/委托邮箱中的读取、已读状态修改、移动、纯文本发送及符合条件的联系人操作。",
-          "conditions": "拟稿与发送不同。需要 Microsoft Graph 权限、适用时 Entra 管理员批准、ChatGPT 操作设置、正确邮箱及委托发送权限。帮助称不支持获取共享/委托邮箱附件。具体费用、地区、发送配额及完整获取未核实。",
+          "conditions": "拟稿与发送不同。操作取决于 Microsoft Graph 权限、ChatGPT 操作设置及正确的邮箱；必要时需 Entra 管理员批准。委托发送需对应委托权限。帮助称不支持获取共享/委托邮箱附件。具体费用、地区、发送配额及完整获取未核实。",
           "data": "处理主题、发件人/收件人、时间及正文。委托发件身份依 Microsoft 权限而定。受支持 Enterprise 设置可排除带敏感标签内容的搜索、读取和操作。实际传输、保留及删除未核实。",
           "aliases": "Outlook邮件搜索 邮件会话总结 拟写回复 整理跟进 查看待回复邮件"
         },
         "ko": {
           "description": "업무용 Outlook 메일 검색, 스레드 요약, 답장 초안, 답장 필요 메일 우선순위 및 후속 대응을 안내한다. 공식 도움말은 지원되는 공유/위임 메일함의 읽기·읽음 상태 변경·이동·일반 텍스트 발송 및 조건부 연락처 작업도 설명한다.",
-          "conditions": "초안과 실제 발송은 별개다. Microsoft Graph 권한·필요시 Entra 승인·ChatGPT 작업 설정·정확한 메일함·위임 발송 권한 필요. 도움말상 공유/위임 메일함 첨부 취득 미지원. 개별 비용·지역·발송 한도·전체 취득 미확인.",
+          "conditions": "초안과 실제 발송은 별개다. 작업은 Microsoft Graph 권한·ChatGPT 작업 설정·정확한 메일함에 의존하며 필요시 Entra 관리자 승인이 필요하다. 위임 발송에는 해당 위임 권한이 필요하다. 도움말상 공유/위임 메일함 첨부 취득 미지원. 개별 비용·지역·발송 한도·전체 취득 미확인.",
           "data": "제목·발신자/수신자·시간·본문을 다룬다. 위임 발신자 표시는 Microsoft 권한에 따른다. 지원 Enterprise 설정은 민감도 레이블 콘텐츠를 검색·읽기·작업에서 제외할 수 있다. 실제 전송·보존·삭제 미확인.",
           "aliases": "Outlook 메일 검색 스레드 요약 답장 초안 후속 대응 정리 미응답 메일 확인"
         }
@@ -4986,55 +4986,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "止まった見込み客を抽出し、アカウント別営業シーケンスと反応を確認し、複数システムの営業情報を組み合わせてフォローアップ文案を作る。売上向上の訴求は実測なし。",
-          "conditions": "文案例は実送信の根拠ではない。提供元は外部AI向けMCP Serverと外部情報をOutreachへ持ち込む読取MCP Connectorsを区別。一般Serverの作成/削除はこの掲載で未確定。Outreach SkillsのAmplify追加契約・クレジット・組織設定・API上限は個別掲載全体に適用と断定しない。料金・枠・地域未確認。",
+          "conditions": "文案例は実送信の根拠ではない。提供元は外部AI向けMCP Serverと外部情報をOutreachへ持ち込む読取MCP Connectorsを区別。一般Serverの作成/削除はこの掲載で未確定。Outreach SkillsのAmplify追加契約・クレジット・組織設定・API上限は個別掲載全体に適用と断定しない。料金・枠・地域未確認。12/7の提供元MCP案内は有効なOutreach契約席とAmplify追加パッケージ、既存ロール/プロファイル権限を必要条件としていた。固定IDの現在の条件は未検証。",
           "data": "既存の担当者権限に従い顧客情報・反応履歴・シーケンスを扱うとの案内。実際の取得・外部送信・保持は未検証。",
           "aliases": "停滞した見込み客 営業シーケンス確認 反応履歴 営業フォローアップ文案"
         },
         "en": {
           "description": "Identify stalled prospects, inspect account-specific outreach sequences and responses, combine sales information across systems and draft follow-up messaging. Revenue improvement is a provider claim, not measured.",
-          "conditions": "Draft examples do not establish sending. The provider distinguishes an MCP Server for external AI from read-only MCP Connectors bringing external information into Outreach. General Server create/delete functions are not established for this listing. Outreach Skills documentation on Amplify add-on, credits, settings and API limits does not determine all listing requirements. Fees, quotas and regions are unverified.",
+          "conditions": "Draft examples do not establish sending. The provider distinguishes an MCP Server for external AI from read-only MCP Connectors bringing external information into Outreach. General Server create/delete functions are not established for this listing. Outreach Skills documentation on Amplify add-on, credits, settings and API limits does not determine all listing requirements. Fees, quotas and regions are unverified. The Dec 7 provider MCP guidance required an active Outreach seat and Amplify add-on, using existing role/profile permissions. Current conditions for this fixed ID are unverified.",
           "data": "Provider guidance describes customer data, response history and sequences within existing user permissions. Actual retrieval, external sending and retention are unverified.",
           "aliases": "stalled prospects review sales sequences response history sales follow-up drafts"
         },
         "eo": {
           "description": "Identigu haltintajn perspektivojn, inspektu kontaktsinsekvojn kaj respondojn laŭ konto, kombinu vendajn informojn de pluraj sistemoj kaj preparu sekvajn mesaĝojn. Enspeza plibonigo estas provizanta aserto, ne mezurita.",
-          "conditions": "Malnetaj ekzemploj ne pruvas sendadon. La provizanto distingas MCP Server por ekstera AI de nurlegaj MCP Connectors alportantaj eksterajn informojn al Outreach. Ĝeneralaj Server-kreaj/forigaj funkcioj ne konfirmitaj por ĉi tiu listigo. Outreach Skills-dokumentaro pri Amplify-aldono, kreditoj, agordoj kaj API-limoj ne determinas ĉiujn listigajn kondiĉojn. Kotizoj, kvotoj kaj regionoj nekontrolitaj.",
+          "conditions": "Malnetaj ekzemploj ne pruvas sendadon. La provizanto distingas MCP Server por ekstera AI de nurlegaj MCP Connectors alportantaj eksterajn informojn al Outreach. Ĝeneralaj Server-kreaj/forigaj funkcioj ne konfirmitaj por ĉi tiu listigo. Outreach Skills-dokumentaro pri Amplify-aldono, kreditoj, agordoj kaj API-limoj ne determinas ĉiujn listigajn kondiĉojn. Kotizoj, kvotoj kaj regionoj nekontrolitaj. La 7-decembra MCP-gvido postulis aktivan kontraktan Outreach-seĝon kaj Amplify-aldonon, kun ekzistantaj rolaj/profilaj rajtoj. Nunaj kondiĉoj por ĉi tiu fiksa ID nekontrolitaj.",
           "data": "Laŭ gvido klientdatumoj, respondhistorio kaj sinsekvoj sekvas ekzistantajn uzantopermesojn. Reala akiro, ekstera sendado kaj konservado nekontrolitaj.",
           "aliases": "haltintaj perspektivoj revizii vendosinsekvojn respondhistorio sekvaj vendomalnetoj"
         },
         "fr": {
           "description": "Identifie les prospects bloqués, consulte les séquences et réactions par compte, combine les informations de vente de plusieurs systèmes et prépare les messages de relance. Amélioration des revenus alléguée par le fournisseur, non mesurée.",
-          "conditions": "Les exemples de brouillons ne prouvent pas l'envoi. Le fournisseur distingue MCP Server pour IA externe et MCP Connectors en lecture seule qui apportent des informations externes dans Outreach. Création/suppression du Server général non établies pour cette fiche. Les conditions Outreach Skills concernant l'option Amplify, crédits, réglages et limites API ne déterminent pas toutes celles de la fiche. Tarifs, quotas et régions non vérifiés.",
+          "conditions": "Les exemples de brouillons ne prouvent pas l'envoi. Le fournisseur distingue MCP Server pour IA externe et MCP Connectors en lecture seule qui apportent des informations externes dans Outreach. Création/suppression du Server général non établies pour cette fiche. Les conditions Outreach Skills concernant l'option Amplify, crédits, réglages et limites API ne déterminent pas toutes celles de la fiche. Tarifs, quotas et régions non vérifiés. Le guide MCP du 7 décembre exigeait un siège Outreach actif et l'option Amplify, selon les droits de rôle/profil existants. Conditions actuelles de cet ID fixe non vérifiées.",
           "data": "Selon le guide, informations clients, réactions et séquences suivent les droits existants. Collecte, envoi externe et conservation réels non vérifiés.",
           "aliases": "prospects bloqués consulter séquences commerciales historique réactions brouillons relances"
         },
         "es": {
           "description": "Identifica prospectos estancados, revisa secuencias y respuestas por cuenta, combina datos comerciales de varios sistemas y redacta seguimientos. La mejora de ingresos es una afirmación del proveedor, no medida.",
-          "conditions": "Ejemplos de borradores no prueban envío. El proveedor distingue MCP Server para IA externa de MCP Connectors de solo lectura que traen información a Outreach. Creación/eliminación del Server general no establecidas para esta ficha. Los requisitos de Outreach Skills sobre complemento Amplify, créditos, ajustes y límites API no determinan todos los de la ficha. Tarifas, cuotas y regiones sin verificar.",
+          "conditions": "Ejemplos de borradores no prueban envío. El proveedor distingue MCP Server para IA externa de MCP Connectors de solo lectura que traen información a Outreach. Creación/eliminación del Server general no establecidas para esta ficha. Los requisitos de Outreach Skills sobre complemento Amplify, créditos, ajustes y límites API no determinan todos los de la ficha. Tarifas, cuotas y regiones sin verificar. La guía MCP del 7 de diciembre exigía una plaza Outreach activa y el complemento Amplify, con permisos de rol/perfil existentes. Condiciones actuales de este ID fijo sin verificar.",
           "data": "Según la guía, datos de clientes, historial de respuestas y secuencias siguen permisos existentes. Obtención, envío externo y conservación reales sin verificar.",
           "aliases": "prospectos estancados revisar secuencias comerciales historial respuestas borradores seguimiento comercial"
         },
         "de": {
           "description": "Identifiziert stagnierende Interessenten, prüft kontoabhängige Vertriebssequenzen und Reaktionen, kombiniert Informationen mehrerer Systeme und entwirft Follow-ups. Umsatzsteigerung ist eine Anbieterbehauptung, nicht gemessen.",
-          "conditions": "Entwurfsbeispiele belegen keinen Versand. Anbieter trennt MCP Server für externe KI von nur lesenden MCP Connectors für externe Daten in Outreach. Allgemeine Server-Erstell-/Löschfunktionen sind für diese Karte ungeprüft. Outreach-Skills-Angaben zu Amplify-Zusatzvertrag, Credits, Einstellungen und API-Grenzen bestimmen nicht alle Kartenbedingungen. Gebühren, Kontingente und Regionen ungeprüft.",
+          "conditions": "Entwurfsbeispiele belegen keinen Versand. Anbieter trennt MCP Server für externe KI von nur lesenden MCP Connectors für externe Daten in Outreach. Allgemeine Server-Erstell-/Löschfunktionen sind für diese Karte ungeprüft. Outreach-Skills-Angaben zu Amplify-Zusatzvertrag, Credits, Einstellungen und API-Grenzen bestimmen nicht alle Kartenbedingungen. Gebühren, Kontingente und Regionen ungeprüft. Der MCP-Leitfaden vom 7. Dezember verlangte einen aktiven Outreach-Sitz und Amplify-Zusatzpaket mit bestehenden Rollen-/Profilrechten. Aktuelle Bedingungen dieser festen ID ungeprüft.",
           "data": "Laut Anbieter folgen Kundendaten, Reaktionshistorie und Sequenzen vorhandenen Nutzerrechten. Tatsächlicher Abruf, externer Versand und Speicherung ungeprüft.",
           "aliases": "stagnierende Interessenten Vertriebssequenzen prüfen Reaktionshistorie Follow-up-Entwürfe Vertrieb"
         },
         "pt": {
           "description": "Identifica potenciais clientes estagnados, consulta sequências e reações por conta, combina informação comercial de vários sistemas e prepara mensagens de seguimento. Aumento de receita é alegação do fornecedor, não medida.",
-          "conditions": "Exemplos de rascunho não comprovam envio. O fornecedor distingue MCP Server para IA externa de MCP Connectors só de leitura que introduzem informação externa no Outreach. Criação/eliminação do Server geral não confirmadas nesta ficha. Indicações de Outreach Skills sobre complemento Amplify, créditos, definições e limites API não determinam todas as condições da ficha. Taxas, quotas e regiões não verificadas.",
+          "conditions": "Exemplos de rascunho não comprovam envio. O fornecedor distingue MCP Server para IA externa de MCP Connectors só de leitura que introduzem informação externa no Outreach. Criação/eliminação do Server geral não confirmadas nesta ficha. Indicações de Outreach Skills sobre complemento Amplify, créditos, definições e limites API não determinam todas as condições da ficha. Taxas, quotas e regiões não verificadas. O guia MCP de 7 de dezembro exigia um lugar Outreach ativo e o complemento Amplify, com permissões existentes de função/perfil. Condições atuais deste ID fixo não verificadas.",
           "data": "Segundo o guia, dados de clientes, histórico de respostas e sequências seguem direitos existentes. Obtenção, envio externo e retenção reais não verificados.",
           "aliases": "potenciais clientes estagnados consultar sequências comerciais histórico respostas rascunhos seguimento"
         },
         "zh": {
           "description": "识别停滞的销售线索，查看各账户外联顺序和反馈，整合多系统销售资料并拟写跟进文案。提高营收为提供商主张，未实测。",
-          "conditions": "草稿示例不证明可实际发送。提供商区分供外部 AI 使用的 MCP Server 和将外部信息引入 Outreach 的只读 MCP Connectors。一般 Server 的创建/删除不证明该卡片支持。Outreach Skills 关于 Amplify 附加合同、积分、组织设置、API 上限的要求不能决定该卡片全部条件。费用、配额、地区未核实。",
+          "conditions": "草稿示例不证明可实际发送。提供商区分供外部 AI 使用的 MCP Server 和将外部信息引入 Outreach 的只读 MCP Connectors。一般 Server 的创建/删除不证明该卡片支持。Outreach Skills 关于 Amplify 附加合同、积分、组织设置、API 上限的要求不能决定该卡片全部条件。费用、配额、地区未核实。12月7日的提供商 MCP 指南要求有效 Outreach 席位及 Amplify 附加套餐，使用现有角色/配置权限。此固定 ID 的当前条件未核实。",
           "data": "提供商称按现有用户权限处理客户信息、反馈历史及外联顺序。实际获取、外部发送及保留未核实。",
           "aliases": "停滞销售线索 查看外联顺序 客户反馈历史 销售跟进草稿"
         },
         "ko": {
           "description": "정체된 잠재 고객을 추출하고 계정별 영업 시퀀스·반응을 확인하며 여러 시스템의 영업 정보를 조합해 후속 문안을 작성한다. 매출 개선은 제공자 주장으로 실측하지 않았다.",
-          "conditions": "초안 예시가 실제 발송 증거는 아니다. 제공자는 외부 AI용 MCP Server와 외부 정보를 Outreach에 넣는 읽기 전용 MCP Connectors를 구별한다. 일반 Server의 생성·삭제는 이 카드에서 미확인이다. Outreach Skills의 Amplify 추가 계약·크레딧·조직 설정·API 한도가 이 카드 전체 조건인지 단정하지 않는다. 요금·한도·지역 미확인.",
+          "conditions": "초안 예시가 실제 발송 증거는 아니다. 제공자는 외부 AI용 MCP Server와 외부 정보를 Outreach에 넣는 읽기 전용 MCP Connectors를 구별한다. 일반 Server의 생성·삭제는 이 카드에서 미확인이다. Outreach Skills의 Amplify 추가 계약·크레딧·조직 설정·API 한도가 이 카드 전체 조건인지 단정하지 않는다. 요금·한도·지역 미확인. 12/7 제공사 MCP 안내에서는 유효한 Outreach 계약 좌석·Amplify 추가 패키지와 기존 역할/프로필 권한이 필요했다. 이 고정 ID의 현재 조건 미확인.",
           "data": "기존 담당자 권한에 따라 고객 정보·반응 이력·시퀀스를 다룬다는 안내다. 실제 취득·외부 전송·보존 미확인.",
           "aliases": "정체된 잠재 고객 영업 시퀀스 확인 반응 이력 영업 후속 문안"
         }
@@ -5128,55 +5128,55 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "アイデアや日常手順からプラグインを作る支援、既存の指示・スキル・挙動の編集を案内。新規作成、更新、提出準備は別スキル。",
+          "description": "アイデアや日常手順からプラグインを作る支援、既存の指示・スキル・挙動の編集を案内。新規作成、更新、提出準備は別スキル。一般の提供元資料では、スキルと接続アプリをまとめる構成も説明している。",
           "conditions": "作成/編集、限定共有、組織内掲載、公開申請・審査・公開は別の権限・工程。管理者設定に依存し、共有されただけで編集権を取得しない。提出準備は審査通過や公開を保証しない。一般開発文書の手動手順をこの版の自動機能とは扱わない。料金・枠・地域未確認。",
           "data": "指示、スキル、リソース、連携情報は共有対象になり得る。一般管理資料では作成者の個人アプリ認可は共有されない。保存・共有・公開範囲は未検証。",
           "aliases": "プラグインを作る スキル作成 プラグイン更新 作業手順を再利用 提出準備"
         },
         "en": {
-          "description": "Help create plugins from ideas and routine workflows, and edit existing instructions, skills and behavior. New creation, updating and submission preparation are separate skills.",
+          "description": "Help create plugins from ideas and routine workflows, and edit existing instructions, skills and behavior. New creation, updating and submission preparation are separate skills. General provider guidance also describes bundling skills and connected apps.",
           "conditions": "Creating/editing, restricted sharing, organization listing, public submission, review and publication require distinct rights and steps. Depends on administrator settings; sharing alone does not grant editing rights. Submission preparation does not guarantee review approval or release. Manual procedures in general developer docs are not automatic capabilities of this version. Fees, quotas and regions are unverified.",
           "data": "Instructions, skills, resources and integration information may be shared. General admin guidance says the creator's personal app authorization is not shared. Storage, sharing and publication scope are unverified.",
           "aliases": "create plugin build skills update plugin reuse workflows prepare submission"
         },
         "eo": {
-          "description": "Helpu krei kromprogramojn el ideoj kaj rutinaj laborfluoj kaj redakti ekzistantajn instrukciojn, kapablojn kaj konduton. Nova kreado, ĝisdatigo kaj senda preparado estas apartaj kapabloj.",
+          "description": "Helpu krei kromprogramojn el ideoj kaj rutinaj laborfluoj kaj redakti ekzistantajn instrukciojn, kapablojn kaj konduton. Nova kreado, ĝisdatigo kaj senda preparado estas apartaj kapabloj. Ĝenerala provizantgvido ankaŭ priskribas kunpakadon de kapabloj kaj konektitaj aplikaĵoj.",
           "conditions": "Kreado/redaktado, limigita kundivido, organiza listigo, publika submeto, revizio kaj publikigo havas apartajn rajtojn kaj paŝojn. Dependas de administraj agordoj; nura kundivido ne donas redaktorajn rajtojn. Submeta preparado ne garantias aprobon aŭ publikigon. Manaj procedoj en ĝeneralaj evoludokumentoj ne estas aŭtomataj funkcioj de ĉi tiu versio. Kotizoj, kvotoj kaj regionoj nekontrolitaj.",
           "data": "Instrukcioj, kapabloj, rimedoj kaj integriĝaj informoj povas esti kundividataj. Ĝenerala administra gvido diras, ke persona aplikaĵa rajtigo de kreinto ne kundividiĝas. Konservado, kundivido kaj publika amplekso nekontrolitaj.",
           "aliases": "krei kromprogramon krei kapablojn ĝisdatigi kromprogramon reuzi laborfluojn prepari submeton"
         },
         "fr": {
-          "description": "Aide à créer des plugins à partir d'idées et de tâches habituelles et à éditer instructions, compétences et comportement existants. Création, mise à jour et préparation de soumission sont des compétences distinctes.",
+          "description": "Aide à créer des plugins à partir d'idées et de tâches habituelles et à éditer instructions, compétences et comportement existants. Création, mise à jour et préparation de soumission sont des compétences distinctes. La documentation générale du fournisseur décrit aussi le regroupement de compétences et d’applications connectées.",
           "conditions": "Création/édition, partage restreint, catalogue interne, soumission publique, revue et publication exigent droits et étapes distincts. Dépend des réglages administratifs ; partager ne donne pas un droit d'édition. Préparer une soumission ne garantit ni validation ni publication. Les procédures manuelles des documents généraux ne sont pas des fonctions automatiques de cette version. Tarifs, quotas et régions non vérifiés.",
           "data": "Instructions, compétences, ressources et informations d'intégration peuvent être partagées. Selon la documentation administrative générale, l'autorisation personnelle d'application du créateur n'est pas partagée. Stockage, partage et publication non vérifiés.",
           "aliases": "créer plugin créer compétences mettre à jour plugin réutiliser processus préparer soumission"
         },
         "es": {
-          "description": "Ayuda a crear plugins a partir de ideas y tareas habituales y a editar instrucciones, habilidades y comportamiento existentes. Creación, actualización y preparación de envío son habilidades separadas.",
+          "description": "Ayuda a crear plugins a partir de ideas y tareas habituales y a editar instrucciones, habilidades y comportamiento existentes. Creación, actualización y preparación de envío son habilidades separadas. La guía general del proveedor también describe agrupar habilidades y aplicaciones conectadas.",
           "conditions": "Crear/editar, compartir restringidamente, listar en organización, enviar a revisión pública y publicar requieren permisos y pasos distintos. Depende de ajustes administrativos; compartir no otorga edición. Preparar el envío no garantiza aprobación ni publicación. Procedimientos manuales de documentación general no son funciones automáticas de esta versión. Tarifas, cuotas y regiones sin verificar.",
           "data": "Instrucciones, habilidades, recursos e información de integración pueden compartirse. Guía administrativa general indica que autorización personal de apps del creador no se comparte. Almacenamiento, intercambio y alcance de publicación sin verificar.",
           "aliases": "crear plugin crear habilidades actualizar plugin reutilizar flujos preparar envío"
         },
         "de": {
-          "description": "Hilft bei Plugins aus Ideen und wiederkehrenden Abläufen sowie beim Bearbeiten vorhandener Anweisungen, Skills und Verhalten. Neuerstellung, Aktualisierung und Einreichungsvorbereitung sind separate Skills.",
+          "description": "Hilft bei Plugins aus Ideen und wiederkehrenden Abläufen sowie beim Bearbeiten vorhandener Anweisungen, Skills und Verhalten. Neuerstellung, Aktualisierung und Einreichungsvorbereitung sind separate Skills. Allgemeine Anbieter-Dokumentation beschreibt auch das Bündeln von Skills und verbundenen Apps.",
           "conditions": "Erstellen/Bearbeiten, eingeschränkte Freigabe, Organisationskatalog, öffentliche Einreichung, Prüfung und Veröffentlichung benötigen unterschiedliche Rechte und Schritte. Abhängig von Admin-Einstellungen; Teilen allein gewährt keine Bearbeitungsrechte. Vorbereitung garantiert keine Zulassung oder Veröffentlichung. Manuelle Schritte allgemeiner Entwicklerdokumente sind keine automatischen Funktionen dieser Version. Gebühren, Kontingente und Regionen ungeprüft.",
           "data": "Anweisungen, Skills, Ressourcen und Integrationsinformationen können geteilt werden. Laut allgemeiner Admin-Doku werden persönliche App-Autorisierungen des Erstellers nicht geteilt. Speicherung, Weitergabe und Veröffentlichungsumfang ungeprüft.",
           "aliases": "Plugin erstellen Skills erstellen Plugin aktualisieren Abläufe wiederverwenden Einreichung vorbereiten"
         },
         "pt": {
-          "description": "Ajuda a criar plugins a partir de ideias e tarefas recorrentes e a editar instruções, competências e comportamento existentes. Criação, atualização e preparação de submissão são competências distintas.",
+          "description": "Ajuda a criar plugins a partir de ideias e tarefas recorrentes e a editar instruções, competências e comportamento existentes. Criação, atualização e preparação de submissão são competências distintas. O guia geral do fornecedor também descreve agrupar competências e aplicações ligadas.",
           "conditions": "Criar/editar, partilha restrita, catálogo interno, submissão pública, revisão e publicação exigem direitos e etapas distintos. Depende de definições administrativas; partilhar não concede edição. Preparar submissão não garante aprovação ou publicação. Procedimentos manuais de documentação geral não são funções automáticas desta versão. Taxas, quotas e regiões não verificadas.",
           "data": "Instruções, competências, recursos e informação de integração podem ser partilhados. Segundo guia administrativo geral, autorização pessoal de apps pelo criador não é partilhada. Armazenamento, partilha e publicação não verificados.",
           "aliases": "criar plugin criar competências atualizar plugin reutilizar fluxos preparar submissão"
         },
         "zh": {
-          "description": "帮助根据创意和日常工作流程创建插件，编辑已有指令、技能及行为。新建、更新和提交准备是不同技能。",
+          "description": "帮助根据创意和日常工作流程创建插件，编辑已有指令、技能及行为。新建、更新和提交准备是不同技能。提供商的通用指南还介绍将技能和已连接应用组合在一起的结构。",
           "conditions": "创建/编辑、限制共享、组织内上架、公开提交、审核及发布具有不同权限和步骤。取决于管理员设置；被共享不等于获得编辑权限。提交准备不保证通过审核或发布。一般开发文档的手动流程不等于该版本自动功能。费用、配额、地区未核实。",
           "data": "指令、技能、资源和集成信息可能被共享。一般管理指南称创建者个人应用授权不会被共享。保存、共享和发布范围未核实。",
           "aliases": "创建插件 创建技能 更新插件 复用工作流程 提交准备"
         },
         "ko": {
-          "description": "아이디어·일상 절차로 플러그인 생성과 기존 지침·스킬·동작 편집을 지원한다. 새로 만들기·갱신·제출 준비는 별도 스킬이다.",
+          "description": "아이디어·일상 절차로 플러그인 생성과 기존 지침·스킬·동작 편집을 지원한다. 새로 만들기·갱신·제출 준비는 별도 스킬이다. 일반 제공사 자료는 스킬과 연결 앱을 묶는 구성도 설명한다.",
           "conditions": "생성/편집·제한 공유·조직 내 목록·공개 신청·심사·공개는 권한과 절차가 다르다. 관리자 설정에 따르며 공유만으로 편집 권한을 얻지 않는다. 제출 준비는 심사 통과나 공개를 보장하지 않는다. 일반 개발 문서의 수동 절차를 이 버전 자동 기능으로 보지 않는다. 요금·한도·지역 미확인.",
           "data": "지침·스킬·리소스·연동 정보가 공유될 수 있다. 일반 관리 자료상 생성자의 개인 앱 인증은 공유되지 않는다. 저장·공유·공개 범위 미확인.",
           "aliases": "플러그인 만들기 스킬 생성 플러그인 갱신 작업 절차 재사용 제출 준비"
@@ -5200,55 +5200,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "製品利用分析、機能フラグ・実験、エラー、アンケート、ログ、LLM分析を調べ、分析作成・フラグ変更・公式資料検索を案内。一般MCPはセッションリプレイやダッシュボードも説明。",
-          "conditions": "同一IDの版2.0.4。一般MCPは読取専用で作成/変更/削除を除外可、1接続1アカウントと稼働中の組織/プロジェクト、ツール絞込。Scale/Enterpriseに変更承認・企業認証の追加機能。MCP接続・呼出し無料と製品使用料・内部LLM消費は別。一般枠は認証情報ごと480回/分・4800回/時。個別掲載の設定・料金・地域未確認。",
+          "conditions": "同一IDの版2.0.4。一般MCPは読取専用で作成/変更/削除を除外可、1接続1アカウントと稼働中の組織/プロジェクト、ツール絞込。Scale/Enterpriseに変更承認・企業認証の追加機能。MCP接続・呼出し無料と製品使用料・内部LLM消費は別。一般枠は認証情報ごと480回/分・4800回/時。個別掲載の設定・料金・地域未確認。A/B実験の割当やページ閲覧数の確認はフラグ変更とは別。",
           "data": "一般MCPはプロキシで分析データを自ら保存せず、米/EUアカウント地域に振分け結果をAIクライアントへ送るとの案内。内部LLMツールは組織AIデータ処理有効時のみ。固有ログ保持・外部AI保存は未検証。",
           "aliases": "プロダクト利用分析 A/B実験結果 機能フラグ管理 エラー分析 LLM分析 アンケート分析"
         },
         "en": {
           "description": "Explore product analytics, feature flags and experiments, errors, surveys, logs and LLM analytics; create insights, change flags and search documentation. General MCP also describes session replay and dashboards.",
-          "conditions": "Same ID version 2.0.4. General MCP read-only mode can exclude create/change/delete tools; one account per connection and active organization/project, with tool filtering. Scale/Enterprise add change approval and enterprise authentication. Free MCP connection/calls differ from product charges and internal LLM usage. General limits are 480/min and 4,800/hour per credential. Listing-specific configuration, prices and regions unverified.",
+          "conditions": "Same ID version 2.0.4. General MCP read-only mode can exclude create/change/delete tools; one account per connection and active organization/project, with tool filtering. Scale/Enterprise add change approval and enterprise authentication. Free MCP connection/calls differ from product charges and internal LLM usage. General limits are 480/min and 4,800/hour per credential. Listing-specific configuration, prices and regions unverified. Viewing A/B allocations or page-view counts is distinct from changing feature flags.",
           "data": "General MCP is described as a proxy that does not store analytics data itself, routes to the US/EU account region and returns results to the AI client. Internal LLM tools appear only when organizational AI data processing is enabled. Integration-specific log retention and external AI storage are unverified.",
           "aliases": "product usage analytics A/B experiment results feature flag management error analysis LLM analytics survey analysis"
         },
         "eo": {
-          "description": "Esploru produktan uzadon, funkcioflagojn kaj eksperimentojn, erarojn, enketojn, registrojn kaj LLM-analizon; kreu analizojn, ŝanĝu flagojn kaj serĉu dokumentaron. Ĝenerala MCP ankaŭ priskribas seancripeton kaj panelojn.",
-          "conditions": "Sama ID versio 2.0.4. Ĝenerala MCP nurlega reĝimo povas ekskludi kreajn/ŝanĝajn/forigajn ilojn; unu konto por konekto kaj aktiva organizo/projekto, kun ilfiltrado. Scale/Enterprise aldonas ŝanĝaprobon kaj entreprenan aŭtentikigon. Senpagaj MCP-konektoj/vokoj diferencas de produktoprezo kaj interna LLM-uzo. Ĝeneralaj limoj 480/min kaj 4800/h laŭ akreditaĵo. Listigaj agordoj, prezoj kaj regionoj nekontrolitaj.",
+          "description": "Esploru produktan uzadon, funkcioflagojn kaj eksperimentojn, erarojn, enketojn, registrojn kaj LLM-analizon; kreu analizojn, ŝanĝu flagojn kaj serĉu dokumentaron. Ĝenerala MCP ankaŭ priskribas reludadon de sesioj kaj panelojn.",
+          "conditions": "Sama ID versio 2.0.4. Ĝenerala MCP nurlega reĝimo povas ekskludi kreajn/ŝanĝajn/forigajn ilojn; unu konto por konekto kaj aktiva organizo/projekto, kun ilfiltrado. Scale/Enterprise aldonas ŝanĝaprobon kaj entreprenan aŭtentikigon. Senpagaj MCP-konektoj/vokoj diferencas de produktoprezo kaj interna LLM-uzo. Ĝeneralaj limoj 480/min kaj 4800/h laŭ akreditaĵo. Listigaj agordoj, prezoj kaj regionoj nekontrolitaj. Rigardi A/B-asignojn aŭ paĝvidajn nombrojn diferencas de ŝanĝi funkcioflagojn.",
           "data": "Ĝenerala MCP estas priskribita kiel prokurilo sen propra stokado de analizdatumoj, plusendas laŭ usona/EU-kontregiono kaj redonas rezultojn al AI-kliento. Internaj LLM-iloj nur kiam organiza AI-datumtraktado aktivas. Specifa logkonservado kaj ekstera AI-stokado nekontrolitaj.",
           "aliases": "produkta uzanalizo A/B-eksperimentaj rezultoj funkcioflagoj eraranalizo LLM-analizo enketanalizo"
         },
         "fr": {
           "description": "Explore l'analytique produit, feature flags et expériences, erreurs, enquêtes, journaux et analytique LLM ; crée des analyses, modifie les flags et recherche la documentation. Le MCP général décrit aussi relecture de sessions et tableaux de bord.",
-          "conditions": "Même ID version 2.0.4. Le MCP général en lecture seule peut exclure création/modification/suppression ; un compte par connexion, organisation/projet actif et filtrage des outils. Scale/Enterprise ajoutent approbation des changements et authentification d'entreprise. Connexion/appels MCP gratuits distincts des frais produit et usage LLM interne. Limites générales 480/min et 4 800/h par identifiant. Configuration, tarifs et régions spécifiques non vérifiés.",
+          "conditions": "Même ID version 2.0.4. Le MCP général en lecture seule peut exclure création/modification/suppression ; un compte par connexion, organisation/projet actif et filtrage des outils. Scale/Enterprise ajoutent approbation des changements et authentification d'entreprise. Connexion/appels MCP gratuits distincts des frais produit et usage LLM interne. Limites générales 480/min et 4 800/h par identifiant. Configuration, tarifs et régions spécifiques non vérifiés. Consulter les attributions A/B ou les vues de pages diffère de modifier les feature flags.",
           "data": "Le MCP général est décrit comme un proxy sans stockage propre des données analytiques, acheminant vers la région US/UE du compte et renvoyant les résultats au client IA. Outils LLM internes visibles seulement si traitement IA organisationnel activé. Conservation des journaux et stockage IA externe non vérifiés.",
           "aliases": "analyse usage produit résultats expérience A/B gestion feature flags analyse erreurs analyse LLM analyse enquêtes"
         },
         "es": {
           "description": "Explora analítica de producto, flags y experimentos, errores, encuestas, registros y analítica LLM; crea análisis, cambia flags y busca documentación. MCP general también describe reproducción de sesiones y paneles.",
-          "conditions": "Mismo ID versión 2.0.4. Modo solo lectura de MCP general puede excluir crear/cambiar/eliminar; una cuenta por conexión y organización/proyecto activo con filtrado de herramientas. Scale/Enterprise añade aprobación de cambios y autenticación empresarial. Conexión/llamadas MCP gratuitas distintas de costes del producto y LLM interno. Límites generales 480/min y 4800/h por credencial. Configuración, precios y regiones específicos sin verificar.",
+          "conditions": "Mismo ID versión 2.0.4. Modo solo lectura de MCP general puede excluir crear/cambiar/eliminar; una cuenta por conexión y organización/proyecto activo con filtrado de herramientas. Scale/Enterprise añade aprobación de cambios y autenticación empresarial. Conexión/llamadas MCP gratuitas distintas de costes del producto y LLM interno. Límites generales 480/min y 4800/h por credencial. Configuración, precios y regiones específicos sin verificar. Consultar asignaciones A/B o recuentos de páginas vistas difiere de cambiar flags.",
           "data": "MCP general se describe como proxy sin almacenar datos analíticos, enruta a región US/UE de cuenta y devuelve resultados al cliente IA. Herramientas LLM internas aparecen solo con tratamiento IA organizativo activo. Retención de registros y almacenamiento IA externo sin verificar.",
           "aliases": "análisis uso producto resultados experimentos A/B gestión flags análisis errores análisis LLM análisis encuestas"
         },
         "de": {
           "description": "Untersucht Produktanalytik, Feature Flags und Experimente, Fehler, Umfragen, Logs und LLM-Analysen; erstellt Insights, ändert Flags und sucht Dokumentation. Allgemeines MCP nennt auch Session-Replay und Dashboards.",
-          "conditions": "Gleiche ID, Version 2.0.4. Allgemeiner MCP-Nurlesemodus kann Erstellen/Ändern/Löschen ausschließen; ein Konto je Verbindung und aktive Organisation/Projekt, Toolfilter möglich. Scale/Enterprise ergänzen Änderungsfreigabe und Unternehmensauthentifizierung. Kostenlose MCP-Verbindung/-Aufrufe getrennt von Produktkosten und internem LLM-Verbrauch. Allgemeine Limits 480/min und 4800/h pro Zugangsdaten. Konfiguration, Preise und Regionen ungeprüft.",
+          "conditions": "Gleiche ID, Version 2.0.4. Allgemeiner MCP-Nurlesemodus kann Erstellen/Ändern/Löschen ausschließen; ein Konto je Verbindung und aktive Organisation/Projekt, Toolfilter möglich. Scale/Enterprise ergänzen Änderungsfreigabe und Unternehmensauthentifizierung. Kostenlose MCP-Verbindung/-Aufrufe getrennt von Produktkosten und internem LLM-Verbrauch. Allgemeine Limits 480/min und 4800/h pro Zugangsdaten. Konfiguration, Preise und Regionen ungeprüft. A/B-Zuweisungen oder Seitenaufrufzahlen ansehen ist nicht gleich Feature Flags ändern.",
           "data": "Allgemeines MCP als Proxy ohne eigene Analysedatenspeicherung beschrieben, Weiterleitung zur US-/EU-Kontoregion, Rückgabe an KI-Client. Interne LLM-Tools nur bei aktivierter organisatorischer KI-Datenverarbeitung. Spezifische Logspeicherung und externe KI-Speicherung ungeprüft.",
           "aliases": "Produktnutzungsanalyse A/B-Ergebnisse Feature-Flag-Verwaltung Fehleranalyse LLM-Analyse Umfrageanalyse"
         },
         "pt": {
           "description": "Explora análise de produto, feature flags e experiências, erros, inquéritos, registos e análise LLM; cria análises, altera flags e pesquisa documentação. MCP geral também descreve repetição de sessões e dashboards.",
-          "conditions": "Mesmo ID versão 2.0.4. Modo só leitura do MCP geral pode excluir criar/alterar/eliminar; uma conta por ligação e organização/projeto ativo com filtragem de ferramentas. Scale/Enterprise acrescentam aprovação de alterações e autenticação empresarial. Ligação/chamadas MCP gratuitas distintas de custos do produto e consumo LLM interno. Limites gerais 480/min e 4800/h por credencial. Configuração, preços e regiões específicos não verificados.",
+          "conditions": "Mesmo ID versão 2.0.4. Modo só leitura do MCP geral pode excluir criar/alterar/eliminar; uma conta por ligação e organização/projeto ativo com filtragem de ferramentas. Scale/Enterprise acrescentam aprovação de alterações e autenticação empresarial. Ligação/chamadas MCP gratuitas distintas de custos do produto e consumo LLM interno. Limites gerais 480/min e 4800/h por credencial. Configuração, preços e regiões específicos não verificados. Consultar distribuições A/B ou contagens de visualizações de páginas distingue-se de alterar flags.",
           "data": "MCP geral descrito como proxy que não guarda dados analíticos, encaminha para região EUA/UE da conta e devolve resultados ao cliente IA. Ferramentas LLM internas só aparecem com processamento IA organizacional ativo. Retenção de registos e armazenamento IA externo não verificados.",
           "aliases": "análise utilização produto resultados A/B gestão feature flags análise erros análise LLM análise inquéritos"
         },
         "zh": {
           "description": "探索产品分析、功能标记和实验、错误、调查、日志和 LLM 分析，创建分析、修改标记并搜索文档。一般 MCP 还介绍会话回放和仪表盘。",
-          "conditions": "同一 ID 的 2.0.4 版。一般 MCP 只读模式可排除创建/修改/删除工具；每连接一个账户及当前组织/项目，可筛选工具。Scale/Enterprise 增加修改审批和企业认证。MCP 连接/调用免费不同于产品用量费和内部 LLM 消耗。一般限制每凭据480次/分、4800次/小时。具体配置、费用和地区未核实。",
+          "conditions": "同一 ID 的 2.0.4 版。一般 MCP 只读模式可排除创建/修改/删除工具；每连接一个账户及当前组织/项目，可筛选工具。Scale/Enterprise 增加修改审批和企业认证。MCP 连接/调用免费不同于产品用量费和内部 LLM 消耗。一般限制每凭据480次/分、4800次/小时。具体配置、费用和地区未核实。查看 A/B 分配或页面浏览量与修改功能标记不同。",
           "data": "一般 MCP 描述为自身不保存分析数据的代理，按美国/欧盟账户区域路由，并将结果交给 AI 客户端。内部 LLM 工具仅在组织启用 AI 数据处理时显示。特定日志保留及外部 AI 存储未核实。",
           "aliases": "产品使用分析 A/B实验结果 功能标记管理 错误分析 LLM分析 调查分析"
         },
         "ko": {
           "description": "제품 사용 분석, 기능 플래그·실험, 오류·설문·로그·LLM 분석, 분석 생성·플래그 변경·문서 검색을 안내한다. 일반 MCP는 세션 리플레이와 대시보드도 설명한다.",
-          "conditions": "동일 ID 2.0.4 버전. 일반 MCP 읽기 전용 모드는 생성/변경/삭제 도구 제외 가능, 연결당 계정 하나 및 활성 조직/프로젝트와 도구 필터링. Scale/Enterprise는 변경 승인·기업 인증 추가 기능. MCP 연결·호출 무료와 제품 요금·내부 LLM 사용량은 별개다. 일반 한도는 자격 증명당 분 480회·시간 4800회. 개별 설정·가격·지역 미확인.",
+          "conditions": "동일 ID 2.0.4 버전. 일반 MCP 읽기 전용 모드는 생성/변경/삭제 도구 제외 가능, 연결당 계정 하나 및 활성 조직/프로젝트와 도구 필터링. Scale/Enterprise는 변경 승인·기업 인증 추가 기능. MCP 연결·호출 무료와 제품 요금·내부 LLM 사용량은 별개다. 일반 한도는 자격 증명당 분 480회·시간 4800회. 개별 설정·가격·지역 미확인. A/B 실험 배정·페이지 조회수 확인은 기능 플래그 변경과 별개다.",
           "data": "일반 MCP는 분석 데이터를 자체 저장하지 않는 프록시로 미국/EU 계정 지역으로 라우팅하고 결과를 AI 클라이언트에 전달한다는 안내다. 내부 LLM 도구는 조직 AI 데이터 처리 활성화 때만 표시된다. 개별 로그 보존·외부 AI 저장 미확인.",
           "aliases": "제품 사용 분석 A/B 실험 결과 기능 플래그 관리 오류 분석 LLM 분석 설문 분석"
         }
@@ -5272,55 +5272,55 @@ globalThis.atlasResearchV1 = {
           "description": "企画書・URL・画像・既存デザインから方向性を比較し、ユーザー動線やつまずきを調査・UX監査・設計QA。静止画やサイトから操作可能なレビュー試作、コード化、共有を案内。利用可能なブラウザ、Figma、Canva、画像生成、ホスティングを組み合わせる。",
           "conditions": "同一ID 0.1.57。外部ツールはそれぞれアクセス・利用枠が条件で、列挙は全アカウントでの接続・編集・公開を保証しない。試作と本番公開は別。契約・料金・地域・書出し未確認。",
           "data": "資料、画像、URL、既存デザインには社内/個人情報が含まれ得る。実際のツール送信、ホストの可視範囲・保持未検証。カードで個別外部共有注意は表示されていない。",
-          "aliases": "製品デザイン案比較 UX監査 静止画から操作試作 ユーザー動線 デザインQA"
+          "aliases": "製品デザイン案比較 UX監査 静止画から操作試作 ユーザー動線 デザインQA スクリーンショットから試作 サイトからコード デザインレビュー共有"
         },
         "en": {
           "description": "Compare design directions from briefs, URLs, images and existing designs; research user journeys and friction, conduct UX audits and design QA. The card describes interactive prototypes from screenshots or websites, code generation and review sharing, combining available browser, Figma, Canva, image generation and hosting tools.",
           "conditions": "Same ID version 0.1.57. External tools have their own access and quotas; listing them does not guarantee connection, editing or publishing for all accounts. Prototyping differs from production release. Contracts, fees, regions and export conditions are unverified.",
           "data": "Briefs, images, URLs and existing designs may include internal or personal data. Actual transfers to tools, hosting visibility and retention are unverified. The card did not display an individual external-sharing notice.",
-          "aliases": "compare product design concepts UX audit interactive screenshot prototype user journey design QA"
+          "aliases": "compare product design concepts UX audit interactive screenshot prototype user journey design QA prototype from screenshot code from website share design review"
         },
         "eo": {
           "description": "Komparu dezajnajn direktojn el resumoj, URL-oj, bildoj kaj ekzistantaj dezajnoj; esploru uzantovojojn kaj obstaklojn, faru UX-kontrolon kaj dezajnan kvalitkontrolon. La karto priskribas interagajn prototipojn el ekranbildoj aŭ retejoj, kodgeneradon kaj revizian kundividon, kombinante haveblajn retumilon, Figma, Canva, bildgeneradon kaj gastigon.",
           "conditions": "Sama ID versio 0.1.57. Eksteraj iloj havas proprajn alirrajtojn kaj kvotojn; ilia listigo ne garantias konekton, redaktadon aŭ publikigon por ĉiuj kontoj. Prototipado diferencas de produkta publikigo. Kontraktoj, kotizoj, regionoj kaj eksportkondiĉoj nekontrolitaj.",
           "data": "Resumoj, bildoj, URL-oj kaj dezajnoj povas enhavi internajn aŭ personajn datumojn. Realaj transdonoj al iloj, gastiga videbleco kaj konservado nekontrolitaj. La karto ne montris individuan eksteran kundividan sciigon.",
-          "aliases": "kompari produktdezajnojn UX-kontrolo interaga ekranbilda prototipo uzantovojo dezajna kvalitkontrolo"
+          "aliases": "kompari produktdezajnojn UX-kontrolo interaga ekranbilda prototipo uzantovojo dezajna kvalitkontrolo prototipo el ekranbildo kodo el retejo kundividi dezajnrevizion"
         },
         "fr": {
           "description": "Compare des orientations de design à partir de briefs, URL, images et designs existants ; étudie parcours et frictions, audits UX et QA design. La fiche décrit prototypes interactifs à partir de captures ou sites, génération de code et partage pour revue, avec navigateur, Figma, Canva, génération d'images et hébergement disponibles.",
           "conditions": "Même ID version 0.1.57. Outils externes soumis à leurs droits et quotas ; leur présence ne garantit pas connexion, édition ou publication pour tous les comptes. Prototype distinct de mise en production. Contrats, tarifs, régions et export non vérifiés.",
           "data": "Briefs, images, URL et designs peuvent inclure des données internes ou personnelles. Transfert réel vers les outils, visibilité hébergement et conservation non vérifiés. La fiche n'affichait pas d'avis individuel de partage externe.",
-          "aliases": "comparer concepts produit audit UX prototype interactif capture parcours utilisateur QA design"
+          "aliases": "comparer concepts produit audit UX prototype interactif capture parcours utilisateur QA design prototype depuis capture code depuis site partage revue design"
         },
         "es": {
           "description": "Compara direcciones de diseño desde briefs, URL, imágenes y diseños existentes; investiga recorridos y fricciones, auditoría UX y QA de diseño. La ficha describe prototipos interactivos de capturas o webs, generación de código y revisión compartida, combinando navegador, Figma, Canva, generación de imágenes y alojamiento disponibles.",
           "conditions": "Mismo ID versión 0.1.57. Herramientas externas tienen accesos y cuotas propios; listarlas no garantiza conexión, edición o publicación en todas las cuentas. Prototipo distinto de producción. Contratos, tarifas, regiones y exportación sin verificar.",
           "data": "Briefs, imágenes, URL y diseños pueden contener datos internos o personales. Transferencia real, visibilidad de alojamiento y conservación sin verificar. La ficha no mostraba aviso individual de intercambio externo.",
-          "aliases": "comparar conceptos diseño producto auditoría UX prototipo interactivo captura recorrido usuario QA diseño"
+          "aliases": "comparar conceptos diseño producto auditoría UX prototipo interactivo captura recorrido usuario QA diseño prototipo desde captura código desde sitio compartir revisión diseño"
         },
         "de": {
           "description": "Vergleicht Designrichtungen aus Briefings, URLs, Bildern und vorhandenen Designs; untersucht Nutzerpfade, Reibung, UX-Audits und Design-QA. Die Karte nennt interaktive Prototypen aus Screenshots oder Sites, Code-Erzeugung und Review-Freigabe mittels verfügbarer Browser-, Figma-, Canva-, Bildgenerierungs- und Hosting-Tools.",
           "conditions": "Gleiche ID Version 0.1.57. Externe Tools haben eigene Zugriffsrechte und Kontingente; Auflistung garantiert keine Verbindung, Bearbeitung oder Veröffentlichung für alle Konten. Prototyping unterscheidet sich von Produktivfreigabe. Verträge, Gebühren, Regionen und Exportbedingungen ungeprüft.",
           "data": "Briefings, Bilder, URLs und Entwürfe können interne oder personenbezogene Daten enthalten. Tatsächliche Toolübertragung, Host-Sichtbarkeit und Speicherung ungeprüft. Karte ohne individuellen externen Freigabehinweis.",
-          "aliases": "Produktdesign-Ideen vergleichen UX-Audit interaktiver Screenshot-Prototyp Nutzerpfad Design-QA"
+          "aliases": "Produktdesign-Ideen vergleichen UX-Audit interaktiver Screenshot-Prototyp Nutzerpfad Design-QA Prototyp aus Screenshot Code aus Website Designreview teilen"
         },
         "pt": {
           "description": "Compara direções de design a partir de briefs, URLs, imagens e designs existentes; investiga percursos e obstáculos, auditorias UX e QA de design. A ficha descreve protótipos interativos a partir de capturas ou sites, geração de código e revisão partilhada usando navegador, Figma, Canva, geração de imagens e alojamento disponíveis.",
           "conditions": "Mesmo ID versão 0.1.57. Ferramentas externas têm direitos e quotas próprios; listar não garante ligação, edição ou publicação para todas as contas. Protótipo distinto de produção. Contratos, taxas, regiões e exportação não verificados.",
           "data": "Briefs, imagens, URLs e designs podem conter dados internos ou pessoais. Transferências reais, visibilidade de alojamento e retenção não verificadas. A ficha não mostrava aviso individual de partilha externa.",
-          "aliases": "comparar conceitos design produto auditoria UX protótipo interativo captura percurso utilizador QA design"
+          "aliases": "comparar conceitos design produto auditoria UX protótipo interativo captura percurso utilizador QA design protótipo a partir de captura código a partir de site partilhar revisão de design"
         },
         "zh": {
           "description": "从需求简报、URL、图片和已有设计比较设计方向，研究用户路径和障碍，进行 UX 审计和设计 QA。卡片介绍从截图或网站制作交互式评审原型、生成代码和共享，组合可使用的浏览器、Figma、Canva、图像生成和托管工具。",
           "conditions": "同一 ID 0.1.57 版。外部工具有各自访问权限和配额，列出不保证所有账户可连接、编辑或发布。原型与生产发布不同。合同、费用、地区和导出未核实。",
           "data": "简报、图像、URL和已有设计可能含内部或个人数据。实际传输、托管可见范围和保留未核实。卡片未显示单独外部共享提示。",
-          "aliases": "产品设计方向比较 UX审计 截图交互原型 用户路径 设计QA"
+          "aliases": "产品设计方向比较 UX审计 截图交互原型 用户路径 设计QA 截图制作原型 网站转代码 分享设计评审"
         },
         "ko": {
           "description": "기획서·URL·이미지·기존 디자인을 바탕으로 방향을 비교하고 사용자 동선·불편을 조사하며 UX 감사·디자인 QA를 지원한다. 스크린샷·사이트에서 인터랙티브 검토 프로토타입, 코드화·공유를 안내하고 사용 가능한 브라우저·Figma·Canva·이미지 생성·호스팅을 조합한다.",
           "conditions": "동일 ID 0.1.57 버전. 외부 도구는 각각 접근 권한·한도가 있으며 목록 표시가 모든 계정 연결·편집·공개를 보장하지 않는다. 프로토타입과 실제 공개는 별개다. 계약·요금·지역·내보내기 미확인.",
           "data": "기획서·이미지·URL·기존 디자인에 내부 또는 개인 정보가 포함될 수 있다. 실제 도구 전송·호스트 공개 범위·보존 미확인. 카드에 개별 외부 공유 안내는 표시되지 않았다.",
-          "aliases": "제품 디자인 방향 비교 UX 감사 스크린샷 인터랙티브 프로토타입 사용자 동선 디자인 QA"
+          "aliases": "제품 디자인 방향 비교 UX 감사 스크린샷 인터랙티브 프로토타입 사용자 동선 디자인 QA 스크린샷으로 프로토타입 사이트를 코드로 디자인 검토 공유"
         }
       },
       "live_tested": false
@@ -5343,55 +5343,55 @@ globalThis.atlasResearchV1 = {
           "description": "Railwayのアプリとスキルでアプリ制作・デプロイ、稼働状況、プロジェクト管理、問題調査を案内。公開HTMLデプロイ、デプロイログ要約、初期値付き機能フラグ作成を例示。",
           "conditions": "提供元のホスト型MCPは認証が必要。ログ閲覧と本番公開・新規リソース作成・環境変更は別、Railway Agentへの複数段階委任と個別ツール呼出しを区別。契約、利用量、プロジェクト権限に依存。ホスティング費用と掲載固有料金・地域は未確認。",
           "data": "ログ、設定、環境情報を扱い得る。公開URLは外部アクセスの可能性があり、閲覧操作は公開を意味しない。秘密情報の露出・保持未検証。",
-          "aliases": "Railwayデプロイ確認 デプロイログ要約 アプリ稼働状況 プロジェクト管理 障害調査"
+          "aliases": "Railwayデプロイ確認 デプロイログ要約 アプリ稼働状況 プロジェクト管理 障害調査 HTMLをデプロイする 機能フラグ作成"
         },
         "en": {
           "description": "The card describes building and deploying applications with Railway apps and skills, checking status, managing projects and investigating issues. Examples include deploying public HTML, summarizing deployment logs and creating feature flags with initial values.",
           "conditions": "Provider-hosted MCP requires authentication. Reading logs differs from production publishing, creating resources and changing environments; multi-step Railway Agent delegation differs from individual tool calls. Depends on contract, consumption and project permissions. Hosting costs, listing-specific pricing and regions are unverified.",
           "data": "May handle logs, configuration and environment information. Public URLs may allow external access; viewing does not imply publishing. Secret exposure and retention are unverified.",
-          "aliases": "Railway deployment check summarize deployment logs app status project management troubleshoot deployment"
+          "aliases": "Railway deployment check summarize deployment logs app status project management troubleshoot deployment deploy HTML create feature flags"
         },
         "eo": {
           "description": "La karto priskribas konstruadon kaj deplojadon de aplikaĵoj per Railway-aplikaĵoj kaj kapabloj, statokontrolon, projektadministradon kaj problemesploradon. Ekzemploj: deploji publikan HTML, resumi deplojregistrojn kaj krei funkcioflagojn kun komencaj valoroj.",
           "conditions": "MCP gastigata de la provizanto postulas aŭtentikigon. Legi registrojn diferencas de produkta publikigo, rimedkreado kaj medioŝanĝoj; plurpaŝa Railway Agent-delego diferencas de unuopaj ilvokoj. Dependas de kontrakto, konsumado kaj projektpermesoj. Gastigkostoj, listigaj prezoj kaj regionoj nekontrolitaj.",
           "data": "Povas trakti registrojn, agordojn kaj medioinformojn. Publikaj URL-oj povas permesi eksteran aliron; rigardado ne signifas publikigon. Sekreta malkovro kaj konservado nekontrolitaj.",
-          "aliases": "kontroli Railway-deplojon resumi deplojregistrojn aplikaĵostato projektadministrado problemserĉado"
+          "aliases": "kontroli Railway-deplojon resumi deplojregistrojn aplikaĵostato projektadministrado problemserĉado deploji HTML krei funkcioflagojn"
         },
         "fr": {
           "description": "La fiche décrit création et déploiement d'applications avec Railway, vérification d'état, gestion de projets et dépannage. Exemples : déployer du HTML public, résumer les journaux de déploiement et créer des feature flags avec valeurs initiales.",
           "conditions": "Le MCP hébergé exige authentification. Lire les journaux diffère de publier en production, créer des ressources et modifier l'environnement ; délégation multiétapes à Railway Agent distincte des appels individuels. Dépend du contrat, usage et droits projet. Coûts d'hébergement, tarifs spécifiques et régions non vérifiés.",
           "data": "Peut traiter journaux, configuration et informations d'environnement. Les URL publiques peuvent permettre un accès externe ; consulter ne signifie pas publier. Exposition des secrets et conservation non vérifiées.",
-          "aliases": "vérifier déploiement Railway résumer journaux état application gestion projet dépannage déploiement"
+          "aliases": "vérifier déploiement Railway résumer journaux état application gestion projet dépannage déploiement déployer HTML créer feature flags"
         },
         "es": {
           "description": "La ficha describe crear y desplegar aplicaciones con Railway, consultar estado, gestionar proyectos e investigar problemas. Ejemplos: desplegar HTML público, resumir registros de despliegue y crear flags con valores iniciales.",
           "conditions": "El MCP alojado del proveedor requiere autenticación. Leer registros difiere de publicar en producción, crear recursos y cambiar entornos; delegar varios pasos a Railway Agent difiere de llamadas individuales. Depende de contrato, consumo y permisos de proyecto. Costes de alojamiento, tarifas específicas y regiones sin verificar.",
           "data": "Puede tratar registros, configuración y entorno. URL públicas pueden permitir acceso externo; consultar no implica publicar. Exposición de secretos y conservación sin verificar.",
-          "aliases": "comprobar despliegue Railway resumir registros estado aplicación gestión proyecto investigar despliegue"
+          "aliases": "comprobar despliegue Railway resumir registros estado aplicación gestión proyecto investigar despliegue desplegar HTML crear flags"
         },
         "de": {
           "description": "Die Karte beschreibt Erstellen und Deployen von Apps mit Railway, Statusprüfung, Projektverwaltung und Fehleranalyse. Beispiele: öffentliches HTML deployen, Deployment-Logs zusammenfassen und Feature Flags mit Startwerten erstellen.",
           "conditions": "Anbieter-gehostetes MCP erfordert Authentifizierung. Logs lesen unterscheidet sich von Produktionsveröffentlichung, Ressourcenerstellung und Umgebungsänderungen; mehrstufige Railway-Agent-Delegation unterscheidet sich von einzelnen Toolaufrufen. Abhängig von Vertrag, Verbrauch und Projektrechten. Hostingkosten, spezifische Preise und Regionen ungeprüft.",
           "data": "Kann Logs, Konfiguration und Umgebungsdaten verarbeiten. Öffentliche URLs können externen Zugriff ermöglichen; Ansicht impliziert keine Veröffentlichung. Geheimnisoffenlegung und Speicherung ungeprüft.",
-          "aliases": "Railway-Deployment prüfen Deployment-Logs zusammenfassen App-Status Projektverwaltung Deployment-Fehlersuche"
+          "aliases": "Railway-Deployment prüfen Deployment-Logs zusammenfassen App-Status Projektverwaltung Deployment-Fehlersuche HTML deployen Feature Flags erstellen"
         },
         "pt": {
           "description": "A ficha descreve criar e implantar aplicações com Railway, verificar estado, gerir projetos e investigar problemas. Exemplos: implantar HTML público, resumir registos de implantação e criar flags com valores iniciais.",
           "conditions": "MCP alojado do fornecedor requer autenticação. Ler registos difere de publicar em produção, criar recursos e alterar ambientes; delegação multietapas ao Railway Agent difere de chamadas individuais. Depende de contrato, consumo e permissões do projeto. Custos de alojamento, preços específicos e regiões não verificados.",
           "data": "Pode tratar registos, configuração e ambiente. URLs públicas podem permitir acesso externo; consultar não implica publicar. Exposição de segredos e retenção não verificadas.",
-          "aliases": "verificar implantação Railway resumir registos estado aplicação gestão projeto investigar implantação"
+          "aliases": "verificar implantação Railway resumir registos estado aplicação gestão projeto investigar implantação implantar HTML criar feature flags"
         },
         "zh": {
           "description": "卡片介绍使用 Railway 应用和技能创建、部署应用，检查运行状态、管理项目并排查问题。示例包含部署公开 HTML、总结部署日志、创建带初始值的功能标记。",
           "conditions": "提供商托管 MCP 需要认证。读取日志与生产发布、创建新资源及改变环境不同；多步骤委派 Railway Agent 与单次工具调用不同。取决于合同、用量及项目权限。托管成本、卡片具体费用和地区未核实。",
           "data": "可能处理日志、配置和环境信息。公开 URL 可能允许外部访问；查看不意味着发布。秘密信息暴露和保留未核实。",
-          "aliases": "Railway部署检查 部署日志总结 应用运行状态 项目管理 部署故障排查"
+          "aliases": "Railway部署检查 部署日志总结 应用运行状态 项目管理 部署故障排查 部署HTML 创建功能标记"
         },
         "ko": {
           "description": "Railway 앱·스킬로 앱 제작·배포, 가동 상태 확인, 프로젝트 관리, 문제 조사를 안내한다. 공개 HTML 배포, 배포 로그 요약, 초기값 기능 플래그 생성을 예시한다.",
           "conditions": "제공자 호스팅 MCP는 인증 필요. 로그 읽기와 운영 공개·새 리소스 생성·환경 변경은 별개며 Railway Agent의 여러 단계 위임은 개별 도구 호출과 다르다. 계약·사용량·프로젝트 권한에 따른다. 호스팅 비용·개별 요금·지역 미확인.",
           "data": "로그·설정·환경 정보를 다룰 수 있다. 공개 URL은 외부 접근 가능성이 있으며 조회가 공개를 의미하지 않는다. 비밀 정보 노출·보존 미확인.",
-          "aliases": "Railway 배포 확인 배포 로그 요약 앱 가동 상태 프로젝트 관리 배포 장애 조사"
+          "aliases": "Railway 배포 확인 배포 로그 요약 앱 가동 상태 프로젝트 관리 배포 장애 조사 HTML 배포 기능 플래그 생성"
         }
       },
       "live_tested": false
@@ -5412,55 +5412,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "Redisを使うアプリの設計・実装・コードレビュー・問題調査を支援するスキル。データ構造、接続、Redis Search、セマンティックキャッシュ、クラスタ、セキュリティ、監視、Irisのエージェント記憶を案内。",
-          "conditions": "設計支援と、別途接続したRedis MCPによる実DB読取/書込・サーバー管理は別。この固定IDで実DB接続・稼働環境変更は未確認。IrisはChatGPTの個人メモリではない。料金・枠・地域未確認。",
+          "conditions": "設計支援と、別途接続したRedis MCPによる実DB読取/書込・サーバー管理は別。この固定IDで実DB接続・稼働環境変更は未確認。IrisはChatGPTの個人メモリではない。料金・枠・地域未確認。旧カードのRead/Write表示だけで実DB接続可能とは判断しない。",
           "data": "利用者が渡すコードやスキーマと、別接続が必要なDB内容を分ける。実データの送信・保存は未検証。",
           "aliases": "Redisデータモデル Redisコードレビュー セマンティックキャッシュ設計 Redis Search設計"
         },
         "en": {
           "description": "Skills for designing, implementing, reviewing and troubleshooting Redis applications. Covers data structures, connectivity, Redis Search, semantic caching, clusters, security, observability and Iris agent memory.",
-          "conditions": "Design guidance differs from actual database reads/writes and server administration through a separately connected Redis MCP. Database access and live environment changes for this fixed ID are unverified. Iris is not ChatGPT personal memory. Fees, quotas and regions are unverified.",
+          "conditions": "Design guidance differs from actual database reads/writes and server administration through a separately connected Redis MCP. Database access and live environment changes for this fixed ID are unverified. Iris is not ChatGPT personal memory. Fees, quotas and regions are unverified. The earlier card's Read/Write labels do not establish access to a live database.",
           "data": "Distinguish user-supplied code and schemas from database contents requiring separate connection. Transfer and retention of actual data are unverified.",
           "aliases": "Redis data model Redis code review semantic cache design Redis Search design"
         },
         "eo": {
           "description": "Kapabloj por projekti, efektivigi, revizii kaj problemsolvi Redis-aplikaĵojn. Kovras datumstrukturojn, konekton, Redis Search, semantikan kaŝmemoron, aretojn, sekurecon, observeblecon kaj agentan memoron Iris.",
-          "conditions": "Dezajna gvido diferencas de reala datumbaza legado/skribado kaj servila administrado per aparte konektita Redis MCP. Datumbaza aliro kaj ŝanĝoj de funkcianta medio per ĉi tiu ID nekontrolitaj. Iris ne estas persona memoro de ChatGPT. Kotizoj, kvotoj kaj regionoj nekontrolitaj.",
+          "conditions": "Dezajna gvido diferencas de reala datumbaza legado/skribado kaj servila administrado per aparte konektita Redis MCP. Datumbaza aliro kaj ŝanĝoj de funkcianta medio per ĉi tiu ID nekontrolitaj. Iris ne estas persona memoro de ChatGPT. Kotizoj, kvotoj kaj regionoj nekontrolitaj. La etikedoj Read/Write de la pli frua karto ne pruvas aliron al funkcianta datumbazo.",
           "data": "Apartigu kodon kaj skemojn liveritajn de uzanto de datumbaza enhavo bezonanta apartan konekton. Transdono kaj konservado de realaj datumoj nekontrolitaj.",
           "aliases": "Redis-datummodelo Redis-kodrevizio semantika kaŝmemoro Redis Search-dezajno"
         },
         "fr": {
           "description": "Compétences pour concevoir, implémenter, relire et dépanner des applications Redis : structures, connexion, Redis Search, cache sémantique, clusters, sécurité, observabilité et mémoire d'agent Iris.",
-          "conditions": "Conseils de conception distincts de la lecture/écriture réelle de bases et administration de serveurs via Redis MCP connecté séparément. Accès à une base et changement d'environnement actif pour cet ID non vérifiés. Iris n'est pas la mémoire personnelle ChatGPT. Tarifs, quotas et régions non vérifiés.",
+          "conditions": "Conseils de conception distincts de la lecture/écriture réelle de bases et administration de serveurs via Redis MCP connecté séparément. Accès à une base et changement d'environnement actif pour cet ID non vérifiés. Iris n'est pas la mémoire personnelle ChatGPT. Tarifs, quotas et régions non vérifiés. Les indications Read/Write de la fiche antérieure n'établissent pas l'accès à une base active.",
           "data": "Distinguer code et schémas fournis par l'utilisateur du contenu de base nécessitant une connexion séparée. Transfert et conservation réels non vérifiés.",
           "aliases": "modèle données Redis revue code Redis cache sémantique conception Redis Search"
         },
         "es": {
           "description": "Habilidades para diseñar, implementar, revisar y solucionar aplicaciones Redis: estructuras, conexión, Redis Search, caché semántica, clústeres, seguridad, observabilidad y memoria de agentes Iris.",
-          "conditions": "La orientación de diseño difiere de lectura/escritura real de bases y administración de servidores mediante Redis MCP conectado aparte. Acceso a bases y cambios de entorno activo para este ID sin verificar. Iris no es memoria personal de ChatGPT. Tarifas, cuotas y regiones sin verificar.",
+          "conditions": "La orientación de diseño difiere de lectura/escritura real de bases y administración de servidores mediante Redis MCP conectado aparte. Acceso a bases y cambios de entorno activo para este ID sin verificar. Iris no es memoria personal de ChatGPT. Tarifas, cuotas y regiones sin verificar. Las etiquetas Read/Write de la ficha anterior no confirman acceso a una base real.",
           "data": "Distinguir código y esquemas aportados por el usuario del contenido de bases que requiere otra conexión. Transferencia y conservación reales sin verificar.",
           "aliases": "modelo datos Redis revisión código Redis caché semántica diseño Redis Search"
         },
         "de": {
           "description": "Skills zum Entwerfen, Implementieren, Prüfen und Beheben von Problemen in Redis-Apps. Behandelt Datenstrukturen, Verbindungen, Redis Search, semantischen Cache, Cluster, Sicherheit, Observability und Iris-Agentengedächtnis.",
-          "conditions": "Entwurfsberatung unterscheidet sich von tatsächlichem Datenbanklesen/-schreiben und Serververwaltung über separat verbundenes Redis MCP. Datenbankzugriff und Änderungen laufender Umgebungen für diese ID ungeprüft. Iris ist nicht das persönliche ChatGPT-Memory. Gebühren, Kontingente und Regionen ungeprüft.",
+          "conditions": "Entwurfsberatung unterscheidet sich von tatsächlichem Datenbanklesen/-schreiben und Serververwaltung über separat verbundenes Redis MCP. Datenbankzugriff und Änderungen laufender Umgebungen für diese ID ungeprüft. Iris ist nicht das persönliche ChatGPT-Memory. Gebühren, Kontingente und Regionen ungeprüft. Die Read/Write-Kennzeichnung der früheren Karte belegt keinen Zugriff auf eine laufende Datenbank.",
           "data": "Nutzercode und Schemata von Datenbankinhalten unterscheiden, die eigene Verbindung erfordern. Übertragung und Speicherung realer Daten ungeprüft.",
           "aliases": "Redis-Datenmodell Redis-Codeprüfung semantischer Cache Redis-Search-Entwurf"
         },
         "pt": {
           "description": "Competências para conceber, implementar, rever e resolver problemas de aplicações Redis: estruturas, ligação, Redis Search, cache semântica, clusters, segurança, observabilidade e memória de agentes Iris.",
-          "conditions": "Orientação de design difere de leitura/escrita real de bases e administração de servidores por Redis MCP ligado separadamente. Acesso a bases e alterações ambientais reais para este ID não verificados. Iris não é memória pessoal ChatGPT. Taxas, quotas e regiões não verificadas.",
+          "conditions": "Orientação de design difere de leitura/escrita real de bases e administração de servidores por Redis MCP ligado separadamente. Acesso a bases e alterações ambientais reais para este ID não verificados. Iris não é memória pessoal ChatGPT. Taxas, quotas e regiões não verificadas. As indicações Read/Write da ficha anterior não comprovam acesso a uma base real.",
           "data": "Distinguir código e esquemas fornecidos pelo utilizador do conteúdo de bases que exigem outra ligação. Transferência e retenção reais não verificadas.",
           "aliases": "modelo dados Redis revisão código Redis cache semântica design Redis Search"
         },
         "zh": {
           "description": "面向 Redis 应用设计、实现、代码审查及问题排查的技能。涵盖数据结构、连接、Redis Search、语义缓存、集群、安全、可观测性和 Iris 代理记忆。",
-          "conditions": "设计指导不同于另行连接 Redis MCP 后的数据库实际读写和服务器管理。该固定 ID 的数据库连接及运行环境变更未核实。Iris 不是 ChatGPT 个人记忆。费用、配额及地区未核实。",
+          "conditions": "设计指导不同于另行连接 Redis MCP 后的数据库实际读写和服务器管理。该固定 ID 的数据库连接及运行环境变更未核实。Iris 不是 ChatGPT 个人记忆。费用、配额及地区未核实。较早卡片的 Read/Write 标记不证明可访问真实数据库。",
           "data": "用户提供的代码和模式不同于需要单独连接的数据库内容。真实数据传输和保留未核实。",
           "aliases": "Redis数据模型 Redis代码审查 语义缓存设计 Redis Search设计"
         },
         "ko": {
           "description": "Redis 앱 설계·구현·코드 검토·문제 조사를 지원하는 스킬이다. 데이터 구조·연결·Redis Search·시맨틱 캐시·클러스터·보안·관측·Iris 에이전트 메모리를 안내한다.",
-          "conditions": "설계 지원과 별도 Redis MCP 연결의 실제 DB 읽기/쓰기 및 서버 관리는 다르다. 이 고정 ID의 실제 DB 연결·가동 환경 변경 미확인. Iris는 ChatGPT 개인 메모리가 아니다. 요금·한도·지역 미확인.",
+          "conditions": "설계 지원과 별도 Redis MCP 연결의 실제 DB 읽기/쓰기 및 서버 관리는 다르다. 이 고정 ID의 실제 DB 연결·가동 환경 변경 미확인. Iris는 ChatGPT 개인 메모리가 아니다. 요금·한도·지역 미확인. 이전 카드의 Read/Write 표기만으로 실제 DB 접근이 가능하다고 판단하지 않는다.",
           "data": "사용자가 준 코드·스키마와 별도 연결이 필요한 DB 내용을 구별한다. 실제 데이터 전송·보존 미확인.",
           "aliases": "Redis 데이터 모델 Redis 코드 검토 시맨틱 캐시 설계 Redis Search 설계"
         }
@@ -5519,7 +5519,7 @@ globalThis.atlasResearchV1 = {
           "aliases": "Render-Deploymentfehler untersuchen Dienststatus Blueprint prüfen Heroku-Migration"
         },
         "pt": {
-          "description": "Cria e implanta aplicações e agentes no Render, inspeciona configuração Blueprint, investiga falhas e métricas de estado, cria Workflows e migra de Heroku. Competências incluem domínios, variáveis ambiente, Postgres, cron e escalonamento.",
+          "description": "Cria e implanta aplicações e agentes no Render, inspeciona configuração Blueprint, investiga falhas e métricas de estado, cria Workflows e migra de Heroku. Os rótulos de competências também incluem domínios, variáveis de ambiente, Postgres, cron e escalonamento.",
           "conditions": "Requer espaço selecionado e permissões autorizadas. MCP geral também descreve alterar variáveis e iniciar implantações, mas nem todas ações para este ID estão verificadas. Orientação, validação e consulta diferem de implantação ou publicação externa. Taxas, infraestrutura, regiões e quotas não verificadas.",
           "data": "Pode tratar registos, configuração, métricas e variáveis de ambiente. Esforços do fornecedor para minimizar exposição não garantem ausência de exposição. Transferência e retenção não verificadas.",
           "aliases": "investigar falha implantação Render verificar serviço validar Blueprint migração Heroku"
@@ -5557,55 +5557,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "自然文からReplit Agentで動くWebアプリやサイトを作り、必要に応じUI・サーバー・DB・認証を組み立てる。会話で改善・拡張・仕組み確認を行い、試作、実験、社内ツールを用途に挙げる。",
-          "conditions": "Replitアカウント接続が必要。提供元はChatGPT/Replit全プラン種類対応と説明するが利用条件・クレジット・公開費用は別。カードのすぐ使えるホストと一般ガイドのプレビュー/ライブ公開の差を留意。生成・試用リンク・公開・アクセス制限を分け、地域や個別条件未確認。",
+          "conditions": "Replitアカウント接続が必要。提供元はChatGPT/Replit全プラン種類対応と説明するが利用条件・クレジット・公開費用は別。カードのすぐ使えるホストと一般ガイドのプレビュー/ライブ公開の差を留意。生成・試用リンク・公開・アクセス制限を分け、地域や個別条件未確認。デプロイ準備状況の確認も例示されるが、実際の公開や本番準備の完了とは別。",
           "data": "要件・生成コード・アプリデータ・認証設定を扱い得る。共有リンクの閲覧範囲、編集権限、保存・転送は未検証。",
           "aliases": "自然文Webアプリ制作 Replitアプリ試作 社内ツール作成 アプリ改善"
         },
         "en": {
           "description": "Build working web apps or websites from natural language with Replit Agent, including UI, server, database or authentication as needed. Refine, extend and inspect how they work in chat; examples include prototypes, experiments and internal tools.",
-          "conditions": "Replit account connection required. Provider describes support for all ChatGPT/Replit plan types, but terms, credits and publishing charges differ. The card's immediate hosting and general guide's separate preview/live publishing should be distinguished. Generation, trial links, publishing and access restrictions differ; regions and specific conditions are unverified.",
+          "conditions": "Replit account connection required. Provider describes support for all ChatGPT/Replit plan types, but terms, credits and publishing charges differ. The card's immediate hosting and general guide's separate preview/live publishing should be distinguished. Generation, trial links, publishing and access restrictions differ; regions and specific conditions are unverified. The card also lists checking deploy readiness, which differs from actual publication or verified production readiness.",
           "data": "May handle requirements, generated code, app data and authentication settings. Shared-link audience, editing permissions, storage and transfer are unverified.",
           "aliases": "natural language web app build Replit app prototype internal tool creation app improvement"
         },
         "eo": {
           "description": "Konstruu funkciantajn retaplikaĵojn aŭ retejojn el natura lingvo per Replit Agent, inkluzive UI, servilon, datumbazon aŭ aŭtentikigon laŭbezono. Rafinu, etendu kaj inspektu funkciadon per babilejo; ekzemploj estas prototipoj, eksperimentoj kaj internaj iloj.",
-          "conditions": "Necesas konekti Replit-konton. Provizanto priskribas ĉiujn plantipojn de ChatGPT/Replit, sed kondiĉoj, kreditoj kaj publikigkostoj malsamas. Apartigu tujan gastigon de la karto disde antaŭrigardo kaj viva publikigo en ĝenerala gvido. Generado, provligiloj, publikigo kaj alirlimigoj malsamas; regionoj kaj specifaj kondiĉoj nekontrolitaj.",
+          "conditions": "Necesas konekti Replit-konton. Provizanto priskribas ĉiujn plantipojn de ChatGPT/Replit, sed kondiĉoj, kreditoj kaj publikigkostoj malsamas. Apartigu tujan gastigon de la karto disde antaŭrigardo kaj viva publikigo en ĝenerala gvido. Generado, provligiloj, publikigo kaj alirlimigoj malsamas; regionoj kaj specifaj kondiĉoj nekontrolitaj. La karto ankaŭ listigas kontrolon de deplojpreteco, aparta de efektiva publikigo aŭ kontrolita produktadpreteco.",
           "data": "Povas trakti postulojn, generitan kodon, aplikaĵajn datumojn kaj aŭtentikigajn agordojn. Kundividligila publiko, redaktoraj permesoj, konservado kaj transdono nekontrolitaj.",
           "aliases": "retaplikaĵo el natura lingvo Replit-prototipo krei internan ilon plibonigi aplikaĵon"
         },
         "fr": {
           "description": "Crée des applications web ou sites fonctionnels en langage naturel avec Replit Agent, incluant interface, serveur, base et authentification si nécessaire. Affine, étend et inspecte leur fonctionnement dans le chat ; exemples : prototypes, expériences et outils internes.",
-          "conditions": "Connexion d'un compte Replit requise. Le fournisseur décrit tous les types de forfaits ChatGPT/Replit, mais conditions, crédits et frais de publication diffèrent. Distinguer hébergement immédiat de la fiche et étapes aperçu/publication réelle du guide général. Génération, lien d'essai, publication et restrictions d'accès sont distincts ; régions et conditions non vérifiées.",
+          "conditions": "Connexion d'un compte Replit requise. Le fournisseur décrit tous les types de forfaits ChatGPT/Replit, mais conditions, crédits et frais de publication diffèrent. Distinguer hébergement immédiat de la fiche et étapes aperçu/publication réelle du guide général. Génération, lien d'essai, publication et restrictions d'accès sont distincts ; régions et conditions non vérifiées. La fiche indique aussi vérifier la préparation au déploiement, ce qui diffère d'une publication effective ou d'une préparation à la production vérifiée.",
           "data": "Peut traiter exigences, code généré, données d'application et réglages d'authentification. Audience du lien partagé, droits d'édition, stockage et transfert non vérifiés.",
           "aliases": "créer application web langage naturel prototype Replit outil interne améliorer application"
         },
         "es": {
           "description": "Crea aplicaciones web o sitios funcionales desde lenguaje natural con Replit Agent, incluyendo interfaz, servidor, base y autenticación si hace falta. Refina, amplía e inspecciona su funcionamiento en chat; ejemplos: prototipos, experimentos y herramientas internas.",
-          "conditions": "Requiere conectar cuenta Replit. El proveedor describe todos los tipos de planes ChatGPT/Replit, pero condiciones, créditos y costes de publicación difieren. Distinguir alojamiento inmediato de la ficha y vista previa/publicación real del guía general. Generación, enlaces de prueba, publicación y restricciones distintos; regiones y condiciones sin verificar.",
+          "conditions": "Requiere conectar cuenta Replit. El proveedor describe todos los tipos de planes ChatGPT/Replit, pero condiciones, créditos y costes de publicación difieren. Distinguir alojamiento inmediato de la ficha y vista previa/publicación real del guía general. Generación, enlaces de prueba, publicación y restricciones distintos; regiones y condiciones sin verificar. La ficha también indica comprobar la preparación para desplegar, distinta de publicación efectiva o preparación para producción verificada.",
           "data": "Puede tratar requisitos, código generado, datos de aplicación y ajustes de autenticación. Audiencia del enlace, permisos de edición, almacenamiento y transferencia sin verificar.",
           "aliases": "crear app web lenguaje natural prototipo Replit herramienta interna mejorar aplicación"
         },
         "de": {
           "description": "Erstellt funktionsfähige Web-Apps oder Websites aus natürlicher Sprache mit Replit Agent, bei Bedarf mit UI, Server, Datenbank oder Authentifizierung. Im Chat verfeinern, erweitern und Funktionsweise prüfen; Beispiele sind Prototypen, Experimente und interne Tools.",
-          "conditions": "Replit-Kontoverbindung nötig. Anbieter beschreibt alle ChatGPT-/Replit-Tariftypen, doch Bedingungen, Credits und Veröffentlichungskosten unterscheiden sich. Sofortiges Hosting der Karte von Vorschau/Live-Veröffentlichung im allgemeinen Leitfaden unterscheiden. Generierung, Testlinks, Veröffentlichung und Zugriffsbeschränkung getrennt; Regionen und Bedingungen ungeprüft.",
+          "conditions": "Replit-Kontoverbindung nötig. Anbieter beschreibt alle ChatGPT-/Replit-Tariftypen, doch Bedingungen, Credits und Veröffentlichungskosten unterscheiden sich. Sofortiges Hosting der Karte von Vorschau/Live-Veröffentlichung im allgemeinen Leitfaden unterscheiden. Generierung, Testlinks, Veröffentlichung und Zugriffsbeschränkung getrennt; Regionen und Bedingungen ungeprüft. Die Karte nennt auch Prüfung der Deployment-Bereitschaft, getrennt von tatsächlicher Veröffentlichung oder verifizierter Produktionsreife.",
           "data": "Kann Anforderungen, generierten Code, App-Daten und Authentifizierungseinstellungen verarbeiten. Link-Zielgruppe, Bearbeitungsrechte, Speicherung und Übertragung ungeprüft.",
           "aliases": "Web-App natürliche Sprache erstellen Replit-Prototyp internes Tool erstellen App verbessern"
         },
         "pt": {
           "description": "Cria aplicações web ou sites funcionais em linguagem natural com Replit Agent, incluindo interface, servidor, base e autenticação se necessário. Refina, amplia e inspeciona no chat; exemplos: protótipos, experiências e ferramentas internas.",
-          "conditions": "Requer ligar conta Replit. Fornecedor descreve todos os tipos de planos ChatGPT/Replit, mas condições, créditos e custos de publicação diferem. Distinguir alojamento imediato da ficha de pré-visualização/publicação real do guia geral. Geração, links de teste, publicação e restrições distintos; regiões e condições não verificados.",
+          "conditions": "Requer ligar conta Replit. Fornecedor descreve todos os tipos de planos ChatGPT/Replit, mas condições, créditos e custos de publicação diferem. Distinguir alojamento imediato da ficha de pré-visualização/publicação real do guia geral. Geração, links de teste, publicação e restrições distintos; regiões e condições não verificados. A ficha também indica verificar a preparação para implantação, distinta de publicação efetiva ou prontidão comprovada para produção.",
           "data": "Pode tratar requisitos, código gerado, dados da app e definições de autenticação. Público da ligação, direitos de edição, armazenamento e transferência não verificados.",
           "aliases": "criar aplicação web linguagem natural protótipo Replit ferramenta interna melhorar aplicação"
         },
         "zh": {
           "description": "通过 Replit Agent 从自然语言创建可运行的 Web 应用或网站，按需搭建界面、服务器、数据库及认证。在聊天中改进、扩展并查看工作方式；用途包括原型、实验和内部工具。",
-          "conditions": "需连接 Replit 账户。提供商称支持所有 ChatGPT/Replit 套餐类型，但条件、积分和发布费用不同。卡片的即时托管与一般指南的预览/正式发布应区分。生成、试用链接、发布及访问限制不同；地区和具体条件未核实。",
+          "conditions": "需连接 Replit 账户。提供商称支持所有 ChatGPT/Replit 套餐类型，但条件、积分和发布费用不同。卡片的即时托管与一般指南的预览/正式发布应区分。生成、试用链接、发布及访问限制不同；地区和具体条件未核实。页面还列出检查部署准备状态，与实际发布或已核实的生产就绪不同。",
           "data": "可能处理需求、生成代码、应用数据及认证配置。共享链接可见范围、编辑权限、存储及传输未核实。",
           "aliases": "自然语言创建Web应用 Replit应用原型 创建内部工具 改进应用"
         },
         "ko": {
           "description": "자연어로 Replit Agent에서 동작하는 웹 앱·사이트를 만들고 필요에 따라 UI·서버·DB·인증을 구성한다. 채팅으로 개선·확장·동작 확인을 하며 프로토타입·실험·사내 도구를 예시한다.",
-          "conditions": "Replit 계정 연결 필요. 제공자는 ChatGPT/Replit 모든 요금제 유형을 지원한다고 하나 이용 조건·크레딧·공개 비용은 다르다. 카드의 즉시 호스팅과 일반 안내의 미리보기/라이브 공개를 구별한다. 생성·시험 링크·공개·접근 제한은 별개며 지역·개별 조건 미확인.",
+          "conditions": "Replit 계정 연결 필요. 제공자는 ChatGPT/Replit 모든 요금제 유형을 지원한다고 하나 이용 조건·크레딧·공개 비용은 다르다. 카드의 즉시 호스팅과 일반 안내의 미리보기/라이브 공개를 구별한다. 생성·시험 링크·공개·접근 제한은 별개며 지역·개별 조건 미확인. 카드는 배포 준비 상태 확인도 예시하지만 실제 공개나 운영 준비 완료 검증과 다르다.",
           "data": "요구사항·생성 코드·앱 데이터·인증 설정을 다룰 수 있다. 공유 링크 열람 범위·편집 권한·저장·전송 미확인.",
           "aliases": "자연어 웹 앱 제작 Replit 앱 프로토타입 사내 도구 생성 앱 개선"
         }
@@ -5629,55 +5629,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "営業先企業・見込み客の調査と情報補完、顧客活動、連絡シーケンス管理を案内。商談、連絡先、メール、会議、メモ、文書、Slackから商談準備や次の行動を整理する。",
-          "conditions": "提供元MCPはOAuthとRox権限に従い見込み客追加などを説明するが公開アルファで機能限定。別のChatGPT Sales発表の確認後シーケンス開始は、このIDの直接送信やCRM書戻し・継続監視を保証しない。料金・地域・枠未確認。",
+          "conditions": "提供元MCPはOAuthとRox権限に従い見込み客追加などを説明するが公開アルファで機能限定。別のChatGPT Sales発表の確認後シーケンス開始は、このIDの直接送信やCRM書戻し・継続監視を保証しない。料金・地域・枠未確認。提供元の案内はRoxワークスペースへの接続またはアクセス権の確認を前提にする。",
           "data": "既存の連携サービスの連絡先・商談履歴等を参照し得る。閲覧、補完、リスト追加、送信は別。共有先・保持・情報管理設定は未検証。",
           "aliases": "営業先企業調査 見込み客情報補完 商談準備 営業シーケンス管理 次の行動"
         },
         "en": {
           "description": "Research and enrich sales accounts and prospects, review customer activity and manage outreach sequences. Organize meeting preparation and next steps from deals, contacts, email, meetings, notes, documents and Slack.",
-          "conditions": "Provider MCP uses OAuth and Rox permissions and describes adding prospects, but public alpha has limited functions. A separate ChatGPT Sales announcement describes starting sequences after confirmation; it does not establish direct sending, CRM writeback or continuous monitoring for this ID. Fees, regions and quotas are unverified.",
+          "conditions": "Provider MCP uses OAuth and Rox permissions and describes adding prospects, but public alpha has limited functions. A separate ChatGPT Sales announcement describes starting sequences after confirmation; it does not establish direct sending, CRM writeback or continuous monitoring for this ID. Fees, regions and quotas are unverified. Provider guidance assumes connecting a Rox workspace or obtaining access permission.",
           "data": "May reference contacts and deal history from connected services. Viewing, enriching, adding to lists and sending are distinct. Sharing destinations, retention and information controls are unverified.",
           "aliases": "sales account research enrich prospect information meeting preparation outreach sequence management next action"
         },
         "eo": {
           "description": "Esploru kaj kompletigu vendajn kontojn kaj eblajn klientojn, rigardu klientagadon kaj administru kontaktosinsekvojn. Ordigu kunvenpreparon kaj sekvajn paŝojn el negocoj, kontaktoj, retpoŝtoj, kunvenoj, notoj, dokumentoj kaj Slack.",
-          "conditions": "MCP de provizanto uzas OAuth kaj Rox-permesojn kaj priskribas aldoni perspektivojn, sed publika alfao havas limigitajn funkciojn. Aparta ChatGPT Sales-anonco priskribas komenci sinsekvojn post konfirmo; ĝi ne pruvas rektan sendadon, CRM-reskribon aŭ daŭran monitoradon por ĉi tiu ID. Kotizoj, regionoj kaj kvotoj nekontrolitaj.",
+          "conditions": "MCP de provizanto uzas OAuth kaj Rox-permesojn kaj priskribas aldoni perspektivojn, sed publika alfao havas limigitajn funkciojn. Aparta ChatGPT Sales-anonco priskribas komenci sinsekvojn post konfirmo; ĝi ne pruvas rektan sendadon, CRM-reskribon aŭ daŭran monitoradon por ĉi tiu ID. Kotizoj, regionoj kaj kvotoj nekontrolitaj. La gvido de la provizanto antaŭsupozas konekti Rox-laborspacon aŭ akiri alirpermeson.",
           "data": "Povas referenci kontaktojn kaj negocohistorion de konektitaj servoj. Rigardi, kompletigi, aldoni al listoj kaj sendi malsamas. Kundividaj celoj, konservado kaj informkontroloj nekontrolitaj.",
           "aliases": "venda konto-esploro kompletigi perspektivinformojn kunvenpreparo kontaktosinsekvoj sekva ago"
         },
         "fr": {
           "description": "Recherche et enrichit comptes et prospects, consulte l'activité client et gère les séquences de prospection. Prépare les rendez-vous et prochaines actions à partir des affaires, contacts, e-mails, réunions, notes, documents et Slack.",
-          "conditions": "MCP du fournisseur utilise OAuth et droits Rox, et décrit l'ajout de prospects, mais l'alpha publique est limitée. Une annonce ChatGPT Sales distincte décrit le lancement de séquences après confirmation ; elle n'établit ni envoi direct, ni écriture CRM, ni surveillance continue pour cet ID. Tarifs, régions et quotas non vérifiés.",
+          "conditions": "MCP du fournisseur utilise OAuth et droits Rox, et décrit l'ajout de prospects, mais l'alpha publique est limitée. Une annonce ChatGPT Sales distincte décrit le lancement de séquences après confirmation ; elle n'établit ni envoi direct, ni écriture CRM, ni surveillance continue pour cet ID. Tarifs, régions et quotas non vérifiés. Le guide du fournisseur suppose la connexion d'un espace Rox ou l'obtention d'une autorisation d'accès.",
           "data": "Peut consulter contacts et historique des affaires via services connectés. Consulter, enrichir, ajouter à une liste et envoyer sont distincts. Destinataires, conservation et contrôles d'information non vérifiés.",
           "aliases": "recherche comptes commerciaux enrichir prospects préparer rendez-vous gérer séquences prochaine action"
         },
         "es": {
           "description": "Investiga y enriquece cuentas y prospectos, revisa actividad de clientes y gestiona secuencias de contacto. Prepara reuniones y próximos pasos con negocios, contactos, correo, reuniones, notas, documentos y Slack.",
-          "conditions": "MCP del proveedor usa OAuth y permisos Rox y describe añadir prospectos, pero la alfa pública es limitada. Un anuncio separado de ChatGPT Sales describe iniciar secuencias tras confirmar; no acredita envío directo, escritura CRM ni supervisión continua para este ID. Tarifas, regiones y cuotas sin verificar.",
+          "conditions": "MCP del proveedor usa OAuth y permisos Rox y describe añadir prospectos, pero la alfa pública es limitada. Un anuncio separado de ChatGPT Sales describe iniciar secuencias tras confirmar; no acredita envío directo, escritura CRM ni supervisión continua para este ID. Tarifas, regiones y cuotas sin verificar. La guía del proveedor presupone conectar un espacio Rox u obtener permiso de acceso.",
           "data": "Puede consultar contactos e historial de negocios de servicios conectados. Consultar, enriquecer, añadir a listas y enviar son distintos. Destinos, conservación y controles de información sin verificar.",
           "aliases": "investigar cuentas comerciales enriquecer prospectos preparar reuniones gestionar secuencias próximo paso"
         },
         "de": {
           "description": "Recherchiert und ergänzt Vertriebsaccounts und Interessenten, prüft Kundenaktivität und verwaltet Kontaktsequenzen. Bereitet Verkaufsgespräche und nächste Schritte aus Deals, Kontakten, E-Mails, Meetings, Notizen, Dokumenten und Slack vor.",
-          "conditions": "Anbieter-MCP nutzt OAuth und Rox-Rechte und beschreibt Interessentenergänzung, öffentliche Alpha jedoch eingeschränkt. Separate ChatGPT-Sales-Ankündigung nennt Sequenzstart nach Bestätigung; kein Beleg für direkten Versand, CRM-Rückschreiben oder Dauerüberwachung dieser ID. Gebühren, Regionen und Kontingente ungeprüft.",
+          "conditions": "Anbieter-MCP nutzt OAuth und Rox-Rechte und beschreibt Interessentenergänzung, öffentliche Alpha jedoch eingeschränkt. Separate ChatGPT-Sales-Ankündigung nennt Sequenzstart nach Bestätigung; kein Beleg für direkten Versand, CRM-Rückschreiben oder Dauerüberwachung dieser ID. Gebühren, Regionen und Kontingente ungeprüft. Der Anbieterleitfaden setzt die Verbindung eines Rox-Arbeitsbereichs oder eine Zugriffsfreigabe voraus.",
           "data": "Kann Kontakte und Deal-Historie aus verbundenen Diensten abrufen. Lesen, Ergänzen, Listenaufnahme und Versand getrennt. Weitergabeziele, Speicherung und Informationskontrollen ungeprüft.",
           "aliases": "Vertriebsaccount recherchieren Interessentendaten ergänzen Gesprächsvorbereitung Kontaktsequenzen verwalten nächste Schritte"
         },
         "pt": {
           "description": "Pesquisa e completa contas comerciais e potenciais clientes, consulta atividade e gere sequências de contacto. Prepara reuniões e próximos passos com negócios, contactos, e-mails, reuniões, notas, documentos e Slack.",
-          "conditions": "MCP do fornecedor usa OAuth e permissões Rox e descreve adicionar potenciais clientes, mas alfa pública limitada. Anúncio separado ChatGPT Sales descreve iniciar sequências após confirmação; não comprova envio direto, escrita CRM ou monitorização contínua para este ID. Taxas, regiões e quotas não verificadas.",
+          "conditions": "MCP do fornecedor usa OAuth e permissões Rox e descreve adicionar potenciais clientes, mas alfa pública limitada. Anúncio separado ChatGPT Sales descreve iniciar sequências após confirmação; não comprova envio direto, escrita CRM ou monitorização contínua para este ID. Taxas, regiões e quotas não verificadas. O guia do fornecedor pressupõe ligar um espaço Rox ou obter autorização de acesso.",
           "data": "Pode consultar contactos e histórico de negócios de serviços ligados. Consultar, completar, adicionar a listas e enviar são distintos. Destinos, retenção e controlos de informação não verificados.",
           "aliases": "pesquisar contas comerciais completar potenciais clientes preparar reuniões gerir sequências próximos passos"
         },
         "zh": {
           "description": "调查销售目标账户和潜在客户并补充信息，查看客户活动、管理外联顺序。根据交易、联系人、邮件、会议、笔记、文档及 Slack 整理商谈准备和下一步。",
-          "conditions": "提供商 MCP 采用 OAuth 和 Rox 权限，介绍添加潜在客户，但公共 Alpha 功能有限。独立 ChatGPT Sales 公告描述确认后启动外联顺序，不证明该 ID 支持直接发送、CRM 回写或持续监控。费用、地区、配额未核实。",
+          "conditions": "提供商 MCP 采用 OAuth 和 Rox 权限，介绍添加潜在客户，但公共 Alpha 功能有限。独立 ChatGPT Sales 公告描述确认后启动外联顺序，不证明该 ID 支持直接发送、CRM 回写或持续监控。费用、地区、配额未核实。提供商指南以连接 Rox 工作区或取得访问权限为前提。",
           "data": "可能引用连接服务中的联系人及交易历史。查看、补充、加入名单和发送不同。共享接收方、保留及信息控制未核实。",
           "aliases": "销售目标企业调查 补充潜在客户信息 商谈准备 外联顺序管理 下一步行动"
         },
         "ko": {
           "description": "영업 대상 기업·잠재 고객 조사와 정보 보완, 고객 활동 확인, 연락 시퀀스 관리를 안내한다. 거래·연락처·메일·회의·메모·문서·Slack으로 상담 준비와 다음 행동을 정리한다.",
-          "conditions": "제공자 MCP는 OAuth·Rox 권한을 적용하고 잠재 고객 추가 등을 설명하나 공개 알파 기능에 제한이 있다. 별도 ChatGPT Sales 발표의 확인 후 시퀀스 시작은 이 ID의 직접 발송·CRM 쓰기·상시 감시를 보장하지 않는다. 요금·지역·한도 미확인.",
+          "conditions": "제공자 MCP는 OAuth·Rox 권한을 적용하고 잠재 고객 추가 등을 설명하나 공개 알파 기능에 제한이 있다. 별도 ChatGPT Sales 발표의 확인 후 시퀀스 시작은 이 ID의 직접 발송·CRM 쓰기·상시 감시를 보장하지 않는다. 요금·지역·한도 미확인. 제공사 안내는 Rox 작업 공간 연결 또는 접근 허용 확인을 전제로 한다.",
           "data": "연결 서비스의 연락처·거래 이력 등을 참조할 수 있다. 조회·보완·목록 추가·발송은 별개다. 공유 대상·보존·정보 통제 미확인.",
           "aliases": "영업 대상 기업 조사 잠재 고객 정보 보완 상담 준비 영업 시퀀스 관리 다음 행동"
         }
@@ -5699,58 +5699,58 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "商品写真・ページ・指示から広告案・画像・動画を作り、広告画像内文字22言語ローカライズ、画像編集・レイヤー分離・比率変更・最大16倍拡大、対応モデルの音声付き最大30秒/4K生成、部分編集・動き転写・延長・3〜5場面/最大20クリップ連結を案内。4K/一部8K拡大、背景除去・HDR/フレーム変換、最大10分音楽、効果音、読み上げ、テクスチャ付きGLB、保存ワークフロー・素材ライブラリも掲載。",
-          "conditions": "Runwayアカウント・プラン・モデル依存、一部有料。生成/再生成はクレジット消費、購入はRunway側。Ad Directorは案と見積承認・進捗確認・停止を説明するが、提供元は一般生成でChatGPT許可設定により確認なしで開始する場合も記載。Runway Dev APIのクレジット、生成とSNS投稿は別。各上限同時達成、単価・地域未確認。",
+          "description": "商品写真・ページ・指示から広告案・画像・動画を作り、広告画像内文字22言語ローカライズ、画像編集・レイヤー分離・比率変更・最大16倍拡大、対応モデルの音声付き最大30秒/4K生成、部分編集・動き転写・延長・3〜5場面/最大20クリップ連結を案内。4K/一部8K拡大、背景除去・HDR/フレーム変換、最大10分音楽、効果音、読み上げ、テクスチャ付きGLB、保存ワークフロー・素材ライブラリも掲載。画像の切り抜き、Ad Directorのプレビュー、Aleph 2.0の部分編集・動き転写・延長・縦長化も説明。",
+          "conditions": "Runwayアカウント・プラン・モデル依存、一部有料。生成/再生成はクレジット消費、購入はRunway側。Ad Directorは案と見積承認・進捗確認・停止を説明するが、提供元は一般生成でChatGPT許可設定により確認なしで開始する場合も記載。Runway Dev APIのクレジット、生成とSNS投稿は別。各上限同時達成、単価・地域未確認。 クレジット見積は生成設定により変動する。",
           "data": "写真・動画・資料・既存素材を用い、生成物は接続ワークスペースへ保存との掲載。素材・人物の権利、共有範囲、削除・保持は別途確認。",
-          "aliases": "商品写真広告制作 画像内文字翻訳 画像レイヤー分離 動画部分編集 動き転写 動画クリップ連結 音声生成 3D GLB"
+          "aliases": "商品写真広告制作 画像内文字翻訳 画像レイヤー分離 動画部分編集 動き転写 動画クリップ連結 音声生成 3D GLB 画像切り抜き 動画縦長化 音楽生成 効果音生成"
         },
         "en": {
-          "description": "Create ad concepts, images and videos from product photos, pages and prompts. The card describes 22-language ad image text localization, image editing/layer separation/aspect changes/up to 16x upscaling, supported-model audio video generation up to 30 seconds and 4K, partial edits, motion transfer, extension, 3–5 scenes and up to 20 combined clips. Also lists 4K/some 8K upscaling, background removal, HDR/frame conversion, music up to 10 minutes, sound effects, narration, textured GLB and saved workflows/assets.",
-          "conditions": "Depends on Runway account, plan and model; some paid. Generation/regeneration consumes credits, purchases on Runway. Ad Director describes proposal and estimate approval, progress and stopping, but provider says general generation can start without confirmation depending on ChatGPT permissions. Runway Dev API credits and social publishing differ. Simultaneous limits, rates and regions unverified.",
+          "description": "Create ad concepts, images and videos from product photos, pages and prompts. The card describes 22-language ad image text localization, image editing/layer separation/aspect changes/up to 16x upscaling, supported-model audio video generation up to 30 seconds and 4K, partial edits, motion transfer, extension, 3–5 scenes and up to 20 combined clips. Also lists 4K/some 8K upscaling, background removal, HDR/frame conversion, music up to 10 minutes, sound effects, narration, textured GLB and saved workflows/assets. Also describes image cropping, Ad Director previews and Aleph 2.0 for partial editing, motion transfer, extension and vertical reframing.",
+          "conditions": "Depends on Runway account, plan and model; some paid. Generation/regeneration consumes credits, purchases on Runway. Ad Director describes proposal and estimate approval, progress and stopping, but provider says general generation can start without confirmation depending on ChatGPT permissions. Runway Dev API credits and social publishing differ. Simultaneous limits, rates and regions unverified. Credit estimates vary with generation settings.",
           "data": "Uses photos, videos, files and existing assets; outputs are saved in the connected Runway workspace per card. Asset/person rights, sharing scope, deletion and retention need separate verification.",
-          "aliases": "product photo ads image text translation image layer separation partial video editing motion transfer combine clips voice generation 3D GLB"
+          "aliases": "product photo ads image text translation image layer separation partial video editing motion transfer combine clips voice generation 3D GLB image cropping vertical video reframing music generation sound effect generation"
         },
         "eo": {
-          "description": "Kreu reklamajn ideojn, bildojn kaj filmetojn el produktfotoj, paĝoj kaj instrukcioj. La karto priskribas lokalizon de bilda reklamteksto en 22 lingvoj, bildredaktadon/tavoldisigon/proporciŝanĝojn/ĝis 16-oblan pligrandigon, filmetojn kun aŭdio laŭ modelo ĝis 30 sekundoj kaj 4K, partan redaktadon, movtransigon, etendon, 3–5 scenojn kaj kuniĝon de ĝis 20 klipoj. Ankaŭ 4K/iuj 8K-pligrandigoj, fonforigo, HDR/kadrokonverto, muziko ĝis 10 minutoj, sonefektoj, rakontvoĉo, teksturita GLB kaj konservitaj laborfluoj/materialoj.",
-          "conditions": "Dependas de Runway-konto, plano kaj modelo; kelkaj pagaj. Generado/regenerado uzas kreditojn, aĉeto ĉe Runway. Ad Director priskribas aprobon de propono kaj takso, progreson kaj haltigon, sed laŭ provizanto ĝenerala generado povas komenci sen konfirmo laŭ ChatGPT-permesoj. Runway Dev API-kreditoj kaj socia publikigo apartaj. Samtempaj limoj, tarifoj kaj regionoj nekontrolitaj.",
+          "description": "Kreu reklamajn ideojn, bildojn kaj filmetojn el produktfotoj, paĝoj kaj instrukcioj. La karto priskribas lokalizon de bilda reklamteksto en 22 lingvoj, bildredaktadon/tavoldisigon/proporciŝanĝojn/ĝis 16-oblan pligrandigon, filmetojn kun aŭdio laŭ modelo ĝis 30 sekundoj kaj 4K, partan redaktadon, movtransigon, etendon, 3–5 scenojn kaj kuniĝon de ĝis 20 klipoj. Ankaŭ 4K/iuj 8K-pligrandigoj, fonforigo, HDR/kadrokonverto, muziko ĝis 10 minutoj, sonefektoj, rakontvoĉo, teksturita GLB kaj konservitaj laborfluoj/materialoj. Ankaŭ priskribas bildotondadon, antaŭrigardon de Ad Director kaj Aleph 2.0 por parta redaktado, movtransigo, etendo kaj vertikala rekadrigo.",
+          "conditions": "Dependas de Runway-konto, plano kaj modelo; kelkaj pagaj. Generado/regenerado uzas kreditojn, aĉeto ĉe Runway. Ad Director priskribas aprobon de propono kaj takso, progreson kaj haltigon, sed laŭ provizanto ĝenerala generado povas komenci sen konfirmo laŭ ChatGPT-permesoj. Runway Dev API-kreditoj kaj socia publikigo apartaj. Samtempaj limoj, tarifoj kaj regionoj nekontrolitaj. Kredittaksoj varias laŭ generadaj agordoj.",
           "data": "Uzas fotojn, filmetojn, dosierojn kaj ekzistantajn materialojn; rezultoj konserviĝas en konektita Runway-laborspaco laŭ karto. Materialaj/personaj rajtoj, kundivido, forigo kaj konservado bezonas apartan kontrolon.",
-          "aliases": "reklamoj el produktfotoj traduki bildtekston tavoldisigo parta videoredaktado movtransigo kunigi klipojn voĉgenerado 3D GLB"
+          "aliases": "reklamoj el produktfotoj traduki bildtekston tavoldisigo parta videoredaktado movtransigo kunigi klipojn voĉgenerado 3D GLB tondi bildojn vertikale rekadrigi filmetojn generi muzikon generi sonefektojn"
         },
         "fr": {
-          "description": "Crée concepts publicitaires, images et vidéos depuis photos produit, pages et instructions. La fiche décrit localisation du texte publicitaire en 22 langues, édition/séparation des calques/format/agrandissement jusqu'à 16x, vidéo avec audio selon modèle jusqu'à 30 s/4K, retouche partielle, transfert de mouvement, extension, 3 à 5 scènes et assemblage jusqu'à 20 clips. Aussi agrandissement 4K/certains 8K, suppression de fond, HDR/cadence, musique jusqu'à 10 min, sons, narration, GLB texturé et workflows/ressources enregistrés.",
-          "conditions": "Dépend compte, forfait et modèle Runway ; certains payants. Génération/régénération consomme crédits, achat sur Runway. Ad Director décrit approbation de proposition/devis, suivi et arrêt, mais le fournisseur indique que génération générale peut démarrer sans confirmation selon les permissions ChatGPT. Crédits API Runway Dev et diffusion sociale distincts. Limites simultanées, tarifs et régions non vérifiés.",
+          "description": "Crée concepts publicitaires, images et vidéos depuis photos produit, pages et instructions. La fiche décrit localisation du texte publicitaire en 22 langues, édition/séparation des calques/format/agrandissement jusqu'à 16x, vidéo avec audio selon modèle jusqu'à 30 s/4K, retouche partielle, transfert de mouvement, extension, 3 à 5 scènes et assemblage jusqu'à 20 clips. Aussi agrandissement 4K/certains 8K, suppression de fond, HDR/cadence, musique jusqu'à 10 min, sons, narration, GLB texturé et workflows/ressources enregistrés. Décrit aussi le recadrage d’images, les aperçus Ad Director et Aleph 2.0 pour retouche partielle, transfert de mouvement, extension et recadrage vertical.",
+          "conditions": "Dépend compte, forfait et modèle Runway ; certains payants. Génération/régénération consomme crédits, achat sur Runway. Ad Director décrit approbation de proposition/devis, suivi et arrêt, mais le fournisseur indique que génération générale peut démarrer sans confirmation selon les permissions ChatGPT. Crédits API Runway Dev et diffusion sociale distincts. Limites simultanées, tarifs et régions non vérifiés. Les estimations de crédits varient selon les paramètres de génération.",
           "data": "Utilise photos, vidéos, fichiers et ressources ; résultats sauvegardés dans l'espace Runway connecté selon la fiche. Droits des ressources/personnes, partage, suppression et conservation à vérifier séparément.",
-          "aliases": "publicité photo produit traduire texte image séparer calques retouche vidéo transfert mouvement assembler clips génération voix 3D GLB"
+          "aliases": "publicité photo produit traduire texte image séparer calques retouche vidéo transfert mouvement assembler clips génération voix 3D GLB recadrage image recadrage vidéo vertical génération musique génération effets sonores"
         },
         "es": {
-          "description": "Crea conceptos publicitarios, imágenes y vídeos desde fotos de producto, páginas e instrucciones. La ficha describe localizar texto en imágenes publicitarias en 22 idiomas, edición/separación de capas/formato/ampliación hasta 16x, vídeo con audio según modelo hasta 30 s/4K, edición parcial, transferencia de movimiento, extensión, 3–5 escenas y unión de hasta 20 clips. También ampliación 4K/algunos 8K, quitar fondo, conversión HDR/fotogramas, música hasta 10 min, efectos, narración, GLB texturizado y flujos/recursos guardados.",
-          "conditions": "Depende de cuenta, plan y modelo Runway; algunos de pago. Generar/regenerar consume créditos, compra en Runway. Ad Director describe aprobar propuesta y estimación, progreso y detener, pero el proveedor indica que generación general puede empezar sin confirmación según permisos ChatGPT. Créditos API Runway Dev y publicación social son distintos. Límites simultáneos, tarifas y regiones sin verificar.",
+          "description": "Crea conceptos publicitarios, imágenes y vídeos desde fotos de producto, páginas e instrucciones. La ficha describe localizar texto en imágenes publicitarias en 22 idiomas, edición/separación de capas/formato/ampliación hasta 16x, vídeo con audio según modelo hasta 30 s/4K, edición parcial, transferencia de movimiento, extensión, 3–5 escenas y unión de hasta 20 clips. También ampliación 4K/algunos 8K, quitar fondo, conversión HDR/fotogramas, música hasta 10 min, efectos, narración, GLB texturizado y flujos/recursos guardados. También describe recortar imágenes, vistas previas de Ad Director y Aleph 2.0 para edición parcial, transferencia de movimiento, extensión y reencuadre vertical.",
+          "conditions": "Depende de cuenta, plan y modelo Runway; algunos de pago. Generar/regenerar consume créditos, compra en Runway. Ad Director describe aprobar propuesta y estimación, progreso y detener, pero el proveedor indica que generación general puede empezar sin confirmación según permisos ChatGPT. Créditos API Runway Dev y publicación social son distintos. Límites simultáneos, tarifas y regiones sin verificar. Las estimaciones de créditos varían según los ajustes de generación.",
           "data": "Usa fotos, vídeos, archivos y recursos; resultados guardados en espacio Runway conectado según ficha. Derechos de materiales/personas, intercambio, eliminación y conservación requieren revisión aparte.",
-          "aliases": "anuncios con fotos producto traducir texto imágenes separar capas edición parcial vídeo transferencia movimiento unir clips generar voz 3D GLB"
+          "aliases": "anuncios con fotos producto traducir texto imágenes separar capas edición parcial vídeo transferencia movimiento unir clips generar voz 3D GLB recortar imágenes reencuadre vídeo vertical generar música generar efectos sonoros"
         },
         "de": {
-          "description": "Erstellt Werbekonzepte, Bilder und Videos aus Produktfotos, Seiten und Vorgaben. Karte nennt Werbebildtext in 22 Sprachen lokalisieren, Bildbearbeitung/Ebenentrennung/Seitenverhältnis/bis 16-facher Vergrößerung, Video mit Audio je Modell bis 30 s/4K, Teilbearbeitung, Bewegungsübertragung, Verlängerung, 3–5 Szenen und bis 20 Clips verbinden. Auch 4K-/teilweise 8K-Upscaling, Hintergrundentfernung, HDR/Bildratenkonvertierung, Musik bis 10 min, Soundeffekte, Sprechertext, texturiertes GLB und gespeicherte Workflows/Assets.",
-          "conditions": "Abhängig von Runway-Konto, Tarif, Modell; teils kostenpflichtig. Generieren/Regenerieren verbraucht Credits, Kauf auf Runway. Ad Director beschreibt Vorschlags- und Kostenschätzungsfreigabe, Fortschritt und Stopp; laut Anbieter kann allgemeine Generierung je ChatGPT-Rechten ohne Bestätigung starten. Runway-Dev-API-Credits und Social Publishing separat. Gleichzeitige Limits, Tarife und Regionen ungeprüft.",
+          "description": "Erstellt Werbekonzepte, Bilder und Videos aus Produktfotos, Seiten und Vorgaben. Karte nennt Werbebildtext in 22 Sprachen lokalisieren, Bildbearbeitung/Ebenentrennung/Seitenverhältnis/bis 16-facher Vergrößerung, Video mit Audio je Modell bis 30 s/4K, Teilbearbeitung, Bewegungsübertragung, Verlängerung, 3–5 Szenen und bis 20 Clips verbinden. Auch 4K-/teilweise 8K-Upscaling, Hintergrundentfernung, HDR/Bildratenkonvertierung, Musik bis 10 min, Soundeffekte, Sprechertext, texturiertes GLB und gespeicherte Workflows/Assets. Beschreibt außerdem Bildzuschnitt, Ad-Director-Vorschauen und Aleph 2.0 für Teilbearbeitung, Bewegungsübertragung, Verlängerung und vertikale Neurahmung.",
+          "conditions": "Abhängig von Runway-Konto, Tarif, Modell; teils kostenpflichtig. Generieren/Regenerieren verbraucht Credits, Kauf auf Runway. Ad Director beschreibt Vorschlags- und Kostenschätzungsfreigabe, Fortschritt und Stopp; laut Anbieter kann allgemeine Generierung je ChatGPT-Rechten ohne Bestätigung starten. Runway-Dev-API-Credits und Social Publishing separat. Gleichzeitige Limits, Tarife und Regionen ungeprüft. Credit-Schätzungen hängen von den Generierungseinstellungen ab.",
           "data": "Nutzt Fotos, Videos, Dateien und vorhandene Assets; Ergebnisse laut Karte im verbundenen Runway-Arbeitsbereich gespeichert. Rechte an Material/Personen, Sichtbarkeit, Löschung und Speicherung getrennt prüfen.",
-          "aliases": "Werbung aus Produktfotos Bildtext übersetzen Ebenen trennen Video-Teilbearbeitung Bewegungsübertragung Clips verbinden Stimme generieren 3D GLB"
+          "aliases": "Werbung aus Produktfotos Bildtext übersetzen Ebenen trennen Video-Teilbearbeitung Bewegungsübertragung Clips verbinden Stimme generieren 3D GLB Bild zuschneiden Video vertikal umrahmen Musik generieren Soundeffekte erzeugen"
         },
         "pt": {
-          "description": "Cria conceitos publicitários, imagens e vídeos a partir de fotos de produtos, páginas e instruções. A ficha descreve localização de texto de anúncios em 22 idiomas, edição/separação de camadas/formato/ampliação até 16x, vídeo com áudio conforme modelo até 30 s/4K, edição parcial, transferência de movimento, extensão, 3–5 cenas e união até 20 clips. Também ampliação 4K/alguns 8K, remoção de fundo, conversão HDR/fotogramas, música até 10 min, efeitos, narração, GLB texturizado e fluxos/recursos guardados.",
-          "conditions": "Depende de conta, plano e modelo Runway; alguns pagos. Gerar/regenerar consome créditos, compra no Runway. Ad Director descreve aprovação de proposta/estimativa, progresso e paragem, mas o fornecedor indica geração geral pode começar sem confirmação conforme permissões ChatGPT. Créditos API Runway Dev e publicação social distintos. Limites simultâneos, tarifas e regiões não verificados.",
+          "description": "Cria conceitos publicitários, imagens e vídeos a partir de fotos de produtos, páginas e instruções. A ficha descreve localização de texto de anúncios em 22 idiomas, edição/separação de camadas/formato/ampliação até 16x, vídeo com áudio conforme modelo até 30 s/4K, edição parcial, transferência de movimento, extensão, 3–5 cenas e união até 20 clips. Também ampliação 4K/alguns 8K, remoção de fundo, conversão HDR/fotogramas, música até 10 min, efeitos, narração, GLB texturizado e fluxos/recursos guardados. Também descreve recorte de imagens, pré-visualizações de Ad Director e Aleph 2.0 para edição parcial, transferência de movimento, extensão e reenquadramento vertical.",
+          "conditions": "Depende de conta, plano e modelo Runway; alguns pagos. Gerar/regenerar consome créditos, compra no Runway. Ad Director descreve aprovação de proposta/estimativa, progresso e paragem, mas o fornecedor indica geração geral pode começar sem confirmação conforme permissões ChatGPT. Créditos API Runway Dev e publicação social distintos. Limites simultâneos, tarifas e regiões não verificados. As estimativas de créditos variam conforme as definições de geração.",
           "data": "Usa fotos, vídeos, ficheiros e recursos existentes; resultados guardados no espaço Runway ligado segundo ficha. Direitos dos materiais/pessoas, partilha, eliminação e retenção exigem verificação separada.",
-          "aliases": "anúncios fotos produto traduzir texto imagem separar camadas edição parcial vídeo transferência movimento unir clips gerar voz 3D GLB"
+          "aliases": "anúncios fotos produto traduzir texto imagem separar camadas edição parcial vídeo transferência movimento unir clips gerar voz 3D GLB recortar imagens reenquadrar vídeo vertical gerar música gerar efeitos sonoros"
         },
         "zh": {
-          "description": "根据商品照片、网页及提示生成广告方案、图片和视频。卡片介绍广告图中文字22种语言本地化、图像编辑/图层分离/比例调整/最高16倍放大、依模型生成带音频最高30秒及4K视频、局部编辑、动作迁移、延长、3–5场景及最多20片段拼接。另有4K/部分8K放大、去背景、HDR/帧率转换、最长10分钟音乐、音效、配音、带纹理 GLB 及保存的工作流/素材。",
-          "conditions": "取决于 Runway 账户、套餐和模型；部分收费。生成/重新生成消耗积分，购买在 Runway。Ad Director 介绍方案和估价批准、查看进度及停止，但提供商称一般生成可能按 ChatGPT 授权无需确认即开始。Runway Dev API 积分及社交发布不同。各上限同时实现、具体单价和地区未核实。",
+          "description": "根据商品照片、网页及提示生成广告方案、图片和视频。卡片介绍广告图中文字22种语言本地化、图像编辑/图层分离/比例调整/最高16倍放大、依模型生成带音频最高30秒及4K视频、局部编辑、动作迁移、延长、3–5场景及最多20片段拼接。另有4K/部分8K放大、去背景、HDR/帧率转换、最长10分钟音乐、音效、配音、带纹理 GLB 及保存的工作流/素材。还说明图像裁剪、Ad Director 预览，以及 Aleph 2.0 的局部编辑、动作迁移、延长及竖屏重构。",
+          "conditions": "取决于 Runway 账户、套餐和模型；部分收费。生成/重新生成消耗积分，购买在 Runway。Ad Director 介绍方案和估价批准、查看进度及停止，但提供商称一般生成可能按 ChatGPT 授权无需确认即开始。Runway Dev API 积分及社交发布不同。各上限同时实现、具体单价和地区未核实。积分估算随生成设置而异。",
           "data": "使用照片、视频、文件和已有素材；卡片称结果保存到连接的 Runway 工作区。素材和人物权利、共享范围、删除及保留须单独核实。",
-          "aliases": "商品照片广告制作 图中文字翻译 图层分离 视频局部编辑 动作迁移 视频片段拼接 语音生成 3D GLB"
+          "aliases": "商品照片广告制作 图中文字翻译 图层分离 视频局部编辑 动作迁移 视频片段拼接 语音生成 3D GLB 图像裁剪 视频竖屏重构 音乐生成 音效生成"
         },
         "ko": {
-          "description": "상품 사진·페이지·지시로 광고안·이미지·영상을 만든다. 카드에는 광고 이미지 내 문자 22개 언어 현지화, 이미지 편집·레이어 분리·비율 변경·최대 16배 확대, 모델별 음성 포함 최대 30초/4K 영상, 부분 편집·동작 전이·연장·3~5장면 및 최대 20클립 연결을 안내한다. 4K/일부 8K 확대, 배경 제거·HDR/프레임 변환, 최대 10분 음악, 효과음·내레이션·텍스처 GLB·저장 워크플로/소재도 있다.",
-          "conditions": "Runway 계정·요금제·모델에 따르며 일부 유료다. 생성·재생성 크레딧 소모, 구매는 Runway에서 한다. Ad Director는 제안·견적 승인·진행·중지를 설명하지만 일반 생성은 ChatGPT 권한 설정에 따라 확인 없이 시작할 수 있다는 제공자 안내가 있다. Runway Dev API 크레딧과 SNS 공개는 별개다. 각 상한 동시 달성·요금·지역 미확인.",
+          "description": "상품 사진·페이지·지시로 광고안·이미지·영상을 만든다. 카드에는 광고 이미지 내 문자 22개 언어 현지화, 이미지 편집·레이어 분리·비율 변경·최대 16배 확대, 모델별 음성 포함 최대 30초/4K 영상, 부분 편집·동작 전이·연장·3~5장면 및 최대 20클립 연결을 안내한다. 4K/일부 8K 확대, 배경 제거·HDR/프레임 변환, 최대 10분 음악, 효과음·내레이션·텍스처 GLB·저장 워크플로/소재도 있다. 이미지 자르기, Ad Director 미리보기, Aleph 2.0의 부분 편집·동작 전이·연장·세로 재구성도 설명한다.",
+          "conditions": "Runway 계정·요금제·모델에 따르며 일부 유료다. 생성·재생성 크레딧 소모, 구매는 Runway에서 한다. Ad Director는 제안·견적 승인·진행·중지를 설명하지만 일반 생성은 ChatGPT 권한 설정에 따라 확인 없이 시작할 수 있다는 제공자 안내가 있다. Runway Dev API 크레딧과 SNS 공개는 별개다. 각 상한 동시 달성·요금·지역 미확인. 크레딧 견적은 생성 설정에 따라 달라진다.",
           "data": "사진·영상·파일·기존 소재를 사용하고 결과물은 연결된 Runway 작업 공간에 저장된다고 안내한다. 소재·인물 권리, 공유 범위·삭제·보존 별도 확인 필요.",
-          "aliases": "상품 사진 광고 제작 이미지 내 문자 번역 이미지 레이어 분리 영상 부분 편집 동작 전이 영상 클립 연결 음성 생성 3D GLB"
+          "aliases": "상품 사진 광고 제작 이미지 내 문자 번역 이미지 레이어 분리 영상 부분 편집 동작 전이 영상 클립 연결 음성 생성 3D GLB 이미지 자르기 영상 세로 재구성 음악 생성 효과음 생성"
         }
       },
       "live_tested": false
@@ -5774,55 +5774,55 @@ globalThis.atlasResearchV1 = {
         "ja": {
           "description": "科学論文を検索・閲覧し、引用箇所の文脈や引用関係グラフを調べ、文献表を整形する。引用の採否を記録し、論文・メモをCollectionsで整理。",
           "conditions": "提供元ChatGPT版案内ではScite契約が必要で7日試用あり。書誌・引用の一節と全文アクセスは別。所属機関契約の全文リンクは案内されるが全論文アクセス・引用精度・医学的結論を保証しない。料金・地域・件数枠未確認。",
-          "data": "3/26一般サービス方針は検索・端末・投稿・認証等を運営・個別化・マーケティング・安全に使用、Customer DataはAI学習等に使わないと説明。公開プロフィール/著者情報、広告Cookie、委託や法的開示はあり得る。アカウント情報契約中＋10年、マーケティングは最後の接触から最長10年、法定例外・削除請求あり。連携固有ログ・Collections共有未検証。",
+          "data": "2026/3/26一般サービス方針は検索・端末・投稿・認証等を運営・個別化・マーケティング・安全に使用、Customer DataはAI学習等に使わないと説明。公開プロフィール/著者情報、広告Cookie、委託や法的開示はあり得る。アカウント情報契約中＋10年、マーケティングは最後の接触から最長10年、法定例外・削除請求あり。連携固有ログ・Collections共有未検証。方針のCustomer Dataの範囲に注意。検索、Collectionsへの保存と他者への共有は別操作。",
           "aliases": "科学論文検索 引用文脈確認 引用グラフ 文献表整理 論文メモ"
         },
         "en": {
           "description": "Search and read scientific articles, inspect citation contexts and graphs, format bibliographies, record citation decisions and organize papers and notes in Collections.",
           "conditions": "Provider ChatGPT guidance says a Scite subscription is required and offers a 7-day trial. Bibliographic data and citation passages differ from full-text access. Institutional full-text links are described but not access to every paper, citation accuracy or medical conclusions. Fees, regions and quotas unverified.",
-          "data": "The March 26 general policy describes search, device, posts and authentication data for operations, personalization, marketing and safety; says Customer Data is not used for AI training and similar purposes. Public profiles/author information, ad cookies, processors and legal disclosure may occur. Account data is retained during contract plus 10 years, marketing up to 10 years after last contact, with statutory exceptions and deletion requests. Integration logs and Collections sharing unverified.",
+          "data": "The March 26, 2026 general policy describes search, device, posts and authentication data for operations, personalization, marketing and safety; says Customer Data is not used for AI training and similar purposes. Public profiles/author information, ad cookies, processors and legal disclosure may occur. Account data is retained during contract plus 10 years, marketing up to 10 years after last contact, with statutory exceptions and deletion requests. Integration logs and Collections sharing unverified. Note the policy's defined scope of Customer Data. Searching, saving to Collections and sharing with others are distinct operations.",
           "aliases": "scientific paper search citation context citation graphs bibliography organize paper notes"
         },
         "eo": {
           "description": "Serĉu kaj legu sciencajn artikolojn, inspektu citkuntekstojn kaj grafojn, formatu bibliografiojn, registru citdecidojn kaj ordigu artikolojn kaj notojn en Collections.",
           "conditions": "Gvido por ChatGPT de provizanto diras ke necesas Scite-abono kun 7-taga provo. Bibliografiaj datumoj kaj citaĵaj fragmentoj diferencas de plenteksta aliro. Instituciaj plentekstaj ligiloj priskribitaj, sed ne garantiitaj ĉiuj artikoloj, cita precizeco aŭ medicinaj konkludoj. Kotizoj, regionoj kaj kvotoj nekontrolitaj.",
-          "data": "La ĝenerala politiko de la 26-a de marto priskribas uzon de serĉo, aparatoj, afiŝoj kaj aŭtentikigo por funkciado, personigo, merkatado kaj sekureco; Customer Data ne uzata por AI-trejnado kaj similaj celoj. Publikaj profiloj/aŭtorinformoj, reklamaj kuketoj, prilaborantoj kaj laŭleĝa malkaŝo eblas. Kontdatumoj dum kontrakto plus 10 jaroj, merkatado ĝis 10 jaroj post lasta kontakto, leĝaj esceptoj kaj forigpetoj. Integriĝaj registroj kaj Collections-kundivido nekontrolitaj.",
+          "data": "La ĝenerala politiko de la 26-a de marto 2026 priskribas uzon de serĉo, aparatoj, afiŝoj kaj aŭtentikigo por funkciado, personigo, merkatado kaj sekureco; Customer Data ne uzata por AI-trejnado kaj similaj celoj. Publikaj profiloj/aŭtorinformoj, reklamaj kuketoj, prilaborantoj kaj laŭleĝa malkaŝo eblas. Kontdatumoj dum kontrakto plus 10 jaroj, merkatado ĝis 10 jaroj post lasta kontakto, leĝaj esceptoj kaj forigpetoj. Integriĝaj registroj kaj Collections-kundivido nekontrolitaj. Atentu la difinitan amplekson de Customer Data en la politiko. Serĉado, konservado en Collections kaj kundivido kun aliaj estas apartaj agoj.",
           "aliases": "serĉi sciencajn artikolojn citkunteksto citgrafo bibliografio artikolnotoj"
         },
         "fr": {
           "description": "Recherche et lit des articles scientifiques, examine contextes et graphes de citation, formate bibliographies, note les décisions de citation et organise articles et notes dans Collections.",
           "conditions": "Le guide ChatGPT du fournisseur exige un abonnement Scite et propose 7 jours d'essai. Données bibliographiques et passages cités distincts de l'accès au texte intégral. Liens institutionnels décrits, sans garantie d'accès à chaque article, d'exactitude des citations ni de conclusions médicales. Tarifs, régions et quotas non vérifiés.",
-          "data": "La politique générale du 26 mars décrit données de recherche, appareil, publications et authentification pour fonctionnement, personnalisation, marketing et sécurité ; Customer Data non utilisé pour entraînement IA et objectifs similaires. Profils publics/auteurs, cookies publicitaires, sous-traitants et divulgation légale possibles. Compte conservé contrat + 10 ans, marketing jusqu'à 10 ans après dernier contact, exceptions légales et demandes de suppression. Journaux d'intégration et partage Collections non vérifiés.",
+          "data": "La politique générale du 26 mars 2026 décrit données de recherche, appareil, publications et authentification pour fonctionnement, personnalisation, marketing et sécurité ; Customer Data non utilisé pour entraînement IA et objectifs similaires. Profils publics/auteurs, cookies publicitaires, sous-traitants et divulgation légale possibles. Compte conservé contrat + 10 ans, marketing jusqu'à 10 ans après dernier contact, exceptions légales et demandes de suppression. Journaux d'intégration et partage Collections non vérifiés. Attention au périmètre de Customer Data défini dans la politique. Recherche, enregistrement dans Collections et partage avec autrui sont distincts.",
           "aliases": "recherche articles scientifiques contexte citation graphe citations bibliographie notes articles"
         },
         "es": {
           "description": "Busca y lee artículos científicos, inspecciona contextos y grafos de citas, formatea bibliografías, registra decisiones sobre citas y organiza artículos y notas en Collections.",
           "conditions": "La guía ChatGPT del proveedor exige suscripción Scite y ofrece prueba de 7 días. Datos bibliográficos y pasajes citados distintos del acceso al texto completo. Se describen enlaces institucionales, sin garantizar todos los artículos, exactitud de citas ni conclusiones médicas. Tarifas, regiones y cuotas sin verificar.",
-          "data": "La política general del 26 de marzo describe datos de búsqueda, dispositivo, publicaciones y autenticación para operación, personalización, marketing y seguridad; Customer Data no se usa para entrenamiento IA y fines similares. Posibles perfiles públicos/autores, cookies publicitarias, procesadores y divulgación legal. Cuenta durante contrato + 10 años, marketing hasta 10 años tras último contacto, excepciones legales y solicitudes de borrado. Registros de integración y uso compartido Collections sin verificar.",
+          "data": "La política general del 26 de marzo de 2026 describe datos de búsqueda, dispositivo, publicaciones y autenticación para operación, personalización, marketing y seguridad; Customer Data no se usa para entrenamiento IA y fines similares. Posibles perfiles públicos/autores, cookies publicitarias, procesadores y divulgación legal. Cuenta durante contrato + 10 años, marketing hasta 10 años tras último contacto, excepciones legales y solicitudes de borrado. Registros de integración y uso compartido Collections sin verificar. Atención al alcance de Customer Data definido por la política. Buscar, guardar en Collections y compartir con otros son operaciones distintas.",
           "aliases": "buscar artículos científicos contexto citas grafo citas bibliografía notas artículos"
         },
         "de": {
           "description": "Sucht und liest wissenschaftliche Artikel, prüft Zitationskontext und -graphen, formatiert Bibliografien, dokumentiert Zitationsentscheidungen und organisiert Artikel und Notizen in Collections.",
           "conditions": "ChatGPT-Leitfaden verlangt Scite-Abonnement und bietet 7 Tage Test. Bibliografische Angaben und zitierte Passagen unterscheiden sich vom Volltextzugriff. Institutionelle Volltextlinks beschrieben, ohne Garantie aller Artikel, Zitiergenauigkeit oder medizinischer Schlüsse. Gebühren, Regionen und Kontingente ungeprüft.",
-          "data": "Allgemeine Richtlinie vom 26. März beschreibt Such-, Geräte-, Beitrags- und Authentifizierungsdaten für Betrieb, Personalisierung, Marketing und Sicherheit; Customer Data nicht für KI-Training und ähnliche Zwecke. Öffentliche Profile/Autoreninformationen, Werbe-Cookies, Auftragsverarbeiter und rechtliche Offenlegung möglich. Kontodaten Vertragsdauer + 10 Jahre, Marketing bis 10 Jahre nach letztem Kontakt, gesetzliche Ausnahmen und Löschanträge. Integrationslogs und Collections-Freigabe ungeprüft.",
+          "data": "Allgemeine Richtlinie vom 26. März 2026 beschreibt Such-, Geräte-, Beitrags- und Authentifizierungsdaten für Betrieb, Personalisierung, Marketing und Sicherheit; Customer Data nicht für KI-Training und ähnliche Zwecke. Öffentliche Profile/Autoreninformationen, Werbe-Cookies, Auftragsverarbeiter und rechtliche Offenlegung möglich. Kontodaten Vertragsdauer + 10 Jahre, Marketing bis 10 Jahre nach letztem Kontakt, gesetzliche Ausnahmen und Löschanträge. Integrationslogs und Collections-Freigabe ungeprüft. Den definierten Umfang von Customer Data in der Richtlinie beachten. Suche, Speichern in Collections und Teilen mit anderen sind getrennte Vorgänge.",
           "aliases": "wissenschaftliche Artikelsuche Zitationskontext Zitationsgraph Bibliografie Artikelnotizen"
         },
         "pt": {
           "description": "Pesquisa e lê artigos científicos, examina contextos e grafos de citações, formata bibliografias, regista decisões e organiza artigos e notas em Collections.",
           "conditions": "Guia ChatGPT do fornecedor exige subscrição Scite e oferece 7 dias de teste. Dados bibliográficos e passagens citadas distintos de acesso integral. Ligações institucionais descritas, sem garantia de todos os artigos, precisão de citações ou conclusões médicas. Taxas, regiões e quotas não verificadas.",
-          "data": "Política geral de 26 de março descreve dados de pesquisa, dispositivo, publicações e autenticação para operação, personalização, marketing e segurança; Customer Data não usado em treino IA e fins semelhantes. Perfis públicos/autores, cookies publicitários, processadores e divulgação legal possíveis. Conta durante contrato + 10 anos, marketing até 10 anos do último contacto, exceções legais e pedidos de eliminação. Registos de integração e partilha Collections não verificados.",
+          "data": "Política geral de 26 de março de 2026 descreve dados de pesquisa, dispositivo, publicações e autenticação para operação, personalização, marketing e segurança; Customer Data não usado em treino IA e fins semelhantes. Perfis públicos/autores, cookies publicitários, processadores e divulgação legal possíveis. Conta durante contrato + 10 anos, marketing até 10 anos do último contacto, exceções legais e pedidos de eliminação. Registos de integração e partilha Collections não verificados. Atenção ao âmbito de Customer Data definido na política. Pesquisar, guardar em Collections e partilhar com terceiros são operações distintas.",
           "aliases": "pesquisar artigos científicos contexto citações grafo citações bibliografia notas artigos"
         },
         "zh": {
           "description": "搜索和阅读科研论文，检查引用上下文和引用关系图，整理参考文献，记录引用取舍并在 Collections 整理论文及笔记。",
           "conditions": "提供商 ChatGPT 指南要求 Scite 订阅，提供7天试用。书目、引用片段与全文访问不同。介绍机构订阅全文链接，但不保证全部论文访问、引用准确性或医学结论。费用、地区、配额未核实。",
-          "data": "3月26日一般政策称搜索、设备、发布及认证等数据用于运营、个性化、营销和安全，Customer Data 不用于 AI 训练等用途。可能有公开个人资料/作者信息、广告 Cookie、委托处理和法律披露。账户数据保留合同期间加10年，营销最长至最后联系后10年，有法定例外及删除请求。集成日志和 Collections 共享未核实。",
+          "data": "2026年3月26日一般政策称搜索、设备、发布及认证等数据用于运营、个性化、营销和安全，Customer Data 不用于 AI 训练等用途。可能有公开个人资料/作者信息、广告 Cookie、委托处理和法律披露。账户数据保留合同期间加10年，营销最长至最后联系后10年，有法定例外及删除请求。集成日志和 Collections 共享未核实。注意政策定义的 Customer Data 范围。搜索、保存至 Collections 与向他人共享是不同操作。",
           "aliases": "科研论文搜索 引用上下文 引用关系图 参考文献整理 论文笔记"
         },
         "ko": {
           "description": "과학 논문을 검색·읽고 인용 문맥·인용 그래프를 조사하며 문헌 목록을 정리하고 인용 채택 판단을 기록해 Collections에 논문·메모를 정리한다.",
           "conditions": "제공자 ChatGPT 안내는 Scite 구독 필요와 7일 체험을 설명한다. 서지·인용 구절과 전문 접근은 별개다. 기관 구독 전문 링크는 안내하나 전체 논문 접근·인용 정확성·의학적 결론 보장 없음. 요금·지역·한도 미확인.",
-          "data": "3월26일 일반 정책은 검색·기기·게시·인증 등을 운영·개인화·마케팅·안전에 사용하며 Customer Data는 AI 학습 등 용도로 사용하지 않는다고 설명한다. 공개 프로필/저자 정보·광고 쿠키·위탁·법적 공개 가능. 계정 계약 기간+10년, 마케팅 마지막 연락 후 최대10년, 법적 예외·삭제 요청. 연동 로그·Collections 공유 미확인.",
+          "data": "2026년 3월 26일 일반 정책은 검색·기기·게시·인증 등을 운영·개인화·마케팅·안전에 사용하며 Customer Data는 AI 학습 등 용도로 사용하지 않는다고 설명한다. 공개 프로필/저자 정보·광고 쿠키·위탁·법적 공개 가능. 계정 계약 기간+10년, 마케팅 마지막 연락 후 최대10년, 법적 예외·삭제 요청. 연동 로그·Collections 공유 미확인. 정책에서 정의하는 Customer Data 범위에 유의한다. 검색, Collections 저장, 다른 사람과 공유는 별개 작업이다.",
           "aliases": "과학 논문 검색 인용 문맥 인용 그래프 참고문헌 정리 논문 메모"
         }
       },
@@ -5843,55 +5843,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "SharePointサイトと対応するOneDriveファイルを検索・比較・要約し、フォルダ管理・資料共有を案内。",
-          "conditions": "Microsoft職場/学校アカウント、既存権限、必要なEntra同意とChatGPTワークスペースの操作有効化が条件。ライブアクセスと同期、読取と変更・共有は別。接続で権限は拡張されない。ヘルプの検索/取得は1ファイル100 MiB上限で直接添付枠とは別。料金・地域・その他枠未確認。",
+          "conditions": "Microsoft職場/学校アカウントと既存権限が前提。必要なEntra同意とChatGPTワークスペースの設定は別で、変更・共有などは有効になった操作に依存する。ライブアクセスと同期、読取と変更・共有は別。接続で権限は拡張されない。ヘルプの検索/取得は1ファイル100 MiB上限で直接添付枠とは別。料金・地域・その他枠未確認。",
           "data": "実アクセス可能な資料とサイト許可リスト等の設定に従う。資料要約、フォルダ編集、共有リンクによる閲覧範囲変更は別。実際の送信・同期・保持未検証。",
           "aliases": "SharePoint資料検索 OneDrive文書要約 文書比較 フォルダ管理"
         },
         "en": {
           "description": "Search, compare and summarize files in SharePoint sites and supported OneDrive accounts; the card describes folder management and document sharing.",
-          "conditions": "Requires Microsoft work/school account, existing permissions, applicable Entra consent and enabled ChatGPT workspace actions. Live access differs from sync; reading differs from editing/sharing. Connection does not expand permissions. Help specifies 100 MiB per file for search/retrieval, distinct from direct attachment limits. Fees, regions and other quotas unverified.",
+          "conditions": "Requires a Microsoft work/school account and existing access rights. Applicable Entra consent and ChatGPT workspace settings are distinct; changes and sharing depend on enabled actions. Live access differs from sync; reading differs from editing/sharing. Connection does not expand permissions. Help specifies 100 MiB per file for search/retrieval, distinct from direct attachment limits. Fees, regions and other quotas unverified.",
           "data": "Uses documents accessible to the connected account subject to site allowlists and other settings. Summarizing, editing folders and changing access via sharing links are distinct. Actual transfer, synchronization and retention are unverified.",
           "aliases": "SharePoint document search OneDrive document summary compare documents folder management"
         },
         "eo": {
           "description": "Serĉu, komparu kaj resumu dosierojn en SharePoint-retejoj kaj subtenataj OneDrive-kontoj; la karto priskribas dosierujadministradon kaj dokumentkundividon.",
-          "conditions": "Necesas Microsoft laborlerneja konto, ekzistantaj permesoj, aplikebla Entra-konsento kaj ebligitaj ChatGPT-laborspacaj agoj. Viva aliro diferencas de sinkronigo; legado de redaktado/kundivido. Konekto ne vastigas rajtojn. Helpo indikas 100 MiB por dosiero por serĉo/akiro, aparte de rektaj aldonaĵoj. Kotizoj, regionoj kaj aliaj kvotoj nekontrolitaj.",
+          "conditions": "Necesas Microsoft laborlerneja konto kaj ekzistantaj alirrajtoj. Aplikebla Entra-konsento kaj ChatGPT-laborspacaj agordoj estas apartaj; ŝanĝoj kaj kundivido dependas de ebligitaj agoj. Viva aliro diferencas de sinkronigo; legado de redaktado/kundivido. Konekto ne vastigas rajtojn. Helpo indikas 100 MiB por dosiero por serĉo/akiro, aparte de rektaj aldonaĵoj. Kotizoj, regionoj kaj aliaj kvotoj nekontrolitaj.",
           "data": "Traktas dokumentojn alireblajn al konektita konto laŭ reteja permeslisto kaj aliaj agordoj. Resumado, redakti dosierujojn kaj ŝanĝi aliron per ligiloj estas apartaj. Transdono, sinkronigo kaj konservado nekontrolitaj.",
           "aliases": "SharePoint-dokumentserĉo OneDrive-dokumentresumo kompari dokumentojn dosierujadministrado"
         },
         "fr": {
           "description": "Recherche, compare et résume les fichiers des sites SharePoint et OneDrive compatibles ; la fiche décrit gestion des dossiers et partage de documents.",
-          "conditions": "Compte Microsoft professionnel/scolaire, droits existants, consentement Entra applicable et actions de l'espace ChatGPT activées requis. Accès direct distinct de la synchronisation ; lecture distincte de modification/partage. Connexion n'élargit pas les droits. L'aide indique 100 MiB par fichier pour recherche/récupération, distinct de la limite de pièce jointe directe. Tarifs, régions et autres quotas non vérifiés.",
+          "conditions": "Compte Microsoft professionnel/scolaire et droits d'accès existants requis. Le consentement Entra applicable et les réglages de l'espace ChatGPT sont distincts ; modification et partage dépendent des actions activées. Accès direct distinct de la synchronisation ; lecture distincte de modification/partage. Connexion n'élargit pas les droits. L'aide indique 100 MiB par fichier pour recherche/récupération, distinct de la limite de pièce jointe directe. Tarifs, régions et autres quotas non vérifiés.",
           "data": "Utilise les documents accessibles sous réserve des listes de sites autorisés et autres réglages. Résumer, modifier dossiers et changer accès via liens sont distincts. Transfert, synchronisation et conservation non vérifiés.",
           "aliases": "recherche documents SharePoint résumer documents OneDrive comparer documents gérer dossiers"
         },
         "es": {
           "description": "Busca, compara y resume archivos de sitios SharePoint y OneDrive compatibles; la ficha describe gestión de carpetas y compartir documentos.",
-          "conditions": "Requiere cuenta laboral/escolar Microsoft, permisos existentes, consentimiento Entra aplicable y acciones habilitadas en espacio ChatGPT. Acceso directo difiere de sincronización; lectura de edición/uso compartido. Conectar no amplía permisos. Ayuda indica 100 MiB por archivo para búsqueda/recuperación, distinto del límite de adjunto directo. Tarifas, regiones y otras cuotas sin verificar.",
+          "conditions": "Requiere cuenta laboral/escolar Microsoft y permisos de acceso existentes. El consentimiento Entra aplicable y los ajustes del espacio ChatGPT son distintos; modificar y compartir dependen de las acciones habilitadas. Acceso directo difiere de sincronización; lectura de edición/uso compartido. Conectar no amplía permisos. La ayuda indica 100 MiB por archivo para búsqueda/recuperación, distinto del límite de adjunto directo. Tarifas, regiones y otras cuotas sin verificar.",
           "data": "Usa documentos accesibles según listas de sitios permitidos y otros ajustes. Resumir, editar carpetas y cambiar acceso mediante enlaces son distintos. Transferencia, sincronización y conservación sin verificar.",
           "aliases": "buscar documentos SharePoint resumir documentos OneDrive comparar documentos gestionar carpetas"
         },
         "de": {
           "description": "Sucht, vergleicht und fasst Dateien auf SharePoint-Sites und unterstütztem OneDrive zusammen; Karte nennt Ordnerverwaltung und Dokumentfreigabe.",
-          "conditions": "Microsoft-Geschäfts-/Schulkonto, bestehende Rechte, ggf. Entra-Zustimmung und aktivierte ChatGPT-Arbeitsbereichsaktionen erforderlich. Livezugriff getrennt von Sync; Lesen von Bearbeiten/Teilen. Verbindung erweitert keine Rechte. Hilfe nennt 100 MiB pro Datei für Suche/Abruf, getrennt vom direkten Anhangslimit. Gebühren, Regionen und sonstige Kontingente ungeprüft.",
+          "conditions": "Microsoft-Geschäfts-/Schulkonto und bestehende Zugriffsrechte erforderlich. Ggf. nötige Entra-Zustimmung und ChatGPT-Arbeitsbereichseinstellungen sind getrennt; Ändern und Teilen hängen von aktivierten Aktionen ab. Livezugriff getrennt von Sync; Lesen von Bearbeiten/Teilen. Verbindung erweitert keine Rechte. Hilfe nennt 100 MiB pro Datei für Suche/Abruf, getrennt vom direkten Anhangslimit. Gebühren, Regionen und sonstige Kontingente ungeprüft.",
           "data": "Nutzt zugängliche Dokumente unter Berücksichtigung von Site-Freigabelisten und Einstellungen. Zusammenfassen, Ordner bearbeiten und Zugriff über Links ändern sind getrennt. Übertragung, Sync und Speicherung ungeprüft.",
           "aliases": "SharePoint-Dokumentensuche OneDrive-Dokumentzusammenfassung Dokumente vergleichen Ordnerverwaltung"
         },
         "pt": {
           "description": "Pesquisa, compara e resume ficheiros de sites SharePoint e OneDrive compatíveis; a ficha descreve gestão de pastas e partilha de documentos.",
-          "conditions": "Requer conta Microsoft profissional/escolar, permissões existentes, consentimento Entra aplicável e ações ChatGPT ativadas. Acesso direto difere de sincronização; leitura de edição/partilha. Ligar não amplia direitos. Ajuda indica 100 MiB por ficheiro para pesquisa/obtenção, distinto do limite de anexo direto. Taxas, regiões e outras quotas não verificadas.",
+          "conditions": "Requer conta Microsoft profissional/escolar e permissões de acesso existentes. Consentimento Entra aplicável e definições do espaço ChatGPT são distintos; alterações e partilha dependem das ações ativadas. Acesso direto difere de sincronização; leitura de edição/partilha. Ligar não amplia direitos. A ajuda indica 100 MiB por ficheiro para pesquisa/obtenção, distinto do limite de anexo direto. Taxas, regiões e outras quotas não verificadas.",
           "data": "Usa documentos acessíveis segundo listas de sites permitidos e outros ajustes. Resumir, editar pastas e alterar acesso por ligações são distintos. Transferência, sincronização e retenção não verificadas.",
           "aliases": "pesquisar documentos SharePoint resumir documentos OneDrive comparar documentos gerir pastas"
         },
         "zh": {
           "description": "搜索、比较和总结 SharePoint 站点及受支持 OneDrive 文件，卡片介绍文件夹管理及文档共享。",
-          "conditions": "需要 Microsoft 工作/学校账户、现有权限、适用的 Entra 同意及启用 ChatGPT 工作区操作。实时访问与同步、读取与编辑/共享不同。连接不会扩大权限。帮助称搜索/获取每文件上限100 MiB，与直接附件上限不同。费用、地区及其他配额未核实。",
+          "conditions": "需要 Microsoft 工作/学校账户及现有访问权限。适用的 Entra 同意与 ChatGPT 工作区设置不同；修改和共享等取决于启用的操作。实时访问与同步、读取与编辑/共享不同。连接不会扩大权限。帮助称搜索/获取每文件上限100 MiB，与直接附件上限不同。费用、地区及其他配额未核实。",
           "data": "按账户可访问文档及站点允许名单等设置操作。总结、编辑文件夹及通过共享链接改变访问范围不同。实际传输、同步及保留未核实。",
           "aliases": "SharePoint文档搜索 OneDrive文档摘要 比较文档 管理文件夹"
         },
         "ko": {
           "description": "SharePoint 사이트와 지원 OneDrive 파일을 검색·비교·요약하고 폴더 관리·문서 공유를 안내한다.",
-          "conditions": "Microsoft 직장/학교 계정, 기존 권한·해당 Entra 동의·ChatGPT 작업 공간 작업 활성화 필요. 라이브 접근과 동기화, 읽기와 변경·공유는 별개다. 연결은 권한을 확대하지 않는다. 도움말상 검색/취득 파일당 100 MiB는 직접 첨부 한도와 다르다. 요금·지역·기타 한도 미확인.",
+          "conditions": "Microsoft 직장/학교 계정 및 기존 접근 권한이 전제다. 필요한 Entra 동의와 ChatGPT 작업 공간 설정은 별개이며 변경·공유 등은 활성화된 작업에 의존한다. 라이브 접근과 동기화, 읽기와 변경·공유는 별개다. 연결은 권한을 확대하지 않는다. 도움말상 검색/취득 파일당 100 MiB는 직접 첨부 한도와 다르다. 요금·지역·기타 한도 미확인.",
           "data": "연결 계정 접근 문서와 사이트 허용 목록 등 설정에 따른다. 문서 요약·폴더 편집·공유 링크 접근 변경은 별개다. 실제 전송·동기화·보존 미확인.",
           "aliases": "SharePoint 문서 검색 OneDrive 문서 요약 문서 비교 폴더 관리"
         }
@@ -5914,55 +5914,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "買い手向け。複数ストアの商品・価格・選択肢を検索比較し、カート準備、対応経路の決済・注文・配送確認を案内。Shopログインによる保存住所・Shop Pay・個人化、非対応店で承認付き一度限りのカード決済も掲載。",
-          "conditions": "検索・カート・購入承認・注文成立は別。Shopアカウント、店舗・地域・承認対応による。非Shop Payは対象制限あり。表示価格と税・送料・手数料を含む最終総額・返品条件は別。固有料金・日本対応未確認。",
+          "conditions": "検索・カート・購入承認・注文成立は別。Shopアカウント、店舗・地域・承認対応による。非Shop Payは対象制限あり。表示価格と税・送料・手数料を含む最終総額・返品条件は別。固有料金・日本対応未確認。提供元の案内では、外部店舗サイトへ移動する経路とShop内で購入を承認する経路を区別する。",
           "data": "Shop情報・承認明細（店、品目、税・送料、合計）を必要段階で共有し得る。配送先・注文記録と決済操作の範囲は別。カード情報の具体取得・保持未検証。",
           "aliases": "商品価格比較 複数店舗から商品検索 買い物候補 カート準備 配送追跡"
         },
         "en": {
           "description": "For shoppers: compare products, prices and options across stores, prepare carts and use supported checkout, order and delivery tracking routes. Shop login enables saved addresses, Shop Pay and personalization; the card also describes approval-based one-time payment cards at non-Shop-Pay stores.",
-          "conditions": "Search, cart, purchase approval and successful order are separate. Depends on Shop account, merchant, region and approval support. Non-Shop-Pay is eligibility-limited. Listed price differs from final total including tax, shipping and fees and return conditions. Listing fees and Japan availability unverified.",
+          "conditions": "Search, cart, purchase approval and successful order are separate. Depends on Shop account, merchant, region and approval support. Non-Shop-Pay is eligibility-limited. Listed price differs from final total including tax, shipping and fees and return conditions. Listing fees and Japan availability unverified. Provider guidance distinguishes checkout that redirects to a merchant site from approval within Shop.",
           "data": "Shop and purchase approval details (merchant, items, tax, shipping, total) may be shared as needed. Delivery addresses and order records differ from payment actions. Specific card data access and retention unverified.",
           "aliases": "compare product prices search multiple stores shopping candidates prepare cart delivery tracking"
         },
         "eo": {
           "description": "Por aĉetantoj: komparu produktojn, prezojn kaj elektojn tra butikoj, preparu ĉarojn kaj uzu subtenatajn pagajn, mendajn kaj liversekvajn vojojn. Shop-ensaluto ebligas adresojn, Shop Pay kaj personigon; karto ankaŭ priskribas aprobitan unufojan kartpagon ĉe butikoj sen Shop Pay.",
-          "conditions": "Serĉo, ĉaro, aĉetaprobo kaj sukcesa mendo apartaj. Dependas de Shop-konto, butiko, regiono kaj aproba subteno. Ne-Shop-Pay limigita laŭ elekteblo. Montra prezo malsamas de fina sumo kun imposto, liverkosto kaj kotizoj kaj revenkondiĉoj. Listigaj kotizoj kaj Japana havebleco nekontrolitaj.",
+          "conditions": "Serĉo, ĉaro, aĉetaprobo kaj sukcesa mendo apartaj. Dependas de Shop-konto, butiko, regiono kaj aproba subteno. Ne-Shop-Pay limigita laŭ elekteblo. Montra prezo malsamas de fina sumo kun imposto, liverkosto kaj kotizoj kaj revenkondiĉoj. Listigaj kotizoj kaj Japana havebleco nekontrolitaj. La provizantgvidilo distingas transiron al retejo de la vendisto disde aprobo ene de Shop.",
           "data": "Shop-informoj kaj aprobdetaloj (butiko, eroj, imposto, liverkosto, sumo) povas esti kundividataj laŭbezono. Liveradresoj kaj mendohistorio diferencas de pagaj agoj. Specifa kartdatumaliro kaj konservado nekontrolitaj.",
           "aliases": "kompari produktoprezojn serĉi plurajn butikojn aĉetkandidatoj prepari ĉaron sekvi liveron"
         },
         "fr": {
           "description": "Pour acheteurs : compare produits, prix et variantes de plusieurs boutiques, prépare paniers et utilise les parcours compatibles de paiement, commande et suivi. Connexion Shop pour adresses enregistrées, Shop Pay et personnalisation ; carte à usage unique après approbation dans certaines boutiques sans Shop Pay.",
-          "conditions": "Recherche, panier, approbation et commande réussie sont distincts. Dépend du compte Shop, boutique, région et éligibilité d'approbation. Hors Shop Pay sous conditions. Prix affiché différent du total final taxes/livraison/frais et conditions de retour. Tarifs et disponibilité Japon non vérifiés.",
+          "conditions": "Recherche, panier, approbation et commande réussie sont distincts. Dépend du compte Shop, boutique, région et éligibilité d'approbation. Hors Shop Pay sous conditions. Prix affiché différent du total final taxes/livraison/frais et conditions de retour. Tarifs et disponibilité Japon non vérifiés. Le guide du fournisseur distingue le renvoi vers le site du marchand et l’approbation dans Shop.",
           "data": "Informations Shop et détails d'approbation (boutique, articles, taxes, livraison, total) peuvent être partagés au besoin. Adresse et historique de commande distincts des actions de paiement. Accès aux données de carte et conservation non vérifiés.",
           "aliases": "comparer prix produits rechercher plusieurs boutiques choix achats préparer panier suivi colis"
         },
         "es": {
           "description": "Para compradores: compara productos, precios y variantes entre tiendas, prepara carritos y usa vías compatibles de pago, pedidos y seguimiento. Inicio Shop para direcciones guardadas, Shop Pay y personalización; tarjeta de un solo uso con aprobación en tiendas sin Shop Pay elegibles.",
-          "conditions": "Búsqueda, carrito, aprobación y pedido exitoso son distintos. Depende de cuenta Shop, tienda, región y soporte de aprobación. Sin Shop Pay sujeto a elegibilidad. Precio mostrado difiere del total impuestos/envío/comisiones y condiciones de devolución. Tarifas y disponibilidad en Japón sin verificar.",
+          "conditions": "Búsqueda, carrito, aprobación y pedido exitoso son distintos. Depende de cuenta Shop, tienda, región y soporte de aprobación. Sin Shop Pay sujeto a elegibilidad. Precio mostrado difiere del total impuestos/envío/comisiones y condiciones de devolución. Tarifas y disponibilidad en Japón sin verificar. La guía del proveedor distingue la redirección al sitio del comercio de la aprobación dentro de Shop.",
           "data": "Datos Shop y detalles de aprobación (tienda, artículos, impuestos, envío, total) pueden compartirse cuando sea necesario. Dirección e historial de pedido distintos de operaciones de pago. Acceso a datos de tarjeta y conservación sin verificar.",
           "aliases": "comparar precios productos buscar varias tiendas opciones de compra preparar carrito seguimiento entrega"
         },
         "de": {
           "description": "Für Käufer: vergleicht Produkte, Preise und Varianten mehrerer Shops, bereitet Warenkörbe vor und nutzt unterstützte Zahlungs-, Bestell- und Lieferverfolgungswege. Shop-Anmeldung ermöglicht gespeicherte Adressen, Shop Pay und Personalisierung; Einmalkarte nach Freigabe bei geeigneten Shops ohne Shop Pay.",
-          "conditions": "Suche, Warenkorb, Kaufbestätigung und erfolgreiche Bestellung getrennt. Abhängig von Shop-Konto, Händler, Region und Freigabeunterstützung. Ohne Shop Pay gilt Eignungsbeschränkung. Angezeigter Preis unterscheidet sich vom Endbetrag mit Steuer/Versand/Gebühren und Rückgabebedingungen. Gebühren und Japan-Verfügbarkeit ungeprüft.",
+          "conditions": "Suche, Warenkorb, Kaufbestätigung und erfolgreiche Bestellung getrennt. Abhängig von Shop-Konto, Händler, Region und Freigabeunterstützung. Ohne Shop Pay gilt Eignungsbeschränkung. Angezeigter Preis unterscheidet sich vom Endbetrag mit Steuer/Versand/Gebühren und Rückgabebedingungen. Gebühren und Japan-Verfügbarkeit ungeprüft. Der Anbieterleitfaden unterscheidet die Weiterleitung zur Händlerseite von der Freigabe innerhalb von Shop.",
           "data": "Shop-Daten und Freigabedetails (Händler, Artikel, Steuer, Versand, Gesamtbetrag) können bedarfsgerecht geteilt werden. Lieferadresse und Bestellhistorie getrennt von Zahlungsaktionen. Karten-Datenzugriff und Speicherung ungeprüft.",
           "aliases": "Produktpreise vergleichen mehrere Shops durchsuchen Kaufoptionen Warenkorb vorbereiten Lieferung verfolgen"
         },
         "pt": {
           "description": "Para compradores: compara produtos, preços e variantes entre lojas, prepara carrinhos e usa vias compatíveis de pagamento, encomendas e seguimento. Sessão Shop para moradas guardadas, Shop Pay e personalização; cartão de uso único após aprovação em lojas elegíveis sem Shop Pay.",
-          "conditions": "Pesquisa, carrinho, aprovação e encomenda concluída são distintos. Depende de conta Shop, loja, região e suporte de aprovação. Sem Shop Pay sujeito a elegibilidade. Preço indicado difere do total com imposto/envio/taxas e condições de devolução. Taxas e disponibilidade Japão não verificadas.",
+          "conditions": "Pesquisa, carrinho, aprovação e encomenda concluída são distintos. Depende de conta Shop, loja, região e suporte de aprovação. Sem Shop Pay sujeito a elegibilidade. Preço indicado difere do total com imposto/envio/taxas e condições de devolução. Taxas e disponibilidade Japão não verificadas. O guia do fornecedor distingue o redirecionamento para o site da loja da aprovação dentro do Shop.",
           "data": "Dados Shop e detalhes de aprovação (loja, itens, imposto, envio, total) podem ser partilhados quando necessário. Morada e histórico de encomenda distintos de ações de pagamento. Acesso a dados do cartão e retenção não verificados.",
           "aliases": "comparar preços produtos pesquisar várias lojas opções compra preparar carrinho acompanhar entrega"
         },
         "zh": {
           "description": "面向买家：搜索比较多家商店商品、价格和选项，准备购物车并通过受支持路径查看结账、订单和配送。登录 Shop 可用保存地址、Shop Pay 和个性化；卡片还介绍符合条件的非 Shop Pay 商店经批准使用一次性支付卡。",
-          "conditions": "搜索、购物车、购买批准及订单成立不同。取决于 Shop 账户、商店、地区和审批支持。非 Shop Pay 有资格限制。显示价格不同于含税、运费及手续费的最终总价和退货条件。卡片费用及日本可用性未核实。",
+          "conditions": "搜索、购物车、购买批准及订单成立不同。取决于 Shop 账户、商店、地区和审批支持。非 Shop Pay 有资格限制。显示价格不同于含税、运费及手续费的最终总价和退货条件。卡片费用及日本可用性未核实。提供商指南区分前往外部商家网站的流程与在 Shop 内批准购买的流程。",
           "data": "可能按需共享 Shop 信息及购买审批明细（店铺、商品、税、运费、合计）。配送地址、订单记录与支付操作不同。卡信息具体访问和保留未核实。",
           "aliases": "商品价格比较 多店商品搜索 购物候选 准备购物车 配送跟踪"
         },
         "ko": {
           "description": "구매자용. 여러 상점 상품·가격·선택지를 검색 비교하고 장바구니 준비, 지원 결제·주문·배송 확인을 안내한다. Shop 로그인으로 저장 주소·Shop Pay·개인화, 지원 조건에서 비 Shop Pay 상점 승인 후 일회용 카드 결제도 설명한다.",
-          "conditions": "검색·장바구니·구매 승인·주문 성립은 별개다. Shop 계정·상점·지역·승인 지원에 따른다. 비 Shop Pay는 대상 제한이 있다. 표시 가격과 세금·배송비·수수료 포함 최종 금액 및 반품 조건은 별개다. 개별 요금·일본 지원 미확인.",
+          "conditions": "검색·장바구니·구매 승인·주문 성립은 별개다. Shop 계정·상점·지역·승인 지원에 따른다. 비 Shop Pay는 대상 제한이 있다. 표시 가격과 세금·배송비·수수료 포함 최종 금액 및 반품 조건은 별개다. 개별 요금·일본 지원 미확인. 제공사 안내는 외부 상점 사이트로 이동하는 경로와 Shop 내 구매 승인 경로를 구분한다.",
           "data": "Shop 정보·승인 명세(상점·상품·세금·배송비·합계)를 필요 시 공유할 수 있다. 배송 주소·주문 기록과 결제 작업은 별개다. 카드 데이터 접근·보존 미확인.",
           "aliases": "상품 가격 비교 여러 상점 상품 검색 쇼핑 후보 장바구니 준비 배송 추적"
         }
@@ -6274,55 +6274,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "CodexからStatsig実験・機能ゲート・動的設定を参照・作成・管理し、指標定義、割当比率・対象規則を扱う。一般V3資料は18既定ツール、追加発見/操作・拡張ツール、監査ログも案内。",
-          "conditions": "既存の組織/プロジェクト権限とレビュー方針による。一般V3更新は既存リソース置換、書込権限と確認が必要。api_destructiveは削除以外の機微変更・レビューも含む。レビュー承認は変更コミットではない。ChatGPT通常OAuthはPersonal Console API Keys作成許可、企業認証は別方式。全V3操作のこの掲載対応、費用・地域・枠未確認。",
+          "conditions": "既存の組織/プロジェクト権限とレビュー方針による。一般V3更新は既存リソース置換、書込権限と確認が必要。api_destructiveは削除以外の機微変更・レビューも含む。レビュー承認は変更コミットではない。ChatGPT通常OAuthはPersonal Console API Keys作成許可、企業認証は別方式。全V3操作のこの掲載対応、費用・地域・枠未確認。プロジェクト・環境・チームの権限に従い、実験結果の閲覧、配信割合・対象規則の変更、全利用者への公開変更は別。",
           "data": "実験・指標・対象属性・ログを権限内参照し得る。一般AI方針の顧客データ学習に書面同意が必要との説明と、外部MCPの保持・処理は別。連携固有の送信・保持未検証。",
           "aliases": "実験結果分析 機能ゲート管理 動的設定 指標定義 割当比率確認"
         },
         "en": {
           "description": "Use Codex to inspect, create and manage Statsig experiments, feature gates and dynamic configs, metrics definitions, allocation ratios and targeting rules. General V3 docs describe 18 default tools, additional discovery/action and extended tools, and audit logs.",
-          "conditions": "Depends on existing organization/project permissions and review policies. General V3 updates replace resources and require write access and confirmation; api_destructive includes sensitive changes and review actions beyond deletion. Review approval is not a committed change. Regular ChatGPT OAuth requires permission to create Personal Console API Keys; enterprise authentication differs. Coverage of all V3 operations, prices, regions and quotas for this listing unverified.",
+          "conditions": "Depends on existing organization/project permissions and review policies. General V3 updates replace resources and require write access and confirmation; api_destructive includes sensitive changes and review actions beyond deletion. Review approval is not a committed change. Regular ChatGPT OAuth requires permission to create Personal Console API Keys; enterprise authentication differs. Coverage of all V3 operations, prices, regions and quotas for this listing unverified. Project, environment and team permissions apply. Viewing experiment results, changing allocation or targeting rules, and releasing changes to all users are distinct.",
           "data": "May access experiments, metrics, targeting attributes and logs within permissions. General AI policy requiring written consent for customer-data training is separate from external MCP hosting and processing. Integration-specific transfer and retention unverified.",
           "aliases": "experiment result analysis feature gate management dynamic configuration metric definitions check allocation ratio"
         },
         "eo": {
           "description": "Uzu Codex por inspekti, krei kaj administri Statsig-eksperimentojn, funkciopordegojn kaj dinamikajn agordojn, metrikdifinojn, asignoproporciojn kaj celregulojn. Ĝeneralaj V3-dokumentoj priskribas 18 defaŭltajn ilojn, pliajn malkovro/agilojn kaj etenditajn ilojn kaj reviziajn registrojn.",
-          "conditions": "Dependas de ekzistantaj organizaj/projektaj rajtoj kaj revizipolitikoj. Ĝeneralaj V3-ĝisdatigoj anstataŭigas rimedojn kaj bezonas skribrajton kaj konfirmon; api_destructive inkluzivas sentemajn ŝanĝojn kaj reviziajn agojn krom forigo. Revizia aprobo ne estas aplikita ŝanĝo. Ordinara ChatGPT OAuth bezonas permeson krei Personal Console API Keys; entreprena aŭtentikigo malsamas. Ĉiuj V3-agoj, prezoj, regionoj kaj kvotoj por listigo nekontrolitaj.",
+          "conditions": "Dependas de ekzistantaj organizaj/projektaj rajtoj kaj revizipolitikoj. Ĝeneralaj V3-ĝisdatigoj anstataŭigas rimedojn kaj bezonas skribrajton kaj konfirmon; api_destructive inkluzivas sentemajn ŝanĝojn kaj reviziajn agojn krom forigo. Revizia aprobo ne estas aplikita ŝanĝo. Ordinara ChatGPT OAuth bezonas permeson krei Personal Console API Keys; entreprena aŭtentikigo malsamas. Ĉiuj V3-agoj, prezoj, regionoj kaj kvotoj por listigo nekontrolitaj. Projektaj, mediaj kaj teamaj rajtoj validas. Rigardi eksperimentrezultojn, ŝanĝi asignoproporcion aŭ celregulojn, kaj etendi ŝanĝojn al ĉiuj uzantoj estas apartaj.",
           "data": "Povas aliri eksperimentojn, metrikojn, celatributojn kaj registrojn laŭ rajtoj. Ĝenerala AI-politiko pri skriba konsento por klientdatuma trejnado diferencas de ekstera MCP-gastigo kaj prilaborado. Specifa transdono kaj konservado nekontrolitaj.",
           "aliases": "analizi eksperimentrezultojn funkciopordegoj dinamika agordo metrikdifinoj kontroli asignoproporcion"
         },
         "fr": {
           "description": "Utilise Codex pour inspecter, créer et gérer expériences, feature gates et configurations dynamiques Statsig, définitions de métriques, proportions et règles de ciblage. Documentation V3 générale : 18 outils par défaut, découverte/actions supplémentaires et outils étendus, journaux d'audit.",
-          "conditions": "Dépend des droits organisation/projet et politique de revue. Mises à jour V3 générales remplacent des ressources et exigent droits d'écriture et confirmation ; api_destructive couvre changements sensibles et revue au-delà de suppression. Approbation de revue n'est pas application du changement. OAuth ChatGPT ordinaire exige autorisation de créer Personal Console API Keys ; authentification entreprise distincte. Couverture V3, tarifs, régions et quotas non vérifiés.",
+          "conditions": "Dépend des droits organisation/projet et politique de revue. Mises à jour V3 générales remplacent des ressources et exigent droits d'écriture et confirmation ; api_destructive couvre changements sensibles et revue au-delà de suppression. Approbation de revue n'est pas application du changement. OAuth ChatGPT ordinaire exige autorisation de créer Personal Console API Keys ; authentification entreprise distincte. Couverture V3, tarifs, régions et quotas non vérifiés. Les droits par projet, environnement et équipe s'appliquent. Consulter les résultats, modifier les allocations/règles de ciblage et étendre un changement à tous les utilisateurs sont distincts.",
           "data": "Peut accéder expériences, métriques, attributs de ciblage et journaux selon droits. La politique IA générale exige accord écrit pour entraîner sur données clients, distinct de l'hébergement/traitement MCP externe. Transfert et conservation spécifiques non vérifiés.",
           "aliases": "analyse résultats expérience gestion feature gates configuration dynamique définitions métriques vérifier proportions"
         },
         "es": {
           "description": "Usa Codex para consultar, crear y gestionar experimentos, feature gates y configuraciones dinámicas Statsig, definiciones de métricas, ratios y reglas de segmentación. Documentación V3 general: 18 herramientas predeterminadas, descubrimiento/acciones adicionales y herramientas extendidas, registros de auditoría.",
-          "conditions": "Depende de permisos de organización/proyecto y políticas de revisión. Actualizaciones V3 generales sustituyen recursos y exigen escritura y confirmación; api_destructive incluye cambios sensibles y revisión además de borrar. Aprobar revisión no aplica el cambio. OAuth normal ChatGPT exige autorizar creación de Personal Console API Keys; autenticación empresarial distinta. Cobertura V3, precios, regiones y cuotas sin verificar.",
+          "conditions": "Depende de permisos de organización/proyecto y políticas de revisión. Actualizaciones V3 generales sustituyen recursos y exigen escritura y confirmación; api_destructive incluye cambios sensibles y revisión además de borrar. Aprobar revisión no aplica el cambio. OAuth normal ChatGPT exige autorizar creación de Personal Console API Keys; autenticación empresarial distinta. Cobertura V3, precios, regiones y cuotas sin verificar. Se aplican permisos de proyecto, entorno y equipo. Consultar resultados, cambiar asignaciones/reglas de segmentación y extender cambios a todos los usuarios son acciones distintas.",
           "data": "Puede acceder a experimentos, métricas, atributos objetivo y registros según permisos. Política IA general exige consentimiento escrito para entrenar con datos de clientes, distinta de alojamiento/procesamiento MCP externo. Transferencia y conservación específicas sin verificar.",
           "aliases": "análisis resultados experimentos gestión feature gates configuración dinámica definiciones métricas comprobar asignación"
         },
         "de": {
           "description": "Nutzt Codex zum Prüfen, Erstellen und Verwalten von Statsig-Experimenten, Feature Gates, dynamischen Konfigurationen, Metrikdefinitionen, Zuweisungsquoten und Zielregeln. Allgemeine V3-Doku nennt 18 Standardtools, zusätzliche Discovery-/Aktions- und erweiterte Tools sowie Auditlogs.",
-          "conditions": "Abhängig von bestehenden Organisations-/Projektrechten und Review-Richtlinien. Allgemeine V3-Updates ersetzen Ressourcen und erfordern Schreibrecht und Bestätigung; api_destructive umfasst sensible Änderungen und Review-Aktionen neben Löschung. Review-Freigabe ist kein Commit. Reguläres ChatGPT OAuth benötigt Erstellrecht für Personal Console API Keys; Unternehmensauthentifizierung separat. V3-Abdeckung, Preise, Regionen und Kontingente ungeprüft.",
+          "conditions": "Abhängig von bestehenden Organisations-/Projektrechten und Review-Richtlinien. Allgemeine V3-Updates ersetzen Ressourcen und erfordern Schreibrecht und Bestätigung; api_destructive umfasst sensible Änderungen und Review-Aktionen neben Löschung. Review-Freigabe ist kein Commit. Reguläres ChatGPT OAuth benötigt Erstellrecht für Personal Console API Keys; Unternehmensauthentifizierung separat. V3-Abdeckung, Preise, Regionen und Kontingente ungeprüft. Projekt-, Umgebungs- und Teamrechte gelten. Experimentergebnisse ansehen, Zuweisungsquoten/Zielregeln ändern und Änderungen für alle Nutzer freigeben sind getrennte Vorgänge.",
           "data": "Kann Experimente, Metriken, Zielattribute und Logs gemäß Rechten verarbeiten. Allgemeine KI-Richtlinie zu schriftlicher Zustimmung für Kundendaten-Training ist getrennt von externem MCP-Hosting und -Verarbeitung. Spezifische Übertragung und Speicherung ungeprüft.",
           "aliases": "Experimentergebnisse analysieren Feature-Gates verwalten dynamische Konfiguration Metrikdefinitionen Zuweisungsquote prüfen"
         },
         "pt": {
           "description": "Usa Codex para consultar, criar e gerir experiências, feature gates e configurações dinâmicas Statsig, definições de métricas, proporções de distribuição e regras de segmentação. Documentação V3 geral: 18 ferramentas predefinidas, descoberta/ações adicionais e ferramentas estendidas, registos de auditoria.",
-          "conditions": "Depende de permissões organização/projeto e políticas de revisão. Atualizações V3 gerais substituem recursos e exigem escrita e confirmação; api_destructive inclui mudanças sensíveis e ações de revisão além de eliminação. Aprovação de revisão não aplica mudança. OAuth normal ChatGPT exige autorizar criação de Personal Console API Keys; autenticação empresarial distinta. Cobertura V3, preços, regiões e quotas não verificados.",
+          "conditions": "Depende de permissões organização/projeto e políticas de revisão. Atualizações V3 gerais substituem recursos e exigem escrita e confirmação; api_destructive inclui mudanças sensíveis e ações de revisão além de eliminação. Aprovação de revisão não aplica mudança. OAuth normal ChatGPT exige autorizar criação de Personal Console API Keys; autenticação empresarial distinta. Cobertura V3, preços, regiões e quotas não verificados. Aplicam-se permissões de projeto, ambiente e equipa. Consultar resultados, alterar distribuição/regras de segmentação e disponibilizar mudanças a todos os utilizadores são operações distintas.",
           "data": "Pode aceder a experiências, métricas, atributos-alvo e registos segundo permissões. Política IA geral de consentimento escrito para treino com dados clientes distingue-se de alojamento/processamento MCP externo. Transferência e retenção específicas não verificadas.",
           "aliases": "analisar resultados experiências gerir feature gates configuração dinâmica definições métricas verificar distribuição"
         },
         "zh": {
           "description": "通过 Codex 查看、创建、管理 Statsig 实验、功能门控及动态配置，处理指标定义、分配比例和目标规则。一般 V3 文档介绍18个默认工具、额外发现/操作及扩展工具、审计日志。",
-          "conditions": "取决于组织/项目现有权限及评审政策。一般 V3 更新会替换既有资源，需写权限与确认；api_destructive 除删除外还含敏感修改和评审操作。评审批准并非提交变更。常规 ChatGPT OAuth 需要允许创建 Personal Console API Keys，企业认证为不同方式。该卡片全部 V3 操作、费用、地区及配额未核实。",
+          "conditions": "取决于组织/项目现有权限及评审政策。一般 V3 更新会替换既有资源，需写权限与确认；api_destructive 除删除外还含敏感修改和评审操作。评审批准并非提交变更。常规 ChatGPT OAuth 需要允许创建 Personal Console API Keys，企业认证为不同方式。该卡片全部 V3 操作、费用、地区及配额未核实。项目、环境及团队权限适用。查看实验结果、更改分配比例或目标规则、向所有用户发布变更是不同操作。",
           "data": "可能按权限查看实验、指标、目标属性和日志。一般 AI 政策要求用客户数据训练有书面同意，与外部 MCP 托管处理不同。集成具体传输和保留未核实。",
           "aliases": "实验结果分析 功能门控管理 动态配置 指标定义 查看分配比例"
         },
         "ko": {
           "description": "Codex에서 Statsig 실험·기능 게이트·동적 설정 조회·생성·관리, 지표 정의·할당 비율·대상 규칙을 다룬다. 일반 V3 자료는 기본 도구 18개, 추가 탐색/작업·확장 도구·감사 로그를 안내한다.",
-          "conditions": "기존 조직/프로젝트 권한 및 검토 정책에 따른다. 일반 V3 갱신은 기존 리소스 교체로 쓰기 권한·확인이 필요하며 api_destructive는 삭제 외 민감 변경·검토 작업도 포함한다. 검토 승인은 변경 커밋이 아니다. 일반 ChatGPT OAuth는 Personal Console API Keys 생성 허용 필요, 기업 인증은 별도다. 전체 V3 작업·가격·지역·한도 미확인.",
+          "conditions": "기존 조직/프로젝트 권한 및 검토 정책에 따른다. 일반 V3 갱신은 기존 리소스 교체로 쓰기 권한·확인이 필요하며 api_destructive는 삭제 외 민감 변경·검토 작업도 포함한다. 검토 승인은 변경 커밋이 아니다. 일반 ChatGPT OAuth는 Personal Console API Keys 생성 허용 필요, 기업 인증은 별도다. 전체 V3 작업·가격·지역·한도 미확인. 프로젝트·환경·팀 권한이 적용된다. 실험 결과 조회, 할당 비율·대상 규칙 변경, 전체 사용자에게 변경 공개는 별개다.",
           "data": "실험·지표·대상 속성·로그를 권한 내 조회할 수 있다. 일반 AI 정책의 고객 데이터 학습 서면 동의 설명과 외부 MCP 호스팅·처리는 별개다. 연동별 전송·보존 미확인.",
           "aliases": "실험 결과 분석 기능 게이트 관리 동적 설정 지표 정의 할당 비율 확인"
         }
@@ -6418,55 +6418,55 @@ globalThis.atlasResearchV1 = {
           "description": "予定やタスクを単一の視覚的タイムラインにまとめ、今日の予定を表示する日次プランナー。提供元MCP案内はタスク作成・更新・完了・削除を説明。",
           "conditions": "Structured Cloudアカウント接続と許可が必要。繰り返しタスクはStructured Proとの案内。閲覧と変更は別。他社カレンダー予定への直接書戻しは未確認。ChatGPTモデル要件、個別書込、料金・地域・枠未確認。",
           "data": "タスク名、時刻、通知等を扱い、MCP編集はStructured予定に同期されるとの提供元説明。実送信・第三者可視性・保持未検証。",
-          "aliases": "時系列タスク整理 今日の予定 日次プランナー タスク更新"
+          "aliases": "時系列タスク整理 今日の予定 日次プランナー タスク更新 タスクを作成 タスク完了 タスク削除"
         },
         "en": {
           "description": "Daily planner that combines events and tasks into a single visual timeline and shows today's plan. Provider MCP guidance describes creating, updating, completing and deleting tasks.",
           "conditions": "Requires connected Structured Cloud account and permission. Provider says recurring tasks require Structured Pro. Viewing differs from changes. Direct writeback to external calendars is unverified. ChatGPT model requirements, specific write actions, fees, regions and quotas unverified.",
           "data": "Handles task names, times and notifications; provider says MCP edits synchronize to Structured schedule. Actual transfer, third-party visibility and retention unverified.",
-          "aliases": "timeline task organization today schedule daily planner update tasks"
+          "aliases": "timeline task organization today schedule daily planner update tasks create tasks complete tasks delete tasks"
         },
         "eo": {
           "description": "Taga planilo kiu kunigas eventojn kaj taskojn en unu vida templinio kaj montras hodiaŭan planon. MCP-gvido de provizanto priskribas kreadon, ĝisdatigon, kompletigon kaj forigon de taskoj.",
           "conditions": "Necesas konektita Structured Cloud-konto kaj permeso. La provizanto diras ripetaj taskoj postulas Structured Pro. Rigardo diferencas de ŝanĝoj. Rekta reskribo al eksteraj kalendaroj nekontrolita. ChatGPT-modelpostuloj, specifaj skribaj agoj, kotizoj, regionoj kaj kvotoj nekontrolitaj.",
           "data": "Traktas tasknomojn, tempojn kaj sciigojn; laŭ provizanto MCP-redaktoj sinkroniĝas al Structured-horaro. Realaj transdono, videbleco por aliaj kaj konservado nekontrolitaj.",
-          "aliases": "ordigi taskojn laŭ templinio hodiaŭa horaro taga planilo ĝisdatigi taskojn"
+          "aliases": "ordigi taskojn laŭ templinio hodiaŭa horaro taga planilo ĝisdatigi taskojn krei taskojn kompletigi taskojn forigi taskojn"
         },
         "fr": {
           "description": "Planificateur quotidien qui réunit événements et tâches dans une frise visuelle et affiche la journée. Le guide MCP décrit création, modification, achèvement et suppression de tâches.",
           "conditions": "Compte Structured Cloud connecté et autorisation requis. Tâches récurrentes nécessitent Structured Pro selon le fournisseur. Consultation distincte de modification. Écriture directe dans des agendas externes non vérifiée. Modèles ChatGPT, écritures précises, tarifs, régions et quotas non vérifiés.",
           "data": "Traite noms de tâches, horaires et notifications ; le fournisseur indique que les modifications MCP se synchronisent vers Structured. Transfert réel, visibilité par tiers et conservation non vérifiés.",
-          "aliases": "organiser tâches chronologie programme du jour planificateur quotidien modifier tâches"
+          "aliases": "organiser tâches chronologie programme du jour planificateur quotidien modifier tâches créer tâches terminer tâches supprimer tâches"
         },
         "es": {
           "description": "Planificador diario que reúne eventos y tareas en una línea temporal visual y muestra el plan de hoy. Guía MCP describe crear, actualizar, completar y borrar tareas.",
           "conditions": "Requiere cuenta Structured Cloud conectada y permiso. Tareas recurrentes requieren Structured Pro según proveedor. Consultar difiere de cambiar. Escritura directa en calendarios externos sin verificar. Modelos ChatGPT, escrituras específicas, tarifas, regiones y cuotas sin verificar.",
           "data": "Trata nombres de tareas, horarios y notificaciones; proveedor indica que cambios MCP se sincronizan con Structured. Transferencia real, visibilidad por terceros y conservación sin verificar.",
-          "aliases": "organizar tareas cronología agenda hoy planificador diario actualizar tareas"
+          "aliases": "organizar tareas cronología agenda hoy planificador diario actualizar tareas crear tareas completar tareas borrar tareas"
         },
         "de": {
           "description": "Tagesplaner, der Termine und Aufgaben in einer visuellen Zeitachse vereint und den heutigen Plan zeigt. Anbieter-MCP-Leitfaden beschreibt Erstellen, Aktualisieren, Abschließen und Löschen von Aufgaben.",
           "conditions": "Verbundenes Structured-Cloud-Konto und Rechte erforderlich. Laut Anbieter wiederkehrende Aufgaben mit Structured Pro. Ansicht getrennt von Änderungen. Direktes Rückschreiben in externe Kalender ungeprüft. ChatGPT-Modellanforderungen, konkrete Schreibaktionen, Gebühren, Regionen und Kontingente ungeprüft.",
           "data": "Verarbeitet Aufgabennamen, Zeiten und Benachrichtigungen; laut Anbieter synchronisieren MCP-Änderungen in Structured. Tatsächliche Übertragung, Sichtbarkeit für Dritte und Speicherung ungeprüft.",
-          "aliases": "Aufgaben Zeitachse organisieren Tagesplan Tagesplaner Aufgaben aktualisieren"
+          "aliases": "Aufgaben Zeitachse organisieren Tagesplan Tagesplaner Aufgaben aktualisieren Aufgaben erstellen Aufgaben abschließen Aufgaben löschen"
         },
         "pt": {
           "description": "Planeador diário que reúne eventos e tarefas numa linha temporal visual e mostra o plano de hoje. Guia MCP descreve criar, atualizar, concluir e eliminar tarefas.",
           "conditions": "Requer conta Structured Cloud ligada e permissões. Tarefas recorrentes exigem Structured Pro segundo fornecedor. Consultar difere de alterar. Escrita direta em calendários externos não verificada. Modelos ChatGPT, escrita específica, taxas, regiões e quotas não verificados.",
           "data": "Trata nomes de tarefas, horas e notificações; fornecedor diz que alterações MCP sincronizam com Structured. Transferência real, visibilidade de terceiros e retenção não verificadas.",
-          "aliases": "organizar tarefas cronologia agenda hoje planeador diário atualizar tarefas"
+          "aliases": "organizar tarefas cronologia agenda hoje planeador diário atualizar tarefas criar tarefas concluir tarefas eliminar tarefas"
         },
         "zh": {
           "description": "日程和任务合并到一条可视时间线，显示当天计划的日程工具。提供商 MCP 指南介绍任务创建、更新、完成及删除。",
           "conditions": "需连接 Structured Cloud 账户并授权。提供商称重复任务需 Structured Pro。查看与变更不同。直接回写其他日历未核实。ChatGPT 模型要求、具体写入操作、费用、地区及配额未核实。",
           "data": "处理任务名、时间及通知等；提供商称 MCP 编辑同步至 Structured 日程。实际传输、第三方可见性和保留未核实。",
-          "aliases": "时间线任务整理 今日计划 每日计划工具 更新任务"
+          "aliases": "时间线任务整理 今日计划 每日计划工具 更新任务 创建任务 完成任务 删除任务"
         },
         "ko": {
           "description": "일정과 작업을 하나의 시각적 타임라인에 모아 오늘의 계획을 표시하는 일일 플래너다. 제공자 MCP 안내는 작업 생성·갱신·완료·삭제를 설명한다.",
           "conditions": "Structured Cloud 계정 연결 및 승인 필요. 반복 작업은 Structured Pro 필요라는 안내다. 조회와 변경은 별개다. 외부 캘린더 직접 쓰기 미확인. ChatGPT 모델 요건·개별 쓰기·요금·지역·한도 미확인.",
           "data": "작업명·시간·알림 등을 다루며 제공자 안내상 MCP 편집은 Structured 일정에 동기화된다. 실제 전송·제3자 열람·보존 미확인.",
-          "aliases": "타임라인 작업 정리 오늘 일정 일일 플래너 작업 갱신"
+          "aliases": "타임라인 작업 정리 오늘 일정 일일 플래너 작업 갱신 작업 생성 작업 완료 작업 삭제"
         }
       },
       "live_tested": false
@@ -6557,55 +6557,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "複数Gmail/Outlookアカウント・Google Calendarを使い、受信箱・予定検索、要約、本人の文体の返信案、開封状況、会議準備、メール送信・予定追加を案内。一括下書き、商談確認、朝夕まとめ、日程調整もスキル表示。",
-          "conditions": "接続・OAuth・組織設定とアカウント権限による。提供元MCP案内はBusiness以上、読取専用モード、即時送信ツールに都度承認設定を推奨。検索・下書き・送信/予定変更は別。開封は読了証明ではない。料金・地域・アカウント別詳細枠未確認。",
+          "conditions": "接続・OAuth・組織設定とアカウント権限による。提供元MCP案内はSuperhuman MailのBusiness以上、読取専用モード、即時送信ツールに都度承認設定を推奨。検索・下書き・送信/予定変更は別。開封は読了証明ではない。料金・地域・アカウント別詳細枠未確認。",
           "data": "メール本文・人・予定等をMCPが外部AIへ返すと説明。自社組込AIの委託先学習禁止と外部アシスタントへの送信は別。複数アカウントの送信者・予定表を識別。実保持・削除・再共有未検証。",
           "aliases": "複数メールアカウント検索 受信箱要約 本人文体の返信案 会議準備 一括下書き"
         },
         "en": {
           "description": "Use multiple Gmail/Outlook accounts and Google Calendar for inbox and event searches, summaries, drafts in the user's style, open status, meeting preparation, email sending and event creation. Skills include batch drafting, deal review, daily briefings and scheduling.",
-          "conditions": "Depends on connection, OAuth, organizational settings and account permissions. Provider MCP guidance describes Business or higher, read-only mode and recommends per-action approval settings for tools that may send immediately. Search, draft, sending and calendar changes are distinct. Open status does not prove reading. Fees, regions and account quotas unverified.",
+          "conditions": "Depends on connection, OAuth, organizational settings and account permissions. Provider MCP guidance specifies Superhuman Mail Business or higher, read-only mode and recommends per-action approval settings for tools that may send immediately. Search, draft, sending and calendar changes are distinct. Open status does not prove reading. Fees, regions and account quotas unverified.",
           "data": "MCP may return mail content, people and events to external AI. Restrictions on subcontractor training for built-in AI differ from transmitting data to external assistants. Distinguish sender and calendar across accounts. Actual retention, deletion and resharing unverified.",
           "aliases": "search multiple email accounts inbox summary reply drafts in own style meeting preparation batch drafting"
         },
         "eo": {
           "description": "Uzu plurajn Gmail/Outlook-kontojn kaj Google Calendar por serĉi enirkestojn kaj eventojn, resumi, malneti laŭ uzantostilo, kontroli malfermostaton, prepari kunvenojn, sendi retpoŝton kaj krei eventojn. Kapabloj inkluzivas amasmalnetojn, negocrevizion, ĉiutagajn resumojn kaj planadon.",
-          "conditions": "Dependas de konekto, OAuth, organizaj agordoj kaj kontaj rajtoj. MCP-gvido priskribas Business aŭ pli altan planon, nurlegan reĝimon kaj rekomendas konfirmon laŭ ago por iloj kun tuja sendkapablo. Serĉo, malneto, sendo kaj kalendarŝanĝoj apartaj. Malfermo ne pruvas legadon. Kotizoj, regionoj kaj kontkvotoj nekontrolitaj.",
+          "conditions": "Dependas de konekto, OAuth, organizaj agordoj kaj kontaj rajtoj. MCP-gvido priskribas Business aŭ pli altan planon de Superhuman Mail, nurlegan reĝimon kaj rekomendas konfirmon laŭ ago por iloj kun tuja sendkapablo. Serĉo, malneto, sendo kaj kalendarŝanĝoj apartaj. Malfermo ne pruvas legadon. Kotizoj, regionoj kaj kontkvotoj nekontrolitaj.",
           "data": "MCP povas redoni retpoŝtenhavon, homojn kaj eventojn al ekstera AI. Limigo de subkontraktanta trejnado por enkonstruita AI diferencas de transdono al eksteraj asistantoj. Distingu sendinton kaj kalendaron inter kontoj. Reala konservado, forigo kaj re-kundivido nekontrolitaj.",
           "aliases": "serĉi plurajn retpoŝtkontojn enirkesta resumo respondmalnetoj laŭ propra stilo kunvenpreparo amasmalnetoj"
         },
         "fr": {
           "description": "Utilise plusieurs comptes Gmail/Outlook et Google Calendar pour rechercher boîte et événements, résumer, rédiger dans le style de l'utilisateur, consulter l'ouverture, préparer réunions, envoyer e-mails et créer événements. Compétences : brouillons en lot, revue d'affaires, synthèses quotidiennes et planification.",
-          "conditions": "Dépend de la connexion, OAuth, réglages organisationnels et droits du compte. Guide MCP : Business ou supérieur, mode lecture seule, confirmation à chaque action recommandée pour les outils d'envoi immédiat. Recherche, brouillon, envoi et modification d'agenda distincts. Ouverture ne prouve pas lecture. Tarifs, régions et quotas par compte non vérifiés.",
+          "conditions": "Dépend de la connexion, OAuth, réglages organisationnels et droits du compte. Guide MCP : forfait Superhuman Mail Business ou supérieur, mode lecture seule, confirmation à chaque action recommandée pour les outils d'envoi immédiat. Recherche, brouillon, envoi et modification d'agenda distincts. Ouverture ne prouve pas lecture. Tarifs, régions et quotas par compte non vérifiés.",
           "data": "MCP peut retourner contenu, contacts et événements à l'IA externe. Interdiction d'entraînement des sous-traitants pour IA intégrée distincte de l'envoi à un assistant externe. Identifier expéditeur et calendrier par compte. Conservation, suppression et repartage réels non vérifiés.",
           "aliases": "recherche plusieurs comptes e-mail résumé boîte brouillon dans mon style préparer réunions brouillons en lot"
         },
         "es": {
           "description": "Usa varias cuentas Gmail/Outlook y Google Calendar para buscar bandeja y eventos, resumir, redactar con estilo del usuario, consultar aperturas, preparar reuniones, enviar correo y crear eventos. Habilidades: borradores en lote, revisión de negocios, resúmenes diarios y planificación.",
-          "conditions": "Depende de conexión, OAuth, ajustes organizativos y permisos. Guía MCP: Business o superior, modo solo lectura y recomienda confirmación por acción para herramientas que pueden enviar de inmediato. Buscar, redactar, enviar y modificar agenda son distintos. Apertura no prueba lectura. Tarifas, regiones y cuotas por cuenta sin verificar.",
+          "conditions": "Depende de conexión, OAuth, ajustes organizativos y permisos. Guía MCP: plan Superhuman Mail Business o superior, modo solo lectura y recomienda confirmación por acción para herramientas que pueden enviar de inmediato. Buscar, redactar, enviar y modificar agenda son distintos. Apertura no prueba lectura. Tarifas, regiones y cuotas por cuenta sin verificar.",
           "data": "MCP puede devolver correo, personas y agenda a IA externa. Restricciones de entrenamiento de proveedores para IA integrada difieren del envío a asistentes externos. Identificar remitente y calendario por cuenta. Conservación, eliminación y redistribución reales sin verificar.",
           "aliases": "buscar varias cuentas correo resumir bandeja borradores con mi estilo preparar reuniones borradores en lote"
         },
         "de": {
           "description": "Nutzt mehrere Gmail-/Outlook-Konten und Google Calendar für Postfach- und Terminsuche, Zusammenfassungen, Entwürfe im eigenen Stil, Öffnungsstatus, Besprechungsvorbereitung, Versand und Terminerstellung. Skills umfassen Sammelentwürfe, Dealprüfung, Tagesbriefings und Planung.",
-          "conditions": "Abhängig von Verbindung, OAuth, Organisationseinstellungen und Kontorechten. MCP-Leitfaden nennt Business oder höher, Nur-Lese-Modus und empfiehlt Einzelbestätigung bei Tools mit Sofortversand. Suche, Entwurf, Versand und Kalenderänderung getrennt. Öffnungsstatus beweist kein vollständiges Lesen. Gebühren, Regionen und Kontokontingente ungeprüft.",
+          "conditions": "Abhängig von Verbindung, OAuth, Organisationseinstellungen und Kontorechten. MCP-Leitfaden nennt Superhuman Mail Business oder höher, Nur-Lese-Modus und empfiehlt Einzelbestätigung bei Tools mit Sofortversand. Suche, Entwurf, Versand und Kalenderänderung getrennt. Öffnungsstatus beweist kein vollständiges Lesen. Gebühren, Regionen und Kontokontingente ungeprüft.",
           "data": "MCP kann Mailinhalte, Personen und Termine an externe KI liefern. Trainingsverbot für Dienstleister der integrierten KI unterscheidet sich von Übertragung an externe Assistenten. Absender/Kalender je Konto unterscheiden. Speicherung, Löschung und Weitergabe ungeprüft.",
           "aliases": "mehrere E-Mail-Konten suchen Posteingang zusammenfassen Antwortentwurf eigener Stil Meetingvorbereitung Sammelentwürfe"
         },
         "pt": {
           "description": "Usa várias contas Gmail/Outlook e Google Calendar para pesquisa de caixa e eventos, resumos, rascunhos no estilo do utilizador, abertura, preparação de reuniões, envio e criação de eventos. Competências incluem rascunhos em lote, revisão de negócios, resumos diários e planeamento.",
-          "conditions": "Depende de ligação, OAuth, definições organizacionais e permissões. Guia MCP indica Business ou superior, modo só leitura e recomenda aprovação por ação para envio imediato. Pesquisa, rascunho, envio e alterações de agenda distintos. Abertura não prova leitura. Taxas, regiões e quotas por conta não verificadas.",
+          "conditions": "Depende de ligação, OAuth, definições organizacionais e permissões. Guia MCP indica plano Superhuman Mail Business ou superior, modo só leitura e recomenda aprovação por ação para envio imediato. Pesquisa, rascunho, envio e alterações de agenda distintos. Abertura não prova leitura. Taxas, regiões e quotas por conta não verificadas.",
           "data": "MCP pode devolver conteúdo, pessoas e eventos a IA externa. Restrições de treino de subcontratados da IA integrada diferem da transmissão a assistentes externos. Distinguir remetente e calendário por conta. Retenção, eliminação e nova partilha reais não verificadas.",
           "aliases": "pesquisar várias contas e-mail resumir caixa rascunhos no meu estilo preparar reuniões rascunhos em lote"
         },
         "zh": {
           "description": "使用多个 Gmail/Outlook 账户及 Google Calendar 搜索收件箱和日程、总结、按本人文风拟稿、查看打开状态、准备会议、发送邮件及创建日程。技能含批量拟稿、商谈跟进、日常汇总和日程协调。",
-          "conditions": "取决于连接、OAuth、组织设置和账户权限。提供商 MCP 指南要求 Business 或以上，提供只读模式，建议可能即时发送的工具逐次确认。搜索、拟稿、发送及日历变更不同。打开不代表读完。费用、地区及账户配额未核实。",
+          "conditions": "取决于连接、OAuth、组织设置和账户权限。提供商 MCP 指南要求 Superhuman Mail 的 Business 或以上，提供只读模式，建议可能即时发送的工具逐次确认。搜索、拟稿、发送及日历变更不同。打开不代表读完。费用、地区及账户配额未核实。",
           "data": "MCP 可能向外部 AI 返回邮件正文、人物和日程。内置 AI 的委托方训练限制不同于向外部助手传输。须区分各账户发件人与日历。实际保留、删除和再共享未核实。",
           "aliases": "搜索多个邮箱 收件箱摘要 本人风格回复草稿 会议准备 批量拟稿"
         },
         "ko": {
           "description": "여러 Gmail/Outlook 계정과 Google Calendar로 메일함·일정 검색, 요약, 본인 문체 답장 초안, 열람 상태, 회의 준비, 메일 발송·일정 생성을 안내한다. 일괄 초안·거래 확인·일일 요약·일정 조정 스킬도 있다.",
-          "conditions": "연결·OAuth·조직 설정·계정 권한에 따른다. 제공자 MCP 안내는 Business 이상, 읽기 전용 모드, 즉시 발송 가능한 도구는 매 작업 승인 설정 권장이다. 검색·초안·발송/일정 변경은 별개다. 열람 표시가 완독 증거는 아니다. 요금·지역·계정별 한도 미확인.",
+          "conditions": "연결·OAuth·조직 설정·계정 권한에 따른다. 제공자 MCP 안내는 Superhuman Mail의 Business 이상, 읽기 전용 모드, 즉시 발송 가능한 도구는 매 작업 승인 설정 권장이다. 검색·초안·발송/일정 변경은 별개다. 열람 표시가 완독 증거는 아니다. 요금·지역·계정별 한도 미확인.",
           "data": "MCP가 메일 본문·상대·일정을 외부 AI에 반환할 수 있다. 내장 AI 위탁사 학습 제한과 외부 어시스턴트 전송은 별개다. 계정별 발신자·일정표 식별 필요. 실제 보존·삭제·재공유 미확인.",
           "aliases": "여러 메일 계정 검색 받은 편지함 요약 본인 문체 답장 초안 회의 준비 일괄 초안"
         }
@@ -6629,55 +6629,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "広告・解析・CRM・EC等200以上のデータ源で広告費・成果・予算配分・素材・SEO・流入・イベント効果を横断分析。対応広告の入札・予算・配信状態・対象・素材変更、Instagram、LinkedIn企業ページ、Google Business Profileの投稿予約/公開/返信、Studio共有ダッシュボードを案内。",
-          "conditions": "各アカウント接続と書込有効化、承認設定が条件。新規広告キャンペーンは停止状態で作成との掲載。SNS公開確認と広告配信開始・出費は別。本文のSnapchat・ChatGPT Adsと機能要約5媒体に差があり、固定IDでの対応未確認。一般サービス説明を転用しない。料金・枠・地域未確認。",
+          "conditions": "読取りは媒体・アカウントごとの接続が条件。広告変更はチームが書込みを許可したアカウントに限り、どの操作が承認対象かは設定による。新規広告キャンペーンは停止状態で作成との掲載。SNS公開確認と広告配信開始・出費は別。本文のSnapchat・ChatGPT Adsと機能要約5媒体に差があり、固定IDでの対応未確認。一般サービス説明を転用しない。料金・枠・地域未確認。掲載固有の契約料金と広告媒体側の実支出・予算は別。",
           "data": "依頼時に媒体APIから取得、Studio共有ダッシュボードは閲覧時に再照会との説明。閲覧者・再照会権限と元アカウント権限は別。保持・共有範囲未検証。",
           "aliases": "広告成果横断分析 広告費比較 予算配分分析 SEO流入分析 マーケティングダッシュボード"
         },
         "en": {
           "description": "Cross-analyze ad spend, outcomes, budgets, creative assets, SEO, acquisition and event impact from 200+ sources across advertising, analytics, CRM and ecommerce. The card describes supported ad bid/budget/status/audience/asset changes, Instagram, LinkedIn company page and Google Business Profile scheduling/publishing/comment replies, and shared Studio dashboards.",
-          "conditions": "Requires account connections and authorized write access with approval settings. New ad campaigns are described as created paused. Social publishing confirmation differs from starting ads and spending. Body mentions Snapchat and ChatGPT Ads not included in the five-platform capability summary; availability for this fixed ID is unverified. Broader service descriptions do not establish this listing. Fees, quotas and regions unverified.",
+          "conditions": "Reading requires connections per platform/account. Ad changes are restricted to accounts where the team enables writes; approval requirements depend on settings. New ad campaigns are described as created paused. Social publishing confirmation differs from starting ads and spending. Body mentions Snapchat and ChatGPT Ads not included in the five-platform capability summary; availability for this fixed ID is unverified. Broader service descriptions do not establish this listing. Fees, quotas and regions unverified. Listing contract fees are distinct from actual ad spend and platform budgets.",
           "data": "Card says data is retrieved via platform APIs at request time and Studio shared dashboards re-query on viewing. Viewer/re-query permissions differ from original account access. Retention and sharing scope unverified.",
           "aliases": "cross-platform ad performance analysis compare ad spend budget allocation SEO traffic marketing dashboard"
         },
         "eo": {
           "description": "Transanalizu reklamelspezojn, rezultojn, buĝetojn, materialojn, SEO, akirfontojn kaj eventefikojn el pli ol 200 fontoj de reklamado, analitiko, CRM kaj retkomerco. La karto priskribas subtenatajn reklamajn ofertojn/buĝeton/staton/celgrupon/materialŝanĝojn, planadon/publikigon/komentrespondon ĉe Instagram, LinkedIn-kompania paĝo kaj Google Business Profile, kaj komunajn Studio-panelojn.",
-          "conditions": "Necesas kontkonektoj kaj rajtigita skribaliro kun aprobaj agordoj. Novaj reklamkampanjoj estas kreataj paŭzitaj laŭ karto. Socia publikiga konfirmo diferencas de reklamaktivigo kaj elspezo. La teksto mencias Snapchat kaj ChatGPT Ads ne en la kvinplatforma funkciresumo; havebleco por ĉi tiu ID nekontrolita. Vastaj servopriskriboj ne konfirmas listigon. Kotizoj, kvotoj kaj regionoj nekontrolitaj.",
+          "conditions": "Legado postulas konekton laŭ platformo/konto. Reklamŝanĝoj limiĝas al kontoj kun teame rajtigita skribado; aprobpostuloj dependas de agordoj. Novaj reklamkampanjoj estas kreataj paŭzitaj laŭ karto. Socia publikiga konfirmo diferencas de reklamaktivigo kaj elspezo. La teksto mencias Snapchat kaj ChatGPT Ads ne en la kvinplatforma funkciresumo; havebleco por ĉi tiu ID nekontrolita. Vastaj servopriskriboj ne konfirmas listigon. Kotizoj, kvotoj kaj regionoj nekontrolitaj. Listigaj kontraktkotizoj diferencas de realaj reklamelspezoj kaj platformaj buĝetoj.",
           "data": "La karto diras ke datumoj estas akiritaj per platformaj API-oj laŭpete kaj Studio-paneloj redemandas dum rigardado. Rigardaj/redemandaj rajtoj malsamas al origina kontalio. Konservado kaj kundivido nekontrolitaj.",
           "aliases": "transplatforma reklamrezulta analizo kompari reklamelspezojn buĝeta asigno SEO-trafiko merkatada panelo"
         },
         "fr": {
           "description": "Analyse transversalement dépenses, résultats, budgets, créations, SEO, acquisition et impact d'événements depuis 200+ sources publicité, analytique, CRM et e-commerce. La fiche décrit changements d'enchères/budget/statut/audience/créations compatibles, programmation/publication/réponses Instagram, page entreprise LinkedIn et Google Business Profile, et tableaux Studio partagés.",
-          "conditions": "Connexions de comptes et écriture autorisée avec réglages d'approbation requises. Nouvelles campagnes créées en pause selon la fiche. Confirmation sociale distincte du lancement des annonces et des dépenses. Le texte cite Snapchat et ChatGPT Ads absents des cinq plateformes du résumé ; disponibilité pour cet ID non vérifiée. Fonctions générales ne confirment pas cette fiche. Tarifs, quotas, régions non vérifiés.",
+          "conditions": "La lecture exige une connexion par plateforme/compte. Les modifications publicitaires sont limitées aux comptes où l'équipe autorise l'écriture ; les approbations dépendent des réglages. Nouvelles campagnes créées en pause selon la fiche. Confirmation sociale distincte du lancement des annonces et des dépenses. Le texte cite Snapchat et ChatGPT Ads absents des cinq plateformes du résumé ; disponibilité pour cet ID non vérifiée. Fonctions générales ne confirment pas cette fiche. Tarifs, quotas, régions non vérifiés. Les frais contractuels de la fiche sont distincts des dépenses publicitaires et budgets des plateformes.",
           "data": "Données récupérées à la demande via API des plateformes, tableaux Studio réinterrogés à l'ouverture selon fiche. Droits des lecteurs/requêtes distincts de l'accès aux comptes sources. Conservation et partage non vérifiés.",
           "aliases": "analyse résultats publicitaires multicanal comparer dépenses allocation budget trafic SEO tableau marketing"
         },
         "es": {
           "description": "Analiza de forma cruzada gasto, resultados, presupuesto, creatividades, SEO, adquisición y efectos de eventos desde 200+ fuentes de anuncios, analítica, CRM y comercio. La ficha describe cambios compatibles en pujas/presupuesto/estado/audiencia/recursos, programación/publicación/respuestas en Instagram, página de empresa LinkedIn y Google Business Profile y paneles Studio compartidos.",
-          "conditions": "Requiere conectar cuentas y escritura autorizada con ajustes de aprobación. Nuevas campañas se crean pausadas según ficha. Confirmar publicación social difiere de iniciar anuncios y gasto. Texto menciona Snapchat y ChatGPT Ads ausentes del resumen de cinco plataformas; disponibilidad para este ID sin verificar. Funciones generales no acreditan la ficha. Tarifas, cuotas, regiones sin verificar.",
+          "conditions": "La lectura requiere conectar cada plataforma/cuenta. Los cambios de anuncios se limitan a cuentas con escritura habilitada por el equipo; aprobaciones según configuración. Nuevas campañas se crean pausadas según ficha. Confirmar publicación social difiere de iniciar anuncios y gasto. Texto menciona Snapchat y ChatGPT Ads ausentes del resumen de cinco plataformas; disponibilidad para este ID sin verificar. Funciones generales no acreditan la ficha. Tarifas, cuotas, regiones sin verificar. Las tarifas de la ficha son distintas del gasto de anuncios y presupuestos de plataformas.",
           "data": "Datos se obtienen de API de plataformas a petición y Studio vuelve a consultar al visualizar según ficha. Permisos de lector/reconsulta distintos del acceso a cuenta fuente. Conservación e intercambio sin verificar.",
           "aliases": "análisis publicidad multicanal comparar gasto asignación presupuesto tráfico SEO panel marketing"
         },
         "de": {
           "description": "Analysiert Werbeausgaben, Ergebnisse, Budget, Creatives, SEO, Akquisition und Ereigniswirkung aus 200+ Quellen für Werbung, Analytics, CRM und E-Commerce. Karte nennt unterstützte Gebots-/Budget-/Status-/Zielgruppen-/Asset-Änderungen, Planung/Veröffentlichung/Kommentarantworten für Instagram, LinkedIn-Unternehmensseiten und Google Business Profile sowie geteilte Studio-Dashboards.",
-          "conditions": "Kontoverbindungen, Schreibfreigaben und Genehmigungseinstellungen nötig. Neue Kampagnen laut Karte pausiert erstellt. Social-Publishing-Bestätigung getrennt von Anzeigenstart und Ausgaben. Text nennt Snapchat und ChatGPT Ads, die in fünf Plattformen der Funktionsübersicht fehlen; Verfügbarkeit für diese ID ungeprüft. Allgemeine Dienstbeschreibung belegt Kartenfunktionen nicht. Preise, Kontingente, Regionen ungeprüft.",
+          "conditions": "Lesen erfordert Verbindungen je Plattform/Konto. Anzeigenänderungen sind auf Konten mit vom Team freigegebenem Schreibzugriff beschränkt; Genehmigungen hängen von Einstellungen ab. Neue Kampagnen laut Karte pausiert erstellt. Social-Publishing-Bestätigung getrennt von Anzeigenstart und Ausgaben. Text nennt Snapchat und ChatGPT Ads, die in fünf Plattformen der Funktionsübersicht fehlen; Verfügbarkeit für diese ID ungeprüft. Allgemeine Dienstbeschreibung belegt Kartenfunktionen nicht. Preise, Kontingente, Regionen ungeprüft. Eintragsspezifische Vertragsgebühren sind von Werbeausgaben und Plattformbudgets zu trennen.",
           "data": "Daten laut Karte auf Anfrage per Plattform-API, Studio-Dashboards laden bei Ansicht erneut. Betrachter-/Abfragerechte getrennt vom Quellkontozugriff. Speicherung und Weitergabe ungeprüft.",
           "aliases": "kanalübergreifende Werbeanalyse Werbeausgaben vergleichen Budgetverteilung SEO-Traffic Marketing-Dashboard"
         },
         "pt": {
           "description": "Analisa gasto, resultados, orçamento, materiais, SEO, aquisição e impacto de eventos de 200+ fontes de publicidade, analítica, CRM e comércio eletrónico. A ficha descreve alterações compatíveis de lances/orçamento/estado/público/materiais, agendamento/publicação/respostas no Instagram, página empresarial LinkedIn e Google Business Profile e dashboards Studio partilhados.",
-          "conditions": "Requer ligação de contas e escrita autorizada com definições de aprovação. Novas campanhas criadas em pausa segundo ficha. Confirmar publicação social difere de iniciar anúncios e despesa. Texto refere Snapchat e ChatGPT Ads ausentes das cinco plataformas no resumo; disponibilidade neste ID não verificada. Funções gerais não comprovam a ficha. Taxas, quotas e regiões não verificadas.",
+          "conditions": "A leitura exige ligação por plataforma/conta. Alterações de anúncios limitam-se a contas com escrita autorizada pela equipa; aprovações dependem das definições. Novas campanhas criadas em pausa segundo ficha. Confirmar publicação social difere de iniciar anúncios e despesa. Texto refere Snapchat e ChatGPT Ads ausentes das cinco plataformas no resumo; disponibilidade neste ID não verificada. Funções gerais não comprovam a ficha. Taxas, quotas e regiões não verificadas. As taxas contratuais da ficha são distintas das despesas de anúncios e orçamentos das plataformas.",
           "data": "Dados obtidos via API das plataformas a pedido e dashboards Studio consultam novamente ao visualizar segundo ficha. Direitos de visualização/reconsulta distintos do acesso à conta fonte. Retenção e partilha não verificadas.",
           "aliases": "análise publicidade multicanal comparar despesa alocação orçamento tráfego SEO dashboard marketing"
         },
         "zh": {
           "description": "从广告、分析、CRM、电商等200多种数据源跨渠道分析广告支出、成果、预算分配、素材、SEO、流量和事件效果。卡片介绍受支持广告的出价/预算/投放状态/受众/素材修改、Instagram、LinkedIn 企业页面、Google Business Profile 帖子预约/发布/评论回复及 Studio 共享仪表盘。",
-          "conditions": "需连接各账户并启用写权限及审批设置。卡片称新广告活动以暂停状态创建。社交发布确认与启动广告和支出不同。正文提及 Snapchat、ChatGPT Ads，但功能摘要5个平台不包含它们；固定 ID 支持未核实。一般服务说明不等于该卡片。费用、配额、地区未核实。",
+          "conditions": "读取需逐个平台/账户连接。广告变更仅限团队启用写权限的账户；审批要求取决于设置。卡片称新广告活动以暂停状态创建。社交发布确认与启动广告和支出不同。正文提及 Snapchat、ChatGPT Ads，但功能摘要5个平台不包含它们；固定 ID 支持未核实。一般服务说明不等于该卡片。费用、配额、地区未核实。卡片合同费用与广告平台实际支出及预算不同。",
           "data": "卡片称按请求通过媒体 API 取得数据，Studio 共享仪表盘查看时重新查询。查看者/再次查询权限与源账户权限不同。保留及共享范围未核实。",
           "aliases": "跨渠道广告成效分析 比较广告费用 预算分配分析 SEO流量分析 营销仪表盘"
         },
         "ko": {
           "description": "광고·분석·CRM·EC 등 200개 이상 데이터 소스로 광고비·성과·예산 배분·소재·SEO·유입·이벤트 효과를 종합 분석한다. 지원 광고 입찰·예산·상태·대상·소재 변경, Instagram·LinkedIn 기업 페이지·Google Business Profile 예약/게시/댓글 답변, Studio 공유 대시보드를 안내한다.",
-          "conditions": "각 계정 연결·쓰기 활성화·승인 설정이 필요하다. 카드상 신규 광고 캠페인은 정지 상태로 생성된다. SNS 공개 확인과 광고 시작·지출은 별개다. 본문의 Snapchat·ChatGPT Ads가 기능 요약 5개 매체에는 없어 이 ID 지원 미확인이다. 일반 서비스 설명을 전용하지 않는다. 요금·한도·지역 미확인.",
+          "conditions": "읽기는 매체/계정별 연결이 필요하다. 광고 변경은 팀에서 쓰기를 허용한 계정에 한하며 승인 대상은 설정에 따른다. 카드상 신규 광고 캠페인은 정지 상태로 생성된다. SNS 공개 확인과 광고 시작·지출은 별개다. 본문의 Snapchat·ChatGPT Ads가 기능 요약 5개 매체에는 없어 이 ID 지원 미확인이다. 일반 서비스 설명을 전용하지 않는다. 요금·한도·지역 미확인. 개별 카드 계약 요금과 광고 매체 실제 지출·예산은 별개다.",
           "data": "카드상 요청 시 매체 API로 가져오고 Studio 공유 대시보드는 열람 시 재조회한다. 열람자·재조회 권한과 원본 계정 접근은 별개다. 보존·공유 범위 미확인.",
           "aliases": "광고 성과 통합 분석 광고비 비교 예산 배분 분석 SEO 유입 분석 마케팅 대시보드"
         }
@@ -6699,58 +6699,58 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "開発エージェント向けスキル群。アイデア整理、実装計画、テスト駆動開発、体系的デバッグ、並列作業、コードレビュー、Git作業ツリー、ブランチ仕上げ、完了前検証を支援。",
+          "description": "開発エージェント向けスキル群。アイデア整理、実装計画、テスト駆動開発、体系的デバッグ、並列作業、コードレビュー、Git作業ツリー、ブランチ仕上げ、完了前検証を支援。旧詳細にはスキル作成も含まれる。",
           "conditions": "スキルとリポジトリ・端末・テスト・書込・並列実行の権限は別。ブランチの整理はpush/マージ承認ではない。完全な名前空間付きIDで掲載を取得、短縮ID/別導線と混ぜない。提供元リポジトリの対応環境・料金・枠と掲載版の挙動は未確認。",
           "data": "アクセスできる設計・コード・テスト情報を扱い得る。個別転送先・保存・外部連携未検証。",
-          "aliases": "実装計画 テスト駆動開発 体系的デバッグ コードレビュー Git作業ツリー 完了前検証"
+          "aliases": "実装計画 テスト駆動開発 体系的デバッグ コードレビュー Git作業ツリー 完了前検証 スキル作成 開発エージェント手順"
         },
         "en": {
-          "description": "Skills for development agents: brainstorming, implementation planning, test-driven development, systematic debugging, parallel work, code review, Git worktrees, branch finishing and verification before completion.",
+          "description": "Skills for development agents: brainstorming, implementation planning, test-driven development, systematic debugging, parallel work, code review, Git worktrees, branch finishing and verification before completion. Earlier listing details also cover skill authoring.",
           "conditions": "Skills differ from permission to access repositories, terminals, tests, writes and parallel execution. Branch finishing is not approval to push or merge. Full namespaced ID is the listing; avoid confusing shortened IDs or other routes. Provider repository environment support does not establish listing behavior, pricing or quotas.",
           "data": "May use accessible designs, source and test information. Specific transfer destinations, storage and external integration are unverified.",
-          "aliases": "implementation planning test driven development systematic debugging code review Git worktrees completion verification"
+          "aliases": "implementation planning test driven development systematic debugging code review Git worktrees completion verification skill authoring development agent workflows"
         },
         "eo": {
-          "description": "Kapabloj por evoluigagentoj: ideoplanado, efektivigplano, testpelata evoluigo, sistema sencimigo, paralela laboro, kodrevizio, Git-laborarboj, branĉfinado kaj antaŭfina kontrolo.",
+          "description": "Kapabloj por evoluigagentoj: ideoplanado, efektivigplano, testpelata evoluigo, sistema sencimigo, paralela laboro, kodrevizio, Git-laborarboj, branĉfinado kaj antaŭfina kontrolo. Pli fruaj listigaj detaloj ankaŭ kovras verkadon de kapabloj.",
           "conditions": "Kapabloj diferencas de permeso aliri deponejojn, terminalojn, testojn, skribadon kaj paralelan plenumon. Branĉfinado ne estas aprobo por push aŭ merge. Plena nomspaca ID estas la listigo; ne miksu mallongajn ID-ojn aŭ aliajn vojojn. Media subteno de provizanta deponejo ne pruvas listigan konduton, prezon aŭ kvotojn.",
           "data": "Povas uzi alireblajn dezajnojn, fontkodon kaj testinformojn. Specifaj transdonceloj, konservado kaj eksteraj integriĝoj nekontrolitaj.",
-          "aliases": "efektivigplanado testpelata evoluigo sistema sencimigo kodrevizio Git-laborarboj fina kontrolo"
+          "aliases": "efektivigplanado testpelata evoluigo sistema sencimigo kodrevizio Git-laborarboj fina kontrolo verki kapablojn evoluigagentaj laborfluoj"
         },
         "fr": {
-          "description": "Compétences pour agents de développement : idées, plan d'implémentation, développement piloté par les tests, débogage systématique, travail parallèle, revue de code, worktrees Git, finition de branche et vérification finale.",
+          "description": "Compétences pour agents de développement : idées, plan d'implémentation, développement piloté par les tests, débogage systématique, travail parallèle, revue de code, worktrees Git, finition de branche et vérification finale. La fiche antérieure couvre aussi la création de compétences.",
           "conditions": "Les compétences diffèrent des permissions de dépôt, terminal, tests, écriture et exécution parallèle. Finir une branche n'est pas autorisation de push ou fusion. ID complet avec espace de noms pour cette fiche, distinct des ID courts ou autres accès. Environnements du dépôt fournisseur ne prouvent pas comportement, prix ou quotas de la fiche.",
           "data": "Peut utiliser designs, code et informations de tests accessibles. Destinations de transfert, stockage et intégrations externes non vérifiés.",
-          "aliases": "plan implémentation développement piloté tests débogage systématique revue code worktrees Git vérification finale"
+          "aliases": "plan implémentation développement piloté tests débogage systématique revue code worktrees Git vérification finale créer compétences procédures agents de développement"
         },
         "es": {
-          "description": "Habilidades para agentes de desarrollo: ideas, planificación de implementación, desarrollo guiado por pruebas, depuración sistemática, trabajo paralelo, revisión de código, worktrees Git, finalizar ramas y verificación previa.",
+          "description": "Habilidades para agentes de desarrollo: ideas, planificación de implementación, desarrollo guiado por pruebas, depuración sistemática, trabajo paralelo, revisión de código, worktrees Git, finalizar ramas y verificación previa. La ficha anterior incluye también la creación de habilidades.",
           "conditions": "Habilidades distintas de permisos de repositorio, terminal, pruebas, escritura y ejecución paralela. Finalizar rama no autoriza push ni fusión. ID completo con namespace identifica ficha, no confundir con ID corto u otra ruta. Entornos del repositorio proveedor no acreditan comportamiento, precios o cuotas de ficha.",
           "data": "Puede usar diseños, código e información de pruebas accesibles. Destinos, almacenamiento e integraciones externas sin verificar.",
-          "aliases": "planificación implementación desarrollo guiado pruebas depuración sistemática revisión código worktrees Git verificación final"
+          "aliases": "planificación implementación desarrollo guiado pruebas depuración sistemática revisión código worktrees Git verificación final crear habilidades flujos agentes desarrollo"
         },
         "de": {
-          "description": "Skills für Entwicklungsagenten: Ideenfindung, Implementierungsplanung, testgetriebene Entwicklung, systematisches Debugging, parallele Arbeit, Code-Review, Git-Worktrees, Branch-Abschluss und Prüfung vor Fertigstellung.",
+          "description": "Skills für Entwicklungsagenten: Ideenfindung, Implementierungsplanung, testgetriebene Entwicklung, systematisches Debugging, parallele Arbeit, Code-Review, Git-Worktrees, Branch-Abschluss und Prüfung vor Fertigstellung. Der frühere Eintrag umfasst auch das Erstellen von Skills.",
           "conditions": "Skills unterscheiden sich von Rechten für Repository, Terminal, Tests, Schreibzugriff und parallele Ausführung. Branch-Abschluss ist keine Push-/Merge-Freigabe. Vollständige Namensraum-ID bezeichnet die Karte, nicht Kurz-ID oder andere Zugänge. Umgebungsunterstützung des Anbieter-Repos belegt Kartenverhalten, Preise oder Kontingente nicht.",
           "data": "Kann zugängliche Entwürfe, Quellcode und Testinformationen nutzen. Konkrete Übertragungsziele, Speicherung und externe Integrationen ungeprüft.",
-          "aliases": "Implementierungsplanung testgetriebene Entwicklung systematisches Debugging Code-Review Git-Worktrees Abschlussprüfung"
+          "aliases": "Implementierungsplanung testgetriebene Entwicklung systematisches Debugging Code-Review Git-Worktrees Abschlussprüfung Skills erstellen Entwicklungsagenten-Workflows"
         },
         "pt": {
-          "description": "Competências para agentes de desenvolvimento: ideias, planeamento de implementação, desenvolvimento orientado a testes, depuração sistemática, trabalho paralelo, revisão de código, worktrees Git, finalização de ramo e verificação final.",
+          "description": "Competências para agentes de desenvolvimento: ideias, planeamento de implementação, desenvolvimento orientado a testes, depuração sistemática, trabalho paralelo, revisão de código, worktrees Git, finalização de ramo e verificação final. A ficha anterior inclui também a criação de competências.",
           "conditions": "Competências distintas de permissões para repositório, terminal, testes, escrita e execução paralela. Finalizar ramo não autoriza push ou merge. ID completo com namespace identifica ficha, não misturar com ID curto ou outras vias. Suporte ambiental do repositório fornecedor não comprova comportamento, preços ou quotas da ficha.",
           "data": "Pode usar designs, código fonte e informações de teste acessíveis. Destinos de transferência, armazenamento e integrações externas não verificados.",
-          "aliases": "planeamento implementação desenvolvimento orientado testes depuração sistemática revisão código worktrees Git verificação final"
+          "aliases": "planeamento implementação desenvolvimento orientado testes depuração sistemática revisão código worktrees Git verificação final criar competências fluxos agentes desenvolvimento"
         },
         "zh": {
-          "description": "面向开发代理的技能：创意梳理、实施规划、测试驱动开发、系统化调试、并行工作、代码审查、Git 工作树、开发分支收尾及完成前验证。",
+          "description": "面向开发代理的技能：创意梳理、实施规划、测试驱动开发、系统化调试、并行工作、代码审查、Git 工作树、开发分支收尾及完成前验证。较早的页面详情还包括技能创建。",
           "conditions": "技能与仓库、终端、测试、写入及并行执行权限不同。分支收尾不代表批准 push 或 merge。完整命名空间 ID 标识该卡片，不与短 ID 或其他路径混合。提供商仓库环境支持不证明卡片行为、价格或配额。",
           "data": "可能使用可访问的设计、源码及测试信息。具体传输对象、存储及外部集成未核实。",
-          "aliases": "实施规划 测试驱动开发 系统化调试 代码审查 Git工作树 完成前验证"
+          "aliases": "实施规划 测试驱动开发 系统化调试 代码审查 Git工作树 完成前验证 技能创建 开发代理工作流"
         },
         "ko": {
-          "description": "개발 에이전트용 스킬 모음. 아이디어 정리·구현 계획·테스트 주도 개발·체계적 디버깅·병렬 작업·코드 검토·Git 워크트리·브랜치 마무리·완료 전 검증을 지원한다.",
+          "description": "개발 에이전트용 스킬 모음. 아이디어 정리·구현 계획·테스트 주도 개발·체계적 디버깅·병렬 작업·코드 검토·Git 워크트리·브랜치 마무리·완료 전 검증을 지원한다. 이전 상세에는 스킬 작성도 포함된다.",
           "conditions": "스킬과 저장소·터미널·테스트·쓰기·병렬 실행 권한은 별개다. 브랜치 마무리는 push·merge 승인과 다르다. 완전한 네임스페이스 ID가 해당 카드로 단축 ID·다른 경로와 혼동하지 않는다. 제공자 저장소 지원 환경과 카드 동작·요금·한도 동일 여부 미확인.",
           "data": "접근 가능한 설계·코드·테스트 정보를 다룰 수 있다. 개별 전송 대상·저장·외부 연동 미확인.",
-          "aliases": "구현 계획 테스트 주도 개발 체계적 디버깅 코드 검토 Git 워크트리 완료 전 검증"
+          "aliases": "구현 계획 테스트 주도 개발 체계적 디버깅 코드 검토 Git 워크트리 완료 전 검증 스킬 작성 개발 에이전트 절차"
         }
       },
       "live_tested": false
@@ -6770,58 +6770,58 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "職場Teamsのメッセージ検索・会話要約、返信送信、Plannerタスク管理を案内。担当・期限・行動リスト、チャンネル概況、共有リンク整理を例示。",
+          "description": "職場Teamsのメッセージ検索・会話要約、返信送信、Plannerタスク管理を案内。担当・期限・依存関係・行動リスト、チャンネル概況、共有リンク整理を例示。",
           "conditions": "Microsoft職場/学校アカウント必須、個人用非対応。Microsoft既存権限・組織設定・ChatGPT管理者許可に依存。Planner要約と変更は別。会議記録はアクセス可能な既存文字起こし、録画はメタデータで本体ではない。Teams内@ChatGPT、チャット許可と定期タスク認可も別。料金・地域・枠未確認。",
           "data": "Teams/Microsoft 365のアクセス権を超えず、対象Enterpriseにはチームや機密ラベル制限設定があり得る。投稿・タスク変更・実取得・保持・共有未検証。",
-          "aliases": "Teamsメッセージ検索 会話要約 Plannerタスク管理 担当期限整理 共有リンク整理"
+          "aliases": "Teamsメッセージ検索 会話要約 Plannerタスク管理 担当期限整理 共有リンク整理 Teams返信送信 依存関係整理"
         },
         "en": {
-          "description": "Search workplace Teams messages, summarize conversations, send replies and manage Planner tasks. Examples include organizing owners, deadlines, action lists, channel catch-ups and shared links.",
+          "description": "Search workplace Teams messages, summarize conversations, send replies and manage Planner tasks. Examples include organizing owners, deadlines, dependencies, action lists, channel catch-ups and shared links.",
           "conditions": "Requires Microsoft work/school account; personal accounts unsupported. Depends on existing Microsoft permissions, organization settings and ChatGPT admin-enabled actions. Summarizing Planner differs from editing. Meeting records are existing accessible transcripts; recordings are metadata, not media. Separate from @ChatGPT in Teams and scheduled-task authorization. Fees, regions and quotas unverified.",
           "data": "Cannot exceed Teams/Microsoft 365 access rights; supported Enterprise settings may restrict teams and sensitivity labels. Posting, task changes, actual retrieval, retention and sharing unverified.",
-          "aliases": "Teams message search thread summary Planner task management organize owners deadlines shared links"
+          "aliases": "Teams message search thread summary Planner task management organize owners deadlines shared links send Teams replies organize dependencies"
         },
         "eo": {
-          "description": "Serĉu laborajn Teams-mesaĝojn, resumu konversaciojn, sendu respondojn kaj administru Planner-taskojn. Ekzemploj: ordigi respondeculojn, limdatojn, agadlistojn, kanalresumojn kaj komunajn ligilojn.",
+          "description": "Serĉu laborajn Teams-mesaĝojn, resumu konversaciojn, sendu respondojn kaj administru Planner-taskojn. Ekzemploj: ordigi respondeculojn, limdatojn, dependecojn, agadlistojn, kanalresumojn kaj komunajn ligilojn.",
           "conditions": "Necesas Microsoft laborlerneja konto; personaj ne subtenataj. Dependas de ekzistantaj Microsoft-permesoj, organizaj agordoj kaj ChatGPT-administraj ebligoj. Resumi Planner diferencas de redaktado. Kunvenregistroj estas ekzistantaj alireblaj transskribaĵoj; registraĵoj estas metadatumoj, ne amaskomunikila enhavo. Aparta de @ChatGPT en Teams kaj planita-taskrajtigo. Kotizoj, regionoj kaj kvotoj nekontrolitaj.",
           "data": "Ne superas Teams/Microsoft 365-alirrajtojn; subtenataj Enterprise-agordoj povas limigi teamojn kaj sentemetikedojn. Afiŝado, taskŝanĝoj, reala akiro, konservado kaj kundivido nekontrolitaj.",
-          "aliases": "Teams-mesaĝserĉo fadenresumo Planner-taskadministrado respondeculoj limdatoj komunaj ligiloj"
+          "aliases": "Teams-mesaĝserĉo fadenresumo Planner-taskadministrado respondeculoj limdatoj komunaj ligiloj sendi Teams-respondojn ordigi dependecojn"
         },
         "fr": {
-          "description": "Recherche des messages Teams professionnels, résume conversations, envoie des réponses et gère tâches Planner. Exemples : responsables, échéances, listes d'actions, rattrapage des canaux et liens partagés.",
+          "description": "Recherche des messages Teams professionnels, résume conversations, envoie des réponses et gère tâches Planner. Exemples : responsables, échéances, dépendances, listes d'actions, rattrapage des canaux et liens partagés.",
           "conditions": "Compte Microsoft professionnel/scolaire requis ; comptes personnels incompatibles. Dépend des droits Microsoft existants, réglages organisationnels et actions activées par admin ChatGPT. Résumer Planner distinct d'éditer. Réunions : transcriptions existantes accessibles ; enregistrements = métadonnées, non média. Distinct de @ChatGPT dans Teams et autorisation de tâches planifiées. Tarifs, régions et quotas non vérifiés.",
           "data": "Ne dépasse pas les droits Teams/Microsoft 365 ; réglages Enterprise compatibles peuvent restreindre équipes et labels sensibles. Publication, changements de tâches, collecte, conservation et partage non vérifiés.",
-          "aliases": "recherche messages Teams résumé fil gestion tâches Planner responsables échéances liens partagés"
+          "aliases": "recherche messages Teams résumé fil gestion tâches Planner responsables échéances liens partagés envoyer réponses Teams organiser dépendances"
         },
         "es": {
-          "description": "Busca mensajes Teams de trabajo, resume conversaciones, envía respuestas y gestiona tareas Planner. Ejemplos: organizar responsables, plazos, acciones, resumen de canales y enlaces compartidos.",
+          "description": "Busca mensajes Teams de trabajo, resume conversaciones, envía respuestas y gestiona tareas Planner. Ejemplos: organizar responsables, plazos, dependencias, acciones, resumen de canales y enlaces compartidos.",
           "conditions": "Requiere cuenta Microsoft laboral/escolar; personales no compatibles. Depende de permisos Microsoft existentes, ajustes organizativos y acciones habilitadas por admin ChatGPT. Resumir Planner difiere de editar. Registros de reuniones: transcripciones existentes accesibles; grabaciones solo metadatos, no medios. Distinto de @ChatGPT en Teams y autorización de tareas programadas. Tarifas, regiones y cuotas sin verificar.",
           "data": "No supera derechos Teams/Microsoft 365; ajustes Enterprise compatibles pueden restringir equipos y etiquetas sensibles. Publicar, cambiar tareas, obtener, conservar y compartir sin verificar.",
-          "aliases": "buscar mensajes Teams resumir hilos gestionar tareas Planner organizar responsables plazos enlaces compartidos"
+          "aliases": "buscar mensajes Teams resumir hilos gestionar tareas Planner organizar responsables plazos enlaces compartidos enviar respuestas Teams organizar dependencias"
         },
         "de": {
-          "description": "Sucht geschäftliche Teams-Nachrichten, fasst Gespräche zusammen, sendet Antworten und verwaltet Planner-Aufgaben. Beispiele: Verantwortliche, Fristen, Aktionslisten, Kanalüberblick und geteilte Links.",
+          "description": "Sucht geschäftliche Teams-Nachrichten, fasst Gespräche zusammen, sendet Antworten und verwaltet Planner-Aufgaben. Beispiele: Verantwortliche, Fristen, Abhängigkeiten, Aktionslisten, Kanalüberblick und geteilte Links.",
           "conditions": "Microsoft-Geschäfts-/Schulkonto nötig, persönliche Konten nicht unterstützt. Abhängig von bestehenden Microsoft-Rechten, Organisationseinstellungen und ChatGPT-Adminfreigaben. Planner zusammenfassen ≠ bearbeiten. Meetingunterlagen: bestehende zugängliche Transkripte; Aufzeichnungen nur Metadaten, kein Medium. Getrennt von @ChatGPT in Teams und Freigabe geplanter Aufgaben. Gebühren, Regionen, Kontingente ungeprüft.",
           "data": "Teams-/Microsoft-365-Rechte werden nicht überschritten; unterstützte Enterprise-Einstellungen können Teams und Vertraulichkeitslabels beschränken. Posten, Aufgabenänderung, Abruf, Speicherung und Weitergabe ungeprüft.",
-          "aliases": "Teams-Nachrichten suchen Thread zusammenfassen Planner-Aufgaben Verantwortliche Fristen geteilte Links"
+          "aliases": "Teams-Nachrichten suchen Thread zusammenfassen Planner-Aufgaben Verantwortliche Fristen geteilte Links Teams-Antworten senden Abhängigkeiten ordnen"
         },
         "pt": {
-          "description": "Pesquisa mensagens Teams de trabalho, resume conversas, envia respostas e gere tarefas Planner. Exemplos: organizar responsáveis, prazos, ações, resumo de canais e ligações partilhadas.",
+          "description": "Pesquisa mensagens Teams de trabalho, resume conversas, envia respostas e gere tarefas Planner. Exemplos: organizar responsáveis, prazos, dependências, ações, resumo de canais e ligações partilhadas.",
           "conditions": "Requer conta Microsoft profissional/escolar; pessoais não suportadas. Depende de direitos Microsoft existentes, definições organizacionais e ações ativadas por admin ChatGPT. Resumir Planner difere de editar. Reuniões: transcrições existentes acessíveis; gravações são metadados, não conteúdo. Distinto de @ChatGPT no Teams e autorização de tarefas agendadas. Taxas, regiões e quotas não verificadas.",
           "data": "Não excede direitos Teams/Microsoft 365; definições Enterprise compatíveis podem restringir equipas e etiquetas sensíveis. Publicação, mudanças em tarefas, obtenção, retenção e partilha não verificadas.",
-          "aliases": "pesquisar mensagens Teams resumir conversas gerir tarefas Planner organizar responsáveis prazos ligações partilhadas"
+          "aliases": "pesquisar mensagens Teams resumir conversas gerir tarefas Planner organizar responsáveis prazos ligações partilhadas enviar respostas Teams organizar dependências"
         },
         "zh": {
-          "description": "搜索工作 Teams 消息、总结会话、发送回复、管理 Planner 任务。示例包括整理负责人、截止日期、行动清单、频道概况及共享链接。",
+          "description": "搜索工作 Teams 消息、总结会话、发送回复、管理 Planner 任务。示例包括整理负责人、截止日期、依赖关系、行动清单、频道概况及共享链接。",
           "conditions": "必须 Microsoft 工作/学校账户，不支持个人账户。依现有 Microsoft 权限、组织设置和 ChatGPT 管理员启用操作。Planner 总结与修改不同。会议记录限可访问的已有转录，录像为元数据而非媒体本体。不同于 Teams 内 @ChatGPT 和定时任务授权。费用、地区及配额未核实。",
           "data": "不超出 Teams/Microsoft 365 访问权限；受支持 Enterprise 可设团队和敏感标签限制。发布、任务修改、实际获取、保留和共享未核实。",
-          "aliases": "Teams消息搜索 会话摘要 Planner任务管理 整理负责人截止日期 共享链接整理"
+          "aliases": "Teams消息搜索 会话摘要 Planner任务管理 整理负责人截止日期 共享链接整理 发送Teams回复 整理依赖关系"
         },
         "ko": {
-          "description": "업무용 Teams 메시지 검색·대화 요약·답장 발송·Planner 작업 관리를 안내한다. 담당자·기한·행동 목록·채널 개요·공유 링크 정리를 예시한다.",
+          "description": "업무용 Teams 메시지 검색·대화 요약·답장 발송·Planner 작업 관리를 안내한다. 담당자·기한·의존 관계·행동 목록·채널 개요·공유 링크 정리를 예시한다.",
           "conditions": "Microsoft 직장/학교 계정 필수, 개인 계정 미지원. 기존 Microsoft 권한·조직 설정·ChatGPT 관리 승인에 따른다. Planner 요약과 편집은 별개다. 회의 기록은 접근 가능한 기존 전사문, 녹화는 메타데이터로 본체가 아니다. Teams 내 @ChatGPT와 정기 작업 승인도 별개다. 요금·지역·한도 미확인.",
           "data": "Teams/Microsoft 365 접근 권한을 넘지 않으며 지원 Enterprise 설정에서 팀·민감도 레이블 제한 가능. 게시·작업 변경·실제 취득·보존·공유 미확인.",
-          "aliases": "Teams 메시지 검색 대화 요약 Planner 작업 관리 담당 기한 정리 공유 링크 정리"
+          "aliases": "Teams 메시지 검색 대화 요약 Planner 작업 관리 담당 기한 정리 공유 링크 정리 Teams 답장 발송 의존 관계 정리"
         }
       },
       "live_tested": false
@@ -6914,56 +6914,56 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "端末間ToDo同期、複数通知、カレンダー表示・連携、繰り返しタスク、記念日カウントダウン、メモ・買物リスト共有・習慣・チーム管理を紹介。ChatGPT例はタスク追加、タグ付きタスク移動/優先順位変更、完了集計。",
-          "conditions": "TickTickアカウント。カードは製品全体も説明するため、タスク変更例と習慣・カウントダウン・外部カレンダー変更は別。リマインダー設定と端末への通知到達も別。一般無料/Premiumと掲載個別料金・プラン・枠は別。地域・役割未確認。",
+          "description": "端末間ToDo同期、複数通知、カレンダー表示・連携、繰り返しタスク、記念日カウントダウン、メモ・買物リスト共有・習慣・チーム管理を紹介。ChatGPT例はタスク追加、タグ付きタスク移動/優先順位変更、完了集計。掲載例にはWorkリストへの追加と、タグを条件にリストを移す処理がある。",
+          "conditions": "TickTickアカウント。カードは製品全体も説明するため、タスク変更例と習慣・カウントダウン・外部カレンダー変更は別。リマインダー設定と端末への通知到達も別。一般無料/Premiumと掲載個別料金・プラン・枠は別。地域・役割未確認。外部カレンダーの予定作成・招待も未確認。",
           "data": "タスク名・タグ・期限・共有リスト・完了状況を扱い得る。同期状態、リスト可視性、外部カレンダー反映、送信・保持未検証。",
           "aliases": "ToDoタスク追加 タグ移動 優先順位変更 完了タスク集計 タスク期限確認"
         },
         "en": {
-          "description": "Introduces cross-device ToDo sync, multiple reminders, calendar views and integrations, recurring tasks, countdowns, notes, shared shopping lists, habits and team management. ChatGPT examples add tasks, move tagged tasks/change priority and summarize completions.",
-          "conditions": "TickTick account required. Card covers the wider product, so task-change examples do not establish habit, countdown or external calendar edits. Setting reminders differs from delivery to devices. General Free/Premium features differ from listing-specific fees, plans and quotas. Regions and roles unverified.",
+          "description": "Introduces cross-device ToDo sync, multiple reminders, calendar views and integrations, recurring tasks, countdowns, notes, shared shopping lists, habits and team management. ChatGPT examples add tasks, move tagged tasks/change priority and summarize completions. Examples include adding tasks to the Work list and moving tasks between lists based on tags.",
+          "conditions": "TickTick account required. Card covers the wider product, so task-change examples do not establish habit, countdown or external calendar edits. Setting reminders differs from delivery to devices. General Free/Premium features differ from listing-specific fees, plans and quotas. Regions and roles unverified. Creating events or invitations in external calendars is also unverified.",
           "data": "May handle task names, tags, deadlines, shared lists and completion. Sync state, list visibility, external calendar changes, transfer and retention unverified.",
           "aliases": "add ToDo tasks move tagged tasks change priority summarize completed tasks check deadlines"
         },
         "eo": {
-          "description": "Prezentas transaparatan ToDo-sinkronigon, plurajn memorigilojn, kalendarajn vidojn kaj integriĝojn, ripetajn taskojn, retronombradon, notojn, komunajn aĉetlistojn, kutimojn kaj teamadministradon. ChatGPT-ekzemploj aldonas taskojn, movas etikeditajn taskojn/ŝanĝas prioritaton kaj resumas kompletigojn.",
-          "conditions": "Necesas TickTick-konto. Karto kovras tutan produkton, do taskŝanĝaj ekzemploj ne pruvas redaktadon de kutimoj, retronombrado aŭ eksteraj kalendaroj. Agordi memorigilon diferencas de livero al aparato. Ĝeneralaj Free/Premium-funkcioj diferencas de listigaj kotizoj, planoj kaj kvotoj. Regionoj kaj roloj nekontrolitaj.",
+          "description": "Prezentas transaparatan ToDo-sinkronigon, plurajn memorigilojn, kalendarajn vidojn kaj integriĝojn, ripetajn taskojn, retronombradon, notojn, komunajn aĉetlistojn, kutimojn kaj teamadministradon. ChatGPT-ekzemploj aldonas taskojn, movas etikeditajn taskojn/ŝanĝas prioritaton kaj resumas kompletigojn. Ekzemploj inkluzivas aldoni taskojn al la listo Work kaj movi taskojn inter listoj laŭ etikedoj.",
+          "conditions": "Necesas TickTick-konto. Karto kovras tutan produkton, do taskŝanĝaj ekzemploj ne pruvas redaktadon de kutimoj, retronombrado aŭ eksteraj kalendaroj. Agordi memorigilon diferencas de livero al aparato. Ĝeneralaj Free/Premium-funkcioj diferencas de listigaj kotizoj, planoj kaj kvotoj. Regionoj kaj roloj nekontrolitaj. Krei eventojn aŭ invitojn en eksteraj kalendaroj ankaŭ nekontrolita.",
           "data": "Povas trakti tasknomojn, etikedojn, limdatojn, komunajn listojn kaj kompletigon. Sinkronigo, listvidebleco, eksteraj kalendarŝanĝoj, transdono kaj konservado nekontrolitaj.",
           "aliases": "aldoni ToDo-taskojn movi etikeditajn taskojn ŝanĝi prioritaton resumi kompletigitajn taskojn kontroli limdatojn"
         },
         "fr": {
-          "description": "Présente synchronisation ToDo multi-appareils, rappels, calendriers et intégrations, tâches récurrentes, comptes à rebours, notes, listes de courses partagées, habitudes et équipe. Exemples ChatGPT : ajout, déplacement par tag/changement de priorité, bilan des tâches terminées.",
-          "conditions": "Compte TickTick requis. La fiche décrit le produit global ; exemples de tâches ne prouvent pas édition des habitudes, comptes à rebours ou calendriers externes. Régler un rappel distinct de réception sur appareil. Free/Premium généraux distincts des tarifs, forfaits et quotas de la fiche. Régions et rôles non vérifiés.",
+          "description": "Présente synchronisation ToDo multi-appareils, rappels, calendriers et intégrations, tâches récurrentes, comptes à rebours, notes, listes de courses partagées, habitudes et équipe. Exemples ChatGPT : ajout, déplacement par tag/changement de priorité, bilan des tâches terminées. Les exemples incluent l'ajout à la liste Work et le déplacement entre listes selon des tags.",
+          "conditions": "Compte TickTick requis. La fiche décrit le produit global ; exemples de tâches ne prouvent pas édition des habitudes, comptes à rebours ou calendriers externes. Régler un rappel distinct de réception sur appareil. Free/Premium généraux distincts des tarifs, forfaits et quotas de la fiche. Régions et rôles non vérifiés. Créer des événements ou invitations dans des calendriers externes reste non vérifié.",
           "data": "Peut traiter noms, tags, échéances, listes partagées et achèvement. Sync, visibilité des listes, modifications de calendrier externe, transfert et conservation non vérifiés.",
           "aliases": "ajouter tâches ToDo déplacer tâches taggées changer priorité résumer tâches terminées vérifier échéances"
         },
         "es": {
-          "description": "Presenta sincronización ToDo entre dispositivos, varios recordatorios, calendarios e integraciones, tareas recurrentes, cuentas atrás, notas, listas de compra compartidas, hábitos y equipo. Ejemplos ChatGPT: añadir tareas, mover etiquetadas/cambiar prioridad y resumir completadas.",
-          "conditions": "Requiere cuenta TickTick. La ficha describe el producto general; ejemplos de tareas no confirman editar hábitos, cuentas atrás o calendarios externos. Configurar recordatorio difiere de recibirlo. Free/Premium generales difieren de tarifas, planes y cuotas de la ficha. Regiones y roles sin verificar.",
+          "description": "Presenta sincronización ToDo entre dispositivos, varios recordatorios, calendarios e integraciones, tareas recurrentes, cuentas atrás, notas, listas de compra compartidas, hábitos y equipo. Ejemplos ChatGPT: añadir tareas, mover etiquetadas/cambiar prioridad y resumir completadas. Los ejemplos incluyen añadir tareas a la lista Work y mover tareas entre listas según etiquetas.",
+          "conditions": "Requiere cuenta TickTick. La ficha describe el producto general; ejemplos de tareas no confirman editar hábitos, cuentas atrás o calendarios externos. Configurar recordatorio difiere de recibirlo. Free/Premium generales difieren de tarifas, planes y cuotas de la ficha. Regiones y roles sin verificar. Crear eventos o invitaciones en calendarios externos tampoco se ha verificado.",
           "data": "Puede tratar nombres, etiquetas, plazos, listas compartidas y finalización. Sincronización, visibilidad, cambios externos, transferencia y conservación sin verificar.",
           "aliases": "añadir tareas ToDo mover tareas etiquetadas cambiar prioridad resumir tareas completadas consultar plazos"
         },
         "de": {
-          "description": "Stellt geräteübergreifenden ToDo-Sync, mehrere Erinnerungen, Kalenderansichten/-integrationen, wiederkehrende Aufgaben, Countdowns, Notizen, geteilte Einkaufslisten, Gewohnheiten und Teamverwaltung vor. ChatGPT-Beispiele: Aufgaben hinzufügen, getaggte Aufgaben verschieben/Priorität ändern und Erledigtes zusammenfassen.",
-          "conditions": "TickTick-Konto nötig. Karte beschreibt das Gesamtprodukt; Aufgabenbeispiele belegen keine Änderungen von Gewohnheiten, Countdowns oder externen Kalendern. Erinnerung einstellen unterscheidet sich vom Empfang. Allgemeine Free/Premium-Funktionen getrennt von Kartenpreisen, Tarifen und Kontingenten. Regionen und Rollen ungeprüft.",
+          "description": "Stellt geräteübergreifenden ToDo-Sync, mehrere Erinnerungen, Kalenderansichten/-integrationen, wiederkehrende Aufgaben, Countdowns, Notizen, geteilte Einkaufslisten, Gewohnheiten und Teamverwaltung vor. ChatGPT-Beispiele: Aufgaben hinzufügen, getaggte Aufgaben verschieben/Priorität ändern und Erledigtes zusammenfassen. Beispiele umfassen das Hinzufügen zur Work-Liste und tagbasiertes Verschieben zwischen Listen.",
+          "conditions": "TickTick-Konto nötig. Karte beschreibt das Gesamtprodukt; Aufgabenbeispiele belegen keine Änderungen von Gewohnheiten, Countdowns oder externen Kalendern. Erinnerung einstellen unterscheidet sich vom Empfang. Allgemeine Free/Premium-Funktionen getrennt von Kartenpreisen, Tarifen und Kontingenten. Regionen und Rollen ungeprüft. Erstellen von Terminen oder Einladungen in externen Kalendern ebenfalls ungeprüft.",
           "data": "Kann Aufgabennamen, Tags, Fristen, geteilte Listen und Abschlussstatus verarbeiten. Sync, Listensichtbarkeit, externe Kalenderänderungen, Übertragung und Speicherung ungeprüft.",
           "aliases": "ToDo-Aufgaben hinzufügen getaggte Aufgaben verschieben Priorität ändern erledigte Aufgaben zusammenfassen Fristen prüfen"
         },
         "pt": {
-          "description": "Apresenta sincronização ToDo entre dispositivos, lembretes, calendários e integrações, tarefas recorrentes, contagens decrescentes, notas, listas compras partilhadas, hábitos e equipa. Exemplos ChatGPT: adicionar, mover tarefas etiquetadas/alterar prioridade e resumir concluídas.",
-          "conditions": "Requer conta TickTick. Ficha descreve produto completo; exemplos de tarefas não comprovam editar hábitos, contagens ou calendários externos. Configurar lembrete difere de receção no dispositivo. Free/Premium gerais distintos de preços, planos e quotas da ficha. Regiões e funções não verificadas.",
+          "description": "Apresenta sincronização ToDo entre dispositivos, lembretes, calendários e integrações, tarefas recorrentes, contagens decrescentes, notas, listas compras partilhadas, hábitos e equipa. Exemplos ChatGPT: adicionar, mover tarefas etiquetadas/alterar prioridade e resumir concluídas. Os exemplos incluem adicionar tarefas à lista Work e mover tarefas entre listas por etiquetas.",
+          "conditions": "Requer conta TickTick. Ficha descreve produto completo; exemplos de tarefas não comprovam editar hábitos, contagens ou calendários externos. Configurar lembrete difere de receção no dispositivo. Free/Premium gerais distintos de preços, planos e quotas da ficha. Regiões e funções não verificadas. Criar eventos ou convites em calendários externos também não verificado.",
           "data": "Pode tratar nomes, etiquetas, prazos, listas partilhadas e conclusão. Sincronização, visibilidade, alterações externas, transferência e retenção não verificadas.",
           "aliases": "adicionar tarefas ToDo mover tarefas etiquetadas alterar prioridade resumir tarefas concluídas verificar prazos"
         },
         "zh": {
-          "description": "介绍跨设备待办同步、多个提醒、日历视图及集成、重复任务、纪念日倒计时、笔记、共享购物清单、习惯和团队管理。ChatGPT 示例为新增任务、移动带标签任务/更改优先级、总结已完成任务。",
-          "conditions": "需要 TickTick 账户。卡片描述完整产品；任务变更示例不证明可修改习惯、倒计时或外部日历。设置提醒与实际送达设备不同。一般免费/Premium 功能与卡片费用、套餐和配额不同。地区和角色未核实。",
+          "description": "介绍跨设备待办同步、多个提醒、日历视图及集成、重复任务、纪念日倒计时、笔记、共享购物清单、习惯和团队管理。ChatGPT 示例为新增任务、移动带标签任务/更改优先级、总结已完成任务。示例包括添加任务到 Work 列表、按标签在列表之间移动任务。",
+          "conditions": "需要 TickTick 账户。卡片描述完整产品；任务变更示例不证明可修改习惯、倒计时或外部日历。设置提醒与实际送达设备不同。一般免费/Premium 功能与卡片费用、套餐和配额不同。地区和角色未核实。外部日历创建事件或邀请也未核实。",
           "data": "可能处理任务名称、标签、截止日期、共享列表及完成状态。同步、列表可见性、外部日历变更、传输及保留未核实。",
           "aliases": "添加待办任务 移动标签任务 更改优先级 汇总已完成任务 查看截止日期"
         },
         "ko": {
-          "description": "기기 간 ToDo 동기화·여러 알림·캘린더 표시 및 연동·반복 작업·기념일 카운트다운·메모·공유 장보기 목록·습관·팀 관리를 소개한다. ChatGPT 예시는 작업 추가, 태그 작업 이동·우선순위 변경, 완료 요약이다.",
-          "conditions": "TickTick 계정 필요. 카드에는 제품 전체도 설명하므로 작업 변경 예시가 습관·카운트다운·외부 캘린더 변경을 보장하지 않는다. 알림 설정과 기기 수신도 별개다. 일반 무료/Premium 기능과 개별 카드 요금·요금제·한도는 다르다. 지역·역할 미확인.",
+          "description": "기기 간 ToDo 동기화·여러 알림·캘린더 표시 및 연동·반복 작업·기념일 카운트다운·메모·공유 장보기 목록·습관·팀 관리를 소개한다. ChatGPT 예시는 작업 추가, 태그 작업 이동·우선순위 변경, 완료 요약이다. 예시는 Work 목록에 작업 추가 및 태그를 조건으로 목록 간 이동을 포함한다.",
+          "conditions": "TickTick 계정 필요. 카드에는 제품 전체도 설명하므로 작업 변경 예시가 습관·카운트다운·외부 캘린더 변경을 보장하지 않는다. 알림 설정과 기기 수신도 별개다. 일반 무료/Premium 기능과 개별 카드 요금·요금제·한도는 다르다. 지역·역할 미확인. 외부 캘린더 일정 생성·초대도 미확인이다.",
           "data": "작업명·태그·기한·공유 목록·완료 상태를 다룰 수 있다. 동기화·목록 가시성·외부 캘린더 반영·전송·보존 미확인.",
           "aliases": "ToDo 작업 추가 태그 작업 이동 우선순위 변경 완료 작업 집계 기한 확인"
         }
@@ -7056,58 +7056,58 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "Todoistタスクを検索・整理し、日次計画、プロジェクト・リマインダー・期限・進捗管理を案内。フィルター、日次計画、振り返り、テンプレートのスキルを掲載。",
+          "description": "Todoistタスクを検索・整理し、日次計画、プロジェクト・リマインダー・期限・進捗管理を案内。フィルター、日次計画、振り返り、テンプレートのスキルを掲載。今日・期限超過のタスク、プロジェクトの次の一歩、前週の完了分のまとめが利用例。",
           "conditions": "Todoistアカウント接続。提供元公式案内は全アクセスと閲覧専用を区別し、後者は追加/変更/完了/削除不可。期限・リマインダーと外部カレンダーイベント作成・招待は別。通知端末・プラン・料金・地域・枠未確認。",
           "data": "タスク・プロジェクト・期限をTodoist/ChatGPT間で扱う。認可範囲の確認手段は案内されるが、共有プロジェクトでの可視性・保持・削除未検証。",
-          "aliases": "Todoistタスク検索 日次計画 プロジェクト進捗 期限超過タスク リマインダー管理"
+          "aliases": "Todoistタスク検索 日次計画 プロジェクト進捗 期限超過タスク リマインダー管理 前週の完了タスクをまとめる プロジェクトの次の行動"
         },
         "en": {
-          "description": "Search and organize Todoist tasks, plan a day, manage projects, reminders, deadlines and progress. Skills cover filters, daily planning, reviews and templates.",
+          "description": "Search and organize Todoist tasks, plan a day, manage projects, reminders, deadlines and progress. Skills cover filters, daily planning, reviews and templates. Examples include finding today's and overdue tasks, identifying next project steps, and summarizing last week's completions.",
           "conditions": "Requires Todoist account connection. Official provider guide distinguishes full access from view-only, which cannot add, change, complete or delete. Deadlines/reminders differ from external calendar event creation or invitations. Notification devices, plan prices, regions and quotas unverified.",
           "data": "Tasks, projects and deadlines are handled between Todoist and ChatGPT. Provider describes checking authorization scopes; visibility to shared-project members, retention and deletion unverified.",
-          "aliases": "search Todoist tasks daily planning project progress overdue tasks reminder management"
+          "aliases": "search Todoist tasks daily planning project progress overdue tasks reminder management summarize last week's completed tasks next project steps"
         },
         "eo": {
-          "description": "Serĉu kaj ordigu Todoist-taskojn, planu tagon, administru projektojn, memorigilojn, limdatojn kaj progreson. Kapabloj: filtriloj, tagplanado, revizioj kaj ŝablonoj.",
+          "description": "Serĉu kaj ordigu Todoist-taskojn, planu tagon, administru projektojn, memorigilojn, limdatojn kaj progreson. Kapabloj: filtriloj, tagplanado, revizioj kaj ŝablonoj. Ekzemploj: trovi hodiaŭajn kaj malfruajn taskojn, identigi sekvajn projektpaŝojn kaj resumi pasintsemajnajn kompletigojn.",
           "conditions": "Necesas Todoist-kontkonekto. Oficiala gvido distingas plenan aliron de nurvida, kiu ne povas aldoni, ŝanĝi, kompletigi aŭ forigi. Limdatoj/memorigiloj diferencas de ekstera kalendareventokreo aŭ invito. Sciigaparatoj, planprezoj, regionoj kaj kvotoj nekontrolitaj.",
           "data": "Taskoj, projektoj kaj limdatoj traktataj inter Todoist kaj ChatGPT. Gvido priskribas kontrolon de rajtigamplekso; videbleco por komunprojektanoj, konservado kaj forigo nekontrolitaj.",
-          "aliases": "serĉi Todoist-taskojn tagplanado projektprogreso malfruaj taskoj memorigiladministrado"
+          "aliases": "serĉi Todoist-taskojn tagplanado projektprogreso malfruaj taskoj memorigiladministrado resumi pasintsemajnajn kompletigitajn taskojn sekvaj projektpaŝoj"
         },
         "fr": {
-          "description": "Recherche et organise les tâches Todoist, planifie la journée, gère projets, rappels, échéances et progrès. Compétences : filtres, planification, bilans et modèles.",
+          "description": "Recherche et organise les tâches Todoist, planifie la journée, gère projets, rappels, échéances et progrès. Compétences : filtres, planification, bilans et modèles. Exemples : tâches du jour et en retard, prochaines étapes des projets et bilan des tâches terminées la semaine précédente.",
           "conditions": "Connexion au compte Todoist nécessaire. Guide distingue accès complet de lecture seule sans ajout, modification, achèvement ni suppression. Échéance/rappel distinct d'événement ou invitation sur calendrier externe. Appareils de notification, tarifs, régions et quotas non vérifiés.",
           "data": "Tâches, projets et échéances traités entre Todoist et ChatGPT. Guide décrit contrôle des autorisations ; visibilité aux membres de projets partagés, conservation et suppression non vérifiées.",
-          "aliases": "rechercher tâches Todoist planifier journée avancement projet tâches en retard gérer rappels"
+          "aliases": "rechercher tâches Todoist planifier journée avancement projet tâches en retard gérer rappels bilan tâches terminées semaine précédente prochaines étapes projet"
         },
         "es": {
-          "description": "Busca y organiza tareas Todoist, planifica el día, gestiona proyectos, recordatorios, plazos y progreso. Habilidades: filtros, planificación diaria, revisiones y plantillas.",
+          "description": "Busca y organiza tareas Todoist, planifica el día, gestiona proyectos, recordatorios, plazos y progreso. Habilidades: filtros, planificación diaria, revisiones y plantillas. Ejemplos: tareas de hoy y vencidas, próximos pasos de proyectos y resumen de tareas completadas la semana pasada.",
           "conditions": "Requiere conectar cuenta Todoist. Guía distingue acceso completo de solo consulta, que no permite añadir, cambiar, completar o borrar. Plazos/recordatorios distintos de crear eventos o invitaciones en calendario externo. Dispositivos de notificación, tarifas, regiones y cuotas sin verificar.",
           "data": "Tareas, proyectos y plazos tratados entre Todoist y ChatGPT. Guía explica comprobar permisos; visibilidad a miembros de proyectos compartidos, conservación y borrado sin verificar.",
-          "aliases": "buscar tareas Todoist planificación diaria progreso proyecto tareas vencidas gestionar recordatorios"
+          "aliases": "buscar tareas Todoist planificación diaria progreso proyecto tareas vencidas gestionar recordatorios resumir tareas completadas semana pasada próximos pasos proyecto"
         },
         "de": {
-          "description": "Sucht und organisiert Todoist-Aufgaben, plant den Tag, verwaltet Projekte, Erinnerungen, Fristen und Fortschritt. Skills: Filter, Tagesplanung, Rückblicke und Vorlagen.",
+          "description": "Sucht und organisiert Todoist-Aufgaben, plant den Tag, verwaltet Projekte, Erinnerungen, Fristen und Fortschritt. Skills: Filter, Tagesplanung, Rückblicke und Vorlagen. Beispiele: heutige und überfällige Aufgaben, nächste Projektschritte und Zusammenfassung der in der Vorwoche erledigten Aufgaben.",
           "conditions": "Todoist-Kontoverbindung erforderlich. Offizielle Anleitung unterscheidet Vollzugriff von Nur-Ansicht ohne Hinzufügen, Ändern, Abschließen oder Löschen. Fristen/Erinnerungen getrennt von externen Kalenderterminen oder Einladungen. Benachrichtigungsgeräte, Tarife, Regionen und Kontingente ungeprüft.",
           "data": "Aufgaben, Projekte und Fristen zwischen Todoist und ChatGPT verarbeitet. Anbieter beschreibt Prüfen von Freigaben; Sichtbarkeit für Mitglieder geteilter Projekte, Speicherung und Löschung ungeprüft.",
-          "aliases": "Todoist-Aufgabensuche Tagesplanung Projektfortschritt überfällige Aufgaben Erinnerungen verwalten"
+          "aliases": "Todoist-Aufgabensuche Tagesplanung Projektfortschritt überfällige Aufgaben Erinnerungen verwalten erledigte Aufgaben der Vorwoche zusammenfassen nächste Projektschritte"
         },
         "pt": {
-          "description": "Pesquisa e organiza tarefas Todoist, planeia o dia, gere projetos, lembretes, prazos e progresso. Competências: filtros, planeamento diário, revisões e modelos.",
+          "description": "Pesquisa e organiza tarefas Todoist, planeia o dia, gere projetos, lembretes, prazos e progresso. Competências: filtros, planeamento diário, revisões e modelos. Exemplos: tarefas de hoje e vencidas, próximos passos do projeto e resumo das concluídas na semana anterior.",
           "conditions": "Requer ligação à conta Todoist. Guia oficial distingue acesso total de só consulta sem adicionar, alterar, concluir ou eliminar. Prazos/lembretes distintos de criar eventos ou convites em calendário externo. Dispositivos de notificação, preços, regiões e quotas não verificados.",
           "data": "Tarefas, projetos e prazos tratados entre Todoist e ChatGPT. Guia explica verificar autorizações; visibilidade para membros de projetos partilhados, retenção e eliminação não verificadas.",
-          "aliases": "pesquisar tarefas Todoist planeamento diário progresso projeto tarefas vencidas gerir lembretes"
+          "aliases": "pesquisar tarefas Todoist planeamento diário progresso projeto tarefas vencidas gerir lembretes resumir tarefas concluídas semana anterior próximos passos projeto"
         },
         "zh": {
-          "description": "搜索整理 Todoist 任务、规划一天、管理项目、提醒、截止日期及进度。技能包括筛选、日常计划、复盘和模板。",
+          "description": "搜索整理 Todoist 任务、规划一天、管理项目、提醒、截止日期及进度。技能包括筛选、日常计划、复盘和模板。示例包括找出今日及逾期任务、明确项目下一步、总结上周已完成项目。",
           "conditions": "需要连接 Todoist 账户。官方指南区分完全访问和只读，后者不可添加、修改、完成或删除。设定截止日期/提醒与创建外部日历事件或邀请不同。通知设备、套餐费用、地区及配额未核实。",
           "data": "任务、项目及截止日期信息在 Todoist 与 ChatGPT 间处理。提供商介绍核实授权范围的方法；共享项目成员可见性、保留及删除未核实。",
-          "aliases": "搜索Todoist任务 每日规划 项目进度 逾期任务 提醒管理"
+          "aliases": "搜索Todoist任务 每日规划 项目进度 逾期任务 提醒管理 汇总上周已完成任务 项目下一步"
         },
         "ko": {
-          "description": "Todoist 작업 검색·정리, 일일 계획, 프로젝트·리마인더·기한·진행 관리를 안내한다. 필터·일일 계획·회고·템플릿 스킬이 있다.",
+          "description": "Todoist 작업 검색·정리, 일일 계획, 프로젝트·리마인더·기한·진행 관리를 안내한다. 필터·일일 계획·회고·템플릿 스킬이 있다. 오늘·기한 초과 작업, 프로젝트 다음 단계, 지난주 완료 작업 요약이 예시다.",
           "conditions": "Todoist 계정 연결 필요. 공식 제공자 안내는 전체 접근과 보기 전용을 구별하며 후자는 추가·변경·완료·삭제 불가다. 기한/리마인더와 외부 캘린더 이벤트 생성·초대는 별개다. 알림 기기·요금제 가격·지역·한도 미확인.",
           "data": "작업·프로젝트·기한 정보를 Todoist/ChatGPT 간 다룬다. 승인 범위 확인 방법이 안내되지만 공유 프로젝트 구성원 가시성·보존·삭제 미확인.",
-          "aliases": "Todoist 작업 검색 일일 계획 프로젝트 진행 기한 초과 작업 리마인더 관리"
+          "aliases": "Todoist 작업 검색 일일 계획 프로젝트 진행 기한 초과 작업 리마인더 관리 지난주 완료 작업 요약 프로젝트 다음 단계"
         }
       },
       "live_tested": false
@@ -7199,57 +7199,57 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "接続したTripsyの旅程、行先、予約、活動、メモから日別まとめ、空き時間・宿近くの候補、移動日のチェック項目・リマインダー案を整理する。",
+          "description": "接続したTripsyの旅程、行先、予約、活動、メモから日別まとめ、空き時間・宿近くの候補、移動日のチェック項目・リマインダー案を整理する。旅行初日の予約一覧や持ち物・出発準備の確認も掲載例。",
           "conditions": "Tripsyアカウント必要。予約参照・予約情報追加と予約/支払い成立は別。チェック項目の案と通知設定も別。一般MCPの書類機能は所有者Pro・共同編集権が関係するが固定ID全操作未確認。オフラインはiPhone/iPad/Macネイティブ版でChatGPT接続ではない。料金・枠・地域未確認。",
-          "data": "行先・宿泊・活動・日付・予約情報を扱う。同行者共有や書類一時リンクと旅程照会は別。閲覧権限・実際の保存・共有未検証。",
+          "data": "行先・宿泊・活動・日付・予約情報を扱う。同行者共有や書類一時リンクと旅程照会は別。閲覧権限・実際の保存・共有未検証。位置情報送信の具体条件も未確認。",
           "aliases": "旅程の日別まとめ 旅行予定の空き 宿周辺の候補 旅行前チェックリスト"
         },
         "en": {
-          "description": "Use connected Tripsy itineraries, destinations, reservations, activities and notes to produce day-by-day summaries, find schedule gaps and nearby options, and suggest travel-day checklists and reminders.",
+          "description": "Use connected Tripsy itineraries, destinations, reservations, activities and notes to produce day-by-day summaries, find schedule gaps and nearby options, and suggest travel-day checklists and reminders. Examples also include reviewing first-day reservations and preparing packing and departure checklists.",
           "conditions": "Requires a Tripsy account. Viewing or adding reservation information differs from making bookings or payments; checklist suggestions differ from setting notifications. General MCP document features depend on owner's Pro plan and collaboration rights, but all actions for this ID unverified. Offline access refers to native iPhone/iPad/Mac apps, not the ChatGPT connection. Fees, quotas and regions unverified.",
-          "data": "Handles destinations, accommodation, activities, dates and reservation data. Sharing with companions and temporary document links differ from itinerary lookup. Viewer permissions, retention and sharing unverified.",
+          "data": "Handles destinations, accommodation, activities, dates and reservation data. Sharing with companions and temporary document links differ from itinerary lookup. Viewer permissions, retention and sharing unverified. Conditions for actual location-data transfer are also unverified.",
           "aliases": "daily itinerary summary find itinerary gaps options near hotel travel checklist"
         },
         "eo": {
-          "description": "Uzu konektitajn Tripsy-itinerojn, celojn, rezervojn, agadojn kaj notojn por tagaj resumoj, horaraj breĉoj kaj proksimaj elektoj, kaj sugestu vojaĝtagajn kontrollistojn kaj memorigilojn.",
+          "description": "Uzu konektitajn Tripsy-itinerojn, celojn, rezervojn, agadojn kaj notojn por tagaj resumoj, horaraj breĉoj kaj proksimaj elektoj, kaj sugestu vojaĝtagajn kontrollistojn kaj memorigilojn. Ekzemploj ankaŭ inkluzivas revizii rezervojn de la unua tago kaj prepari pakaĵajn kaj forirajn kontrollistojn.",
           "conditions": "Necesas Tripsy-konto. Vidi aŭ aldoni rezervinformojn diferencas de reala rezervado aŭ pago; kontrollista sugesto de sciigagordo. Ĝeneralaj MCP-dokumentaj funkcioj dependas de Pro-plano de posedanto kaj kunredaktrajtoj, sed ĉiuj agoj por ĉi tiu ID nekontrolitaj. Senreta aliro rilatas al denaskaj iPhone/iPad/Mac-aplikaĵoj, ne ChatGPT-konekto. Kotizoj, kvotoj kaj regionoj nekontrolitaj.",
-          "data": "Traktas celojn, loĝadon, agadojn, datojn kaj rezervojn. Kundivido kun akompanantoj kaj provizoraj dokumentligiloj diferencas de itinera konsulto. Rigardrajtoj, konservado kaj kundivido nekontrolitaj.",
+          "data": "Traktas celojn, loĝadon, agadojn, datojn kaj rezervojn. Kundivido kun akompanantoj kaj provizoraj dokumentligiloj diferencas de itinera konsulto. Rigardrajtoj, konservado kaj kundivido nekontrolitaj. Kondiĉoj de efektiva lokdatuma transdono ankaŭ nekontrolitaj.",
           "aliases": "taga itinera resumo trovi itinerajn breĉojn proksimaj al hotelo vojaĝa kontrollisto"
         },
         "fr": {
-          "description": "Utilise itinéraires, destinations, réservations, activités et notes Tripsy connectés pour résumés par jour, créneaux libres, options près de l'hébergement et suggestions de listes et rappels de voyage.",
+          "description": "Utilise itinéraires, destinations, réservations, activités et notes Tripsy connectés pour résumés par jour, créneaux libres, options près de l'hébergement et suggestions de listes et rappels de voyage. Exemples également : consulter les réservations du premier jour et préparer les listes de bagages et de départ.",
           "conditions": "Compte Tripsy nécessaire. Consulter/ajouter des informations de réservation distinct de réserver ou payer ; suggestions de liste distinctes des notifications. Documents MCP généraux dépendants de Pro du propriétaire et droits collaboratifs, toutes actions pour cet ID non vérifiées. Hors ligne concerne apps natives iPhone/iPad/Mac, pas ChatGPT connecté. Tarifs, quotas et régions non vérifiés.",
-          "data": "Traite destinations, hébergements, activités, dates et réservations. Partage aux compagnons et liens documentaires temporaires distincts de la consultation. Droits, conservation et partage non vérifiés.",
+          "data": "Traite destinations, hébergements, activités, dates et réservations. Partage aux compagnons et liens documentaires temporaires distincts de la consultation. Droits, conservation et partage non vérifiés. Les conditions de transmission effective de localisation ne sont pas non plus vérifiées.",
           "aliases": "résumé itinéraire quotidien créneaux libres voyage options près hébergement liste voyage"
         },
         "es": {
-          "description": "Usa itinerarios, destinos, reservas, actividades y notas Tripsy conectados para resúmenes diarios, huecos de agenda, opciones cerca del alojamiento y sugerencias de listas y recordatorios de viaje.",
+          "description": "Usa itinerarios, destinos, reservas, actividades y notas Tripsy conectados para resúmenes diarios, huecos de agenda, opciones cerca del alojamiento y sugerencias de listas y recordatorios de viaje. Ejemplos también: revisar reservas del primer día y preparar listas de equipaje y salida.",
           "conditions": "Requiere cuenta Tripsy. Consultar o añadir información de reserva difiere de reservar o pagar; sugerir lista difiere de fijar notificaciones. Documentos MCP generales dependen del Pro del propietario y permisos colaborativos; todas acciones de este ID sin verificar. Sin conexión se refiere a apps nativas iPhone/iPad/Mac, no ChatGPT. Tarifas, cuotas y regiones sin verificar.",
-          "data": "Trata destinos, alojamiento, actividades, fechas y reservas. Compartir con acompañantes y enlaces temporales de documentos distintos de consultar itinerario. Permisos, conservación y uso compartido sin verificar.",
+          "data": "Trata destinos, alojamiento, actividades, fechas y reservas. Compartir con acompañantes y enlaces temporales de documentos distintos de consultar itinerario. Permisos, conservación y uso compartido sin verificar. Las condiciones de transferencia de datos de ubicación también están sin verificar.",
           "aliases": "resumen itinerario diario buscar huecos opciones cerca hotel lista viaje"
         },
         "de": {
-          "description": "Nutzt verbundene Tripsy-Reisepläne, Ziele, Reservierungen, Aktivitäten und Notizen für Tageszusammenfassungen, freie Zeiten, Optionen nahe der Unterkunft und Reise-Checklisten-/Erinnerungsvorschläge.",
+          "description": "Nutzt verbundene Tripsy-Reisepläne, Ziele, Reservierungen, Aktivitäten und Notizen für Tageszusammenfassungen, freie Zeiten, Optionen nahe der Unterkunft und Reise-Checklisten-/Erinnerungsvorschläge. Beispiele auch: Reservierungen des ersten Tages prüfen und Pack- sowie Abreisechecklisten vorbereiten.",
           "conditions": "Tripsy-Konto nötig. Reservierungsinfos ansehen/hinzufügen ist keine Buchung/Zahlung; Checklisten-Vorschlag keine Benachrichtigung. Allgemeine MCP-Dokumentfunktionen hängen von Pro des Eigentümers und Mitbearbeitungsrechten ab; alle Aktionen dieser ID ungeprüft. Offline gilt für native iPhone-/iPad-/Mac-Apps, nicht ChatGPT-Verbindung. Gebühren, Kontingente und Regionen ungeprüft.",
-          "data": "Verarbeitet Ziele, Unterkunft, Aktivitäten, Daten und Reservierungen. Teilen mit Reisebegleitern und temporäre Dokumentlinks getrennt vom Abruf. Sichtrechte, Speicherung und Weitergabe ungeprüft.",
+          "data": "Verarbeitet Ziele, Unterkunft, Aktivitäten, Daten und Reservierungen. Teilen mit Reisebegleitern und temporäre Dokumentlinks getrennt vom Abruf. Sichtrechte, Speicherung und Weitergabe ungeprüft. Bedingungen zur tatsächlichen Übertragung von Standortdaten ebenfalls ungeprüft.",
           "aliases": "Reiseplan täglich zusammenfassen freie Zeiten finden Optionen nahe Hotel Reisecheckliste"
         },
         "pt": {
-          "description": "Usa itinerários, destinos, reservas, atividades e notas Tripsy ligados para resumos diários, espaços livres, opções perto do alojamento e sugestões de listas e lembretes de viagem.",
+          "description": "Usa itinerários, destinos, reservas, atividades e notas Tripsy ligados para resumos diários, espaços livres, opções perto do alojamento e sugestões de listas e lembretes de viagem. Exemplos também: consultar reservas do primeiro dia e preparar listas de bagagem e partida.",
           "conditions": "Requer conta Tripsy. Consultar/adicionar informação de reserva difere de reservar ou pagar; sugerir lista difere de definir notificações. Documentos MCP gerais dependem do Pro do proprietário e direitos colaborativos; todas ações deste ID não verificadas. Offline refere-se a apps nativas iPhone/iPad/Mac, não ChatGPT ligado. Taxas, quotas e regiões não verificadas.",
-          "data": "Trata destinos, alojamento, atividades, datas e reservas. Partilha com acompanhantes e ligações temporárias de documentos distintas de consultar itinerário. Permissões, retenção e partilha não verificadas.",
+          "data": "Trata destinos, alojamento, atividades, datas e reservas. Partilha com acompanhantes e ligações temporárias de documentos distintas de consultar itinerário. Permissões, retenção e partilha não verificadas. Condições de transferência real de dados de localização também não verificadas.",
           "aliases": "resumo diário itinerário espaços livres viagem opções perto alojamento lista viagem"
         },
         "zh": {
-          "description": "使用已连接 Tripsy 行程、目的地、预订、活动和笔记，按天总结、寻找空闲时间及住宿附近候选，提出出行日检查清单和提醒建议。",
+          "description": "使用已连接 Tripsy 行程、目的地、预订、活动和笔记，按天总结、寻找空闲时间及住宿附近候选，提出出行日检查清单和提醒建议。示例还包括查看旅行首日预订、核对行李及出发准备。",
           "conditions": "需要 Tripsy 账户。查看/添加预订信息与订购或付款不同；清单建议与设置通知不同。一般 MCP 文档功能取决于所有者 Pro 及共同编辑权限，该固定 ID 全部操作未核实。离线指 iPhone/iPad/Mac 原生应用而非 ChatGPT 连接。费用、配额、地区未核实。",
-          "data": "处理目的地、住宿、活动、日期及预订。与旅伴共享及临时文档链接不同于查询行程。访问权限、保留、共享未核实。",
+          "data": "处理目的地、住宿、活动、日期及预订。与旅伴共享及临时文档链接不同于查询行程。访问权限、保留、共享未核实。实际位置数据传输条件也未核实。",
           "aliases": "每日行程总结 查找旅行空闲时间 住宿附近候选 旅行检查清单"
         },
         "ko": {
-          "description": "연결한 Tripsy의 여정·목적지·예약·활동·메모로 일별 요약, 빈 시간·숙소 주변 후보, 이동일 체크리스트·리마인더 제안을 정리한다.",
+          "description": "연결한 Tripsy의 여정·목적지·예약·활동·메모로 일별 요약, 빈 시간·숙소 주변 후보, 이동일 체크리스트·리마인더 제안을 정리한다. 첫날 예약 목록과 짐·출발 준비 확인도 예시다.",
           "conditions": "Tripsy 계정 필요. 예약 조회·정보 추가와 예약/결제 성립은 별개며 체크리스트 제안과 알림 설정도 다르다. 일반 MCP 문서 기능은 소유자 Pro·공동 편집 권한에 따르나 이 ID 전체 작업 미확인. 오프라인은 iPhone/iPad/Mac 기본 앱 대상이며 ChatGPT 연결 아님. 요금·한도·지역 미확인.",
-          "data": "목적지·숙박·활동·날짜·예약 정보를 다룬다. 동행자 공유 및 임시 문서 링크는 여정 조회와 별개다. 열람 권한·보존·공유 미확인.",
+          "data": "목적지·숙박·활동·날짜·예약 정보를 다룬다. 동행자 공유 및 임시 문서 링크는 여정 조회와 별개다. 열람 권한·보존·공유 미확인. 실제 위치 정보 전송 조건도 미확인이다.",
           "aliases": "일별 여행 일정 요약 여행 빈 시간 숙소 주변 후보 여행 체크리스트"
         }
       },
@@ -7274,55 +7274,55 @@ globalThis.atlasResearchV1 = {
         "ja": {
           "description": "VercelのWebアプリ・AIエージェント構築・配備を支援。Next.js、AI SDK、Workflow、ストレージ、デプロイ等の案内とMCPプロジェクト点検・管理。配備リスク棚卸し、構成選択、既存作業への接続を例示。",
           "conditions": "資料・ログ閲覧と実変更・配備は別。プレビュー、保護配備、公開本番を区別。提供元は全VercelプランでMCP対象と説明するがOAuth、チーム権限、ツール、基盤・外部費用は個別条件。掲載料金・地域・枠未確認。",
-          "data": "プロジェクト、デプロイ、ログ・設定を扱い得る。ログ閲覧は機密値取得や外部共有ではない。実公開範囲・処理・保持未検証。",
+          "data": "プロジェクト、デプロイ、ログ・設定を扱い得る。ログ閲覧と機密値取得・外部共有を区別し、ログに機密情報が含まれないとは保証しない。実公開範囲・処理・保持未検証。",
           "aliases": "Vercel配備リスク調査 Next.js開発支援 AI SDK開発 デプロイログ確認"
         },
         "en": {
           "description": "Help build and deploy Vercel web apps and AI agents. Covers Next.js, AI SDK, Workflow, storage and deployments, with MCP project inspection and management. Examples include assessing deployment risks, choosing configuration and connecting to existing work.",
           "conditions": "Reading docs/logs differs from actual changes or deployment. Preview, protected deployment and public production are distinct. Provider offers MCP across Vercel plans, but OAuth, team permissions, available tools and infrastructure/external costs are separate. Listing fees, regions and quotas unverified.",
-          "data": "May handle project, deployment, log and configuration data. Viewing logs is not accessing secrets or sharing externally. Actual visibility, processing and retention unverified.",
+          "data": "May handle project, deployment, log and configuration data. Distinguish log viewing from secret retrieval and external sharing; logs are not guaranteed to contain no sensitive information. Actual visibility, processing and retention unverified.",
           "aliases": "Vercel deployment risk review Next.js development AI SDK development deployment logs"
         },
         "eo": {
           "description": "Helpu konstrui kaj deploji Vercel-retaplikaĵojn kaj AI-agentojn. Kovras Next.js, AI SDK, Workflow, stokadon kaj deplojadon kun MCP-projekta inspektado kaj administrado. Ekzemploj: taksi deplojriskojn, elekti agordon kaj konekti al ekzistanta laboro.",
           "conditions": "Legado de dokumentoj/registroj diferencas de reala ŝanĝo aŭ deplojo. Antaŭrigardo, protektita deplojo kaj publika produktado apartaj. Provizanto ofertas MCP tra Vercel-planoj, sed OAuth, teamrajtoj, disponeblaj iloj kaj infrastrukturaj/eksteraj kostoj estas apartaj. Kotizoj, regionoj kaj kvotoj nekontrolitaj.",
-          "data": "Povas trakti projektojn, deplojon, registrojn kaj agordojn. Rigardi registrojn ne estas aliri sekretojn aŭ ekstere kundividi. Reala videbleco, prilaborado kaj konservado nekontrolitaj.",
+          "data": "Povas trakti projektojn, deplojon, registrojn kaj agordojn. Distingu logrigardon de sekretakirado kaj ekstera kundivido; ne estas garantio ke registroj ne enhavas sentemajn informojn. Reala videbleco, prilaborado kaj konservado nekontrolitaj.",
           "aliases": "Vercel-deplojriska revizio Next.js-evoluigo AI SDK-evoluigo deplojregistroj"
         },
         "fr": {
           "description": "Aide à construire et déployer apps web et agents IA sur Vercel. Couvre Next.js, AI SDK, Workflow, stockage et déploiements, et inspection/gestion de projets via MCP. Exemples : évaluer risques, choisir configuration et se relier au travail existant.",
           "conditions": "Lire documentation/journaux distinct des changements ou déploiements réels. Aperçu, déploiement protégé et production publique distincts. MCP proposé pour les forfaits Vercel, mais OAuth, droits équipe, outils disponibles et coûts d'infrastructure/externes séparés. Tarifs, régions et quotas de la fiche non vérifiés.",
-          "data": "Peut traiter projets, déploiements, journaux et configurations. Consulter les logs n'est pas accéder aux secrets ni partager en externe. Visibilité, traitement et conservation réels non vérifiés.",
+          "data": "Peut traiter projets, déploiements, journaux et configurations. Distinguer consultation des journaux, récupération de secrets et partage externe ; l'absence d'informations sensibles dans les journaux n'est pas garantie. Visibilité, traitement et conservation réels non vérifiés.",
           "aliases": "évaluer risques déploiement Vercel développement Next.js développement AI SDK journaux déploiement"
         },
         "es": {
           "description": "Ayuda a crear y desplegar apps web y agentes IA en Vercel. Abarca Next.js, AI SDK, Workflow, almacenamiento y despliegue, inspección y gestión MCP de proyectos. Ejemplos: evaluar riesgos, elegir configuración y conectar a trabajo existente.",
           "conditions": "Leer documentación/registros difiere de cambios o despliegues reales. Vista previa, despliegue protegido y producción pública distintos. MCP para planes Vercel, pero OAuth, permisos equipo, herramientas y costes de infraestructura/externos separados. Tarifas, regiones y cuotas de ficha sin verificar.",
-          "data": "Puede tratar proyectos, despliegues, registros y ajustes. Ver registros no implica acceder a secretos ni compartir fuera. Visibilidad, procesamiento y conservación reales sin verificar.",
+          "data": "Puede tratar proyectos, despliegues, registros y ajustes. Distinguir consulta de registros, obtención de secretos y uso compartido externo; no se garantiza que los registros carezcan de información sensible. Visibilidad, procesamiento y conservación reales sin verificar.",
           "aliases": "evaluar riesgos despliegue Vercel desarrollo Next.js desarrollo AI SDK registros despliegue"
         },
         "de": {
           "description": "Hilft Web-Apps und KI-Agenten auf Vercel zu entwickeln und deployen. Umfasst Next.js, AI SDK, Workflow, Speicher und Deployments sowie MCP-Projektprüfung und Verwaltung. Beispiele: Deploymentrisiken bewerten, Konfiguration wählen und bestehende Arbeit anbinden.",
           "conditions": "Dokumentation/Logs lesen unterscheidet sich von realen Änderungen oder Deployment. Vorschau, geschütztes Deployment und öffentliche Produktion getrennt. MCP laut Anbieter für alle Vercel-Tarife, OAuth, Teamrechte, verfügbare Tools und Infrastruktur-/externe Kosten separat. Kartenpreise, Regionen, Kontingente ungeprüft.",
-          "data": "Kann Projekt-, Deployment-, Log- und Konfigurationsdaten verarbeiten. Logs ansehen ist kein Geheimnisabruf oder externe Weitergabe. Tatsächliche Sichtbarkeit, Verarbeitung und Speicherung ungeprüft.",
+          "data": "Kann Projekt-, Deployment-, Log- und Konfigurationsdaten verarbeiten. Logansicht, Abruf von Geheimnissen und externe Weitergabe unterscheiden; sensible Informationen in Logs sind nicht ausgeschlossen. Tatsächliche Sichtbarkeit, Verarbeitung und Speicherung ungeprüft.",
           "aliases": "Vercel-Deploymentrisiko prüfen Next.js-Entwicklung AI-SDK-Entwicklung Deployment-Logs"
         },
         "pt": {
           "description": "Ajuda a construir e implantar apps web e agentes IA em Vercel. Abrange Next.js, AI SDK, Workflow, armazenamento e implantações, inspeção e gestão MCP de projetos. Exemplos: avaliar riscos, escolher configuração e ligar trabalho existente.",
           "conditions": "Ler documentação/registos difere de alterações ou implantação reais. Pré-visualização, implantação protegida e produção pública distintas. MCP disponível em planos Vercel, mas OAuth, direitos equipa, ferramentas e custos infraestrutura/externos separados. Taxas, regiões e quotas da ficha não verificadas.",
-          "data": "Pode tratar dados de projetos, implantações, registos e configuração. Consultar logs não é aceder a segredos ou partilhar fora. Visibilidade, processamento e retenção reais não verificados.",
+          "data": "Pode tratar dados de projetos, implantações, registos e configuração. Distinguir consulta de registos, obtenção de segredos e partilha externa; não há garantia de ausência de informação sensível nos registos. Visibilidade, processamento e retenção reais não verificados.",
           "aliases": "avaliar riscos implantação Vercel desenvolvimento Next.js desenvolvimento AI SDK registos implantação"
         },
         "zh": {
           "description": "支持在 Vercel 构建和部署 Web 应用及 AI 代理。涵盖 Next.js、AI SDK、Workflow、存储及部署，提供 MCP 项目检查和管理。示例包括盘点部署风险、选择配置及连接已有工作。",
           "conditions": "查看文档/日志与实际变更、部署不同。预览、受保护部署和公开生产不同。提供商称 MCP 面向所有 Vercel 套餐；OAuth、团队权限、可用工具、基础设施及外部费用另有条件。卡片费用、地区和配额未核实。",
-          "data": "可能处理项目、部署、日志及配置。查看日志不意味着获取秘密值或对外共享。实际公开范围、处理及保留未核实。",
+          "data": "可能处理项目、部署、日志及配置。区分日志查看、获取秘密值和对外共享；不能保证日志不含敏感信息。实际公开范围、处理及保留未核实。",
           "aliases": "Vercel部署风险检查 Next.js开发支持 AI SDK开发 部署日志查看"
         },
         "ko": {
           "description": "Vercel 웹 앱·AI 에이전트 구축·배포를 지원한다. Next.js·AI SDK·Workflow·저장소·배포와 MCP 프로젝트 점검·관리를 안내한다. 배포 위험 정리·구성 선택·기존 작업 연결을 예시한다.",
           "conditions": "자료·로그 조회와 실제 변경·배포는 별개다. 미리보기·보호 배포·공개 운영을 구별한다. 제공자는 모든 Vercel 요금제 MCP 지원을 설명하나 OAuth·팀 권한·도구·인프라/외부 비용 조건은 개별이다. 카드 요금·지역·한도 미확인.",
-          "data": "프로젝트·배포·로그·설정을 다룰 수 있다. 로그 조회는 비밀 값 취득이나 외부 공유와 다르다. 실제 공개 범위·처리·보존 미확인.",
+          "data": "프로젝트·배포·로그·설정을 다룰 수 있다. 로그 조회와 비밀 값 취득·외부 공유를 구별하며 로그에 민감 정보가 없다고 보장하지 않는다. 실제 공개 범위·처리·보존 미확인.",
           "aliases": "Vercel 배포 위험 조사 Next.js 개발 지원 AI SDK 개발 배포 로그 확인"
         }
       },
@@ -7344,55 +7344,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "YouTube/Instagram/TikTokのトレンド・競合・推定需要、検索語、視聴維持・流入・コメント・自チャンネル分析を案内。タイトル/サムネ改善、脚本・画像・広告・字幕付き短尺切り抜き、映像編集・音声・背景音楽・アニメーション、投稿下書き/公開予約・履歴管理も掲載。",
-          "conditions": "同一ID 9.0.7。自アカウント接続が必要な分析・投稿と公開データ調査を分け、下書き・予約・公開成功は別。旧提供元MCP案内では本体AIとクレジット枠共有、一部残高確認等0、生成消費あり。現行単価・枠・地域・動画音楽の権利未確認。推定検索数やスコアは成果保証でない。",
+          "conditions": "同一ID 9.0.7。自アカウント接続が必要な分析・投稿と公開データ調査を分け、下書き・予約・公開成功は別。旧提供元MCP案内では本体AIとクレジット枠共有、一部残高確認等0、生成消費あり。現行単価・枠・地域・動画音楽の権利未確認。推定検索数やスコアは成果保証でない。旧詳細にはYouTube、Instagram、TikTok、X、Facebookページへの投稿・予約が列挙されるが、9.0.7で各媒体の操作可否は未検証。",
           "data": "一般方針はYouTube/TikTokチャンネル情報取得と広告・解析サービス共有を説明。YouTube認可解除等後30日内に認可データ削除（匿名集計・法的例外）。Google Workspace/Photos APIデータを一般モデル学習に使わない限定方針は他データに拡大しない。連携固有保持・再共有未検証。",
           "aliases": "動画テーマ調査 YouTube競合分析 視聴維持分析 サムネイル改善 字幕付き短尺切り抜き 台本作成"
         },
         "en": {
           "description": "Research YouTube/Instagram/TikTok trends, competitors, estimated demand, search terms, retention, traffic, comments and connected-channel analytics. Card also describes title/thumbnail improvement, scripts, images, ads, captioned short clips, video editing, voice, background music, animation, drafts, publishing/scheduling and history.",
-          "conditions": "Same fixed ID v9.0.7. Public research is distinct from analytics or posting requiring account connections; drafts, scheduling and successful publishing differ. Earlier provider MCP guide describes shared product AI credits, some balance checks at 0, generation consumes credits. Current rates, quotas, regions and video/music rights unverified. Estimated search volume and scores are not outcome guarantees.",
+          "conditions": "Same fixed ID v9.0.7. Public research is distinct from analytics or posting requiring account connections; drafts, scheduling and successful publishing differ. Earlier provider MCP guide describes shared product AI credits, some balance checks at 0, generation consumes credits. Current rates, quotas, regions and video/music rights unverified. Estimated search volume and scores are not outcome guarantees. Earlier details listed publishing/scheduling to YouTube, Instagram, TikTok, X and Facebook Pages; each platform's current actions in v9.0.7 are unverified.",
           "data": "General policy describes collection of YouTube/TikTok channel info and sharing with advertising/analytics services. Authorized YouTube data deleted within 30 days of revoked access etc., with anonymous aggregate/legal exceptions. Limited policy against general-model training on Google Workspace/Photos API data is not a claim about other data. Integration retention and resharing unverified.",
           "aliases": "video topic research YouTube competitor analysis audience retention thumbnail improvement captioned short clips script writing"
         },
         "eo": {
           "description": "Esploru tendencojn de YouTube/Instagram/TikTok, konkurantojn, taksitan postulon, serĉvortojn, spektadretenon, trafikon, komentojn kaj konektitkanalan analizon. Karto ankaŭ priskribas plibonigi titolojn/bildetojn, skriptojn, bildojn, reklamojn, subtitolitajn mallongajn klipojn, redaktadon, voĉojn, fonmuzikon, animacion, afiŝmalnetojn, publikigon/planadon kaj historion.",
-          "conditions": "Sama fiksa ID v9.0.7. Publika esploro diferencas de analizo aŭ afiŝado postulanta kontkonekton; malneto, planado kaj sukcesa publikigo apartaj. Pli frua MCP-gvido priskribas komunajn produktajn AI-kreditojn, iuj saldo-kontroloj je 0, generado konsumas kreditojn. Nunaj tarifoj, kvotoj, regionoj kaj filmaj/muzikaj rajtoj nekontrolitaj. Taksita serĉkvanto kaj poentaroj ne garantias rezulton.",
+          "conditions": "Sama fiksa ID v9.0.7. Publika esploro diferencas de analizo aŭ afiŝado postulanta kontkonekton; malneto, planado kaj sukcesa publikigo apartaj. Pli frua MCP-gvido priskribas komunajn produktajn AI-kreditojn, iuj saldo-kontroloj je 0, generado konsumas kreditojn. Nunaj tarifoj, kvotoj, regionoj kaj filmaj/muzikaj rajtoj nekontrolitaj. Taksita serĉkvanto kaj poentaroj ne garantias rezulton. Pli fruaj detaloj listigis publikigon/planadon en YouTube, Instagram, TikTok, X kaj Facebook-paĝoj; la aktualaj agoj de ĉiu platformo en v9.0.7 estas nekontrolitaj.",
           "data": "Ĝenerala politiko priskribas akiri YouTube/TikTok-kanalinformojn kaj kundividi kun reklamaj/analizaj servoj. Rajtigitaj YouTube-datumoj forigitaj ene de 30 tagoj post nuligita rajtigo ktp., kun anonimaj agregaĵaj/leĝaj esceptoj. Limigita regulo kontraŭ ĝenerala modeltrejnado per Google Workspace/Photos API-datumoj ne aplikiĝas aŭtomate al aliaj. Integriĝa konservado kaj re-kundivido nekontrolitaj.",
           "aliases": "esplori videajn temojn konkurantanalizo YouTube spektadreteno bildetplibonigo subtitolitaj mallongaj klipoj skriptado"
         },
         "fr": {
           "description": "Recherche tendances YouTube/Instagram/TikTok, concurrents, demande estimée, mots-clés, rétention, trafic, commentaires et analyse de chaînes connectées. Carte décrit aussi titres/vignettes, scripts, images, publicités, extraits courts sous-titrés, montage, voix, musique de fond, animation, brouillons, publication/programmation et historique.",
-          "conditions": "Même ID v9.0.7. Recherche publique distincte d'analyse ou publication nécessitant connexion ; brouillon, programmation et publication réussie séparés. Ancien guide MCP indique crédits IA partagés avec produit, certaines consultations de solde à 0, génération consomme. Tarifs actuels, quotas, régions et droits vidéo/musique non vérifiés. Volumes estimés et scores ne garantissent pas les résultats.",
+          "conditions": "Même ID v9.0.7. Recherche publique distincte d'analyse ou publication nécessitant connexion ; brouillon, programmation et publication réussie séparés. Ancien guide MCP indique crédits IA partagés avec produit, certaines consultations de solde à 0, génération consomme. Tarifs actuels, quotas, régions et droits vidéo/musique non vérifiés. Volumes estimés et scores ne garantissent pas les résultats. La fiche antérieure listait publication/programmation vers YouTube, Instagram, TikTok, X et Pages Facebook ; les opérations par plateforme en v9.0.7 ne sont pas vérifiées.",
           "data": "Politique générale décrit collecte d'informations de chaînes YouTube/TikTok et partage avec services publicité/analytique. Données YouTube autorisées supprimées dans les 30 jours après révocation etc., exceptions agrégats anonymes/légales. Restriction d'entraînement des modèles généraux sur données API Google Workspace/Photos non généralisable. Conservation et repartage de l'intégration non vérifiés.",
           "aliases": "recherche thème vidéo analyse concurrents YouTube rétention audience améliorer vignette clips courts sous-titrés créer script"
         },
         "es": {
           "description": "Investiga tendencias YouTube/Instagram/TikTok, competidores, demanda estimada, búsquedas, retención, tráfico, comentarios y analítica de canales conectados. También títulos/miniaturas, guiones, imágenes, anuncios, clips cortos subtitulados, edición, voz, música de fondo, animación, borradores, publicar/programar e historial.",
-          "conditions": "Mismo ID v9.0.7. Investigación pública distinta de análisis o publicación con conexión; borrador, programación y publicación efectiva separados. Guía MCP anterior describe créditos IA compartidos con producto, algunas consultas saldo a 0, generación los consume. Tarifas actuales, cuotas, regiones y derechos vídeo/música sin verificar. Volumen estimado y puntuaciones no garantizan resultados.",
+          "conditions": "Mismo ID v9.0.7. Investigación pública distinta de análisis o publicación con conexión; borrador, programación y publicación efectiva separados. Guía MCP anterior describe créditos IA compartidos con producto, algunas consultas saldo a 0, generación los consume. Tarifas actuales, cuotas, regiones y derechos vídeo/música sin verificar. Volumen estimado y puntuaciones no garantizan resultados. La ficha anterior listaba publicación/programación en YouTube, Instagram, TikTok, X y páginas de Facebook; las operaciones por plataforma en v9.0.7 no están verificadas.",
           "data": "Política general describe obtener datos de canales YouTube/TikTok y compartir con publicidad/analítica. Datos autorizados YouTube se eliminan dentro de 30 días tras revocación etc., excepciones agregados anónimos/legales. Restricción de entrenamiento de modelos generales con datos API Google Workspace/Photos no extensible a otros. Retención y redistribución de integración sin verificar.",
           "aliases": "investigar temas vídeo análisis competidores YouTube retención audiencia mejorar miniaturas clips cortos subtitulados guiones"
         },
         "de": {
           "description": "Recherchiert YouTube-/Instagram-/TikTok-Trends, Wettbewerber, geschätzte Nachfrage, Suchbegriffe, Wiedergabebindung, Traffic, Kommentare und verbundene Kanalstatistik. Karte nennt auch Titel/Thumbnails, Skripte, Bilder, Werbung, untertitelte Kurzclips, Bearbeitung, Stimme, Hintergrundmusik, Animation, Entwürfe, Veröffentlichung/Planung und Historie.",
-          "conditions": "Gleiche ID v9.0.7. Öffentliche Recherche getrennt von kontogebundener Analyse/Veröffentlichung; Entwurf, Planung und erfolgreiche Veröffentlichung getrennt. Frühere MCP-Doku nennt gemeinsame Produkt-KI-Credits, manche Saldoabfragen 0, Generierung verbraucht Credits. Aktuelle Preise, Kontingente, Regionen und Video-/Musikrechte ungeprüft. Geschätztes Suchvolumen und Scores garantieren keinen Erfolg.",
+          "conditions": "Gleiche ID v9.0.7. Öffentliche Recherche getrennt von kontogebundener Analyse/Veröffentlichung; Entwurf, Planung und erfolgreiche Veröffentlichung getrennt. Frühere MCP-Doku nennt gemeinsame Produkt-KI-Credits, manche Saldoabfragen 0, Generierung verbraucht Credits. Aktuelle Preise, Kontingente, Regionen und Video-/Musikrechte ungeprüft. Geschätztes Suchvolumen und Scores garantieren keinen Erfolg. Frühere Details nannten Veröffentlichung/Planung auf YouTube, Instagram, TikTok, X und Facebook-Seiten; die jeweiligen Aktionen in v9.0.7 sind ungeprüft.",
           "data": "Allgemeine Richtlinie nennt YouTube-/TikTok-Kanalinfos und Weitergabe an Werbe-/Analysedienste. Autorisierte YouTube-Daten innerhalb 30 Tagen nach Widerruf etc. gelöscht, mit anonymen Aggregat-/Rechtsausnahmen. Begrenzte Richtlinie gegen allgemeines Modelltraining mit Google Workspace/Photos-API-Daten nicht auf andere Daten übertragen. Integrationsspeicherung und erneute Weitergabe ungeprüft.",
           "aliases": "Videothemen recherchieren YouTube-Wettbewerbsanalyse Zuschauerbindung Thumbnail verbessern untertitelte Kurzclips Drehbuch erstellen"
         },
         "pt": {
           "description": "Pesquisa tendências YouTube/Instagram/TikTok, concorrentes, procura estimada, termos, retenção, tráfego, comentários e análise de canais ligados. Ficha também descreve títulos/miniaturas, guiões, imagens, anúncios, clips curtos legendados, edição, voz, música fundo, animação, rascunhos, publicação/agendamento e histórico.",
-          "conditions": "Mesmo ID v9.0.7. Pesquisa pública distinta de análise ou publicação com conta ligada; rascunho, agendamento e publicação efetiva separados. Guia MCP anterior refere créditos IA partilhados do produto, algumas consultas saldo a 0, geração consome. Tarifas atuais, quotas, regiões e direitos de vídeo/música não verificados. Volume estimado e pontuações não garantem resultados.",
+          "conditions": "Mesmo ID v9.0.7. Pesquisa pública distinta de análise ou publicação com conta ligada; rascunho, agendamento e publicação efetiva separados. Guia MCP anterior refere créditos IA partilhados do produto, algumas consultas saldo a 0, geração consome. Tarifas atuais, quotas, regiões e direitos de vídeo/música não verificados. Volume estimado e pontuações não garantem resultados. A ficha anterior listava publicação/agendamento no YouTube, Instagram, TikTok, X e páginas Facebook; as operações por plataforma em v9.0.7 não estão verificadas.",
           "data": "Política geral descreve recolha de informações YouTube/TikTok e partilha com publicidade/analítica. Dados YouTube autorizados eliminados em 30 dias após revogação etc., exceções agregados anónimos/legais. Restrição ao treino geral com dados API Google Workspace/Photos não generalizável. Retenção e nova partilha da integração não verificadas.",
           "aliases": "pesquisar temas vídeo análise concorrentes YouTube retenção audiência melhorar miniatura clips curtos legendados criar guião"
         },
         "zh": {
           "description": "研究 YouTube/Instagram/TikTok 趋势、竞品、估计需求、关键词、留存、流量、评论及已连接频道分析。还介绍标题/缩略图优化、脚本、图像、广告、带字幕短片、视频编辑、语音、背景音乐、动画、帖子草稿、发布/预约及历史。",
-          "conditions": "同一固定 ID v9.0.7。公开调研与需要连接账户的分析或发布不同，草稿、预约及发布成功不同。旧 MCP 指南称共享产品 AI 积分，部分余额查询为0，生成消耗积分。现行单价、配额、地区及视频/音乐权利未核实。估算搜索量和评分不保证结果。",
+          "conditions": "同一固定 ID v9.0.7。公开调研与需要连接账户的分析或发布不同，草稿、预约及发布成功不同。旧 MCP 指南称共享产品 AI 积分，部分余额查询为0，生成消耗积分。现行单价、配额、地区及视频/音乐权利未核实。估算搜索量和评分不保证结果。较早详情列出 YouTube、Instagram、TikTok、X 和 Facebook 页面发布/预约；v9.0.7 各平台具体操作未核实。",
           "data": "一般政策介绍获取 YouTube/TikTok 频道数据及向广告/分析服务共享。YouTube 授权数据在撤权等后30天内删除，有匿名汇总及法律例外。Google Workspace/Photos API 数据不用于一般模型训练的有限政策不推广至其他数据。具体集成保留及再共享未核实。",
           "aliases": "视频主题调查 YouTube竞品分析 观看留存分析 优化缩略图 带字幕短片 脚本制作"
         },
         "ko": {
           "description": "YouTube/Instagram/TikTok 트렌드·경쟁사·추정 수요·검색어·시청 유지율·유입·댓글·연결 채널 분석을 안내한다. 제목/썸네일 개선, 대본·이미지·광고·자막 짧은 클립·영상 편집·음성·배경 음악·애니메이션·초안/공개 예약·이력도 있다.",
-          "conditions": "동일 ID v9.0.7. 공개 조사와 계정 연결 분석·게시, 초안·예약·공개 성공은 별개다. 이전 MCP 안내는 제품 AI 크레딧 공유, 일부 잔액 조회 0·생성 차감을 설명한다. 현행 요금·한도·지역·영상/음악 권리 미확인. 검색 추정 수·점수는 결과 보장 아님.",
+          "conditions": "동일 ID v9.0.7. 공개 조사와 계정 연결 분석·게시, 초안·예약·공개 성공은 별개다. 이전 MCP 안내는 제품 AI 크레딧 공유, 일부 잔액 조회 0·생성 차감을 설명한다. 현행 요금·한도·지역·영상/음악 권리 미확인. 검색 추정 수·점수는 결과 보장 아님. 이전 상세에는 YouTube·Instagram·TikTok·X·Facebook 페이지 게시/예약이 열거되나 v9.0.7의 매체별 작업은 미확인이다.",
           "data": "일반 정책은 YouTube/TikTok 채널 정보 취득과 광고·분석 서비스 공유를 설명한다. YouTube 승인 데이터는 권한 취소 등 후 30일 내 삭제(익명 집계·법적 예외). Google Workspace/Photos API 데이터 일반 모델 학습 금지 제한 정책을 다른 데이터에 확대하지 않는다. 연동별 보존·재공유 미확인.",
           "aliases": "영상 주제 조사 YouTube 경쟁 분석 시청 유지율 분석 썸네일 개선 자막 짧은 클립 대본 제작"
         }
@@ -7486,55 +7486,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "Webflowワークスペースに接続してサイト設計・制作・管理、CMSの作成・編集・ローカライズ、カスタムコード、Webflow Cloud配備、サイト活動・性能・AI検索可視性分析を案内。",
-          "conditions": "下書き/プレビュー、CMS項目公開、全サイト公開、Cloud配備は別。選択・認可されたサイト/ワークスペース権限による。機能追加は将来の提供保証でない。掲載料金・回数枠とサイト契約・ホスティング費用は別。地域未確認。",
+          "conditions": "下書き/プレビュー、CMS項目公開、全サイト公開、Cloud配備は別。選択・認可されたサイト/ワークスペース権限による。機能追加は将来の提供保証でない。掲載固有の料金・回数枠は未確認で、サイト契約・ホスティング費用とは別。地域未確認。",
           "data": "未公開CMS、サイト指標やコードを扱い得る。公開範囲と接続権限は別。実際の転送・保持・外部共有未検証。",
           "aliases": "Webflowサイト設計 CMS編集 CMSローカライズ サイト性能分析 AI検索可視性"
         },
         "en": {
           "description": "Connect a Webflow workspace to design, build and manage sites, author, edit and localize CMS content, use custom code, deploy to Webflow Cloud and analyze activity, performance and AI search visibility.",
-          "conditions": "Draft/preview, CMS item publishing, whole-site publishing and Cloud deployment are separate. Depends on selected and authorized workspace/site permissions. Added features do not guarantee future availability. Listing fees and quotas differ from site and hosting contracts. Regions unverified.",
+          "conditions": "Draft/preview, CMS item publishing, whole-site publishing and Cloud deployment are separate. Depends on selected and authorized workspace/site permissions. Added features do not guarantee future availability. Listing-specific fees and quotas are unverified and distinct from site and hosting contracts. Regions unverified.",
           "data": "May handle unpublished CMS content, site metrics and code. Publishing scope differs from connection permissions. Actual transfer, retention and external sharing unverified.",
           "aliases": "Webflow site design CMS editing CMS localization site performance analysis AI search visibility"
         },
         "eo": {
           "description": "Konektu Webflow-laborspacon por dezajni, konstrui kaj administri retejojn, verki/redakti/lokalizi CMS-enhavon, uzi propran kodon, deploji al Webflow Cloud kaj analizi agadon, rendimenton kaj AI-serĉvideblecon.",
-          "conditions": "Malneto/antaŭrigardo, publikigo de CMS-eroj, tuta retejo kaj Cloud-deplojo apartaj. Dependas de elektitaj kaj rajtigitaj laborspacaj/retejaj permesoj. Aldonitaj funkcioj ne garantias estontan haveblecon. Listigaj kotizoj kaj kvotoj diferencas de reteja/gastiga kontrakto. Regionoj nekontrolitaj.",
+          "conditions": "Malneto/antaŭrigardo, publikigo de CMS-eroj, tuta retejo kaj Cloud-deplojo apartaj. Dependas de elektitaj kaj rajtigitaj laborspacaj/retejaj permesoj. Aldonitaj funkcioj ne garantias estontan haveblecon. Listigaj kotizoj kaj kvotoj estas nekontrolitaj kaj apartaj de reteja/gastiga kontrakto. Regionoj nekontrolitaj.",
           "data": "Povas trakti nepublikigitan CMS-enhavon, retejmetrikojn kaj kodon. Publikiga amplekso diferencas de konektrajtoj. Reala transdono, konservado kaj ekstera kundivido nekontrolitaj.",
           "aliases": "Webflow-reteja dezajno CMS-redaktado CMS-lokalizo retejrendimenta analizo AI-serĉvidebleco"
         },
         "fr": {
           "description": "Connecte un espace Webflow pour concevoir, créer et gérer des sites, créer/modifier/localiser le CMS, utiliser du code personnalisé, déployer sur Webflow Cloud et analyser activité, performance et visibilité IA.",
-          "conditions": "Brouillon/aperçu, publication d'élément CMS, site entier et déploiement Cloud distincts. Dépend des droits d'espace/site sélectionné et autorisé. Ajout de fonctions ne garantit pas disponibilité future. Tarifs et quotas de fiche distincts des contrats site/hébergement. Régions non vérifiées.",
+          "conditions": "Brouillon/aperçu, publication d'élément CMS, site entier et déploiement Cloud distincts. Dépend des droits d'espace/site sélectionné et autorisé. Ajout de fonctions ne garantit pas disponibilité future. Tarifs et quotas propres à la fiche non vérifiés, distincts des contrats site/hébergement. Régions non vérifiées.",
           "data": "Peut traiter CMS non publié, métriques et code. Périmètre de publication distinct des droits de connexion. Transfert, conservation et partage externe non vérifiés.",
           "aliases": "design site Webflow édition CMS localisation CMS analyse performance site visibilité recherche IA"
         },
         "es": {
           "description": "Conecta espacio Webflow para diseñar, crear y gestionar sitios, crear/editar/localizar contenido CMS, usar código personalizado, desplegar Webflow Cloud y analizar actividad, rendimiento y visibilidad de búsqueda IA.",
-          "conditions": "Borrador/vista previa, publicar un elemento CMS, sitio completo y despliegue Cloud son distintos. Depende de permisos de espacio/sitio seleccionado y autorizado. Funciones añadidas no garantizan disponibilidad futura. Tarifas y cuotas de ficha distintas de contratos de sitio/alojamiento. Regiones sin verificar.",
+          "conditions": "Borrador/vista previa, publicar un elemento CMS, sitio completo y despliegue Cloud son distintos. Depende de permisos de espacio/sitio seleccionado y autorizado. Funciones añadidas no garantizan disponibilidad futura. Tarifas y cuotas propias de la ficha sin verificar, distintas de contratos de sitio/alojamiento. Regiones sin verificar.",
           "data": "Puede tratar CMS sin publicar, métricas y código. Alcance de publicación distinto de permisos de conexión. Transferencia, conservación y uso compartido externo sin verificar.",
           "aliases": "diseño web Webflow edición CMS localización CMS análisis rendimiento web visibilidad búsqueda IA"
         },
         "de": {
           "description": "Verbindet Webflow-Arbeitsbereich für Website-Design, Erstellung und Verwaltung, CMS erstellen/bearbeiten/lokalisieren, eigenen Code, Webflow-Cloud-Deployment und Analyse von Aktivität, Performance und KI-Suchsichtbarkeit.",
-          "conditions": "Entwurf/Vorschau, einzelnes CMS-Element veröffentlichen, gesamte Website und Cloud-Deployment getrennt. Abhängig von ausgewählten und freigegebenen Arbeitsbereich-/Site-Rechten. Funktionszugänge garantieren keine künftige Verfügbarkeit. Kartenpreise/Kontingente getrennt von Site-/Hostingvertrag. Regionen ungeprüft.",
+          "conditions": "Entwurf/Vorschau, einzelnes CMS-Element veröffentlichen, gesamte Website und Cloud-Deployment getrennt. Abhängig von ausgewählten und freigegebenen Arbeitsbereich-/Site-Rechten. Funktionszugänge garantieren keine künftige Verfügbarkeit. Eintragsspezifische Preise/Kontingente ungeprüft, getrennt von Site-/Hostingvertrag. Regionen ungeprüft.",
           "data": "Kann unveröffentlichte CMS-Inhalte, Site-Metriken und Code verarbeiten. Veröffentlichungsumfang getrennt von Verbindungsrechten. Übertragung, Speicherung und externe Weitergabe ungeprüft.",
           "aliases": "Webflow-Webdesign CMS bearbeiten CMS-Lokalisierung Website-Performanceanalyse KI-Suchsichtbarkeit"
         },
         "pt": {
           "description": "Liga espaço Webflow para desenhar, construir e gerir sites, criar/editar/localizar conteúdo CMS, usar código personalizado, implantar Webflow Cloud e analisar atividade, desempenho e visibilidade pesquisa IA.",
-          "conditions": "Rascunho/pré-visualização, publicar item CMS, site inteiro e implantação Cloud distintos. Depende de direitos do espaço/site selecionado e autorizado. Funções adicionadas não garantem disponibilidade futura. Taxas e quotas da ficha distintas dos contratos site/alojamento. Regiões não verificadas.",
+          "conditions": "Rascunho/pré-visualização, publicar item CMS, site inteiro e implantação Cloud distintos. Depende de direitos do espaço/site selecionado e autorizado. Funções adicionadas não garantem disponibilidade futura. Taxas e quotas próprias da ficha não verificadas, distintas dos contratos site/alojamento. Regiões não verificadas.",
           "data": "Pode tratar CMS não publicado, métricas e código. Âmbito de publicação distinto de permissões de ligação. Transferência, retenção e partilha externa não verificadas.",
           "aliases": "design site Webflow edição CMS localização CMS análise desempenho visibilidade pesquisa IA"
         },
         "zh": {
           "description": "连接 Webflow 工作区进行网站设计、制作和管理、CMS 内容创建/编辑/本地化、自定义代码、Webflow Cloud 部署及网站活动、性能和 AI 搜索可见度分析。",
-          "conditions": "草稿/预览、发布 CMS 项目、全站发布和 Cloud 部署不同。取决于选定且授权的工作区及站点权限。新增功能不保证未来持续提供。卡片费用、配额与站点合同和托管费用不同。地区未核实。",
+          "conditions": "草稿/预览、发布 CMS 项目、全站发布和 Cloud 部署不同。取决于选定且授权的工作区及站点权限。新增功能不保证未来持续提供。此页面单独的费用及配额未核实，与站点合同和托管费用不同。地区未核实。",
           "data": "可能处理未发布 CMS、网站指标及代码。公开范围与连接权限不同。实际传输、保留及外部共享未核实。",
           "aliases": "Webflow网站设计 CMS编辑 CMS本地化 网站性能分析 AI搜索可见度"
         },
         "ko": {
           "description": "Webflow 작업 공간 연결 후 사이트 설계·제작·관리, CMS 작성·편집·현지화, 맞춤 코드, Webflow Cloud 배포, 사이트 활동·성능·AI 검색 가시성 분석을 안내한다.",
-          "conditions": "초안/미리보기, CMS 항목 공개, 전체 사이트 공개, Cloud 배포는 별개다. 선택·승인된 작업 공간·사이트 권한에 따른다. 기능 추가가 향후 지속 지원 보장은 아니다. 카드 요금·한도와 사이트 계약·호스팅 비용은 별개다. 지역 미확인.",
+          "conditions": "초안/미리보기, CMS 항목 공개, 전체 사이트 공개, Cloud 배포는 별개다. 선택·승인된 작업 공간·사이트 권한에 따른다. 기능 추가가 향후 지속 지원 보장은 아니다. 개별 앱 요금·한도는 미확인이고 사이트 계약·호스팅 비용과 별개다. 지역 미확인.",
           "data": "미공개 CMS·사이트 지표·코드를 다룰 수 있다. 공개 범위와 연결 권한은 별개다. 실제 전송·보존·외부 공유 미확인.",
           "aliases": "Webflow 사이트 설계 CMS 편집 CMS 현지화 사이트 성능 분석 AI 검색 가시성"
         }
@@ -7557,55 +7557,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "広告・SNS・解析・CRM・EC・決済を横断して広告費、クリック、成果、検索語、流入、商品掲載、売上やリードを分析。対応先では広告、予算、入札、対象、素材、店舗情報やレビュー返信、投稿・コメントなどの変更も案内。",
-          "conditions": "変更前に確認が必要と掲載。書込みなしの接続元は読取り専用。Meta/Googleの新規広告は停止状態で作成され、配信・支出とは別。Instagram投稿はBusiness/Creator向け、予約・DMは非対応、YouTube予約とは別。掲載350以上、旧提供元ガイド375以上の集計差は未解決。個別料金、地域、実際の権限・確認動作は未確認。",
+          "conditions": "変更前に確認が必要と掲載。書込みなしの接続元は読取り専用。Meta/Googleの新規広告は停止状態で作成され、配信・支出とは別。Instagram投稿はBusiness/Creator向け、予約・DMは非対応、YouTube予約とは別。掲載350以上、旧提供元ガイド375以上の集計差は未解決。個別料金、地域、実際の権限・確認動作は未確認。対象データごとの認可済みアカウント接続が条件。旧12/7の提供元案内では無料アカウントと接続源数を増やす有料契約があり、年払い月額換算で3ソース$19、7ソース$99の例（当時）。現行料金・広告実支出・操作枠は別で未確認。",
           "data": "広告費、リード、顧客・注文、投稿・動画情報を扱い得る。取得・保存・共有範囲未確認。",
           "aliases": "広告横断効果分析 広告費比較 マーケティング指標 SNS分析 広告予算調整"
         },
         "en": {
           "description": "Analyzes ad spend, clicks, conversions, search terms, traffic, listings, sales and leads across advertising, social, analytics, CRM, commerce and payments. Supported sources also offer changes to ads, budgets, bids, targeting, assets, business information, review replies, posts and comments.",
-          "conditions": "The listing says changes require confirmation; sources without write actions are read-only. New Meta/Google ads start paused, distinct from delivery and spending. Instagram posting is for Business/Creator accounts; scheduling and DMs are excluded, unlike YouTube scheduling. The listing's 350+ and earlier provider guide's 375+ source counts remain unreconciled. Individual pricing, regions, permissions and actual confirmation behavior are unverified.",
+          "conditions": "The listing says changes require confirmation; sources without write actions are read-only. New Meta/Google ads start paused, distinct from delivery and spending. Instagram posting is for Business/Creator accounts; scheduling and DMs are excluded, unlike YouTube scheduling. The listing's 350+ and earlier provider guide's 375+ source counts remain unreconciled. Individual pricing, regions, permissions and actual confirmation behavior are unverified. Requires authorized account connection for each data source. The Dec 7 provider guide described free accounts and paid plans for more sources, with annual-billing monthly equivalents of $19 for 3 sources and $99 for 7 at that time. Current fees, actual ad spend and action quotas are separate and unverified.",
           "data": "May handle ad spend, leads, customer/order and post/video information. Retrieval, retention and sharing scope are unverified.",
           "aliases": "cross channel ad performance ad spend comparison marketing metrics social analytics advertising budget adjustment"
         },
         "eo": {
           "description": "Analizas reklamelspezojn, klakojn, konvertiĝojn, serĉvortojn, trafikon, produktolistigojn, vendojn kaj perspektivajn klientojn tra reklamado, sociaj retoj, analitiko, CRM, komerco kaj pagoj. Kongruaj fontoj ankaŭ ofertas ŝanĝojn al reklamoj, buĝetoj, ofertoj, celado, materialoj, komercaj informoj, recenzrespondoj, afiŝoj kaj komentoj.",
-          "conditions": "La priskribo postulas konfirmon antaŭ ŝanĝo; fontoj sen skribfunkcio estas nurlegeblaj. Novaj reklamoj de Meta/Google komenciĝas paŭzitaj, aparte de dissendado kaj elspezado. Instagram-afiŝado celas Business/Creator-kontojn; planado kaj privataj mesaĝoj ne estas subtenataj, male al planado de YouTube. La 350+ fontoj en la listigo kaj 375+ en la antaŭa provizanta gvidilo ne estas akordigitaj. Individuaj prezoj, regionoj, permesoj kaj reala konfirmado restas nekontrolitaj.",
+          "conditions": "La priskribo postulas konfirmon antaŭ ŝanĝo; fontoj sen skribfunkcio estas nurlegeblaj. Novaj reklamoj de Meta/Google komenciĝas paŭzitaj, aparte de dissendado kaj elspezado. Instagram-afiŝado celas Business/Creator-kontojn; planado kaj privataj mesaĝoj ne estas subtenataj, male al planado de YouTube. La 350+ fontoj en la listigo kaj 375+ en la antaŭa provizanta gvidilo ne estas akordigitaj. Individuaj prezoj, regionoj, permesoj kaj reala konfirmado restas nekontrolitaj. Necesas rajtigita kontkonekto por ĉiu datumfonto. La 7-decembra gvido priskribis senpagajn kontojn kaj pagajn planojn por pliaj fontoj, kun tiutempaj monataj ekvivalentoj de jara fakturado: 19 USD por 3 fontoj, 99 USD por 7. Nunaj kotizoj, realaj reklamelspezoj kaj agkvotoj apartaj kaj nekontrolitaj.",
           "data": "Povas trakti reklamelspezojn, perspektivajn klientojn, klientajn kaj mendajn informojn, afiŝojn kaj filmetojn. Akirado, konservado kaj kundivido ne estas kontrolitaj.",
           "aliases": "transkanala reklamanalizo kompari reklamelspezojn merkataj indikiloj analizi sociajn retojn reklam buĝeto"
         },
         "fr": {
           "description": "Analyse dépenses publicitaires, clics, conversions, requêtes, trafic, fiches produits, ventes et prospects à travers publicité, réseaux sociaux, analytique, CRM, commerce et paiements. Les sources compatibles permettent aussi de modifier annonces, budgets, enchères, ciblage, contenus, informations d'établissement, réponses aux avis, publications et commentaires.",
-          "conditions": "La fiche indique une confirmation préalable aux modifications; les sources sans écriture restent en lecture seule. Les nouvelles annonces Meta/Google sont mises en pause, indépendamment de la diffusion et des dépenses. Instagram vise les comptes Business/Creator, sans programmation ni messages privés, contrairement à la programmation YouTube. L'écart entre les 350+ sources de la fiche et les 375+ de l'ancien guide reste inexpliqué. Tarifs individuels, régions, droits et confirmation effective non vérifiés.",
+          "conditions": "La fiche indique une confirmation préalable aux modifications; les sources sans écriture restent en lecture seule. Les nouvelles annonces Meta/Google sont mises en pause, indépendamment de la diffusion et des dépenses. Instagram vise les comptes Business/Creator, sans programmation ni messages privés, contrairement à la programmation YouTube. L'écart entre les 350+ sources de la fiche et les 375+ de l'ancien guide reste inexpliqué. Tarifs individuels, régions, droits et confirmation effective non vérifiés. Connexion autorisée par source nécessaire. Le guide du 7 décembre décrivait des comptes gratuits et des forfaits payants pour davantage de sources, équivalents mensuels en facturation annuelle alors de 19 USD pour 3 sources et 99 USD pour 7. Tarifs actuels, dépenses publicitaires réelles et quotas d'opérations distincts et non vérifiés.",
           "data": "Peut traiter dépenses publicitaires, prospects, clients, commandes, publications et vidéos. Collecte, conservation et partage non vérifiés.",
           "aliases": "analyse publicitaire multicanal comparer dépenses publicitaires indicateurs marketing analyse réseaux sociaux budget publicitaire"
         },
         "es": {
           "description": "Analiza gasto publicitario, clics, conversiones, búsquedas, tráfico, fichas de productos, ventas y prospectos entre publicidad, redes sociales, analítica, CRM, comercio y pagos. Las fuentes compatibles también permiten cambios en anuncios, presupuestos, pujas, segmentación, materiales, información comercial, respuestas a reseñas, publicaciones y comentarios.",
-          "conditions": "La ficha indica confirmación previa; fuentes sin escritura son de solo lectura. Los anuncios nuevos de Meta/Google empiezan pausados, aparte de difusión y gasto. Instagram se dirige a cuentas Business/Creator, sin programación ni mensajes directos, a diferencia de la programación de YouTube. No se concilian las 350+ fuentes de la ficha y las 375+ de la guía anterior. Precios individuales, regiones, permisos y confirmación real sin verificar.",
+          "conditions": "La ficha indica confirmación previa; fuentes sin escritura son de solo lectura. Los anuncios nuevos de Meta/Google empiezan pausados, aparte de difusión y gasto. Instagram se dirige a cuentas Business/Creator, sin programación ni mensajes directos, a diferencia de la programación de YouTube. No se concilian las 350+ fuentes de la ficha y las 375+ de la guía anterior. Precios individuales, regiones, permisos y confirmación real sin verificar. Requiere conexión autorizada por fuente. La guía del 7 de diciembre describía cuentas gratuitas y planes de pago para más fuentes, con equivalentes mensuales de facturación anual en aquel momento de 19 USD por 3 fuentes y 99 USD por 7. Tarifas actuales, gasto publicitario real y cuotas de operaciones son distintos y no verificados.",
           "data": "Puede manejar gasto publicitario, prospectos, clientes, pedidos, publicaciones y vídeos. Captación, retención y uso compartido no verificados.",
           "aliases": "análisis publicitario multicanal comparar gasto publicitario métricas de marketing análisis redes sociales presupuesto publicitario"
         },
         "de": {
           "description": "Analysiert Werbeausgaben, Klicks, Conversions, Suchbegriffe, Traffic, Produktlistungen, Umsatz und Leads über Werbung, soziale Medien, Analytics, CRM, Handel und Zahlungen hinweg. Unterstützte Quellen bieten auch Änderungen an Anzeigen, Budgets, Geboten, Zielgruppen, Materialien, Unternehmensdaten, Bewertungsantworten, Beiträgen und Kommentaren.",
-          "conditions": "Laut Eintrag sind Änderungen zu bestätigen; Quellen ohne Schreibaktionen sind schreibgeschützt. Neue Meta-/Google-Anzeigen starten pausiert, getrennt von Auslieferung und Ausgaben. Instagram-Posts sind für Business-/Creator-Konten, ohne Planung oder Direktnachrichten; YouTube-Planung ist davon getrennt. 350+ Quellen im Eintrag und 375+ im früheren Anbieterleitfaden sind nicht abgeglichen. Individuelle Preise, Regionen, Rechte und tatsächliche Bestätigung ungeprüft.",
+          "conditions": "Laut Eintrag sind Änderungen zu bestätigen; Quellen ohne Schreibaktionen sind schreibgeschützt. Neue Meta-/Google-Anzeigen starten pausiert, getrennt von Auslieferung und Ausgaben. Instagram-Posts sind für Business-/Creator-Konten, ohne Planung oder Direktnachrichten; YouTube-Planung ist davon getrennt. 350+ Quellen im Eintrag und 375+ im früheren Anbieterleitfaden sind nicht abgeglichen. Individuelle Preise, Regionen, Rechte und tatsächliche Bestätigung ungeprüft. Autorisierte Kontoverbindung je Quelle nötig. Der Anbieterleitfaden vom 7. Dezember nannte kostenlose Konten und bezahlte Tarife für mehr Quellen, bei Jahresabrechnung damals monatlich umgerechnet 19 USD für 3 Quellen und 99 USD für 7. Aktuelle Preise, tatsächliche Werbeausgaben und Aktionskontingente sind getrennt und ungeprüft.",
           "data": "Kann Werbeausgaben, Leads, Kunden- und Bestelldaten, Beiträge und Videos verarbeiten. Abruf, Speicherung und Weitergabe ungeprüft.",
           "aliases": "kanalübergreifende Werbeanalyse Werbeausgaben vergleichen Marketingkennzahlen Social Media Analyse Werbebudget"
         },
         "pt": {
           "description": "Analisa despesas publicitárias, cliques, conversões, pesquisas, tráfego, fichas de produtos, vendas e potenciais clientes entre publicidade, redes sociais, análise, CRM, comércio e pagamentos. Fontes compatíveis também permitem alterar anúncios, orçamentos, licitações, segmentação, materiais, informações comerciais, respostas a avaliações, publicações e comentários.",
-          "conditions": "A ficha indica confirmação antes de alterações; fontes sem escrita são de leitura apenas. Novos anúncios Meta/Google começam pausados, independentemente da divulgação e despesa. Instagram destina-se a contas Business/Creator, sem agendamento ou mensagens diretas, ao contrário do agendamento YouTube. As 350+ fontes da ficha e 375+ do guia anterior não estão reconciliadas. Preços individuais, regiões, permissões e confirmação efetiva não verificados.",
+          "conditions": "A ficha indica confirmação antes de alterações; fontes sem escrita são de leitura apenas. Novos anúncios Meta/Google começam pausados, independentemente da divulgação e despesa. Instagram destina-se a contas Business/Creator, sem agendamento ou mensagens diretas, ao contrário do agendamento YouTube. As 350+ fontes da ficha e 375+ do guia anterior não estão reconciliadas. Preços individuais, regiões, permissões e confirmação efetiva não verificados. Requer ligação autorizada por fonte. O guia de 7 de dezembro descrevia contas gratuitas e planos pagos para mais fontes, com equivalentes mensais de faturação anual então de 19 USD por 3 fontes e 99 USD por 7. Preços atuais, despesas reais de anúncios e quotas de operações são distintos e não verificados.",
           "data": "Pode tratar despesas publicitárias, potenciais clientes, dados de clientes e encomendas, publicações e vídeos. Recolha, retenção e partilha não verificadas.",
           "aliases": "análise publicitária multicanal comparar despesas publicidade indicadores marketing análise redes sociais orçamento publicidade"
         },
         "zh": {
           "description": "跨广告、社交媒体、分析、CRM、电商和支付分析广告费用、点击、转化、搜索词、流量、商品展示、销售及线索。支持的来源还提供广告、预算、竞价、受众、素材、商家信息、评价回复、帖子和评论的修改功能。",
-          "conditions": "页面称修改前须确认；无写入功能的来源只读。Meta/Google 新广告初始暂停，区别于投放和支出。Instagram 发帖面向 Business/Creator 账户，不支持定时或私信，与 YouTube 定时不同。页面的350多个来源与旧提供商指南的375多个尚未核对。具体价格、地区、权限及实际确认行为未核实。",
+          "conditions": "页面称修改前须确认；无写入功能的来源只读。Meta/Google 新广告初始暂停，区别于投放和支出。Instagram 发帖面向 Business/Creator 账户，不支持定时或私信，与 YouTube 定时不同。页面的350多个来源与旧提供商指南的375多个尚未核对。具体价格、地区、权限及实际确认行为未核实。各数据源需获授权账户连接。12月7日提供商指南介绍免费账户及增加连接源数量的付费套餐，当时年付折算月费3个来源19美元、7个来源99美元。当前费用、广告实际支出及操作额度分别未核实。",
           "data": "可能处理广告支出、线索、客户及订单、帖子和视频。获取、保存、共享范围未核实。",
           "aliases": "跨渠道广告成效分析 比较广告支出 营销指标 社媒分析 广告预算调整"
         },
         "ko": {
           "description": "광고·소셜 미디어·분석·CRM·전자상거래·결제의 광고비, 클릭, 전환, 검색어, 유입, 상품 목록, 매출과 잠재 고객을 분석한다. 지원되는 소스에서는 광고, 예산, 입찰, 타깃, 소재, 업체 정보, 리뷰 답변, 게시물과 댓글의 변경도 안내한다.",
-          "conditions": "변경 전 확인이 필요하다고 명시하며 쓰기 기능 없는 소스는 읽기 전용이다. Meta/Google 신규 광고는 일시 중지 상태로 생성되며 집행·지출과 별개다. Instagram 게시물은 Business/Creator 계정용으로 예약·DM은 미지원이며 YouTube 예약과 다르다. 목록의 350개 이상과 기존 제공사 가이드의 375개 이상은 차이 미해결. 개별 요금, 지역, 권한과 실제 확인 동작은 미검증이다.",
+          "conditions": "변경 전 확인이 필요하다고 명시하며 쓰기 기능 없는 소스는 읽기 전용이다. Meta/Google 신규 광고는 일시 중지 상태로 생성되며 집행·지출과 별개다. Instagram 게시물은 Business/Creator 계정용으로 예약·DM은 미지원이며 YouTube 예약과 다르다. 목록의 350개 이상과 기존 제공사 가이드의 375개 이상은 차이 미해결. 개별 요금, 지역, 권한과 실제 확인 동작은 미검증이다. 데이터 소스별 승인 계정 연결 필요. 12/7 제공사 안내는 무료 계정과 소스 수를 늘리는 유료 요금제를 설명했으며 당시 연 결제 월 환산 3개 소스 $19, 7개 $99 예가 있었다. 현재 요금·실제 광고 지출·작업 한도는 별개이며 미확인.",
           "data": "광고비, 잠재 고객, 고객·주문, 게시물·영상 정보를 처리할 수 있다. 취득·보존·공유 범위 미확인.",
           "aliases": "교차 채널 광고 성과 분석 광고비 비교 마케팅 지표 소셜 분석 광고 예산 조정"
         }
@@ -7629,55 +7629,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "企業データを質問し、指標定義・カタログ・意味モデルを選び、行列単位の権限を適用してクエリを作成・検証・再試行する。文書、クエリログ、dbt、BIから文脈を補い、定義の変更案を専門家の確認・版管理へ回す。",
-          "conditions": "正確性の保証ではない。定義変更の提案と承認、クエリ修正とDB書込みは別。社内設置も選択肢で、全テナント共通ではない。料金・地域・プラン未確認。",
+          "conditions": "正確性の保証ではない。定義変更の提案と承認、クエリ修正とDB書込みは別。社内設置も選択肢で、全テナント共通ではない。料金・地域・プラン未確認。旧提供元資料はSaaS、プライベート、顧客管理型、オンプレミス、ChatGPT Work連携を区別し、実際の権限・配置・クエリ枠は未確認。",
           "data": "完全社内設置の例では文脈や照会を社内に留め回答のみ外に渡すと説明。回答にも機微情報が含まれ得る。実際の送信・ログ保持未確認。",
           "aliases": "社内指標定義確認 企業データ分析 BI出典確認 意味モデル"
         },
         "en": {
           "description": "Queries enterprise data using metric definitions, catalogs and semantic models, applying row/column permissions to build, validate and retry queries. Adds context from documents, query logs, dbt and BI, and routes proposed definition changes to expert review and version control.",
-          "conditions": "Accuracy is not guaranteed. Proposing and approving definition changes, or revising queries and writing to a database, are distinct. On-premises deployment is an option, not universal. Price, regions and plans unverified.",
+          "conditions": "Accuracy is not guaranteed. Proposing and approving definition changes, or revising queries and writing to a database, are distinct. On-premises deployment is an option, not universal. Price, regions and plans unverified. Earlier provider material distinguishes SaaS, private, customer-managed and on-premises deployments and ChatGPT Work integration; actual permissions, deployment type and query quotas are unverified.",
           "data": "The fully on-premises example keeps context and queries inside the organization and sends only answers outside, according to the listing. Answers can still contain sensitive information. Actual transfers and log retention unverified.",
           "aliases": "enterprise metric definition verification enterprise data analysis BI source checking semantic model"
         },
         "eo": {
           "description": "Esploras entreprenajn datumojn per difinoj de indikiloj, katalogoj kaj semantikaj modeloj, aplikante permesojn laŭ vicoj kaj kolumnoj por konstrui, validigi kaj reprovi demandojn. Aldonas kuntekston el dokumentoj, demandoregistroj, dbt kaj BI, kaj transdonas proponitajn difinŝanĝojn al fakula revizio kaj versikontrolo.",
-          "conditions": "Precizeco ne estas garantiita. Proponi kaj aprobi difinŝanĝojn, aŭ korekti demandojn kaj skribi al datumbazo, estas malsamaj agoj. Loka instalado estas eblo, ne universala. Prezoj, regionoj kaj planoj nekontrolitaj.",
+          "conditions": "Precizeco ne estas garantiita. Proponi kaj aprobi difinŝanĝojn, aŭ korekti demandojn kaj skribi al datumbazo, estas malsamaj agoj. Loka instalado estas eblo, ne universala. Prezoj, regionoj kaj planoj nekontrolitaj. Pli frua materialo distingas SaaS, privatan, klientadministratan kaj surlokan deplojon kaj ChatGPT Work-integriĝon; realaj permesoj, deplojtipo kaj demandkvotoj nekontrolitaj.",
           "data": "La plene loka ekzemplo laŭ la listigo konservas kuntekston kaj demandojn interne kaj elsendas nur respondojn. Respondoj povas enhavi sentemajn informojn. Realaj transdonoj kaj konservado de protokoloj nekontrolitaj.",
           "aliases": "kontroli difinojn de indikiloj entreprena datumanalizo BI fontkontrolo semantika modelo"
         },
         "fr": {
           "description": "Interroge les données d'entreprise en choisissant définitions d'indicateurs, catalogues et modèles sémantiques, avec autorisations par ligne et colonne pour construire, vérifier et relancer les requêtes. Enrichit le contexte via documents, journaux, dbt et BI; soumet les modifications de définition proposées aux experts et au contrôle de versions.",
-          "conditions": "Exactitude non garantie. Proposer et approuver une modification de définition, corriger une requête et écrire en base sont des actions différentes. L'installation sur site est une option, non universelle. Tarifs, régions et forfaits non vérifiés.",
+          "conditions": "Exactitude non garantie. Proposer et approuver une modification de définition, corriger une requête et écrire en base sont des actions différentes. L'installation sur site est une option, non universelle. Tarifs, régions et forfaits non vérifiés. La documentation antérieure distingue SaaS, déploiements privés, gérés par le client et sur site, et intégration ChatGPT Work ; droits, type de déploiement et quotas de requêtes non vérifiés.",
           "data": "Selon la fiche, l'exemple entièrement sur site conserve contexte et requêtes en interne et transmet uniquement les réponses, qui peuvent encore contenir des données sensibles. Transferts et conservation des journaux non vérifiés.",
           "aliases": "vérifier définitions des indicateurs analyse données entreprise vérifier sources BI modèle sémantique"
         },
         "es": {
           "description": "Consulta datos empresariales mediante definiciones de métricas, catálogos y modelos semánticos, aplicando permisos de fila y columna para construir, validar y reintentar consultas. Enriquece el contexto con documentos, registros, dbt y BI; remite cambios propuestos de definiciones a revisión experta y control de versiones.",
-          "conditions": "No garantiza exactitud. Proponer y aprobar cambios de definición, corregir consultas y escribir en la base son acciones distintas. La instalación local es opcional, no universal. Precios, regiones y planes sin verificar.",
+          "conditions": "No garantiza exactitud. Proponer y aprobar cambios de definición, corregir consultas y escribir en la base son acciones distintas. La instalación local es opcional, no universal. Precios, regiones y planes sin verificar. Material anterior distingue SaaS, despliegue privado, gestionado por cliente y local, además de integración ChatGPT Work; permisos, despliegue real y cuotas de consultas sin verificar.",
           "data": "Según la ficha, el ejemplo totalmente local mantiene contexto y consultas dentro de la empresa y envía solo respuestas, que aún pueden contener información sensible. Transferencias y retención de registros sin verificar.",
           "aliases": "verificar definiciones de métricas análisis de datos empresariales verificar fuentes BI modelo semántico"
         },
         "de": {
           "description": "Befragt Unternehmensdaten mit Kennzahlendefinitionen, Katalogen und semantischen Modellen und berücksichtigt Zeilen-/Spaltenberechtigungen beim Erstellen, Prüfen und Wiederholen von Abfragen. Ergänzt Kontext aus Dokumenten, Abfrageprotokollen, dbt und BI; leitet vorgeschlagene Definitionsänderungen zur Fachprüfung und Versionskontrolle weiter.",
-          "conditions": "Genauigkeit nicht garantiert. Vorschlag und Freigabe einer Definitionsänderung sowie Abfragekorrektur und Datenbankschreiben sind getrennt. Lokale Bereitstellung ist optional, nicht universell. Preise, Regionen und Tarife ungeprüft.",
+          "conditions": "Genauigkeit nicht garantiert. Vorschlag und Freigabe einer Definitionsänderung sowie Abfragekorrektur und Datenbankschreiben sind getrennt. Lokale Bereitstellung ist optional, nicht universell. Preise, Regionen und Tarife ungeprüft. Frühere Anbieterdokumente unterscheiden SaaS, private, kundenseitig verwaltete und On-Premises-Bereitstellung sowie ChatGPT-Work-Integration; tatsächliche Rechte, Bereitstellungsart und Abfragekontingente ungeprüft.",
           "data": "Laut Eintrag verbleiben bei vollständig lokaler Bereitstellung Kontext und Abfragen intern; nur Antworten gehen nach außen und können sensible Daten enthalten. Tatsächliche Übertragung und Protokollspeicherung ungeprüft.",
           "aliases": "Kennzahlendefinitionen prüfen Unternehmensdatenanalyse BI Quellenprüfung semantisches Modell"
         },
         "pt": {
           "description": "Consulta dados empresariais por definições de indicadores, catálogos e modelos semânticos, aplicando permissões por linha e coluna ao construir, validar e repetir consultas. Enriquece contexto com documentos, registos, dbt e BI, e encaminha alterações propostas de definições para revisão por especialistas e controlo de versões.",
-          "conditions": "Exatidão não garantida. Propor e aprovar alterações de definições, corrigir consultas e escrever na base de dados são ações distintas. Instalação local é opção, não universal. Preços, regiões e planos não verificados.",
+          "conditions": "Exatidão não garantida. Propor e aprovar alterações de definições, corrigir consultas e escrever na base de dados são ações distintas. Instalação local é opção, não universal. Preços, regiões e planos não verificados. Material anterior distingue SaaS, instalação privada, gerida pelo cliente e local, e integração ChatGPT Work; permissões, tipo de instalação e quotas de consultas não verificadas.",
           "data": "Segundo a ficha, o exemplo totalmente local mantém contexto e consultas internamente e envia só respostas, que ainda podem conter informação sensível. Transferências e retenção de registos não verificadas.",
           "aliases": "verificar definições indicadores análise dados empresariais verificação fontes BI modelo semântico"
         },
         "zh": {
           "description": "通过指标定义、数据目录和语义模型查询企业数据，应用行列权限构建、验证并重试查询。利用文档、查询日志、dbt 和 BI 补充上下文，将定义修改建议交给专家审查和版本管理。",
-          "conditions": "不保证准确。提出和批准定义修改、修正查询和写入数据库均是不同操作。本地部署仅是选项，并非所有租户如此。价格、地区、套餐未核实。",
+          "conditions": "不保证准确。提出和批准定义修改、修正查询和写入数据库均是不同操作。本地部署仅是选项，并非所有租户如此。价格、地区、套餐未核实。较早提供商资料区分 SaaS、私有、客户管理及本地部署与 ChatGPT Work 集成；实际权限、部署类型及查询额度未核实。",
           "data": "页面称完全本地部署示例将上下文及查询留在企业内部，仅发送答案，但答案仍可能含敏感信息。实际传输及日志保留未核实。",
           "aliases": "核实企业指标定义 企业数据分析 BI来源核实 语义模型"
         },
         "ko": {
           "description": "기업 데이터의 지표 정의, 카탈로그, 의미 모델을 활용하고 행·열 권한을 적용해 쿼리를 작성·검증·재시도한다. 문서, 쿼리 로그, dbt, BI로 맥락을 보완하고 정의 변경안을 전문가 검토 및 버전 관리로 넘긴다.",
-          "conditions": "정확성을 보장하지 않는다. 정의 변경 제안과 승인, 쿼리 수정과 DB 쓰기는 별개다. 온프레미스는 선택지이며 모든 테넌트의 공통 방식이 아니다. 요금, 지역, 플랜 미확인.",
+          "conditions": "정확성을 보장하지 않는다. 정의 변경 제안과 승인, 쿼리 수정과 DB 쓰기는 별개다. 온프레미스는 선택지이며 모든 테넌트의 공통 방식이 아니다. 요금, 지역, 플랜 미확인. 이전 제공사 자료는 SaaS·프라이빗·고객 관리형·온프레미스 및 ChatGPT Work 연동을 구별하며 실제 권한·배치 형태·쿼리 한도 미확인이다.",
           "data": "완전 온프레미스 예시는 맥락과 쿼리를 내부에 두고 답변만 외부로 전달한다고 설명한다. 답변에도 민감 정보가 포함될 수 있다. 실제 전송·로그 보존 미확인.",
           "aliases": "사내 지표 정의 확인 기업 데이터 분석 BI 출처 확인 의미 모델"
         }
@@ -7700,55 +7700,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "指示からサイトを作成、または外部で作ったコードやサイトを持込み、Wixのホスティング・ドメインで公開する経路を案内。販売、決済、予約、イベント、顧客管理、コンテンツ・フォーム更新も掲載。",
-          "conditions": "試作、公開、独自ドメイン接続、販売準備、決済成立は別。提供元のHarmonyとHeadlessは別経路。接続、サイト権限、料金・地域、具体的な対応範囲未検証。全機能無料とは限らない。",
+          "conditions": "試作、公開、独自ドメイン接続、販売準備、決済成立は別。提供元のHarmonyとHeadlessは別経路。接続、サイト権限、料金・地域、具体的な対応範囲未検証。全機能無料とは限らない。掲載の固有料金・利用枠とサイト契約・独自ドメイン・決済費用は別。",
           "data": "サイト素材、フォーム、顧客情報を扱い得る。公開前後の閲覧範囲、顧客記録アクセス、決済情報は別。保持・転送・共有未確認。",
           "aliases": "Wix店舗サイト制作 ウェブサイト作成 予約サイト オンライン販売準備 フォーム更新"
         },
         "en": {
           "description": "Offers website creation from instructions or a path to bring in externally built code/sites and publish through Wix hosting and domains. Lists commerce, payments, bookings, events, customer management and content/form updates.",
-          "conditions": "Prototyping, publishing, custom domain connection, sales setup and completed payments are distinct. Provider guides for Harmony and Headless describe separate routes. Connection, site permissions, pricing, regions and exact supported scope unverified; not all features necessarily free.",
+          "conditions": "Prototyping, publishing, custom domain connection, sales setup and completed payments are distinct. Provider guides for Harmony and Headless describe separate routes. Connection, site permissions, pricing, regions and exact supported scope unverified; not all features necessarily free. Listing-specific pricing and quotas are distinct from site plans, domain and payment costs.",
           "data": "May handle site assets, forms and customer information. Pre/post-publication visibility, customer record access and payment information differ. Retention, transfer and sharing unverified.",
           "aliases": "Wix storefront website creation build booking website online store setup update forms"
         },
         "eo": {
           "description": "Ofertas kreadon de retejo laŭ instrukcioj aŭ vojon por importi ekstere kreitajn kodon/retejojn kaj publikigi per gastigado kaj domajnoj de Wix. Listigas vendadon, pagojn, rezervojn, eventojn, klientadministradon kaj ĝisdatigojn de enhavo aŭ formularoj.",
-          "conditions": "Prototipado, publikigo, propra domajno, vendopreparo kaj plenumita pago estas apartaj. La gvidiloj pri Harmony kaj Headless priskribas apartajn vojojn. Konekto, retejaj permesoj, prezoj, regionoj kaj efektiva amplekso nekontrolitaj; ne ĉiuj funkcioj nepre senpagaj.",
+          "conditions": "Prototipado, publikigo, propra domajno, vendopreparo kaj plenumita pago estas apartaj. La gvidiloj pri Harmony kaj Headless priskribas apartajn vojojn. Konekto, retejaj permesoj, prezoj, regionoj kaj efektiva amplekso nekontrolitaj; ne ĉiuj funkcioj nepre senpagaj. Kotizoj kaj kvotoj de la listigo diferencas de reteja plano, domajnaj kaj pagaj kostoj.",
           "data": "Povas trakti retejajn materialojn, formularojn kaj klientinformojn. Videbleco antaŭ kaj post publikigo, aliro al klientregistroj kaj paginformoj diferencas. Konservado, transdono kaj kundivido nekontrolitaj.",
           "aliases": "Wix krei butikan retejon konstrui rezervan retejon prepari retbutikon ĝisdatigi formularojn"
         },
         "fr": {
           "description": "Propose de créer un site à partir d'instructions ou d'importer du code ou un site externe pour le publier via l'hébergement et les domaines Wix. Présente vente, paiements, réservations, événements, gestion clients et mise à jour de contenus/formulaires.",
-          "conditions": "Prototype, publication, domaine personnalisé, préparation des ventes et paiement effectué sont distincts. Les guides Harmony et Headless décrivent des voies séparées. Connexion, droits du site, prix, régions et périmètre précis non vérifiés; toutes les fonctions ne sont pas nécessairement gratuites.",
+          "conditions": "Prototype, publication, domaine personnalisé, préparation des ventes et paiement effectué sont distincts. Les guides Harmony et Headless décrivent des voies séparées. Connexion, droits du site, prix, régions et périmètre précis non vérifiés; toutes les fonctions ne sont pas nécessairement gratuites. Les tarifs et quotas de la fiche sont distincts des contrats de site et des frais de domaine et de paiement.",
           "data": "Peut traiter ressources du site, formulaires et données clients. Visibilité avant/après publication, accès aux fiches clients et données de paiement sont distincts. Conservation, transfert et partage non vérifiés.",
           "aliases": "Wix créer site marchand créer site de réservation préparer boutique en ligne modifier formulaires"
         },
         "es": {
           "description": "Ofrece crear un sitio a partir de instrucciones o incorporar código o sitios externos y publicarlos con el alojamiento y dominios de Wix. Enumera ventas, pagos, reservas, eventos, gestión de clientes y actualización de contenido/formularios.",
-          "conditions": "Prototipo, publicación, dominio propio, preparación de ventas y pago completado son distintos. Las guías Harmony y Headless son rutas separadas. Conexión, permisos del sitio, precios, regiones y alcance exacto sin verificar; no todo es necesariamente gratuito.",
+          "conditions": "Prototipo, publicación, dominio propio, preparación de ventas y pago completado son distintos. Las guías Harmony y Headless son rutas separadas. Conexión, permisos del sitio, precios, regiones y alcance exacto sin verificar; no todo es necesariamente gratuito. Los precios y cuotas de esta ficha son distintos de los planes del sitio y los costes de dominio y pagos.",
           "data": "Puede manejar recursos del sitio, formularios y datos de clientes. Visibilidad antes y después de publicar, acceso a registros de clientes y datos de pago son distintos. Retención, transferencia e intercambio sin verificar.",
           "aliases": "Wix crear sitio comercial crear web reservas preparar tienda en línea actualizar formularios"
         },
         "de": {
           "description": "Bietet Website-Erstellung nach Anweisung oder die Übernahme extern erstellten Codes bzw. von Sites zur Veröffentlichung über Wix-Hosting und Domains. Nennt Verkauf, Zahlungen, Buchungen, Veranstaltungen, Kundenverwaltung sowie Inhalts- und Formularupdates.",
-          "conditions": "Prototyp, Veröffentlichung, eigene Domain, Verkaufsvorbereitung und abgeschlossene Zahlung sind getrennt. Harmony und Headless sind unterschiedliche Wege laut Anbieterleitfäden. Verbindung, Site-Berechtigungen, Preise, Regionen und genauer Umfang ungeprüft; nicht alle Funktionen müssen kostenlos sein.",
+          "conditions": "Prototyp, Veröffentlichung, eigene Domain, Verkaufsvorbereitung und abgeschlossene Zahlung sind getrennt. Harmony und Headless sind unterschiedliche Wege laut Anbieterleitfäden. Verbindung, Site-Berechtigungen, Preise, Regionen und genauer Umfang ungeprüft; nicht alle Funktionen müssen kostenlos sein. Eintragsspezifische Preise und Kontingente sind von Site-Tarif, Domain- und Zahlungskosten getrennt.",
           "data": "Kann Site-Materialien, Formulare und Kundendaten verarbeiten. Sichtbarkeit vor/nach Veröffentlichung, Zugriff auf Kundendaten und Zahlungsinformationen unterscheiden sich. Speicherung, Übertragung und Weitergabe ungeprüft.",
           "aliases": "Wix Ladenwebsite erstellen Buchungswebsite erstellen Onlineshop vorbereiten Formulare aktualisieren"
         },
         "pt": {
           "description": "Permite criar um site a partir de instruções ou importar código/sites externos para publicar com alojamento e domínios Wix. Inclui vendas, pagamentos, reservas, eventos, gestão de clientes e atualização de conteúdos/formulários.",
-          "conditions": "Protótipo, publicação, domínio próprio, preparação de vendas e pagamento concluído são distintos. Guias Harmony e Headless descrevem vias separadas. Ligação, permissões, preços, regiões e âmbito exato não verificados; nem todas as funções são necessariamente gratuitas.",
+          "conditions": "Protótipo, publicação, domínio próprio, preparação de vendas e pagamento concluído são distintos. Guias Harmony e Headless descrevem vias separadas. Ligação, permissões, preços, regiões e âmbito exato não verificados; nem todas as funções são necessariamente gratuitas. Taxas e limites da ficha são distintos dos planos do site e custos de domínio e pagamentos.",
           "data": "Pode tratar recursos do site, formulários e dados de clientes. Visibilidade antes/depois de publicar, acesso a registos de clientes e dados de pagamento são distintos. Retenção, transferência e partilha não verificadas.",
           "aliases": "Wix criar site de loja criar site de reservas preparar loja online atualizar formulários"
         },
         "zh": {
           "description": "根据指令创建网站，或引入外部制作的代码或网站，经 Wix 托管和域名发布。列出销售、支付、预约、活动、客户管理及内容表单更新。",
-          "conditions": "原型、发布、自定义域名连接、销售准备及支付完成是不同环节。提供商 Harmony 与 Headless 指南属于不同路径。连接、网站权限、价格、地区及具体支持范围未核实；不代表全部免费。",
+          "conditions": "原型、发布、自定义域名连接、销售准备及支付完成是不同环节。提供商 Harmony 与 Headless 指南属于不同路径。连接、网站权限、价格、地区及具体支持范围未核实；不代表全部免费。此页面的单独收费与额度不同于网站套餐、域名和支付费用。",
           "data": "可能处理网站素材、表单和客户信息。发布前后可见性、客户记录访问及支付信息需区分。保留、传输、共享未核实。",
           "aliases": "Wix商家网站制作 创建预约网站 网店准备 更新表单"
         },
         "ko": {
           "description": "지시로 웹사이트를 만들거나 외부에서 만든 코드·사이트를 가져와 Wix 호스팅 및 도메인으로 게시하는 경로를 안내한다. 판매, 결제, 예약, 이벤트, 고객 관리 및 콘텐츠·양식 업데이트도 명시한다.",
-          "conditions": "시제품, 게시, 독자 도메인 연결, 판매 준비, 결제 성립은 별개다. Harmony와 Headless는 제공사 안내의 별도 경로다. 연결, 사이트 권한, 요금, 지역, 세부 지원 범위 미검증이며 모든 기능이 무료라는 뜻은 아니다.",
+          "conditions": "시제품, 게시, 독자 도메인 연결, 판매 준비, 결제 성립은 별개다. Harmony와 Headless는 제공사 안내의 별도 경로다. 연결, 사이트 권한, 요금, 지역, 세부 지원 범위 미검증이며 모든 기능이 무료라는 뜻은 아니다. 개별 앱 요금·한도와 사이트 계약·도메인·결제 비용은 별개다.",
           "data": "사이트 자료, 양식, 고객 정보를 처리할 수 있다. 게시 전후 공개 범위, 고객 기록 접근, 결제 정보는 별개다. 보존·전송·공유 미확인.",
           "aliases": "Wix 매장 사이트 제작 웹사이트 만들기 예약 사이트 온라인 상점 준비 양식 업데이트"
         }
@@ -7771,56 +7771,56 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "WordPressで会話からサイトを作成し、既存ページ、メニュー、ドメイン、アクセス統計やデザインを確認・変更する。WordPress.comとJetpack接続済みサイトが対象。",
-          "conditions": "WordPress.com認証とサイトごとの操作権限・承認設定が前提。下書きと公開、デザイン調整と本番反映は別。提供元MCPは無料サイト・Jetpack接続済み自前サイトにも案内するが、ホスティングやドメイン機能すべてが無料ではない。自前サイト全般、個別料金・地域・実動作未確認。",
+          "description": "WordPressで会話からサイトを作成し、既存ページ・メニュー・ドメイン・デザインの確認や管理、アクセス統計の閲覧を案内。WordPress.comとJetpack接続済みサイトが対象。",
+          "conditions": "WordPress.com認証とサイトごとの操作権限・承認設定が前提。下書きと公開、デザイン調整と本番反映は別。提供元MCPは無料サイト・Jetpack接続済み自前サイトにも案内するが、ホスティングやドメイン機能すべてが無料ではない。自前サイト全般、個別料金・地域・実動作未確認。 12/7の提供元資料では自前サイトのJetpack接続にJetpack有料契約は不要と説明。",
           "data": "記事、設定、アクセス統計を扱い得る。公開後の可視性、実際の取得・保存・共有未確認。",
           "aliases": "WordPressページ更新 ブログサイト作成 メニュー編集 アクセス統計確認"
         },
         "en": {
-          "description": "Creates WordPress sites conversationally and reviews or modifies existing pages, menus, domains, traffic statistics and designs. Covers WordPress.com and Jetpack-connected sites.",
-          "conditions": "Requires WordPress.com authentication and site-specific permissions/approval settings. Drafting and publishing, design edits and production changes are distinct. Provider MCP guidance includes free sites and Jetpack-connected self-hosted sites, not free hosting/domain features across the board. All self-hosted sites, individual pricing, regions and actual behavior are unverified.",
+          "description": "Describes creating WordPress sites conversationally, reviewing or managing existing pages, menus, domains and designs, and viewing traffic statistics. Covers WordPress.com and Jetpack-connected sites.",
+          "conditions": "Requires WordPress.com authentication and site-specific permissions/approval settings. Drafting and publishing, design edits and production changes are distinct. Provider MCP guidance includes free sites and Jetpack-connected self-hosted sites, not free hosting/domain features across the board. All self-hosted sites, individual pricing, regions and actual behavior are unverified. Provider guidance recorded Dec 7 says a paid Jetpack plan is not required for connecting a self-hosted site via Jetpack.",
           "data": "May handle articles, settings and traffic statistics. Publication visibility and actual retrieval, retention and sharing unverified.",
           "aliases": "WordPress page updates create blog site menu editing traffic statistics"
         },
         "eo": {
-          "description": "Kreas WordPress-retejojn per konversacio kaj kontrolas aŭ modifas ekzistantajn paĝojn, menuojn, domajnojn, trafikstatistikojn kaj dezajnojn. Celas WordPress.com kaj retejojn konektitajn per Jetpack.",
-          "conditions": "Postulas aŭtentikigon de WordPress.com kaj retejajn permesojn kaj aprobagordojn. Malneto kaj publikigo, dezajnŝanĝo kaj produktada ĝisdatigo estas apartaj. La provizanta MCP-gvidilo inkluzivas senpagajn retejojn kaj memgastigatajn retejojn kun Jetpack, ne ĉiujn gastigajn aŭ domajnajn funkciojn senpage. Ĉiuj memgastigataj retejoj, individuaj prezoj, regionoj kaj reala funkciado nekontrolitaj.",
+          "description": "Priskribas kreadon de WordPress-retejoj per konversacio, kontroladon aŭ administradon de ekzistantaj paĝoj, menuoj, domajnoj kaj dezajnoj, kaj rigardadon de trafikstatistikoj. Celas WordPress.com kaj retejojn konektitajn per Jetpack.",
+          "conditions": "Postulas aŭtentikigon de WordPress.com kaj retejajn permesojn kaj aprobagordojn. Malneto kaj publikigo, dezajnŝanĝo kaj produktada ĝisdatigo estas apartaj. La provizanta MCP-gvidilo inkluzivas senpagajn retejojn kaj memgastigatajn retejojn kun Jetpack, ne ĉiujn gastigajn aŭ domajnajn funkciojn senpage. Ĉiuj memgastigataj retejoj, individuaj prezoj, regionoj kaj reala funkciado nekontrolitaj. La provizantgvido registrita la 7-an de decembro diras, ke paga Jetpack-plano ne estas bezonata por konekti memgastigatan retejon per Jetpack.",
           "data": "Povas trakti artikolojn, agordojn kaj trafikstatistikojn. Videbleco post publikigo, reala akiro, konservado kaj kundivido nekontrolitaj.",
           "aliases": "WordPress ĝisdatigi paĝojn krei blogon redakti menuon trafikstatistikoj"
         },
         "fr": {
-          "description": "Crée des sites WordPress par conversation et consulte ou modifie pages, menus, domaines, statistiques de trafic et designs existants. Concerne WordPress.com et les sites reliés à Jetpack.",
-          "conditions": "Authentification WordPress.com et droits/réglages d'approbation par site requis. Brouillon et publication, retouche de design et mise en production sont distincts. Le guide MCP inclut les sites gratuits et auto-hébergés reliés à Jetpack, sans rendre gratuits tous les services d'hébergement/domaines. Compatibilité de tous les sites auto-hébergés, tarifs, régions et fonctionnement réel non vérifiés.",
+          "description": "Décrit la création de sites WordPress par conversation, la consultation ou gestion des pages, menus, domaines et designs existants, ainsi que la consultation des statistiques de trafic. Concerne WordPress.com et les sites reliés à Jetpack.",
+          "conditions": "Authentification WordPress.com et droits/réglages d'approbation par site requis. Brouillon et publication, retouche de design et mise en production sont distincts. Le guide MCP inclut les sites gratuits et auto-hébergés reliés à Jetpack, sans rendre gratuits tous les services d'hébergement/domaines. Compatibilité de tous les sites auto-hébergés, tarifs, régions et fonctionnement réel non vérifiés. Le guide fournisseur relevé le 7 décembre indique qu’un forfait Jetpack payant n’est pas nécessaire pour connecter un site auto-hébergé via Jetpack.",
           "data": "Peut traiter articles, réglages et statistiques de trafic. Visibilité après publication, collecte, conservation et partage réels non vérifiés.",
           "aliases": "WordPress mise à jour pages créer blog modifier menus statistiques trafic"
         },
         "es": {
-          "description": "Crea sitios WordPress por conversación y consulta o modifica páginas, menús, dominios, estadísticas de tráfico y diseños existentes. Abarca WordPress.com y sitios conectados mediante Jetpack.",
-          "conditions": "Requiere autenticación de WordPress.com y permisos/aprobaciones por sitio. Borrador y publicación, cambio de diseño y puesta en producción son distintos. La guía MCP incluye sitios gratuitos y autohospedados conectados con Jetpack, no todas las funciones de alojamiento/dominio gratuitas. Compatibilidad con todos los sitios autohospedados, precios, regiones y funcionamiento real sin verificar.",
+          "description": "Describe crear sitios WordPress por conversación, consultar o gestionar páginas, menús, dominios y diseños existentes, y consultar estadísticas de tráfico. Abarca WordPress.com y sitios conectados mediante Jetpack.",
+          "conditions": "Requiere autenticación de WordPress.com y permisos/aprobaciones por sitio. Borrador y publicación, cambio de diseño y puesta en producción son distintos. La guía MCP incluye sitios gratuitos y autohospedados conectados con Jetpack, no todas las funciones de alojamiento/dominio gratuitas. Compatibilidad con todos los sitios autohospedados, precios, regiones y funcionamiento real sin verificar. La guía del proveedor registrada el 7 de diciembre indica que no se necesita un plan Jetpack de pago para conectar un sitio autohospedado mediante Jetpack.",
           "data": "Puede manejar artículos, ajustes y estadísticas de tráfico. Visibilidad tras publicar, obtención, retención e intercambio reales sin verificar.",
           "aliases": "WordPress actualizar páginas crear blog editar menú estadísticas de tráfico"
         },
         "de": {
-          "description": "Erstellt WordPress-Sites im Dialog und prüft oder ändert bestehende Seiten, Menüs, Domains, Traffic-Statistiken und Designs. Für WordPress.com und über Jetpack verbundene Sites.",
-          "conditions": "WordPress.com-Authentifizierung sowie Site-spezifische Rechte und Freigabeeinstellungen erforderlich. Entwurf und Veröffentlichung sowie Designänderung und Produktivübernahme sind getrennt. MCP-Anbieterhinweise umfassen kostenlose und Jetpack-verbundene selbst gehostete Sites, nicht generell kostenlose Hosting-/Domainfunktionen. Unterstützung aller selbst gehosteten Sites, Preise, Regionen und tatsächliches Verhalten ungeprüft.",
+          "description": "Beschreibt das Erstellen von WordPress-Sites im Dialog, Prüfen oder Verwalten bestehender Seiten, Menüs, Domains und Designs sowie das Einsehen von Traffic-Statistiken. Für WordPress.com und über Jetpack verbundene Sites.",
+          "conditions": "WordPress.com-Authentifizierung sowie Site-spezifische Rechte und Freigabeeinstellungen erforderlich. Entwurf und Veröffentlichung sowie Designänderung und Produktivübernahme sind getrennt. MCP-Anbieterhinweise umfassen kostenlose und Jetpack-verbundene selbst gehostete Sites, nicht generell kostenlose Hosting-/Domainfunktionen. Unterstützung aller selbst gehosteten Sites, Preise, Regionen und tatsächliches Verhalten ungeprüft. Laut am 7. Dezember erfasster Anbieter-Dokumentation ist für die Jetpack-Verbindung einer selbst gehosteten Site kein kostenpflichtiger Jetpack-Tarif nötig.",
           "data": "Kann Artikel, Einstellungen und Traffic-Statistiken verarbeiten. Sichtbarkeit nach Veröffentlichung sowie tatsächlicher Abruf, Speicherung und Weitergabe ungeprüft.",
           "aliases": "WordPress Seiten aktualisieren Blog erstellen Menü bearbeiten Besucherstatistik"
         },
         "pt": {
-          "description": "Cria sites WordPress por conversa e consulta ou altera páginas, menus, domínios, estatísticas de tráfego e designs existentes. Abrange WordPress.com e sites ligados a Jetpack.",
-          "conditions": "Requer autenticação WordPress.com e permissões/aprovações por site. Rascunho e publicação, alteração do design e aplicação em produção são distintos. O guia MCP inclui sites gratuitos e autoalojados ligados a Jetpack, não todas as funções de alojamento/domínio gratuitas. Compatibilidade com todos os sites autoalojados, preços, regiões e funcionamento efetivo não verificados.",
+          "description": "Descreve criar sites WordPress por conversa, consultar ou gerir páginas, menus, domínios e designs existentes, e consultar estatísticas de tráfego. Abrange WordPress.com e sites ligados a Jetpack.",
+          "conditions": "Requer autenticação WordPress.com e permissões/aprovações por site. Rascunho e publicação, alteração do design e aplicação em produção são distintos. O guia MCP inclui sites gratuitos e autoalojados ligados a Jetpack, não todas as funções de alojamento/domínio gratuitas. Compatibilidade com todos os sites autoalojados, preços, regiões e funcionamento efetivo não verificados. O guia do fornecedor registado a 7 de dezembro indica que não é necessário um plano Jetpack pago para ligar um site autoalojado via Jetpack.",
           "data": "Pode tratar artigos, configurações e estatísticas de tráfego. Visibilidade após publicação, recolha, retenção e partilha efetivas não verificadas.",
           "aliases": "WordPress atualizar páginas criar blogue editar menus estatísticas tráfego"
         },
         "zh": {
-          "description": "通过对话创建 WordPress 网站，查看或修改现有页面、菜单、域名、访问统计及设计。面向 WordPress.com 与通过 Jetpack 连接的网站。",
-          "conditions": "需 WordPress.com 认证及各网站的操作权限与批准设置。草稿与发布、设计修改与正式生效均不同。提供商 MCP 指南包括免费网站及 Jetpack 连接的自建网站，但并非所有托管、域名功能都免费。是否支持所有自建站、具体价格、地区及实际行为未核实。",
+          "description": "说明通过对话创建 WordPress 网站，查看或管理现有页面、菜单、域名及设计，并查阅访问统计。面向 WordPress.com 与通过 Jetpack 连接的网站。",
+          "conditions": "需 WordPress.com 认证及各网站的操作权限与批准设置。草稿与发布、设计修改与正式生效均不同。提供商 MCP 指南包括免费网站及 Jetpack 连接的自建网站，但并非所有托管、域名功能都免费。是否支持所有自建站、具体价格、地区及实际行为未核实。12月7日记录的提供商指南称，自建网站经 Jetpack 连接不需要付费 Jetpack 套餐。",
           "data": "可能处理文章、设置、访问统计。发布后可见性及实际获取、保留、共享未核实。",
           "aliases": "WordPress页面更新 创建博客网站 编辑菜单 访问统计"
         },
         "ko": {
-          "description": "대화로 WordPress 사이트를 만들고 기존 페이지, 메뉴, 도메인, 방문 통계 및 디자인을 확인·변경한다. WordPress.com과 Jetpack 연결 사이트가 대상이다.",
-          "conditions": "WordPress.com 인증과 사이트별 권한·승인 설정이 전제다. 초안과 게시, 디자인 변경과 운영 반영은 별개다. 제공사 MCP 안내는 무료 사이트와 Jetpack 연결 자체 호스팅 사이트도 포함하지만 모든 호스팅·도메인 기능이 무료라는 뜻은 아니다. 모든 자체 호스팅 사이트 지원, 개별 요금, 지역, 실제 동작 미확인.",
+          "description": "대화로 WordPress 사이트를 만들고 기존 페이지·메뉴·도메인·디자인을 확인하거나 관리하며 방문 통계를 조회하는 기능을 안내한다. WordPress.com과 Jetpack 연결 사이트가 대상이다.",
+          "conditions": "WordPress.com 인증과 사이트별 권한·승인 설정이 전제다. 초안과 게시, 디자인 변경과 운영 반영은 별개다. 제공사 MCP 안내는 무료 사이트와 Jetpack 연결 자체 호스팅 사이트도 포함하지만 모든 호스팅·도메인 기능이 무료라는 뜻은 아니다. 모든 자체 호스팅 사이트 지원, 개별 요금, 지역, 실제 동작 미확인. 12월 7일 기록한 제공사 자료는 자체 호스팅 사이트를 Jetpack으로 연결하는 데 유료 Jetpack 계약이 필요 없다고 설명한다.",
           "data": "기사, 설정, 방문 통계를 처리할 수 있다. 게시 후 공개 범위와 실제 취득·보존·공유 미확인.",
           "aliases": "WordPress 페이지 업데이트 블로그 사이트 제작 메뉴 편집 방문 통계"
         }
@@ -7914,57 +7914,57 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "Zoom会議の準備・予約、アクセス可能な会議資料の検索、既存文字起こし・要約から決定事項・タスク・フォロー資料の整理。導入例では最近の会議か架空例を選べる。Zoom Workflowsの作成・試験・展開・実行・確認・停止も掲載。",
-          "conditions": "アカウント、権限、契約、機能有効化に依存。提供元ガイドでは書込み確認と追加権限の管理者承認を案内。旧版のAsk・映像関連の個別ライセンス条件は全機能共通ではない。検索と新規録音、試験と実配備は別。料金・地域・全会議対象・実動作未確認。Zoom Canvasは別掲載。",
-          "data": "会議素材、文字起こし、録画、参加者情報を扱い得る。取得・転送・保管・共有範囲未確認。",
+          "description": "Zoom会議の準備・予約、アクセス可能な会議資料の検索、既存文字起こし・要約から決定事項・タスク・フォロー資料の整理。導入例では最近の会議か架空例を選べる。Zoom Workflowsの作成・試験・展開・実行・確認・停止も掲載。2.3.4の導入例は選択前にはアカウント検索をしないとの説明。",
+          "conditions": "アカウント、権限、契約、機能有効化に依存。提供元ガイドでは書込み確認と追加権限の管理者承認を案内。旧版のAsk・映像関連の個別ライセンス条件は全機能共通ではない。検索と新規録音、試験と実配備は別。料金・地域・全会議対象・実動作未確認。Zoom Canvasは別掲載。旧2.3.2の資料ではAsk/APIにZoomMateまたはCustom AI Companionライセンス、動画関連にクラウドSmart Recordingを求める案内。2.3.4の個別適用は未確認。",
+          "data": "会議素材、文字起こし、録画、参加者情報を扱い得る。取得・転送・保管・共有範囲未確認。録音・文字起こしの有無と閲覧権限に依存し、録音同意も未確認。",
           "aliases": "Zoom会議フォロー資料 会議記録検索 議事タスク抽出 ワークフロー作成"
         },
         "en": {
-          "description": "Prepares and schedules Zoom meetings, searches accessible meeting content, and organizes decisions, tasks and follow-up documents from existing transcripts or summaries. Onboarding offers a recent meeting or a fictional example. Lists creation, testing, deployment, running, inspection and stopping of Zoom Workflows.",
-          "conditions": "Depends on account, permissions, licenses and enabled features. Provider guidance describes write confirmation and administrator approval for additional permissions. Earlier Ask/video-specific license conditions are not universal. Search is distinct from new recording, testing from deployment. Prices, regions, coverage of all meetings and actual behavior unverified. Zoom Canvas is separate.",
-          "data": "May handle meeting materials, transcripts, recordings and participant information. Actual retrieval, transfer, retention and sharing unverified.",
+          "description": "Prepares and schedules Zoom meetings, searches accessible meeting content, and organizes decisions, tasks and follow-up documents from existing transcripts or summaries. Onboarding offers a recent meeting or a fictional example. Lists creation, testing, deployment, running, inspection and stopping of Zoom Workflows. The v2.3.4 onboarding description says the account is not searched before the user chooses.",
+          "conditions": "Depends on account, permissions, licenses and enabled features. Provider guidance describes write confirmation and administrator approval for additional permissions. Earlier Ask/video-specific license conditions are not universal. Search is distinct from new recording, testing from deployment. Prices, regions, coverage of all meetings and actual behavior unverified. Zoom Canvas is separate. Earlier v2.3.2 evidence described ZoomMate or Custom AI Companion licensing for Ask/API and cloud Smart Recording for video functionality. Applicability to individual v2.3.4 actions is unverified.",
+          "data": "May handle meeting materials, transcripts, recordings and participant information. Actual retrieval, transfer, retention and sharing unverified. Availability depends on recording/transcript existence and access permissions; recording consent is also unverified.",
           "aliases": "Zoom meeting follow-up documents search meeting records extract action items workflow creation"
         },
         "eo": {
-          "description": "Preparas kaj planas Zoom-kunvenojn, serĉas alireblan kunvenenhavon kaj ordigas decidojn, taskojn kaj sekvajn dokumentojn el ekzistantaj transskriboj aŭ resumoj. Enkonduko proponas lastatempan kunvenon aŭ fikcian ekzemplon. Listigas kreadon, testadon, deplojon, ruladon, inspektadon kaj ĉesigon de Zoom Workflows.",
-          "conditions": "Dependas de konto, permesoj, licencoj kaj aktivigitaj funkcioj. Provizanta gvidilo priskribas konfirmon de skribaj agoj kaj administran aprobon de aldonaj permesoj. Antaŭaj specifaj licencokondiĉoj por Ask/video ne estas universalaj. Serĉo diferencas de nova registrado, testado de deplojo. Prezoj, regionoj, kovro de ĉiuj kunvenoj kaj reala funkciado nekontrolitaj. Zoom Canvas estas aparta.",
-          "data": "Povas trakti kunvenmaterialojn, transskribojn, registradojn kaj partoprenantajn informojn. Reala akiro, transdono, konservado kaj kundivido nekontrolitaj.",
+          "description": "Preparas kaj planas Zoom-kunvenojn, serĉas alireblan kunvenenhavon kaj ordigas decidojn, taskojn kaj sekvajn dokumentojn el ekzistantaj transskriboj aŭ resumoj. Enkonduko proponas lastatempan kunvenon aŭ fikcian ekzemplon. Listigas kreadon, testadon, deplojon, ruladon, inspektadon kaj ĉesigon de Zoom Workflows. La enkonduka priskribo de v2.3.4 diras ke la konto ne estas serĉata antaŭ la elekto de la uzanto.",
+          "conditions": "Dependas de konto, permesoj, licencoj kaj aktivigitaj funkcioj. Provizanta gvidilo priskribas konfirmon de skribaj agoj kaj administran aprobon de aldonaj permesoj. Antaŭaj specifaj licencokondiĉoj por Ask/video ne estas universalaj. Serĉo diferencas de nova registrado, testado de deplojo. Prezoj, regionoj, kovro de ĉiuj kunvenoj kaj reala funkciado nekontrolitaj. Zoom Canvas estas aparta. Pli frua v2.3.2-dokumentaro priskribis licencon ZoomMate aŭ Custom AI Companion por Ask/API kaj nuban Smart Recording por videofunkcioj. Aplikeblo al individuaj v2.3.4-agoj nekontrolita.",
+          "data": "Povas trakti kunvenmaterialojn, transskribojn, registradojn kaj partoprenantajn informojn. Reala akiro, transdono, konservado kaj kundivido nekontrolitaj. Havebleco dependas de ekzisto de registrado/transskribo kaj alirrajtoj; registra konsento ankaŭ nekontrolita.",
           "aliases": "Zoom sekvaj kunvendokumentoj serĉi kunvenregistrojn eltiri taskojn krei laborfluojn"
         },
         "fr": {
-          "description": "Prépare et planifie les réunions Zoom, recherche les contenus accessibles et organise décisions, tâches et documents de suivi à partir de transcriptions ou résumés existants. L'accueil propose une réunion récente ou un exemple fictif. La fiche inclut création, test, déploiement, exécution, inspection et arrêt de Zoom Workflows.",
-          "conditions": "Dépend du compte, des droits, licences et fonctions activées. Le guide fournisseur indique confirmation des écritures et validation administrative des droits supplémentaires. Les anciennes conditions de licence propres à Ask/vidéo ne sont pas universelles. Recherche et nouvel enregistrement, test et déploiement sont distincts. Tarifs, régions, couverture de toutes les réunions et fonctionnement réel non vérifiés. Zoom Canvas est distinct.",
-          "data": "Peut traiter documents de réunion, transcriptions, enregistrements et données des participants. Collecte, transfert, conservation et partage réels non vérifiés.",
+          "description": "Prépare et planifie les réunions Zoom, recherche les contenus accessibles et organise décisions, tâches et documents de suivi à partir de transcriptions ou résumés existants. L'accueil propose une réunion récente ou un exemple fictif. La fiche inclut création, test, déploiement, exécution, inspection et arrêt de Zoom Workflows. La description d'accueil v2.3.4 indique qu'aucune recherche du compte n'est effectuée avant le choix de l'utilisateur.",
+          "conditions": "Dépend du compte, des droits, licences et fonctions activées. Le guide fournisseur indique confirmation des écritures et validation administrative des droits supplémentaires. Les anciennes conditions de licence propres à Ask/vidéo ne sont pas universelles. Recherche et nouvel enregistrement, test et déploiement sont distincts. Tarifs, régions, couverture de toutes les réunions et fonctionnement réel non vérifiés. Zoom Canvas est distinct. Les éléments v2.3.2 antérieurs décrivaient une licence ZoomMate ou Custom AI Companion pour Ask/API et Smart Recording cloud pour les fonctions vidéo. Application à chaque action v2.3.4 non vérifiée.",
+          "data": "Peut traiter documents de réunion, transcriptions, enregistrements et données des participants. Collecte, transfert, conservation et partage réels non vérifiés. Disponibilité selon l'existence d'enregistrements/transcriptions et les droits d'accès ; le consentement à enregistrer n'est pas vérifié.",
           "aliases": "Zoom documents de suivi réunion recherche enregistrements extraire tâches créer flux de travail"
         },
         "es": {
-          "description": "Prepara y agenda reuniones Zoom, busca contenido accesible y organiza decisiones, tareas y documentos de seguimiento a partir de transcripciones o resúmenes existentes. La introducción ofrece una reunión reciente o un ejemplo ficticio. Incluye crear, probar, desplegar, ejecutar, inspeccionar y detener Zoom Workflows.",
-          "conditions": "Depende de cuenta, permisos, licencias y funciones activadas. La guía del proveedor indica confirmación de escrituras y aprobación administrativa de permisos adicionales. Las condiciones anteriores específicas de Ask/vídeo no son universales. Buscar no equivale a grabar, probar no equivale a desplegar. Precios, regiones, cobertura de todas las reuniones y funcionamiento real sin verificar. Zoom Canvas es independiente.",
-          "data": "Puede manejar materiales de reuniones, transcripciones, grabaciones y datos de participantes. Obtención, transferencia, retención y uso compartido reales sin verificar.",
+          "description": "Prepara y agenda reuniones Zoom, busca contenido accesible y organiza decisiones, tareas y documentos de seguimiento a partir de transcripciones o resúmenes existentes. La introducción ofrece una reunión reciente o un ejemplo ficticio. Incluye crear, probar, desplegar, ejecutar, inspeccionar y detener Zoom Workflows. La introducción de v2.3.4 indica que no se busca en la cuenta antes de la elección del usuario.",
+          "conditions": "Depende de cuenta, permisos, licencias y funciones activadas. La guía del proveedor indica confirmación de escrituras y aprobación administrativa de permisos adicionales. Las condiciones anteriores específicas de Ask/vídeo no son universales. Buscar no equivale a grabar, probar no equivale a desplegar. Precios, regiones, cobertura de todas las reuniones y funcionamiento real sin verificar. Zoom Canvas es independiente. La evidencia anterior v2.3.2 describía licencia ZoomMate o Custom AI Companion para Ask/API y Smart Recording en la nube para vídeo. Aplicabilidad a cada acción de v2.3.4 sin verificar.",
+          "data": "Puede manejar materiales de reuniones, transcripciones, grabaciones y datos de participantes. Obtención, transferencia, retención y uso compartido reales sin verificar. La disponibilidad depende de grabaciones/transcripciones existentes y permisos de acceso; consentimiento de grabación sin verificar.",
           "aliases": "Zoom documentos de seguimiento buscar registros de reuniones extraer tareas crear flujos"
         },
         "de": {
-          "description": "Bereitet Zoom-Meetings vor und plant sie, durchsucht zugängliche Inhalte und ordnet Entscheidungen, Aufgaben und Folgedokumente aus vorhandenen Transkripten oder Zusammenfassungen. Beim Einstieg ist ein kürzliches Meeting oder ein fiktives Beispiel wählbar. Nennt Erstellen, Testen, Bereitstellen, Ausführen, Prüfen und Stoppen von Zoom Workflows.",
-          "conditions": "Abhängig von Konto, Rechten, Lizenzen und aktivierten Funktionen. Anbieterleitfaden beschreibt Bestätigung von Schreibaktionen und Administratorfreigabe zusätzlicher Rechte. Frühere Ask-/videospezifische Lizenzbedingungen gelten nicht allgemein. Suche und neue Aufnahme, Test und Bereitstellung sind getrennt. Preise, Regionen, Abdeckung aller Meetings und tatsächliche Funktion ungeprüft. Zoom Canvas ist separat.",
-          "data": "Kann Meetingmaterialien, Transkripte, Aufnahmen und Teilnehmerdaten verarbeiten. Tatsächlicher Abruf, Übertragung, Speicherung und Weitergabe ungeprüft.",
+          "description": "Bereitet Zoom-Meetings vor und plant sie, durchsucht zugängliche Inhalte und ordnet Entscheidungen, Aufgaben und Folgedokumente aus vorhandenen Transkripten oder Zusammenfassungen. Beim Einstieg ist ein kürzliches Meeting oder ein fiktives Beispiel wählbar. Nennt Erstellen, Testen, Bereitstellen, Ausführen, Prüfen und Stoppen von Zoom Workflows. Die Einstiegserklärung von v2.3.4 besagt, dass das Konto vor der Auswahl des Nutzers nicht durchsucht wird.",
+          "conditions": "Abhängig von Konto, Rechten, Lizenzen und aktivierten Funktionen. Anbieterleitfaden beschreibt Bestätigung von Schreibaktionen und Administratorfreigabe zusätzlicher Rechte. Frühere Ask-/videospezifische Lizenzbedingungen gelten nicht allgemein. Suche und neue Aufnahme, Test und Bereitstellung sind getrennt. Preise, Regionen, Abdeckung aller Meetings und tatsächliche Funktion ungeprüft. Zoom Canvas ist separat. Frühere v2.3.2-Unterlagen nannten ZoomMate- oder Custom AI Companion-Lizenz für Ask/API und Cloud-Smart-Recording für Videofunktionen. Anwendung auf einzelne v2.3.4-Aktionen ungeprüft.",
+          "data": "Kann Meetingmaterialien, Transkripte, Aufnahmen und Teilnehmerdaten verarbeiten. Tatsächlicher Abruf, Übertragung, Speicherung und Weitergabe ungeprüft. Verfügbarkeit hängt vom Vorliegen von Aufnahmen/Transkripten und Zugriffsrechten ab; Aufnahmeeinwilligung ebenfalls ungeprüft.",
           "aliases": "Zoom Meeting Folgedokumente Meetingaufzeichnungen suchen Aufgaben extrahieren Workflows erstellen"
         },
         "pt": {
-          "description": "Prepara e agenda reuniões Zoom, pesquisa conteúdo acessível e organiza decisões, tarefas e documentos de seguimento a partir de transcrições ou resumos existentes. O início permite escolher reunião recente ou exemplo fictício. Inclui criar, testar, implementar, executar, inspecionar e parar Zoom Workflows.",
-          "conditions": "Depende da conta, permissões, licenças e funções ativas. O guia do fornecedor indica confirmação de escrita e aprovação administrativa de permissões adicionais. Condições anteriores específicas de Ask/vídeo não são universais. Pesquisa e nova gravação, teste e implementação são distintos. Preços, regiões, cobertura de todas as reuniões e funcionamento efetivo não verificados. Zoom Canvas é separado.",
-          "data": "Pode tratar materiais de reunião, transcrições, gravações e dados de participantes. Recolha, transferência, retenção e partilha efetivas não verificadas.",
+          "description": "Prepara e agenda reuniões Zoom, pesquisa conteúdo acessível e organiza decisões, tarefas e documentos de seguimento a partir de transcrições ou resumos existentes. O início permite escolher reunião recente ou exemplo fictício. Inclui criar, testar, implementar, executar, inspecionar e parar Zoom Workflows. A descrição inicial de v2.3.4 indica que a conta não é pesquisada antes da escolha do utilizador.",
+          "conditions": "Depende da conta, permissões, licenças e funções ativas. O guia do fornecedor indica confirmação de escrita e aprovação administrativa de permissões adicionais. Condições anteriores específicas de Ask/vídeo não são universais. Pesquisa e nova gravação, teste e implementação são distintos. Preços, regiões, cobertura de todas as reuniões e funcionamento efetivo não verificados. Zoom Canvas é separado. Evidência anterior v2.3.2 indicava licença ZoomMate ou Custom AI Companion para Ask/API e Smart Recording cloud para vídeo. Aplicação a cada ação v2.3.4 não verificada.",
+          "data": "Pode tratar materiais de reunião, transcrições, gravações e dados de participantes. Recolha, transferência, retenção e partilha efetivas não verificadas. Disponibilidade depende da existência de gravações/transcrições e permissões; consentimento de gravação não verificado.",
           "aliases": "Zoom documentos de seguimento pesquisar registos reuniões extrair tarefas criar fluxos de trabalho"
         },
         "zh": {
-          "description": "准备和预约 Zoom 会议、搜索有权访问的会议内容，根据现有转录或总结整理决定事项、任务和跟进材料。入门可选近期会议或虚构示例。列出 Zoom Workflows 的创建、测试、部署、运行、检查及停止。",
-          "conditions": "取决于账户、权限、许可证及功能启用。提供商指南说明写入确认及额外权限的管理员批准。旧版 Ask 和视频的专属许可证条件并非所有功能通用。搜索与新录制、测试与实际部署不同。价格、地区、是否涵盖所有会议、实际行为未核实。Zoom Canvas 是独立应用。",
-          "data": "可能处理会议材料、转录、录制内容和参会者信息。实际获取、传输、保存和共享未核实。",
+          "description": "准备和预约 Zoom 会议、搜索有权访问的会议内容，根据现有转录或总结整理决定事项、任务和跟进材料。入门可选近期会议或虚构示例。列出 Zoom Workflows 的创建、测试、部署、运行、检查及停止。v2.3.4 入门说明称在用户选择之前不会搜索账户。",
+          "conditions": "取决于账户、权限、许可证及功能启用。提供商指南说明写入确认及额外权限的管理员批准。旧版 Ask 和视频的专属许可证条件并非所有功能通用。搜索与新录制、测试与实际部署不同。价格、地区、是否涵盖所有会议、实际行为未核实。Zoom Canvas 是独立应用。旧 v2.3.2 资料称 Ask/API 需 ZoomMate 或 Custom AI Companion 许可，视频相关功能需云 Smart Recording。对 v2.3.4 各操作的适用性未核实。",
+          "data": "可能处理会议材料、转录、录制内容和参会者信息。实际获取、传输、保存和共享未核实。可用性取决于录制/转录是否存在及访问权限；录制同意也未核实。",
           "aliases": "Zoom会议跟进资料 搜索会议记录 提取行动任务 创建工作流"
         },
         "ko": {
-          "description": "Zoom 회의 준비·예약, 접근 가능한 회의 자료 검색, 기존 녹취문·요약에서 결정 사항·과제·후속 자료 정리를 지원한다. 처음에는 최근 회의나 가상 예시를 선택할 수 있다. Zoom Workflows 작성·시험·배포·실행·확인·중지도 명시한다.",
-          "conditions": "계정, 권한, 라이선스, 기능 활성화에 따라 달라진다. 제공사 안내는 쓰기 확인 및 추가 권한의 관리자 승인을 설명한다. 이전 Ask·영상 기능별 라이선스는 공통 조건이 아니다. 검색과 신규 녹음, 시험과 실제 배포는 별개다. 가격, 지역, 모든 회의 대상 여부 및 실제 동작 미확인. Zoom Canvas는 별도 목록이다.",
-          "data": "회의 자료, 녹취문, 녹화물, 참석자 정보를 처리할 수 있다. 실제 취득·전송·보존·공유 미확인.",
+          "description": "Zoom 회의 준비·예약, 접근 가능한 회의 자료 검색, 기존 녹취문·요약에서 결정 사항·과제·후속 자료 정리를 지원한다. 처음에는 최근 회의나 가상 예시를 선택할 수 있다. Zoom Workflows 작성·시험·배포·실행·확인·중지도 명시한다. v2.3.4 도입 설명은 사용자가 선택하기 전에 계정을 검색하지 않는다고 안내한다.",
+          "conditions": "계정, 권한, 라이선스, 기능 활성화에 따라 달라진다. 제공사 안내는 쓰기 확인 및 추가 권한의 관리자 승인을 설명한다. 이전 Ask·영상 기능별 라이선스는 공통 조건이 아니다. 검색과 신규 녹음, 시험과 실제 배포는 별개다. 가격, 지역, 모든 회의 대상 여부 및 실제 동작 미확인. Zoom Canvas는 별도 목록이다. 이전 v2.3.2 자료는 Ask/API에 ZoomMate 또는 Custom AI Companion 라이선스, 영상 기능에 클라우드 Smart Recording이 필요하다고 안내했다. v2.3.4 개별 적용은 미확인이다.",
+          "data": "회의 자료, 녹취문, 녹화물, 참석자 정보를 처리할 수 있다. 실제 취득·전송·보존·공유 미확인. 녹화·전사문 존재 여부와 접근 권한에 따르며 녹음 동의도 미확인이다.",
           "aliases": "Zoom 회의 후속 자료 회의 기록 검색 과제 추출 워크플로 작성"
         }
       },
@@ -7985,55 +7985,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "企業・勤務先・役職・職歴、組織図、業務連絡先、ニュース・資金調達・採用等のシグナルを営業調査に利用。候補リスト、連絡文下書き、会議準備、案件評価・監視の支援も掲載。",
-          "conditions": "連絡先の検証済み表記は現在の到達可能性・同意・利用許諾を保証しない。購買シグナルは受注の確約ではない。下書きと送信、検索と連続監視は別。料金、地域、クレジット、直接書込み未確認。",
+          "conditions": "連絡先の検証済み表記は現在の到達可能性・同意・利用許諾を保証しない。購買シグナルは受注の確約ではない。下書きと送信、検索と連続監視は別。料金、地域、クレジット、直接書込み未確認。データ範囲・直近性は契約やアクセス権に依存し得る。具体的アカウント条件は未確認。",
           "data": "職業上の人物識別情報、連絡先を扱い得る。送信・保存・更新頻度・共有未確認。",
           "aliases": "B2B企業採用シグナル調査 組織図調査 営業候補リスト 商談準備"
         },
         "en": {
           "description": "Uses company, employer, role, career, organization chart, business contact, news, funding and hiring signals for sales research. Also lists prospect lists, outreach drafts, meeting preparation, opportunity evaluation and monitoring support.",
-          "conditions": "A verified-contact label does not establish current reachability, consent or permission to use it. Buying signals do not guarantee sales. Drafting and sending, searching and continuous monitoring differ. Price, regions, credits and direct write actions unverified.",
+          "conditions": "A verified-contact label does not establish current reachability, consent or permission to use it. Buying signals do not guarantee sales. Drafting and sending, searching and continuous monitoring differ. Price, regions, credits and direct write actions unverified. Data coverage and recency may depend on contract and access rights. Specific account requirements are unverified.",
           "data": "May handle professional identifiers and contacts. Transmission, retention, update frequency and sharing unverified.",
           "aliases": "B2B company hiring signal research organization chart research prospect list sales meeting preparation"
         },
         "eo": {
           "description": "Uzadas informojn pri kompanioj, dungantoj, postenoj, karieroj, organigramoj, komercaj kontaktoj, novaĵoj, financado kaj dungosignaloj por venda esploro. Ankaŭ listigas listojn de perspektivaj klientoj, kontaktmalnetojn, kunvenpreparon, taksadon de ŝancoj kaj monitoradan helpon.",
-          "conditions": "Etikedo pri kontrolita kontakto ne garantias aktualan atingeblecon, konsenton aŭ uzpermeson. Aĉetsignaloj ne garantias vendon. Malneto kaj sendado, serĉo kaj daŭra monitorado malsamas. Prezo, regionoj, kreditoj kaj rektaj skribagoj nekontrolitaj.",
+          "conditions": "Etikedo pri kontrolita kontakto ne garantias aktualan atingeblecon, konsenton aŭ uzpermeson. Aĉetsignaloj ne garantias vendon. Malneto kaj sendado, serĉo kaj daŭra monitorado malsamas. Prezo, regionoj, kreditoj kaj rektaj skribagoj nekontrolitaj. Datuma amplekso kaj freŝeco povas dependi de kontrakto kaj alirrajtoj. Specifaj kontkondiĉoj nekontrolitaj.",
           "data": "Povas trakti profesiajn identigilojn kaj kontaktojn. Transdono, konservado, ĝisdatiga ofteco kaj kundivido nekontrolitaj.",
           "aliases": "B2B entreprenaj dungosignaloj organigramoj listo de perspektivaj klientoj venda kunveno"
         },
         "fr": {
           "description": "Utilise entreprises, employeurs, postes, parcours, organigrammes, contacts professionnels, actualités, financements et signaux d'embauche pour la prospection. Inclut listes de prospects, brouillons de prise de contact, préparation de réunions, évaluation et suivi d'opportunités.",
-          "conditions": "Un contact marqué vérifié ne garantit ni joignabilité actuelle, ni consentement, ni droit d'utilisation. Les signaux d'achat ne garantissent pas une vente. Brouillon et envoi, recherche et suivi continu diffèrent. Tarifs, régions, crédits et écritures directes non vérifiés.",
+          "conditions": "Un contact marqué vérifié ne garantit ni joignabilité actuelle, ni consentement, ni droit d'utilisation. Les signaux d'achat ne garantissent pas une vente. Brouillon et envoi, recherche et suivi continu diffèrent. Tarifs, régions, crédits et écritures directes non vérifiés. La couverture et la fraîcheur des données peuvent dépendre du contrat et des droits. Conditions précises du compte non vérifiées.",
           "data": "Peut traiter identifiants professionnels et contacts. Transmission, conservation, fréquence de mise à jour et partage non vérifiés.",
           "aliases": "recherche signaux embauche B2B organigramme liste de prospects préparation réunion commerciale"
         },
         "es": {
           "description": "Utiliza empresas, empleadores, cargos, trayectorias, organigramas, contactos profesionales, noticias, financiación y señales de contratación para investigación comercial. Incluye listas de prospectos, borradores de contacto, preparación de reuniones, evaluación y seguimiento de oportunidades.",
-          "conditions": "Una etiqueta de contacto verificado no garantiza localización actual, consentimiento ni permiso de uso. Las señales de compra no garantizan ventas. Borrador y envío, búsqueda y seguimiento continuo son distintos. Precios, regiones, créditos y escritura directa sin verificar.",
+          "conditions": "Una etiqueta de contacto verificado no garantiza posibilidad actual de contacto, consentimiento ni permiso de uso. Las señales de compra no garantizan ventas. Borrador y envío, búsqueda y seguimiento continuo son distintos. Precios, regiones, créditos y escritura directa sin verificar. Cobertura y actualidad pueden depender del contrato y permisos. Requisitos de cuenta concretos sin verificar.",
           "data": "Puede manejar identificadores profesionales y contactos. Transmisión, retención, frecuencia de actualización e intercambio sin verificar.",
           "aliases": "investigar contratación empresas B2B organigrama lista de prospectos preparar reunión comercial"
         },
         "de": {
           "description": "Nutzt Unternehmen, Arbeitgeber, Positionen, Laufbahnen, Organigramme, Geschäftskontakte, Nachrichten, Finanzierungen und Einstellungssignale für Vertriebsrecherche. Nennt Interessentenlisten, Kontaktentwürfe, Meetingvorbereitung, Chancenbewertung und Überwachungsunterstützung.",
-          "conditions": "Als verifiziert bezeichnete Kontakte garantieren weder aktuelle Erreichbarkeit noch Einwilligung oder Nutzungsrecht. Kaufsignale garantieren keine Abschlüsse. Entwurf und Versand, Suche und laufende Überwachung sind verschieden. Preise, Regionen, Credits und direkte Schreibaktionen ungeprüft.",
+          "conditions": "Als verifiziert bezeichnete Kontakte garantieren weder aktuelle Erreichbarkeit noch Einwilligung oder Nutzungsrecht. Kaufsignale garantieren keine Abschlüsse. Entwurf und Versand, Suche und laufende Überwachung sind verschieden. Preise, Regionen, Credits und direkte Schreibaktionen ungeprüft. Datenumfang und Aktualität können von Vertrag und Zugriffsrechten abhängen. Konkrete Kontovoraussetzungen ungeprüft.",
           "data": "Kann berufliche Identifikatoren und Kontaktdaten verarbeiten. Übertragung, Speicherung, Aktualisierungshäufigkeit und Weitergabe ungeprüft.",
           "aliases": "B2B Einstellungssignale recherchieren Organigramm recherchieren Interessentenliste Vertriebsgespräch vorbereiten"
         },
         "pt": {
           "description": "Utiliza empresas, empregadores, cargos, carreiras, organogramas, contactos profissionais, notícias, financiamento e sinais de recrutamento para pesquisa comercial. Inclui listas de potenciais clientes, rascunhos de contacto, preparação de reuniões, avaliação e monitorização de oportunidades.",
-          "conditions": "Um contacto marcado como verificado não garante disponibilidade atual, consentimento ou autorização de uso. Sinais de compra não garantem vendas. Rascunho e envio, pesquisa e monitorização contínua são distintos. Preços, regiões, créditos e escrita direta não verificados.",
+          "conditions": "Um contacto marcado como verificado não garante disponibilidade atual, consentimento ou autorização de uso. Sinais de compra não garantem vendas. Rascunho e envio, pesquisa e monitorização contínua são distintos. Preços, regiões, créditos e escrita direta não verificados. Cobertura e atualidade podem depender de contrato e direitos. Requisitos concretos da conta não verificados.",
           "data": "Pode tratar identificadores profissionais e contactos. Transmissão, retenção, frequência de atualização e partilha não verificadas.",
           "aliases": "pesquisar sinais de recrutamento B2B organograma lista de potenciais clientes preparar reunião comercial"
         },
         "zh": {
           "description": "利用企业、雇主、职位、履历、组织架构、商务联系人、新闻、融资和招聘信号进行销售调研。还列出潜在客户名单、联络草稿、会议准备、商机评估和监测辅助。",
-          "conditions": "标记为已验证的联系人不代表当前可联系、同意或获准使用。购买信号不保证成交。草稿与发送、搜索与持续监测不同。价格、地区、积分及直接写入未核实。",
+          "conditions": "标记为已验证的联系人不代表当前可联系、同意或获准使用。购买信号不保证成交。草稿与发送、搜索与持续监测不同。价格、地区、积分及直接写入未核实。数据范围与时效可能取决于合同及访问权限，具体账户要求未核实。",
           "data": "可能处理职业身份标识和联系信息。传输、保留、更新频率和共享未核实。",
           "aliases": "B2B企业招聘信号调研 组织架构调查 潜在客户名单 销售会议准备"
         },
         "ko": {
           "description": "기업·고용주·직책·경력, 조직도, 업무 연락처, 뉴스·투자 유치·채용 신호를 영업 조사에 활용한다. 후보 목록, 연락 문안 초안, 회의 준비, 영업 기회 평가·모니터링 지원도 명시한다.",
-          "conditions": "검증된 연락처 표기가 현재 연락 가능성, 동의 또는 이용 허락을 보장하지 않는다. 구매 신호는 수주 보장이 아니다. 초안과 전송, 검색과 지속 모니터링은 별개다. 요금, 지역, 크레딧, 직접 쓰기 미확인.",
+          "conditions": "검증된 연락처 표기가 현재 연락 가능성, 동의 또는 이용 허락을 보장하지 않는다. 구매 신호는 수주 보장이 아니다. 초안과 전송, 검색과 지속 모니터링은 별개다. 요금, 지역, 크레딧, 직접 쓰기 미확인. 데이터 범위·최신성은 계약과 접근 권한에 따를 수 있으며 구체 계정 조건 미확인이다.",
           "data": "직업 관련 식별 정보와 연락처를 처리할 수 있다. 전송·보존·갱신 주기·공유 미확인.",
           "aliases": "B2B 기업 채용 신호 조사 조직도 조사 영업 후보 목록 영업 상담 준비"
         }
@@ -8058,56 +8058,56 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "チャットから指定した自分のPCやサーバーに接続し、ファイル整理・比較、開発、ログ確認、端末トラブル調査を支援。閲覧、変更、コマンド実行は別操作。",
-          "conditions": "対象端末へのインストール・メールでのサインイン、稼働・通信が必要。12/23の提供元Remote料金資料はFree月10,000回、Pro月20米ドル＋税で無制限と説明、AI契約は別。地域制限あり、日本での実利用・個別権限未検証。",
+          "conditions": "対象端末へのインストール・メールでのサインイン、稼働・通信が必要。12/23の提供元Remote料金資料はFree月10,000回、Pro月20米ドル＋税で無制限と説明、AI契約は別。地域制限あり、日本での実利用・個別権限未検証。対象は利用者が接続を許可した端末で、掲載は接続を解除できると説明する。",
           "data": "提供元Remoteヘルプは依頼・結果がサーバー経由で転送後まもなく削除されると説明。AI提供元にファイル内容や結果が渡り得る。利用数・時刻・ツール名・管理情報は別。実際の保持・転送未確認、ローカルMCPとは別。",
           "aliases": "自分のPCファイル整理 リモートログ調査 ファイル比較 端末トラブル調査"
         },
         "en": {
           "description": "Connects from chat to a designated personal computer or server to organize and compare files, assist development, inspect logs and troubleshoot the machine. Reading, modifying and executing commands are distinct actions.",
-          "conditions": "Requires installation, email sign-in, powered-on online machine. The provider's Remote plan guide checked Dec 23 describes Free 10,000 calls/month and Pro US$20/month plus tax with unlimited calls, separate from AI subscriptions. Regional restrictions apply; actual availability in Japan and individual permissions unverified.",
+          "conditions": "Requires installation, email sign-in, powered-on online machine. The provider's Remote plan guide checked Dec 23 describes Free 10,000 calls/month and Pro US$20/month plus tax with unlimited calls, separate from AI subscriptions. Regional restrictions apply; actual availability in Japan and individual permissions unverified. Connection is to a machine authorized by the user; the listing describes the ability to disconnect.",
           "data": "Provider Remote help says requests and results pass through its servers and are deleted shortly after transfer. File contents/results may reach the AI provider. Usage counts, time, tool names and administrative information are separate. Actual retention/transfer unverified; local MCP is different.",
           "aliases": "organize files on my PC remote log investigation compare files machine troubleshooting"
         },
         "eo": {
           "description": "Konektiĝas el babilejo al elektita propra komputilo aŭ servilo por ordigi kaj kompari dosierojn, helpi programadon, kontroli protokolojn kaj esplori aparato-problemojn. Legi, ŝanĝi kaj ruli komandojn estas apartaj agoj.",
-          "conditions": "Postulas instaladon, retpoŝtan ensaluton kaj ŝaltitan retkonektitan aparaton. La Remote-gvidilo kontrolita la 23-an de decembro priskribas Free 10 000 vokojn monate kaj Pro 20 USD monate plus imposto kun senlimaj vokoj, aparte de AI-abono. Regionaj limigoj; efektiva havebleco en Japanio kaj individuaj permesoj nekontrolitaj.",
+          "conditions": "Postulas instaladon, retpoŝtan ensaluton kaj ŝaltitan retkonektitan aparaton. La Remote-gvidilo kontrolita la 23-an de decembro priskribas Free 10 000 vokojn monate kaj Pro 20 USD monate plus imposto kun senlimaj vokoj, aparte de AI-abono. Regionaj limigoj; efektiva havebleco en Japanio kaj individuaj permesoj nekontrolitaj. La konekto celas aparaton rajtigitan de la uzanto; la listigo priskribas eblon malkonekti.",
           "data": "Remote-helpo de la provizanto diras ke petoj kaj rezultoj transiras ĝiajn servilojn kaj estas forigitaj baldaŭ post transdono. Dosierenhavo aŭ rezultoj povas atingi la AI-provizanton. Uzokvantoj, tempoj, ilnomoj kaj administraj informoj estas apartaj. Reala konservado kaj transdono nekontrolitaj; loka MCP diferencas.",
           "aliases": "ordigi dosierojn de propra komputilo esplori forajn protokolojn kompari dosierojn diagnozi aparaton"
         },
         "fr": {
           "description": "Se connecte depuis le chat à un ordinateur ou serveur personnel désigné pour gérer et comparer des fichiers, aider au développement, examiner les journaux et diagnostiquer des problèmes. Lecture, modification et exécution de commandes sont distinctes.",
-          "conditions": "Installation, connexion par e-mail, machine allumée et en ligne requises. Le guide Remote vérifié le 23 décembre indique Free 10 000 appels/mois, Pro 20 USD/mois plus taxes avec appels illimités, abonnement IA séparé. Limites régionales; disponibilité réelle au Japon et droits individuels non vérifiés.",
+          "conditions": "Installation, connexion par e-mail, machine allumée et en ligne requises. Le guide Remote vérifié le 23 décembre indique Free 10 000 appels/mois, Pro 20 USD/mois plus taxes avec appels illimités, abonnement IA séparé. Limites régionales; disponibilité réelle au Japon et droits individuels non vérifiés. La connexion vise un appareil autorisé par l’utilisateur ; la fiche indique qu’elle peut être interrompue.",
           "data": "L'aide Remote indique que requêtes et résultats transitent par les serveurs et sont supprimés peu après le transfert. Contenus de fichiers/résultats peuvent parvenir au fournisseur IA. Comptage, horaires, noms d'outils et informations administratives distincts. Conservation/transfert réels non vérifiés; MCP local distinct.",
           "aliases": "organiser fichiers de mon PC examiner journaux à distance comparer fichiers diagnostiquer ordinateur"
         },
         "es": {
           "description": "Conecta desde el chat a un ordenador o servidor propio designado para organizar y comparar archivos, ayudar al desarrollo, revisar registros y diagnosticar problemas. Lectura, modificación y ejecución de comandos son distintas.",
-          "conditions": "Requiere instalación, inicio por correo y máquina encendida y conectada. La guía Remote consultada el 23 de diciembre indica Free 10 000 llamadas/mes, Pro 20 USD/mes más impuestos con llamadas ilimitadas, suscripción IA aparte. Restricciones regionales; disponibilidad real en Japón y permisos individuales sin verificar.",
+          "conditions": "Requiere instalación, inicio por correo y máquina encendida y conectada. La guía Remote consultada el 23 de diciembre indica Free 10 000 llamadas/mes, Pro 20 USD/mes más impuestos con llamadas ilimitadas, suscripción IA aparte. Restricciones regionales; disponibilidad real en Japón y permisos individuales sin verificar. La conexión se dirige a un equipo autorizado por el usuario; la ficha indica que puede desconectarse.",
           "data": "La ayuda Remote indica que solicitudes y resultados pasan por servidores y se eliminan poco después de transferirse. Contenido de archivos/resultados puede llegar al proveedor IA. Recuento de uso, horas, nombres de herramientas e información administrativa son distintos. Retención/transmisión reales sin verificar; MCP local es distinto.",
           "aliases": "organizar archivos de mi PC investigar registros remotos comparar archivos diagnóstico del equipo"
         },
         "de": {
           "description": "Verbindet sich aus dem Chat mit einem bestimmten eigenen Rechner/Server zur Dateiordnung, zum Vergleich, zur Entwicklung, Logprüfung und Fehlersuche. Lesen, Ändern und Befehlsausführung sind getrennte Aktionen.",
-          "conditions": "Installation, E-Mail-Anmeldung und eingeschaltetes Online-Gerät nötig. Der am 23. Dezember geprüfte Remote-Tarifleitfaden nennt Free 10.000 Aufrufe/Monat, Pro 20 USD/Monat plus Steuern mit unbegrenzten Aufrufen; KI-Abonnement separat. Regionale Einschränkungen; tatsächliche Verfügbarkeit in Japan und individuelle Rechte ungeprüft.",
+          "conditions": "Installation, E-Mail-Anmeldung und eingeschaltetes Online-Gerät nötig. Der am 23. Dezember geprüfte Remote-Tarifleitfaden nennt Free 10.000 Aufrufe/Monat, Pro 20 USD/Monat plus Steuern mit unbegrenzten Aufrufen; KI-Abonnement separat. Regionale Einschränkungen; tatsächliche Verfügbarkeit in Japan und individuelle Rechte ungeprüft. Die Verbindung betrifft ein vom Nutzer autorisiertes Gerät; der Eintrag nennt die Möglichkeit zum Trennen.",
           "data": "Laut Remote-Hilfe laufen Anfragen und Ergebnisse über Anbieterserver und werden kurz nach Übertragung gelöscht. Dateiinhalte/Ergebnisse können den KI-Anbieter erreichen. Nutzungszählung, Zeiten, Toolnamen und Verwaltungsdaten sind getrennt. Tatsächliche Speicherung/Übertragung ungeprüft; lokales MCP ist separat.",
           "aliases": "Dateien auf eigenem PC organisieren Remote Logs prüfen Dateien vergleichen Rechnerfehler untersuchen"
         },
         "pt": {
           "description": "Liga-se pelo chat a um computador ou servidor próprio designado para organizar e comparar ficheiros, apoiar desenvolvimento, examinar registos e diagnosticar problemas. Ler, alterar e executar comandos são ações distintas.",
-          "conditions": "Requer instalação, início por e-mail e máquina ligada à corrente e à rede. O guia Remote consultado em 23 de dezembro indica Free 10 000 chamadas/mês, Pro 20 USD/mês mais impostos com chamadas ilimitadas; subscrição IA separada. Restrições regionais; disponibilidade efetiva no Japão e permissões individuais não verificadas.",
+          "conditions": "Requer instalação, início por e-mail e máquina ligada e com acesso à Internet. O guia Remote consultado em 23 de dezembro indica Free 10 000 chamadas/mês, Pro 20 USD/mês mais impostos com chamadas ilimitadas; subscrição IA separada. Restrições regionais; disponibilidade efetiva no Japão e permissões individuais não verificadas. A ligação destina-se a um equipamento autorizado pelo utilizador; a ficha indica que pode ser desligada.",
           "data": "A ajuda Remote afirma que pedidos e resultados passam por servidores e são apagados pouco após transferência. Conteúdo de ficheiros/resultados pode chegar ao fornecedor IA. Contagem de uso, horas, nomes das ferramentas e dados administrativos são distintos. Retenção/transferência efetivas não verificadas; MCP local é diferente.",
           "aliases": "organizar ficheiros do meu PC investigar registos remotos comparar ficheiros diagnóstico computador"
         },
         "zh": {
           "description": "从对话连接指定的个人电脑或服务器，辅助文件整理和比较、开发、日志检查及故障排查。读取、修改与执行命令是不同操作。",
-          "conditions": "须安装、电子邮件登录且设备开机联网。12月23日查阅的 Remote 套餐指南称 Free 每月10,000次调用，Pro 每月20美元另加税、调用不限，AI 订阅另计。有地区限制，日本实际可用性和个别权限未核实。",
+          "conditions": "须安装、电子邮件登录且设备开机联网。12月23日查阅的 Remote 套餐指南称 Free 每月10,000次调用，Pro 每月20美元另加税、调用不限，AI 订阅另计。有地区限制，日本实际可用性和个别权限未核实。连接对象须经用户授权；页面说明可以解除连接。",
           "data": "提供商 Remote 帮助称请求和结果经服务器传输后不久删除。文件内容和结果可能传给 AI 提供商。调用次数、时间、工具名及管理信息另计。实际保留和传输未核实；与本地 MCP 不同。",
           "aliases": "整理自己电脑文件 远程日志排查 比较文件 设备故障排查"
         },
         "ko": {
           "description": "채팅에서 지정한 개인 PC 또는 서버에 연결해 파일 정리·비교, 개발, 로그 검토, 기기 문제 조사를 돕는다. 읽기, 변경, 명령 실행은 별개 작업이다.",
-          "conditions": "설치, 이메일 로그인, 기기의 전원 및 온라인 상태가 필요하다. 12월 23일 확인한 제공사 Remote 요금 안내는 Free 월 10,000회, Pro 월 20달러＋세금으로 호출 무제한이며 AI 구독 별도라고 설명한다. 지역 제한이 있으며 일본에서 실제 이용 가능 여부와 개별 권한은 미검증이다.",
-          "data": "제공사 Remote 도움말은 요청·결과가 서버를 거쳐 전송 직후 삭제된다고 설명한다. 파일 내용·결과가 AI 제공사에 전달될 수 있다. 사용 횟수·시각·도구명·관리 정보는 별개다. 실제 보존·전송 미확인, 로컬 MCP와 별개.",
+          "conditions": "설치, 이메일 로그인, 기기의 전원 및 온라인 상태가 필요하다. 12월 23일 확인한 제공사 Remote 요금 안내는 Free 월 10,000회, Pro 월 20달러＋세금으로 호출 무제한이며 AI 구독 별도라고 설명한다. 지역 제한이 있으며 일본에서 실제 이용 가능 여부와 개별 권한은 미검증이다. 사용자가 연결을 허용한 기기가 대상이며, 목록은 연결 해제가 가능하다고 설명한다.",
+          "data": "제공사 Remote 도움말은 요청·결과가 서버를 거쳐 전송 후 얼마 지나지 않아 삭제된다고 설명한다. 파일 내용·결과가 AI 제공사에 전달될 수 있다. 사용 횟수·시각·도구명·관리 정보는 별개다. 실제 보존·전송 미확인, 로컬 MCP와 별개.",
           "aliases": "내 PC 파일 정리 원격 로그 조사 파일 비교 기기 문제 조사"
         }
       },
@@ -8125,55 +8125,55 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "Webや対応データソースからコード例、技術文書、ニュース、企業・人物、統計・研究資料を検索。",
+          "description": "Webや対応データソースからコード例、技術文書、ニュース、企業・人物、統計・研究資料を検索。旧詳細は金融データの検索も案内するが、金融商品の推奨や閲覧制限回避とは異なる。",
           "conditions": "検索で見つかること、本文取得、最新版へのアクセスは別。契約、利用枠、閲覧権限、対応地域未確認。別APIの料金を連携固有料金に転用しない。トークン効率は実測していない。",
           "data": "検索語、検索結果、取得可能な資料を扱う。転送先、検索語の保持・再利用未確認。",
           "aliases": "技術コード例検索 Web研究資料検索 企業ニュース検索 論文検索"
         },
         "en": {
-          "description": "Searches the web and supported sources for code examples, technical documents, news, companies, people, statistics and research materials.",
+          "description": "Searches the web and supported sources for code examples, technical documents, news, companies, people, statistics and research materials. Earlier details also list financial data search, distinct from financial-product recommendations or bypassing access restrictions.",
           "conditions": "Finding a result, obtaining full text and accessing the latest edition are distinct. Contracts, quotas, access rights and supported regions unverified. Separate API pricing does not establish this integration's price. Token efficiency not measured.",
           "data": "Handles search terms, results and accessible materials. Recipients, query retention and reuse unverified.",
           "aliases": "technical code example search web research materials company news search paper search"
         },
         "eo": {
-          "description": "Serĉas en la reto kaj kongruaj fontoj kodekzemplojn, teknikajn dokumentojn, novaĵojn, kompaniojn, homojn, statistikojn kaj esplormaterialojn.",
+          "description": "Serĉas en la reto kaj kongruaj fontoj kodekzemplojn, teknikajn dokumentojn, novaĵojn, kompaniojn, homojn, statistikojn kaj esplormaterialojn. Pli fruaj detaloj ankaŭ listigas serĉadon de financaj datumoj, apartan de rekomendoj de financaj produktoj aŭ preteriro de alirlimigoj.",
           "conditions": "Trovi rezulton, akiri plenan tekston kaj aliri la plej novan eldonon estas apartaj. Kontraktoj, kvotoj, alirrajtoj kaj subtenataj regionoj nekontrolitaj. Aparta API-prezo ne establas la prezon de ĉi tiu integriĝo. Tokenefikeco ne mezurita.",
           "data": "Traktas serĉvortojn, rezultojn kaj alireblajn materialojn. Ricevantoj, konservado kaj reuzo de demandoj nekontrolitaj.",
           "aliases": "serĉi kodekzemplojn retaj esplormaterialoj serĉi kompaniajn novaĵojn serĉi artikolojn"
         },
         "fr": {
-          "description": "Recherche sur le web et les sources compatibles des exemples de code, documents techniques, actualités, entreprises, personnes, statistiques et travaux de recherche.",
+          "description": "Recherche sur le web et les sources compatibles des exemples de code, documents techniques, actualités, entreprises, personnes, statistiques et travaux de recherche. La fiche antérieure mentionnait aussi la recherche de données financières, distincte de recommandations de produits financiers ou du contournement de l'accès.",
           "conditions": "Trouver un résultat, obtenir le texte intégral et accéder à l'édition la plus récente sont distincts. Contrats, quotas, droits et régions non vérifiés. Le prix d'une API séparée n'établit pas celui de cette intégration. Efficacité en jetons non mesurée.",
           "data": "Traite requêtes, résultats et documents accessibles. Destinataires, conservation et réutilisation des requêtes non vérifiés.",
           "aliases": "rechercher exemples de code recherche documentaire web actualités entreprises recherche articles scientifiques"
         },
         "es": {
-          "description": "Busca en la web y fuentes compatibles ejemplos de código, documentación técnica, noticias, empresas, personas, estadísticas y materiales de investigación.",
+          "description": "Busca en la web y fuentes compatibles ejemplos de código, documentación técnica, noticias, empresas, personas, estadísticas y materiales de investigación. La ficha anterior también incluía búsqueda de datos financieros, distinta de recomendar productos financieros o eludir restricciones de acceso.",
           "conditions": "Encontrar un resultado, obtener el texto completo y acceder a la última edición son distintos. Contratos, cuotas, permisos y regiones sin verificar. El precio de otra API no establece el de esta integración. Eficiencia de tokens no medida.",
           "data": "Maneja términos de búsqueda, resultados y materiales accesibles. Destinatarios, retención y reutilización de consultas sin verificar.",
           "aliases": "buscar ejemplos de código investigación web buscar noticias de empresas buscar artículos científicos"
         },
         "de": {
-          "description": "Durchsucht das Web und unterstützte Quellen nach Codebeispielen, technischen Dokumenten, Nachrichten, Unternehmen, Personen, Statistiken und Forschungsmaterialien.",
+          "description": "Durchsucht das Web und unterstützte Quellen nach Codebeispielen, technischen Dokumenten, Nachrichten, Unternehmen, Personen, Statistiken und Forschungsmaterialien. Frühere Details nannten auch Finanzdatensuche, getrennt von Finanzproduktempfehlungen oder Umgehung von Zugriffsbeschränkungen.",
           "conditions": "Einen Treffer finden, Volltext erhalten und neueste Ausgabe abrufen sind getrennt. Verträge, Kontingente, Zugriffsrechte und Regionen ungeprüft. Preis einer anderen API bestimmt nicht den Integrationspreis. Token-Effizienz nicht gemessen.",
           "data": "Verarbeitet Suchbegriffe, Ergebnisse und zugängliche Materialien. Empfänger, Speicherung und Wiederverwendung von Suchanfragen ungeprüft.",
           "aliases": "Codebeispielsuche Web-Forschungsmaterial Unternehmensnachrichten suchen wissenschaftliche Artikel suchen"
         },
         "pt": {
-          "description": "Pesquisa na web e em fontes compatíveis exemplos de código, documentos técnicos, notícias, empresas, pessoas, estatísticas e materiais de investigação.",
+          "description": "Pesquisa na web e em fontes compatíveis exemplos de código, documentos técnicos, notícias, empresas, pessoas, estatísticas e materiais de investigação. Detalhes anteriores também mencionavam pesquisa de dados financeiros, distinta de recomendações de produtos financeiros ou contorno de restrições de acesso.",
           "conditions": "Encontrar um resultado, obter texto integral e aceder à edição mais recente são distintos. Contratos, quotas, direitos e regiões não verificados. O preço de outra API não estabelece o preço desta integração. Eficiência em tokens não medida.",
           "data": "Trata termos de pesquisa, resultados e materiais acessíveis. Destinatários, retenção e reutilização das pesquisas não verificados.",
           "aliases": "pesquisar exemplos código materiais investigação web notícias empresas pesquisar artigos científicos"
         },
         "zh": {
-          "description": "在网络和支持的数据来源搜索代码示例、技术文档、新闻、企业、人物、统计和研究资料。",
+          "description": "在网络和支持的数据来源搜索代码示例、技术文档、新闻、企业、人物、统计和研究资料。较早详情还介绍金融数据搜索，不等于金融产品推荐或绕过访问限制。",
           "conditions": "找到结果、获取全文、访问最新版是不同事项。合同、配额、访问权限、支持地区未核实。其他 API 价格不代表此集成的价格。令牌效率未实测。",
           "data": "处理搜索词、结果及可获取材料。接收方、搜索词保留及再利用未核实。",
           "aliases": "技术代码示例搜索 网络研究资料搜索 企业新闻搜索 论文搜索"
         },
         "ko": {
-          "description": "웹과 지원되는 데이터 소스에서 코드 예제, 기술 문서, 뉴스, 기업, 인물, 통계 및 연구 자료를 검색한다.",
+          "description": "웹과 지원되는 데이터 소스에서 코드 예제, 기술 문서, 뉴스, 기업, 인물, 통계 및 연구 자료를 검색한다. 이전 상세에는 금융 데이터 검색도 있으나 금융 상품 추천이나 열람 제한 우회와 구별한다.",
           "conditions": "검색 결과 발견, 전문 취득, 최신판 접근은 별개다. 계약, 이용 한도, 접근 권한, 지역 미확인. 별도 API 가격을 이 연동 가격으로 적용하지 않는다. 토큰 효율은 실측하지 않았다.",
           "data": "검색어, 검색 결과, 접근 가능한 자료를 처리한다. 전송 대상, 검색어 보존 및 재사용 미확인.",
           "aliases": "기술 코드 예제 검색 웹 연구 자료 검색 기업 뉴스 검색 논문 검색"
@@ -8199,55 +8199,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "自前運用WordPressのコンテンツ、テーマ・プラグイン調査、メディアアップロード、許可された管理操作、テーマ下書きを支援。Gutenberg、Elementor、SeedProd、既存型テーマ、編集・デザイン・SEOの支援を掲載。",
-          "conditions": "WPWriter、AutomatticのWordPressとは別。下書き、プレビュー、公開を区別。提供元は承認対象操作の監査ログ、無料WordPress.comサイトは接続不可と説明。管理コマンド全範囲、費用、地域、確認動作未検証。",
+          "conditions": "WPWriter、AutomatticのWordPressとは別。下書き、プレビュー、公開を区別。提供元は承認対象操作の監査ログ、無料WordPress.comサイトは接続不可と説明。管理コマンド全範囲、費用、地域、確認動作未検証。自分が管理するサイトと接続認可・操作権限が前提。対象構成の互換性や操作・ファイル上限は未確認。",
           "data": "提供元説明では認証・制限を中継して処理をサイトへ送信。未公開記事・素材の取得や送信と公開は別。実際の転送・保持未確認。",
           "aliases": "自前WordPressテーマ下書き メディアアップロード プラグイン構成確認 サイトSEO支援"
         },
         "en": {
           "description": "Supports self-hosted WordPress content, theme and plugin inspection, media uploads, permitted administration and theme drafts. Lists assistance for Gutenberg, Elementor, SeedProd, classic themes, editing, design and SEO.",
-          "conditions": "Separate from WPWriter and Automattic's WordPress. Draft, preview and publication are distinct. Provider describes audit logs for approval-requiring actions and says free WordPress.com sites cannot connect. Full admin command scope, cost, regions and confirmation behavior unverified.",
+          "conditions": "Separate from WPWriter and Automattic's WordPress. Draft, preview and publication are distinct. Provider describes audit logs for approval-requiring actions and says free WordPress.com sites cannot connect. Full admin command scope, cost, regions and confirmation behavior unverified. Requires a site you administer, connection authorization and operation permissions. Configuration compatibility and operation/file limits are unverified.",
           "data": "Provider describes relaying authentication and restrictions before sending operations to the site. Retrieving or transferring unpublished articles and assets is not publication. Actual transfer and retention unverified.",
           "aliases": "self-hosted WordPress theme draft media upload plugin configuration inspection site SEO assistance"
         },
         "eo": {
           "description": "Subtenas enhavon de memgastigata WordPress, inspektadon de temoj kaj kromprogramoj, alŝuton de materialoj, permesitan administradon kaj temmalnetojn. Listigas helpon por Gutenberg, Elementor, SeedProd, klasikaj temoj, redaktado, dezajno kaj SEO.",
-          "conditions": "Aparta de WPWriter kaj WordPress de Automattic. Malneto, antaŭrigardo kaj publikigo malsamas. Provizanto priskribas reviziajn protokolojn por agoj postulantaj aprobon kaj diras ke senpagaj WordPress.com-retejoj ne konekteblas. Plena administrkomanda amplekso, kosto, regionoj kaj konfirmado nekontrolitaj.",
+          "conditions": "Aparta de WPWriter kaj WordPress de Automattic. Malneto, antaŭrigardo kaj publikigo malsamas. Provizanto priskribas reviziajn protokolojn por agoj postulantaj aprobon kaj diras ke senpagaj WordPress.com-retejoj ne konekteblas. Plena administrkomanda amplekso, kosto, regionoj kaj konfirmado nekontrolitaj. Necesas retejo administrata de vi, konekta rajtigo kaj operaciaj permesoj. Agordkongrueco kaj operaciaj/dosieraj limoj nekontrolitaj.",
           "data": "Provizanto priskribas peradon de aŭtentikigo kaj limigoj antaŭ sendado de operacioj al retejo. Akiri aŭ transdoni nepublikigitajn artikolojn kaj materialojn ne estas publikigo. Reala transdono kaj konservado nekontrolitaj.",
           "aliases": "memgastigata WordPress temmalneto alŝuti materialojn inspekti kromprogramojn reteja SEO"
         },
         "fr": {
           "description": "Aide à gérer le contenu WordPress auto-hébergé, inspecter thèmes et extensions, téléverser des médias, effectuer les opérations d'administration autorisées et préparer des brouillons de thèmes. Inclut Gutenberg, Elementor, SeedProd, thèmes classiques, édition, design et SEO.",
-          "conditions": "Distinct de WPWriter et du WordPress d'Automattic. Brouillon, aperçu et publication sont distincts. Le fournisseur décrit des journaux d'audit pour les opérations soumises à approbation et exclut les sites WordPress.com gratuits. Étendue des commandes, coûts, régions et confirmation réelle non vérifiés.",
+          "conditions": "Distinct de WPWriter et du WordPress d'Automattic. Brouillon, aperçu et publication sont distincts. Le fournisseur décrit des journaux d'audit pour les opérations soumises à approbation et exclut les sites WordPress.com gratuits. Étendue des commandes, coûts, régions et confirmation réelle non vérifiés. Site administré par l'utilisateur, autorisation de connexion et droits d'opération nécessaires. Compatibilité de configuration et limites d'opérations/fichiers non vérifiées.",
           "data": "Le fournisseur décrit un relais d'authentification et de restrictions avant transmission des opérations au site. Obtenir ou transférer des articles/médias non publiés ne revient pas à les publier. Transfert et conservation réels non vérifiés.",
           "aliases": "WordPress auto-hébergé brouillon de thème téléverser médias inspecter extensions aide SEO"
         },
         "es": {
           "description": "Ayuda con contenido WordPress autohospedado, inspección de temas y extensiones, carga de medios, administración permitida y borradores de temas. Incluye Gutenberg, Elementor, SeedProd, temas clásicos, edición, diseño y SEO.",
-          "conditions": "Distinto de WPWriter y WordPress de Automattic. Borrador, vista previa y publicación son distintos. El proveedor describe registros de auditoría para acciones sujetas a aprobación e indica que sitios WordPress.com gratuitos no pueden conectarse. Alcance completo de comandos, coste, regiones y confirmación sin verificar.",
+          "conditions": "Distinto de WPWriter y WordPress de Automattic. Borrador, vista previa y publicación son distintos. El proveedor describe registros de auditoría para acciones sujetas a aprobación e indica que sitios WordPress.com gratuitos no pueden conectarse. Alcance completo de comandos, coste, regiones y confirmación sin verificar. Requiere un sitio que administras, autorización de conexión y permisos de operación. Compatibilidad y límites de operaciones/archivos sin verificar.",
           "data": "El proveedor describe intermediación de autenticación y restricciones antes de enviar operaciones al sitio. Obtener o transferir artículos y medios inéditos no equivale a publicarlos. Transferencia y retención reales sin verificar.",
           "aliases": "WordPress autohospedado borrador de tema cargar medios inspeccionar extensiones apoyo SEO"
         },
         "de": {
           "description": "Unterstützt Inhalte selbst gehosteter WordPress-Sites, Theme-/Plugin-Prüfung, Medienuploads, erlaubte Verwaltungsaktionen und Theme-Entwürfe. Nennt Hilfe für Gutenberg, Elementor, SeedProd, klassische Themes, Bearbeitung, Design und SEO.",
-          "conditions": "Separat von WPWriter und Automattics WordPress. Entwurf, Vorschau und Veröffentlichung sind getrennt. Anbieter beschreibt Auditprotokolle für genehmigungspflichtige Aktionen und schließt kostenlose WordPress.com-Sites aus. Voller Umfang der Verwaltungsbefehle, Kosten, Regionen und Bestätigung ungeprüft.",
+          "conditions": "Separat von WPWriter und Automattics WordPress. Entwurf, Vorschau und Veröffentlichung sind getrennt. Anbieter beschreibt Auditprotokolle für genehmigungspflichtige Aktionen und schließt kostenlose WordPress.com-Sites aus. Voller Umfang der Verwaltungsbefehle, Kosten, Regionen und Bestätigung ungeprüft. Eine selbst verwaltete Site, Verbindungsautorisierung und Aktionsrechte sind Voraussetzung. Konfigurationskompatibilität und Vorgangs-/Dateilimits ungeprüft.",
           "data": "Anbieter beschreibt Vermittlung von Authentifizierung und Einschränkungen vor Übermittlung der Aktionen an die Site. Abruf/Transfer unveröffentlichter Artikel oder Medien ist keine Veröffentlichung. Tatsächliche Übertragung und Speicherung ungeprüft.",
           "aliases": "selbst gehostetes WordPress Theme Entwurf Medien hochladen Plugins prüfen Website SEO"
         },
         "pt": {
           "description": "Apoia conteúdo WordPress autoalojado, inspeção de temas e extensões, carregamento de multimédia, administração permitida e rascunhos de temas. Inclui apoio a Gutenberg, Elementor, SeedProd, temas clássicos, edição, design e SEO.",
-          "conditions": "Distinto de WPWriter e WordPress da Automattic. Rascunho, pré-visualização e publicação são distintos. O fornecedor descreve registos de auditoria para ações sujeitas a aprovação e exclui sites WordPress.com gratuitos. Âmbito completo de comandos, custos, regiões e confirmação não verificados.",
+          "conditions": "Distinto de WPWriter e WordPress da Automattic. Rascunho, pré-visualização e publicação são distintos. O fornecedor descreve registos de auditoria para ações sujeitas a aprovação e exclui sites WordPress.com gratuitos. Âmbito completo de comandos, custos, regiões e confirmação não verificados. Requer site que administra, autorização da ligação e permissões de operação. Compatibilidade de configuração e limites de operações/ficheiros não verificados.",
           "data": "O fornecedor descreve mediação de autenticação e restrições antes do envio das operações ao site. Obter ou transferir artigos e materiais inéditos não equivale a publicar. Transferência e retenção efetivas não verificadas.",
           "aliases": "WordPress autoalojado rascunho de tema carregar multimédia inspecionar extensões apoio SEO"
         },
         "zh": {
           "description": "辅助自建 WordPress 的内容、主题和插件检查、媒体上传、获准的管理操作及主题草稿。列出 Gutenberg、Elementor、SeedProd、经典主题、编辑、设计和 SEO 支持。",
-          "conditions": "不同于 WPWriter 和 Automattic 的 WordPress。草稿、预览、发布需区分。提供商称需批准的操作有审计日志，免费 WordPress.com 网站无法连接。管理命令完整范围、费用、地区和确认行为未核实。",
+          "conditions": "不同于 WPWriter 和 Automattic 的 WordPress。草稿、预览、发布需区分。提供商称需批准的操作有审计日志，免费 WordPress.com 网站无法连接。管理命令完整范围、费用、地区和确认行为未核实。需为自己管理的网站，具备连接授权和操作权限。配置兼容性及操作/文件上限未核实。",
           "data": "提供商称在向目标站传送操作前中转认证和限制。获取或传输未发布文章与素材不等于公开发布。实际传输和保留未核实。",
           "aliases": "自建WordPress主题草稿 上传媒体 检查插件配置 网站SEO辅助"
         },
         "ko": {
           "description": "자체 호스팅 WordPress 콘텐츠, 테마·플러그인 조사, 미디어 업로드, 허용된 관리 작업, 테마 초안을 지원한다. Gutenberg, Elementor, SeedProd, 클래식 테마, 편집·디자인·SEO 지원을 명시한다.",
-          "conditions": "WPWriter와 Automattic WordPress와 별개다. 초안, 미리보기, 게시를 구분한다. 제공사는 승인 대상 작업의 감사 로그와 무료 WordPress.com 사이트 연결 불가를 설명한다. 관리 명령 전체 범위, 비용, 지역, 확인 동작 미검증.",
+          "conditions": "WPWriter와 Automattic WordPress와 별개다. 초안, 미리보기, 게시를 구분한다. 제공사는 승인 대상 작업의 감사 로그와 무료 WordPress.com 사이트 연결 불가를 설명한다. 관리 명령 전체 범위, 비용, 지역, 확인 동작 미검증. 직접 관리하는 사이트와 연결 인가·작업 권한이 필요하다. 구성 호환성 및 작업/파일 한도 미확인.",
           "data": "제공사는 인증·제한을 중계한 뒤 대상 사이트로 작업을 보낸다고 설명한다. 미공개 기사·자료 취득·전송은 공개와 다르다. 실제 전송·보존 미확인.",
           "aliases": "자체 WordPress 테마 초안 미디어 업로드 플러그인 구성 확인 사이트 SEO 지원"
         }
@@ -8342,57 +8342,57 @@ globalThis.atlasResearchV1 = {
       "provider_plan_reference": null,
       "locales": {
         "ja": {
-          "description": "自然文からSemantic Scholar、OpenAlex、PubMed等の公称4億超論文を検索。年・研究設計・人対象・分野で絞り、著者・誌名・年・引用数・抄録・DOIを確認し、要約・レビュー・根拠表に文献リンクを付ける。",
-          "conditions": "提供元は無料プラン対応、月間利用枠はサービス間共通と案内。検索・抄録・全文閲覧・結論の妥当性は別。網羅性、個別料金・枠未確認。診断や治療の代替ではない。",
-          "data": "12/9一般方針では入力・アップロード・回答を処理し外部AI委託時に本人識別子を添付せず、AI学習に使わないと説明。履歴・アカウント削除、法的・業務上の保存、外部AI短期間保持を案内。連携固有の保持未確認。",
+          "description": "自然文からSemantic Scholar、OpenAlex、PubMed等の公称4億超論文を検索。年・研究設計・人対象・分野で絞り、著者・誌名・年・引用数・抄録・DOIを確認し、要約・レビュー・根拠表に文献リンクを付ける。ChatGPT/Codex向け掲載。書誌・DOI・抄録などは入手できる範囲で確認する。",
+          "conditions": "提供元は無料プラン対応、月間利用枠はサービス間共通と案内。検索・抄録・全文閲覧・結論の妥当性は別。網羅性、個別料金・枠未確認。診断や治療の代替ではない。見つからないことは研究が存在しない証拠ではなく、収録数は全件査読済み・全文利用可能を保証しない。",
+          "data": "12/9一般方針では入力・アップロード・回答を処理し外部AI委託時に本人識別子を添付せず、AI学習に使わないと説明。履歴・アカウント削除、法的・業務上の保存、外部AI短期間保持を案内。連携固有の保持未確認。一般方針の日付は2026-12-09。一般的な文献検索には個人の健康情報を入力する必要はない。",
           "aliases": "査読論文根拠表 学術研究レビュー 研究設計で論文検索 科学的根拠調査"
         },
         "en": {
-          "description": "Searches a stated 400+ million academic papers from sources including Semantic Scholar, OpenAlex and PubMed using natural-language questions. Filters by year, study design, human subjects and field; retrieves authors, journals, years, citation counts, abstracts and DOIs, and links sources in summaries, reviews and evidence tables.",
-          "conditions": "Provider says free plan is supported with shared monthly quotas across services. Search, abstract, full-text access and validity of findings differ. Coverage, specific price and quota unverified. Not a replacement for diagnosis or treatment.",
-          "data": "Dec 9 general policy describes processing inputs, uploads and responses, not attaching personal identifiers when using external AI vendors and not using them for AI training. Describes history/account deletion, legal/business retention and short external-AI retention. Integration-specific retention unverified.",
+          "description": "Searches a stated 400+ million academic papers from sources including Semantic Scholar, OpenAlex and PubMed using natural-language questions. Filters by year, study design, human subjects and field; retrieves authors, journals, years, citation counts, abstracts and DOIs, and links sources in summaries, reviews and evidence tables. Listed for ChatGPT/Codex. Bibliographic details, DOI and abstracts are retrieved where available.",
+          "conditions": "Provider says free plan is supported with shared monthly quotas across services. Search, abstract, full-text access and validity of findings differ. Coverage, specific price and quota unverified. Not a replacement for diagnosis or treatment. Not finding a result is not evidence that a study does not exist; the corpus count does not guarantee that every item is peer-reviewed or available in full.",
+          "data": "Dec 9 general policy describes processing inputs, uploads and responses, not attaching personal identifiers when using external AI vendors and not using them for AI training. Describes history/account deletion, legal/business retention and short external-AI retention. Integration-specific retention unverified. General policy date: 2026-12-09. Ordinary literature searches need not include personal health data.",
           "aliases": "peer reviewed evidence table academic literature review study design paper search scientific evidence research"
         },
         "eo": {
-          "description": "Serĉas laŭ naturaj demandoj en laŭdire pli ol 400 milionoj da sciencaj artikoloj el Semantic Scholar, OpenAlex, PubMed kaj aliaj fontoj. Filtras laŭ jaro, studodezajno, homaj partoprenantoj kaj fako; akiras aŭtorojn, revuojn, jarojn, citnombrojn, resumojn kaj DOI, kaj ligas fontojn en resumoj, recenzoj kaj pruvoj-tabeloj.",
-          "conditions": "Provizanto diras ke senpaga plano estas subtenata kaj monata kvoto komuna inter servoj. Serĉo, resumo, plenoteksta aliro kaj valideco de rezultoj malsamas. Kovro, specifa prezo kaj kvoto nekontrolitaj. Ne anstataŭas diagnozon aŭ kuracadon.",
-          "data": "Ĝenerala politiko de la 9-a de decembro priskribas prilaboradon de enigoj, alŝutoj kaj respondoj, ne aldonadon de personaj identigiloj al eksteraj AI-provizantoj kaj neuzon por AI-trejnado. Priskribas forigon de historio/konto, juran/komercan konservadon kaj mallongan eksteran AI-konservadon. Integriĝspecifa konservado nekontrolita.",
+          "description": "Serĉas laŭ naturaj demandoj en laŭdire pli ol 400 milionoj da sciencaj artikoloj el Semantic Scholar, OpenAlex, PubMed kaj aliaj fontoj. Filtras laŭ jaro, studodezajno, homaj partoprenantoj kaj fako; akiras aŭtorojn, revuojn, jarojn, citnombrojn, resumojn kaj DOI, kaj ligas fontojn en resumoj, recenzoj kaj pruvoj-tabeloj. Listigita por ChatGPT/Codex. Bibliografiaj detaloj, DOI kaj resumoj estas akiritaj laŭ havebleco.",
+          "conditions": "Provizanto diras ke senpaga plano estas subtenata kaj monata kvoto komuna inter servoj. Serĉo, resumo, plenoteksta aliro kaj valideco de rezultoj malsamas. Kovro, specifa prezo kaj kvoto nekontrolitaj. Ne anstataŭas diagnozon aŭ kuracadon. Malsukceso trovi rezulton ne pruvas ke studo ne ekzistas; la korpusnombro ne garantias ke ĉiu ero estas fakule reviziita aŭ plentekste havebla.",
+          "data": "Ĝenerala politiko de la 9-a de decembro priskribas prilaboradon de enigoj, alŝutoj kaj respondoj, ne aldonadon de personaj identigiloj al eksteraj AI-provizantoj kaj neuzon por AI-trejnado. Priskribas forigon de historio/konto, juran/komercan konservadon kaj mallongan eksteran AI-konservadon. Integriĝspecifa konservado nekontrolita. Dato de ĝenerala politiko: 2026-12-09. Ordinaraj literaturserĉoj ne bezonas personajn saninformojn.",
           "aliases": "tabelo de fakule reviziitaj pruvoj akademia literaturrecenzo serĉi laŭ studodezajno sciencaj pruvoj"
         },
         "fr": {
-          "description": "Recherche par questions naturelles dans plus de 400 millions d'articles selon la fiche, dont Semantic Scholar, OpenAlex et PubMed. Filtres par année, méthode, sujets humains et discipline; auteurs, revues, années, citations, résumés, DOI et liens dans synthèses, revues et tableaux de preuves.",
-          "conditions": "Le fournisseur annonce un forfait gratuit et des quotas mensuels communs entre services. Recherche, résumé, texte intégral et validité des conclusions diffèrent. Couverture, tarifs et quotas précis non vérifiés. Ne remplace pas un diagnostic ou un traitement.",
-          "data": "La politique générale du 9 décembre décrit le traitement des entrées, fichiers et réponses, l'absence d'identifiants personnels joints aux prestataires IA externes et l'absence d'utilisation pour l'entraînement IA. Suppression historique/compte, conservation légale/commerciale et courte rétention IA externe décrites. Conservation propre à l'intégration non vérifiée.",
+          "description": "Recherche par questions naturelles dans plus de 400 millions d'articles selon la fiche, dont Semantic Scholar, OpenAlex et PubMed. Filtres par année, méthode, sujets humains et discipline; auteurs, revues, années, citations, résumés, DOI et liens dans synthèses, revues et tableaux de preuves. Fiche pour ChatGPT/Codex. Informations bibliographiques, DOI et résumés sont récupérés lorsqu'ils sont disponibles.",
+          "conditions": "Le fournisseur annonce un forfait gratuit et des quotas mensuels communs entre services. Recherche, résumé, texte intégral et validité des conclusions diffèrent. Couverture, tarifs et quotas précis non vérifiés. Ne remplace pas un diagnostic ou un traitement. L'absence de résultat ne prouve pas qu'une étude n'existe pas ; le nombre d'articles annoncé ne garantit ni l'évaluation par les pairs de chaque item ni l'accès intégral.",
+          "data": "La politique générale du 9 décembre décrit le traitement des entrées, fichiers et réponses, l'absence d'identifiants personnels joints aux prestataires IA externes et l'absence d'utilisation pour l'entraînement IA. Suppression historique/compte, conservation légale/commerciale et courte rétention IA externe décrites. Conservation propre à l'intégration non vérifiée. Date de la politique générale : 2026-12-09. Les recherches documentaires ordinaires ne nécessitent pas de données de santé personnelles.",
           "aliases": "tableau preuves articles évalués revue littérature scientifique rechercher par méthode étude recherche preuves scientifiques"
         },
         "es": {
-          "description": "Busca mediante preguntas naturales entre más de 400 millones de artículos según la ficha, incluidos Semantic Scholar, OpenAlex y PubMed. Filtra por año, diseño, sujetos humanos y disciplina; obtiene autores, revistas, años, citas, resúmenes y DOI, con enlaces en síntesis, revisiones y tablas de evidencia.",
-          "conditions": "El proveedor indica plan gratuito y cuotas mensuales compartidas entre servicios. Búsqueda, resumen, texto completo y validez de conclusiones son distintos. Cobertura, precio y cuota concretos sin verificar. No sustituye diagnóstico ni tratamiento.",
-          "data": "La política general del 9 de diciembre describe tratamiento de entradas, cargas y respuestas, no adjuntar identificadores personales a proveedores IA externos y no usarlos para entrenamiento IA. Describe eliminación de historial/cuenta, conservación legal/comercial y retención externa breve. Retención específica de integración sin verificar.",
+          "description": "Busca mediante preguntas naturales entre más de 400 millones de artículos según la ficha, incluidos Semantic Scholar, OpenAlex y PubMed. Filtra por año, diseño, sujetos humanos y disciplina; obtiene autores, revistas, años, citas, resúmenes y DOI, con enlaces en síntesis, revisiones y tablas de evidencia. Ficha para ChatGPT/Codex. Datos bibliográficos, DOI y resúmenes se obtienen cuando están disponibles.",
+          "conditions": "El proveedor indica plan gratuito y cuotas mensuales compartidas entre servicios. Búsqueda, resumen, texto completo y validez de conclusiones son distintos. Cobertura, precio y cuota concretos sin verificar. No sustituye diagnóstico ni tratamiento. No encontrar resultados no prueba que un estudio no exista; la cifra anunciada no garantiza que todos los elementos estén revisados por pares o disponibles íntegramente.",
+          "data": "La política general del 9 de diciembre describe tratamiento de entradas, cargas y respuestas, no adjuntar identificadores personales a proveedores IA externos y no usarlos para entrenamiento IA. Describe eliminación de historial/cuenta, conservación legal/comercial y retención externa breve. Retención específica de integración sin verificar. Fecha de la política general: 2026-12-09. Las búsquedas bibliográficas ordinarias no requieren datos de salud personales.",
           "aliases": "tabla evidencia revisada por pares revisión literatura científica buscar por diseño estudio evidencia científica"
         },
         "de": {
-          "description": "Durchsucht laut Eintrag mehr als 400 Millionen Fachartikel, u.a. aus Semantic Scholar, OpenAlex und PubMed, per natürlicher Frage. Filtert nach Jahr, Studiendesign, menschlichen Teilnehmern und Fachgebiet; ruft Autoren, Zeitschriften, Jahre, Zitierungen, Abstracts und DOI ab und verlinkt Quellen in Übersichten und Evidenztabellen.",
-          "conditions": "Anbieter nennt kostenlosen Tarif und gemeinsame Monatskontingente über Dienste hinweg. Suche, Abstract, Volltextzugriff und Gültigkeit der Ergebnisse unterscheiden sich. Abdeckung, konkrete Preise und Kontingente ungeprüft. Kein Ersatz für Diagnose/Behandlung.",
-          "data": "Allgemeine Richtlinie vom 9. Dezember beschreibt Verarbeitung von Eingaben, Uploads und Antworten, keine Beifügung persönlicher Identifikatoren bei externen KI-Dienstleistern und keine KI-Trainingsnutzung. Löschen von Verlauf/Konto, rechtliche/geschäftliche Speicherung und kurze externe KI-Speicherung beschrieben. Integrationsspezifische Speicherung ungeprüft.",
+          "description": "Durchsucht laut Eintrag mehr als 400 Millionen Fachartikel, u.a. aus Semantic Scholar, OpenAlex und PubMed, per natürlicher Frage. Filtert nach Jahr, Studiendesign, menschlichen Teilnehmern und Fachgebiet; ruft Autoren, Zeitschriften, Jahre, Zitierungen, Abstracts und DOI ab und verlinkt Quellen in Übersichten und Evidenztabellen. Eintrag für ChatGPT/Codex. Bibliografische Angaben, DOI und Abstracts werden abgerufen, soweit verfügbar.",
+          "conditions": "Anbieter nennt kostenlosen Tarif und gemeinsame Monatskontingente über Dienste hinweg. Suche, Abstract, Volltextzugriff und Gültigkeit der Ergebnisse unterscheiden sich. Abdeckung, konkrete Preise und Kontingente ungeprüft. Kein Ersatz für Diagnose/Behandlung. Kein Treffer beweist nicht, dass eine Studie nicht existiert; die Bestandszahl garantiert weder Peer-Review noch Volltextzugriff für jeden Eintrag.",
+          "data": "Allgemeine Richtlinie vom 9. Dezember beschreibt Verarbeitung von Eingaben, Uploads und Antworten, keine Beifügung persönlicher Identifikatoren bei externen KI-Dienstleistern und keine KI-Trainingsnutzung. Löschen von Verlauf/Konto, rechtliche/geschäftliche Speicherung und kurze externe KI-Speicherung beschrieben. Integrationsspezifische Speicherung ungeprüft. Datum der allgemeinen Richtlinie: 2026-12-09. Gewöhnliche Literaturrecherche erfordert keine persönlichen Gesundheitsdaten.",
           "aliases": "Peer Review Evidenztabelle wissenschaftliche Literaturübersicht Studiendesign Artikelsuche wissenschaftliche Evidenz"
         },
         "pt": {
-          "description": "Pesquisa por perguntas naturais mais de 400 milhões de artigos segundo a ficha, incluindo Semantic Scholar, OpenAlex e PubMed. Filtra por ano, desenho, participantes humanos e área; obtém autores, revistas, anos, citações, resumos e DOI e liga fontes em sínteses, revisões e tabelas de evidência.",
-          "conditions": "O fornecedor indica plano gratuito e quotas mensais comuns entre serviços. Pesquisa, resumo, texto integral e validade das conclusões são distintos. Cobertura, preço e quota específicos não verificados. Não substitui diagnóstico ou tratamento.",
-          "data": "A política geral de 9 de dezembro descreve tratamento de entradas, carregamentos e respostas, não anexar identificadores pessoais aos prestadores IA externos e não usar para treino de IA. Descreve eliminação de histórico/conta, retenção legal/comercial e curta retenção IA externa. Retenção específica da integração não verificada.",
+          "description": "Pesquisa por perguntas naturais mais de 400 milhões de artigos segundo a ficha, incluindo Semantic Scholar, OpenAlex e PubMed. Filtra por ano, desenho, participantes humanos e área; obtém autores, revistas, anos, citações, resumos e DOI e liga fontes em sínteses, revisões e tabelas de evidência. Ficha para ChatGPT/Codex. Dados bibliográficos, DOI e resumos são obtidos quando disponíveis.",
+          "conditions": "O fornecedor indica plano gratuito e quotas mensais comuns entre serviços. Pesquisa, resumo, texto integral e validade das conclusões são distintos. Cobertura, preço e quota específicos não verificados. Não substitui diagnóstico ou tratamento. Não encontrar resultados não prova que um estudo não exista; o número anunciado não garante revisão por pares ou acesso integral de todos os itens.",
+          "data": "A política geral de 9 de dezembro descreve tratamento de entradas, carregamentos e respostas, não anexar identificadores pessoais aos prestadores IA externos e não usar para treino de IA. Descreve eliminação de histórico/conta, retenção legal/comercial e curta retenção IA externa. Retenção específica da integração não verificada. Data da política geral: 2026-12-09. Pesquisas bibliográficas comuns não exigem dados de saúde pessoais.",
           "aliases": "tabela evidência revisão por pares revisão literatura científica pesquisar por desenho estudo evidência científica"
         },
         "zh": {
-          "description": "通过自然语言问题搜索页面宣称的4亿多篇学术论文，包括 Semantic Scholar、OpenAlex、PubMed 等来源。按年份、研究设计、人体研究、领域筛选，获取作者、期刊、年份、引用数、摘要及 DOI，在总结、综述和证据表中附文献链接。",
-          "conditions": "提供商称免费套餐也支持，月度配额跨服务共享。搜索、摘要、全文访问和结论有效性不同。覆盖范围、具体价格和配额未核实。不代替诊断或治疗。",
-          "data": "12月9日一般政策称处理输入、上传、回答，委托外部 AI 时不附个人标识，不用于 AI 训练。说明历史及账户删除、法律或业务保留、外部 AI 短期保留。集成专属保留未核实。",
+          "description": "通过自然语言问题搜索页面宣称的4亿多篇学术论文，包括 Semantic Scholar、OpenAlex、PubMed 等来源。按年份、研究设计、人体研究、领域筛选，获取作者、期刊、年份、引用数、摘要及 DOI，在总结、综述和证据表中附文献链接。面向 ChatGPT/Codex 的页面。书目信息、DOI 和摘要等按可获取范围查询。",
+          "conditions": "提供商称免费套餐也支持，月度配额跨服务共享。搜索、摘要、全文访问和结论有效性不同。覆盖范围、具体价格和配额未核实。不代替诊断或治疗。没有搜到结果不代表研究不存在；声称的收录数量不保证每项均经同行评审或可访问全文。",
+          "data": "12月9日一般政策称处理输入、上传、回答，委托外部 AI 时不附个人标识，不用于 AI 训练。说明历史及账户删除、法律或业务保留、外部 AI 短期保留。集成专属保留未核实。一般政策日期为2026-12-09。普通文献搜索无需输入个人健康信息。",
           "aliases": "同行评审论文证据表 学术文献综述 按研究设计搜索论文 科学证据调查"
         },
         "ko": {
-          "description": "자연어 질문으로 Semantic Scholar, OpenAlex, PubMed 등에서 목록 기준 4억 건 이상의 학술 논문을 검색한다. 연도·연구 설계·인간 대상·분야로 필터링하고 저자·학술지·연도·인용 수·초록·DOI를 확인해 요약·리뷰·근거 표에 문헌 링크를 붙인다.",
-          "conditions": "제공사는 무료 플랜 지원, 서비스 간 월간 한도 공유를 안내한다. 검색, 초록, 전문 열람, 결과 타당성은 별개다. 포괄성, 개별 가격·한도 미확인. 진단·치료를 대체하지 않는다.",
-          "data": "12월 9일 일반 정책은 입력·업로드·응답을 처리하고 외부 AI 위탁 시 개인 식별자를 첨부하지 않으며 AI 학습에 사용하지 않는다고 설명한다. 기록·계정 삭제, 법적·업무상 보존, 외부 AI 단기 보존을 안내한다. 연동별 보존 기간 미확인.",
+          "description": "자연어 질문으로 Semantic Scholar, OpenAlex, PubMed 등에서 목록 기준 4억 건 이상의 학술 논문을 검색한다. 연도·연구 설계·인간 대상·분야로 필터링하고 저자·학술지·연도·인용 수·초록·DOI를 확인해 요약·리뷰·근거 표에 문헌 링크를 붙인다. ChatGPT/Codex용 목록이다. 서지·DOI·초록 등은 이용 가능한 범위에서 확인한다.",
+          "conditions": "제공사는 무료 플랜 지원, 서비스 간 월간 한도 공유를 안내한다. 검색, 초록, 전문 열람, 결과 타당성은 별개다. 포괄성, 개별 가격·한도 미확인. 진단·치료를 대체하지 않는다. 검색 결과가 없다고 연구가 존재하지 않는다는 증거는 아니며 수록 수가 모든 항목의 동료 심사나 전문 접근을 보장하지 않는다.",
+          "data": "12월 9일 일반 정책은 입력·업로드·응답을 처리하고 외부 AI 위탁 시 개인 식별자를 첨부하지 않으며 AI 학습에 사용하지 않는다고 설명한다. 기록·계정 삭제, 법적·업무상 보존, 외부 AI 단기 보존을 안내한다. 연동별 보존 기간 미확인. 일반 정책 날짜는 2026-12-09이다. 일반 문헌 검색에는 개인 건강 정보 입력이 필요하지 않다.",
           "aliases": "동료 심사 논문 근거 표 학술 문헌 리뷰 연구 설계별 논문 검색 과학적 근거 조사"
         }
       },
@@ -8415,55 +8415,55 @@ globalThis.atlasResearchV1 = {
         "ja": {
           "description": "Garminウェアラブルの歩数・心拍・睡眠・ストレス・HRV、運動ペース・心拍ゾーン・ラップを分析し、週比較・長期傾向を整理する独立アプリ。Garmin認可Health APIと出典表示を掲載。",
           "conditions": "医療診断とは別。12/23確認の提供元方針で無料参照は当日・前日、長期参照は契約による。Garmin側の運動記録作成はこの掲載で確認されていない。料金、地域、機器別動作未検証。",
-          "data": "提供元方針では米国オレゴンで暗号化保存、無料枠最長4日、Basic契約中最長10年（一部旧方式5年）と説明し、接続AIへの健康データ提供を案内。提供元の削除とGarmin・接続AI側の記録は別。実際の転送・保持未確認。",
+          "data": "提供元方針では米国オレゴンで暗号化保存、無料枠最長4日、Basic契約中最長10年（一部旧方式5年）と説明し、接続AIへの健康データ提供を案内。提供元の削除とGarmin・接続AI側の記録は別。実際の転送・保持未確認。健康情報は機微情報になり得る。無料で閲覧できる日数と提供元の保存期間は別で、保存場所・期間は2026-12-23確認の一般方針。管理者や第三者の実アクセスは未確認。",
           "aliases": "Garmin睡眠傾向分析 心拍ゾーン確認 ランニングラップ比較 歩数週比較 HRV"
         },
         "en": {
           "description": "Independent app for analyzing Garmin wearable steps, heart rate, sleep, stress, HRV, workout pace, heart-rate zones and lap splits, with weekly comparisons and long-term trends. Lists Garmin-authorized Health API access and attribution.",
           "conditions": "Not medical diagnosis. Provider policy checked Dec 23 limits free viewing to today and yesterday; longer access depends on plan. Creating workouts in Garmin was not established for this listing. Costs, regions and device behavior unverified.",
-          "data": "Provider policy describes encrypted storage in Oregon, USA, up to four days on Free and up to ten years during Basic subscription (five years in some older arrangements), and provision of health data to connected AI. Provider deletion is separate from Garmin and connected AI records. Actual transfer and retention unverified.",
+          "data": "Provider policy describes encrypted storage in Oregon, USA, up to four days on Free and up to ten years during Basic subscription (five years in some older arrangements), and provision of health data to connected AI. Provider deletion is separate from Garmin and connected AI records. Actual transfer and retention unverified. Health data can be sensitive. Free viewing range and provider retention are distinct; storage location and durations come from general policy checked 2026-12-23. Actual administrator or third-party access is unverified.",
           "aliases": "Garmin sleep trend analysis heart rate zone review running splits comparison weekly steps HRV"
         },
         "eo": {
           "description": "Sendependa aplikaĵo por analizi paŝojn, korfrekvencon, dormon, streson, HRV, ekzercan ritmon, korfrekvencajn zonojn kaj rondirtempojn de Garmin-porteblaj aparatoj, kun semajnaj komparoj kaj longtempaj tendencoj. Listigas Garmin-rajtigitan Health API kaj fontindikon.",
           "conditions": "Ne medicina diagnozo. La provizanta politiko kontrolita la 23-an de decembro limigas senpagan vidon al hodiaŭ kaj hieraŭ; pli longa aliro dependas de plano. Krei Garmin-ekzercojn ne estas konfirmita por ĉi tiu listigo. Kostoj, regionoj kaj aparata funkciado nekontrolitaj.",
-          "data": "Politiko priskribas ĉifritan stokadon en Oregono, Usono, ĝis kvar tagoj ĉe Free kaj ĝis dek jaroj dum Basic-abono (kvin jaroj ĉe iuj pli malnovaj aranĝoj), kaj donadon de sanaj datumoj al konektita AI. Forigo ĉe provizanto diferencas de registroj ĉe Garmin kaj AI. Reala transdono kaj konservado nekontrolitaj.",
+          "data": "Politiko priskribas ĉifritan stokadon en Oregono, Usono, ĝis kvar tagoj ĉe Free kaj ĝis dek jaroj dum Basic-abono (kvin jaroj ĉe iuj pli malnovaj aranĝoj), kaj donadon de sanaj datumoj al konektita AI. Forigo ĉe provizanto diferencas de registroj ĉe Garmin kaj AI. Reala transdono kaj konservado nekontrolitaj. Sanaj datumoj povas esti sentemaj. Senpaga rigarda periodo kaj provizanta konservodaŭro estas apartaj; loko kaj daŭroj venas de ĝenerala politiko kontrolita 2026-12-23. Reala administra aŭ triaparta aliro nekontrolita.",
           "aliases": "Garmin dormotendencoj korfrekvencaj zonoj kompari kurajn rondirojn semajnaj paŝoj HRV"
         },
         "fr": {
           "description": "Application indépendante analysant les pas, fréquence cardiaque, sommeil, stress, VFC, allure, zones cardiaques et temps intermédiaires des appareils Garmin; comparaisons hebdomadaires et tendances longues. Indique accès autorisé à Health API de Garmin et mention de la source.",
           "conditions": "Pas un diagnostic médical. La politique consultée le 23 décembre limite la consultation gratuite à aujourd'hui et hier; l'accès plus long dépend du forfait. Création d'entraînements dans Garmin non établie pour cette fiche. Prix, régions et fonctionnement par appareil non vérifiés.",
-          "data": "Politique fournisseur: stockage chiffré dans l'Oregon, États-Unis, jusqu'à quatre jours en Free et dix ans durant l'abonnement Basic (cinq ans dans certains anciens dispositifs); transmission de données de santé à l'IA connectée. Suppression fournisseur distincte des données Garmin/IA. Transfert et conservation réels non vérifiés.",
+          "data": "Politique fournisseur: stockage chiffré dans l'Oregon, États-Unis, jusqu'à quatre jours en Free et dix ans durant l'abonnement Basic (cinq ans dans certains anciens dispositifs); transmission de données de santé à l'IA connectée. Suppression fournisseur distincte des données Garmin/IA. Transfert et conservation réels non vérifiés. Les données de santé peuvent être sensibles. Période consultable gratuitement et conservation par le fournisseur sont distinctes ; lieu et durées viennent de la politique générale consultée le 2026-12-23. Accès administrateur ou tiers effectif non vérifié.",
           "aliases": "Garmin tendances sommeil zones cardiaques comparer temps course pas hebdomadaires VFC"
         },
         "es": {
           "description": "Aplicación independiente que analiza pasos, frecuencia cardíaca, sueño, estrés, VFC, ritmo, zonas cardíacas y parciales de Garmin, con comparaciones semanales y tendencias largas. Indica acceso autorizado a Health API de Garmin y atribución.",
           "conditions": "No es diagnóstico médico. La política consultada el 23 de diciembre limita acceso gratuito a hoy y ayer; el acceso prolongado depende del plan. No se estableció la creación de entrenamientos en Garmin para esta ficha. Costes, regiones y funcionamiento por dispositivo sin verificar.",
-          "data": "La política indica almacenamiento cifrado en Oregón, EE. UU., hasta cuatro días en Free y diez años durante Basic (cinco años en algunos esquemas anteriores), y entrega de datos de salud a IA conectada. Eliminación del proveedor distinta de registros Garmin/IA. Transferencia y retención reales sin verificar.",
+          "data": "La política indica almacenamiento cifrado en Oregón, EE. UU., hasta cuatro días en Free y diez años durante Basic (cinco años en algunos esquemas anteriores), y entrega de datos de salud a IA conectada. Eliminación del proveedor distinta de registros Garmin/IA. Transferencia y retención reales sin verificar. Los datos de salud pueden ser sensibles. El periodo de consulta gratuita y la retención son distintos; ubicación y plazos proceden de la política general consultada el 2026-12-23. Acceso real de administradores o terceros sin verificar.",
           "aliases": "Garmin analizar tendencia sueño zonas cardíacas comparar parciales carrera pasos semanales VFC"
         },
         "de": {
           "description": "Unabhängige App zur Analyse von Garmin-Schritten, Herzfrequenz, Schlaf, Stress, HRV, Trainingstempo, Herzfrequenzzonen und Rundenzeiten mit Wochenvergleichen und Langzeittrends. Nennt Garmin-autorisierte Health API und Quellenangabe.",
           "conditions": "Keine medizinische Diagnose. Am 23. Dezember geprüfte Richtlinie begrenzt kostenlosen Abruf auf heute und gestern; längerer Zugriff tarifabhängig. Erstellen von Garmin-Workouts für diesen Eintrag nicht bestätigt. Kosten, Regionen und Gerätefunktion ungeprüft.",
-          "data": "Anbieterrichtlinie nennt verschlüsselte Speicherung in Oregon, USA, bis vier Tage bei Free und bis zehn Jahre während Basic-Abo (in einigen älteren Varianten fünf Jahre), sowie Weitergabe von Gesundheitsdaten an verbundene KI. Löschung beim Anbieter ist von Garmin-/KI-Daten getrennt. Tatsächliche Übertragung und Speicherung ungeprüft.",
+          "data": "Anbieterrichtlinie nennt verschlüsselte Speicherung in Oregon, USA, bis vier Tage bei Free und bis zehn Jahre während Basic-Abo (in einigen älteren Varianten fünf Jahre), sowie Weitergabe von Gesundheitsdaten an verbundene KI. Löschung beim Anbieter ist von Garmin-/KI-Daten getrennt. Tatsächliche Übertragung und Speicherung ungeprüft. Gesundheitsdaten können sensibel sein. Kostenloser Abrufzeitraum und Aufbewahrung sind getrennt; Speicherort und Fristen stammen aus der am 2026-12-23 geprüften allgemeinen Richtlinie. Tatsächlicher Admin- oder Drittzugriff ungeprüft.",
           "aliases": "Garmin Schlaftrends Pulszonen prüfen Lauf-Rundenzeiten vergleichen Schritte Wochenvergleich HRV"
         },
         "pt": {
           "description": "Aplicação independente que analisa passos, frequência cardíaca, sono, stress, VFC, ritmo, zonas cardíacas e tempos por volta de Garmin, com comparações semanais e tendências longas. Indica acesso autorizado à Health API da Garmin e atribuição.",
           "conditions": "Não é diagnóstico médico. A política consultada em 23 de dezembro limita acesso gratuito a hoje e ontem; acesso prolongado depende do plano. Criação de treinos no Garmin não estabelecida para esta ficha. Custos, regiões e funcionamento por dispositivo não verificados.",
-          "data": "Política indica armazenamento cifrado no Oregon, EUA, até quatro dias no Free e dez anos durante Basic (cinco anos em certas modalidades antigas), e fornecimento de dados de saúde à IA ligada. Eliminação do fornecedor distinta dos registos Garmin/IA. Transferência e retenção efetivas não verificadas.",
+          "data": "Política indica armazenamento cifrado no Oregon, EUA, até quatro dias no Free e dez anos durante Basic (cinco anos em certas modalidades antigas), e fornecimento de dados de saúde à IA ligada. Eliminação do fornecedor distinta dos registos Garmin/IA. Transferência e retenção efetivas não verificadas. Os dados de saúde podem ser sensíveis. Período consultável gratuitamente e retenção são distintos; localização e prazos vêm da política geral consultada em 2026-12-23. Acesso real de administradores ou terceiros não verificado.",
           "aliases": "Garmin tendências sono zonas cardíacas comparar voltas corrida passos semanais VFC"
         },
         "zh": {
           "description": "独立应用分析 Garmin 可穿戴设备步数、心率、睡眠、压力、HRV、运动配速、心率区间和分圈，整理周对比和长期趋势。页面列出 Garmin 授权 Health API 及来源标注。",
           "conditions": "不属于医疗诊断。12月23日查阅的提供商政策称免费查阅仅当日及前一日，长期查阅依套餐。此页面未确认可在 Garmin 创建训练记录。价格、地区和设备实际运行未核实。",
-          "data": "提供商政策称数据在美国俄勒冈州加密保存，Free 最长4天，Basic 订阅期间最长10年（部分旧方式5年），并向连接的 AI 提供健康数据。提供商删除与 Garmin 和连接 AI 的记录不同。实际传输、保留未核实。",
+          "data": "提供商政策称数据在美国俄勒冈州加密保存，Free 最长4天，Basic 订阅期间最长10年（部分旧方式5年），并向连接的 AI 提供健康数据。提供商删除与 Garmin 和连接 AI 的记录不同。实际传输、保留未核实。健康数据可能敏感。免费查阅范围与提供商保留期限不同；保存位置及期限来自2026-12-23查阅的一般政策。管理员或第三方实际访问未核实。",
           "aliases": "Garmin睡眠趋势分析 心率区间查看 跑步分圈比较 步数周对比 HRV"
         },
         "ko": {
           "description": "Garmin 웨어러블의 걸음 수·심박·수면·스트레스·HRV, 운동 페이스·심박 구간·랩을 분석해 주간 비교와 장기 추세를 정리하는 독립 앱이다. Garmin 승인 Health API와 출처 표기를 명시한다.",
           "conditions": "의료 진단과 별개다. 12월 23일 확인한 제공사 정책은 무료 조회 당일·전일, 장기 조회는 계약에 따른다고 설명한다. Garmin에서 운동 기록 생성은 이 목록에서 확인되지 않았다. 비용, 지역, 기기별 동작 미검증.",
-          "data": "제공사 정책은 미국 오리건 암호화 저장, Free 최대 4일, Basic 구독 중 최대 10년(일부 기존 방식 5년), 연결 AI에 건강 데이터 제공을 설명한다. 제공사 삭제와 Garmin 및 연결 AI 측 기록은 별개다. 실제 전송·보존 미확인.",
+          "data": "제공사 정책은 미국 오리건 암호화 저장, Free 최대 4일, Basic 구독 중 최대 10년(일부 기존 방식 5년), 연결 AI에 건강 데이터 제공을 설명한다. 제공사 삭제와 Garmin 및 연결 AI 측 기록은 별개다. 실제 전송·보존 미확인. 건강 정보는 민감할 수 있다. 무료 조회 기간과 제공사 보존 기간은 별개이며 저장 장소·기간은 2026-12-23 확인한 일반 정책에 근거한다. 관리자나 제3자의 실제 접근 미확인.",
           "aliases": "Garmin 수면 추세 분석 심박 구간 확인 러닝 랩 비교 주간 걸음 비교 HRV"
         }
       },
@@ -8485,55 +8485,55 @@ globalThis.atlasResearchV1 = {
       "locales": {
         "ja": {
           "description": "自然文からWebアプリ・サイトを作り、ページ、DB、ログイン、ホスティングを用意。予約、ポータル、CRM、社内ツール、店舗の例を掲載。デザイン変更・機能追加、外部ツール連携、プレビュー、独自ドメイン公開、他サービスからの持込みを案内。",
-          "conditions": "試作・プレビュー・外部接続・公開・決済成立は別。一般サービスのAI作成・変更はクレジット消費、プレビューとは別。掲載版固有の枠、料金、支払機能の承認、地域・ドメイン条件未確認。",
+          "conditions": "試作・プレビュー・外部接続・公開・決済成立は別。一般サービスのAI作成・変更はクレジット消費、プレビューとは別。掲載版固有の枠、料金、支払機能の承認、地域・ドメイン条件未確認。公開先や連携サービスのアカウント・権限が関係し得る。ホスティング、外部連携の費用は掲載固有料金と区別し未確認。",
           "data": "入力要件、データモデル、認証・ストレージ、連携サービス情報を扱い得る。公開範囲、保持・共有未確認。",
           "aliases": "自然文Webアプリ試作 ノーコード予約アプリ 顧客管理アプリ 社内ツール作成 ポータル制作"
         },
         "en": {
           "description": "Creates web apps and sites from natural-language instructions with pages, database, login and hosting. Examples include bookings, portals, CRM, internal tools and stores. Lists design changes, feature additions, external tool integrations, preview, custom-domain publishing and importing from other services.",
-          "conditions": "Prototyping, preview, external connection, publishing and completed payments are separate. General Base44 AI creation/changes use credits, distinct from preview. Listing-specific quotas, pricing, payment authorization, regions and domain conditions unverified.",
+          "conditions": "Prototyping, preview, external connection, publishing and completed payments are separate. General Base44 AI creation/changes use credits, distinct from preview. Listing-specific quotas, pricing, payment authorization, regions and domain conditions unverified. Publishing destinations and linked-service accounts/permissions may impose requirements. Hosting and external integration costs are distinct from listing fees and unverified.",
           "data": "May handle requirements, data models, authentication/storage and integration information. Publication visibility, retention and sharing unverified.",
           "aliases": "natural language web app prototype no code booking app CRM app internal tool creation build portal"
         },
         "eo": {
           "description": "Kreas retaplikaĵojn kaj retejojn laŭ naturaj instrukcioj kun paĝoj, datumbazo, ensaluto kaj gastigado. Ekzemploj: rezervoj, portaloj, CRM, internaj iloj kaj butikoj. Listigas dezajnŝanĝojn, funkciajn aldonojn, eksterajn integriĝojn, antaŭrigardon, publikigon ĉe propra domajno kaj importadon el aliaj servoj.",
-          "conditions": "Prototipo, antaŭrigardo, ekstera konekto, publikigo kaj plenumita pago estas apartaj. Ĝenerala Base44 AI-kreado/ŝanĝado uzas kreditojn, aparte de antaŭrigardo. Listigospecifaj kvotoj, prezoj, paga rajtigo, regionoj kaj domajnaj kondiĉoj nekontrolitaj.",
+          "conditions": "Prototipo, antaŭrigardo, ekstera konekto, publikigo kaj plenumita pago estas apartaj. Ĝenerala Base44 AI-kreado/ŝanĝado uzas kreditojn, aparte de antaŭrigardo. Listigospecifaj kvotoj, prezoj, paga rajtigo, regionoj kaj domajnaj kondiĉoj nekontrolitaj. Publikigaj celoj kaj kontoj/permesoj de konektitaj servoj povas havi kondiĉojn. Gastigaj kaj eksteraj integriĝkostoj estas apartaj de listigaj kotizoj kaj nekontrolitaj.",
           "data": "Povas trakti postulojn, datummodelojn, aŭtentikigon/stokadon kaj integriĝinformojn. Publikiga videbleco, konservado kaj kundivido nekontrolitaj.",
           "aliases": "prototipi retaplikaĵon per natura lingvo senkoda rezerva aplikaĵo CRM interna ilo krei portalon"
         },
         "fr": {
           "description": "Crée des applications web et sites à partir d'instructions naturelles avec pages, base de données, connexion et hébergement. Exemples: réservations, portails, CRM, outils internes, boutiques. Inclut modifications de design, ajout de fonctions, intégrations, aperçu, publication sur domaine personnalisé et import depuis d'autres services.",
-          "conditions": "Prototype, aperçu, connexion externe, publication et paiement effectué sont distincts. La création/modification IA du service général Base44 consomme des crédits, contrairement à l'aperçu. Quotas et tarifs propres à la fiche, autorisation de paiement, régions et conditions de domaine non vérifiés.",
+          "conditions": "Prototype, aperçu, connexion externe, publication et paiement effectué sont distincts. La création/modification IA du service général Base44 consomme des crédits, contrairement à l'aperçu. Quotas et tarifs propres à la fiche, autorisation de paiement, régions et conditions de domaine non vérifiés. Destination de publication et comptes/droits des services liés peuvent imposer des conditions. Coûts d'hébergement et d'intégrations externes distincts des tarifs de la fiche et non vérifiés.",
           "data": "Peut traiter exigences, modèles de données, authentification/stockage et informations d'intégration. Visibilité, conservation et partage non vérifiés.",
           "aliases": "prototype application web langage naturel application réservation sans code CRM créer outil interne portail"
         },
         "es": {
           "description": "Crea aplicaciones web y sitios mediante instrucciones naturales con páginas, base de datos, inicio de sesión y alojamiento. Ejemplos: reservas, portales, CRM, herramientas internas y tiendas. Incluye cambios de diseño, funciones, integraciones externas, vista previa, publicación en dominio propio e importación desde otros servicios.",
-          "conditions": "Prototipo, vista previa, conexión externa, publicación y pago completado son distintos. La creación/modificación IA del servicio general Base44 consume créditos, distinta de la vista previa. Cuotas y precios de esta ficha, autorización de pago, regiones y condiciones de dominio sin verificar.",
+          "conditions": "Prototipo, vista previa, conexión externa, publicación y pago completado son distintos. La creación/modificación IA del servicio general Base44 consume créditos, distinta de la vista previa. Cuotas y precios de esta ficha, autorización de pago, regiones y condiciones de dominio sin verificar. El destino de publicación y las cuentas/permisos de servicios enlazados pueden imponer requisitos. Costes de alojamiento e integraciones externas distintos de tarifas de la ficha y sin verificar.",
           "data": "Puede manejar requisitos, modelos de datos, autenticación/almacenamiento e información de integración. Visibilidad, retención e intercambio sin verificar.",
           "aliases": "prototipo aplicación web lenguaje natural aplicación reservas sin código CRM crear herramienta interna crear portal"
         },
         "de": {
           "description": "Erstellt Web-Apps und Sites aus natürlichen Anweisungen mit Seiten, Datenbank, Login und Hosting. Beispiele: Buchungen, Portale, CRM, interne Tools und Shops. Nennt Designänderungen, Funktionserweiterungen, externe Integrationen, Vorschau, Veröffentlichung über eigene Domain und Import aus anderen Diensten.",
-          "conditions": "Prototyp, Vorschau, externe Verbindung, Veröffentlichung und abgeschlossene Zahlung sind getrennt. Allgemeine Base44-KI-Erstellung/-Änderungen verbrauchen Credits, anders als Vorschau. Eintragsspezifische Kontingente, Preise, Zahlungsfreigabe, Regionen und Domainbedingungen ungeprüft.",
+          "conditions": "Prototyp, Vorschau, externe Verbindung, Veröffentlichung und abgeschlossene Zahlung sind getrennt. Allgemeine Base44-KI-Erstellung/-Änderungen verbrauchen Credits, anders als Vorschau. Eintragsspezifische Kontingente, Preise, Zahlungsfreigabe, Regionen und Domainbedingungen ungeprüft. Veröffentlichungsziele und Konten/Rechte verknüpfter Dienste können Bedingungen stellen. Hosting- und externe Integrationskosten sind von Eintragsgebühren getrennt und ungeprüft.",
           "data": "Kann Anforderungen, Datenmodelle, Authentifizierung/Speicher und Integrationsinformationen verarbeiten. Sichtbarkeit, Speicherung und Weitergabe ungeprüft.",
           "aliases": "Web-App Prototyp natürliche Sprache No-Code Buchungs-App CRM interne Tools erstellen Portal bauen"
         },
         "pt": {
           "description": "Cria aplicações web e sites através de instruções naturais com páginas, base de dados, login e alojamento. Exemplos: reservas, portais, CRM, ferramentas internas e lojas. Inclui alterações de design, funcionalidades, integrações externas, pré-visualização, publicação em domínio próprio e importação de outros serviços.",
-          "conditions": "Protótipo, pré-visualização, ligação externa, publicação e pagamento concluído são distintos. A criação/alteração IA geral Base44 consome créditos, distinta da pré-visualização. Quotas e preços específicos da ficha, autorização de pagamento, regiões e condições de domínio não verificados.",
+          "conditions": "Protótipo, pré-visualização, ligação externa, publicação e pagamento concluído são distintos. A criação/alteração IA geral Base44 consome créditos, distinta da pré-visualização. Quotas e preços específicos da ficha, autorização de pagamento, regiões e condições de domínio não verificados. Destino de publicação e contas/permissões de serviços ligados podem impor condições. Custos de alojamento e integração externa distintos das taxas da ficha e não verificados.",
           "data": "Pode tratar requisitos, modelos de dados, autenticação/armazenamento e informações de integração. Visibilidade, retenção e partilha não verificadas.",
           "aliases": "protótipo aplicação web linguagem natural app reservas sem código CRM criar ferramenta interna portal"
         },
         "zh": {
           "description": "通过自然语言创建 Web 应用和网站，提供页面、数据库、登录、托管。示例包括预约、门户、CRM、内部工具和商店。列出设计修改、功能添加、外部工具连接、预览、自定义域名发布、其他服务导入。",
-          "conditions": "原型、预览、外部连接、发布及支付完成不同。Base44 一般服务 AI 创建和修改消耗积分，与预览不同。上架版本专属配额、价格、支付授权、地区和域名条件未核实。",
+          "conditions": "原型、预览、外部连接、发布及支付完成不同。Base44 一般服务 AI 创建和修改消耗积分，与预览不同。上架版本专属配额、价格、支付授权、地区和域名条件未核实。发布位置及连接服务的账户/权限可能有要求。托管及外部集成费用与页面专属费用不同且未核实。",
           "data": "可能处理需求、数据模型、认证、存储和集成信息。发布可见性、保留和共享未核实。",
           "aliases": "自然语言Web应用原型 无代码预约应用 CRM应用 内部工具创建 门户制作"
         },
         "ko": {
           "description": "자연어로 웹 앱·사이트를 만들고 페이지, DB, 로그인, 호스팅을 제공한다. 예약, 포털, CRM, 사내 도구, 매장을 예로 들며 디자인 변경·기능 추가, 외부 도구 연동, 미리보기, 독자 도메인 게시, 다른 서비스 가져오기를 안내한다.",
-          "conditions": "시제품, 미리보기, 외부 연결, 게시, 결제 성립은 별개다. 일반 Base44 AI 생성·변경은 크레딧을 소비하며 미리보기와 구분된다. 목록별 한도, 요금, 결제 권한, 지역·도메인 조건 미확인.",
+          "conditions": "시제품, 미리보기, 외부 연결, 게시, 결제 성립은 별개다. 일반 Base44 AI 생성·변경은 크레딧을 소비하며 미리보기와 구분된다. 목록별 한도, 요금, 결제 권한, 지역·도메인 조건 미확인. 공개 장소와 연동 서비스 계정·권한에 따른 조건이 있을 수 있다. 호스팅·외부 연동 비용은 개별 카드 요금과 별개이며 미확인이다.",
           "data": "요구 사항, 데이터 모델, 인증·저장소, 연동 정보를 처리할 수 있다. 공개 범위, 보존·공유 미확인.",
           "aliases": "자연어 웹 앱 시제품 노코드 예약 앱 CRM 앱 사내 도구 제작 포털 제작"
         }

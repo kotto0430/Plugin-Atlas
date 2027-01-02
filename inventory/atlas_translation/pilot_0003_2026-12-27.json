@@ -161,7 +161,7 @@
         "ja": {
           "description": "S3 Tables上のIceberg表、Glue Data Catalogの資産探索、Athena横断照会、JDBC系DB・Redshift・Snowflake・BigQuery・DynamoDBからの取込、S3 Vectorsへの保存・意味検索を扱う分析・ETLスキル。別記事はRedshiftとChatGPT Workの分析・ダッシュボードを説明。",
           "conditions": "列挙された全サービスを無接続で操作できるわけではない。WorkとAgent Toolkitでは環境条件が異なり、権限・サービス・管理者設定が関係する。Redshiftの既存アクセス制御・コスト管理の説明を他サービス全体へ広げない。掲載料金、AWS処理費合計、契約・回数上限・地域は未確認。",
-          "data": "資産や項目の探索、取込、照会・推論検索、実行結果やストレージへの書込みは別。既存権限、外部共有・送信項目、保持期間・地域は未検証。",
+          "data": "資産や項目の探索、取込、照会・意味検索、実行結果やストレージへの書込みは別。既存権限、外部共有・送信項目、保持期間・地域は未検証。",
           "aliases": "AWS分析 データレイク Iceberg S3 Tables Glue Athena Redshift ETL ベクトル検索 意味検索"
         },
         "en": {
@@ -246,58 +246,58 @@
       "existing_ui_guide": "additionalLocalized.Azure Cosmos DB",
       "locales": {
         "ja": {
-          "description": "Cosmos DBのデータモデル、パーティションキー、クエリ最適化・SDK、複合・空間索引、不要項目除外、ベクトル/全文/混合検索、複数リージョンと競合解決、認証・権限、容量・監視、変更フィード・一括処理の設計スキル。",
+          "description": "Cosmos DBのデータモデル、パーティションキー、クエリ最適化・SDK、複合・空間索引、不要項目除外、ベクトル/全文/混合検索、複数リージョンと競合解決、認証・権限、スループット・容量設計・監視、変更フィード・一括処理の設計スキル。",
           "conditions": "Read表記の設計支援スキル集。コード案・運用助言と実DB接続、索引適用、構成・権限変更は別。別製品Hosted MCPプレビューと同一視しない。RU節約・性能向上は未実測。掲載料金、契約、アカウント要否、上限・地域は未確認。",
           "data": "設計書・コード・クエリの提供と稼働DBの内容取得は別で、実データを読み取る機能や転送、保存の詳細は未確認。",
-          "aliases": "Cosmos DB データモデル パーティションキー クエリ最適化 SDK インデックス ベクトル検索 変更フィード 容量設計"
+          "aliases": "Cosmos DB データモデル パーティションキー クエリ最適化 SDK インデックス ベクトル検索 変更フィード 容量設計 スループット設計"
         },
         "en": {
-          "description": "Design skills for Cosmos DB data models, partition keys, query optimization and SDK use, composite/spatial indexes and exclusions, vector/full-text/hybrid search, multi-region conflict resolution, authentication and access, capacity/monitoring, change feed and batch processing.",
+          "description": "Design skills for Cosmos DB data models, partition keys, query optimization and SDK use, composite/spatial indexes and exclusions, vector/full-text/hybrid search, multi-region conflict resolution, authentication and access, throughput and capacity planning/monitoring, change feed and batch processing.",
           "conditions": "Read-labeled design guidance. Code and operational advice differ from connecting to a live database, applying indexes or changing configuration and rights. Separate Hosted MCP preview is not part of this ID. RU savings and performance gains not measured. Listing price, contract, account requirement, limits and regions unverified.",
           "data": "Providing designs, code or queries differs from reading live database contents. Actual data reading, transfer and storage are unverified.",
-          "aliases": "Cosmos DB data modeling partition key query optimization SDK indexes vector search change feed capacity design"
+          "aliases": "Cosmos DB data modeling partition key query optimization SDK indexes vector search change feed capacity design throughput planning"
         },
         "eo": {
-          "description": "Dezajnaj kapabloj por datumodeloj de Cosmos DB, dispartigaj ŝlosiloj, optimumigo de petoj kaj SDK, kunmetitaj/spacaj indeksoj kaj ekskludoj, vektora/plenteksta/miksa serĉo, plurregiona konfliktsolvado, aŭtentigo kaj aliro, kapacito/monitorado, ŝanĝfluo kaj grupa prilaborado.",
+          "description": "Dezajnaj kapabloj por datumodeloj de Cosmos DB, dispartigaj ŝlosiloj, optimumigo de petoj kaj SDK, kunmetitaj/spacaj indeksoj kaj ekskludoj, vektora/plenteksta/miksa serĉo, plurregiona konfliktsolvado, aŭtentigo kaj aliro, trairkapacito, kapacitoplanado kaj monitorado, ŝanĝfluo kaj grupa prilaborado.",
           "conditions": "Dezajna gvidado kun etikedo Read. Kodproponoj kaj operaciaj konsiloj diferencas de konekto al aktiva datumbazo, aplikado de indeksoj kaj ŝanĝo de agordo aŭ rajtoj. Aparta Hosted MCP antaŭvido ne apartenas al ĉi tiu ID. RU-ŝparo kaj pliboniĝo de rendimento ne mezuritaj. Prezo, kontrakto, kontobezono, limoj kaj regionoj nekontrolitaj.",
           "data": "Doni dezajnojn, kodon aŭ petojn diferencas de legado de aktiva datumbazo. Efektiva datumlegado, transigo kaj konservado nekontrolitaj.",
-          "aliases": "Cosmos DB datumodelado dispartiga ŝlosilo optimumigi petojn SDK indeksoj vektora serĉo ŝanĝfluo kapacitodezajno"
+          "aliases": "Cosmos DB datumodelado dispartiga ŝlosilo optimumigi petojn SDK indeksoj vektora serĉo ŝanĝfluo kapacitodezajno plani trairkapaciton"
         },
         "fr": {
-          "description": "Compétences de conception Cosmos DB : modèles, clés de partition, optimisation des requêtes et SDK, index composites/spatiaux et exclusions, recherche vectorielle/plein texte/hybride, résolution des conflits multirégion, authentification et droits, capacité/surveillance, flux de modifications et traitement par lots.",
+          "description": "Compétences de conception Cosmos DB : modèles, clés de partition, optimisation des requêtes et SDK, index composites/spatiaux et exclusions, recherche vectorielle/plein texte/hybride, résolution des conflits multirégion, authentification et droits, débit, planification de capacité et surveillance, flux de modifications et traitement par lots.",
           "conditions": "Conseils de conception marqués Read. Proposer du code et conseiller l'exploitation diffèrent d'une connexion à la base active, application d'index ou modification de configuration et droits. Aperçu Hosted MCP distinct, non inclus dans cet ID. Gains RU et performances non mesurés. Prix, contrat, compte, quotas, régions non vérifiés.",
           "data": "Fournir conceptions, code ou requêtes diffère de lire la base active. Lecture réelle, transfert et conservation non vérifiés.",
-          "aliases": "Cosmos DB modélisation clé de partition optimisation requêtes SDK index recherche vectorielle flux modifications capacité"
+          "aliases": "Cosmos DB modélisation clé de partition optimisation requêtes SDK index recherche vectorielle flux modifications capacité planification débit"
         },
         "es": {
-          "description": "Habilidades de diseño Cosmos DB: modelos, claves de partición, optimización de consultas y SDK, índices compuestos/espaciales y exclusiones, búsqueda vectorial/texto completo/híbrida, resolución de conflictos multirregión, autenticación y derechos, capacidad/monitoreo, flujo de cambios y lotes.",
+          "description": "Habilidades de diseño Cosmos DB: modelos, claves de partición, optimización de consultas y SDK, índices compuestos/espaciales y exclusiones, búsqueda vectorial/texto completo/híbrida, resolución de conflictos multirregión, autenticación y derechos, rendimiento de procesamiento, capacidad y monitoreo, flujo de cambios y lotes.",
           "conditions": "Guía de diseño marcada Read. Propuestas de código y consejos operativos no equivalen a conectar a una base activa, aplicar índices o cambiar configuración/derechos. Vista previa Hosted MCP separada de este ID. Ahorro de RU y rendimiento no medidos. Precio, contrato, cuenta, límites y regiones sin verificar.",
           "data": "Proporcionar diseños, código o consultas difiere de leer datos de una base activa. Lectura real, transferencia y almacenamiento sin verificar.",
-          "aliases": "Cosmos DB modelado clave de partición optimización consultas SDK índices búsqueda vectorial flujo de cambios capacidad"
+          "aliases": "Cosmos DB modelado clave de partición optimización consultas SDK índices búsqueda vectorial flujo de cambios capacidad planificación de rendimiento"
         },
         "de": {
-          "description": "Design-Skills für Cosmos DB: Datenmodelle, Partitionsschlüssel, Abfrageoptimierung und SDK, zusammengesetzte/räumliche Indizes und Ausschlüsse, Vektor-/Volltext-/Hybridsuche, Konfliktlösung in mehreren Regionen, Authentifizierung und Rechte, Kapazität/Monitoring, Change Feed und Batch-Verarbeitung.",
+          "description": "Design-Skills für Cosmos DB: Datenmodelle, Partitionsschlüssel, Abfrageoptimierung und SDK, zusammengesetzte/räumliche Indizes und Ausschlüsse, Vektor-/Volltext-/Hybridsuche, Konfliktlösung in mehreren Regionen, Authentifizierung und Rechte, Durchsatz, Kapazitätsplanung und Monitoring, Change Feed und Batch-Verarbeitung.",
           "conditions": "Mit Read gekennzeichnete Design-Hilfe. Codevorschläge und Betriebsberatung sind nicht Verbindung zur Live-Datenbank, Indexanwendung oder Änderung von Konfiguration/Rechten. Separate Hosted-MCP-Vorschau nicht Teil dieser ID. RU-Einsparung und Leistungsgewinn nicht gemessen. Preis, Vertrag, Kontobedarf, Limits und Regionen ungeprüft.",
           "data": "Entwürfe, Code oder Abfragen bereitstellen ist nicht Lesen laufender Datenbankinhalte. Tatsächlicher Datenabruf, Transfer und Speicherung ungeprüft.",
-          "aliases": "Cosmos DB Datenmodell Partitionsschlüssel Abfrageoptimierung SDK Indizes Vektorsuche Change Feed Kapazität"
+          "aliases": "Cosmos DB Datenmodell Partitionsschlüssel Abfrageoptimierung SDK Indizes Vektorsuche Change Feed Kapazität Durchsatzplanung"
         },
         "pt": {
-          "description": "Competências de design Cosmos DB: modelos, chaves de partição, otimização de consultas e SDK, índices compostos/espaciais e exclusões, pesquisa vetorial/texto integral/híbrida, resolução de conflitos multirregião, autenticação e direitos, capacidade/monitorização, fluxo de alterações e lotes.",
+          "description": "Competências de design Cosmos DB: modelos, chaves de partição, otimização de consultas e SDK, índices compostos/espaciais e exclusões, pesquisa vetorial/texto integral/híbrida, resolução de conflitos multirregião, autenticação e direitos, débito, planeamento de capacidade e monitorização, fluxo de alterações e lotes.",
           "conditions": "Orientação de design marcada Read. Propor código e aconselhar operação difere de ligar a uma base ativa, aplicar índices ou mudar configuração/direitos. Prévia Hosted MCP separada deste ID. Poupança de RU e ganhos de desempenho não medidos. Preço, contrato, conta, limites e regiões não verificados.",
           "data": "Fornecer desenhos, código ou consultas difere de ler a base ativa. Leitura real, transferência e armazenamento não verificados.",
-          "aliases": "Cosmos DB modelação chave de partição otimização consultas SDK índices pesquisa vetorial fluxo de alterações capacidade"
+          "aliases": "Cosmos DB modelação chave de partição otimização consultas SDK índices pesquisa vetorial fluxo de alterações capacidade planeamento de débito"
         },
         "zh": {
-          "description": "Cosmos DB 设计技能：数据模型、分区键、查询优化和 SDK、复合/空间索引及排除项、向量/全文/混合搜索、多区域冲突解决、认证与权限、容量和监控、变更源及批处理。",
+          "description": "Cosmos DB 设计技能：数据模型、分区键、查询优化和 SDK、复合/空间索引及排除项、向量/全文/混合搜索、多区域冲突解决、认证与权限、吞吐量与容量规划及监控、变更源及批处理。",
           "conditions": "标示 Read 的设计指导。代码建议与运维咨询不同于连接运行中的数据库、应用索引或修改配置和权限。不包含另行提供的 Hosted MCP 预览版。RU 节省及性能提升未实测。价格、合同、账户需求、额度及地区未核实。",
           "data": "提供设计、代码或查询与获取运行数据库内容不同。实际数据读取、传输及保存细节未核实。",
-          "aliases": "Cosmos DB 数据建模 分区键 查询优化 SDK 索引 向量搜索 变更源 容量设计"
+          "aliases": "Cosmos DB 数据建模 分区键 查询优化 SDK 索引 向量搜索 变更源 容量设计 吞吐量规划"
         },
         "ko": {
-          "description": "Cosmos DB 데이터 모델, 파티션 키, 쿼리 최적화·SDK, 복합·공간 인덱스와 제외 항목, 벡터·전체 텍스트·혼합 검색, 다중 지역 충돌 해결, 인증·권한, 용량·모니터링, 변경 피드와 일괄 처리 설계 스킬이다.",
+          "description": "Cosmos DB 데이터 모델, 파티션 키, 쿼리 최적화·SDK, 복합·공간 인덱스와 제외 항목, 벡터·전체 텍스트·혼합 검색, 다중 지역 충돌 해결, 인증·권한, 처리량·용량 설계·모니터링, 변경 피드와 일괄 처리 설계 스킬이다.",
           "conditions": "Read 표기 설계 지원. 코드 제안·운영 조언과 실제 DB 연결, 인덱스 적용, 구성·권한 변경은 별개다. 별도의 Hosted MCP 미리보기와 동일시하지 않는다. RU 절약·성능 향상 미측정. 가격·계약·계정 필요성·한도·지역 미확인.",
           "data": "설계·코드·쿼리 제공과 운영 DB 내용 조회는 별개다. 실제 데이터 읽기·전송·저장 미확인.",
-          "aliases": "Cosmos DB 데이터 모델 파티션 키 쿼리 최적화 SDK 인덱스 벡터 검색 변경 피드 용량 설계"
+          "aliases": "Cosmos DB 데이터 모델 파티션 키 쿼리 최적화 SDK 인덱스 벡터 검색 변경 피드 용량 설계 처리량 설계"
         }
       },
       "live_tested": false,
@@ -334,56 +334,56 @@
       "locales": {
         "ja": {
           "description": "Boxファイル・フォルダ探索、文書の質問・要約・比較・抽出、フォルダ作成、コピー/移動、メタデータ追加、コメントや共有リンクによる共同作業を案内。",
-          "conditions": "Box接続・既存ファイル権限・組織の管理設定に従う。読み取りと移動/複製/コメント、共有リンクによるアクセス範囲変更は別。旧8.0.1と現行8.1.1を区別。開始時のBox全顧客・ChatGPT有料枠への展開説明は現行利用保証ではない。個別料金・地域・操作上限未確認。",
-          "data": "文書分類、既存閲覧者、送付先のアクセスを区別。許可されたファイルを会話/プロジェクト文脈に使えるとの説明。実際の取得・リンク発行・転送・保持は未検証。",
+          "conditions": "Box接続・既存ファイル権限・組織の管理設定に従う。読み取りと移動/複製/コメント、共有リンクによるアクセス範囲変更は別。旧8.0.1と現行8.1.1を区別。開始時のBox全顧客・ChatGPT有料枠への展開説明は現行利用保証ではない。個別料金・地域・操作上限未確認。提供元資料ではBox管理者が利用可能なMCPツール・操作を管理できると説明する。",
+          "data": "文書分類、既存閲覧者、送付先のアクセスを区別。許可されたファイルを会話/プロジェクト文脈に使えるとの説明。実際の取得・リンク発行・転送・保持は未検証。提供元は出典のプレビューを案内するが、実際の表示は未検証。",
           "aliases": "文書検索 PDF要約 文書比較 情報抽出 ファイル整理 メタデータ コメント 共有リンク"
         },
         "en": {
           "description": "Describes Box file/folder discovery, document questions, summaries, comparison and extraction, folder creation, copy/move, metadata, comments and collaboration through shared links.",
-          "conditions": "Box connection, existing file rights and organization settings apply. Reading differs from moving/copying/commenting and from widening access using a shared link. Distinguish old 8.0.1 from current 8.1.1. Launch announcement for all Box customers and paid ChatGPT tiers is not a current availability guarantee. Listing price, regions and action limits unverified.",
-          "data": "Distinguish document classification, existing viewers and recipient access. Describes using permitted files in chat/project context. Actual retrieval, link issuance, transfer and retention unverified.",
+          "conditions": "Box connection, existing file rights and organization settings apply. Reading differs from moving/copying/commenting and from widening access using a shared link. Distinguish old 8.0.1 from current 8.1.1. Launch announcement for all Box customers and paid ChatGPT tiers is not a current availability guarantee. Listing price, regions and action limits unverified. Provider guidance says Box administrators can manage available MCP tools and actions.",
+          "data": "Distinguish document classification, existing viewers and recipient access. Describes using permitted files in chat/project context. Actual retrieval, link issuance, transfer and retention unverified. The provider describes source previews; actual display is unverified.",
           "aliases": "document search PDF summary document comparison extraction file organization metadata comments shared links"
         },
         "eo": {
           "description": "Priskribas serĉon de Box-dosieroj kaj dosierujoj, demandojn pri dokumentoj, resumojn, komparon kaj ekstraktadon, kreadon de dosierujoj, kopiadon/movadon, metadatumojn, komentojn kaj kunlaboron per komunaj ligiloj.",
-          "conditions": "Box-konekto, ekzistantaj dosieraj rajtoj kaj organizaj agordoj aplikiĝas. Legado diferencas de movado/kopiado/komentado kaj de vastigo de aliro per ligilo. Distingu malnovan 8.0.1 disde aktuala 8.1.1. Lanĉanonco por ĉiuj Box-klientoj kaj pagataj ChatGPT-planoj ne garantias nunan haveblecon. Prezo, regionoj kaj aglimoj nekontrolitaj.",
-          "data": "Distingu dokumentan klasifikon, ekzistantajn legantojn kaj aliron de ricevantoj. Priskribas uzon de rajtigitaj dosieroj en babilado/projektoj. Efektiva akiro, ligileldono, transigo kaj reteno nekontrolitaj.",
+          "conditions": "Box-konekto, ekzistantaj dosieraj rajtoj kaj organizaj agordoj aplikiĝas. Legado diferencas de movado/kopiado/komentado kaj de vastigo de aliro per ligilo. Distingu malnovan 8.0.1 disde aktuala 8.1.1. Lanĉanonco por ĉiuj Box-klientoj kaj pagataj ChatGPT-planoj ne garantias nunan haveblecon. Prezo, regionoj kaj aglimoj nekontrolitaj. Provizantgvido diras, ke Box-administrantoj povas administri disponeblajn MCP-ilojn kaj agojn.",
+          "data": "Distingu dokumentan klasifikon, ekzistantajn legantojn kaj aliron de ricevantoj. Priskribas uzon de rajtigitaj dosieroj en babilado/projektoj. Efektiva akiro, ligileldono, transigo kaj reteno nekontrolitaj. La provizanto priskribas fontantaŭvidojn; efektiva montrado estas nekontrolita.",
           "aliases": "dokumentserĉo PDF-resumo dokumentkomparo ekstraktado dosierordigo metadatumoj komentoj komunaj ligiloj"
         },
         "fr": {
           "description": "Décrit recherche de fichiers/dossiers Box, questions, résumés, comparaison et extraction de documents, création de dossiers, copie/déplacement, métadonnées, commentaires et collaboration via liens partagés.",
-          "conditions": "Connexion Box, droits existants et réglages organisationnels applicables. Lecture distincte de déplacement/copie/commentaire et élargissement de l'accès par lien. Distinguer ancienne 8.0.1 et actuelle 8.1.1. Annonce de lancement pour tous les clients Box et forfaits ChatGPT payants ne garantit pas la disponibilité actuelle. Prix, régions et limites d'action non vérifiés.",
-          "data": "Distinguer classification du document, lecteurs existants et accès du destinataire. Décrit utilisation de fichiers autorisés en conversation/projet. Récupération réelle, émission de liens, transfert et conservation non vérifiés.",
+          "conditions": "Connexion Box, droits existants et réglages organisationnels applicables. Lecture distincte de déplacement/copie/commentaire et élargissement de l'accès par lien. Distinguer ancienne 8.0.1 et actuelle 8.1.1. Annonce de lancement pour tous les clients Box et forfaits ChatGPT payants ne garantit pas la disponibilité actuelle. Prix, régions et limites d'action non vérifiés. La documentation du fournisseur indique que les administrateurs Box peuvent gérer les outils et actions MCP disponibles.",
+          "data": "Distinguer classification du document, lecteurs existants et accès du destinataire. Décrit utilisation de fichiers autorisés en conversation/projet. Récupération réelle, émission de liens, transfert et conservation non vérifiés. Le fournisseur décrit l’aperçu des sources ; l’affichage réel n’a pas été vérifié.",
           "aliases": "recherche de documents résumé PDF comparaison extraction organisation fichiers métadonnées commentaires liens partagés"
         },
         "es": {
           "description": "Describe búsqueda de archivos/carpetas Box, preguntas, resúmenes, comparación y extracción documental, creación de carpetas, copia/movimiento, metadatos, comentarios y colaboración con enlaces compartidos.",
-          "conditions": "Aplican conexión Box, permisos existentes y ajustes de organización. Leer difiere de mover/copiar/comentar y ampliar acceso mediante enlaces. Distinguir 8.0.1 antigua de 8.1.1 actual. Anuncio inicial para todos los clientes Box y planes ChatGPT de pago no garantiza disponibilidad actual. Precio, regiones y límites sin verificar.",
-          "data": "Distinguir clasificación del documento, lectores existentes y acceso del destinatario. Describe usar archivos permitidos en chat/proyecto. Obtención real, emisión de enlaces, transferencia y retención sin verificar.",
+          "conditions": "Aplican conexión Box, permisos existentes y ajustes de organización. Leer difiere de mover/copiar/comentar y ampliar acceso mediante enlaces. Distinguir 8.0.1 antigua de 8.1.1 actual. Anuncio inicial para todos los clientes Box y planes ChatGPT de pago no garantiza disponibilidad actual. Precio, regiones y límites sin verificar. La guía del proveedor indica que los administradores de Box pueden gestionar herramientas y operaciones MCP disponibles.",
+          "data": "Distinguir clasificación del documento, lectores existentes y acceso del destinatario. Describe usar archivos permitidos en chat/proyecto. Obtención real, emisión de enlaces, transferencia y retención sin verificar. El proveedor describe vistas previas de fuentes; la visualización real no está verificada.",
           "aliases": "buscar documentos resumen PDF comparar documentos extraer información organizar archivos metadatos comentarios enlaces compartidos"
         },
         "de": {
           "description": "Beschreibt Suche nach Box-Dateien/Ordnern, Dokumentfragen, Zusammenfassungen, Vergleiche und Extraktion, Ordner erstellen, kopieren/verschieben, Metadaten, Kommentare und Zusammenarbeit per Freigabelinks.",
-          "conditions": "Box-Verbindung, vorhandene Dateirechte und Organisationseinstellungen gelten. Lesen ist nicht Verschieben/Kopieren/Kommentieren oder Zugriffsverbreiterung per Freigabelink. Alte 8.0.1 und aktuelle 8.1.1 unterscheiden. Startankündigung für alle Box-Kunden und kostenpflichtige ChatGPT-Tarife garantiert keine heutige Verfügbarkeit. Preis, Regionen und Aktionslimits ungeprüft.",
-          "data": "Dokumentklassifikation, vorhandene Betrachter und Empfängerzugriff unterscheiden. Nutzung berechtigter Dateien im Chat/Projekt beschrieben. Tatsächlicher Abruf, Linkerstellung, Übertragung und Speicherung ungeprüft.",
+          "conditions": "Box-Verbindung, vorhandene Dateirechte und Organisationseinstellungen gelten. Lesen ist nicht Verschieben/Kopieren/Kommentieren oder Zugriffsverbreiterung per Freigabelink. Alte 8.0.1 und aktuelle 8.1.1 unterscheiden. Startankündigung für alle Box-Kunden und kostenpflichtige ChatGPT-Tarife garantiert keine heutige Verfügbarkeit. Preis, Regionen und Aktionslimits ungeprüft. Laut Anbieter können Box-Administratoren verfügbare MCP-Tools und Aktionen verwalten.",
+          "data": "Dokumentklassifikation, vorhandene Betrachter und Empfängerzugriff unterscheiden. Nutzung berechtigter Dateien im Chat/Projekt beschrieben. Tatsächlicher Abruf, Linkerstellung, Übertragung und Speicherung ungeprüft. Der Anbieter beschreibt Quellenvorschauen; die tatsächliche Anzeige ist ungeprüft.",
           "aliases": "Dokumentsuche PDF-Zusammenfassung Dokumentvergleich Extraktion Dateiordnung Metadaten Kommentare Freigabelinks"
         },
         "pt": {
           "description": "Descreve pesquisa de ficheiros/pastas Box, perguntas, resumos, comparação e extração de documentos, criação de pastas, cópia/movimento, metadados, comentários e colaboração por ligações partilhadas.",
-          "conditions": "Aplicam-se ligação Box, permissões existentes e definições organizacionais. Leitura difere de mover/copiar/comentar e de alargar acesso por ligação. Distinguir 8.0.1 antiga e 8.1.1 atual. Anúncio inicial para todos os clientes Box e planos ChatGPT pagos não garante disponibilidade atual. Preço, regiões e limites não verificados.",
-          "data": "Distinguir classificação do documento, leitores existentes e acesso do destinatário. Descreve uso de ficheiros autorizados em conversa/projeto. Obtenção real, emissão de ligações, transferência e retenção não verificadas.",
+          "conditions": "Aplicam-se ligação Box, permissões existentes e definições organizacionais. Leitura difere de mover/copiar/comentar e de alargar acesso por ligação. Distinguir 8.0.1 antiga e 8.1.1 atual. Anúncio inicial para todos os clientes Box e planos ChatGPT pagos não garante disponibilidade atual. Preço, regiões e limites não verificados. O guia do fornecedor indica que administradores Box podem gerir ferramentas e ações MCP disponíveis.",
+          "data": "Distinguir classificação do documento, leitores existentes e acesso do destinatário. Descreve uso de ficheiros autorizados em conversa/projeto. Obtenção real, emissão de ligações, transferência e retenção não verificadas. O fornecedor descreve pré-visualização de fontes; a apresentação efetiva não foi verificada.",
           "aliases": "pesquisa de documentos resumo PDF comparação extração organizar ficheiros metadados comentários ligações partilhadas"
         },
         "zh": {
           "description": "说明 Box 文件和文件夹搜索、文档问答、摘要、比较和提取、创建文件夹、复制/移动、添加元数据、评论及通过共享链接协作。",
-          "conditions": "遵循 Box 连接、现有文件权限及组织设置。读取与移动/复制/评论及通过链接扩大访问范围是不同操作。区分旧版8.0.1与当前8.1.1。上线时面向所有 Box 客户和付费 ChatGPT 套餐的公告不保证当前可用性。具体价格、地区和操作限额未核实。",
-          "data": "区分文档分类、现有查看者及接收方权限。说明可在对话或项目中使用授权文件。实际获取、链接创建、传输和保留均未核实。",
+          "conditions": "遵循 Box 连接、现有文件权限及组织设置。读取与移动/复制/评论及通过链接扩大访问范围是不同操作。区分旧版8.0.1与当前8.1.1。上线时面向所有 Box 客户和付费 ChatGPT 套餐的公告不保证当前可用性。具体价格、地区和操作限额未核实。提供商指南称 Box 管理员可管理可用的 MCP 工具及操作。",
+          "data": "区分文档分类、现有查看者及接收方权限。说明可在对话或项目中使用授权文件。实际获取、链接创建、传输和保留均未核实。提供商介绍来源预览；实际显示未核实。",
           "aliases": "文档搜索 PDF摘要 文档比较 信息提取 文件整理 元数据 评论 共享链接"
         },
         "ko": {
           "description": "Box 파일·폴더 검색, 문서 질문·요약·비교·정보 추출, 폴더 생성, 복사·이동, 메타데이터 추가, 댓글과 공유 링크 협업을 설명한다.",
-          "conditions": "Box 연결·기존 파일 권한·조직 관리 설정을 따른다. 읽기와 이동·복제·댓글 및 공유 링크로 접근 범위 확대는 별개다. 이전 8.0.1과 현재 8.1.1을 구분한다. 출시 당시 모든 Box 고객·ChatGPT 유료 요금제 대상 안내는 현재 이용 보장이 아니다. 가격·지역·작업 한도 미확인.",
-          "data": "문서 분류·기존 열람자·수신자 접근을 구분한다. 허가된 파일을 대화·프로젝트 맥락에 사용한다고 설명한다. 실제 취득·링크 발행·전송·보존 미확인.",
+          "conditions": "Box 연결·기존 파일 권한·조직 관리 설정을 따른다. 읽기와 이동·복제·댓글 및 공유 링크로 접근 범위 확대는 별개다. 이전 8.0.1과 현재 8.1.1을 구분한다. 출시 당시 모든 Box 고객·ChatGPT 유료 요금제 대상 안내는 현재 이용 보장이 아니다. 가격·지역·작업 한도 미확인. 제공사 자료는 Box 관리자가 이용 가능한 MCP 도구와 작업을 관리할 수 있다고 설명한다.",
+          "data": "문서 분류·기존 열람자·수신자 접근을 구분한다. 허가된 파일을 대화·프로젝트 맥락에 사용한다고 설명한다. 실제 취득·링크 발행·전송·보존 미확인. 제공사는 출처 미리보기를 안내하나 실제 표시는 미검증이다.",
           "aliases": "문서 검색 PDF 요약 문서 비교 정보 추출 파일 정리 메타데이터 댓글 공유 링크"
         }
       },
@@ -426,55 +426,55 @@
       "locales": {
         "ja": {
           "description": "予約用リンク・単回リンクの生成、イベントタイプ作成/更新、空き時間・ブロック確認/変更、面談の予約・取消を区別して案内。Notetakerの記録要約も説明。",
-          "conditions": "Calendly接続・元アカウントの役割/プランが適用。作成・変更・削除の前に確認との案内。一般MCP接続はCalendly有料契約なし、ChatGPT全プラン対象という説明だが一部操作はプラン依存。候補時間のメール送信はCalendly有料プランとGmail/Outlook連携、Notetaker記録要約はNotetakerが必要。個別価格・上限・地域は未確認。",
+          "conditions": "Calendly接続・元アカウントの役割/プランが適用。作成・変更・削除の前に確認との案内。一般MCP接続はCalendly有料契約なし、ChatGPT全プラン対象という説明だが一部操作はプラン依存。候補時間のメール送信はCalendly有料プランとGmail/Outlook連携、Notetaker記録要約はNotetakerが必要。個別価格・上限・地域は未確認。 Notetakerの記録要約は録音・録画本体の取得や再生ができることを保証しない。",
           "data": "空き時間・イベント・予約・相手情報が関係する。リンク生成と通知/予約変更は別で、実際の相手情報取得範囲、通知の宛先・有無、保持期間は未確認。",
           "aliases": "予約リンク 単回リンク 日程調整 空き時間 イベントタイプ 会議予約 取消 Notetaker要約"
         },
         "en": {
           "description": "Describes distinct actions for booking and single-use links, creating/updating event types, checking or changing availability/blocks, booking or canceling meetings, and Notetaker recording summaries.",
-          "conditions": "Calendly connection, account roles and plans apply. Provider advises confirmation before creating, changing or deleting. General MCP connection described as not requiring paid Calendly, with all ChatGPT plans; some actions depend on the plan. Emailing proposed times requires a paid Calendly plan and Gmail/Outlook connection; recording summaries require Notetaker. Listing price, limits and regions unverified.",
+          "conditions": "Calendly connection, account roles and plans apply. Provider advises confirmation before creating, changing or deleting. General MCP connection described as not requiring paid Calendly, with all ChatGPT plans; some actions depend on the plan. Emailing proposed times requires a paid Calendly plan and Gmail/Outlook connection; recording summaries require Notetaker. Listing price, limits and regions unverified. Summarizing Notetaker meeting records does not establish retrieval or playback of the recording itself.",
           "data": "Availability, event, booking and participant details may be involved. Link generation differs from notification and meeting changes; actual participant data access, notification recipients/existence and retention unverified.",
           "aliases": "booking link single-use link scheduling availability event type meeting booking cancellation Notetaker summary"
         },
         "eo": {
           "description": "Priskribas apartajn agojn: rezervoligiloj kaj unuuzaj ligiloj, krei/ĝisdatigi eventtipojn, kontroli aŭ ŝanĝi disponeblecon/blokojn, rezervi aŭ nuligi kunvenojn, kaj resumoj de registraĵoj per Notetaker.",
-          "conditions": "Calendly-konekto, kontaj roloj kaj planoj aplikiĝas. Provizanto konsilas konfirmon antaŭ kreado, ŝanĝo aŭ forigo. Ĝenerala MCP-konekto estas priskribita sen bezono de pagata Calendly kaj por ĉiuj ChatGPT-planoj; iuj agoj dependas de plano. Retpoŝti proponitajn horojn bezonas pagatan Calendly kaj Gmail/Outlook-konekton; registraĵresumoj bezonas Notetaker. Prezo, limoj kaj regionoj nekontrolitaj.",
+          "conditions": "Calendly-konekto, kontaj roloj kaj planoj aplikiĝas. Provizanto konsilas konfirmon antaŭ kreado, ŝanĝo aŭ forigo. Ĝenerala MCP-konekto estas priskribita sen bezono de pagata Calendly kaj por ĉiuj ChatGPT-planoj; iuj agoj dependas de plano. Retpoŝti proponitajn horojn bezonas pagatan Calendly kaj Gmail/Outlook-konekton; registraĵresumoj bezonas Notetaker. Prezo, limoj kaj regionoj nekontrolitaj. Resumi kunvenregistrojn de Notetaker ne konfirmas akiron aŭ reproduktadon de la registraĵo mem.",
           "data": "Disponebleco, eventoj, rezervoj kaj partoprenantaj informoj povas esti traktataj. Ligilo diferencas de sciigo kaj kunvenŝanĝo; efektivaj partoprenantaj datumoj, sciigoricevantoj aŭ ekzisto kaj konservado nekontrolitaj.",
           "aliases": "rezervoligilo unuuzligilo horplanado disponebleco eventtipo kunvenrezervo nuligo Notetaker-resumo"
         },
         "fr": {
           "description": "Décrit séparément liens de réservation et à usage unique, création/mise à jour de types d'événement, consultation/modification de disponibilités/blocs, réservation/annulation de réunions et résumés d'enregistrements Notetaker.",
-          "conditions": "Connexion Calendly, rôles et plans du compte applicables. Confirmation recommandée avant création, modification ou suppression. MCP général annoncé sans abonnement Calendly payant et pour tous les plans ChatGPT ; certaines actions dépendent du forfait. Envoi d'horaires proposés par e-mail nécessite Calendly payant et Gmail/Outlook ; résumés d'enregistrements nécessitent Notetaker. Prix, limites et régions non vérifiés.",
+          "conditions": "Connexion Calendly, rôles et plans du compte applicables. Confirmation recommandée avant création, modification ou suppression. MCP général annoncé sans abonnement Calendly payant et pour tous les plans ChatGPT ; certaines actions dépendent du forfait. Envoi d'horaires proposés par e-mail nécessite Calendly payant et Gmail/Outlook ; résumés d'enregistrements nécessitent Notetaker. Prix, limites et régions non vérifiés. Résumer les comptes rendus Notetaker ne garantit pas la récupération ou la lecture de l’enregistrement lui-même.",
           "data": "Disponibilités, événements, réservations et participants peuvent être concernés. Créer un lien diffère de notifier ou modifier une réunion ; données réelles des participants, destinataires/existence des notifications et conservation non vérifiés.",
           "aliases": "lien de réservation lien à usage unique planification disponibilités type d'événement réunion annulation résumé Notetaker"
         },
         "es": {
           "description": "Distingue enlaces de reserva y de un solo uso, crear/actualizar tipos de evento, comprobar/cambiar disponibilidad y bloques, reservar/cancelar reuniones y resúmenes de grabaciones Notetaker.",
-          "conditions": "Aplican conexión Calendly, roles y plan de cuenta. Proveedor recomienda confirmar antes de crear, modificar o eliminar. MCP general anunciado sin Calendly de pago y para todos los planes ChatGPT; algunas acciones dependen del plan. Enviar horarios propuestos por correo requiere Calendly de pago y Gmail/Outlook; resúmenes de grabaciones requieren Notetaker. Precio, límites y regiones sin verificar.",
+          "conditions": "Aplican conexión Calendly, roles y plan de cuenta. Proveedor recomienda confirmar antes de crear, modificar o eliminar. MCP general anunciado sin Calendly de pago y para todos los planes ChatGPT; algunas acciones dependen del plan. Enviar horarios propuestos por correo requiere Calendly de pago y Gmail/Outlook; resúmenes de grabaciones requieren Notetaker. Precio, límites y regiones sin verificar. Resumir los registros de reunión de Notetaker no confirma recuperar o reproducir la grabación en sí.",
           "data": "Disponibilidad, eventos, reservas y participantes pueden intervenir. Generar enlaces difiere de notificar o cambiar reuniones; acceso real a datos de participantes, destinatarios/existencia de avisos y conservación sin verificar.",
           "aliases": "enlace de reserva enlace de un uso agendar disponibilidad tipo de evento reservar reunión cancelar resumen Notetaker"
         },
         "de": {
           "description": "Unterscheidet Buchungs- und einmalige Links, Erstellen/Aktualisieren von Ereignistypen, Verfügbarkeit/Blöcke prüfen und ändern, Meetings buchen/stornieren und Notetaker-Aufzeichnungszusammenfassungen.",
-          "conditions": "Calendly-Verbindung, Rollen und Tarif gelten. Anbieter empfiehlt Bestätigung vor Erstellen, Ändern oder Löschen. Allgemeiner MCP-Zugang ohne kostenpflichtiges Calendly und für alle ChatGPT-Tarife beschrieben; manche Aktionen tarifabhängig. Vorgeschlagene Zeiten per Mail erfordern kostenpflichtiges Calendly und Gmail/Outlook; Aufzeichnungszusammenfassung erfordert Notetaker. Preis, Limits und Regionen ungeprüft.",
+          "conditions": "Calendly-Verbindung, Rollen und Tarif gelten. Anbieter empfiehlt Bestätigung vor Erstellen, Ändern oder Löschen. Allgemeiner MCP-Zugang ohne kostenpflichtiges Calendly und für alle ChatGPT-Tarife beschrieben; manche Aktionen tarifabhängig. Vorgeschlagene Zeiten per Mail erfordern kostenpflichtiges Calendly und Gmail/Outlook; Aufzeichnungszusammenfassung erfordert Notetaker. Preis, Limits und Regionen ungeprüft. Das Zusammenfassen von Notetaker-Meetingunterlagen belegt weder Abruf noch Wiedergabe der Aufnahme selbst.",
           "data": "Verfügbarkeit, Ereignisse, Buchungen und Teilnehmerdaten können betroffen sein. Linkerstellung unterscheidet sich von Benachrichtigung und Terminänderung; tatsächlicher Teilnehmerdatenzugriff, Benachrichtigungsempfänger/-existenz und Speicherung ungeprüft.",
           "aliases": "Buchungslink Einmallink Terminplanung Verfügbarkeit Ereignistyp Termin buchen stornieren Notetaker-Zusammenfassung"
         },
         "pt": {
           "description": "Distingue ligações de reserva e de utilização única, criar/atualizar tipos de evento, consultar/alterar disponibilidades e blocos, reservar/cancelar reuniões e resumos de gravações Notetaker.",
-          "conditions": "Ligação Calendly, papéis e plano da conta aplicam-se. Fornecedor recomenda confirmação antes de criar, alterar ou eliminar. MCP geral descrito sem Calendly pago e para todos os planos ChatGPT; certas ações dependem do plano. Enviar horários por e-mail requer Calendly pago e Gmail/Outlook; resumos de gravações requerem Notetaker. Preço, limites e regiões não verificados.",
+          "conditions": "Ligação Calendly, papéis e plano da conta aplicam-se. Fornecedor recomenda confirmação antes de criar, alterar ou eliminar. MCP geral descrito sem Calendly pago e para todos os planos ChatGPT; certas ações dependem do plano. Enviar horários por e-mail requer Calendly pago e Gmail/Outlook; resumos de gravações requerem Notetaker. Preço, limites e regiões não verificados. Resumir registos de reunião do Notetaker não comprova obter ou reproduzir a gravação em si.",
           "data": "Disponibilidade, eventos, reservas e participantes podem ser envolvidos. Criar ligação difere de notificar ou alterar reunião; acesso efetivo a dados de participantes, destinatários/existência de avisos e retenção não verificados.",
           "aliases": "ligação de reserva ligação única agendamento disponibilidade tipo de evento reservar reunião cancelamento resumo Notetaker"
         },
         "zh": {
           "description": "区分生成预约链接和一次性链接、创建或更新事件类型、查看或调整空闲时间及阻塞时段、预约或取消会议，以及 Notetaker 录制摘要。",
-          "conditions": "需连接 Calendly，遵守原账户角色和套餐。提供方建议创建、修改或删除前确认。通用 MCP 连接说明无需付费 Calendly 且适用所有 ChatGPT 套餐，但部分操作依赖套餐。邮件发送候选时间需付费 Calendly 和 Gmail/Outlook 连接；录制摘要需 Notetaker。具体价格、限额及地区未核实。",
+          "conditions": "需连接 Calendly，遵守原账户角色和套餐。提供方建议创建、修改或删除前确认。通用 MCP 连接说明无需付费 Calendly 且适用所有 ChatGPT 套餐，但部分操作依赖套餐。邮件发送候选时间需付费 Calendly 和 Gmail/Outlook 连接；录制摘要需 Notetaker。具体价格、限额及地区未核实。总结 Notetaker 会议记录并不证明可以获取或播放录音录像本体。",
           "data": "可能涉及空闲时间、事件、预约和参与者信息。生成链接与通知/修改会议不同，实际获取参与者信息范围、通知接收人及是否发送、保留期限未核实。",
           "aliases": "预约链接 一次性链接 日程安排 空闲时间 事件类型 会议预约 取消 Notetaker摘要"
         },
         "ko": {
           "description": "예약 링크·일회용 링크 생성, 이벤트 유형 생성·수정, 가능한 시간·블록 확인과 변경, 회의 예약·취소, Notetaker 녹화 요약을 구분해 설명한다.",
-          "conditions": "Calendly 연결, 원래 계정 역할·요금제 적용. 생성·변경·삭제 전 확인하도록 안내한다. 일반 MCP 연결은 Calendly 유료 구독 없이 ChatGPT 전 요금제 대상이라 설명하나 일부 작업은 요금제에 의존한다. 후보 시간 이메일은 유료 Calendly와 Gmail/Outlook 연동 필요, 녹화 요약에는 Notetaker 필요. 가격·한도·지역 미확인.",
+          "conditions": "Calendly 연결, 원래 계정 역할·요금제 적용. 생성·변경·삭제 전 확인하도록 안내한다. 일반 MCP 연결은 Calendly 유료 구독 없이 ChatGPT 전 요금제 대상이라 설명하나 일부 작업은 요금제에 의존한다. 후보 시간 이메일은 유료 Calendly와 Gmail/Outlook 연동 필요, 녹화 요약에는 Notetaker 필요. 가격·한도·지역 미확인. Notetaker 회의 기록 요약은 녹음·녹화 본체의 취득 또는 재생이 가능하다는 근거가 아니다.",
           "data": "가능 시간·이벤트·예약·상대 정보가 관련된다. 링크 생성과 알림/예약 변경은 별개이며 실제 상대 정보 취득 범위, 알림 수신자·발신 유무, 보존 기간은 미확인이다.",
           "aliases": "예약 링크 일회용 링크 일정 조정 가능 시간 이벤트 유형 회의 예약 취소 Notetaker 요약"
         }
