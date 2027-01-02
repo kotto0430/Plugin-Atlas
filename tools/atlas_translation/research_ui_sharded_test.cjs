@@ -9,10 +9,10 @@ function init({override,language='ja',fileMode=false,clipboard,execCopy=()=>fals
  class E{constructor(){this.value='';this.children=[];this.attrs={};this.dataset={};this.style={};this.options=[{},{}];this.isConnected=true;const s=new Set;this.classList={add:x=>s.add(x),remove:x=>s.delete(x),contains:x=>s.has(x),toggle:(x,v)=>{if(v===undefined)v=!s.has(x);v?s.add(x):s.delete(x);return v}}}
  replaceChildren(){for(const child of this.children)child.detach();this.children=[]}detach(){this.isConnected=false;if(doc.activeElement===this)doc.activeElement=doc.body;for(const child of this.children)child.detach()}append(...x){this.children.push(...x)}setAttribute(k,v){this.attrs[k]=v}getAttribute(k){return this.attrs[k]}removeAttribute(k){delete this.attrs[k]}scrollIntoView(){}focus(){doc.activeElement=this}select(){this.focus()}remove(){this.detach()}}
  const get=id=>{if(!els.has(id))els.set(id,new E);return els.get(id)},starter=['comic','mail','used'].map(k=>{const e=new E;e.dataset.starter=k;return e});
- const requests=[],opened=[],copyAttempts=[],listeners=new Map(),stored=new Map([['pluginAtlasLang_v1',language],['pluginAtlasFavorites_v1',JSON.stringify(initialFavorites)]]);
+ const requests=[],opened=[],scrolls=[],copyAttempts=[],listeners=new Map(),stored=new Map([['pluginAtlasLang_v1',language],['pluginAtlasFavorites_v1',JSON.stringify(initialFavorites)]]);
  doc={getElementById:get,createElement:()=>new E,querySelector:x=>starter.find(e=>x.includes(e.dataset.starter)),querySelectorAll:()=>starter,documentElement:{},body:new E,head:{append(script){requests.push(script.src);setImmediate(()=>{vm.runInContext(canonicalSrc,ctx);script.onload()})}},activeElement:null,addEventListener(type,fn){listeners.set(type,fn)},execCommand(command){copyAttempts.push({command,text:doc.activeElement?.value});return execCopy(command)}};
- ctx=vm.createContext({location:{protocol:fileMode?'file:':'https:'},window:{open:(...args)=>opened.push(args)},document:doc,localStorage:{getItem:k=>stored.get(k)||null,setItem:(k,v)=>stored.set(k,v)},navigator:{languages:[language],clipboard},URL,TextEncoder,TextDecoder,crypto:webcrypto,setTimeout,clearTimeout,fetch:async(file,opt)=>{requests.push(file);const response=await override?.(file,opt);return response??new Response(read(file))},console});
- vm.runInContext(loaderSrc,ctx);vm.runInContext(source,ctx);return {get,requests,opened,stored,copyAttempts,keyDown:e=>listeners.get('keydown')?.(e),active:()=>doc.activeElement,run:s=>vm.runInContext(s,ctx)};
+ ctx=vm.createContext({location:{protocol:fileMode?'file:':'https:'},window:{open:(...args)=>opened.push(args),scrollTo:options=>scrolls.push(options)},document:doc,localStorage:{getItem:k=>stored.get(k)||null,setItem:(k,v)=>stored.set(k,v)},navigator:{languages:[language],clipboard},URL,TextEncoder,TextDecoder,crypto:webcrypto,setTimeout,clearTimeout,fetch:async(file,opt)=>{requests.push(file);const response=await override?.(file,opt);return response??new Response(read(file))},console});
+ vm.runInContext(loaderSrc,ctx);vm.runInContext(source,ctx);return {get,requests,opened,stored,scrolls,starter,copyAttempts,keyDown:e=>listeners.get('keydown')?.(e),active:()=>doc.activeElement,run:s=>vm.runInContext(s,ctx)};
 }
 const wait=async(predicate,message)=>{for(let n=0;n<200;n++){if(predicate())return;await new Promise(r=>setTimeout(r,5))}throw Error(message||'not settled')};
 const names=a=>Array.from(a.run('visible().map(p=>p.name)'));
@@ -86,6 +86,35 @@ const gate=new Promise(r=>{release=r});
  const d=init({fileMode:true});await wait(()=>settled(d));assert.deepEqual(d.requests,['data/atlas-research-localized.js']);assert(query(d,'リンク獲得').includes('Ahrefs'));open(d,first);assert(detailText(d).includes(canonical.records[first].locales.ja.description));
 
 
+
+
+ // Home is a native button: reset navigation and scroll, retain language and favorites.
+ assert(/<button[^>]*id="brandHome"[^>]*type="button"/.test(html));
+ let resolveHomeJa;const homeJaGate=new Promise(r=>{resolveHomeJa=r});
+ const home=init({language:'fr',initialFavorites:[first,second],override:file=>file===dir+manifest.refs.ja.index.file?homeJaGate:null});
+ await wait(()=>settled(home));home.starter[0].onclick();assert(home.run('starterFilter!==null'));home.get('brandHome').onclick();assert.equal(home.run('starterFilter'),null);assert.equal(home.get('search').value,'');assert.equal(home.get('cards').children.length,3941);home.get('starterDismiss').onclick();
+ query(home,'リンク獲得');await wait(()=>home.requests.includes(dir+manifest.refs.ja.index.file));
+ home.get('myTab').onclick();home.get('mobileCategories').onchange({target:{value:'Sales'}});
+ home.get('sort').value='cat';const bh=home.get('brandHome');bh.focus();bh.onclick();
+ assert.equal(home.run('view'),'all');assert.equal(home.run('category'),'all');assert.equal(home.run('starterFilter'),null);assert.equal(home.get('search').value,'');assert.equal(home.get('sort').value,'cat');
+ assert.equal(home.run('language'),'fr');assert.equal(home.run('JSON.stringify(favorites)'),JSON.stringify([first,second]));assert(home.get('starter').classList.contains('hide'));assert.equal(home.stored.get('pluginAtlasIntroDismissed_v1'),'1');
+ assert.equal(home.get('cards').children.length,3941);assert.equal(home.get('exploreTab').getAttribute('aria-pressed'),'true');assert.equal(home.active(),bh);
+ assert.equal(JSON.stringify(home.scrolls.at(-1)),JSON.stringify({top:0,left:0,behavior:'auto'}));assert.equal(bh.getAttribute('aria-label'),home.run("'Plugin Atlas: '+homeLabels.fr"));
+ await wait(()=>home.get('searchCompletionStatus').textContent===home.get('resultCount').textContent);
+ resolveHomeJa();await new Promise(r=>setTimeout(r,350));assert.equal(home.get('searchCompletionStatus').textContent,home.get('resultCount').textContent);assert.equal(home.get('cards').children.length,3941);assert.equal(home.active(),bh);
+ // A screen reader can distinguish named actions and toggle state; the star keeps its name while pressed changes.
+ const cardFor=(x,id)=>x.get('cards').children.find(c=>c.children[0].children[2].dataset.atlasFocus==='star:'+id);
+ let card1=cardFor(home,first),card2=cardFor(home,second);
+ const star1=card1.children[0].children[2],star2=card2.children[0].children[2],detail1=card1.children[1].children[1];
+ assert.notEqual(star1.getAttribute('aria-label'),star2.getAttribute('aria-label'));assert.equal(star1.getAttribute('aria-pressed'),'true');assert.equal(star2.getAttribute('aria-pressed'),'true');
+ assert.equal(star1.textContent,'★');assert(star1.getAttribute('aria-label').includes(canonical.records[first].name));
+ assert(detail1.getAttribute('aria-label').includes(detail1.textContent));assert(detail1.getAttribute('aria-label').includes(canonical.records[first].name));
+ const starLabel=star1.getAttribute('aria-label');star1.focus();star1.onclick();card1=cardFor(home,first);
+ const changed=card1.children[0].children[2];assert.equal(changed.getAttribute('aria-label'),starLabel);assert.equal(changed.getAttribute('aria-pressed'),'false');assert.equal(changed.textContent,'☆');assert.equal(home.active(),changed);changed.onclick();
+ assert.equal(cardFor(home,first).children[0].children[2].getAttribute('aria-pressed'),'true');assert.equal(home.active().dataset.atlasFocus,'star:'+first);
+ query(home,canonical.records[first].name);
+ for(const lang of manifest.languages){setLang(home,lang);const c=cardFor(home,first),star=c.children[0].children[2],detail=c.children[1].children[1];assert.equal(bh.getAttribute('aria-label'),home.run("'Plugin Atlas: '+homeLabels[language]"));assert.equal(star.getAttribute('aria-label'),home.run("t('saved')+': '")+canonical.records[first].name);assert.equal(detail.getAttribute('aria-label'),home.run("t('detail')+': '")+canonical.records[first].name);assert.equal(star.getAttribute('aria-pressed'),'true')}
+ console.log(JSON.stringify({nativeHomeButton:true,resetQueryViewCategoryStarter:true,preserveLanguageFavoritesSortDismissal:true,scrollToTop:true,focusPreserved:true,staleSearchAnnouncementIgnored:true,namedStarAndDetails:true,stableToggleLabelAndPressedState:true,nineLocaleActionLabels:true,realBrowser:false,realScreenReader:false}));
 
  // Import only exact IDs, documented legacy aliases, or unambiguous names when no ID was supplied.
  const fv=init({initialFavorites:[first]});await wait(()=>settled(fv));

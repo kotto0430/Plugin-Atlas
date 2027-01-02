@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "audit": 774,
+  "checked_at_jst": "2027-01-02T10:32:34.080+09:00",
+  "research_parent": "42fd684acbdc451160be83f6e9303b7f38fd8999",
+  "scope": "既存画面のタイトルによるホーム復帰とカード操作の識別。実ユーザーデータではなく、専用ブランチのDOM/fetchモック。",
+  "baseline": {
+    "new_fixture_on_old_code_exit": 1,
+    "first_failure": "native home button absent",
+    "source_observation": "旧ブランドはdivで復帰ハンドラなし。星・詳細にはカード名が含まれない。"
+  },
+  "changes_ja": [
+    "ブランドを見た目を維持したネイティブbuttonにし、9言語のホーム復帰名・focus-visibleを付与。",
+    "タイトルで検索文・表示種別・カテゴリ・スターター絞込みをクリアし上部へ移動、言語・お気に入り・並び順・イントロ非表示の選択を維持。遅延した旧検索結果を適用しない。",
+    "星はアプリ名を含む固定アクセシブル名とaria-pressed、動的ツールチップ。詳細ボタンも表示名を含む。既存表示文字・ID・フォーカス復元ロジックを保持。"
+  ],
+  "mock_results": {
+    "nativeHomeButton": true,
+    "resetQueryViewCategoryStarter": true,
+    "preserveLanguageFavoritesSortDismissal": true,
+    "scrollToTop": true,
+    "focusPreserved": true,
+    "staleSearchAnnouncementIgnored": true,
+    "namedStarAndDetails": true,
+    "stableToggleLabelAndPressedState": true,
+    "nineLocaleActionLabels": true,
+    "legacyFavoritesImportRegression": true,
+    "copyRegression": true,
+    "searchCompletionRegression": true,
+    "detailShardRetryRegression": true,
+    "canonicalExportRegression": true,
+    "offlineFileFallback": true,
+    "realBrowser": false,
+    "realScreenReader": false
+  },
+  "verified_unchanged": {
+    "exact_source_lines": [
+      "const catalog=",
+      "const locale=",
+      "const legacyDetail=",
+      "const legacyLocalized=",
+      "const additionalLocalized=",
+      "const goalIndex=",
+      "const detailLabels=",
+      "const STORAGE_FAV=",
+      "const STORAGE_LANG=",
+      "const aliases=",
+      "const byName=",
+      "favorites=[...new Set(favorites.map",
+      "$('exportFavorites').onclick=",
+      "$('launch').onclick=",
+      "$('exploreTab').onclick=",
+      "function toggleFavorite("
+    ],
+    "manifest_sha": "4d415651cfa63705f57422aa587cda851f75cf0e",
+    "exact_integrated_rows": 118,
+    "independent_translation_rows": 3714,
+    "roster_count": 3941,
+    "all_data_files_unchanged": true,
+    "candidate_display": false,
+    "existing_favorites_ids_unchanged": true
+  },
+  "limitations_ja": [
+    "実ブラウザのタッチ・Enter/Space・可視フォーカス・実スクロール位置・読み上げ・拡大レイアウトは未検証。",
+    "モックはネイティブbuttonのHTMLとonclick、scrollTo呼出し、ARIA属性を確認したもの。"
+  ],
+  "next": "全角英数字・半角カナの検索語正規化を限定的にテスト。データ・ID・表示文は不変。"
+}
