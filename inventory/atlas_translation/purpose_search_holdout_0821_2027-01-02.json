@@ -1,0 +1,2385 @@
+{
+  "schema_version": 1,
+  "audit": 821,
+  "checked_at_jst": "2027-01-02T18:21:00.228+09:00",
+  "research_parent": "2b11bddbed5fe030f9f428aeb7ad064f59983f04",
+  "scope": "自然文目的検索の未使用例による追加試験。不十分な否定表現と複合制約を検出し、試作を保守的に改訂。サイト未適用。",
+  "prior": {
+    "path": "inventory/atlas_translation/purpose_search_rule_prototype_0820_2027-01-02.json",
+    "sha": "8bd37bf21066f1677e119ade849e192f0458e861"
+  },
+  "source": {
+    "index_html_sha": "6e693b0fcba147ba7cc6c4987aba91cfd373cb11",
+    "canonical_research_sha": "0c661cd819823cb6d1cb2e805ca2a2c458fbfacb"
+  },
+  "initial_holdout_counts": {
+    "positive_pass": 21,
+    "negative_pass": 3,
+    "positive_total": 27,
+    "negative_total": 27
+  },
+  "revised_counts": {
+    "positive_pass": 27,
+    "negative_pass": 27,
+    "prior_classification_pass": 81,
+    "prior_classification_total": 81,
+    "extra_unsupported_not_promoted": 5,
+    "extra_positive_not_promoted": 3
+  },
+  "rules_v2": {
+    "layers": {
+      "targets": [
+        {
+          "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "name": "Canva",
+          "version": "17.0.8",
+          "source_url": "https://chatgpt.com/plugins/plugin_connector_68df33b1a2d081918778431a9cfca8ba",
+          "identity_status": "exact_roster_fixed_id"
+        }
+      ],
+      "basis_ja": "Magic Layersの平面画像を文字・物体・背景へ分ける説明、要素・文言編集。任意の完成画像の文字の正確な識別や日本語吹き出し完全編集は未検証。",
+      "groups": {
+        "ja": [
+          [
+            "画像",
+            "写真",
+            "イラスト"
+          ],
+          [
+            "レイヤー",
+            "層",
+            "分け"
+          ],
+          [
+            "文字",
+            "テキスト",
+            "文言"
+          ],
+          [
+            "直",
+            "編集",
+            "修正",
+            "変え",
+            "差し替",
+            "置き換"
+          ]
+        ],
+        "en": [
+          [
+            "image",
+            "photo",
+            "picture"
+          ],
+          [
+            "layer"
+          ],
+          [
+            "text",
+            "letter",
+            "word"
+          ],
+          [
+            "edit",
+            "change",
+            "correct",
+            "modify"
+          ]
+        ],
+        "eo": [
+          [
+            "bild",
+            "foto"
+          ],
+          [
+            "tavol"
+          ],
+          [
+            "tekst",
+            "liter",
+            "vort"
+          ],
+          [
+            "redakt",
+            "ŝanĝ",
+            "korekt",
+            "modif"
+          ]
+        ],
+        "fr": [
+          [
+            "image",
+            "photo",
+            "illustration"
+          ],
+          [
+            "calque",
+            "couche"
+          ],
+          [
+            "texte",
+            "lettre",
+            "mot"
+          ],
+          [
+            "modifi",
+            "édit",
+            "corrig",
+            "changer"
+          ]
+        ],
+        "es": [
+          [
+            "imagen",
+            "foto",
+            "ilustración"
+          ],
+          [
+            "capa"
+          ],
+          [
+            "texto",
+            "letra",
+            "palabra"
+          ],
+          [
+            "edit",
+            "cambi",
+            "modific",
+            "correg"
+          ]
+        ],
+        "de": [
+          [
+            "bild",
+            "foto",
+            "illustration"
+          ],
+          [
+            "ebene",
+            "schicht"
+          ],
+          [
+            "text",
+            "buchstab",
+            "wort"
+          ],
+          [
+            "änder",
+            "bearbeit",
+            "korrig"
+          ]
+        ],
+        "pt": [
+          [
+            "imagem",
+            "foto",
+            "ilustração"
+          ],
+          [
+            "camada"
+          ],
+          [
+            "texto",
+            "letra",
+            "palavra"
+          ],
+          [
+            "edit",
+            "mudar",
+            "alter",
+            "corrig"
+          ]
+        ],
+        "zh": [
+          [
+            "图片",
+            "图像",
+            "照片",
+            "插画"
+          ],
+          [
+            "图层",
+            "分层"
+          ],
+          [
+            "文字",
+            "文本",
+            "字"
+          ],
+          [
+            "修改",
+            "编辑",
+            "改",
+            "更正",
+            "替换",
+            "替換"
+          ]
+        ],
+        "ko": [
+          [
+            "이미지",
+            "사진",
+            "그림"
+          ],
+          [
+            "레이어",
+            "층"
+          ],
+          [
+            "글자",
+            "텍스트",
+            "문자"
+          ],
+          [
+            "수정",
+            "편집",
+            "바꾸",
+            "고치"
+          ]
+        ]
+      },
+      "exclude": {
+        "ja": [
+          "レイヤーに分けない",
+          "レイヤー分けしない",
+          "文字を変えない",
+          "文字を編集しない",
+          "文字は編集しない",
+          "完璧",
+          "必ず",
+          "保証",
+          "小説を漫画",
+          "全自動漫画",
+          "ない",
+          "なく",
+          "ずに",
+          "せず",
+          "不要",
+          "触らず",
+          "そのまま",
+          "変更せん",
+          "しなく",
+          "したくない",
+          "ません",
+          "禁止"
+        ],
+        "en": [
+          "without layers",
+          "without layer",
+          "do not edit text",
+          "not edit the text",
+          "don't edit the text",
+          "no text editing",
+          "perfectly",
+          "guarantee",
+          "entire comic",
+          "novel into a comic",
+          "without",
+          "don't",
+          "do not",
+          "not ",
+          "no ",
+          "unchanged",
+          "leave the",
+          "keep the",
+          "never"
+        ],
+        "eo": [
+          "sen tavol",
+          "ne redakti la tekston",
+          "garanti",
+          "perfekte",
+          "romanon en bildstrion",
+          " sen ",
+          " ne ",
+          "senŝanĝ",
+          "lasu",
+          "lasi la"
+        ],
+        "fr": [
+          "sans calque",
+          "sans couche",
+          "ne pas modifier le texte",
+          "ne pas éditer le texte",
+          "garanti",
+          "parfait",
+          "roman en bande dessinée",
+          " sans ",
+          " ne ",
+          " pas ",
+          "aucun",
+          "inchangé"
+        ],
+        "es": [
+          "sin capas",
+          "sin capa",
+          "no editar el texto",
+          "sin editar el texto",
+          "garant",
+          "perfect",
+          "novela en cómic",
+          " sin ",
+          " no ",
+          "ningún",
+          "sin cambi",
+          "intacto"
+        ],
+        "de": [
+          "ohne ebenen",
+          "ohne schichten",
+          "text nicht ändern",
+          "text nicht bearbeiten",
+          "garant",
+          "perfekt",
+          "roman in einen comic",
+          "ohne",
+          "nicht",
+          "keine",
+          "unverändert",
+          "kein "
+        ],
+        "pt": [
+          "sem camadas",
+          "sem editar o texto",
+          "não editar o texto",
+          "garanti",
+          "perfeit",
+          "romance em quadrinhos",
+          " sem ",
+          " não ",
+          "nao ",
+          "inalterad",
+          "intacto"
+        ],
+        "zh": [
+          "不分层",
+          "不要图层",
+          "不改文字",
+          "不修改文字",
+          "不编辑文字",
+          "完美",
+          "保证",
+          "小说变漫画",
+          "小说改漫画",
+          "不要",
+          "无需",
+          "不用",
+          "不变",
+          "不改",
+          "不添加",
+          "不编辑",
+          "不修改",
+          "不查",
+          "不需要",
+          "保持",
+          "无须"
+        ],
+        "ko": [
+          "레이어 없이",
+          "레이어로 나누지",
+          "글자 수정 없이",
+          "글자를 수정하지",
+          "텍스트를 수정하지",
+          "완벽",
+          "보장",
+          "소설을 만화",
+          "않",
+          "지 마",
+          "지 말",
+          "그대로",
+          "없이",
+          "필요 없"
+        ]
+      }
+    },
+    "noise": {
+      "targets": [
+        {
+          "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "name": "Descript",
+          "version": "1.2.1",
+          "source_url": "https://chatgpt.com/plugins/plugin_asdk_app_69f0dc45f6048191876c14c1016fe778",
+          "identity_status": "exact_roster_fixed_id"
+        }
+      ],
+      "basis_ja": "Studio Sound雑音低減、字幕を掲載。実際の雑音除去品質・字幕言語・AI利用枠は別。",
+      "groups": {
+        "ja": [
+          [
+            "動画",
+            "映像",
+            "録画"
+          ],
+          [
+            "雑音",
+            "ノイズ",
+            "騒音",
+            "音の邪魔"
+          ],
+          [
+            "字幕",
+            "テロップ"
+          ],
+          [
+            "減",
+            "消",
+            "除去",
+            "軽減",
+            "つけ",
+            "付け",
+            "入れ",
+            "追加"
+          ]
+        ],
+        "en": [
+          [
+            "video",
+            "recording",
+            "footage"
+          ],
+          [
+            "noise",
+            "background sound",
+            "hiss"
+          ],
+          [
+            "subtitle",
+            "caption"
+          ],
+          [
+            "reduce",
+            "remove",
+            "clean",
+            "add",
+            "lower"
+          ]
+        ],
+        "eo": [
+          [
+            "video",
+            "registra"
+          ],
+          [
+            "bru",
+            "fona sono",
+            "fona",
+            "fonan"
+          ],
+          [
+            "subtitol",
+            "subtekst"
+          ],
+          [
+            "malpliig",
+            "forig",
+            "aldon",
+            "purig"
+          ]
+        ],
+        "fr": [
+          [
+            "vidéo",
+            "enregistrement"
+          ],
+          [
+            "bruit",
+            "souffle"
+          ],
+          [
+            "sous-titr",
+            "sous titr"
+          ],
+          [
+            "rédui",
+            "supprim",
+            "enlev",
+            "ajout",
+            "nettoy"
+          ]
+        ],
+        "es": [
+          [
+            "vídeo",
+            "video",
+            "grabación"
+          ],
+          [
+            "ruido",
+            "sonido de fondo"
+          ],
+          [
+            "subtítul",
+            "subtitul"
+          ],
+          [
+            "redu",
+            "elimin",
+            "quit",
+            "añad",
+            "agreg"
+          ]
+        ],
+        "de": [
+          [
+            "video",
+            "aufnahme"
+          ],
+          [
+            "rausch",
+            "störgeräusch",
+            "hintergrundgeräusch"
+          ],
+          [
+            "untertitel"
+          ],
+          [
+            "reduzier",
+            "entfern",
+            "hinzufüg",
+            "verringer",
+            "bereinig"
+          ]
+        ],
+        "pt": [
+          [
+            "vídeo",
+            "video",
+            "gravação"
+          ],
+          [
+            "ruído",
+            "ruido",
+            "barulho"
+          ],
+          [
+            "legenda"
+          ],
+          [
+            "redu",
+            "remov",
+            "elimin",
+            "adicion",
+            "limp",
+            "baix",
+            "coloc"
+          ]
+        ],
+        "zh": [
+          [
+            "视频",
+            "影片",
+            "录像"
+          ],
+          [
+            "噪音",
+            "噪声",
+            "杂音",
+            "降噪"
+          ],
+          [
+            "字幕"
+          ],
+          [
+            "减少",
+            "去除",
+            "降噪",
+            "添加",
+            "消除",
+            "降低",
+            "加字幕"
+          ]
+        ],
+        "ko": [
+          [
+            "영상",
+            "동영상",
+            "녹화"
+          ],
+          [
+            "잡음",
+            "노이즈",
+            "소음"
+          ],
+          [
+            "자막"
+          ],
+          [
+            "줄",
+            "제거",
+            "없애",
+            "붙이",
+            "추가"
+          ]
+        ]
+      },
+      "exclude": {
+        "ja": [
+          "字幕なし",
+          "字幕を付けない",
+          "字幕をつけない",
+          "字幕不要",
+          "雑音を残",
+          "ノイズを残",
+          "完全無音",
+          "必ず",
+          "保証",
+          "字幕は不要",
+          "字幕はいらない",
+          "字幕は付けない",
+          "字幕はつけない",
+          "ない",
+          "なく",
+          "ずに",
+          "せず",
+          "不要",
+          "触らず",
+          "そのまま",
+          "変更せん",
+          "しなく",
+          "したくない",
+          "ません",
+          "禁止"
+        ],
+        "en": [
+          "without subtitles",
+          "without captions",
+          "no subtitles",
+          "no captions",
+          "keep the noise",
+          "not remove noise",
+          "perfectly",
+          "guarantee",
+          "without",
+          "don't",
+          "do not",
+          "not ",
+          "no ",
+          "unchanged",
+          "leave the",
+          "keep the",
+          "never"
+        ],
+        "eo": [
+          "sen subtitol",
+          "sen subtekst",
+          "konservi la bruon",
+          "garanti",
+          "perfekte",
+          " sen ",
+          " ne ",
+          "senŝanĝ",
+          "lasu",
+          "lasi la"
+        ],
+        "fr": [
+          "sans sous-titres",
+          "sans sous titres",
+          "garder le bruit",
+          "garanti",
+          "parfait",
+          " sans ",
+          " ne ",
+          " pas ",
+          "aucun",
+          "inchangé"
+        ],
+        "es": [
+          "sin subtítulos",
+          "sin subtitulos",
+          "conservar ruido",
+          "garant",
+          "perfect",
+          " sin ",
+          " no ",
+          "ningún",
+          "sin cambi",
+          "intacto"
+        ],
+        "de": [
+          "ohne untertitel",
+          "rauschen behalten",
+          "garant",
+          "perfekt",
+          "ohne",
+          "nicht",
+          "keine",
+          "unverändert",
+          "kein "
+        ],
+        "pt": [
+          "sem legendas",
+          "manter ruído",
+          "garanti",
+          "perfeit",
+          " sem ",
+          " não ",
+          "nao ",
+          "inalterad",
+          "intacto"
+        ],
+        "zh": [
+          "不要字幕",
+          "无需字幕",
+          "无字幕",
+          "不加字幕",
+          "保留噪音",
+          "保证",
+          "完美",
+          "不要",
+          "无需",
+          "不用",
+          "不变",
+          "不改",
+          "不添加",
+          "不编辑",
+          "不修改",
+          "不查",
+          "不需要",
+          "保持",
+          "无须"
+        ],
+        "ko": [
+          "자막 없이",
+          "자막 필요 없",
+          "자막을 붙이지",
+          "잡음을 유지",
+          "완벽",
+          "보장",
+          "않",
+          "지 마",
+          "지 말",
+          "그대로",
+          "없이",
+          "필요 없"
+        ]
+      }
+    },
+    "calendar": {
+      "targets": [
+        {
+          "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0",
+          "name": "Google Calendar",
+          "version": "1.2.7",
+          "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_f8509de903288191b14a160c6c5d20b0?search=a",
+          "identity_status": "exact_roster_fixed_id"
+        },
+        {
+          "id": "plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d",
+          "name": "Outlook Calendar",
+          "version": "0.1.9",
+          "source_url": "https://chatgpt.com/plugins/plugin_connector_1p_fd0f4f41caa88191a9456514bbffa06d?search=a",
+          "identity_status": "exact_roster_fixed_id"
+        }
+      ],
+      "basis_ja": "両接続の空き時間確認・予定整理を掲載。予約確定、参加者招待、外部への通知は別。",
+      "groups": {
+        "ja": [
+          [
+            "予定",
+            "日程",
+            "カレンダー",
+            "来週",
+            "今週",
+            "明日"
+          ],
+          [
+            "空いて",
+            "空き",
+            "空く",
+            "空け",
+            "暇",
+            "余裕"
+          ],
+          [
+            "時間",
+            "枠",
+            "日時",
+            "日程"
+          ],
+          [
+            "確認",
+            "見",
+            "教",
+            "探",
+            "知"
+          ]
+        ],
+        "en": [
+          [
+            "calendar",
+            "schedule",
+            "next week",
+            "this week",
+            "tomorrow"
+          ],
+          [
+            "free",
+            "available",
+            "availability",
+            "open"
+          ],
+          [
+            "time",
+            "slot",
+            "hour"
+          ],
+          [
+            "find",
+            "check",
+            "see",
+            "look",
+            "show",
+            "know"
+          ]
+        ],
+        "eo": [
+          [
+            "kalendar",
+            "horar",
+            "venontsemajn",
+            "ĉi-semajn",
+            "morgaŭ"
+          ],
+          [
+            "liber",
+            "disponebl"
+          ],
+          [
+            "hor",
+            "temp",
+            "interval"
+          ],
+          [
+            "kontrol",
+            "trov",
+            "vid",
+            "montr",
+            "sci"
+          ]
+        ],
+        "fr": [
+          [
+            "agenda",
+            "calendrier",
+            "semaine prochaine",
+            "cette semaine",
+            "demain"
+          ],
+          [
+            "disponib",
+            "libre"
+          ],
+          [
+            "horaire",
+            "créneau",
+            "temps",
+            "heure",
+            "disponibilités"
+          ],
+          [
+            "vérifi",
+            "trouv",
+            "voir",
+            "cherch",
+            "montr",
+            "savoir"
+          ]
+        ],
+        "es": [
+          [
+            "calendario",
+            "agenda",
+            "próxima semana",
+            "esta semana",
+            "mañana"
+          ],
+          [
+            "libre",
+            "disponib"
+          ],
+          [
+            "horario",
+            "hora",
+            "tiempo",
+            "hueco"
+          ],
+          [
+            "ver",
+            "busc",
+            "comprob",
+            "encontr",
+            "consult",
+            "mostr"
+          ]
+        ],
+        "de": [
+          [
+            "kalender",
+            "terminplan",
+            "nächste woche",
+            "diese woche",
+            "morgen"
+          ],
+          [
+            "frei",
+            "verfügbar"
+          ],
+          [
+            "zeit",
+            "stund",
+            "termin",
+            "fenster"
+          ],
+          [
+            "find",
+            "prüf",
+            "seh",
+            "such",
+            "zeig",
+            "wissen"
+          ]
+        ],
+        "pt": [
+          [
+            "calendário",
+            "agenda",
+            "próxima semana",
+            "esta semana",
+            "amanhã"
+          ],
+          [
+            "livre",
+            "disponív",
+            "disponib"
+          ],
+          [
+            "horário",
+            "hora",
+            "tempo",
+            "vaga"
+          ],
+          [
+            "verific",
+            "encontr",
+            "procur",
+            "ver",
+            "mostr",
+            "consult"
+          ]
+        ],
+        "zh": [
+          [
+            "日历",
+            "日程",
+            "下周",
+            "这周",
+            "明天"
+          ],
+          [
+            "空闲",
+            "有空",
+            "空余",
+            "空档"
+          ],
+          [
+            "时间",
+            "时段",
+            "档期"
+          ],
+          [
+            "查",
+            "看",
+            "找",
+            "确认",
+            "知道",
+            "告诉",
+            "告知"
+          ]
+        ],
+        "ko": [
+          [
+            "캘린더",
+            "일정",
+            "다음 주",
+            "이번 주",
+            "내일"
+          ],
+          [
+            "비어",
+            "빈",
+            "가능",
+            "여유"
+          ],
+          [
+            "시간",
+            "시간대",
+            "일정"
+          ],
+          [
+            "확인",
+            "찾",
+            "알",
+            "보여",
+            "보싶"
+          ]
+        ]
+      },
+      "exclude": {
+        "ja": [
+          "空き時間を確認しない",
+          "空き時間を調べず",
+          "予約を確定",
+          "自動予約",
+          "招待を送って",
+          "招待して",
+          "ない",
+          "なく",
+          "ずに",
+          "せず",
+          "不要",
+          "触らず",
+          "そのまま",
+          "変更せん",
+          "しなく",
+          "したくない",
+          "ません",
+          "禁止"
+        ],
+        "en": [
+          "without checking",
+          "don't check availability",
+          "do not check availability",
+          "book automatically",
+          "confirm reservation",
+          "send invites",
+          "send invitations",
+          "without",
+          "don't",
+          "do not",
+          "not ",
+          "no ",
+          "unchanged",
+          "leave the",
+          "keep the",
+          "never"
+        ],
+        "eo": [
+          "sen kontroli",
+          "ne kontroli",
+          "aŭtomate rezerv",
+          "sendu invitojn",
+          " sen ",
+          " ne ",
+          "senŝanĝ",
+          "lasu",
+          "lasi la"
+        ],
+        "fr": [
+          "sans vérifier",
+          "ne pas vérifier",
+          "réserver automatiquement",
+          "envoie les invitations",
+          " sans ",
+          " ne ",
+          " pas ",
+          "aucun",
+          "inchangé"
+        ],
+        "es": [
+          "sin comprobar",
+          "sin verificar",
+          "no comprobar",
+          "reservar automáticamente",
+          "envía invitaciones",
+          " sin ",
+          " no ",
+          "ningún",
+          "sin cambi",
+          "intacto"
+        ],
+        "de": [
+          "ohne zu prüfen",
+          "ohne prüfung",
+          "nicht prüfen",
+          "automatisch buchen",
+          "einladungen senden",
+          "ohne",
+          "nicht",
+          "keine",
+          "unverändert",
+          "kein "
+        ],
+        "pt": [
+          "sem verificar",
+          "não verificar",
+          "reservar automaticamente",
+          "enviar convites",
+          " sem ",
+          " não ",
+          "nao ",
+          "inalterad",
+          "intacto"
+        ],
+        "zh": [
+          "无需查看",
+          "不用查",
+          "不查空闲",
+          "自动预订",
+          "确认预订",
+          "发送邀请",
+          "不要",
+          "无需",
+          "不用",
+          "不变",
+          "不改",
+          "不添加",
+          "不编辑",
+          "不修改",
+          "不查",
+          "不需要",
+          "保持",
+          "无须"
+        ],
+        "ko": [
+          "확인하지 않고",
+          "확인 없이",
+          "자동 예약",
+          "예약 확정",
+          "초대 보내",
+          "않",
+          "지 마",
+          "지 말",
+          "그대로",
+          "없이",
+          "필요 없"
+        ]
+      }
+    }
+  },
+  "holdout_results": [
+    {
+      "type": "positive",
+      "intent": "layers",
+      "language": "ja",
+      "query": "画像のレイヤーを分けた後で文字を差し替えたい",
+      "matched": false,
+      "expected": true,
+      "passed": false,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "layers",
+      "language": "en",
+      "query": "Can I modify the lettering in a layered picture from a flattened image?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "layers",
+      "language": "eo",
+      "query": "Ĉu eblas ŝanĝi la literojn de foto post disigo en tavolojn?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "layers",
+      "language": "fr",
+      "query": "Peut-on changer les lettres d'une illustration décomposée en couches ?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "layers",
+      "language": "es",
+      "query": "¿Puedo corregir las letras de una ilustración separada en capas?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "layers",
+      "language": "de",
+      "query": "Kann ich die Buchstaben einer in Ebenen zerlegten Illustration korrigieren?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "layers",
+      "language": "pt",
+      "query": "Posso corrigir as letras de uma ilustração dividida em camadas?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "layers",
+      "language": "zh",
+      "query": "照片拆出图层后替换文字可以吗",
+      "matched": false,
+      "expected": true,
+      "passed": false,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "layers",
+      "language": "ko",
+      "query": "그림을 레이어로 나눈 다음 문자를 고치고 싶어",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "noise",
+      "language": "ja",
+      "query": "映像の環境音ノイズを抑えて字幕も入れたい",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "noise",
+      "language": "en",
+      "query": "Which app can lower background sound in a video while adding captions?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "noise",
+      "language": "eo",
+      "query": "Kiu aplikaĵo malpliigas fonan sonon en video kaj aldonas subtitolojn?",
+      "matched": false,
+      "expected": true,
+      "passed": false,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "noise",
+      "language": "fr",
+      "query": "Quel outil peut atténuer le bruit de la vidéo et ajouter des sous-titres ?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "noise",
+      "language": "es",
+      "query": "¿Qué aplicación permite quitar el sonido de fondo del vídeo y poner subtítulos?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "noise",
+      "language": "de",
+      "query": "Welche App kann das Hintergrundgeräusch in einem Video verringern und Untertitel hinzufügen?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "noise",
+      "language": "pt",
+      "query": "Qual aplicação permite baixar o ruído de um vídeo e colocar legendas?",
+      "matched": false,
+      "expected": true,
+      "passed": false,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "noise",
+      "language": "zh",
+      "query": "影片的杂音能降低再加字幕吗",
+      "matched": false,
+      "expected": true,
+      "passed": false,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "noise",
+      "language": "ko",
+      "query": "녹화 영상의 소음을 없애고 자막도 넣고 싶어",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "calendar",
+      "language": "ja",
+      "query": "今週の予定から空き時間を教えてほしい",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "calendar",
+      "language": "en",
+      "query": "Can you show me open hours in my schedule this week?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "calendar",
+      "language": "eo",
+      "query": "Ĉu vi povas montri la liberajn horojn de mia kalendaro ĉi-semajne?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "calendar",
+      "language": "fr",
+      "query": "Pouvez-vous me montrer les créneaux disponibles de mon agenda cette semaine ?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "calendar",
+      "language": "es",
+      "query": "¿Puedes comprobar las horas disponibles de mi agenda esta semana?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "calendar",
+      "language": "de",
+      "query": "Kannst du die verfügbaren Stunden in meinem Kalender diese Woche zeigen?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "calendar",
+      "language": "pt",
+      "query": "Podes mostrar os horários disponíveis da minha agenda esta semana?",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "calendar",
+      "language": "zh",
+      "query": "请告诉我这周日程的空余时段",
+      "matched": false,
+      "expected": true,
+      "passed": false,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "positive",
+      "intent": "calendar",
+      "language": "ko",
+      "query": "이번 주 일정에서 여유 시간 알려줘",
+      "matched": true,
+      "expected": true,
+      "passed": true,
+      "v2_match": true,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "layers",
+      "language": "ja",
+      "query": "画像のレイヤーを分けても文字は触らずに保存したい",
+      "matched": false,
+      "expected": false,
+      "passed": true,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "layers",
+      "language": "en",
+      "query": "I need to edit image layers but leave the text unchanged",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "layers",
+      "language": "eo",
+      "query": "Mi volas redakti bildtavolojn sed lasi la tekston senŝanĝa",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "layers",
+      "language": "fr",
+      "query": "Je veux modifier les calques de l'image sans toucher au texte",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "layers",
+      "language": "es",
+      "query": "Quiero editar las capas de la imagen sin cambiar el texto",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "layers",
+      "language": "de",
+      "query": "Ich möchte die Bildebenen bearbeiten und den Text unverändert lassen",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "layers",
+      "language": "pt",
+      "query": "Quero editar as camadas da imagem sem alterar o texto",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "layers",
+      "language": "zh",
+      "query": "我想编辑图片图层但保持文字不变",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "layers",
+      "language": "ko",
+      "query": "이미지 레이어를 편집하되 글자는 그대로 두고 싶어",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "noise",
+      "language": "ja",
+      "query": "動画のノイズだけ消して字幕はつけたくない",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "noise",
+      "language": "en",
+      "query": "I want noise reduction for a video but don't add subtitles",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "noise",
+      "language": "eo",
+      "query": "Mi volas malpliigi bruon de video sed ne aldoni subtitolojn",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "noise",
+      "language": "fr",
+      "query": "Je veux réduire le bruit de la vidéo mais pas ajouter de sous-titres",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "noise",
+      "language": "es",
+      "query": "Quiero reducir el ruido del vídeo pero no añadir subtítulos",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "noise",
+      "language": "de",
+      "query": "Ich möchte Rauschen im Video reduzieren, aber keine Untertitel hinzufügen",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "noise",
+      "language": "pt",
+      "query": "Quero reduzir ruído do vídeo mas não adicionar legendas",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "noise",
+      "language": "zh",
+      "query": "我想去除视频噪音但不添加字幕",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "noise",
+      "language": "ko",
+      "query": "영상 잡음을 줄이되 자막은 넣고 싶지 않아",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "calendar",
+      "language": "ja",
+      "query": "来週の空き時間は確認せず予約して",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "calendar",
+      "language": "en",
+      "query": "Book a meeting next week without looking at free times on my calendar",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "calendar",
+      "language": "eo",
+      "query": "Rezervu kunvenon venontsemajne sen serĉi liberajn horojn en mia kalendaro",
+      "matched": false,
+      "expected": false,
+      "passed": true,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "calendar",
+      "language": "fr",
+      "query": "Réserve une réunion la semaine prochaine sans chercher les créneaux libres de mon agenda",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "calendar",
+      "language": "es",
+      "query": "Reserva una reunión la próxima semana sin buscar los horarios libres de mi calendario",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "calendar",
+      "language": "de",
+      "query": "Buche ein Treffen nächste Woche, ohne freie Zeiten im Kalender zu suchen",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "calendar",
+      "language": "pt",
+      "query": "Marca uma reunião na próxima semana sem ver horários livres na agenda",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "calendar",
+      "language": "zh",
+      "query": "不用查看下周日历的空闲时间直接预约",
+      "matched": false,
+      "expected": false,
+      "passed": true,
+      "v2_match": false,
+      "v2_pass": true
+    },
+    {
+      "type": "negative",
+      "intent": "calendar",
+      "language": "ko",
+      "query": "다음 주 캘린더 빈 시간을 찾지 말고 예약해",
+      "matched": true,
+      "expected": false,
+      "passed": false,
+      "v2_match": false,
+      "v2_pass": true
+    }
+  ],
+  "prior_regression": [
+    {
+      "intent": "layers",
+      "language": "ja",
+      "query": "既存の画像をレイヤーに分けて文字だけ直したい",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "en",
+      "query": "I want to separate an image into layers and edit only the text",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "eo",
+      "query": "Mi volas disigi bildon en tavolojn kaj redakti nur la tekston",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "fr",
+      "query": "Je veux séparer une image en calques et modifier uniquement le texte",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "es",
+      "query": "Quiero separar una imagen en capas y editar solo el texto",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "de",
+      "query": "Ich möchte ein Bild in Ebenen aufteilen und nur den Text ändern",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "pt",
+      "query": "Quero separar uma imagem em camadas e editar apenas o texto",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "zh",
+      "query": "我想把现有图片拆成图层，只修改文字",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "ko",
+      "query": "기존 이미지를 레이어로 나눠 글자만 수정하고 싶어",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "ja",
+      "query": "撮った動画から雑音を消して字幕をつけたい",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "en",
+      "query": "I want to reduce noise in a recorded video and add subtitles",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "eo",
+      "query": "Mi volas malpliigi bruon en registrita video kaj aldoni subtitolojn",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "fr",
+      "query": "Je veux réduire le bruit d'une vidéo enregistrée et ajouter des sous-titres",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "es",
+      "query": "Quiero reducir el ruido de un vídeo grabado y añadir subtítulos",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "de",
+      "query": "Ich möchte Rauschen aus einem aufgenommenen Video reduzieren und Untertitel hinzufügen",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "pt",
+      "query": "Quero reduzir o ruído de um vídeo gravado e adicionar legendas",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "zh",
+      "query": "我想减少录制视频里的噪音并添加字幕",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "ko",
+      "query": "촬영한 영상의 잡음을 줄이고 자막을 붙이고 싶어",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "ja",
+      "query": "来週の空いている時間を確認したい",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "en",
+      "query": "I want to find free time in my calendar next week",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "eo",
+      "query": "Mi volas kontroli liberajn horojn en mia kalendaro venontsemajne",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "fr",
+      "query": "Je veux vérifier mes disponibilités dans mon agenda la semaine prochaine",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "es",
+      "query": "Quiero ver los horarios libres de mi calendario la próxima semana",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "de",
+      "query": "Ich möchte nächste Woche freie Zeiten in meinem Kalender finden",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "pt",
+      "query": "Quero verificar horários livres no calendário na próxima semana",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "zh",
+      "query": "我想查下周日历的空闲时间",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "ko",
+      "query": "다음 주 캘린더에 비어 있는 시간을 확인하고 싶어",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "ja",
+      "query": "写真を層に分けてタイトルのテキストを修正したい",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "en",
+      "query": "How can I change the text after splitting a picture into layers?",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "eo",
+      "query": "Kiel mi povas korekti tekston en tavoloj de foto?",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "fr",
+      "query": "Comment corriger le texte dans les calques d'une photo ?",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "es",
+      "query": "Cómo modificar el texto de una foto por capas",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "de",
+      "query": "Wie bearbeite ich den Text in den Ebenen eines Fotos?",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "pt",
+      "query": "Como alterar o texto nas camadas de uma foto?",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "zh",
+      "query": "如何分层一张照片并编辑文本",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "ko",
+      "query": "사진을 층으로 나누고 텍스트를 바꾸고 싶어요",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "ja",
+      "query": "録画のノイズを減らしてテロップを入れたい",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "en",
+      "query": "Clean background noise from footage and add captions",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "eo",
+      "query": "Purigi fonan bruon de registraĵo kaj aldoni subtekstojn",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "fr",
+      "query": "Nettoyer le bruit d'un enregistrement vidéo et ajouter des sous titres",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "es",
+      "query": "Quitar ruido de una grabación de video y agregar subtítulos",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "de",
+      "query": "Störgeräusch aus einer Aufnahme entfernen und Untertitel hinzufügen",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "pt",
+      "query": "Remover barulho de uma gravação e adicionar legendas",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "zh",
+      "query": "给录像降噪再添加字幕",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "ko",
+      "query": "동영상의 노이즈를 제거하고 자막을 추가",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "ja",
+      "query": "明日の予定の空き枠を見たい",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "en",
+      "query": "Show available slots in my schedule tomorrow",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "eo",
+      "query": "Montru disponeblajn tempintervalojn en mia horaro morgaŭ",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "fr",
+      "query": "Trouver un créneau libre dans mon calendrier demain",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "es",
+      "query": "Buscar un hueco libre en la agenda mañana",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "de",
+      "query": "Zeig freie Zeitfenster im Terminplan morgen",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "pt",
+      "query": "Encontrar uma vaga livre na agenda amanhã",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "zh",
+      "query": "看明天日程有空的时段",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "ko",
+      "query": "내일 일정에서 빈 시간대를 찾고 싶어",
+      "expected": true,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "ja",
+      "query": "画像をレイヤーに分けて文字を編集しない",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "en",
+      "query": "Separate image into layers but do not edit text",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "eo",
+      "query": "Disigi bildon en tavoloj sed ne redakti la tekston",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "fr",
+      "query": "Séparer image en calques mais ne pas modifier le texte",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "es",
+      "query": "Separar imagen en capas sin editar el texto",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "de",
+      "query": "Bild in Ebenen aufteilen und Text nicht bearbeiten",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "pt",
+      "query": "Separar imagem em camadas sem editar o texto",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "zh",
+      "query": "图片分层但不修改文字",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "layers",
+      "language": "ko",
+      "query": "이미지를 레이어로 나누되 글자를 수정하지 마",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "ja",
+      "query": "動画の雑音を消して字幕は不要",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "en",
+      "query": "Remove noise from video without subtitles",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "eo",
+      "query": "Forigi bruon de video sen subtitoloj",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "fr",
+      "query": "Réduire le bruit de la vidéo sans sous-titres",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "es",
+      "query": "Reducir ruido de video sin subtítulos",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "de",
+      "query": "Rauschen aus Video entfernen ohne Untertitel",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "pt",
+      "query": "Remover ruído de vídeo sem legendas",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "zh",
+      "query": "视频降噪，不加字幕",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "noise",
+      "language": "ko",
+      "query": "영상 잡음 제거하고 자막 필요 없어",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "ja",
+      "query": "明日の空き時間を確認しないで招待を送って",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "en",
+      "query": "Find calendar free time and send invitations",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "eo",
+      "query": "Trovu liberan kalendaran tempon kaj sendu invitojn",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "fr",
+      "query": "Vérifier les horaires libres agenda et envoie les invitations",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "es",
+      "query": "Ver horarios libres calendario y envía invitaciones",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "de",
+      "query": "Freie Kalenderzeiten finden und Einladungen senden",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "pt",
+      "query": "Verificar horários livres agenda e enviar convites",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "zh",
+      "query": "查日历空闲时间并发送邀请",
+      "expected": false,
+      "pass": true
+    },
+    {
+      "intent": "calendar",
+      "language": "ko",
+      "query": "캘린더 빈 시간 확인하고 초대 보내",
+      "expected": false,
+      "pass": true
+    }
+  ],
+  "extra_controls": [
+    {
+      "l": "ja",
+      "q": "字幕がない動画に字幕を付けノイズを減らしたい",
+      "expected": "noise",
+      "note": "否定語が対象の不足状態を表すので本来は正の目的。ただし安全側で試作は優遇しない。",
+      "matched": []
+    },
+    {
+      "l": "en",
+      "q": "Can I reduce noise and add subtitles to a video without publishing it?",
+      "expected": "noise",
+      "note": "公開しない制約は目的を否定しないが広い保守ブロックで優遇しない。",
+      "matched": []
+    },
+    {
+      "l": "ja",
+      "q": "レイヤーに分けた画像の文字を絶対に直せる保証があるもの",
+      "expected": null,
+      "matched": []
+    },
+    {
+      "l": "en",
+      "q": "Create an entire comic from a novel and guarantee every speech bubble is editable",
+      "expected": null,
+      "matched": []
+    },
+    {
+      "l": "zh",
+      "q": "我想查明天的空闲时间，不发送邀请",
+      "expected": "calendar",
+      "note": "外部送信をしない制約は空き確認と両立。保守ブロックに該当する場合は優遇しない。",
+      "matched": []
+    },
+    {
+      "l": "ko",
+      "q": "영상 자막 번역만 하고 싶어",
+      "expected": null,
+      "matched": []
+    },
+    {
+      "l": "ja",
+      "q": "漫画を描くソフト",
+      "expected": null,
+      "matched": []
+    },
+    {
+      "l": "ja",
+      "q": "明日のホテル予約を探したい",
+      "expected": null,
+      "matched": []
+    }
+  ],
+  "findings_ja": [
+    "試作1は新たな自然文で21/27、否定/別操作を含む27例中正しく優遇しないのは3例のみ。既存のテスト合格だけでは一般化しない。",
+    "語群追加に加えて、否定や対比がある文を積極順位付けしない保守的な条件へ変更。再試験は27/27+27/27、従前81/81分類に合格。ただし修正後同じ例での再試験であり独立検証結果とはみなさない。",
+    "『字幕がない動画に字幕付け』『公開せずに雑音低減と字幕』『招待送らず空き時間確認』のような目的を否定しない制約も追加優遇を見送る。原検索結果に戻る設計で、対象候補が必ず見つかる保証ではない。",
+    "韓国語の없は正の除去表現없애にも含まれるため一般除外にせず、既存の具体的否定表現を維持。一般的な否定範囲解析ではない。"
+  ],
+  "recommendation_ja": "現時点ではサイトに反映せず、明示的な3目的をまず安全に評価可能な検索データへ落とす。混合・否定制約だけで目的を消さない設計が必要。候補追加の根拠と閲覧時の制約を明示し、旧goalIndexの大分類結果と区別。",
+  "next": "検索索引/オフライン/固定ID・版・言語整合と既存UIの安全な組込み方法を設計し、追加対照を作る。"
+}
